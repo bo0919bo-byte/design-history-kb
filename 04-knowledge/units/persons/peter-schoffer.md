@@ -4,6 +4,7 @@ name_en: Peter Schöffer
 type: person
 sub_type: other
 tags: [ch06, person, printing, mainz]
+aliases: [皮特·舍弗, 皮特, 舍弗]
 sources:
   - doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
