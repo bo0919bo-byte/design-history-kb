@@ -58,3 +58,8 @@
 
 - 子批次命名 batch-04a/04b 自本批起为合法形态；此前「批次号必须纯数字」的约束作废。
 - build_isolated_unit_ledger / summarize_relation_review_queue 仍按纯数字解析（读作 4），留待 ⑥ 统一。
+
+## 2026-11-28 batch-04b 图注与卡名规则（登记）
+
+- 图注可作 context，但不得用于活动年代；年代类字段（active_period）只认正文。
+- 卡名以 title 为准：murano 是「慕拉诺」（原文 L78 同），勿写「穆拉诺」。
