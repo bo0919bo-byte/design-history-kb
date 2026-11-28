@@ -1,0 +1,232 @@
+{
+  "work_package": "2026-11-28-verify-evidence-batch-03",
+  "kind": "verify_evidence_collect",
+  "created": "2026-11-28",
+  "source_doc_id": "world-design-history-ch06",
+  "source_file": "02-sources/world-design-history-ch06/full.md",
+  "source_independence_group": "book_world-design-history-ch06",
+  "claim_scope": "source_claim",
+  "platform": "local_primary_text",
+  "card_count": 18,
+  "entry_count": 38,
+  "cards": [
+    {
+      "ku_path": "04-knowledge/units/persons/johann-gutenberg.md",
+      "entries": 5,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "nationality",
+        "occupation",
+        "contribution_scope"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/peter-schoffer.md",
+      "entries": 4,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "occupation",
+        "contribution_scope"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/johann-fust.md",
+      "entries": 3,
+      "claim_target_union": [
+        "name_original",
+        "nationality",
+        "occupation",
+        "contribution_scope"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/kara-memi.md",
+      "entries": 1,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "occupation",
+        "contribution_scope"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/sah-kulu.md",
+      "entries": 1,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "occupation",
+        "contribution_scope",
+        "active_period"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/nicolas-jaugeon.md",
+      "entries": 1,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "occupation",
+        "contribution_scope"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/philippe-grandjean.md",
+      "entries": 1,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "occupation",
+        "contribution_scope"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/leon-battista-alberti.md",
+      "entries": 1,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "occupation",
+        "contribution_scope",
+        "representative_publications"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/johann-froben.md",
+      "entries": 1,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "nationality",
+        "occupation",
+        "contribution_scope"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/jan-moretus.md",
+      "entries": 1,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "occupation",
+        "contribution_scope"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/john-fell.md",
+      "entries": 1,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "nationality",
+        "occupation",
+        "contribution_scope",
+        "associated_institutions"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/william-petty.md",
+      "entries": 1,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "nationality",
+        "occupation",
+        "contribution_scope"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/leonardo-da-vinci.md",
+      "entries": 5,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "nationality",
+        "occupation",
+        "associated_institutions",
+        "contribution_scope",
+        "representative_works"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/jean-baptiste-colbert.md",
+      "entries": 3,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "nationality",
+        "occupation",
+        "contribution_scope",
+        "associated_institutions"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/martin-luther.md",
+      "entries": 2,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "nationality",
+        "occupation",
+        "contribution_scope",
+        "representative_publications"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/lucas-cranach-the-elder.md",
+      "entries": 2,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "nationality",
+        "occupation",
+        "contribution_scope",
+        "associated_institutions",
+        "representative_works"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/suleiman-the-magnificent.md",
+      "entries": 3,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "nationality",
+        "occupation",
+        "contribution_scope"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/orban.md",
+      "entries": 2,
+      "claim_target_union": [
+        "name_original",
+        "name_zh",
+        "birth_death",
+        "nationality",
+        "occupation",
+        "contribution_scope"
+      ]
+    }
+  ],
+  "evidence_file": "evidence.jsonl",
+  "state": "collect_complete",
+  "apply_status": "applied"
+}
