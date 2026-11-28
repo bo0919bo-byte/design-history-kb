@@ -65,7 +65,7 @@ relations: []
 - **匹配质量**: strong
 - **验证日期**: 2026-11-28
 - **证据范围**: source_claim
-- **说明**: 本卡覆盖：name_original、name_zh、birth_death、nationality、occupation、contribution_scope（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。
+- **说明**: 本卡覆盖：name_original、name_zh、birth_death、nationality、occupation、contribution_scope（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核；nationality「德裔」本章无据，待外校。
 
 
 ## 参考文献
