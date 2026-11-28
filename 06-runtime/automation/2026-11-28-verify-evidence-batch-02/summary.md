@@ -1,7 +1,7 @@
 # 2026-11-28 verify evidence batch 02
 
 - 来源: `02-sources/world-design-history-ch06/full.md`；source_independence_group `book_world-design-history-ch06`；claim_scope `source_claim`
-- 卡数: 22（person）；证据数: 51；状态: collect 完成，**未 apply**。
+- 卡数: 22（person）；证据数: 53；状态: collect 完成，**未 apply**。
 - 证据文件: `06-runtime/automation/2026-11-28-verify-evidence-batch-02/evidence.jsonl`
 - 行内偏移为左闭右开 [start, end)，等价 Python 切片。
 
@@ -30,7 +30,7 @@
 - `04-knowledge/units/persons/nicolas-jenson.md`
 - `04-knowledge/units/persons/william-caxton.md`
 
-## §1 条目索引表（51 条）
+## §1 条目索引表（53 条）
 
 | evidence_id | ku_path | span | claim_target | 行类型 |
 |---|---|---|---|---|
@@ -42,9 +42,10 @@
 | ev-book-ch06-boulle-001 | 04-knowledge/units/persons/andre-charles-boulle.md | 第6章 L134[0,478) | name_original、birth_death、nationality、occupation、contribution_scope | field |
 | ev-book-ch06-boulle-002 | 04-knowledge/units/persons/andre-charles-boulle.md | 第6章 L136[0,167) | representative_publications | field |
 | ev-book-ch06-koberger-001 | 04-knowledge/units/persons/anton-koberger.md | 第6章 L202[0,435) | name_original、birth_death、occupation、contribution_scope、representative_publications | field |
-| ev-book-ch06-pannartz-001 | 04-knowledge/units/persons/arnold-pannartz.md | 第6章 L312[208,258) | name_original、birth_death、occupation | 行内子串 |
-| ev-book-ch06-pannartz-002 | 04-knowledge/units/persons/arnold-pannartz.md | 第6章 L312[0,295) | contribution_scope | 行内子串 |
-| ev-book-ch06-pannartz-003 | 04-knowledge/units/persons/arnold-pannartz.md | 第6章 L312[481,530) | contribution_scope | 行内子串 |
+| ev-book-ch06-pannartz-001 | 04-knowledge/units/persons/arnold-pannartz.md | 第6章 L312[208,258) | name_original、name_zh、birth_death | 行内子串 |
+| ev-book-ch06-pannartz-002 | 04-knowledge/units/persons/arnold-pannartz.md | 第6章 L312[0,295) | occupation、nationality、language_original、associated_institutions、contribution_scope | 行内子串 |
+| ev-book-ch06-pannartz-003 | 04-knowledge/units/persons/arnold-pannartz.md | 第6章 L312[295,412) | representative_publications | 行内子串 |
+| ev-book-ch06-pannartz-004 | 04-knowledge/units/persons/arnold-pannartz.md | 第6章 L312[481,530) | contribution_scope | 行内子串 |
 | ev-book-ch06-cellini-001 | 04-knowledge/units/persons/benvenuto-cellini.md | 第6章 L118[0,398) | name_original、birth_death、nationality、occupation、representative_works | field |
 | ev-book-ch06-cellini-002 | 04-knowledge/units/persons/benvenuto-cellini.md | 第6章 L120[0,195) | contribution_scope | field |
 | ev-book-ch06-le-brun-001 | 04-knowledge/units/persons/charles-le-brun.md | 第6章 L128[0,626) | name_original、birth_death、nationality、occupation、associated_institutions | field |
@@ -52,9 +53,10 @@
 | ev-book-ch06-plantin-001 | 04-knowledge/units/persons/christophe-plantin.md | 第6章 L554[0,226) | name_original、birth_death、nationality、occupation、representative_publications | field |
 | ev-book-ch06-plantin-002 | 04-knowledge/units/persons/christophe-plantin.md | 第6章 L556[0,270) | contribution_scope | field |
 | ev-book-ch06-mansion-001 | 04-knowledge/units/persons/colard-mansion.md | 第6章 L548[1480,1523) | name_original、birth_death、occupation、contribution_scope | 行内子串 |
-| ev-book-ch06-sweynheym-001 | 04-knowledge/units/persons/conrad-sweynheym.md | 第6章 L312[153,205) | name_original、birth_death、associated_institutions | 行内子串 |
-| ev-book-ch06-sweynheym-002 | 04-knowledge/units/persons/conrad-sweynheym.md | 第6章 L312[0,295) | contribution_scope | 行内子串 |
-| ev-book-ch06-sweynheym-003 | 04-knowledge/units/persons/conrad-sweynheym.md | 第6章 L312[481,530) | contribution_scope | 行内子串 |
+| ev-book-ch06-sweynheym-001 | 04-knowledge/units/persons/conrad-sweynheym.md | 第6章 L312[153,205) | name_original、name_zh、birth_death | 行内子串 |
+| ev-book-ch06-sweynheym-002 | 04-knowledge/units/persons/conrad-sweynheym.md | 第6章 L312[0,295) | occupation、nationality、language_original、associated_institutions、contribution_scope | 行内子串 |
+| ev-book-ch06-sweynheym-003 | 04-knowledge/units/persons/conrad-sweynheym.md | 第6章 L312[295,412) | representative_publications | 行内子串 |
+| ev-book-ch06-sweynheym-004 | 04-knowledge/units/persons/conrad-sweynheym.md | 第6章 L312[481,530) | contribution_scope | 行内子串 |
 | ev-book-ch06-bomberg-001 | 04-knowledge/units/persons/daniel-bomberg.md | 第6章 L566[375,543) | name_original、birth_death、nationality、occupation、representative_publications | 行内子串 |
 | ev-book-ch06-ratdolt-001 | 04-knowledge/units/persons/erhard-ratdolt.md | 第6章 L418[0,410) | name_original、nationality、occupation、contribution_scope、representative_works | field |
 | ev-book-ch06-griffo-001 | 04-knowledge/units/persons/francesco-griffo.md | 第6章 L369[0,256) | name_original、birth_death、nationality、occupation、contribution_scope | field |
@@ -109,6 +111,8 @@
 | persons/aldus-manutius.md | contribution_scope「影响法国与欧洲印刷风格」子项 | L369–L380 无直述 |
 | persons/aldus-manutius.md | active_period | 原文仅 1494、1502，无「15世纪末至16世纪初」表述 |
 | persons/francis-i.md | birth_death | L116 仅「1515到1547年的法国统治者」（在位期非生卒） |
+| persons/arnold-pannartz.md | active_period | 原文仅 1465 一年，「下半叶」为推断 |
+| persons/conrad-sweynheym.md | active_period | 原文仅 1465 一年，「下半叶」为推断 |
 
 ## 别名待入索引
 

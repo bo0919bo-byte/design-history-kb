@@ -8,7 +8,7 @@
   "claim_scope": "source_claim",
   "platform": "local_primary_text",
   "card_count": 22,
-  "entry_count": 51,
+  "entry_count": 53,
   "cards": [
     {
       "ku_path": "04-knowledge/units/persons/aldus-manutius.md",
@@ -49,12 +49,17 @@
     },
     {
       "ku_path": "04-knowledge/units/persons/arnold-pannartz.md",
-      "entries": 3,
+      "entries": 4,
       "claim_target_union": [
         "name_original",
+        "name_zh",
         "birth_death",
         "occupation",
-        "contribution_scope"
+        "nationality",
+        "language_original",
+        "associated_institutions",
+        "contribution_scope",
+        "representative_publications"
       ]
     },
     {
@@ -106,12 +111,17 @@
     },
     {
       "ku_path": "04-knowledge/units/persons/conrad-sweynheym.md",
-      "entries": 3,
+      "entries": 4,
       "claim_target_union": [
         "name_original",
+        "name_zh",
         "birth_death",
+        "occupation",
+        "nationality",
+        "language_original",
         "associated_institutions",
-        "contribution_scope"
+        "contribution_scope",
+        "representative_publications"
       ]
     },
     {
