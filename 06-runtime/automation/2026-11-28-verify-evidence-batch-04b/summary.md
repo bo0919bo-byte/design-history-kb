@@ -94,8 +94,8 @@
 
 ## 缺口表
 
-- coordinates：11 全通识；administrative_context：11 全通识；historical_names：11 全通识。
-- modern_name：7 张通识（除 Iznik/Mainz/Subiaco/Murano）；spatial_scope 细分 3 处通识（constantinople 金角湾·博斯普鲁斯、venice/murano 潟湖）。
+- coordinates：11 全通识；administrative_context：11 全通识；historical_names：10 张通识（constantinople 的「拜占庭→伊斯坦布尔」改名由 L588 支撑，见 constantinople-001）。
+- modern_name：6 张通识（5 张有原文：Constantinople/Iznik/Mainz/Murano/Subiaco）。；spatial_scope 细分 3 处通识（constantinople 金角湾·博斯普鲁斯、venice/murano 潟湖）。
 - 待建事件卡（backlog）：伊兹尼克瓷砖业(L606)、美因茨首印(L198)、苏比亚克 1465 首批印刷(L312)。
 
 ## 不取声明（2 条）
@@ -106,4 +106,4 @@
 
 - 图注可作 context，不得用于 active_period；年代只认正文。
 - 卡名以 title 为准：murano=慕拉诺（L78 同）。
-- coordinates/administrative_context/historical_names 全通识，modern_name 除 4 张外通识，均不进证据。
+- coordinates/administrative_context 全通识，historical_names 除 constantinople 外通识，modern_name 除 5 张外通识，均不进证据。

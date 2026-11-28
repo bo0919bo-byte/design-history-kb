@@ -13,13 +13,13 @@ sources:
       source_file: 02-sources/world-design-history-ch06/full.md
       location: 第6章 L588-L592, L638
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-11-28
 confidence: medium
 consensus: tentative
 source_count: 1
-last_verified: 2026-11-11
+last_verified: 2026-11-28
 review_due: 2027-11-11
-version: 1
+version: 4
 evidence_status: source_backed
 relations: []
 ---
@@ -58,11 +58,14 @@ relations: []
 
 ## 验证状态
 
-- evidence_status: source_backed
-- verification_level:
-- last_verified: 2026-11-11
-- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
-- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。 今名与坐标据通识补注，源稿未给出。
+- **证据状态**: source_backed
+- **验证层级**: 
+- **验证平台**: local_primary_text
+- **匹配质量**: strong
+- **验证日期**: 2026-11-28
+- **证据范围**: source_claim
+- **说明**: 本卡覆盖：historical_names、modern_name、related_events、description（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（coordinates 为通识补注，本章无原文，未进证据，待外校；administrative_context 11 张全为通识补注，本章无原文，未进证据，待外校；historical_names 除 constantinople 外 10 张、modern_name 除 constantinople/iznik/mainz/murano/subiaco 5 张外 6 张为通识补注，本章无原文）
+
 
 ## 参考文献
 
