@@ -1,0 +1,112 @@
+{
+  "work_package": "2026-11-28-verify-evidence-batch-04b",
+  "kind": "verify_evidence_collect",
+  "created": "2026-11-29",
+  "source_doc_id": "world-design-history-ch06",
+  "source_file": "02-sources/world-design-history-ch06/full.md",
+  "source_independence_group": "book_world-design-history-ch06",
+  "claim_scope": "source_claim",
+  "platform": "local_primary_text",
+  "card_count": 11,
+  "entry_count": 25,
+  "cards": [
+    {
+      "ku_path": "04-knowledge/units/places/antwerp.md",
+      "entries": 2,
+      "claim_target_union": [
+        "description"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/places/basel.md",
+      "entries": 2,
+      "claim_target_union": [
+        "description"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/places/constantinople.md",
+      "entries": 3,
+      "claim_target_union": [
+        "historical_names",
+        "modern_name",
+        "related_events",
+        "description"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/places/iznik.md",
+      "entries": 2,
+      "claim_target_union": [
+        "modern_name",
+        "spatial_scope",
+        "description",
+        "active_period"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/places/leiden.md",
+      "entries": 2,
+      "claim_target_union": [
+        "related_events",
+        "description"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/places/mainz.md",
+      "entries": 2,
+      "claim_target_union": [
+        "modern_name",
+        "related_events",
+        "description"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/places/nuremberg.md",
+      "entries": 1,
+      "claim_target_union": [
+        "description"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/places/subiaco.md",
+      "entries": 2,
+      "claim_target_union": [
+        "modern_name",
+        "spatial_scope",
+        "description",
+        "active_period"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/places/venice.md",
+      "entries": 4,
+      "claim_target_union": [
+        "description",
+        "related_events"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/places/florence.md",
+      "entries": 3,
+      "claim_target_union": [
+        "active_period",
+        "description",
+        "related_events"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/places/murano.md",
+      "entries": 2,
+      "claim_target_union": [
+        "modern_name",
+        "spatial_scope",
+        "description",
+        "active_period"
+      ]
+    }
+  ],
+  "evidence_file": "evidence.jsonl",
+  "state": "collect_complete",
+  "apply_status": "not_applied"
+}
