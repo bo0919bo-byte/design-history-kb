@@ -7,11 +7,11 @@ tags: [ch06, place, switzerland, printing, humanism]
 sources:
   - doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
-    location: 第6章 L306
+    location: 第6章 L306, L308
     evidence_ref:
       doc_id: world-design-history-ch06
       source_file: 02-sources/world-design-history-ch06/full.md
-      location: 第6章 L306
+      location: 第6章 L306, L308
 created: 2026-11-11
 updated: 2026-11-11
 confidence: medium
@@ -63,4 +63,4 @@ relations: []
 
 ## 参考文献
 
-1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L306。
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L306, L308。
