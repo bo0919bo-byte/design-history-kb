@@ -53,3 +53,8 @@
 
 - 裁/改 claim_target 必须同 commit 同步 notes 里的「本卡覆盖」并集；否则说明与断言不一致。
 - 卡级 notes 必须写入该卡全部条目；只追加首条会被末条覆盖（本批 4 卡已复现：arabic-type/newspaper/roman-type/ottoman-printing/saz-style/textura 共 6 卡、14 条）。
+
+## 2026-11-28 子批次命名合法化（登记）
+
+- 子批次命名 batch-04a/04b 自本批起为合法形态；此前「批次号必须纯数字」的约束作废。
+- build_isolated_unit_ledger / summarize_relation_review_queue 仍按纯数字解析（读作 4），留待 ⑥ 统一。
