@@ -36,8 +36,8 @@
 |---|---|---|---|---|---|
 | ev-book-ch06-aldus-001 | 第6章 L362[0,124) | name_original、birth_death、nationality、occupation | 行内子串 | — | — |
 | ev-book-ch06-aldus-002 | 第6章 L362[124,292) | associated_institutions、representative_publications | 行内子串 | — | — |
-| ev-book-ch06-aldus-003 | 第6章 L369[0,256) | contribution_scope | field | aldus ↔ francesco-griffo | 同 span[0,256)，不同主体 |
-| ev-book-ch06-aldus-004 | 第6章 L371[0,287) | representative_works | 行内子串 | aldus ↔ francesco-griffo | 同 span[0,287)，不同主体 |
+| ev-book-ch06-aldus-003 | 第6章 L369[0,256) | contribution_scope | field | aldus ↔ francesco-griffo | 同段并行叙述两主体，主语交替不可切分 |
+| ev-book-ch06-aldus-004 | 第6章 L371[0,287) | representative_works | 行内子串 | aldus ↔ francesco-griffo | 同段并行叙述两主体，主语交替不可切分 |
 | ev-book-ch06-aldus-005 | 第6章 L393[0,30) | representative_works | figure-caption | — | — |
 | ev-book-ch06-boulle-001 | 第6章 L134[0,478) | name_original、birth_death、nationality、occupation、contribution_scope | field | — | — |
 | ev-book-ch06-boulle-002 | 第6章 L136[0,167) | representative_publications | field | — | — |
@@ -59,8 +59,8 @@
 | ev-book-ch06-sweynheym-004 | 第6章 L312[481,530) | contribution_scope | 行内子串 | pannartz ↔ sweynheym | 名短语各取主体子串；[0,295)/[481,530) 为共同表述，主语两人 |
 | ev-book-ch06-bomberg-001 | 第6章 L566[375,543) | name_original、birth_death、nationality、occupation、representative_publications | 行内子串 | — | — |
 | ev-book-ch06-ratdolt-001 | 第6章 L418[0,410) | name_original、nationality、occupation、contribution_scope、representative_works | field | — | — |
-| ev-book-ch06-griffo-001 | 第6章 L369[0,256) | name_original、birth_death、nationality、occupation、contribution_scope | field | aldus ↔ francesco-griffo | 同 span[0,256)，不同主体 |
-| ev-book-ch06-griffo-002 | 第6章 L371[0,287) | representative_works | 行内子串 | aldus ↔ francesco-griffo | 同 span[0,287)，不同主体 |
+| ev-book-ch06-griffo-001 | 第6章 L369[0,256) | name_original、birth_death、nationality、occupation、contribution_scope | field | aldus ↔ francesco-griffo | 同段并行叙述两主体，主语交替不可切分 |
+| ev-book-ch06-griffo-002 | 第6章 L371[0,287) | representative_works | 行内子串 | aldus ↔ francesco-griffo | 同段并行叙述两主体，主语交替不可切分 |
 | ev-book-ch06-bacon-001 | 第6章 L21[0,317) | name_original、birth_death、nationality、occupation、contribution_scope | field | — | — |
 | ev-book-ch06-bacon-002 | 第6章 L23[0,150) | representative_publications | field | — | — |
 | ev-book-ch06-francis-i-001 | 第6章 L116[0,256) | name_original、nationality、occupation、contribution_scope | field | — | — |
@@ -121,6 +121,7 @@
 - **name_en 一律按「附带覆盖」处理，不单独占 claim_target**：它与 name_original 出自同一对括号、同一语义单元；拆两条等于一条证据撑两次断言。batch-01 mehmed-ii-001 属例外，不回改、不重跑日志。后续批次照此，不再逐批确认。
 - **行内子串是 span 形态，不是行类型**：覆盖表按 body field / figure-caption / context / plate-ocr 记账（本篇 body field = field 29 + 行内子串 21 = 50；figure-caption 3；context 0；plate-ocr excluded 另计行）。`line_type` 字段保留不动（verify_apply_evidence 不读）。表头注明「行内子串 = span 形态，不计入行类型分类」。
 - 共同表述：L312[481,530)「他们两人将罗马碑文里的大写字母…形成了罗马字体的第一个示例」两卡同 span，主语为两人，不可拆分。
+- 同段同 span 的合法情形有两类：① 复数主语不可拆分（L312[481,530)『他们两人…』）；② 一段内单数主语交替指涉、互相定义（L369『阿尔都斯…其设计师是…格里夫』、L371『格里夫为阿尔都斯设计了…』）。②类允许两卡同 span，但差异理由必须写『同段并行叙述两主体，主语交替不可切分』，不得写『不同主体』——那会让人误以为可拆。aldus-003/004 与 griffo-001/002 按此改写。
 - 范围宽 ≠ 可引单元多：jenson（43 行 38 OCR）、caxton（16 行 8 非正文）、tory（65 行 40+ 法文 OCR）范围宽、可引单元少，不扩展 evidence_ref。
 
 ## evidence_ref 扩展清单
