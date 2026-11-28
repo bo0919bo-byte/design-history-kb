@@ -5,9 +5,9 @@
 
 ## Snapshot
 
-- Batch directories: `3`
-- Files: `10`
-- Size: `220794` bytes
+- Batch directories: `4`
+- Files: `13`
+- Size: `286135` bytes
 
 ## Retention Signals
 
@@ -16,7 +16,7 @@
 - Exact duplicate files beyond the first copy: `0`
 - Potential duplicate bytes: `0`
 - Ephemeral residue: `0`
-- R1 provenance: `10` files
+- R1 provenance: `13` files
 - R2 validated rebuildable projections: `0` files
 - Possible R2 projections without valid provenance: `0` files (`review_required`, retained as R1)
 - R3 ephemeral residue: `0` files
@@ -32,10 +32,11 @@
 | `rendgen` | 0 | - |
 | `lima` | 0 | - |
 | `isolated` | 0 | - |
-| `other` | 3 | [summary](2026-11-28-verify-evidence-batch-03/summary.md) |
+| `other` | 4 | [summary](2026-11-28-verify-evidence-batch-04a/summary.md) |
 
 ## Recent Batches (15)
 
+- [2026-11-28-verify-evidence-batch-04a](2026-11-28-verify-evidence-batch-04a/summary.md)
 - [2026-11-28-verify-evidence-batch-03](2026-11-28-verify-evidence-batch-03/summary.md)
 - [2026-11-28-verify-evidence-batch-02](2026-11-28-verify-evidence-batch-02/summary.md)
 - [2026-11-28-verify-evidence-batch-01](2026-11-28-verify-evidence-batch-01/summary.md)

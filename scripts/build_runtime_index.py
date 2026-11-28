@@ -14,7 +14,7 @@ import re
 BASE = Path(__file__).resolve().parents[1]
 THEMES = ("relation", "claim", "rendgen", "lima", "isolated", "other")
 DATE_PREFIX = re.compile(r"^(\d{4}-\d{2}-\d{2})")
-BATCH_SUFFIX = re.compile(r"batch-(\d+)$")
+BATCH_SUFFIX = re.compile(r"batch-(\d+)([a-z]?)$")
 DEFAULT_LARGE_FILE_THRESHOLD = 512 * 1024
 TEXT_ARTIFACT_SUFFIXES = {".csv", ".diff", ".json", ".jsonl", ".log", ".md", ".txt", ".yaml", ".yml"}
 R2_REVIEW_MARKERS = (
@@ -44,13 +44,14 @@ def relative_link(root: Path, path: Path) -> str:
     return path.relative_to(root / "06-runtime" / "automation").as_posix()
 
 
-def batch_sort_key(path: Path) -> tuple[str, int, str]:
+def batch_sort_key(path: Path) -> tuple[str, int, str, str]:
     name = path.name
     date_match = DATE_PREFIX.match(name)
     batch_match = BATCH_SUFFIX.search(name)
     return (
         date_match.group(1) if date_match else "",
         int(batch_match.group(1)) if batch_match else -1,
+        batch_match.group(2) if batch_match else "",
         name,
     )
 
