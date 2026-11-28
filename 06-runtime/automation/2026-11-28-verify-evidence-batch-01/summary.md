@@ -4,6 +4,7 @@
 - source_independence_group: `book_world-design-history-ch06`；claim_scope: `source_claim`
 - 卡数: 10；证据数: 21；状态: collect 完成，**未 apply**。
 - 证据文件: `06-runtime/automation/2026-11-28-verify-evidence-batch-01/evidence.jsonl`（dry-run 后不得再改）
+- 重建记录: 本包于 commit `3194624` 重建，主因 notes 措辞与卡级工艺备注补齐；重建前 evidence.jsonl sha256=`448723dd…`，重建后=`4199fddc…`。
 
 ## 行内锚点表（锚点与字段片段只在 summary，不在 JSONL）
 
