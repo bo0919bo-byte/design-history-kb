@@ -65,7 +65,7 @@ relations: []
 - **匹配质量**: strong
 - **验证日期**: 2026-11-28
 - **证据范围**: source_claim
-- **说明**: 本卡覆盖：term_zh、scope_note（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（definition 缺失：仅有属性/用途提及）（term_zh 非原文写法，为译名）
+- **说明**: 本卡覆盖：scope_note（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（definition 缺失：仅有属性/用途提及）（term_zh 非原文写法，为译名）
 
 
 ## 参考文献
