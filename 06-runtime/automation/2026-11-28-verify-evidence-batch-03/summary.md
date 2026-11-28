@@ -139,3 +139,7 @@
 
 - peter-schoffer：皮特·舍弗/皮特/舍弗 → persons/peter-schoffer（已写 aliases，commit 83898aa）
 - christophe-plantin（batch-02）：源「Plutin」/卡「Plantin」，待核
+
+## 派生回填记账
+
+- peter-schoffer 参考文献行 L176-L190 → L176-L192（ddb43b3 改 location 漏此行；本次回填，不 bump version；全库 140 张核对修复前仅此 1 张不符，修复后 0/140）。
