@@ -7,3 +7,29 @@
 - 未执行新领域语义适配，未初始化 Git，未启用或验证客户端 Hook。
 - 复制与回归验证结果见交付文件夹的 validation-report.json。
 - 新项目正式运行后在本文件追加其自身升级记录。
+
+## 2026-11-28 翻译索引投影口径缺陷（登记，未修复）
+
+- 影响面：
+  - 04-knowledge/quality/translation-index.yml 由 scripts/build_translation_index.py 生成；
+    该脚本仅从 frontmatter 根键读取 name_en / title / name_original / language_original，
+    且完全不读 aliases。
+  - 现有 140 张卡把 name_original、language_original 写在正文 ## 核心内容 节，
+    不在 frontmatter 根键，故生成索引这两列恒为空。
+  - 结论：该索引当前实际只能产出 slug / type / name_en / title 四列。
+- 删除边界：不删除或改写脚本；不动 140 张卡结构；不改 translation-index.yml。
+- 验收证据：本记录为登记，未修复，无验收动作。
+- 未解决项：
+  1. 卡内 name_original / language_original 是否上提至 frontmatter 根键（需全库改动与断言）；
+  2. 生成器是否扩展 aliases 列（需改 manifest 与测试）；
+  3. 过渡期别名权威落点定为卡 frontmatter aliases，索引暂不含别名列。
+
+## 2026-11-28 version 字段语义膨胀（登记，未修复）
+
+- 影响面：scripts/verify_apply_evidence.py 中 _plan 对同一卡的每条 evidence 各写回一次，
+  每次 version +1。一批 N 条证据 = 一次核验产生 N 次写回，version 随之膨胀，
+  不再等于"修订次数"。
+- 删除边界：不改脚本、不改测试。
+- 验收证据：无，本次仅登记。
+- 未解决项：按 version 排序或做异常检测前，须先定义 version 语义
+  （修订次数 vs 写回次数），二者冲突需在系统升级中定夺。
