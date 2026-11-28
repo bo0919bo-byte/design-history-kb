@@ -1,0 +1,69 @@
+---
+title: 君士坦丁堡陷落（1453）
+name_en: Fall of Constantinople
+type: event
+sub_type: historical_occurrence
+tags: [ch06, event, ottoman, byzantium, war]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L588
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L588
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+1453年奥斯曼军队占领君士坦丁堡，将其改名伊斯坦布尔并定都，标志拜占庭帝国彻底瓦解；指挥围攻的穆罕默德二世由此成为穆斯林世界最强大的君主。
+
+## 核心内容
+
+- **date**: 1453年
+- **location**: 君士坦丁堡（今伊斯坦布尔）
+- **participants**: 
+  - [穆罕默德二世](../persons/mehmed-ii.md)
+  - 奥斯曼军队
+  - 拜占庭守军
+- **cause**: 奥斯曼帝国向拜占庭领土扩张，穆罕默德二世意图重塑拜占庭荣耀并扩展至欧洲天主教区域。
+- **result**: 拜占庭帝国灭亡；城市改名伊斯坦布尔并成为奥斯曼帝国首都；穆罕默德二世成为穆斯林世界最强大君主。
+- **associated_works**: 
+  - [大土耳其射石炮（1453）](../works/great-turkish-bombard-1453.md)
+- **source_basis**: 本章正文第588段。
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [穆罕默德二世](../persons/mehmed-ii.md) — 攻城指挥者。
+- [君士坦丁堡／伊斯坦布尔](../places/constantinople.md) — 事件地点。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L588。

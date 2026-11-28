@@ -1,0 +1,68 @@
+---
+title: 卡拉维尔轻帆船（Caravel）
+name_en: Caravel
+type: term
+sub_type: classification
+tags: [ch06, term, shipbuilding, portugal, exploration]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L95
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L95
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 定义
+
+15世纪葡萄牙设计的一种轻型帆船，为亨利王子探索非洲海岸所用的原创发明；船体宽阔，配两到三根桅杆，采用三角形船帆，可高速航行，是葡萄牙航海扩张的关键船型。
+
+## 核心内容
+
+- **term_original**: caravel
+- **term_zh**: 卡拉维尔轻帆船
+- **scope_note**: 船型分类术语，指15世纪葡萄牙用于沿非洲海岸探索的轻帆船。
+- **broader_terms**: 
+  - 葡萄牙帆船
+- **narrower_terms**: 
+  - 三角帆轻帆船
+- **related_terms**: 
+  - [克拉克大帆船](carrack.md)
+  - [快速平底船](fluitschip.md)
+- **academic_translation_status**: confirmed
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [哥伦布加勒比航行（1492）](../events/columbus-caribbean-voyage-1492.md) — 其后的远洋探索背景。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L95。

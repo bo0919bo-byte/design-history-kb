@@ -1,0 +1,72 @@
+---
+title: 安德烈-查尔斯·布勒（André-Charles Boulle）
+name_en: André-Charles Boulle
+type: person
+sub_type: designer
+tags: [ch06, person, furniture, marquetry]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L134-L136
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L134-L136
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+法国细木工匠，1672年被路易十四选为凡尔赛宫细木工匠；其黄铜与玳瑁镶嵌的表层装饰被称为“布勒风格”，席卷欧洲并在18—19世纪被广泛模仿。
+
+## 核心内容
+
+- **name_original**: André-Charles Boulle
+- **language_original**: French
+- **name_zh**: 安德烈-查尔斯·布勒
+- **birth_death**: 1642—1732年
+- **nationality**: 法国
+- **occupation**: 细木工匠、家具设计师
+- **contribution_scope**: 开创使用贵重外域木材与金属镶嵌的先例；设计涵盖钟表、墨水池、衣柜、书桌、烛台、镜子等，其风格成为法国巴洛克家具的代称。
+- **active_period**: 17世纪下半叶至18世纪初
+- **representative_works**: 凡尔赛宫大部分家具（制作）
+- **representative_publications**: 
+  - [《家具和物品的铜质与镶嵌细工新设计》](../publications/nouveaux-deisseins-de-meubles.md)
+- **associated_institutions**: 
+  - [哥白林厂](../institutions/gobelins-manufactory.md)
+  - 凡尔赛宫
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [布勒风格](../terms/boulle-style.md) — 以其命名的镶嵌装饰风格。
+- [布勒镶嵌](../procedures/boulle-marquetry.md) — 其代表性工艺。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L134-L136。

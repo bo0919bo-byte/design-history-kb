@@ -1,0 +1,74 @@
+---
+title: 易卜拉欣·穆特菲卡（Ibrahim Muteferrika）
+name_en: Ibrahim Muteferrika
+type: person
+sub_type: other
+tags: [ch06, person, ottoman, printing, publishing]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L660-L666
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L660-L666
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+特兰西瓦尼亚出生的奥斯曼外交官、经济学家与印刷出版人，1729年在伊斯坦布尔设立第一家伊斯兰政府资助的印刷所；获准只出版非宗教书籍，至1743年出版17种图书。
+
+## 核心内容
+
+- **name_original**: Ibrahim Muteferrika
+- **language_original**: Ottoman Turkish
+- **name_zh**: 易卜拉欣·穆特菲卡
+- **birth_death**: 1674—1745年
+- **nationality**: 特兰西瓦尼亚／奥斯曼帝国
+- **occupation**: 外交官、经济学家、天文学家、印刷出版人
+- **contribution_scope**: 设计阿拉伯文字字体，出版历史、科学、政治与语言类书籍；其《印刷的效用》论证印刷对保存知识与传播知识的作用。
+- **active_period**: 18世纪上半叶
+- **representative_works**: 
+  - [《美洲大陆发现史》（1732）](../publications/muteferrika-discovery-of-america-1732.md)
+- **representative_publications**: 
+  - [《印刷的效用》](../publications/utility-of-printing.md)
+  - 《国家的秩序》（Nizam al-Umam）
+- **associated_institutions**: 
+  - 伊斯坦布尔穆特菲卡印刷所
+  - 奥斯曼帝国宫廷
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [《印刷的效用》](../publications/utility-of-printing.md) — 其呈苏丹的请愿论文。
+- [奥斯曼帝国印刷业](../terms/ottoman-printing.md) — 其开创的印刷传统。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L660-L666。

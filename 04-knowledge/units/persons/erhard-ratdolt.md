@@ -1,0 +1,69 @@
+---
+title: 艾哈德·拉特多特（Erhard Ratdolt）
+name_en: Erhard Ratdolt
+type: person
+sub_type: designer
+tags: [ch06, person, printing, typography, title-page]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L414-L418
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L414-L418
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+奥格斯堡出身的印刷大师，活跃于威尼斯；据称1476年首次在书籍中加入标题页，1482年印制欧几里得《几何原理》的科学图解，1486年发行已知最早的字体样表。
+
+## 核心内容
+
+- **name_original**: Erhard Ratdolt
+- **language_original**: German
+- **name_zh**: 艾哈德·拉特多特
+- **birth_death**: 1442—1528年
+- **nationality**: 德国（奥格斯堡）
+- **occupation**: 印刷匠、字体设计师、出版商
+- **contribution_scope**: 在书籍版面中引入标题页、自然元素木刻边框与科学图解；其字体样表列举圆形字体十种字号、罗马体三种与希腊体一种。
+- **active_period**: 15世纪下半叶至16世纪初
+- **representative_works**: 欧几里得《几何原理》插图本（1482）
+- **representative_publications**: 字体样表（1486）
+- **associated_institutions**: 威尼斯印刷业（语境）
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [木刻版印刷](../procedures/woodcut-printing.md) — 其书籍插图所依托的工艺。
+- [威尼斯](../places/venice.md) — 其主要活动地。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L414-L418。

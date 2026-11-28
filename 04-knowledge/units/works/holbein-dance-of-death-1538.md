@@ -1,0 +1,67 @@
+---
+title: 霍尔拜因《死亡之舞》木刻系列（1538）
+name_en: Dance of Death
+type: work
+sub_type: print_series
+tags: [ch06, work, holbein, woodcut, book-illustration]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L308
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L308
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+霍尔拜因的《死亡之舞》木刻系列，是其对公众影响最大的插画作品之一；以骷髅与各阶层人物互动表现死亡主题，与《旧约全书》插图并称。
+
+## 核心内容
+
+- **title_original**: Dance of Death（死亡之舞）
+- **creator**: [小汉斯·霍尔拜因](../persons/hans-holbein-the-younger.md)
+- **year**: 约1526年作，1538年出版
+- **medium**: 木刻版画
+- **dimensions**: 本章未载
+- **format**: 木刻插画系列
+- **collection**: 本章未载
+- **image_assets**: 本章未附图像
+- **visual_features**: 骷髅形象与不同社会阶层人物并置，构图简洁、讽刺性强。
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [小汉斯·霍尔拜因](../persons/hans-holbein-the-younger.md) — 创作者。
+- [木刻版印刷](../procedures/woodcut-printing.md) — 其制作工艺。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。 创作与出版年份为通识补注，源稿仅提及其系列名称。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L308。

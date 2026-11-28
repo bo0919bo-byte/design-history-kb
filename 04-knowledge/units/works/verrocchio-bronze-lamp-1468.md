@@ -1,0 +1,67 @@
+---
+title: 韦罗基奥铜质灯台（1468—1469）
+name_en: Verrocchio Bronze Lamp
+type: work
+sub_type: decorative_art
+tags: [ch06, work, bronze, florence, medici]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L53-L57, 图6.01
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L53-L57, 图6.01
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+韦罗基奥为佛罗伦萨领主宫小教堂制作的铜质灯台，纪念科莱奥尼战争结束；其制作涵盖图纸设计、陶土模具、上蜡浮雕、蜡质文字与浇铸打磨组装。
+
+## 核心内容
+
+- **title_original**: Bronze Lamp（铜质灯台）
+- **creator**: [安德烈亚·德尔·韦罗基奥](../persons/andrea-del-verrocchio.md)
+- **year**: 1468—1469年
+- **medium**: 青铜
+- **dimensions**: 本章未载
+- **format**: 灯台／礼仪性照明器物
+- **collection**: Rijksmuseum, Amsterdam（图6.01版权信息）
+- **image_assets**: 图6.01（源稿 images/66e21d5c...jpg）
+- **visual_features**: 外层蜡质浮雕装饰，底部以蜡塑造文字；铜液浇铸后打磨并组装。
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [失蜡铸铜](../procedures/lost-wax-bronze-casting.md) — 其制作工艺。
+- [梅蒂奇家族](../institutions/medici-family.md) — 委托方。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L53-L57, 图6.01。

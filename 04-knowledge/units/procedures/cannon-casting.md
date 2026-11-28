@@ -1,0 +1,78 @@
+---
+title: 铸炮（Cannon Casting）
+name_en: Cannon Casting
+type: procedure
+sub_type: manufacturing
+tags: [ch06, procedure, ottoman, cannon, military]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L628-L630
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L628-L630
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+奥斯曼帝国铸造铜质加农炮与石质炮弹的工艺；穆罕默德二世建造多处加农炮铸造厂，最著名者为伊斯坦布尔的托普哈内，可制造各种尺寸大炮，1562年制造1,012支火枪。
+
+## 核心内容
+
+- **action_name**: 铸炮
+- **steps**: 
+  - 设计并制作炮身模具
+  - 熔炼铜料并浇铸炮身
+  - 制作石质炮弹
+  - 装配、试射并部署于攻城战役
+- **inputs**: 
+  - 铜
+  - 石材
+  - 铸造模具与熔炉
+- **outputs**: 
+  - 青铜加农炮
+  - 射石炮
+  - 石质炮弹
+- **constraints**: 
+  - 巨型炮需专门铸造厂与大量铜料
+  - 运输与装填受炮体重量限制
+- **example_works**: 
+  - [大土耳其射石炮（1453）](../works/great-turkish-bombard-1453.md)
+- **historical_context**: 15世纪奥斯曼帝国；奥班为穆罕默德二世铸炮，帮助攻破君士坦丁堡城墙。
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [托普哈内铸造厂](../institutions/tophane-foundry.md) — 其生产机构。
+- [奥班](../persons/orban.md) — 铸炮工匠。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L628-L630。

@@ -1,0 +1,70 @@
+---
+title: 《家具和物品的铜质与镶嵌细工新设计》
+name_en: Nouveaux Deisseins de Meubles
+type: publication
+sub_type: pattern_book
+tags: [ch06, publication, furniture, design, pattern-book]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L136
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L136
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+布勒的设计图录，收录钟表、墨水池、衣柜、书桌、金属橱柜、高脚烛台、桌子、镜子、碳架与枝状大烛台等图样，体现其家具与金属镶嵌设计范围。
+
+## 核心内容
+
+- **title_original**: Nouveaux Deisseins de Meubles et Ouvrages de Bronze et de Marqueterie
+- **author**: [安德烈-查尔斯·布勒](../persons/andre-charles-boulle.md)
+- **publication_year**: 18世纪初（本章未系年）
+- **publisher**: 本章未载
+- **journal**: 无
+- **volume_issue**: 无
+- **pages**: 本章未载
+- **edition**: 初版
+- **doi**: 无
+- **isbn**: 无
+- **worldcat**: 未查
+- **archive_url**: 无
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [安德烈-查尔斯·布勒](../persons/andre-charles-boulle.md) — 作者。
+- [布勒风格](../terms/boulle-style.md) — 其图录所载风格。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L136。

@@ -1,0 +1,73 @@
+---
+title: 穆罕默德二世（Mehmed II）
+name_en: Mehmed II
+type: person
+sub_type: other
+tags: [ch06, person, ottoman, ruler, constantinople]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L588-L592
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L588-L592
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+奥斯曼苏丹，1453年指挥围攻君士坦丁堡并将其改名伊斯坦布尔定都，终结拜占庭帝国；他推行减税、引进意大利工匠、吸引受迫害犹太人，并建成托普卡皮宫殿。
+
+## 核心内容
+
+- **name_original**: Mehmed II
+- **language_original**: Ottoman Turkish
+- **name_zh**: 穆罕默德二世
+- **birth_death**: 1432—1481年（本章记其统治1453—1481年）
+- **nationality**: 奥斯曼帝国
+- **occupation**: 苏丹、军事征服者
+- **contribution_scope**: 以军事征服与城市建设塑造帝国；建立托普卡皮宫殿，委托铸造巨炮，推动伊斯坦布尔工商复苏。
+- **active_period**: 15世纪下半叶
+- **representative_works**: 
+  - 托普卡皮宫殿（1465年建成）
+  - [大土耳其射石炮（1453）](../works/great-turkish-bombard-1453.md)
+- **representative_publications**: 无
+- **associated_institutions**: 
+  - 奥斯曼帝国宫廷
+  - [托普哈内铸造厂](../institutions/tophane-foundry.md)
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [君士坦丁堡陷落（1453）](../events/fall-of-constantinople-1453.md) — 其军事成就。
+- [大土耳其射石炮](../works/great-turkish-bombard-1453.md) — 其攻城的關鍵武器。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L588-L592。

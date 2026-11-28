@@ -1,0 +1,72 @@
+---
+title: 威廉·卡克斯顿（William Caxton）
+name_en: William Caxton
+type: person
+sub_type: other
+tags: [ch06, person, printing, england, publishing]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L535-L550
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L535-L550
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+英国商人出身的印刷出版人，约1474年在布鲁日印出第一本英文书籍，后于威斯敏斯特设厂；其近一百种出版物包括乔叟与马洛里作品，并确立了“印刷匠与出版人”双重身份的经营模式。
+
+## 核心内容
+
+- **name_original**: William Caxton
+- **language_original**: English
+- **name_zh**: 威廉·卡克斯顿
+- **birth_death**: 约1422—1491年
+- **nationality**: 英国
+- **occupation**: 商人、印刷匠、出版人、翻译者
+- **contribution_scope**: 以出版协调英国地方方言、推动规范用语；引进德国黑体字，直到18世纪卡斯隆罗马字体之前阻碍英国字体创新。
+- **active_period**: 15世纪下半叶
+- **representative_works**: 
+  - [《国际象棋游戏》（1474）](../publications/caxton-game-and-play-of-the-chesse-1474.md)
+- **representative_publications**: 乔叟《坎特伯雷故事集》《特洛伊罗斯与克丽西达》、马洛里《亚瑟之死》（出版）
+- **associated_institutions**: 
+  - 威斯敏斯特印刷所
+  - 布鲁日印刷所
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [科拉德·曼森](colard-mansion.md) — 其在布鲁日的合作者。
+- [木刻版印刷](../procedures/woodcut-printing.md) — 其早期书籍的插图工艺。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L535-L550。

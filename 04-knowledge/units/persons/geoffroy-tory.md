@@ -1,0 +1,71 @@
+---
+title: 杰弗里·托里（Geoffroy Tory）
+name_en: Geoffroy Tory
+type: person
+sub_type: designer
+tags: [ch06, person, typography, france, book-design]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L424-L488
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L424-L488
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+法国学者、印刷匠、字体设计师与雕工，留学意大利并为艾斯提艾尼校读；1529年完成《鲜花遍野》，提出重音、撇号与标点体系，并在10×10网格中构造罗马字母。
+
+## 核心内容
+
+- **name_original**: Geoffroy Tory
+- **language_original**: French
+- **name_zh**: 杰弗里·托里
+- **birth_death**: 1480—1533年
+- **nationality**: 法国
+- **occupation**: 学者、印刷匠、字体设计师、雕工、抄写员
+- **contribution_scope**: 从阿尔丁风格发展法国书籍装饰基调；《鲜花遍野》是首部以字体为主题的理论文本，促成其1530年被任命为“国王印刷匠”。
+- **active_period**: 16世纪上半叶
+- **representative_works**: 祈祷书装饰设计（本章提及）
+- **representative_publications**: 
+  - [《鲜花遍野》（1529）](../publications/champ-fleury-1529.md)
+- **associated_institutions**: 
+  - 法国王室（国王印刷匠）
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [《鲜花遍野》（1529）](../publications/champ-fleury-1529.md) — 其字体理论著作。
+- [克劳德·加拉蒙](claude-garamond.md) — 其学生。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L424-L488。

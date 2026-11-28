@@ -1,0 +1,71 @@
+---
+title: 小汉斯·霍尔拜因（Hans Holbein the Younger）
+name_en: Hans Holbein the Younger
+type: person
+sub_type: artist
+tags: [ch06, person, illustration, book-design, basel]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L306-L308
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L306-L308
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+德国画家与书籍插画师，早年在巴塞尔学习肖像画并从事木刻插图与标题页设计；受雇于弗罗本，创造可用于标题页、章节首尾与印刷商商标的新型书籍装饰。
+
+## 核心内容
+
+- **name_original**: Hans Holbein the Younger
+- **language_original**: German
+- **name_zh**: 小汉斯·霍尔拜因
+- **birth_death**: 约1497—1543年
+- **nationality**: 德国／瑞士巴塞尔
+- **occupation**: 画家、木刻插画师、书籍装饰设计师
+- **contribution_scope**: 改造拉特多特等人的装饰性标题边框，将姓名缩写与特定主题结合；其《死亡之舞》与《旧约全书》插图影响深远。
+- **active_period**: 16世纪上半叶
+- **representative_works**: 
+  - [《死亡之舞》木刻系列](../works/holbein-dance-of-death-1538.md)
+- **representative_publications**: 《旧约全书》木刻插图（本章提及）
+- **associated_institutions**: 
+  - 弗罗本印刷所（巴塞尔）
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [约翰·弗罗本](johann-froben.md) — 其雇主与出版人。
+- [《死亡之舞》木刻系列](../works/holbein-dance-of-death-1538.md) — 其代表作。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L306-L308。

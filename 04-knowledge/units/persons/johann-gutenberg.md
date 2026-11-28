@@ -1,0 +1,72 @@
+---
+title: 约翰·古腾堡（Johann Gutenberg）
+name_en: Johann Gutenberg
+type: person
+sub_type: engineer
+tags: [ch06, person, printing, movable-type]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L168-L192
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L168-L192
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+德国美因茨金匠与印刷术发明者，15世纪中期设计出利用浮刻字母版印刷的方法；他将问题拆解为耐用活字、均匀压印的机械与稠厚油墨三项，并以此完成42行《圣经》的印刷试验。
+
+## 核心内容
+
+- **name_original**: Johann Gutenberg
+- **language_original**: German
+- **name_zh**: 约翰·古腾堡
+- **birth_death**: 1398—1468年
+- **nationality**: 德国（美因茨）
+- **occupation**: 金匠、印刷术发明者
+- **contribution_scope**: 以金匠技艺雕刻钢凸模并压制铜凹模，选用 Textura 哥特体，发明油性墨水与螺杆压印机，奠定欧洲活字印刷的技术体系。
+- **active_period**: 15世纪中期
+- **representative_works**: 
+  - [42行《圣经》（1455）](../publications/gutenberg-bible-1455.md)
+- **representative_publications**: 无（其印刷品为书籍，非理论著作）
+- **associated_institutions**: 
+  - 美因茨印刷工坊
+  - 福斯特—舍弗合伙印刷所（关联）
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [活字印刷](../procedures/movable-type-printing.md) — 其技术体系。
+- [42行《圣经》](../publications/gutenberg-bible-1455.md) — 其代表性印刷品。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L168-L192。

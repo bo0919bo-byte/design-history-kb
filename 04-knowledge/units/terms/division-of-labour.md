@@ -1,0 +1,69 @@
+---
+title: 劳动分工（Division of Labour）
+name_en: Division of Labour
+type: term
+sub_type: concept_name
+tags: [ch06, term, production, industry]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L31, L82
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L31, L82
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 定义
+
+将生产工序拆分为多个由不同工匠专门负责的环节，以提高可重复商品的生产效率。本章以佩蒂在爱尔兰调查中的工序拆分与威尼斯军械厂的分段造船为例，说明其在英国工厂制度广泛应用前百余年已经存在。
+
+## 核心内容
+
+- **term_original**: division of labour
+- **term_zh**: 劳动分工
+- **scope_note**: 本章用于分析文艺复兴至工业革命前的生产组织，既包括调查工作的专业分配，也包括造船业的标准件与流水线分工。
+- **broader_terms**: 
+  - 生产组织
+- **narrower_terms**: 
+  - 工序拆分
+  - 专业化分工
+- **related_terms**: 
+  - [军械厂造船流水线](../procedures/arsenal-shipbuilding.md)
+- **academic_translation_status**: confirmed
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [威廉·佩蒂](../persons/william-petty.md) — 劳动分工实践的先驱。
+- [威尼斯军械厂](../institutions/venice-arsenal.md) — 流水线分工的典型。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L31, L82。

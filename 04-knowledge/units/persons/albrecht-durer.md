@@ -1,0 +1,71 @@
+---
+title: 阿尔布雷特·丢勒（Albrecht Dürer）
+name_en: Albrecht Dürer
+type: person
+sub_type: artist
+tags: [ch06, person, printmaking, typography, theory]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L298-L300
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L298-L300
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+德国画家、版画家与理论家，精通木刻、雕版、蚀刻与铜版技术；1515年（通行书目作1525年）的《度量的艺术》提出将罗马字母限制于方形框中的造字体系与 Textura 字体模型。
+
+## 核心内容
+
+- **name_original**: Albrecht Dürer
+- **language_original**: German
+- **name_zh**: 阿尔布雷特·丢勒
+- **birth_death**: 1471—1528年
+- **nationality**: 德国（纽伦堡）
+- **occupation**: 画家、版画家、艺术理论家
+- **contribution_scope**: 承接绘画与图书插图木刻委托，设计纽伦堡市盾形纹章，并以比例与对称性著作建立字母构造的几何体系。
+- **active_period**: 15世纪末至16世纪初
+- **representative_works**: 
+  - [纽伦堡市盾形纹章（1521）](../works/durer-nuremberg-coat-of-arms-1521.md)
+- **representative_publications**: 
+  - [《度量的艺术，圆规和尺子》](../publications/durer-underweysung-der-messung.md)
+- **associated_institutions**: 纽伦堡市（市徽委托）
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [《度量的艺术，圆规和尺子》](../publications/durer-underweysung-der-messung.md) — 其字体理论著作。
+- [Textura 字体](../terms/textura.md) — 其提出模型体系的字体类型。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。 源稿将《度量的艺术》记为1515年，通行书目多作1525年，待核。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L298-L300。

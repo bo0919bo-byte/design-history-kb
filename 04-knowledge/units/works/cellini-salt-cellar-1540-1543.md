@@ -1,0 +1,67 @@
+---
+title: 塞里尼黄金盐罐（1540—1543）
+name_en: Cellini Salt Cellar
+type: work
+sub_type: decorative_art
+tags: [ch06, work, goldsmith, france, mannerism]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L118-L120, 彩图12
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L118-L120, 彩图12
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+塞里尼为弗朗西斯一世制作的黄金珐琅盐罐，以海神象征盐的发源地、化身为美妇的土地象征胡椒产地；周围点缀海洋与大地生物、四季形象与四风集合。
+
+## 核心内容
+
+- **title_original**: Saliera（盐罐）
+- **creator**: [本韦努托·塞里尼](../persons/benvenuto-cellini.md)
+- **year**: 1540—1543年
+- **medium**: 黄金、珐琅
+- **dimensions**: 本章未载
+- **format**: 实用器物／微型雕刻
+- **collection**: 本章未载
+- **image_assets**: 彩图12
+- **visual_features**: 海神持三叉戟，下方为船形无盖盛盐器；土地旁为带盖微型爱奥尼亚神殿盛胡椒；环绕四季与四风形象。
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [本韦努托·塞里尼](../persons/benvenuto-cellini.md) — 创作者。
+- [弗朗西斯一世](../persons/francis-i.md) — 委托者。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L118-L120, 彩图12。

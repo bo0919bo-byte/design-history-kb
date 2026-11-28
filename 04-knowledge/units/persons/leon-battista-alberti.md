@@ -1,0 +1,70 @@
+---
+title: 莱昂·巴蒂斯塔·阿尔贝蒂（Leon Battista Alberti）
+name_en: Leon Battista Alberti
+type: person
+sub_type: architect
+tags: [ch06, person, architecture, art-theory]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L41
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L41
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+意大利建筑理论家，认为素描的某些方面难以直接察觉却能强烈影响建筑形式；在《论建筑艺术》中提出建筑师应通过和谐的空间结构展现建筑形式。
+
+## 核心内容
+
+- **name_original**: Leon Battista Alberti
+- **language_original**: Italian
+- **name_zh**: 莱昂·巴蒂斯塔·阿尔贝蒂
+- **birth_death**: 1404—1472年
+- **nationality**: 意大利
+- **occupation**: 建筑师、建筑理论家、人文主义者
+- **contribution_scope**: 将 disegno 与建筑形式相联系，主张以和谐的空间结构表达建筑，其著作是文艺复兴建筑理论的奠基文本之一。
+- **active_period**: 15世纪
+- **representative_works**: 无（本章未列具体建筑作品）
+- **representative_publications**: 
+  - [《论建筑艺术》（1485年出版）](../publications/alberti-on-the-art-of-building.md)
+- **associated_institutions**: 无
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [《论建筑艺术》](../publications/alberti-on-the-art-of-building.md) — 阿尔贝蒂的建筑理论著作。
+- [素描（disegno）](../terms/disegno.md) — 其建筑理论的认知基础。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L41。

@@ -1,0 +1,79 @@
+---
+title: 凹雕铜版（Intaglio Engraving）
+name_en: Intaglio Engraving
+type: procedure
+sub_type: manufacturing
+tags: [ch06, procedure, printmaking, copperplate, germany]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L194-L196
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L194-L196
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+与浮雕凸印相反的铜版印刷技术：工匠在铜版上研磨凹线制作雕版，将油烟作墨涂入凹槽，再用纸张拓下字迹；1400年前后于德国莱茵兰与意大利北部独立出现，最初产品为纸牌。
+
+## 核心内容
+
+- **action_name**: 凹雕铜版
+- **steps**: 
+  - 在铜版上研磨凹线，制作图形与文字雕版
+  - 将油烟作墨涂抹并填入凹槽
+  - 擦净版面，仅保留凹槽内墨迹
+  - 覆纸拓印，取得凹线图像
+- **inputs**: 
+  - 铜版
+  - 刻刀／研磨工具
+  - 油烟墨
+  - 纸张
+- **outputs**: 
+  - 铜版画
+  - 书籍细线插图
+  - 纸牌
+- **constraints**: 
+  - 与浮雕凸印方向相反
+  - 技艺源自金匠或军械制造工
+- **example_works**: 
+  - Master E. S. 与纸牌大师的版画（本章提及）
+- **historical_context**: 1400年前后德国莱茵兰与意大利北部；纸张供应充足与金属雕版技术成熟为其条件。
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [木刻版印刷](../procedures/woodcut-printing.md) — 凸版印刷对照。
+- [乌银镶嵌](../procedures/niello-inlay.md) — 相关的金属凹刻装饰技艺。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L194-L196。

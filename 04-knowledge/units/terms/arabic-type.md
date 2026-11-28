@@ -1,0 +1,70 @@
+---
+title: 阿拉伯字体（Arabic Type）
+name_en: Arabic Type
+type: term
+sub_type: classification
+tags: [ch06, term, typography, arabic, printing]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L666-L681
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L666-L681
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 定义
+
+用于印刷阿拉伯文的金属活字字体。1514年法诺的《Kitab salat al-sawai》是最早尝试，字体粗糙；梅蒂奇出版社的格兰荣与雷蒙迪制作了更成熟的阿拉伯字模，其字体接近书法家的“纳什基字体”，穆特菲卡亦自行设计类似字体。
+
+## 核心内容
+
+- **term_original**: Arabic type
+- **term_zh**: 阿拉伯字体
+- **scope_note**: 阿拉伯文活字字体术语，涵盖欧洲与奥斯曼的字体设计尝试；不等同于阿拉伯书法本身。
+- **broader_terms**: 
+  - 非拉丁印刷字体
+- **narrower_terms**: 
+  - 纳什基印刷体
+  - 梅蒂奇阿拉伯字模
+- **related_terms**: 
+  - [奥斯曼印刷](ottoman-printing.md)
+  - [《阿拉伯语字母表》（1591）](../publications/alphabetum-arabicum-1591.md)
+- **academic_translation_status**: provisional
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [《Kitab salat al-sawai》（1514）](../publications/kitab-salat-al-sawai-1514.md) — 最早阿拉伯活字印刷书籍。
+- [梅蒂奇出版社](../institutions/medici-press.md) — 阿拉伯字体设计与出版机构。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L666-L681。

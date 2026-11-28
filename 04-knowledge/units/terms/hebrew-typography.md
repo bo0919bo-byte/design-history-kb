@@ -1,0 +1,71 @@
+---
+title: 希伯来排版与印刷（Hebrew Typography）
+name_en: Hebrew Typography
+type: term
+sub_type: classification
+tags: [ch06, term, hebrew, printing, typography]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L562-L568
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L562-L568
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 定义
+
+希伯来文书籍的排版与印刷传统，涉及方形德系犹太字体与较流畅的西班牙系行书字体；一页同时出现摩西五经正文与评论时，前者用方形字体、后者用行书字体。1492年西班牙驱逐令后，意大利城市成为希伯来文主要印刷点。
+
+## 核心内容
+
+- **term_original**: Hebrew typography
+- **term_zh**: 希伯来排版与印刷
+- **scope_note**: 希伯来文印刷的字体与版式传统术语，涵盖宗教文本、意第绪语读物与多语种圣经。
+- **broader_terms**: 
+  - 印刷字体与排版
+- **narrower_terms**: 
+  - 方形德系犹太字体
+  - 西班牙系行书字体
+  - Vaybertayts
+- **related_terms**: 
+  - [丹尼尔·鲍姆博格](../persons/daniel-bomberg.md)
+  - [普拉丁印刷社](../institutions/plantin-press.md)
+- **academic_translation_status**: provisional
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [丹尼尔·鲍姆博格](../persons/daniel-bomberg.md) — 威尼斯希伯来印刷的代表人物。
+- [西班牙犹太人驱逐令（1492）](../events/spanish-expulsion-of-jews-1492.md) — 其传播背景。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L562-L568。

@@ -1,0 +1,73 @@
+---
+title: 安德烈亚·德尔·韦罗基奥（Andrea del Verrocchio）
+name_en: Andrea del Verrocchio
+type: person
+sub_type: artist
+tags: [ch06, person, sculpture, bronze-casting, workshop]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L53-L57
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L53-L57
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+佛罗伦萨金匠出身的雕塑家与画家，其工坊是文艺复兴时期最全能的工坊之一；1468年受梅蒂奇家族委托制作纪念科莱奥尼战争结束的铜质灯台，并培养了达·芬奇等学徒。
+
+## 核心内容
+
+- **name_original**: Andrea del Verrocchio
+- **language_original**: Italian
+- **name_zh**: 安德烈亚·德尔·韦罗基奥
+- **birth_death**: 1435—1488年
+- **nationality**: 意大利（佛罗伦萨）
+- **occupation**: 金匠、雕塑家、画家、工坊主
+- **contribution_scope**: 承接铜钟、陵墓、祭坛画与旗帜等多类委托，精通失蜡铸铜；其工坊兼具绘画、雕塑与装饰品生产能力，并容许助手在创作中发挥。
+- **active_period**: 15世纪下半叶
+- **representative_works**: 
+  - [铜质灯台（1468—1469）](../works/verrocchio-bronze-lamp-1468.md)
+  - 巴托罗梅奥·科莱奥尼骑马像（未及完成）
+- **representative_publications**: 无
+- **associated_institutions**: 
+  - [韦罗基奥工坊](../institutions/verrocchio-workshop.md)
+  - [梅蒂奇家族](../institutions/medici-family.md)
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [铜质灯台（1468—1469）](../works/verrocchio-bronze-lamp-1468.md) — 其失蜡铸铜代表作。
+- [李奥纳多·达·芬奇](leonardo-da-vinci.md) — 其工坊最著名的学徒。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L53-L57。

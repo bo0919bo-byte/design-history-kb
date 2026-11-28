@@ -1,0 +1,71 @@
+---
+title: 克劳德·加拉蒙（Claude Garamond）
+name_en: Claude Garamond
+type: person
+sub_type: designer
+tags: [ch06, person, typography, france, roman-type]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L490-L494
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L490-L494
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+法国独立印刷匠与字模雕刻师，师从托里；制作“希腊皇家字体”，并以约1550年为罗伯特·艾斯提艾尼设计的罗马体与斜体闻名，注重大小写字母的协调。
+
+## 核心内容
+
+- **name_original**: Claude Garamond
+- **language_original**: French
+- **name_zh**: 克劳德·加拉蒙
+- **birth_death**: 约1490—1561年
+- **nationality**: 法国
+- **occupation**: 印刷匠、字体设计师、字模雕刻师
+- **contribution_scope**: 以罗马体与斜体设计优化法国书籍的雅致与匀称；其字体使字母外形更贴近金属字模而非手写体，标志书法影响的衰落。
+- **active_period**: 16世纪
+- **representative_works**: 无
+- **representative_publications**: “希腊皇家字体”（Grec du Roi，字模设计）
+- **associated_institutions**: 
+  - 法国王室（希腊皇家字体委托）
+  - 罗伯特·艾斯提艾尼印刷所（合作）
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [杰弗里·托里](geoffroy-tory.md) — 其师。
+- [罗马字体](../terms/roman-type.md) — 其代表字体类型。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L490-L494。

@@ -1,0 +1,70 @@
+---
+title: 《Kitab salat al-sawai》（1514）
+name_en: Kitab salat al-sawai
+type: publication
+sub_type: monograph
+tags: [ch06, publication, arabic-type, incunabula, prayer-book]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L668
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L668
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+在意大利法诺出版的阿拉伯语基督教祈祷书，是首本使用活字印刷的阿拉伯语书籍；受教皇尤利乌斯二世之命，由威尼斯印刷匠格雷戈里奥·德·格里高利印制。
+
+## 核心内容
+
+- **title_original**: Kitab salat al-sawai
+- **author**: 无（基督教祈祷文）
+- **publication_year**: 1514年
+- **publisher**: Gregorio de Gregori（法诺）
+- **journal**: 无
+- **volume_issue**: 无
+- **pages**: 本章未载
+- **edition**: 初版
+- **doi**: 无
+- **isbn**: 无
+- **worldcat**: 未查
+- **archive_url**: 无
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [阿拉伯字体](../terms/arabic-type.md) — 其使用的字体。
+- [格雷戈里奥·德·格里高利](../persons/gregorio-de-gregori.md) — 印刷者。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L668。

@@ -1,0 +1,69 @@
+---
+title: 萨兹风格（Saz Style）
+name_en: Saz Style
+type: term
+sub_type: design_principle
+tags: [ch06, term, ottoman, ornament, painting]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L602
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L602
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 定义
+
+16世纪早期奥斯曼帝国的精美装饰风格，由巴格达画家沙阿·库鲁创造；受中国与亚洲内陆绘画影响，表现神话鸟兽被大型花朵与长叶植物包裹的内容，绘画表现力逼真。该风格从皇家画室手稿移植到陶瓷、挂毯与纺织品。
+
+## 核心内容
+
+- **term_original**: saz
+- **term_zh**: 萨兹风格
+- **scope_note**: 奥斯曼装饰风格术语，指以神话鸟兽与大型花叶植物为核心的纹样体系，不等于一般花卉装饰。
+- **broader_terms**: 
+  - 奥斯曼装饰艺术
+- **narrower_terms**: 
+  - 宫廷画室 saz 纹样
+- **related_terms**: 
+  - [伊兹尼克瓷碗（16世纪）](../works/iznik-bowl-16th-century.md)
+  - [图格拉](tughra.md)
+- **academic_translation_status**: provisional
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [沙阿·库鲁](../persons/sah-kulu.md) — 风格创造者。
+- [卡拉·梅米](../persons/kara-memi.md) — 其徒弟，发展花卉装饰。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L602。

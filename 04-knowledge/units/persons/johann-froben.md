@@ -1,0 +1,70 @@
+---
+title: 约翰·弗罗本（Johann Froben）
+name_en: Johann Froben
+type: person
+sub_type: other
+tags: [ch06, person, printing, publishing, basel]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L306
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L306
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+巴塞尔印刷匠与出版人，推动巴塞尔成为重要出版中心；雇用霍尔拜因制作插图，与人文学者伊拉斯谟交好并出版其部分书稿，企业由子孙继承。
+
+## 核心内容
+
+- **name_original**: Johann Froben
+- **language_original**: German
+- **name_zh**: 约翰·弗罗本
+- **birth_death**: 1460—1527年
+- **nationality**: 瑞士巴塞尔（德裔）
+- **occupation**: 印刷匠、出版人
+- **contribution_scope**: 以人文主义读物印刷著称，建立家族出版企业；其印刷所是霍尔拜因书籍装饰的重要生产场所。
+- **active_period**: 15世纪末至16世纪初
+- **representative_works**: 无
+- **representative_publications**: 伊拉斯谟著作（出版，本章未列具体书名）
+- **associated_institutions**: 
+  - 弗罗本印刷所（巴塞尔）
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [小汉斯·霍尔拜因](hans-holbein-the-younger.md) — 其雇用的插画师。
+- [巴塞尔](../places/basel.md) — 其出版业所在地。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L306。

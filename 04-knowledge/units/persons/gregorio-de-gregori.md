@@ -1,0 +1,70 @@
+---
+title: 格雷戈里奥·德·格里高利（Gregorio de Gregori）
+name_en: Gregorio de Gregori
+type: person
+sub_type: other
+tags: [ch06, person, printing, arabic-type, venice]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L668
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L668
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+威尼斯印刷匠，受教皇尤利乌斯二世之命，1514年在意大利法诺印制首本活字阿拉伯语书籍《Kitab salat al-sawai》；该书以花朵图形镶边，装饰风格近似拉特多特。
+
+## 核心内容
+
+- **name_original**: Gregorio de Gregori
+- **language_original**: Italian
+- **name_zh**: 格雷戈里奥·德·格里高利
+- **birth_death**: 1480—1528年
+- **nationality**: 意大利（威尼斯）
+- **occupation**: 印刷匠
+- **contribution_scope**: 完成阿拉伯手抄书向金属活字的早期过渡尝试，其阿拉伯字体设计虽粗糙，但具开创意义。
+- **active_period**: 15世纪末至16世纪初
+- **representative_works**: 无
+- **representative_publications**: 
+  - [《Kitab salat al-sawai》（1514）](../publications/kitab-salat-al-sawai-1514.md)
+- **associated_institutions**: 威尼斯印刷业
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [《Kitab salat al-sawai》（1514）](../publications/kitab-salat-al-sawai-1514.md) — 其印刷的阿拉伯语书籍。
+- [阿拉伯字体](../terms/arabic-type.md) — 其使用的字体。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L668。

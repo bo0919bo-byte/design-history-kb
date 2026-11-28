@@ -1,0 +1,67 @@
+---
+title: 伊兹尼克瓷碗（16世纪）
+name_en: Iznik Bowl
+type: work
+sub_type: ceramic
+tags: [ch06, work, ottoman, ceramics, iznik]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L606-L610, 图6.14
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L606-L610, 图6.14
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+16世纪奥斯曼伊兹尼克生产的陶瓷碗，体现 saz 风格与宫廷花卉母题的结合；其釉色从松绿、绿色发展到珊瑚红与硬蓝，图案包含几何花纹与花朵。
+
+## 核心内容
+
+- **title_original**: Iznik Bowl（伊兹尼克瓷碗）
+- **creator**: 伊兹尼克陶工（佚名）
+- **year**: 16世纪
+- **medium**: 陶瓷／釉下彩
+- **dimensions**: 本章未载
+- **format**: 碗
+- **collection**: De Agostini/Getty Images（图6.14版权信息）
+- **image_assets**: 图6.14（源稿 images/4a351d72...jpg）
+- **visual_features**: 松绿至珊瑚红、硬蓝釉色；几何花纹与宫廷风格花朵图形。
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [伊兹尼克瓷砖制作](../procedures/iznik-tilemaking.md) — 其工艺。
+- [萨兹风格](../terms/saz-style.md) — 其装饰来源。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L606-L610, 图6.14。

@@ -1,0 +1,82 @@
+---
+title: 活字印刷（Movable-type Printing）
+name_en: Movable-type Printing
+type: procedure
+sub_type: manufacturing
+tags: [ch06, procedure, printing, gutenberg, typefounding]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L176-L192
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L176-L192
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+古腾堡在15世纪中期建立的欧洲活字印刷体系，将问题拆分为耐用活字、均匀压印的机械与稠厚油墨三项；以钢凸模压铜凹模铸字，用螺杆压印机印刷，并以红字手工补印例外元素。
+
+## 核心内容
+
+- **action_name**: 活字印刷
+- **steps**: 
+  - 用金匠技艺雕刻每个字母的钢材凸模
+  - 将凸模压入较柔软的铜或黄铜，制作字母凹模
+  - 以凹模铸出可大量生产、非手工制造的耐用活字
+  - 排版并在凸文活字上涂布稠厚油墨
+  - 以大型螺杆控制金属板升降，将纸张均匀压印到活字上
+  - 姓名缩写与其他例外元素以红字印刷手工补印
+- **inputs**: 
+  - 钢材、铜或黄铜
+  - 亚麻籽油与灯烟制成的浓墨水
+  - 纸张
+  - 螺杆压印机
+- **outputs**: 
+  - 活字版
+  - 印刷书籍与单页
+- **constraints**: 
+  - 需耐用且可大量生产的活字
+  - 需均匀压力的机械
+  - 需稳定稠厚的油墨
+  - 装饰与红字仍需手工完成
+- **example_works**: 
+  - [42行《圣经》（1455）](../publications/gutenberg-bible-1455.md)
+- **historical_context**: 15世纪中期美因茨；古腾堡受欧洲早期雕版印刷影响，其体系迅速传播至意大利、法国、西班牙与葡萄牙。
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [约翰·古腾堡](../persons/johann-gutenberg.md) — 体系建立者。
+- [42行《圣经》](../publications/gutenberg-bible-1455.md) — 其代表印刷品。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L176-L192。

@@ -1,0 +1,71 @@
+---
+title: 图格拉（Tughra）
+name_en: Tughra
+type: term
+sub_type: classification
+tags: [ch06, term, ottoman, calligraphy, emblem]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L646-L652
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L646-L652
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 定义
+
+奥斯曼帝国的皇家徽记或印章，阿拉伯语意为“封闭的花园”，发源于苏莱曼统治时期；仅为皇家服务的抄写员 tughrakesh 为每份公文设计新的图格拉，标志苏丹或受封官员的权威，出现于硬币、建筑与官方公文。
+
+## 核心内容
+
+- **term_original**: tughra
+- **term_zh**: 图格拉
+- **scope_note**: 奥斯曼徽记类型术语；本章特指苏莱曼大帝的图格拉，其花体文字宣称“永恒的胜利者”。
+- **broader_terms**: 
+  - 奥斯曼书法
+  - 皇家徽记
+- **narrower_terms**: 
+  - 苏丹图格拉
+  - 官员图格拉
+- **related_terms**: 
+  - [迪瓦尼体](diwani-script.md)
+  - [苏莱曼大帝图格拉（16世纪）](../works/suleiman-tughra-16th-century.md)
+- **academic_translation_status**: provisional
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [苏莱曼大帝图格拉（16世纪）](../works/suleiman-tughra-16th-century.md) — 其代表实例。
+- [迪瓦尼体](diwani-script.md) — 相关书法传统。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L646-L652。

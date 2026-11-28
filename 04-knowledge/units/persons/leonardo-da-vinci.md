@@ -1,0 +1,72 @@
+---
+title: 李奥纳多·达·芬奇（Leonardo da Vinci）
+name_en: Leonardo da Vinci
+type: person
+sub_type: artist
+tags: [ch06, person, engineering, design]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L64-L72
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L64-L72
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+意大利画家、工程师与发明家，15岁进入韦罗基奥工坊，后以“公爵的画师与工程师”身份服务于米兰；其机械图纸涵盖纺织机械、飞行器、降落伞与潜水艇等构想。
+
+## 核心内容
+
+- **name_original**: Leonardo da Vinci
+- **language_original**: Italian
+- **name_zh**: 李奥纳多·达·芬奇
+- **birth_death**: 1452—1519年
+- **nationality**: 意大利
+- **occupation**: 画家、工程师、建筑师、发明家
+- **contribution_scope**: 在绘画之外从事机械、液压、军事工程与宫廷庆典设计；其图纸比同时代人呈现更多机械细节，并预见自动化制造流程。
+- **active_period**: 15世纪下半叶至16世纪初
+- **representative_works**: 
+  - [飞行器螺旋桨草图（1489）](../works/leonardo-aerial-screw-1489.md)
+- **representative_publications**: 本章未列其著作；其笔记与图纸为后世整理
+- **associated_institutions**: 
+  - [韦罗基奥工坊](../institutions/verrocchio-workshop.md)
+  - 米兰斯福尔扎宫廷
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [飞行器螺旋桨草图（1489）](../works/leonardo-aerial-screw-1489.md) — 本章所举机械想象图例。
+- [安德烈亚·德尔·韦罗基奥](andrea-del-verrocchio.md) — 其师。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L64-L72。

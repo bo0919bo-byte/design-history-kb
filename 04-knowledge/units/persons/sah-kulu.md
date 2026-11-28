@@ -1,0 +1,70 @@
+---
+title: 沙阿·库鲁（Sah Kulu）
+name_en: Sah Kulu
+type: person
+sub_type: artist
+tags: [ch06, person, ottoman, painting, saz-style]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L602
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L602
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+巴格达出身的画家，约1520年进入奥斯曼皇家画室，1545年成为首席画师；创造受中国与亚洲内陆影响的“saz”装饰风格，以神话鸟兽与大型花叶植物为特征。
+
+## 核心内容
+
+- **name_original**: Sah Kulu
+- **language_original**: Ottoman Turkish
+- **name_zh**: 沙阿·库鲁
+- **birth_death**: 生卒年不详
+- **nationality**: 奥斯曼帝国（巴格达出身）
+- **occupation**: 画家、首席画师
+- **contribution_scope**: 创造 saz 风格，其装饰主题从手稿移植到陶瓷、挂毯与纺织品；该风格成为伊兹尼克瓷砖的重要装饰来源。
+- **active_period**: 16世纪上半叶
+- **representative_works**: saz 风格装饰（手稿与器物纹样）
+- **representative_publications**: 无
+- **associated_institutions**: 
+  - [奥斯曼宫廷画室](../institutions/ottoman-court-workshop.md)
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [萨兹风格](../terms/saz-style.md) — 其创造的装饰风格。
+- [卡拉·梅米](kara-memi.md) — 其徒弟。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L602。

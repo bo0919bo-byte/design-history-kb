@@ -1,0 +1,70 @@
+---
+title: 奥斯曼印刷（Ottoman Printing）
+name_en: Ottoman Printing
+type: term
+sub_type: classification
+tags: [ch06, term, ottoman, printing, muteferrika]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L660-L666
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L660-L666
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 定义
+
+奥斯曼帝国的印刷实践。1729年易卜拉欣·穆特菲卡在伊斯坦布尔设立受伊斯兰政府资助的印刷所，宗教领袖因担忧排挤抄写员而反对，艾哈迈德三世最终允许其只出版非宗教书籍；穆特菲卡设计阿拉伯文字字体，至1743年出版17种图书。
+
+## 核心内容
+
+- **term_original**: Ottoman printing
+- **term_zh**: 奥斯曼印刷
+- **scope_note**: 奥斯曼帝国语境下的印刷活动术语，区别于欧洲活字印刷的教会与商业出版体系；本章强调其宗教限制与知识保存动机。
+- **broader_terms**: 
+  - 印刷史
+- **narrower_terms**: 
+  - 穆特菲卡印刷所
+  - 阿拉伯文字体印刷
+- **related_terms**: 
+  - [阿拉伯字体](arabic-type.md)
+  - [易卜拉欣·穆特菲卡](../persons/ibrahim-muteferrika.md)
+- **academic_translation_status**: provisional
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [易卜拉欣·穆特菲卡](../persons/ibrahim-muteferrika.md) — 其开创者。
+- [《印刷的效用》](../publications/utility-of-printing.md) — 其辩护文本。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L660-L666。

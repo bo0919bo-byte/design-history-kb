@@ -1,0 +1,71 @@
+---
+title: 阿尔都斯·马努蒂乌斯（Aldus Manutius）
+name_en: Aldus Manutius
+type: person
+sub_type: other
+tags: [ch06, person, printing, publishing, aldine]
+sources:
+  - doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L362-L371
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L362-L371
+created: 2026-11-11
+updated: 2026-11-11
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-11-11
+review_due: 2027-11-11
+version: 1
+evidence_status: source_backed
+relations: []
+---
+
+## 描述
+
+威尼斯希腊学者与印刷出版家，1494年成立阿尔丁出版社，以希腊与罗马古典著作及口袋本斜体书著称；其“海豚与锚缠绕”图形成为出版社徽章。
+
+## 核心内容
+
+- **name_original**: Aldus Manutius
+- **language_original**: Italian
+- **name_zh**: 阿尔都斯·马努蒂乌斯
+- **birth_death**: 1450—1515年
+- **nationality**: 意大利（威尼斯）
+- **occupation**: 学者、印刷出版人
+- **contribution_scope**: 聚集古典学者，系统出版希腊罗马作者；委托格里夫设计斜体字与罗马字体，开创口袋书形式，并影响法国与欧洲印刷风格。
+- **active_period**: 15世纪末至16世纪初
+- **representative_works**: 
+  - [《寻爱绮梦》（1499）](../publications/hypnerotomachia-poliphili-1499.md)
+- **representative_publications**: 亚里士多德、维吉尔、修昔底德等古典著作（出版）
+- **associated_institutions**: 
+  - [阿尔丁出版社](../institutions/aldine-press.md)
+
+## 在层级体系中的位置
+
+- primary_domain:
+- primary_dimension:
+- primary_theme:
+- topic_memberships:
+- role_in_theme:
+- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+
+## 相关知识元
+
+- [阿尔丁出版社](../institutions/aldine-press.md) — 其创办的出版社。
+- [弗兰西斯科·格里夫](francesco-griffo.md) — 其字体设计师。
+
+## 验证状态
+
+- evidence_status: source_backed
+- verification_level:
+- last_verified: 2026-11-11
+- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
+- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+
+## 参考文献
+
+1. 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」（MinerU 解析稿），02-sources/world-design-history-ch06/full.md，第6章 L362-L371。
