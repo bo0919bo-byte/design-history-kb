@@ -1,0 +1,122 @@
+{
+  "work_package": "2026-11-28-verify-evidence-batch-01",
+  "kind": "verify_evidence_collect",
+  "created": "2026-11-28",
+  "source_doc_id": "world-design-history-ch06",
+  "source_file": "02-sources/world-design-history-ch06/full.md",
+  "source_independence_group": "book_world-design-history-ch06",
+  "claim_scope": "source_claim",
+  "platform": "local_primary_text",
+  "card_count": 10,
+  "entry_count": 21,
+  "cards": [
+    {
+      "ku_path": "04-knowledge/units/persons/albrecht-durer.md",
+      "entries": 2,
+      "claim_target_union": [
+        "name_original",
+        "birth_death",
+        "occupation",
+        "representative_works",
+        "representative_publications",
+        "contribution_scope"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/andrea-del-verrocchio.md",
+      "entries": 3,
+      "claim_target_union": [
+        "name_original",
+        "birth_death",
+        "nationality",
+        "occupation",
+        "associated_institutions",
+        "contribution_scope",
+        "representative_works"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/claude-garamond.md",
+      "entries": 3,
+      "claim_target_union": [
+        "name_original",
+        "occupation",
+        "representative_publications",
+        "contribution_scope"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/mehmed-ii.md",
+      "entries": 2,
+      "claim_target_union": [
+        "name_en",
+        "occupation",
+        "contribution_scope",
+        "representative_works"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/gutenberg-bible-1455.md",
+      "entries": 3,
+      "claim_target_union": [
+        "publication_year",
+        "publisher",
+        "pages",
+        "description"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/works/verrocchio-bronze-lamp-1468.md",
+      "entries": 3,
+      "claim_target_union": [
+        "creator",
+        "year",
+        "format",
+        "medium",
+        "visual_features",
+        "image_assets"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/institutions/venice-arsenal.md",
+      "entries": 2,
+      "claim_target_union": [
+        "active_period",
+        "location",
+        "collections"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/events/fall-of-constantinople-1453.md",
+      "entries": 1,
+      "claim_target_union": [
+        "date",
+        "location",
+        "result",
+        "participants"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/procedures/lost-wax-bronze-casting.md",
+      "entries": 1,
+      "claim_target_union": [
+        "steps",
+        "inputs",
+        "example_works"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/italic-type.md",
+      "entries": 1,
+      "claim_target_union": [
+        "definition",
+        "related_terms",
+        "scope_note"
+      ]
+    }
+  ],
+  "evidence_file": "evidence.jsonl",
+  "state": "collect_complete",
+  "apply_status": "not_applied",
+  "notes": "dry-run 后 evidence.jsonl 不得再改；apply 前须核对本文件指纹。"
+}
