@@ -48,3 +48,8 @@
 
 - version 膨胀累加：batch-03 +20（18 卡 1→2~6，合计 +38；一次核验多次写回，version ≠ 修订次数，膨胀 = 38−18）。
 - 新规则：扩 evidence_ref 时必须同 commit 同步「参考文献」派生行，并做全库逐条核对；否则必漏。同类漏项已复发 2 次：holbein（de64885 扩范围 / edfdc52 回填）、schoffer（ddb43b3 扩范围 / eb6d6d6 回填）。
+
+## 2026-11-28 batch-04a 说明并集与 notes 覆盖规则（登记，未修复脚本）
+
+- 裁/改 claim_target 必须同 commit 同步 notes 里的「本卡覆盖」并集；否则说明与断言不一致。
+- 卡级 notes 必须写入该卡全部条目；只追加首条会被末条覆盖（本批 4 卡已复现：arabic-type/newspaper/roman-type/ottoman-printing/saz-style/textura 共 6 卡、14 条）。
