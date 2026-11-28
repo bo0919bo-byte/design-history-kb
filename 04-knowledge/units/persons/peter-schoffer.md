@@ -7,11 +7,11 @@ tags: [ch06, person, printing, mainz]
 sources:
   - doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
-    location: 第6章 L176-L190
+    location: 第6章 L176-L192
     evidence_ref:
       doc_id: world-design-history-ch06
       source_file: 02-sources/world-design-history-ch06/full.md
-      location: 第6章 L176-L190
+      location: 第6章 L176-L192
 created: 2026-11-11
 updated: 2026-11-11
 confidence: medium
