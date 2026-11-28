@@ -63,3 +63,8 @@
 
 - 图注可作 context，但不得用于活动年代；年代类字段（active_period）只认正文。
 - 卡名以 title 为准：murano 是「慕拉诺」（原文 L78 同），勿写「穆拉诺」。
+
+## 2026-11-29 batch-04b apply 登记
+
+- 11 卡 / 25 条，日志 157→182，version 36=11+25，膨胀 +14。
+- version 膨胀累计：20(batch-03) + 11(batch-04a) + 14(batch-04b) = 45。
