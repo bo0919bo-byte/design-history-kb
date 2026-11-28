@@ -1,0 +1,217 @@
+{
+  "work_package": "2026-11-28-verify-evidence-batch-04a",
+  "kind": "verify_evidence_collect",
+  "created": "2026-11-28",
+  "source_doc_id": "world-design-history-ch06",
+  "source_file": "02-sources/world-design-history-ch06/full.md",
+  "source_independence_group": "book_world-design-history-ch06",
+  "claim_scope": "source_claim",
+  "platform": "local_primary_text",
+  "card_count": 22,
+  "entry_count": 33,
+  "cards": [
+    {
+      "ku_path": "04-knowledge/units/terms/disegno.md",
+      "entries": 2,
+      "claim_target_union": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/cassone.md",
+      "entries": 1,
+      "claim_target_union": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/caravel.md",
+      "entries": 1,
+      "claim_target_union": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/carrack.md",
+      "entries": 1,
+      "claim_target_union": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/vargueno.md",
+      "entries": 1,
+      "claim_target_union": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/fluitschip.md",
+      "entries": 1,
+      "claim_target_union": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/nonesuch-chest.md",
+      "entries": 1,
+      "claim_target_union": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/hebrew-typography.md",
+      "entries": 1,
+      "claim_target_union": [
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/newspaper.md",
+      "entries": 2,
+      "claim_target_union": [
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/murassa.md",
+      "entries": 1,
+      "claim_target_union": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/diwani-script.md",
+      "entries": 1,
+      "claim_target_union": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/tughra.md",
+      "entries": 2,
+      "claim_target_union": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/arabic-type.md",
+      "entries": 2,
+      "claim_target_union": [
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/ottoman-printing.md",
+      "entries": 4,
+      "claim_target_union": [
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/romain-du-roi.md",
+      "entries": 1,
+      "claim_target_union": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/roman-type.md",
+      "entries": 4,
+      "claim_target_union": [
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/saz-style.md",
+      "entries": 1,
+      "claim_target_union": [
+        "term_original",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/textura.md",
+      "entries": 1,
+      "claim_target_union": [
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/boulle-style.md",
+      "entries": 1,
+      "claim_target_union": [
+        "term_original",
+        "term_zh",
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/division-of-labour.md",
+      "entries": 2,
+      "claim_target_union": [
+        "definition",
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/humanism.md",
+      "entries": 1,
+      "claim_target_union": [
+        "scope_note"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/terms/fell-types.md",
+      "entries": 1,
+      "claim_target_union": [
+        "scope_note"
+      ]
+    }
+  ],
+  "evidence_file": "evidence.jsonl",
+  "state": "collect_complete",
+  "apply_status": "not_applied"
+}
