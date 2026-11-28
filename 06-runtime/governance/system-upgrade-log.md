@@ -33,3 +33,13 @@
 - 验收证据：无，本次仅登记。
 - 未解决项：按 version 排序或做异常检测前，须先定义 version 语义
   （修订次数 vs 写回次数），二者冲突需在系统升级中定夺。
+
+## 2026-11-28 闭包首次运行停在 9/16（登记，未修复）
+
+- 影响面：run_sync_closure --refresh-generated 在第 9 步退出，
+  第 10 步 generated-projections-manifest 与第 11–16 审计未执行；
+  阻塞项为 13 个输出未登记进 05-outputs/output-registry.yml。
+- 删除边界：不改 build_output_gallery.py、不机械登记输出、不删既有产物。
+- 验收证据：手动跑 6 项审计，结果见本批提交说明。
+- 未解决项：⑥ 收尾前必须把 13 项逐条登记并让闭包走完 16 步，
+  否则 current-health.json 与 output-gallery.md 长期处于未校验状态。
