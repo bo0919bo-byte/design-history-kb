@@ -7,19 +7,19 @@ tags: [ch06, person, illustration, book-design, basel]
 sources:
   - doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
-    location: 第6章 L306-L308
+    location: 第6章 L298 + L306-L308
     evidence_ref:
       doc_id: world-design-history-ch06
       source_file: 02-sources/world-design-history-ch06/full.md
-      location: 第6章 L306-L308
+      location: 第6章 L298 + L306-L308
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-11-28
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: 2026-11-11
 review_due: 2027-11-11
-version: 1
+version: 2
 evidence_status: source_backed
 relations: []
 ---
