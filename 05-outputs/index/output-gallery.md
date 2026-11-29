@@ -12,13 +12,14 @@
 | candidates_ready | 0 |
 | filed_back | 0 |
 | not_reviewed | 0 |
-| rejected | 0 |
+| rejected | 1 |
 | reviewed_no_candidates | 0 |
 
 ## Outputs
 
 | output_id | type | artifacts | uncertain | candidates | file-back status |
 |---|---|---:|---:|---:|---|
+| `knowledge-graph-static-snapshot` | visualization | 2 | 0 | 0 | rejected |
 
 ## Boundaries
 

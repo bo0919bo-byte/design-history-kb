@@ -1,2 +1,15 @@
-# 新项目输出登记；尚无输出。
-[]
+# 输出登记表。每条 output 声明产物路径、使用规模与回溯状态。
+records:
+  - output_id: knowledge-graph-static-snapshot
+    output_type: visualization
+    used_units: 144
+    used_claims: 0
+    used_relations: 78
+    source_refs:
+      - 05-outputs/knowledge-graph-data.json
+      - 04-knowledge/quality/relation-index.yml
+    uncertain_points: []
+    candidate_refs: []
+    file_back_status: rejected
+    artifact_patterns:
+      - 05-outputs/exports/knowledge-graph-snapshot.*
