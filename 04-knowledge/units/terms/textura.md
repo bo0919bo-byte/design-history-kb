@@ -34,7 +34,17 @@ review_due: 2027-11-11
 version: 3
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: publications/gutenberg-bible-1455.md
+    relation_type: exemplified_by
+    evidence: "古腾堡运用了德国抄写员常用且较为紧凑的Textura或哥特字体"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L176
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 定义

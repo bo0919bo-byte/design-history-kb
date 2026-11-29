@@ -44,6 +44,16 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: procedures/cannon-casting.md
+    relation_type: uses_procedure
+    evidence: "铸造了这门大炮"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L630
+    confidence: high
+    relation_source: explicit
+    review_status: evidence_backed_relation
 verification_level: L0
 ---
 

@@ -34,7 +34,17 @@ review_due: 2027-11-11
 version: 4
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: works/suleiman-tughra-16th-century.md
+    relation_type: exemplified_by
+    evidence: "苏莱曼自己的图格拉用花体阿拉伯文字"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L646
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 定义

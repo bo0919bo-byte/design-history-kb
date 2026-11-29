@@ -34,7 +34,18 @@ review_due: 2027-11-11
 version: 6
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: publications/hypnerotomachia-poliphili-1499.md
+    relation_type: exemplified_by
+    evidence: "其中一种用于阿尔丁出版社的重要图书"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L371
+    confidence: medium
+    note: "原文指『另两款罗马字体』之一，非泛指全部罗马体"
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 定义

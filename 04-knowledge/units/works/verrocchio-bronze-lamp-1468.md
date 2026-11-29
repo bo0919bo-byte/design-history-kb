@@ -45,6 +45,16 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: procedures/lost-wax-bronze-casting.md
+    relation_type: uses_procedure
+    evidence: "通过融化蜡质并浇铸铜液来铸造灯台的各个部分"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L55
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

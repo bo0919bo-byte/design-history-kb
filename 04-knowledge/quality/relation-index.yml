@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-11-29
-# total: 338
-# sources: {'inferred_by_rule': 299, 'explicit': 39}
+# total: 354
+# sources: {'inferred_by_rule': 307, 'explicit': 47}
 
 - source: persons/albrecht-durer.md
   source_type: person
@@ -1307,6 +1307,23 @@
   review_status: evidence_backed_relation
 - source: institutions/venice-arsenal.md
   source_type: institution
+  target: procedures/arsenal-shipbuilding.md
+  target_type: procedure
+  relation_type: uses_procedure
+  inverse_relation_type: null
+  note: ''
+  evidence: 采用了新式的三步工序
+  evidence_ref: &id009
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L82
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: institutions/venice-arsenal.md
+  source_type: institution
   target: structure/themes/a-1-italian-renaissance.md
   target_type: theme
   relation_type: member_of
@@ -1335,7 +1352,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊
-  evidence_ref: &id009
+  evidence_ref: &id010
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L53
@@ -1352,7 +1369,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 在文艺复兴时期的佛罗伦萨
-  evidence_ref: &id010
+  evidence_ref: &id011
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L53
@@ -1633,7 +1650,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 他在1540到1543年间为国王完成了这件黄金珐琅质地的作品
-  evidence_ref: &id011
+  evidence_ref: &id012
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L118
@@ -1650,7 +1667,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 他在1540到1543年间为国王完成了这件黄金珐琅质地的作品
-  evidence_ref: &id012
+  evidence_ref: &id013
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L118
@@ -1689,7 +1706,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 他还为纽伦堡市设计了一枚市徽
-  evidence_ref: &id013
+  evidence_ref: &id014
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L300
@@ -1728,12 +1745,29 @@
   inverse_relation_type: null
   note: ''
   evidence: 一位匈牙利加农炮工匠奥班（Orban，出生年不详一⏎1453年）铸造了这门大炮
-  evidence_ref: &id014
+  evidence_ref: &id015
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L628–L630（L629 为空行，跳行）
   claim_id: null
   confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: works/great-turkish-bombard-1453.md
+  source_type: work
+  target: procedures/cannon-casting.md
+  target_type: procedure
+  relation_type: uses_procedure
+  inverse_relation_type: null
+  note: ''
+  evidence: 铸造了这门大炮
+  evidence_ref: &id016
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L630
+  claim_id: null
+  confidence: high
   relation_source: explicit
   bidirectional_required: true
   review_status: evidence_backed_relation
@@ -1767,7 +1801,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 特别是其《死亡之舞》（Dance of Death）系列
-  evidence_ref: &id015
+  evidence_ref: &id017
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L308
@@ -1828,7 +1862,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 还有一部分图纸对于未来飞行器、直升机、降落伞、潜水艇和汽车的描述就笼统得多（图6.02）
-  evidence_ref: &id016
+  evidence_ref: &id018
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L72
@@ -1867,7 +1901,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 为梅蒂奇家族创作了《韵文圣诗》
-  evidence_ref: &id017
+  evidence_ref: &id019
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L316
@@ -1906,10 +1940,27 @@
   inverse_relation_type: null
   note: ''
   evidence: 梅蒂奇家族是佛罗伦萨的主要艺术赞助人，他们还有一件更为重要的委托任务
-  evidence_ref: &id018
+  evidence_ref: &id020
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L53
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: works/verrocchio-bronze-lamp-1468.md
+  source_type: work
+  target: procedures/lost-wax-bronze-casting.md
+  target_type: procedure
+  relation_type: uses_procedure
+  inverse_relation_type: null
+  note: ''
+  evidence: 通过融化蜡质并浇铸铜液来铸造灯台的各个部分
+  evidence_ref: &id021
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L55
   claim_id: null
   confidence: medium
   relation_source: explicit
@@ -1967,7 +2018,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 阿尔贝蒂在他的著作《论建筑艺术》
-  evidence_ref: &id019
+  evidence_ref: &id022
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L41
@@ -2006,7 +2057,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 1592年，梅蒂奇出版社发行了一 ⏎［图版块 L671–L680：图6.18、ALPHABETVM ARABICVM、图6.19、版权信息］⏎ 份阿拉伯字模的使用说明《阿拉伯语字母表》
-  evidence_ref: &id020
+  evidence_ref: &id023
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L670–L681
@@ -2067,7 +2118,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 培根1620年著有短篇文章《伟大的复兴》
-  evidence_ref: &id021
+  evidence_ref: &id024
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L23
@@ -2084,7 +2135,7 @@
   inverse_relation_type: null
   note: L548 行末，该行含《棋戏》书籍原文摘录（古英语）；『合作』非明确分工
   evidence: 为了这本书，他与一位书法家兼插画师克拉德·曼森（Colard Mansion, 1440—1484年）合作
-  evidence_ref: &id022
+  evidence_ref: &id025
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L548
@@ -2123,7 +2174,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 1529年，托里完成了一件重要的字体创作——《鲜花遍野》
-  evidence_ref: &id023
+  evidence_ref: &id026
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L426
@@ -2162,7 +2213,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 丢勒还是一位理论家，他在早期的几本讨论比例和对称性的书籍
-  evidence_ref: &id024
+  evidence_ref: &id027
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L300
@@ -2201,7 +2252,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 古腾堡为了完成第一本《圣经》的印刷做出了一系列努力
-  evidence_ref: &id025
+  evidence_ref: &id028
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L184, L190
@@ -2218,7 +2269,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 舍弗也设计了大号字体《圣经》中相当多的内容
-  evidence_ref: &id026
+  evidence_ref: &id029
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L190
@@ -2235,7 +2286,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 福斯特与皮特达成共同印刷《圣经》的协议
-  evidence_ref: &id027
+  evidence_ref: &id030
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L184, L188
@@ -2274,7 +2325,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 这是阿尔都斯出版的唯一一本插图丰富的图书
-  evidence_ref: &id028
+  evidence_ref: &id031
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L371
@@ -2291,7 +2342,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 格里夫为阿尔都斯设计了另两款罗马字体，其中一种用于
-  evidence_ref: &id029
+  evidence_ref: &id032
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L371
@@ -2330,7 +2381,7 @@
   inverse_relation_type: null
   note: ''
   evidence: （Gregorio de Gregori, 1480—1528 年）印刷出版了此书
-  evidence_ref: &id030
+  evidence_ref: &id033
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L668
@@ -2413,7 +2464,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 1517年，路德在维滕堡城堡教堂（Castle Church in Wittenberg）门上钉上了具有鼓动性的“九十五条论纲”
-  evidence_ref: &id031
+  evidence_ref: &id034
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L206
@@ -2452,7 +2503,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 其图录著作《家具和物品的铜质与镶嵌细工新设计》
-  evidence_ref: &id032
+  evidence_ref: &id035
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L136
@@ -2491,7 +2542,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 其出版商是位于纽伦堡的安东·克伯格（Anton Koberger，约1440/1445—1513年）公司
-  evidence_ref: &id033
+  evidence_ref: &id036
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L202
@@ -2530,7 +2581,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 在穆特菲卡呈给苏丹的请愿书中，一篇标题为《印刷的效用》（The Utility of Printing）的论文…他还单独论述了词典的作用
-  evidence_ref: &id034
+  evidence_ref: &id037
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L662
@@ -2827,6 +2878,40 @@
   review_status: auto_validated
 - source: terms/newspaper.md
   source_type: term
+  target: publications/avisa-relation-oder-zeitung-1604.md
+  target_type: publication
+  relation_type: exemplified_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 最古老的正式报纸《通告——报道或新闻报》
+  evidence_ref: &id038
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L580
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: terms/newspaper.md
+  source_type: term
+  target: publications/london-gazette-1666.md
+  target_type: publication
+  relation_type: exemplified_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 英国第一份真正意义上的报纸是《伦敦宪报》
+  evidence_ref: &id039
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L580
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: terms/newspaper.md
+  source_type: term
   target: structure/themes/b-1-printing.md
   target_type: theme
   relation_type: member_of
@@ -2899,7 +2984,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 字模设计由字型雕刻师菲利普·格朗让（Philippe Grandjean, 1666—1714年）完成
-  evidence_ref: &id035
+  evidence_ref: &id040
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L531
@@ -2916,7 +3001,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 由尼古拉斯·加宗（Nicolas Jaugeon，生卒年不详）领导，为出版社设计新字体
-  evidence_ref: &id036
+  evidence_ref: &id041
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L531
@@ -2947,6 +3032,23 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/roman-type.md
+  source_type: term
+  target: publications/hypnerotomachia-poliphili-1499.md
+  target_type: publication
+  relation_type: exemplified_by
+  inverse_relation_type: null
+  note: 原文指『另两款罗马字体』之一，非泛指全部罗马体
+  evidence: 其中一种用于阿尔丁出版社的重要图书
+  evidence_ref: &id042
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L371
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: terms/roman-type.md
   source_type: term
   target: structure/themes/b-1-printing.md
@@ -2993,6 +3095,23 @@
   review_status: auto_validated
 - source: terms/textura.md
   source_type: term
+  target: publications/gutenberg-bible-1455.md
+  target_type: publication
+  relation_type: exemplified_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 古腾堡运用了德国抄写员常用且较为紧凑的Textura或哥特字体
+  evidence_ref: &id043
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L176
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: terms/textura.md
+  source_type: term
   target: structure/themes/b-1-printing.md
   target_type: theme
   relation_type: member_of
@@ -3013,6 +3132,23 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/tughra.md
+  source_type: term
+  target: works/suleiman-tughra-16th-century.md
+  target_type: work
+  relation_type: exemplified_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 苏莱曼自己的图格拉用花体阿拉伯文字
+  evidence_ref: &id044
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L646
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: terms/tughra.md
   source_type: term
   target: structure/themes/a-6-ottoman.md
@@ -3153,7 +3289,7 @@
   inverse_relation_type: null
   note: 原文并列『金匠技艺』，本章未建该工序卡，仅取乌银技术一端
   evidence: 雕版术脱胎于金匠技艺和一种镶嵌乌银的技术
-  evidence_ref: &id037
+  evidence_ref: &id045
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L196
@@ -3236,7 +3372,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 活字印刷术由雕版印刷术改进而来
-  evidence_ref: &id038
+  evidence_ref: &id046
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L168
@@ -3407,7 +3543,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 奥斯曼军队于1453年占领君士坦丁堡
-  evidence_ref: &id039
+  evidence_ref: &id047
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L588
@@ -3638,6 +3774,20 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
+- source: procedures/arsenal-shipbuilding.md
+  source_type: procedure
+  target: institutions/venice-arsenal.md
+  target_type: institution
+  relation_type: procedure_used_by
+  inverse_relation_type: uses_procedure
+  note: auto-inverse of uses_procedure
+  evidence: 采用了新式的三步工序
+  evidence_ref: *id009
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
 - source: persons/andrea-del-verrocchio.md
   source_type: person
   target: institutions/verrocchio-workshop.md
@@ -3646,7 +3796,7 @@
   inverse_relation_type: operated_by
   note: auto-inverse of operated_by
   evidence: 安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊
-  evidence_ref: *id009
+  evidence_ref: *id010
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3660,7 +3810,7 @@
   inverse_relation_type: located_at
   note: auto-inverse of located_at
   evidence: 在文艺复兴时期的佛罗伦萨
-  evidence_ref: *id010
+  evidence_ref: *id011
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3674,7 +3824,7 @@
   inverse_relation_type: created_by
   note: auto-inverse of created_by
   evidence: 他在1540到1543年间为国王完成了这件黄金珐琅质地的作品
-  evidence_ref: *id011
+  evidence_ref: *id012
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3688,7 +3838,7 @@
   inverse_relation_type: commissioned_by
   note: auto-inverse of commissioned_by
   evidence: 他在1540到1543年间为国王完成了这件黄金珐琅质地的作品
-  evidence_ref: *id012
+  evidence_ref: *id013
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3702,7 +3852,7 @@
   inverse_relation_type: created_by
   note: auto-inverse of created_by
   evidence: 他还为纽伦堡市设计了一枚市徽
-  evidence_ref: *id013
+  evidence_ref: *id014
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3716,9 +3866,23 @@
   inverse_relation_type: created_by
   note: auto-inverse of created_by
   evidence: 一位匈牙利加农炮工匠奥班（Orban，出生年不详一⏎1453年）铸造了这门大炮
-  evidence_ref: *id014
+  evidence_ref: *id015
   claim_id: null
   confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: procedures/cannon-casting.md
+  source_type: procedure
+  target: works/great-turkish-bombard-1453.md
+  target_type: work
+  relation_type: procedure_used_by
+  inverse_relation_type: uses_procedure
+  note: auto-inverse of uses_procedure
+  evidence: 铸造了这门大炮
+  evidence_ref: *id016
+  claim_id: null
+  confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
@@ -3730,7 +3894,7 @@
   inverse_relation_type: created_by
   note: auto-inverse of created_by
   evidence: 特别是其《死亡之舞》（Dance of Death）系列
-  evidence_ref: *id015
+  evidence_ref: *id017
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3744,7 +3908,7 @@
   inverse_relation_type: created_by
   note: auto-inverse of created_by
   evidence: 还有一部分图纸对于未来飞行器、直升机、降落伞、潜水艇和汽车的描述就笼统得多（图6.02）
-  evidence_ref: *id016
+  evidence_ref: *id018
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3758,7 +3922,7 @@
   inverse_relation_type: commissioned_by
   note: auto-inverse of commissioned_by
   evidence: 为梅蒂奇家族创作了《韵文圣诗》
-  evidence_ref: *id017
+  evidence_ref: *id019
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3772,7 +3936,21 @@
   inverse_relation_type: commissioned_by
   note: auto-inverse of commissioned_by
   evidence: 梅蒂奇家族是佛罗伦萨的主要艺术赞助人，他们还有一件更为重要的委托任务
-  evidence_ref: *id018
+  evidence_ref: *id020
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: procedures/lost-wax-bronze-casting.md
+  source_type: procedure
+  target: works/verrocchio-bronze-lamp-1468.md
+  target_type: work
+  relation_type: procedure_used_by
+  inverse_relation_type: uses_procedure
+  note: auto-inverse of uses_procedure
+  evidence: 通过融化蜡质并浇铸铜液来铸造灯台的各个部分
+  evidence_ref: *id021
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3786,7 +3964,7 @@
   inverse_relation_type: authored_by
   note: auto-inverse of authored_by
   evidence: 阿尔贝蒂在他的著作《论建筑艺术》
-  evidence_ref: *id019
+  evidence_ref: *id022
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3800,7 +3978,7 @@
   inverse_relation_type: published_by
   note: auto-inverse of published_by
   evidence: 1592年，梅蒂奇出版社发行了一 ⏎［图版块 L671–L680：图6.18、ALPHABETVM ARABICVM、图6.19、版权信息］⏎ 份阿拉伯字模的使用说明《阿拉伯语字母表》
-  evidence_ref: *id020
+  evidence_ref: *id023
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3814,7 +3992,7 @@
   inverse_relation_type: authored_by
   note: auto-inverse of authored_by
   evidence: 培根1620年著有短篇文章《伟大的复兴》
-  evidence_ref: *id021
+  evidence_ref: *id024
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3828,7 +4006,7 @@
   inverse_relation_type: contributed_by
   note: auto-inverse of contributed_by
   evidence: 为了这本书，他与一位书法家兼插画师克拉德·曼森（Colard Mansion, 1440—1484年）合作
-  evidence_ref: *id022
+  evidence_ref: *id025
   claim_id: null
   confidence: low
   relation_source: inferred_by_rule
@@ -3842,7 +4020,7 @@
   inverse_relation_type: authored_by
   note: auto-inverse of authored_by
   evidence: 1529年，托里完成了一件重要的字体创作——《鲜花遍野》
-  evidence_ref: *id023
+  evidence_ref: *id026
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3856,7 +4034,7 @@
   inverse_relation_type: authored_by
   note: auto-inverse of authored_by
   evidence: 丢勒还是一位理论家，他在早期的几本讨论比例和对称性的书籍
-  evidence_ref: *id024
+  evidence_ref: *id027
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3870,7 +4048,7 @@
   inverse_relation_type: published_by
   note: auto-inverse of published_by
   evidence: 古腾堡为了完成第一本《圣经》的印刷做出了一系列努力
-  evidence_ref: *id025
+  evidence_ref: *id028
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3884,7 +4062,7 @@
   inverse_relation_type: contributed_by
   note: auto-inverse of contributed_by
   evidence: 舍弗也设计了大号字体《圣经》中相当多的内容
-  evidence_ref: *id026
+  evidence_ref: *id029
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3898,7 +4076,7 @@
   inverse_relation_type: published_by
   note: auto-inverse of published_by
   evidence: 福斯特与皮特达成共同印刷《圣经》的协议
-  evidence_ref: *id027
+  evidence_ref: *id030
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3912,7 +4090,7 @@
   inverse_relation_type: published_by
   note: auto-inverse of published_by
   evidence: 这是阿尔都斯出版的唯一一本插图丰富的图书
-  evidence_ref: *id028
+  evidence_ref: *id031
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3926,7 +4104,7 @@
   inverse_relation_type: contributed_by
   note: auto-inverse of contributed_by
   evidence: 格里夫为阿尔都斯设计了另两款罗马字体，其中一种用于
-  evidence_ref: *id029
+  evidence_ref: *id032
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3940,7 +4118,7 @@
   inverse_relation_type: published_by
   note: auto-inverse of published_by
   evidence: （Gregorio de Gregori, 1480—1528 年）印刷出版了此书
-  evidence_ref: *id030
+  evidence_ref: *id033
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3954,7 +4132,7 @@
   inverse_relation_type: authored_by
   note: auto-inverse of authored_by
   evidence: 1517年，路德在维滕堡城堡教堂（Castle Church in Wittenberg）门上钉上了具有鼓动性的“九十五条论纲”
-  evidence_ref: *id031
+  evidence_ref: *id034
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3968,7 +4146,7 @@
   inverse_relation_type: authored_by
   note: auto-inverse of authored_by
   evidence: 其图录著作《家具和物品的铜质与镶嵌细工新设计》
-  evidence_ref: *id032
+  evidence_ref: *id035
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3982,7 +4160,7 @@
   inverse_relation_type: published_by
   note: auto-inverse of published_by
   evidence: 其出版商是位于纽伦堡的安东·克伯格（Anton Koberger，约1440/1445—1513年）公司
-  evidence_ref: *id033
+  evidence_ref: *id036
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3996,7 +4174,35 @@
   inverse_relation_type: authored_by
   note: auto-inverse of authored_by
   evidence: 在穆特菲卡呈给苏丹的请愿书中，一篇标题为《印刷的效用》（The Utility of Printing）的论文…他还单独论述了词典的作用
-  evidence_ref: *id034
+  evidence_ref: *id037
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: publications/avisa-relation-oder-zeitung-1604.md
+  source_type: publication
+  target: terms/newspaper.md
+  target_type: term
+  relation_type: instantiates
+  inverse_relation_type: exemplified_by
+  note: auto-inverse of exemplified_by
+  evidence: 最古老的正式报纸《通告——报道或新闻报》
+  evidence_ref: *id038
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: publications/london-gazette-1666.md
+  source_type: publication
+  target: terms/newspaper.md
+  target_type: term
+  relation_type: instantiates
+  inverse_relation_type: exemplified_by
+  note: auto-inverse of exemplified_by
+  evidence: 英国第一份真正意义上的报纸是《伦敦宪报》
+  evidence_ref: *id039
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -4010,7 +4216,7 @@
   inverse_relation_type: contributed_by
   note: auto-inverse of contributed_by
   evidence: 字模设计由字型雕刻师菲利普·格朗让（Philippe Grandjean, 1666—1714年）完成
-  evidence_ref: *id035
+  evidence_ref: *id040
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -4024,7 +4230,49 @@
   inverse_relation_type: contributed_by
   note: auto-inverse of contributed_by
   evidence: 由尼古拉斯·加宗（Nicolas Jaugeon，生卒年不详）领导，为出版社设计新字体
-  evidence_ref: *id036
+  evidence_ref: *id041
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: publications/hypnerotomachia-poliphili-1499.md
+  source_type: publication
+  target: terms/roman-type.md
+  target_type: term
+  relation_type: instantiates
+  inverse_relation_type: exemplified_by
+  note: auto-inverse of exemplified_by
+  evidence: 其中一种用于阿尔丁出版社的重要图书
+  evidence_ref: *id042
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: publications/gutenberg-bible-1455.md
+  source_type: publication
+  target: terms/textura.md
+  target_type: term
+  relation_type: instantiates
+  inverse_relation_type: exemplified_by
+  note: auto-inverse of exemplified_by
+  evidence: 古腾堡运用了德国抄写员常用且较为紧凑的Textura或哥特字体
+  evidence_ref: *id043
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: works/suleiman-tughra-16th-century.md
+  source_type: work
+  target: terms/tughra.md
+  target_type: term
+  relation_type: instantiates
+  inverse_relation_type: exemplified_by
+  note: auto-inverse of exemplified_by
+  evidence: 苏莱曼自己的图格拉用花体阿拉伯文字
+  evidence_ref: *id044
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -4038,7 +4286,7 @@
   inverse_relation_type: derived_from
   note: auto-inverse of derived_from
   evidence: 雕版术脱胎于金匠技艺和一种镶嵌乌银的技术
-  evidence_ref: *id037
+  evidence_ref: *id045
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -4052,7 +4300,7 @@
   inverse_relation_type: derived_from
   note: auto-inverse of derived_from
   evidence: 活字印刷术由雕版印刷术改进而来
-  evidence_ref: *id038
+  evidence_ref: *id046
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -4066,7 +4314,7 @@
   inverse_relation_type: occurred_at
   note: auto-inverse of occurred_at
   evidence: 奥斯曼军队于1453年占领君士坦丁堡
-  evidence_ref: *id039
+  evidence_ref: *id047
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule

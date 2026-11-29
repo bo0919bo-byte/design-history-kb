@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T17:03:39",
+  "timestamp": "2026-11-29T17:09:57",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -169,8 +169,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 39,
-    "explicit_relations_with_evidence": 39
+    "explicit_relations": 47,
+    "explicit_relations_with_evidence": 47
   },
   "source_hash": {
     "total_sources": 0,
@@ -413,14 +413,14 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 338,
-    "explicit_relation_count": 39,
-    "inferred_relation_count": 299,
+    "relation_index_total": 354,
+    "explicit_relation_count": 47,
+    "inferred_relation_count": 307,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
     "needs_evidence_count": 0,
-    "relation_type_coverage": "21/67"
+    "relation_type_coverage": "25/67"
   },
   "output_file_back": {
     "total_outputs": 0,

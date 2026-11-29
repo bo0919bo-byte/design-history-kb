@@ -4931,6 +4931,19 @@
       }
     },
     {
+      "source": "institutions:venice-arsenal",
+      "target": "procedures:arsenal-shipbuilding",
+      "relation_type": "uses_procedure",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L82"
+      }
+    },
+    {
       "source": "institutions:verrocchio-workshop",
       "target": "persons:andrea-del-verrocchio",
       "relation_type": "operated_by",
@@ -5009,6 +5022,19 @@
       }
     },
     {
+      "source": "works:great-turkish-bombard-1453",
+      "target": "procedures:cannon-casting",
+      "relation_type": "uses_procedure",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "high",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L630"
+      }
+    },
+    {
       "source": "works:holbein-dance-of-death-1538",
       "target": "persons:hans-holbein-the-younger",
       "relation_type": "created_by",
@@ -5058,6 +5084,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L53"
+      }
+    },
+    {
+      "source": "works:verrocchio-bronze-lamp-1468",
+      "target": "procedures:lost-wax-bronze-casting",
+      "relation_type": "uses_procedure",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L55"
       }
     },
     {
@@ -5269,6 +5308,32 @@
       }
     },
     {
+      "source": "terms:newspaper",
+      "target": "publications:avisa-relation-oder-zeitung-1604",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L580"
+      }
+    },
+    {
+      "source": "terms:newspaper",
+      "target": "publications:london-gazette-1666",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L580"
+      }
+    },
+    {
       "source": "terms:romain-du-roi",
       "target": "persons:philippe-grandjean",
       "relation_type": "contributed_by",
@@ -5292,6 +5357,45 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L531"
+      }
+    },
+    {
+      "source": "terms:roman-type",
+      "target": "publications:hypnerotomachia-poliphili-1499",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L371"
+      }
+    },
+    {
+      "source": "terms:textura",
+      "target": "publications:gutenberg-bible-1455",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L176"
+      }
+    },
+    {
+      "source": "terms:tughra",
+      "target": "works:suleiman-tughra-16th-century",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L646"
       }
     },
     {
@@ -5438,6 +5542,19 @@
       }
     },
     {
+      "source": "procedures:arsenal-shipbuilding",
+      "target": "institutions:venice-arsenal",
+      "relation_type": "procedure_used_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L82"
+      }
+    },
+    {
       "source": "persons:andrea-del-verrocchio",
       "target": "institutions:verrocchio-workshop",
       "relation_type": "operates",
@@ -5516,6 +5633,19 @@
       }
     },
     {
+      "source": "procedures:cannon-casting",
+      "target": "works:great-turkish-bombard-1453",
+      "relation_type": "procedure_used_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "high",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L630"
+      }
+    },
+    {
       "source": "persons:hans-holbein-the-younger",
       "target": "works:holbein-dance-of-death-1538",
       "relation_type": "creator_of",
@@ -5565,6 +5695,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L53"
+      }
+    },
+    {
+      "source": "procedures:lost-wax-bronze-casting",
+      "target": "works:verrocchio-bronze-lamp-1468",
+      "relation_type": "procedure_used_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L55"
       }
     },
     {
@@ -5776,6 +5919,32 @@
       }
     },
     {
+      "source": "publications:avisa-relation-oder-zeitung-1604",
+      "target": "terms:newspaper",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L580"
+      }
+    },
+    {
+      "source": "publications:london-gazette-1666",
+      "target": "terms:newspaper",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L580"
+      }
+    },
+    {
       "source": "persons:philippe-grandjean",
       "target": "terms:romain-du-roi",
       "relation_type": "contributor_to",
@@ -5799,6 +5968,45 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L531"
+      }
+    },
+    {
+      "source": "publications:hypnerotomachia-poliphili-1499",
+      "target": "terms:roman-type",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L371"
+      }
+    },
+    {
+      "source": "publications:gutenberg-bible-1455",
+      "target": "terms:textura",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L176"
+      }
+    },
+    {
+      "source": "works:suleiman-tughra-16th-century",
+      "target": "terms:tughra",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L646"
       }
     },
     {
@@ -6204,8 +6412,8 @@
   },
   "stats": {
     "total_nodes": 140,
-    "total_links": 78,
-    "relation_index_total": 338,
+    "total_links": 94,
+    "relation_index_total": 354,
     "skipped_non_unit_relations": 260,
     "by_type": {
       "person": 44,
