@@ -74,7 +74,7 @@ relations: []
 - **匹配质量**: strong
 - **验证日期**: 2026-11-29
 - **证据范围**: source_claim
-- **说明**: 本卡覆盖：steps、inputs、outputs、action_name、constraints、example_works、historical_context（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。
+- **说明**: 本卡覆盖：steps、inputs、outputs、action_name、constraints、example_works、historical_context（逐条证据见 evidence JSONL）；constraints 部分缺口：「技艺源自金匠或军械制造工」本章无原文支撑，未入证（该条实属 niello-inlay 的内容，跨卡错位）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。
 
 
 ## 参考文献

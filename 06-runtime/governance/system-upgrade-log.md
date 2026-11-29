@@ -68,3 +68,19 @@
 
 - 11 卡 / 25 条，日志 157→182，version 36=11+25，膨胀 +14。
 - version 膨胀累计：20(batch-03) + 11(batch-04a) + 14(batch-04b) = 45。
+
+## 2026-11-29 evidence_id 跨批撞号更正（登记）
+
+- 现象：verification-log 以 evidence_id 为键，收尾前有 5 个 id 各出现 2 行、指向两张不同 KU（cellini-001/002、holbein-001：batch-02 人物 ↔ batch-07 作品；bacon-001：batch-02 人物 ↔ batch-05 发行物；alberti-001：batch-03 人物 ↔ batch-05 发行物）。
+- 处置：保留先入者、改后入者，只改 id，不改内容/时间戳/行序：cellini-001/002/003 → saliera-001/002/003、holbein-001 → dance-of-death-001、bacon-001 → great-instauration-001、alberti-001 → on-the-book-001；同步 batch-05/07 的 evidence.jsonl 与 summary §2、日志对应 5 行。
+- 结果：日志仍 275 行（数据行 263），全库 evidence_id 无重复；audit_rule_drift 仍 27。
+- 规则：evidence_id 前缀必须是「KU 专名 kebab」，不得用姓氏或短名；collect 定稿前先跑全库唯一性检查。该毛病已复发三次（batch-03 boulle、batch-07 cellini/holbein、batch-08 boulle）。
+
+## 2026-11-29 batch-05~08 apply 登记与膨胀累计
+
+- batch-05：17 卡 / 20 条，日志 182→202，膨胀 +3。
+- batch-06：14 卡 / 33 条，日志 202→235，膨胀 +19（apply 前已去撞号 9 处）。
+- batch-07：6 卡 / 13 条（另 3 张 work 判定不入证），日志 235→248，膨胀 +7。
+- batch-08：9 卡 / 27 条（apply 前已修 woodcut 跳号、boulle 撞号），日志 248→275，膨胀 +18。
+- version 膨胀累计：45（至 batch-04b）+ 3 + 19 + 7 + 18 = 92。
+- 说明层增补口径（不改断言、不 bump version）：batch-05 有 4 卡补 publication_year 缺口注，batch-08 有 6 卡补 constraints 缺口注；缺口注写在「说明」内，卡片正文与 version 均不变。

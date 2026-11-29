@@ -26,15 +26,15 @@
 
 | # | evidence_id | KU | 锚行 | line_type | claim_target |
 |---:|---|---|---:|---|---|
-| 1 | `ev-book-ch06-cellini-001` | cellini-salt-cellar-1540-1543 | 118 | 行内子串 | creator、year、medium、description |
-| 2 | `ev-book-ch06-cellini-002` | cellini-salt-cellar-1540-1543 | 118 | 行内子串 | description、visual_features |
-| 3 | `ev-book-ch06-cellini-003` | cellini-salt-cellar-1540-1543 | 120 | 行内子串 | format、description |
+| 1 | `ev-book-ch06-saliera-001` | cellini-salt-cellar-1540-1543 | 118 | 行内子串 | creator、year、medium、description |
+| 2 | `ev-book-ch06-saliera-002` | cellini-salt-cellar-1540-1543 | 118 | 行内子串 | description、visual_features |
+| 3 | `ev-book-ch06-saliera-003` | cellini-salt-cellar-1540-1543 | 120 | 行内子串 | format、description |
 | 4 | `ev-book-ch06-durer-001` | durer-nuremberg-coat-of-arms-1521 | 300 | 行内子串 | creator、description |
 | 5 | `ev-book-ch06-durer-002` | durer-nuremberg-coat-of-arms-1521 | 300 | 行内子串 | description、visual_features |
 | 6 | `ev-book-ch06-bomb-001` | great-turkish-bombard-1453 | 628 | 行内子串 | title_original、dimensions、description |
 | 7 | `ev-book-ch06-bomb-002` | great-turkish-bombard-1453 | 628 | 跨行子串 | creator、description |
 | 8 | `ev-book-ch06-bomb-003` | great-turkish-bombard-1453 | 630 | 行内子串 | description |
-| 9 | `ev-book-ch06-holbein-001` | holbein-dance-of-death-1538 | 308 | 行内子串 | title_original、creator、description |
+| 9 | `ev-book-ch06-dance-of-death-001` | holbein-dance-of-death-1538 | 308 | 行内子串 | title_original、creator、description |
 | 10 | `ev-book-ch06-psalter-001` | psalter-hymnal-1480 | 316 | 行内子串 | title_original、creator、year、description |
 | 11 | `ev-book-ch06-yatagan-001` | yatagan-sword-16th-century | 622 | 行内子串 | description、visual_features |
 | 12 | `ev-book-ch06-yatagan-002` | yatagan-sword-16th-century | 622 | 行内子串 | description |
@@ -69,7 +69,7 @@
 ## 同 span / 跨行 / 图注排除 声明
 
 - **跨行跳行**：`bomb-002` L628→**L629（空行）**→L630。引文接「奥班（Orban，出生年不详一⏎1453年）铸造了这门大炮」，`⏎` 处即跳空的 L629。**“1453年）”为奥班（Orban）卒年，不是大炮的年代**，故 year 不作确证（见缺口表）。
-- **同行不同句**：L118 `cellini-001/002`；L300 `durer-001/002`；L622 `yatagan-001/002/003`；L628 `bomb-001`+`bomb-002` 起；L630 `bomb-002` 末+`bomb-003`。
+- **同行不同句**：L118 `saliera-001/002`；L300 `durer-001/002`；L622 `yatagan-001/002/003`；L628 `bomb-001`+`bomb-002` 起；L630 `bomb-002` 末+`bomb-003`。
 - **跨批同处（L316）**：`psalter-001` 与 batch-06 `medici-family-002` 同处 L316、不同句。
 - **图注/版权行不入内容确证**：L86(leonardo 图注)、L303(durer 图注)、L609/L610(iznik 图注+版权)、L625/L626(yatagan 图注+版权)、L649/L650(suleiman 图注+版权) 均未用作内容证据；`image_assets` 仅为图像线索。
 

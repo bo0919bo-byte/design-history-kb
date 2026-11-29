@@ -73,7 +73,7 @@ relations: []
 - **匹配质量**: strong
 - **验证日期**: 2026-11-29
 - **证据范围**: source_claim
-- **说明**: 本卡覆盖：example_works、outputs、description、action_name、inputs、constraints、historical_context（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。
+- **说明**: 本卡覆盖：example_works、outputs、description、action_name、inputs、constraints、historical_context（逐条证据见 evidence JSONL）；constraints 部分缺口：「运输与装填受炮体重量限制」本章无原文支撑，未入证；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。
 
 
 ## 参考文献

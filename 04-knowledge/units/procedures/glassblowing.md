@@ -71,7 +71,7 @@ relations: []
 - **匹配质量**: strong
 - **验证日期**: 2026-11-29
 - **证据范围**: source_claim
-- **说明**: 本卡覆盖：historical_context、description、outputs（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。
+- **说明**: 本卡覆盖：historical_context、description、outputs（逐条证据见 evidence JSONL）；constraints 部分缺口：「色彩与装饰需高温操作」本章无原文支撑，未入证；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。
 
 
 ## 参考文献

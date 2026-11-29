@@ -30,10 +30,10 @@
 
 | # | evidence_id | KU | 锚行 | line_type | claim_target |
 |---:|---|---|---:|---|---|
-| 1 | `ev-book-ch06-alberti-001` | alberti-on-the-art-of-building | 41 | 行内子串 | title_original、publication_year |
+| 1 | `ev-book-ch06-on-the-book-001` | alberti-on-the-art-of-building | 41 | 行内子串 | title_original、publication_year |
 | 2 | `ev-book-ch06-alphabetum-001` | alphabetum-arabicum-1591 | 670 | 跨行子串 | title_original |
 | 3 | `ev-book-ch06-avisa-001` | avisa-relation-oder-zeitung-1604 | 580 | 行内子串 | title_original、publication_year |
-| 4 | `ev-book-ch06-bacon-001` | bacon-great-instauration | 23 | field | title_original、publication_year |
+| 4 | `ev-book-ch06-great-instauration-001` | bacon-great-instauration | 23 | field | title_original、publication_year |
 | 5 | `ev-book-ch06-caxton-chesse-001` | caxton-game-and-play-of-the-chesse-1474 | 541 | figure-caption | title_original |
 | 6 | `ev-book-ch06-champ-001` | champ-fleury-1529 | 426 | 行内子串 | title_original、publication_year |
 | 7 | `ev-book-ch06-champ-002` | champ-fleury-1529 | 488 | 行内子串 | description |
