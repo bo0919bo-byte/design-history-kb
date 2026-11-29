@@ -2,6 +2,18 @@
 title: 阿尔都斯·马努蒂乌斯（Aldus Manutius）
 name_en: Aldus Manutius
 type: person
+primary_domain: world-design-history
+secondary_domains: []
+primary_dimension: B
+secondary_dimensions: []
+primary_theme: B.1
+secondary_themes: []
+role_in_theme: key_person
+topic_memberships:
+  - topic: topics/print-italy-topic.md
+    role: key_person
+    primary: true
+hierarchy_scope_note: "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
 sub_type: other
 tags: [ch06, person, printing, publishing, aldine]
 sources:
@@ -13,13 +25,13 @@ sources:
       source_file: 02-sources/world-design-history-ch06/full.md
       location: 第6章 L362-L371
 created: 2026-11-11
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: 2026-11-28
 review_due: 2027-11-11
-version: 6
+version: 7
 evidence_status: source_backed
 verification_level: L0
 relations: []

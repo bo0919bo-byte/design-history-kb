@@ -176,8 +176,8 @@ plan_relation_candidates.py v2.3
 
 ---
 
-### 附：下一步（需你确认后才执行）
+### 附：下一步
 
-1. 按 §2 在 `structure/` materialize 1 Domain + 2 Dimensions + 7 Themes（经 evolve-hierarchy）。
-2. 修复 S3 解析（2 段路径）与 S6 口径（不采同源），再重跑 `plan_relation_candidates.py` 验证 314 条正文链接可被召回。
-3. 按 §4–§6 分批抽取关系，先 dry-run 候选、人工核原文，再落 `relation-index.yml`。
+1. 修复 S3 解析（**暂缓**：314 条为编者「相关知识元」导航链接，属正文 md 链接而非原文直述，不满足 §5 证据标准，不作为关系证据来源）。
+2. Topic 列 KU 链接 → 写 `topic-membership-plan-v1` → dry-run → apply（单 Topic 试点，经 `apply_topic_memberships.py`）。
+3. 按 §4–§6 分批抽取关系。

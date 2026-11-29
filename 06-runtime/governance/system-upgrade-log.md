@@ -118,3 +118,12 @@
 - **verification_level 回填**：140/140 = `L0`（frontmatter 与正文「验证层级」双写）。定义：仅对照本章源文本核过，未做外部书目核对。该回填属系统口径统一，不 bump version（batch-11 三张因经 apply 写入而顺带 +1）。
 - 投影：`build_runtime_index` 重建（新增工作包曾致 drift 28，回落 27）；`write_current_health` 同步（runtime_artifact_retention 4→37 文件）。
 - 遗留（⑥ 后续）：durer `visual_features`「盾形构图」仅图注 L303、psalter「彩饰」L316 无据、yatagan「无护手」L622 无据——均属轻度无据，未在本轮改。
+
+## 2026-11-29 方案 B 挂载试点（print-italy 11 挂 / 1 排除，应挂总数 130）
+
+- **试点**：Topic `print-italy`（第6章 L310–L419）列 **12 条显式 KU 链接 → 11 挂载、1 排除**（`works/psalter-hymnal-1480` 为手抄本彩饰，是梅蒂奇忽视印刷业的反例 L316，非印刷生产物）。
+- **字段**：11 张 `primary_domain=world-design-history`、`primary_dimension=B`、`primary_theme=B.1`；`role_in_theme` 由 `DEFAULT_ROLE_BY_TYPE` 派生（person→key_person、place→geographical_context、term→term_anchor、institution→key_institution、publication→source_publication）；`topic_memberships=[{topic: topics/print-italy-topic.md, role, primary: true}]`（不含 theme 字段）。
+- **结构一致性优先**：`primary_theme` 统一 `B.1`（印刷业），**不用 hierarchy_overrides 越级**改 A.1；A.1 是地域篇 L39–L88 的青铜/陶瓷/灯台/盐罐，与本批印刷商/字体/印本不同域。
+- **version 语义**：`apply_topic_memberships.py` 对每个 target 无条件 `version +1`（第 405 行），与证据写回同属字段变更；本批 11 张 version 各 +1、`updated` 转 2026-11-29，`last_verified` 不动。此前「只写 HIERARCHY_KEYS、不 bump version」的判断有误，以脚本行为为准。
+- **应挂总数**：**130**（140 − 9 简介区孤立卡 − 1 psalter 反例）；本批后**累计悬空 10 张**（9 简介区 + 1 psalter）。
+- 未动其余 10 个 Topic；未改 relation-index；apply 前后 11 卡正文与行尾无变化（CRLF 0、body 未变）。

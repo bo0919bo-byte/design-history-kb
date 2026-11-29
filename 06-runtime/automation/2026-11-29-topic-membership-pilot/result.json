@@ -1,0 +1,82 @@
+{
+  "schema_version": "topic-membership-result-v1",
+  "plan": "06-runtime/automation/2026-11-29-topic-membership-pilot/plan.yaml",
+  "plan_sha256": "2134A215D3B3CF874C6044A8B6AA007F1662BCBE5BF1DEDA266C053F841C6426",
+  "base_commit": "e3b5eb983d0136525918674b8df7770f74053ccd",
+  "reviewed_by": "claude-code-pilot",
+  "reviewed_at": "2026-11-29",
+  "existing_hierarchy_policy": "merge",
+  "topics_reviewed": 1,
+  "explicit_link_candidates": 12,
+  "memberships_approved": 11,
+  "memberships_rejected": 1,
+  "memberships_added": 11,
+  "memberships_updated": 0,
+  "units_planned": 11,
+  "units_no_delta": 0,
+  "rejected": [
+    {
+      "topic": "topics/print-italy-topic.md",
+      "unit": "04-knowledge/units/works/psalter-hymnal-1480.md",
+      "reason": "手抄本彩饰，是梅蒂奇忽视印刷业的反例（L316），非印刷生产物；默认 role representative_work 会误标，故排除。"
+    }
+  ],
+  "targets": [
+    {
+      "unit": "04-knowledge/units/institutions/aldine-press.md",
+      "before_sha256": "3E29037DE2F393F18F23C6B299D9E597619BA061FE1417C213A738AA2187A68F",
+      "after_sha256": "C9E387447E390528E7386D1E74E72B346E9BEF0CDD4A5E1831D9CDD9980F6A42"
+    },
+    {
+      "unit": "04-knowledge/units/persons/aldus-manutius.md",
+      "before_sha256": "D96A7EA2E71620FB1FAFE19A10F95D4F3FD76402ECB9853144D5D605A4CF3E64",
+      "after_sha256": "610D75524FC281264375C95860763ABEEFCE0F66337F7600C51DFF74BD52A955"
+    },
+    {
+      "unit": "04-knowledge/units/persons/arnold-pannartz.md",
+      "before_sha256": "127626860780EFA291502CD6815C1A33BEFE7BBC5625A3DE93E70735EFBB5800",
+      "after_sha256": "6E5B7D25DFBF9BE7E4B4F96DC4479FD15D4F38C024D79683D7878D32C7370B4B"
+    },
+    {
+      "unit": "04-knowledge/units/persons/conrad-sweynheym.md",
+      "before_sha256": "6A6B650F908B9C78D67F2708070D2DDB46EB1124DE24F49C2A14137D80050616",
+      "after_sha256": "2BDBDBFADE5858A4C75D6B630C8248CF1943C18A6BF3CFF047A7BF90B6C4AB45"
+    },
+    {
+      "unit": "04-knowledge/units/persons/erhard-ratdolt.md",
+      "before_sha256": "221B01E10F3F4D24AAC672A5D29DF486978A5A3D83986DF20008E4E3436E7DBD",
+      "after_sha256": "1716D7F56EEEA7CC86D4F984C4E43E23421BCF54A23C54B876D856950825E8DA"
+    },
+    {
+      "unit": "04-knowledge/units/persons/francesco-griffo.md",
+      "before_sha256": "066FB7E96A94D562BBD5A3A67EAA7B8720E51F6FF7311EBE1047533EE4484778",
+      "after_sha256": "22D477F63E80FBE68CAE433A70ECD1E779AAA6A00DC0B45693E9D89DF2493368"
+    },
+    {
+      "unit": "04-knowledge/units/persons/nicolas-jenson.md",
+      "before_sha256": "25B1450AEFBB8C1B51D875045DACCFDD8682513D66BF95CAFAF224E14505256B",
+      "after_sha256": "0293B23041F402444E78A93A547C79A98D92FEC06511E980F0F030BF23D47547"
+    },
+    {
+      "unit": "04-knowledge/units/places/subiaco.md",
+      "before_sha256": "4A98FA766938A9D65253B0C2399F43F1719C019E178BA7FCCE7CD93C0587053F",
+      "after_sha256": "61C056A87901EF9DACFDF78F174D036775CF7BFD8C7B454F86783436996A027D"
+    },
+    {
+      "unit": "04-knowledge/units/publications/hypnerotomachia-poliphili-1499.md",
+      "before_sha256": "47672328A68E352CF1A0975A65BE3F2423FD756108D9C5F01D4E9D5C9465FE25",
+      "after_sha256": "8DAB5AE616AAB55077CF745AEC82FA898F43F576330FC35150849F745160B13E"
+    },
+    {
+      "unit": "04-knowledge/units/terms/italic-type.md",
+      "before_sha256": "FC40A143D9D88DB1D8ECBD4C69EB1D6834336BF280FF3AA38F2E8A4B6557FFED",
+      "after_sha256": "8AB13606D2553A4273A4638767D0F7FF1569BF2B6808073F85C64C3CFBC27216"
+    },
+    {
+      "unit": "04-knowledge/units/terms/roman-type.md",
+      "before_sha256": "378B7E26E0B40B36CB7FFA23116FBDB25F1D2B610032EE95EF9CF7730E19EE85",
+      "after_sha256": "E1D2DC855BE905AC3D0069EC9BBD2866E15AEE2C8FE42B32F9237ADA8ED1B59E"
+    }
+  ],
+  "outcome": "applied"
+}

@@ -1,0 +1,15 @@
+schema_version: topic-membership-plan-v1
+base_commit: e3b5eb983d0136525918674b8df7770f74053ccd
+reviewed_by: claude-code-pilot
+reviewed_at: "2026-11-29"
+existing_hierarchy_policy: merge
+semantic_coverage: >-
+  Topic print-italy（第6章 L310–L419）共列 12 条显式 KU 链接；11 条纳入 membership（role 由
+  DEFAULT_ROLE_BY_TYPE 派生，不手填）；1 条排除：works/psalter-hymnal-1480 为手抄本彩饰，是梅蒂奇
+  忽视印刷业的反例（L316），非印刷生产物，默认 role representative_work 会误标。
+topics:
+  - topic: topics/print-italy-topic.md
+    sha256: 53f2b83e59474faa5a9e0fbf6bf5092642c5a128a22bf01f4561d13daec2651f
+    approve_explicit_links: true
+    exclude:
+      units/works/psalter-hymnal-1480.md: "手抄本彩饰，是梅蒂奇忽视印刷业的反例（L316），非印刷生产物；默认 role representative_work 会误标，故排除。"
