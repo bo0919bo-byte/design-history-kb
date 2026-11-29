@@ -61,7 +61,7 @@ relations:
 - **format**: 盾形纹章／版画
 - **collection**: National Gallery of Art, Washington, Rosenwald Collection（据图6.06 版权行）
 - **image_assets**: 图6.06（源稿 images/95f6b457...jpg）
-- **visual_features**: 盾形构图，天使形象与钱币并置，寓意城市财富。
+- **visual_features**: 盾形构图（L300），天使形象与钱币并置（据图6.06 图版；L300 仅述『展示城市的财富』），寓意城市财富。
 
 ## 在层级体系中的位置
 

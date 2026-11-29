@@ -51,7 +51,7 @@ verification_level: L0
 - **format**: 弯刀
 - **collection**: The Metropolitan Museum of Art, Purchase, Lila Acheson Wallace Gift, 1993 (1993.14)（据图6.15 版权行）
 - **image_assets**: 图6.15（源稿 images/e132cb62...jpg）
-- **visual_features**: 轻弧线刀刃，无护手，刀柄以骨或象牙制；刀刃常题字或以时代图案装饰。
+- **visual_features**: 轻弧线刀刃，无护手（据图6.15 图版；L622 文字未述护手），刀柄以骨或象牙制；刀刃常题字或以时代图案装饰。
 
 ## 在层级体系中的位置
 
