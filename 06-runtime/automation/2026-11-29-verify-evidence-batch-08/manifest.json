@@ -1,0 +1,125 @@
+{
+  "work_package": "2026-11-29-verify-evidence-batch-08",
+  "kind": "verify_evidence_collect",
+  "created": "2026-11-29",
+  "source_doc_id": "world-design-history-ch06",
+  "source_file": "02-sources/world-design-history-ch06/full.md",
+  "source_independence_group": "book_world-design-history-ch06",
+  "claim_scope": "source_claim",
+  "platform": "local_primary_text",
+  "card_count": 9,
+  "entry_count": 27,
+  "cards": [
+    {
+      "ku_path": "04-knowledge/units/procedures/arsenal-shipbuilding.md",
+      "entries": 4,
+      "claim_target_union": [
+        "steps",
+        "action_name",
+        "inputs",
+        "outputs",
+        "constraints",
+        "historical_context"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/procedures/boulle-marquetry.md",
+      "entries": 2,
+      "claim_target_union": [
+        "action_name",
+        "inputs",
+        "historical_context",
+        "description",
+        "example_works",
+        "outputs"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/procedures/cannon-casting.md",
+      "entries": 3,
+      "claim_target_union": [
+        "example_works",
+        "outputs",
+        "description",
+        "action_name",
+        "inputs",
+        "constraints",
+        "historical_context"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/procedures/glassblowing.md",
+      "entries": 2,
+      "claim_target_union": [
+        "historical_context",
+        "description",
+        "outputs"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/procedures/intaglio-engraving.md",
+      "entries": 4,
+      "claim_target_union": [
+        "steps",
+        "inputs",
+        "outputs",
+        "action_name",
+        "constraints",
+        "example_works",
+        "historical_context"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/procedures/iznik-tilemaking.md",
+      "entries": 2,
+      "claim_target_union": [
+        "historical_context",
+        "action_name",
+        "outputs",
+        "constraints"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/procedures/movable-type-printing.md",
+      "entries": 5,
+      "claim_target_union": [
+        "constraints",
+        "action_name",
+        "description",
+        "steps",
+        "inputs",
+        "outputs",
+        "example_works",
+        "historical_context"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/procedures/niello-inlay.md",
+      "entries": 2,
+      "claim_target_union": [
+        "action_name",
+        "steps",
+        "inputs",
+        "constraints",
+        "outputs",
+        "example_works",
+        "historical_context"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/procedures/woodcut-printing.md",
+      "entries": 3,
+      "claim_target_union": [
+        "steps",
+        "action_name",
+        "inputs",
+        "constraints",
+        "outputs",
+        "historical_context"
+      ]
+    }
+  ],
+  "evidence_file": "evidence.jsonl",
+  "state": "collect_complete",
+  "apply_status": "not_applied"
+}
