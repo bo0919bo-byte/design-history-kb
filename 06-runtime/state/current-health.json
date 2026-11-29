@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T16:26:24",
+  "timestamp": "2026-11-29T16:43:50",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -169,8 +169,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 12,
-    "explicit_relations_with_evidence": 12
+    "explicit_relations": 23,
+    "explicit_relations_with_evidence": 23
   },
   "source_hash": {
     "total_sources": 0,
@@ -413,14 +413,14 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 284,
-    "explicit_relation_count": 12,
-    "inferred_relation_count": 272,
+    "relation_index_total": 306,
+    "explicit_relation_count": 23,
+    "inferred_relation_count": 283,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
     "needs_evidence_count": 0,
-    "relation_type_coverage": "5/67"
+    "relation_type_coverage": "11/67"
   },
   "output_file_back": {
     "total_outputs": 0,
@@ -486,16 +486,14 @@
       "source_backed": 140
     },
     "isolated_units": {
-      "count": 8,
+      "count": 6,
       "sample": [
-        "institutions/medici-family.md",
         "persons/galileo-galilei.md",
         "persons/william-petty.md",
         "publications/ramelli-diverse-machines-1588.md",
         "publications/zonca-theater-of-machines-1607.md",
         "terms/division-of-labour.md",
-        "terms/humanism.md",
-        "works/psalter-hymnal-1480.md"
+        "terms/humanism.md"
       ]
     },
     "candidate_debt": {

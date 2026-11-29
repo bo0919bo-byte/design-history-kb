@@ -34,7 +34,17 @@ review_due: 2027-11-11
 version: 3
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: institutions/koberger-printing-house.md
+    relation_type: published_by
+    evidence: "其出版商是位于纽伦堡的安东·克伯格（Anton Koberger，约1440/1445—1513年）公司"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L202
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

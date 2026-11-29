@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-11-29
-# total: 284
-# sources: {'inferred_by_rule': 272, 'explicit': 12}
+# total: 306
+# sources: {'inferred_by_rule': 283, 'explicit': 23}
 
 - source: persons/albrecht-durer.md
   source_type: person
@@ -995,6 +995,23 @@
   review_status: auto_validated
 - source: institutions/gobelins-manufactory.md
   source_type: institution
+  target: persons/charles-le-brun.md
+  target_type: person
+  relation_type: operated_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 查尔斯·勒·布朗（Charles Le Brun, 1619—1690年）在1663年任主事
+  evidence_ref: &id001
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L128
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: institutions/gobelins-manufactory.md
+  source_type: institution
   target: structure/themes/a-4-france.md
   target_type: theme
   relation_type: member_of
@@ -1191,6 +1208,23 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: institutions/verrocchio-workshop.md
+  source_type: institution
+  target: persons/andrea-del-verrocchio.md
+  target_type: person
+  relation_type: operated_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊
+  evidence_ref: &id002
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L53
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: institutions/verrocchio-workshop.md
   source_type: institution
   target: structure/themes/a-1-italian-renaissance.md
@@ -1463,7 +1497,24 @@
   inverse_relation_type: null
   note: ''
   evidence: 他在1540到1543年间为国王完成了这件黄金珐琅质地的作品
-  evidence_ref: &id001
+  evidence_ref: &id003
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L118
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: works/cellini-salt-cellar-1540-1543.md
+  source_type: work
+  target: persons/francis-i.md
+  target_type: person
+  relation_type: commissioned_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 他在1540到1543年间为国王完成了这件黄金珐琅质地的作品
+  evidence_ref: &id004
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L118
@@ -1502,7 +1553,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 他还为纽伦堡市设计了一枚市徽
-  evidence_ref: &id002
+  evidence_ref: &id005
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L300
@@ -1541,7 +1592,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 一位匈牙利加农炮工匠奥班（Orban，出生年不详一⏎1453年）铸造了这门大炮
-  evidence_ref: &id003
+  evidence_ref: &id006
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L628–L630（L629 为空行，跳行）
@@ -1580,7 +1631,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 特别是其《死亡之舞》（Dance of Death）系列
-  evidence_ref: &id004
+  evidence_ref: &id007
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L308
@@ -1641,7 +1692,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 还有一部分图纸对于未来飞行器、直升机、降落伞、潜水艇和汽车的描述就笼统得多（图6.02）
-  evidence_ref: &id005
+  evidence_ref: &id008
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L72
@@ -1672,6 +1723,23 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/psalter-hymnal-1480.md
+  source_type: work
+  target: institutions/medici-family.md
+  target_type: institution
+  relation_type: commissioned_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 为梅蒂奇家族创作了《韵文圣诗》
+  evidence_ref: &id009
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L316
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: works/suleiman-tughra-16th-century.md
   source_type: work
   target: structure/themes/a-6-ottoman.md
@@ -1694,6 +1762,23 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/verrocchio-bronze-lamp-1468.md
+  source_type: work
+  target: institutions/medici-family.md
+  target_type: institution
+  relation_type: commissioned_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 梅蒂奇家族是佛罗伦萨的主要艺术赞助人，他们还有一件更为重要的委托任务
+  evidence_ref: &id010
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L53
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: works/verrocchio-bronze-lamp-1468.md
   source_type: work
   target: structure/themes/a-1-italian-renaissance.md
@@ -1746,7 +1831,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 阿尔贝蒂在他的著作《论建筑艺术》
-  evidence_ref: &id006
+  evidence_ref: &id011
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L41
@@ -1777,6 +1862,23 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/alphabetum-arabicum-1591.md
+  source_type: publication
+  target: institutions/medici-press.md
+  target_type: institution
+  relation_type: published_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 1592年，梅蒂奇出版社发行了一 ⏎［图版块 L671–L680：图6.18、ALPHABETVM ARABICVM、图6.19、版权信息］⏎ 份阿拉伯字模的使用说明《阿拉伯语字母表》
+  evidence_ref: &id012
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L670–L681
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/alphabetum-arabicum-1591.md
   source_type: publication
   target: structure/themes/a-6-ottoman.md
@@ -1829,7 +1931,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 培根1620年著有短篇文章《伟大的复兴》
-  evidence_ref: &id007
+  evidence_ref: &id013
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L23
@@ -1868,7 +1970,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 1529年，托里完成了一件重要的字体创作——《鲜花遍野》
-  evidence_ref: &id008
+  evidence_ref: &id014
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L426
@@ -1907,7 +2009,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 丢勒还是一位理论家，他在早期的几本讨论比例和对称性的书籍
-  evidence_ref: &id009
+  evidence_ref: &id015
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L300
@@ -1940,6 +2042,40 @@
   review_status: auto_validated
 - source: publications/gutenberg-bible-1455.md
   source_type: publication
+  target: persons/johann-gutenberg.md
+  target_type: person
+  relation_type: published_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 古腾堡为了完成第一本《圣经》的印刷做出了一系列努力
+  evidence_ref: &id016
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L184, L190
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/gutenberg-bible-1455.md
+  source_type: publication
+  target: persons/johann-fust.md
+  target_type: person
+  relation_type: published_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 福斯特与皮特达成共同印刷《圣经》的协议
+  evidence_ref: &id017
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L184, L188
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/gutenberg-bible-1455.md
+  source_type: publication
   target: structure/themes/b-1-printing.md
   target_type: theme
   relation_type: member_of
@@ -1962,6 +2098,23 @@
   review_status: auto_validated
 - source: publications/hypnerotomachia-poliphili-1499.md
   source_type: publication
+  target: persons/aldus-manutius.md
+  target_type: person
+  relation_type: published_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 这是阿尔都斯出版的唯一一本插图丰富的图书
+  evidence_ref: &id018
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L371
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/hypnerotomachia-poliphili-1499.md
+  source_type: publication
   target: structure/themes/b-1-printing.md
   target_type: theme
   relation_type: member_of
@@ -1982,6 +2135,23 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/kitab-salat-al-sawai-1514.md
+  source_type: publication
+  target: persons/gregorio-de-gregori.md
+  target_type: person
+  relation_type: published_by
+  inverse_relation_type: null
+  note: ''
+  evidence: （Gregorio de Gregori, 1480—1528 年）印刷出版了此书
+  evidence_ref: &id019
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L668
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: publications/kitab-salat-al-sawai-1514.md
   source_type: publication
   target: structure/themes/a-6-ottoman.md
@@ -2056,7 +2226,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 1517年，路德在维滕堡城堡教堂（Castle Church in Wittenberg）门上钉上了具有鼓动性的“九十五条论纲”
-  evidence_ref: &id010
+  evidence_ref: &id020
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L206
@@ -2095,7 +2265,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 其图录著作《家具和物品的铜质与镶嵌细工新设计》
-  evidence_ref: &id011
+  evidence_ref: &id021
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L136
@@ -2128,6 +2298,23 @@
   review_status: auto_validated
 - source: publications/nuremberg-chronicle-1493.md
   source_type: publication
+  target: institutions/koberger-printing-house.md
+  target_type: institution
+  relation_type: published_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 其出版商是位于纽伦堡的安东·克伯格（Anton Koberger，约1440/1445—1513年）公司
+  evidence_ref: &id022
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L202
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/nuremberg-chronicle-1493.md
+  source_type: publication
   target: structure/themes/b-1-printing.md
   target_type: theme
   relation_type: member_of
@@ -2156,7 +2343,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 在穆特菲卡呈给苏丹的请愿书中，一篇标题为《印刷的效用》（The Utility of Printing）的论文…他还单独论述了词典的作用
-  evidence_ref: &id012
+  evidence_ref: &id023
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L662
@@ -3067,6 +3254,34 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/charles-le-brun.md
+  source_type: person
+  target: institutions/gobelins-manufactory.md
+  target_type: institution
+  relation_type: operates
+  inverse_relation_type: operated_by
+  note: auto-inverse of operated_by
+  evidence: 查尔斯·勒·布朗（Charles Le Brun, 1619—1690年）在1663年任主事
+  evidence_ref: *id001
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/andrea-del-verrocchio.md
+  source_type: person
+  target: institutions/verrocchio-workshop.md
+  target_type: institution
+  relation_type: operates
+  inverse_relation_type: operated_by
+  note: auto-inverse of operated_by
+  evidence: 安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊
+  evidence_ref: *id002
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
 - source: persons/benvenuto-cellini.md
   source_type: person
   target: works/cellini-salt-cellar-1540-1543.md
@@ -3075,7 +3290,21 @@
   inverse_relation_type: created_by
   note: auto-inverse of created_by
   evidence: 他在1540到1543年间为国王完成了这件黄金珐琅质地的作品
-  evidence_ref: *id001
+  evidence_ref: *id003
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/francis-i.md
+  source_type: person
+  target: works/cellini-salt-cellar-1540-1543.md
+  target_type: work
+  relation_type: commissioner_of
+  inverse_relation_type: commissioned_by
+  note: auto-inverse of commissioned_by
+  evidence: 他在1540到1543年间为国王完成了这件黄金珐琅质地的作品
+  evidence_ref: *id004
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3089,7 +3318,7 @@
   inverse_relation_type: created_by
   note: auto-inverse of created_by
   evidence: 他还为纽伦堡市设计了一枚市徽
-  evidence_ref: *id002
+  evidence_ref: *id005
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3103,7 +3332,7 @@
   inverse_relation_type: created_by
   note: auto-inverse of created_by
   evidence: 一位匈牙利加农炮工匠奥班（Orban，出生年不详一⏎1453年）铸造了这门大炮
-  evidence_ref: *id003
+  evidence_ref: *id006
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3117,7 +3346,7 @@
   inverse_relation_type: created_by
   note: auto-inverse of created_by
   evidence: 特别是其《死亡之舞》（Dance of Death）系列
-  evidence_ref: *id004
+  evidence_ref: *id007
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3131,7 +3360,35 @@
   inverse_relation_type: created_by
   note: auto-inverse of created_by
   evidence: 还有一部分图纸对于未来飞行器、直升机、降落伞、潜水艇和汽车的描述就笼统得多（图6.02）
-  evidence_ref: *id005
+  evidence_ref: *id008
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: institutions/medici-family.md
+  source_type: institution
+  target: works/psalter-hymnal-1480.md
+  target_type: work
+  relation_type: commissioner_of
+  inverse_relation_type: commissioned_by
+  note: auto-inverse of commissioned_by
+  evidence: 为梅蒂奇家族创作了《韵文圣诗》
+  evidence_ref: *id009
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: institutions/medici-family.md
+  source_type: institution
+  target: works/verrocchio-bronze-lamp-1468.md
+  target_type: work
+  relation_type: commissioner_of
+  inverse_relation_type: commissioned_by
+  note: auto-inverse of commissioned_by
+  evidence: 梅蒂奇家族是佛罗伦萨的主要艺术赞助人，他们还有一件更为重要的委托任务
+  evidence_ref: *id010
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3145,7 +3402,21 @@
   inverse_relation_type: authored_by
   note: auto-inverse of authored_by
   evidence: 阿尔贝蒂在他的著作《论建筑艺术》
-  evidence_ref: *id006
+  evidence_ref: *id011
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: institutions/medici-press.md
+  source_type: institution
+  target: publications/alphabetum-arabicum-1591.md
+  target_type: publication
+  relation_type: publisher_of
+  inverse_relation_type: published_by
+  note: auto-inverse of published_by
+  evidence: 1592年，梅蒂奇出版社发行了一 ⏎［图版块 L671–L680：图6.18、ALPHABETVM ARABICVM、图6.19、版权信息］⏎ 份阿拉伯字模的使用说明《阿拉伯语字母表》
+  evidence_ref: *id012
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3159,7 +3430,7 @@
   inverse_relation_type: authored_by
   note: auto-inverse of authored_by
   evidence: 培根1620年著有短篇文章《伟大的复兴》
-  evidence_ref: *id007
+  evidence_ref: *id013
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3173,7 +3444,7 @@
   inverse_relation_type: authored_by
   note: auto-inverse of authored_by
   evidence: 1529年，托里完成了一件重要的字体创作——《鲜花遍野》
-  evidence_ref: *id008
+  evidence_ref: *id014
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3187,7 +3458,63 @@
   inverse_relation_type: authored_by
   note: auto-inverse of authored_by
   evidence: 丢勒还是一位理论家，他在早期的几本讨论比例和对称性的书籍
-  evidence_ref: *id009
+  evidence_ref: *id015
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/johann-gutenberg.md
+  source_type: person
+  target: publications/gutenberg-bible-1455.md
+  target_type: publication
+  relation_type: publisher_of
+  inverse_relation_type: published_by
+  note: auto-inverse of published_by
+  evidence: 古腾堡为了完成第一本《圣经》的印刷做出了一系列努力
+  evidence_ref: *id016
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/johann-fust.md
+  source_type: person
+  target: publications/gutenberg-bible-1455.md
+  target_type: publication
+  relation_type: publisher_of
+  inverse_relation_type: published_by
+  note: auto-inverse of published_by
+  evidence: 福斯特与皮特达成共同印刷《圣经》的协议
+  evidence_ref: *id017
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/aldus-manutius.md
+  source_type: person
+  target: publications/hypnerotomachia-poliphili-1499.md
+  target_type: publication
+  relation_type: publisher_of
+  inverse_relation_type: published_by
+  note: auto-inverse of published_by
+  evidence: 这是阿尔都斯出版的唯一一本插图丰富的图书
+  evidence_ref: *id018
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/gregorio-de-gregori.md
+  source_type: person
+  target: publications/kitab-salat-al-sawai-1514.md
+  target_type: publication
+  relation_type: publisher_of
+  inverse_relation_type: published_by
+  note: auto-inverse of published_by
+  evidence: （Gregorio de Gregori, 1480—1528 年）印刷出版了此书
+  evidence_ref: *id019
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3201,7 +3528,7 @@
   inverse_relation_type: authored_by
   note: auto-inverse of authored_by
   evidence: 1517年，路德在维滕堡城堡教堂（Castle Church in Wittenberg）门上钉上了具有鼓动性的“九十五条论纲”
-  evidence_ref: *id010
+  evidence_ref: *id020
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3215,7 +3542,21 @@
   inverse_relation_type: authored_by
   note: auto-inverse of authored_by
   evidence: 其图录著作《家具和物品的铜质与镶嵌细工新设计》
-  evidence_ref: *id011
+  evidence_ref: *id021
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: institutions/koberger-printing-house.md
+  source_type: institution
+  target: publications/nuremberg-chronicle-1493.md
+  target_type: publication
+  relation_type: publisher_of
+  inverse_relation_type: published_by
+  note: auto-inverse of published_by
+  evidence: 其出版商是位于纽伦堡的安东·克伯格（Anton Koberger，约1440/1445—1513年）公司
+  evidence_ref: *id022
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule
@@ -3229,7 +3570,7 @@
   inverse_relation_type: authored_by
   note: auto-inverse of authored_by
   evidence: 在穆特菲卡呈给苏丹的请愿书中，一篇标题为《印刷的效用》（The Utility of Printing）的论文…他还单独论述了词典的作用
-  evidence_ref: *id012
+  evidence_ref: *id023
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule

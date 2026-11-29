@@ -34,7 +34,17 @@ review_due: 2027-11-11
 version: 5
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: persons/andrea-del-verrocchio.md
+    relation_type: operated_by
+    evidence: "安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L53
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

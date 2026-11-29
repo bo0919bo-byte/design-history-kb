@@ -4827,9 +4827,48 @@
   ],
   "links": [
     {
+      "source": "institutions:gobelins-manufactory",
+      "target": "persons:charles-le-brun",
+      "relation_type": "operated_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L128"
+      }
+    },
+    {
+      "source": "institutions:verrocchio-workshop",
+      "target": "persons:andrea-del-verrocchio",
+      "relation_type": "operated_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L53"
+      }
+    },
+    {
       "source": "works:cellini-salt-cellar-1540-1543",
       "target": "persons:benvenuto-cellini",
       "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L118"
+      }
+    },
+    {
+      "source": "works:cellini-salt-cellar-1540-1543",
+      "target": "persons:francis-i",
+      "relation_type": "commissioned_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
       "confidence": "medium",
@@ -4892,6 +4931,32 @@
       }
     },
     {
+      "source": "works:psalter-hymnal-1480",
+      "target": "institutions:medici-family",
+      "relation_type": "commissioned_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L316"
+      }
+    },
+    {
+      "source": "works:verrocchio-bronze-lamp-1468",
+      "target": "institutions:medici-family",
+      "relation_type": "commissioned_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L53"
+      }
+    },
+    {
       "source": "publications:alberti-on-the-art-of-building",
       "target": "persons:leon-battista-alberti",
       "relation_type": "authored_by",
@@ -4902,6 +4967,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L41"
+      }
+    },
+    {
+      "source": "publications:alphabetum-arabicum-1591",
+      "target": "institutions:medici-press",
+      "relation_type": "published_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L670–L681"
       }
     },
     {
@@ -4944,6 +5022,58 @@
       }
     },
     {
+      "source": "publications:gutenberg-bible-1455",
+      "target": "persons:johann-gutenberg",
+      "relation_type": "published_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L184, L190"
+      }
+    },
+    {
+      "source": "publications:gutenberg-bible-1455",
+      "target": "persons:johann-fust",
+      "relation_type": "published_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L184, L188"
+      }
+    },
+    {
+      "source": "publications:hypnerotomachia-poliphili-1499",
+      "target": "persons:aldus-manutius",
+      "relation_type": "published_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L371"
+      }
+    },
+    {
+      "source": "publications:kitab-salat-al-sawai-1514",
+      "target": "persons:gregorio-de-gregori",
+      "relation_type": "published_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L668"
+      }
+    },
+    {
       "source": "publications:ninety-five-theses-1517",
       "target": "persons:martin-luther",
       "relation_type": "authored_by",
@@ -4970,6 +5100,19 @@
       }
     },
     {
+      "source": "publications:nuremberg-chronicle-1493",
+      "target": "institutions:koberger-printing-house",
+      "relation_type": "published_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L202"
+      }
+    },
+    {
       "source": "publications:utility-of-printing",
       "target": "persons:ibrahim-muteferrika",
       "relation_type": "authored_by",
@@ -4983,9 +5126,48 @@
       }
     },
     {
+      "source": "persons:charles-le-brun",
+      "target": "institutions:gobelins-manufactory",
+      "relation_type": "operates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L128"
+      }
+    },
+    {
+      "source": "persons:andrea-del-verrocchio",
+      "target": "institutions:verrocchio-workshop",
+      "relation_type": "operates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L53"
+      }
+    },
+    {
       "source": "persons:benvenuto-cellini",
       "target": "works:cellini-salt-cellar-1540-1543",
       "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L118"
+      }
+    },
+    {
+      "source": "persons:francis-i",
+      "target": "works:cellini-salt-cellar-1540-1543",
+      "relation_type": "commissioner_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -5048,6 +5230,32 @@
       }
     },
     {
+      "source": "institutions:medici-family",
+      "target": "works:psalter-hymnal-1480",
+      "relation_type": "commissioner_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L316"
+      }
+    },
+    {
+      "source": "institutions:medici-family",
+      "target": "works:verrocchio-bronze-lamp-1468",
+      "relation_type": "commissioner_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L53"
+      }
+    },
+    {
       "source": "persons:leon-battista-alberti",
       "target": "publications:alberti-on-the-art-of-building",
       "relation_type": "author_of",
@@ -5058,6 +5266,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L41"
+      }
+    },
+    {
+      "source": "institutions:medici-press",
+      "target": "publications:alphabetum-arabicum-1591",
+      "relation_type": "publisher_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L670–L681"
       }
     },
     {
@@ -5100,6 +5321,58 @@
       }
     },
     {
+      "source": "persons:johann-gutenberg",
+      "target": "publications:gutenberg-bible-1455",
+      "relation_type": "publisher_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L184, L190"
+      }
+    },
+    {
+      "source": "persons:johann-fust",
+      "target": "publications:gutenberg-bible-1455",
+      "relation_type": "publisher_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L184, L188"
+      }
+    },
+    {
+      "source": "persons:aldus-manutius",
+      "target": "publications:hypnerotomachia-poliphili-1499",
+      "relation_type": "publisher_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L371"
+      }
+    },
+    {
+      "source": "persons:gregorio-de-gregori",
+      "target": "publications:kitab-salat-al-sawai-1514",
+      "relation_type": "publisher_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L668"
+      }
+    },
+    {
       "source": "persons:martin-luther",
       "target": "publications:ninety-five-theses-1517",
       "relation_type": "author_of",
@@ -5123,6 +5396,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L136"
+      }
+    },
+    {
+      "source": "institutions:koberger-printing-house",
+      "target": "publications:nuremberg-chronicle-1493",
+      "relation_type": "publisher_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L202"
       }
     },
     {
@@ -5502,8 +5788,8 @@
   },
   "stats": {
     "total_nodes": 140,
-    "total_links": 24,
-    "relation_index_total": 284,
+    "total_links": 46,
+    "relation_index_total": 306,
     "skipped_non_unit_relations": 260,
     "by_type": {
       "person": 44,
