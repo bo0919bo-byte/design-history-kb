@@ -13,14 +13,15 @@ sources:
       source_file: 02-sources/world-design-history-ch06/full.md
       location: 第6章 L53-L57, 图6.01
 created: 2026-11-11
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: 2026-11-28
 review_due: 2027-11-11
-version: 4
+version: 5
 evidence_status: source_backed
+verification_level: L0
 relations: []
 ---
 
@@ -36,7 +37,7 @@ relations: []
 - **medium**: 青铜
 - **dimensions**: 本章未载
 - **format**: 灯台／礼仪性照明器物
-- **collection**: Rijksmuseum, Amsterdam（图6.01版权信息）
+- **collection**: Rijksmuseum, Amsterdam（据图6.01 版权行）
 - **image_assets**: 图6.01（源稿 images/66e21d5c...jpg）
 - **visual_features**: 外层蜡质浮雕装饰，底部以蜡塑造文字；铜液浇铸后打磨并组装。
 
@@ -57,12 +58,12 @@ relations: []
 ## 验证状态
 
 - **证据状态**: source_backed
-- **验证层级**: 
+- **验证层级**: L0
 - **验证平台**: local_primary_text
 - **匹配质量**: strong
 - **验证日期**: 2026-11-28
 - **证据范围**: source_claim
-- **说明**: 本卡覆盖：creator、year、format、medium、visual_features、image_assets（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。
+- **说明**: 本卡覆盖：creator、year、format、medium、visual_features、image_assets（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（⑥字段清理：collection 标注据图6.01 版权行。）
 
 
 ## 参考文献

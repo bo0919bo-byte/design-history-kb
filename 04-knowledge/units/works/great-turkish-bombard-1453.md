@@ -19,9 +19,10 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 4
+version: 5
 evidence_status: source_backed
 relations: []
+verification_level: L0
 ---
 
 ## 描述
@@ -33,7 +34,7 @@ relations: []
 - **title_original**: Great Turkish Bombard（大土耳其射石炮）
 - **creator**: [奥班](../persons/orban.md)
 - **year**: 1453年
-- **medium**: 青铜
+- **medium**: 铜质
 - **dimensions**: 长约27英尺（约8.23米）；可发射约1,000磅（约454公斤）石弹
 - **format**: 攻城加农炮
 - **collection**: 本章未载
@@ -57,12 +58,12 @@ relations: []
 ## 验证状态
 
 - **证据状态**: source_backed
-- **验证层级**: 
+- **验证层级**: L0
 - **验证平台**: local_primary_text
 - **匹配质量**: strong
 - **验证日期**: 2026-11-29
 - **证据范围**: source_claim
-- **说明**: 本卡覆盖：title_original、dimensions、description、creator（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（year 不作确证：L630 开头「1453年）」为奥班（Orban）卒年，非大炮铸造年代；本章未载该炮铸造年份，列缺口。）
+- **说明**: 本卡覆盖：title_original、dimensions、description、creator、medium（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（year 不作确证：L630 开头「1453年）」为奥班（Orban）卒年，非大炮铸造年代；本章未载该炮铸造年份，列缺口。medium 按原文作「铜质」，不改写为「青铜」。）
 
 
 ## 参考文献

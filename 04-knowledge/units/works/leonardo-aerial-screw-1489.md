@@ -19,8 +19,9 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 3
+version: 4
 evidence_status: source_backed
+verification_level: L0
 relations: []
 ---
 
@@ -33,12 +34,12 @@ relations: []
 - **title_original**: Aerial Screw（飞行器螺旋桨草图）
 - **creator**: [李奥纳多·达·芬奇](../persons/leonardo-da-vinci.md)
 - **year**: 1489年
-- **medium**: 纸本墨绘
+- **medium**: 本章未载
 - **dimensions**: 本章未载
 - **format**: 机械设计草图
 - **collection**: 本章未载
 - **image_assets**: 图6.02（源稿 images/87ba7c41...jpg）
-- **visual_features**: 螺旋状升力面与中心轴结构，体现对垂直飞行原理的想象。
+- **visual_features**: 本章未载（图6.02 图注仅标「飞机螺旋桨手绘草图」）
 
 ## 在层级体系中的位置
 
@@ -56,12 +57,12 @@ relations: []
 ## 验证状态
 
 - **证据状态**: source_backed
-- **验证层级**: 
+- **验证层级**: L0
 - **验证平台**: local_primary_text
 - **匹配质量**: strong
 - **验证日期**: 2026-11-29
 - **证据范围**: source_claim
-- **说明**: 本卡覆盖：description、format、creator（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。
+- **说明**: 本卡覆盖：description、format、creator（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（⑥字段清理：medium「纸本墨绘」无据，改「本章未载」；visual_features 无据，改「本章未载」。）
 
 
 ## 参考文献

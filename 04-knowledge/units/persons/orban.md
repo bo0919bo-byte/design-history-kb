@@ -21,6 +21,7 @@ last_verified: 2026-11-28
 review_due: 2027-11-11
 version: 3
 evidence_status: source_backed
+verification_level: L0
 relations: []
 ---
 
@@ -62,7 +63,7 @@ relations: []
 ## 验证状态
 
 - **证据状态**: source_backed
-- **验证层级**: 
+- **验证层级**: L0
 - **验证平台**: local_primary_text
 - **匹配质量**: strong
 - **验证日期**: 2026-11-28

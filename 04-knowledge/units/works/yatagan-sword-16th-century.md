@@ -19,9 +19,10 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 4
+version: 6
 evidence_status: source_backed
 relations: []
+verification_level: L0
 ---
 
 ## 描述
@@ -33,10 +34,10 @@ relations: []
 - **title_original**: Yatagan（亚塔安弯刀）
 - **creator**: 奥斯曼宫廷工匠（佚名）
 - **year**: 16世纪
-- **medium**: 钢、骨骼／象牙
+- **medium**: 骨骼或象牙柄
 - **dimensions**: 本章未载
 - **format**: 弯刀
-- **collection**: The Metropolitan Museum of Art, Purchase, Lila Acheson Wallace Gift, 1993 (1993.14)
+- **collection**: The Metropolitan Museum of Art, Purchase, Lila Acheson Wallace Gift, 1993 (1993.14)（据图6.15 版权行）
 - **image_assets**: 图6.15（源稿 images/e132cb62...jpg）
 - **visual_features**: 轻弧线刀刃，无护手，刀柄以骨或象牙制；刀刃常题字或以时代图案装饰。
 
@@ -57,12 +58,12 @@ relations: []
 ## 验证状态
 
 - **证据状态**: source_backed
-- **验证层级**: 
+- **验证层级**: L0
 - **验证平台**: local_primary_text
 - **匹配质量**: strong
 - **验证日期**: 2026-11-29
 - **证据范围**: source_claim
-- **说明**: 本卡覆盖：description、visual_features、creator（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（title_original「Yatagan」仅见图注 L625；creator「奥斯曼宫廷工匠（佚名）」本章仅泛称「工匠」，未言宫廷，列弱支撑待核。）
+- **说明**: 本卡覆盖：creator、description、visual_features、medium（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（title_original「Yatagan」仅见图注 L625；creator「奥斯曼宫廷工匠（佚名）」本章仅泛称「工匠」，未言宫廷，列弱支撑待核。medium 仅证刀柄为骨骼或象牙；刀刃材质（钢）本章未载，L622「钢板」指盔甲，不据此推断刀身。）（⑥字段清理：collection 据图6.15 版权行标注来源。）
 
 
 ## 参考文献

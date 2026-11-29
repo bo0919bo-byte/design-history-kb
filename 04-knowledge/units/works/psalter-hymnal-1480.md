@@ -19,8 +19,9 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 2
+version: 3
 evidence_status: source_backed
+verification_level: L0
 relations: []
 ---
 
@@ -33,10 +34,10 @@ relations: []
 - **title_original**: Psalter-Hymnal（韵文圣诗）
 - **creator**: Gherardo di Giovanni del Fora
 - **year**: 约1480年
-- **medium**: 羊皮纸、彩饰手稿
+- **medium**: 本章未载
 - **dimensions**: 本章未载
 - **format**: 彩饰手抄本
-- **collection**: 梅蒂奇家族（委托方，本章未载今藏地）
+- **collection**: 本章未载（委托方为梅蒂奇家族）
 - **image_assets**: 彩图15
 - **visual_features**: 手抄本彩饰与书法，代表佛罗伦萨书法学校的精致手工传统。
 
@@ -57,12 +58,12 @@ relations: []
 ## 验证状态
 
 - **证据状态**: source_backed
-- **验证层级**: 
+- **验证层级**: L0
 - **验证平台**: local_primary_text
 - **匹配质量**: strong
 - **验证日期**: 2026-11-29
 - **证据范围**: source_claim
-- **说明**: 本卡覆盖：title_original、creator、year、description（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。
+- **说明**: 本卡覆盖：title_original、creator、year、description（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（⑥字段清理：medium「羊皮纸、彩饰手稿」正文无据（L316「手稿」系泛指），改「本章未载」；collection 由委托方改回「本章未载」。）
 
 
 ## 参考文献

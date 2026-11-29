@@ -19,8 +19,9 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 5
+version: 6
 evidence_status: source_backed
+verification_level: L0
 relations: []
 ---
 
@@ -33,10 +34,10 @@ relations: []
 - **title_original**: Tughra of Suleiman（苏莱曼图格拉）
 - **creator**: 皇室抄写员（tughrakesh，佚名）
 - **year**: 16世纪
-- **medium**: 纸本墨书
+- **medium**: 本章未载
 - **dimensions**: 本章未载
 - **format**: 皇家徽记／书法
-- **collection**: The Metropolitan Museum of Art, Rogers Fund, 1938 (38.149.1)
+- **collection**: The Metropolitan Museum of Art, Rogers Fund, 1938 (38.149.1)（据图6.17 版权行）
 - **image_assets**: 图6.17（源稿 images/f5170b3e...jpg）
 - **visual_features**: 花体阿拉伯文字与涡卷线状图案环绕苏丹名字，字母周围饰以繁茂植物。
 
@@ -57,12 +58,12 @@ relations: []
 ## 验证状态
 
 - **证据状态**: source_backed
-- **验证层级**: 
+- **验证层级**: L0
 - **验证平台**: local_primary_text
 - **匹配质量**: strong
 - **验证日期**: 2026-11-29
 - **证据范围**: source_claim
-- **说明**: 本卡覆盖：description、format、creator、visual_features（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。
+- **说明**: 本卡覆盖：description、format、creator、visual_features（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（⑥字段清理：medium「纸本墨书」无据，改「本章未载」；collection 据图6.17 版权行标注来源。）
 
 
 ## 参考文献

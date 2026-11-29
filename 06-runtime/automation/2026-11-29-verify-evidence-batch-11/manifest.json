@@ -1,0 +1,49 @@
+{
+  "work_package": "2026-11-29-verify-evidence-batch-11",
+  "kind": "verify_evidence_collect",
+  "created": "2026-11-29",
+  "source_doc_id": "world-design-history-ch06",
+  "source_file": "02-sources/world-design-history-ch06/full.md",
+  "source_independence_group": "book_world-design-history-ch06",
+  "claim_scope": "source_claim",
+  "platform": "local_primary_text",
+  "card_count": 3,
+  "entry_count": 3,
+  "cards": [
+    {
+      "ku_path": "04-knowledge/units/works/holbein-dance-of-death-1538.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original",
+        "creator",
+        "description",
+        "medium"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/works/great-turkish-bombard-1453.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original",
+        "dimensions",
+        "description",
+        "creator",
+        "medium"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/works/yatagan-sword-16th-century.md",
+      "entries": 1,
+      "claim_target_union": [
+        "creator",
+        "description",
+        "visual_features",
+        "medium"
+      ]
+    }
+  ],
+  "evidence_file": "evidence.jsonl",
+  "state": "applied",
+  "apply_status": "applied",
+  "applied_at": "2026-11-29T06:03:41+00:00"
+}

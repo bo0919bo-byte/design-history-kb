@@ -19,8 +19,9 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 4
+version: 5
 evidence_status: source_backed
+verification_level: L0
 relations: []
 ---
 
@@ -33,10 +34,10 @@ relations: []
 - **title_original**: Iznik Bowl（伊兹尼克瓷碗）
 - **creator**: 伊兹尼克陶工（佚名）
 - **year**: 16世纪
-- **medium**: 陶瓷／釉下彩
+- **medium**: 陶瓷／搪瓷
 - **dimensions**: 本章未载
 - **format**: 碗
-- **collection**: De Agostini/Getty Images（图6.14版权信息）
+- **collection**: 本章未载（图6.14 版权方为 De Agostini/Getty Images，非馆藏）
 - **image_assets**: 图6.14（源稿 images/4a351d72...jpg）
 - **visual_features**: 松绿至珊瑚红、硬蓝釉色；几何花纹与宫廷风格花朵图形。
 
@@ -57,12 +58,12 @@ relations: []
 ## 验证状态
 
 - **证据状态**: source_backed
-- **验证层级**: 
+- **验证层级**: L0
 - **验证平台**: local_primary_text
 - **匹配质量**: strong
 - **验证日期**: 2026-11-29
 - **证据范围**: source_claim
-- **说明**: 本卡覆盖：medium、description、creator、visual_features（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。
+- **说明**: 本卡覆盖：medium、description、creator、visual_features（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（⑥字段清理：medium「釉下彩」未载，按 L606 原文改「陶瓷／搪瓷」；collection 原填图片版权方非馆藏，改「本章未载」并保留版权方说明。）
 
 
 ## 参考文献

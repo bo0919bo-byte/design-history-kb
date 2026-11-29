@@ -19,8 +19,9 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 3
+version: 4
 evidence_status: source_backed
+verification_level: L0
 relations: []
 ---
 
@@ -33,10 +34,10 @@ relations: []
 - **title_original**: Nuremberg Coat of Arms（纽伦堡市盾形纹章）
 - **creator**: [阿尔布雷特·丢勒](../persons/albrecht-durer.md)
 - **year**: 1521年
-- **medium**: 木刻版画
+- **medium**: 本章未载
 - **dimensions**: 本章未载
 - **format**: 盾形纹章／版画
-- **collection**: National Gallery of Art, Washington, Rosenwald Collection
+- **collection**: National Gallery of Art, Washington, Rosenwald Collection（据图6.06 版权行）
 - **image_assets**: 图6.06（源稿 images/95f6b457...jpg）
 - **visual_features**: 盾形构图，天使形象与钱币并置，寓意城市财富。
 
@@ -57,12 +58,12 @@ relations: []
 ## 验证状态
 
 - **证据状态**: source_backed
-- **验证层级**: 
+- **验证层级**: L0
 - **验证平台**: local_primary_text
 - **匹配质量**: strong
 - **验证日期**: 2026-11-29
 - **证据范围**: source_claim
-- **说明**: 本卡覆盖：creator、description、visual_features（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（year 1521 仅见图注 L303，按图注规则不作年代确证；title_original 的英文写法本章无，列缺口。）
+- **说明**: 本卡覆盖：creator、description、visual_features（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（year 1521 仅见图注 L303，按图注规则不作年代确证；title_original 的英文写法本章无，列缺口。）（⑥字段清理：medium「木刻版画」正文无据（L300 仅「插图」），改「本章未载」；collection 据图6.06 版权行标注来源。）
 
 
 ## 参考文献
