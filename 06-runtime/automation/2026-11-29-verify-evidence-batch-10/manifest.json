@@ -1,0 +1,47 @@
+{
+  "work_package": "2026-11-29-verify-evidence-batch-10",
+  "kind": "verify_evidence_collect",
+  "created": "2026-11-29",
+  "source_doc_id": "world-design-history-ch06",
+  "source_file": "02-sources/world-design-history-ch06/full.md",
+  "source_independence_group": "book_world-design-history-ch06",
+  "claim_scope": "source_claim",
+  "platform": "local_primary_text",
+  "card_count": 3,
+  "entry_count": 9,
+  "cards": [
+    {
+      "ku_path": "04-knowledge/units/works/suleiman-tughra-16th-century.md",
+      "entries": 4,
+      "claim_target_union": [
+        "description",
+        "format",
+        "creator",
+        "visual_features"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/works/leonardo-aerial-screw-1489.md",
+      "entries": 2,
+      "claim_target_union": [
+        "description",
+        "format",
+        "creator"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/works/iznik-bowl-16th-century.md",
+      "entries": 3,
+      "claim_target_union": [
+        "medium",
+        "description",
+        "creator",
+        "visual_features"
+      ]
+    }
+  ],
+  "evidence_file": "evidence.jsonl",
+  "state": "applied",
+  "apply_status": "applied",
+  "applied_at": "2026-11-29T05:48:05+00:00"
+}
