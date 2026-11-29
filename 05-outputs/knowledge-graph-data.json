@@ -5071,6 +5071,19 @@
       }
     },
     {
+      "source": "persons:erhard-ratdolt",
+      "target": "persons:hans-holbein-the-younger",
+      "relation_type": "influenced_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L418"
+      }
+    },
+    {
       "source": "persons:galileo-galilei",
       "target": "publications:ramelli-diverse-machines-1588",
       "relation_type": "challenges_claim",
@@ -5120,6 +5133,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L168"
+      }
+    },
+    {
+      "source": "persons:john-fell",
+      "target": "institutions:oxford-university-press",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L578"
       }
     },
     {
@@ -5432,6 +5458,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L308"
+      }
+    },
+    {
+      "source": "works:iznik-bowl-16th-century",
+      "target": "procedures:iznik-tilemaking",
+      "relation_type": "uses_procedure",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "low",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L606, L609"
       }
     },
     {
@@ -5838,6 +5877,19 @@
       }
     },
     {
+      "source": "procedures:boulle-marquetry",
+      "target": "persons:andre-charles-boulle",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L134"
+      }
+    },
+    {
       "source": "procedures:intaglio-engraving",
       "target": "procedures:niello-inlay",
       "relation_type": "derived_from",
@@ -6033,6 +6085,19 @@
       }
     },
     {
+      "source": "persons:hans-holbein-the-younger",
+      "target": "persons:erhard-ratdolt",
+      "relation_type": "influenced",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L418"
+      }
+    },
+    {
       "source": "publications:ramelli-diverse-machines-1588",
       "target": "persons:galileo-galilei",
       "relation_type": "challenged_by",
@@ -6082,6 +6147,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L168"
+      }
+    },
+    {
+      "source": "institutions:oxford-university-press",
+      "target": "persons:john-fell",
+      "relation_type": "associated_institution",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L578"
       }
     },
     {
@@ -6394,6 +6472,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L308"
+      }
+    },
+    {
+      "source": "procedures:iznik-tilemaking",
+      "target": "works:iznik-bowl-16th-century",
+      "relation_type": "procedure_used_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "low",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L606, L609"
       }
     },
     {
@@ -6797,6 +6888,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L646"
+      }
+    },
+    {
+      "source": "persons:andre-charles-boulle",
+      "target": "procedures:boulle-marquetry",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L134"
       }
     },
     {
@@ -7254,8 +7358,8 @@
   },
   "stats": {
     "total_nodes": 144,
-    "total_links": 148,
-    "relation_index_total": 416,
+    "total_links": 156,
+    "relation_index_total": 424,
     "skipped_non_unit_relations": 268,
     "by_type": {
       "person": 48,

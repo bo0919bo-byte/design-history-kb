@@ -34,7 +34,18 @@ review_due: 2027-11-11
 version: 3
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: persons/hans-holbein-the-younger.md
+    relation_type: influenced_by
+    evidence: "他对页边的装饰受到了汉斯·霍尔贝因的影响"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L418
+    confidence: medium
+    note: "影响关系，非 R1 所拒的『版面被修改』编辑行为"
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

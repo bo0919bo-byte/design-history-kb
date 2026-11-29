@@ -34,7 +34,18 @@ review_due: 2027-11-11
 version: 6
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: procedures/iznik-tilemaking.md
+    relation_type: uses_procedure
+    evidence: "陶工们为奥斯曼帝国宫殿、清真寺和其他大型建筑大量生产瓷砖"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L606, L609
+    confidence: low
+    note: "对象名『伊兹尼克瓷碗』见 L609 图注；依对象名与工序卡范围推定，原文无『采用该工艺』直述句"
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

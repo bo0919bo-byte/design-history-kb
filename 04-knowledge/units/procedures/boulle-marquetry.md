@@ -34,7 +34,18 @@ review_due: 2027-11-11
 version: 4
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: persons/andre-charles-boulle.md
+    relation_type: associated_person
+    evidence: "他在镶嵌内饰上的技艺，被称作“布勒风格”"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L134
+    confidence: medium
+    note: "eponym；L134 明言技艺最早出自意大利工匠，布勒是发展与得名，非发明者"
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述
