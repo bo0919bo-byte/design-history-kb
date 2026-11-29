@@ -65,7 +65,7 @@ relations: []
 - **匹配质量**: strong
 - **验证日期**: 2026-11-29
 - **证据范围**: source_claim
-- **说明**: 本卡覆盖：title_original（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。
+- **说明**: 本卡覆盖：title_original（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（publication_year 三处不一致：卡片 1591／正文 1592／图注 1591，未入证据，待核；引文内 1592 属上下文）
 
 
 ## 参考文献
