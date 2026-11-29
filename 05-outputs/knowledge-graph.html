@@ -1429,6 +1429,10 @@ async function loadData() {
   applyFilters();
 }
 
+// TODO(structure_layer): graphData 已含 structure_layer { nodes: 27, links: 268 }（1 domain + 2 dimension + 7 theme + 17 topic；links 为 KU→结构节点 member_of）。
+// 待实现「显示结构层」开关（默认关）：打开时把 structure_layer.nodes/links 合并进渲染集合，结构节点用浅灰、边用虚线、且不计入 KU 的 degree；关闭时回到内容图。
+// 为避免赶工把合并逻辑写死，本次先只落数据键，不启用开关。
+
 function updateProjectMetrics() {
   const stats = graphData.stats;
   const nodeCount = numberFormat.format(stats.total_nodes);

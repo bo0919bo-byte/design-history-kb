@@ -7356,6 +7356,1541 @@
       }
     ]
   },
+  "structure_layer": {
+    "nodes": [
+      {
+        "id": "structure/domains/world-design-history.md",
+        "type": "domain",
+        "title": "世界设计史",
+        "code": "D1",
+        "level": 1
+      },
+      {
+        "id": "structure/dimensions/a-geography-civilization.md",
+        "type": "dimension",
+        "title": "地域与文明圈",
+        "code": "A",
+        "level": 2
+      },
+      {
+        "id": "structure/dimensions/b-craft-media.md",
+        "type": "dimension",
+        "title": "工艺、媒介与知识传播",
+        "code": "B",
+        "level": 2
+      },
+      {
+        "id": "structure/themes/a-1-italian-renaissance.md",
+        "type": "theme",
+        "title": "意大利文艺复兴设计",
+        "code": "A.1",
+        "level": 3
+      },
+      {
+        "id": "structure/themes/a-2-iberia.md",
+        "type": "theme",
+        "title": "葡萄牙和西班牙",
+        "code": "A.2",
+        "level": 3
+      },
+      {
+        "id": "structure/themes/a-3-netherlands.md",
+        "type": "theme",
+        "title": "荷兰",
+        "code": "A.3",
+        "level": 3
+      },
+      {
+        "id": "structure/themes/a-4-france.md",
+        "type": "theme",
+        "title": "法国",
+        "code": "A.4",
+        "level": 3
+      },
+      {
+        "id": "structure/themes/a-5-england.md",
+        "type": "theme",
+        "title": "英国",
+        "code": "A.5",
+        "level": 3
+      },
+      {
+        "id": "structure/themes/a-6-ottoman.md",
+        "type": "theme",
+        "title": "奥斯曼帝国",
+        "code": "A.6",
+        "level": 3
+      },
+      {
+        "id": "structure/themes/b-1-printing.md",
+        "type": "theme",
+        "title": "印刷业与文艺复兴理念的传播",
+        "code": "B.1",
+        "level": 3
+      },
+      {
+        "id": "structure/topics/a1-italian-renaissance-topic.md",
+        "type": "topic",
+        "title": "意大利（文艺复兴设计）",
+        "code": "a1-italian-renaissance",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/a2-iberian-expansion-topic.md",
+        "type": "topic",
+        "title": "葡萄牙和西班牙（海上扩张）",
+        "code": "a2-iberian-expansion",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/a3-dutch-republic-topic.md",
+        "type": "topic",
+        "title": "荷兰（贸易与造船）",
+        "code": "a3-dutch-republic",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/a4-french-court-topic.md",
+        "type": "topic",
+        "title": "法国（宫廷工坊）",
+        "code": "a4-french-court",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/a5-england-topic.md",
+        "type": "topic",
+        "title": "英国（贸易与设计）",
+        "code": "a5-england",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/a6-ottoman-rise-topic.md",
+        "type": "topic",
+        "title": "奥斯曼帝国（崛起与宫廷工坊）",
+        "code": "a6-ottoman-rise",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/calligraphy-book-printing-topic.md",
+        "type": "topic",
+        "title": "书法、图书装饰与印刷",
+        "code": "calligraphy-book-printing",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/iznik-tilemaking-topic.md",
+        "type": "topic",
+        "title": "伊兹尼克瓷砖与陶瓷",
+        "code": "iznik-tilemaking",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/ottoman-metalwork-topic.md",
+        "type": "topic",
+        "title": "金属工艺",
+        "code": "ottoman-metalwork",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/ottoman-weapons-ships-topic.md",
+        "type": "topic",
+        "title": "武器和船舶",
+        "code": "ottoman-weapons-ships",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/print-england-topic.md",
+        "type": "topic",
+        "title": "英国（印刷）",
+        "code": "print-england",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/print-france-topic.md",
+        "type": "topic",
+        "title": "法国（印刷）",
+        "code": "print-france",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/print-germany-topic.md",
+        "type": "topic",
+        "title": "德国（印刷）",
+        "code": "print-germany",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/print-hebrew-topic.md",
+        "type": "topic",
+        "title": "希伯来排版与印刷",
+        "code": "print-hebrew",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/print-italy-topic.md",
+        "type": "topic",
+        "title": "意大利（印刷）",
+        "code": "print-italy",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/print-later-topic.md",
+        "type": "topic",
+        "title": "后续进展",
+        "code": "print-later",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/print-low-countries-topic.md",
+        "type": "topic",
+        "title": "低地国家（印刷）",
+        "code": "print-low-countries",
+        "level": 4
+      }
+    ],
+    "links": [
+      {
+        "source": "persons:albrecht-durer",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:albrecht-durer",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:aldus-manutius",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:aldus-manutius",
+        "target": "structure/topics/print-italy-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:andre-charles-boulle",
+        "target": "structure/themes/a-4-france.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:andre-charles-boulle",
+        "target": "structure/topics/a4-french-court-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:andrea-del-verrocchio",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:andrea-del-verrocchio",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:anton-koberger",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:anton-koberger",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:arnold-pannartz",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:arnold-pannartz",
+        "target": "structure/topics/print-italy-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:benvenuto-cellini",
+        "target": "structure/themes/a-4-france.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:benvenuto-cellini",
+        "target": "structure/topics/a4-french-court-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:charles-le-brun",
+        "target": "structure/themes/a-4-france.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:charles-le-brun",
+        "target": "structure/topics/a4-french-court-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:christophe-plantin",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:christophe-plantin",
+        "target": "structure/topics/print-low-countries-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:christopher-van-dyck",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:christopher-van-dyck",
+        "target": "structure/topics/print-low-countries-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:claude-garamond",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:claude-garamond",
+        "target": "structure/topics/print-france-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:colard-mansion",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:colard-mansion",
+        "target": "structure/topics/print-england-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:conrad-sweynheym",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:conrad-sweynheym",
+        "target": "structure/topics/print-italy-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:daniel-bomberg",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:daniel-bomberg",
+        "target": "structure/topics/print-hebrew-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:erhard-ratdolt",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:erhard-ratdolt",
+        "target": "structure/topics/print-italy-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:francesco-griffo",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:francesco-griffo",
+        "target": "structure/topics/print-italy-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:francis-i",
+        "target": "structure/themes/a-4-france.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:francis-i",
+        "target": "structure/topics/a4-french-court-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:geoffroy-tory",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:geoffroy-tory",
+        "target": "structure/topics/print-france-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:gherardo-di-giovanni",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:gherardo-di-giovanni",
+        "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:giorgio-vasari",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:giorgio-vasari",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:gregorio-de-gregori",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:gregorio-de-gregori",
+        "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:hans-holbein-the-younger",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:hans-holbein-the-younger",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:ibrahim-muteferrika",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:ibrahim-muteferrika",
+        "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:jan-moretus",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:jan-moretus",
+        "target": "structure/topics/print-low-countries-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:jean-baptiste-colbert",
+        "target": "structure/themes/a-4-france.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:jean-baptiste-colbert",
+        "target": "structure/topics/a4-french-court-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:johann-froben",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:johann-froben",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:johann-fust",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:johann-fust",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:johann-gutenberg",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:johann-gutenberg",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:john-fell",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:john-fell",
+        "target": "structure/topics/print-later-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:kara-memi",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:kara-memi",
+        "target": "structure/topics/a6-ottoman-rise-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:leon-battista-alberti",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:leon-battista-alberti",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:leonardo-da-vinci",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:leonardo-da-vinci",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:lucas-cranach-the-elder",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:lucas-cranach-the-elder",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:martin-luther",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:martin-luther",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:mehmed-ii",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:mehmed-ii",
+        "target": "structure/topics/a6-ottoman-rise-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:michael-wohlgemut",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:michael-wohlgemut",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:nicolas-jaugeon",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:nicolas-jaugeon",
+        "target": "structure/topics/print-france-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:nicolas-jenson",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:nicolas-jenson",
+        "target": "structure/topics/print-italy-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:orban",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:orban",
+        "target": "structure/topics/ottoman-weapons-ships-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:peter-schoffer",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:peter-schoffer",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:philippe-grandjean",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:philippe-grandjean",
+        "target": "structure/topics/print-france-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:sah-kulu",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:sah-kulu",
+        "target": "structure/topics/a6-ottoman-rise-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:suleiman-the-magnificent",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:suleiman-the-magnificent",
+        "target": "structure/topics/a6-ottoman-rise-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:wilhelm-pleydenwurff",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:wilhelm-pleydenwurff",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:william-caxton",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:william-caxton",
+        "target": "structure/topics/print-england-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:aldine-press",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:aldine-press",
+        "target": "structure/topics/print-italy-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:dutch-east-india-company",
+        "target": "structure/themes/a-3-netherlands.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:dutch-east-india-company",
+        "target": "structure/topics/a3-dutch-republic-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:elzevir-house",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:elzevir-house",
+        "target": "structure/topics/print-low-countries-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:english-east-india-company",
+        "target": "structure/themes/a-5-england.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:english-east-india-company",
+        "target": "structure/topics/a5-england-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:gobelins-manufactory",
+        "target": "structure/themes/a-4-france.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:gobelins-manufactory",
+        "target": "structure/topics/a4-french-court-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:koberger-printing-house",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:koberger-printing-house",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:leiden-university",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:leiden-university",
+        "target": "structure/topics/print-low-countries-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:medici-press",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:medici-press",
+        "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:ottoman-court-workshop",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:ottoman-court-workshop",
+        "target": "structure/topics/a6-ottoman-rise-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:oxford-university-press",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:oxford-university-press",
+        "target": "structure/topics/print-later-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:plantin-press",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:plantin-press",
+        "target": "structure/topics/print-low-countries-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:tophane-foundry",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:tophane-foundry",
+        "target": "structure/topics/ottoman-weapons-ships-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:venice-arsenal",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:venice-arsenal",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:verrocchio-workshop",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:verrocchio-workshop",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:antwerp",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:antwerp",
+        "target": "structure/topics/print-low-countries-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:basel",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:basel",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:constantinople",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:constantinople",
+        "target": "structure/topics/a6-ottoman-rise-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:florence",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:florence",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:iznik",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:iznik",
+        "target": "structure/topics/iznik-tilemaking-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:leiden",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:leiden",
+        "target": "structure/topics/print-low-countries-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:mainz",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:mainz",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:murano",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:murano",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:nuremberg",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:nuremberg",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:subiaco",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:subiaco",
+        "target": "structure/topics/print-italy-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:venice",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:venice",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:cellini-salt-cellar-1540-1543",
+        "target": "structure/themes/a-4-france.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:cellini-salt-cellar-1540-1543",
+        "target": "structure/topics/a4-french-court-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:durer-nuremberg-coat-of-arms-1521",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:durer-nuremberg-coat-of-arms-1521",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:great-turkish-bombard-1453",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:great-turkish-bombard-1453",
+        "target": "structure/topics/ottoman-weapons-ships-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:holbein-dance-of-death-1538",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:holbein-dance-of-death-1538",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:iznik-bowl-16th-century",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:iznik-bowl-16th-century",
+        "target": "structure/topics/iznik-tilemaking-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:leonardo-aerial-screw-1489",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:leonardo-aerial-screw-1489",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:suleiman-tughra-16th-century",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:suleiman-tughra-16th-century",
+        "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:verrocchio-bronze-lamp-1468",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:verrocchio-bronze-lamp-1468",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:yatagan-sword-16th-century",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:yatagan-sword-16th-century",
+        "target": "structure/topics/ottoman-weapons-ships-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:alberti-on-the-art-of-building",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:alberti-on-the-art-of-building",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:alphabetum-arabicum-1591",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:alphabetum-arabicum-1591",
+        "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:avisa-relation-oder-zeitung-1604",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:avisa-relation-oder-zeitung-1604",
+        "target": "structure/topics/print-later-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:caxton-game-and-play-of-the-chesse-1474",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:caxton-game-and-play-of-the-chesse-1474",
+        "target": "structure/topics/print-england-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:champ-fleury-1529",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:champ-fleury-1529",
+        "target": "structure/topics/print-france-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:durer-underweysung-der-messung",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:durer-underweysung-der-messung",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:gutenberg-bible-1455",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:gutenberg-bible-1455",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:hypnerotomachia-poliphili-1499",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:hypnerotomachia-poliphili-1499",
+        "target": "structure/topics/print-italy-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:kitab-salat-al-sawai-1514",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:kitab-salat-al-sawai-1514",
+        "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:london-gazette-1666",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:london-gazette-1666",
+        "target": "structure/topics/print-later-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:muteferrika-discovery-of-america-1732",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:muteferrika-discovery-of-america-1732",
+        "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:ninety-five-theses-1517",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:ninety-five-theses-1517",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:nouveaux-deisseins-de-meubles",
+        "target": "structure/themes/a-4-france.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:nouveaux-deisseins-de-meubles",
+        "target": "structure/topics/a4-french-court-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:nuremberg-chronicle-1493",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:nuremberg-chronicle-1493",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:utility-of-printing",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:utility-of-printing",
+        "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:arabic-type",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:arabic-type",
+        "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:boulle-style",
+        "target": "structure/themes/a-4-france.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:boulle-style",
+        "target": "structure/topics/a4-french-court-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:caravel",
+        "target": "structure/themes/a-2-iberia.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:caravel",
+        "target": "structure/topics/a2-iberian-expansion-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:carrack",
+        "target": "structure/themes/a-2-iberia.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:carrack",
+        "target": "structure/topics/a2-iberian-expansion-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:cassone",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:cassone",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:disegno",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:disegno",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:diwani-script",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:diwani-script",
+        "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:fell-types",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:fell-types",
+        "target": "structure/topics/print-later-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:fluitschip",
+        "target": "structure/themes/a-3-netherlands.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:fluitschip",
+        "target": "structure/topics/a3-dutch-republic-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:hebrew-typography",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:hebrew-typography",
+        "target": "structure/topics/print-hebrew-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:italic-type",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:italic-type",
+        "target": "structure/topics/print-italy-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:murassa",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:murassa",
+        "target": "structure/topics/ottoman-metalwork-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:newspaper",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:newspaper",
+        "target": "structure/topics/print-later-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:nonesuch-chest",
+        "target": "structure/themes/a-5-england.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:nonesuch-chest",
+        "target": "structure/topics/a5-england-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:ottoman-printing",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:ottoman-printing",
+        "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:romain-du-roi",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:romain-du-roi",
+        "target": "structure/topics/print-france-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:roman-type",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:roman-type",
+        "target": "structure/topics/print-italy-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:saz-style",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:saz-style",
+        "target": "structure/topics/a6-ottoman-rise-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:textura",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:textura",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:tughra",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:tughra",
+        "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:vargueno",
+        "target": "structure/themes/a-2-iberia.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:vargueno",
+        "target": "structure/topics/a2-iberian-expansion-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:arsenal-shipbuilding",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:arsenal-shipbuilding",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:boulle-marquetry",
+        "target": "structure/themes/a-4-france.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:boulle-marquetry",
+        "target": "structure/topics/a4-french-court-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:cannon-casting",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:cannon-casting",
+        "target": "structure/topics/ottoman-weapons-ships-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:glassblowing",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:glassblowing",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:intaglio-engraving",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:intaglio-engraving",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:iznik-tilemaking",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:iznik-tilemaking",
+        "target": "structure/topics/iznik-tilemaking-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:lost-wax-bronze-casting",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:lost-wax-bronze-casting",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:movable-type-printing",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:movable-type-printing",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:niello-inlay",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:niello-inlay",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:woodcut-printing",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:woodcut-printing",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:colleoni-war",
+        "target": "structure/themes/a-1-italian-renaissance.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:colleoni-war",
+        "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:columbus-caribbean-voyage-1492",
+        "target": "structure/themes/a-2-iberia.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:columbus-caribbean-voyage-1492",
+        "target": "structure/topics/a2-iberian-expansion-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:dutch-east-india-company-founded-1602",
+        "target": "structure/themes/a-3-netherlands.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:dutch-east-india-company-founded-1602",
+        "target": "structure/topics/a3-dutch-republic-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:english-east-india-company-founded-1600",
+        "target": "structure/themes/a-5-england.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:english-east-india-company-founded-1600",
+        "target": "structure/topics/a5-england-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:fall-of-constantinople-1453",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:fall-of-constantinople-1453",
+        "target": "structure/topics/a6-ottoman-rise-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:first-arabic-movable-type-book-1514",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:first-arabic-movable-type-book-1514",
+        "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:ottoman-venetian-war-1463-1479",
+        "target": "structure/themes/a-6-ottoman.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:ottoman-venetian-war-1463-1479",
+        "target": "structure/topics/ottoman-weapons-ships-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:protestant-reformation-1517",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:protestant-reformation-1517",
+        "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:spanish-expulsion-of-jews-1492",
+        "target": "structure/themes/b-1-printing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "events:spanish-expulsion-of-jews-1492",
+        "target": "structure/topics/print-hebrew-topic.md",
+        "relation_type": "member_of"
+      }
+    ]
+  },
   "stats": {
     "total_nodes": 144,
     "total_links": 156,

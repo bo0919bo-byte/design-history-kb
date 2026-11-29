@@ -211,10 +211,36 @@ def build_graph(base: Path = BASE) -> dict:
         "theme_assigned": sum(bool(node["primary_theme"] or node["secondary_themes"]) for node in nodes),
         "topic_assigned": sum(bool(node["topic_memberships"]) for node in nodes),
     }
+    # structure_layer: 27 个结构节点 + 268 条 member_of（KU -> 结构节点），并列第三键，不影响 nodes/links 计数
+    structure_level = {"domains": 1, "dimensions": 2, "themes": 3, "topics": 4}
+    structure_layer_nodes = []
+    for folder, items in structure.items():
+        for item in items:
+            structure_layer_nodes.append(
+                {
+                    "id": "structure/" + item["path"],
+                    "type": folder[:-1],
+                    "title": item["title"],
+                    "code": item["code"],
+                    "level": structure_level[folder],
+                }
+            )
+    structure_layer_ids = {node["id"] for node in structure_layer_nodes}
+    structure_layer_links = []
+    for relation in relations:
+        if safe_str(relation.get("relation_type")) != "member_of":
+            continue
+        source = endpoint_node_id(str(relation.get("source", "")))
+        target = str(relation.get("target", ""))
+        if source in node_ids and target in structure_layer_ids:
+            structure_layer_links.append(
+                {"source": source, "target": target, "relation_type": "member_of"}
+            )
     return {
         "nodes": nodes,
         "links": links,
         "structure": structure,
+        "structure_layer": {"nodes": structure_layer_nodes, "links": structure_layer_links},
         "stats": {
             "total_nodes": len(nodes),
             "total_links": len(links),
