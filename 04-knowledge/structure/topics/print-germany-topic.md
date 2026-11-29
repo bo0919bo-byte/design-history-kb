@@ -43,3 +43,5 @@ Level 4 Topic，依据本章 `## 德国` 子节（第6章 L166–L309）。KU �
 - [约翰·弗罗本（Johann Froben）](../../units/persons/johann-froben.md)
 - [巴塞尔（Basel）](../../units/places/basel.md)
 - [霍尔拜因《死亡之舞》木刻系列（1538）](../../units/works/holbein-dance-of-death-1538.md)
+- [麦克·乌戈穆特（Micheal Wohlgemut）](../../units/persons/michael-wohlgemut.md)
+- [威尔海姆·普莱登沃夫（Wilhelm Pleydenwurff）](../../units/persons/wilhelm-pleydenwurff.md)

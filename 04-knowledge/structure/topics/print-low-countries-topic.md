@@ -25,3 +25,4 @@ Level 4 Topic，依据本章 `## 低地国家` 子节（第6章 L552–L561）�
 - [艾尔塞维尔家族出版社（House of Elzevir）](../../units/institutions/elzevir-house.md)
 - [莱顿大学（Leiden University）](../../units/institutions/leiden-university.md)
 - [莱顿（Leiden）](../../units/places/leiden.md)
+- [克里斯托弗·万·迪克（Christopher van Dyck）](../../units/persons/christopher-van-dyck.md)

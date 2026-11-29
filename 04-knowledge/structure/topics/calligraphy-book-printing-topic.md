@@ -31,3 +31,4 @@ Level 4 Topic，依据本章 `## 书法、图书装饰与印刷` 子节（第6�
 - [《Kitab salat al-sawai》（1514）](../../units/publications/kitab-salat-al-sawai-1514.md)
 - [梅蒂奇出版社（Medici Press）](../../units/institutions/medici-press.md)
 - [《阿拉伯语字母表》（1591）](../../units/publications/alphabetum-arabicum-1591.md)
+- [吉拉多·迪·吉尔瓦尼·弗拉（Gherardo di Giovanni del Fora）](../../units/persons/gherardo-di-giovanni.md)
