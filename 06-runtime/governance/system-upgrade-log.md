@@ -102,3 +102,19 @@
 - 本批不入证：L86（leonardo 图注，含 1489 与螺旋桨）、L609-L610（iznik 图注+版权）、L649-L650（suleiman 图注+版权）。三卡缺口如实登记于 summary。
 - **膨胀口径澄清**：`version 膨胀` 自 batch-03 起累计（108 + 6 = 114）；全量「条 − 卡」= 296 − 140 = **156**。差额 42 = batch-01（11）+ batch-02（31），系两口径起点不同，非计算错误。对外报数须注明口径，勿把 114 与 156 混用。
 - 遗留待⑥：①`验证层级` 全库空（137 张无该行、3 张空行），需定「不填」或词表；②字段语义错误 2 处——iznik `collection` 值为图6.14 版权方（De Agostini/Getty）、suleiman `collection` 仅见 L650 版权行，均非馆藏声明；③leonardo `visual_features`（螺旋状升力面/中心轴）正文与图注均无据；④部分卡 `medium`（纸本墨书/纸本墨绘）本章未载，属无据填充。
+
+## 2026-11-29 ⑥字段治理（batch-11 补证 + 字段清理 + 验证层级回填）
+
+- **batch-11**：3 卡 / 3 条，仅补 `medium`，日志 296→299，膨胀 +0（一卡一条），累计仍 114。
+  - holbein-dance-of-death L308「使用木刻雕版」；great-turkish-bombard L630「铜质大炮」；yatagan-sword L622「刀柄由骨骼或象牙制造」。
+  - 三条 notes 已并入各卡原有缺口注（apply 会整块覆盖「验证状态」区块，不并入即丢失）。
+- **新口径**：`recommended_changes` 首次写 `verification_level: L0`，日志该列自第 297 行起有值；前 296 行保留历史空值，不回填历史。
+- **契约扩展（L0）**：初次回填曾写 `source_checked`，与 `knowledge-unit-field-contract.md`「只允许 L1–L7」冲突，已全量纠正。经确认后扩展词表：在 L1 前新增 `L0` = 本地一手源文本直接核对，只支持 `source_claim` 与 `source_backed`，不参与 L1–L7 外部级联，不因「源已核」自动升 `confidence: high` 或 `consensus: confirmed`。同步修改 6 处契约：`01-intake/.../knowledge-unit-field-contract.md`（枚举）、`05-quality/.../claim-evidence-governance.md`（定义）、`03-verification/.../cascade.md`（级联流程、平台优先级表、硬性阻断第 6 条）、`03-verification/.../result-handling.md`（正文模板）、`03-verification/verify/SKILL.md`（级联顺序）。
+- **字段清理 7 卡**（version 各 +1，`updated` 转 2026-11-29）：
+  - `medium` 无据 → 「本章未载」：durer、psalter、leonardo、suleiman（4 张）。
+  - `medium` 回原文用词：iznik「陶瓷／釉下彩」→「陶瓷／搪瓷」（L606）；bombard「青铜」→「铜质」（L630）；yatagan「钢、骨骼／象牙」→「骨骼或象牙柄」（刀刃材质未载，L622「钢板」指盔甲不可移用）。
+  - `collection`：iznik 原填图片版权方（De Agostini/Getty）→「本章未载（…非馆藏）」；psalter 原填委托方 →「本章未载（委托方为梅蒂奇家族）」；durer / suleiman / verrocchio / yatagan 补「（据图6.0X 版权行）」来源标注，值本身为真实馆藏不改。
+  - `visual_features`：leonardo 无据 →「本章未载」。
+- **verification_level 回填**：140/140 = `L0`（frontmatter 与正文「验证层级」双写）。定义：仅对照本章源文本核过，未做外部书目核对。该回填属系统口径统一，不 bump version（batch-11 三张因经 apply 写入而顺带 +1）。
+- 投影：`build_runtime_index` 重建（新增工作包曾致 drift 28，回落 27）；`write_current_health` 同步（runtime_artifact_retention 4→37 文件）。
+- 遗留（⑥ 后续）：durer `visual_features`「盾形构图」仅图注 L303、psalter「彩饰」L316 无据、yatagan「无护手」L622 无据——均属轻度无据，未在本轮改。
