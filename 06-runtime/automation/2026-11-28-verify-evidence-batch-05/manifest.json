@@ -1,0 +1,151 @@
+{
+  "work_package": "2026-11-28-verify-evidence-batch-05",
+  "kind": "verify_evidence_collect",
+  "created": "2026-11-29",
+  "source_doc_id": "world-design-history-ch06",
+  "source_file": "02-sources/world-design-history-ch06/full.md",
+  "source_independence_group": "book_world-design-history-ch06",
+  "claim_scope": "source_claim",
+  "platform": "local_primary_text",
+  "card_count": 17,
+  "entry_count": 20,
+  "cards": [
+    {
+      "ku_path": "04-knowledge/units/publications/alberti-on-the-art-of-building.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original",
+        "publication_year"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/alphabetum-arabicum-1591.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/avisa-relation-oder-zeitung-1604.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original",
+        "publication_year"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/bacon-great-instauration.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original",
+        "publication_year"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/caxton-game-and-play-of-the-chesse-1474.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/champ-fleury-1529.md",
+      "entries": 2,
+      "claim_target_union": [
+        "title_original",
+        "publication_year",
+        "description"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/durer-underweysung-der-messung.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original",
+        "publication_year"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/hypnerotomachia-poliphili-1499.md",
+      "entries": 2,
+      "claim_target_union": [
+        "title_original",
+        "description"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/kitab-salat-al-sawai-1514.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original",
+        "publication_year"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/london-gazette-1666.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original",
+        "publication_year"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/muteferrika-discovery-of-america-1732.md",
+      "entries": 2,
+      "claim_target_union": [
+        "description",
+        "title_original"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/ninety-five-theses-1517.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original",
+        "publication_year"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/nouveaux-deisseins-de-meubles.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/nuremberg-chronicle-1493.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original",
+        "publication_year",
+        "publisher"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/ramelli-diverse-machines-1588.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original",
+        "publication_year"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/utility-of-printing.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/publications/zonca-theater-of-machines-1607.md",
+      "entries": 1,
+      "claim_target_union": [
+        "title_original",
+        "publication_year"
+      ]
+    }
+  ],
+  "evidence_file": "evidence.jsonl",
+  "state": "collect_complete",
+  "apply_status": "not_applied"
+}
