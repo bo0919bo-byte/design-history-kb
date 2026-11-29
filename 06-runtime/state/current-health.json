@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T15:12:51",
+  "timestamp": "2026-11-29T16:26:24",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -169,8 +169,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 0,
-    "explicit_relations_with_evidence": 0
+    "explicit_relations": 12,
+    "explicit_relations_with_evidence": 12
   },
   "source_hash": {
     "total_sources": 0,
@@ -413,14 +413,14 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 0,
-    "explicit_relation_count": 0,
-    "inferred_relation_count": 0,
+    "relation_index_total": 284,
+    "explicit_relation_count": 12,
+    "inferred_relation_count": 272,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
     "needs_evidence_count": 0,
-    "relation_type_coverage": "0/67"
+    "relation_type_coverage": "5/67"
   },
   "output_file_back": {
     "total_outputs": 0,
@@ -439,11 +439,11 @@
   "structural_health": {
     "score_kind": "structural_contract_health",
     "max_score": 130,
-    "total": 97,
+    "total": 99,
     "rule_authority": 20,
     "frontmatter": 0,
     "verification_semantics": 20,
-    "traceability": 7,
+    "traceability": 9,
     "dataflow": 8,
     "report_freshness": 10,
     "engineering_safety": 2,
@@ -486,33 +486,16 @@
       "source_backed": 140
     },
     "isolated_units": {
-      "count": 140,
+      "count": 8,
       "sample": [
-        "events/colleoni-war.md",
-        "events/columbus-caribbean-voyage-1492.md",
-        "events/dutch-east-india-company-founded-1602.md",
-        "events/english-east-india-company-founded-1600.md",
-        "events/fall-of-constantinople-1453.md",
-        "events/first-arabic-movable-type-book-1514.md",
-        "events/ottoman-venetian-war-1463-1479.md",
-        "events/protestant-reformation-1517.md",
-        "events/spanish-expulsion-of-jews-1492.md",
-        "institutions/aldine-press.md",
-        "institutions/dutch-east-india-company.md",
-        "institutions/elzevir-house.md",
-        "institutions/english-east-india-company.md",
-        "institutions/gobelins-manufactory.md",
-        "institutions/koberger-printing-house.md",
-        "institutions/leiden-university.md",
         "institutions/medici-family.md",
-        "institutions/medici-press.md",
-        "institutions/ottoman-court-workshop.md",
-        "institutions/oxford-university-press.md",
-        "institutions/plantin-press.md",
-        "institutions/tophane-foundry.md",
-        "institutions/venice-arsenal.md",
-        "institutions/verrocchio-workshop.md",
-        "persons/albrecht-durer.md"
+        "persons/galileo-galilei.md",
+        "persons/william-petty.md",
+        "publications/ramelli-diverse-machines-1588.md",
+        "publications/zonca-theater-of-machines-1607.md",
+        "terms/division-of-labour.md",
+        "terms/humanism.md",
+        "works/psalter-hymnal-1480.md"
       ]
     },
     "candidate_debt": {
