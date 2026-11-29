@@ -102,6 +102,11 @@ consensus: tentative/confirmed，取决于证据数量与冲突情况
 ```text
 验证流程（级联）：
 
+  L0: 本地一手源文本（platform: local_primary_text）
+      -> 未走外部渠道，直接核对源文本（书籍章节、档案原文）
+      -> 只支持 source_claim，不得写成 external verification
+      -> 不参与 L1-L7 级联；本库世界设计史章节批次即此级
+
   L1: Wikipedia REST API
       ├─ 命中 strong + 非消歧义页
       │    -> 生成 entity_identity_only / term_existence evidence
@@ -159,6 +164,7 @@ consensus: tentative/confirmed，取决于证据数量与冲突情况
 
 | 层级 | 平台 | 适用类型 | 输出上限 |
 |---|---|---|---|
+| L0 | 本地一手源文本（local_primary_text） | 全部（已有完整源文本时优先） | source_claim |
 | L1 | Wikipedia REST API | 人物、地点、术语、事件候选 | identity / term evidence |
 | L2 | Wikidata API | 人物、地点、作品、出版物 | identity / basic_fact evidence |
 | L3 | 浏览器核验 provider | 全部 | 页面上下文二次确认 |
@@ -174,3 +180,4 @@ consensus: tentative/confirmed，取决于证据数量与冲突情况
 3. `entity_identity_only` 或 `term_existence` 单源 evidence 不得推荐 `externally_verified`。
 4. QID 是身份锚点，不是独立语义来源；命中仍必须检查 label、description、instance of 与适用关键字段。
 5. L7 通过只能形成 `model_supported` 或 `source_backed`，不得写成 external verification。
+6. L0（本地一手源）只能形成 `source_backed` 与 `source_claim`，不得写成 `externally_verified`；不参与 L1-L7 级联，也不得因「源文本已核」而自动升 `confidence: high` 或 `consensus: confirmed`。

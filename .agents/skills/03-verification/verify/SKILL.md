@@ -36,6 +36,7 @@ apply
 ## 级联顺序
 
 ```text
+L0 本地一手源文本（local_primary_text，未走外部渠道）
 L1 Wikipedia REST API
 L2 Wikidata API
 L3 浏览器与开放网页核验

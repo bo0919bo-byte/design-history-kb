@@ -46,7 +46,7 @@ translation_status:
 translation_note:
 
 evidence_status: unverified | source_backed | partially_verified | externally_verified | model_supported
-verification_level: L1 | L2 | L3 | L4 | L5 | L6 | L7
+verification_level: L0 | L1 | L2 | L3 | L4 | L5 | L6 | L7
 verification_methods: []
 
 primary_domain:

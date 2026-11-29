@@ -39,7 +39,7 @@ reviewer: optional
 notes: optional
 ```
 
-`verification_level` 只使用 `L1`–`L7` 表示验证渠道级联；
+`verification_level` 只使用 `L0`–`L7`：`L0` 表示未走外部渠道、直接核对一手源文本（如本库 `platform: local_primary_text` 的书籍章节），只能支持 `source_claim`；`L1`–`L7` 表示验证渠道级联；
 `evidence_status` 使用 `unverified / source_backed / partially_verified /
 externally_verified / model_supported`。两者不得再使用同名的两套枚举。
 

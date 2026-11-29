@@ -66,7 +66,7 @@
 ## 验证状态
 
 - **证据状态**: source_backed / partially_verified / externally_verified / model_supported / unverified
-- **验证层级**: L1-L7
+- **验证层级**: L0-L7
 - **验证平台**: <平台名称>
 - **匹配质量**: strong / medium / weak / N/A
 - **验证日期**: YYYY-MM-DD
