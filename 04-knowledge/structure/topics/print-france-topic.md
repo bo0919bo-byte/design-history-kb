@@ -3,8 +3,8 @@ node_type: topic
 topic_code: print-france
 title: 法国（印刷）
 primary_domain: world-design-history
-primary_dimension: D1.2
-parent_theme: D1.2-T7
+primary_dimension: B
+parent_theme: B.1
 secondary_themes: []
 status: active
 source_chapter: 第6章 L420–L532

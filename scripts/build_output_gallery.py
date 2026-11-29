@@ -42,9 +42,6 @@ FILE_BACK_STATUSES = {
 }
 EXCLUDED_OUTPUT_FILES = {
     "05-outputs/README.md",
-    "05-outputs/drafts/README.md",
-    "05-outputs/drafts/.gitkeep",
-    "05-outputs/drafts/方案B第一阶段-结构层与关系抽取口径.md",
     "05-outputs/retrospects/.gitkeep",
     "05-outputs/output-registry.yml",
     "05-outputs/index/README.md",
@@ -195,6 +192,7 @@ def validate_output_metadata(base: Path = BASE) -> list[dict]:
         for path in (base / "05-outputs").rglob("*")
         if path.is_file()
         and path.relative_to(base).as_posix() not in EXCLUDED_OUTPUT_FILES
+        and not path.relative_to(base).as_posix().startswith("05-outputs/drafts/")
         and path.name != "output-metadata.json"
     }
     for path in sorted(actual - covered):

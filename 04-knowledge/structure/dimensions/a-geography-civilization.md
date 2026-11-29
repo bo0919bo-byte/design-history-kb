@@ -1,6 +1,6 @@
 ---
 node_type: dimension
-dimension_code: D1.1
+dimension_code: A
 title: 地域与文明圈
 title_en: Geographic & Civilizational Sphere
 primary_domain: world-design-history
@@ -11,6 +11,6 @@ created: 2026-11-29
 updated: 2026-11-29
 ---
 
-# 地域与文明圈（D1.1）
+# 地域与文明圈（A）
 
 Level 2 分析轴。本章各地域/文明圈如何形成不同的设计传统。

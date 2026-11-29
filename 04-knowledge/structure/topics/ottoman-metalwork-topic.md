@@ -3,8 +3,8 @@ node_type: topic
 topic_code: ottoman-metalwork
 title: 金属工艺
 primary_domain: world-design-history
-primary_dimension: D1.1
-parent_theme: D1.1-T6
+primary_dimension: A
+parent_theme: A.6
 secondary_themes: []
 status: active
 source_chapter: 第6章 L614–L619

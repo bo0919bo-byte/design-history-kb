@@ -3,8 +3,8 @@ node_type: topic
 topic_code: iznik-tilemaking
 title: 伊兹尼克瓷砖与陶瓷
 primary_domain: world-design-history
-primary_dimension: D1.1
-parent_theme: D1.1-T6
+primary_dimension: A
+parent_theme: A.6
 secondary_themes: []
 status: active
 source_chapter: 第6章 L604–L613

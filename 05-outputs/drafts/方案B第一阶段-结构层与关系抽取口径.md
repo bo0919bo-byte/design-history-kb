@@ -72,21 +72,21 @@ plan_relation_candidates.py v2.3
 
 | 代码 | 层级 | 标题 | 章节依据 |
 |---|---|---|---|
-| `D1` | Domain | 世界设计史（本章：欧洲文艺复兴与奥斯曼帝国 1200—1750） | 章标题 L3 |
-| `D1.1` | Dimension | 地域与文明圈 | `## 意大利`L39 / `## 葡萄牙和西班牙`L89 / `## 荷兰`L108 / `## 法国`L114 / `## 英国`L138 / `## 奥斯曼帝国`L584 |
-| `D1.2` | Dimension | 工艺、媒介与知识传播 | `## 印刷业与文艺复兴理念的传播`L164 |
-| `D1.1-T1` | Theme | 意大利文艺复兴设计 | L39–L88 |
-| `D1.1-T2` | Theme | 葡萄牙和西班牙 | L89–L107 |
-| `D1.1-T3` | Theme | 荷兰 | L108–L113 |
-| `D1.1-T4` | Theme | 法国 | L114–L137 |
-| `D1.1-T5` | Theme | 英国 | L138–L163 |
-| `D1.1-T6` | Theme | 奥斯曼帝国 | L584–L684 |
-| `D1.2-T7` | Theme | 印刷业与文艺复兴理念的传播 | L164–L583 |
+| `world-design-history`（slug） | Domain | 世界设计史（本章：欧洲文艺复兴与奥斯曼帝国 1200—1750） | 章标题 L3 |
+| `A` | Dimension | 地域与文明圈 | `## 意大利`L39 / `## 葡萄牙和西班牙`L89 / `## 荷兰`L108 / `## 法国`L114 / `## 英国`L138 / `## 奥斯曼帝国`L584 |
+| `B` | Dimension | 工艺、媒介与知识传播 | `## 印刷业与文艺复兴理念的传播`L164 |
+| `A.1` | Theme | 意大利文艺复兴设计 | L39–L88 |
+| `A.2` | Theme | 葡萄牙和西班牙 | L89–L107 |
+| `A.3` | Theme | 荷兰 | L108–L113 |
+| `A.4` | Theme | 法国 | L114–L137 |
+| `A.5` | Theme | 英国 | L138–L163 |
+| `A.6` | Theme | 奥斯曼帝国 | L584–L684 |
+| `B.1` | Theme | 印刷业与文艺复兴理念的传播 | L164–L583 |
 
 **最少计数：1 Domain / 2 Dimensions / 7 Themes。** 章内子节降为 Topic（不另立 Theme）：
 
-- `D1.1-T6` 奥斯曼帝国 → Topics：伊兹尼克瓷砖与陶瓷(L604)、金属工艺(L614)、武器和船舶(L620)、书法/图书装饰与印刷(L642)。
-- `D1.2-T7` 印刷业 → Topics：德国(L166)、意大利(L310)、法国(L420)、英国(L533)、低地国家(L552)、希伯来排版与印刷(L562)、后续进展(L570)。
+- `A.6` 奥斯曼帝国 → Topics：伊兹尼克瓷砖与陶瓷(L604)、金属工艺(L614)、武器和船舶(L620)、书法/图书装饰与印刷(L642)。
+- `B.1` 印刷业 → Topics：德国(L166)、意大利(L310)、法国(L420)、英国(L533)、低地国家(L552)、希伯来排版与印刷(L562)、后续进展(L570)。
 
 > 依据：上述 7 Theme 一一对应章内 `##` 主节；子节是同一主节内的 `##`，按「先 Topic 后 Theme」原则降为 Topic（见 `01-domain/dimension-registry.md` 设计原则 3）。若日后需要更细粒度，再经 `evolve-hierarchy` 提升子节为 Theme，本阶段不做。
 
@@ -94,9 +94,9 @@ plan_relation_candidates.py v2.3
 
 1. **先 primary_theme，再 topic_memberships**：一张卡先按 `sources[].location` 定位其**唯一主节区间**，写 `primary_theme`；子节内的卡再挂一个 `topic_memberships`（role 必填）。
 2. **判定只看区间，不看语义**：`primary_theme` 由卡的 `location`/`evidence_ref` 行号落在哪个 Theme 区间决定，**与卡标题、与 Theme 名称的语义相似度无关**。
-3. **多节卡**：若一张卡的出处锚行跨多个主节（如同时落在 `D1.1-T1` 与 `D1.2-T7`），取覆盖锚行多数的单节；无法判定多数 → 进「待组织空间」。
+3. **多节卡**：若一张卡的出处锚行跨多个主节（如同时落在 `A.1` 与 `B.1`），取覆盖锚行多数的单节；无法判定多数 → 进「待组织空间」。
 4. **缺 Theme 一律进「待组织空间」**：任何无法由章内区间定位的卡（简介 L5–L38、参考文献 L685+、或跨节无多数），**不得按相似度/标签/同源补挂**，统一记入 `待组织空间` 清单，留待人工或后续 `evolve-hierarchy`。
-5. **Topic role 取值**：`primary_material` / `supporting_material` / `comparative_material`（沿用 ingest 契约），同一卡可支持多个 Topic，但 `primary_theme` 唯一。
+5. **Topic role 取值**：必须取自 `hierarchy-field.md` §四的 13 个受控值（`term_anchor`、`representative_work`、`key_person`、`key_institution`、`geographical_context`、`source_publication`、`procedure`、`evidence_event`、`historical_context`、`counterexample`、`boundary_case`、`supporting_source`、`contested_claim`）。同一卡可支持多个 Topic，但 `primary_theme` 唯一。
 
 ## 4. 关系抽取口径（本章适用子集，12 类 / 来自 67）
 
@@ -144,13 +144,13 @@ plan_relation_candidates.py v2.3
 
 | Theme | 卡数 |
 |---|---:|
-| D1.1-T1 意大利 | 18 |
-| D1.1-T2 葡萄牙和西班牙 | 4 |
-| D1.1-T3 荷兰 | 3 |
-| D1.1-T4 法国 | 10 |
-| D1.1-T5 英国 | 3 |
-| D1.2-T7 印刷业 | 62 |
-| D1.1-T6 奥斯曼 | 31 |
+| A.1 意大利 | 18 |
+| A.2 葡萄牙和西班牙 | 4 |
+| A.3 荷兰 | 3 |
+| A.4 法国 | 10 |
+| A.5 英国 | 3 |
+| B.1 印刷业 | 62 |
+| A.6 奥斯曼 | 31 |
 | 待组织空间 | 9 |
 | **合计** | **140** |
 
@@ -163,7 +163,16 @@ plan_relation_candidates.py v2.3
 
 - `01-domain/dimension-registry.md` 现有维度表为 `needs_configuration`（空骨架）。
 - `04-knowledge/structure/themes/README.md` 声称存在「A.1–E.3 的 33 个稳定代码」，但**本仓库从未配置过 A–E 编码**，该文案为陈旧遗留；落库时须一并更正。
-- 落库时同步登记：`D1` 写入 `domain-registry.md`、`D1.1`/`D1.2` 写入 `dimension-registry.md`（从 `needs_configuration` 升为正式条目）。
+- 落库时同步登记：`world-design-history`（slug）写入 `domain-registry.md`、`A`/`B` 写入 `dimension-registry.md`（从 `needs_configuration` 升为正式条目）。
+
+---
+
+## 9. 挂载执行口径（apply_topic_memberships）
+
+- 挂载必须走 `scripts/apply_topic_memberships.py` 的 plan/apply 流程，**不手写 KU frontmatter**。
+- `role_in_theme` 由执行器按 `DEFAULT_ROLE_BY_TYPE` 自动派生，不由人工填写。
+- Topic 文件须先有 KU 的显式链接（计划中的 `topic_memberships` 条目）才可挂载；执行器不生成/推荐 membership，须先形成逐对象语义决定。
+- `primary_theme` 必须匹配 `[A-Z]\.\d+`；`expected_dimension = primary_theme.split(".",1)[0]` 须与 `primary_dimension` 一致。
 
 ---
 

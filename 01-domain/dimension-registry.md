@@ -14,8 +14,8 @@
 
 | 代码 | 中文 | 英文 | 核心问题 | 状态 |
 |---|---|---|---|---|
-| D1.1 | 地域与文明圈 | Geographic & Civilizational Sphere | 本章各地域/文明圈如何形成不同的设计传统？ | active |
-| D1.2 | 工艺、媒介与知识传播 | Craft, Medium & Knowledge Diffusion | 印刷等工艺与媒介如何承载并传播设计知识？ | active |
+| A | 地域与文明圈 | Geographic & Civilizational Sphere | 本章各地域/文明圈如何形成不同的设计传统？ | active |
+| B | 工艺、媒介与知识传播 | Craft, Medium & Knowledge Diffusion | 印刷等工艺与媒介如何承载并传播设计知识？ | active |
 
 ## 三、维度生命周期
 
