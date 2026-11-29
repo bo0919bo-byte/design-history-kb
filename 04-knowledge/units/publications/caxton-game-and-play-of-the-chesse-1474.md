@@ -34,7 +34,18 @@ review_due: 2027-11-11
 version: 3
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: persons/colard-mansion.md
+    relation_type: contributed_by
+    evidence: "为了这本书，他与一位书法家兼插画师克拉德·曼森（Colard Mansion, 1440—1484年）合作"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L548
+    confidence: low
+    note: "L548 行末，该行含《棋戏》书籍原文摘录（古英语）；『合作』非明确分工"
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

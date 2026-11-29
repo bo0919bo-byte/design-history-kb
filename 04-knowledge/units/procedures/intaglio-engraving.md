@@ -34,7 +34,18 @@ review_due: 2027-11-11
 version: 6
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: procedures/niello-inlay.md
+    relation_type: derived_from
+    evidence: "雕版术脱胎于金匠技艺和一种镶嵌乌银的技术"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L196
+    confidence: medium
+    note: "原文并列『金匠技艺』，本章未建该工序卡，仅取乌银技术一端"
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

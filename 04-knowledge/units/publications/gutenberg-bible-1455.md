@@ -45,6 +45,16 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: persons/peter-schoffer.md
+    relation_type: contributed_by
+    evidence: "舍弗也设计了大号字体《圣经》中相当多的内容"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L190
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
   - target: persons/johann-fust.md
     relation_type: published_by
     evidence: "福斯特与皮特达成共同印刷《圣经》的协议"

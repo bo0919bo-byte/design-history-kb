@@ -34,7 +34,17 @@ review_due: 2027-11-11
 version: 7
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: procedures/woodcut-printing.md
+    relation_type: influenced_by
+    evidence: "古腾堡也是受到了欧洲早期雕版印刷的影响"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L168
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

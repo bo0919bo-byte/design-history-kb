@@ -4827,6 +4827,19 @@
   ],
   "links": [
     {
+      "source": "persons:johann-gutenberg",
+      "target": "procedures:woodcut-printing",
+      "relation_type": "influenced_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L168"
+      }
+    },
+    {
       "source": "institutions:elzevir-house",
       "target": "places:leiden",
       "relation_type": "located_at",
@@ -5087,6 +5100,19 @@
       }
     },
     {
+      "source": "publications:caxton-game-and-play-of-the-chesse-1474",
+      "target": "persons:colard-mansion",
+      "relation_type": "contributed_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "low",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L548"
+      }
+    },
+    {
       "source": "publications:champ-fleury-1529",
       "target": "persons:geoffroy-tory",
       "relation_type": "authored_by",
@@ -5127,6 +5153,19 @@
     },
     {
       "source": "publications:gutenberg-bible-1455",
+      "target": "persons:peter-schoffer",
+      "relation_type": "contributed_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L190"
+      }
+    },
+    {
+      "source": "publications:gutenberg-bible-1455",
       "target": "persons:johann-fust",
       "relation_type": "published_by",
       "relation_source": "explicit",
@@ -5142,6 +5181,19 @@
       "source": "publications:hypnerotomachia-poliphili-1499",
       "target": "persons:aldus-manutius",
       "relation_type": "published_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L371"
+      }
+    },
+    {
+      "source": "publications:hypnerotomachia-poliphili-1499",
+      "target": "persons:francesco-griffo",
+      "relation_type": "contributed_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
       "confidence": "medium",
@@ -5217,6 +5269,58 @@
       }
     },
     {
+      "source": "terms:romain-du-roi",
+      "target": "persons:philippe-grandjean",
+      "relation_type": "contributed_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L531"
+      }
+    },
+    {
+      "source": "terms:romain-du-roi",
+      "target": "persons:nicolas-jaugeon",
+      "relation_type": "contributed_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L531"
+      }
+    },
+    {
+      "source": "procedures:intaglio-engraving",
+      "target": "procedures:niello-inlay",
+      "relation_type": "derived_from",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L196"
+      }
+    },
+    {
+      "source": "procedures:movable-type-printing",
+      "target": "procedures:woodcut-printing",
+      "relation_type": "derived_from",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L168"
+      }
+    },
+    {
       "source": "events:fall-of-constantinople-1453",
       "target": "places:constantinople",
       "relation_type": "occurred_at",
@@ -5227,6 +5331,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L588"
+      }
+    },
+    {
+      "source": "procedures:woodcut-printing",
+      "target": "persons:johann-gutenberg",
+      "relation_type": "influenced",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L168"
       }
     },
     {
@@ -5490,6 +5607,19 @@
       }
     },
     {
+      "source": "persons:colard-mansion",
+      "target": "publications:caxton-game-and-play-of-the-chesse-1474",
+      "relation_type": "contributor_to",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "low",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L548"
+      }
+    },
+    {
       "source": "persons:geoffroy-tory",
       "target": "publications:champ-fleury-1529",
       "relation_type": "author_of",
@@ -5529,6 +5659,19 @@
       }
     },
     {
+      "source": "persons:peter-schoffer",
+      "target": "publications:gutenberg-bible-1455",
+      "relation_type": "contributor_to",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L190"
+      }
+    },
+    {
       "source": "persons:johann-fust",
       "target": "publications:gutenberg-bible-1455",
       "relation_type": "publisher_of",
@@ -5545,6 +5688,19 @@
       "source": "persons:aldus-manutius",
       "target": "publications:hypnerotomachia-poliphili-1499",
       "relation_type": "publisher_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L371"
+      }
+    },
+    {
+      "source": "persons:francesco-griffo",
+      "target": "publications:hypnerotomachia-poliphili-1499",
+      "relation_type": "contributor_to",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -5617,6 +5773,58 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L662"
+      }
+    },
+    {
+      "source": "persons:philippe-grandjean",
+      "target": "terms:romain-du-roi",
+      "relation_type": "contributor_to",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L531"
+      }
+    },
+    {
+      "source": "persons:nicolas-jaugeon",
+      "target": "terms:romain-du-roi",
+      "relation_type": "contributor_to",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L531"
+      }
+    },
+    {
+      "source": "procedures:niello-inlay",
+      "target": "procedures:intaglio-engraving",
+      "relation_type": "source_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L196"
+      }
+    },
+    {
+      "source": "procedures:woodcut-printing",
+      "target": "procedures:movable-type-printing",
+      "relation_type": "source_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L168"
       }
     },
     {
@@ -5996,8 +6204,8 @@
   },
   "stats": {
     "total_nodes": 140,
-    "total_links": 62,
-    "relation_index_total": 322,
+    "total_links": 78,
+    "relation_index_total": 338,
     "skipped_non_unit_relations": 260,
     "by_type": {
       "person": 44,
