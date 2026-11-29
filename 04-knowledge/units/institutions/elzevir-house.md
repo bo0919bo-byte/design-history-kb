@@ -45,6 +45,16 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: persons/christopher-van-dyck.md
+    relation_type: contributed_by
+    evidence: "企业中有一位荷兰字体设计师克里斯托弗·万·迪克"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L558
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

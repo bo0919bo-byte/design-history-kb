@@ -1149,6 +1149,41 @@
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
     },
     {
+      "id": "persons:christopher-van-dyck",
+      "title": "克里斯托弗·万·迪克（Christopher van Dyck）",
+      "name_en": "Christopher van Dyck",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "ch06",
+        "person",
+        "type_design",
+        "netherlands",
+        "leiden"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "type_designer",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "荷兰字体设计师，供职于艾尔塞维尔家族企业，其设计帮助荷兰字体确立了欧洲市场地位。",
+      "path": "persons/christopher-van-dyck.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-low-countries-topic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
       "id": "persons:claude-garamond",
       "title": "克劳德·加拉蒙（Claude Garamond）",
       "name_en": "Claude Garamond",
@@ -1480,6 +1515,41 @@
       "topic_memberships": [
         {
           "topic": "topics/print-france-topic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "persons:gherardo-di-giovanni",
+      "title": "吉拉多·迪·吉尔瓦尼·弗拉（Gherardo di Giovanni del Fora）",
+      "name_en": "Gherardo di Giovanni del Fora",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "ch06",
+        "person",
+        "illumination",
+        "calligraphy",
+        "florence"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "artist",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "佛罗伦萨书法学校培养的艺术家，1480年前后为梅蒂奇家族创作《韵文圣诗》。",
+      "path": "persons/gherardo-di-giovanni.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "A",
+      "primary_theme": "A.6",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/calligraphy-book-printing-topic.md",
           "role": "key_person"
         }
       ],
@@ -2039,6 +2109,41 @@
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
     },
     {
+      "id": "persons:michael-wohlgemut",
+      "title": "麦克·乌戈穆特（Micheal Wohlgemut）",
+      "name_en": "Micheal Wohlgemut",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "ch06",
+        "person",
+        "painting",
+        "woodcut",
+        "nuremberg"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "artist",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "纽伦堡祭坛用品印刷匠与画家，受安东·克伯格雇用，为《纽伦堡纪事》描绘插图、制作雕版。",
+      "path": "persons/michael-wohlgemut.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-germany-topic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
       "id": "persons:nicolas-jaugeon",
       "title": "尼古拉斯·加宗（Nicolas Jaugeon）",
       "name_en": "Nicolas Jaugeon",
@@ -2276,6 +2381,41 @@
       "topic_memberships": [
         {
           "topic": "topics/a6-ottoman-rise-topic.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "persons:wilhelm-pleydenwurff",
+      "title": "威尔海姆·普莱登沃夫（Wilhelm Pleydenwurff）",
+      "name_en": "Wilhelm Pleydenwurff",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "ch06",
+        "person",
+        "painting",
+        "woodcut",
+        "nuremberg"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "artist",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "乌戈穆特的继子与助手，随其参与《纽伦堡纪事》的插图与雕版制作。",
+      "path": "persons/wilhelm-pleydenwurff.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/print-germany-topic.md",
           "role": "key_person"
         }
       ],
@@ -4853,6 +4993,19 @@
       }
     },
     {
+      "source": "institutions:elzevir-house",
+      "target": "persons:christopher-van-dyck",
+      "relation_type": "contributed_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L558"
+      }
+    },
+    {
       "source": "institutions:gobelins-manufactory",
       "target": "persons:charles-le-brun",
       "relation_type": "operated_by",
@@ -5064,6 +5217,19 @@
       "source": "works:psalter-hymnal-1480",
       "target": "institutions:medici-family",
       "relation_type": "commissioned_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L316"
+      }
+    },
+    {
+      "source": "works:psalter-hymnal-1480",
+      "target": "persons:gherardo-di-giovanni",
+      "relation_type": "created_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
       "confidence": "medium",
@@ -5295,6 +5461,32 @@
       }
     },
     {
+      "source": "publications:nuremberg-chronicle-1493",
+      "target": "persons:michael-wohlgemut",
+      "relation_type": "contributed_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L202"
+      }
+    },
+    {
+      "source": "publications:nuremberg-chronicle-1493",
+      "target": "persons:wilhelm-pleydenwurff",
+      "relation_type": "contributed_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L202"
+      }
+    },
+    {
       "source": "publications:utility-of-printing",
       "target": "persons:ibrahim-muteferrika",
       "relation_type": "authored_by",
@@ -5454,6 +5646,19 @@
       "source": "places:leiden",
       "target": "institutions:elzevir-house",
       "relation_type": "location_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L558"
+      }
+    },
+    {
+      "source": "persons:christopher-van-dyck",
+      "target": "institutions:elzevir-house",
+      "relation_type": "contributor_to",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -5685,6 +5890,19 @@
       }
     },
     {
+      "source": "persons:gherardo-di-giovanni",
+      "target": "works:psalter-hymnal-1480",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L316"
+      }
+    },
+    {
       "source": "institutions:medici-family",
       "target": "works:verrocchio-bronze-lamp-1468",
       "relation_type": "commissioner_of",
@@ -5896,6 +6114,32 @@
       "source": "institutions:koberger-printing-house",
       "target": "publications:nuremberg-chronicle-1493",
       "relation_type": "publisher_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L202"
+      }
+    },
+    {
+      "source": "persons:michael-wohlgemut",
+      "target": "publications:nuremberg-chronicle-1493",
+      "relation_type": "contributor_to",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L202"
+      }
+    },
+    {
+      "source": "persons:wilhelm-pleydenwurff",
+      "target": "publications:nuremberg-chronicle-1493",
+      "relation_type": "contributor_to",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -6411,12 +6655,12 @@
     ]
   },
   "stats": {
-    "total_nodes": 140,
-    "total_links": 94,
-    "relation_index_total": 354,
-    "skipped_non_unit_relations": 260,
+    "total_nodes": 144,
+    "total_links": 102,
+    "relation_index_total": 370,
+    "skipped_non_unit_relations": 268,
     "by_type": {
-      "person": 44,
+      "person": 48,
       "institution": 15,
       "place": 11,
       "work": 10,
@@ -6426,10 +6670,10 @@
       "event": 9
     },
     "hierarchy": {
-      "domain_assigned": 130,
-      "dimension_assigned": 130,
-      "theme_assigned": 130,
-      "topic_assigned": 130
+      "domain_assigned": 134,
+      "dimension_assigned": 134,
+      "theme_assigned": 134,
+      "topic_assigned": 134
     },
     "structure_nodes": {
       "domains": 1,

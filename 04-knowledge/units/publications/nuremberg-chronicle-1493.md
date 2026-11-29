@@ -45,6 +45,26 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: persons/michael-wohlgemut.md
+    relation_type: contributed_by
+    evidence: "克伯格雇用了一位能力强而名声小的纽伦堡祭坛用品印刷匠麦克·乌戈穆特"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L202
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: persons/wilhelm-pleydenwurff.md
+    relation_type: contributed_by
+    evidence: "以及其继子威尔海姆·普莱登沃夫"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L202
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

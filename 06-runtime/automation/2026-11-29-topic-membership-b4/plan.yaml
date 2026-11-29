@@ -1,0 +1,15 @@
+schema_version: topic-membership-plan-v1
+base_commit: 163a3d661ebaf190cbcdfe07840da63e51ce89e2
+reviewed_by: claude-code-pilot
+reviewed_at: "2026-11-29"
+existing_hierarchy_policy: merge
+topics:
+  - topic: topics/print-germany-topic.md
+    sha256: 39306e9eb3232797a7176b353a6adecec7515c00d969b1f7c3b30597fc00e6fc
+    approve_explicit_links: true
+  - topic: topics/calligraphy-book-printing-topic.md
+    sha256: e98c27f8cef06970c78c612194235c8b2c158ff1e18e69931092812510011ae7
+    approve_explicit_links: true
+  - topic: topics/print-low-countries-topic.md
+    sha256: 1dfbba0d8a6185f9cdfd3b0184b6c5e916c70d19698763d61f317ed73e237a73
+    approve_explicit_links: true

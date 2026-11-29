@@ -33,6 +33,16 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: persons/gherardo-di-giovanni.md
+    relation_type: created_by
+    evidence: "后者在1480年前后为梅蒂奇家族创作了《韵文圣诗》"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L316
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

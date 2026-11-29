@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T17:09:57",
+  "timestamp": "2026-11-29T17:27:15",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 140,
+    "total_units": 144,
     "type_coverage": "8/8",
     "base_type_coverage": "8/8",
     "structure_node_coverage": "4/4",
@@ -28,18 +28,18 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 140,
-    "complete_assignments": 130,
+    "total_units": 144,
+    "complete_assignments": 134,
     "units_missing_any_assignment": 10,
     "field_coverage": {
-      "primary_domain": "130/140",
-      "primary_dimension": "130/140",
-      "primary_theme": "130/140",
-      "topic_memberships": "130/140"
+      "primary_domain": "134/144",
+      "primary_dimension": "134/144",
+      "primary_theme": "134/144",
+      "topic_memberships": "134/144"
     }
   },
   "counts_by_type": {
-    "persons": 44,
+    "persons": 48,
     "institutions": 15,
     "places": 11,
     "works": 10,
@@ -153,9 +153,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 140,
+    "sources_with_evidence_ref": 144,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 140,
+    "evidence_ref_resolvable": 144,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -169,8 +169,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 47,
-    "explicit_relations_with_evidence": 47
+    "explicit_relations": 51,
+    "explicit_relations_with_evidence": 51
   },
   "source_hash": {
     "total_sources": 0,
@@ -222,7 +222,7 @@
     "packages": []
   },
   "rule_drift": {
-    "findings": 27,
+    "findings": 28,
     "details": [
       {
         "issue": "active_reference_target_missing",
@@ -341,6 +341,24 @@
         }
       },
       {
+        "issue": "output_navigation_snapshot_stale",
+        "file": "05-outputs/index/index.md",
+        "declared": {
+          "知识元总数": 140,
+          "claim 数": 0,
+          "relation 数": 354,
+          "structural_health": 99,
+          "traceability": 9
+        },
+        "expected": {
+          "知识元总数": 144,
+          "claim 数": 0,
+          "relation 数": 354,
+          "structural_health": 99,
+          "traceability": 9
+        }
+      },
+      {
         "issue": "origin_fetch_not_main_only",
         "refspecs": []
       },
@@ -359,12 +377,12 @@
   },
   "translation_health": {
     "persons": {
-      "total": 44,
+      "total": 48,
       "coverage": {
-        "name_original": "0/44",
-        "language_original": "0/44",
-        "name_zh": "0/44",
-        "translation_status": "0/44"
+        "name_original": "0/48",
+        "language_original": "0/48",
+        "name_zh": "0/48",
+        "translation_status": "0/48"
       }
     },
     "institutions": {
@@ -403,19 +421,24 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 110,
+    "expected": 114,
     "indexed": 110,
     "declared_total": 110,
-    "missing": [],
+    "missing": [
+      "persons/christopher-van-dyck",
+      "persons/gherardo-di-giovanni",
+      "persons/michael-wohlgemut",
+      "persons/wilhelm-pleydenwurff"
+    ],
     "stale": [],
     "duplicate": [],
     "declared_total_mismatch": false
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 354,
-    "explicit_relation_count": 47,
-    "inferred_relation_count": 307,
+    "relation_index_total": 370,
+    "explicit_relation_count": 51,
+    "inferred_relation_count": 319,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -428,8 +451,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 45,
-    "r1_provenance": 45,
+    "files": 47,
+    "r1_provenance": 47,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -472,18 +495,18 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 140,
+    "total_units": 144,
     "source_count_distribution": {
-      "single_source": 140
+      "single_source": 144
     },
     "confidence_distribution": {
-      "medium": 140
+      "medium": 144
     },
     "consensus_distribution": {
-      "tentative": 140
+      "tentative": 144
     },
     "evidence_status_distribution": {
-      "source_backed": 140
+      "source_backed": 144
     },
     "isolated_units": {
       "count": 6,
@@ -510,8 +533,8 @@
       "by_lifecycle_class": {}
     },
     "research_debt": {
-      "single_source_units": 140,
-      "tentative_units": 140,
+      "single_source_units": 144,
+      "tentative_units": 144,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
       "units_missing_hierarchy_assignment": 10
@@ -534,7 +557,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 140,
+    "total_files": 144,
     "total_findings": 58
   }
 }

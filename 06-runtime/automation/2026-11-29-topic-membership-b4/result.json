@@ -1,0 +1,41 @@
+{
+  "schema_version": "topic-membership-result-v1",
+  "plan": "06-runtime/automation/2026-11-29-topic-membership-b4/plan.yaml",
+  "plan_sha256": "BB095141855584EFDB78B1C552FBC3047FC95B681528D74C25B9BDF11E427DA3",
+  "base_commit": "163a3d661ebaf190cbcdfe07840da63e51ce89e2",
+  "reviewed_by": "claude-code-pilot",
+  "reviewed_at": "2026-11-29",
+  "existing_hierarchy_policy": "merge",
+  "topics_reviewed": 3,
+  "explicit_link_candidates": 49,
+  "memberships_approved": 49,
+  "memberships_rejected": 0,
+  "memberships_added": 4,
+  "memberships_updated": 0,
+  "units_planned": 4,
+  "units_no_delta": 45,
+  "rejected": [],
+  "targets": [
+    {
+      "unit": "04-knowledge/units/persons/christopher-van-dyck.md",
+      "before_sha256": "73FAC3506813282FC35AFACC5C64833E39ADC9F4B46C8C0E68309E635307989E",
+      "after_sha256": "7D4831516C86C99307F6F6F06BA5E5E764ECC831F84DABE9D53C01AB18363C28"
+    },
+    {
+      "unit": "04-knowledge/units/persons/gherardo-di-giovanni.md",
+      "before_sha256": "6BA99F78F845B2E2B03DC1AFC114B3A1B256AC71E543B5A0BFB583B0A7A2FA21",
+      "after_sha256": "A1FA73B3B04A0021E76D95EFCDBB2B640EFDAEBC5114B745161559B7237FF141"
+    },
+    {
+      "unit": "04-knowledge/units/persons/michael-wohlgemut.md",
+      "before_sha256": "D72D6B70EEF758B7CB53FF132E93ED94B9F5861655CFCD933C45EA9CFB02A4C4",
+      "after_sha256": "FC97EE5F5407A17BBF9A29F5AC7FC7974BEA1007B60D654AB635BC697DFC73A1"
+    },
+    {
+      "unit": "04-knowledge/units/persons/wilhelm-pleydenwurff.md",
+      "before_sha256": "372B57B0B0A43997C26C338FD13B3F7F649EE90B4E0DF3029DE2268B77F2B511",
+      "after_sha256": "0E34EE47D86BE85B4A457643796145A73DE1AD75D45B603D70B18CC196E8BFF8"
+    }
+  ],
+  "outcome": "applied"
+}
