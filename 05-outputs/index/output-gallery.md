@@ -11,7 +11,7 @@
 | candidates_deferred | 0 |
 | candidates_ready | 0 |
 | filed_back | 0 |
-| not_reviewed | 1 |
+| not_reviewed | 2 |
 | rejected | 1 |
 | reviewed_no_candidates | 0 |
 
@@ -19,7 +19,8 @@
 
 | output_id | type | artifacts | uncertain | candidates | file-back status |
 |---|---|---:|---:|---:|---|
-| `bibliography-holding-records` | reference_compilation | 1 | 6 | 0 | not_reviewed |
+| `bibliography-holding-records` | reference_compilation | 1 | 5 | 0 | not_reviewed |
+| `coursework-report-kb-construction` | report | 1 | 2 | 0 | not_reviewed |
 | `knowledge-graph-static-snapshot` | visualization | 2 | 0 | 0 | rejected |
 
 ## Boundaries

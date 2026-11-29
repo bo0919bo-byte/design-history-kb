@@ -37,8 +37,25 @@ records:
       - "A-06 卡克斯顿《国际象棋游戏》：耶鲁本为 66/74 叶残本，完本另在大英图书馆，未混用"
       - "A-03 古腾堡圣经：大英图书馆索取号依据两份独立来源与 Davies 1996 专著互证，未见馆方原始目录页"
       - "C-01 至 C-08：仅核验 Crossref 元数据与 DOI 解析状态，未逐篇通读全文；引用具体观点前须核对原文"
-      - "D-01 至 D-08：同上，仅核 DOI 与卷期页；其中 D-02、D-03 出版页无起始页码，引用时用 DOI 定位"
     candidate_refs: []
     file_back_status: not_reviewed
     artifact_patterns:
       - 05-outputs/drafts/文献表-馆藏著录.md
+  - output_id: coursework-report-kb-construction
+    output_type: report
+    used_units: 144
+    used_claims: 0
+    used_relations: 424
+    source_refs:
+      - 06-runtime/state/current-health.json
+      - 04-knowledge/quality/relation-index.yml
+      - 05-outputs/knowledge-graph-data.json
+      - 05-outputs/drafts/文献表-馆藏著录.md
+      - 05-outputs/drafts/方案A-B-封版报告.md
+    uncertain_points:
+      - "报告引用的审计分项（结构门禁 99/130、可追溯性 9/15、工程安全 2/5）取自 2026-11-29 19:04 快照，后续修复会使数字变化"
+      - "报告称测试 6 例失败，已用暂存工作区的方式复核为改动前既有失败，非本轮回归"
+    candidate_refs: []
+    file_back_status: not_reviewed
+    artifact_patterns:
+      - 05-outputs/drafts/作业报告-知识库建设.md
