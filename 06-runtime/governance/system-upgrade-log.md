@@ -92,3 +92,13 @@
 - 8 类知识元（person / term / place / publication / institution / work / procedure / event）的 verify evidence 阶段至此全部跑完一轮；全库核验 137/140。
 - 余 3 张未核验：suleiman-tughra-16th-century（正文 L646/L652 可补证）、leonardo-aerial-screw-1489 与 iznik-bowl-16th-century（信息仅在图注 L86 / L609，待 figure-caption 口径裁定后处理）。
 - 待⑥统一：`验证层级` 字段全库 137 张已核验卡全空，verification-log 该列亦全空（写回脚本从不填），需定「不填」或取值词表后再回填。
+
+## 2026-11-29 batch-10 apply 登记（work 收尾 3 张，全库 140/140）
+
+- 3 卡 / 9 条，日志 287→296，version 膨胀 +6。
+- version 膨胀累计：108 + 6 = **114**（该口径自 batch-03 起）。
+- 核验进度：140/140。三卡 `last_verified` 转 2026-11-29，version v5 / v3 / v4。
+- apply 前订正 2 处 claim_target（不改引文、不加条数）：`iznik-bowl-002` description→visual_features、`suleiman-tughra-003` 补 visual_features；iznik 三条 notes 并集同步为四项。sha `f7eb018c…` → `e5224c68…`，订正后 dry-run 仍 9/9/0。
+- 本批不入证：L86（leonardo 图注，含 1489 与螺旋桨）、L609-L610（iznik 图注+版权）、L649-L650（suleiman 图注+版权）。三卡缺口如实登记于 summary。
+- **膨胀口径澄清**：`version 膨胀` 自 batch-03 起累计（108 + 6 = 114）；全量「条 − 卡」= 296 − 140 = **156**。差额 42 = batch-01（11）+ batch-02（31），系两口径起点不同，非计算错误。对外报数须注明口径，勿把 114 与 156 混用。
+- 遗留待⑥：①`验证层级` 全库空（137 张无该行、3 张空行），需定「不填」或词表；②字段语义错误 2 处——iznik `collection` 值为图6.14 版权方（De Agostini/Getty）、suleiman `collection` 仅见 L650 版权行，均非馆藏声明；③leonardo `visual_features`（螺旋状升力面/中心轴）正文与图注均无据；④部分卡 `medium`（纸本墨书/纸本墨绘）本章未载，属无据填充。
