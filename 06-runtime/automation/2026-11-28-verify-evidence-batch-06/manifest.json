@@ -1,0 +1,156 @@
+{
+  "work_package": "2026-11-28-verify-evidence-batch-06",
+  "kind": "verify_evidence_collect",
+  "created": "2026-11-29",
+  "source_doc_id": "world-design-history-ch06",
+  "source_file": "02-sources/world-design-history-ch06/full.md",
+  "source_independence_group": "book_world-design-history-ch06",
+  "claim_scope": "source_claim",
+  "platform": "local_primary_text",
+  "card_count": 14,
+  "entry_count": 33,
+  "cards": [
+    {
+      "ku_path": "04-knowledge/units/institutions/aldine-press.md",
+      "entries": 3,
+      "claim_target_union": [
+        "location",
+        "description",
+        "active_period",
+        "collections",
+        "publishing_roles"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/institutions/dutch-east-india-company.md",
+      "entries": 2,
+      "claim_target_union": [
+        "location",
+        "description"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/institutions/elzevir-house.md",
+      "entries": 3,
+      "claim_target_union": [
+        "official_name",
+        "location",
+        "description",
+        "collections",
+        "publishing_roles"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/institutions/english-east-india-company.md",
+      "entries": 2,
+      "claim_target_union": [
+        "description",
+        "active_period"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/institutions/gobelins-manufactory.md",
+      "entries": 2,
+      "claim_target_union": [
+        "description",
+        "official_name",
+        "active_period"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/institutions/koberger-printing-house.md",
+      "entries": 2,
+      "claim_target_union": [
+        "location",
+        "active_period",
+        "description",
+        "publishing_roles",
+        "collections"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/institutions/leiden-university.md",
+      "entries": 1,
+      "claim_target_union": [
+        "location",
+        "publishing_roles",
+        "description"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/institutions/medici-family.md",
+      "entries": 2,
+      "claim_target_union": [
+        "location",
+        "description",
+        "publishing_roles"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/institutions/medici-press.md",
+      "entries": 3,
+      "claim_target_union": [
+        "location",
+        "description",
+        "publishing_roles",
+        "active_period"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/institutions/ottoman-court-workshop.md",
+      "entries": 3,
+      "claim_target_union": [
+        "description",
+        "active_period",
+        "collections",
+        "publishing_roles",
+        "official_name"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/institutions/oxford-university-press.md",
+      "entries": 2,
+      "claim_target_union": [
+        "location",
+        "description",
+        "collections",
+        "publishing_roles"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/institutions/plantin-press.md",
+      "entries": 3,
+      "claim_target_union": [
+        "location",
+        "active_period",
+        "description",
+        "collections",
+        "publishing_roles",
+        "language_original"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/institutions/tophane-foundry.md",
+      "entries": 2,
+      "claim_target_union": [
+        "name_original",
+        "location",
+        "description",
+        "collections"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/institutions/verrocchio-workshop.md",
+      "entries": 3,
+      "claim_target_union": [
+        "location",
+        "active_period",
+        "description",
+        "collections"
+      ]
+    }
+  ],
+  "evidence_file": "evidence.jsonl",
+  "state": "collect_complete",
+  "apply_status": "not_applied"
+}
