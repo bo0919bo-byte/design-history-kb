@@ -61,10 +61,12 @@
 | publication | 1 | muteferrika-discovery-of-america-1732 | 署名唯一出处为图注，R2 已按同标准拒 |
 | work | 1 | yatagan-sword-16th-century | creator 佚名，无可用关系 |
 
+> **口径**：与 §八 `audit_relation_consistency` 报的 isolated 3 不矛盾：审计把 268 条 `member_of` 计入连通性，故仅 3 张真正无边；图谱只算语义边，故 35 张（其中 22 张为 17 术语 + 5 地点，靠 `member_of` 挂在结构层上）。
+
 ## 五、材料边界清单
 
 - **缺 place 卡 6 城**：rome / paris / london / amsterdam / oxford / wittenberg（事件/机构落点，泛指价值低，暂缓补卡）。
-- **图注-only 对象 3 个**：caxton-game-and-play-of-the-chesse-1474（L541 图注）、verrocchio-bronze-lamp-1468（L57 图注）、muteferrika-discovery-of-america-1732（L673 图注）——正文无直述，未收为关系。
+- **图注-only 断言 3 处（非 3 张卡）**：caxton 的作者、verrocchio 的作者与形制、muteferrika 的书名，唯一出处为 L541 / L57 / L673 图注行，故相应关系未收。三张卡本身各有正文行支撑：verrocchio L53-L57（commissioned_by、uses_procedure 2 条）、caxton-game L541-L548（contributed_by 1 条）、muteferrika 仅图注且零关系。
 - **术语无实例 17 个**：见 §四 degree-0 的 term 行（抽象术语或无可对应对象卡）。
 - **事件落点地区级 4 个**：colleoni-war、columbus-caribbean-voyage-1492、ottoman-venetian-war-1463-1479、spanish-expulsion-of-jews-1492（occurred_at 缺卡）。
 - **缺对象卡 11 人**（R4 补建批，原清单）：Wohlgemut、Pleydenwurff、Gherardo、Estienne、Nakkas Osman、Schedel、Colonna、Ramelli、Zonca、van Dyck、Robert Grandjean。其中 **Wohlgemut / Pleydenwurff / Gherardo / van Dyck 已补建并入证**；余 7 人（Estienne / Nakkas Osman / Schedel / Colonna / Ramelli / Zonca / Robert Grandjean）仍缺卡。
@@ -78,7 +80,7 @@
 
 ## 七、遗留与建议
 
-- **S3 解析器（暂缓）**：`plan_relation_candidates.py` 的正文 md 链接解析要求 ≥3 段路径，而现有 314 条链接为 2 段 `../persons/x.md`；这些是编者「相关知识元」导航链接、非原文直述，**不满足关系证据标准**，故暂缓修复（修复后也只能作召回候选，不能直接入证）。
+- **S3 解析器（暂缓）**：`plan_relation_candidates.py` 的正文 md 链接解析要求 ≥3 段路径，正文 md 链接 **387** 条中 **326** 条为 2 段 `../persons/x.md`（其余 61 条为同目录链接），故全部 `../` 链接未被召回；这些是编者「相关知识元」导航链接、非原文直述，**不满足关系证据标准**，故暂缓修复（修复后也只能作召回候选，不能直接入证）。
 - **前端结构层开关**：`knowledge-graph.html` 已留 TODO，`structure_layer` 数据键就绪；待实现「显示结构层」开关（浅灰/虚线/不计 degree）。
 - **可选补卡清单**：余 7 缺卡人物（Estienne / Nakkas Osman / Schedel / Colonna / Ramelli / Zonca / Robert Grandjean）、6 缺 place 城；补卡后可按同一口径补抽对应关系。
 - **数据流既有项**：`audit_repo.py` 的「数据流问题 1」为 `02-sources/world-design-history-ch06` 缺 `03-processing` 目录（处理层未建），属既有状态，与本报告结论无关。
