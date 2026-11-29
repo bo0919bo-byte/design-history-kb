@@ -19,7 +19,7 @@
 
 | output_id | type | artifacts | uncertain | candidates | file-back status |
 |---|---|---:|---:|---:|---|
-| `bibliography-holding-records` | reference_compilation | 1 | 4 | 0 | not_reviewed |
+| `bibliography-holding-records` | reference_compilation | 1 | 6 | 0 | not_reviewed |
 | `knowledge-graph-static-snapshot` | visualization | 2 | 0 | 0 | rejected |
 
 ## Boundaries

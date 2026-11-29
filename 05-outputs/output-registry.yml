@@ -15,7 +15,7 @@ records:
       - 05-outputs/exports/knowledge-graph-snapshot.*
   - output_id: bibliography-holding-records
     output_type: reference_compilation
-    used_units: 12
+    used_units: 13
     used_claims: 0
     used_relations: 0
     source_refs:
@@ -36,6 +36,8 @@ records:
       - "A-02 大土耳其射石炮：馆藏实物为 1464 年 Munir Ali 铸件，非 1453 年乌尔班原件，存在年代差"
       - "A-06 卡克斯顿《国际象棋游戏》：耶鲁本为 66/74 叶残本，完本另在大英图书馆，未混用"
       - "A-03 古腾堡圣经：大英图书馆索取号依据两份独立来源与 Davies 1996 专著互证，未见馆方原始目录页"
+      - "C-01 至 C-08：仅核验 Crossref 元数据与 DOI 解析状态，未逐篇通读全文；引用具体观点前须核对原文"
+      - "D-01 至 D-08：同上，仅核 DOI 与卷期页；其中 D-02、D-03 出版页无起始页码，引用时用 DOI 定位"
     candidate_refs: []
     file_back_status: not_reviewed
     artifact_patterns:
