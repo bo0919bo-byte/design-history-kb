@@ -4827,6 +4827,19 @@
   ],
   "links": [
     {
+      "source": "institutions:elzevir-house",
+      "target": "places:leiden",
+      "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L558"
+      }
+    },
+    {
       "source": "institutions:gobelins-manufactory",
       "target": "persons:charles-le-brun",
       "relation_type": "operated_by",
@@ -4840,9 +4853,87 @@
       }
     },
     {
+      "source": "institutions:koberger-printing-house",
+      "target": "places:nuremberg",
+      "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L202"
+      }
+    },
+    {
+      "source": "institutions:leiden-university",
+      "target": "places:leiden",
+      "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "low",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L558"
+      }
+    },
+    {
+      "source": "institutions:plantin-press",
+      "target": "places:antwerp",
+      "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L554"
+      }
+    },
+    {
+      "source": "institutions:tophane-foundry",
+      "target": "places:constantinople",
+      "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L630"
+      }
+    },
+    {
+      "source": "institutions:venice-arsenal",
+      "target": "places:venice",
+      "relation_type": "located_at",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L80"
+      }
+    },
+    {
       "source": "institutions:verrocchio-workshop",
       "target": "persons:andrea-del-verrocchio",
       "relation_type": "operated_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L53"
+      }
+    },
+    {
+      "source": "institutions:verrocchio-workshop",
+      "target": "places:florence",
+      "relation_type": "located_at",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
       "confidence": "medium",
@@ -5126,6 +5217,32 @@
       }
     },
     {
+      "source": "events:fall-of-constantinople-1453",
+      "target": "places:constantinople",
+      "relation_type": "occurred_at",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L588"
+      }
+    },
+    {
+      "source": "places:leiden",
+      "target": "institutions:elzevir-house",
+      "relation_type": "location_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L558"
+      }
+    },
+    {
       "source": "persons:charles-le-brun",
       "target": "institutions:gobelins-manufactory",
       "relation_type": "operates",
@@ -5139,9 +5256,87 @@
       }
     },
     {
+      "source": "places:nuremberg",
+      "target": "institutions:koberger-printing-house",
+      "relation_type": "location_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L202"
+      }
+    },
+    {
+      "source": "places:leiden",
+      "target": "institutions:leiden-university",
+      "relation_type": "location_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "low",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L558"
+      }
+    },
+    {
+      "source": "places:antwerp",
+      "target": "institutions:plantin-press",
+      "relation_type": "location_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L554"
+      }
+    },
+    {
+      "source": "places:constantinople",
+      "target": "institutions:tophane-foundry",
+      "relation_type": "location_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L630"
+      }
+    },
+    {
+      "source": "places:venice",
+      "target": "institutions:venice-arsenal",
+      "relation_type": "location_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L80"
+      }
+    },
+    {
       "source": "persons:andrea-del-verrocchio",
       "target": "institutions:verrocchio-workshop",
       "relation_type": "operates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L53"
+      }
+    },
+    {
+      "source": "places:florence",
+      "target": "institutions:verrocchio-workshop",
+      "relation_type": "location_of",
       "relation_source": "inferred_by_rule",
       "review_status": "auto_validated",
       "confidence": "medium",
@@ -5422,6 +5617,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L662"
+      }
+    },
+    {
+      "source": "places:constantinople",
+      "target": "events:fall-of-constantinople-1453",
+      "relation_type": "scene_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L588"
       }
     }
   ],
@@ -5788,8 +5996,8 @@
   },
   "stats": {
     "total_nodes": 140,
-    "total_links": 46,
-    "relation_index_total": 306,
+    "total_links": 62,
+    "relation_index_total": 322,
     "skipped_non_unit_relations": 260,
     "by_type": {
       "person": 44,
