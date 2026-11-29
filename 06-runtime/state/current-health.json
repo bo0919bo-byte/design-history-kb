@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T17:59:44",
+  "timestamp": "2026-11-29T19:04:50",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -222,7 +222,7 @@
     "packages": []
   },
   "rule_drift": {
-    "findings": 27,
+    "findings": 25,
     "details": [
       {
         "issue": "active_reference_target_missing",
@@ -331,22 +331,11 @@
         "path": "05-outputs/knowledge-graph-2d-manifest.json"
       },
       {
-        "issue": "entrypoint_version_mismatch",
+        "issue": "entrypoint_version_declaration_missing",
         "file": "AGENTS.md / README.md",
-        "versions": {
-          "agents_header": "5.3.0",
-          "agents_current": "0.1.0",
-          "readme_current": "0.1.0",
-          "pyproject": "0.1.0"
-        }
-      },
-      {
-        "issue": "origin_fetch_not_main_only",
-        "refspecs": []
-      },
-      {
-        "issue": "origin_url_mismatch",
-        "url": "missing"
+        "missing": [
+          "readme_current"
+        ]
       }
     ]
   },
@@ -428,8 +417,11 @@
     "relation_type_coverage": "30/68"
   },
   "output_file_back": {
-    "total_outputs": 0,
-    "status_counts": {},
+    "total_outputs": 2,
+    "status_counts": {
+      "not_reviewed": 1,
+      "rejected": 1
+    },
     "deferred": 0
   },
   "runtime_artifact_retention": {
