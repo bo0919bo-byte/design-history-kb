@@ -1,0 +1,18 @@
+schema_version: topic-membership-plan-v1
+base_commit: 585c87b913cb8a71aa2bda98b45eb4a0ab854f73
+reviewed_by: claude-code-pilot
+reviewed_at: "2026-11-29"
+existing_hierarchy_policy: merge
+topics:
+  - topic: topics/iznik-tilemaking-topic.md
+    sha256: aa32ce33cbda5779ce57bbdf36689714a2bb7b5907ab382861e497fa6dd5ec17
+    approve_explicit_links: true
+  - topic: topics/ottoman-metalwork-topic.md
+    sha256: 462190db6db35d403dee74d8df62964f5769ebf9d0614f78420ee6360387d5b9
+    approve_explicit_links: true
+  - topic: topics/ottoman-weapons-ships-topic.md
+    sha256: 78a0a9cf675b0c233fb7f3cc8d97d3d312c6b1e345ae200d4bf5f5c219363f53
+    approve_explicit_links: true
+  - topic: topics/calligraphy-book-printing-topic.md
+    sha256: 91f17eb600d913c7aa0c039713c1e9b48e93e43126a2c567cd292d62a71fd49a
+    approve_explicit_links: true

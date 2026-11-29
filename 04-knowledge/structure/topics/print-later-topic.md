@@ -15,3 +15,12 @@ updated: 2026-11-29
 # 后续进展（print-later）
 
 Level 4 Topic，依据本章 `## 后续进展` 子节（第6章 L570–L583）。KU 通过 `topic_memberships` 以明确 role 提供材料。
+
+## KU 材料（显式链接）
+
+- [牛津大学出版社（Oxford University Press）](../../units/institutions/oxford-university-press.md)
+- [约翰·菲尔（John Fell）](../../units/persons/john-fell.md)
+- [菲尔字体（Fell Types）](../../units/terms/fell-types.md)
+- [《通告——报道或新闻报》（1604）](../../units/publications/avisa-relation-oder-zeitung-1604.md)
+- [《伦敦宪报》（1666）](../../units/publications/london-gazette-1666.md)
+- [报纸（Newspaper）](../../units/terms/newspaper.md)

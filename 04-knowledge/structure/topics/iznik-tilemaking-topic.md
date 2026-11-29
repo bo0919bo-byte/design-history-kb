@@ -15,3 +15,9 @@ updated: 2026-11-29
 # 伊兹尼克瓷砖与陶瓷（iznik-tilemaking）
 
 Level 4 Topic，依据本章 `## 伊兹尼克瓷砖与陶瓷` 子节（第6章 L604–L613）。KU 通过 `topic_memberships` 以明确 role 提供材料。
+
+## KU 材料（显式链接）
+
+- [伊兹尼克（Iznik）](../../units/places/iznik.md)
+- [伊兹尼克瓷砖制作（Iznik Tilemaking）](../../units/procedures/iznik-tilemaking.md)
+- [伊兹尼克瓷碗（16世纪）](../../units/works/iznik-bowl-16th-century.md)

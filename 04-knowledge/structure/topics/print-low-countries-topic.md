@@ -15,3 +15,13 @@ updated: 2026-11-29
 # 低地国家（印刷）（print-low-countries）
 
 Level 4 Topic，依据本章 `## 低地国家` 子节（第6章 L552–L561）。KU 通过 `topic_memberships` 以明确 role 提供材料。
+
+## KU 材料（显式链接）
+
+- [普拉丁印刷社（Plantin Press）](../../units/institutions/plantin-press.md)
+- [克里斯托弗·普拉丁（Christophe Plantin）](../../units/persons/christophe-plantin.md)
+- [安特卫普（Antwerp）](../../units/places/antwerp.md)
+- [简·莫雷特斯（Jan Moretus）](../../units/persons/jan-moretus.md)
+- [艾尔塞维尔家族出版社（House of Elzevir）](../../units/institutions/elzevir-house.md)
+- [莱顿大学（Leiden University）](../../units/institutions/leiden-university.md)
+- [莱顿（Leiden）](../../units/places/leiden.md)

@@ -134,3 +134,11 @@
 - **挂载**：6 Topic 共 **46 链接 → 46 挂载、0 排除**；46 张 `primary_dimension=A`、`primary_theme` 分别 A.1–A.6、`role_in_theme` 由 `DEFAULT_ROLE_BY_TYPE` 派生；version 各 +1、`updated`→2026-11-29、`last_verified` 不变。
 - **累计**：挂载 **57/130**；EMPTY **83**。余 **73** 张待下一批（A.6 现有 4 Topic 23 张 + B.1 剩 6 个 50 张）。
 - 未动 A.6 既有 4 Topic、B.1 既有 7 Topic；psalter 与 9 张简介区卡保持悬空；relation-index 未动。
+
+## 2026-11-29 方案 B 挂载收尾（batch-b1 B.1 六 Topic 50 张 + batch-b2 A.6 四 Topic 23 张，累计 130/130）
+
+- **batch-b1**：B.1 六个 Topic（print-germany 25 / print-france 6 / print-england 3 / print-low-countries 7 / print-hebrew 3 / print-later 6）共 50 链接 → 50 挂载、0 排除。
+- **batch-b2**：A.6 现有四 Topic（iznik-tilemaking 3 / ottoman-metalwork 1 / ottoman-weapons-ships 6 / calligraphy-book-printing 13）共 23 链接 → 23 挂载、0 排除。
+- **合计**：73 挂载、0 排除；73 张 version 各 +1、`last_verified` 不变。
+- **累计挂载 130/130**；悬空 10（9 简介区孤立卡 + psalter-hymnal-1480 反例）。
+- **结构层挂载完成**；下一步进入关系抽取 R1–R4（另见草案 §4–§6）。

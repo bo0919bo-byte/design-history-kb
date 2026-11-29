@@ -2,6 +2,18 @@
 title: 克伯格印刷公司（Koberger Printing House）
 name_en: Koberger Printing House
 type: institution
+primary_domain: world-design-history
+secondary_domains: []
+primary_dimension: B
+secondary_dimensions: []
+primary_theme: B.1
+secondary_themes: []
+role_in_theme: key_institution
+topic_memberships:
+  - topic: topics/print-germany-topic.md
+    role: key_institution
+    primary: true
+hierarchy_scope_note: "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
 sub_type: publisher
 tags: [ch06, institution, printing, publishing, nuremberg]
 sources:
@@ -19,7 +31,7 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 3
+version: 4
 evidence_status: source_backed
 verification_level: L0
 relations: []

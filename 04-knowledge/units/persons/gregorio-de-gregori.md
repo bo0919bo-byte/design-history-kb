@@ -2,6 +2,18 @@
 title: 格雷戈里奥·德·格里高利（Gregorio de Gregori）
 name_en: Gregorio de Gregori
 type: person
+primary_domain: world-design-history
+secondary_domains: []
+primary_dimension: A
+secondary_dimensions: []
+primary_theme: A.6
+secondary_themes: []
+role_in_theme: key_person
+topic_memberships:
+  - topic: topics/calligraphy-book-printing-topic.md
+    role: key_person
+    primary: true
+hierarchy_scope_note: "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
 sub_type: other
 tags: [ch06, person, printing, arabic-type, venice]
 sources:
@@ -13,13 +25,13 @@ sources:
       source_file: 02-sources/world-design-history-ch06/full.md
       location: 第6章 L668
 created: 2026-11-11
-updated: 2026-11-28
+updated: 2026-11-29
 confidence: medium
 consensus: tentative
 source_count: 1
 last_verified: 2026-11-28
 review_due: 2027-11-11
-version: 2
+version: 3
 evidence_status: source_backed
 verification_level: L0
 relations: []

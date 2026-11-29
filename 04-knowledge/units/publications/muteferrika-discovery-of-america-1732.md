@@ -2,6 +2,18 @@
 title: 《美洲大陆发现史》（1732）
 name_en: Tarih-i Hind-i-garbi
 type: publication
+primary_domain: world-design-history
+secondary_domains: []
+primary_dimension: A
+secondary_dimensions: []
+primary_theme: A.6
+secondary_themes: []
+role_in_theme: source_publication
+topic_memberships:
+  - topic: topics/calligraphy-book-printing-topic.md
+    role: source_publication
+    primary: true
+hierarchy_scope_note: "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
 sub_type: monograph
 tags: [ch06, publication, ottoman, muteferrika, illustrated-book]
 sources:
@@ -19,7 +31,7 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 3
+version: 4
 evidence_status: source_backed
 verification_level: L0
 relations: []

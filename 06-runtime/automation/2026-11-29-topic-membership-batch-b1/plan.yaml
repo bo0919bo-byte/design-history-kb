@@ -1,0 +1,24 @@
+schema_version: topic-membership-plan-v1
+base_commit: 585c87b913cb8a71aa2bda98b45eb4a0ab854f73
+reviewed_by: claude-code-pilot
+reviewed_at: "2026-11-29"
+existing_hierarchy_policy: merge
+topics:
+  - topic: topics/print-germany-topic.md
+    sha256: f9eb8f0e129d709cbf7ef84fa9ebe8f7be99aff43af21fbe95356849be37d8de
+    approve_explicit_links: true
+  - topic: topics/print-france-topic.md
+    sha256: d40d3827ca78ad86ad4f8b56477486f2e0e26b00d2d141be1e8a815bc2c768b1
+    approve_explicit_links: true
+  - topic: topics/print-england-topic.md
+    sha256: 34611b44371ec4135477d37830d8b943bf1b5049d98cb273ca8ee06813a58432
+    approve_explicit_links: true
+  - topic: topics/print-low-countries-topic.md
+    sha256: 4717d90c61f984afce43e0b1215481f1f81a69ef549ea6ba76628f81d4ed1ea0
+    approve_explicit_links: true
+  - topic: topics/print-hebrew-topic.md
+    sha256: 6f64302fa8cc4b886c5ab86d06ea6f04e7c9d2a13b3f1e63949cd9ec5c956d30
+    approve_explicit_links: true
+  - topic: topics/print-later-topic.md
+    sha256: e8d9eabec17553725c5c62f5636635cae83f189cc1291d68528945208b82392c
+    approve_explicit_links: true

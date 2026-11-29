@@ -15,3 +15,12 @@ updated: 2026-11-29
 # 法国（印刷）（print-france）
 
 Level 4 Topic，依据本章 `## 法国` 子节（第6章 L420–L532）。KU 通过 `topic_memberships` 以明确 role 提供材料。
+
+## KU 材料（显式链接）
+
+- [杰弗里·托里（Geoffroy Tory）](../../units/persons/geoffroy-tory.md)
+- [《鲜花遍野》（1529）](../../units/publications/champ-fleury-1529.md)
+- [克劳德·加拉蒙（Claude Garamond）](../../units/persons/claude-garamond.md)
+- [尼古拉斯·加宗（Nicolas Jaugeon）](../../units/persons/nicolas-jaugeon.md)
+- [菲利普·格朗让（Philippe Grandjean）](../../units/persons/philippe-grandjean.md)
+- [皇家罗马字体（Romain du Roi）](../../units/terms/romain-du-roi.md)

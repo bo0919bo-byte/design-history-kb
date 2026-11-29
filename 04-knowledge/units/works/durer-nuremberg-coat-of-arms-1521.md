@@ -2,6 +2,18 @@
 title: 丢勒纽伦堡市盾形纹章（1521）
 name_en: Nuremberg Coat of Arms
 type: work
+primary_domain: world-design-history
+secondary_domains: []
+primary_dimension: B
+secondary_dimensions: []
+primary_theme: B.1
+secondary_themes: []
+role_in_theme: representative_work
+topic_memberships:
+  - topic: topics/print-germany-topic.md
+    role: representative_work
+    primary: true
+hierarchy_scope_note: "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
 sub_type: print
 tags: [ch06, work, durer, woodcut, heraldry]
 sources:
@@ -19,7 +31,7 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 4
+version: 5
 evidence_status: source_backed
 verification_level: L0
 relations: []

@@ -2,6 +2,18 @@
 title: 霍尔拜因《死亡之舞》木刻系列（1538）
 name_en: Dance of Death
 type: work
+primary_domain: world-design-history
+secondary_domains: []
+primary_dimension: B
+secondary_dimensions: []
+primary_theme: B.1
+secondary_themes: []
+role_in_theme: representative_work
+topic_memberships:
+  - topic: topics/print-germany-topic.md
+    role: representative_work
+    primary: true
+hierarchy_scope_note: "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
 sub_type: print_series
 tags: [ch06, work, holbein, woodcut, book-illustration]
 sources:
@@ -19,7 +31,7 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 3
+version: 4
 evidence_status: source_backed
 relations: []
 verification_level: L0

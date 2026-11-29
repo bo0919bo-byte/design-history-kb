@@ -1,0 +1,136 @@
+{
+  "schema_version": "topic-membership-result-v1",
+  "plan": "06-runtime/automation/2026-11-29-topic-membership-batch-b2/plan.yaml",
+  "plan_sha256": "DC1EC64D7F64875324ECED473225D00F69310F558F58A7BF1B75B0746A3901A0",
+  "base_commit": "585c87b913cb8a71aa2bda98b45eb4a0ab854f73",
+  "reviewed_by": "claude-code-pilot",
+  "reviewed_at": "2026-11-29",
+  "existing_hierarchy_policy": "merge",
+  "topics_reviewed": 4,
+  "explicit_link_candidates": 23,
+  "memberships_approved": 23,
+  "memberships_rejected": 0,
+  "memberships_added": 23,
+  "memberships_updated": 0,
+  "units_planned": 23,
+  "units_no_delta": 0,
+  "rejected": [],
+  "targets": [
+    {
+      "unit": "04-knowledge/units/events/first-arabic-movable-type-book-1514.md",
+      "before_sha256": "7756A52B925030E4464798AC125E2109A49A2B863733E982F3287E92B04AFF9A",
+      "after_sha256": "A663863E8A2C2799D93C4ACABE8180C6CC629CB763B7381472432E7E597C0EEF"
+    },
+    {
+      "unit": "04-knowledge/units/events/ottoman-venetian-war-1463-1479.md",
+      "before_sha256": "D8353D4BA796F81EF5A289E70320C38C1B518C3016F166A412552E13B42D6BCB",
+      "after_sha256": "14E4F8677EA4F9D97AA1BC3532F79D27362656E09356E32B1657CD73F5FBAAA9"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/medici-press.md",
+      "before_sha256": "94E0B69304B14B335258A4DF664A26307D504F2490B1110FA835A65D0FAF2D3B",
+      "after_sha256": "346A0B167515947DD2C590D290CF183A1318B1B50BAD2501DA0597F113022921"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/tophane-foundry.md",
+      "before_sha256": "C3F6215522DAF30A804541C9E89E8F4B7DF3EC986B1071EEF7FB51EDFE30BB8C",
+      "after_sha256": "9723746BFE28F51A7715D70837E6B21F3495AEFCC6791240376505E1B83B7A59"
+    },
+    {
+      "unit": "04-knowledge/units/persons/gregorio-de-gregori.md",
+      "before_sha256": "2D2C267ADB045BBAE1AEAA600A1D1D0125CF1BB50E6937C0BFED7BFEA077DAAD",
+      "after_sha256": "04F940D0EEB5A6A4C77194BDC568AED7884B083588B8850C465B92B684CCBCA2"
+    },
+    {
+      "unit": "04-knowledge/units/persons/ibrahim-muteferrika.md",
+      "before_sha256": "AD1308DF2630166097DC3551CDB7BC4A1C4D9BC9D846E57067CCE5017643E360",
+      "after_sha256": "450D5835A95CCB30A688576D3DB651ADD0946F5BCF6B9A72BB2E399F97A08A9E"
+    },
+    {
+      "unit": "04-knowledge/units/persons/orban.md",
+      "before_sha256": "A19EA2FBEE7848E0F4BF7AACD0B6E14D877B88AE5563141338771862695D3A67",
+      "after_sha256": "805E709F1F59DCDC1D4D0A040F4FD037C1EABB0B413045E59D2A064B9D4B08EA"
+    },
+    {
+      "unit": "04-knowledge/units/places/iznik.md",
+      "before_sha256": "CB611A4B651D13236EDA097C65704B2D6E3122EA10A03A23112891C831A165C8",
+      "after_sha256": "4C0D12659E308ECB4ACCDCCA3885D256E6531A20129DA6BAF77D654ADB25AC30"
+    },
+    {
+      "unit": "04-knowledge/units/procedures/cannon-casting.md",
+      "before_sha256": "D49324896E08B53C4DA8193F43F50596A8B1072C77DBF0C0788CDDC8CA444FDF",
+      "after_sha256": "827BF5243FD9DD755907178223059BC853BA565DAE71D86A2315467EBB4D7500"
+    },
+    {
+      "unit": "04-knowledge/units/procedures/iznik-tilemaking.md",
+      "before_sha256": "016600664B6495ADF363002C165FCCBDAE274EB3C19C05A6270DEA70CC96699B",
+      "after_sha256": "098AD70357633473DB1FEA74B8120B9DA677321DE7C01D43C21674B308E79062"
+    },
+    {
+      "unit": "04-knowledge/units/publications/alphabetum-arabicum-1591.md",
+      "before_sha256": "20D0EEAEA3C07743E5F9E664317824E6C1D1D19F79CC2C0D5DB4F63E40372FCF",
+      "after_sha256": "70F644E51B27C9531975D1F9A9CFBD8A708A1C42EB5A555EFF26786634ED5FE6"
+    },
+    {
+      "unit": "04-knowledge/units/publications/kitab-salat-al-sawai-1514.md",
+      "before_sha256": "64D725DA8D2D3BC6DDB2E320748A633124A28726149A569C24759A89C63C00D2",
+      "after_sha256": "89AA4F5CF8655DE4BAA328ECB2DB53632D0F3223DE1C2AE9B0C6552161BFDE49"
+    },
+    {
+      "unit": "04-knowledge/units/publications/muteferrika-discovery-of-america-1732.md",
+      "before_sha256": "564A671585FEE9135A7DA653FB0E8C4191E03E43619CD9B7ADEAA22BBE09CC1D",
+      "after_sha256": "097C76192E72719F5B54258DE232FEF78F4E625592009C0CC6DFE9E0141C4585"
+    },
+    {
+      "unit": "04-knowledge/units/publications/utility-of-printing.md",
+      "before_sha256": "514BE6DF2082BA1FF3513A904802E888375729EE420D4DF407C33DB16661A9B6",
+      "after_sha256": "400F8E5869FC4D5B7DDA6DBAF1003E1F6F875CE9B957BF06304D209BAEDA1826"
+    },
+    {
+      "unit": "04-knowledge/units/terms/arabic-type.md",
+      "before_sha256": "272BC5B16B9E64301B28B27401A2B827C4940D9A41ABFD81D4E4EDDA686C069E",
+      "after_sha256": "60511359431CE175099C5BF34602903E7AFADCB79D6E814F62C84F856EDA74D9"
+    },
+    {
+      "unit": "04-knowledge/units/terms/diwani-script.md",
+      "before_sha256": "DD50A7EBCA7D16B49716F7D0238892BF4E9EAF32E85A7A2FBEC46F8D5AA0C960",
+      "after_sha256": "1CE0C5A7B2F3196D364FF71C09A614FE401225318E88D1E79C9B74D6DC1B7E1C"
+    },
+    {
+      "unit": "04-knowledge/units/terms/murassa.md",
+      "before_sha256": "B2F226EA6A587F1F12BBBB7A843F5BCFFD8B572AE978A82920EAA63B6B718ED8",
+      "after_sha256": "6BDB11606C4347F5D851DDE36E0462B938B815C37B27F8DCF641A8B7DBDF0ABD"
+    },
+    {
+      "unit": "04-knowledge/units/terms/ottoman-printing.md",
+      "before_sha256": "6FA176A19C7EB67DA1FB36707A652DA999771B9D631D7F956F26824169CAF934",
+      "after_sha256": "F554F8FE673AC37F9EB1F7DB37A94D3A6E67BAB15981B0E82A7A9CC2663AFE12"
+    },
+    {
+      "unit": "04-knowledge/units/terms/tughra.md",
+      "before_sha256": "B044DD541FF9C2A4350F92FEB03DB30BBAC105ADAD604B76762EBB7813F9BD44",
+      "after_sha256": "061F80CC244A3C7666A0F377916AC9CB0AF6D8CBD31F74BB1CE0D28FF972FAA1"
+    },
+    {
+      "unit": "04-knowledge/units/works/great-turkish-bombard-1453.md",
+      "before_sha256": "632923122C53558DE46ED810200C8B7E14B984245009D69247078E3AD70DE432",
+      "after_sha256": "CD1E6A217F04C3CD5D022093A9ED67A5A1F0071B40BD39BA06A35E950E55A64D"
+    },
+    {
+      "unit": "04-knowledge/units/works/iznik-bowl-16th-century.md",
+      "before_sha256": "6464A69918AE1713CF03393A2D56BF0F7FCB19D0A9AAFE7B2DB7FBD540BFD524",
+      "after_sha256": "90BB006ADC5A545CDCA1B3C88B4E9BEB6300AEC25D1856D518D4214B57AA33FC"
+    },
+    {
+      "unit": "04-knowledge/units/works/suleiman-tughra-16th-century.md",
+      "before_sha256": "ED8949787110A59EBA203246B04F5BDD624AD82A3361E8E72BF690DE03D0B922",
+      "after_sha256": "88B8A6DB8FF08A1E9277C503D1CD8A24C757F18C0E26A8E82EB75857EFC6129E"
+    },
+    {
+      "unit": "04-knowledge/units/works/yatagan-sword-16th-century.md",
+      "before_sha256": "32541F6F51A1A317AF76050C00714AC7313D92CAE5E642FBB77D2E5200B05680",
+      "after_sha256": "8907941FF22170854A5AFC580F81EC22FD23DEBFED9B7638E4823EFFD098F32E"
+    }
+  ],
+  "outcome": "applied"
+}

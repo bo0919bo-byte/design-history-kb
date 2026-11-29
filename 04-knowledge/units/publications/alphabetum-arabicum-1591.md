@@ -2,6 +2,18 @@
 title: 《阿拉伯语字母表》（1591）
 name_en: Alphabetum Arabicum
 type: publication
+primary_domain: world-design-history
+secondary_domains: []
+primary_dimension: A
+secondary_dimensions: []
+primary_theme: A.6
+secondary_themes: []
+role_in_theme: source_publication
+topic_memberships:
+  - topic: topics/calligraphy-book-printing-topic.md
+    role: source_publication
+    primary: true
+hierarchy_scope_note: "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
 sub_type: monograph
 tags: [ch06, publication, arabic-type, medici-press, typography]
 sources:
@@ -19,7 +31,7 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 2
+version: 3
 evidence_status: source_backed
 verification_level: L0
 relations: []
