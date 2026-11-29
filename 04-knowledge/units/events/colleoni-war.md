@@ -13,13 +13,13 @@ sources:
       source_file: 02-sources/world-design-history-ch06/full.md
       location: 第6章 L53, L57
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-11-29
 confidence: medium
 consensus: tentative
 source_count: 1
-last_verified: 2026-11-11
+last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 1
+version: 3
 evidence_status: source_backed
 relations: []
 ---
@@ -58,11 +58,14 @@ relations: []
 
 ## 验证状态
 
-- evidence_status: source_backed
-- verification_level:
-- last_verified: 2026-11-11
-- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
-- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。 本章未给出战争具体年份，日期为据灯台纪年的推断，待核。
+- **证据状态**: source_backed
+- **验证层级**: 
+- **验证平台**: local_primary_text
+- **匹配质量**: strong
+- **验证日期**: 2026-11-29
+- **证据范围**: source_claim
+- **说明**: 本卡覆盖：location、result、participants、description、associated_works（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（description 部分缺口：「威尼斯军队在科莱奥尼率领下被佛罗伦萨军队击败」本章无原文支撑——L57 该句被「皮图 6.01：…1468—1469 年」图注截断，未入证；participants 的「威尼斯、科莱奥尼」同源，亦仅弱支撑。）
+
 
 ## 参考文献
 

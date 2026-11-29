@@ -13,13 +13,13 @@ sources:
       source_file: 02-sources/world-design-history-ch06/full.md
       location: 第6章 L668
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-11-29
 confidence: medium
 consensus: tentative
 source_count: 1
-last_verified: 2026-11-11
+last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 1
+version: 6
 evidence_status: source_backed
 relations: []
 ---
@@ -57,11 +57,14 @@ relations: []
 
 ## 验证状态
 
-- evidence_status: source_backed
-- verification_level:
-- last_verified: 2026-11-11
-- no-data / external_lookup: 未做外部检索；内容仅据本章正文。
-- limits: 单一来源（本章），未与外部书目核对；confidence 保持 medium。
+- **证据状态**: source_backed
+- **验证层级**: 
+- **验证平台**: local_primary_text
+- **匹配质量**: strong
+- **验证日期**: 2026-11-29
+- **证据范围**: source_claim
+- **说明**: 本卡覆盖：date、location、description、participants、cause、result（逐条证据见 evidence JSONL）；未做外部检索；单一来源（本章），未与外部书目核对；confidence 维持 medium（单源未外校）；待核。（result 部分缺口：「其后梅蒂奇出版社等继续改进阿拉伯字体」为弱推论——L670-L681 只证 1592 年梅蒂奇发行《阿拉伯语字母表》使用说明，未言「改进」；且 L668 明言「之后的其他努力远没这次成功」。）
+
 
 ## 参考文献
 
