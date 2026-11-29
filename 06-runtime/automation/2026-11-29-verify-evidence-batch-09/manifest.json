@@ -1,0 +1,107 @@
+{
+  "work_package": "2026-11-29-verify-evidence-batch-09",
+  "kind": "verify_evidence_collect",
+  "created": "2026-11-29",
+  "source_doc_id": "world-design-history-ch06",
+  "source_file": "02-sources/world-design-history-ch06/full.md",
+  "source_independence_group": "book_world-design-history-ch06",
+  "claim_scope": "source_claim",
+  "platform": "local_primary_text",
+  "card_count": 8,
+  "entry_count": 24,
+  "cards": [
+    {
+      "ku_path": "04-knowledge/units/events/colleoni-war.md",
+      "entries": 2,
+      "claim_target_union": [
+        "location",
+        "result",
+        "participants",
+        "description",
+        "associated_works"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/events/columbus-caribbean-voyage-1492.md",
+      "entries": 2,
+      "claim_target_union": [
+        "date",
+        "location",
+        "participants",
+        "cause",
+        "result"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/events/dutch-east-india-company-founded-1602.md",
+      "entries": 3,
+      "claim_target_union": [
+        "date",
+        "location",
+        "participants",
+        "cause",
+        "description",
+        "result"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/events/english-east-india-company-founded-1600.md",
+      "entries": 3,
+      "claim_target_union": [
+        "result",
+        "description",
+        "date",
+        "cause"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/events/first-arabic-movable-type-book-1514.md",
+      "entries": 5,
+      "claim_target_union": [
+        "date",
+        "location",
+        "description",
+        "participants",
+        "cause",
+        "result"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/events/ottoman-venetian-war-1463-1479.md",
+      "entries": 2,
+      "claim_target_union": [
+        "date",
+        "participants",
+        "description",
+        "result"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/events/protestant-reformation-1517.md",
+      "entries": 5,
+      "claim_target_union": [
+        "location",
+        "description",
+        "date",
+        "participants",
+        "result",
+        "cause"
+      ]
+    },
+    {
+      "ku_path": "04-knowledge/units/events/spanish-expulsion-of-jews-1492.md",
+      "entries": 2,
+      "claim_target_union": [
+        "date",
+        "location",
+        "participants",
+        "cause",
+        "description",
+        "result"
+      ]
+    }
+  ],
+  "evidence_file": "evidence.jsonl",
+  "state": "collect_complete",
+  "apply_status": "not_applied"
+}
