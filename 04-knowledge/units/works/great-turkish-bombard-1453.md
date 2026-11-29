@@ -33,7 +33,17 @@ last_verified: 2026-11-29
 review_due: 2027-11-11
 version: 6
 evidence_status: source_backed
-relations: []
+relations:
+  - target: persons/orban.md
+    relation_type: created_by
+    evidence: "一位匈牙利加农炮工匠奥班（Orban，出生年不详一⏎1453年）铸造了这门大炮"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L628–L630（L629 为空行，跳行）
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 verification_level: L0
 ---
 

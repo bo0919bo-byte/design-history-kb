@@ -34,7 +34,17 @@ review_due: 2027-11-11
 version: 3
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: persons/leon-battista-alberti.md
+    relation_type: authored_by
+    evidence: "阿尔贝蒂在他的著作《论建筑艺术》"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L41
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

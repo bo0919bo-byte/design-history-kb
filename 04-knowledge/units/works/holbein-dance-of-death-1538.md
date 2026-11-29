@@ -33,7 +33,17 @@ last_verified: 2026-11-29
 review_due: 2027-11-11
 version: 4
 evidence_status: source_backed
-relations: []
+relations:
+  - target: persons/hans-holbein-the-younger.md
+    relation_type: created_by
+    evidence: "特别是其《死亡之舞》（Dance of Death）系列"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L308
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 verification_level: L0
 ---
 

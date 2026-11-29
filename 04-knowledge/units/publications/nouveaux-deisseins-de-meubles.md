@@ -34,7 +34,17 @@ review_due: 2027-11-11
 version: 3
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: persons/andre-charles-boulle.md
+    relation_type: authored_by
+    evidence: "其图录著作《家具和物品的铜质与镶嵌细工新设计》"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L136
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

@@ -1,6 +1,3237 @@
 # Relation Index v2.1
-# generated: 2026-11-28
-# total: 0
-# sources: {}
+# generated: 2026-11-29
+# total: 284
+# sources: {'inferred_by_rule': 272, 'explicit': 12}
 
-[]
+- source: persons/albrecht-durer.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/albrecht-durer.md
+  source_type: person
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/aldus-manutius.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/aldus-manutius.md
+  source_type: person
+  target: structure/topics/print-italy-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/andre-charles-boulle.md
+  source_type: person
+  target: structure/themes/a-4-france.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/andre-charles-boulle.md
+  source_type: person
+  target: structure/topics/a4-french-court-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/andrea-del-verrocchio.md
+  source_type: person
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/andrea-del-verrocchio.md
+  source_type: person
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/anton-koberger.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/anton-koberger.md
+  source_type: person
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/arnold-pannartz.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/arnold-pannartz.md
+  source_type: person
+  target: structure/topics/print-italy-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/benvenuto-cellini.md
+  source_type: person
+  target: structure/themes/a-4-france.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/benvenuto-cellini.md
+  source_type: person
+  target: structure/topics/a4-french-court-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/charles-le-brun.md
+  source_type: person
+  target: structure/themes/a-4-france.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/charles-le-brun.md
+  source_type: person
+  target: structure/topics/a4-french-court-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/christophe-plantin.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/christophe-plantin.md
+  source_type: person
+  target: structure/topics/print-low-countries-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/claude-garamond.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/claude-garamond.md
+  source_type: person
+  target: structure/topics/print-france-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/colard-mansion.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/colard-mansion.md
+  source_type: person
+  target: structure/topics/print-england-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/conrad-sweynheym.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/conrad-sweynheym.md
+  source_type: person
+  target: structure/topics/print-italy-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/daniel-bomberg.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/daniel-bomberg.md
+  source_type: person
+  target: structure/topics/print-hebrew-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/erhard-ratdolt.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/erhard-ratdolt.md
+  source_type: person
+  target: structure/topics/print-italy-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/francesco-griffo.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/francesco-griffo.md
+  source_type: person
+  target: structure/topics/print-italy-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/francis-i.md
+  source_type: person
+  target: structure/themes/a-4-france.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/francis-i.md
+  source_type: person
+  target: structure/topics/a4-french-court-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/geoffroy-tory.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/geoffroy-tory.md
+  source_type: person
+  target: structure/topics/print-france-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/giorgio-vasari.md
+  source_type: person
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/giorgio-vasari.md
+  source_type: person
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/gregorio-de-gregori.md
+  source_type: person
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/gregorio-de-gregori.md
+  source_type: person
+  target: structure/topics/calligraphy-book-printing-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/hans-holbein-the-younger.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/hans-holbein-the-younger.md
+  source_type: person
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/ibrahim-muteferrika.md
+  source_type: person
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/ibrahim-muteferrika.md
+  source_type: person
+  target: structure/topics/calligraphy-book-printing-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/jan-moretus.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/jan-moretus.md
+  source_type: person
+  target: structure/topics/print-low-countries-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/jean-baptiste-colbert.md
+  source_type: person
+  target: structure/themes/a-4-france.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/jean-baptiste-colbert.md
+  source_type: person
+  target: structure/topics/a4-french-court-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/johann-froben.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/johann-froben.md
+  source_type: person
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/johann-fust.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/johann-fust.md
+  source_type: person
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/johann-gutenberg.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/johann-gutenberg.md
+  source_type: person
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/john-fell.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/john-fell.md
+  source_type: person
+  target: structure/topics/print-later-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/kara-memi.md
+  source_type: person
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/kara-memi.md
+  source_type: person
+  target: structure/topics/a6-ottoman-rise-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/leon-battista-alberti.md
+  source_type: person
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/leon-battista-alberti.md
+  source_type: person
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/leonardo-da-vinci.md
+  source_type: person
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/leonardo-da-vinci.md
+  source_type: person
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/lucas-cranach-the-elder.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/lucas-cranach-the-elder.md
+  source_type: person
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/martin-luther.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/martin-luther.md
+  source_type: person
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/mehmed-ii.md
+  source_type: person
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/mehmed-ii.md
+  source_type: person
+  target: structure/topics/a6-ottoman-rise-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/nicolas-jaugeon.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/nicolas-jaugeon.md
+  source_type: person
+  target: structure/topics/print-france-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/nicolas-jenson.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/nicolas-jenson.md
+  source_type: person
+  target: structure/topics/print-italy-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/orban.md
+  source_type: person
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/orban.md
+  source_type: person
+  target: structure/topics/ottoman-weapons-ships-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/peter-schoffer.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/peter-schoffer.md
+  source_type: person
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/philippe-grandjean.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/philippe-grandjean.md
+  source_type: person
+  target: structure/topics/print-france-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/sah-kulu.md
+  source_type: person
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/sah-kulu.md
+  source_type: person
+  target: structure/topics/a6-ottoman-rise-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/suleiman-the-magnificent.md
+  source_type: person
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/suleiman-the-magnificent.md
+  source_type: person
+  target: structure/topics/a6-ottoman-rise-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/william-caxton.md
+  source_type: person
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/william-caxton.md
+  source_type: person
+  target: structure/topics/print-england-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/aldine-press.md
+  source_type: institution
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/aldine-press.md
+  source_type: institution
+  target: structure/topics/print-italy-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/dutch-east-india-company.md
+  source_type: institution
+  target: structure/themes/a-3-netherlands.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/dutch-east-india-company.md
+  source_type: institution
+  target: structure/topics/a3-dutch-republic-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/elzevir-house.md
+  source_type: institution
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/elzevir-house.md
+  source_type: institution
+  target: structure/topics/print-low-countries-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/english-east-india-company.md
+  source_type: institution
+  target: structure/themes/a-5-england.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/english-east-india-company.md
+  source_type: institution
+  target: structure/topics/a5-england-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/gobelins-manufactory.md
+  source_type: institution
+  target: structure/themes/a-4-france.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/gobelins-manufactory.md
+  source_type: institution
+  target: structure/topics/a4-french-court-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/koberger-printing-house.md
+  source_type: institution
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/koberger-printing-house.md
+  source_type: institution
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/leiden-university.md
+  source_type: institution
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/leiden-university.md
+  source_type: institution
+  target: structure/topics/print-low-countries-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/medici-press.md
+  source_type: institution
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/medici-press.md
+  source_type: institution
+  target: structure/topics/calligraphy-book-printing-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/ottoman-court-workshop.md
+  source_type: institution
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/ottoman-court-workshop.md
+  source_type: institution
+  target: structure/topics/a6-ottoman-rise-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/oxford-university-press.md
+  source_type: institution
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/oxford-university-press.md
+  source_type: institution
+  target: structure/topics/print-later-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/plantin-press.md
+  source_type: institution
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/plantin-press.md
+  source_type: institution
+  target: structure/topics/print-low-countries-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/tophane-foundry.md
+  source_type: institution
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/tophane-foundry.md
+  source_type: institution
+  target: structure/topics/ottoman-weapons-ships-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/venice-arsenal.md
+  source_type: institution
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/venice-arsenal.md
+  source_type: institution
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/verrocchio-workshop.md
+  source_type: institution
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/verrocchio-workshop.md
+  source_type: institution
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/antwerp.md
+  source_type: place
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: geographical_context'
+  evidence: 'hierarchy.role_in_theme: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/antwerp.md
+  source_type: place
+  target: structure/topics/print-low-countries-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: geographical_context'
+  evidence: 'hierarchy.topic_memberships.role: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/basel.md
+  source_type: place
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: geographical_context'
+  evidence: 'hierarchy.role_in_theme: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/basel.md
+  source_type: place
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: geographical_context'
+  evidence: 'hierarchy.topic_memberships.role: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/constantinople.md
+  source_type: place
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: geographical_context'
+  evidence: 'hierarchy.role_in_theme: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/constantinople.md
+  source_type: place
+  target: structure/topics/a6-ottoman-rise-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: geographical_context'
+  evidence: 'hierarchy.topic_memberships.role: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/florence.md
+  source_type: place
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: geographical_context'
+  evidence: 'hierarchy.role_in_theme: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/florence.md
+  source_type: place
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: geographical_context'
+  evidence: 'hierarchy.topic_memberships.role: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/iznik.md
+  source_type: place
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: geographical_context'
+  evidence: 'hierarchy.role_in_theme: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/iznik.md
+  source_type: place
+  target: structure/topics/iznik-tilemaking-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: geographical_context'
+  evidence: 'hierarchy.topic_memberships.role: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/leiden.md
+  source_type: place
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: geographical_context'
+  evidence: 'hierarchy.role_in_theme: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/leiden.md
+  source_type: place
+  target: structure/topics/print-low-countries-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: geographical_context'
+  evidence: 'hierarchy.topic_memberships.role: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/mainz.md
+  source_type: place
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: geographical_context'
+  evidence: 'hierarchy.role_in_theme: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/mainz.md
+  source_type: place
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: geographical_context'
+  evidence: 'hierarchy.topic_memberships.role: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/murano.md
+  source_type: place
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: geographical_context'
+  evidence: 'hierarchy.role_in_theme: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/murano.md
+  source_type: place
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: geographical_context'
+  evidence: 'hierarchy.topic_memberships.role: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/nuremberg.md
+  source_type: place
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: geographical_context'
+  evidence: 'hierarchy.role_in_theme: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/nuremberg.md
+  source_type: place
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: geographical_context'
+  evidence: 'hierarchy.topic_memberships.role: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/subiaco.md
+  source_type: place
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: geographical_context'
+  evidence: 'hierarchy.role_in_theme: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/subiaco.md
+  source_type: place
+  target: structure/topics/print-italy-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: geographical_context'
+  evidence: 'hierarchy.topic_memberships.role: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/venice.md
+  source_type: place
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: geographical_context'
+  evidence: 'hierarchy.role_in_theme: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/venice.md
+  source_type: place
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: geographical_context'
+  evidence: 'hierarchy.topic_memberships.role: geographical_context'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/cellini-salt-cellar-1540-1543.md
+  source_type: work
+  target: persons/benvenuto-cellini.md
+  target_type: person
+  relation_type: created_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 他在1540到1543年间为国王完成了这件黄金珐琅质地的作品
+  evidence_ref: &id001
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L118
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: works/cellini-salt-cellar-1540-1543.md
+  source_type: work
+  target: structure/themes/a-4-france.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/cellini-salt-cellar-1540-1543.md
+  source_type: work
+  target: structure/topics/a4-french-court-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/durer-nuremberg-coat-of-arms-1521.md
+  source_type: work
+  target: persons/albrecht-durer.md
+  target_type: person
+  relation_type: created_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 他还为纽伦堡市设计了一枚市徽
+  evidence_ref: &id002
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L300
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: works/durer-nuremberg-coat-of-arms-1521.md
+  source_type: work
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/durer-nuremberg-coat-of-arms-1521.md
+  source_type: work
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/great-turkish-bombard-1453.md
+  source_type: work
+  target: persons/orban.md
+  target_type: person
+  relation_type: created_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 一位匈牙利加农炮工匠奥班（Orban，出生年不详一⏎1453年）铸造了这门大炮
+  evidence_ref: &id003
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L628–L630（L629 为空行，跳行）
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: works/great-turkish-bombard-1453.md
+  source_type: work
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/great-turkish-bombard-1453.md
+  source_type: work
+  target: structure/topics/ottoman-weapons-ships-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/holbein-dance-of-death-1538.md
+  source_type: work
+  target: persons/hans-holbein-the-younger.md
+  target_type: person
+  relation_type: created_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 特别是其《死亡之舞》（Dance of Death）系列
+  evidence_ref: &id004
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L308
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: works/holbein-dance-of-death-1538.md
+  source_type: work
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/holbein-dance-of-death-1538.md
+  source_type: work
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/iznik-bowl-16th-century.md
+  source_type: work
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/iznik-bowl-16th-century.md
+  source_type: work
+  target: structure/topics/iznik-tilemaking-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/leonardo-aerial-screw-1489.md
+  source_type: work
+  target: persons/leonardo-da-vinci.md
+  target_type: person
+  relation_type: created_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 还有一部分图纸对于未来飞行器、直升机、降落伞、潜水艇和汽车的描述就笼统得多（图6.02）
+  evidence_ref: &id005
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L72
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: works/leonardo-aerial-screw-1489.md
+  source_type: work
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/leonardo-aerial-screw-1489.md
+  source_type: work
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/suleiman-tughra-16th-century.md
+  source_type: work
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/suleiman-tughra-16th-century.md
+  source_type: work
+  target: structure/topics/calligraphy-book-printing-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/verrocchio-bronze-lamp-1468.md
+  source_type: work
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/verrocchio-bronze-lamp-1468.md
+  source_type: work
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/yatagan-sword-16th-century.md
+  source_type: work
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/yatagan-sword-16th-century.md
+  source_type: work
+  target: structure/topics/ottoman-weapons-ships-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/alberti-on-the-art-of-building.md
+  source_type: publication
+  target: persons/leon-battista-alberti.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 阿尔贝蒂在他的著作《论建筑艺术》
+  evidence_ref: &id006
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L41
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/alberti-on-the-art-of-building.md
+  source_type: publication
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/alberti-on-the-art-of-building.md
+  source_type: publication
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/alphabetum-arabicum-1591.md
+  source_type: publication
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/alphabetum-arabicum-1591.md
+  source_type: publication
+  target: structure/topics/calligraphy-book-printing-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/avisa-relation-oder-zeitung-1604.md
+  source_type: publication
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/avisa-relation-oder-zeitung-1604.md
+  source_type: publication
+  target: structure/topics/print-later-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/bacon-great-instauration.md
+  source_type: publication
+  target: persons/francis-bacon.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 培根1620年著有短篇文章《伟大的复兴》
+  evidence_ref: &id007
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L23
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/caxton-game-and-play-of-the-chesse-1474.md
+  source_type: publication
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/caxton-game-and-play-of-the-chesse-1474.md
+  source_type: publication
+  target: structure/topics/print-england-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/champ-fleury-1529.md
+  source_type: publication
+  target: persons/geoffroy-tory.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 1529年，托里完成了一件重要的字体创作——《鲜花遍野》
+  evidence_ref: &id008
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L426
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/champ-fleury-1529.md
+  source_type: publication
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/champ-fleury-1529.md
+  source_type: publication
+  target: structure/topics/print-france-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/durer-underweysung-der-messung.md
+  source_type: publication
+  target: persons/albrecht-durer.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 丢勒还是一位理论家，他在早期的几本讨论比例和对称性的书籍
+  evidence_ref: &id009
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L300
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/durer-underweysung-der-messung.md
+  source_type: publication
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/durer-underweysung-der-messung.md
+  source_type: publication
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/gutenberg-bible-1455.md
+  source_type: publication
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/gutenberg-bible-1455.md
+  source_type: publication
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/hypnerotomachia-poliphili-1499.md
+  source_type: publication
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/hypnerotomachia-poliphili-1499.md
+  source_type: publication
+  target: structure/topics/print-italy-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/kitab-salat-al-sawai-1514.md
+  source_type: publication
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/kitab-salat-al-sawai-1514.md
+  source_type: publication
+  target: structure/topics/calligraphy-book-printing-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/london-gazette-1666.md
+  source_type: publication
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/london-gazette-1666.md
+  source_type: publication
+  target: structure/topics/print-later-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/muteferrika-discovery-of-america-1732.md
+  source_type: publication
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/muteferrika-discovery-of-america-1732.md
+  source_type: publication
+  target: structure/topics/calligraphy-book-printing-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/ninety-five-theses-1517.md
+  source_type: publication
+  target: persons/martin-luther.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 1517年，路德在维滕堡城堡教堂（Castle Church in Wittenberg）门上钉上了具有鼓动性的“九十五条论纲”
+  evidence_ref: &id010
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L206
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/ninety-five-theses-1517.md
+  source_type: publication
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/ninety-five-theses-1517.md
+  source_type: publication
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/nouveaux-deisseins-de-meubles.md
+  source_type: publication
+  target: persons/andre-charles-boulle.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 其图录著作《家具和物品的铜质与镶嵌细工新设计》
+  evidence_ref: &id011
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L136
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/nouveaux-deisseins-de-meubles.md
+  source_type: publication
+  target: structure/themes/a-4-france.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/nouveaux-deisseins-de-meubles.md
+  source_type: publication
+  target: structure/topics/a4-french-court-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/nuremberg-chronicle-1493.md
+  source_type: publication
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/nuremberg-chronicle-1493.md
+  source_type: publication
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/utility-of-printing.md
+  source_type: publication
+  target: persons/ibrahim-muteferrika.md
+  target_type: person
+  relation_type: authored_by
+  inverse_relation_type: null
+  note: ''
+  evidence: 在穆特菲卡呈给苏丹的请愿书中，一篇标题为《印刷的效用》（The Utility of Printing）的论文…他还单独论述了词典的作用
+  evidence_ref: &id012
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L662
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: publications/utility-of-printing.md
+  source_type: publication
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/utility-of-printing.md
+  source_type: publication
+  target: structure/topics/calligraphy-book-printing-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/arabic-type.md
+  source_type: term
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/arabic-type.md
+  source_type: term
+  target: structure/topics/calligraphy-book-printing-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/boulle-style.md
+  source_type: term
+  target: structure/themes/a-4-france.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/boulle-style.md
+  source_type: term
+  target: structure/topics/a4-french-court-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/caravel.md
+  source_type: term
+  target: structure/themes/a-2-iberia.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/caravel.md
+  source_type: term
+  target: structure/topics/a2-iberian-expansion-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/carrack.md
+  source_type: term
+  target: structure/themes/a-2-iberia.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/carrack.md
+  source_type: term
+  target: structure/topics/a2-iberian-expansion-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cassone.md
+  source_type: term
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/cassone.md
+  source_type: term
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/disegno.md
+  source_type: term
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/disegno.md
+  source_type: term
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/diwani-script.md
+  source_type: term
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/diwani-script.md
+  source_type: term
+  target: structure/topics/calligraphy-book-printing-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/fell-types.md
+  source_type: term
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/fell-types.md
+  source_type: term
+  target: structure/topics/print-later-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/fluitschip.md
+  source_type: term
+  target: structure/themes/a-3-netherlands.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/fluitschip.md
+  source_type: term
+  target: structure/topics/a3-dutch-republic-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/hebrew-typography.md
+  source_type: term
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/hebrew-typography.md
+  source_type: term
+  target: structure/topics/print-hebrew-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/italic-type.md
+  source_type: term
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/italic-type.md
+  source_type: term
+  target: structure/topics/print-italy-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/murassa.md
+  source_type: term
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/murassa.md
+  source_type: term
+  target: structure/topics/ottoman-metalwork-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/newspaper.md
+  source_type: term
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/newspaper.md
+  source_type: term
+  target: structure/topics/print-later-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/nonesuch-chest.md
+  source_type: term
+  target: structure/themes/a-5-england.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/nonesuch-chest.md
+  source_type: term
+  target: structure/topics/a5-england-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ottoman-printing.md
+  source_type: term
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/ottoman-printing.md
+  source_type: term
+  target: structure/topics/calligraphy-book-printing-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/romain-du-roi.md
+  source_type: term
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/romain-du-roi.md
+  source_type: term
+  target: structure/topics/print-france-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-type.md
+  source_type: term
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/roman-type.md
+  source_type: term
+  target: structure/topics/print-italy-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/saz-style.md
+  source_type: term
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/saz-style.md
+  source_type: term
+  target: structure/topics/a6-ottoman-rise-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/textura.md
+  source_type: term
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/textura.md
+  source_type: term
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/tughra.md
+  source_type: term
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/tughra.md
+  source_type: term
+  target: structure/topics/calligraphy-book-printing-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vargueno.md
+  source_type: term
+  target: structure/themes/a-2-iberia.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/vargueno.md
+  source_type: term
+  target: structure/topics/a2-iberian-expansion-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/arsenal-shipbuilding.md
+  source_type: procedure
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: procedure'
+  evidence: 'hierarchy.role_in_theme: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/arsenal-shipbuilding.md
+  source_type: procedure
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: procedure'
+  evidence: 'hierarchy.topic_memberships.role: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/boulle-marquetry.md
+  source_type: procedure
+  target: structure/themes/a-4-france.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: procedure'
+  evidence: 'hierarchy.role_in_theme: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/boulle-marquetry.md
+  source_type: procedure
+  target: structure/topics/a4-french-court-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: procedure'
+  evidence: 'hierarchy.topic_memberships.role: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/cannon-casting.md
+  source_type: procedure
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: procedure'
+  evidence: 'hierarchy.role_in_theme: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/cannon-casting.md
+  source_type: procedure
+  target: structure/topics/ottoman-weapons-ships-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: procedure'
+  evidence: 'hierarchy.topic_memberships.role: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/glassblowing.md
+  source_type: procedure
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: procedure'
+  evidence: 'hierarchy.role_in_theme: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/glassblowing.md
+  source_type: procedure
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: procedure'
+  evidence: 'hierarchy.topic_memberships.role: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/intaglio-engraving.md
+  source_type: procedure
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: procedure'
+  evidence: 'hierarchy.role_in_theme: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/intaglio-engraving.md
+  source_type: procedure
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: procedure'
+  evidence: 'hierarchy.topic_memberships.role: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/iznik-tilemaking.md
+  source_type: procedure
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: procedure'
+  evidence: 'hierarchy.role_in_theme: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/iznik-tilemaking.md
+  source_type: procedure
+  target: structure/topics/iznik-tilemaking-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: procedure'
+  evidence: 'hierarchy.topic_memberships.role: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/lost-wax-bronze-casting.md
+  source_type: procedure
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: procedure'
+  evidence: 'hierarchy.role_in_theme: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/lost-wax-bronze-casting.md
+  source_type: procedure
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: procedure'
+  evidence: 'hierarchy.topic_memberships.role: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/movable-type-printing.md
+  source_type: procedure
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: procedure'
+  evidence: 'hierarchy.role_in_theme: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/movable-type-printing.md
+  source_type: procedure
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: procedure'
+  evidence: 'hierarchy.topic_memberships.role: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/niello-inlay.md
+  source_type: procedure
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: procedure'
+  evidence: 'hierarchy.role_in_theme: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/niello-inlay.md
+  source_type: procedure
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: procedure'
+  evidence: 'hierarchy.topic_memberships.role: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/woodcut-printing.md
+  source_type: procedure
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: procedure'
+  evidence: 'hierarchy.role_in_theme: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/woodcut-printing.md
+  source_type: procedure
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: procedure'
+  evidence: 'hierarchy.topic_memberships.role: procedure'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/colleoni-war.md
+  source_type: event
+  target: structure/themes/a-1-italian-renaissance.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/colleoni-war.md
+  source_type: event
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/columbus-caribbean-voyage-1492.md
+  source_type: event
+  target: structure/themes/a-2-iberia.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/columbus-caribbean-voyage-1492.md
+  source_type: event
+  target: structure/topics/a2-iberian-expansion-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/dutch-east-india-company-founded-1602.md
+  source_type: event
+  target: structure/themes/a-3-netherlands.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/dutch-east-india-company-founded-1602.md
+  source_type: event
+  target: structure/topics/a3-dutch-republic-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/english-east-india-company-founded-1600.md
+  source_type: event
+  target: structure/themes/a-5-england.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/english-east-india-company-founded-1600.md
+  source_type: event
+  target: structure/topics/a5-england-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/fall-of-constantinople-1453.md
+  source_type: event
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/fall-of-constantinople-1453.md
+  source_type: event
+  target: structure/topics/a6-ottoman-rise-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/first-arabic-movable-type-book-1514.md
+  source_type: event
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/first-arabic-movable-type-book-1514.md
+  source_type: event
+  target: structure/topics/calligraphy-book-printing-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/ottoman-venetian-war-1463-1479.md
+  source_type: event
+  target: structure/themes/a-6-ottoman.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/ottoman-venetian-war-1463-1479.md
+  source_type: event
+  target: structure/topics/ottoman-weapons-ships-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/protestant-reformation-1517.md
+  source_type: event
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/protestant-reformation-1517.md
+  source_type: event
+  target: structure/topics/print-germany-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/spanish-expulsion-of-jews-1492.md
+  source_type: event
+  target: structure/themes/b-1-printing.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/spanish-expulsion-of-jews-1492.md
+  source_type: event
+  target: structure/topics/print-hebrew-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/benvenuto-cellini.md
+  source_type: person
+  target: works/cellini-salt-cellar-1540-1543.md
+  target_type: work
+  relation_type: creator_of
+  inverse_relation_type: created_by
+  note: auto-inverse of created_by
+  evidence: 他在1540到1543年间为国王完成了这件黄金珐琅质地的作品
+  evidence_ref: *id001
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/albrecht-durer.md
+  source_type: person
+  target: works/durer-nuremberg-coat-of-arms-1521.md
+  target_type: work
+  relation_type: creator_of
+  inverse_relation_type: created_by
+  note: auto-inverse of created_by
+  evidence: 他还为纽伦堡市设计了一枚市徽
+  evidence_ref: *id002
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/orban.md
+  source_type: person
+  target: works/great-turkish-bombard-1453.md
+  target_type: work
+  relation_type: creator_of
+  inverse_relation_type: created_by
+  note: auto-inverse of created_by
+  evidence: 一位匈牙利加农炮工匠奥班（Orban，出生年不详一⏎1453年）铸造了这门大炮
+  evidence_ref: *id003
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/hans-holbein-the-younger.md
+  source_type: person
+  target: works/holbein-dance-of-death-1538.md
+  target_type: work
+  relation_type: creator_of
+  inverse_relation_type: created_by
+  note: auto-inverse of created_by
+  evidence: 特别是其《死亡之舞》（Dance of Death）系列
+  evidence_ref: *id004
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/leonardo-da-vinci.md
+  source_type: person
+  target: works/leonardo-aerial-screw-1489.md
+  target_type: work
+  relation_type: creator_of
+  inverse_relation_type: created_by
+  note: auto-inverse of created_by
+  evidence: 还有一部分图纸对于未来飞行器、直升机、降落伞、潜水艇和汽车的描述就笼统得多（图6.02）
+  evidence_ref: *id005
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/leon-battista-alberti.md
+  source_type: person
+  target: publications/alberti-on-the-art-of-building.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: authored_by
+  note: auto-inverse of authored_by
+  evidence: 阿尔贝蒂在他的著作《论建筑艺术》
+  evidence_ref: *id006
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/francis-bacon.md
+  source_type: person
+  target: publications/bacon-great-instauration.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: authored_by
+  note: auto-inverse of authored_by
+  evidence: 培根1620年著有短篇文章《伟大的复兴》
+  evidence_ref: *id007
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/geoffroy-tory.md
+  source_type: person
+  target: publications/champ-fleury-1529.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: authored_by
+  note: auto-inverse of authored_by
+  evidence: 1529年，托里完成了一件重要的字体创作——《鲜花遍野》
+  evidence_ref: *id008
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/albrecht-durer.md
+  source_type: person
+  target: publications/durer-underweysung-der-messung.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: authored_by
+  note: auto-inverse of authored_by
+  evidence: 丢勒还是一位理论家，他在早期的几本讨论比例和对称性的书籍
+  evidence_ref: *id009
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/martin-luther.md
+  source_type: person
+  target: publications/ninety-five-theses-1517.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: authored_by
+  note: auto-inverse of authored_by
+  evidence: 1517年，路德在维滕堡城堡教堂（Castle Church in Wittenberg）门上钉上了具有鼓动性的“九十五条论纲”
+  evidence_ref: *id010
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/andre-charles-boulle.md
+  source_type: person
+  target: publications/nouveaux-deisseins-de-meubles.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: authored_by
+  note: auto-inverse of authored_by
+  evidence: 其图录著作《家具和物品的铜质与镶嵌细工新设计》
+  evidence_ref: *id011
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/ibrahim-muteferrika.md
+  source_type: person
+  target: publications/utility-of-printing.md
+  target_type: publication
+  relation_type: author_of
+  inverse_relation_type: authored_by
+  note: auto-inverse of authored_by
+  evidence: 在穆特菲卡呈给苏丹的请愿书中，一篇标题为《印刷的效用》（The Utility of Printing）的论文…他还单独论述了词典的作用
+  evidence_ref: *id012
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
