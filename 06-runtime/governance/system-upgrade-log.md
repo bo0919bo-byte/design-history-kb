@@ -84,3 +84,11 @@
 - batch-08：9 卡 / 27 条（apply 前已修 woodcut 跳号、boulle 撞号），日志 248→275，膨胀 +18。
 - version 膨胀累计：45（至 batch-04b）+ 3 + 19 + 7 + 18 = 92。
 - 说明层增补口径（不改断言、不 bump version）：batch-05 有 4 卡补 publication_year 缺口注，batch-08 有 6 卡补 constraints 缺口注；缺口注写在「说明」内，卡片正文与 version 均不变。
+
+## 2026-11-29 batch-09 apply 登记
+
+- 8 卡 / 24 条（原稿 22 + 审校补 2：deic-founded-003 国家权力句、eeic-founded-003 对华贸易句），日志 275→299，膨胀 +16。
+- version 膨胀累计：92 + 16 = 108。
+- 8 类知识元（person / term / place / publication / institution / work / procedure / event）的 verify evidence 阶段至此全部跑完一轮；全库核验 137/140。
+- 余 3 张未核验：suleiman-tughra-16th-century（正文 L646/L652 可补证）、leonardo-aerial-screw-1489 与 iznik-bowl-16th-century（信息仅在图注 L86 / L609，待 figure-caption 口径裁定后处理）。
+- 待⑥统一：`验证层级` 字段全库 137 张已核验卡全空，verification-log 该列亦全空（写回脚本从不填），需定「不填」或取值词表后再回填。
