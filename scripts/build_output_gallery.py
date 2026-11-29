@@ -44,6 +44,7 @@ EXCLUDED_OUTPUT_FILES = {
     "05-outputs/README.md",
     "05-outputs/drafts/README.md",
     "05-outputs/drafts/.gitkeep",
+    "05-outputs/drafts/方案B第一阶段-结构层与关系抽取口径.md",
     "05-outputs/retrospects/.gitkeep",
     "05-outputs/output-registry.yml",
     "05-outputs/index/README.md",

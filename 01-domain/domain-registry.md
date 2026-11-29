@@ -37,4 +37,4 @@ candidate -> needs_evidence -> ready_for_review -> approved
 
 | slug | 名称 | 状态 |
 |---|---|---|
-| `<your-domain>` | 待配置领域 | needs_configuration |
+| `world-design-history` | 世界设计史（D1；本章：欧洲文艺复兴与奥斯曼帝国 1200—1750） | active |
