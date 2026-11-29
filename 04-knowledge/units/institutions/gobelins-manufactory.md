@@ -45,6 +45,17 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: persons/jean-baptiste-colbert.md
+    relation_type: operated_by
+    evidence: "科博特将原先生产挂毯的哥白林（Gobelins）厂改造成了家具工厂"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L128
+    confidence: medium
+    note: "operated_by (managed)"
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

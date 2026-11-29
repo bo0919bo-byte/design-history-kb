@@ -34,7 +34,29 @@ review_due: 2027-11-11
 version: 6
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: persons/conrad-sweynheym.md
+    relation_type: associated_person
+    evidence: "他接待了两位德国印刷匠"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L312
+    confidence: medium
+    note: "collaborated"
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: persons/peter-schoffer.md
+    relation_type: associated_person
+    evidence: "曾为美因茨的皮特·舍弗工作"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L312
+    confidence: medium
+    note: "worked_for"
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

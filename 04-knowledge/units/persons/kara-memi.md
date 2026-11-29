@@ -34,7 +34,18 @@ review_due: 2027-11-11
 version: 3
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: persons/sah-kulu.md
+    relation_type: associated_person
+    evidence: "库鲁的徒弟卡拉·梅米"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L602
+    confidence: medium
+    note: "apprentice"
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

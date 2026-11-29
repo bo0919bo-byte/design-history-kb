@@ -34,7 +34,18 @@ review_due: 2027-11-11
 version: 4
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: persons/martin-luther.md
+    relation_type: associated_person
+    evidence: "邀请克拉纳赫来管理积极传播新教思想的印刷社"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L210
+    confidence: medium
+    note: "collaborated"
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

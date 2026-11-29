@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T17:27:15",
+  "timestamp": "2026-11-29T17:47:20",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -169,8 +169,8 @@
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 51,
-    "explicit_relations_with_evidence": 51
+    "explicit_relations": 70,
+    "explicit_relations_with_evidence": 70
   },
   "source_hash": {
     "total_sources": 0,
@@ -222,7 +222,7 @@
     "packages": []
   },
   "rule_drift": {
-    "findings": 28,
+    "findings": 27,
     "details": [
       {
         "issue": "active_reference_target_missing",
@@ -341,24 +341,6 @@
         }
       },
       {
-        "issue": "output_navigation_snapshot_stale",
-        "file": "05-outputs/index/index.md",
-        "declared": {
-          "知识元总数": 140,
-          "claim 数": 0,
-          "relation 数": 354,
-          "structural_health": 99,
-          "traceability": 9
-        },
-        "expected": {
-          "知识元总数": 144,
-          "claim 数": 0,
-          "relation 数": 354,
-          "structural_health": 99,
-          "traceability": 9
-        }
-      },
-      {
         "issue": "origin_fetch_not_main_only",
         "refspecs": []
       },
@@ -436,14 +418,14 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 370,
-    "explicit_relation_count": 51,
-    "inferred_relation_count": 319,
+    "relation_index_total": 408,
+    "explicit_relation_count": 70,
+    "inferred_relation_count": 338,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
     "needs_evidence_count": 0,
-    "relation_type_coverage": "25/67"
+    "relation_type_coverage": "30/68"
   },
   "output_file_back": {
     "total_outputs": 0,
@@ -509,12 +491,9 @@
       "source_backed": 144
     },
     "isolated_units": {
-      "count": 6,
+      "count": 3,
       "sample": [
-        "persons/galileo-galilei.md",
         "persons/william-petty.md",
-        "publications/ramelli-diverse-machines-1588.md",
-        "publications/zonca-theater-of-machines-1607.md",
         "terms/division-of-labour.md",
         "terms/humanism.md"
       ]

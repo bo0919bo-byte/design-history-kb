@@ -34,7 +34,29 @@ review_due: 2027-11-11
 version: 4
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: events/fall-of-constantinople-1453.md
+    relation_type: associated_event
+    evidence: "指挥围攻君士坦丁堡的穆罕默德二世"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L588
+    confidence: medium
+    note: "participant"
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: institutions/tophane-foundry.md
+    relation_type: associated_institution
+    evidence: "其中最著名的是伊斯坦布尔的托普哈内（Tophane）铸造厂"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L630
+    confidence: medium
+    note: "commissioned"
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

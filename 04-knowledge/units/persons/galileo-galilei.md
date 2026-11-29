@@ -22,7 +22,29 @@ review_due: 2027-11-11
 version: 4
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: publications/ramelli-diverse-machines-1588.md
+    relation_type: challenges_claim
+    evidence: "伽利略挑战了其中的机械设计设想"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L27
+    confidence: medium
+    note: "challenged design"
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: publications/zonca-theater-of-machines-1607.md
+    relation_type: challenges_claim
+    evidence: "伽利略挑战了其中的机械设计设想"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L27
+    confidence: medium
+    note: "challenged design"
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

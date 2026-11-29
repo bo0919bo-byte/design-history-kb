@@ -4967,6 +4967,149 @@
   ],
   "links": [
     {
+      "source": "persons:anton-koberger",
+      "target": "persons:michael-wohlgemut",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L202"
+      }
+    },
+    {
+      "source": "persons:anton-koberger",
+      "target": "persons:wilhelm-pleydenwurff",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L202"
+      }
+    },
+    {
+      "source": "persons:arnold-pannartz",
+      "target": "persons:conrad-sweynheym",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L312"
+      }
+    },
+    {
+      "source": "persons:arnold-pannartz",
+      "target": "persons:peter-schoffer",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L312"
+      }
+    },
+    {
+      "source": "persons:christophe-plantin",
+      "target": "persons:jan-moretus",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L556"
+      }
+    },
+    {
+      "source": "persons:christophe-plantin",
+      "target": "institutions:plantin-press",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L554"
+      }
+    },
+    {
+      "source": "persons:claude-garamond",
+      "target": "persons:geoffroy-tory",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L492"
+      }
+    },
+    {
+      "source": "persons:conrad-sweynheym",
+      "target": "persons:peter-schoffer",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L312"
+      }
+    },
+    {
+      "source": "persons:galileo-galilei",
+      "target": "publications:ramelli-diverse-machines-1588",
+      "relation_type": "challenges_claim",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L27"
+      }
+    },
+    {
+      "source": "persons:galileo-galilei",
+      "target": "publications:zonca-theater-of-machines-1607",
+      "relation_type": "challenges_claim",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L27"
+      }
+    },
+    {
+      "source": "persons:johann-froben",
+      "target": "persons:hans-holbein-the-younger",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L306"
+      }
+    },
+    {
       "source": "persons:johann-gutenberg",
       "target": "procedures:woodcut-printing",
       "relation_type": "influenced_by",
@@ -4977,6 +5120,71 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L168"
+      }
+    },
+    {
+      "source": "persons:kara-memi",
+      "target": "persons:sah-kulu",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L602"
+      }
+    },
+    {
+      "source": "persons:lucas-cranach-the-elder",
+      "target": "persons:martin-luther",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L210"
+      }
+    },
+    {
+      "source": "persons:mehmed-ii",
+      "target": "events:fall-of-constantinople-1453",
+      "relation_type": "associated_event",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L588"
+      }
+    },
+    {
+      "source": "persons:mehmed-ii",
+      "target": "institutions:tophane-foundry",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L630"
+      }
+    },
+    {
+      "source": "persons:suleiman-the-magnificent",
+      "target": "institutions:ottoman-court-workshop",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L598"
       }
     },
     {
@@ -5008,6 +5216,19 @@
     {
       "source": "institutions:gobelins-manufactory",
       "target": "persons:charles-le-brun",
+      "relation_type": "operated_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L128"
+      }
+    },
+    {
+      "source": "institutions:gobelins-manufactory",
+      "target": "persons:jean-baptiste-colbert",
       "relation_type": "operated_by",
       "relation_source": "explicit",
       "review_status": "evidence_backed_relation",
@@ -5055,6 +5276,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L554"
+      }
+    },
+    {
+      "source": "institutions:plantin-press",
+      "target": "persons:jan-moretus",
+      "relation_type": "operated_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L556"
       }
     },
     {
@@ -5565,6 +5799,19 @@
       }
     },
     {
+      "source": "terms:saz-style",
+      "target": "persons:sah-kulu",
+      "relation_type": "created_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L602"
+      }
+    },
+    {
       "source": "terms:textura",
       "target": "publications:gutenberg-bible-1455",
       "relation_type": "exemplified_by",
@@ -5630,6 +5877,149 @@
       }
     },
     {
+      "source": "persons:michael-wohlgemut",
+      "target": "persons:anton-koberger",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L202"
+      }
+    },
+    {
+      "source": "persons:wilhelm-pleydenwurff",
+      "target": "persons:anton-koberger",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L202"
+      }
+    },
+    {
+      "source": "persons:conrad-sweynheym",
+      "target": "persons:arnold-pannartz",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L312"
+      }
+    },
+    {
+      "source": "persons:peter-schoffer",
+      "target": "persons:arnold-pannartz",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L312"
+      }
+    },
+    {
+      "source": "persons:jan-moretus",
+      "target": "persons:christophe-plantin",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L556"
+      }
+    },
+    {
+      "source": "institutions:plantin-press",
+      "target": "persons:christophe-plantin",
+      "relation_type": "associated_institution",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L554"
+      }
+    },
+    {
+      "source": "persons:geoffroy-tory",
+      "target": "persons:claude-garamond",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L492"
+      }
+    },
+    {
+      "source": "persons:peter-schoffer",
+      "target": "persons:conrad-sweynheym",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L312"
+      }
+    },
+    {
+      "source": "publications:ramelli-diverse-machines-1588",
+      "target": "persons:galileo-galilei",
+      "relation_type": "challenged_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L27"
+      }
+    },
+    {
+      "source": "publications:zonca-theater-of-machines-1607",
+      "target": "persons:galileo-galilei",
+      "relation_type": "challenged_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L27"
+      }
+    },
+    {
+      "source": "persons:hans-holbein-the-younger",
+      "target": "persons:johann-froben",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L306"
+      }
+    },
+    {
       "source": "procedures:woodcut-printing",
       "target": "persons:johann-gutenberg",
       "relation_type": "influenced",
@@ -5640,6 +6030,71 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L168"
+      }
+    },
+    {
+      "source": "persons:sah-kulu",
+      "target": "persons:kara-memi",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L602"
+      }
+    },
+    {
+      "source": "persons:martin-luther",
+      "target": "persons:lucas-cranach-the-elder",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L210"
+      }
+    },
+    {
+      "source": "events:fall-of-constantinople-1453",
+      "target": "persons:mehmed-ii",
+      "relation_type": "associated_event",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L588"
+      }
+    },
+    {
+      "source": "institutions:tophane-foundry",
+      "target": "persons:mehmed-ii",
+      "relation_type": "associated_institution",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L630"
+      }
+    },
+    {
+      "source": "institutions:ottoman-court-workshop",
+      "target": "persons:suleiman-the-magnificent",
+      "relation_type": "associated_institution",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L598"
       }
     },
     {
@@ -5670,6 +6125,19 @@
     },
     {
       "source": "persons:charles-le-brun",
+      "target": "institutions:gobelins-manufactory",
+      "relation_type": "operates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L128"
+      }
+    },
+    {
+      "source": "persons:jean-baptiste-colbert",
       "target": "institutions:gobelins-manufactory",
       "relation_type": "operates",
       "relation_source": "inferred_by_rule",
@@ -5718,6 +6186,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L554"
+      }
+    },
+    {
+      "source": "persons:jan-moretus",
+      "target": "institutions:plantin-press",
+      "relation_type": "operates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L556"
       }
     },
     {
@@ -6228,6 +6709,19 @@
       }
     },
     {
+      "source": "persons:sah-kulu",
+      "target": "terms:saz-style",
+      "relation_type": "creator_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L602"
+      }
+    },
+    {
       "source": "publications:gutenberg-bible-1455",
       "target": "terms:textura",
       "relation_type": "instantiates",
@@ -6656,8 +7150,8 @@
   },
   "stats": {
     "total_nodes": 144,
-    "total_links": 102,
-    "relation_index_total": 370,
+    "total_links": 140,
+    "relation_index_total": 408,
     "skipped_non_unit_relations": 268,
     "by_type": {
       "person": 48,

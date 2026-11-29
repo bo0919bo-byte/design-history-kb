@@ -4,6 +4,7 @@ types:
   - associated_institution
   - associated_person
   - associated_work
+  - associated_event
   - author_of
   - authored_by
   - challenged_by
@@ -76,6 +77,10 @@ legacy_generic_types:
   - relates_to_work
   - related_to
 inverse:
+  associated_institution: associated_institution
+  associated_person: associated_person
+  associated_work: associated_work
+  associated_event: associated_event
   author_of: authored_by
   authored_by: author_of
   challenged_by: challenges_claim

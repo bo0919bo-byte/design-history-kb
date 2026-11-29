@@ -45,6 +45,17 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: persons/jan-moretus.md
+    relation_type: operated_by
+    evidence: "他的女婿简·莫雷特斯（Jan Moretus, 1543—1610年）接管了公司"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L556
+    confidence: medium
+    note: "operated_by (succession)"
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述
