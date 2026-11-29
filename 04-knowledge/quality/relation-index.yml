@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-11-29
-# total: 408
-# sources: {'inferred_by_rule': 338, 'explicit': 70}
+# total: 416
+# sources: {'inferred_by_rule': 342, 'explicit': 74}
 
 - source: persons/albrecht-durer.md
   source_type: person
@@ -3972,6 +3972,23 @@
   review_status: auto_validated
 - source: events/dutch-east-india-company-founded-1602.md
   source_type: event
+  target: institutions/dutch-east-india-company.md
+  target_type: institution
+  relation_type: associated_institution
+  inverse_relation_type: null
+  note: founded
+  evidence: 1602年，荷兰东印度公司（East India Company）成立
+  evidence_ref: &id070
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L110
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: events/dutch-east-india-company-founded-1602.md
+  source_type: event
   target: structure/themes/a-3-netherlands.md
   target_type: theme
   relation_type: member_of
@@ -3992,6 +4009,23 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: events/english-east-india-company-founded-1600.md
+  source_type: event
+  target: institutions/english-east-india-company.md
+  target_type: institution
+  relation_type: associated_institution
+  inverse_relation_type: null
+  note: founded
+  evidence: 东印度公司是其中最成功、延续时间最长的公司。它成立于1600年
+  evidence_ref: &id071
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L148
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: events/english-east-india-company-founded-1600.md
   source_type: event
   target: structure/themes/a-5-england.md
@@ -4022,7 +4056,7 @@
   inverse_relation_type: null
   note: ''
   evidence: 奥斯曼军队于1453年占领君士坦丁堡
-  evidence_ref: &id070
+  evidence_ref: &id072
     doc_id: world-design-history-ch06
     source_file: 02-sources/world-design-history-ch06/full.md
     location: 第6章 L588
@@ -4053,6 +4087,23 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: events/first-arabic-movable-type-book-1514.md
+  source_type: event
+  target: persons/gregorio-de-gregori.md
+  target_type: person
+  relation_type: associated_person
+  inverse_relation_type: null
+  note: printer
+  evidence: 一位威尼斯印刷匠格雷戈里奥·德·格里高利（Gregorio de Gregori, 1480—1528 年）印刷出版了此书
+  evidence_ref: &id073
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L668
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: events/first-arabic-movable-type-book-1514.md
   source_type: event
   target: structure/themes/a-6-ottoman.md
@@ -4097,6 +4148,23 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: events/protestant-reformation-1517.md
+  source_type: event
+  target: persons/martin-luther.md
+  target_type: person
+  relation_type: associated_person
+  inverse_relation_type: null
+  note: leader
+  evidence: 改革中一个主要人物是德国牧师和学者马丁·路德
+  evidence_ref: &id074
+    doc_id: world-design-history-ch06
+    source_file: 02-sources/world-design-history-ch06/full.md
+    location: 第6章 L206
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: events/protestant-reformation-1517.md
   source_type: event
   target: structure/themes/b-1-printing.md
@@ -5107,6 +5175,34 @@
   relation_source: inferred_by_rule
   bidirectional_required: true
   review_status: auto_validated
+- source: institutions/dutch-east-india-company.md
+  source_type: institution
+  target: events/dutch-east-india-company-founded-1602.md
+  target_type: event
+  relation_type: associated_institution
+  inverse_relation_type: associated_institution
+  note: auto-inverse of associated_institution
+  evidence: 1602年，荷兰东印度公司（East India Company）成立
+  evidence_ref: *id070
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: institutions/english-east-india-company.md
+  source_type: institution
+  target: events/english-east-india-company-founded-1600.md
+  target_type: event
+  relation_type: associated_institution
+  inverse_relation_type: associated_institution
+  note: auto-inverse of associated_institution
+  evidence: 东印度公司是其中最成功、延续时间最长的公司。它成立于1600年
+  evidence_ref: *id071
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
 - source: places/constantinople.md
   source_type: place
   target: events/fall-of-constantinople-1453.md
@@ -5115,7 +5211,35 @@
   inverse_relation_type: occurred_at
   note: auto-inverse of occurred_at
   evidence: 奥斯曼军队于1453年占领君士坦丁堡
-  evidence_ref: *id070
+  evidence_ref: *id072
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/gregorio-de-gregori.md
+  source_type: person
+  target: events/first-arabic-movable-type-book-1514.md
+  target_type: event
+  relation_type: associated_person
+  inverse_relation_type: associated_person
+  note: auto-inverse of associated_person
+  evidence: 一位威尼斯印刷匠格雷戈里奥·德·格里高利（Gregorio de Gregori, 1480—1528 年）印刷出版了此书
+  evidence_ref: *id073
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: persons/martin-luther.md
+  source_type: person
+  target: events/protestant-reformation-1517.md
+  target_type: event
+  relation_type: associated_person
+  inverse_relation_type: associated_person
+  note: auto-inverse of associated_person
+  evidence: 改革中一个主要人物是德国牧师和学者马丁·路德
+  evidence_ref: *id074
   claim_id: null
   confidence: medium
   relation_source: inferred_by_rule

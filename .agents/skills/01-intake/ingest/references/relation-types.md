@@ -61,3 +61,7 @@ weak association 不进入正式 relation index；重新运行生成器不得复
 ## 五、变更流程
 
 新增或修改关系类型时，先修改 `relation-types.yml`，再运行 schema 测试、relation index 重建与关系一致性审计。类型、方向和强度仍由 Agent 裁决，脚本只校验受控值、端点和 inverse。
+
+## 五、associated_* 关系（单值写一条）
+
+值写一条，`relation_type` 匹配 target 的节点类型（target 是人用 `associated_person`、是事件用 `associated_event`、是机构用 `associated_institution`）；反向继承同名类型，属派生记录，不作第二次语义裁决，允许名称与 target 类型不完全对应。

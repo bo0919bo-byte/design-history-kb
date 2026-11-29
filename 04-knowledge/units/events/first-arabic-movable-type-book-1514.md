@@ -34,7 +34,18 @@ review_due: 2027-11-11
 version: 7
 evidence_status: source_backed
 verification_level: L0
-relations: []
+relations:
+  - target: persons/gregorio-de-gregori.md
+    relation_type: associated_person
+    evidence: "一位威尼斯印刷匠格雷戈里奥·德·格里高利（Gregorio de Gregori, 1480—1528 年）印刷出版了此书"
+    evidence_ref:
+      doc_id: world-design-history-ch06
+      source_file: 02-sources/world-design-history-ch06/full.md
+      location: 第6章 L668
+    confidence: medium
+    note: "printer"
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

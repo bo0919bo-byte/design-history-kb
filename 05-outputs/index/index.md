@@ -8,6 +8,6 @@
 |---|---|---|
 | 知识元总数 | **144**（以 `current-health.json` 当前快照为准） | 全部知识元 |
 | claim 数 | **0** | 断言注册表 |
-| relation 数 | **408** | 关系索引 |
+| relation 数 | **416** | 关系索引 |
 | structural_health | **99/130** | 结构门禁健康 |
 | traceability | **9/15** | 可追溯性 |

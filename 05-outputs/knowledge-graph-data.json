@@ -5864,6 +5864,32 @@
       }
     },
     {
+      "source": "events:dutch-east-india-company-founded-1602",
+      "target": "institutions:dutch-east-india-company",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L110"
+      }
+    },
+    {
+      "source": "events:english-east-india-company-founded-1600",
+      "target": "institutions:english-east-india-company",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L148"
+      }
+    },
+    {
       "source": "events:fall-of-constantinople-1453",
       "target": "places:constantinople",
       "relation_type": "occurred_at",
@@ -5874,6 +5900,32 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L588"
+      }
+    },
+    {
+      "source": "events:first-arabic-movable-type-book-1514",
+      "target": "persons:gregorio-de-gregori",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L668"
+      }
+    },
+    {
+      "source": "events:protestant-reformation-1517",
+      "target": "persons:martin-luther",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L206"
       }
     },
     {
@@ -6774,6 +6826,32 @@
       }
     },
     {
+      "source": "institutions:dutch-east-india-company",
+      "target": "events:dutch-east-india-company-founded-1602",
+      "relation_type": "associated_institution",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L110"
+      }
+    },
+    {
+      "source": "institutions:english-east-india-company",
+      "target": "events:english-east-india-company-founded-1600",
+      "relation_type": "associated_institution",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L148"
+      }
+    },
+    {
       "source": "places:constantinople",
       "target": "events:fall-of-constantinople-1453",
       "relation_type": "scene_of",
@@ -6784,6 +6862,32 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L588"
+      }
+    },
+    {
+      "source": "persons:gregorio-de-gregori",
+      "target": "events:first-arabic-movable-type-book-1514",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L668"
+      }
+    },
+    {
+      "source": "persons:martin-luther",
+      "target": "events:protestant-reformation-1517",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch06",
+        "source_file": "02-sources/world-design-history-ch06/full.md",
+        "location": "第6章 L206"
       }
     }
   ],
@@ -7150,8 +7254,8 @@
   },
   "stats": {
     "total_nodes": 144,
-    "total_links": 140,
-    "relation_index_total": 408,
+    "total_links": 148,
+    "relation_index_total": 416,
     "skipped_non_unit_relations": 268,
     "by_type": {
       "person": 48,
