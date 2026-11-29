@@ -1,0 +1,251 @@
+{
+  "schema_version": "topic-membership-result-v1",
+  "plan": "06-runtime/automation/2026-11-29-topic-membership-batch-a/plan.yaml",
+  "plan_sha256": "7ECB217EE4E44FC699B9CDCA58839058C5F438016F5218898466CF46A52F1A68",
+  "base_commit": "6987f0304d49af502b71a513dba309dad3b711d1",
+  "reviewed_by": "claude-code-pilot",
+  "reviewed_at": "2026-11-29",
+  "existing_hierarchy_policy": "merge",
+  "topics_reviewed": 6,
+  "explicit_link_candidates": 46,
+  "memberships_approved": 46,
+  "memberships_rejected": 0,
+  "memberships_added": 46,
+  "memberships_updated": 0,
+  "units_planned": 46,
+  "units_no_delta": 0,
+  "rejected": [],
+  "targets": [
+    {
+      "unit": "04-knowledge/units/events/colleoni-war.md",
+      "before_sha256": "E9C9EAE0250523365A452E6C34ADAA071842F2980AEBAC5D3582F5017F9C9699",
+      "after_sha256": "F75D13A49F1B047B82FE28296E8EC52DC87335F71D69BFC2E4F1714415E88938"
+    },
+    {
+      "unit": "04-knowledge/units/events/columbus-caribbean-voyage-1492.md",
+      "before_sha256": "D918A7BEA585E5E43DF08E395FAC7F0EA78B11FB6DB3B1C675B1314B7B8EB20D",
+      "after_sha256": "EBD1CD77D0EDA41D98DFE9EB170146136293D084D01B8E0C48CAB5655E891F14"
+    },
+    {
+      "unit": "04-knowledge/units/events/dutch-east-india-company-founded-1602.md",
+      "before_sha256": "5CEE0861F0572C82D72FA93D074081C2E99DCD34B7C3F8B9FF45309521355B0D",
+      "after_sha256": "BBA109FB0C0D3D37CD59A18EDDAD56B381BBA7703AF7595064EDCE40808EEAB1"
+    },
+    {
+      "unit": "04-knowledge/units/events/english-east-india-company-founded-1600.md",
+      "before_sha256": "CFD29C67A96BBFC24524A923C11562E4BF455CF3A4E5D041C0EEDABDCC7D7FED",
+      "after_sha256": "147272518F20ECDBC5C00D301AA6C8621A272939A2D7557F5B08CFA3A3A44ECC"
+    },
+    {
+      "unit": "04-knowledge/units/events/fall-of-constantinople-1453.md",
+      "before_sha256": "4344BDFD10C8EE168DCD5DBDAC0514FE9130443153BFB5C1D493D8C67021CB0F",
+      "after_sha256": "F91F76B7118B98D39C946CA8419344DED4EA40C4EF8BE64CDEDD6D485DC26EA6"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/dutch-east-india-company.md",
+      "before_sha256": "9A5434DA99F4985D03640740C1928CF66610B3108594B84461A3BCE2DAA8634B",
+      "after_sha256": "F8755253228BA421EBAFE89B86E08E62913C6BA089C803311FA890F232737688"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/english-east-india-company.md",
+      "before_sha256": "08A199D91B5FE7A80BD37E272A79B82C1ED8D1798C0EA31824D65A44E5D1ED8F",
+      "after_sha256": "5542C37958B65430BB8BAF160E321FDF14C56637AEE463C74D037678908FD966"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/gobelins-manufactory.md",
+      "before_sha256": "1CF3FD095FD72D241134768ED800E7F40B2601E5064DEF22895759B42DA6AACB",
+      "after_sha256": "FF29A4A0AA280959E656CC2F71705D3CA7EF453842671315057A17861F2EBCA8"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/ottoman-court-workshop.md",
+      "before_sha256": "0CAEBA86BDAB8CDDEB9E684038864195CB76D7BF037C0218ED1352B9BB744FD6",
+      "after_sha256": "EFC8ED9C9F50F0CBC9BDD29A7D6296DEDB755DF7E4134CF8D0766281CF7DDB37"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/venice-arsenal.md",
+      "before_sha256": "8146D76943924613F246E99B6119301DB2DA991B13C171FF51BE9DFA06CDFE64",
+      "after_sha256": "19A2E1E7E87D195CB43C2A2B8E1B1B96829A575EC72D2F5332A3D79355242E07"
+    },
+    {
+      "unit": "04-knowledge/units/institutions/verrocchio-workshop.md",
+      "before_sha256": "1372EAB78725317AC58972E7C80713416B85816B3BBCA74311733B46F8D2E95F",
+      "after_sha256": "43DFD113D59CB2984A224801A8054941B1BB01D58092E26077841840B3933A8F"
+    },
+    {
+      "unit": "04-knowledge/units/persons/andre-charles-boulle.md",
+      "before_sha256": "752C64983F1D5ECB0500194A0BA5F43FF65B97CAF94AF854888530AFE4740132",
+      "after_sha256": "3FB8A0E3E5C822F34224BCD15E8711902AD9406AD3F796E464A4BE02466EA1F1"
+    },
+    {
+      "unit": "04-knowledge/units/persons/andrea-del-verrocchio.md",
+      "before_sha256": "81CA1E04FC9995923D09D8B1E0AA01D5C7B4C1D7F629E779BE150779D7B6CE96",
+      "after_sha256": "D14E1E4587426B93C5AD15ED5343777D55FB1C17E75FE391E327D00031D40E05"
+    },
+    {
+      "unit": "04-knowledge/units/persons/benvenuto-cellini.md",
+      "before_sha256": "F72FAB5703BCDCA5BB20FB9EC72455790A0698C50939B655A0CA657C93E93411",
+      "after_sha256": "A3836013F9595113909FD187413152B2E5A51654FF1276E7642E717D28DD09E5"
+    },
+    {
+      "unit": "04-knowledge/units/persons/charles-le-brun.md",
+      "before_sha256": "436F273B32B027AC667F4DBF78F1006FE5283729277E87AFBDF1B8CE50B63016",
+      "after_sha256": "A2019EEE5D6EEAA76C11FC46787562B6BE20147F5BC003E4E44F2573472625BB"
+    },
+    {
+      "unit": "04-knowledge/units/persons/francis-i.md",
+      "before_sha256": "CFE0947AD965CF12A863F2CD3FF01005AA71E7E7AD99E75067201AA8FA243FFC",
+      "after_sha256": "212089364820B7876C3195A5763B2EA98A022A2AF4F502571A84C913AC76CCA8"
+    },
+    {
+      "unit": "04-knowledge/units/persons/giorgio-vasari.md",
+      "before_sha256": "14E2F96322BF3350C6AD838832877C81DE6C19DBD29D0A0DB4E0DBA2ABDC4940",
+      "after_sha256": "3CF070DB623259241ADDA70EC48961FFFCF123374AD1DD9A802CDE6B56E46D8F"
+    },
+    {
+      "unit": "04-knowledge/units/persons/jean-baptiste-colbert.md",
+      "before_sha256": "98E18F2DF8782904FFD64F571EA25998C2D11CA75954D629803728531B347B6C",
+      "after_sha256": "1841FB6B437BA73FBEAD32BF4885F3133022F2892626E2E084A88F6379A447F2"
+    },
+    {
+      "unit": "04-knowledge/units/persons/kara-memi.md",
+      "before_sha256": "70D043EAC516C1E0E5A57032E50CB1A1C95882E5A0C89154D48FF784847184BF",
+      "after_sha256": "2954ED8579FE28A362FF19391512B89E298B17BD2C9F8BAD5C02DEC2C1527CBA"
+    },
+    {
+      "unit": "04-knowledge/units/persons/leon-battista-alberti.md",
+      "before_sha256": "8E9051E54A6B9147FF88AA569ED94A93D0808B448A3D818FDF522EABC250EE67",
+      "after_sha256": "33B1C5C59F1BC51096495679C60360B66386F03EB37DB71C7E73E501C5929A49"
+    },
+    {
+      "unit": "04-knowledge/units/persons/leonardo-da-vinci.md",
+      "before_sha256": "95CE8BFAC537927C9A77C06CB451C0827B751517E786A680A6DFC2DF12BE2C46",
+      "after_sha256": "619ECFED71D1DBC20F9DFFE501301C17222BE47BE4BC00C50436854581EFBD7B"
+    },
+    {
+      "unit": "04-knowledge/units/persons/mehmed-ii.md",
+      "before_sha256": "58E7D75C14529F8A2DFE755376FEA047D2BC1EC05EDF981E245E8632E6D98E0E",
+      "after_sha256": "568F9359F442DD5847F8A7632A6389583B72EA76D5174561F872C7942BABC117"
+    },
+    {
+      "unit": "04-knowledge/units/persons/sah-kulu.md",
+      "before_sha256": "3EF71B3CC69704B0210B87BB2628F172F5F2636ADAEC7A1725103794D023AD46",
+      "after_sha256": "9801B58C58CBA1545BC8008E3105DAE560A2B093F4C760A040AFFA1D57767C63"
+    },
+    {
+      "unit": "04-knowledge/units/persons/suleiman-the-magnificent.md",
+      "before_sha256": "D79960D880DF4DEF04FFFF624AEA1D309EC7FB7DC46FB2F592656B533E446F33",
+      "after_sha256": "8CA69E254411B39A889BB646FD9A73BD105C0E78F45A097D473E9091E4D45469"
+    },
+    {
+      "unit": "04-knowledge/units/places/constantinople.md",
+      "before_sha256": "715F373CB604B50B05B9A7C8A9ABB9BF099C3A07B380E37CE13D026ABCFCDC04",
+      "after_sha256": "5C8387FFA8C42927A1679152FB6E48BBDB566580E9B9ABC2E53FA25E13FF6C5C"
+    },
+    {
+      "unit": "04-knowledge/units/places/florence.md",
+      "before_sha256": "9931A91F1DC4BA514AB7091A536B0A034C8C495FA41AAFDDE3D3DE28D8BABFC3",
+      "after_sha256": "2D9254AE5FD05EA1830FE8A16DB4E0A28D40BAB11473C0658F52005E6F729620"
+    },
+    {
+      "unit": "04-knowledge/units/places/murano.md",
+      "before_sha256": "2DA941F74F7DC06A37B9050A8BAA16C0F4DF4CC2125B6DA084539393D2CB656E",
+      "after_sha256": "B309AE1C2EAE552D57EDDF3AA1356D69209EEFCD3874F2F16763D8CD4E4BAAFA"
+    },
+    {
+      "unit": "04-knowledge/units/places/venice.md",
+      "before_sha256": "3F52C60D0F1D32425DBF46DB85FD6683C9313B1D98B9209D0CDD36BBF9F1B76A",
+      "after_sha256": "927767C32BB1D2B6792F71F0FCCC8436D30DFEF84A9314161FB0E0C99EF21547"
+    },
+    {
+      "unit": "04-knowledge/units/procedures/arsenal-shipbuilding.md",
+      "before_sha256": "8731FE45BD445BA2813804F98E703A32AA68B5638BF2F46BEF93B0E256D6E6AA",
+      "after_sha256": "CE8F66905AB917B2EDCFAAD6EE55153BB6C4ED8C7BC8B0F40AF8E4DD7F6DF5BA"
+    },
+    {
+      "unit": "04-knowledge/units/procedures/boulle-marquetry.md",
+      "before_sha256": "DF80AE98FEB7FDC87946D7128785873B361384FC0BECB5180435DEA925244A88",
+      "after_sha256": "E879EF723968675E806F621BB0B34BB5E0A8389B21B5F1B2035D55BD9917DCD6"
+    },
+    {
+      "unit": "04-knowledge/units/procedures/glassblowing.md",
+      "before_sha256": "C13E8B63C38EC9B809BFC1C336C9B7A9EA8FB96FCE1624A05BBA36CB2ACC14FD",
+      "after_sha256": "703B16A31703AB8C4D3AC351D809CCE15ABDE4645AEF829E697EB12EC5C5195E"
+    },
+    {
+      "unit": "04-knowledge/units/procedures/lost-wax-bronze-casting.md",
+      "before_sha256": "9392BEC2A2361B703FB6CCFB2E7E597C060A9719F179BFF2B9374182B7ADE84F",
+      "after_sha256": "5A5A7645B41712527D92AAC6D5E4102F0D0815C3322D2A1AD893EAD868D747A8"
+    },
+    {
+      "unit": "04-knowledge/units/publications/alberti-on-the-art-of-building.md",
+      "before_sha256": "0452BE383AF7F6CBA83B703A454FD6B141A09CE219295570459725B0BA8DED15",
+      "after_sha256": "BB752FC1EC387B8EE456608B1C9B6AA7430DFEA8D9E946A878E00B498787367B"
+    },
+    {
+      "unit": "04-knowledge/units/publications/nouveaux-deisseins-de-meubles.md",
+      "before_sha256": "A630324C00F4C572F559F7D5B4EE9A74CA629B476F154A31D345C4C0766F0349",
+      "after_sha256": "254CA20FBCA4B769208B15FAC60B3CEBFBF207D4FD5C206A0208E0AFD6AD2615"
+    },
+    {
+      "unit": "04-knowledge/units/terms/boulle-style.md",
+      "before_sha256": "4C003667F3D99D6AA6166419EED4C263FA06D83139B964EF82BDE5E2F4A58D12",
+      "after_sha256": "0148756A3A79E5EEB964BAAD44E8CC958F99C36D30D8D9CAC5B41EACD42A45BA"
+    },
+    {
+      "unit": "04-knowledge/units/terms/caravel.md",
+      "before_sha256": "8ADD65A4A9F4C88415DD32B2A979CBEC866C5EDFA40C2C76F15A6B20FDF6D8DD",
+      "after_sha256": "D9A6361B1BB9F26EBCFC800752E1E1B817A1947F134DF93C26FE0E60AEA58A3D"
+    },
+    {
+      "unit": "04-knowledge/units/terms/carrack.md",
+      "before_sha256": "3C6B9063D4EEA59A0F991A399ED3D229501DD25B979C72F8856D7D39A4F8148B",
+      "after_sha256": "817115FDA29272E1AB8ACC8B0DB4888BA09A5B6465903F073A16FD285742333B"
+    },
+    {
+      "unit": "04-knowledge/units/terms/cassone.md",
+      "before_sha256": "2F13DA26119D51FF7F65163678149C3619913797E336706183C53226E84689CD",
+      "after_sha256": "5EF40BE07C7E17D8F6F8654B26C0945230DF796D5CD34D176B89C827269EC9A4"
+    },
+    {
+      "unit": "04-knowledge/units/terms/disegno.md",
+      "before_sha256": "7F462D44A8234C404592A87E7924081FD69718723B8BBD0377F165D2B16B125C",
+      "after_sha256": "28855BA222EA3DA6860F0D5225B8C99FA9748549DD83C0B008F1E636A4225CF7"
+    },
+    {
+      "unit": "04-knowledge/units/terms/fluitschip.md",
+      "before_sha256": "884FFA6E0C9A2FA6F8347C01431188C57712CBCB150A19348895AF6063E37948",
+      "after_sha256": "8978529BAECD8817B7D81579B66D53A31E96A2FFE0D1D6A172A98E0110504D83"
+    },
+    {
+      "unit": "04-knowledge/units/terms/nonesuch-chest.md",
+      "before_sha256": "CFB2CDABF9D677987C4E4A603A7B178B7FFAFEC62D8C5E1AE421D1D4D90588C8",
+      "after_sha256": "30288973401A06686183614C485D30E19702A5854CE6765C8FB9C6377E51B1D7"
+    },
+    {
+      "unit": "04-knowledge/units/terms/saz-style.md",
+      "before_sha256": "75F23110B83D5FF21C1E3E73EE7AEC82B32A7C354BB34DB60F8F40AEBC29501D",
+      "after_sha256": "78C90DC66D487B807732971AE0C194FB1696B7E249BE71AE550A080C67D8DF49"
+    },
+    {
+      "unit": "04-knowledge/units/terms/vargueno.md",
+      "before_sha256": "F3A50240D29E3D9A9DE475F99E7FB3A3C3349EA74364E7315ED933FA275BA283",
+      "after_sha256": "6CB1534E3BB246F1A6F66CC92728B5CB742538C99493C0787D7201183314F12F"
+    },
+    {
+      "unit": "04-knowledge/units/works/cellini-salt-cellar-1540-1543.md",
+      "before_sha256": "4729AD48F17251ABA93BED2A7F0B7043D13B64AF274AB82419846EE83D767D11",
+      "after_sha256": "EC1E520A037D936108AC218CB4968D3FBB486DDA08F5F38DF3A2B9FF799AE67C"
+    },
+    {
+      "unit": "04-knowledge/units/works/leonardo-aerial-screw-1489.md",
+      "before_sha256": "19DD201D6CB552DBA817E3288676373121367CC99B5BEF0A9D85D98403C87C7D",
+      "after_sha256": "C9D632FC43C8ED2EE898DB14E0F91EBCE9A71E7E5810231B08C7D9FF3A829862"
+    },
+    {
+      "unit": "04-knowledge/units/works/verrocchio-bronze-lamp-1468.md",
+      "before_sha256": "DB46605B1265C3898A54DDED8798071CE62D169EA43B2ABBB1B001EFEE5D2023",
+      "after_sha256": "56F015DC083AF850D267A762F0D2790F59E167FABC488541464A6523F4BC3851"
+    }
+  ],
+  "outcome": "applied"
+}

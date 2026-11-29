@@ -2,6 +2,18 @@
 title: 英国东印度公司成立（1600）
 name_en: Founding of the English East India Company
 type: event
+primary_domain: world-design-history
+secondary_domains: []
+primary_dimension: A
+secondary_dimensions: []
+primary_theme: A.5
+secondary_themes: []
+role_in_theme: evidence_event
+topic_memberships:
+  - topic: topics/a5-england-topic.md
+    role: evidence_event
+    primary: true
+hierarchy_scope_note: "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
 sub_type: historical_occurrence
 tags: [ch06, event, england, trade, company]
 sources:
@@ -19,7 +31,7 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 4
+version: 5
 evidence_status: source_backed
 verification_level: L0
 relations: []

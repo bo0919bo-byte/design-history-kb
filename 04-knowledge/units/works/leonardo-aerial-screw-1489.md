@@ -2,6 +2,18 @@
 title: 达·芬奇飞行器螺旋桨草图（1489）
 name_en: Leonardo Aerial Screw Sketch
 type: work
+primary_domain: world-design-history
+secondary_domains: []
+primary_dimension: A
+secondary_dimensions: []
+primary_theme: A.1
+secondary_themes: []
+role_in_theme: representative_work
+topic_memberships:
+  - topic: topics/a1-italian-renaissance-topic.md
+    role: representative_work
+    primary: true
+hierarchy_scope_note: "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
 sub_type: drawing
 tags: [ch06, work, leonardo, engineering, drawing]
 sources:
@@ -19,7 +31,7 @@ consensus: tentative
 source_count: 1
 last_verified: 2026-11-29
 review_due: 2027-11-11
-version: 4
+version: 5
 evidence_status: source_backed
 verification_level: L0
 relations: []

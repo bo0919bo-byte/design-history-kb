@@ -1,0 +1,24 @@
+schema_version: topic-membership-plan-v1
+base_commit: 6987f0304d49af502b71a513dba309dad3b711d1
+reviewed_by: claude-code-pilot
+reviewed_at: "2026-11-29"
+existing_hierarchy_policy: merge
+topics:
+  - topic: topics/a1-italian-renaissance-topic.md
+    sha256: b54d552723e9c0f7ff70a4b73438622feb290acc142681b189d0102880101d55
+    approve_explicit_links: true
+  - topic: topics/a2-iberian-expansion-topic.md
+    sha256: 7d59684d526443921806e56c5bd5b0c8546d1bdfffc7316b6991c9a19a61eaa2
+    approve_explicit_links: true
+  - topic: topics/a3-dutch-republic-topic.md
+    sha256: 79e0c63366fceb65261f0d83c6623edcd4a31a69dcdc7b7f537dab65c673a717
+    approve_explicit_links: true
+  - topic: topics/a4-french-court-topic.md
+    sha256: 39d3d73dbf7368f824556af16a8689800f44db8268bed1b3c493db51d3239412
+    approve_explicit_links: true
+  - topic: topics/a5-england-topic.md
+    sha256: d8dc450d251f4ae450aa7739eaf6f93a409f74bd8c6da969afdcc5365d1851e0
+    approve_explicit_links: true
+  - topic: topics/a6-ottoman-rise-topic.md
+    sha256: d574b028820a366a6fd551d3e597bf98f04c89438c932406808c783bf1cecbb5
+    approve_explicit_links: true

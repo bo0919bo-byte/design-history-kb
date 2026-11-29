@@ -125,5 +125,12 @@
 - **字段**：11 张 `primary_domain=world-design-history`、`primary_dimension=B`、`primary_theme=B.1`；`role_in_theme` 由 `DEFAULT_ROLE_BY_TYPE` 派生（person→key_person、place→geographical_context、term→term_anchor、institution→key_institution、publication→source_publication）；`topic_memberships=[{topic: topics/print-italy-topic.md, role, primary: true}]`（不含 theme 字段）。
 - **结构一致性优先**：`primary_theme` 统一 `B.1`（印刷业），**不用 hierarchy_overrides 越级**改 A.1；A.1 是地域篇 L39–L88 的青铜/陶瓷/灯台/盐罐，与本批印刷商/字体/印本不同域。
 - **version 语义**：`apply_topic_memberships.py` 对每个 target 无条件 `version +1`（第 405 行），与证据写回同属字段变更；本批 11 张 version 各 +1、`updated` 转 2026-11-29，`last_verified` 不动。此前「只写 HIERARCHY_KEYS、不 bump version」的判断有误，以脚本行为为准。
-- **应挂总数**：**130**（140 − 9 简介区孤立卡 − 1 psalter 反例）；本批后**累计悬空 10 张**（9 简介区 + 1 psalter）。
+- **应挂总数口径更正**：既有 Topic 仅覆盖 A.6（L604–L684）与 B.1；A.1–A.5 无 Topic、A.6 的 L584–L603 无 Topic。**不补 Topic 时挂载上限仅 84**（已挂 11 + 73）；补建 6 个 Topic（A.1–A.5 + a6 L584–L603）后才达 **130**（140 − 9 简介区孤立卡 − 1 psalter 反例）。本批后累计悬空 10 张。
 - 未动其余 10 个 Topic；未改 relation-index；apply 前后 11 卡正文与行尾无变化（CRLF 0、body 未变）。
+
+## 2026-11-29 方案 B 挂载 batch-a（A.1–A.5 + A.6 前置段，累计 57/130）
+
+- **补建 6 个 Topic**（与 Theme 同粒度，章内该节无子标题，仅为层级占位，不新增分类）：a1-italian-renaissance(A.1 L39–L88)、a2-iberian-expansion(A.2 L89–L107)、a3-dutch-republic(A.3 L108–L113)、a4-french-court(A.4 L114–L137)、a5-england(A.5 L138–L163)、a6-ottoman-rise(A.6 L584–L603，与既有 A.6 四 Topic L604–L684 首尾不重叠)。
+- **挂载**：6 Topic 共 **46 链接 → 46 挂载、0 排除**；46 张 `primary_dimension=A`、`primary_theme` 分别 A.1–A.6、`role_in_theme` 由 `DEFAULT_ROLE_BY_TYPE` 派生；version 各 +1、`updated`→2026-11-29、`last_verified` 不变。
+- **累计**：挂载 **57/130**；EMPTY **83**。余 **73** 张待下一批（A.6 现有 4 Topic 23 张 + B.1 剩 6 个 50 张）。
+- 未动 A.6 既有 4 Topic、B.1 既有 7 Topic；psalter 与 9 张简介区卡保持悬空；relation-index 未动。

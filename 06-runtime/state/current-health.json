@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T14:05:21",
+  "timestamp": "2026-11-29T15:08:41",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -15,27 +15,27 @@
     "total_units": 140,
     "type_coverage": "8/8",
     "base_type_coverage": "8/8",
-    "structure_node_coverage": "0/4",
+    "structure_node_coverage": "4/4",
     "deprecated_type_drift": 0,
     "hierarchy_version": "missing"
   },
   "structure_node_counts": {
-    "domains": 0,
-    "dimensions": 0,
-    "themes": 0,
-    "topics": 0
+    "domains": 1,
+    "dimensions": 2,
+    "themes": 7,
+    "topics": 17
   },
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
     "total_units": 140,
-    "complete_assignments": 0,
-    "units_missing_any_assignment": 140,
+    "complete_assignments": 57,
+    "units_missing_any_assignment": 83,
     "field_coverage": {
-      "primary_domain": "0/140",
-      "primary_dimension": "0/140",
-      "primary_theme": "0/140",
-      "topic_memberships": "0/140"
+      "primary_domain": "57/140",
+      "primary_dimension": "57/140",
+      "primary_theme": "57/140",
+      "topic_memberships": "57/140"
     }
   },
   "counts_by_type": {
@@ -428,8 +428,8 @@
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 37,
-    "r1_provenance": 37,
+    "files": 41,
+    "r1_provenance": 41,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
@@ -453,13 +453,13 @@
   "knowledge_structure_quality": {
     "score_kind": "knowledge_schema_and_state_integrity",
     "max_score": 65,
-    "total": 55,
+    "total": 59,
     "disambiguation": 15,
     "type_correctness": 10,
     "enum_validity": 10,
     "verification_coverage": 10,
     "recommended_fields": 10,
-    "hierarchy_assignment": 0
+    "hierarchy_assignment": 4
   },
   "evidence_quality": {
     "score_kind": "evidence_chain_integrity",
@@ -533,7 +533,7 @@
       "tentative_units": 140,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
-      "units_missing_hierarchy_assignment": 140
+      "units_missing_hierarchy_assignment": 83
     }
   },
   "content_quality": {
