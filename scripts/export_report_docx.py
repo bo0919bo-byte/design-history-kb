@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""Convert the coursework report from Markdown to .docx with images embedded.
+"""Convert a Markdown document to .docx with images embedded.
 
 The build host has no python-docx / pandoc / LibreOffice and cannot reach PyPI,
 so this writer emits OOXML directly with the standard library only. It supports
-exactly the constructs used by the report: headings, paragraphs, inline bold and
-code, block quotes, pipe tables, numbered and bulleted lists, and inline images.
+exactly the constructs used by the coursework documents: headings, paragraphs,
+inline bold and code, block quotes, pipe tables, numbered and bulleted lists,
+and inline images.
 
-Run: python scripts/export_report_docx.py
+Run: python scripts/export_report_docx.py [--input X.md] [--output Y.docx]
 """
 
 from __future__ import annotations
 
+import argparse
 import re
 import struct
 import zipfile
@@ -20,6 +22,17 @@ from xml.sax.saxutils import escape
 BASE = Path(__file__).resolve().parents[1]
 SOURCE = BASE / "05-outputs" / "drafts" / "作业报告-知识库建设.md"
 TARGET = BASE / "05-outputs" / "exports" / "作业报告-知识库建设.docx"
+DEFAULT_TITLE = "《世界设计史》第 6 章知识库建设报告"
+DEFAULT_AUTHOR = "知识库建设"
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Markdown → docx（标准库直写 OOXML）")
+    parser.add_argument("--input", type=Path, default=SOURCE)
+    parser.add_argument("--output", type=Path, default=TARGET)
+    parser.add_argument("--title", default=DEFAULT_TITLE)
+    parser.add_argument("--author", default=DEFAULT_AUTHOR)
+    return parser.parse_args()
 
 EMU_PER_CM = 360000
 MAX_IMAGE_CM = 14.5
@@ -32,13 +45,16 @@ MONO_FONT = "Consolas"
 
 
 def run(text: str, *, bold: bool = False, mono: bool = False, size: int | None = None,
-        color: str | None = None, font: str | None = None) -> str:
+        color: str | None = None, font: str | None = None,
+        italic: bool = False) -> str:
     props = []
     latin = MONO_FONT if mono else (font or "Times New Roman")
     east = HEAD_FONT if font == HEAD_FONT else BODY_FONT
     props.append(f'<w:rFonts w:ascii="{latin}" w:hAnsi="{latin}" w:eastAsia="{east}" w:cs="{latin}"/>')
     if bold:
         props.append("<w:b/><w:bCs/>")
+    if italic:
+        props.append("<w:i/><w:iCs/>")
     if color:
         props.append(f'<w:color w:val="{color}"/>')
     if size:
@@ -81,12 +97,12 @@ def para(content: str, *, style: str | None = None, align: str | None = None,
     return f"<w:p>{ppr}{content}</w:p>"
 
 
-TOKEN = re.compile(r"(\*\*.+?\*\*|`[^`]+`)")
+TOKEN = re.compile(r"(\*\*.+?\*\*|`[^`]+`|(?<![*\w])\*(?=[^\s*])[^*\n]*?(?<=[^\s*])\*(?!\*))")
 
 
 def inline(text: str, *, size: int | None = None, bold: bool = False,
            font: str | None = None) -> str:
-    """Render inline bold / code spans, including code nested inside bold."""
+    """Render inline bold / italic / code spans, including code nested inside bold."""
     out = []
     for chunk in TOKEN.split(text):
         if not chunk:
@@ -102,6 +118,8 @@ def inline(text: str, *, size: int | None = None, bold: bool = False,
                     out.append(run(piece, bold=True, size=size, font=font))
         elif chunk.startswith("`") and chunk.endswith("`") and len(chunk) > 2:
             out.append(run(chunk[1:-1], bold=bold, mono=True, size=size or 21))
+        elif chunk.startswith("*") and chunk.endswith("*") and len(chunk) > 2:
+            out.append(run(chunk[1:-1], bold=bold, italic=True, size=size, font=font))
         else:
             out.append(run(chunk, bold=bold, size=size, font=font))
     return "".join(out)
@@ -362,7 +380,8 @@ SECT = (
 
 
 def main() -> None:
-    markdown = SOURCE.read_text(encoding="utf-8")
+    args = parse_args()
+    markdown = args.input.read_text(encoding="utf-8")
     media: list[tuple[str, Path]] = []
     body, image_count = build_body(markdown, media)
 
@@ -421,9 +440,9 @@ def main() -> None:
         '<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties"'
         ' xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/"'
         ' xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">'
-        "<dc:title>《世界设计史》第 6 章知识库建设报告</dc:title>"
-        "<dc:creator>知识库建设</dc:creator>"
-        "<cp:lastModifiedBy>知识库建设</cp:lastModifiedBy>"
+        f"<dc:title>{escape(args.title)}</dc:title>"
+        f"<dc:creator>{escape(args.author)}</dc:creator>"
+        f"<cp:lastModifiedBy>{escape(args.author)}</cp:lastModifiedBy>"
         '<dcterms:created xsi:type="dcterms:W3CDTF">2026-12-02T00:00:00Z</dcterms:created>'
         '<dcterms:modified xsi:type="dcterms:W3CDTF">2026-12-02T00:00:00Z</dcterms:modified>'
         "</cp:coreProperties>"
@@ -436,8 +455,8 @@ def main() -> None:
         "<Application>scripts/export_report_docx.py</Application></Properties>"
     )
 
-    TARGET.parent.mkdir(parents=True, exist_ok=True)
-    with zipfile.ZipFile(TARGET, "w", zipfile.ZIP_DEFLATED) as package:
+    args.output.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(args.output, "w", zipfile.ZIP_DEFLATED) as package:
         package.writestr("[Content_Types].xml", content_types)
         package.writestr("_rels/.rels", root_rels)
         package.writestr("docProps/core.xml", core)
@@ -449,8 +468,12 @@ def main() -> None:
         for _, path in media:
             package.write(path, f"word/media/{path.name}")
 
-    size_kb = TARGET.stat().st_size / 1024
-    print(f"wrote {TARGET.relative_to(BASE).as_posix()}  ({size_kb:.0f} KB, {image_count} images)")
+    size_kb = args.output.stat().st_size / 1024
+    try:
+        shown = args.output.relative_to(BASE).as_posix()
+    except ValueError:
+        shown = str(args.output)
+    print(f"wrote {shown}  ({size_kb:.0f} KB, {image_count} images)")
 
 
 if __name__ == "__main__":

@@ -26,7 +26,7 @@ records:
       - scripts/export_report_docx.py
     uncertain_points:
       - "docx 由标准库直接生成 OOXML，未在 Microsoft Word 内实际打开校版；纸面打印前须人工核对分页与表格跨页"
-      - "姓名、学号仍为占位符，与 Markdown 源文件同步待填"
+      - "署名已于 2026-12-02 填写为张紫博／2260820117，Markdown 与 docx 同步"
     candidate_refs: []
     file_back_status: not_reviewed
     artifact_patterns:
@@ -96,3 +96,24 @@ records:
     file_back_status: not_reviewed
     artifact_patterns:
       - 05-outputs/drafts/作业报告-知识库建设.md
+
+  - output_id: coursework-essay-printing-differentiation
+    output_type: essay
+    used_units: 144
+    used_claims: 0
+    used_relations: 424
+    source_refs:
+      - 02-sources/world-design-history-ch06/full.md
+      - 05-outputs/drafts/文献表-馆藏著录.md
+      - 04-knowledge/quality/relation-index.yml
+      - scripts/export_report_docx.py
+    uncertain_points:
+      - "经验材料以底本第 6 章 L164–L210、L312–L371 为主，未回到十五世纪契约、账簿与印坊记录；成本与分工的论断属结构性推断"
+      - "Schwab 1983、Teigen 1993 仅核验标题、卷期页与 DOI，未通读全文，正文只援引其研究对象，未引其具体结论与页码"
+      - "样本限于德意志与意大利北部，尼德兰、法国、伊比利亚的印坊组织未纳入比较"
+      - "docx 由标准库直接生成 OOXML，未在 Microsoft Word 内实际打开校版"
+    candidate_refs: []
+    file_back_status: not_reviewed
+    artifact_patterns:
+      - 05-outputs/drafts/专题史论论文-印刷术的三次分离.md
+      - 05-outputs/exports/专题史论论文-印刷术的三次分离.docx
