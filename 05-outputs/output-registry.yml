@@ -13,6 +13,25 @@ records:
     file_back_status: rejected
     artifact_patterns:
       - 05-outputs/exports/knowledge-graph-snapshot.*
+  - output_id: subgraph-figures
+    output_type: visualization
+    used_units: 27
+    used_claims: 0
+    used_relations: 19
+    source_refs:
+      - 05-outputs/knowledge-graph-data.json
+      - 04-knowledge/quality/relation-index.yml
+      - scripts/export_subgraph_figures.py
+    uncertain_points:
+      - "三图合计 27 个节点、19 条显式关系，均为 78 条显式关系的子集；同一节点可出现在多图中，合计数不等于去重后的知识元数"
+      - "图 3 的四组关系互不相连，源于底本未述各组之间的制度联系，非渲染遗漏"
+      - "图为示意布局，节点坐标由脚本手工指定，不代表任何语义距离"
+    candidate_refs: []
+    file_back_status: not_reviewed
+    artifact_patterns:
+      - 05-outputs/exports/fig-01-printing-chain.png
+      - 05-outputs/exports/fig-02-medici-commission.png
+      - 05-outputs/exports/fig-03-ottoman-workshops.png
   - output_id: bibliography-holding-records
     output_type: reference_compilation
     used_units: 13

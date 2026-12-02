@@ -20,8 +20,9 @@
 |---|---|
 | **交互式知识图谱** | `05-outputs/knowledge-graph.html`（下载后双击，需与 `knowledge-graph-data.js`、`vendor/` 同目录） |
 | **图谱静态大图** | `05-outputs/exports/knowledge-graph-snapshot.png` |
+| **局部子图（3 张）** | `05-outputs/exports/fig-0{1,2,3}-*.png`（印刷术链／美第奇委托／奥斯曼技艺线） |
 | **建设与封版报告** | `05-outputs/drafts/方案A-B-封版报告.md` |
-| **作业报告（约 8000 字）** | `05-outputs/drafts/作业报告-知识库建设.md`（六节：专题界定／文献来源／制作流程／知识标准／成果与评估／局限） |
+| **作业报告（约 1.07 万字）** | `05-outputs/drafts/作业报告-知识库建设.md`（六节：专题界定／文献来源／制作流程／知识标准／成果与评估／局限，含 3 张局部子图） |
 | **文献来源表（24 种）** | `05-outputs/drafts/文献表-馆藏著录.md`（12 条馆藏著录 + 3 部原典 + 8 篇论文，均附藏品号／ISBN／DOI） |
 | **关系裁决记录 R1–R4** | `05-outputs/drafts/R1-关系候选.md` … `R4-候选盘点.md` |
 | **知识元卡片** | `04-knowledge/units/`（persons / works / publications / institutions / places / procedures / terms / events） |
