@@ -67,12 +67,14 @@ def para(content: str, *, style: str | None = None, align: str | None = None,
          indent: int | None = None, space_before: int | None = None,
          space_after: int | None = None, line: int | None = None,
          left_indent: int | None = None, hanging: int | None = None,
-         keep_next: bool = False) -> str:
+         keep_next: bool = False, keep_lines: bool = False) -> str:
     props = []
     if style:
         props.append(f'<w:pStyle w:val="{style}"/>')
     if keep_next:
         props.append("<w:keepNext/>")
+    if keep_lines:
+        props.append("<w:keepLines/>")
     spacing = []
     if space_before is not None:
         spacing.append(f'w:before="{space_before}"')
@@ -231,6 +233,7 @@ def build_body(markdown: str, media: list[tuple[str, Path]]) -> tuple[str, int]:
     index = 0
     title_done = False
     image_count = 0
+    chain = 0  # 0=无 1=标题后首段（若短）2=待锁的次段
 
     while index < len(lines):
         line = lines[index].rstrip()
@@ -255,6 +258,7 @@ def build_body(markdown: str, media: list[tuple[str, Path]]) -> tuple[str, int]:
             rel_id = f"rIdImg{len(media) + 1}"
             media.append((rel_id, target))
             body.append(image_paragraph(target, rel_id, image_count))
+            chain = 0
             index += 1
             continue
 
@@ -267,6 +271,7 @@ def build_body(markdown: str, media: list[tuple[str, Path]]) -> tuple[str, int]:
                     rows.append([cell.strip() for cell in raw.split("|")])
                 index += 1
             body.append(table_block(rows))
+            chain = 0
             continue
 
         # heading
@@ -283,9 +288,11 @@ def build_body(markdown: str, media: list[tuple[str, Path]]) -> tuple[str, int]:
                 style = "Heading1" if len(text) <= 16 and text[:1] in "一二三四五六附摘" else "Heading1"
                 body.append(para(inline(text, size=32, font=HEAD_FONT), style=style, space_before=300,
                                  space_after=140, line=300, keep_next=True))
+                chain = 1
             else:
                 body.append(para(inline(text, size=28, font=HEAD_FONT), style="Heading2", space_before=220,
                                  space_after=100, line=280, keep_next=True))
+                chain = 0
             index += 1
             continue
 
@@ -299,6 +306,7 @@ def build_body(markdown: str, media: list[tuple[str, Path]]) -> tuple[str, int]:
                                      space_before=0, space_after=0, line=260))
                 index += 1
             body.append(para("", space_after=120, line=240))
+            chain = 0
             continue
 
         # numbered list
@@ -331,8 +339,24 @@ def build_body(markdown: str, media: list[tuple[str, Path]]) -> tuple[str, int]:
         if text.startswith("**图 ") or text.startswith("**表"):
             body.append(para(inline(text, size=21), align="center", space_before=60,
                              space_after=200, line=280))
+            chain = 0
+        elif re.fullmatch(r"\*\*[^*]{2,20}\*\*", text):
+            # 整段加粗的短行视作三级小标题（如参考文献分组名）
+            body.append(para(inline(text, size=24, font=HEAD_FONT), space_before=160,
+                             space_after=60, line=300, keep_next=True))
+            chain = 0
         else:
-            body.append(para(inline(text, size=24), indent=480, space_after=100, line=360))
+            keep_next = keep_lines = False
+            if chain == 1:
+                # 标题后紧跟的短段：与标题、次段首行锁在同页
+                keep_next = True
+                chain = 2 if len(text) < 50 else 0
+            elif chain == 2:
+                # 次段过长则不锁，避免整段下移造成大片留白
+                keep_lines = len(text) <= 400
+                chain = 0
+            body.append(para(inline(text, size=24), indent=480, space_after=100, line=360,
+                             keep_next=keep_next, keep_lines=keep_lines))
 
     return "".join(body), image_count
 
