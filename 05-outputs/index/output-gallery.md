@@ -11,7 +11,7 @@
 | candidates_deferred | 0 |
 | candidates_ready | 0 |
 | filed_back | 0 |
-| not_reviewed | 5 |
+| not_reviewed | 6 |
 | rejected | 1 |
 | reviewed_no_candidates | 0 |
 
@@ -24,6 +24,7 @@
 | `coursework-report-docx` | report | 1 | 2 | 0 | not_reviewed |
 | `coursework-report-kb-construction` | report | 1 | 2 | 0 | not_reviewed |
 | `knowledge-graph-static-snapshot` | visualization | 2 | 0 | 0 | rejected |
+| `ontology-structure-figure` | visualization | 1 | 3 | 0 | not_reviewed |
 | `subgraph-figures` | visualization | 3 | 3 | 0 | not_reviewed |
 
 ## Boundaries

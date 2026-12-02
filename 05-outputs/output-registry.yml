@@ -20,6 +20,7 @@ records:
     used_relations: 424
     source_refs:
       - 05-outputs/drafts/作业报告-知识库建设.md
+      - 05-outputs/exports/fig-00-ontology-structure.png
       - 05-outputs/exports/fig-01-printing-chain.png
       - 05-outputs/exports/fig-02-medici-commission.png
       - 05-outputs/exports/fig-03-ottoman-workshops.png
@@ -31,6 +32,24 @@ records:
     file_back_status: not_reviewed
     artifact_patterns:
       - 05-outputs/exports/作业报告-知识库建设.docx
+  - output_id: ontology-structure-figure
+    output_type: visualization
+    used_units: 144
+    used_claims: 0
+    used_relations: 78
+    source_refs:
+      - 04-knowledge/quality/relation-index.yml
+      - 04-knowledge/structure/
+      - .agents/skills/01-intake/ingest/references/relation-types.yml
+      - scripts/export_ontology_figure.py
+    uncertain_points:
+      - "矩阵只计 78 条 explicit，不含 346 条 inferred_by_rule；空白格表示本切片未出现该类对，不表示本体禁止"
+      - "「地点」一行全空源于底本只交代事件发生地、不交代地点自身行为，属材料性质"
+      - "68 类受控关系为词表全量，实际用到的 16 种正向类型少于词表，属材料限制"
+    candidate_refs: []
+    file_back_status: not_reviewed
+    artifact_patterns:
+      - 05-outputs/exports/fig-00-ontology-structure.png
   - output_id: subgraph-figures
     output_type: visualization
     used_units: 27

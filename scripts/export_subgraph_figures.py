@@ -57,7 +57,7 @@ TYPE_ZH = {
 FIGURES = [
     {
         "file": "fig-01-printing-chain.png",
-        "title": "图 1　印刷术的技术来源与两个印刷中心",
+        "title": "图 2　印刷术的技术来源与两个印刷中心",
         "note": "箭头方向即关系中记录的方向；反向往来由程序派生，不重复绘制",
         "size": (2200, 1420),
         "nodes": [
@@ -86,7 +86,7 @@ FIGURES = [
     },
     {
         "file": "fig-02-medici-commission.png",
-        "title": "图 2　美第奇家族的委托网络",
+        "title": "图 3　美第奇家族的委托网络",
         "note": "一个委托方、两件受委托作品、一处工坊落点",
         "size": (2200, 1080),
         "nodes": [
@@ -109,7 +109,7 @@ FIGURES = [
     },
     {
         "file": "fig-03-ottoman-workshops.png",
-        "title": "图 3　奥斯曼宫廷的三条技艺线",
+        "title": "图 4　奥斯曼宫廷的三条技艺线",
         "note": "书法、制陶、铸炮各自独立成链，由工序与例证关系挂接",
         "size": (2400, 1320),
         "nodes": [
