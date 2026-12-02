@@ -67,7 +67,8 @@ def para(content: str, *, style: str | None = None, align: str | None = None,
          indent: int | None = None, space_before: int | None = None,
          space_after: int | None = None, line: int | None = None,
          left_indent: int | None = None, hanging: int | None = None,
-         keep_next: bool = False, keep_lines: bool = False) -> str:
+         keep_next: bool = False, keep_lines: bool = False,
+         page_break: bool = False) -> str:
     props = []
     if style:
         props.append(f'<w:pStyle w:val="{style}"/>')
@@ -75,6 +76,8 @@ def para(content: str, *, style: str | None = None, align: str | None = None,
         props.append("<w:keepNext/>")
     if keep_lines:
         props.append("<w:keepLines/>")
+    if page_break:
+        props.append("<w:pageBreakBefore/>")
     spacing = []
     if space_before is not None:
         spacing.append(f'w:before="{space_before}"')
@@ -234,12 +237,18 @@ def build_body(markdown: str, media: list[tuple[str, Path]]) -> tuple[str, int]:
     title_done = False
     image_count = 0
     chain = 0  # 0=无 1=标题后首段（若短）2=待锁的次段
+    pending_break = False
 
     while index < len(lines):
         line = lines[index].rstrip()
         stripped = line.strip()
 
         if not stripped:
+            index += 1
+            continue
+
+        if stripped == "<!-- pagebreak -->":
+            pending_break = True
             index += 1
             continue
 
@@ -278,6 +287,8 @@ def build_body(markdown: str, media: list[tuple[str, Path]]) -> tuple[str, int]:
         if stripped.startswith("#"):
             level = len(stripped) - len(stripped.lstrip("#"))
             text = stripped[level:].strip()
+            pb = pending_break
+            pending_break = False
             if level == 1 and not title_done:
                 body.append(para(inline(text, size=44, font=HEAD_FONT), style="ReportTitle", align="center",
                                  space_before=240, space_after=120, line=320))
@@ -287,7 +298,7 @@ def build_body(markdown: str, media: list[tuple[str, Path]]) -> tuple[str, int]:
             elif level == 2:
                 style = "Heading1" if len(text) <= 16 and text[:1] in "一二三四五六附摘" else "Heading1"
                 body.append(para(inline(text, size=32, font=HEAD_FONT), style=style, space_before=300,
-                                 space_after=140, line=300, keep_next=True))
+                                 space_after=140, line=300, keep_next=True, page_break=pb))
                 chain = 1
             else:
                 body.append(para(inline(text, size=28, font=HEAD_FONT), style="Heading2", space_before=220,
