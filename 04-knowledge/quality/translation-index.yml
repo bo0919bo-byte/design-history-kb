@@ -1,6 +1,12 @@
 generated: '2026-12-04'
-total: 1787
+total: 1964
 index:
+- slug: persons/a-p-mccormick
+  type: persons
+  name_en: '"A.P. McCormick"'
+  title: '"A.P. 麦考密克"'
+  name_original: '"A.P. McCormick"'
+  language_original: '"English"'
 - slug: persons/abd-al-malik
   type: persons
   name_en: '"Abd-al-Malik"'
@@ -235,6 +241,12 @@ index:
   title: '"安娜·西蒙斯"'
   name_original: '"Anna Simons"'
   language_original: '"German"'
+- slug: persons/anne-gray
+  type: persons
+  name_en: '"Anne Gray"'
+  title: '"安妮·格雷"'
+  name_original: '"Anne Gray"'
+  language_original: '"English"'
 - slug: persons/anton-koberger
   type: persons
   name_en: Anton Koberger
@@ -300,6 +312,12 @@ index:
   name_en: '"Artemis Yagou"'
   title: '"阿特密斯·雅格"'
   name_original: '"Artemis Yagou"'
+  language_original: '"English"'
+- slug: persons/arthur-dewhurst-riley
+  type: persons
+  name_en: '"Arthur Dewhurst Riley"'
+  title: '"亚瑟·杜赫斯特·赖利"'
+  name_original: '"Arthur Dewhurst Riley"'
   language_original: '"English"'
 - slug: persons/arthur-lazenby-liberty
   type: persons
@@ -367,6 +385,12 @@ index:
   title: '"B. 弗兰克·帕尔默"'
   name_original: '"B. Frank Palmer"'
   language_original: '"English"'
+- slug: persons/banjo-patterson
+  type: persons
+  name_en: '"Andrew Barton \"Banjo\" Paterson"'
+  title: '"「班卓琴」帕特森"'
+  name_original: '"Andrew Barton \"Banjo\" Paterson"'
+  language_original: '"English"'
 - slug: persons/baron-haussmann
   type: persons
   name_en: '"Baron Haussmann"'
@@ -379,6 +403,12 @@ index:
   title: '"卡马尔·博扎德"'
   name_original: '"Kamal ud-Din Behzad"'
   language_original: '"波斯语"'
+- slug: persons/benjamin-edward-minns
+  type: persons
+  name_en: '"Benjamin Edward Minns"'
+  title: '"本杰明·爱德华·明斯"'
+  name_original: '"Benjamin Edward Minns"'
+  language_original: '"English"'
 - slug: persons/benjamin-franklin
   type: persons
   name_en: '"Benjamin Franklin"'
@@ -403,6 +433,12 @@ index:
   title: 本韦努托·塞里尼（Benvenuto Cellini）
   name_original: Benvenuto Cellini
   language_original: Italian
+- slug: persons/bernard-hall
+  type: persons
+  name_en: '"Bernard Hall"'
+  title: '"伯纳德·霍尔"'
+  name_original: '"Bernard Hall"'
+  language_original: '"English"'
 - slug: persons/bernardino-de-sahagun
   type: persons
   name_en: '"Bernardino de Sahagún"'
@@ -433,6 +469,12 @@ index:
   title: '"本特·艾巴瑞"'
   name_original: '"Bint al-Ibari"'
   language_original: '"阿拉伯语"'
+- slug: persons/blamire-young
+  type: persons
+  name_en: '"Blamire Young"'
+  title: '"布拉迈尔·杨"'
+  name_original: '"Blamire Young"'
+  language_original: '"English"'
 - slug: persons/booker-t-washington
   type: persons
   name_en: '"Booker T. Washington"'
@@ -577,6 +619,12 @@ index:
   title: '"查尔斯·霍尔姆"'
   name_original: '"Charles Holme"'
   language_original: '"English"'
+- slug: persons/charles-hoskins
+  type: persons
+  name_en: '"Charles Hoskins"'
+  title: '"查尔斯·霍斯金斯"'
+  name_original: '"Charles Hoskins"'
+  language_original: '"English"'
 - slug: persons/charles-le-brun
   type: persons
   name_en: Charles Le Brun
@@ -619,6 +667,12 @@ index:
   title: '"查尔斯·斯坦霍普勋爵"'
   name_original: '"Lord Charles Stanhope"'
   language_original: '"English"'
+- slug: persons/charles-troedel
+  type: persons
+  name_en: '"Charles Troedel"'
+  title: '"查尔斯·绰德尔"'
+  name_original: '"Charles Troedel"'
+  language_original: '"English"'
 - slug: persons/chojiro
   type: persons
   name_en: '"Chojiro"'
@@ -655,6 +709,12 @@ index:
   title: 克里斯托弗·斯特林格（Christopher Stringer）
   name_original: Christopher Stringer
   language_original: English
+- slug: persons/christopher-thompson
+  type: persons
+  name_en: '"Christopher Thompson"'
+  title: '"克里斯托弗·汤姆普森"'
+  name_original: '"Christopher Thompson"'
+  language_original: '"English"'
 - slug: persons/christopher-van-dyck
   type: persons
   name_en: Christopher van Dyck
@@ -751,6 +811,24 @@ index:
   title: '"达利斯·威尔斯"'
   name_original: '"Darius Wells"'
   language_original: '"English"'
+- slug: persons/david-blair
+  type: persons
+  name_en: '"David Blair"'
+  title: '"大卫·布莱尔"'
+  name_original: '"David Blair"'
+  language_original: '"English"'
+- slug: persons/david-con-hutton
+  type: persons
+  name_en: '"David Con Hutton"'
+  title: '"戴维·肯·赫顿"'
+  name_original: '"David Con Hutton"'
+  language_original: '"English"'
+- slug: persons/david-henry-souter
+  type: persons
+  name_en: '"David Henry Souter"'
+  title: '"戴维·亨利·苏特"'
+  name_original: '"David Henry Souter"'
+  language_original: '"English"'
 - slug: persons/david-rowley
   type: persons
   name_en: '"David Rowley"'
@@ -781,6 +859,12 @@ index:
   title: '"唐纳德·劳特利奇·希尔"'
   name_original: '"Donald Routledge Hill"'
   language_original: '"英语"'
+- slug: persons/douglas-lloyd-jenkins
+  type: persons
+  name_en: '"Douglas Lloyd Jenkins"'
+  title: '"道格拉斯·劳埃德·詹金斯"'
+  name_original: '"Douglas Lloyd Jenkins"'
+  language_original: '"English"'
 - slug: persons/dudley-hardy
   type: persons
   name_en: '"Dudley Hardy"'
@@ -864,6 +948,12 @@ index:
   name_en: '"E. W. Godwin"'
   title: '"爱德华·威廉·戈德温"'
   name_original: '"E. W. Godwin"'
+  language_original: '"English"'
+- slug: persons/edward-william-payton
+  type: persons
+  name_en: '"Edward William Payton"'
+  title: '"爱德华·威廉·佩顿"'
+  name_original: '"Edward William Payton"'
   language_original: '"English"'
 - slug: persons/edwin-austin-abbey
   type: persons
@@ -1039,6 +1129,12 @@ index:
   title: '"尤金·格拉谢特"'
   name_original: '"Eugène Grasset"'
   language_original: '"French"'
+- slug: persons/eugene-montagu-scott
+  type: persons
+  name_en: '"Eugene Montagu Scott"'
+  title: '"尤金·蒙塔古·斯科特"'
+  name_original: '"Eugene Montagu Scott"'
+  language_original: '"English"'
 - slug: persons/eugene-vallin
   type: persons
   name_en: '"Eugène Vallin"'
@@ -1189,6 +1285,12 @@ index:
   title: '"弗兰克·劳埃德·赖特"'
   name_original: '"Frank Lloyd Wright"'
   language_original: '"English"'
+- slug: persons/frank-mahony
+  type: persons
+  name_en: '"Frank Mahony"'
+  title: '"弗兰克·马奥尼"'
+  name_original: '"Frank Mahony"'
+  language_original: '"English"'
 - slug: persons/frank-robinson
   type: persons
   name_en: '"Frank Robinson"'
@@ -1219,6 +1321,12 @@ index:
   title: '"弗雷德里克·雷明顿"'
   name_original: '"Frederic Remington"'
   language_original: '"English"'
+- slug: persons/frederick-brigden
+  type: persons
+  name_en: '"Frederick Brigden"'
+  title: '"弗雷德里克·布里格登"'
+  name_original: '"Frederick Brigden"'
+  language_original: '"English"'
 - slug: persons/frederick-gleason
   type: persons
   name_en: '"Frederick Gleason"'
@@ -1236,6 +1344,12 @@ index:
   name_en: '"Frederick Walker"'
   title: '"弗雷德里克·沃克"'
   name_original: '"Frederick Walker"'
+  language_original: '"English"'
+- slug: persons/frederick-york-wolseley
+  type: persons
+  name_en: '"Frederick York Wolseley"'
+  title: '"弗里德里克·约克·沃尔斯利"'
+  name_original: '"Frederick York Wolseley"'
   language_original: '"English"'
 - slug: persons/friedrich-koenig
   type: persons
@@ -1297,6 +1411,12 @@ index:
   title: '"乔治·杰森"'
   name_original: '"Georg Jensen"'
   language_original: '"Danish"'
+- slug: persons/george-boyd
+  type: persons
+  name_en: '"George Boyd"'
+  title: '"乔治·博伊德"'
+  name_original: '"George Boyd"'
+  language_original: '"English"'
 - slug: persons/george-corliss
   type: persons
   name_en: '"George Corliss"'
@@ -1315,6 +1435,12 @@ index:
   title: '"乔治·伊士曼"'
   name_original: '"George Eastman"'
   language_original: '"English"'
+- slug: persons/george-ham
+  type: persons
+  name_en: '"George Ham"'
+  title: '"乔治·汉姆"'
+  name_original: '"George Ham"'
+  language_original: '"English"'
 - slug: persons/george-hepplewhite
   type: persons
   name_en: '"George Hepplewhite"'
@@ -1332,6 +1458,12 @@ index:
   name_en: '"George Jack"'
   title: '"乔治·杰克"'
   name_original: '"George Jack"'
+  language_original: '"English"'
+- slug: persons/george-lambert
+  type: persons
+  name_en: '"George Lambert"'
+  title: '"乔治·兰伯特"'
+  name_original: '"George Lambert"'
   language_original: '"English"'
 - slug: persons/george-niedecken
   type: persons
@@ -1381,6 +1513,12 @@ index:
   title: '"乔治·德·弗赫"'
   name_original: '"Georges de Feure"'
   language_original: '"Dutch"'
+- slug: persons/georges-edouard-desbarats
+  type: persons
+  name_en: '"Georges-Édouard Desbarats"'
+  title: '"乔治·爱德华·德巴拉茨"'
+  name_original: '"Georges-Édouard Desbarats"'
+  language_original: '"English"'
 - slug: persons/georges-lemmen
   type: persons
   name_en: '"Georges Lemmen"'
@@ -1477,6 +1615,12 @@ index:
   title: '"菲利佩·古阿曼·波马·德·阿亚拉"'
   name_original: '"Felipe Guaman Poma de Ayala"'
   language_original: '"Spanish"'
+- slug: persons/gustaf-de-laval
+  type: persons
+  name_en: '"Gustaf de Laval"'
+  title: '"古斯塔夫·德·拉瓦尔"'
+  name_original: '"Gustaf de Laval"'
+  language_original: '"English"'
 - slug: persons/gustav-klimt
   type: persons
   name_en: '"Gustav Klimt"'
@@ -1512,6 +1656,12 @@ index:
   name_en: '"Gustave Stickley"'
   title: '"古斯塔夫·斯迪克里"'
   name_original: '"Gustave Stickley"'
+  language_original: '"English"'
+- slug: persons/guyon-purchas
+  type: persons
+  name_en: '"Guyon Purchas"'
+  title: '"盖伊恩·珀切斯"'
+  name_original: '"Guyon Purchas"'
   language_original: '"English"'
 - slug: persons/h-p-berlage
   type: persons
@@ -1578,6 +1728,18 @@ index:
   name_en: '"Henry Cole"'
   title: '"亨利·科尔"'
   name_original: '"Henry Cole"'
+  language_original: '"English"'
+- slug: persons/henry-lawson
+  type: persons
+  name_en: '"Henry Lawson"'
+  title: '"亨利·劳森"'
+  name_original: '"Henry Lawson"'
+  language_original: '"English"'
+- slug: persons/henry-ruttan
+  type: persons
+  name_en: '"Henry Ruttan"'
+  title: '"亨利·拉坦"'
+  name_original: '"Henry Ruttan"'
   language_original: '"English"'
 - slug: persons/henry-van-de-velde
   type: persons
@@ -1759,6 +1921,12 @@ index:
   title: '"J. 爱德华多·汉密尔顿"'
   name_original: '"J. Edward Hamilton"'
   language_original: '"English"'
+- slug: persons/j-f-archibald
+  type: persons
+  name_en: '"J. F. Archibald"'
+  title: '"J. F. 阿奇博尔德"'
+  name_original: '"J. F. Archibald"'
+  language_original: '"English"'
 - slug: persons/j-g-crace
   type: persons
   name_en: '"J. G. Crace"'
@@ -1801,6 +1969,18 @@ index:
   title: '"贾汉吉"'
   name_original: '"Jahangir"'
   language_original: '"Persian"'
+- slug: persons/james-cook
+  type: persons
+  name_en: '"James Cook"'
+  title: '"詹姆斯·库克"'
+  name_original: '"James Cook"'
+  language_original: '"English"'
+- slug: persons/james-crossen
+  type: persons
+  name_en: '"James Crossen"'
+  title: '"杰姆斯·克罗森"'
+  name_original: '"James Crossen"'
+  language_original: '"English"'
 - slug: persons/james-gordon-bennett
   type: persons
   name_en: '"James Gordon Bennett"'
@@ -1812,6 +1992,12 @@ index:
   name_en: '"James Hargreaves"'
   title: '"詹姆斯·哈格里夫斯"'
   name_original: '"James Hargreaves"'
+  language_original: '"English"'
+- slug: persons/james-harrison
+  type: persons
+  name_en: '"James Harrison"'
+  title: '"詹姆斯·哈里森"'
+  name_original: '"James Harrison"'
   language_original: '"English"'
 - slug: persons/james-ives
   type: persons
@@ -1831,11 +2017,23 @@ index:
   title: '"詹姆斯·普莱德"'
   name_original: '"James Pryde"'
   language_original: '"English"'
+- slug: persons/james-w-r-linton
+  type: persons
+  name_en: '"James W.R. Linton"'
+  title: '"杰姆斯·W.R. 林顿"'
+  name_original: '"James W.R. Linton"'
+  language_original: '"English"'
 - slug: persons/james-watt
   type: persons
   name_en: '"James Watt"'
   title: '"詹姆斯·瓦特"'
   name_original: '"James Watt"'
+  language_original: '"English"'
+- slug: persons/james-wright
+  type: persons
+  name_en: '"James Wright"'
+  title: '"詹姆斯·赖特"'
+  name_original: '"James Wright"'
   language_original: '"English"'
 - slug: persons/jan-bukowski
   type: persons
@@ -1884,6 +2082,12 @@ index:
   name_en: '"Jean-Léon Gérôme"'
   title: '"让－莱恩·杰罗姆"'
   name_original: '"Jean-Léon Gérôme"'
+  language_original: '"French"'
+- slug: persons/jean-talon
+  type: persons
+  name_en: '"Jean Talon"'
+  title: '"让·泰龙"'
+  name_original: '"Jean Talon"'
   language_original: '"French"'
 - slug: persons/jessie-marion-king
   type: persons
@@ -1945,6 +2149,18 @@ index:
   title: '"约翰·波佩"'
   name_original: '"Johann Poppe"'
   language_original: '"German"'
+- slug: persons/john-a-macdonald
+  type: persons
+  name_en: '"John A. Macdonald"'
+  title: '"约翰·A. 麦克唐纳"'
+  name_original: '"John A. Macdonald"'
+  language_original: '"English"'
+- slug: persons/john-allanson
+  type: persons
+  name_en: '"John Allanson"'
+  title: '"约翰·阿伦森"'
+  name_original: '"John Allanson"'
+  language_original: '"English"'
 - slug: persons/john-baskerville
   type: persons
   name_en: '"John Baskerville"'
@@ -1956,6 +2172,12 @@ index:
   name_en: '"John Bell"'
   title: '"约翰·贝尔"'
   name_original: '"John Bell"'
+  language_original: '"English"'
+- slug: persons/john-bengough
+  type: persons
+  name_en: '"John Bengough"'
+  title: '"约翰·本戈"'
+  name_original: '"John Bengough"'
   language_original: '"English"'
 - slug: persons/john-boyd-dunlop
   type: persons
@@ -2005,17 +2227,35 @@ index:
   title: '"约翰·弗拉克斯曼"'
   name_original: '"John Flaxman"'
   language_original: '"English"'
+- slug: persons/john-forbes
+  type: persons
+  name_en: '"John Forbes"'
+  title: '"约翰·福布斯"'
+  name_original: '"John Forbes"'
+  language_original: '"English"'
 - slug: persons/john-fothergill
   type: persons
   name_en: '"John Fothergill"'
   title: '"约翰·福瑟吉尔"'
   name_original: '"John Fothergill"'
   language_original: '"English"'
+- slug: persons/john-furphy
+  type: persons
+  name_en: '"John Furphy"'
+  title: '"约翰·弗菲"'
+  name_original: '"John Furphy"'
+  language_original: '"English"'
 - slug: persons/john-hardman
   type: persons
   name_en: '"John Hardman"'
   title: '"约翰·哈德曼"'
   name_original: '"John Hardman"'
+  language_original: '"English"'
+- slug: persons/john-haynes
+  type: persons
+  name_en: '"John Haynes"'
+  title: '"约翰·海恩斯"'
+  name_original: '"John Haynes"'
   language_original: '"English"'
 - slug: persons/john-henry-belter
   type: persons
@@ -2059,6 +2299,12 @@ index:
   title: '"约翰·拉·法奇"'
   name_original: '"John La Farge"'
   language_original: '"English"'
+- slug: persons/john-ridley
+  type: persons
+  name_en: '"John Ridley"'
+  title: '"约翰·里德利"'
+  name_original: '"John Ridley"'
+  language_original: '"English"'
 - slug: persons/john-ruskin
   type: persons
   name_en: '"John Ruskin"'
@@ -2076,6 +2322,12 @@ index:
   name_en: '"John Starley (the elder)"'
   title: '"约翰·斯塔里（斯塔里之叔）"'
   name_original: '"John Starley"'
+  language_original: '"English"'
+- slug: persons/john-wrathall-bull
+  type: persons
+  name_en: '"John Wrathall Bull"'
+  title: '"约翰·拉索尔·布尔"'
+  name_original: '"John Wrathall Bull"'
   language_original: '"English"'
 - slug: persons/josef-hoffmann
   type: persons
@@ -2095,6 +2347,12 @@ index:
   title: '"约瑟夫·凡·施多尔克"'
   name_original: '"Josef von Storck"'
   language_original: '"German"'
+- slug: persons/joseph-augustine-clarke
+  type: persons
+  name_en: '"Joseph Augustine Clarke"'
+  title: '"约瑟夫·奥古斯丁·克拉克"'
+  name_original: '"Joseph Augustine Clarke"'
+  language_original: '"English"'
 - slug: persons/joseph-danhauser
   type: persons
   name_en: '"Joseph Danhauser"'
@@ -2136,6 +2394,12 @@ index:
   name_en: '"Joseph Pulitzer"'
   title: '"约瑟夫·普利策"'
   name_original: '"Joseph Pulitzer"'
+  language_original: '"English"'
+- slug: persons/joseph-ross
+  type: persons
+  name_en: '"Joseph Ross"'
+  title: '"约瑟夫·罗斯"'
+  name_original: '"Joseph Ross"'
   language_original: '"English"'
 - slug: persons/joseph-twyman
   type: persons
@@ -2347,6 +2611,12 @@ index:
   title: '"路易斯·戴依"'
   name_original: '"Lewis F. Day"'
   language_original: '"English"'
+- slug: persons/lewis-jarvis-harvey
+  type: persons
+  name_en: '"Lewis Jarvis Harvey"'
+  title: '"刘易斯·贾维斯·哈维"'
+  name_original: '"Lewis Jarvis Harvey"'
+  language_original: '"English"'
 - slug: persons/lewis-mumford
   type: persons
   name_en: Lewis Mumford
@@ -2377,6 +2647,12 @@ index:
   title: '"利西岑兄弟"'
   name_original: '"Lisitsyn brothers"'
   language_original: '"Russian"'
+- slug: persons/livingston-hopkins
+  type: persons
+  name_en: '"Livingston \"Hop\" Hopkins"'
+  title: '"利文斯顿·「跳」·霍普金斯"'
+  name_original: '"Livingston \"Hop\" Hopkins"'
+  language_original: '"English"'
 - slug: persons/lluis-domenech-i-montaner
   type: persons
   name_en: '"Lluís Domènech i Montaner"'
@@ -2449,12 +2725,24 @@ index:
   title: 老卢卡斯·克拉纳赫（Lucas Cranach the Elder）
   name_original: Lucas Cranach the Elder
   language_original: German
+- slug: persons/lucien-henry
+  type: persons
+  name_en: '"Lucien Henry"'
+  title: '"吕西安·亨利"'
+  name_original: '"Lucien Henry"'
+  language_original: '"English"'
 - slug: persons/lucien-pissarro
   type: persons
   name_en: '"Lucien Pissarro"'
   title: '"卢森·毕沙罗"'
   name_original: '"Lucien Pissarro"'
   language_original: '"French"'
+- slug: persons/lucius-richard-obrien
+  type: persons
+  name_en: '"Lucius Richard O''Brien"'
+  title: '"卢修斯·李察·奥布莱恩"'
+  name_original: '"Lucius Richard O''Brien"'
+  language_original: '"English"'
 - slug: persons/lucy-faulkner
   type: persons
   name_en: '"Lucy Faulkner"'
@@ -2629,6 +2917,12 @@ index:
   title: 穆罕默德二世（Mehmed II）
   name_original: Mehmed II
   language_original: Ottoman Turkish
+- slug: persons/michael-bogle
+  type: persons
+  name_en: '"Michael Bogle"'
+  title: '"迈克尔·伯格"'
+  name_original: '"Michael Bogle"'
+  language_original: '"English"'
 - slug: persons/michael-faraday
   type: persons
   name_en: '"Michael Faraday"'
@@ -2707,6 +3001,12 @@ index:
   title: '"纳撒尼尔·柯里尔"'
   name_original: '"Nathaniel Currier"'
   language_original: '"English"'
+- slug: persons/nicholas-chevalier
+  type: persons
+  name_en: '"Nicholas Chevalier"'
+  title: '"尼古拉斯·谢瓦利埃"'
+  name_original: '"Nicholas Chevalier"'
+  language_original: '"English"'
 - slug: persons/nicholas-jenson
   type: persons
   name_en: '"Nicolas Jenson"'
@@ -2749,6 +3049,12 @@ index:
   title: '"尼古拉斯·佩夫斯纳"'
   name_original: '"Nikolaus Pevsner"'
   language_original: '"German"'
+- slug: persons/norman-lindsay
+  type: persons
+  name_en: '"Norman Lindsay"'
+  title: '"诺尔曼·林赛"'
+  name_original: '"Norman Lindsay"'
+  language_original: '"English"'
 - slug: persons/obede-hussey
   type: persons
   name_en: '"Obed Hussey"'
@@ -2863,6 +3169,12 @@ index:
   title: '"皮特·伯恩斯"'
   name_original: '"Peter Behrens"'
   language_original: '"German"'
+- slug: persons/peter-hoffenberg
+  type: persons
+  name_en: '"Peter Hoffenberg"'
+  title: '"彼得·霍芬伯格"'
+  name_original: '"Peter Hoffenberg"'
+  language_original: '"English"'
 - slug: persons/peter-kornicki
   type: persons
   name_en: '"Peter Kornicki"'
@@ -2887,6 +3199,12 @@ index:
   title: '"菲狄亚斯"'
   name_original: '"Pheidias"'
   language_original: '"古希腊语"'
+- slug: persons/phil-may
+  type: persons
+  name_en: '"Phil May"'
+  title: '"菲尔·梅"'
+  name_original: '"Phil May"'
+  language_original: '"English"'
 - slug: persons/philip-webb
   type: persons
   name_en: '"Philip Webb"'
@@ -2965,6 +3283,12 @@ index:
   title: '"秦始皇"'
   name_original: '"Qin Shi Huang"'
   language_original: '"Chinese"'
+- slug: persons/r-m-wanzer
+  type: persons
+  name_en: '"R.M. Wanzer"'
+  title: '"R.M. 万纳"'
+  name_original: '"R.M. Wanzer"'
+  language_original: '"English"'
 - slug: persons/raimondo-daronco
   type: persons
   name_en: '"Raimondo D''Aronco"'
@@ -3013,6 +3337,12 @@ index:
   title: '"理查德·雷米施密特"'
   name_original: '"Richard Riemerschmid"'
   language_original: '"German"'
+- slug: persons/richard-smith
+  type: persons
+  name_en: '"Richard Smith"'
+  title: '"理查德·史密斯"'
+  name_original: '"Richard Smith"'
+  language_original: '"English"'
 - slug: persons/richard-trevithick
   type: persons
   name_en: '"Richard Trevithick"'
@@ -3024,6 +3354,12 @@ index:
   name_en: '"Robert Adam"'
   title: '"罗伯特·亚当"'
   name_original: '"Robert Adam"'
+  language_original: '"English"'
+- slug: persons/robert-coupland-harding
+  type: persons
+  name_en: '"Robert Coupland Harding"'
+  title: '"罗伯特·库普兰·哈丁"'
+  name_original: '"Robert Coupland Harding"'
   language_original: '"English"'
 - slug: persons/robert-fulton
   type: persons
@@ -3067,6 +3403,12 @@ index:
   title: '"罗斯·怀南思"'
   name_original: '"Ross Winans"'
   language_original: '"English"'
+- slug: persons/ruby-lind
+  type: persons
+  name_en: '"Ruby Lind"'
+  title: '"鲁比·琳达"'
+  name_original: '"Ruby Lind"'
+  language_original: '"English"'
 - slug: persons/rudolf-eitelberger
   type: persons
   name_en: '"Rudolf Eitelberger"'
@@ -3103,11 +3445,23 @@ index:
   title: '"萨缪尔·柯尔特"'
   name_original: '"Samuel Colt"'
   language_original: '"English"'
+- slug: persons/samuel-mayfield
+  type: persons
+  name_en: '"Samuel Mayfield"'
+  title: '"塞缪尔·梅菲尔德"'
+  name_original: '"Samuel Mayfield"'
+  language_original: '"English"'
 - slug: persons/samuel-morse
   type: persons
   name_en: '"Samuel F. B. Morse"'
   title: '"萨缪尔·F.B. 摩尔斯"'
   name_original: '"Samuel F. B. Morse"'
+  language_original: '"English"'
+- slug: persons/samuel-thomas-gill
+  type: persons
+  name_en: '"Samuel Thomas Gill"'
+  title: '"塞缪尔·托马斯·吉尔"'
+  name_original: '"Samuel Thomas Gill"'
   language_original: '"English"'
 - slug: persons/sandor-nagy
   type: persons
@@ -3331,11 +3685,23 @@ index:
   title: '"托马斯·布雷德伍德"'
   name_original: '"Thomas Braidwood"'
   language_original: '"English"'
+- slug: persons/thomas-brydone
+  type: persons
+  name_en: '"Thomas Brydone"'
+  title: '"托马斯·布赖登"'
+  name_original: '"Thomas Brydone"'
+  language_original: '"English"'
 - slug: persons/thomas-carlyle
   type: persons
   name_en: '"Thomas Carlyle"'
   title: '"托马斯·卡莱尔"'
   name_original: '"Thomas Carlyle"'
+  language_original: '"English"'
+- slug: persons/thomas-carrington
+  type: persons
+  name_en: '"Thomas Carrington"'
+  title: '"托马斯·卡林顿"'
+  name_original: '"Thomas Carrington"'
   language_original: '"English"'
 - slug: persons/thomas-chippendale
   type: persons
@@ -3366,6 +3732,12 @@ index:
   name_en: '"Thomas Jekyll"'
   title: '"托马斯·吉基尔"'
   name_original: '"Tomas Jekyll"'
+  language_original: '"English"'
+- slug: persons/thomas-livingstone-mitchell
+  type: persons
+  name_en: '"Thomas Livingstone Mitchell"'
+  title: '"托马斯·利文斯敦·米歇尔"'
+  name_original: '"Thomas Livingstone Mitchell"'
   language_original: '"English"'
 - slug: persons/thomas-nast
   type: persons
@@ -3589,6 +3961,12 @@ index:
   title: '"麦克尼尔·惠斯勒"'
   name_original: '"McNeill Whistler"'
   language_original: '"English"'
+- slug: persons/wilfrid-laurier
+  type: persons
+  name_en: '"Wilfrid Laurier"'
+  title: '"威尔弗里德·劳雷尔"'
+  name_original: '"Wilfrid Laurier"'
+  language_original: '"English"'
 - slug: persons/wilhelm-pleydenwurff
   type: persons
   name_en: Wilhelm Pleydenwurff
@@ -3613,6 +3991,12 @@ index:
   title: '"威尔·卡尔科威尔"'
   name_original: '"Will Carqueville"'
   language_original: '"English"'
+- slug: persons/will-dyson
+  type: persons
+  name_en: '"Will Dyson"'
+  title: '"威尔·戴森"'
+  name_original: '"Will Dyson"'
+  language_original: '"English"'
 - slug: persons/william-bradford
   type: persons
   name_en: '"William Bradford"'
@@ -3631,11 +4015,23 @@ index:
   title: 威廉·卡克斯顿（William Caxton）
   name_original: William Caxton
   language_original: English
+- slug: persons/william-cornelius-van-horne
+  type: persons
+  name_en: '"William Cornelius Van Horne"'
+  title: '"威廉·科尼利厄斯·范·霍恩"'
+  name_original: '"William Cornelius Van Horne"'
+  language_original: '"English"'
 - slug: persons/william-cowper
   type: persons
   name_en: '"William Cowper"'
   title: '"威廉·柯珀"'
   name_original: '"William Cowper"'
+  language_original: '"English"'
+- slug: persons/william-davidson
+  type: persons
+  name_en: '"William Davidson"'
+  title: '"威廉·戴维森"'
+  name_original: '"William Davidson"'
   language_original: '"English"'
 - slug: persons/william-de-morgan
   type: persons
@@ -3672,6 +4068,18 @@ index:
   name_en: '"William Leavenworth"'
   title: '"威廉·莱文沃斯"'
   name_original: '"William Leavenworth"'
+  language_original: '"English"'
+- slug: persons/william-leggo
+  type: persons
+  name_en: '"William Leggo"'
+  title: '"威廉·莱戈"'
+  name_original: '"William Leggo"'
+  language_original: '"English"'
+- slug: persons/william-mason
+  type: persons
+  name_en: '"William Mason"'
+  title: '"威廉·梅森"'
+  name_original: '"William Mason"'
   language_original: '"English"'
 - slug: persons/william-morris
   type: persons
@@ -3763,6 +4171,18 @@ index:
   title: '"张旭"'
   name_original: '"Zhang Xu"'
   language_original: '"Chinese"'
+- slug: terms/aboriginal-australian-tools
+  type: terms
+  name_en: '"Aboriginal Australian Tools"'
+  title: '"澳大利亚原住民工具"'
+  name_original: '"Aboriginal Australian tools"'
+  language_original: '"English"'
+- slug: terms/aboriginal-imagery-in-advertising
+  type: terms
+  name_en: '"Aboriginal Imagery in Advertising"'
+  title: '"广告中的原住民形象"'
+  name_original: '"Aboriginal Imagery in Advertising"'
+  language_original: '"English"'
 - slug: terms/abstract-naturalism
   type: terms
   name_en: '"Abstract Naturalism"'
@@ -3931,6 +4351,24 @@ index:
   title: '"奥理奥勒体"'
   name_original: '"Auriol"'
   language_original: '"French"'
+- slug: terms/australian-manufacturing-limits
+  type: terms
+  name_en: '"Limits of Australian Manufacturing"'
+  title: '"澳大利亚制造业的三项短板"'
+  name_original: '"Limits of Australian manufacturing"'
+  language_original: '"English"'
+- slug: terms/australian-pictorial-press
+  type: terms
+  name_en: '"Australian Pictorial Press"'
+  title: '"澳大利亚画报群"'
+  name_original: '"Australian Pictorial Press"'
+  language_original: '"English"'
+- slug: terms/australian-trademark-imagery
+  type: terms
+  name_en: '"Australian Trademark Imagery"'
+  title: '"澳大利亚商标的本土图样"'
+  name_original: '"Australian Trademark Imagery"'
+  language_original: '"English"'
 - slug: terms/automatic-fountain
   type: terms
   name_en: '"automatic fountain"'
@@ -4123,6 +4561,12 @@ index:
   title: 金文
   name_original: 金文
   language_original: ''
+- slug: terms/bulletin-cartoonist-cohort
+  type: terms
+  name_en: '"The Bulletin''s Illustrator Cohort"'
+  title: '"《公报》一系的画家群"'
+  name_original: '"The Bulletin''s Illustrator Cohort"'
+  language_original: '"English"'
 - slug: terms/calico
   type: terms
   name_en: '"Calico"'
@@ -4147,6 +4591,12 @@ index:
   title: '"凸轮轴"'
   name_original: '"camshaft"'
   language_original: ''
+- slug: terms/canadian-wooden-ship
+  type: terms
+  name_en: '"Canadian Wooden Ship"'
+  title: '"加拿大木船"'
+  name_original: '"Canadian wooden ship"'
+  language_original: '"English"'
 - slug: terms/capitalis-quadrata
   type: terms
   name_en: '"capitalis quadrata"'
@@ -4333,6 +4783,12 @@ index:
   title: '"商业艺术"'
   name_original: '"Commercial art"'
   language_original: '"English"'
+- slug: terms/commonwealth
+  type: terms
+  name_en: '"Commonwealth"'
+  title: '"英联邦"'
+  name_original: '"Commonwealth"'
+  language_original: '"English"'
 - slug: terms/composite-tool
   type: terms
   name_en: Composite Tool
@@ -4369,6 +4825,12 @@ index:
   title: '"印度棉布"'
   name_original: '"cotton cloth"'
   language_original: ''
+- slug: terms/cpr-promotion
+  type: terms
+  name_en: '"CPR Promotion System"'
+  title: '"CPR 宣传系统"'
+  name_original: '"CPR promotion system"'
+  language_original: '"English"'
 - slug: terms/critique-of-division-of-labour
   type: terms
   name_en: '"critique of the division of labour"'
@@ -4879,6 +5341,12 @@ index:
   title: '"饰稿员"'
   name_original: '"illuminator"'
   language_original: ''
+- slug: terms/independent-colonial-press
+  type: terms
+  name_en: '"Independent Colonial Press"'
+  title: '"殖民地独立报纸"'
+  name_original: '"Independent Colonial Press"'
+  language_original: '"English"'
 - slug: terms/indo-european-furniture
   type: terms
   name_en: '"Indo-European furniture"'
@@ -5047,6 +5515,12 @@ index:
   title: '"拉坦诺文化"'
   name_original: '"La Tène culture"'
   language_original: ''
+- slug: terms/labour-scarcity-design
+  type: terms
+  name_en: '"Labour-scarcity Design"'
+  title: '"劳动力稀缺型设计"'
+  name_original: '"Labour-scarcity design"'
+  language_original: '"English"'
 - slug: terms/ladder-back-chair
   type: terms
   name_en: '"Ladder-back Chair"'
@@ -5131,6 +5605,18 @@ index:
   title: '"器物制造者（makers of things）"'
   name_original: '"makers of things"'
   language_original: ''
+- slug: terms/maori-land-alienation
+  type: terms
+  name_en: '"Māori Land Alienation"'
+  title: '"毛利人土地的转移"'
+  name_original: '"Māori Land Alienation"'
+  language_original: '"English"'
+- slug: terms/maori
+  type: terms
+  name_en: '"Māori"'
+  title: '"毛利人"'
+  name_original: '"Māori"'
+  language_original: '"English"'
 - slug: terms/maschinenmoebel
   type: terms
   name_en: '"Maschinenmöbel"'
@@ -5161,6 +5647,18 @@ index:
   title: '"机械时代"'
   name_original: '"Mechanical Age"'
   language_original: ''
+- slug: terms/mechanical-dairy-factory
+  type: terms
+  name_en: '"Mechanical Dairy Factory"'
+  title: '"机械化奶制品工厂"'
+  name_original: '"Mechanical Dairy Factory"'
+  language_original: '"English"'
+- slug: terms/mechanics-institute
+  type: terms
+  name_en: '"Mechanics'' Institute"'
+  title: '"技工学校"'
+  name_original: '"Mechanics'' institute"'
+  language_original: '"English"'
 - slug: terms/medieval-cupboard
   type: terms
   name_en: '"cupboard"'
@@ -5347,6 +5845,12 @@ index:
   title: '"纳斯塔利体"'
   name_original: '"nastaliq script"'
   language_original: ''
+- slug: terms/national-policy
+  type: terms
+  name_en: '"National Policy"'
+  title: '"发展方案"'
+  name_original: '"National Policy"'
+  language_original: '"English"'
 - slug: terms/nature-of-gothic
   type: terms
   name_en: '"The Nature of Gothic"'
@@ -5371,6 +5875,12 @@ index:
   title: 新石器时代
   name_original: ''
   language_original: ''
+- slug: terms/new-zealand-trademark-imagery
+  type: terms
+  name_en: '"New Zealand Trademark Imagery"'
+  title: '"新西兰商标的本土图样"'
+  name_original: '"New Zealand Trademark Imagery"'
+  language_original: '"English"'
 - slug: terms/newspaper-advertising
   type: terms
   name_en: '"Newspaper advertising layout"'
@@ -5521,6 +6031,12 @@ index:
   title: 彩陶
   name_original: painted pottery
   language_original: ''
+- slug: terms/pakeha
+  type: terms
+  name_en: '"Pākehā"'
+  title: '"帕奇哈"'
+  name_original: '"Pākehā"'
+  language_original: '"English"'
 - slug: terms/paper-money
   type: terms
   name_en: '"Paper money"'
@@ -5545,6 +6061,18 @@ index:
   title: '"合伙与股份公司"'
   name_original: '"partnership and joint-stock company"'
   language_original: ''
+- slug: terms/pastoral-ideal
+  type: terms
+  name_en: '"Pastoral Ideal"'
+  title: '"田园牧歌式的社会"'
+  name_original: '"Pastoral Ideal"'
+  language_original: '"English"'
+- slug: terms/patent-dependency
+  type: terms
+  name_en: '"Patent Dependency"'
+  title: '"专利依附"'
+  name_original: '"Patent dependency"'
+  language_original: '"English"'
 - slug: terms/patent-furniture
   type: terms
   name_en: '"Patent Furniture"'
@@ -5929,6 +6457,12 @@ index:
   title: '"服务系统"'
   name_original: '"Service system"'
   language_original: '"English"'
+- slug: terms/settler-colonialism
+  type: terms
+  name_en: '"Settler Colonialism"'
+  title: '"开拓型殖民地"'
+  name_original: '"Settler colonialism"'
+  language_original: '"English"'
 - slug: terms/sewing-machine
   type: terms
   name_en: '"Sewing Machine"'
@@ -6007,6 +6541,12 @@ index:
   title: '"索宁克人"'
   name_original: '"Soninke"'
   language_original: ''
+- slug: terms/south-kensington-system
+  type: terms
+  name_en: '"South Kensington System"'
+  title: '"南肯辛顿教学模式"'
+  name_original: '"South Kensington System"'
+  language_original: '"English"'
 - slug: terms/spinning-wheel
   type: terms
   name_en: '"spinning wheel"'
@@ -6379,6 +6919,12 @@ index:
   title: '"鞭形线"'
   name_original: '"Whiplash Line"'
   language_original: '"English"'
+- slug: terms/white-australia-policy
+  type: terms
+  name_en: '"White Australia Policy"'
+  title: '"白人的澳大利亚"'
+  name_original: '"White Australia Policy"'
+  language_original: '"English"'
 - slug: terms/white-ware
   type: terms
   name_en: '"White ware"'
@@ -6517,6 +7063,24 @@ index:
   title: '"《妇女馆的艺术与工艺》"'
   name_original: '"Art and Handicraft in the Women''s Building"'
   language_original: '"English"'
+- slug: publications/arts-and-crafts-magazine
+  type: publications
+  name_en: '"Arts and Crafts"'
+  title: '"《工艺美术》"'
+  name_original: '"Arts and Crafts"'
+  language_original: '"English"'
+- slug: publications/australian-journal
+  type: publications
+  name_en: '"Australian Journal"'
+  title: '"《澳大利亚杂志》"'
+  name_original: '"Australian Journal"'
+  language_original: '"English"'
+- slug: publications/australian-newspaper-1824
+  type: publications
+  name_en: '"The Australian"'
+  title: '"《澳大利亚人》"'
+  name_original: '"The Australian"'
+  language_original: '"English"'
 - slug: publications/avisa-relation-oder-zeitung-1604
   type: publications
   name_en: Avisa Relation oder Zeitung
@@ -6583,6 +7147,12 @@ index:
   title: '"《木匠与家具商指南》"'
   name_original: '"The Cabinet-Maker and Upholsterer''s Guide"'
   language_original: '"English"'
+- slug: publications/canadian-illustrated-news
+  type: publications
+  name_en: '"Canadian Illustrated News"'
+  title: '"《加拿大新闻画报》"'
+  name_original: '"Canadian Illustrated News"'
+  language_original: '"English"'
 - slug: publications/caxton-game-and-play-of-the-chesse-1474
   type: publications
   name_en: The Game and Play of the Chesse
@@ -6648,6 +7218,12 @@ index:
   name_en: '"Daily Courant"'
   title: '"《每日新闻》"'
   name_original: '"Daily Courant"'
+  language_original: '"English"'
+- slug: publications/daily-southern-cross
+  type: publications
+  name_en: '"The Daily Southern Cross"'
+  title: '"《南十字星日报》"'
+  name_original: '"The Daily Southern Cross"'
   language_original: '"English"'
 - slug: publications/das-englische-haus
   type: publications
@@ -6793,6 +7369,12 @@ index:
   title: '"《格雷厄姆绅士淑女杂志》"'
   name_original: '"Graham''s Lady''s and Gentleman''s Magazine"'
   language_original: '"English"'
+- slug: publications/grip
+  type: publications
+  name_en: '"Grip"'
+  title: '"《格里普》"'
+  name_original: '"Grip"'
+  language_original: '"English"'
 - slug: publications/guaman-poma-nueva-coronica
   type: publications
   name_en: '"El primer nueva corónica y buen gobierno"'
@@ -6811,6 +7393,12 @@ index:
   title: '"《中世纪印度的科技》"'
   name_original: '"Technology in Medieval India c.650—1750"'
   language_original: '"English"'
+- slug: publications/halifax-gazette
+  type: publications
+  name_en: '"Halifax Gazette"'
+  title: '"《哈利法克斯公报》"'
+  name_original: '"Halifax Gazette"'
+  language_original: '"English"'
 - slug: publications/hamzanama
   type: publications
   name_en: '"Hamzanama"'
@@ -6822,6 +7410,12 @@ index:
   name_en: '"Handicraft"'
   title: '"《手工艺》"'
   name_original: '"Handicraft"'
+  language_original: '"English"'
+- slug: publications/hardings-new-zealand-almanac
+  type: publications
+  name_en: '"Harding''s New Zealand Almanac"'
+  title: '"《哈丁新西兰年鉴》"'
+  name_original: '"Harding''s New Zealand Almanac"'
   language_original: '"English"'
 - slug: publications/harpers-bazar
   type: publications
@@ -6919,6 +7513,12 @@ index:
   title: 《寻爱绮梦》（1499）
   name_original: ''
   language_original: ''
+- slug: publications/illustrated-australian-news
+  type: publications
+  name_en: '"The Illustrated Australian News"'
+  title: '"《澳大利亚新闻画报》"'
+  name_original: '"The Illustrated Australian News"'
+  language_original: '"English"'
 - slug: publications/illustrated-history-of-san-mateo-county
   type: publications
   name_en: '"Illustrated History of San Mateo County"'
@@ -7123,6 +7723,12 @@ index:
   title: '"《力学纲要》"'
   name_original: '"Mechanike Syntaxis"'
   language_original: '"古希腊语"'
+- slug: publications/melbourne-punch
+  type: publications
+  name_en: '"Melbourne Punch"'
+  title: '"《墨尔本潘趣》"'
+  name_original: '"Melbourne Punch"'
+  language_original: '"English"'
 - slug: publications/mengxi-bitan
   type: publications
   name_en: '"Dream Pool Essays"'
@@ -7201,6 +7807,24 @@ index:
   title: '"《纽约世界报》"'
   name_original: '"New York World"'
   language_original: '"English"'
+- slug: publications/new-zealand-graphic
+  type: publications
+  name_en: '"The New Zealand Graphic and Ladies'' Journal"'
+  title: '"《新西兰图景和妇女杂志》"'
+  name_original: '"The New Zealand Graphic and Ladies'' Journal"'
+  language_original: '"English"'
+- slug: publications/new-zealand-herald
+  type: publications
+  name_en: '"The New Zealand Herald"'
+  title: '"《新西兰先驱报》"'
+  name_original: '"The New Zealand Herald"'
+  language_original: '"English"'
+- slug: publications/new-zealander
+  type: publications
+  name_en: '"The New Zealander"'
+  title: '"《新西兰人报》"'
+  name_original: '"The New Zealander"'
+  language_original: '"English"'
 - slug: publications/ninety-five-theses-1517
   type: publications
   name_en: Ninety-five Theses
@@ -7242,6 +7866,12 @@ index:
   name_en: '"Penny Magazine"'
   title: '"《便士杂志》"'
   name_original: '"Penny Magazine"'
+  language_original: '"English"'
+- slug: publications/picturesque-canada
+  type: publications
+  name_en: '"Picturesque Canada"'
+  title: '"《风景如画的加拿大》"'
+  name_original: '"Picturesque Canada"'
   language_original: '"English"'
 - slug: publications/pioneers-of-modern-design
   type: publications
@@ -7285,6 +7915,12 @@ index:
   title: '"《国内外公共事件报》"'
   name_original: '"Publick Occurrences Both Foreign and Domestik"'
   language_original: '"English"'
+- slug: publications/punch-colonial-editions
+  type: publications
+  name_en: '"Colonial Punch Editions"'
+  title: '"各殖民地的《潘趣》"'
+  name_original: '"Colonial Punch Editions"'
+  language_original: '"English"'
 - slug: publications/punch
   type: publications
   name_en: '"Punch"'
@@ -7303,6 +7939,12 @@ index:
   title: '"《理想国》"'
   name_original: '"Politeia"'
   language_original: '"古希腊语"'
+- slug: publications/riley-report-1898
+  type: publications
+  name_en: '"Riley Report on Design Education (1898)"'
+  title: '"赖利 1898 年设计教育报告"'
+  name_original: '"Riley Report on Design Education (1898)"'
+  language_original: '"English"'
 - slug: publications/sahagun-general-history
   type: publications
   name_en: '"La Historia General de las Cosas de Nueva España"'
@@ -7369,12 +8011,36 @@ index:
   title: '"《安第斯艺术——从查文到印加》"'
   name_original: '"Art of the Andes from Chavin to Inca"'
   language_original: '"English"'
+- slug: publications/sydney-gazette
+  type: publications
+  name_en: '"Sydney Gazette"'
+  title: '"《悉尼公报》"'
+  name_original: '"Sydney Gazette"'
+  language_original: '"English"'
+- slug: publications/sydney-herald
+  type: publications
+  name_en: '"Sydney Herald"'
+  title: '"《悉尼先驱报》"'
+  name_original: '"Sydney Herald"'
+  language_original: '"English"'
 - slug: publications/tarifa-general-de-precios-1723
   type: publications
   name_en: '"Tarifa General de Precios de Medicinas"'
   title: '"《药物的海关费率》"'
   name_original: '"Tarifa General de Precios de Medicinas"'
   language_original: '"Spanish"'
+- slug: publications/te-hokioi
+  type: publications
+  name_en: '"Te Hokioi"'
+  title: '"《军舰鸟报》"'
+  name_original: '"Te Hokioi"'
+  language_original: '"English"'
+- slug: publications/te-karere-o-niu-tireni
+  type: publications
+  name_en: '"Te Karere o Niu Tireni"'
+  title: '"《新西兰信报》"'
+  name_original: '"Te Karere o Niu Tireni"'
+  language_original: '"English"'
 - slug: publications/teachers-manual-of-free-hand-drawing
   type: publications
   name_en: '"Teacher''s Manual of Free Hand Drawing and Designing"'
@@ -7410,6 +8076,12 @@ index:
   name_en: '"The Bases of Design"'
   title: '"《设计的基础》"'
   name_original: '"The Bases of Design"'
+  language_original: '"English"'
+- slug: publications/the-bulletin
+  type: publications
+  name_en: '"The Bulletin"'
+  title: '"《公报》"'
+  name_original: '"The Bulletin"'
   language_original: '"English"'
 - slug: publications/the-centaur
   type: publications
@@ -7548,6 +8220,12 @@ index:
   name_en: '"The True Principles of Pointed or Christian Architecture"'
   title: '"《尖顶或基督教建筑的真正原理》"'
   name_original: '"The True Principles of Pointed or Christian Architecture"'
+  language_original: '"English"'
+- slug: publications/typo
+  type: publications
+  name_en: '"Typo: A Monthly Newspaper and Literary Review"'
+  title: '"《排字工》"'
+  name_original: '"Typo: A Monthly Newspaper and Literary Review"'
   language_original: '"English"'
 - slug: publications/unto-this-last
   type: publications
@@ -7753,6 +8431,12 @@ index:
   title: '"伯恩斯自宅（达姆施塔特）"'
   name_original: '"Haus Behrens"'
   language_original: '"German"'
+- slug: works/bell-coleman-refrigerator
+  type: works
+  name_en: '"Bell-Coleman Refrigerating Machine"'
+  title: '"贝尔科尔曼压缩式制冷机"'
+  name_original: '"Bell-Coleman Refrigerating Machine"'
+  language_original: '"English"'
 - slug: works/belter-rosewood-sofa
   type: works
   name_en: '"Belter Laminated Rosewood Sofa"'
@@ -7777,6 +8461,18 @@ index:
   title: 乌鲁克斜沿碗
   name_original: beveled rim bowl
   language_original: English
+- slug: works/billy-tea
+  type: works
+  name_en: '"Billy Tea"'
+  title: '"比利茶商标"'
+  name_original: '"Billy Tea"'
+  language_original: '"English"'
+- slug: works/birchbark-scroll
+  type: works
+  name_en: '"Birchbark Scroll"'
+  title: '"桦树皮天书"'
+  name_original: '"Birchbark scroll"'
+  language_original: '"English"'
 - slug: works/birthday-book
   type: works
   name_en: '"Kate Greenaway''s Birthday Book"'
@@ -7795,6 +8491,12 @@ index:
   title: '"《凯尔经》"'
   name_original: '"Book of Kells"'
   language_original: '"拉丁语"'
+- slug: works/boomerang
+  type: works
+  name_en: '"Boomerang"'
+  title: '"回飞镖"'
+  name_original: '"Boomerang"'
+  language_original: '"English"'
 - slug: works/bradley-typeface
   type: works
   name_en: '"Bradley"'
@@ -7915,6 +8617,12 @@ index:
   title: '"《手工艺者》目录页"'
   name_original: '"Craftsman catalogue"'
   language_original: '"English"'
+- slug: works/cream-separator
+  type: works
+  name_en: '"Cream Separator"'
+  title: '"奶油分离机"'
+  name_original: '"Cream Separator"'
+  language_original: '"English"'
 - slug: works/cromer-bird-chintz
   type: works
   name_en: '"Cromer Bird chintz"'
@@ -8023,6 +8731,12 @@ index:
   title: '"德雷瑟电镀茶具"'
   name_original: '"electroplated tea service"'
   language_original: '"English"'
+- slug: works/dunedin-ship
+  type: works
+  name_en: '"Dunedin (ship)"'
+  title: '"「达尼丁」号"'
+  name_original: '"Dunedin (ship)"'
+  language_original: '"English"'
 - slug: works/dunlap-declaration-1776
   type: works
   name_en: '"Dunlap broadside of the Declaration of Independence"'
@@ -8089,6 +8803,12 @@ index:
   title: '"萤石镀金广口水壶"'
   name_original: '"fluorspar jug with ormolu mounts"'
   language_original: '"English"'
+- slug: works/furphy-water-cart
+  type: works
+  name_en: '"Furphy Water Cart"'
+  title: '"弗菲水车"'
+  name_original: '"Furphy water cart"'
+  language_original: '"English"'
 - slug: works/galerie-des-machines
   type: works
   name_en: '"Galerie des Machines"'
@@ -8130,6 +8850,12 @@ index:
   name_en: '"Golden type"'
   title: '"金色体"'
   name_original: '"GOLDEN"'
+  language_original: '"English"'
+- slug: works/graziers-meat-export-trademark
+  type: works
+  name_en: '"Graziers Meat Export Co. Trademark"'
+  title: '"格雷齐尔肉类出口公司商标"'
+  name_original: '"Graziers Meat Export Co. Trademark"'
   language_original: '"English"'
 - slug: works/great-britain-ship
   type: works
@@ -8365,12 +9091,24 @@ index:
   title: '"威廉大王号"'
   name_original: '"Kaiser Wilhelm der Grosse"'
   language_original: '"German"'
+- slug: works/kangaroo-skin-waterskin
+  type: works
+  name_en: '"Kangaroo-skin Waterskin"'
+  title: '"袋鼠皮水袋"'
+  name_original: '"Kangaroo-skin waterskin"'
+  language_original: '"English"'
 - slug: works/klimt-secession-poster
   type: works
   name_en: '"Secession First Exhibition Poster"'
   title: '"第一届分离派展海报"'
   name_original: '"Plakat der I. Secessionsausstellung"'
   language_original: '"German"'
+- slug: works/koolgardie-safe
+  type: works
+  name_en: '"Koolgardie Safe"'
+  title: '"库尔加迪保冷食柜"'
+  name_original: '"Koolgardie safe"'
+  language_original: '"English"'
 - slug: works/kylix-amasis-540-bce
   type: works
   name_en: '"Kylix by Amasis"'
@@ -8425,6 +9163,12 @@ index:
   title: '"整行铸排机"'
   name_original: '"Linotype"'
   language_original: '"English"'
+- slug: works/little-boy-from-manly
+  type: works
+  name_en: '"Little Boy from Manly"'
+  title: '"《来自曼利的小男孩》"'
+  name_original: '"Little Boy from Manly"'
+  language_original: '"English"'
 - slug: works/lydian-coin-560-546-bce
   type: works
   name_en: Lydian Coin
@@ -8442,6 +9186,12 @@ index:
   name_en: '"Mackmurdo carved chair"'
   title: '"马克穆多雕花椅"'
   name_original: '"carved chair"'
+  language_original: '"English"'
+- slug: works/maori-spear
+  type: works
+  name_en: '"Māori Spear"'
+  title: '"毛利枪"'
+  name_original: '"Māori Spear"'
   language_original: '"English"'
 - slug: works/maya-codex-feathered-serpent-15c
   type: works
@@ -8479,6 +9229,12 @@ index:
   title: '"机械鹰"'
   name_original: '"mechanical eagle"'
   language_original: '"法语"'
+- slug: works/mechanical-shears
+  type: works
+  name_en: '"Mechanical Sheep Shears"'
+  title: '"机械羊毛剪"'
+  name_original: '"Mechanical shears"'
+  language_original: '"English"'
 - slug: works/ming-armchair-1550-1600
   type: works
   name_en: '"Ming armchair"'
@@ -8526,6 +9282,18 @@ index:
   name_en: '"Boss Tweed in the Roman Colosseum"'
   title: '"《罗马斗兽场中的博斯·特威德》"'
   name_original: '"Boss Tweed in the Roman Colosseum"'
+  language_original: '"English"'
+- slug: works/oceania-window
+  type: works
+  name_en: '"Oceania Window, Sydney Town Hall"'
+  title: '"悉尼市政厅「澳洲」彩窗"'
+  name_original: '"Oceania Window, Sydney Town Hall"'
+  language_original: '"English"'
+- slug: works/open-end-binder
+  type: works
+  name_en: '"Open-end Binder"'
+  title: '"开放式捆扎机"'
+  name_original: '"Open-end binder"'
   language_original: '"English"'
 - slug: works/opera-masquerade-poster
   type: works
@@ -8701,6 +9469,12 @@ index:
   title: '"轮转印刷机"'
   name_original: '"Rotary press"'
   language_original: '"English"'
+- slug: works/rotary-snowplow
+  type: works
+  name_en: '"Rotary Snowplow"'
+  title: '"扶轮雪犁"'
+  name_original: '"Rotary snowplow"'
+  language_original: '"English"'
 - slug: works/rover-safety-bicycle
   type: works
   name_en: '"the Rover Safety"'
@@ -8712,6 +9486,12 @@ index:
   name_en: '"Rowntree Cocoa poster"'
   title: '"朗特里可可海报"'
   name_original: '"Rowntree Cocoa poster"'
+  language_original: '"English"'
+- slug: works/ruttan-car-ventilation
+  type: works
+  name_en: '"Ruttan Car Ventilation"'
+  title: '"拉坦车厢空调系统"'
+  name_original: '"Ruttan car ventilation"'
   language_original: '"English"'
 - slug: works/sagrada-familia
   type: works
@@ -8809,6 +9589,12 @@ index:
   title: '"珍妮纺纱机"'
   name_original: '"spinning jenny"'
   language_original: '"English"'
+- slug: works/spring-ice-skate
+  type: works
+  name_en: '"Spring Ice Skate"'
+  title: '"弹簧溜冰鞋"'
+  name_original: '"Spring ice skate"'
+  language_original: '"English"'
 - slug: works/star-and-crescent-emblem
   type: works
   name_en: '"star and crescent emblem"'
@@ -8826,6 +9612,18 @@ index:
   name_en: '"Strawberry Hill"'
   title: '"草莓山庄"'
   name_original: '"Strawberry Hill"'
+  language_original: '"English"'
+- slug: works/stripper-harvester
+  type: works
+  name_en: '"Stripper Harvester"'
+  title: '"小麦剥离机"'
+  name_original: '"Stripper harvester"'
+  language_original: '"English"'
+- slug: works/stump-jump-plough
+  type: works
+  name_en: '"Stump-jump Plough"'
+  title: '"垦荒犁"'
+  name_original: '"Stump-jump plough"'
   language_original: '"English"'
 - slug: works/subiaco-type
   type: works
@@ -8953,6 +9751,12 @@ index:
   title: '"《贝里公爵的豪华时祷书》"'
   name_original: '"Les Très Riches Heures du Duc de Berry"'
   language_original: '"法语"'
+- slug: works/triumph-mower
+  type: works
+  name_en: '"Triumph Mower"'
+  title: '"凯旋式割草机"'
+  name_original: '"Triumph mower"'
+  language_original: '"English"'
 - slug: works/trojan-type
   type: works
   name_en: '"Troy type"'
@@ -9025,6 +9829,18 @@ index:
   title: '"维吉尔梵蒂冈抄本（约400）"'
   name_original: '"Vatican Vergil"'
   language_original: '"英语"'
+- slug: works/waka-hourua
+  type: works
+  name_en: '"Waka Hourua"'
+  title: '"瓦卡奥拉"'
+  name_original: '"Waka Hourua"'
+  language_original: '"English"'
+- slug: works/wanzer-lamp
+  type: works
+  name_en: '"Wanzer Lamp"'
+  title: '"万纳灯"'
+  name_original: '"Wanzer lamp"'
+  language_original: '"English"'
 - slug: works/warren-blacking-ad
   type: works
   name_en: '"Warren''s blacking advertisement"'
@@ -9205,6 +10021,12 @@ index:
   title: '"奥特尔陶器公司"'
   name_original: '"Ault Pottery"'
   language_original: '"English"'
+- slug: institutions/australian-glass-company
+  type: institutions
+  name_en: '"Australian Glass Company"'
+  title: '"澳大利亚玻璃制品公司"'
+  name_original: '"Australian Glass Company"'
+  language_original: '"English"'
 - slug: institutions/austrian-museum-of-art-and-industry
   type: institutions
   name_en: '"Österreichisches Museum für Kunst und Industrie"'
@@ -9319,6 +10141,12 @@ index:
   title: '"博尔顿与福瑟吉尔合伙公司"'
   name_original: '"Boulton and Fothergill"'
   language_original: '"English"'
+- slug: institutions/braebrook-tool-company
+  type: institutions
+  name_en: '"Braebrook Tool Company"'
+  title: '"布雷布鲁克工具公司"'
+  name_original: '"Braebrook Tool Company"'
+  language_original: '"English"'
 - slug: institutions/budapest-museum-of-applied-art
   type: institutions
   name_en: '"Budapest Museum of Applied Art"'
@@ -9336,6 +10164,24 @@ index:
   name_en: '"Cambridge Press"'
   title: '"坎布里奇印刷厂"'
   name_original: '"Cambridge Press"'
+  language_original: '"English"'
+- slug: institutions/canadian-pacific-railway
+  type: institutions
+  name_en: '"Canadian Pacific Railway"'
+  title: '"加拿大太平洋铁路公司"'
+  name_original: '"Canadian Pacific Railway"'
+  language_original: '"English"'
+- slug: institutions/canterbury-college-of-art
+  type: institutions
+  name_en: '"Canterbury College of Art"'
+  title: '"坎特伯雷艺术学院"'
+  name_original: '"Canterbury College of Art"'
+  language_original: '"English"'
+- slug: institutions/canterbury-industrial-association
+  type: institutions
+  name_en: '"Canterbury Industrial Association"'
+  title: '"本土工业和生产发展协会"'
+  name_original: '"Canterbury Industrial Association"'
   language_original: '"English"'
 - slug: institutions/caslon-foundry
   type: institutions
@@ -9391,11 +10237,29 @@ index:
   title: '"「手工艺的号角」"'
   name_original: '"Clarion Guild of Handicraft"'
   language_original: '"English"'
+- slug: institutions/cobb-and-co
+  type: institutions
+  name_en: '"Cobb & Co."'
+  title: '"柯布有限公司"'
+  name_original: '"Cobb & Co."'
+  language_original: '"English"'
+- slug: institutions/cobourg-car-works
+  type: institutions
+  name_en: '"Cobourg Car Works"'
+  title: '"科堡车辆厂"'
+  name_original: '"Cobourg Car Works"'
+  language_original: '"English"'
 - slug: institutions/collins-and-lock
   type: institutions
   name_en: '"Collins & Lock"'
   title: '"柯林斯－洛克公司"'
   name_original: '"Collins & Lock"'
+  language_original: '"English"'
+- slug: institutions/colonial-industries-commission
+  type: institutions
+  name_en: '"Colonial Industries Commission"'
+  title: '"殖民地工业委员会"'
+  name_original: '"Colonial Industries Commission"'
   language_original: '"English"'
 - slug: institutions/congregatio-de-propaganda-fide
   type: institutions
@@ -9439,6 +10303,12 @@ index:
   title: '"丹豪瑟家具厂"'
   name_original: '"Danhauser"'
   language_original: '"German"'
+- slug: institutions/daniel-white-and-co
+  type: institutions
+  name_en: '"Daniel White & Co."'
+  title: '"丹尼尔·怀特有限公司"'
+  name_original: '"Daniel White & Co. Ltd"'
+  language_original: '"English"'
 - slug: institutions/debschitz-school
   type: institutions
   name_en: '"Debschitz School"'
@@ -9493,6 +10363,12 @@ index:
   title: '"杜克托公司"'
   name_original: '"Ducrot"'
   language_original: '"Italian"'
+- slug: institutions/duncan-and-fraser
+  type: institutions
+  name_en: '"Duncan & Fraser"'
+  title: '"邓肯和弗雷泽公司"'
+  name_original: '"Duncan & Fraser"'
+  language_original: '"English"'
 - slug: institutions/dutch-east-india-company
   type: institutions
   name_en: Dutch East India Company
@@ -9528,6 +10404,12 @@ index:
   name_en: '"Edison''s Industrial Research Laboratory"'
   title: '"爱迪生产业研究实验室"'
   name_original: '"Edison''s industrial research laboratory"'
+  language_original: '"English"'
+- slug: institutions/elam-school-of-fine-arts
+  type: institutions
+  name_en: '"Elam School of Fine Arts"'
+  title: '"埃兰艺术与设计学院"'
+  name_original: '"Elam School of Fine Arts"'
   language_original: '"English"'
 - slug: institutions/els-quatre-gats
   type: institutions
@@ -9859,6 +10741,12 @@ index:
   title: '"詹姆斯·迪克森公司"'
   name_original: '"James Dixon & Sons"'
   language_original: '"English"'
+- slug: institutions/james-inglis-and-co
+  type: institutions
+  name_en: '"James Inglis and Co."'
+  title: '"杰姆斯英格利斯有限公司"'
+  name_original: '"James Inglis and Co."'
+  language_original: '"English"'
 - slug: institutions/jeffrey-and-co
   type: institutions
   name_en: '"Jeffrey and Co."'
@@ -9901,6 +10789,12 @@ index:
   title: '"加涅姆王国"'
   name_original: '"Kanem Empire"'
   language_original: '"English"'
+- slug: institutions/kapai-boot-factory
+  type: institutions
+  name_en: '"Kapai Boot Factory"'
+  title: '"卡派制靴厂"'
+  name_original: '"Kapai Boot Factory"'
+  language_original: '"English"'
 - slug: institutions/kelmscott-press
   type: institutions
   name_en: '"Kelmscott Press"'
@@ -9942,6 +10836,12 @@ index:
   name_en: '"Korean Printing Office"'
   title: '"朝鲜印刷处"'
   name_original: '"Printing Office"'
+  language_original: '"English"'
+- slug: institutions/kosmic-co
+  type: institutions
+  name_en: '"Kosmic Co."'
+  title: '"考斯梅克有限公司"'
+  name_original: '"Kosmic Co."'
   language_original: '"English"'
 - slug: institutions/kosta
   type: institutions
@@ -10027,6 +10927,12 @@ index:
   title: '"林堡兄弟"'
   name_original: '"Limbourg brothers"'
   language_original: '"荷兰语"'
+- slug: institutions/linton-art-school
+  type: institutions
+  name_en: '"Linton Art School"'
+  title: '"林顿艺术学院"'
+  name_original: '"Linton Art School"'
+  language_original: '"English"'
 - slug: institutions/lm-ericsson
   type: institutions
   name_en: '"L. M. Ericsson & Co."'
@@ -10057,6 +10963,12 @@ index:
   title: '"马内斯协会"'
   name_original: '"Spolek výtvarných umělců Mánes"'
   language_original: '"Czech"'
+- slug: institutions/marshman-brothers
+  type: institutions
+  name_en: '"Marshman Brothers"'
+  title: '"马什曼兄弟公司"'
+  name_original: '"Marshman Brothers"'
+  language_original: '"English"'
 - slug: institutions/maryland-institute-college-of-art
   type: institutions
   name_en: '"Maryland Institute, Baltimore"'
@@ -10068,6 +10980,18 @@ index:
   name_en: '"Massachusetts State Normal Art School"'
   title: '"马萨诸塞州州立美术师范学校"'
   name_original: '"Massachusetts State Normal Art School"'
+  language_original: '"English"'
+- slug: institutions/massey-harris
+  type: institutions
+  name_en: '"Massey-Harris"'
+  title: '"梅西-哈里斯公司"'
+  name_original: '"Massey-Harris"'
+  language_original: '"English"'
+- slug: institutions/massey
+  type: institutions
+  name_en: '"Massey"'
+  title: '"梅西公司"'
+  name_original: '"Massey"'
   language_original: '"English"'
 - slug: institutions/medici-family
   type: institutions
@@ -10087,6 +11011,12 @@ index:
   title: '"麦森瓷厂"'
   name_original: '"Meissen"'
   language_original: '"German"'
+- slug: institutions/melbourne-arts-and-crafts-society
+  type: institutions
+  name_en: '"Melbourne Arts and Crafts Group"'
+  title: '"墨尔本工艺美术组织"'
+  name_original: '"Melbourne arts and crafts group"'
+  language_original: '"English"'
 - slug: institutions/merrymount-press
   type: institutions
   name_en: '"Merrymount Press"'
@@ -10105,6 +11035,12 @@ index:
   title: '"米勒和理查德铸字厂"'
   name_original: '"Miller & Richard"'
   language_original: '"English"'
+- slug: institutions/milton-pottery-works
+  type: institutions
+  name_en: '"Milton Pottery Works"'
+  title: '"密尔顿陶瓷厂"'
+  name_original: '"Milton Pottery Works"'
+  language_original: '"English"'
 - slug: institutions/minton
   type: institutions
   name_en: '"Minton"'
@@ -10116,6 +11052,12 @@ index:
   name_en: '"Montgomery Ward"'
   title: '"蒙哥马利－沃德公司"'
   name_original: '"Montgomery Ward"'
+  language_original: '"English"'
+- slug: institutions/montreal-type-foundry
+  type: institutions
+  name_en: '"Montreal Type Foundry"'
+  title: '"蒙特利尔铸字厂"'
+  name_original: '"Montreal Type Foundry"'
   language_original: '"English"'
 - slug: institutions/morris-marshall-faulkner-and-co
   type: institutions
@@ -10171,6 +11113,12 @@ index:
   title: '"国家饼干公司"'
   name_original: '"National Biscuit Company"'
   language_original: '"English"'
+- slug: institutions/national-gallery-of-victoria
+  type: institutions
+  name_en: '"National Gallery of Victoria"'
+  title: '"维多利亚国家美术馆"'
+  name_original: '"National Gallery of Victoria"'
+  language_original: '"English"'
 - slug: institutions/national-museum-denmark
   type: institutions
   name_en: National Museum of Denmark
@@ -10213,6 +11161,12 @@ index:
   title: '"新黎巴嫩震颤派群落"'
   name_original: '"New Lebanon"'
   language_original: '"English"'
+- slug: institutions/newton-pottery
+  type: institutions
+  name_en: '"Newton Pottery"'
+  title: '"纽顿陶瓷厂"'
+  name_original: '"Newton Pottery"'
+  language_original: '"English"'
 - slug: institutions/officina-salmoiraghi
   type: institutions
   name_en: '"Officina Salmoiraghi"'
@@ -10237,6 +11191,12 @@ index:
   title: '"欧瑞诗"'
   name_original: '"Orrefors"'
   language_original: '"Swedish"'
+- slug: institutions/otago-school-of-art
+  type: institutions
+  name_en: '"Otago School of Art"'
+  title: '"奥塔哥艺术学校"'
+  name_original: '"Otago School of Art"'
+  language_original: '"English"'
 - slug: institutions/ott-and-brewer
   type: institutions
   name_en: '"Ott and Brewer"'
@@ -10261,6 +11221,12 @@ index:
   title: '"帕尔玛公爵皇家出版社"'
   name_original: '"Stamperia Ducale di Parma"'
   language_original: '"Italian"'
+- slug: institutions/paterson-wisner
+  type: institutions
+  name_en: '"Paterson-Wisner"'
+  title: '"帕特森-威斯纳公司"'
+  name_original: '"Paterson-Wisner"'
+  language_original: '"English"'
 - slug: institutions/pears-soap
   type: institutions
   name_en: '"Pears Soap"'
@@ -10291,6 +11257,12 @@ index:
   title: '"友谊社"'
   name_original: '"Philiki Etaireía"'
   language_original: '"Greek"'
+- slug: institutions/phoenix-foundry
+  type: institutions
+  name_en: '"Phoenix Foundry"'
+  title: '"凤凰铸铁厂"'
+  name_original: '"Phoenix Foundry"'
+  language_original: '"English"'
 - slug: institutions/phoenix-glass-company
   type: institutions
   name_en: '"Phoenix Glass Company"'
@@ -10429,6 +11401,12 @@ index:
   title: '"施耐德公司"'
   name_original: '"Schneider et Cie"'
   language_original: '"French"'
+- slug: institutions/scoullar-and-chisholm
+  type: institutions
+  name_en: '"Scoullar and Chisholm"'
+  title: '"斯库拉和奇瑟姆公司"'
+  name_original: '"Scoullar and Chisholm"'
+  language_original: '"English"'
 - slug: institutions/sears-roebuck
   type: institutions
   name_en: '"Sears, Roebuck and Company"'
@@ -10447,6 +11425,12 @@ index:
   title: '"塞佛尔陶瓷工厂"'
   name_original: '"Sèvres"'
   language_original: '"French"'
+- slug: institutions/siebe-brothers
+  type: institutions
+  name_en: '"Siebe Brothers"'
+  title: '"西比兄弟公司"'
+  name_original: '"Siebe Brothers"'
+  language_original: '"English"'
 - slug: institutions/siemens-halske
   type: institutions
   name_en: '"Siemens & Halske"'
@@ -10531,6 +11515,12 @@ index:
   title: '"苏斯塔拉公司"'
   name_original: '"Šustala and Company"'
   language_original: '"Czech"'
+- slug: institutions/sydney-mechanics-school-of-arts
+  type: institutions
+  name_en: '"Sydney Mechanics'' School of Arts"'
+  title: '"悉尼机修技术学院"'
+  name_original: '"Sydney Mechanics'' School of Arts"'
+  language_original: '"English"'
 - slug: institutions/talashkino
   type: institutions
   name_en: '"Talashkino"'
@@ -10573,6 +11563,12 @@ index:
   title: '"德川幕府"'
   name_original: '"Tokugawa bakufu"'
   language_original: '"Japanese"'
+- slug: institutions/tonson-garlick
+  type: institutions
+  name_en: '"Tonson Garlick Company"'
+  title: '"汤森·加利克公司"'
+  name_original: '"Tonson Garlick Company"'
+  language_original: '"English"'
 - slug: institutions/tophane-foundry
   type: institutions
   name_en: Tophane Foundry
@@ -10585,11 +11581,35 @@ index:
   title: '"话题沙龙"'
   name_original: '"Topic Salon"'
   language_original: '"Czech"'
+- slug: institutions/toronto-art-student-league
+  type: institutions
+  name_en: '"Toronto Art Students'' League"'
+  title: '"多伦多艺术学生联盟"'
+  name_original: '"Toronto Art Students'' League"'
+  language_original: '"English"'
+- slug: institutions/toronto-lithographing-company
+  type: institutions
+  name_en: '"Toronto Lithographing Company"'
+  title: '"多伦多平版印刷公司"'
+  name_original: '"Toronto Lithographing Company"'
+  language_original: '"English"'
+- slug: institutions/toronto-type-foundry
+  type: institutions
+  name_en: '"Toronto Type Foundry"'
+  title: '"多伦多铸字厂"'
+  name_original: '"Toronto Type Foundry"'
+  language_original: '"English"'
 - slug: institutions/toynbee-hall
   type: institutions
   name_en: '"Toynbee Hall"'
   title: '"汤恩比大厦"'
   name_original: '"Toynbee Hall"'
+  language_original: '"English"'
+- slug: institutions/troedel-and-co
+  type: institutions
+  name_en: '"Troedel and Co."'
+  title: '"绰德尔有限公司"'
+  name_original: '"Troedel and Co."'
   language_original: '"English"'
 - slug: institutions/tuskegee-institute
   type: institutions
@@ -10645,6 +11665,12 @@ index:
   title: 韦罗基奥工坊（Verrocchio Workshop）
   name_original: Bottega di Andrea del Verrocchio
   language_original: Italian
+- slug: institutions/victorian-railways
+  type: institutions
+  name_en: '"Victorian Railways"'
+  title: '"维多利亚铁路公司"'
+  name_original: '"Victorian Railways"'
+  language_original: '"English"'
 - slug: institutions/vienna-secession
   type: institutions
   name_en: '"Vienna Secession"'
@@ -10657,11 +11683,23 @@ index:
   title: '"魏乐志印刷所"'
   name_original: '"Village Press"'
   language_original: '"English"'
+- slug: institutions/volcano-soap-company
+  type: institutions
+  name_en: '"Volcano Soap Company"'
+  title: '"火山牌肥皂公司"'
+  name_original: '"Volcano Soap Company"'
+  language_original: '"English"'
 - slug: institutions/w-g-armstrong
   type: institutions
   name_en: '"W. G. Armstrong"'
   title: '"W. G. 阿姆斯特朗公司"'
   name_original: '"W. G. Armstrong"'
+  language_original: '"English"'
+- slug: institutions/wallach-brothers
+  type: institutions
+  name_en: '"Wallach Brothers"'
+  title: '"瓦拉赫兄弟公司"'
+  name_original: '"Wallach Brothers"'
   language_original: '"English"'
 - slug: institutions/way-and-williams
   type: institutions
@@ -10675,6 +11713,12 @@ index:
   title: '"韦赛德印刷所"'
   name_original: '"Wayside Press"'
   language_original: '"English"'
+- slug: institutions/wellington-design-school
+  type: institutions
+  name_en: '"Wellington Design School"'
+  title: '"惠灵顿设计学校"'
+  name_original: '"Wellington Design School"'
+  language_original: '"English"'
 - slug: institutions/westinghouse-electric
   type: institutions
   name_en: '"Westinghouse Electric"'
@@ -10686,6 +11730,12 @@ index:
   name_en: '"Wheeler & Wilson"'
   title: '"惠勒威尔森公司"'
   name_original: '"Wheeler & Wilson"'
+  language_original: '"English"'
+- slug: institutions/whitcombe-and-tombs
+  type: institutions
+  name_en: '"Whitcombe and Tombs"'
+  title: '"惠特科姆和图穆兹公司"'
+  name_original: '"Whitcombe and Tombs"'
   language_original: '"English"'
 - slug: institutions/wiener-kunst-im-hause
   type: institutions
@@ -10699,6 +11749,12 @@ index:
   title: '"维也纳工作室"'
   name_original: '"Wiener Werkstätte"'
   language_original: '"German"'
+- slug: institutions/william-notman-and-son
+  type: institutions
+  name_en: '"William Notman and Son"'
+  title: '"威廉·诺特曼父子公司"'
+  name_original: '"William Notman and Son"'
+  language_original: '"English"'
 - slug: institutions/wmf
   type: institutions
   name_en: '"Württembergische Metallwarenfabrik"'
@@ -10710,6 +11766,12 @@ index:
   name_en: '"Working Men''s College"'
   title: '"伦敦工人学院"'
   name_original: '"Working Men''s College"'
+  language_original: '"English"'
+- slug: institutions/young-poster-studio
+  type: institutions
+  name_en: '"Blamire Young''s Poster Studio"'
+  title: '"杨的海报工作室"'
+  name_original: '"Blamire Young''s Poster Studio"'
   language_original: '"English"'
 - slug: institutions/zsolnay
   type: institutions

@@ -1,0 +1,1441 @@
+  - slug: maori
+    type: "term"
+    title: "毛利人"
+    en: "Māori"
+    sub_type: "people"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "term_anchor"
+    loc: "第14章 L269"
+    desc: "来自南太平洋的波利尼西亚族群，约 1300 年开始到达新西兰；善雕刻，以亚麻织网、石骨制钩，自造武器与土灶。"
+    trans:
+      name_original: "Māori"
+      name_zh: "毛利人"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记到达年代与工艺清单。"
+      "来源": "南太平洋的波利尼西亚族群"
+      "到达": "约 1300 年"
+      "工艺": "善雕刻；新西兰亚麻织渔网；石头和骨头刻鱼钩"
+      "器物": "瓦卡奥拉独木舟；毛利枪；杭吉土灶"
+      "本章未载": "社会结构、人口"
+    tags: [ch14, term, new-zealand, indigenous, craft]
+    rel:
+      - ["works/waka-hourua.md", "associated_work", "他们坐着空心独木舟来到新西兰，这种船名为“瓦卡奥拉”（waka hourua）", "第14章 L269"]
+      - ["procedures/hangi.md", "associated_work", "他们发明了一种土灶，名为“杭吉”（hangi）或“乌姆”（umu）", "第14章 L269"]
+      - ["terms/pakeha.md", "associated_work", "毛利人管欧洲人叫“帕奇哈”（Pakeha）", "第14章 L277"]
+    note: "本节从波利尼西亚的航海器开始，不从英国定居者开始——这是底本的叙事次序。"
+
+  - slug: waka-hourua
+    type: "work"
+    title: "瓦卡奥拉"
+    en: "Waka Hourua"
+    sub_type: "watercraft"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "artifact"
+    loc: "第14章 L269"
+    desc: "毛利人的双体空心独木舟，靠许多桨手划行；图 14.15 为约 1774 年的图像。"
+    trans:
+      name_original: "Waka Hourua"
+      name_zh: "瓦卡奥拉"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记形制与图版。"
+      "形制": "空心独木舟，双体（hourua）"
+      "动力": "许多桨手划船行进"
+      "图版": "图 14.15，约 1774 年"
+      "本章未载": "尺寸、帆装"
+    tags: [ch14, work, new-zealand, watercraft, indigenous]
+    rel:
+      - ["terms/maori.md", "created_by", "他们坐着空心独木舟来到新西兰", "第14章 L269"]
+    note: "「到达的工具」是本节的起点：设计史的第一件东西是能把人送来的船。"
+
+  - slug: hangi
+    type: "procedure"
+    title: "杭吉土灶"
+    en: "Hāngi"
+    sub_type: "cooking"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "term_anchor"
+    loc: "第14章 L269"
+    desc: "毛利人的土灶，又称「乌姆」（umu），用烧热的石头蒸烤埋在地下的食物。"
+    trans:
+      name_original: "Hāngi"
+      name_zh: "杭吉土灶"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记原理与别名。"
+      "别名": "乌姆（umu）"
+      "原理": "使用烧热的石头蒸烤埋在地下的食物"
+      "本章未载": "构造细节、食材"
+    tags: [ch14, procedure, new-zealand, cooking, indigenous]
+    rel:
+      - ["terms/maori.md", "created_by", "使用烧热的石头来蒸烤埋在地下的食物", "第14章 L269"]
+    note: "工艺归 `procedures/`：它在本章是唯一被写明的原住民热工技术。"
+
+  - slug: maori-spear
+    type: "work"
+    title: "毛利枪"
+    en: "Māori Spear"
+    sub_type: "weapon"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "artifact"
+    loc: "第14章 L269"
+    desc: "毛利人自制的长枪，可飞出 5 英尺或更远。"
+    trans:
+      name_original: "Māori Spear"
+      name_zh: "毛利枪"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记射程描述。"
+      "形制": "长枪"
+      "射程": "可以飞出 5 英尺或更远"
+      "本章未载": "材质、长度"
+    tags: [ch14, work, new-zealand, weapon, indigenous]
+    rel:
+      - ["terms/maori.md", "created_by", "他们还制造出自己的武器，如毛利枪", "第14章 L269"]
+    note: "底本的度量单位照录为「英尺」，不改。"
+
+  - slug: james-cook
+    type: "person"
+    title: "詹姆斯·库克"
+    en: "James Cook"
+    sub_type: "explorer"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "associated_person"
+    loc: "第14章 L277"
+    desc: "英国海军军官与探险家，1769—1770 年的航行之后，以英国人为主的欧洲人开始登陆新西兰。"
+    trans:
+      name_original: "James Cook"
+      name_zh: "詹姆斯·库克"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的航行与后果。"
+      "身份": "英国海军军官、探险家，中尉"
+      "航行": "1769—1770"
+      "后果": "以英国人为主的欧洲人开始登陆新西兰"
+      "本章未载": "三次航行、地图成果"
+    tags: [ch14, person, new-zealand, exploration, contact]
+    rel:
+      - ["terms/pakeha.md", "associated_person", "以英国人为主的欧洲人就开始登陆新西兰", "第14章 L277"]
+    note: "底本用「之后」而不是「发现」：库克是登陆序列的开端，不是新西兰的起点。"
+
+  - slug: pakeha
+    type: "term"
+    title: "帕奇哈"
+    en: "Pākehā"
+    sub_type: "ethnonym"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "term_anchor"
+    loc: "第14章 L277"
+    desc: "毛利人对欧洲人的称呼；其含意没有确切的口头或书面记录。"
+    trans:
+      name_original: "Pākehā"
+      name_zh: "帕奇哈"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记称谓与词源状况。"
+      "所指": "欧洲人"
+      "词源": "含意没有确切的口头或书面记录"
+      "本章未载": "使用范围的变化"
+    tags: [ch14, term, new-zealand, language, contact]
+    rel:
+      - ["terms/maori.md", "associated_work", "毛利人管欧洲人叫“帕奇哈”（Pakeha）", "第14章 L277"]
+    note: "底本特意说明词义不可考，卡片保留这一点，不替它编词源。"
+
+  - slug: treaty-of-waitangi
+    type: "event"
+    title: "《怀唐伊条约》"
+    en: "Treaty of Waitangi"
+    sub_type: "treaty"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "event_anchor"
+    loc: "第14章 L277"
+    desc: "1840 年英国王室与部分毛利酋长签署，被视为新西兰的建国文献；英毛两版解读分歧延续至今。"
+    trans:
+      name_original: "Treaty of Waitangi"
+      name_zh: "《怀唐伊条约》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记条款与版本问题。"
+      "签订": "1840，英国王室与一些毛利酋长"
+      "地位": "被看作是新西兰的建国文献"
+      "效果": "新西兰成为英国殖民地，英国获名义主权；毛利人获不列颠臣民权利，土地、森林、渔场受保护"
+      "问题": "有英语和毛利语两种版本，对共识的解读不同，分歧持续到今天"
+      "本章未载": "条约各条原文、怀唐伊法庭"
+    tags: [ch14, event, new-zealand, colonialism, law]
+    rel:
+      - ["terms/maori.md", "associated_person", "1840年，英国王室和一些毛利酋长签署了《怀唐伊条约》（Treaty of Waitangi）", "第14章 L277"]
+      - ["terms/maori-land-alienation.md", "associated_event", "毛利人土地所有权得到承认", "第14章 L277"]
+    note: "「两种版本、两种解读」是条约设计上的结构缺陷，本章把它当作制度事实记录。"
+
+  - slug: maori-land-alienation
+    type: "term"
+    title: "毛利人土地的转移"
+    en: "Māori Land Alienation"
+    sub_type: "structural_process"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "term_anchor"
+    loc: "第14章 L279"
+    desc: "尽管条约承认毛利人土地所有权，土地仍通过「对开拓者有利、对原主有损」的编排逐渐转到欧洲人名下。"
+    trans:
+      name_original: "Māori Land Alienation"
+      name_zh: "毛利人土地的转移"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记机制与后果。"
+      "前提": "毛利人拥有土地，条约承认其所有权"
+      "机制": "通过各种对开拓者有利和对原主有损的编排"
+      "后果": "土地逐渐转到欧洲人名下；毛利人耕作随之减少"
+      "并存": "毛利人自 19 世纪 20 年代起已被卷入商业行为（供物产、沿海航运、面粉生产）"
+      "本章未载": "具体法案与交易"
+    tags: [ch14, term, new-zealand, colonialism, land]
+    rel:
+      - ["terms/maori.md", "associated_person", "尽管毛利人拥有土地，但通过各种对开拓者有利和对原主有损的编排，这些土地逐渐地转到了欧洲人名下", "第14章 L279"]
+      - ["events/treaty-of-waitangi.md", "associated_event", "他们的土地、森林、渔场和其他宝贵财产受到保护", "第14章 L277"]
+    note: "条约的保护条款与土地的流失同时发生，这是本章对殖民地法制最锋利的一处记录。"
+
+  - slug: william-davidson
+    type: "person"
+    title: "威廉·戴维森"
+    en: "William Davidson"
+    sub_type: "entrepreneur"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "key_person"
+    loc: "第14章 L281"
+    desc: "1826—1924，加拿大人，在苏格兰长大；定居新西兰后与布赖登一起把贝尔科尔曼制冷机装上「达尼丁」号，1882 年首运冻肉到欧洲。"
+    trans:
+      name_original: "William Davidson"
+      name_zh: "威廉·戴维森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的来历与这次装船。"
+      "生卒": "1826—1924"
+      "出身": "加拿大人；定居新西兰之前在苏格兰长大"
+      "合作者": "托马斯·布赖登（雇员）"
+      "作为": "把贝尔科尔曼压缩式制冷机安装在「达尼丁」号远洋帆船上"
+      "本章未载": "在澳洲的经历、企业名"
+    tags: [ch14, person, new-zealand, refrigeration, export]
+    rel:
+      - ["procedures/refrigeration.md", "procedure_used_by", "他们一起把一台贝尔科尔曼压缩式制冷机（这台机器已证明可以运送美国冻牛肉）安装在一艘名为达尼丁的远洋帆船上", "第14章 L281"]
+      - ["persons/thomas-brydone.md", "associated_person", "戴维森有一个名叫托马斯·布赖登（Thomas Brydone, 1837—1904年）的雇员", "第14章 L281"]
+      - ["works/dunedin-ship.md", "associated_work", "安装在一艘名为达尼丁的远洋帆船上", "第14章 L281"]
+    note: "一个加拿大人替新西兰打开英国肉市——本章「技术跨国流动」的又一个样本。"
+
+  - slug: thomas-brydone
+    type: "person"
+    title: "托马斯·布赖登"
+    en: "Thomas Brydone"
+    sub_type: "manager"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "associated_person"
+    loc: "第14章 L281"
+    desc: "1837—1904，戴维森的雇员，参与把制冷机装上「达尼丁」号。"
+    trans:
+      name_original: "Thomas Brydone"
+      name_zh: "托马斯·布赖登"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与角色。"
+      "生卒": "1837—1904"
+      "角色": "戴维森的雇员"
+      "本章未载": "职务、后事"
+    tags: [ch14, person, new-zealand, refrigeration, export]
+    rel:
+      - ["works/dunedin-ship.md", "associated_work", "他们一起把一台贝尔科尔曼压缩式制冷机", "第14章 L281"]
+    note: "只建关系。"
+
+  - slug: dunedin-ship
+    type: "work"
+    title: "「达尼丁」号"
+    en: "Dunedin (ship)"
+    sub_type: "sailing_ship"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "artifact"
+    loc: "第14章 L281"
+    desc: "装有贝尔科尔曼制冷机的远洋帆船，1882 年首次把一船新西兰冻肉成功运到欧洲。"
+    trans:
+      name_original: "Dunedin (ship)"
+      name_zh: "「达尼丁」号"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记装船与首航。"
+      "装备": "贝尔科尔曼压缩式制冷机"
+      "首航": "1882，一船冻肉运往欧洲"
+      "后继": "其他船只也纷纷安装贝尔科尔曼制冷机"
+      "本章未载": "吨位、船东"
+    tags: [ch14, work, new-zealand, shipping, refrigeration]
+    rel:
+      - ["works/bell-coleman-refrigerator.md", "uses_procedure", "安装在一艘名为达尼丁的远洋帆船上", "第14章 L281"]
+      - ["procedures/refrigeration.md", "instantiates", "这艘船于1882年首次将来自新西兰的一船冻肉成功运往欧洲", "第14章 L281"]
+    note: "一艘船改写了新西兰的出口结构，卡片把它的作用限定在「首航」这一次。"
+
+  - slug: bell-coleman-refrigerator
+    type: "work"
+    title: "贝尔科尔曼压缩式制冷机"
+    en: "Bell-Coleman Refrigerating Machine"
+    sub_type: "machine"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "artifact"
+    loc: "第14章 L281"
+    desc: "已证明可以运送美国冻牛肉的压缩式制冷机，被装上「达尼丁」号并在此后推广到其他船只。"
+    trans:
+      name_original: "Bell-Coleman Refrigerating Machine"
+      name_zh: "贝尔科尔曼压缩式制冷机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的来历与安装。"
+      "类型": "压缩式制冷机"
+      "前绩": "已证明可以运送美国冻牛肉"
+      "安装": "「达尼丁」号；此后其他船只纷纷安装"
+      "本章未载": "制冷剂、功率"
+    tags: [ch14, work, new-zealand, refrigeration, machine]
+    rel:
+      - ["procedures/refrigeration.md", "instantiates", "这台机器已证明可以运送美国冻牛肉", "第14章 L281"]
+    note: "机器本身是进口的：新西兰提供的是航线与货源，不是设备。"
+
+  - slug: gustaf-de-laval
+    type: "person"
+    title: "古斯塔夫·德·拉瓦尔"
+    en: "Gustaf de Laval"
+    sub_type: "engineer"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "key_person"
+    loc: "第14章 L283"
+    desc: "1845—1913，瑞典发明家与工程师；90 年代早期创造出离心奶油分离机，改进早先的分离机。"
+    trans:
+      name_original: "Gustaf de Laval"
+      name_zh: "古斯塔夫·德·拉瓦尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的国籍与发明。"
+      "生卒": "1845—1913"
+      "国籍": "瑞典"
+      "发明": "离心奶油分离机（90 年代早期）"
+      "上市": "直到一战以后才广泛上市"
+      "本章未载": "专利、公司"
+    tags: [ch14, person, new-zealand, dairy, invention]
+    rel:
+      - ["works/cream-separator.md", "creator_of", "奶油分离机中最为著名的一种是由瑞典发明家和工程师古斯塔夫·德·拉瓦尔（Gustaf de Laval, 1845—1913年）发明的", "第14章 L283"]
+    note: "「发明在欧洲、使用在新西兰」是本节反复的结构：奶业技术全部靠传入。"
+
+  - slug: cream-separator
+    type: "work"
+    title: "奶油分离机"
+    en: "Cream Separator"
+    sub_type: "machine"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "artifact"
+    loc: "第14章 L283"
+    desc: "机械化奶制品工厂的核心设备，把牛奶与奶油分离；最著名的一种为拉瓦尔的离心式分离机。"
+    trans:
+      name_original: "Cream Separator"
+      name_zh: "奶油分离机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在工厂中的位置。"
+      "功能": "用奶油分离机将牛奶和奶油分离开来"
+      "著名型号": "拉瓦尔的离心奶油分离机"
+      "配套": "有些工厂也做黄油和奶酪"
+      "本章未载": "处理量、价格"
+    tags: [ch14, work, new-zealand, dairy, machine]
+    rel:
+      - ["terms/mechanical-dairy-factory.md", "associated_work", "工厂的一个主要功能是用奶油分离机将牛奶和奶油分离开来", "第14章 L283"]
+    note: "分离机把「农场手工业」变成「工厂工序」，这是乳品业真正的转折点。"
+
+  - slug: mechanical-dairy-factory
+    type: "term"
+    title: "机械化奶制品工厂"
+    en: "Mechanical Dairy Factory"
+    sub_type: "production_unit"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "term_anchor"
+    loc: "第14章 L283"
+    desc: "80 年代早期开始运营的工厂，把生牛奶加工从小农场转移到集中生产；做分离、黄油与奶酪。"
+    trans:
+      name_original: "Mechanical Dairy Factory"
+      name_zh: "机械化奶制品工厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的出现与工序。"
+      "出现": "80 年代早期"
+      "转移": "生牛奶加工从小农场转到工厂"
+      "工序": "奶油分离；部分工厂做黄油和奶酪"
+      "前提": "冷冻技术使远洋运输牛奶、奶油和奶酪成为可能"
+      "本章未载": "工厂数量、所有制"
+    tags: [ch14, term, new-zealand, dairy, industry]
+    rel:
+      - ["works/cream-separator.md", "uses_procedure", "生牛奶加工也从小农场转移到了80年代早期开始运营的机械化奶制品工厂", "第14章 L283"]
+    note: "与加拿大的「铁匠铺→工厂」并读：同一步产业升级，新西兰晚了约三十年。"
+
+  - slug: pastoral-ideal
+    type: "term"
+    title: "田园牧歌式的社会"
+    en: "Pastoral Ideal"
+    sub_type: "ideology"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "term_anchor"
+    loc: "第14章 L287"
+    desc: "新西兰实业家与政治家宁愿维系的社会想象：依赖农牧业、保持传统的男女社会职能，因此不培养制造文化。"
+    trans:
+      name_original: "Pastoral Ideal"
+      name_zh: "田园牧歌式的社会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这层因果判断。"
+      "事实": "大多数改进农业与销售的技术革新和发明都从国外进口"
+      "态度": "对培养一种制造文化并没有表现出多大兴趣"
+      "偏好": "维系田园牧歌式的社会，依赖农牧业"
+      "分工": "男人做农牧或体力活，女人料理家务"
+      "本章未载": "这一观念的来源与论争"
+    tags: [ch14, term, new-zealand, ideology, industry]
+    rel:
+      - ["works/mechanical-shears.md", "associated_work", "新西兰人原本是从近邻澳大利亚进口剪毛机的，尤其是前面提及的弗里德里克·约克·沃尔斯利的剪毛机", "第14章 L285"]
+      - ["procedures/refrigeration.md", "associated_work", "但大多数改进了农业生产和销售的技术革新和发明都是从国外进口的", "第14章 L287"]
+    note: "这是本章少见的「设计缺席」的解释：不是造不出，是不想造。"
+
+  - slug: canterbury-industrial-association
+    type: "institution"
+    title: "本土工业和生产发展协会"
+    en: "Canterbury Industrial Association"
+    sub_type: "society"
+    sec: "ch14.S04"
+    topic: "ch14-s04-ceramics"
+    role: "institution"
+    loc: "第14章 L289"
+    desc: "1880 年在克莱斯特彻奇成立，讨论新西兰未来的工业化；认识到本地产品在出口市场没有获得多少成功。"
+    trans:
+      name_original: "Canterbury Industrial Association"
+      name_zh: "本土工业和生产发展协会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立与判断。"
+      "成立": "1880，克莱斯特彻奇"
+      "议题": "新西兰未来的工业化"
+      "判断": "本地产品在出口市场中没有获得多少成功"
+      "背景": "羊毛和小麦等主要农产品价格很低；移民增多，需创造就业"
+      "本章未载": "成员、经费"
+    tags: [ch14, institution, new-zealand, industry, association]
+    rel:
+      - ["terms/pastoral-ideal.md", "associated_institution", "在克莱斯特彻奇成立的本土工业和生产发展协会认识到，本地的产品在出口市场中没有获得多少成功", "第14章 L289"]
+    note: "1880 年一年之内成立了许多社团和委员会，协会只是其中最具体的一个。"
+
+  - slug: colonial-industries-commission
+    type: "institution"
+    title: "殖民地工业委员会"
+    en: "Colonial Industries Commission"
+    sub_type: "commission"
+    sec: "ch14.S04"
+    topic: "ch14-s04-ceramics"
+    role: "institution"
+    loc: "第14章 L291"
+    desc: "由受地产利益左右的政府任命、颇似皇家委员会的机构；结论是政府不必资助新兴产业，反而肯定农业与矿业的主导地位。"
+    trans:
+      name_original: "Colonial Industries Commission"
+      name_zh: "殖民地工业委员会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的任命背景与结论。"
+      "性质": "颇似一个皇家委员会"
+      "任命者": "一个被地产利益所左右的政府"
+      "结论": "政府对新兴产业的资助不正当；农业和矿业占主导的现状更可取"
+      "本章未载": "报告全文"
+    tags: [ch14, institution, new-zealand, industry, policy]
+    rel:
+      - ["persons/christopher-thompson.md", "commentator_on", "按照克里斯托弗·汤姆普森（Christopher Thompson）的解释", "第14章 L291"]
+    note: "协会与委员会都失败，本节因此把「制造业的缺席」写成制度选择而非能力问题。"
+
+  - slug: christopher-thompson
+    type: "person"
+    title: "克里斯托弗·汤姆普森"
+    en: "Christopher Thompson"
+    sub_type: "historian"
+    sec: "ch14.S04"
+    topic: "ch14-s04-ceramics"
+    role: "associated_person"
+    loc: "第14章 L291"
+    desc: "本章引用的研究者，解释殖民地工业委员会的任命背景，并指出外企在新西兰展会中的主导地位。"
+    trans:
+      name_original: "Christopher Thompson"
+      name_zh: "克里斯托弗·汤姆普森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他被引用的两处判断。"
+      "身份": "研究者（底本未给生卒与机构）"
+      "判断一": "殖民地工业委员会由一个被地产利益所左右的政府任命"
+      "判断二": "以英国企业为首的外企在新西兰大有雄踞所有展会之势"
+      "本章未载": "著作名"
+    tags: [ch14, person, new-zealand, historiography]
+    rel:
+      - ["institutions/colonial-industries-commission.md", "commentator_on", "按照克里斯托弗·汤姆普森（Christopher Thompson）的解释，后者是由一个被地产利益所左右的政府所任命的", "第14章 L291"]
+    note: "底本只给姓名，卡片不补生平。"
+
+  - slug: james-wright
+    type: "person"
+    title: "詹姆斯·赖特"
+    en: "James Wright"
+    sub_type: "potter"
+    sec: "ch14.S04"
+    topic: "ch14-s04-ceramics"
+    role: "associated_person"
+    loc: "第14章 L293"
+    desc: "1819—1887，英国人，来自陶瓷业中心斯塔福德郡，新西兰早期陶艺师之一。"
+    trans:
+      name_original: "James Wright"
+      name_zh: "詹姆斯·赖特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与来历。"
+      "生卒": "1819—1887"
+      "国籍": "英国"
+      "来历": "英国陶瓷业中心斯塔福德郡"
+      "本章未载": "所办工厂"
+    tags: [ch14, person, new-zealand, ceramics, immigrant]
+    rel:
+      - ["institutions/newton-pottery.md", "associated_institution", "早期的陶艺师包括英国人詹姆斯·赖特（James Wright, 1819—1887年）和乔治·博伊德（George Boyd, 1825—1886年）", "第14章 L293"]
+    note: "底本把他与博伊德并列，未说明他是否办厂，卡片照此处理。"
+
+  - slug: george-boyd
+    type: "person"
+    title: "乔治·博伊德"
+    en: "George Boyd"
+    sub_type: "potter"
+    sec: "ch14.S04"
+    topic: "ch14-s04-ceramics"
+    role: "key_person"
+    loc: "第14章 L293"
+    desc: "1825—1886，爱尔兰人，在奥克兰建立纽顿陶瓷厂，1861 年开设砖厂，80 年代已生产大量家用陶瓷。"
+    trans:
+      name_original: "George Boyd"
+      name_zh: "乔治·博伊德"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的厂与产品线。"
+      "生卒": "1825—1886"
+      "国籍": "爱尔兰"
+      "创办": "奥克兰纽顿陶瓷厂；1861 年开设砖厂"
+      "产品": "砖瓦、花盆、瓶饰；80 年代扩至花瓶、盆碗、托架、底座"
+      "本章未载": "产量、雇员"
+    tags: [ch14, person, new-zealand, ceramics, entrepreneur]
+    rel:
+      - ["institutions/newton-pottery.md", "creator_of", "后者是一个爱尔兰人，他在奥克兰建立了纽顿陶瓷厂", "第14章 L293"]
+    note: "砖厂与陶厂同址是本节的关键：建筑材料的产能顺带做出了日用器。"
+
+  - slug: newton-pottery
+    type: "institution"
+    title: "纽顿陶瓷厂"
+    en: "Newton Pottery"
+    sub_type: "pottery"
+    sec: "ch14.S04"
+    topic: "ch14-s04-ceramics"
+    role: "producer"
+    loc: "第14章 L293"
+    desc: "乔治·博伊德在奥克兰建立的陶瓷厂，与砖厂同址；产品从砖瓦、花盆扩至各类家用陶瓷。"
+    trans:
+      name_original: "Newton Pottery"
+      name_zh: "纽顿陶瓷厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产品与依附关系。"
+      "地点": "奥克兰"
+      "创办": "乔治·博伊德"
+      "依附": "与 1861 年开设的砖厂同址"
+      "产品": "砖瓦、花盆、瓶饰；后来的花瓶、盆碗、托架、底座"
+      "本章未载": "存续年"
+    tags: [ch14, institution, new-zealand, ceramics, manufacture]
+    rel:
+      - ["persons/george-boyd.md", "created_by", "他在奥克兰建立了纽顿陶瓷厂", "第14章 L293"]
+    note: "「陶瓷厂往往与砖厂紧密相关」是本节的产业判断，卡片把它写进 fields。"
+
+  - slug: milton-pottery-works
+    type: "institution"
+    title: "密尔顿陶瓷厂"
+    en: "Milton Pottery Works"
+    sub_type: "pottery"
+    sec: "ch14.S04"
+    topic: "ch14-s04-ceramics"
+    role: "producer"
+    loc: "第14章 L295"
+    desc: "新西兰最大的陶瓷厂，1874 年建于奥塔哥，初名托克马力罗蒸汽陶器工厂；1915 年关闭时已易主逾 12 次。"
+    trans:
+      name_original: "Milton Pottery Works"
+      name_zh: "密尔顿陶瓷厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的规模与结局。"
+      "地位": "新西兰最大的陶瓷厂"
+      "建于": "1874，奥塔哥"
+      "初名": "托克马力罗蒸汽陶器工厂"
+      "产品": "涵盖每一种可能会在家里用到的容器"
+      "结局": "1915 年关闭；此前超过 12 次易主，包括一次联合经营"
+      "本章未载": "设备、工人数"
+    tags: [ch14, institution, new-zealand, ceramics, manufacture]
+    rel:
+      - ["terms/pastoral-ideal.md", "associated_institution", "但公司的产品还是没有能够获得足够的地方市场", "第14章 L295"]
+    note: "产品有竞争力、市场却不够——「12 次易主」是殖民地内需狭小的量化证据。"
+
+  - slug: dunedin-exhibition-1865
+    type: "event"
+    title: "1865 年达尼丁新西兰博览会"
+    en: "Dunedin New Zealand Exhibition 1865"
+    sub_type: "exhibition"
+    sec: "ch14.S04"
+    topic: "ch14-s04-exhibitions-furniture"
+    role: "event_anchor"
+    loc: "第14章 L297"
+    desc: "新西兰首次大型展会，在淘金热中的达尼丁举办；1,500 多件展品中至少 1,100 件产自本地。"
+    disambiguation: "1865 年首次达尼丁新西兰博览会，与 1881 年第二次、1889—1890 年第三次相区分。"
+    trans:
+      name_original: "Dunedin New Zealand Exhibition 1865"
+      name_zh: "1865 年达尼丁新西兰博览会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记规模与意图。"
+      "时间": "1865，达尼丁"
+      "背景": "南岛城市受益于淘金热"
+      "意图": "刺激新兴产业；产生值得送到南肯辛顿博物馆的物件；鼓励投资与技术工人移民"
+      "规模": "容纳 1,500 多件展品，至少 1,100 件产自新西兰"
+      "局限": "批量化生产的例证很少，许多东西由个体工匠提交"
+      "本章未载": "参观人数"
+    tags: [ch14, event, new-zealand, exhibition, industry]
+    rel:
+      - ["persons/william-mason.md", "associated_person", "建筑师威廉·梅森（William Mason, 1810—1897年）设计了展览建筑", "第14章 L297"]
+      - ["institutions/south-kensington-museum.md", "associated_institution", "甚至会产生值得送到南肯辛顿博物馆的物件", "第14章 L297"]
+    note: "「送到南肯辛顿」是殖民地展会的最高目标：被帝国中心承认。"
+
+  - slug: william-mason
+    type: "person"
+    title: "威廉·梅森"
+    en: "William Mason"
+    sub_type: "architect"
+    sec: "ch14.S04"
+    topic: "ch14-s04-exhibitions-furniture"
+    role: "associated_person"
+    loc: "第14章 L297"
+    desc: "1810—1897，建筑师，设计 1865 年达尼丁新西兰博览会的展览建筑。"
+    trans:
+      name_original: "William Mason"
+      name_zh: "威廉·梅森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与作品。"
+      "生卒": "1810—1897"
+      "身份": "建筑师"
+      "作品": "1865 年达尼丁博览会的展览建筑"
+      "本章未载": "其他建筑"
+    tags: [ch14, person, new-zealand, architecture, exhibition]
+    rel:
+      - ["events/dunedin-exhibition-1865.md", "creator_of", "建筑师威廉·梅森（William Mason, 1810—1897年）设计了展览建筑", "第14章 L297"]
+    note: "只建关系。"
+
+  - slug: dunedin-exhibition-1881
+    type: "event"
+    title: "1881 年达尼丁博览会"
+    en: "Dunedin Exhibition 1881"
+    sub_type: "exhibition"
+    sec: "ch14.S04"
+    topic: "ch14-s04-exhibitions-furniture"
+    role: "event_anchor"
+    loc: "第14章 L301"
+    desc: "第二次达尼丁博览会，规模与第一次相似。"
+    disambiguation: "1881 年第二次达尼丁博览会，与 1865 年首次、1889—1890 年第三次相区分。"
+    trans:
+      name_original: "Dunedin Exhibition 1881"
+      name_zh: "1881 年达尼丁博览会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与前一次的关系。"
+      "时间": "1881"
+      "规模": "与第一次相似"
+      "本章未载": "展品构成"
+    tags: [ch14, event, new-zealand, exhibition]
+    rel:
+      - ["events/dunedin-exhibition-1865.md", "successor_of", "第二次达尼丁博览会于1881年举办，与第一次相似", "第14章 L301"]
+    note: "底本用一句话带过，卡片不扩写。"
+
+  - slug: new-zealand-and-south-seas-exhibition
+    type: "event"
+    title: "新西兰和南部海域博览会"
+    en: "New Zealand and South Seas Exhibition"
+    sub_type: "exhibition"
+    sec: "ch14.S04"
+    topic: "ch14-s04-exhibitions-furniture"
+    role: "event_anchor"
+    loc: "第14章 L301"
+    desc: "1889—1890 年在达尼丁举办的第三次博览会，力求超越前两次；加拿大与英国贡献重大（图 14.16）。"
+    trans:
+      name_original: "New Zealand and South Seas Exhibition"
+      name_zh: "新西兰和南部海域博览会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记时间、规模意图与外国参与。"
+      "时间": "1889—1890，达尼丁"
+      "序列": "第三次，力求超越前两次的范围"
+      "外国参与": "加拿大贡献重大；英国在所有新西兰会展上都有很重的分量"
+      "图版": "图 14.16 展览建筑，詹姆斯·希斯洛普"
+      "本章未载": "展品数与观众数"
+    tags: [ch14, event, new-zealand, exhibition, empire]
+    rel:
+      - ["persons/christopher-thompson.md", "commentator_on", "以英国企业为首的外企在新西兰大有雄踞所有展会之势", "第14章 L301"]
+      - ["events/dunedin-exhibition-1881.md", "successor_of", "这次展览举办于1889年至1890年之间，名为新西兰和南部海域博览会", "第14章 L301"]
+    note: "「外企雄踞展会」说明殖民地博览会同时是进口商品的展台。"
+
+  - slug: tonson-garlick
+    type: "institution"
+    title: "汤森·加利克公司"
+    en: "Tonson Garlick Company"
+    sub_type: "furniture_firm"
+    sec: "ch14.S04"
+    topic: "ch14-s04-exhibitions-furniture"
+    role: "producer"
+    loc: "第14章 L299"
+    desc: "1876 年建于奥克兰的家具公司，以机械手段批量生产家具；出版细致的产品目录，覆盖住宅、办公室、教堂与公共建筑。"
+    trans:
+      name_original: "Tonson Garlick Company"
+      name_zh: "汤森·加利克公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的生产手段与目录。"
+      "建于": "1876，奥克兰"
+      "手段": "用机械手段批量生产家具"
+      "目录": "描绘住宅每一个房间的家具，以及办公室、教堂、公共建筑的家具"
+      "本章未载": "工厂规模、存续年"
+    tags: [ch14, institution, new-zealand, furniture, manufacture]
+    rel:
+      - ["institutions/scoullar-and-chisholm.md", "same_as", "他们生产的东西和汤森·加利克公司生产的没有太大区别", "第14章 L299"]
+    note: "产品目录是本节最重要的设计文献：它比实物更能说明产品线如何覆盖建筑类型。"
+
+  - slug: scoullar-and-chisholm
+    type: "institution"
+    title: "斯库拉和奇瑟姆公司"
+    en: "Scoullar and Chisholm"
+    sub_type: "furniture_firm"
+    sec: "ch14.S04"
+    topic: "ch14-s04-exhibitions-furniture"
+    role: "producer"
+    loc: "第14章 L299"
+    desc: "1863 年建于达尼丁的批量家具公司（当时用另一名字），产品与汤森·加利克无太大区别；参加 1865 年之后的历次展览。"
+    trans:
+      name_original: "Scoullar and Chisholm"
+      name_zh: "斯库拉和奇瑟姆公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的年代与产品关系。"
+      "建于": "1863，达尼丁（当时用另一个名字）"
+      "产品": "与汤森·加利克公司没有太大区别"
+      "参展": "1865 年达尼丁博览会之后的几次展览"
+      "本章未载": "原名、规模"
+    tags: [ch14, institution, new-zealand, furniture, manufacture]
+    rel:
+      - ["events/dunedin-exhibition-1865.md", "hosted_by", "诸如斯库拉和奇瑟姆之类的公司参加了在1865年达尼丁博览会之后的一些展览", "第14章 L301"]
+    note: "两家公司的产品趋同，说明殖民地家具市场只有一种价格带。"
+
+  - slug: douglas-lloyd-jenkins
+    type: "person"
+    title: "道格拉斯·劳埃德·詹金斯"
+    en: "Douglas Lloyd Jenkins"
+    sub_type: "historian"
+    sec: "ch14.S04"
+    topic: "ch14-s04-exhibitions-furniture"
+    role: "associated_person"
+    loc: "第14章 L299"
+    desc: "本章引用的研究者，指出这些批量家具公司「对历史家具原型的一知半解」，并利用这些造型吸引大量消费者。"
+    trans:
+      name_original: "Douglas Lloyd Jenkins"
+      name_zh: "道格拉斯·劳埃德·詹金斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的这一处判断。"
+      "身份": "研究者（底本译名作「格拉斯·劳埃德·詹金斯」，脱一「道」字）"
+      "判断": "这些公司对历史家具原型的一知半解，他们利用这些造型来吸引大量的消费者"
+      "本章未载": "著作名"
+    tags: [ch14, person, new-zealand, historiography, furniture]
+    rel:
+      - ["institutions/tonson-garlick.md", "commentator_on", "格拉斯·劳埃德·詹金斯（Douglas Lloyd Jenkins）曾经指出", "第14章 L299"]
+    note: "译名脱字照录，卡片在 fields 里注明，不改底本。"
+
+  - slug: south-kensington-system
+    type: "term"
+    title: "南肯辛顿教学模式"
+    en: "South Kensington System"
+    sub_type: "education_model"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "term_anchor"
+    loc: "第14章 L310"
+    desc: "以绘画为核心的设计教育模式，由亨利·科尔等人在 19 世纪 30 年代的设计学校中发展起来；新西兰各设计学校最初几任校长都是它的搬运者。"
+    trans:
+      name_original: "South Kensington System"
+      name_zh: "南肯辛顿教学模式"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的核心与在新西兰的后果。"
+      "核心": "强调绘画"
+      "来源": "亨利·科尔和其他一些人发展起来，始于 19 世纪 30 年代的设计学校"
+      "在新西兰": "最初几任校长都曾在英国接受教育，并将该模式引入"
+      "后果": "教工艺而非产业应用技术；学生多为中产阶级妇女；装饰艺术未进入工业系统"
+      "本章未载": "课程表、考试制度"
+    tags: [ch14, term, new-zealand, education, design]
+    rel:
+      - ["persons/henry-cole.md", "created_by", "这一强调绘画的模式是由亨利·科尔和其他一些人发展起来的，始于19世纪30年代的设计学校", "第14章 L310"]
+      - ["institutions/otago-school-of-art.md", "associated_institution", "这些学校最初几任校长都曾在英国接受教育，并将南肯辛顿模式引入新西兰", "第14章 L310"]
+    note: "本节对它的批评有三条（工艺非产业、学生构成、只教工艺），卡片全部保留。"
+
+  - slug: otago-school-of-art
+    type: "institution"
+    title: "奥塔哥艺术学校"
+    en: "Otago School of Art"
+    sub_type: "art_school"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "institution"
+    loc: "第14章 L303"
+    desc: "1870 年建立，新西兰美术与装饰艺术教育的转折点；赫顿对它的建立起了很大作用。"
+    trans:
+      name_original: "Otago School of Art"
+      name_zh: "奥塔哥艺术学校"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的建立与意义。"
+      "建立": "1870"
+      "意义": "此前几乎没有教育活动，此后情况才有所改变"
+      "推动者": "戴维·肯·赫顿（绘画教师）"
+      "本章未载": "课程、学生数"
+    tags: [ch14, institution, new-zealand, education, art]
+    rel:
+      - ["persons/david-con-hutton.md", "associated_person", "一位对1870年奥塔哥艺术学校的建立起了很大作用的绘画教师", "第14章 L310"]
+    note: "1879 年皇家教育委员会正是在这类学校的基础上提出「艺术设计学校对制造业有实用价值」。"
+
+  - slug: canterbury-college-of-art
+    type: "institution"
+    title: "坎特伯雷艺术学院"
+    en: "Canterbury College of Art"
+    sub_type: "art_school"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "institution"
+    loc: "第14章 L310"
+    desc: "1882 年建于克莱斯特彻奇，大卫·布莱尔为第一任校长；十年后布莱尔又在旺阿努伊创办类似院校。"
+    trans:
+      name_original: "Canterbury College of Art"
+      name_zh: "坎特伯雷艺术学院"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的建立与首任校长。"
+      "建于": "1882，克莱斯特彻奇"
+      "首任校长": "大卫·布莱尔"
+      "派生": "十年后旺阿努伊的一所类似院校"
+      "本章未载": "课程"
+    tags: [ch14, institution, new-zealand, education, art]
+    rel:
+      - ["persons/david-blair.md", "associated_person", "建于1882年的克莱斯特彻奇坎特伯雷艺术学院的第一任校长", "第14章 L310"]
+    note: "只建关系。"
+
+  - slug: elam-school-of-fine-arts
+    type: "institution"
+    title: "埃兰艺术与设计学院"
+    en: "Elam School of Fine Arts"
+    sub_type: "art_school"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "institution"
+    loc: "第14章 L310"
+    desc: "1889 年在奥克兰建立，佩顿参与筹建。"
+    trans:
+      name_original: "Elam School of Fine Arts"
+      name_zh: "埃兰艺术与设计学院"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的建立与参与者。"
+      "建立": "1889，奥克兰"
+      "参与者": "爱德华·威廉·佩顿帮助建立"
+      "本章未载": "课程、院系"
+    tags: [ch14, institution, new-zealand, education, art]
+    rel:
+      - ["persons/edward-william-payton.md", "associated_person", "此人在1889年帮助建立了奥克兰埃兰艺术与设计学院", "第14章 L310"]
+    note: "只建关系。"
+
+  - slug: wellington-design-school
+    type: "institution"
+    title: "惠灵顿设计学校"
+    en: "Wellington Design School"
+    sub_type: "design_school"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "institution"
+    loc: "第14章 L310"
+    desc: "前身为惠灵顿技术学校，赖利 1886 年任校长，数年后更名；是赖利报告与 1900 年法案的策源地。"
+    trans:
+      name_original: "Wellington Design School"
+      name_zh: "惠灵顿设计学校"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的沿革与校长。"
+      "沿革": "惠灵顿技术学校→惠灵顿设计学校"
+      "校长": "亚瑟·杜赫斯特·赖利，1886 年就任"
+      "本章未载": "课程、学生数"
+    tags: [ch14, institution, new-zealand, education, design]
+    rel:
+      - ["persons/arthur-dewhurst-riley.md", "associated_person", "并在第二年成为惠灵顿技术学校的校长，而该校在数年之后更名为惠灵顿设计学校", "第14章 L310"]
+    note: "赖利在此筹划 1898 年报告，机构与文本互为因果。"
+
+  - slug: david-con-hutton
+    type: "person"
+    title: "戴维·肯·赫顿"
+    en: "David Con Hutton"
+    sub_type: "art_teacher"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "associated_person"
+    loc: "第14章 L310"
+    desc: "1843—1910，绘画教师，对 1870 年奥塔哥艺术学校的建立起了很大作用。"
+    trans:
+      name_original: "David Con Hutton"
+      name_zh: "戴维·肯·赫顿"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与贡献。"
+      "生卒": "1843—1910"
+      "身份": "绘画教师"
+      "贡献": "推动 1870 年奥塔哥艺术学校的建立"
+      "本章未载": "受训背景"
+    tags: [ch14, person, new-zealand, education, art]
+    rel:
+      - ["institutions/otago-school-of-art.md", "associated_institution", "戴维·肯·赫顿（David Con Hutton, 1843—1910年）", "第14章 L310"]
+    note: "只建关系。"
+
+  - slug: david-blair
+    type: "person"
+    title: "大卫·布莱尔"
+    en: "David Blair"
+    sub_type: "art_teacher"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "associated_person"
+    loc: "第14章 L310"
+    desc: "1850—1925，坎特伯雷艺术学院首任校长（1882），十年后又创办旺阿努伊的类似院校。"
+    trans:
+      name_original: "David Blair"
+      name_zh: "大卫·布莱尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与任职。"
+      "生卒": "1850—1925"
+      "任职": "坎特伯雷艺术学院首任校长；旺阿努伊类似院校的创建者"
+      "本章未载": "受训背景"
+    tags: [ch14, person, new-zealand, education, art]
+    rel:
+      - ["institutions/canterbury-college-of-art.md", "associated_person", "大卫·布莱尔（David Blair, 1850—1925年）", "第14章 L310"]
+    note: "只建关系。"
+
+  - slug: edward-william-payton
+    type: "person"
+    title: "爱德华·威廉·佩顿"
+    en: "Edward William Payton"
+    sub_type: "art_teacher"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "associated_person"
+    loc: "第14章 L310"
+    desc: "1859—1944，1889 年帮助建立奥克兰埃兰艺术与设计学院。"
+    trans:
+      name_original: "Edward William Payton"
+      name_zh: "爱德华·威廉·佩顿"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与贡献。"
+      "生卒": "1859—1944"
+      "贡献": "帮助建立埃兰艺术与设计学院"
+      "本章未载": "受训背景"
+    tags: [ch14, person, new-zealand, education, art]
+    rel:
+      - ["institutions/elam-school-of-fine-arts.md", "associated_institution", "爱德华·威廉·佩顿（Edward William Payton, 1859—1944年）", "第14章 L310"]
+    note: "只建关系。"
+
+  - slug: arthur-dewhurst-riley
+    type: "person"
+    title: "亚瑟·杜赫斯特·赖利"
+    en: "Arthur Dewhurst Riley"
+    sub_type: "design_educator"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "key_person"
+    loc: "第14章 L312"
+    desc: "1860—1929，伦敦皇家艺术学院早期毕业生；1885 年从澳大利亚迁至新西兰，1886 年任惠灵顿技术学校校长；推崇莫里斯、支持南肯辛顿模式，1898 年提出设计教育报告，1903 年辞职转入企业界。"
+    trans:
+      name_original: "Arthur Dewhurst Riley"
+      name_zh: "亚瑟·杜赫斯特·赖利"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的主张、报告与结局。"
+      "生卒": "1860—1929"
+      "出身": "伦敦皇家艺术学院早期毕业生"
+      "到新西兰": "1885 年从澳大利亚迁入；次年任惠灵顿技术学校校长"
+      "主张": "推崇威廉·莫里斯；支持南肯辛顿教学模式；建议设技术学院与农学院"
+      "结局": "1903 年辞职，成为 20 个英国生产商在新西兰的代表，后为代理英国汽车与轮胎公司的合伙人"
+      "本章未载": "报告全文"
+    tags: [ch14, person, new-zealand, education, design]
+    rel:
+      - ["persons/william-morris.md", "influenced_by", "赖利极其推崇威廉·莫里斯的观念，同时也支持南肯辛顿教学模式", "第14章 L312"]
+      - ["publications/riley-report-1898.md", "creator_of", "1898年，新西兰政府发表了一篇由赖利筹划的报告，主题是未来的设计教育", "第14章 L312"]
+      - ["institutions/wellington-design-school.md", "associated_institution", "在第二年成为惠灵顿技术学校的校长", "第14章 L310"]
+    note: "本节唯一「本地提出的方案」的作者，也是唯一以「退出教育界」收场的人物。"
+
+  - slug: riley-report-1898
+    type: "publication"
+    title: "赖利 1898 年设计教育报告"
+    en: "Riley Report on Design Education (1898)"
+    sub_type: "report"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "source_text"
+    loc: "第14章 L312"
+    desc: "新西兰政府 1898 年发表的报告，依据对英格兰和苏格兰主要设计教育中心的察访，提出适用于现代生活各方面的教学计划。"
+    trans:
+      name_original: "Riley Report on Design Education (1898)"
+      name_zh: "赖利 1898 年设计教育报告"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的方法与主张。"
+      "发表": "1898，新西兰政府"
+      "方法": "依据对英格兰和苏格兰主要设计教育中心的察访"
+      "主张": "博采众长的教学计划；建立技术学院和农学院；扩展实用设计教学"
+      "后果": "促进 1900 年手工和技术教育法案的创立"
+      "本章未载": "报告篇幅与章节"
+    tags: [ch14, publication, new-zealand, education, policy]
+    rel:
+      - ["events/manual-and-technical-education-act-1900.md", "predecessor_of", "他的观念促进了1900年手工和技术教育法案的创立", "第14章 L312"]
+    note: "「察访英苏两国」是它的方法：殖民地教育家回帝国取样，再拼成本地方案。"
+
+  - slug: manual-and-technical-education-act-1900
+    type: "event"
+    title: "手工和技术教育法案"
+    en: "Manual and Technical Education Act 1900"
+    sub_type: "legislation"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "event_anchor"
+    loc: "第14章 L312"
+    desc: "1900 年立法，将更多资源划拨给职业教育，并拓展各技术学校的学科范围。"
+    trans:
+      name_original: "Manual and Technical Education Act 1900"
+      name_zh: "手工和技术教育法案"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的两条效果。"
+      "年份": "1900"
+      "效果一": "将更多的资源划拨给职业教育"
+      "效果二": "拓展各技术学校的学科范围"
+      "本章未载": "拨款数额、执行情况"
+    tags: [ch14, event, new-zealand, education, legislation]
+    rel:
+      - ["publications/riley-report-1898.md", "successor_of", "这项法案将更多的资源划拨给职业教育", "第14章 L312"]
+    note: "报告到法案只用两年，是本章制度转化最快的一次。"
+
+  - slug: new-zealand-herald
+    type: "publication"
+    title: "《新西兰先驱报》"
+    en: "The New Zealand Herald"
+    sub_type: "newspaper"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L316"
+    desc: "1841 年与《奥克兰公报》同为新西兰最早的报纸；1876 年与《南十字星日报》合并。"
+    trans:
+      name_original: "The New Zealand Herald"
+      name_zh: "《新西兰先驱报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创刊与合并。"
+      "创刊": "1841"
+      "同批": "《奥克兰公报》（Auckland Gazette），1841"
+      "合并": "1876 年与《南十字星日报》合并"
+      "本章未载": "主办者、政治立场"
+    tags: [ch14, publication, new-zealand, press]
+    rel:
+      - ["publications/daily-southern-cross.md", "merged_into", "1876年，《南十字星日报》与《新西兰先驱报》合并", "第14章 L318"]
+    note: "新西兰的报纸从传教印刷开始：圣经与赞美诗是新世界的第一批印刷品。"
+
+  - slug: daily-southern-cross
+    type: "publication"
+    title: "《南十字星日报》"
+    en: "The Daily Southern Cross"
+    sub_type: "newspaper"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L318"
+    desc: "1843 年以《南十字星报》在奥克兰发行，支持商业利益；1862 年成为奥克兰第一份日报并更名；1876 年与《新西兰先驱报》合并。"
+    trans:
+      name_original: "The Daily Southern Cross"
+      name_zh: "《南十字星日报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的立场与两次变化。"
+      "创刊": "1843，奥克兰，名《南十字星报》（The Southern Cross）"
+      "立场": "对于商业利益的支持"
+      "改日报": "1862，更名为《南十字星日报》"
+      "合并": "1876 年与《新西兰先驱报》合并"
+      "本章未载": "主编、发行量"
+    tags: [ch14, publication, new-zealand, press]
+    rel:
+      - ["publications/new-zealander.md", "challenged_by", "它对于商业利益的支持与竞争对手《新西兰人报》", "第14章 L318"]
+    note: "两家报纸的对立是本节唯一的政治立场记录：商业利益对自由思想。"
+
+  - slug: new-zealander
+    type: "publication"
+    title: "《新西兰人报》"
+    en: "The New Zealander"
+    sub_type: "newspaper"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L318"
+    desc: "1845 年在奥克兰创刊，持自由思想，支持普通定居者和毛利人；数年后也改为日报。"
+    trans:
+      name_original: "The New Zealander"
+      name_zh: "《新西兰人报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的立场与刊期。"
+      "创刊": "1845"
+      "立场": "自由思想，支持普通定居者和毛利人"
+      "刊期": "数年后成为日报"
+      "本章未载": "停刊年"
+    tags: [ch14, publication, new-zealand, press]
+    rel:
+      - ["publications/daily-southern-cross.md", "challenges_claim", "后者始于1845年，支持普通定居者和毛利人", "第14章 L318"]
+    note: "「支持毛利人」在 1845 年的殖民地报纸里是少数立场，卡片保留。"
+
+  - slug: te-karere-o-niu-tireni
+    type: "publication"
+    title: "《新西兰信报》"
+    en: "Te Karere o Niu Tireni"
+    sub_type: "newspaper"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L318"
+    desc: "1842 年创刊的政府刊物，第一份毛利语报纸；此后又有约 40 家毛利语报纸，多数很短命。"
+    trans:
+      name_original: "Te Karere o Niu Tireni"
+      name_zh: "《新西兰信报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的地位与后续。"
+      "创刊": "1842"
+      "性质": "政府刊物"
+      "地位": "第一份毛利语报纸"
+      "后续": "后来又有了其他 40 家毛利语报纸；毛利人拥有和经营其中一些，大多数非常短命"
+      "本章未载": "内容、发行量"
+    tags: [ch14, publication, new-zealand, press, maori]
+    rel:
+      - ["terms/maori.md", "associated_person", "第一份毛利语报纸是政府刊物，名为《新西兰信报》（Te Karereo Niu Tireni）", "第14章 L318"]
+    note: "毛利语报纸由殖民政府先办——印刷术在这里先是治理工具，后才是表达工具。"
+
+  - slug: te-hokioi
+    type: "publication"
+    title: "《军舰鸟报》"
+    en: "Te Hokioi"
+    sub_type: "newspaper"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L318"
+    desc: "1859 年创刊，第一家从毛利人视角写文章的刊物；两位年轻毛利酋长从波兰带回印刷机。"
+    trans:
+      name_original: "Te Hokioi"
+      name_zh: "《军舰鸟报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的立场与设备来源。"
+      "创刊": "1859"
+      "地位": "第一家从毛利人的视角写文章的刊物"
+      "设备": "两位年轻的毛利酋长从波兰带回了印刷机"
+      "本章未载": "停刊年、主编"
+    tags: [ch14, publication, new-zealand, press, maori]
+    rel:
+      - ["terms/maori.md", "created_by", "《军舰鸟报》（Te Hokioi）是第一家从毛利人的视角写文章的刊物", "第14章 L318"]
+    note: "「从波兰带回印刷机」是本章最奇特的一条设备流动记录，照录。"
+
+  - slug: new-zealand-graphic
+    type: "publication"
+    title: "《新西兰图景和妇女杂志》"
+    en: "The New Zealand Graphic and Ladies' Journal"
+    sub_type: "illustrated_periodical"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L320"
+    desc: "1890—1908，新西兰最早的带插图刊物；由印刷商排版排字，雇用画家与摄影师，刊头有调色盘与米诺娃侧面像（图 14.17）。"
+    trans:
+      name_original: "The New Zealand Graphic and Ladies' Journal"
+      name_zh: "《新西兰图景和妇女杂志》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的制作方式与刊头。"
+      "存续": "1890—1908"
+      "地位": "新西兰最早的带插图的刊物"
+      "制作": "主要由印刷商排版，排字也由他们做；雇用画家和摄影师"
+      "刊头": "手写字体与精巧设计；画家的调色盘；米诺娃侧面像"
+      "本章未载": "发行量"
+    tags: [ch14, publication, new-zealand, press, illustration]
+    rel:
+      - ["persons/robert-coupland-harding.md", "associated_person", "新西兰最早的带插图的刊物是《新西兰图景和妇女杂志》", "第14章 L320"]
+    note: "刊头把「诗、音乐、智慧」三艺画进报头：设计在这里承担的是文明宣言。"
+
+  - slug: robert-coupland-harding
+    type: "person"
+    title: "罗伯特·库普兰·哈丁"
+    en: "Robert Coupland Harding"
+    sub_type: "typographer"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "key_person"
+    loc: "第14章 L322"
+    desc: "1849—1916，新西兰最杰出的排版专家与国际承认的字体批评家；出版《哈丁新西兰年鉴》（1880）与《排字工》（1887—1897），推动印刷商协会建立。"
+    trans:
+      name_original: "Robert Coupland Harding"
+      name_zh: "罗伯特·库普兰·哈丁"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的刊物与影响。"
+      "生卒": "1849—1916"
+      "出身": "印刷商和装订商的孩子"
+      "刊物": "《哈丁新西兰年鉴》1880；《排字工》1887—1897"
+      "主张": "第一个为在新西兰建立标准化铸字和造纸衡量系统而奔走的人"
+      "影响": "评论有影响力，芝加哥《内陆印刷商》在铸字商要求下停止发表"
+      "结局": "1897 年《排字工》因财政停业；转任惠灵顿《晚邮报》记者和编辑"
+      "本章未载": "收藏的铸字范本下落"
+    tags: [ch14, person, new-zealand, typography, press]
+    rel:
+      - ["publications/typo.md", "creator_of", "这就是《排字工：月报和文学评论》（Typo: A Monthly Newspaper and Literary Review），于1887年开始出版", "第14章 L324"]
+      - ["publications/hardings-new-zealand-almanac.md", "creator_of", "1880年，他开始出版《哈丁新西兰年鉴》（Harding's New Zealand Almanac）", "第14章 L322"]
+    note: "本章唯一获得国际承认的新西兰设计师，而且成就完全在排版而非制造。"
+
+  - slug: hardings-new-zealand-almanac
+    type: "publication"
+    title: "《哈丁新西兰年鉴》"
+    en: "Harding's New Zealand Almanac"
+    sub_type: "annual"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L322"
+    desc: "1880 年创刊，示范印刷的艺术，展示边框设计，包括费城约翰逊铸字厂 1879 年的「书籍边框」，使该边框在世界范围内被迅速采用。"
+    trans:
+      name_original: "Harding's New Zealand Almanac"
+      name_zh: "《哈丁新西兰年鉴》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的示范作用。"
+      "创刊": "1880"
+      "内容": "示范印刷的艺术，展示成功的边框设计"
+      "关键图样": "费城约翰逊铸字厂 1879 年生产的「书籍边框」，全世界被迅速采用"
+      "评价": "在版式和印刷上出类拔萃，在国内外获得高度评价"
+      "本章未载": "卷数、发行量"
+    tags: [ch14, publication, new-zealand, typography, ornament]
+    rel:
+      - ["persons/robert-coupland-harding.md", "created_by", "《哈丁新西兰年鉴》在版式和印刷上出类拔萃", "第14章 L324"]
+    note: "殖民地出版物反过来影响了世界字库——这是本章少见的反向流动。"
+
+  - slug: typo
+    type: "publication"
+    title: "《排字工》"
+    en: "Typo: A Monthly Newspaper and Literary Review"
+    sub_type: "periodical"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L324"
+    desc: "1887—1897 年由哈丁在惠灵顿出版，月报兼文学评论；促进了印刷商协会在新西兰各主要城市的建立（图 14.18）。"
+    trans:
+      name_original: "Typo: A Monthly Newspaper and Literary Review"
+      name_zh: "《排字工》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的内容与影响。"
+      "存续": "1887—1897 年初（因财政原因停业）"
+      "出版者": "B. Coupland Harding，惠灵顿"
+      "内容": "他撰写了大部分文字，与自己在字体、版式和装饰运用方面的高雅品位结合"
+      "影响": "促进了印刷商协会在新西兰各主要城市的建立"
+      "图版": "图 14.18 卷一封面；图注译作《排字错误：月报和文学评论》，正文作《排字工》"
+      "本章未载": "订户数"
+    tags: [ch14, publication, new-zealand, typography, press]
+    rel:
+      - ["persons/robert-coupland-harding.md", "created_by", "这就是《排字工：月报和文学评论》（Typo: A Monthly Newspaper and Literary Review）", "第14章 L324"]
+    note: "图注把 Typo 译作「排字错误」，正文作《排字工》——卡片统一用《排字工》，图注差异照录。"
+
+  - slug: whitcombe-and-tombs
+    type: "institution"
+    title: "惠特科姆和图穆兹公司"
+    en: "Whitcombe and Tombs"
+    sub_type: "publisher"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "producer"
+    loc: "第14章 L338"
+    desc: "1882 年由一家书商与一家印刷商合伙在克莱斯特彻奇成立，新西兰运营时间最长的出版商，以习字簿和课本著称。"
+    trans:
+      name_original: "Whitcombe and Tombs"
+      name_zh: "惠特科姆和图穆兹公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立与产品。"
+      "成立": "1882，克莱斯特彻奇（书商与印刷商合伙）"
+      "地位": "新西兰运营时间最长的出版商"
+      "主业": "教育出版；习字簿和课本"
+      "背景": "1880 年代之前书籍多在英國出版和印刷"
+      "本章未载": "规模、存续至何年"
+    tags: [ch14, institution, new-zealand, publishing, education]
+    rel:
+      - ["terms/pastoral-ideal.md", "associated_institution", "这是新西兰运营时间最长的出版商，这家公司主要是做教育出版", "第14章 L338"]
+    note: "教育出版先于大众出版：殖民地的书业从课本开始。"
+
+  - slug: new-zealand-trademark-imagery
+    type: "term"
+    title: "新西兰商标的本土图样"
+    en: "New Zealand Trademark Imagery"
+    sub_type: "visual_repertoire"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "term_anchor"
+    loc: "第14章 L336"
+    desc: "新西兰商标的两套文化来源：本地鸟兽草木（鹬鸵、恐鸟、蜜雀、提基、大蜥蜴、短尾蝙蝠、贝壳杉、羊齿）与毛利人形象及毛利语名称。"
+    trans:
+      name_original: "New Zealand Trademark Imagery"
+      name_zh: "新西兰商标的本土图样"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图样与两国差异。"
+      "来源一": "英国和殖民地主题"
+      "来源二": "不断增强的地方身份意识：鹬鸵、恐鸟、蜜雀、提基、大蜥蜴、短尾蝙蝠、贝壳杉、羊齿植物"
+      "来源三": "毛利人形象、毛利语产品名与广告语"
+      "与澳大利亚的差异": "澳大利亚原住民常被画得夸张；新西兰毛利人通常较写实，面孔带浓重文身"
+      "例外": "用作商标的提基神像多数画得很夸张"
+      "广告主": "啤酒、食品与成药、烟草、肥皂与洗涤剂"
+      "本章未载": "注册数量"
+    tags: [ch14, term, new-zealand, trademark, identity]
+    rel:
+      - ["institutions/kapai-boot-factory.md", "exemplified_by", "卡派制靴厂的名称取自于毛利语词汇“kapai”，意为“好”", "第14章 L336"]
+      - ["institutions/volcano-soap-company.md", "exemplified_by", "旺阿努伊的火山牌肥皂公司在商标上使用了羊齿植物和一个文身的毛利人形象", "第14章 L336"]
+    note: "「写实 vs 夸张」是本章对澳新两国殖民图像的关键区分，卡片保留。"
+
+  - slug: kapai-boot-factory
+    type: "institution"
+    title: "卡派制靴厂"
+    en: "Kapai Boot Factory"
+    sub_type: "manufacturer"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "producer"
+    loc: "第14章 L336"
+    desc: "以毛利语词汇「kapai」（意为「好」）命名的制靴厂，是毛利语进入商业命名的例证。"
+    trans:
+      name_original: "Kapai Boot Factory"
+      name_zh: "卡派制靴厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记名称来源。"
+      "名称": "取自毛利语词汇「kapai」，意为「好」"
+      "行业": "制靴"
+      "本章未载": "厂址、年代"
+    tags: [ch14, institution, new-zealand, trademark, footwear]
+    rel:
+      - ["terms/new-zealand-trademark-imagery.md", "instantiates", "例如，卡派制靴厂的名称取自于毛利语词汇“kapai”，意为“好”", "第14章 L336"]
+    note: "只建关系。"
+
+  - slug: volcano-soap-company
+    type: "institution"
+    title: "火山牌肥皂公司"
+    en: "Volcano Soap Company"
+    sub_type: "manufacturer"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "producer"
+    loc: "第14章 L336"
+    desc: "旺阿努伊的肥皂公司，商标用羊齿植物与一个文身的毛利人形象。"
+    trans:
+      name_original: "Volcano Soap Company"
+      name_zh: "火山牌肥皂公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的商标元素。"
+      "地点": "旺阿努伊"
+      "行业": "肥皂"
+      "商标": "羊齿植物＋文身的毛利人形象"
+      "本章未载": "创立年"
+    tags: [ch14, institution, new-zealand, trademark, household]
+    rel:
+      - ["terms/new-zealand-trademark-imagery.md", "instantiates", "而旺阿努伊的火山牌肥皂公司在商标上使用了羊齿植物和一个文身的毛利人形象", "第14章 L336"]
+    note: "只建关系。"

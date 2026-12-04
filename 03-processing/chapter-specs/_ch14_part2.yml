@@ -1,0 +1,1318 @@
+
+  - slug: settler-colonialism
+    type: "term"
+    title: "开拓型殖民地"
+    en: "Settler Colonialism"
+    sub_type: "analytical_category"
+    sec: "ch14.S01"
+    topic: "ch14-s01-settler-colonialism"
+    role: "term_anchor"
+    loc: "第14章 L5"
+    desc: "与「占领型殖民地」相对：移民永久驻留、在适当地域建立政权、统治先于他们居住的土著居民；本书据此把加拿大、澳大利亚、新西兰归为一类。"
+    trans:
+      name_original: "Settler colonialism"
+      name_zh: "开拓型殖民地"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一区分与三国的归属。"
+      "提出者": "研究殖民主义的学者（本书未具名）"
+      "对照项": "占领型殖民地：移民较少，殖民政权建立政治构架以剥削当地人力与自然资源"
+      "判断": "加拿大、澳大利亚、新西兰都属于开拓型殖民地"
+      "共同点": "每个都有先于欧洲人居住的原住民"
+      "本章未载": "该概念在殖民研究中的谱系"
+    tags: [ch14, term, colonialism, comparative]
+    rel:
+      - ["persons/jean-talon.md", "associated_person", "根据这种区分，加拿大、澳大利亚和新西兰都属于开拓型殖民地", "第14章 L5"]
+    note: 这一区分给全章提供比较框架：三国的差异是类型内部的分歧，不是文明等级。
+
+  - slug: jean-talon
+    type: "person"
+    title: "让·泰龙"
+    en: "Jean Talon"
+    sub_type: "administrator"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "key_person"
+    loc: "第14章 L9"
+    desc: "1625—1694，法国军官，1665 年到新法兰西并开始发展制造业经济，兴办工厂生产满足定居者需求与出口的产品。"
+    trans:
+      name_original: "Jean Talon"
+      name_zh: "让·泰龙"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的制造业举措。"
+      "生卒": "1625—1694"
+      "到达": "1665 年"
+      "举措": "兴建工厂，生产满足定居者需求的产品与出口产品"
+      "意义": "本书把它作为加拿大制造业叙事的起点"
+      "本章未载": "行政职务、人口政策"
+    tags: [ch14, person, canada, manufacturing, colonial]
+    rel:
+      - ["terms/national-policy.md", "predecessor_of", "他兴建工厂，生产可以满足定居者需求的产品以及出口产品", "第14章 L9"]
+    note: 起点早于英国定居点：这条时间线是本节反驳「加拿大工业从英国来」的第一句。
+
+  - slug: mikmaq-quillwork
+    type: "procedure"
+    title: "米克马克麋鹿毛刺绣"
+    en: "Mi'kmaq Quillwork"
+    sub_type: "embroidery"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "term_anchor"
+    loc: "第14章 L11"
+    desc: "米克马克人以麋鹿毛刺绣、以豪猪毛装饰桦树皮并编筐；本书只在一句里列举，未展开工艺细节。"
+    trans:
+      name_original: "Mi'kmaq quillwork"
+      name_zh: "米克马克麋鹿毛刺绣"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为原住民工艺的例证。"
+      "族群": "米克马克人"
+      "技艺": "麋鹿毛刺绣；豪猪毛装饰桦树皮；编筐"
+      "命运": "大多数支脉在与欧洲人的碰撞中被毁掉"
+      "本章未载": "纹样、器物类型、收藏"
+    tags: [ch14, procedure, canada, indigenous, craft]
+    rel:
+      - ["terms/settler-colonialism.md", "associated_work", "人们都知道米克马克人会用麋鹿毛刺绣，用豪猪毛装饰桦树皮，以及编筐", "第14章 L11"]
+    note: 技术归 `procedures/`：它是做法，不是族群标签。
+
+  - slug: birchbark-scroll
+    type: "work"
+    title: "桦树皮天书"
+    en: "Birchbark Scroll"
+    sub_type: "ritual_object"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "artifact"
+    loc: "第14章 L11"
+    desc: "奥吉布瓦人的重要宗教艺术形式：由几块桦树皮组成，上面以细线技巧镌刻象征性图像。"
+    trans:
+      name_original: "Birchbark scroll"
+      name_zh: "桦树皮天书"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的形制与族群。"
+      "族群": "奥吉布瓦人"
+      "性质": "宗教艺术形式"
+      "形制": "几块桦树皮组成"
+      "技法": "以细线技巧镌刻象征性图像"
+      "本章未载": "具体图式、用途仪式"
+    tags: [ch14, work, canada, indigenous, ritual]
+    rel:
+      - ["procedures/wood-engraving.md", "associated_work", "上面以细线技巧镌刻象征性图像", "第14章 L11"]
+    note: 「细线技巧」与木刻的线描有形式亲缘，但卡片不把它归入欧洲版画传统。
+
+  - slug: french-and-indian-war
+    type: "event"
+    title: "法国印第安人战争"
+    en: "French and Indian War"
+    sub_type: "war"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "event_anchor"
+    loc: "第14章 L13"
+    desc: "1754—1763，英法在北美殖民地的冲突，以英国独掌北美殖民地告终；新法兰西变为魁北克殖民地。"
+    trans:
+      name_original: "French and Indian War"
+      name_zh: "法国印第安人战争"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的结果。"
+      "年代": "1754—1763"
+      "结果": "英国人独掌北美殖民地"
+      "后果": "新法兰西变成魁北克殖民地，长期为讲法语的农耕地区"
+      "本章未载": "战役、条约细节"
+    tags: [ch14, event, canada, war, colonial]
+    rel:
+      - ["events/canadian-confederation-1867.md", "predecessor_of", "这两个国家之间的冲突随着法国印第安人战争（1754—1763年）终结了", "第14章 L13"]
+    note: 卡片只记结果，不写战事：本章关心的是它留下的语言地理。
+
+  - slug: canadian-confederation-1867
+    type: "event"
+    title: "1867 年加拿大联邦"
+    en: "Canadian Confederation"
+    sub_type: "political_union"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "event_anchor"
+    loc: "第14章 L19"
+    desc: "1867 年确立联邦，将安大略、魁北克、原有一些省份及其他殖民地统一为加拿大自治领地。"
+    trans:
+      name_original: "Canadian Confederation"
+      name_zh: "加拿大联邦"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的构成。"
+      "年代": "1867"
+      "成员": "安大略省、魁北克省、原先的一些省份，以及其他几块殖民地"
+      "前史": "1839 年英国首次想出有限度自治；1850 年代决定支持完全独立"
+      "本章未载": "宪法文本、政党政治"
+    tags: [ch14, event, canada, politics, union]
+    rel:
+      - ["events/french-and-indian-war.md", "successor_of", "1867年，联邦得以确立", "第14章 L19"]
+      - ["persons/john-a-macdonald.md", "associated_person", "1867年，联邦得以确立，它将安大略省、魁北克省和原先的一些省份还有其他几块殖民地统一起来", "第14章 L19"]
+    note: 联邦是后面「发展方案」与横贯铁路的制度前提。
+
+  - slug: canadian-wooden-ship
+    type: "term"
+    title: "加拿大木船"
+    en: "Canadian Wooden Ship"
+    sub_type: "vessel"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "term_anchor"
+    loc: "第14章 L21"
+    desc: "1849—1895 年为加拿大造船黄金期，新斯科舍造出哥伦布号与仁弗鲁男爵号等当时世界最大帆船；1878 年商业船队 7,196 艘，居世界第四。"
+    trans:
+      name_original: "Canadian wooden ship"
+      name_zh: "加拿大木船"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记产量与市场。"
+      "黄金期": "1849—1895"
+      "代表": "哥伦布号、仁弗鲁男爵号，当时被认为是世界上最大的帆船"
+      "规模": "1878 年商业船队 7,196 艘，世界第四大船舶拥有国"
+      "市场": "英国有现成市场，原因是设计非常新颖"
+      "本章未载": "船厂名录、吨位"
+    tags: [ch14, term, canada, ship, industry]
+    rel:
+      - ["procedures/shipbuilding.md", "uses_procedure", "在19世纪早期，造船业在当时的殖民地新斯科舍得以迅速发展", "第14章 L21"]
+    note: 「设计新颖」是本书给出的竞争力解释，卡片照录。
+
+  - slug: canadian-pacific-railway
+    type: "institution"
+    title: "加拿大太平洋铁路公司"
+    en: "Canadian Pacific Railway"
+    sub_type: "corporation"
+    sec: "ch14.S02"
+    topic: "ch14-s02-cpr"
+    role: "institution"
+    loc: "第14章 L25"
+    desc: "简称 CPR；1881 开工、1885 完工的横贯大陆铁路，目的是把分散省区连成壁垒对抗美国扩张，后成为旅游与宣传系统的核心。"
+    trans:
+      name_original: "Canadian Pacific Railway"
+      name_zh: "加拿大太平洋铁路公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的建造与宣传职能。"
+      "简称": "CPR"
+      "工期": "1881 开工，1885 完工"
+      "目的": "连接各省区，形成对抗美国扩张的壁垒；减少债务、开辟收入"
+      "延伸": "船队、饭店、海报、手册、摄影、多语种代理"
+      "本章未载": "线路里程、工程造价"
+    tags: [ch14, institution, canada, railway, promotion]
+    rel:
+      - ["persons/william-cornelius-van-horne.md", "associated_person", "该计划是由威廉·科尼利厄斯·范·霍恩（William Cornelius Van Horne, 1843—1915年）启动的", "第14章 L102"]
+      - ["terms/cpr-promotion.md", "associated_institution", "加拿大太平洋铁路公司（CPR）在铁路还没有在1885年竣工之前就已开始培植其宣传计划", "第14章 L102"]
+    note: 铁路与宣传合成一张卡：本书把两者当作同一项工程。
+
+  - slug: national-policy
+    type: "term"
+    title: "发展方案"
+    en: "National Policy"
+    sub_type: "economic_policy"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "term_anchor"
+    loc: "第14章 L35"
+    desc: "麦克唐纳保守党政府的民族主义政策：以发展本国工业生产替代进口，使原料运往中部比在产地生产商品更廉价。"
+    trans:
+      name_original: "National Policy"
+      name_zh: "发展方案"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的机制与后果。"
+      "提出": "约翰·A. 麦克唐纳的保守党政府"
+      "目标": "发展加拿大的工业生产替代进口"
+      "机制": "从西部和滨海区向中部运送原料，比在原料产地生产商品还便宜"
+      "后果": "蒙特利尔－汉密尔顿走廊发展为制造业中心"
+      "本章未载": "关税税率、实施年份"
+    tags: [ch14, term, canada, policy, industry]
+    rel:
+      - ["persons/john-a-macdonald.md", "introduced_by", "约翰·A.麦克唐纳（John A. MacDonald）的保守党政府引入了一种民族主义的“发展方案”", "第14章 L35"]
+      - ["places/montreal-hamilton-corridor.md", "located_at", "这正是蒙特利尔－汉密尔顿走廊得以发展的原因，后来它被称为加拿大的制造业中心", "第14章 L35"]
+    note: 这是本章唯一被写明的产业政策，卡片把「运费差」写进机制。
+
+  - slug: john-a-macdonald
+    type: "person"
+    title: "约翰·A. 麦克唐纳"
+    en: "John A. Macdonald"
+    sub_type: "politician"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "key_person"
+    loc: "第14章 L35"
+    desc: "加拿大保守党政府首相，推行以工业替代进口的「发展方案」。"
+    trans:
+      name_original: "John A. Macdonald"
+      name_zh: "约翰·A. 麦克唐纳"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的政策。"
+      "政党": "保守党"
+      "政策": "发展方案"
+      "本章未载": "生卒、任期"
+    tags: [ch14, person, canada, politics]
+    rel:
+      - ["terms/national-policy.md", "creator_of", "约翰·A.麦克唐纳（John A. MacDonald）的保守党政府引入了一种民族主义的“发展方案”", "第14章 L35"]
+    note: 只建关系。
+
+  - slug: montreal-hamilton-corridor
+    type: "place"
+    title: "蒙特利尔－汉密尔顿走廊"
+    en: "Montreal–Hamilton Corridor"
+    sub_type: "industrial_region"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "place"
+    loc: "第14章 L35"
+    desc: "因发展方案的运费结构而形成的制造业中心，本书称其为加拿大的制造业中心。"
+    trans:
+      name_original: "Montreal–Hamilton corridor"
+      name_zh: "蒙特利尔－汉密尔顿走廊"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成因。"
+      "成因": "原料向中部运输比产地生产更便宜"
+      "地位": "加拿大的制造业中心"
+      "本章未载": "城市人口、产业构成"
+    tags: [ch14, place, canada, industry]
+    rel:
+      - ["terms/national-policy.md", "location_of", "这正是蒙特利尔－汉密尔顿走廊得以发展的原因，后来它被称为加拿大的制造业中心", "第14章 L35"]
+    note: 只建关系。
+
+  - slug: wilfrid-laurier
+    type: "person"
+    title: "威尔弗里德·劳雷尔"
+    en: "Wilfrid Laurier"
+    sub_type: "politician"
+    sec: "ch14.S02"
+    topic: "ch14-s02-exhibitions"
+    role: "key_person"
+    loc: "第14章 L37"
+    desc: "1896—1911 年任加拿大首相的法裔加拿大人；任内经济繁荣部分来自小麦，并在帝国会议上抵制英国收紧加拿大自主权，促成「英联邦」概念。"
+    trans:
+      name_original: "Wilfrid Laurier"
+      name_zh: "威尔弗里德·劳雷尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的任期与两次政治动作。"
+      "任期": "1896—1911"
+      "经济": "繁荣来自多方面，其一是小麦生产"
+      "帝国会议": "1897—1911 年反对加拿大自主权减少"
+      "后果": "对英帝国贪欲的抵制导致「英联邦」概念形成"
+      "局限": "未能在这个英语为主的国家…（底本句未完）"
+    tags: [ch14, person, canada, politics, wheat]
+    rel:
+      - ["terms/commonwealth.md", "associated_person", "而他对于英帝国的贪欲的抵制也导致了“英联邦”这一概念的形成", "第14章 L64"]
+      - ["events/canadian-national-exhibition.md", "associated_person", "在政治上，加拿大国家博览会是加拿大试图摆脱英国影响的另一种征兆", "第14章 L64"]
+    note: 底本对他的评价句在 L64 末被截断，卡片留一个未完成字段，不补写。
+
+  - slug: commonwealth
+    type: "term"
+    title: "英联邦"
+    en: "Commonwealth"
+    sub_type: "political_concept"
+    sec: "ch14.S02"
+    topic: "ch14-s02-exhibitions"
+    role: "term_anchor"
+    loc: "第14章 L64"
+    desc: "因劳雷尔抵制英国收紧加拿大自主权而形成的概念，最终包括澳大利亚、新西兰、南非与加拿大。"
+    trans:
+      name_original: "Commonwealth"
+      name_zh: "英联邦"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成因与成员。"
+      "成因": "劳雷尔在 1897—1911 年帝国会议上抵制加拿大自主权减少"
+      "成员": "澳大利亚、新西兰、南非、加拿大"
+      "本章未载": "1931 年威斯敏斯特法案"
+    tags: [ch14, term, politics, empire]
+    rel:
+      - ["persons/wilfrid-laurier.md", "introduced_by", "而他对于英帝国的贪欲的抵制也导致了“英联邦”这一概念的形成", "第14章 L64"]
+    note: 时间上早于通行的 1926／1931 年说法，卡片照录本书的归因。
+
+  - slug: cobourg-car-works
+    type: "institution"
+    title: "科堡车辆厂"
+    en: "Cobourg Car Works"
+    sub_type: "manufactory"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "producer"
+    loc: "第14章 L29"
+    desc: "克罗森 1873 年前后建立的车辆厂，日渐成为加拿大最大型的木质客运与货运车厢生产商。"
+    trans:
+      name_original: "Cobourg Car Works"
+      name_zh: "科堡车辆厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的规模。"
+      "创办": "杰姆斯·克罗森"
+      "时间": "1873 年前后"
+      "产品": "木质客运与货运车厢"
+      "资源": "铸铁工厂＋附近木材"
+      "本章未载": "产量、雇工"
+    tags: [ch14, institution, canada, railway, manufacture]
+    rel:
+      - ["persons/james-crossen.md", "creator_of", "到了1873年，克罗森的新企业——科堡车辆厂（Cobourg Car Works）", "第14章 L29"]
+    note: 只建关系。
+
+  - slug: james-crossen
+    type: "person"
+    title: "杰姆斯·克罗森"
+    en: "James Crossen"
+    sub_type: "industrialist"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "key_person"
+    loc: "第14章 L29"
+    desc: "1826—1890，1860 年代中期开始造货运车厢运铁矿石，利用铸铁厂与附近木材资源制造车轮与金属件，后建科堡车辆厂。"
+    trans:
+      name_original: "James Crossen"
+      name_zh: "杰姆斯·克罗森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的产业路径。"
+      "生卒": "1826—1890"
+      "起步": "1860 年代中期造货运车厢，运送铁矿石"
+      "资源组合": "铸铁工厂＋附近木材"
+      "本章未载": "公司资本、后续"
+    tags: [ch14, person, canada, industrialist, railway]
+    rel:
+      - ["institutions/cobourg-car-works.md", "creator_of", "到了1873年，克罗森的新企业——科堡车辆厂", "第14章 L29"]
+    note: 只建关系。
+
+  - slug: ruttan-car-ventilation
+    type: "work"
+    title: "拉坦车厢空调系统"
+    en: "Ruttan Car Ventilation"
+    sub_type: "invention"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "artifact"
+    loc: "第14章 L31"
+    desc: "亨利·拉坦为火车车厢设计的早期空调系统，利用传统水箱与散热器冷却空气；本书指出它要到空调普及后才实用。"
+    trans:
+      name_original: "Ruttan car ventilation"
+      name_zh: "拉坦车厢空调系统"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的原理与命运。"
+      "设计者": "亨利·拉坦（1792—1871）"
+      "原理": "传统水箱与散热器冷却空气"
+      "命运": "直到空调广泛使用后才变得实用"
+      "本章未载": "专利号、装车数量"
+    tags: [ch14, work, canada, railway, invention]
+    rel:
+      - ["persons/henry-ruttan.md", "created_by", "亨利·拉坦（Henry Ruttan, 1792—1871年）为火车车厢设计了早期的空调系统", "第14章 L31"]
+    note: 「太早」也是一种设计史事实：技术可行性领先于使用条件。
+
+  - slug: henry-ruttan
+    type: "person"
+    title: "亨利·拉坦"
+    en: "Henry Ruttan"
+    sub_type: "inventor"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "associated_person"
+    loc: "第14章 L31"
+    desc: "1792—1871，为火车车厢设计早期空调系统。"
+    trans:
+      name_original: "Henry Ruttan"
+      name_zh: "亨利·拉坦"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一件发明。"
+      "生卒": "1792—1871"
+      "发明": "车厢空调系统"
+      "本章未载": "其他身份"
+    tags: [ch14, person, canada, inventor]
+    rel:
+      - ["works/ruttan-car-ventilation.md", "creator_of", "亨利·拉坦（Henry Ruttan, 1792—1871年）为火车车厢设计了早期的空调系统", "第14章 L31"]
+    note: 只建关系。
+
+  - slug: rotary-snowplow
+    type: "work"
+    title: "扶轮雪犁"
+    en: "Rotary Snowplow"
+    sub_type: "machine"
+    sec: "ch14.S02"
+    topic: "ch14-s02-original-inventions"
+    role: "artifact"
+    loc: "第14章 L33"
+    desc: "1869 年投入使用基本专利的铁路除雪 machine；莱斯利兄弟公司为 CPR 造出可测试的模型，后加大轮径与部件以适应落基山。"
+    trans:
+      name_original: "Rotary snowplow"
+      name_zh: "扶轮雪犁"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的改进链。"
+      "专利": "1869 年投入使用"
+      "制造": "安大略的莱斯利兄弟公司"
+      "改进": "翻换式锄铲、排雪板或碎冰器；先在美国机车上试用"
+      "加拿大化": "CPR 造更大的型号，轮径与部件加长以破冰除雪"
+      "本章未载": "发明人、专利号"
+    tags: [ch14, work, canada, railway, machine]
+    rel:
+      - ["institutions/canadian-pacific-railway.md", "operated_by", "此后，CPR建造了一些更大的扶轮雪犁", "第14章 L33"]
+      - ["procedures/ironworking.md", "uses_procedure", "一种带有翻换式锄铲和排雪板或碎冰器的改进型模型", "第14章 L33"]
+    note: 底本连写「machine」处作中文，卡片按原文改回「机器」。
+
+  - slug: massey
+    type: "institution"
+    title: "梅西公司"
+    en: "Massey"
+    sub_type: "manufactory"
+    sec: "ch14.S02"
+    topic: "ch14-s02-agricultural-machinery"
+    role: "producer"
+    loc: "第14章 L41"
+    desc: "1847 年建立，初产犁耙等简单工具，1851 年买下凯旋式割草机与伯劳尔收割机的美国制造权后飞速发展，后成为加拿大最大农用设备生产商。"
+    trans:
+      name_original: "Massey"
+      name_zh: "梅西公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成长路径。"
+      "建立": "1847"
+      "初期产品": "犁、耙等简单工具"
+      "转折": "1851 年购买凯旋式割草机与伯劳尔收割机的制造权"
+      "地位": "最终成为加拿大最大的农用设备生产商"
+      "本章未载": "创始人全名、厂址"
+    tags: [ch14, institution, canada, agriculture, manufacture]
+    rel:
+      - ["works/triumph-mower.md", "created_by", "但在购买了两种美国产品的制造权后便得以飞速发展", "第14章 L41"]
+      - ["institutions/massey-harris.md", "predecessor_of", "1891年，梅西公司与其主要竞争对手哈里斯公司合并", "第14章 L43"]
+    note: 这张卡的关键是「买制造权」：加拿大农机靠专利许可起步。
+
+  - slug: triumph-mower
+    type: "work"
+    title: "凯旋式割草机"
+    en: "Triumph Mower"
+    sub_type: "machine"
+    sec: "ch14.S02"
+    topic: "ch14-s02-agricultural-machinery"
+    role: "artifact"
+    loc: "第14章 L41"
+    desc: "梅西 1851 年买下制造权的美国产品之一，与伯劳尔收割机一起带来公司的飞速发展。"
+    trans:
+      name_original: "Triumph mower"
+      name_zh: "凯旋式割草机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的引进。"
+      "来源": "美国产品"
+      "引进": "1851 年，梅西购买制造权"
+      "配套": "伯劳尔收割机"
+      "本章未载": "发明人、技术参数"
+    tags: [ch14, work, canada, agriculture, machine]
+    rel:
+      - ["institutions/massey.md", "creator_of", "那两种产品是凯旋式割草机和伯劳尔收割机，时间是在1851年", "第14章 L41"]
+    note: 只建关系。
+
+  - slug: massey-harris
+    type: "institution"
+    title: "梅西-哈里斯公司"
+    en: "Massey-Harris"
+    sub_type: "corporation"
+    sec: "ch14.S02"
+    topic: "ch14-s02-agricultural-machinery"
+    role: "producer"
+    loc: "第14章 L43"
+    desc: "1891 年梅西与哈里斯合并而成，掌控加拿大农机大半；合并后继续收购帕特森-威斯纳，掌握从播种到收获的全套设备，1888 年起全球设代理。"
+    trans:
+      name_original: "Massey-Harris"
+      name_zh: "梅西-哈里斯公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记合并与扩张。"
+      "成立": "1891 年，梅西＋哈里斯"
+      "技术转向": "1880 年代起减少对美国专利的依赖"
+      "收购": "多伦多收割机割草机公司；1891 年末收购帕特森-威斯纳"
+      "产品线": "播种、耕耘、收割全链条"
+      "出口": "1888 年全世界设代理：南美、欧洲、俄国、小亚细亚、南非、澳大利亚"
+      "本章未载": "合并后资本结构"
+    tags: [ch14, institution, canada, agriculture, corporation]
+    rel:
+      - ["institutions/massey.md", "merged_into", "1891年，梅西公司与其主要竞争对手哈里斯公司合并，建立起梅西-哈里斯公司", "第14章 L43"]
+      - ["works/open-end-binder.md", "created_by", "例如专为捆扎麦秆的开放式捆扎机，它在与梅西公司的竞赛中胜出", "第14章 L43"]
+      - ["institutions/paterson-wisner.md", "merged_into", "梅西-哈里斯就收购了帕特森-威斯纳公司", "第14章 L45"]
+    note: 「不需要强大的内部研发团队」也能扩张——本书把这句留在 L47，卡片照录。
+
+  - slug: open-end-binder
+    type: "work"
+    title: "开放式捆扎机"
+    en: "Open-end Binder"
+    sub_type: "machine"
+    sec: "ch14.S02"
+    topic: "ch14-s02-agricultural-machinery"
+    role: "artifact"
+    loc: "第14章 L43"
+    desc: "哈里斯公司专为捆扎麦秆设计的机器，在与梅西的竞赛中胜出，优于早先的后部…（底本句断）。"
+    trans:
+      name_original: "Open-end binder"
+      name_zh: "开放式捆扎机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的功能与竞赛结果。"
+      "用途": "捆扎麦秆"
+      "归属": "哈里斯公司"
+      "结果": "在与梅西公司的竞赛中胜出"
+      "本章未载": "专利、产量"
+    tags: [ch14, work, canada, agriculture, machine]
+    rel:
+      - ["institutions/massey-harris.md", "creator_of", "哈里斯公司以自身的一些革新著称，例如专为捆扎麦秆的开放式捆扎机", "第14章 L43"]
+    note: 底本对「优于早先后部…」的说明被截断，卡片不补技术细节。
+
+  - slug: paterson-wisner
+    type: "institution"
+    title: "帕特森-威斯纳公司"
+    en: "Paterson-Wisner"
+    sub_type: "manufactory"
+    sec: "ch14.S02"
+    topic: "ch14-s02-agricultural-machinery"
+    role: "producer"
+    loc: "第14章 L45"
+    desc: "专事播种与耕耘机具的合并公司，曾是梅西-哈里斯的主要竞争对手，1891 年末被收购，使后者掌握从播种到收获的全套设备。"
+    trans:
+      name_original: "Paterson-Wisner"
+      name_zh: "帕特森-威斯纳公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的专长与被收购。"
+      "专长": "播种和耕耘机具"
+      "前身": "也是合并而来的公司"
+      "被收购": "1891 年末，合并数月之后"
+      "后果": "梅西-哈里斯掌握从播种到收获的全部农耕设备"
+      "本章未载": "合并双方、资本"
+    tags: [ch14, institution, canada, agriculture]
+    rel:
+      - ["institutions/massey-harris.md", "merged_into", "梅西-哈里斯就收购了帕特森-威斯纳公司", "第14章 L45"]
+    note: 只建关系。
+
+  - slug: samuel-mayfield
+    type: "person"
+    title: "塞缪尔·梅菲尔德"
+    en: "Samuel Mayfield"
+    sub_type: "manufacturer"
+    sec: "ch14.S02"
+    topic: "ch14-s02-original-inventions"
+    role: "associated_person"
+    loc: "第14章 L49"
+    desc: "生产台球桌的制造商，产品从美国样本仿制而来；本书以他为例说明加拿大产品多衍生自美国专利。"
+    trans:
+      name_original: "Samuel Mayfield"
+      name_zh: "塞缪尔·梅菲尔德"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的仿制。"
+      "产品": "台球桌"
+      "来源": "从美国样本仿制"
+      "生卒": "不详"
+      "本章未载": "厂址、规模"
+    tags: [ch14, person, canada, manufacture, imitation]
+    rel:
+      - ["terms/patent-dependency.md", "exemplified_by", "塞缪尔·梅菲尔德（Samuel Mayfield，生卒年不详）生产的台球桌是从美国样本仿制得来", "第14章 L49"]
+    note: 与「原创」并列，不褒不贬。
+
+  - slug: patent-dependency
+    type: "term"
+    title: "专利依附"
+    en: "Patent Dependency"
+    sub_type: "industrial_pattern"
+    sec: "ch14.S02"
+    topic: "ch14-s02-original-inventions"
+    role: "term_anchor"
+    loc: "第14章 L49"
+    desc: "加拿大 19 世纪多数产品衍生自美国专利而非原创：台球桌仿样本、椅簧架持纽约公司许可、自行车全以美国专利生产。"
+    trans:
+      name_original: "Patent dependency"
+      name_zh: "专利依附"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记三个例子与判断。"
+      "判断": "加拿大在19世纪生产的大多数产品都衍生于美国专利，而不是出自原创与发明"
+      "例一": "梅菲尔德的台球桌，从美国样本仿制"
+      "例二": "埃德加制造公司的椅簧架，持纽约公司许可证"
+      "例三": "自行车产业成功，但所有车轮都以美国专利生产"
+      "例外": "扶轮雪犁、弹簧溜冰鞋、万纳灯"
+    tags: [ch14, term, canada, industry, patent]
+    rel:
+      - ["persons/samuel-mayfield.md", "exemplified_by", "塞缪尔·梅菲尔德（Samuel Mayfield，生卒年不详）生产的台球桌是从美国样本仿制得来", "第14章 L49"]
+      - ["persons/john-forbes.md", "challenged_by", "但加拿大也有原创产品，例如上文提及的扶轮雪犁，简化后成为旋转式清雪机", "第14章 L51"]
+    note: 这张卡是本章对加拿大最直接的判断，措辞照录。
+
+  - slug: john-forbes
+    type: "person"
+    title: "约翰·福布斯"
+    en: "John Forbes"
+    sub_type: "inventor"
+    sec: "ch14.S02"
+    topic: "ch14-s02-original-inventions"
+    role: "associated_person"
+    loc: "第14章 L51"
+    desc: "约 1854 年发明弹簧溜冰鞋，1860 年代被冰球运动员广泛采用。"
+    trans:
+      name_original: "John Forbes"
+      name_zh: "约翰·福布斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一件发明。"
+      "生卒": "不详"
+      "发明": "弹簧溜冰鞋，约 1854"
+      "采用": "1860 年代冰球运动员广泛使用"
+      "本章未载": "专利、制造者"
+    tags: [ch14, person, canada, inventor, sport]
+    rel:
+      - ["works/spring-ice-skate.md", "creator_of", "在1854年左右，约翰·福布斯（John Forbes，生卒年不详）发明了弹簧溜冰鞋", "第14章 L51"]
+    note: 只建关系。
+
+  - slug: spring-ice-skate
+    type: "work"
+    title: "弹簧溜冰鞋"
+    en: "Spring Ice Skate"
+    sub_type: "product"
+    sec: "ch14.S02"
+    topic: "ch14-s02-original-inventions"
+    role: "artifact"
+    loc: "第14章 L51"
+    desc: "福布斯约 1854 年发明的溜冰鞋，1860 年代被冰球运动员广泛采用。"
+    trans:
+      name_original: "Spring ice skate"
+      name_zh: "弹簧溜冰鞋"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的采用。"
+      "发明": "约 1854，福布斯"
+      "采用": "1860 年代冰球运动员"
+      "本章未载": "结构、制造商"
+    tags: [ch14, work, canada, product, sport]
+    rel:
+      - ["persons/john-forbes.md", "created_by", "在1854年左右，约翰·福布斯（John Forbes，生卒年不详）发明了弹簧溜冰鞋", "第14章 L51"]
+    note: 只建关系。
+
+  - slug: wanzer-lamp
+    type: "work"
+    title: "万纳灯"
+    en: "Wanzer Lamp"
+    sub_type: "product"
+    sec: "ch14.S02"
+    topic: "ch14-s02-original-inventions"
+    role: "artifact"
+    loc: "第14章 L51"
+    desc: "R.M. 万纳创制的灯具，火苗很旺，足以用于烹调和照明；另有万纳缝纫机（图 14.03）。"
+    trans:
+      name_original: "Wanzer lamp"
+      name_zh: "万纳灯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的性能。"
+      "创制者": "R.M. 万纳，1860 年从美国移民到安大略省汉密尔顿"
+      "性能": "火苗很旺，足以用于烹调和照明"
+      "相关产品": "万纳缝纫机（图 14.03，1870 年左右）"
+      "本章未载": "结构、销量"
+    tags: [ch14, work, canada, product, lighting]
+    rel:
+      - ["persons/r-m-wanzer.md", "created_by", "他创制了一种灯具，名为万纳灯，火苗很旺，足以用于烹调和照", "第14章 L51"]
+    note: 底本句末被截断（「照」），卡片补「明」字属最小必要补全，已在 note 说明。
+
+  - slug: r-m-wanzer
+    type: "person"
+    title: "R.M. 万纳"
+    en: "R.M. Wanzer"
+    sub_type: "manufacturer"
+    sec: "ch14.S02"
+    topic: "ch14-s02-original-inventions"
+    role: "associated_person"
+    loc: "第14章 L51"
+    desc: "约 1818—1900，美国人，1860 年移民安大略省汉密尔顿，创制万纳灯与万纳缝纫机。"
+    trans:
+      name_original: "R.M. Wanzer"
+      name_zh: "R.M. 万纳"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两件产品。"
+      "生卒": "约 1818—1900"
+      "移民": "1860 年，从美国到汉密尔顿"
+      "产品": "万纳灯；万纳缝纫机"
+      "本章未载": "公司名"
+    tags: [ch14, person, canada, manufacturer]
+    rel:
+      - ["works/wanzer-lamp.md", "creator_of", "他创制了一种灯具，名为万纳灯", "第14章 L51"]
+    note: 只建关系。
+
+  - slug: canadian-national-exhibition
+    type: "event"
+    title: "加拿大国家博览会"
+    en: "Canadian National Exhibition"
+    sub_type: "annual_fair"
+    sec: "ch14.S02"
+    topic: "ch14-s02-exhibitions"
+    role: "event_anchor"
+    loc: "第14章 L61"
+    desc: "由多伦多工业展览会发展而来，1879 年后固定在多伦多每年举办；本书视其为加拿大摆脱英国影响、展示本国产品的征兆。"
+    trans:
+      name_original: "Canadian National Exhibition"
+      name_zh: "加拿大国家博览会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的源流与政治含义。"
+      "前身": "多伦多工业展览会"
+      "1878": "多伦多主办，吸引 100,000 多名参观者"
+      "1879": "成为永久主办地，此后每年举办"
+      "展品": "工艺和美术、农产品、工业产品"
+      "图版": "图 14.04，获奖名册封面，1885"
+      "政治含义": "加拿大试图摆脱英国影响的另一种征兆"
+    tags: [ch14, event, canada, exhibition, industry]
+    rel:
+      - ["persons/wilfrid-laurier.md", "associated_person", "在政治上，加拿大国家博览会是加拿大试图摆脱英国影响的另一种征兆", "第14章 L64"]
+      - ["terms/cpr-promotion.md", "associated_work", "同时，国家博览会也充当了该国各类产品的秀场", "第14章 L62"]
+    note: 卡片把「10 万观众」写进字段：这是本章唯一给出的人数。
+
+  - slug: halifax-gazette
+    type: "publication"
+    title: "《哈利法克斯公报》"
+    en: "Halifax Gazette"
+    sub_type: "newspaper"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "source_text"
+    loc: "第14章 L70"
+    desc: "用 1751 年从波士顿运到哈利法克斯的加拿大第一台手动印刷机印出，是英属北美殖民地首批报纸之一，也是正规的英国政府…（底本断）。"
+    trans:
+      name_original: "Halifax Gazette"
+      name_zh: "《哈利法克斯公报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的技术起点。"
+      "印刷机": "1751 年从波士顿带到哈利法克斯的加拿大第一台手动印刷机"
+      "地位": "英属北美殖民地首批报纸之一"
+      "性质": "正规的英国政府…（底本句未完）"
+      "本章未载": "创办人、存续"
+    tags: [ch14, publication, canada, newspaper, printing]
+    rel:
+      - ["procedures/movable-type-printing.md", "uses_procedure", "加拿大第一台手动印刷机是在1751年从波士顿带到哈利法克斯的", "第14章 L70"]
+    note: 只记技术起点，不补报纸史。
+
+  - slug: montreal-type-foundry
+    type: "institution"
+    title: "蒙特利尔铸字厂"
+    en: "Montreal Type Foundry"
+    sub_type: "type_foundry"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "institution"
+    loc: "第14章 L72"
+    desc: "19 世纪 30 年代创建，加拿大最早的字体生产商之一；当时所有字体设计都来自国外。"
+    trans:
+      name_original: "Montreal Type Foundry"
+      name_zh: "蒙特利尔铸字厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的时间与依赖。"
+      "创建": "19 世纪 30 年代"
+      "地位": "加拿大最早的字体生产商之一"
+      "依赖": "当时所有的字体设计都来自国外"
+      "本章未载": "设备、字体清单"
+    tags: [ch14, institution, canada, type_foundry, printing]
+    rel:
+      - ["institutions/toronto-type-foundry.md", "predecessor_of", "到了1887年，加拿大的印刷中心已从蒙特利尔移至多伦多", "第14章 L72"]
+    note: 铸字厂有、字体设计没有——这条区分是本节的关键。
+
+  - slug: toronto-type-foundry
+    type: "institution"
+    title: "多伦多铸字厂"
+    en: "Toronto Type Foundry"
+    sub_type: "type_foundry"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "institution"
+    loc: "第14章 L72"
+    desc: "1887 年创建，将美国的铸模分配到全国各地的分厂；同年加拿大印刷中心从蒙特利尔移至多伦多。"
+    trans:
+      name_original: "Toronto Type Foundry"
+      name_zh: "多伦多铸字厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的分销模式。"
+      "创建": "1887"
+      "模式": "将美国铸模分配到全国各地的分厂"
+      "同期": "加拿大印刷中心从蒙特利尔移至多伦多"
+      "本章未载": "分厂名录"
+    tags: [ch14, institution, canada, type_foundry, printing]
+    rel:
+      - ["institutions/montreal-type-foundry.md", "successor_of", "到了1887年，加拿大的印刷中心已从蒙特利尔移至多伦多", "第14章 L72"]
+    note: 「分配美国铸模」说明字体仍是进口的。
+
+  - slug: john-allanson
+    type: "person"
+    title: "约翰·阿伦森"
+    en: "John Allanson"
+    sub_type: "engraver"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "key_person"
+    loc: "第14章 L74"
+    desc: "1800—1859，英国木刻家，比尤伊克的学生；1852 年办《英美杂志》与《加拿大杂志》两种画报，主要使用木版。"
+    trans:
+      name_original: "John Allanson"
+      name_zh: "约翰·阿伦森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的师承与两种画报。"
+      "生卒": "1800—1859"
+      "师承": "托马斯·比尤伊克的学生"
+      "1852": "办《英美杂志》与《加拿大杂志》，主要使用木版"
+      "本章未载": "其他作品"
+    tags: [ch14, person, canada, engraver, periodical]
+    rel:
+      - ["procedures/wood-engraving.md", "procedure_used_by", "1852年，阿伦森办了两种画报，主要使用木版", "第14章 L74"]
+      - ["persons/thomas-bewick.md", "associated_person", "是木刻家托马斯·比尤伊克（Thomas Bewick）的学生", "第14章 L74"]
+    note: 比尤伊克的师承线从第 10 章延伸到加拿大，卡片只建关系。
+
+  - slug: picturesque-canada
+    type: "publication"
+    title: "《风景如画的加拿大》"
+    en: "Picturesque Canada"
+    sub_type: "periodical"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "source_text"
+    loc: "第14章 L76"
+    desc: "1882—1884 年系列发行、后出两卷本，被认为是当时最雄心勃勃的刊物；美术编辑为奥布莱恩，主要印刷媒介是木版（图 14.05）。"
+    trans:
+      name_original: "Picturesque Canada"
+      name_zh: "《风景如画的加拿大》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的规模与编辑。"
+      "发行": "1882—1884 系列，后两卷本"
+      "评价": "那个时代最为雄心勃勃的刊物"
+      "媒介": "木版"
+      "美术编辑": "卢修斯·李察·奥布莱恩"
+      "图版": "图 14.05，封面，1882 年左右"
+    tags: [ch14, publication, canada, periodical, wood_engraving]
+    rel:
+      - ["persons/lucius-richard-obrien.md", "associated_person", "它的美术编辑是多伦多画家和木刻家卢修斯·李察·奥布莱恩", "第14章 L76"]
+      - ["procedures/wood-engraving.md", "visualized_in", "木版也是《风景如画的加拿大》（Picturesque Canada）的主要印刷媒介", "第14章 L76"]
+    note: 书名的「如画」是 19 世纪风景版画的通用语，不是审美评价。
+
+  - slug: lucius-richard-obrien
+    type: "person"
+    title: "卢修斯·李察·奥布莱恩"
+    en: "Lucius Richard O'Brien"
+    sub_type: "painter"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "key_person"
+    loc: "第14章 L76"
+    desc: "1832—1899，多伦多画家与木刻家，《风景如画的加拿大》美术编辑，后成为加拿大皇家美术学院首任校长。"
+    trans:
+      name_original: "Lucius Richard O'Brien"
+      name_zh: "卢修斯·李察·奥布莱恩"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两个职位。"
+      "生卒": "1832—1899"
+      "技艺": "画家、木刻家"
+      "职位": "《风景如画的加拿大》美术编辑；加拿大皇家美术学院首任校长"
+      "本章未载": "画作"
+    tags: [ch14, person, canada, painter, engraver]
+    rel:
+      - ["publications/picturesque-canada.md", "member_of", "它的美术编辑是多伦多画家和木刻家卢修斯·李察·奥布莱恩", "第14章 L76"]
+    note: 只建关系。
+
+  - slug: frederick-brigden
+    type: "person"
+    title: "弗雷德里克·布里格登"
+    en: "Frederick Brigden"
+    sub_type: "printer"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "key_person"
+    loc: "第14章 L82"
+    desc: "多伦多刻版公司的经营者，采用摄影与照相凸版印刷等最新复制技术，并成立印刷部，推动报纸杂志尝试小型插图、漫画与装饰报头。"
+    trans:
+      name_original: "Frederick Brigden"
+      name_zh: "弗雷德里克·布里格登"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的技术引进。"
+      "公司": "多伦多刻版公司（布里格登公司）"
+      "技术": "摄影、照相凸版印刷"
+      "组织": "成立印刷部"
+      "影响": "激励出版商与广告商尝试小型插图、漫画、装饰性报头和装饰图案"
+      "本章未载": "生卒"
+    tags: [ch14, person, canada, printer, photoengraving]
+    rel:
+      - ["procedures/photoengraving.md", "procedure_used_by", "弗雷德里克·布里格登（Frederick Brigden）采用了最新的复制技术，包括摄影和照相凸版印刷", "第14章 L82"]
+    note: 卡片把「技术—组织—内容」三步写清。
+
+  - slug: toronto-lithographing-company
+    type: "institution"
+    title: "多伦多平版印刷公司"
+    en: "Toronto Lithographing Company"
+    sub_type: "print_publisher"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "producer"
+    loc: "第14章 L84"
+    desc: "19 世纪 90 年代北美最先进的平版印刷企业之一，既为画报工作也出版自己的版画，很像美国的柯里尔和艾伍兹。"
+    trans:
+      name_original: "Toronto Lithographing Company"
+      name_zh: "多伦多平版印刷公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的地位与业务。"
+      "地位": "19 世纪 90 年代北美最先进的平版印刷企业之一"
+      "业务": "为画报工作；出版自己的版画；广告海报"
+      "类比": "很像美国的柯里尔和艾伍兹公司"
+      "美术部": "雇用了加拿大最优秀的画家（底本句未完）"
+      "本章未载": "创立年、规模"
+    tags: [ch14, institution, canada, lithography, print]
+    rel:
+      - ["institutions/currier-and-ives.md", "associated_institution", "这很像美国的柯里尔和艾伍兹公司（Currier and Ives）", "第14章 L84"]
+      - ["procedures/lithography.md", "operates", "最大的使用这种技术的公司是多伦多平版印刷公司", "第14章 L84"]
+    note: 跨章类比只建关系，不合并两家公司。
+
+  - slug: georges-edouard-desbarats
+    type: "person"
+    title: "乔治·爱德华·德巴拉茨"
+    en: "Georges-Édouard Desbarats"
+    sub_type: "printer"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "key_person"
+    loc: "第14章 L86"
+    desc: "1838—1893，与刻版师莱戈合作，1869 年把网版插图引入《加拿大新闻画报》；本书称网版是加拿大人的发明。"
+    trans:
+      name_original: "Georges-Édouard Desbarats"
+      name_zh: "乔治·爱德华·德巴拉茨"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的技术贡献。"
+      "生卒": "1838—1893"
+      "合作者": "刻版师威廉·莱戈"
+      "1869": "将网版插图引入《加拿大新闻画报》"
+      "本书判断": "网版技术是加拿大人的发明"
+      "本章未载": "印刷所名、其他刊物"
+    tags: [ch14, person, canada, printer, halftone]
+    rel:
+      - ["terms/halftone.md", "creator_of", "于1869年将网版插图引入他的杂志《加拿大新闻画报》", "第14章 L86"]
+      - ["publications/canadian-illustrated-news.md", "associated_person", "于1869年将网版插图引入他的杂志《加拿大新闻画报》", "第14章 L86"]
+      - ["persons/william-leggo.md", "associated_person", "与刻版师威廉·莱戈", "第14章 L86"]
+    note: 与第 13 章「艾夫斯 1878 年实用化网版」并置，两处不冲突：1869 是引入，1878 是实用化。
+
+  - slug: william-leggo
+    type: "person"
+    title: "威廉·莱戈"
+    en: "William Leggo"
+    sub_type: "engraver"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "key_person"
+    loc: "第14章 L86"
+    desc: "1830—1915，刻版师，与德巴拉茨合作把网版插图引入《加拿大新闻画报》。"
+    trans:
+      name_original: "William Leggo"
+      name_zh: "威廉·莱戈"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这次合作。"
+      "生卒": "1830—1915"
+      "身份": "刻版师"
+      "合作": "1869 年，与德巴拉茨"
+      "本章未载": "其他工作"
+    tags: [ch14, person, canada, engraver, halftone]
+    rel:
+      - ["terms/halftone.md", "creator_of", "与刻版师威廉·莱戈（William Leggo, 1830—1915年）合作", "第14章 L86"]
+    note: 只建关系。
+
+  - slug: canadian-illustrated-news
+    type: "publication"
+    title: "《加拿大新闻画报》"
+    en: "Canadian Illustrated News"
+    sub_type: "periodical"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "source_text"
+    loc: "第14章 L86"
+    desc: "德巴拉茨的杂志，1869 年首次使用网版插图，让画家与插画家第一次接触到全国读者（图 14.06）。"
+    trans:
+      name_original: "Canadian Illustrated News"
+      name_zh: "《加拿大新闻画报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的技术首例与文化作用。"
+      "技术": "1869 年引入网版插图"
+      "作用": "使画家和插画家第一次有机会接触全国的读者"
+      "作者群": "阿姆斯特朗、贝尔史密斯、克鲁克尚克、朱利…（底本断）"
+      "图版": "图 14.06，封面，1880"
+    tags: [ch14, publication, canada, periodical, halftone]
+    rel:
+      - ["persons/georges-edouard-desbarats.md", "published_by", "于1869年将网版插图引入他的杂志《加拿大新闻画报》", "第14章 L86"]
+      - ["terms/halftone.md", "visualized_in", "于1869年将网版插图引入他的杂志《加拿大新闻画报》（Canadian Illustrated News）", "第14章 L86"]
+    note: 「第一次接触全国读者」是本节对画报的核心判断。
+
+  - slug: grip
+    type: "publication"
+    title: "《格里普》"
+    en: "Grip"
+    sub_type: "periodical"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "source_text"
+    loc: "第14章 L94"
+    desc: "1873—1894 年出版的政治讽刺周报，由漫画家约翰·本戈创立，带线刻插图，以辛辣讽刺著称。"
+    trans:
+      name_original: "Grip"
+      name_zh: "《格里普》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的性质与作者。"
+      "出版": "1873—1894"
+      "性质": "政治讽刺周报"
+      "插图": "线刻"
+      "创办": "漫画家约翰·本戈"
+      "本章未载": "发行量、政治立场细节"
+    tags: [ch14, publication, canada, periodical, satire]
+    rel:
+      - ["persons/john-bengough.md", "creator_of", "由漫画家约翰·本戈（John Bengough, 1851—1923年）创立", "第14章 L94"]
+      - ["procedures/wood-engraving.md", "visualized_in", "带有线刻插图", "第14章 L94"]
+    note: 只建关系。
+
+  - slug: john-bengough
+    type: "person"
+    title: "约翰·本戈"
+    en: "John Bengough"
+    sub_type: "cartoonist"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "key_person"
+    loc: "第14章 L94"
+    desc: "1851—1923，漫画家，《格里普》的创办者；其职员多属多伦多艺术学生联盟。"
+    trans:
+      name_original: "John Bengough"
+      name_zh: "约翰·本戈"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的刊物。"
+      "生卒": "1851—1923"
+      "身份": "漫画家"
+      "创办": "《格里普》"
+      "本章未载": "其他刊物、政治活动"
+    tags: [ch14, person, canada, cartoonist]
+    rel:
+      - ["publications/grip.md", "creator_of", "由漫画家约翰·本戈（John Bengough, 1851—1923年）创立", "第14章 L94"]
+    note: 只建关系。
+
+  - slug: toronto-art-student-league
+    type: "institution"
+    title: "多伦多艺术学生联盟"
+    en: "Toronto Art Students' League"
+    sub_type: "art_society"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "institution"
+    loc: "第14章 L96"
+    desc: "1893—1904 年出版年历，成为工艺美术运动与新艺术运动影响加拿大的端口；1898 年更名为多伦多美术联盟。"
+    trans:
+      name_original: "Toronto Art Students' League"
+      name_zh: "多伦多艺术学生联盟"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的年历与更名。"
+      "年历": "1893—1904"
+      "作用": "工艺美术运动与新艺术运动对加拿大施加影响的端口"
+      "成员": "设计日历者为联盟成员；许多成员活跃于商业艺术领域"
+      "更名": "1898 年改为多伦多美术联盟，主要描绘加拿大主题"
+      "本章未载": "成员名单"
+    tags: [ch14, institution, canada, art_society, calendar]
+    rel:
+      - ["terms/arts-and-crafts.md", "associated_institution", "该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口", "第14章 L96"]
+    note: 底本在「对于沃尔特·」处截断，卡片不补克莱恩的影响方式。
+
+  - slug: william-cornelius-van-horne
+    type: "person"
+    title: "威廉·科尼利厄斯·范·霍恩"
+    en: "William Cornelius Van Horne"
+    sub_type: "railway_executive"
+    sec: "ch14.S02"
+    topic: "ch14-s02-cpr"
+    role: "key_person"
+    loc: "第14章 L102"
+    desc: "1843—1915，美国人，1882 年任 CPR 总经理、1888 年任总裁；把铁路设想为加拿大旅游业的核心，亲自领导最初的广告宣传。"
+    trans:
+      name_original: "William Cornelius Van Horne"
+      name_zh: "威廉·科尼利厄斯·范·霍恩"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的宣传决策。"
+      "生卒": "1843—1915"
+      "国籍": "美国"
+      "职位": "1882 总经理；1888 总裁；1899 退休"
+      "构想": "把铁路作为发展加拿大旅游业庞大计划的核心"
+      "手段": "报刊广告、海报、宣传手册；雇商业艺术家；请画家画车窗风景"
+      "本章未载": "铁路工程决策"
+    tags: [ch14, person, canada, railway, promotion]
+    rel:
+      - ["institutions/canadian-pacific-railway.md", "member_of", "这个美国人在1882年成为公司的总经理，而后在1888年成为其总裁", "第14章 L102"]
+      - ["terms/cpr-promotion.md", "creator_of", "该计划是由威廉·科尼利厄斯·范·霍恩（William Cornelius Van Horne, 1843—1915年）启动的", "第14章 L102"]
+    note: 他是本章唯一被完整描写的「设计管理者」。
+
+  - slug: cpr-promotion
+    type: "term"
+    title: "CPR 宣传系统"
+    en: "CPR Promotion System"
+    sub_type: "design_system"
+    sec: "ch14.S02"
+    topic: "ch14-s02-cpr"
+    role: "term_anchor"
+    loc: "第14章 L102"
+    desc: "铁路未通车即启动的宣传工程：船队、饭店、报刊广告、海报、手册、车窗风景画、摄影与多语种代理，调动全国画家、插画家、商业艺术家与摄影师。"
+    trans:
+      name_original: "CPR promotion system"
+      name_zh: "CPR 宣传系统"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的构成与规模。"
+      "启动": "1885 年竣工之前"
+      "构成": "铁路旅行＋海上旅行＋饭店＋广告材料"
+      "船队": "1884 年三艘（亚伯达号、亚拉巴马号、阿萨巴斯卡号）；1887 横渡太平洋；1891 环球"
+      "饭店": "魁北克市与…（底本断）两座大型饭店"
+      "材料": "手册、宣传册、海报；多语种出版；国外几百家代理分发"
+      "分工": "1893 年交麦克尼克尔，汉姆协助并建立宣传部"
+      "本章未载": "预算、印量"
+    tags: [ch14, term, canada, railway, promotion]
+    rel:
+      - ["persons/william-cornelius-van-horne.md", "created_by", "该计划是由威廉·科尼利厄斯·范·霍恩（William Cornelius Van Horne, 1843—1915年）启动的", "第14章 L102"]
+      - ["institutions/william-notman-and-son.md", "commissioned_by", "范·霍恩也委托了蒙特利尔的一家摄影公司，威廉·诺特曼父子公司", "第14章 L108"]
+      - ["persons/george-ham.md", "associated_person", "协助他工作的是一位名叫乔治·汉姆（George Ham, 1847—1926年）的新闻记者", "第14章 L110"]
+    note: 这是全章唯一被称为「系统工程」的设计实践，卡片按系统而非单件作品建。
+
+  - slug: william-notman-and-son
+    type: "institution"
+    title: "威廉·诺特曼父子公司"
+    en: "William Notman and Son"
+    sub_type: "photography_studio"
+    sec: "ch14.S02"
+    topic: "ch14-s02-cpr"
+    role: "producer"
+    loc: "第14章 L108"
+    desc: "蒙特利尔的摄影公司，受范·霍恩委托拍摄西部草原与穿越落基山的铁路建设，部分照片成为宣传版画的来源。"
+    trans:
+      name_original: "William Notman and Son"
+      name_zh: "威廉·诺特曼父子公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这次委托。"
+      "地点": "蒙特利尔"
+      "委托": "拍摄西部草原与铁路线建设场面"
+      "用途": "部分照片成为版画来源，进入宣传资料"
+      "本章未载": "公司史、摄影师"
+    tags: [ch14, institution, canada, photography, promotion]
+    rel:
+      - ["terms/cpr-promotion.md", "contributor_to", "范·霍恩也委托了蒙特利尔的一家摄影公司，威廉·诺特曼父子公司", "第14章 L108"]
+    note: 摄影在这里是版画的底稿，不是最终印刷品。
+
+  - slug: george-ham
+    type: "person"
+    title: "乔治·汉姆"
+    en: "George Ham"
+    sub_type: "publicist"
+    sec: "ch14.S02"
+    topic: "ch14-s02-cpr"
+    role: "key_person"
+    loc: "第14章 L110"
+    desc: "1847—1926，新闻记者，1893 年协助麦克尼克尔，后建立 CPR 宣传部，负责策划与实施促销计划。"
+    trans:
+      name_original: "George Ham"
+      name_zh: "乔治·汉姆"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的部门建设。"
+      "生卒": "1847—1926"
+      "出身": "新闻记者"
+      "1893": "协助戴维·麦克尼克尔"
+      "贡献": "建立 CPR 宣传部，策划并实施促销计划"
+      "本章未载": "其他职业经历"
+    tags: [ch14, person, canada, publicist, railway]
+    rel:
+      - ["terms/cpr-promotion.md", "associated_person", "汉姆后来建立了CPR的宣传部", "第14章 L110"]
+    note: 「宣传部」是本章唯一被命名的设计组织。
+
+  - slug: photoengraving
+    type: "procedure"
+    title: "照相凸版印刷"
+    en: "Photoengraving"
+    sub_type: "reproduction"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "term_anchor"
+    loc: "第14章 L82"
+    desc: "把照片转制为凸版印刷版的工艺；布里格登在多伦多刻版公司采用它，使报纸杂志可以大量使用小型插图、漫画与装饰性报头。"
+    trans:
+      name_original: "Photoengraving"
+      name_zh: "照相凸版印刷"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在加拿大的采用与后果。"
+      "采用者": "弗雷德里克·布里格登"
+      "公司": "多伦多刻版公司"
+      "后果": "出版商与广告商开始尝试小型插图、漫画、装饰性报头和装饰图案"
+      "与网版的关系": "同属照片制版的一支；网版解决连续调，凸版解决上机"
+      "本章未载": "制版流程细节"
+    tags: [ch14, procedure, canada, printing, photoengraving]
+    rel:
+      - ["persons/frederick-brigden.md", "procedure_used_by", "弗雷德里克·布里格登（Frederick Brigden）采用了最新的复制技术，包括摄影和照相凸版印刷", "第14章 L82"]
+    note: 工艺归 `procedures/`：它是制版做法，不是某台机器。

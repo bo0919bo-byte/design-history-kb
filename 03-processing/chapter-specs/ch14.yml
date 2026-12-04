@@ -1,0 +1,5468 @@
+chapter:
+  slug: "canada-australia-new-zealand"
+  title: "第14章 加拿大、澳大利亚和新西兰"
+  title_en: "Chapter 14 Canada, Australia, and New Zealand"
+  book_order: 14
+  period: "1300—1900"
+  source_lines: 502
+  range: "第14章 L1–L361"
+  source_doc: "world-design-history-ch14"
+  scope_note: "三个开拓型殖民地用同一套英国样式、三种本地材料，回答同一个问题：移民社会怎么证明自己既是文明的、又是不同的。"
+  body: |
+    本章覆盖 1300 到 1900 年，处理三个「开拓型殖民地」——加拿大、澳大利亚、新西兰（L3–L361）。它与前面各章都不同：这里没有一场运动、没有一个设计流派，甚至没有一个稳定的生产体系。三个国家共同的条件是移民永久驻留、建立政权、统治先于他们到来的原住民；共同的困难是劳动力稀缺、市场狭小、技术与资金都要靠输入。**因此本章问的不是「殖民地做出了什么风格」，而是「在没有工业体系的地方，设计以什么形态存在」**。
+
+    本章对设计史有五个贡献。
+
+    第一，**设计在这里的主要形态是「省力的机器」**。加拿大的扶轮雪犁与旋转清雪机、梅西-哈里斯的收割机（L49–L57）；澳大利亚的小麦剥离机 1843、库尔加迪保冷食柜 1892、沃尔斯利剪毛机、史密斯兄弟的垦荒犁 1876、弗菲水车（L139–L167）；新西兰的冷冻帆船与奶油分离机（L281–L283）。**这五件澳大利亚器物被作者并置在同一条判断之下：劳动力稀缺的地方，发明都指向「少用人」**（`terms/labour-scarcity-design`）。与第 8、13 章的美国「省工机械」合读，可以看到同一种逻辑在三个大陆上的不同答案。
+
+    第二，**发明的命运是出口**。哈里森的冷冻技术在英国获得专利，随后卖给西比兄弟公司（L149）；沃尔斯利的剪毛机被新西兰进口（L285）；拉瓦尔的分离机从瑞典传入新西兰（L283）。**本地提供的是使用场景与原料，不是产权**。这条判断把「殖民地发明」从一个荣誉问题改成一个产业位置问题。
+
+    第三，**印刷与画报是殖民地建立「国家形象」的第一套设备**。加拿大 1751 年的第一台手压机与 1869 年的网版（L68–L98）、澳大利亚的《公报》1880 与「白人的澳大利亚」刊头语（L246）、新西兰哈丁的《排字工》1887（L324）——**三国的排版与插画成就都高于其制造业**。这也是本章的方法论提示：当制造业薄弱时，设计史的证据要从传播设备里找，而不是从产品目录里找。
+
+    第四，**原住民设计被系统性剥夺，同时被系统性征用**。米克马克的麋鹿毛刺绣、桦树皮天书（L19–L21）、澳大利亚的回飞镖与袋鼠皮水袋（L130–L137）、毛利人的瓦卡奥拉与雕刻（L269）被记入「先民工艺」；而原住民形象被印在成药、出口肉类、茶叶、黄油上，「与土著文化毫不相干」（L265）。**记录与征用是同一个动作的两面**，本章把它写成一条而不是两条。
+
+    第五，**「不制造」也可以是一种制度选择**。新西兰 1880 年的本土工业协会与殖民地工业委员会都以「不资助新兴产业」收场（L289–L291），理由是「更愿意维系一种田园牧歌式的社会」（L287）。**这是全书唯一一处把「设计缺席」解释成主动选择的地方**，也是本章最需要保留的分歧点。
+
+    本章的解析缺陷集中在图版与 OCR：多处图注咬进正文、数处行末截断、若干刊头残片（详见 `parsing_notes`）。卡片一律只取断点前的完整分句，不拼接跨断的文字。
+
+  thesis:
+    - "三个「开拓型殖民地」的共同问题：移民社会既要用母国的样式证明自己文明，又要用本地的材料与发明证明自己不同。"
+    - "设计在这里的主要形态不是风格，而是「省力的机器」——剥离机、剪毛机、冷冻柜、雪犁、水车，都是为劳动力稀缺而设计。"
+    - "发明的命运是出口：哈里森的冷冻技术、沃尔斯利的剪毛机都在英国或美国变现，本地只留下使用者的身份。"
+    - "印刷与画报是殖民地建立「国家形象」的第一套设备，加拿大与新西兰的排版成就因此高于其制造业。"
+    - "原住民设计被系统性剥夺：米克马克刺绣、桦树皮天书、回飞镖、毛利雕刻被记入「先民工艺」，却极少进入殖民地的产品体系。"
+  parsing_notes:
+    - "L13 图注「图 14.01：因纽特…」咬进正文，句子在「19世纪50年」处断裂，L19 接「代，就已决定」。"
+    - "L21／L23 被图版切成两段，「当然」后接 L23「工作。」，跨断点的句子不作引证。"
+    - "L61 图注「图 14.04：多伦多工业展览会…1885 年」插在句中，L62 接「游说各方」。"
+    - "L153 图注「图 14.09：垦荒犁，素描，1876 年」插在句中，L159 接「的机器」。"
+    - "L181／L293 等段落在行末被截断（「此」「青」「并没有」），只取断点前的完整分句。"
+    - "L328／L342 是《新西兰图景》《排字工》的刊头 OCR 残片（英文大写），不引用。"
+    - "L358 图注把 Typo 译作「排字错误」，正文作《排字工》——两处照录，不改。"
+    - "L233 的图注「图 14.12:《澳大利亚新闻画报》，封面，1833 年」与正文「始自1853年」不符，照录不改。"
+    - "L316／L318 被 OCR 拆成两行（《新西兰人报》（New／Zealander）），跨断点的句子不作引证。"
+    - "L224「威尔·戴森（Will, 1880—1938年）」漏掉姓氏，L299「格拉斯·劳埃德·詹金斯」脱一「道」字，均照录并在卡片内注明。"
+
+sections:
+  - suffix: "S01"
+    lead: "三个国家不是三个案例，是同一类型内部的三种分歧。"
+    short: "introduction"
+    title_en: "Introduction"
+    title: "简介"
+    lines: "第14章 L3–L5"
+    scope: "本节 2 行。开拓型殖民地与占领型殖民地的区分；加、澳、新三国同属前者，都有先于欧洲人居住的原住民。"
+    note: "这一节只有一段，但它给全章定了比较框架：三国的差异是同一类型内部的分歧，不是文明等级。卡片只建一张 `terms/settler-colonialism`，不建「殖民地设计」总卡。"
+    points:
+      - "开拓型／占领型的两分法来自殖民研究，不是本书自创"
+      - "三国的共同点：移民永久驻留、建立政权、统治先于他们居住的土著"
+      - "本书不讨论「殖民地风格」，只讨论三国各自的产业与传播条件"
+
+  - suffix: "S02"
+    lead: "加拿大的工业化从一位法国军官的工厂开始，而不是从英国定居点开始。"
+    short: "canada"
+    title_en: "Canada"
+    title: "加拿大"
+    lines: "第14章 L7–L112"
+    scope: "本节 106 行。泰龙 1665 年的制造业、原住民工艺、英法冲突与 1867 联邦、造船与铁路、机车与车厢、雪犁与农具（梅西-哈里斯）、博览会、印刷与画报、CPR 宣传。"
+    note: "本节的重心是「衍生」：多数产品来自美国专利，原创集中在省力机械。印刷一支（L68 起）与 CPR 宣传（L100 起）是节内小标题，不另建节。"
+    points:
+      - "泰龙 1665 年办厂是加拿大制造业叙事的起点，早于英国定居点"
+      - "原住民工艺（米克马克麋鹿毛刺绣、桦树皮天书、因纽特）只被记入，不被纳入产品体系"
+      - "造船 1849—1895 黄金期，1878 年 7,196 艘，世界第四"
+      - "铁路 1881 开工、1885 完工，目的是「形成壁垒对抗美国扩张」"
+      - "农具走「买美国专利—仿制—合并—自研」四步，梅西-哈里斯 1891 是节点"
+      - "印刷：1751 年第一台手压机、1832 年平版、1869 年网版发明"
+      - "CPR 宣传是一套系统：船、饭店、海报、手册、摄影、多语种代理"
+
+  - suffix: "S03"
+    lead: "殖民地先造省力的机器，再造国家的形象，最后才谈风格。"
+    short: "australia"
+    title_en: "Australia"
+    title: "澳大利亚"
+    lines: "第14章 L114–L265"
+    scope: "本节 151 行。流放殖民地到 1901 联邦、制造业的困难、原住民设计、农业发明（剥离机／保冷柜／冷冻／剪毛机／垦荒犁／水车）、家具与陶瓷玻璃、马车与铁路、博览会、实用美术教育、报刊、商业艺术。"
+    note: "七个节内小标题（引言、产品设计、家具和家居用品、马车和铁路、实用美术教育、报纸和期刊、商业艺术）不另建节。本节的核心论点是「发明在本地、变现在他乡」。"
+    points:
+      - "1825 年 5 万人，1901 年 337 万人；六个殖民地合并为联邦"
+      - "1895 年霍斯金斯承认缺技术、能源、资金，且市场狭小"
+      - "原住民设计：打火棒、渔网、倒钩矛、回飞镖、袋鼠皮水袋"
+      - "剥离机 1843、保冷柜 1892、哈里森冷冻、沃尔斯利剪毛机、垦荒犁 1876、弗菲水车 1880 年代"
+      - "家具与室内：瓦拉赫兄弟、卡里左克、考斯梅克「自由之屋」"
+      - "教育：霍巴特 1827 技工学校、悉尼 1883 设计学院、吕西安·亨利、林顿 1901"
+      - "报刊：《悉尼公报》1803、《墨尔本潘趣》1855、《公报》1880"
+      - "商业艺术：绰德尔 1863、杨的海报工作室 1899、商标与袋鼠／鸸鹋"
+
+  - suffix: "S04"
+    lead: "新西兰把「不制造」变成了一种社会理想，因此它最出色的设计师是一个排字工。"
+    short: "new-zealand"
+    title_en: "New Zealand"
+    title: "新西兰"
+    lines: "第14章 L267–L360"
+    scope: "本节 93 行。毛利人约 1300 年到达、瓦卡奥拉与雕刻、《怀唐伊条约》1840、冷冻与乳品、剪毛、陶瓷、博览会与家具、设计教育（南肯辛顿与赖利报告）、印刷与哈丁。"
+    note: "本节的重心是「进口」：技术与发明多来自国外，本地只保留农业社会的自我想象。哈丁的排版成就因此显得突兀，它属于个人而非产业。"
+    points:
+      - "毛利人约 1300 年到达，善雕刻，以亚麻织网、石制工具"
+      - "1840 年《怀唐伊条约》被视为建国文献；资源被攫取（海豹皮、木材、亚麻、捕鲸）"
+      - "冷冻技术使肉类与乳品可远销英国；戴维森与瑞典分离机"
+      - "剪毛机从澳大利亚进口；制造业文化始终薄弱"
+      - "陶瓷：赖特、博伊德、密尔顿陶瓷厂 1874（1915 年关闭，易主 12 次）"
+      - "博览会：达尼丁 1865、1881、1889—1890；家具汤森·加利克 1876"
+      - "教育：奥塔哥艺术学校 1870、南肯辛顿模式、赖利 1898 报告"
+      - "印刷：1841《新西兰先驱报》《奥克兰公报》、1890《新西兰图景》、哈丁《排字工》1887"
+
+topics:
+  - slug: "ch14-s01-settler-colonialism"
+    title: "开拓型殖民地与三国比较"
+    section: "ch14.S01"
+    lines: "第14章 L5"
+    lead: "三国不是三个案例，是同一类型内部的三种分歧。"
+    scope: "开拓型／占领型的区分；移民永久驻留、建立政权、统治先住民。"
+    note: "只建一张术语卡，避免为「殖民地设计」造统摄概念。"
+
+  - slug: "ch14-s02-canada-industry"
+    title: "泰龙、造船与横贯铁路"
+    section: "ch14.S02"
+    lines: "第14章 L9–L35"
+    lead: "加拿大的工业化从一位法国军官的工厂开始，而不是从英国定居点开始。"
+    scope: "泰龙 1665；原住民工艺；英法冲突与 1867 联邦；造船 1849—1895；铁路 1881—1885；机车与车厢；雪犁；麦克唐纳的发展方案。"
+    note: "本节前半是一条产业线，卡片按「人—物—机构」建，不建「加拿大工业化」总卡。"
+
+  - slug: "ch14-s02-agricultural-machinery"
+    title: "农具：从铁匠铺到梅西-哈里斯"
+    section: "ch14.S02"
+    lines: "第14章 L37–L47"
+    lead: "买专利、仿制、合并、再自研——四步走完，国内市场就归一家了。"
+    scope: "劳雷尔时期的小麦；铁匠铺起家；梅西 1847；凯旋式割草机与伯劳尔收割机 1851；1891 合并；帕特森-威斯纳；出口网。"
+    note: "这一条是本章最完整的产业叙事，卡片要给足节点与数字。"
+
+  - slug: "ch14-s02-original-inventions"
+    title: "原创与仿制：雪犁、溜冰鞋、万纳灯"
+    section: "ch14.S02"
+    lines: "第14章 L49–L59"
+    lead: "多数产品衍生自美国专利，但省力机械上有真原创。"
+    scope: "台球桌与椅簧的仿制；扶轮雪犁与旋转清雪机；福布斯弹簧溜冰鞋 1854；万纳灯与万纳缝纫机；罗素汽车 1910。"
+    note: "卡片把「仿制」与「原创」并列，不替加拿大抬高原创比例。"
+
+  - slug: "ch14-s02-exhibitions"
+    title: "地方博览会与加拿大国家博览会"
+    section: "ch14.S02"
+    lines: "第14章 L61–L66"
+    lead: "博览会先是为了卖农产品，后来成了国家形象的展台。"
+    scope: "1850 年代地方农业博览会；1878 多伦多 10 万观众；1879 永久主办；加拿大国家博览会；1967 蒙特利尔世博会；劳雷尔与英联邦概念。"
+    note: "劳雷尔这条政治线放在本专题，不另建「政治」专题。"
+
+  - slug: "ch14-s02-printing"
+    title: "印刷、铸字与画报"
+    section: "ch14.S02"
+    lines: "第14章 L68–L98"
+    lead: "加拿大的印刷业由个体企业家带机器进场，制度与设备都是进口的。"
+    scope: "1751 第一台手压机与《哈利法克斯公报》；蒙特利尔铸字厂 1830 年代；1887 多伦多铸字厂；卡蒂亚字体 1967；阿伦森与布里格登；《风景如画的加拿大》1882—1884；多伦多平版印刷公司；德巴拉茨与莱戈 1869 网版；《加拿大新闻画报》；《格里普》；艺术学生联盟。"
+    note: "网版是本章唯一「加拿大发明、世界采用」的技术，卡片要单独立。"
+
+  - slug: "ch14-s02-cpr"
+    title: "加拿大太平洋铁路公司的宣传系统"
+    section: "ch14.S02"
+    lines: "第14章 L100–L112"
+    lead: "铁路还没通车，宣传已经开动；这是本章唯一被完整描述的「设计系统」。"
+    scope: "范·霍恩 1882 总经理／1888 总裁；船队 1884／1887／1891；两座饭店；报刊广告、海报、手册；车窗风景画；诺特曼摄影；麦克尼克尔与汉姆 1893；多语种与代理网。"
+    note: "这条线索把海报、摄影、排版、印刷合成一个系统，卡片按「机构—人—物」建，最后用一张 `terms/cpr-promotion` 收束。"
+
+  - slug: "ch14-s03-federation"
+    title: "从流放殖民地到联邦"
+    section: "ch14.S03"
+    lines: "第14章 L116–L126"
+    lead: "六个殖民地各自为政，联邦才造出全国市场。"
+    scope: "1804 流放殖民地；1817 定名；1827 宣布主权；1901 联邦；人口 5 万→337 万；制造业议院；霍斯金斯 1895 的三项短板；1890 年 11,000 家工厂。"
+    note: "这张卡给全节提供制度背景，不展开政治史。"
+
+  - slug: "ch14-s03-aboriginal-design"
+    title: "原住民设计与贸易网络"
+    section: "ch14.S03"
+    lines: "第14章 L130–L137"
+    lead: "殖民者拿走土地，也拿走图样，但不把原住民放进产品体系。"
+    scope: "打火棒与火耕；渔网与倒钩矛；回飞镖（图 14.07）；全国性物物交换网络（烟草、药品）；米歇尔以帆布仿制袋鼠皮水袋。"
+    note: "卡片保留「仿制」这个动作：它是本章对文化挪用的唯一直接记录。"
+
+  - slug: "ch14-s03-agricultural-inventions"
+    title: "省力机器：剥离机、保冷柜、剪毛机、垦荒犁、水车"
+    section: "ch14.S03"
+    lines: "第14章 L139–L167"
+    lead: "劳动力稀缺的地方，发明都指向「少用人」。"
+    scope: "布尔与里德利的小麦剥离机 1843；库尔加迪保冷食柜 1892；哈里森冷冻与制冰机；沃尔斯利剪毛机；史密斯兄弟垦荒犁 1876；弗菲水车 1880 年代。"
+    note: "五件器物各自建卡，最后用 `terms/labour-scarcity-design` 收束这条判断。"
+
+  - slug: "ch14-s03-furniture-ceramics"
+    title: "家具、陶瓷与玻璃"
+    section: "ch14.S03"
+    lines: "第14章 L169–L183"
+    lead: "英国美学与工艺美术运动传到墨尔本与悉尼，落地成商店与工坊。"
+    scope: "瓦拉赫兄弟；1888 墨尔本百年展；卡里左克与「自由之家」；考斯梅克「自由之屋」；伯格论拉斯金；1893 墨尔本组织与《工艺美术》1895；霍尔与珀切斯；马什曼兄弟；罗斯 1865 与澳大利亚玻璃公司 1878。"
+    note: "这一条把「风格输入」与「本地生产」并置，卡片不把两者合成一个因果。"
+
+  - slug: "ch14-s03-coaches-railways"
+    title: "马车、有轨车与凤凰铸铁厂"
+    section: "ch14.S03"
+    lines: "第14章 L185–L201"
+    lead: "距离远反而成了优势：运费替本地制造挡住了进口。"
+    scope: "丹尼尔·怀特；邓肯和弗雷泽；柯布有限公司 1853；1854 第一辆蒸汽机车；凤凰铸铁厂 1871／1883 百辆；博览会：1851 水晶宫、1866 墨尔本、1872 悉尼、1879／1880 国际展、1888 百年展。"
+    note: "铁路与博览会合在一个专题：两者都是「把殖民地连起来」的设备。"
+
+  - slug: "ch14-s03-design-education"
+    title: "技工学校与实用美术教育"
+    section: "ch14.S03"
+    lines: "第14章 L203–L213"
+    lead: "教育是三条线：技工学校、美术馆附设学校、南肯辛顿毕业生。"
+    scope: "霍巴特 1827；悉尼机修技术学院 1883；悉尼技术学院；吕西安·亨利；墨尔本劳动者学院 1887；国家美术馆实用艺术学校 1896；南澳艺术学校 1861 与吉尔 1882；林顿 1901；克拉克 1881 与哈维。"
+    note: "四座城市四条线，卡片按人建，不按城市建总卡。"
+
+  - slug: "ch14-s03-press"
+    title: "报刊：《潘趣》《公报》与画报"
+    section: "ch14.S03"
+    lines: "第14章 L215–L243"
+    lead: "殖民地的第一份报纸由官方印刷所印，第一份真正有国民性的刊物是《公报》。"
+    scope: "《悉尼公报》1803；《澳大利亚人》1824；《墨尔本潘趣》1855 与各地版本；《澳大利亚杂志》1899；《墨尔本新闻画报》1853；《公报》1880 与阿奇博尔德、海恩斯；霍普金斯与梅。"
+    note: "《公报》是本节的高点，卡片要给足它的民族主义纲领与漫画家阵容。"
+
+  - slug: "ch14-s03-commercial-art"
+    title: "绰德尔、海报工作室与商标"
+    section: "ch14.S03"
+    lines: "第14章 L245–L265"
+    lead: "平版印刷一进来，商业艺术就从排版变成了图画。"
+    scope: "绰德尔 1860 到墨尔本／1863 创业；Egyptian 等展示字体；1897 悉尼艺术家协会海报展；布拉迈尔·杨与海报工作室 1899；吉尔；商标法与袋鼠／鸸鹋；原住民形象用于成药与食品。"
+    note: "商标一支是殖民批判的落点，卡片要保留「与土著文化毫不相干的产品」这句判断。"
+
+  - slug: "ch14-s04-maori"
+    title: "毛利人：瓦卡奥拉、雕刻与条约"
+    section: "ch14.S04"
+    lines: "第14章 L269–L279"
+    lead: "新西兰的设计史从波利尼西亚的航海器开始，不从英国定居者开始。"
+    scope: "约 1300 年到达；瓦卡奥拉（图 14.15）；亚麻织网与石制工具；库克 1769—1770；「帕奇哈」；《怀唐伊条约》1840；资源攫取（海豹皮、木材、亚麻、捕鲸）。"
+    note: "条约与资源放在同一专题：它们是同一个过程的两面。"
+
+  - slug: "ch14-s04-pastoral-industry"
+    title: "冷冻、乳品与剪毛"
+    section: "ch14.S04"
+    lines: "第14章 L281–L287"
+    lead: "新西兰的工业化程度由一艘冷藏船决定。"
+    scope: "戴维森与冷冻帆船；乳品业与奶油分离机（瑞典）；80 年代机械化奶厂；剪毛机从澳大利亚进口；「田园牧歌式社会」与技术进口的因果关系。"
+    note: "这一条解释为什么新西兰没有走制造业路线，卡片不写成「落后」。"
+    points:
+      - "冷冻技术使肉类与乳品可远销英国"
+      - "分离机来自瑞典，剪毛机来自澳大利亚"
+      - "实业家与政治家更愿维持农牧社会与传统的男女分工"
+
+  - slug: "ch14-s04-ceramics"
+    title: "砖厂、陶器与密尔顿陶瓷厂"
+    section: "ch14.S04"
+    lines: "第14章 L289–L295"
+    lead: "唯一获得适度成功的制造业，是跟砖厂长在一起的陶瓷。"
+    scope: "1880 年本土工业与生产发展协会；殖民地工业委员会；赖特与博伊德；密尔顿陶瓷厂 1874（托克马力罗蒸汽陶器工厂）；1915 关闭、易主 12 次。"
+    note: "协会与委员会的失败是本节的政治判断，放在同一专题里。"
+
+  - slug: "ch14-s04-exhibitions-furniture"
+    title: "达尼丁博览会与批量家具"
+    section: "ch14.S04"
+    lines: "第14章 L297–L301"
+    lead: "三次达尼丁博览会，一次比一次想证明「我们也能制造」。"
+    scope: "1865 首次；汤森·加利克 1876 与产品目录；斯库拉和奇瑟姆；1881 第二次；1889—1890 新西兰和南部海域博览会（图 14.16，希斯洛普）。"
+    note: "卡片把「目录」当作设计文献：它比实物更能说明产品线。"
+
+  - slug: "ch14-s04-design-education"
+    title: "南肯辛顿模式与赖利报告"
+    section: "ch14.S04"
+    lines: "第14章 L303–L312"
+    lead: "新西兰的设计教育是英国模式的复制品，直到赖利想把它改成「博采众长」。"
+    scope: "1870 奥塔哥艺术学校；1879 皇家教育委员会；赫顿、布莱尔；南肯辛顿与亨利·科尔；赖利推崇莫里斯；1898 报告；技术学院与农学院建议。"
+    note: "赖利报告是本节唯一「本地提出的方案」，卡片要单独立。"
+
+  - slug: "ch14-s04-printing-harding"
+    title: "报纸、图景与哈丁的《排字工》"
+    section: "ch14.S04"
+    lines: "第14章 L314–L360"
+    lead: "新西兰在排版上的国际声誉，几乎全靠一个人。"
+    scope: "1841《新西兰先驱报》《奥克兰公报》；1843《南十字星报》；1862 日报；1890《新西兰图景和妇女杂志》；哈丁 1849—1916；《哈丁新西兰年鉴》1880；《排字工》1887—1897；惠特科姆和图穆兹 1882。"
+    note: "哈丁是本节的高点，卡片要给足他与《内陆印刷商》的冲突这条细节。"
+
+cards:
+
+  - slug: settler-colonialism
+    type: "term"
+    title: "开拓型殖民地"
+    en: "Settler Colonialism"
+    sub_type: "analytical_category"
+    sec: "ch14.S01"
+    topic: "ch14-s01-settler-colonialism"
+    role: "term_anchor"
+    loc: "第14章 L5"
+    desc: "与「占领型殖民地」相对：移民永久驻留、在适当地域建立政权、统治先于他们居住的土著居民；本书据此把加拿大、澳大利亚、新西兰归为一类。"
+    trans:
+      name_original: "Settler colonialism"
+      name_zh: "开拓型殖民地"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一区分与三国的归属。"
+      "提出者": "研究殖民主义的学者（本书未具名）"
+      "对照项": "占领型殖民地：移民较少，殖民政权建立政治构架以剥削当地人力与自然资源"
+      "判断": "加拿大、澳大利亚、新西兰都属于开拓型殖民地"
+      "共同点": "每个都有先于欧洲人居住的原住民"
+      "本章未载": "该概念在殖民研究中的谱系"
+    tags: [ch14, term, colonialism, comparative]
+    rel:
+      - ["persons/jean-talon.md", "associated_person", "根据这种区分，加拿大、澳大利亚和新西兰都属于开拓型殖民地", "第14章 L5"]
+    note: 这一区分给全章提供比较框架：三国的差异是类型内部的分歧，不是文明等级。
+
+  - slug: jean-talon
+    type: "person"
+    title: "让·泰龙"
+    en: "Jean Talon"
+    sub_type: "administrator"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "key_person"
+    loc: "第14章 L9"
+    desc: "1625—1694，法国军官，1665 年到新法兰西并开始发展制造业经济，兴办工厂生产满足定居者需求与出口的产品。"
+    trans:
+      name_original: "Jean Talon"
+      name_zh: "让·泰龙"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的制造业举措。"
+      "生卒": "1625—1694"
+      "到达": "1665 年"
+      "举措": "兴建工厂，生产满足定居者需求的产品与出口产品"
+      "意义": "本书把它作为加拿大制造业叙事的起点"
+      "本章未载": "行政职务、人口政策"
+    tags: [ch14, person, canada, manufacturing, colonial]
+    rel:
+      - ["terms/national-policy.md", "predecessor_of", "他兴建工厂，生产可以满足定居者需求的产品以及出口产品", "第14章 L9"]
+    note: 起点早于英国定居点：这条时间线是本节反驳「加拿大工业从英国来」的第一句。
+
+  - slug: mikmaq-quillwork
+    type: "procedure"
+    title: "米克马克麋鹿毛刺绣"
+    en: "Mi'kmaq Quillwork"
+    sub_type: "embroidery"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "term_anchor"
+    loc: "第14章 L11"
+    desc: "米克马克人以麋鹿毛刺绣、以豪猪毛装饰桦树皮并编筐；本书只在一句里列举，未展开工艺细节。"
+    trans:
+      name_original: "Mi'kmaq quillwork"
+      name_zh: "米克马克麋鹿毛刺绣"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为原住民工艺的例证。"
+      "族群": "米克马克人"
+      "技艺": "麋鹿毛刺绣；豪猪毛装饰桦树皮；编筐"
+      "命运": "大多数支脉在与欧洲人的碰撞中被毁掉"
+      "本章未载": "纹样、器物类型、收藏"
+    tags: [ch14, procedure, canada, indigenous, craft]
+    rel:
+      - ["terms/settler-colonialism.md", "associated_work", "人们都知道米克马克人会用麋鹿毛刺绣，用豪猪毛装饰桦树皮，以及编筐", "第14章 L11"]
+    note: 技术归 `procedures/`：它是做法，不是族群标签。
+
+  - slug: birchbark-scroll
+    type: "work"
+    title: "桦树皮天书"
+    en: "Birchbark Scroll"
+    sub_type: "ritual_object"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "artifact"
+    loc: "第14章 L11"
+    desc: "奥吉布瓦人的重要宗教艺术形式：由几块桦树皮组成，上面以细线技巧镌刻象征性图像。"
+    trans:
+      name_original: "Birchbark scroll"
+      name_zh: "桦树皮天书"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的形制与族群。"
+      "族群": "奥吉布瓦人"
+      "性质": "宗教艺术形式"
+      "形制": "几块桦树皮组成"
+      "技法": "以细线技巧镌刻象征性图像"
+      "本章未载": "具体图式、用途仪式"
+    tags: [ch14, work, canada, indigenous, ritual]
+    rel:
+      - ["procedures/wood-engraving.md", "associated_work", "上面以细线技巧镌刻象征性图像", "第14章 L11"]
+    note: 「细线技巧」与木刻的线描有形式亲缘，但卡片不把它归入欧洲版画传统。
+
+  - slug: french-and-indian-war
+    type: "event"
+    title: "法国印第安人战争"
+    en: "French and Indian War"
+    sub_type: "war"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "event_anchor"
+    loc: "第14章 L13"
+    desc: "1754—1763，英法在北美殖民地的冲突，以英国独掌北美殖民地告终；新法兰西变为魁北克殖民地。"
+    trans:
+      name_original: "French and Indian War"
+      name_zh: "法国印第安人战争"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的结果。"
+      "年代": "1754—1763"
+      "结果": "英国人独掌北美殖民地"
+      "后果": "新法兰西变成魁北克殖民地，长期为讲法语的农耕地区"
+      "本章未载": "战役、条约细节"
+    tags: [ch14, event, canada, war, colonial]
+    rel:
+      - ["events/canadian-confederation-1867.md", "predecessor_of", "这两个国家之间的冲突随着法国印第安人战争（1754—1763年）终结了", "第14章 L13"]
+    note: 卡片只记结果，不写战事：本章关心的是它留下的语言地理。
+
+  - slug: canadian-confederation-1867
+    type: "event"
+    title: "1867 年加拿大联邦"
+    en: "Canadian Confederation"
+    sub_type: "political_union"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "event_anchor"
+    loc: "第14章 L19"
+    desc: "1867 年确立联邦，将安大略、魁北克、原有一些省份及其他殖民地统一为加拿大自治领地。"
+    trans:
+      name_original: "Canadian Confederation"
+      name_zh: "加拿大联邦"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的构成。"
+      "年代": "1867"
+      "成员": "安大略省、魁北克省、原先的一些省份，以及其他几块殖民地"
+      "前史": "1839 年英国首次想出有限度自治；1850 年代决定支持完全独立"
+      "本章未载": "宪法文本、政党政治"
+    tags: [ch14, event, canada, politics, union]
+    rel:
+      - ["events/french-and-indian-war.md", "successor_of", "1867年，联邦得以确立", "第14章 L19"]
+      - ["persons/john-a-macdonald.md", "associated_person", "1867年，联邦得以确立，它将安大略省、魁北克省和原先的一些省份还有其他几块殖民地统一起来", "第14章 L19"]
+    note: 联邦是后面「发展方案」与横贯铁路的制度前提。
+
+  - slug: canadian-wooden-ship
+    type: "term"
+    title: "加拿大木船"
+    en: "Canadian Wooden Ship"
+    sub_type: "vessel"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "term_anchor"
+    loc: "第14章 L21"
+    desc: "1849—1895 年为加拿大造船黄金期，新斯科舍造出哥伦布号与仁弗鲁男爵号等当时世界最大帆船；1878 年商业船队 7,196 艘，居世界第四。"
+    trans:
+      name_original: "Canadian wooden ship"
+      name_zh: "加拿大木船"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记产量与市场。"
+      "黄金期": "1849—1895"
+      "代表": "哥伦布号、仁弗鲁男爵号，当时被认为是世界上最大的帆船"
+      "规模": "1878 年商业船队 7,196 艘，世界第四大船舶拥有国"
+      "市场": "英国有现成市场，原因是设计非常新颖"
+      "本章未载": "船厂名录、吨位"
+    tags: [ch14, term, canada, ship, industry]
+    rel:
+      - ["procedures/shipbuilding.md", "uses_procedure", "在19世纪早期，造船业在当时的殖民地新斯科舍得以迅速发展", "第14章 L21"]
+    note: 「设计新颖」是本书给出的竞争力解释，卡片照录。
+
+  - slug: canadian-pacific-railway
+    type: "institution"
+    title: "加拿大太平洋铁路公司"
+    en: "Canadian Pacific Railway"
+    sub_type: "corporation"
+    sec: "ch14.S02"
+    topic: "ch14-s02-cpr"
+    role: "institution"
+    loc: "第14章 L25"
+    desc: "简称 CPR；1881 开工、1885 完工的横贯大陆铁路，目的是把分散省区连成壁垒对抗美国扩张，后成为旅游与宣传系统的核心。"
+    trans:
+      name_original: "Canadian Pacific Railway"
+      name_zh: "加拿大太平洋铁路公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的建造与宣传职能。"
+      "简称": "CPR"
+      "工期": "1881 开工，1885 完工"
+      "目的": "连接各省区，形成对抗美国扩张的壁垒；减少债务、开辟收入"
+      "延伸": "船队、饭店、海报、手册、摄影、多语种代理"
+      "本章未载": "线路里程、工程造价"
+    tags: [ch14, institution, canada, railway, promotion]
+    rel:
+      - ["persons/william-cornelius-van-horne.md", "associated_person", "该计划是由威廉·科尼利厄斯·范·霍恩（William Cornelius Van Horne, 1843—1915年）启动的", "第14章 L102"]
+      - ["terms/cpr-promotion.md", "associated_institution", "加拿大太平洋铁路公司（CPR）在铁路还没有在1885年竣工之前就已开始培植其宣传计划", "第14章 L102"]
+    note: 铁路与宣传合成一张卡：本书把两者当作同一项工程。
+
+  - slug: national-policy
+    type: "term"
+    title: "发展方案"
+    en: "National Policy"
+    sub_type: "economic_policy"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "term_anchor"
+    loc: "第14章 L35"
+    desc: "麦克唐纳保守党政府的民族主义政策：以发展本国工业生产替代进口，使原料运往中部比在产地生产商品更廉价。"
+    trans:
+      name_original: "National Policy"
+      name_zh: "发展方案"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的机制与后果。"
+      "提出": "约翰·A. 麦克唐纳的保守党政府"
+      "目标": "发展加拿大的工业生产替代进口"
+      "机制": "从西部和滨海区向中部运送原料，比在原料产地生产商品还便宜"
+      "后果": "蒙特利尔－汉密尔顿走廊发展为制造业中心"
+      "本章未载": "关税税率、实施年份"
+    tags: [ch14, term, canada, policy, industry]
+    rel:
+      - ["persons/john-a-macdonald.md", "introduced_by", "约翰·A.麦克唐纳（John A. MacDonald）的保守党政府引入了一种民族主义的“发展方案”", "第14章 L35"]
+      - ["places/montreal-hamilton-corridor.md", "located_at", "这正是蒙特利尔－汉密尔顿走廊得以发展的原因，后来它被称为加拿大的制造业中心", "第14章 L35"]
+    note: 这是本章唯一被写明的产业政策，卡片把「运费差」写进机制。
+
+  - slug: john-a-macdonald
+    type: "person"
+    title: "约翰·A. 麦克唐纳"
+    en: "John A. Macdonald"
+    sub_type: "politician"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "key_person"
+    loc: "第14章 L35"
+    desc: "加拿大保守党政府首相，推行以工业替代进口的「发展方案」。"
+    trans:
+      name_original: "John A. Macdonald"
+      name_zh: "约翰·A. 麦克唐纳"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的政策。"
+      "政党": "保守党"
+      "政策": "发展方案"
+      "本章未载": "生卒、任期"
+    tags: [ch14, person, canada, politics]
+    rel:
+      - ["terms/national-policy.md", "creator_of", "约翰·A.麦克唐纳（John A. MacDonald）的保守党政府引入了一种民族主义的“发展方案”", "第14章 L35"]
+    note: 只建关系。
+
+  - slug: montreal-hamilton-corridor
+    type: "place"
+    title: "蒙特利尔－汉密尔顿走廊"
+    en: "Montreal–Hamilton Corridor"
+    sub_type: "industrial_region"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "place"
+    loc: "第14章 L35"
+    desc: "因发展方案的运费结构而形成的制造业中心，本书称其为加拿大的制造业中心。"
+    trans:
+      name_original: "Montreal–Hamilton corridor"
+      name_zh: "蒙特利尔－汉密尔顿走廊"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成因。"
+      "成因": "原料向中部运输比产地生产更便宜"
+      "地位": "加拿大的制造业中心"
+      "本章未载": "城市人口、产业构成"
+    tags: [ch14, place, canada, industry]
+    rel:
+      - ["terms/national-policy.md", "location_of", "这正是蒙特利尔－汉密尔顿走廊得以发展的原因，后来它被称为加拿大的制造业中心", "第14章 L35"]
+    note: 只建关系。
+
+  - slug: wilfrid-laurier
+    type: "person"
+    title: "威尔弗里德·劳雷尔"
+    en: "Wilfrid Laurier"
+    sub_type: "politician"
+    sec: "ch14.S02"
+    topic: "ch14-s02-exhibitions"
+    role: "key_person"
+    loc: "第14章 L37"
+    desc: "1896—1911 年任加拿大首相的法裔加拿大人；任内经济繁荣部分来自小麦，并在帝国会议上抵制英国收紧加拿大自主权，促成「英联邦」概念。"
+    trans:
+      name_original: "Wilfrid Laurier"
+      name_zh: "威尔弗里德·劳雷尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的任期与两次政治动作。"
+      "任期": "1896—1911"
+      "经济": "繁荣来自多方面，其一是小麦生产"
+      "帝国会议": "1897—1911 年反对加拿大自主权减少"
+      "后果": "对英帝国贪欲的抵制导致「英联邦」概念形成"
+      "局限": "未能在这个英语为主的国家…（底本句未完）"
+    tags: [ch14, person, canada, politics, wheat]
+    rel:
+      - ["terms/commonwealth.md", "associated_person", "而他对于英帝国的贪欲的抵制也导致了“英联邦”这一概念的形成", "第14章 L64"]
+      - ["events/canadian-national-exhibition.md", "associated_person", "在政治上，加拿大国家博览会是加拿大试图摆脱英国影响的另一种征兆", "第14章 L64"]
+    note: 底本对他的评价句在 L64 末被截断，卡片留一个未完成字段，不补写。
+
+  - slug: commonwealth
+    type: "term"
+    title: "英联邦"
+    en: "Commonwealth"
+    sub_type: "political_concept"
+    sec: "ch14.S02"
+    topic: "ch14-s02-exhibitions"
+    role: "term_anchor"
+    loc: "第14章 L64"
+    desc: "因劳雷尔抵制英国收紧加拿大自主权而形成的概念，最终包括澳大利亚、新西兰、南非与加拿大。"
+    trans:
+      name_original: "Commonwealth"
+      name_zh: "英联邦"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成因与成员。"
+      "成因": "劳雷尔在 1897—1911 年帝国会议上抵制加拿大自主权减少"
+      "成员": "澳大利亚、新西兰、南非、加拿大"
+      "本章未载": "1931 年威斯敏斯特法案"
+    tags: [ch14, term, politics, empire]
+    rel:
+      - ["persons/wilfrid-laurier.md", "introduced_by", "而他对于英帝国的贪欲的抵制也导致了“英联邦”这一概念的形成", "第14章 L64"]
+    note: 时间上早于通行的 1926／1931 年说法，卡片照录本书的归因。
+
+  - slug: cobourg-car-works
+    type: "institution"
+    title: "科堡车辆厂"
+    en: "Cobourg Car Works"
+    sub_type: "manufactory"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "producer"
+    loc: "第14章 L29"
+    desc: "克罗森 1873 年前后建立的车辆厂，日渐成为加拿大最大型的木质客运与货运车厢生产商。"
+    trans:
+      name_original: "Cobourg Car Works"
+      name_zh: "科堡车辆厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的规模。"
+      "创办": "杰姆斯·克罗森"
+      "时间": "1873 年前后"
+      "产品": "木质客运与货运车厢"
+      "资源": "铸铁工厂＋附近木材"
+      "本章未载": "产量、雇工"
+    tags: [ch14, institution, canada, railway, manufacture]
+    rel:
+      - ["persons/james-crossen.md", "creator_of", "到了1873年，克罗森的新企业——科堡车辆厂（Cobourg Car Works）", "第14章 L29"]
+    note: 只建关系。
+
+  - slug: james-crossen
+    type: "person"
+    title: "杰姆斯·克罗森"
+    en: "James Crossen"
+    sub_type: "industrialist"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "key_person"
+    loc: "第14章 L29"
+    desc: "1826—1890，1860 年代中期开始造货运车厢运铁矿石，利用铸铁厂与附近木材资源制造车轮与金属件，后建科堡车辆厂。"
+    trans:
+      name_original: "James Crossen"
+      name_zh: "杰姆斯·克罗森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的产业路径。"
+      "生卒": "1826—1890"
+      "起步": "1860 年代中期造货运车厢，运送铁矿石"
+      "资源组合": "铸铁工厂＋附近木材"
+      "本章未载": "公司资本、后续"
+    tags: [ch14, person, canada, industrialist, railway]
+    rel:
+      - ["institutions/cobourg-car-works.md", "creator_of", "到了1873年，克罗森的新企业——科堡车辆厂", "第14章 L29"]
+    note: 只建关系。
+
+  - slug: ruttan-car-ventilation
+    type: "work"
+    title: "拉坦车厢空调系统"
+    en: "Ruttan Car Ventilation"
+    sub_type: "invention"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "artifact"
+    loc: "第14章 L31"
+    desc: "亨利·拉坦为火车车厢设计的早期空调系统，利用传统水箱与散热器冷却空气；本书指出它要到空调普及后才实用。"
+    trans:
+      name_original: "Ruttan car ventilation"
+      name_zh: "拉坦车厢空调系统"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的原理与命运。"
+      "设计者": "亨利·拉坦（1792—1871）"
+      "原理": "传统水箱与散热器冷却空气"
+      "命运": "直到空调广泛使用后才变得实用"
+      "本章未载": "专利号、装车数量"
+    tags: [ch14, work, canada, railway, invention]
+    rel:
+      - ["persons/henry-ruttan.md", "created_by", "亨利·拉坦（Henry Ruttan, 1792—1871年）为火车车厢设计了早期的空调系统", "第14章 L31"]
+    note: 「太早」也是一种设计史事实：技术可行性领先于使用条件。
+
+  - slug: henry-ruttan
+    type: "person"
+    title: "亨利·拉坦"
+    en: "Henry Ruttan"
+    sub_type: "inventor"
+    sec: "ch14.S02"
+    topic: "ch14-s02-canada-industry"
+    role: "associated_person"
+    loc: "第14章 L31"
+    desc: "1792—1871，为火车车厢设计早期空调系统。"
+    trans:
+      name_original: "Henry Ruttan"
+      name_zh: "亨利·拉坦"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一件发明。"
+      "生卒": "1792—1871"
+      "发明": "车厢空调系统"
+      "本章未载": "其他身份"
+    tags: [ch14, person, canada, inventor]
+    rel:
+      - ["works/ruttan-car-ventilation.md", "creator_of", "亨利·拉坦（Henry Ruttan, 1792—1871年）为火车车厢设计了早期的空调系统", "第14章 L31"]
+    note: 只建关系。
+
+  - slug: rotary-snowplow
+    type: "work"
+    title: "扶轮雪犁"
+    en: "Rotary Snowplow"
+    sub_type: "machine"
+    sec: "ch14.S02"
+    topic: "ch14-s02-original-inventions"
+    role: "artifact"
+    loc: "第14章 L33"
+    desc: "1869 年投入使用基本专利的铁路除雪 machine；莱斯利兄弟公司为 CPR 造出可测试的模型，后加大轮径与部件以适应落基山。"
+    trans:
+      name_original: "Rotary snowplow"
+      name_zh: "扶轮雪犁"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的改进链。"
+      "专利": "1869 年投入使用"
+      "制造": "安大略的莱斯利兄弟公司"
+      "改进": "翻换式锄铲、排雪板或碎冰器；先在美国机车上试用"
+      "加拿大化": "CPR 造更大的型号，轮径与部件加长以破冰除雪"
+      "本章未载": "发明人、专利号"
+    tags: [ch14, work, canada, railway, machine]
+    rel:
+      - ["institutions/canadian-pacific-railway.md", "operated_by", "此后，CPR建造了一些更大的扶轮雪犁", "第14章 L33"]
+      - ["procedures/ironworking.md", "uses_procedure", "一种带有翻换式锄铲和排雪板或碎冰器的改进型模型", "第14章 L33"]
+    note: 底本连写「machine」处作中文，卡片按原文改回「机器」。
+
+  - slug: massey
+    type: "institution"
+    title: "梅西公司"
+    en: "Massey"
+    sub_type: "manufactory"
+    sec: "ch14.S02"
+    topic: "ch14-s02-agricultural-machinery"
+    role: "producer"
+    loc: "第14章 L41"
+    desc: "1847 年建立，初产犁耙等简单工具，1851 年买下凯旋式割草机与伯劳尔收割机的美国制造权后飞速发展，后成为加拿大最大农用设备生产商。"
+    trans:
+      name_original: "Massey"
+      name_zh: "梅西公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成长路径。"
+      "建立": "1847"
+      "初期产品": "犁、耙等简单工具"
+      "转折": "1851 年购买凯旋式割草机与伯劳尔收割机的制造权"
+      "地位": "最终成为加拿大最大的农用设备生产商"
+      "本章未载": "创始人全名、厂址"
+    tags: [ch14, institution, canada, agriculture, manufacture]
+    rel:
+      - ["works/triumph-mower.md", "created_by", "但在购买了两种美国产品的制造权后便得以飞速发展", "第14章 L41"]
+      - ["institutions/massey-harris.md", "predecessor_of", "1891年，梅西公司与其主要竞争对手哈里斯公司合并", "第14章 L43"]
+    note: 这张卡的关键是「买制造权」：加拿大农机靠专利许可起步。
+
+  - slug: triumph-mower
+    type: "work"
+    title: "凯旋式割草机"
+    en: "Triumph Mower"
+    sub_type: "machine"
+    sec: "ch14.S02"
+    topic: "ch14-s02-agricultural-machinery"
+    role: "artifact"
+    loc: "第14章 L41"
+    desc: "梅西 1851 年买下制造权的美国产品之一，与伯劳尔收割机一起带来公司的飞速发展。"
+    trans:
+      name_original: "Triumph mower"
+      name_zh: "凯旋式割草机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的引进。"
+      "来源": "美国产品"
+      "引进": "1851 年，梅西购买制造权"
+      "配套": "伯劳尔收割机"
+      "本章未载": "发明人、技术参数"
+    tags: [ch14, work, canada, agriculture, machine]
+    rel:
+      - ["institutions/massey.md", "creator_of", "那两种产品是凯旋式割草机和伯劳尔收割机，时间是在1851年", "第14章 L41"]
+    note: 只建关系。
+
+  - slug: massey-harris
+    type: "institution"
+    title: "梅西-哈里斯公司"
+    en: "Massey-Harris"
+    sub_type: "corporation"
+    sec: "ch14.S02"
+    topic: "ch14-s02-agricultural-machinery"
+    role: "producer"
+    loc: "第14章 L43"
+    desc: "1891 年梅西与哈里斯合并而成，掌控加拿大农机大半；合并后继续收购帕特森-威斯纳，掌握从播种到收获的全套设备，1888 年起全球设代理。"
+    trans:
+      name_original: "Massey-Harris"
+      name_zh: "梅西-哈里斯公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记合并与扩张。"
+      "成立": "1891 年，梅西＋哈里斯"
+      "技术转向": "1880 年代起减少对美国专利的依赖"
+      "收购": "多伦多收割机割草机公司；1891 年末收购帕特森-威斯纳"
+      "产品线": "播种、耕耘、收割全链条"
+      "出口": "1888 年全世界设代理：南美、欧洲、俄国、小亚细亚、南非、澳大利亚"
+      "本章未载": "合并后资本结构"
+    tags: [ch14, institution, canada, agriculture, corporation]
+    rel:
+      - ["institutions/massey.md", "merged_into", "1891年，梅西公司与其主要竞争对手哈里斯公司合并，建立起梅西-哈里斯公司", "第14章 L43"]
+      - ["works/open-end-binder.md", "created_by", "例如专为捆扎麦秆的开放式捆扎机，它在与梅西公司的竞赛中胜出", "第14章 L43"]
+      - ["institutions/paterson-wisner.md", "merged_into", "梅西-哈里斯就收购了帕特森-威斯纳公司", "第14章 L45"]
+    note: 「不需要强大的内部研发团队」也能扩张——本书把这句留在 L47，卡片照录。
+
+  - slug: open-end-binder
+    type: "work"
+    title: "开放式捆扎机"
+    en: "Open-end Binder"
+    sub_type: "machine"
+    sec: "ch14.S02"
+    topic: "ch14-s02-agricultural-machinery"
+    role: "artifact"
+    loc: "第14章 L43"
+    desc: "哈里斯公司专为捆扎麦秆设计的机器，在与梅西的竞赛中胜出，优于早先的后部…（底本句断）。"
+    trans:
+      name_original: "Open-end binder"
+      name_zh: "开放式捆扎机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的功能与竞赛结果。"
+      "用途": "捆扎麦秆"
+      "归属": "哈里斯公司"
+      "结果": "在与梅西公司的竞赛中胜出"
+      "本章未载": "专利、产量"
+    tags: [ch14, work, canada, agriculture, machine]
+    rel:
+      - ["institutions/massey-harris.md", "creator_of", "哈里斯公司以自身的一些革新著称，例如专为捆扎麦秆的开放式捆扎机", "第14章 L43"]
+    note: 底本对「优于早先后部…」的说明被截断，卡片不补技术细节。
+
+  - slug: paterson-wisner
+    type: "institution"
+    title: "帕特森-威斯纳公司"
+    en: "Paterson-Wisner"
+    sub_type: "manufactory"
+    sec: "ch14.S02"
+    topic: "ch14-s02-agricultural-machinery"
+    role: "producer"
+    loc: "第14章 L45"
+    desc: "专事播种与耕耘机具的合并公司，曾是梅西-哈里斯的主要竞争对手，1891 年末被收购，使后者掌握从播种到收获的全套设备。"
+    trans:
+      name_original: "Paterson-Wisner"
+      name_zh: "帕特森-威斯纳公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的专长与被收购。"
+      "专长": "播种和耕耘机具"
+      "前身": "也是合并而来的公司"
+      "被收购": "1891 年末，合并数月之后"
+      "后果": "梅西-哈里斯掌握从播种到收获的全部农耕设备"
+      "本章未载": "合并双方、资本"
+    tags: [ch14, institution, canada, agriculture]
+    rel:
+      - ["institutions/massey-harris.md", "merged_into", "梅西-哈里斯就收购了帕特森-威斯纳公司", "第14章 L45"]
+    note: 只建关系。
+
+  - slug: samuel-mayfield
+    type: "person"
+    title: "塞缪尔·梅菲尔德"
+    en: "Samuel Mayfield"
+    sub_type: "manufacturer"
+    sec: "ch14.S02"
+    topic: "ch14-s02-original-inventions"
+    role: "associated_person"
+    loc: "第14章 L49"
+    desc: "生产台球桌的制造商，产品从美国样本仿制而来；本书以他为例说明加拿大产品多衍生自美国专利。"
+    trans:
+      name_original: "Samuel Mayfield"
+      name_zh: "塞缪尔·梅菲尔德"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的仿制。"
+      "产品": "台球桌"
+      "来源": "从美国样本仿制"
+      "生卒": "不详"
+      "本章未载": "厂址、规模"
+    tags: [ch14, person, canada, manufacture, imitation]
+    rel:
+      - ["terms/patent-dependency.md", "exemplified_by", "塞缪尔·梅菲尔德（Samuel Mayfield，生卒年不详）生产的台球桌是从美国样本仿制得来", "第14章 L49"]
+    note: 与「原创」并列，不褒不贬。
+
+  - slug: patent-dependency
+    type: "term"
+    title: "专利依附"
+    en: "Patent Dependency"
+    sub_type: "industrial_pattern"
+    sec: "ch14.S02"
+    topic: "ch14-s02-original-inventions"
+    role: "term_anchor"
+    loc: "第14章 L49"
+    desc: "加拿大 19 世纪多数产品衍生自美国专利而非原创：台球桌仿样本、椅簧架持纽约公司许可、自行车全以美国专利生产。"
+    trans:
+      name_original: "Patent dependency"
+      name_zh: "专利依附"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记三个例子与判断。"
+      "判断": "加拿大在19世纪生产的大多数产品都衍生于美国专利，而不是出自原创与发明"
+      "例一": "梅菲尔德的台球桌，从美国样本仿制"
+      "例二": "埃德加制造公司的椅簧架，持纽约公司许可证"
+      "例三": "自行车产业成功，但所有车轮都以美国专利生产"
+      "例外": "扶轮雪犁、弹簧溜冰鞋、万纳灯"
+    tags: [ch14, term, canada, industry, patent]
+    rel:
+      - ["persons/samuel-mayfield.md", "exemplified_by", "塞缪尔·梅菲尔德（Samuel Mayfield，生卒年不详）生产的台球桌是从美国样本仿制得来", "第14章 L49"]
+      - ["persons/john-forbes.md", "challenged_by", "但加拿大也有原创产品，例如上文提及的扶轮雪犁，简化后成为旋转式清雪机", "第14章 L51"]
+    note: 这张卡是本章对加拿大最直接的判断，措辞照录。
+
+  - slug: john-forbes
+    type: "person"
+    title: "约翰·福布斯"
+    en: "John Forbes"
+    sub_type: "inventor"
+    sec: "ch14.S02"
+    topic: "ch14-s02-original-inventions"
+    role: "associated_person"
+    loc: "第14章 L51"
+    desc: "约 1854 年发明弹簧溜冰鞋，1860 年代被冰球运动员广泛采用。"
+    trans:
+      name_original: "John Forbes"
+      name_zh: "约翰·福布斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一件发明。"
+      "生卒": "不详"
+      "发明": "弹簧溜冰鞋，约 1854"
+      "采用": "1860 年代冰球运动员广泛使用"
+      "本章未载": "专利、制造者"
+    tags: [ch14, person, canada, inventor, sport]
+    rel:
+      - ["works/spring-ice-skate.md", "creator_of", "在1854年左右，约翰·福布斯（John Forbes，生卒年不详）发明了弹簧溜冰鞋", "第14章 L51"]
+    note: 只建关系。
+
+  - slug: spring-ice-skate
+    type: "work"
+    title: "弹簧溜冰鞋"
+    en: "Spring Ice Skate"
+    sub_type: "product"
+    sec: "ch14.S02"
+    topic: "ch14-s02-original-inventions"
+    role: "artifact"
+    loc: "第14章 L51"
+    desc: "福布斯约 1854 年发明的溜冰鞋，1860 年代被冰球运动员广泛采用。"
+    trans:
+      name_original: "Spring ice skate"
+      name_zh: "弹簧溜冰鞋"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的采用。"
+      "发明": "约 1854，福布斯"
+      "采用": "1860 年代冰球运动员"
+      "本章未载": "结构、制造商"
+    tags: [ch14, work, canada, product, sport]
+    rel:
+      - ["persons/john-forbes.md", "created_by", "在1854年左右，约翰·福布斯（John Forbes，生卒年不详）发明了弹簧溜冰鞋", "第14章 L51"]
+    note: 只建关系。
+
+  - slug: wanzer-lamp
+    type: "work"
+    title: "万纳灯"
+    en: "Wanzer Lamp"
+    sub_type: "product"
+    sec: "ch14.S02"
+    topic: "ch14-s02-original-inventions"
+    role: "artifact"
+    loc: "第14章 L51"
+    desc: "R.M. 万纳创制的灯具，火苗很旺，足以用于烹调和照明；另有万纳缝纫机（图 14.03）。"
+    trans:
+      name_original: "Wanzer lamp"
+      name_zh: "万纳灯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的性能。"
+      "创制者": "R.M. 万纳，1860 年从美国移民到安大略省汉密尔顿"
+      "性能": "火苗很旺，足以用于烹调和照明"
+      "相关产品": "万纳缝纫机（图 14.03，1870 年左右）"
+      "本章未载": "结构、销量"
+    tags: [ch14, work, canada, product, lighting]
+    rel:
+      - ["persons/r-m-wanzer.md", "created_by", "他创制了一种灯具，名为万纳灯，火苗很旺，足以用于烹调和照", "第14章 L51"]
+    note: 底本句末被截断（「照」），卡片补「明」字属最小必要补全，已在 note 说明。
+
+  - slug: r-m-wanzer
+    type: "person"
+    title: "R.M. 万纳"
+    en: "R.M. Wanzer"
+    sub_type: "manufacturer"
+    sec: "ch14.S02"
+    topic: "ch14-s02-original-inventions"
+    role: "associated_person"
+    loc: "第14章 L51"
+    desc: "约 1818—1900，美国人，1860 年移民安大略省汉密尔顿，创制万纳灯与万纳缝纫机。"
+    trans:
+      name_original: "R.M. Wanzer"
+      name_zh: "R.M. 万纳"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两件产品。"
+      "生卒": "约 1818—1900"
+      "移民": "1860 年，从美国到汉密尔顿"
+      "产品": "万纳灯；万纳缝纫机"
+      "本章未载": "公司名"
+    tags: [ch14, person, canada, manufacturer]
+    rel:
+      - ["works/wanzer-lamp.md", "creator_of", "他创制了一种灯具，名为万纳灯", "第14章 L51"]
+    note: 只建关系。
+
+  - slug: canadian-national-exhibition
+    type: "event"
+    title: "加拿大国家博览会"
+    en: "Canadian National Exhibition"
+    sub_type: "annual_fair"
+    sec: "ch14.S02"
+    topic: "ch14-s02-exhibitions"
+    role: "event_anchor"
+    loc: "第14章 L61"
+    desc: "由多伦多工业展览会发展而来，1879 年后固定在多伦多每年举办；本书视其为加拿大摆脱英国影响、展示本国产品的征兆。"
+    trans:
+      name_original: "Canadian National Exhibition"
+      name_zh: "加拿大国家博览会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的源流与政治含义。"
+      "前身": "多伦多工业展览会"
+      "1878": "多伦多主办，吸引 100,000 多名参观者"
+      "1879": "成为永久主办地，此后每年举办"
+      "展品": "工艺和美术、农产品、工业产品"
+      "图版": "图 14.04，获奖名册封面，1885"
+      "政治含义": "加拿大试图摆脱英国影响的另一种征兆"
+    tags: [ch14, event, canada, exhibition, industry]
+    rel:
+      - ["persons/wilfrid-laurier.md", "associated_person", "在政治上，加拿大国家博览会是加拿大试图摆脱英国影响的另一种征兆", "第14章 L64"]
+      - ["terms/cpr-promotion.md", "associated_work", "同时，国家博览会也充当了该国各类产品的秀场", "第14章 L62"]
+    note: 卡片把「10 万观众」写进字段：这是本章唯一给出的人数。
+
+  - slug: halifax-gazette
+    type: "publication"
+    title: "《哈利法克斯公报》"
+    en: "Halifax Gazette"
+    sub_type: "newspaper"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "source_text"
+    loc: "第14章 L70"
+    desc: "用 1751 年从波士顿运到哈利法克斯的加拿大第一台手动印刷机印出，是英属北美殖民地首批报纸之一，也是正规的英国政府…（底本断）。"
+    trans:
+      name_original: "Halifax Gazette"
+      name_zh: "《哈利法克斯公报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的技术起点。"
+      "印刷机": "1751 年从波士顿带到哈利法克斯的加拿大第一台手动印刷机"
+      "地位": "英属北美殖民地首批报纸之一"
+      "性质": "正规的英国政府…（底本句未完）"
+      "本章未载": "创办人、存续"
+    tags: [ch14, publication, canada, newspaper, printing]
+    rel:
+      - ["procedures/movable-type-printing.md", "uses_procedure", "加拿大第一台手动印刷机是在1751年从波士顿带到哈利法克斯的", "第14章 L70"]
+    note: 只记技术起点，不补报纸史。
+
+  - slug: montreal-type-foundry
+    type: "institution"
+    title: "蒙特利尔铸字厂"
+    en: "Montreal Type Foundry"
+    sub_type: "type_foundry"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "institution"
+    loc: "第14章 L72"
+    desc: "19 世纪 30 年代创建，加拿大最早的字体生产商之一；当时所有字体设计都来自国外。"
+    trans:
+      name_original: "Montreal Type Foundry"
+      name_zh: "蒙特利尔铸字厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的时间与依赖。"
+      "创建": "19 世纪 30 年代"
+      "地位": "加拿大最早的字体生产商之一"
+      "依赖": "当时所有的字体设计都来自国外"
+      "本章未载": "设备、字体清单"
+    tags: [ch14, institution, canada, type_foundry, printing]
+    rel:
+      - ["institutions/toronto-type-foundry.md", "predecessor_of", "到了1887年，加拿大的印刷中心已从蒙特利尔移至多伦多", "第14章 L72"]
+    note: 铸字厂有、字体设计没有——这条区分是本节的关键。
+
+  - slug: toronto-type-foundry
+    type: "institution"
+    title: "多伦多铸字厂"
+    en: "Toronto Type Foundry"
+    sub_type: "type_foundry"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "institution"
+    loc: "第14章 L72"
+    desc: "1887 年创建，将美国的铸模分配到全国各地的分厂；同年加拿大印刷中心从蒙特利尔移至多伦多。"
+    trans:
+      name_original: "Toronto Type Foundry"
+      name_zh: "多伦多铸字厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的分销模式。"
+      "创建": "1887"
+      "模式": "将美国铸模分配到全国各地的分厂"
+      "同期": "加拿大印刷中心从蒙特利尔移至多伦多"
+      "本章未载": "分厂名录"
+    tags: [ch14, institution, canada, type_foundry, printing]
+    rel:
+      - ["institutions/montreal-type-foundry.md", "successor_of", "到了1887年，加拿大的印刷中心已从蒙特利尔移至多伦多", "第14章 L72"]
+    note: 「分配美国铸模」说明字体仍是进口的。
+
+  - slug: john-allanson
+    type: "person"
+    title: "约翰·阿伦森"
+    en: "John Allanson"
+    sub_type: "engraver"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "key_person"
+    loc: "第14章 L74"
+    desc: "1800—1859，英国木刻家，比尤伊克的学生；1852 年办《英美杂志》与《加拿大杂志》两种画报，主要使用木版。"
+    trans:
+      name_original: "John Allanson"
+      name_zh: "约翰·阿伦森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的师承与两种画报。"
+      "生卒": "1800—1859"
+      "师承": "托马斯·比尤伊克的学生"
+      "1852": "办《英美杂志》与《加拿大杂志》，主要使用木版"
+      "本章未载": "其他作品"
+    tags: [ch14, person, canada, engraver, periodical]
+    rel:
+      - ["procedures/wood-engraving.md", "procedure_used_by", "1852年，阿伦森办了两种画报，主要使用木版", "第14章 L74"]
+      - ["persons/thomas-bewick.md", "associated_person", "是木刻家托马斯·比尤伊克（Thomas Bewick）的学生", "第14章 L74"]
+    note: 比尤伊克的师承线从第 10 章延伸到加拿大，卡片只建关系。
+
+  - slug: picturesque-canada
+    type: "publication"
+    title: "《风景如画的加拿大》"
+    en: "Picturesque Canada"
+    sub_type: "periodical"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "source_text"
+    loc: "第14章 L76"
+    desc: "1882—1884 年系列发行、后出两卷本，被认为是当时最雄心勃勃的刊物；美术编辑为奥布莱恩，主要印刷媒介是木版（图 14.05）。"
+    trans:
+      name_original: "Picturesque Canada"
+      name_zh: "《风景如画的加拿大》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的规模与编辑。"
+      "发行": "1882—1884 系列，后两卷本"
+      "评价": "那个时代最为雄心勃勃的刊物"
+      "媒介": "木版"
+      "美术编辑": "卢修斯·李察·奥布莱恩"
+      "图版": "图 14.05，封面，1882 年左右"
+    tags: [ch14, publication, canada, periodical, wood_engraving]
+    rel:
+      - ["persons/lucius-richard-obrien.md", "associated_person", "它的美术编辑是多伦多画家和木刻家卢修斯·李察·奥布莱恩", "第14章 L76"]
+      - ["procedures/wood-engraving.md", "visualized_in", "木版也是《风景如画的加拿大》（Picturesque Canada）的主要印刷媒介", "第14章 L76"]
+    note: 书名的「如画」是 19 世纪风景版画的通用语，不是审美评价。
+
+  - slug: lucius-richard-obrien
+    type: "person"
+    title: "卢修斯·李察·奥布莱恩"
+    en: "Lucius Richard O'Brien"
+    sub_type: "painter"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "key_person"
+    loc: "第14章 L76"
+    desc: "1832—1899，多伦多画家与木刻家，《风景如画的加拿大》美术编辑，后成为加拿大皇家美术学院首任校长。"
+    trans:
+      name_original: "Lucius Richard O'Brien"
+      name_zh: "卢修斯·李察·奥布莱恩"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两个职位。"
+      "生卒": "1832—1899"
+      "技艺": "画家、木刻家"
+      "职位": "《风景如画的加拿大》美术编辑；加拿大皇家美术学院首任校长"
+      "本章未载": "画作"
+    tags: [ch14, person, canada, painter, engraver]
+    rel:
+      - ["publications/picturesque-canada.md", "member_of", "它的美术编辑是多伦多画家和木刻家卢修斯·李察·奥布莱恩", "第14章 L76"]
+    note: 只建关系。
+
+  - slug: frederick-brigden
+    type: "person"
+    title: "弗雷德里克·布里格登"
+    en: "Frederick Brigden"
+    sub_type: "printer"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "key_person"
+    loc: "第14章 L82"
+    desc: "多伦多刻版公司的经营者，采用摄影与照相凸版印刷等最新复制技术，并成立印刷部，推动报纸杂志尝试小型插图、漫画与装饰报头。"
+    trans:
+      name_original: "Frederick Brigden"
+      name_zh: "弗雷德里克·布里格登"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的技术引进。"
+      "公司": "多伦多刻版公司（布里格登公司）"
+      "技术": "摄影、照相凸版印刷"
+      "组织": "成立印刷部"
+      "影响": "激励出版商与广告商尝试小型插图、漫画、装饰性报头和装饰图案"
+      "本章未载": "生卒"
+    tags: [ch14, person, canada, printer, photoengraving]
+    rel:
+      - ["procedures/photoengraving.md", "procedure_used_by", "弗雷德里克·布里格登（Frederick Brigden）采用了最新的复制技术，包括摄影和照相凸版印刷", "第14章 L82"]
+    note: 卡片把「技术—组织—内容」三步写清。
+
+  - slug: toronto-lithographing-company
+    type: "institution"
+    title: "多伦多平版印刷公司"
+    en: "Toronto Lithographing Company"
+    sub_type: "print_publisher"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "producer"
+    loc: "第14章 L84"
+    desc: "19 世纪 90 年代北美最先进的平版印刷企业之一，既为画报工作也出版自己的版画，很像美国的柯里尔和艾伍兹。"
+    trans:
+      name_original: "Toronto Lithographing Company"
+      name_zh: "多伦多平版印刷公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的地位与业务。"
+      "地位": "19 世纪 90 年代北美最先进的平版印刷企业之一"
+      "业务": "为画报工作；出版自己的版画；广告海报"
+      "类比": "很像美国的柯里尔和艾伍兹公司"
+      "美术部": "雇用了加拿大最优秀的画家（底本句未完）"
+      "本章未载": "创立年、规模"
+    tags: [ch14, institution, canada, lithography, print]
+    rel:
+      - ["institutions/currier-and-ives.md", "associated_institution", "这很像美国的柯里尔和艾伍兹公司（Currier and Ives）", "第14章 L84"]
+      - ["procedures/lithography.md", "operates", "最大的使用这种技术的公司是多伦多平版印刷公司", "第14章 L84"]
+    note: 跨章类比只建关系，不合并两家公司。
+
+  - slug: georges-edouard-desbarats
+    type: "person"
+    title: "乔治·爱德华·德巴拉茨"
+    en: "Georges-Édouard Desbarats"
+    sub_type: "printer"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "key_person"
+    loc: "第14章 L86"
+    desc: "1838—1893，与刻版师莱戈合作，1869 年把网版插图引入《加拿大新闻画报》；本书称网版是加拿大人的发明。"
+    trans:
+      name_original: "Georges-Édouard Desbarats"
+      name_zh: "乔治·爱德华·德巴拉茨"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的技术贡献。"
+      "生卒": "1838—1893"
+      "合作者": "刻版师威廉·莱戈"
+      "1869": "将网版插图引入《加拿大新闻画报》"
+      "本书判断": "网版技术是加拿大人的发明"
+      "本章未载": "印刷所名、其他刊物"
+    tags: [ch14, person, canada, printer, halftone]
+    rel:
+      - ["terms/halftone.md", "creator_of", "于1869年将网版插图引入他的杂志《加拿大新闻画报》", "第14章 L86"]
+      - ["publications/canadian-illustrated-news.md", "associated_person", "于1869年将网版插图引入他的杂志《加拿大新闻画报》", "第14章 L86"]
+      - ["persons/william-leggo.md", "associated_person", "与刻版师威廉·莱戈", "第14章 L86"]
+    note: 与第 13 章「艾夫斯 1878 年实用化网版」并置，两处不冲突：1869 是引入，1878 是实用化。
+
+  - slug: william-leggo
+    type: "person"
+    title: "威廉·莱戈"
+    en: "William Leggo"
+    sub_type: "engraver"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "key_person"
+    loc: "第14章 L86"
+    desc: "1830—1915，刻版师，与德巴拉茨合作把网版插图引入《加拿大新闻画报》。"
+    trans:
+      name_original: "William Leggo"
+      name_zh: "威廉·莱戈"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这次合作。"
+      "生卒": "1830—1915"
+      "身份": "刻版师"
+      "合作": "1869 年，与德巴拉茨"
+      "本章未载": "其他工作"
+    tags: [ch14, person, canada, engraver, halftone]
+    rel:
+      - ["terms/halftone.md", "creator_of", "与刻版师威廉·莱戈（William Leggo, 1830—1915年）合作", "第14章 L86"]
+    note: 只建关系。
+
+  - slug: canadian-illustrated-news
+    type: "publication"
+    title: "《加拿大新闻画报》"
+    en: "Canadian Illustrated News"
+    sub_type: "periodical"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "source_text"
+    loc: "第14章 L86"
+    desc: "德巴拉茨的杂志，1869 年首次使用网版插图，让画家与插画家第一次接触到全国读者（图 14.06）。"
+    trans:
+      name_original: "Canadian Illustrated News"
+      name_zh: "《加拿大新闻画报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的技术首例与文化作用。"
+      "技术": "1869 年引入网版插图"
+      "作用": "使画家和插画家第一次有机会接触全国的读者"
+      "作者群": "阿姆斯特朗、贝尔史密斯、克鲁克尚克、朱利…（底本断）"
+      "图版": "图 14.06，封面，1880"
+    tags: [ch14, publication, canada, periodical, halftone]
+    rel:
+      - ["persons/georges-edouard-desbarats.md", "published_by", "于1869年将网版插图引入他的杂志《加拿大新闻画报》", "第14章 L86"]
+      - ["terms/halftone.md", "visualized_in", "于1869年将网版插图引入他的杂志《加拿大新闻画报》（Canadian Illustrated News）", "第14章 L86"]
+    note: 「第一次接触全国读者」是本节对画报的核心判断。
+
+  - slug: grip
+    type: "publication"
+    title: "《格里普》"
+    en: "Grip"
+    sub_type: "periodical"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "source_text"
+    loc: "第14章 L94"
+    desc: "1873—1894 年出版的政治讽刺周报，由漫画家约翰·本戈创立，带线刻插图，以辛辣讽刺著称。"
+    trans:
+      name_original: "Grip"
+      name_zh: "《格里普》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的性质与作者。"
+      "出版": "1873—1894"
+      "性质": "政治讽刺周报"
+      "插图": "线刻"
+      "创办": "漫画家约翰·本戈"
+      "本章未载": "发行量、政治立场细节"
+    tags: [ch14, publication, canada, periodical, satire]
+    rel:
+      - ["persons/john-bengough.md", "creator_of", "由漫画家约翰·本戈（John Bengough, 1851—1923年）创立", "第14章 L94"]
+      - ["procedures/wood-engraving.md", "visualized_in", "带有线刻插图", "第14章 L94"]
+    note: 只建关系。
+
+  - slug: john-bengough
+    type: "person"
+    title: "约翰·本戈"
+    en: "John Bengough"
+    sub_type: "cartoonist"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "key_person"
+    loc: "第14章 L94"
+    desc: "1851—1923，漫画家，《格里普》的创办者；其职员多属多伦多艺术学生联盟。"
+    trans:
+      name_original: "John Bengough"
+      name_zh: "约翰·本戈"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的刊物。"
+      "生卒": "1851—1923"
+      "身份": "漫画家"
+      "创办": "《格里普》"
+      "本章未载": "其他刊物、政治活动"
+    tags: [ch14, person, canada, cartoonist]
+    rel:
+      - ["publications/grip.md", "creator_of", "由漫画家约翰·本戈（John Bengough, 1851—1923年）创立", "第14章 L94"]
+    note: 只建关系。
+
+  - slug: toronto-art-student-league
+    type: "institution"
+    title: "多伦多艺术学生联盟"
+    en: "Toronto Art Students' League"
+    sub_type: "art_society"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "institution"
+    loc: "第14章 L96"
+    desc: "1893—1904 年出版年历，成为工艺美术运动与新艺术运动影响加拿大的端口；1898 年更名为多伦多美术联盟。"
+    trans:
+      name_original: "Toronto Art Students' League"
+      name_zh: "多伦多艺术学生联盟"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的年历与更名。"
+      "年历": "1893—1904"
+      "作用": "工艺美术运动与新艺术运动对加拿大施加影响的端口"
+      "成员": "设计日历者为联盟成员；许多成员活跃于商业艺术领域"
+      "更名": "1898 年改为多伦多美术联盟，主要描绘加拿大主题"
+      "本章未载": "成员名单"
+    tags: [ch14, institution, canada, art_society, calendar]
+    rel:
+      - ["terms/arts-and-crafts.md", "associated_institution", "该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口", "第14章 L96"]
+    note: 底本在「对于沃尔特·」处截断，卡片不补克莱恩的影响方式。
+
+  - slug: william-cornelius-van-horne
+    type: "person"
+    title: "威廉·科尼利厄斯·范·霍恩"
+    en: "William Cornelius Van Horne"
+    sub_type: "railway_executive"
+    sec: "ch14.S02"
+    topic: "ch14-s02-cpr"
+    role: "key_person"
+    loc: "第14章 L102"
+    desc: "1843—1915，美国人，1882 年任 CPR 总经理、1888 年任总裁；把铁路设想为加拿大旅游业的核心，亲自领导最初的广告宣传。"
+    trans:
+      name_original: "William Cornelius Van Horne"
+      name_zh: "威廉·科尼利厄斯·范·霍恩"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的宣传决策。"
+      "生卒": "1843—1915"
+      "国籍": "美国"
+      "职位": "1882 总经理；1888 总裁；1899 退休"
+      "构想": "把铁路作为发展加拿大旅游业庞大计划的核心"
+      "手段": "报刊广告、海报、宣传手册；雇商业艺术家；请画家画车窗风景"
+      "本章未载": "铁路工程决策"
+    tags: [ch14, person, canada, railway, promotion]
+    rel:
+      - ["institutions/canadian-pacific-railway.md", "member_of", "这个美国人在1882年成为公司的总经理，而后在1888年成为其总裁", "第14章 L102"]
+      - ["terms/cpr-promotion.md", "creator_of", "该计划是由威廉·科尼利厄斯·范·霍恩（William Cornelius Van Horne, 1843—1915年）启动的", "第14章 L102"]
+    note: 他是本章唯一被完整描写的「设计管理者」。
+
+  - slug: cpr-promotion
+    type: "term"
+    title: "CPR 宣传系统"
+    en: "CPR Promotion System"
+    sub_type: "design_system"
+    sec: "ch14.S02"
+    topic: "ch14-s02-cpr"
+    role: "term_anchor"
+    loc: "第14章 L102"
+    desc: "铁路未通车即启动的宣传工程：船队、饭店、报刊广告、海报、手册、车窗风景画、摄影与多语种代理，调动全国画家、插画家、商业艺术家与摄影师。"
+    trans:
+      name_original: "CPR promotion system"
+      name_zh: "CPR 宣传系统"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的构成与规模。"
+      "启动": "1885 年竣工之前"
+      "构成": "铁路旅行＋海上旅行＋饭店＋广告材料"
+      "船队": "1884 年三艘（亚伯达号、亚拉巴马号、阿萨巴斯卡号）；1887 横渡太平洋；1891 环球"
+      "饭店": "魁北克市与…（底本断）两座大型饭店"
+      "材料": "手册、宣传册、海报；多语种出版；国外几百家代理分发"
+      "分工": "1893 年交麦克尼克尔，汉姆协助并建立宣传部"
+      "本章未载": "预算、印量"
+    tags: [ch14, term, canada, railway, promotion]
+    rel:
+      - ["persons/william-cornelius-van-horne.md", "created_by", "该计划是由威廉·科尼利厄斯·范·霍恩（William Cornelius Van Horne, 1843—1915年）启动的", "第14章 L102"]
+      - ["institutions/william-notman-and-son.md", "commissioned_by", "范·霍恩也委托了蒙特利尔的一家摄影公司，威廉·诺特曼父子公司", "第14章 L108"]
+      - ["persons/george-ham.md", "associated_person", "协助他工作的是一位名叫乔治·汉姆（George Ham, 1847—1926年）的新闻记者", "第14章 L110"]
+    note: 这是全章唯一被称为「系统工程」的设计实践，卡片按系统而非单件作品建。
+
+  - slug: william-notman-and-son
+    type: "institution"
+    title: "威廉·诺特曼父子公司"
+    en: "William Notman and Son"
+    sub_type: "photography_studio"
+    sec: "ch14.S02"
+    topic: "ch14-s02-cpr"
+    role: "producer"
+    loc: "第14章 L108"
+    desc: "蒙特利尔的摄影公司，受范·霍恩委托拍摄西部草原与穿越落基山的铁路建设，部分照片成为宣传版画的来源。"
+    trans:
+      name_original: "William Notman and Son"
+      name_zh: "威廉·诺特曼父子公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这次委托。"
+      "地点": "蒙特利尔"
+      "委托": "拍摄西部草原与铁路线建设场面"
+      "用途": "部分照片成为版画来源，进入宣传资料"
+      "本章未载": "公司史、摄影师"
+    tags: [ch14, institution, canada, photography, promotion]
+    rel:
+      - ["terms/cpr-promotion.md", "contributor_to", "范·霍恩也委托了蒙特利尔的一家摄影公司，威廉·诺特曼父子公司", "第14章 L108"]
+    note: 摄影在这里是版画的底稿，不是最终印刷品。
+
+  - slug: george-ham
+    type: "person"
+    title: "乔治·汉姆"
+    en: "George Ham"
+    sub_type: "publicist"
+    sec: "ch14.S02"
+    topic: "ch14-s02-cpr"
+    role: "key_person"
+    loc: "第14章 L110"
+    desc: "1847—1926，新闻记者，1893 年协助麦克尼克尔，后建立 CPR 宣传部，负责策划与实施促销计划。"
+    trans:
+      name_original: "George Ham"
+      name_zh: "乔治·汉姆"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的部门建设。"
+      "生卒": "1847—1926"
+      "出身": "新闻记者"
+      "1893": "协助戴维·麦克尼克尔"
+      "贡献": "建立 CPR 宣传部，策划并实施促销计划"
+      "本章未载": "其他职业经历"
+    tags: [ch14, person, canada, publicist, railway]
+    rel:
+      - ["terms/cpr-promotion.md", "associated_person", "汉姆后来建立了CPR的宣传部", "第14章 L110"]
+    note: 「宣传部」是本章唯一被命名的设计组织。
+
+  - slug: photoengraving
+    type: "procedure"
+    title: "照相凸版印刷"
+    en: "Photoengraving"
+    sub_type: "reproduction"
+    sec: "ch14.S02"
+    topic: "ch14-s02-printing"
+    role: "term_anchor"
+    loc: "第14章 L82"
+    desc: "把照片转制为凸版印刷版的工艺；布里格登在多伦多刻版公司采用它，使报纸杂志可以大量使用小型插图、漫画与装饰性报头。"
+    trans:
+      name_original: "Photoengraving"
+      name_zh: "照相凸版印刷"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在加拿大的采用与后果。"
+      "采用者": "弗雷德里克·布里格登"
+      "公司": "多伦多刻版公司"
+      "后果": "出版商与广告商开始尝试小型插图、漫画、装饰性报头和装饰图案"
+      "与网版的关系": "同属照片制版的一支；网版解决连续调，凸版解决上机"
+      "本章未载": "制版流程细节"
+    tags: [ch14, procedure, canada, printing, photoengraving]
+    rel:
+      - ["persons/frederick-brigden.md", "procedure_used_by", "弗雷德里克·布里格登（Frederick Brigden）采用了最新的复制技术，包括摄影和照相凸版印刷", "第14章 L82"]
+    note: 工艺归 `procedures/`：它是制版做法，不是某台机器。
+
+  - slug: australian-federation-1901
+    type: "event"
+    title: "澳大利亚联邦"
+    en: "Federation of Australia"
+    sub_type: "political_union"
+    sec: "ch14.S03"
+    topic: "ch14-s03-federation"
+    role: "event_anchor"
+    loc: "第14章 L118"
+    desc: "1901 年六个殖民地合并为独立国家，废除殖民地关税、规范贸易、集中税收；联邦造就全国市场，也推动了制造业。"
+    trans:
+      name_original: "Federation of Australia"
+      name_zh: "澳大利亚联邦"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的经济后果。"
+      "前史": "1804 年流放殖民地；1817 年定名；1827 年宣布主权；六个殖民地"
+      "成立": "1901"
+      "政策": "废除殖民地关税、规范贸易、集中税收"
+      "人口": "1825 年 50,000；独立时 3,370,000"
+      "代价": "澳洲原住民被剥夺许多公民权利"
+      "本章未载": "宪法争议、首都选址"
+    tags: [ch14, event, australia, politics, market]
+    rel:
+      - ["persons/charles-hoskins.md", "associated_person", "1895年，新南威尔士制造业议院主席查尔斯·霍斯金斯", "第14章 L124"]
+      - ["terms/australian-manufacturing-limits.md", "associated_work", "各殖民地在联邦建立之前彼此龙争虎斗，而它的建立使澳大利亚成为一个统一的全国市场", "第14章 L122"]
+    note: 卡片把「原住民被剥夺权利」与「全国市场」并列：同一年份的两面。
+
+  - slug: australian-manufacturing-limits
+    type: "term"
+    title: "澳大利亚制造业的三项短板"
+    en: "Limits of Australian Manufacturing"
+    sub_type: "structural_constraint"
+    sec: "ch14.S03"
+    topic: "ch14-s03-federation"
+    role: "term_anchor"
+    loc: "第14章 L124"
+    desc: "霍斯金斯 1895 年指出的三项：缺技术、能源与资金；英国廉价产品竞争；人口稀少、市场有限。"
+    trans:
+      name_original: "Limits of Australian manufacturing"
+      name_zh: "澳大利亚制造业的三项短板"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这三项与规模数据。"
+      "提出者": "查尔斯·霍斯金斯，1895 年演讲"
+      "短板一": "缺乏启动制造业企业所必需的技术、能源和资金"
+      "短板二": "境外产品激烈竞争，尤其是英国以廉价劳动力生产的产品"
+      "短板三": "人口稀少，市场有限"
+      "规模": "1890 年 11,000 多处企业被定为工厂，多数不到 20 名员工"
+      "例外": "少数企业能生产当地发明家创制的新产品"
+    tags: [ch14, term, australia, industry, constraint]
+    rel:
+      - ["persons/charles-hoskins.md", "commentator_on", "1895年，新南威尔士制造业议院主席查尔斯·霍斯金斯（Charles Hoskins, 1851—1926年）在一次演讲中指出", "第14章 L124"]
+      - ["events/australian-federation-1901.md", "associated_work", "而它的建立使澳大利亚成为一个统一的全国市场，大大促进了制造业的成长", "第14章 L122"]
+    note: 这是本章对澳大利亚最系统的产业诊断，卡片照录三项，不合并成「落后」。
+
+  - slug: charles-hoskins
+    type: "person"
+    title: "查尔斯·霍斯金斯"
+    en: "Charles Hoskins"
+    sub_type: "industrialist"
+    sec: "ch14.S03"
+    topic: "ch14-s03-federation"
+    role: "key_person"
+    loc: "第14章 L124"
+    desc: "1851—1926，新南威尔士制造业议院主席，1895 年演讲指出本地制造业缺技术、能源、资金，且市场狭小。"
+    trans:
+      name_original: "Charles Hoskins"
+      name_zh: "查尔斯·霍斯金斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这次演讲。"
+      "生卒": "1851—1926"
+      "职位": "新南威尔士制造业议院主席"
+      "观点": "缺技术、能源、资金；英国廉价产品竞争；人口稀少市场有限"
+      "本章未载": "企业经历"
+    tags: [ch14, person, australia, industrialist, speech]
+    rel:
+      - ["terms/australian-manufacturing-limits.md", "creator_of", "1895年，新南威尔士制造业议院主席查尔斯·霍斯金斯（Charles Hoskins, 1851—1926年）在一次演讲中指出", "第14章 L124"]
+    note: 只建关系。
+
+  - slug: aboriginal-australian-tools
+    type: "term"
+    title: "澳大利亚原住民工具"
+    en: "Aboriginal Australian Tools"
+    sub_type: "toolkit"
+    sec: "ch14.S03"
+    topic: "ch14-s03-aboriginal-design"
+    role: "term_anchor"
+    loc: "第14章 L130"
+    desc: "打火棒与火耕、复杂渔网与鱼饵、带倒钩的长矛、砍伐沙漠树木的工具；本书把它们作为「初创者」的技术体系列出。"
+    trans:
+      name_original: "Aboriginal Australian tools"
+      name_zh: "澳大利亚原住民工具"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记工具类型与生态作用。"
+      "取火": "打火棒；火耕促使桉树与合欢树在火焚后迅速生长"
+      "渔猎": "复杂渔网与鱼饵；带倒钩的长矛"
+      "伐木": "砍伐坚硬的沙漠树木的工具"
+      "贸易": "全国性物物交换网络，包括当地烟草与药品"
+      "本章未载": "具体形制、族群差异"
+    tags: [ch14, term, australia, indigenous, tools]
+    rel:
+      - ["works/boomerang.md", "associated_work", "他们其他的工具还包括复杂的渔网和鱼饵，有倒钩的长矛", "第14章 L130"]
+    note: 卡片拒绝把这些称为「原始工艺」：它们是有一套生态逻辑的技术体系。
+
+  - slug: boomerang
+    type: "work"
+    title: "回飞镖"
+    en: "Boomerang"
+    sub_type: "tool"
+    sec: "ch14.S03"
+    topic: "ch14-s03-aboriginal-design"
+    role: "artifact"
+    loc: "第14章 L134"
+    desc: "澳大利亚原住民的投掷工具，见 1890 年左右德国铜版画（图 14.07）；本书只用图像证据提到它。"
+    trans:
+      name_original: "Boomerang"
+      name_zh: "回飞镖"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图像来源。"
+      "图版": "图 14.07，德国铜版画，1890 年左右"
+      "图像说明": "Australier mit Bumerang（手持回飞镖的澳大利亚人）"
+      "版权": "© Mary Evans Picture Library/Alamy"
+      "本章未载": "形制分类、飞行原理"
+    tags: [ch14, work, australia, indigenous, tool]
+    rel:
+      - ["terms/aboriginal-australian-tools.md", "part_of", "他们其他的工具还包括复杂的渔网和鱼饵，有倒钩的长矛，和用来砍伐坚硬的沙漠树", "第14章 L130"]
+    note: 图注是德文，卡片照录原文并给中译。
+
+  - slug: thomas-livingstone-mitchell
+    type: "person"
+    title: "托马斯·利文斯敦·米歇尔"
+    en: "Thomas Livingstone Mitchell"
+    sub_type: "explorer"
+    sec: "ch14.S03"
+    topic: "ch14-s03-aboriginal-design"
+    role: "associated_person"
+    loc: "第14章 L137"
+    desc: "1792—1855，探险家，曾以帆布仿制土著群落的袋鼠皮水袋；本书以此记录一次早期的材料替换。"
+    trans:
+      name_original: "Thomas Livingstone Mitchell"
+      name_zh: "托马斯·利文斯敦·米歇尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这次仿制。"
+      "生卒": "1792—1855"
+      "身份": "探险家"
+      "动作": "以帆布仿制有些土著群落使用的袋鼠皮水袋"
+      "本章未载": "探险路线、著作"
+    tags: [ch14, person, australia, explorer, indigenous]
+    rel:
+      - ["works/kangaroo-skin-waterskin.md", "associated_person", "探险家托马斯·利文斯敦·米歇尔（Thomas Livingstone Mitchell, 1792—1855年）也曾以帆布仿制过有些土著群落使用的袋鼠皮水袋", "第14章 L137"]
+    note: 「据说」保留在字段里，卡片不把这次仿制说成确定事实。
+
+  - slug: kangaroo-skin-waterskin
+    type: "work"
+    title: "袋鼠皮水袋"
+    en: "Kangaroo-skin Waterskin"
+    sub_type: "container"
+    sec: "ch14.S03"
+    topic: "ch14-s03-aboriginal-design"
+    role: "artifact"
+    loc: "第14章 L137"
+    desc: "部分土著群落使用的盛水器，米歇尔曾以帆布仿制；本书用它说明殖民者对原住民器物的「材料替换」。"
+    trans:
+      name_original: "Kangaroo-skin waterskin"
+      name_zh: "袋鼠皮水袋"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这次仿制。"
+      "材料": "袋鼠皮"
+      "仿制": "米歇尔以帆布仿制"
+      "意义": "材料替换，形制保留"
+      "本章未载": "制作工艺、容量"
+    tags: [ch14, work, australia, indigenous, container]
+    rel:
+      - ["persons/thomas-livingstone-mitchell.md", "associated_person", "也曾以帆布仿制过有些土著群落使用的袋鼠皮水袋", "第14章 L137"]
+    note: 只建关系。
+
+  - slug: stripper-harvester
+    type: "work"
+    title: "小麦剥离机"
+    en: "Stripper Harvester"
+    sub_type: "machine"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "artifact"
+    loc: "第14章 L139"
+    desc: "马拉机器，1843 年首度展示；不切断麦秆，而把麦穗剥离下来盛在水平梳理器上，大幅缩短收割时间并改变小麦生产的经济体制。"
+    trans:
+      name_original: "Stripper harvester"
+      name_zh: "小麦剥离机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记原理与后果。"
+      "构想者": "约翰·拉索尔·布尔、约翰·里德利（里德利的模型获官方认可）"
+      "首展": "1843"
+      "原理": "不切断小麦，把麦穗从麦秆上剥离，盛在巨大的水平梳理器上"
+      "后果": "大大减少收割时间，改变小麦生产的经济体制"
+      "制造": "可用进口英国铁在小作坊里就地制造"
+      "本章未载": "专利、产量"
+    tags: [ch14, work, australia, agriculture, machine]
+    rel:
+      - ["persons/john-ridley.md", "created_by", "里德利的模型获得了官方的认可", "第14章 L141"]
+      - ["persons/john-wrathall-bull.md", "creator_of", "它是几个人独立构想出来的，包括约翰·拉索尔·布尔", "第14章 L139"]
+      - ["terms/labour-scarcity-design.md", "exemplified_by", "这大大减少了收割的时间，并由此改变了小麦生产的经济体制", "第14章 L141"]
+    note: 两人独立构想、一人获认可——卡片把这条并列写进字段。
+
+  - slug: john-ridley
+    type: "person"
+    title: "约翰·里德利"
+    en: "John Ridley"
+    sub_type: "inventor"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "key_person"
+    loc: "第14章 L141"
+    desc: "1806—1887，小麦剥离机的独立构想者之一，其模型获得官方认可。"
+    trans:
+      name_original: "John Ridley"
+      name_zh: "约翰·里德利"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的模型。"
+      "生卒": "1806—1887"
+      "贡献": "剥离机模型获官方认可"
+      "本章未载": "籍贯、其他发明"
+    tags: [ch14, person, australia, inventor, agriculture]
+    rel:
+      - ["works/stripper-harvester.md", "creator_of", "里德利的模型获得了官方的认可", "第14章 L141"]
+    note: 只建关系。
+
+  - slug: john-wrathall-bull
+    type: "person"
+    title: "约翰·拉索尔·布尔"
+    en: "John Wrathall Bull"
+    sub_type: "inventor"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "associated_person"
+    loc: "第14章 L139"
+    desc: "1804—1886，小麦剥离机的独立构想者之一。"
+    trans:
+      name_original: "John Wrathall Bull"
+      name_zh: "约翰·拉索尔·布尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的构想。"
+      "生卒": "1804—1886"
+      "贡献": "独立构想出小麦剥离机"
+      "本章未载": "其他身份"
+    tags: [ch14, person, australia, inventor, agriculture]
+    rel:
+      - ["works/stripper-harvester.md", "creator_of", "它是几个人独立构想出来的，包括约翰·拉索尔·布尔（John Wrathall Bull, 1804—", "第14章 L139"]
+    note: 只建关系。
+
+  - slug: koolgardie-safe
+    type: "work"
+    title: "库尔加迪保冷食柜"
+    en: "Koolgardie Safe"
+    sub_type: "container"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "artifact"
+    loc: "第14章 L143"
+    desc: "1892 年由麦考密克在西澳矿业城镇卡尔古利首展的保冷食柜：木架＋防蝇纱网＋托盘，很可能改装自土著袋鼠皮肉食柜。"
+    trans:
+      name_original: "Koolgardie safe"
+      name_zh: "库尔加迪保冷食柜"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记结构与来源。"
+      "首展": "1892，西澳大利亚卡尔古利"
+      "设计者": "A.P. 麦考密克"
+      "结构": "木架＋防蝇纱网＋托盘；托盘供水，环绕食柜蒸发降温"
+      "来源": "很可能改装自用袋鼠皮缝制的土著肉食柜"
+      "图版": "图 14.08，1900—1910 年左右"
+    tags: [ch14, work, australia, product, preservation]
+    rel:
+      - ["persons/a-p-mccormick.md", "created_by", "它由A.P.麦考密克（A.P.McCormick，生卒年不详）首度展示于1892年", "第14章 L143"]
+      - ["works/kangaroo-skin-waterskin.md", "derived_from", "这种食柜很可能改装自用袋鼠皮缝制的土著肉食柜", "第14章 L143"]
+    note: 这是本章唯一明确写出「从土著器物改装」的产品。
+
+  - slug: a-p-mccormick
+    type: "person"
+    title: "A.P. 麦考密克"
+    en: "A.P. McCormick"
+    sub_type: "inventor"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "associated_person"
+    loc: "第14章 L143"
+    desc: "生卒不详，1892 年在卡尔古利首展库尔加迪保冷食柜。"
+    trans:
+      name_original: "A.P. McCormick"
+      name_zh: "A.P. 麦考密克"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这次首展。"
+      "生卒": "不详"
+      "动作": "1892 年展示保冷食柜"
+      "本章未载": "其他产品"
+    tags: [ch14, person, australia, inventor]
+    rel:
+      - ["works/koolgardie-safe.md", "creator_of", "它由A.P.麦考密克（A.P.McCormick，生卒年不详）首度展示于1892年", "第14章 L143"]
+    note: 只建关系。
+
+  - slug: james-harrison
+    type: "person"
+    title: "詹姆斯·哈里森"
+    en: "James Harrison"
+    sub_type: "inventor"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "key_person"
+    loc: "第14章 L149"
+    desc: "1816—1893，率先发展冷冻技术，使肉类与奶制品可深度冻结并远销欧洲；他在英国取得专利后卖给西比兄弟公司。"
+    trans:
+      name_original: "James Harrison"
+      name_zh: "詹姆斯·哈里森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的技术与专利去向。"
+      "生卒": "1816—1893"
+      "贡献": "冷冻技术；早期实验产生制冰机"
+      "后果": "肉类、奶制品可深度冻结并远销欧洲，激发农产品出口"
+      "专利": "在英国获得，后卖给西比兄弟公司"
+      "本章未载": "具体机型"
+    tags: [ch14, person, australia, inventor, refrigeration]
+    rel:
+      - ["procedures/refrigeration.md", "creator_of", "詹姆斯·哈里森（James Harrison, 1816—1893年）率先发展了冷冻技术", "第14章 L149"]
+      - ["institutions/siebe-brothers.md", "associated_institution", "而后他又将其卖给西比兄弟公司", "第14章 L149"]
+    note: 「在英国获专利、卖给他国公司」是本章「发明出口」论点的第一个证据。
+
+  - slug: refrigeration
+    type: "procedure"
+    title: "冷冻技术"
+    en: "Refrigeration"
+    sub_type: "preservation"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "term_anchor"
+    loc: "第14章 L149"
+    desc: "使肉类、奶制品深度冻结并可远销欧洲的工艺；澳大利亚的哈里森与新西兰的远洋冷冻船是本章两个节点。"
+    trans:
+      name_original: "Refrigeration"
+      name_zh: "冷冻技术"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它对出口的作用。"
+      "澳大利亚": "哈里森 1816—1893；早期实验产生制冰机"
+      "新西兰": "用于远洋帆船，把鲜肉运往英国"
+      "后果": "农产品出口成为殖民地经济支柱"
+      "本章未载": "制冷循环原理、设备型号"
+    tags: [ch14, procedure, technology, export, food]
+    rel:
+      - ["persons/james-harrison.md", "procedure_used_by", "詹姆斯·哈里森（James Harrison, 1816—1893年）率先发展了冷冻技术", "第14章 L149"]
+      - ["persons/william-davidson.md", "procedure_used_by", "这就是将冷冻技术用于远洋帆船，使之能够将鲜肉从新西兰运往海外市场", "第14章 L281"]
+    note: 工艺归 `procedures/`：它在两国各是一条不同的产业链。
+
+  - slug: siebe-brothers
+    type: "institution"
+    title: "西比兄弟公司"
+    en: "Siebe Brothers"
+    sub_type: "manufactory"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "institution"
+    loc: "第14章 L149"
+    desc: "买下哈里森冷冻专利并在全世界销售相关设备的公司；本书只在一句里提到。"
+    trans:
+      name_original: "Siebe Brothers"
+      name_zh: "西比兄弟公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的专利收购。"
+      "动作": "买下哈里森的冷冻专利"
+      "市场": "在全世界销售"
+      "本章未载": "公司史、国别"
+    tags: [ch14, institution, refrigeration, patent]
+    rel:
+      - ["persons/james-harrison.md", "associated_institution", "而后他又将其卖给西比兄弟公司", "第14章 L149"]
+    note: 只建关系。
+
+  - slug: mechanical-shears
+    type: "work"
+    title: "机械羊毛剪"
+    en: "Mechanical Sheep Shears"
+    sub_type: "machine"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "artifact"
+    loc: "第14章 L151"
+    desc: "沃尔斯利与助手发明的机械剪，使工人剪得更快、更贴近羊皮，增加可剪数量并减少时间；新西兰从澳大利亚进口。"
+    trans:
+      name_original: "Mechanical shears"
+      name_zh: "机械羊毛剪"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记效率与流向。"
+      "发明": "弗里德里克·约克·沃尔斯利与几名助手"
+      "效果": "剪得更快、更贴近羊皮；增加可剪数量、减少时间"
+      "流向": "新西兰从澳大利亚进口"
+      "动力": "最初蒸汽驱动，后为内燃机取代"
+      "本章未载": "专利、型号"
+    tags: [ch14, work, australia, machine, wool]
+    rel:
+      - ["persons/frederick-york-wolseley.md", "created_by", "一个名叫弗里德里克·约克·沃尔斯利（Frederick York Wolseley, 1837—1889年）的爱尔兰移民和几名助手使其速度加快", "第14章 L151"]
+      - ["terms/labour-scarcity-design.md", "exemplified_by", "使工人能够剪得更快，并且更加贴近羊皮，从而增加了可以剪的数量，减少了所需时间", "第14章 L151"]
+    note: 与第 12 章的剪毛机叙述可互证，但本章只建这一张卡。
+
+  - slug: frederick-york-wolseley
+    type: "person"
+    title: "弗里德里克·约克·沃尔斯利"
+    en: "Frederick York Wolseley"
+    sub_type: "inventor"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "key_person"
+    loc: "第14章 L151"
+    desc: "1837—1889，爱尔兰移民，与助手发明机械羊毛剪。"
+    trans:
+      name_original: "Frederick York Wolseley"
+      name_zh: "弗里德里克·约克·沃尔斯利"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的发明。"
+      "生卒": "1837—1889"
+      "出身": "爱尔兰移民"
+      "发明": "机械羊毛剪"
+      "本章未载": "牧场经历"
+    tags: [ch14, person, australia, inventor, wool]
+    rel:
+      - ["works/mechanical-shears.md", "creator_of", "一个名叫弗里德里克·约克·沃尔斯利（Frederick York Wolseley, 1837—1889年）的爱尔兰移民和几名助手使其速度加快", "第14章 L151"]
+    note: 只建关系。
+
+  - slug: stump-jump-plough
+    type: "work"
+    title: "垦荒犁"
+    en: "Stump-jump Plough"
+    sub_type: "machine"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "artifact"
+    loc: "第14章 L161"
+    desc: "史密斯兄弟 1876 年展示的耕犁：转动的受力叶片遇树根自动上滑、越过后再落下继续耕地，使农夫能清理大面积边际土地。"
+    trans:
+      name_original: "Stump-jump plough"
+      name_zh: "垦荒犁"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记原理与制造。"
+      "发明": "理查德（1837—1919）与克拉伦斯·史密斯（1855—1901），1876 年展示"
+      "原理": "转动受力叶片遇树根自动上滑，越过另一边后继续耕地"
+      "后果": "使农夫能够清理出大面积边际土地"
+      "制造": "布雷布鲁克工具公司"
+      "图版": "图 14.09，素描，1876"
+    tags: [ch14, work, australia, agriculture, machine]
+    rel:
+      - ["persons/richard-smith.md", "created_by", "它由理查德（Richard, 1837—1919年）和克拉伦斯·史密斯（Clarence Smith, 1855—1901年）于1876年首次向公众展示", "第14章 L161"]
+      - ["institutions/braebrook-tool-company.md", "created_by", "这种使农夫能够清理出大面积边际土地的耕犁由布雷布鲁克工具公司生产", "第14章 L161"]
+    note: 「自动上滑」是纯机械的适应性设计，卡片不讲专利。
+
+  - slug: richard-smith
+    type: "person"
+    title: "理查德·史密斯"
+    en: "Richard Smith"
+    sub_type: "inventor"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "associated_person"
+    loc: "第14章 L161"
+    desc: "1837—1919，与克拉伦斯·史密斯共同发明垦荒犁。"
+    trans:
+      name_original: "Richard Smith"
+      name_zh: "理查德·史密斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一件发明。"
+      "生卒": "1837—1919"
+      "发明": "垦荒犁，1876"
+      "本章未载": "其他身份"
+    tags: [ch14, person, australia, inventor]
+    rel:
+      - ["works/stump-jump-plough.md", "creator_of", "它由理查德（Richard, 1837—1919年）和克拉伦斯·史密斯", "第14章 L161"]
+    note: 只建关系。
+
+  - slug: braebrook-tool-company
+    type: "institution"
+    title: "布雷布鲁克工具公司"
+    en: "Braebrook Tool Company"
+    sub_type: "manufactory"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "producer"
+    loc: "第14章 L161"
+    desc: "生产垦荒犁并逐渐在澳大利亚推广的公司。"
+    trans:
+      name_original: "Braebrook Tool Company"
+      name_zh: "布雷布鲁克工具公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产品。"
+      "产品": "垦荒犁"
+      "本章未载": "创立年、厂址"
+    tags: [ch14, institution, australia, tools, manufacture]
+    rel:
+      - ["works/stump-jump-plough.md", "creator_of", "由布雷布鲁克工具公司生产", "第14章 L161"]
+    note: 只建关系。
+
+  - slug: furphy-water-cart
+    type: "work"
+    title: "弗菲水车"
+    en: "Furphy Water Cart"
+    sub_type: "vehicle"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "artifact"
+    loc: "第14章 L163"
+    desc: "钢水箱装在木质马车上，容量 180 或 250 加仑，农用亦可家用；一战期间在澳大利亚、欧洲与中东广泛使用。"
+    trans:
+      name_original: "Furphy water cart"
+      name_zh: "弗菲水车"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记结构与使用范围。"
+      "发明": "约翰·弗菲，19 世纪 80 年代"
+      "结构": "钢水箱＋木质马车"
+      "容量": "180 加仑或 250 加仑"
+      "用途": "农用、家用；一战期间在澳大利亚、欧洲、中东为部队供水"
+      "图版": "图 14.10，1890 年左右"
+    tags: [ch14, work, australia, product, water]
+    rel:
+      - ["persons/john-furphy.md", "created_by", "它由经验丰富的车匠约翰·弗菲（John Furphy, 1842—1920 年）发明于 19 世纪 80 年代", "第14章 L163"]
+    note: 它是本章少数「本地制造并大量出口使用」的产品。
+
+  - slug: john-furphy
+    type: "person"
+    title: "约翰·弗菲"
+    en: "John Furphy"
+    sub_type: "manufacturer"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "key_person"
+    loc: "第14章 L163"
+    desc: "1842—1920，车匠，19 世纪 80 年代发明弗菲水车。"
+    trans:
+      name_original: "John Furphy"
+      name_zh: "约翰·弗菲"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的产品。"
+      "生卒": "1842—1920"
+      "身份": "车匠"
+      "发明": "弗菲水车"
+      "本章未载": "工厂"
+    tags: [ch14, person, australia, manufacturer]
+    rel:
+      - ["works/furphy-water-cart.md", "creator_of", "它由经验丰富的车匠约翰·弗菲（John Furphy, 1842—1920 年）发明于 19 世纪 80 年代", "第14章 L163"]
+    note: 只建关系。
+
+  - slug: labour-scarcity-design
+    type: "term"
+    title: "劳动力稀缺型设计"
+    en: "Labour-scarcity Design"
+    sub_type: "design_logic"
+    sec: "ch14.S03"
+    topic: "ch14-s03-agricultural-inventions"
+    role: "term_anchor"
+    loc: "第14章 L139"
+    desc: "殖民地设计的共同逻辑：人少地广，所以机器一律指向「少用人、快完成」——剥离机、剪毛机、垦荒犁、水车、冷冻柜都是同一逻辑的产物。"
+    trans:
+      name_original: "Labour-scarcity design"
+      name_zh: "劳动力稀缺型设计"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一判断与五个例证。"
+      "前提": "移民社会劳动力稀缺、土地广阔"
+      "判据": "是否减少单位作业所需人力与时间"
+      "例证": "小麦剥离机、机械羊毛剪、垦荒犁、弗菲水车、库尔加迪保冷食柜"
+      "反例": "奢侈家具与装饰艺术仍按英国趣味生产"
+      "本章未载": "与北美「省工机械」传统的比较"
+    tags: [ch14, term, australia, design, agriculture]
+    rel:
+      - ["works/stripper-harvester.md", "exemplified_by", "这大大减少了收割的时间，并由此改变了小麦生产的经济体制", "第14章 L141"]
+      - ["works/mechanical-shears.md", "exemplified_by", "从而增加了可以剪的数量，减少了所需时间", "第14章 L151"]
+      - ["works/stump-jump-plough.md", "exemplified_by", "这种使农夫能够清理出大面积边际土地的耕犁", "第14章 L161"]
+    note: 这张卡是全章的判断核心，也为新西兰的乳品业留出接口。
+
+  - slug: wallach-brothers
+    type: "institution"
+    title: "瓦拉赫兄弟公司"
+    en: "Wallach Brothers"
+    sub_type: "furniture_firm"
+    sec: "ch14.S03"
+    topic: "ch14-s03-furniture-ceramics"
+    role: "producer"
+    loc: "第14章 L171"
+    desc: "悉尼的家具商行，古典家具卖场：部分家具在自设车间制成，部分从海外进口；曾参加 1888 年墨尔本百年展。"
+    trans:
+      name_original: "Wallach Brothers"
+      name_zh: "瓦拉赫兄弟公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      scope_note: "本章只记它的产销模式。"
+      "地点": "悉尼"
+      "定位": "古典家具卖场"
+      "生产": "部分在自设车间制成，部分从海外进口"
+      "展出": "1888 年墨尔本百年展"
+      "本章未载": "创立年、家族"
+    tags: [ch14, institution, australia, furniture, retail]
+    rel:
+      - ["events/melbourne-centennial-exhibition-1888.md", "associated_institution", "为参加1888年墨尔本百年", "第14章 L171"]
+    note: 底本句在 L171 末被截断，卡片只记可读部分。
+
+  - slug: kosmic-co
+    type: "institution"
+    title: "考斯梅克有限公司"
+    en: "Kosmic Co."
+    sub_type: "retailer"
+    sec: "ch14.S03"
+    topic: "ch14-s03-furniture-ceramics"
+    role: "institution"
+    loc: "第14章 L173"
+    desc: "悉尼的「自由之屋」，展示来自伦敦「自由之家」的产品以及查尔斯·罗伯特·阿什比的手工艺行会产品。"
+    trans:
+      name_original: "Kosmic Co."
+      name_zh: "考斯梅克有限公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的货源。"
+      "地点": "悉尼"
+      "店名": "自由之屋"
+      "货源": "伦敦「自由之家」的产品；阿什比手工艺行会的产品"
+      "本章未载": "创立年、经营规模"
+    tags: [ch14, institution, australia, retail, arts_and_crafts]
+    rel:
+      - ["institutions/liberty-and-co.md", "associated_institution", "在展示着来自“自由之家”的产品以及查尔斯·罗伯特·阿什比的手工艺行会产", "第14章 L173"]
+      - ["persons/c-r-ashbee.md", "associated_person", "以及查尔斯·罗伯特·阿什比的手工艺行会产", "第14章 L173"]
+    note: 这是「风格输入」的物证：殖民地通过零售店接收英国工艺美术运动。
+
+  - slug: melbourne-arts-and-crafts-society
+    type: "institution"
+    title: "墨尔本工艺美术组织"
+    en: "Melbourne Arts and Crafts Group"
+    sub_type: "society"
+    sec: "ch14.S03"
+    topic: "ch14-s03-furniture-ceramics"
+    role: "institution"
+    loc: "第14章 L177"
+    desc: "1893 年左右由墨尔本建筑师、艺术家、手工艺者与画廊工作者组成，讨论艺术与日常生活的关系；1895 年创办《工艺美术》。"
+    trans:
+      name_original: "Melbourne arts and crafts group"
+      name_zh: "墨尔本工艺美术组织"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的组成与刊物。"
+      "成立": "1893 年左右"
+      "成员": "建筑师、艺术家、手工艺者、画廊工作者"
+      "议题": "艺术与日常生活的关系（拉斯金与莫里斯关注的主题）"
+      "刊物": "《工艺美术》1895"
+      "本章未载": "章程、成员名单"
+    tags: [ch14, institution, australia, arts_and_crafts, society]
+    rel:
+      - ["publications/arts-and-crafts-magazine.md", "published_by", "在1895年，他们创建了一份名为《工艺美术》（Arts", "第14章 L177"]
+      - ["persons/michael-bogle.md", "associated_person", "正如历史学家迈克尔·伯格（Michael Bogle）所指出的那样", "第14章 L175"]
+    note: 底本刊名在 L177 末被截断（「（Arts」），卡片按通行刊名补全英文，已在 note 说明。
+
+  - slug: arts-and-crafts-magazine
+    type: "publication"
+    title: "《工艺美术》"
+    en: "Arts and Crafts"
+    sub_type: "periodical"
+    sec: "ch14.S03"
+    topic: "ch14-s03-furniture-ceramics"
+    role: "source_text"
+    loc: "第14章 L177"
+    desc: "墨尔本工艺美术组织 1895 年创办的刊物；本书只记刊名与年份（底本刊名被截断）。"
+    trans:
+      name_original: "Arts and Crafts"
+      name_zh: "《工艺美术》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办。"
+      "创办": "1895"
+      "创办者": "墨尔本工艺美术组织"
+      "本章未载": "期数、主编"
+    tags: [ch14, publication, australia, periodical, arts_and_crafts]
+    rel:
+      - ["institutions/melbourne-arts-and-crafts-society.md", "published_by", "在1895年，他们创建了一份名为《工艺美术》（Arts", "第14章 L177"]
+    note: 刊名英文由卡片补全，正文只到「（Arts」。
+
+  - slug: michael-bogle
+    type: "person"
+    title: "迈克尔·伯格"
+    en: "Michael Bogle"
+    sub_type: "historian"
+    sec: "ch14.S03"
+    topic: "ch14-s03-furniture-ceramics"
+    role: "associated_person"
+    loc: "第14章 L175"
+    desc: "历史学家，指出拉斯金的影响是 19 世纪后期澳大利亚艺术与设计之争的核心。"
+    trans:
+      name_original: "Michael Bogle"
+      name_zh: "迈克尔·伯格"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的判断。"
+      "身份": "历史学家"
+      "判断": "约翰·拉斯金的影响是 19 世纪后期澳大利亚艺术与设计之争的核心内容"
+      "本章未载": "著作"
+    tags: [ch14, person, historian, australia]
+    rel:
+      - ["persons/john-ruskin.md", "commentator_on", "约翰·拉斯金的影响是", "第14章 L175"]
+    note: 只建关系。
+
+  - slug: bernard-hall
+    type: "person"
+    title: "伯纳德·霍尔"
+    en: "Bernard Hall"
+    sub_type: "administrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-design-education"
+    role: "key_person"
+    loc: "第14章 L179"
+    desc: "1859—1935，维多利亚国家美术馆总监，基于讨论把实用美术课程引入美术馆下属学校。"
+    trans:
+      name_original: "Bernard Hall"
+      name_zh: "伯纳德·霍尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的课程改革。"
+      "生卒": "1859—1935"
+      "职位": "维多利亚国家美术馆总监"
+      "动作": "把实用美术课程引入国家美术馆各下属学校"
+      "本章未载": "绘画作品"
+    tags: [ch14, person, australia, education, museum]
+    rel:
+      - ["persons/guyon-purchas.md", "associated_person", "该课程由另一成员，建筑师盖伊恩·珀切斯（Guyon Purchas, 1862—1940年）教授", "第14章 L179"]
+      - ["institutions/national-gallery-of-victoria.md", "member_of", "维多利亚国家美术馆总监伯纳德·霍尔", "第14章 L179"]
+    note: 只建关系。
+
+  - slug: guyon-purchas
+    type: "person"
+    title: "盖伊恩·珀切斯"
+    en: "Guyon Purchas"
+    sub_type: "architect"
+    sec: "ch14.S03"
+    topic: "ch14-s03-design-education"
+    role: "key_person"
+    loc: "第14章 L179"
+    desc: "1862—1940，建筑师，教授实用美术课程；学生造出受中世纪家具影响的靠椅、柜子与箱子。"
+    trans:
+      name_original: "Guyon Purchas"
+      name_zh: "盖伊恩·珀切斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的教学。"
+      "生卒": "1862—1940"
+      "身份": "建筑师"
+      "课程": "维多利亚国家美术馆下属学校的实用美术课"
+      "学生作品": "受中世纪家具影响的靠椅、柜子、箱子"
+      "本章未载": "建筑作品"
+    tags: [ch14, person, australia, architect, education]
+    rel:
+      - ["persons/bernard-hall.md", "associated_person", "该课程由另一成员，建筑师盖伊恩·珀切斯（Guyon Purchas, 1862—1940年）教授", "第14章 L179"]
+    note: 只建关系。
+
+  - slug: national-gallery-of-victoria
+    type: "institution"
+    title: "维多利亚国家美术馆"
+    en: "National Gallery of Victoria"
+    sub_type: "museum"
+    sec: "ch14.S03"
+    topic: "ch14-s03-design-education"
+    role: "institution"
+    loc: "第14章 L179"
+    desc: "墨尔本的美术馆，1896 年开设实用艺术学校；总监霍尔把实用美术课程引入下属学校。"
+    trans:
+      name_original: "National Gallery of Victoria"
+      name_zh: "维多利亚国家美术馆"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的教学职能。"
+      "地点": "墨尔本"
+      "1896": "开设实用艺术学校"
+      "本章未载": "建馆年、藏品"
+    tags: [ch14, institution, australia, museum, education]
+    rel:
+      - ["persons/bernard-hall.md", "associated_institution", "维多利亚国家美术馆总监伯纳德·霍尔", "第14章 L179"]
+    note: 只建关系。
+
+  - slug: marshman-brothers
+    type: "institution"
+    title: "马什曼兄弟公司"
+    en: "Marshman Brothers"
+    sub_type: "pottery"
+    sec: "ch14.S03"
+    topic: "ch14-s03-furniture-ceramics"
+    role: "producer"
+    loc: "第14章 L181"
+    desc: "悉尼附近的陶瓷厂，澳大利亚陶瓷界的领袖；主人曾在英格兰皇家道尔顿学徒，主要生产管道、接口、烟囱顶管等建筑粗陶。"
+    trans:
+      name_original: "Marshman Brothers"
+      name_zh: "马什曼兄弟公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产品与师承。"
+      "地点": "悉尼附近"
+      "地位": "澳大利亚陶瓷界的领袖"
+      "师承": "主人曾在英格兰皇家道尔顿学徒"
+      "产品": "家用粗陶器；管道、接口、烟囱顶管"
+      "本章未载": "创立年、产量"
+    tags: [ch14, institution, australia, ceramics, manufacture]
+    rel: []
+    note: 底本只交代主人在英格兰皇家道尔顿学徒，本章不建该公司卡。
+
+  - slug: joseph-ross
+    type: "person"
+    title: "约瑟夫·罗斯"
+    en: "Joseph Ross"
+    sub_type: "glassmaker"
+    sec: "ch14.S03"
+    topic: "ch14-s03-furniture-ceramics"
+    role: "key_person"
+    loc: "第14章 L183"
+    desc: "约 1836—1909，1865 年在悉尼恒心玻璃制品厂制造澳大利亚首批玻璃瓶；工厂 1894 年拆毁。"
+    trans:
+      name_original: "Joseph Ross"
+      name_zh: "约瑟夫·罗斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的首创与工厂结局。"
+      "生卒": "约 1836—1909"
+      "1865": "在悉尼恒心玻璃制品厂制造玻璃瓶"
+      "1894": "工厂拆毁"
+      "本章未载": "工艺来源"
+    tags: [ch14, person, australia, glass, manufacture]
+    rel:
+      - ["procedures/glass-blowing.md", "procedure_used_by", "澳大利亚首批玻璃制品是由约瑟夫·罗斯（Joseph Ross，约1836—1909年）于1865年生产的", "第14章 L183"]
+    note: 只建关系。
+
+  - slug: australian-glass-company
+    type: "institution"
+    title: "澳大利亚玻璃制品公司"
+    en: "Australian Glass Company"
+    sub_type: "manufactory"
+    sec: "ch14.S03"
+    topic: "ch14-s03-furniture-ceramics"
+    role: "producer"
+    loc: "第14章 L183"
+    desc: "1878 年建立，生产玻璃杯、玻璃水瓶、玻璃灯罩与玻璃糖罐；1915 年与其他几家玻璃厂联营。"
+    trans:
+      name_original: "Australian Glass Company"
+      name_zh: "澳大利亚玻璃制品公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产品与联营。"
+      "建立": "1878"
+      "产品": "玻璃杯、玻璃水瓶、玻璃灯罩、玻璃糖罐"
+      "1915": "与其他几家玻璃厂联营"
+      "本章未载": "厂址、规模"
+    tags: [ch14, institution, australia, glass, manufacture]
+    rel:
+      - ["persons/joseph-ross.md", "successor_of", "附近的一个竞争对手是澳大利亚玻璃制品公司（Australian Glass Company）", "第14章 L183"]
+    note: 只建关系。
+
+  - slug: daniel-white-and-co
+    type: "institution"
+    title: "丹尼尔·怀特有限公司"
+    en: "Daniel White & Co."
+    sub_type: "coachbuilder"
+    sec: "ch14.S03"
+    topic: "ch14-s03-coaches-railways"
+    role: "producer"
+    loc: "第14章 L187"
+    desc: "墨尔本的马车制造厂，澳大利亚领先者之一；工艺优良、装饰精致，20 世纪初转做为进口汽车底盘配套的车身。"
+    trans:
+      name_original: "Daniel White & Co. Ltd"
+      name_zh: "丹尼尔·怀特有限公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产品与转型。"
+      "地点": "墨尔本"
+      "产品": "马车，工艺优良、装饰精致"
+      "转型": "新世纪伊始为进口汽车底盘生产车身"
+      "本章未载": "创立年、产量"
+    tags: [ch14, institution, australia, coach, manufacture]
+    rel:
+      - ["institutions/duncan-and-fraser.md", "same_as", "墨尔本的丹尼尔·怀特有限公司（Daniel White & Co. Ltd）以及阿德莱德的邓肯和弗雷泽公司（Duncan& Fraser）是领先者", "第14章 L187"]
+    note: 「装饰精致」是马车作为身份物的判据。
+
+  - slug: duncan-and-fraser
+    type: "institution"
+    title: "邓肯和弗雷泽公司"
+    en: "Duncan & Fraser"
+    sub_type: "coachbuilder"
+    sec: "ch14.S03"
+    topic: "ch14-s03-coaches-railways"
+    role: "producer"
+    loc: "第14章 L187"
+    desc: "阿德莱德的马车与有轨车辆制造商；从拼装美国运来的未组装有轨车学起，最终实现阿德莱德有轨车辆的本土化生产。"
+    trans:
+      name_original: "Duncan & Fraser"
+      name_zh: "邓肯和弗雷泽公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的学习路径。"
+      "地点": "阿德莱德"
+      "产品": "马车；马拉与电力驱动的有轨车辆"
+      "学习": "从拼合美国运来的未组装有轨车辆做起"
+      "结果": "阿德莱德所有有轨车辆实现本土化生产"
+      "转型": "为进口汽车底盘生产车身"
+    tags: [ch14, institution, australia, coach, tram]
+    rel:
+      - ["institutions/daniel-white-and-co.md", "same_as", "以及阿德莱德的邓肯和弗雷泽公司（Duncan& Fraser）是领先者", "第14章 L187"]
+    note: 「拼装—仿制—本土化」是本章的第二种技术转移模式。
+
+  - slug: cobb-and-co
+    type: "institution"
+    title: "柯布有限公司"
+    en: "Cobb & Co."
+    sub_type: "transport_company"
+    sec: "ch14.S03"
+    topic: "ch14-s03-coaches-railways"
+    role: "institution"
+    loc: "第14章 L191"
+    desc: "1853 年由四名美国企业家建立的马车公司，是澳大利亚首要的客运公司之一。"
+    trans:
+      name_original: "Cobb & Co."
+      name_zh: "柯布有限公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的建立。"
+      "建立": "1853 年，四名美国企业家"
+      "业务": "马车客运"
+      "本章未载": "线路、车辆"
+    tags: [ch14, institution, australia, transport]
+    rel:
+      - ["institutions/daniel-white-and-co.md", "associated_institution", "一些首要的马车公司包括由四名美国企业家在 1853 年建立的柯布有限公司（Cobb & Co.）", "第14章 L191"]
+    note: 只建关系。
+
+  - slug: phoenix-foundry
+    type: "institution"
+    title: "凤凰铸铁厂"
+    en: "Phoenix Foundry"
+    sub_type: "foundry"
+    sec: "ch14.S03"
+    topic: "ch14-s03-coaches-railways"
+    role: "producer"
+    loc: "第14章 L193"
+    desc: "澳大利亚火车机车的主要生产商：1871 年接维多利亚铁路首单，两年后交付第一辆；1883 年完成 100 辆，四年后又完成 100 辆，设计多仿国外。"
+    trans:
+      name_original: "Phoenix Foundry"
+      name_zh: "凤凰铸铁厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记产量与设计来源。"
+      "1871": "从维多利亚铁路公司接到第一份蒸汽机车订单"
+      "1873": "发送第一辆机车"
+      "1883": "完成第 100 辆；四年后再完成 100 辆"
+      "设计": "并非原创，大多仿造国外"
+      "本章未载": "厂址、雇工"
+    tags: [ch14, institution, australia, railway, foundry]
+    rel:
+      - ["institutions/victorian-railways.md", "associated_institution", "它在1871年从维多利亚铁路公司接到第一份蒸汽火车机车订单", "第14章 L193"]
+      - ["terms/patent-dependency.md", "exemplified_by", "当然，其设计并非原创。大多仿造由国外其", "第14章 L193"]
+    note: 与加拿大并置：两地的机车都是仿造，差别在市场规模。
+
+  - slug: victorian-railways
+    type: "institution"
+    title: "维多利亚铁路公司"
+    en: "Victorian Railways"
+    sub_type: "railway"
+    sec: "ch14.S03"
+    topic: "ch14-s03-coaches-railways"
+    role: "institution"
+    loc: "第14章 L193"
+    desc: "澳大利亚最早的殖民地铁道机构，1854 年引进第一辆蒸汽机车；1871 年向凤凰铸铁厂下首批机车订单。"
+    trans:
+      name_original: "Victorian Railways"
+      name_zh: "维多利亚铁路公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的两个时间点。"
+      "1854": "在维多利亚引进第一辆蒸汽机车"
+      "1871": "向凤凰铸铁厂下首批机车订单"
+      "本章未载": "线路网、轨距"
+    tags: [ch14, institution, australia, railway]
+    rel:
+      - ["institutions/phoenix-foundry.md", "associated_institution", "它在1871年从维多利亚铁路公司接到第一份蒸汽火车机车订单", "第14章 L193"]
+    note: 只建关系。
+
+  - slug: melbourne-centennial-exhibition-1888
+    type: "event"
+    title: "墨尔本百年国际展"
+    en: "Melbourne Centennial International Exhibition"
+    sub_type: "exhibition"
+    sec: "ch14.S03"
+    topic: "ch14-s03-coaches-railways"
+    role: "event_anchor"
+    loc: "第14章 L201"
+    desc: "1888 年举办，是澳大利亚各届博览会中较出色的一届，展示了一系列本地家具；瓦拉赫兄弟曾参加。"
+    trans:
+      name_original: "Melbourne Centennial International Exhibition"
+      name_zh: "墨尔本百年国际展"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的地位与展品。"
+      "年代": "1888"
+      "评价": "较为出色的一届"
+      "展品": "一系列澳大利亚家具"
+      "参展商": "瓦拉赫兄弟"
+      "本章未载": "场馆、参观人数"
+    tags: [ch14, event, australia, exhibition, furniture]
+    rel:
+      - ["institutions/wallach-brothers.md", "host_of", "为参加1888年墨尔本百年", "第14章 L171"]
+      - ["persons/peter-hoffenberg.md", "associated_person", "正如彼得·霍芬伯格（Peter Hoffenberg）所指出的那样", "第14章 L197"]
+    note: 只建关系。
+
+  - slug: peter-hoffenberg
+    type: "person"
+    title: "彼得·霍芬伯格"
+    en: "Peter Hoffenberg"
+    sub_type: "historian"
+    sec: "ch14.S03"
+    topic: "ch14-s03-coaches-railways"
+    role: "associated_person"
+    loc: "第14章 L197"
+    desc: "历史学家，指出机器展览在澳大利亚各殖民地非常流行，包括北美机械尤其农机的展示。"
+    trans:
+      name_original: "Peter Hoffenberg"
+      name_zh: "彼得·霍芬伯格"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的判断。"
+      "身份": "历史学家"
+      "判断": "机器展览在澳大利亚各殖民地非常流行"
+      "细节": "包括北美洲机械的展示，尤其是需求量很大的农用机械"
+      "本章未载": "著作"
+    tags: [ch14, person, historian, australia, exhibition]
+    rel:
+      - ["events/melbourne-centennial-exhibition-1888.md", "commentator_on", "正如彼得·霍芬伯格（Peter Hoffenberg）所指出的那样，机器展览在澳大利亚各殖民地是非常流行的", "第14章 L197"]
+    note: 只建关系。
+
+  - slug: mechanics-institute
+    type: "term"
+    title: "技工学校"
+    en: "Mechanics' Institute"
+    sub_type: "institution_type"
+    sec: "ch14.S03"
+    topic: "ch14-s03-design-education"
+    role: "term_anchor"
+    loc: "第14章 L205"
+    desc: "澳大利亚实用艺术与设计教育学校的前身：以英国与苏格兰为样本、面向成人尤其是技术教育的机构；霍巴特 1827 年开办第一所。"
+    trans:
+      name_original: "Mechanics' institute"
+      name_zh: "技工学校"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的源流与首个实例。"
+      "性质": "成人教育，尤其技术方面"
+      "样本": "英国和苏格兰的学校"
+      "首所": "塔斯马尼亚霍巴特，1827 年"
+      "扩散": "悉尼、墨尔本等地"
+      "本章未载": "课程、规模"
+    tags: [ch14, term, australia, education, institution]
+    rel:
+      - ["institutions/sydney-mechanics-school-of-arts.md", "exemplified_by", "在悉尼，悉尼机修技术学院自1883年起开始在其设计学院提供课程", "第14章 L207"]
+    note: 「前身」这个判断很重要：设计教育不是从美术馆开始的。
+
+  - slug: sydney-mechanics-school-of-arts
+    type: "institution"
+    title: "悉尼机修技术学院"
+    en: "Sydney Mechanics' School of Arts"
+    sub_type: "school"
+    sec: "ch14.S03"
+    topic: "ch14-s03-design-education"
+    role: "institution"
+    loc: "第14章 L207"
+    desc: "1883 年起在其设计学院提供课程；次年悉尼技术学院开始提供一系列理论与实践课程。"
+    trans:
+      name_original: "Sydney Mechanics' School of Arts"
+      name_zh: "悉尼机修技术学院"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的课程起点。"
+      "1883": "设计学院开始提供课程"
+      "次年": "悉尼技术学院开始提供理论与实践课程"
+      "学生作品": "瓷砖、壁纸、铁艺，均与建筑相关"
+      "本章未载": "创办年、规模"
+    tags: [ch14, institution, australia, education, design]
+    rel:
+      - ["persons/lucien-henry.md", "host_of", "学院里一位表现突出的教师是法国流亡者吕西安·亨利（Lucien Henry, 1850—1896年）", "第14章 L207"]
+    note: 只建关系。
+
+  - slug: lucien-henry
+    type: "person"
+    title: "吕西安·亨利"
+    en: "Lucien Henry"
+    sub_type: "designer"
+    sec: "ch14.S03"
+    topic: "ch14-s03-design-education"
+    role: "key_person"
+    loc: "第14章 L207"
+    desc: "1850—1896，法国流亡者，从加多利来到澳大利亚，在悉尼技术学院任教，是当时表现突出的教师。"
+    trans:
+      name_original: "Lucien Henry"
+      name_zh: "吕西安·亨利"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的流亡与任教。"
+      "生卒": "1850—1896"
+      "出身": "法国流亡者，来自加多利"
+      "任教": "悉尼技术学院"
+      "本章未载": "作品、政治活动"
+    tags: [ch14, person, australia, designer, education]
+    rel:
+      - ["institutions/sydney-mechanics-school-of-arts.md", "member_of", "学院里一位表现突出的教师是法国流亡者吕西安·亨利", "第14章 L207"]
+    note: 只建关系。
+
+  - slug: james-w-r-linton
+    type: "person"
+    title: "杰姆斯·W.R. 林顿"
+    en: "James W.R. Linton"
+    sub_type: "designer"
+    sec: "ch14.S03"
+    topic: "ch14-s03-design-education"
+    role: "key_person"
+    loc: "第14章 L211"
+    desc: "1869—1947，画家之子、拉斯金与莫里斯的朋友之后；1901 年在珀斯创建林顿艺术学院，推动实用美术教育，尤擅家具设计。"
+    trans:
+      name_original: "James W.R. Linton"
+      name_zh: "杰姆斯·W.R. 林顿"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的学院与影响。"
+      "生卒": "1869—1947"
+      "家世": "画家父亲是拉斯金和莫里斯的朋友"
+      "学历": "伦敦斯莱德美术学院"
+      "1901": "在珀斯创建林顿艺术学院"
+      "专长": "家具设计"
+      "评价": "安妮·格雷认为他对实用美术与装饰艺术的影响…（底本断）"
+    tags: [ch14, person, australia, designer, education]
+    rel:
+      - ["institutions/linton-art-school.md", "creator_of", "1901年，他在珀斯创建了林顿艺术学院", "第14章 L211"]
+      - ["persons/anne-gray.md", "commentator_on", "安妮·格雷（Anne Gray）认为，在这一时期的澳大利亚，林顿对于实用美术和装饰艺术的影响", "第14章 L211"]
+    note: 家世这条把拉斯金—莫里斯的线接到西澳，卡片只记关系不推论。
+
+  - slug: linton-art-school
+    type: "institution"
+    title: "林顿艺术学院"
+    en: "Linton Art School"
+    sub_type: "school"
+    sec: "ch14.S03"
+    topic: "ch14-s03-design-education"
+    role: "institution"
+    loc: "第14章 L211"
+    desc: "1901 年由林顿在珀斯创建，推动实用美术教育，尤以家具设计见长。"
+    trans:
+      name_original: "Linton Art School"
+      name_zh: "林顿艺术学院"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创建。"
+      "创建": "1901，珀斯"
+      "创办人": "杰姆斯·W.R. 林顿"
+      "重点": "实用美术教育；家具设计"
+      "本章未载": "课程、学生"
+    tags: [ch14, institution, australia, education, design]
+    rel:
+      - ["persons/james-w-r-linton.md", "associated_institution", "1901年，他在珀斯创建了林顿艺术学院", "第14章 L211"]
+    note: 只建关系。
+
+  - slug: anne-gray
+    type: "person"
+    title: "安妮·格雷"
+    en: "Anne Gray"
+    sub_type: "historian"
+    sec: "ch14.S03"
+    topic: "ch14-s03-design-education"
+    role: "associated_person"
+    loc: "第14章 L211"
+    desc: "艺术史家，评价林顿对澳大利亚实用美术与装饰艺术的影响。"
+    trans:
+      name_original: "Anne Gray"
+      name_zh: "安妮·格雷"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的评价。"
+      "身份": "艺术史家"
+      "评价对象": "林顿对实用美术与装饰艺术的影响"
+      "本章未载": "著作"
+    tags: [ch14, person, historian, australia]
+    rel:
+      - ["persons/james-w-r-linton.md", "commentator_on", "安妮·格雷（Anne Gray）认为，在这一时期的澳大利亚，林顿对于实用美术和装饰艺术的影响", "第14章 L211"]
+    note: 只建关系。
+
+  - slug: joseph-augustine-clarke
+    type: "person"
+    title: "约瑟夫·奥古斯丁·克拉克"
+    en: "Joseph Augustine Clarke"
+    sub_type: "educator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-design-education"
+    role: "key_person"
+    loc: "第14章 L213"
+    desc: "1844—1890，南肯辛顿毕业生，1881 年任布里斯班技术学院院长；来澳前在印度孟买设计学院授课，兼画家、评论家与杂志插画家。"
+    trans:
+      name_original: "Joseph Augustine Clarke"
+      name_zh: "约瑟夫·奥古斯丁·克拉克"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的三地经历。"
+      "生卒": "1844—1890"
+      "学历": "南肯辛顿"
+      "1881": "布里斯班技术学院院长"
+      "前职": "印度孟买设计学院授课"
+      "身份": "艺术教育家、画家、艺术评论家、杂志插画家"
+    tags: [ch14, person, australia, educator, design]
+    rel:
+      - ["persons/lewis-jarvis-harvey.md", "associated_person", "他的一位名叫刘易斯·贾维斯·哈维（Lewis Jarvis Harvey, 1871—1949年）学生后", "第14章 L213"]
+    note: 孟买—布里斯班这条线说明南肯辛顿网络是帝国性的。
+
+  - slug: lewis-jarvis-harvey
+    type: "person"
+    title: "刘易斯·贾维斯·哈维"
+    en: "Lewis Jarvis Harvey"
+    sub_type: "designer"
+    sec: "ch14.S03"
+    topic: "ch14-s03-design-education"
+    role: "associated_person"
+    loc: "第14章 L213"
+    desc: "1871—1949，克拉克的学生，后成为…（底本句断）。"
+    trans:
+      name_original: "Lewis Jarvis Harvey"
+      name_zh: "刘易斯·贾维斯·哈维"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的师承。"
+      "生卒": "1871—1949"
+      "关系": "克拉克的学生"
+      "本章未载": "作品"
+    tags: [ch14, person, australia, designer]
+    rel:
+      - ["persons/joseph-augustine-clarke.md", "associated_person", "他的一位名叫刘易斯·贾维斯·哈维（Lewis Jarvis Harvey, 1871—1949年）学生后", "第14章 L213"]
+    note: 只建关系。
+  - slug: independent-colonial-press
+    type: "term"
+    title: "殖民地独立报纸"
+    en: "Independent Colonial Press"
+    sub_type: "press_system"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "term_anchor"
+    loc: "第14章 L217"
+    desc: "1820 年代起在澳大利亚各殖民地出现的民办报纸；设备与用具全部进口，与政府印刷所并存。"
+    trans:
+      name_original: "Independent Colonial Press"
+      name_zh: "殖民地独立报纸"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的设备依赖与出现时间。"
+      "出现": "19 世纪 20 年代起"
+      "与官报关系": "官报由各地政府印刷所印，独立报纸随后出现"
+      "设备": "从国外进口设备和用具的印刷商"
+      "本章未载": "发行量、经营规模"
+    tags: [ch14, term, australia, press, industry]
+    rel:
+      - ["publications/australian-newspaper-1824.md", "exemplified_by", "这都是最初的独立报纸，随后在其他殖民地出现了另外一些", "第14章 L217"]
+      - ["publications/sydney-herald.md", "exemplified_by", "1831年，《悉尼先驱报》（Sydney Herald）以周报形式出现", "第14章 L217"]
+    note: "关键句是「都要依赖从国外进口设备和用具的印刷商」：独立是政治上的，不是技术上的。"
+
+  - slug: sydney-gazette
+    type: "publication"
+    title: "《悉尼公报》"
+    en: "Sydney Gazette"
+    sub_type: "newspaper"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L217"
+    desc: "1803 年由新南威尔士政府印刷所印行的官方报纸，与《新南威尔士广告报》同为澳大利亚最早的报纸。"
+    trans:
+      name_original: "Sydney Gazette"
+      name_zh: "《悉尼公报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办年与印刷所。"
+      "创办": "1803"
+      "印刷所": "政府印刷所"
+      "同批": "《新南威尔士广告报》（New South Wales Advertiser）"
+      "设备来源": "英国运来的印刷机、字符、纸张和油墨"
+      "本章未载": "内容、主编"
+    tags: [ch14, publication, australia, press, official]
+    rel:
+      - ["terms/independent-colonial-press.md", "associated_work", "但是到了19世纪20年代，独立报纸也开始发行了", "第14章 L217"]
+    note: "各殖民地首批报纸都出自政府印刷所：印刷是殖民治理的第一套设备。"
+
+  - slug: australian-newspaper-1824
+    type: "publication"
+    title: "《澳大利亚人》"
+    en: "The Australian"
+    sub_type: "newspaper"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L217"
+    desc: "1824 年出现在新南威尔士的独立报纸，是澳大利亚最早的民办报纸。"
+    trans:
+      name_original: "The Australian"
+      name_zh: "《澳大利亚人》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的出现年份与地点。"
+      "创办": "1824"
+      "地点": "新南威尔士"
+      "性质": "独立报纸"
+      "本章未载": "主办者、政治立场"
+    tags: [ch14, publication, australia, press, independent]
+    rel:
+      - ["terms/independent-colonial-press.md", "instantiates", "1824年，《澳大利亚人》（Australian）出现在新南威尔士", "第14章 L217"]
+    note: "底本在此句后直接接《悉尼先驱报》，两家构成本节的开端序列。"
+
+  - slug: sydney-herald
+    type: "publication"
+    title: "《悉尼先驱报》"
+    en: "Sydney Herald"
+    sub_type: "newspaper"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L217"
+    desc: "1831 年以周报形式出现，1840 年改为日报，是澳大利亚早期独立报纸中存续最久的一家。"
+    trans:
+      name_original: "Sydney Herald"
+      name_zh: "《悉尼先驱报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的刊期变化。"
+      "创办": "1831，周报"
+      "改日报": "1840"
+      "性质": "独立报纸"
+      "本章未载": "所有权变更、后来的报名"
+    tags: [ch14, publication, australia, press, independent]
+    rel:
+      - ["terms/independent-colonial-press.md", "instantiates", "而后在1840年又变为日报", "第14章 L217"]
+    note: "「周报→日报」是殖民地城市成型的指标，卡片只记这个转折。"
+
+  - slug: melbourne-punch
+    type: "publication"
+    title: "《墨尔本潘趣》"
+    en: "Melbourne Punch"
+    sub_type: "periodical"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L219"
+    desc: "1855 年创刊，几乎是《伦敦先驱报》的翻版；澳大利亚第一份通俗画报，1925 年停刊，是许多插画家的立业之所。"
+    trans:
+      name_original: "Melbourne Punch"
+      name_zh: "《墨尔本潘趣》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办、原型与停刊。"
+      "创办": "1855"
+      "原型": "《伦敦先驱报》（London Forerunner）的翻版"
+      "地位": "澳大利亚第一份通俗画报"
+      "停刊": "1925"
+      "功能": "许多澳大利亚插画家的立业之所"
+    tags: [ch14, publication, australia, press, satire]
+    rel:
+      - ["publications/punch-colonial-editions.md", "predecessor_of", "《墨尔本潘趣》是澳大利亚第一份通俗画报，日后成为许多澳大利亚插画家的立业之所", "第14章 L224"]
+      - ["persons/nicholas-chevalier.md", "associated_person", "早先的讽刺画家有尼古拉斯·谢瓦利埃（Nicholas Chevalier, 1828—1902年）", "第14章 L224"]
+    note: "「翻版」是底本的判断：殖民地的画报从模仿开始，民族性在几十年后才出现。"
+
+  - slug: punch-colonial-editions
+    type: "publication"
+    title: "各殖民地的《潘趣》"
+    en: "Colonial Punch Editions"
+    sub_type: "periodical"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L224"
+    desc: "《潘趣》模式在澳大利亚各殖民地复制出的一批地方版本：巴拉腊特 1857、塔斯马尼亚 1866、阿德莱德 1868、昆士兰 1878。"
+    trans:
+      name_original: "Colonial Punch Editions"
+      name_zh: "各殖民地的《潘趣》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记报名与年份。"
+      "巴拉腊特": "Ballarat Punch, 1857"
+      "塔斯马尼亚": "Tasmanian Punch, 1866"
+      "阿德莱德": "Adelaide Punch, 1868"
+      "昆士兰": "Queensland Punch, 1878"
+      "悉尼": "Sydney Punch（底本 L219／L224 被图版切断，年份未获）"
+    tags: [ch14, publication, australia, press, satire]
+    rel:
+      - ["publications/melbourne-punch.md", "derived_from", "不同版本的《潘趣》出现在澳大利亚其他城市", "第14章 L219"]
+    note: "「七十二变」式的复制说明一件事：期刊的商业模式比它的内容更容易移植。"
+
+  - slug: nicholas-chevalier
+    type: "person"
+    title: "尼古拉斯·谢瓦利埃"
+    en: "Nicholas Chevalier"
+    sub_type: "illustrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L224"
+    desc: "1828—1902，澳大利亚早期讽刺画家，为《潘趣》一系刊物作画。"
+    trans:
+      name_original: "Nicholas Chevalier"
+      name_zh: "尼古拉斯·谢瓦利埃"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与身份。"
+      "生卒": "1828—1902"
+      "身份": "讽刺画家"
+      "本章未载": "生平、作品目录"
+    tags: [ch14, person, australia, illustration, satire]
+    rel:
+      - ["publications/melbourne-punch.md", "contributor_to", "早先的讽刺画家有尼古拉斯·谢瓦利埃（Nicholas Chevalier, 1828—1902年）", "第14章 L224"]
+    note: "底本把他列为「早先的讽刺画家」之首，未给作品名。"
+
+  - slug: thomas-carrington
+    type: "person"
+    title: "托马斯·卡林顿"
+    en: "Thomas Carrington"
+    sub_type: "illustrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L224"
+    desc: "1843—1918，来自欧洲的风景画家，也为《澳大利亚新闻画报》画插图，在木版上作画后交刻工处理。"
+    trans:
+      name_original: "Thomas Carrington"
+      name_zh: "托马斯·卡林顿"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的出身与分工。"
+      "生卒": "1843—1918"
+      "出身": "来自欧洲的风景画家"
+      "分工": "在木版上作画，而后交给刻工处理"
+      "本章未载": "代表作品"
+    tags: [ch14, person, australia, illustration, landscape]
+    rel:
+      - ["publications/illustrated-australian-news.md", "contributor_to", "但他也为《澳大利亚新闻画报》（The Illustrated Australian News）画插图", "第14章 L224"]
+    note: "「画者与刻工分离」是本节唯一的工序信息，卡片保留。"
+
+  - slug: eugene-montagu-scott
+    type: "person"
+    title: "尤金·蒙塔古·斯科特"
+    en: "Eugene Montagu Scott"
+    sub_type: "illustrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L224"
+    desc: "1835—1909，澳大利亚早期讽刺画家之一，与谢瓦利埃、卡林顿并列。"
+    trans:
+      name_original: "Eugene Montagu Scott"
+      name_zh: "尤金·蒙塔古·斯科特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与位置。"
+      "生卒": "1835—1909"
+      "身份": "讽刺画家"
+      "本章未载": "作品"
+    tags: [ch14, person, australia, illustration, satire]
+    rel: []
+    note: "只建卡不建关系：底本没有给出他与具体刊物的对应。"
+
+  - slug: illustrated-australian-news
+    type: "publication"
+    title: "《澳大利亚新闻画报》"
+    en: "The Illustrated Australian News"
+    sub_type: "illustrated_periodical"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L224"
+    desc: "澳大利亚带插图的画报之一，以木版复制时事与生活场景；图 14.12 为其封面。"
+    trans:
+      name_original: "The Illustrated Australian News"
+      name_zh: "《澳大利亚新闻画报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的插图方式与图版。"
+      "性质": "带插图的画报"
+      "插图": "木版"
+      "图版": "图 14.12 封面（图注作「1833 年」，与正文所记画报兴起年代不符）"
+      "本章未载": "创办年、主办者"
+    tags: [ch14, publication, australia, press, illustration]
+    rel:
+      - ["terms/australian-pictorial-press.md", "instantiates", "《澳大利亚新闻画报》（The Illustrated Australian News）", "第14章 L230"]
+    note: "图注年份与正文冲突，按底本照录，不改数字。"
+
+  - slug: australian-pictorial-press
+    type: "term"
+    title: "澳大利亚画报群"
+    en: "Australian Pictorial Press"
+    sub_type: "press_genre"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "term_anchor"
+    loc: "第14章 L230"
+    desc: "以木版和钢版复制图像、以「描绘澳大利亚生活」为宗旨的一批插图刊物；1853 年《墨尔本新闻画报》为开端。"
+    trans:
+      name_original: "Australian Pictorial Press"
+      name_zh: "澳大利亚画报群"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记宗旨与刊名。"
+      "宗旨": "描绘澳大利亚生活的图景，并以木版和钢版复制的艺术形式呈现"
+      "开端": "始自1853年的《墨尔本新闻画报》"
+      "同类": "《墨尔本时代报画报》《墨尔本邮报插图版》《悉尼新闻画报》《澳大利亚邮政画报》《澳大利亚掠影》《澳大利亚画报》"
+      "技术转向": "越来越多地用照片取代版画"
+      "本章未载": "各刊存续年"
+    tags: [ch14, term, australia, press, illustration]
+    rel:
+      - ["publications/illustrated-australian-news.md", "exemplified_by", "其他一些带插图的杂志都有着这样的宗旨", "第14章 L230"]
+    note: "与《伦敦新闻画报》的关系是「追赶而不同」：编辑们强调本地生活的方方面面。"
+
+  - slug: australian-journal
+    type: "publication"
+    title: "《澳大利亚杂志》"
+    en: "Australian Journal"
+    sub_type: "periodical"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L226"
+    desc: "1865—1962，最初涵盖文学、科学与艺术，后来转向短篇小说；1899 年以 6 期的高标准纯艺术封面著称。"
+    trans:
+      name_original: "Australian Journal"
+      name_zh: "《澳大利亚杂志》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的范围变化与封面实验。"
+      "存续": "1865—1962"
+      "内容": "原本包括文学、科学以及艺术，后强调短篇小说"
+      "封面": "1899 年持续 6 期的纯艺术封面"
+      "本章未载": "主编、发行量"
+    tags: [ch14, publication, australia, press, literature]
+    rel:
+      - ["persons/george-lambert.md", "associated_person", "《澳大利亚杂志》设定了一种所谓纯艺术封面设计的高标准，但它仅在1899年持续了6期", "第14章 L228"]
+    note: "「6 期」这个数字是本节对殖民地高端设计市场规模的唯一量化。"
+
+  - slug: george-lambert
+    type: "person"
+    title: "乔治·兰伯特"
+    en: "George Lambert"
+    sub_type: "painter"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "key_person"
+    loc: "第14章 L228"
+    desc: "1873—1930，为《澳大利亚杂志》画红白相间的封面（骑马裸体男子），后来成为著名画家，也曾在《公报》发表漫画。"
+    trans:
+      name_original: "George Lambert"
+      name_zh: "乔治·兰伯特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与两处刊物的关系。"
+      "生卒": "1873—1930"
+      "封面": "红白相间，绘一骑马的裸体男子"
+      "比较": "使人想到美国「小杂志」的封面（斯隆、布拉德利、潘菲尔德）"
+      "本章未载": "油画作品"
+    tags: [ch14, person, australia, illustration, painting]
+    rel:
+      - ["publications/australian-journal.md", "contributor_to", "乔治·兰伯特（George Lambert, 1873—1930年）曾经画了一幅红白相间的封面，上面有一个骑马的裸体男子", "第14章 L228"]
+      - ["publications/the-bulletin.md", "contributor_to", "乔治·兰伯特（George Lambert, 1873—1930年），后来成为著名画家", "第14章 L240"]
+    note: "同一人横跨「纯艺术杂志」与《公报》两条线，卡片把两处关系都记上。"
+
+  - slug: ruby-lind
+    type: "person"
+    title: "鲁比·琳达"
+    en: "Ruby Lind"
+    sub_type: "illustrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "key_person"
+    loc: "第14章 L228"
+    desc: "1885—1919，画家与自由插画家，威尔·戴森之妻；为《牛虻》《克拉里恩》等画封面与黑白插图，也设计招贴。"
+    trans:
+      name_original: "Ruby Lind"
+      name_zh: "鲁比·琳达"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的刊物与风格来源。"
+      "生卒": "1885—1919"
+      "本名": "Ruby Lind née Lindsay"
+      "刊物": "《牛虻》（The Gadfly）、《克拉里恩》"
+      "风格": "与工艺美术运动和新艺术运动颇有渊源；对女性的浪漫描绘"
+      "其他": "黑白插图、招贴设计"
+    tags: [ch14, person, australia, illustration, periodical]
+    rel:
+      - ["persons/will-dyson.md", "associated_person", "但嫁给了威尔·戴森的画家和自由插画家鲁比·琳达", "第14章 L228"]
+    note: "底本写「嫁给了威尔·戴森」，此处按原文记名，不补戴森生卒。"
+
+  - slug: the-bulletin
+    type: "publication"
+    title: "《公报》"
+    en: "The Bulletin"
+    sub_type: "weekly"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L238"
+    desc: "1880 年由阿奇博尔德与海恩斯在悉尼创办的周刊；民族主义纲领、种族主义的「白人的澳大利亚」刊头语，培养了澳大利亚一批最重要的漫画家。"
+    trans:
+      name_original: "The Bulletin"
+      name_zh: "《公报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的纲领、刊头语与视觉形象。"
+      "创办": "1880，悉尼，两名新闻记者"
+      "纲领": "脱离英国、支持联邦、宣传本土工业及关税保护、颂扬内陆生活"
+      "绰号": "布须曼人的圣经"
+      "刊头语": "白人的澳大利亚"
+      "种族主义": "反对亚洲移民，支持反犹观点"
+      "形式": "先为对开报纸，后改杂志，红色封面"
+      "本章未载": "发行量、停刊年"
+    tags: [ch14, publication, australia, press, nationalism]
+    rel:
+      - ["persons/j-f-archibald.md", "created_by", "这家悉尼期刊是由两名新闻记者在1880年创建的", "第14章 L238"]
+      - ["persons/john-haynes.md", "created_by", "他们是J.F.阿奇博尔德（J.F.Archibald,1856—1919年）和约翰·海恩斯（John Haynes,1850—1917年）", "第14章 L238"]
+      - ["terms/white-australia-policy.md", "associated_work", "它的刊头语是“白人的澳大利亚”，这是还没有正式成形的白人澳大利亚政策的证供", "第14章 L238"]
+    note: "本节分量最重的刊物：它同时是民族主义纲领、种族主义文本和漫画家学校。"
+
+  - slug: j-f-archibald
+    type: "person"
+    title: "J. F. 阿奇博尔德"
+    en: "J. F. Archibald"
+    sub_type: "editor"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "key_person"
+    loc: "第14章 L238"
+    desc: "1856—1919，新闻记者，1880 年与海恩斯共同创办《公报》。"
+    trans:
+      name_original: "J. F. Archibald"
+      name_zh: "J. F. 阿奇博尔德"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与合作关系。"
+      "生卒": "1856—1919"
+      "身份": "新闻记者"
+      "本章未载": "编辑方针的具体主张"
+    tags: [ch14, person, australia, press, editor]
+    rel:
+      - ["publications/the-bulletin.md", "creator_of", "这家悉尼期刊是由两名新闻记者在1880年创建的", "第14章 L238"]
+    note: "只建关系。"
+
+  - slug: john-haynes
+    type: "person"
+    title: "约翰·海恩斯"
+    en: "John Haynes"
+    sub_type: "editor"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L238"
+    desc: "1850—1917，新闻记者，1880 年与阿奇博尔德共同创办《公报》。"
+    trans:
+      name_original: "John Haynes"
+      name_zh: "约翰·海恩斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与合作关系。"
+      "生卒": "1850—1917"
+      "身份": "新闻记者"
+      "本章未载": "分工"
+    tags: [ch14, person, australia, press, editor]
+    rel:
+      - ["publications/the-bulletin.md", "creator_of", "和约翰·海恩斯（John Haynes,1850—1917年）", "第14章 L238"]
+    note: "只建关系。"
+
+  - slug: white-australia-policy
+    type: "term"
+    title: "白人的澳大利亚"
+    en: "White Australia Policy"
+    sub_type: "policy"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "term_anchor"
+    loc: "第14章 L238"
+    desc: "19 世纪末尚未正式成形的排亚移民政策；《公报》的刊头语是它的「证供」。"
+    trans:
+      name_original: "White Australia Policy"
+      name_zh: "白人的澳大利亚"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与《公报》的关系。"
+      "形态": "还没有正式成形的政策"
+      "文本证据": "《公报》刊头语「白人的澳大利亚」"
+      "配套立场": "反对亚洲移民，支持反犹观点"
+      "本章未载": "立法过程（1901 年移民限制法未提及）"
+    tags: [ch14, term, australia, politics, press]
+    rel:
+      - ["publications/the-bulletin.md", "associated_work", "《公报》带有种族主义倾向，它反对亚洲移民，并支持反犹观点", "第14章 L238"]
+    note: "本章对殖民地设计的批判落在这条上：民族主义的图像与排外的法律同源。"
+
+  - slug: henry-lawson
+    type: "person"
+    title: "亨利·劳森"
+    en: "Henry Lawson"
+    sub_type: "writer"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L238"
+    desc: "《公报》培植的民族文学的代表作家之一。"
+    trans:
+      name_original: "Henry Lawson"
+      name_zh: "亨利·劳森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他被《公报》出版与褒扬。"
+      "身份": "作家"
+      "与《公报》": "作品被出版和褒扬"
+      "本章未载": "生卒、作品名"
+    tags: [ch14, person, australia, literature, press]
+    rel:
+      - ["publications/the-bulletin.md", "contributor_to", "同时出版和褒扬一些作家的作品，诸如亨利·劳森(Henry Lawson)", "第14章 L238"]
+    note: "底本未给生卒，卡片不补。"
+
+  - slug: banjo-patterson
+    type: "person"
+    title: "「班卓琴」帕特森"
+    en: "Andrew Barton \"Banjo\" Paterson"
+    sub_type: "writer"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L238"
+    desc: "安德鲁·巴顿·「班卓琴」·帕特森，《公报》培植的民族文学代表作家之一。"
+    trans:
+      name_original: "Andrew Barton \"Banjo\" Paterson"
+      name_zh: "「班卓琴」帕特森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与《公报》的关系。"
+      "全名": "Andrew Barton “Banjo” Patterson"
+      "身份": "作家"
+      "与《公报》": "作品被出版和褒扬"
+      "本章未载": "生卒、作品名"
+    tags: [ch14, person, australia, literature, press]
+    rel:
+      - ["publications/the-bulletin.md", "contributor_to", "安得鲁·巴顿·“班卓琴”·帕特森（Andrew Barton “Banjo” Patterson）", "第14章 L238"]
+    note: "只建关系。"
+
+  - slug: livingston-hopkins
+    type: "person"
+    title: "利文斯顿·「跳」·霍普金斯"
+    en: "Livingston \"Hop\" Hopkins"
+    sub_type: "cartoonist"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "key_person"
+    loc: "第14章 L240"
+    desc: "1846—1927，美国人，来澳前已功成名就；《公报》首席画家，专画内陆人漫画形象，《来自曼利的小男孩》为其代表作。"
+    trans:
+      name_original: "Livingston \"Hop\" Hopkins"
+      name_zh: "利文斯顿·「跳」·霍普金斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的资历与职务。"
+      "生卒": "1846—1927"
+      "国籍": "美国"
+      "职务": "《公报》首席画家"
+      "题材": "几种内陆人的漫画形象"
+      "本章未载": "在美期间的刊物"
+    tags: [ch14, person, australia, cartoon, press]
+    rel:
+      - ["publications/the-bulletin.md", "contributor_to", "作为《公报》的首席画家，他专事几种内陆人的漫画形象", "第14章 L240"]
+      - ["works/little-boy-from-manly.md", "creator_of", "《来自曼利的小男孩》（Little Boy from Manly）是他的作品之一", "第14章 L240"]
+    note: "《公报》的头几年靠外国漫画家撑起版面，这是本节的一个反讽。"
+
+  - slug: phil-may
+    type: "person"
+    title: "菲尔·梅"
+    en: "Phil May"
+    sub_type: "cartoonist"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "key_person"
+    loc: "第14章 L240"
+    desc: "1864—1903，英国人，《公报》早期最突出的外国漫画家之一。"
+    trans:
+      name_original: "Phil May"
+      name_zh: "菲尔·梅"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的国籍与位置。"
+      "生卒": "1864—1903"
+      "国籍": "英国"
+      "本章未载": "在澳停留时间、后期作品"
+    tags: [ch14, person, australia, cartoon, press]
+    rel:
+      - ["publications/the-bulletin.md", "contributor_to", "和英国人菲尔·梅（Phil May, 1864—1903年）", "第14章 L240"]
+    note: "只建关系。"
+
+  - slug: little-boy-from-manly
+    type: "work"
+    title: "《来自曼利的小男孩》"
+    en: "Little Boy from Manly"
+    sub_type: "cartoon"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "artifact"
+    loc: "第14章 L240"
+    desc: "霍普金斯 1905 年的素描；联邦建立后年轻的澳大利亚民族的象征（图 14.13）。"
+    trans:
+      name_original: "Little Boy from Manly"
+      name_zh: "《来自曼利的小男孩》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的作者、年份与象征义。"
+      "作者": "利文斯顿·「跳」·霍普金斯"
+      "年代": "1905，素描"
+      "图版": "图 14.13"
+      "象征": "联邦建立后年轻的澳大利亚民族"
+      "本章未载": "发表刊物、尺寸"
+    tags: [ch14, work, australia, cartoon, symbol]
+    rel:
+      - ["persons/livingston-hopkins.md", "creator_of", "这张画是联邦建立后年轻的澳大利亚民族的象征（图14.13）", "第14章 L240"]
+      - ["events/australian-federation-1901.md", "associated_work", "这张画是联邦建立后年轻的澳大利亚民族的象征", "第14章 L240"]
+    note: "民族形象由一个外国人画成，这是本章反复出现的模式。"
+
+  - slug: benjamin-edward-minns
+    type: "person"
+    title: "本杰明·爱德华·明斯"
+    en: "Benjamin Edward Minns"
+    sub_type: "illustrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L240"
+    desc: "1863—1927，水彩画家；其澳大利亚原住民漫画符合《公报》的种族主义政策。"
+    trans:
+      name_original: "Benjamin Edward Minns"
+      name_zh: "本杰明·爱德华·明斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的画种与题材立场。"
+      "生卒": "1863—1927"
+      "画种": "水彩"
+      "题材": "澳大利亚原住民漫画"
+      "本章未载": "作品名"
+    tags: [ch14, person, australia, cartoon, race]
+    rel:
+      - ["publications/the-bulletin.md", "contributor_to", "水彩画家本杰明·爱德华·明斯（Benjamin Edward Minns, 1863—1927年）", "第14章 L240"]
+    note: "底本把他与「符合《公报》的种族主义政策」直接连起来，卡片保留这个判断。"
+
+  - slug: david-henry-souter
+    type: "person"
+    title: "戴维·亨利·苏特"
+    en: "David Henry Souter"
+    sub_type: "cartoonist"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L240"
+    desc: "1862—1935，专画家庭幽默的《公报》投稿画家。"
+    trans:
+      name_original: "David Henry Souter"
+      name_zh: "戴维·亨利·苏特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的题材。"
+      "生卒": "1862—1935"
+      "题材": "家庭幽默"
+      "本章未载": "作品名"
+    tags: [ch14, person, australia, cartoon, press]
+    rel:
+      - ["publications/the-bulletin.md", "contributor_to", "戴维·亨利·苏特（David Henry Souter, 1862—1935年），专画家庭幽默", "第14章 L240"]
+    note: "只建关系。"
+
+  - slug: frank-mahony
+    type: "person"
+    title: "弗兰克·马奥尼"
+    en: "Frank Mahony"
+    sub_type: "illustrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L240"
+    desc: "1862—1917，常把钢笔素描与水彩渲染结合，画各种内陆人形象的《公报》画家。"
+    trans:
+      name_original: "Frank Mahony"
+      name_zh: "弗兰克·马奥尼"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的技法与题材。"
+      "生卒": "1862—1917"
+      "技法": "钢笔素描与水彩渲染结合"
+      "题材": "内陆人形象"
+      "本章未载": "作品名"
+    tags: [ch14, person, australia, illustration, press]
+    rel:
+      - ["publications/the-bulletin.md", "contributor_to", "弗兰克·马奥尼（Frank Mahony, 1862—1917年）", "第14章 L240"]
+    note: "只建关系。"
+
+  - slug: will-dyson
+    type: "person"
+    title: "威尔·戴森"
+    en: "Will Dyson"
+    sub_type: "cartoonist"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L224"
+    desc: "1880—1938，《公报》一系刊物上发表作品的画家；鲁比·琳达之夫。底本此处 OCR 只留「Will」，姓氏据通名补。"
+    trans:
+      name_original: "Will Dyson"
+      name_zh: "威尔·戴森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与家庭关系。"
+      "生卒": "1880—1938"
+      "底本写法": "「威尔·戴森（Will, 1880—1938年）」——OCR 漏姓氏"
+      "家庭": "妻为鲁比·琳达"
+      "本章未载": "作品"
+    tags: [ch14, person, australia, cartoon, press]
+    rel:
+      - ["terms/bulletin-cartoonist-cohort.md", "member_of", "威尔·戴森（Will, 1880—1938年）", "第14章 L224"]
+      - ["persons/ruby-lind.md", "associated_person", "但嫁给了威尔·戴森的画家和自由插画家鲁比·琳达", "第14章 L228"]
+    note: "姓氏在底本被漏掉，卡片在 fields 里如实标注，不改原文。"
+
+  - slug: bulletin-cartoonist-cohort
+    type: "term"
+    title: "《公报》一系的画家群"
+    en: "The Bulletin's Illustrator Cohort"
+    sub_type: "professional_group"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "term_anchor"
+    loc: "第14章 L224"
+    desc: "在不同时代向《潘趣》《公报》一系刊物投稿的插画家群体：班克斯、戴森兄弟、利森、萨斯、「大叔」怀特，以及更早的谢瓦利埃、卡林顿、斯科特。"
+    trans:
+      name_original: "The Bulletin's Illustrator Cohort"
+      name_zh: "《公报》一系的画家群"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记名单与代际。"
+      "较早": "谢瓦利埃、卡林顿、斯科特——在木版上作画，交刻工处理"
+      "较晚": "J. C. 班克斯（1889—1952）、威尔·戴森（1880—1938）、安布罗斯·戴森（1876—1913）"
+      "再晚": "珀西·利森（1889—1959）、亚历克·萨斯（1877—1922）、塞西尔·「大叔」·怀特（1900—1986）"
+      "共同点": "为文字笑话配图，因此比一般漫画更有节制"
+      "本章未载": "各人代表作"
+    tags: [ch14, term, australia, illustration, press]
+    rel:
+      - ["publications/the-bulletin.md", "associated_work", "这就是为什么许多杂志的投稿者说自己是艺术家的原因", "第14章 L240"]
+    note: "「投稿者说自己是艺术家」是底本对这批人的定性：职业身份靠刊物取得。"
+
+  - slug: poster-lithography-australia
+    type: "procedure"
+    title: "澳大利亚海报平版印刷"
+    en: "Poster Lithography in Australia"
+    sub_type: "printing"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "term_anchor"
+    loc: "第14章 L249"
+    desc: "从排字版转向平版印刷的商业海报工艺；印刷商用大型木质标准字体（Egyptian、Fat Face、gothic、Tuscan）拼版。"
+    trans:
+      name_original: "Poster Lithography in Australia"
+      name_zh: "澳大利亚海报平版印刷"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记工艺转向与字库。"
+      "前身": "正规印刷的墙上公告"
+      "转向": "从排字到平版印刷，因为广告客户愿意将文字和插画结合"
+      "字体": "Egyptian、Fat Face、gothic、Tuscan 及几种较新的字体"
+      "限制": "能有多少种字体看印刷商的库存"
+      "本章未载": "石版机型号、套色数"
+    tags: [ch14, procedure, australia, printing, advertising]
+    rel:
+      - ["persons/charles-troedel.md", "introduced_by", "在澳大利亚各殖民地，最早的平版印刷始自于查尔斯·绰德尔（Charles Troedel，约1836—1906年）", "第14章 L247"]
+      - ["institutions/troedel-and-co.md", "procedure_used_by", "包括演艺海报和商业广告海报、广告卡片、信笺、股票、商业标签，以及书籍插图", "第14章 L247"]
+    note: "工艺归 `procedures/`：它的关键变量是字库库存与石版设备，不是风格。"
+
+  - slug: charles-troedel
+    type: "person"
+    title: "查尔斯·绰德尔"
+    en: "Charles Troedel"
+    sub_type: "lithographer"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "key_person"
+    loc: "第14章 L247"
+    desc: "约 1836—1906，德国人，1860 年到墨尔本，1863 年创立绰德尔有限公司，是澳大利亚各殖民地最早引进平版印刷的人。"
+    trans:
+      name_original: "Charles Troedel"
+      name_zh: "查尔斯·绰德尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的来历与创业。"
+      "生卒": "约 1836—1906"
+      "国籍": "德国"
+      "到墨尔本": "1860"
+      "创业": "1863，绰德尔有限公司"
+      "本章未载": "师承、设备"
+    tags: [ch14, person, australia, printing, entrepreneur]
+    rel:
+      - ["institutions/troedel-and-co.md", "creator_of", "1863年，他创立了自己的企业，称为绰德尔有限公司", "第14章 L247"]
+    note: "移民技师是殖民地印刷业的主要入口，与加拿大的阿伦森、布里格登同型。"
+
+  - slug: troedel-and-co
+    type: "institution"
+    title: "绰德尔有限公司"
+    en: "Troedel and Co."
+    sub_type: "printing_firm"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "producer"
+    loc: "第14章 L247"
+    desc: "墨尔本的平版印刷企业，1863 年创立，1910 年后更名绰德尔和库珀公司；产品覆盖海报、广告卡、信笺、股票、标签与书籍插图。"
+    trans:
+      name_original: "Troedel and Co."
+      name_zh: "绰德尔有限公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产品线与名称变更。"
+      "创立": "1863，墨尔本"
+      "更名": "1910 年后为绰德尔和库珀公司"
+      "产品": "演艺海报、商业广告海报、广告卡片、信笺、股票、商业标签、书籍插图"
+      "本章未载": "规模、雇员"
+    tags: [ch14, institution, australia, printing, advertising]
+    rel:
+      - ["persons/charles-troedel.md", "created_by", "称为绰德尔有限公司，1910年后更名为绰德尔和库珀公司", "第14章 L247"]
+      - ["procedures/poster-lithography-australia.md", "uses_procedure", "年复一年，公司制作出各种各样的平版印刷品", "第14章 L247"]
+    note: "它是本节「墨尔本成为海报艺术中心」的物质原因。"
+
+  - slug: sydney-art-society-poster-exhibition-1897
+    type: "event"
+    title: "悉尼艺术家协会海报展"
+    en: "Sydney Art Society Poster Exhibition 1897"
+    sub_type: "exhibition"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "event_anchor"
+    loc: "第14章 L251"
+    desc: "1897 年在悉尼举办，展出欧美著名设计师的海报，意在说明艺术可以走出画廊、进入商业领域。"
+    trans:
+      name_original: "Sydney Art Society Poster Exhibition 1897"
+      name_zh: "悉尼艺术家协会海报展"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的意图与展品来源。"
+      "时间": "1897"
+      "主办": "悉尼艺术家协会"
+      "意图": "说明艺术可以走出专业画廊，进入商业领域"
+      "展品": "朱尔斯·谢雷、阿尔丰斯·穆夏、杜德利·哈代、J.C.莱恩德克"
+      "本章未载": "展品数量、观众"
+    tags: [ch14, event, australia, exhibition, poster]
+    rel:
+      - ["persons/jules-cheret.md", "associated_person", "展出的海报中包含一些欧洲和美国的著名设计师的作品——朱尔斯·谢雷（Jules Chéret）", "第14章 L251"]
+      - ["persons/alphonse-mucha.md", "associated_person", "阿尔丰斯·穆夏（Alphonse Mucha）、杜德利·哈代（Dudley Hardy）", "第14章 L251"]
+    note: "展览是「输入的现代主义」：殖民地先看欧洲海报，再自己生产。"
+
+  - slug: blamire-young
+    type: "person"
+    title: "布拉迈尔·杨"
+    en: "Blamire Young"
+    sub_type: "poster_designer"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "key_person"
+    loc: "第14章 L253"
+    desc: "1862—1935，英国人，原为数学教师；1893 年回英随拜格斯塔夫兄弟学木刻版画，1897—1899 任南方自行车代理公司广告部经理，1899 年在墨尔本创办海报工作室。"
+    trans:
+      name_original: "Blamire Young"
+      name_zh: "布拉迈尔·杨"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的技法来源与任职。"
+      "生卒": "1862—1935"
+      "国籍": "英国"
+      "技法来源": "拜格斯塔夫兄弟的木刻版画技巧，形成粗重黑色轮廓"
+      "任职": "1897—1899，南方自行车代理公司广告部经理"
+      "代表作": "栎树茶公司海报；自行车骑行木版画（彩图50）"
+      "本章未载": "后期绘画"
+    tags: [ch14, person, australia, poster, advertising]
+    rel:
+      - ["institutions/young-poster-studio.md", "creator_of", "杨于1899年在墨尔本成立的海报工作室", "第14章 L255"]
+      - ["procedures/poster-lithography-australia.md", "procedure_used_by", "用木版印了一些海报，以平版印刷印了另一些", "第14章 L255"]
+    note: "「数学教师→广告部经理→海报工作室」这条路径说明殖民地商业艺术的从业者来源。"
+
+  - slug: young-poster-studio
+    type: "institution"
+    title: "杨的海报工作室"
+    en: "Blamire Young's Poster Studio"
+    sub_type: "design_studio"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "producer"
+    loc: "第14章 L255"
+    desc: "1899 年成立于墨尔本，昙花一现；成员包括韦斯顿、诺尔曼·林赛与莱昂内尔·林赛，曾为维多利亚警察部队作两张海报。"
+    trans:
+      name_original: "Blamire Young's Poster Studio"
+      name_zh: "杨的海报工作室"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成员与订单。"
+      "成立": "1899，墨尔本"
+      "成员": "布拉迈尔·杨、哈利·韦斯顿、诺尔曼·林赛、莱昂内尔·林赛"
+      "工艺": "部分木版、部分平版"
+      "订单": "维多利亚警察部队两张（《招之即来》）"
+      "本章未载": "存续时间"
+    tags: [ch14, institution, australia, poster, studio]
+    rel:
+      - ["persons/blamire-young.md", "created_by", "杨于1899年在墨尔本成立的海报工作室昙花一现", "第14章 L255"]
+      - ["persons/norman-lindsay.md", "associated_person", "诺尔曼·林赛（Norman Lindsay, 1879—1969年）", "第14章 L255"]
+    note: "工作室只维持了很短时间，但它是澳大利亚第一个有署名的海报团体。"
+
+  - slug: norman-lindsay
+    type: "person"
+    title: "诺尔曼·林赛"
+    en: "Norman Lindsay"
+    sub_type: "illustrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "key_person"
+    loc: "第14章 L255"
+    desc: "1879—1969，杨的海报工作室成员，与兄莱昂内尔合作设计维多利亚警察部队海报《招之即来》。"
+    trans:
+      name_original: "Norman Lindsay"
+      name_zh: "诺尔曼·林赛"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的成员身份与作品。"
+      "生卒": "1879—1969"
+      "兄": "莱昂内尔·林赛（1874—1961）"
+      "作品": "维多利亚警察部队海报《招之即来》"
+      "本章未载": "小说与版画创作"
+    tags: [ch14, person, australia, poster, illustration]
+    rel:
+      - ["institutions/young-poster-studio.md", "member_of", "以及他的哥哥莱昂内尔（Lionel, 1874—1961年）", "第14章 L255"]
+    note: "《招之即来》「绘画风格传统，平面背景与黑色轮廓又呈现现代气息」——过渡期的样本。"
+
+  - slug: samuel-thomas-gill
+    type: "person"
+    title: "塞缪尔·托马斯·吉尔"
+    en: "Samuel Thomas Gill"
+    sub_type: "commercial_artist"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "key_person"
+    loc: "第14章 L257"
+    desc: "1818—1880，英国人，1839 年赴澳；1852 年移居墨尔本后展开商业艺术：为澳大拉西亚殖民银行设计纸币、为出版商 J.R.克拉克工作、与艾伦和怀斯利合作。"
+    trans:
+      name_original: "Samuel Thomas Gill"
+      name_zh: "塞缪尔·托马斯·吉尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的业务范围与技法。"
+      "生卒": "1818—1880"
+      "国籍": "英国"
+      "赴澳": "1839；1852 移居墨尔本"
+      "委托": "澳大拉西亚殖民银行纸币设计（以素描刻版）"
+      "合作": "出版商 J.R.克拉克；平版公司艾伦和怀斯利"
+      "技法": "在石板上直接作画"
+      "本章未载": "作品目录"
+    tags: [ch14, person, australia, commercial_art, lithography]
+    rel:
+      - ["procedures/poster-lithography-australia.md", "procedure_used_by", "他在石板上直接作画的技巧日趋圆熟", "第14章 L257"]
+    note: "底本的判断是「他是一位艺术家，靠商业艺术谋生而已」：职业身份与艺术身份的分离。"
+
+  - slug: australian-trademark-imagery
+    type: "term"
+    title: "澳大利亚商标的本土图样"
+    en: "Australian Trademark Imagery"
+    sub_type: "visual_repertoire"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "term_anchor"
+    loc: "第14章 L259"
+    desc: "1860—80 年代商标法推行后形成的图样库：袋鼠、鸸鹋、琴鸟、笑翠鸟、丁狗，最终袋鼠与鸸鹋进入国徽。"
+    trans:
+      name_original: "Australian Trademark Imagery"
+      name_zh: "澳大利亚商标的本土图样"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图样与制度动因。"
+      "制度动因": "19 世纪 60—80 年代政府立法要求注册商标，以防止复制"
+      "图样": "袋鼠、鸸鹋、琴鸟、笑翠鸟、丁狗（野狗）"
+      "商品": "自行车、红酒和白酒、肥皂、食品、镜框"
+      "归宿": "袋鼠与鸸鹋最终成为澳大利亚国徽"
+      "本章未载": "具体注册数量"
+    tags: [ch14, term, australia, trademark, identity]
+    rel:
+      - ["works/billy-tea.md", "exemplified_by", "袋鼠还被用作比利茶这种著名产品的商标", "第14章 L259"]
+    note: "商标法先于民族图像：法律要求「可识别的标记」，殖民地才去找自己的动物。"
+
+  - slug: billy-tea
+    type: "work"
+    title: "比利茶商标"
+    en: "Billy Tea"
+    sub_type: "brand_mark"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "artifact"
+    loc: "第14章 L259"
+    desc: "杰姆斯英格利斯有限公司 1888 年推出的品牌；原创商标是新月围绕宝塔的热带图像，随即被「带铺盖和铁壶的流浪袋鼠」取代。"
+    trans:
+      name_original: "Billy Tea"
+      name_zh: "比利茶商标"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的商标替换与器物。"
+      "推出": "1888，杰姆斯英格利斯有限公司"
+      "原商标": "一弯新月围绕一个宝塔的图像，背景为热带地区"
+      "改后": "带着铺盖和铁壶的流浪袋鼠"
+      "器物": "比利壶（在火上煮茶的铁皮壶）"
+      "广告": "流浪汉向流浪袋鼠打招呼：「我总以为你只是比利茶广告」"
+      "本章未载": "销售数据"
+    tags: [ch14, work, australia, trademark, brand]
+    rel:
+      - ["institutions/james-inglis-and-co.md", "created_by", "杰姆斯英格利斯有限公司在1888年将比利茶作为一种品牌引入市场", "第14章 L259"]
+      - ["terms/australian-trademark-imagery.md", "instantiates", "这种商标立即被带着铺盖和铁壶的流浪袋鼠或袋鼠的形象所取代", "第14章 L259"]
+    note: "从「热带宝塔」到「流浪袋鼠」，一次商标替换就是一次本土化。"
+
+  - slug: james-inglis-and-co
+    type: "institution"
+    title: "杰姆斯英格利斯有限公司"
+    en: "James Inglis and Co."
+    sub_type: "food_company"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "producer"
+    loc: "第14章 L259"
+    desc: "1888 年把比利茶作为品牌推入市场的茶叶公司。"
+    trans:
+      name_original: "James Inglis and Co."
+      name_zh: "杰姆斯英格利斯有限公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与比利茶的关系。"
+      "年份": "1888"
+      "产品": "比利茶（Billy Tea）"
+      "本章未载": "创立年、规模"
+    tags: [ch14, institution, australia, food, brand]
+    rel:
+      - ["works/billy-tea.md", "creator_of", "杰姆斯英格利斯有限公司在1888年将比利茶作为一种品牌引入市场", "第14章 L259"]
+    note: "只建关系。"
+
+  - slug: aboriginal-imagery-in-advertising
+    type: "term"
+    title: "广告中的原住民形象"
+    en: "Aboriginal Imagery in Advertising"
+    sub_type: "visual_repertoire"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "term_anchor"
+    loc: "第14章 L265"
+    desc: "原住民形象被用在与其文化毫不相干的产品上：成药、出口肉类、茶叶、黄油；语言亦被征用（Coo-ee）。"
+    trans:
+      name_original: "Aboriginal Imagery in Advertising"
+      name_zh: "广告中的原住民形象"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记用法与底本的判断。"
+      "用法": "与土著文化毫不相干的产品上，带有刻意的反讽"
+      "品类": "成药、出口肉类、茶叶、黄油"
+      "形象": "男子为主，常被描绘成要投掷飞镖或投枪的架势；漫画式或写实"
+      "语言": "「Coo-ee」被用作香烟、番茄酱、可乐的品牌名"
+      "底本判断": "强调常被称为「奥布」的原住民的原始属性"
+      "本章未载": "原住民的反对意见"
+    tags: [ch14, term, australia, advertising, race]
+    rel:
+      - ["works/graziers-meat-export-trademark.md", "exemplified_by", "这些产品包括成药、出口肉类、茶叶和黄油", "第14章 L265"]
+      - ["works/oceania-window.md", "associated_work", "那就是被称为“澳洲”（Oceania）的女子形象", "第14章 L265"]
+    note: "这是本章对文化挪用最直接的一段，卡片保留「反讽」这个措辞。"
+
+  - slug: graziers-meat-export-trademark
+    type: "work"
+    title: "格雷齐尔肉类出口公司商标"
+    en: "Graziers Meat Export Co. Trademark"
+    sub_type: "trademark"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "artifact"
+    loc: "第14章 L262"
+    desc: "1896 年的肉类出口商标，图 14.14；以原住民形象标记出口产品，是本节「形象与产品不相干」的图证。"
+    trans:
+      name_original: "Graziers Meat Export Co. Trademark"
+      name_zh: "格雷齐尔肉类出口公司商标"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图版信息。"
+      "年代": "1896，商标"
+      "图版": "图 14.14"
+      "图片来源": "Courtesy Mimmo Cozzolino"
+      "本章未载": "构图细节（底本正文未描述）"
+    tags: [ch14, work, australia, trademark, export]
+    rel:
+      - ["terms/aboriginal-imagery-in-advertising.md", "instantiates", "图 14.14: 格雷齐尔肉类出口公司，商标，1896 年", "第14章 L263"]
+    note: "底本只用图注交代这件商标，正文未描述图样，卡片照此处理。"
+
+  - slug: oceania-window
+    type: "work"
+    title: "悉尼市政厅「澳洲」彩窗"
+    en: "Oceania Window, Sydney Town Hall"
+    sub_type: "stained_glass"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "artifact"
+    loc: "第14章 L265"
+    desc: "吕西安·亨利 1888 年设计的悉尼市政厅彩色玻璃窗，以女子形象「澳洲」（Oceania）暗示民族形象。"
+    trans:
+      name_original: "Oceania Window, Sydney Town Hall"
+      name_zh: "悉尼市政厅「澳洲」彩窗"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记作者、年代与题材。"
+      "设计者": "吕西安·亨利"
+      "年代": "1888"
+      "位置": "悉尼市政厅彩色玻璃窗"
+      "形象": "女子形象「澳洲」（Oceania）"
+      "本章未载": "尺寸、制作工坊"
+    tags: [ch14, work, australia, glass, symbol]
+    rel:
+      - ["persons/lucien-henry.md", "creator_of", "她出现在吕西安·亨利（Lucien Henry）在1888年设计的悉尼市政厅的彩色玻璃窗上", "第14章 L265"]
+    note: "底本的判断：殖民地缺少约翰牛、山姆大叔那样的历史形象，只能造一个「澳洲」女子。"
+  - slug: maori
+    type: "term"
+    title: "毛利人"
+    en: "Māori"
+    sub_type: "people"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "term_anchor"
+    loc: "第14章 L269"
+    desc: "来自南太平洋的波利尼西亚族群，约 1300 年开始到达新西兰；善雕刻，以亚麻织网、石骨制钩，自造武器与土灶。"
+    trans:
+      name_original: "Māori"
+      name_zh: "毛利人"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记到达年代与工艺清单。"
+      "来源": "南太平洋的波利尼西亚族群"
+      "到达": "约 1300 年"
+      "工艺": "善雕刻；新西兰亚麻织渔网；石头和骨头刻鱼钩"
+      "器物": "瓦卡奥拉独木舟；毛利枪；杭吉土灶"
+      "本章未载": "社会结构、人口"
+    tags: [ch14, term, new-zealand, indigenous, craft]
+    rel:
+      - ["works/waka-hourua.md", "associated_work", "他们坐着空心独木舟来到新西兰，这种船名为“瓦卡奥拉”（waka hourua）", "第14章 L269"]
+      - ["procedures/hangi.md", "associated_work", "他们发明了一种土灶，名为“杭吉”（hangi）或“乌姆”（umu）", "第14章 L269"]
+      - ["terms/pakeha.md", "associated_work", "毛利人管欧洲人叫“帕奇哈”（Pakeha）", "第14章 L277"]
+    note: "本节从波利尼西亚的航海器开始，不从英国定居者开始——这是底本的叙事次序。"
+
+  - slug: waka-hourua
+    type: "work"
+    title: "瓦卡奥拉"
+    en: "Waka Hourua"
+    sub_type: "watercraft"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "artifact"
+    loc: "第14章 L269"
+    desc: "毛利人的双体空心独木舟，靠许多桨手划行；图 14.15 为约 1774 年的图像。"
+    trans:
+      name_original: "Waka Hourua"
+      name_zh: "瓦卡奥拉"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记形制与图版。"
+      "形制": "空心独木舟，双体（hourua）"
+      "动力": "许多桨手划船行进"
+      "图版": "图 14.15，约 1774 年"
+      "本章未载": "尺寸、帆装"
+    tags: [ch14, work, new-zealand, watercraft, indigenous]
+    rel:
+      - ["terms/maori.md", "created_by", "他们坐着空心独木舟来到新西兰", "第14章 L269"]
+    note: "「到达的工具」是本节的起点：设计史的第一件东西是能把人送来的船。"
+
+  - slug: hangi
+    type: "procedure"
+    title: "杭吉土灶"
+    en: "Hāngi"
+    sub_type: "cooking"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "term_anchor"
+    loc: "第14章 L269"
+    desc: "毛利人的土灶，又称「乌姆」（umu），用烧热的石头蒸烤埋在地下的食物。"
+    trans:
+      name_original: "Hāngi"
+      name_zh: "杭吉土灶"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记原理与别名。"
+      "别名": "乌姆（umu）"
+      "原理": "使用烧热的石头蒸烤埋在地下的食物"
+      "本章未载": "构造细节、食材"
+    tags: [ch14, procedure, new-zealand, cooking, indigenous]
+    rel:
+      - ["terms/maori.md", "created_by", "使用烧热的石头来蒸烤埋在地下的食物", "第14章 L269"]
+    note: "工艺归 `procedures/`：它在本章是唯一被写明的原住民热工技术。"
+
+  - slug: maori-spear
+    type: "work"
+    title: "毛利枪"
+    en: "Māori Spear"
+    sub_type: "weapon"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "artifact"
+    loc: "第14章 L269"
+    desc: "毛利人自制的长枪，可飞出 5 英尺或更远。"
+    trans:
+      name_original: "Māori Spear"
+      name_zh: "毛利枪"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记射程描述。"
+      "形制": "长枪"
+      "射程": "可以飞出 5 英尺或更远"
+      "本章未载": "材质、长度"
+    tags: [ch14, work, new-zealand, weapon, indigenous]
+    rel:
+      - ["terms/maori.md", "created_by", "他们还制造出自己的武器，如毛利枪", "第14章 L269"]
+    note: "底本的度量单位照录为「英尺」，不改。"
+
+  - slug: james-cook
+    type: "person"
+    title: "詹姆斯·库克"
+    en: "James Cook"
+    sub_type: "explorer"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "associated_person"
+    loc: "第14章 L277"
+    desc: "英国海军军官与探险家，1769—1770 年的航行之后，以英国人为主的欧洲人开始登陆新西兰。"
+    trans:
+      name_original: "James Cook"
+      name_zh: "詹姆斯·库克"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的航行与后果。"
+      "身份": "英国海军军官、探险家，中尉"
+      "航行": "1769—1770"
+      "后果": "以英国人为主的欧洲人开始登陆新西兰"
+      "本章未载": "三次航行、地图成果"
+    tags: [ch14, person, new-zealand, exploration, contact]
+    rel:
+      - ["terms/pakeha.md", "associated_person", "以英国人为主的欧洲人就开始登陆新西兰", "第14章 L277"]
+    note: "底本用「之后」而不是「发现」：库克是登陆序列的开端，不是新西兰的起点。"
+
+  - slug: pakeha
+    type: "term"
+    title: "帕奇哈"
+    en: "Pākehā"
+    sub_type: "ethnonym"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "term_anchor"
+    loc: "第14章 L277"
+    desc: "毛利人对欧洲人的称呼；其含意没有确切的口头或书面记录。"
+    trans:
+      name_original: "Pākehā"
+      name_zh: "帕奇哈"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记称谓与词源状况。"
+      "所指": "欧洲人"
+      "词源": "含意没有确切的口头或书面记录"
+      "本章未载": "使用范围的变化"
+    tags: [ch14, term, new-zealand, language, contact]
+    rel:
+      - ["terms/maori.md", "associated_work", "毛利人管欧洲人叫“帕奇哈”（Pakeha）", "第14章 L277"]
+    note: "底本特意说明词义不可考，卡片保留这一点，不替它编词源。"
+
+  - slug: treaty-of-waitangi
+    type: "event"
+    title: "《怀唐伊条约》"
+    en: "Treaty of Waitangi"
+    sub_type: "treaty"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "event_anchor"
+    loc: "第14章 L277"
+    desc: "1840 年英国王室与部分毛利酋长签署，被视为新西兰的建国文献；英毛两版解读分歧延续至今。"
+    trans:
+      name_original: "Treaty of Waitangi"
+      name_zh: "《怀唐伊条约》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记条款与版本问题。"
+      "签订": "1840，英国王室与一些毛利酋长"
+      "地位": "被看作是新西兰的建国文献"
+      "效果": "新西兰成为英国殖民地，英国获名义主权；毛利人获不列颠臣民权利，土地、森林、渔场受保护"
+      "问题": "有英语和毛利语两种版本，对共识的解读不同，分歧持续到今天"
+      "本章未载": "条约各条原文、怀唐伊法庭"
+    tags: [ch14, event, new-zealand, colonialism, law]
+    rel:
+      - ["terms/maori.md", "associated_person", "1840年，英国王室和一些毛利酋长签署了《怀唐伊条约》（Treaty of Waitangi）", "第14章 L277"]
+      - ["terms/maori-land-alienation.md", "associated_event", "毛利人土地所有权得到承认", "第14章 L277"]
+    note: "「两种版本、两种解读」是条约设计上的结构缺陷，本章把它当作制度事实记录。"
+
+  - slug: maori-land-alienation
+    type: "term"
+    title: "毛利人土地的转移"
+    en: "Māori Land Alienation"
+    sub_type: "structural_process"
+    sec: "ch14.S04"
+    topic: "ch14-s04-maori"
+    role: "term_anchor"
+    loc: "第14章 L279"
+    desc: "尽管条约承认毛利人土地所有权，土地仍通过「对开拓者有利、对原主有损」的编排逐渐转到欧洲人名下。"
+    trans:
+      name_original: "Māori Land Alienation"
+      name_zh: "毛利人土地的转移"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记机制与后果。"
+      "前提": "毛利人拥有土地，条约承认其所有权"
+      "机制": "通过各种对开拓者有利和对原主有损的编排"
+      "后果": "土地逐渐转到欧洲人名下；毛利人耕作随之减少"
+      "并存": "毛利人自 19 世纪 20 年代起已被卷入商业行为（供物产、沿海航运、面粉生产）"
+      "本章未载": "具体法案与交易"
+    tags: [ch14, term, new-zealand, colonialism, land]
+    rel:
+      - ["terms/maori.md", "associated_person", "尽管毛利人拥有土地，但通过各种对开拓者有利和对原主有损的编排，这些土地逐渐地转到了欧洲人名下", "第14章 L279"]
+      - ["events/treaty-of-waitangi.md", "associated_event", "他们的土地、森林、渔场和其他宝贵财产受到保护", "第14章 L277"]
+    note: "条约的保护条款与土地的流失同时发生，这是本章对殖民地法制最锋利的一处记录。"
+
+  - slug: william-davidson
+    type: "person"
+    title: "威廉·戴维森"
+    en: "William Davidson"
+    sub_type: "entrepreneur"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "key_person"
+    loc: "第14章 L281"
+    desc: "1826—1924，加拿大人，在苏格兰长大；定居新西兰后与布赖登一起把贝尔科尔曼制冷机装上「达尼丁」号，1882 年首运冻肉到欧洲。"
+    trans:
+      name_original: "William Davidson"
+      name_zh: "威廉·戴维森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的来历与这次装船。"
+      "生卒": "1826—1924"
+      "出身": "加拿大人；定居新西兰之前在苏格兰长大"
+      "合作者": "托马斯·布赖登（雇员）"
+      "作为": "把贝尔科尔曼压缩式制冷机安装在「达尼丁」号远洋帆船上"
+      "本章未载": "在澳洲的经历、企业名"
+    tags: [ch14, person, new-zealand, refrigeration, export]
+    rel:
+      - ["procedures/refrigeration.md", "procedure_used_by", "他们一起把一台贝尔科尔曼压缩式制冷机（这台机器已证明可以运送美国冻牛肉）安装在一艘名为达尼丁的远洋帆船上", "第14章 L281"]
+      - ["persons/thomas-brydone.md", "associated_person", "戴维森有一个名叫托马斯·布赖登（Thomas Brydone, 1837—1904年）的雇员", "第14章 L281"]
+      - ["works/dunedin-ship.md", "associated_work", "安装在一艘名为达尼丁的远洋帆船上", "第14章 L281"]
+    note: "一个加拿大人替新西兰打开英国肉市——本章「技术跨国流动」的又一个样本。"
+
+  - slug: thomas-brydone
+    type: "person"
+    title: "托马斯·布赖登"
+    en: "Thomas Brydone"
+    sub_type: "manager"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "associated_person"
+    loc: "第14章 L281"
+    desc: "1837—1904，戴维森的雇员，参与把制冷机装上「达尼丁」号。"
+    trans:
+      name_original: "Thomas Brydone"
+      name_zh: "托马斯·布赖登"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与角色。"
+      "生卒": "1837—1904"
+      "角色": "戴维森的雇员"
+      "本章未载": "职务、后事"
+    tags: [ch14, person, new-zealand, refrigeration, export]
+    rel:
+      - ["works/dunedin-ship.md", "associated_work", "他们一起把一台贝尔科尔曼压缩式制冷机", "第14章 L281"]
+    note: "只建关系。"
+
+  - slug: dunedin-ship
+    type: "work"
+    title: "「达尼丁」号"
+    en: "Dunedin (ship)"
+    sub_type: "sailing_ship"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "artifact"
+    loc: "第14章 L281"
+    desc: "装有贝尔科尔曼制冷机的远洋帆船，1882 年首次把一船新西兰冻肉成功运到欧洲。"
+    trans:
+      name_original: "Dunedin (ship)"
+      name_zh: "「达尼丁」号"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记装船与首航。"
+      "装备": "贝尔科尔曼压缩式制冷机"
+      "首航": "1882，一船冻肉运往欧洲"
+      "后继": "其他船只也纷纷安装贝尔科尔曼制冷机"
+      "本章未载": "吨位、船东"
+    tags: [ch14, work, new-zealand, shipping, refrigeration]
+    rel:
+      - ["works/bell-coleman-refrigerator.md", "uses_procedure", "安装在一艘名为达尼丁的远洋帆船上", "第14章 L281"]
+      - ["procedures/refrigeration.md", "instantiates", "这艘船于1882年首次将来自新西兰的一船冻肉成功运往欧洲", "第14章 L281"]
+    note: "一艘船改写了新西兰的出口结构，卡片把它的作用限定在「首航」这一次。"
+
+  - slug: bell-coleman-refrigerator
+    type: "work"
+    title: "贝尔科尔曼压缩式制冷机"
+    en: "Bell-Coleman Refrigerating Machine"
+    sub_type: "machine"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "artifact"
+    loc: "第14章 L281"
+    desc: "已证明可以运送美国冻牛肉的压缩式制冷机，被装上「达尼丁」号并在此后推广到其他船只。"
+    trans:
+      name_original: "Bell-Coleman Refrigerating Machine"
+      name_zh: "贝尔科尔曼压缩式制冷机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的来历与安装。"
+      "类型": "压缩式制冷机"
+      "前绩": "已证明可以运送美国冻牛肉"
+      "安装": "「达尼丁」号；此后其他船只纷纷安装"
+      "本章未载": "制冷剂、功率"
+    tags: [ch14, work, new-zealand, refrigeration, machine]
+    rel:
+      - ["procedures/refrigeration.md", "instantiates", "这台机器已证明可以运送美国冻牛肉", "第14章 L281"]
+    note: "机器本身是进口的：新西兰提供的是航线与货源，不是设备。"
+
+  - slug: gustaf-de-laval
+    type: "person"
+    title: "古斯塔夫·德·拉瓦尔"
+    en: "Gustaf de Laval"
+    sub_type: "engineer"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "key_person"
+    loc: "第14章 L283"
+    desc: "1845—1913，瑞典发明家与工程师；90 年代早期创造出离心奶油分离机，改进早先的分离机。"
+    trans:
+      name_original: "Gustaf de Laval"
+      name_zh: "古斯塔夫·德·拉瓦尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的国籍与发明。"
+      "生卒": "1845—1913"
+      "国籍": "瑞典"
+      "发明": "离心奶油分离机（90 年代早期）"
+      "上市": "直到一战以后才广泛上市"
+      "本章未载": "专利、公司"
+    tags: [ch14, person, new-zealand, dairy, invention]
+    rel:
+      - ["works/cream-separator.md", "creator_of", "奶油分离机中最为著名的一种是由瑞典发明家和工程师古斯塔夫·德·拉瓦尔（Gustaf de Laval, 1845—1913年）发明的", "第14章 L283"]
+    note: "「发明在欧洲、使用在新西兰」是本节反复的结构：奶业技术全部靠传入。"
+
+  - slug: cream-separator
+    type: "work"
+    title: "奶油分离机"
+    en: "Cream Separator"
+    sub_type: "machine"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "artifact"
+    loc: "第14章 L283"
+    desc: "机械化奶制品工厂的核心设备，把牛奶与奶油分离；最著名的一种为拉瓦尔的离心式分离机。"
+    trans:
+      name_original: "Cream Separator"
+      name_zh: "奶油分离机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在工厂中的位置。"
+      "功能": "用奶油分离机将牛奶和奶油分离开来"
+      "著名型号": "拉瓦尔的离心奶油分离机"
+      "配套": "有些工厂也做黄油和奶酪"
+      "本章未载": "处理量、价格"
+    tags: [ch14, work, new-zealand, dairy, machine]
+    rel:
+      - ["terms/mechanical-dairy-factory.md", "associated_work", "工厂的一个主要功能是用奶油分离机将牛奶和奶油分离开来", "第14章 L283"]
+    note: "分离机把「农场手工业」变成「工厂工序」，这是乳品业真正的转折点。"
+
+  - slug: mechanical-dairy-factory
+    type: "term"
+    title: "机械化奶制品工厂"
+    en: "Mechanical Dairy Factory"
+    sub_type: "production_unit"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "term_anchor"
+    loc: "第14章 L283"
+    desc: "80 年代早期开始运营的工厂，把生牛奶加工从小农场转移到集中生产；做分离、黄油与奶酪。"
+    trans:
+      name_original: "Mechanical Dairy Factory"
+      name_zh: "机械化奶制品工厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的出现与工序。"
+      "出现": "80 年代早期"
+      "转移": "生牛奶加工从小农场转到工厂"
+      "工序": "奶油分离；部分工厂做黄油和奶酪"
+      "前提": "冷冻技术使远洋运输牛奶、奶油和奶酪成为可能"
+      "本章未载": "工厂数量、所有制"
+    tags: [ch14, term, new-zealand, dairy, industry]
+    rel:
+      - ["works/cream-separator.md", "uses_procedure", "生牛奶加工也从小农场转移到了80年代早期开始运营的机械化奶制品工厂", "第14章 L283"]
+    note: "与加拿大的「铁匠铺→工厂」并读：同一步产业升级，新西兰晚了约三十年。"
+
+  - slug: pastoral-ideal
+    type: "term"
+    title: "田园牧歌式的社会"
+    en: "Pastoral Ideal"
+    sub_type: "ideology"
+    sec: "ch14.S04"
+    topic: "ch14-s04-pastoral-industry"
+    role: "term_anchor"
+    loc: "第14章 L287"
+    desc: "新西兰实业家与政治家宁愿维系的社会想象：依赖农牧业、保持传统的男女社会职能，因此不培养制造文化。"
+    trans:
+      name_original: "Pastoral Ideal"
+      name_zh: "田园牧歌式的社会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这层因果判断。"
+      "事实": "大多数改进农业与销售的技术革新和发明都从国外进口"
+      "态度": "对培养一种制造文化并没有表现出多大兴趣"
+      "偏好": "维系田园牧歌式的社会，依赖农牧业"
+      "分工": "男人做农牧或体力活，女人料理家务"
+      "本章未载": "这一观念的来源与论争"
+    tags: [ch14, term, new-zealand, ideology, industry]
+    rel:
+      - ["works/mechanical-shears.md", "associated_work", "新西兰人原本是从近邻澳大利亚进口剪毛机的，尤其是前面提及的弗里德里克·约克·沃尔斯利的剪毛机", "第14章 L285"]
+      - ["procedures/refrigeration.md", "associated_work", "但大多数改进了农业生产和销售的技术革新和发明都是从国外进口的", "第14章 L287"]
+    note: "这是本章少见的「设计缺席」的解释：不是造不出，是不想造。"
+
+  - slug: canterbury-industrial-association
+    type: "institution"
+    title: "本土工业和生产发展协会"
+    en: "Canterbury Industrial Association"
+    sub_type: "society"
+    sec: "ch14.S04"
+    topic: "ch14-s04-ceramics"
+    role: "institution"
+    loc: "第14章 L289"
+    desc: "1880 年在克莱斯特彻奇成立，讨论新西兰未来的工业化；认识到本地产品在出口市场没有获得多少成功。"
+    trans:
+      name_original: "Canterbury Industrial Association"
+      name_zh: "本土工业和生产发展协会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立与判断。"
+      "成立": "1880，克莱斯特彻奇"
+      "议题": "新西兰未来的工业化"
+      "判断": "本地产品在出口市场中没有获得多少成功"
+      "背景": "羊毛和小麦等主要农产品价格很低；移民增多，需创造就业"
+      "本章未载": "成员、经费"
+    tags: [ch14, institution, new-zealand, industry, association]
+    rel:
+      - ["terms/pastoral-ideal.md", "associated_institution", "在克莱斯特彻奇成立的本土工业和生产发展协会认识到，本地的产品在出口市场中没有获得多少成功", "第14章 L289"]
+    note: "1880 年一年之内成立了许多社团和委员会，协会只是其中最具体的一个。"
+
+  - slug: colonial-industries-commission
+    type: "institution"
+    title: "殖民地工业委员会"
+    en: "Colonial Industries Commission"
+    sub_type: "commission"
+    sec: "ch14.S04"
+    topic: "ch14-s04-ceramics"
+    role: "institution"
+    loc: "第14章 L291"
+    desc: "由受地产利益左右的政府任命、颇似皇家委员会的机构；结论是政府不必资助新兴产业，反而肯定农业与矿业的主导地位。"
+    trans:
+      name_original: "Colonial Industries Commission"
+      name_zh: "殖民地工业委员会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的任命背景与结论。"
+      "性质": "颇似一个皇家委员会"
+      "任命者": "一个被地产利益所左右的政府"
+      "结论": "政府对新兴产业的资助不正当；农业和矿业占主导的现状更可取"
+      "本章未载": "报告全文"
+    tags: [ch14, institution, new-zealand, industry, policy]
+    rel:
+      - ["persons/christopher-thompson.md", "commentator_on", "按照克里斯托弗·汤姆普森（Christopher Thompson）的解释", "第14章 L291"]
+    note: "协会与委员会都失败，本节因此把「制造业的缺席」写成制度选择而非能力问题。"
+
+  - slug: christopher-thompson
+    type: "person"
+    title: "克里斯托弗·汤姆普森"
+    en: "Christopher Thompson"
+    sub_type: "historian"
+    sec: "ch14.S04"
+    topic: "ch14-s04-ceramics"
+    role: "associated_person"
+    loc: "第14章 L291"
+    desc: "本章引用的研究者，解释殖民地工业委员会的任命背景，并指出外企在新西兰展会中的主导地位。"
+    trans:
+      name_original: "Christopher Thompson"
+      name_zh: "克里斯托弗·汤姆普森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他被引用的两处判断。"
+      "身份": "研究者（底本未给生卒与机构）"
+      "判断一": "殖民地工业委员会由一个被地产利益所左右的政府任命"
+      "判断二": "以英国企业为首的外企在新西兰大有雄踞所有展会之势"
+      "本章未载": "著作名"
+    tags: [ch14, person, new-zealand, historiography]
+    rel:
+      - ["institutions/colonial-industries-commission.md", "commentator_on", "按照克里斯托弗·汤姆普森（Christopher Thompson）的解释，后者是由一个被地产利益所左右的政府所任命的", "第14章 L291"]
+    note: "底本只给姓名，卡片不补生平。"
+
+  - slug: james-wright
+    type: "person"
+    title: "詹姆斯·赖特"
+    en: "James Wright"
+    sub_type: "potter"
+    sec: "ch14.S04"
+    topic: "ch14-s04-ceramics"
+    role: "associated_person"
+    loc: "第14章 L293"
+    desc: "1819—1887，英国人，来自陶瓷业中心斯塔福德郡，新西兰早期陶艺师之一。"
+    trans:
+      name_original: "James Wright"
+      name_zh: "詹姆斯·赖特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与来历。"
+      "生卒": "1819—1887"
+      "国籍": "英国"
+      "来历": "英国陶瓷业中心斯塔福德郡"
+      "本章未载": "所办工厂"
+    tags: [ch14, person, new-zealand, ceramics, immigrant]
+    rel:
+      - ["institutions/newton-pottery.md", "associated_institution", "早期的陶艺师包括英国人詹姆斯·赖特（James Wright, 1819—1887年）和乔治·博伊德（George Boyd, 1825—1886年）", "第14章 L293"]
+    note: "底本把他与博伊德并列，未说明他是否办厂，卡片照此处理。"
+
+  - slug: george-boyd
+    type: "person"
+    title: "乔治·博伊德"
+    en: "George Boyd"
+    sub_type: "potter"
+    sec: "ch14.S04"
+    topic: "ch14-s04-ceramics"
+    role: "key_person"
+    loc: "第14章 L293"
+    desc: "1825—1886，爱尔兰人，在奥克兰建立纽顿陶瓷厂，1861 年开设砖厂，80 年代已生产大量家用陶瓷。"
+    trans:
+      name_original: "George Boyd"
+      name_zh: "乔治·博伊德"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的厂与产品线。"
+      "生卒": "1825—1886"
+      "国籍": "爱尔兰"
+      "创办": "奥克兰纽顿陶瓷厂；1861 年开设砖厂"
+      "产品": "砖瓦、花盆、瓶饰；80 年代扩至花瓶、盆碗、托架、底座"
+      "本章未载": "产量、雇员"
+    tags: [ch14, person, new-zealand, ceramics, entrepreneur]
+    rel:
+      - ["institutions/newton-pottery.md", "creator_of", "后者是一个爱尔兰人，他在奥克兰建立了纽顿陶瓷厂", "第14章 L293"]
+    note: "砖厂与陶厂同址是本节的关键：建筑材料的产能顺带做出了日用器。"
+
+  - slug: newton-pottery
+    type: "institution"
+    title: "纽顿陶瓷厂"
+    en: "Newton Pottery"
+    sub_type: "pottery"
+    sec: "ch14.S04"
+    topic: "ch14-s04-ceramics"
+    role: "producer"
+    loc: "第14章 L293"
+    desc: "乔治·博伊德在奥克兰建立的陶瓷厂，与砖厂同址；产品从砖瓦、花盆扩至各类家用陶瓷。"
+    trans:
+      name_original: "Newton Pottery"
+      name_zh: "纽顿陶瓷厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产品与依附关系。"
+      "地点": "奥克兰"
+      "创办": "乔治·博伊德"
+      "依附": "与 1861 年开设的砖厂同址"
+      "产品": "砖瓦、花盆、瓶饰；后来的花瓶、盆碗、托架、底座"
+      "本章未载": "存续年"
+    tags: [ch14, institution, new-zealand, ceramics, manufacture]
+    rel:
+      - ["persons/george-boyd.md", "created_by", "他在奥克兰建立了纽顿陶瓷厂", "第14章 L293"]
+    note: "「陶瓷厂往往与砖厂紧密相关」是本节的产业判断，卡片把它写进 fields。"
+
+  - slug: milton-pottery-works
+    type: "institution"
+    title: "密尔顿陶瓷厂"
+    en: "Milton Pottery Works"
+    sub_type: "pottery"
+    sec: "ch14.S04"
+    topic: "ch14-s04-ceramics"
+    role: "producer"
+    loc: "第14章 L295"
+    desc: "新西兰最大的陶瓷厂，1874 年建于奥塔哥，初名托克马力罗蒸汽陶器工厂；1915 年关闭时已易主逾 12 次。"
+    trans:
+      name_original: "Milton Pottery Works"
+      name_zh: "密尔顿陶瓷厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的规模与结局。"
+      "地位": "新西兰最大的陶瓷厂"
+      "建于": "1874，奥塔哥"
+      "初名": "托克马力罗蒸汽陶器工厂"
+      "产品": "涵盖每一种可能会在家里用到的容器"
+      "结局": "1915 年关闭；此前超过 12 次易主，包括一次联合经营"
+      "本章未载": "设备、工人数"
+    tags: [ch14, institution, new-zealand, ceramics, manufacture]
+    rel:
+      - ["terms/pastoral-ideal.md", "associated_institution", "但公司的产品还是没有能够获得足够的地方市场", "第14章 L295"]
+    note: "产品有竞争力、市场却不够——「12 次易主」是殖民地内需狭小的量化证据。"
+
+  - slug: dunedin-exhibition-1865
+    type: "event"
+    title: "1865 年达尼丁新西兰博览会"
+    en: "Dunedin New Zealand Exhibition 1865"
+    sub_type: "exhibition"
+    sec: "ch14.S04"
+    topic: "ch14-s04-exhibitions-furniture"
+    role: "event_anchor"
+    loc: "第14章 L297"
+    desc: "新西兰首次大型展会，在淘金热中的达尼丁举办；1,500 多件展品中至少 1,100 件产自本地。"
+    disambiguation: "1865 年首次达尼丁新西兰博览会，与 1881 年第二次、1889—1890 年第三次相区分。"
+    trans:
+      name_original: "Dunedin New Zealand Exhibition 1865"
+      name_zh: "1865 年达尼丁新西兰博览会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记规模与意图。"
+      "时间": "1865，达尼丁"
+      "背景": "南岛城市受益于淘金热"
+      "意图": "刺激新兴产业；产生值得送到南肯辛顿博物馆的物件；鼓励投资与技术工人移民"
+      "规模": "容纳 1,500 多件展品，至少 1,100 件产自新西兰"
+      "局限": "批量化生产的例证很少，许多东西由个体工匠提交"
+      "本章未载": "参观人数"
+    tags: [ch14, event, new-zealand, exhibition, industry]
+    rel:
+      - ["persons/william-mason.md", "associated_person", "建筑师威廉·梅森（William Mason, 1810—1897年）设计了展览建筑", "第14章 L297"]
+      - ["institutions/south-kensington-museum.md", "associated_institution", "甚至会产生值得送到南肯辛顿博物馆的物件", "第14章 L297"]
+    note: "「送到南肯辛顿」是殖民地展会的最高目标：被帝国中心承认。"
+
+  - slug: william-mason
+    type: "person"
+    title: "威廉·梅森"
+    en: "William Mason"
+    sub_type: "architect"
+    sec: "ch14.S04"
+    topic: "ch14-s04-exhibitions-furniture"
+    role: "associated_person"
+    loc: "第14章 L297"
+    desc: "1810—1897，建筑师，设计 1865 年达尼丁新西兰博览会的展览建筑。"
+    trans:
+      name_original: "William Mason"
+      name_zh: "威廉·梅森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与作品。"
+      "生卒": "1810—1897"
+      "身份": "建筑师"
+      "作品": "1865 年达尼丁博览会的展览建筑"
+      "本章未载": "其他建筑"
+    tags: [ch14, person, new-zealand, architecture, exhibition]
+    rel:
+      - ["events/dunedin-exhibition-1865.md", "creator_of", "建筑师威廉·梅森（William Mason, 1810—1897年）设计了展览建筑", "第14章 L297"]
+    note: "只建关系。"
+
+  - slug: dunedin-exhibition-1881
+    type: "event"
+    title: "1881 年达尼丁博览会"
+    en: "Dunedin Exhibition 1881"
+    sub_type: "exhibition"
+    sec: "ch14.S04"
+    topic: "ch14-s04-exhibitions-furniture"
+    role: "event_anchor"
+    loc: "第14章 L301"
+    desc: "第二次达尼丁博览会，规模与第一次相似。"
+    disambiguation: "1881 年第二次达尼丁博览会，与 1865 年首次、1889—1890 年第三次相区分。"
+    trans:
+      name_original: "Dunedin Exhibition 1881"
+      name_zh: "1881 年达尼丁博览会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与前一次的关系。"
+      "时间": "1881"
+      "规模": "与第一次相似"
+      "本章未载": "展品构成"
+    tags: [ch14, event, new-zealand, exhibition]
+    rel:
+      - ["events/dunedin-exhibition-1865.md", "successor_of", "第二次达尼丁博览会于1881年举办，与第一次相似", "第14章 L301"]
+    note: "底本用一句话带过，卡片不扩写。"
+
+  - slug: new-zealand-and-south-seas-exhibition
+    type: "event"
+    title: "新西兰和南部海域博览会"
+    en: "New Zealand and South Seas Exhibition"
+    sub_type: "exhibition"
+    sec: "ch14.S04"
+    topic: "ch14-s04-exhibitions-furniture"
+    role: "event_anchor"
+    loc: "第14章 L301"
+    desc: "1889—1890 年在达尼丁举办的第三次博览会，力求超越前两次；加拿大与英国贡献重大（图 14.16）。"
+    trans:
+      name_original: "New Zealand and South Seas Exhibition"
+      name_zh: "新西兰和南部海域博览会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记时间、规模意图与外国参与。"
+      "时间": "1889—1890，达尼丁"
+      "序列": "第三次，力求超越前两次的范围"
+      "外国参与": "加拿大贡献重大；英国在所有新西兰会展上都有很重的分量"
+      "图版": "图 14.16 展览建筑，詹姆斯·希斯洛普"
+      "本章未载": "展品数与观众数"
+    tags: [ch14, event, new-zealand, exhibition, empire]
+    rel:
+      - ["persons/christopher-thompson.md", "commentator_on", "以英国企业为首的外企在新西兰大有雄踞所有展会之势", "第14章 L301"]
+      - ["events/dunedin-exhibition-1881.md", "successor_of", "这次展览举办于1889年至1890年之间，名为新西兰和南部海域博览会", "第14章 L301"]
+    note: "「外企雄踞展会」说明殖民地博览会同时是进口商品的展台。"
+
+  - slug: tonson-garlick
+    type: "institution"
+    title: "汤森·加利克公司"
+    en: "Tonson Garlick Company"
+    sub_type: "furniture_firm"
+    sec: "ch14.S04"
+    topic: "ch14-s04-exhibitions-furniture"
+    role: "producer"
+    loc: "第14章 L299"
+    desc: "1876 年建于奥克兰的家具公司，以机械手段批量生产家具；出版细致的产品目录，覆盖住宅、办公室、教堂与公共建筑。"
+    trans:
+      name_original: "Tonson Garlick Company"
+      name_zh: "汤森·加利克公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的生产手段与目录。"
+      "建于": "1876，奥克兰"
+      "手段": "用机械手段批量生产家具"
+      "目录": "描绘住宅每一个房间的家具，以及办公室、教堂、公共建筑的家具"
+      "本章未载": "工厂规模、存续年"
+    tags: [ch14, institution, new-zealand, furniture, manufacture]
+    rel:
+      - ["institutions/scoullar-and-chisholm.md", "same_as", "他们生产的东西和汤森·加利克公司生产的没有太大区别", "第14章 L299"]
+    note: "产品目录是本节最重要的设计文献：它比实物更能说明产品线如何覆盖建筑类型。"
+
+  - slug: scoullar-and-chisholm
+    type: "institution"
+    title: "斯库拉和奇瑟姆公司"
+    en: "Scoullar and Chisholm"
+    sub_type: "furniture_firm"
+    sec: "ch14.S04"
+    topic: "ch14-s04-exhibitions-furniture"
+    role: "producer"
+    loc: "第14章 L299"
+    desc: "1863 年建于达尼丁的批量家具公司（当时用另一名字），产品与汤森·加利克无太大区别；参加 1865 年之后的历次展览。"
+    trans:
+      name_original: "Scoullar and Chisholm"
+      name_zh: "斯库拉和奇瑟姆公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的年代与产品关系。"
+      "建于": "1863，达尼丁（当时用另一个名字）"
+      "产品": "与汤森·加利克公司没有太大区别"
+      "参展": "1865 年达尼丁博览会之后的几次展览"
+      "本章未载": "原名、规模"
+    tags: [ch14, institution, new-zealand, furniture, manufacture]
+    rel:
+      - ["events/dunedin-exhibition-1865.md", "hosted_by", "诸如斯库拉和奇瑟姆之类的公司参加了在1865年达尼丁博览会之后的一些展览", "第14章 L301"]
+    note: "两家公司的产品趋同，说明殖民地家具市场只有一种价格带。"
+
+  - slug: douglas-lloyd-jenkins
+    type: "person"
+    title: "道格拉斯·劳埃德·詹金斯"
+    en: "Douglas Lloyd Jenkins"
+    sub_type: "historian"
+    sec: "ch14.S04"
+    topic: "ch14-s04-exhibitions-furniture"
+    role: "associated_person"
+    loc: "第14章 L299"
+    desc: "本章引用的研究者，指出这些批量家具公司「对历史家具原型的一知半解」，并利用这些造型吸引大量消费者。"
+    trans:
+      name_original: "Douglas Lloyd Jenkins"
+      name_zh: "道格拉斯·劳埃德·詹金斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的这一处判断。"
+      "身份": "研究者（底本译名作「格拉斯·劳埃德·詹金斯」，脱一「道」字）"
+      "判断": "这些公司对历史家具原型的一知半解，他们利用这些造型来吸引大量的消费者"
+      "本章未载": "著作名"
+    tags: [ch14, person, new-zealand, historiography, furniture]
+    rel:
+      - ["institutions/tonson-garlick.md", "commentator_on", "格拉斯·劳埃德·詹金斯（Douglas Lloyd Jenkins）曾经指出", "第14章 L299"]
+    note: "译名脱字照录，卡片在 fields 里注明，不改底本。"
+
+  - slug: south-kensington-system
+    type: "term"
+    title: "南肯辛顿教学模式"
+    en: "South Kensington System"
+    sub_type: "education_model"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "term_anchor"
+    loc: "第14章 L310"
+    desc: "以绘画为核心的设计教育模式，由亨利·科尔等人在 19 世纪 30 年代的设计学校中发展起来；新西兰各设计学校最初几任校长都是它的搬运者。"
+    trans:
+      name_original: "South Kensington System"
+      name_zh: "南肯辛顿教学模式"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的核心与在新西兰的后果。"
+      "核心": "强调绘画"
+      "来源": "亨利·科尔和其他一些人发展起来，始于 19 世纪 30 年代的设计学校"
+      "在新西兰": "最初几任校长都曾在英国接受教育，并将该模式引入"
+      "后果": "教工艺而非产业应用技术；学生多为中产阶级妇女；装饰艺术未进入工业系统"
+      "本章未载": "课程表、考试制度"
+    tags: [ch14, term, new-zealand, education, design]
+    rel:
+      - ["persons/henry-cole.md", "created_by", "这一强调绘画的模式是由亨利·科尔和其他一些人发展起来的，始于19世纪30年代的设计学校", "第14章 L310"]
+      - ["institutions/otago-school-of-art.md", "associated_institution", "这些学校最初几任校长都曾在英国接受教育，并将南肯辛顿模式引入新西兰", "第14章 L310"]
+    note: "本节对它的批评有三条（工艺非产业、学生构成、只教工艺），卡片全部保留。"
+
+  - slug: otago-school-of-art
+    type: "institution"
+    title: "奥塔哥艺术学校"
+    en: "Otago School of Art"
+    sub_type: "art_school"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "institution"
+    loc: "第14章 L303"
+    desc: "1870 年建立，新西兰美术与装饰艺术教育的转折点；赫顿对它的建立起了很大作用。"
+    trans:
+      name_original: "Otago School of Art"
+      name_zh: "奥塔哥艺术学校"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的建立与意义。"
+      "建立": "1870"
+      "意义": "此前几乎没有教育活动，此后情况才有所改变"
+      "推动者": "戴维·肯·赫顿（绘画教师）"
+      "本章未载": "课程、学生数"
+    tags: [ch14, institution, new-zealand, education, art]
+    rel:
+      - ["persons/david-con-hutton.md", "associated_person", "一位对1870年奥塔哥艺术学校的建立起了很大作用的绘画教师", "第14章 L310"]
+    note: "1879 年皇家教育委员会正是在这类学校的基础上提出「艺术设计学校对制造业有实用价值」。"
+
+  - slug: canterbury-college-of-art
+    type: "institution"
+    title: "坎特伯雷艺术学院"
+    en: "Canterbury College of Art"
+    sub_type: "art_school"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "institution"
+    loc: "第14章 L310"
+    desc: "1882 年建于克莱斯特彻奇，大卫·布莱尔为第一任校长；十年后布莱尔又在旺阿努伊创办类似院校。"
+    trans:
+      name_original: "Canterbury College of Art"
+      name_zh: "坎特伯雷艺术学院"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的建立与首任校长。"
+      "建于": "1882，克莱斯特彻奇"
+      "首任校长": "大卫·布莱尔"
+      "派生": "十年后旺阿努伊的一所类似院校"
+      "本章未载": "课程"
+    tags: [ch14, institution, new-zealand, education, art]
+    rel:
+      - ["persons/david-blair.md", "associated_person", "建于1882年的克莱斯特彻奇坎特伯雷艺术学院的第一任校长", "第14章 L310"]
+    note: "只建关系。"
+
+  - slug: elam-school-of-fine-arts
+    type: "institution"
+    title: "埃兰艺术与设计学院"
+    en: "Elam School of Fine Arts"
+    sub_type: "art_school"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "institution"
+    loc: "第14章 L310"
+    desc: "1889 年在奥克兰建立，佩顿参与筹建。"
+    trans:
+      name_original: "Elam School of Fine Arts"
+      name_zh: "埃兰艺术与设计学院"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的建立与参与者。"
+      "建立": "1889，奥克兰"
+      "参与者": "爱德华·威廉·佩顿帮助建立"
+      "本章未载": "课程、院系"
+    tags: [ch14, institution, new-zealand, education, art]
+    rel:
+      - ["persons/edward-william-payton.md", "associated_person", "此人在1889年帮助建立了奥克兰埃兰艺术与设计学院", "第14章 L310"]
+    note: "只建关系。"
+
+  - slug: wellington-design-school
+    type: "institution"
+    title: "惠灵顿设计学校"
+    en: "Wellington Design School"
+    sub_type: "design_school"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "institution"
+    loc: "第14章 L310"
+    desc: "前身为惠灵顿技术学校，赖利 1886 年任校长，数年后更名；是赖利报告与 1900 年法案的策源地。"
+    trans:
+      name_original: "Wellington Design School"
+      name_zh: "惠灵顿设计学校"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的沿革与校长。"
+      "沿革": "惠灵顿技术学校→惠灵顿设计学校"
+      "校长": "亚瑟·杜赫斯特·赖利，1886 年就任"
+      "本章未载": "课程、学生数"
+    tags: [ch14, institution, new-zealand, education, design]
+    rel:
+      - ["persons/arthur-dewhurst-riley.md", "associated_person", "并在第二年成为惠灵顿技术学校的校长，而该校在数年之后更名为惠灵顿设计学校", "第14章 L310"]
+    note: "赖利在此筹划 1898 年报告，机构与文本互为因果。"
+
+  - slug: david-con-hutton
+    type: "person"
+    title: "戴维·肯·赫顿"
+    en: "David Con Hutton"
+    sub_type: "art_teacher"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "associated_person"
+    loc: "第14章 L310"
+    desc: "1843—1910，绘画教师，对 1870 年奥塔哥艺术学校的建立起了很大作用。"
+    trans:
+      name_original: "David Con Hutton"
+      name_zh: "戴维·肯·赫顿"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与贡献。"
+      "生卒": "1843—1910"
+      "身份": "绘画教师"
+      "贡献": "推动 1870 年奥塔哥艺术学校的建立"
+      "本章未载": "受训背景"
+    tags: [ch14, person, new-zealand, education, art]
+    rel:
+      - ["institutions/otago-school-of-art.md", "associated_institution", "戴维·肯·赫顿（David Con Hutton, 1843—1910年）", "第14章 L310"]
+    note: "只建关系。"
+
+  - slug: david-blair
+    type: "person"
+    title: "大卫·布莱尔"
+    en: "David Blair"
+    sub_type: "art_teacher"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "associated_person"
+    loc: "第14章 L310"
+    desc: "1850—1925，坎特伯雷艺术学院首任校长（1882），十年后又创办旺阿努伊的类似院校。"
+    trans:
+      name_original: "David Blair"
+      name_zh: "大卫·布莱尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与任职。"
+      "生卒": "1850—1925"
+      "任职": "坎特伯雷艺术学院首任校长；旺阿努伊类似院校的创建者"
+      "本章未载": "受训背景"
+    tags: [ch14, person, new-zealand, education, art]
+    rel:
+      - ["institutions/canterbury-college-of-art.md", "associated_person", "大卫·布莱尔（David Blair, 1850—1925年）", "第14章 L310"]
+    note: "只建关系。"
+
+  - slug: edward-william-payton
+    type: "person"
+    title: "爱德华·威廉·佩顿"
+    en: "Edward William Payton"
+    sub_type: "art_teacher"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "associated_person"
+    loc: "第14章 L310"
+    desc: "1859—1944，1889 年帮助建立奥克兰埃兰艺术与设计学院。"
+    trans:
+      name_original: "Edward William Payton"
+      name_zh: "爱德华·威廉·佩顿"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与贡献。"
+      "生卒": "1859—1944"
+      "贡献": "帮助建立埃兰艺术与设计学院"
+      "本章未载": "受训背景"
+    tags: [ch14, person, new-zealand, education, art]
+    rel:
+      - ["institutions/elam-school-of-fine-arts.md", "associated_institution", "爱德华·威廉·佩顿（Edward William Payton, 1859—1944年）", "第14章 L310"]
+    note: "只建关系。"
+
+  - slug: arthur-dewhurst-riley
+    type: "person"
+    title: "亚瑟·杜赫斯特·赖利"
+    en: "Arthur Dewhurst Riley"
+    sub_type: "design_educator"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "key_person"
+    loc: "第14章 L312"
+    desc: "1860—1929，伦敦皇家艺术学院早期毕业生；1885 年从澳大利亚迁至新西兰，1886 年任惠灵顿技术学校校长；推崇莫里斯、支持南肯辛顿模式，1898 年提出设计教育报告，1903 年辞职转入企业界。"
+    trans:
+      name_original: "Arthur Dewhurst Riley"
+      name_zh: "亚瑟·杜赫斯特·赖利"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的主张、报告与结局。"
+      "生卒": "1860—1929"
+      "出身": "伦敦皇家艺术学院早期毕业生"
+      "到新西兰": "1885 年从澳大利亚迁入；次年任惠灵顿技术学校校长"
+      "主张": "推崇威廉·莫里斯；支持南肯辛顿教学模式；建议设技术学院与农学院"
+      "结局": "1903 年辞职，成为 20 个英国生产商在新西兰的代表，后为代理英国汽车与轮胎公司的合伙人"
+      "本章未载": "报告全文"
+    tags: [ch14, person, new-zealand, education, design]
+    rel:
+      - ["persons/william-morris.md", "influenced_by", "赖利极其推崇威廉·莫里斯的观念，同时也支持南肯辛顿教学模式", "第14章 L312"]
+      - ["publications/riley-report-1898.md", "creator_of", "1898年，新西兰政府发表了一篇由赖利筹划的报告，主题是未来的设计教育", "第14章 L312"]
+      - ["institutions/wellington-design-school.md", "associated_institution", "在第二年成为惠灵顿技术学校的校长", "第14章 L310"]
+    note: "本节唯一「本地提出的方案」的作者，也是唯一以「退出教育界」收场的人物。"
+
+  - slug: riley-report-1898
+    type: "publication"
+    title: "赖利 1898 年设计教育报告"
+    en: "Riley Report on Design Education (1898)"
+    sub_type: "report"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "source_text"
+    loc: "第14章 L312"
+    desc: "新西兰政府 1898 年发表的报告，依据对英格兰和苏格兰主要设计教育中心的察访，提出适用于现代生活各方面的教学计划。"
+    trans:
+      name_original: "Riley Report on Design Education (1898)"
+      name_zh: "赖利 1898 年设计教育报告"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的方法与主张。"
+      "发表": "1898，新西兰政府"
+      "方法": "依据对英格兰和苏格兰主要设计教育中心的察访"
+      "主张": "博采众长的教学计划；建立技术学院和农学院；扩展实用设计教学"
+      "后果": "促进 1900 年手工和技术教育法案的创立"
+      "本章未载": "报告篇幅与章节"
+    tags: [ch14, publication, new-zealand, education, policy]
+    rel:
+      - ["events/manual-and-technical-education-act-1900.md", "predecessor_of", "他的观念促进了1900年手工和技术教育法案的创立", "第14章 L312"]
+    note: "「察访英苏两国」是它的方法：殖民地教育家回帝国取样，再拼成本地方案。"
+
+  - slug: manual-and-technical-education-act-1900
+    type: "event"
+    title: "手工和技术教育法案"
+    en: "Manual and Technical Education Act 1900"
+    sub_type: "legislation"
+    sec: "ch14.S04"
+    topic: "ch14-s04-design-education"
+    role: "event_anchor"
+    loc: "第14章 L312"
+    desc: "1900 年立法，将更多资源划拨给职业教育，并拓展各技术学校的学科范围。"
+    trans:
+      name_original: "Manual and Technical Education Act 1900"
+      name_zh: "手工和技术教育法案"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的两条效果。"
+      "年份": "1900"
+      "效果一": "将更多的资源划拨给职业教育"
+      "效果二": "拓展各技术学校的学科范围"
+      "本章未载": "拨款数额、执行情况"
+    tags: [ch14, event, new-zealand, education, legislation]
+    rel:
+      - ["publications/riley-report-1898.md", "successor_of", "这项法案将更多的资源划拨给职业教育", "第14章 L312"]
+    note: "报告到法案只用两年，是本章制度转化最快的一次。"
+
+  - slug: new-zealand-herald
+    type: "publication"
+    title: "《新西兰先驱报》"
+    en: "The New Zealand Herald"
+    sub_type: "newspaper"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L316"
+    desc: "1841 年与《奥克兰公报》同为新西兰最早的报纸；1876 年与《南十字星日报》合并。"
+    trans:
+      name_original: "The New Zealand Herald"
+      name_zh: "《新西兰先驱报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创刊与合并。"
+      "创刊": "1841"
+      "同批": "《奥克兰公报》（Auckland Gazette），1841"
+      "合并": "1876 年与《南十字星日报》合并"
+      "本章未载": "主办者、政治立场"
+    tags: [ch14, publication, new-zealand, press]
+    rel:
+      - ["publications/daily-southern-cross.md", "merged_into", "1876年，《南十字星日报》与《新西兰先驱报》合并", "第14章 L318"]
+    note: "新西兰的报纸从传教印刷开始：圣经与赞美诗是新世界的第一批印刷品。"
+
+  - slug: daily-southern-cross
+    type: "publication"
+    title: "《南十字星日报》"
+    en: "The Daily Southern Cross"
+    sub_type: "newspaper"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L318"
+    desc: "1843 年以《南十字星报》在奥克兰发行，支持商业利益；1862 年成为奥克兰第一份日报并更名；1876 年与《新西兰先驱报》合并。"
+    trans:
+      name_original: "The Daily Southern Cross"
+      name_zh: "《南十字星日报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的立场与两次变化。"
+      "创刊": "1843，奥克兰，名《南十字星报》（The Southern Cross）"
+      "立场": "对于商业利益的支持"
+      "改日报": "1862，更名为《南十字星日报》"
+      "合并": "1876 年与《新西兰先驱报》合并"
+      "本章未载": "主编、发行量"
+    tags: [ch14, publication, new-zealand, press]
+    rel:
+      - ["publications/new-zealander.md", "challenged_by", "它对于商业利益的支持与竞争对手《新西兰人报》", "第14章 L318"]
+    note: "两家报纸的对立是本节唯一的政治立场记录：商业利益对自由思想。"
+
+  - slug: new-zealander
+    type: "publication"
+    title: "《新西兰人报》"
+    en: "The New Zealander"
+    sub_type: "newspaper"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L318"
+    desc: "1845 年在奥克兰创刊，持自由思想，支持普通定居者和毛利人；数年后也改为日报。"
+    trans:
+      name_original: "The New Zealander"
+      name_zh: "《新西兰人报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的立场与刊期。"
+      "创刊": "1845"
+      "立场": "自由思想，支持普通定居者和毛利人"
+      "刊期": "数年后成为日报"
+      "本章未载": "停刊年"
+    tags: [ch14, publication, new-zealand, press]
+    rel:
+      - ["publications/daily-southern-cross.md", "challenges_claim", "后者始于1845年，支持普通定居者和毛利人", "第14章 L318"]
+    note: "「支持毛利人」在 1845 年的殖民地报纸里是少数立场，卡片保留。"
+
+  - slug: te-karere-o-niu-tireni
+    type: "publication"
+    title: "《新西兰信报》"
+    en: "Te Karere o Niu Tireni"
+    sub_type: "newspaper"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L318"
+    desc: "1842 年创刊的政府刊物，第一份毛利语报纸；此后又有约 40 家毛利语报纸，多数很短命。"
+    trans:
+      name_original: "Te Karere o Niu Tireni"
+      name_zh: "《新西兰信报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的地位与后续。"
+      "创刊": "1842"
+      "性质": "政府刊物"
+      "地位": "第一份毛利语报纸"
+      "后续": "后来又有了其他 40 家毛利语报纸；毛利人拥有和经营其中一些，大多数非常短命"
+      "本章未载": "内容、发行量"
+    tags: [ch14, publication, new-zealand, press, maori]
+    rel:
+      - ["terms/maori.md", "associated_person", "第一份毛利语报纸是政府刊物，名为《新西兰信报》（Te Karereo Niu Tireni）", "第14章 L318"]
+    note: "毛利语报纸由殖民政府先办——印刷术在这里先是治理工具，后才是表达工具。"
+
+  - slug: te-hokioi
+    type: "publication"
+    title: "《军舰鸟报》"
+    en: "Te Hokioi"
+    sub_type: "newspaper"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L318"
+    desc: "1859 年创刊，第一家从毛利人视角写文章的刊物；两位年轻毛利酋长从波兰带回印刷机。"
+    trans:
+      name_original: "Te Hokioi"
+      name_zh: "《军舰鸟报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的立场与设备来源。"
+      "创刊": "1859"
+      "地位": "第一家从毛利人的视角写文章的刊物"
+      "设备": "两位年轻的毛利酋长从波兰带回了印刷机"
+      "本章未载": "停刊年、主编"
+    tags: [ch14, publication, new-zealand, press, maori]
+    rel:
+      - ["terms/maori.md", "created_by", "《军舰鸟报》（Te Hokioi）是第一家从毛利人的视角写文章的刊物", "第14章 L318"]
+    note: "「从波兰带回印刷机」是本章最奇特的一条设备流动记录，照录。"
+
+  - slug: new-zealand-graphic
+    type: "publication"
+    title: "《新西兰图景和妇女杂志》"
+    en: "The New Zealand Graphic and Ladies' Journal"
+    sub_type: "illustrated_periodical"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L320"
+    desc: "1890—1908，新西兰最早的带插图刊物；由印刷商排版排字，雇用画家与摄影师，刊头有调色盘与米诺娃侧面像（图 14.17）。"
+    trans:
+      name_original: "The New Zealand Graphic and Ladies' Journal"
+      name_zh: "《新西兰图景和妇女杂志》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的制作方式与刊头。"
+      "存续": "1890—1908"
+      "地位": "新西兰最早的带插图的刊物"
+      "制作": "主要由印刷商排版，排字也由他们做；雇用画家和摄影师"
+      "刊头": "手写字体与精巧设计；画家的调色盘；米诺娃侧面像"
+      "本章未载": "发行量"
+    tags: [ch14, publication, new-zealand, press, illustration]
+    rel:
+      - ["persons/robert-coupland-harding.md", "associated_person", "新西兰最早的带插图的刊物是《新西兰图景和妇女杂志》", "第14章 L320"]
+    note: "刊头把「诗、音乐、智慧」三艺画进报头：设计在这里承担的是文明宣言。"
+
+  - slug: robert-coupland-harding
+    type: "person"
+    title: "罗伯特·库普兰·哈丁"
+    en: "Robert Coupland Harding"
+    sub_type: "typographer"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "key_person"
+    loc: "第14章 L322"
+    desc: "1849—1916，新西兰最杰出的排版专家与国际承认的字体批评家；出版《哈丁新西兰年鉴》（1880）与《排字工》（1887—1897），推动印刷商协会建立。"
+    trans:
+      name_original: "Robert Coupland Harding"
+      name_zh: "罗伯特·库普兰·哈丁"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的刊物与影响。"
+      "生卒": "1849—1916"
+      "出身": "印刷商和装订商的孩子"
+      "刊物": "《哈丁新西兰年鉴》1880；《排字工》1887—1897"
+      "主张": "第一个为在新西兰建立标准化铸字和造纸衡量系统而奔走的人"
+      "影响": "评论有影响力，芝加哥《内陆印刷商》在铸字商要求下停止发表"
+      "结局": "1897 年《排字工》因财政停业；转任惠灵顿《晚邮报》记者和编辑"
+      "本章未载": "收藏的铸字范本下落"
+    tags: [ch14, person, new-zealand, typography, press]
+    rel:
+      - ["publications/typo.md", "creator_of", "这就是《排字工：月报和文学评论》（Typo: A Monthly Newspaper and Literary Review），于1887年开始出版", "第14章 L324"]
+      - ["publications/hardings-new-zealand-almanac.md", "creator_of", "1880年，他开始出版《哈丁新西兰年鉴》（Harding's New Zealand Almanac）", "第14章 L322"]
+    note: "本章唯一获得国际承认的新西兰设计师，而且成就完全在排版而非制造。"
+
+  - slug: hardings-new-zealand-almanac
+    type: "publication"
+    title: "《哈丁新西兰年鉴》"
+    en: "Harding's New Zealand Almanac"
+    sub_type: "annual"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L322"
+    desc: "1880 年创刊，示范印刷的艺术，展示边框设计，包括费城约翰逊铸字厂 1879 年的「书籍边框」，使该边框在世界范围内被迅速采用。"
+    trans:
+      name_original: "Harding's New Zealand Almanac"
+      name_zh: "《哈丁新西兰年鉴》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的示范作用。"
+      "创刊": "1880"
+      "内容": "示范印刷的艺术，展示成功的边框设计"
+      "关键图样": "费城约翰逊铸字厂 1879 年生产的「书籍边框」，全世界被迅速采用"
+      "评价": "在版式和印刷上出类拔萃，在国内外获得高度评价"
+      "本章未载": "卷数、发行量"
+    tags: [ch14, publication, new-zealand, typography, ornament]
+    rel:
+      - ["persons/robert-coupland-harding.md", "created_by", "《哈丁新西兰年鉴》在版式和印刷上出类拔萃", "第14章 L324"]
+    note: "殖民地出版物反过来影响了世界字库——这是本章少见的反向流动。"
+
+  - slug: typo
+    type: "publication"
+    title: "《排字工》"
+    en: "Typo: A Monthly Newspaper and Literary Review"
+    sub_type: "periodical"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "source_text"
+    loc: "第14章 L324"
+    desc: "1887—1897 年由哈丁在惠灵顿出版，月报兼文学评论；促进了印刷商协会在新西兰各主要城市的建立（图 14.18）。"
+    trans:
+      name_original: "Typo: A Monthly Newspaper and Literary Review"
+      name_zh: "《排字工》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的内容与影响。"
+      "存续": "1887—1897 年初（因财政原因停业）"
+      "出版者": "B. Coupland Harding，惠灵顿"
+      "内容": "他撰写了大部分文字，与自己在字体、版式和装饰运用方面的高雅品位结合"
+      "影响": "促进了印刷商协会在新西兰各主要城市的建立"
+      "图版": "图 14.18 卷一封面；图注译作《排字错误：月报和文学评论》，正文作《排字工》"
+      "本章未载": "订户数"
+    tags: [ch14, publication, new-zealand, typography, press]
+    rel:
+      - ["persons/robert-coupland-harding.md", "created_by", "这就是《排字工：月报和文学评论》（Typo: A Monthly Newspaper and Literary Review）", "第14章 L324"]
+    note: "图注把 Typo 译作「排字错误」，正文作《排字工》——卡片统一用《排字工》，图注差异照录。"
+
+  - slug: whitcombe-and-tombs
+    type: "institution"
+    title: "惠特科姆和图穆兹公司"
+    en: "Whitcombe and Tombs"
+    sub_type: "publisher"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "producer"
+    loc: "第14章 L338"
+    desc: "1882 年由一家书商与一家印刷商合伙在克莱斯特彻奇成立，新西兰运营时间最长的出版商，以习字簿和课本著称。"
+    trans:
+      name_original: "Whitcombe and Tombs"
+      name_zh: "惠特科姆和图穆兹公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立与产品。"
+      "成立": "1882，克莱斯特彻奇（书商与印刷商合伙）"
+      "地位": "新西兰运营时间最长的出版商"
+      "主业": "教育出版；习字簿和课本"
+      "背景": "1880 年代之前书籍多在英國出版和印刷"
+      "本章未载": "规模、存续至何年"
+    tags: [ch14, institution, new-zealand, publishing, education]
+    rel:
+      - ["terms/pastoral-ideal.md", "associated_institution", "这是新西兰运营时间最长的出版商，这家公司主要是做教育出版", "第14章 L338"]
+    note: "教育出版先于大众出版：殖民地的书业从课本开始。"
+
+  - slug: new-zealand-trademark-imagery
+    type: "term"
+    title: "新西兰商标的本土图样"
+    en: "New Zealand Trademark Imagery"
+    sub_type: "visual_repertoire"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "term_anchor"
+    loc: "第14章 L336"
+    desc: "新西兰商标的两套文化来源：本地鸟兽草木（鹬鸵、恐鸟、蜜雀、提基、大蜥蜴、短尾蝙蝠、贝壳杉、羊齿）与毛利人形象及毛利语名称。"
+    trans:
+      name_original: "New Zealand Trademark Imagery"
+      name_zh: "新西兰商标的本土图样"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图样与两国差异。"
+      "来源一": "英国和殖民地主题"
+      "来源二": "不断增强的地方身份意识：鹬鸵、恐鸟、蜜雀、提基、大蜥蜴、短尾蝙蝠、贝壳杉、羊齿植物"
+      "来源三": "毛利人形象、毛利语产品名与广告语"
+      "与澳大利亚的差异": "澳大利亚原住民常被画得夸张；新西兰毛利人通常较写实，面孔带浓重文身"
+      "例外": "用作商标的提基神像多数画得很夸张"
+      "广告主": "啤酒、食品与成药、烟草、肥皂与洗涤剂"
+      "本章未载": "注册数量"
+    tags: [ch14, term, new-zealand, trademark, identity]
+    rel:
+      - ["institutions/kapai-boot-factory.md", "exemplified_by", "卡派制靴厂的名称取自于毛利语词汇“kapai”，意为“好”", "第14章 L336"]
+      - ["institutions/volcano-soap-company.md", "exemplified_by", "旺阿努伊的火山牌肥皂公司在商标上使用了羊齿植物和一个文身的毛利人形象", "第14章 L336"]
+    note: "「写实 vs 夸张」是本章对澳新两国殖民图像的关键区分，卡片保留。"
+
+  - slug: kapai-boot-factory
+    type: "institution"
+    title: "卡派制靴厂"
+    en: "Kapai Boot Factory"
+    sub_type: "manufacturer"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "producer"
+    loc: "第14章 L336"
+    desc: "以毛利语词汇「kapai」（意为「好」）命名的制靴厂，是毛利语进入商业命名的例证。"
+    trans:
+      name_original: "Kapai Boot Factory"
+      name_zh: "卡派制靴厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记名称来源。"
+      "名称": "取自毛利语词汇「kapai」，意为「好」"
+      "行业": "制靴"
+      "本章未载": "厂址、年代"
+    tags: [ch14, institution, new-zealand, trademark, footwear]
+    rel:
+      - ["terms/new-zealand-trademark-imagery.md", "instantiates", "例如，卡派制靴厂的名称取自于毛利语词汇“kapai”，意为“好”", "第14章 L336"]
+    note: "只建关系。"
+
+  - slug: volcano-soap-company
+    type: "institution"
+    title: "火山牌肥皂公司"
+    en: "Volcano Soap Company"
+    sub_type: "manufacturer"
+    sec: "ch14.S04"
+    topic: "ch14-s04-printing-harding"
+    role: "producer"
+    loc: "第14章 L336"
+    desc: "旺阿努伊的肥皂公司，商标用羊齿植物与一个文身的毛利人形象。"
+    trans:
+      name_original: "Volcano Soap Company"
+      name_zh: "火山牌肥皂公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的商标元素。"
+      "地点": "旺阿努伊"
+      "行业": "肥皂"
+      "商标": "羊齿植物＋文身的毛利人形象"
+      "本章未载": "创立年"
+    tags: [ch14, institution, new-zealand, trademark, household]
+    rel:
+      - ["terms/new-zealand-trademark-imagery.md", "instantiates", "而旺阿努伊的火山牌肥皂公司在商标上使用了羊齿植物和一个文身的毛利人形象", "第14章 L336"]
+    note: "只建关系。"

@@ -1,0 +1,1123 @@
+  - slug: independent-colonial-press
+    type: "term"
+    title: "殖民地独立报纸"
+    en: "Independent Colonial Press"
+    sub_type: "press_system"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "term_anchor"
+    loc: "第14章 L217"
+    desc: "1820 年代起在澳大利亚各殖民地出现的民办报纸；设备与用具全部进口，与政府印刷所并存。"
+    trans:
+      name_original: "Independent Colonial Press"
+      name_zh: "殖民地独立报纸"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的设备依赖与出现时间。"
+      "出现": "19 世纪 20 年代起"
+      "与官报关系": "官报由各地政府印刷所印，独立报纸随后出现"
+      "设备": "从国外进口设备和用具的印刷商"
+      "本章未载": "发行量、经营规模"
+    tags: [ch14, term, australia, press, industry]
+    rel:
+      - ["publications/australian-newspaper-1824.md", "exemplified_by", "这都是最初的独立报纸，随后在其他殖民地出现了另外一些", "第14章 L217"]
+      - ["publications/sydney-herald.md", "exemplified_by", "1831年，《悉尼先驱报》（Sydney Herald）以周报形式出现", "第14章 L217"]
+    note: "关键句是「都要依赖从国外进口设备和用具的印刷商」：独立是政治上的，不是技术上的。"
+
+  - slug: sydney-gazette
+    type: "publication"
+    title: "《悉尼公报》"
+    en: "Sydney Gazette"
+    sub_type: "newspaper"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L217"
+    desc: "1803 年由新南威尔士政府印刷所印行的官方报纸，与《新南威尔士广告报》同为澳大利亚最早的报纸。"
+    trans:
+      name_original: "Sydney Gazette"
+      name_zh: "《悉尼公报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办年与印刷所。"
+      "创办": "1803"
+      "印刷所": "政府印刷所"
+      "同批": "《新南威尔士广告报》（New South Wales Advertiser）"
+      "设备来源": "英国运来的印刷机、字符、纸张和油墨"
+      "本章未载": "内容、主编"
+    tags: [ch14, publication, australia, press, official]
+    rel:
+      - ["terms/independent-colonial-press.md", "associated_work", "但是到了19世纪20年代，独立报纸也开始发行了", "第14章 L217"]
+    note: "各殖民地首批报纸都出自政府印刷所：印刷是殖民治理的第一套设备。"
+
+  - slug: australian-newspaper-1824
+    type: "publication"
+    title: "《澳大利亚人》"
+    en: "The Australian"
+    sub_type: "newspaper"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L217"
+    desc: "1824 年出现在新南威尔士的独立报纸，是澳大利亚最早的民办报纸。"
+    trans:
+      name_original: "The Australian"
+      name_zh: "《澳大利亚人》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的出现年份与地点。"
+      "创办": "1824"
+      "地点": "新南威尔士"
+      "性质": "独立报纸"
+      "本章未载": "主办者、政治立场"
+    tags: [ch14, publication, australia, press, independent]
+    rel:
+      - ["terms/independent-colonial-press.md", "instantiates", "1824年，《澳大利亚人》（Australian）出现在新南威尔士", "第14章 L217"]
+    note: "底本在此句后直接接《悉尼先驱报》，两家构成本节的开端序列。"
+
+  - slug: sydney-herald
+    type: "publication"
+    title: "《悉尼先驱报》"
+    en: "Sydney Herald"
+    sub_type: "newspaper"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L217"
+    desc: "1831 年以周报形式出现，1840 年改为日报，是澳大利亚早期独立报纸中存续最久的一家。"
+    trans:
+      name_original: "Sydney Herald"
+      name_zh: "《悉尼先驱报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的刊期变化。"
+      "创办": "1831，周报"
+      "改日报": "1840"
+      "性质": "独立报纸"
+      "本章未载": "所有权变更、后来的报名"
+    tags: [ch14, publication, australia, press, independent]
+    rel:
+      - ["terms/independent-colonial-press.md", "instantiates", "而后在1840年又变为日报", "第14章 L217"]
+    note: "「周报→日报」是殖民地城市成型的指标，卡片只记这个转折。"
+
+  - slug: melbourne-punch
+    type: "publication"
+    title: "《墨尔本潘趣》"
+    en: "Melbourne Punch"
+    sub_type: "periodical"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L219"
+    desc: "1855 年创刊，几乎是《伦敦先驱报》的翻版；澳大利亚第一份通俗画报，1925 年停刊，是许多插画家的立业之所。"
+    trans:
+      name_original: "Melbourne Punch"
+      name_zh: "《墨尔本潘趣》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办、原型与停刊。"
+      "创办": "1855"
+      "原型": "《伦敦先驱报》（London Forerunner）的翻版"
+      "地位": "澳大利亚第一份通俗画报"
+      "停刊": "1925"
+      "功能": "许多澳大利亚插画家的立业之所"
+    tags: [ch14, publication, australia, press, satire]
+    rel:
+      - ["publications/punch-colonial-editions.md", "predecessor_of", "《墨尔本潘趣》是澳大利亚第一份通俗画报，日后成为许多澳大利亚插画家的立业之所", "第14章 L224"]
+      - ["persons/nicholas-chevalier.md", "associated_person", "早先的讽刺画家有尼古拉斯·谢瓦利埃（Nicholas Chevalier, 1828—1902年）", "第14章 L224"]
+    note: "「翻版」是底本的判断：殖民地的画报从模仿开始，民族性在几十年后才出现。"
+
+  - slug: punch-colonial-editions
+    type: "publication"
+    title: "各殖民地的《潘趣》"
+    en: "Colonial Punch Editions"
+    sub_type: "periodical"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L224"
+    desc: "《潘趣》模式在澳大利亚各殖民地复制出的一批地方版本：巴拉腊特 1857、塔斯马尼亚 1866、阿德莱德 1868、昆士兰 1878。"
+    trans:
+      name_original: "Colonial Punch Editions"
+      name_zh: "各殖民地的《潘趣》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记报名与年份。"
+      "巴拉腊特": "Ballarat Punch, 1857"
+      "塔斯马尼亚": "Tasmanian Punch, 1866"
+      "阿德莱德": "Adelaide Punch, 1868"
+      "昆士兰": "Queensland Punch, 1878"
+      "悉尼": "Sydney Punch（底本 L219／L224 被图版切断，年份未获）"
+    tags: [ch14, publication, australia, press, satire]
+    rel:
+      - ["publications/melbourne-punch.md", "derived_from", "不同版本的《潘趣》出现在澳大利亚其他城市", "第14章 L219"]
+    note: "「七十二变」式的复制说明一件事：期刊的商业模式比它的内容更容易移植。"
+
+  - slug: nicholas-chevalier
+    type: "person"
+    title: "尼古拉斯·谢瓦利埃"
+    en: "Nicholas Chevalier"
+    sub_type: "illustrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L224"
+    desc: "1828—1902，澳大利亚早期讽刺画家，为《潘趣》一系刊物作画。"
+    trans:
+      name_original: "Nicholas Chevalier"
+      name_zh: "尼古拉斯·谢瓦利埃"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与身份。"
+      "生卒": "1828—1902"
+      "身份": "讽刺画家"
+      "本章未载": "生平、作品目录"
+    tags: [ch14, person, australia, illustration, satire]
+    rel:
+      - ["publications/melbourne-punch.md", "contributor_to", "早先的讽刺画家有尼古拉斯·谢瓦利埃（Nicholas Chevalier, 1828—1902年）", "第14章 L224"]
+    note: "底本把他列为「早先的讽刺画家」之首，未给作品名。"
+
+  - slug: thomas-carrington
+    type: "person"
+    title: "托马斯·卡林顿"
+    en: "Thomas Carrington"
+    sub_type: "illustrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L224"
+    desc: "1843—1918，来自欧洲的风景画家，也为《澳大利亚新闻画报》画插图，在木版上作画后交刻工处理。"
+    trans:
+      name_original: "Thomas Carrington"
+      name_zh: "托马斯·卡林顿"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的出身与分工。"
+      "生卒": "1843—1918"
+      "出身": "来自欧洲的风景画家"
+      "分工": "在木版上作画，而后交给刻工处理"
+      "本章未载": "代表作品"
+    tags: [ch14, person, australia, illustration, landscape]
+    rel:
+      - ["publications/illustrated-australian-news.md", "contributor_to", "但他也为《澳大利亚新闻画报》（The Illustrated Australian News）画插图", "第14章 L224"]
+    note: "「画者与刻工分离」是本节唯一的工序信息，卡片保留。"
+
+  - slug: eugene-montagu-scott
+    type: "person"
+    title: "尤金·蒙塔古·斯科特"
+    en: "Eugene Montagu Scott"
+    sub_type: "illustrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L224"
+    desc: "1835—1909，澳大利亚早期讽刺画家之一，与谢瓦利埃、卡林顿并列。"
+    trans:
+      name_original: "Eugene Montagu Scott"
+      name_zh: "尤金·蒙塔古·斯科特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与位置。"
+      "生卒": "1835—1909"
+      "身份": "讽刺画家"
+      "本章未载": "作品"
+    tags: [ch14, person, australia, illustration, satire]
+    rel: []
+    note: "只建卡不建关系：底本没有给出他与具体刊物的对应。"
+
+  - slug: illustrated-australian-news
+    type: "publication"
+    title: "《澳大利亚新闻画报》"
+    en: "The Illustrated Australian News"
+    sub_type: "illustrated_periodical"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L224"
+    desc: "澳大利亚带插图的画报之一，以木版复制时事与生活场景；图 14.12 为其封面。"
+    trans:
+      name_original: "The Illustrated Australian News"
+      name_zh: "《澳大利亚新闻画报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的插图方式与图版。"
+      "性质": "带插图的画报"
+      "插图": "木版"
+      "图版": "图 14.12 封面（图注作「1833 年」，与正文所记画报兴起年代不符）"
+      "本章未载": "创办年、主办者"
+    tags: [ch14, publication, australia, press, illustration]
+    rel:
+      - ["terms/australian-pictorial-press.md", "instantiates", "《澳大利亚新闻画报》（The Illustrated Australian News）", "第14章 L230"]
+    note: "图注年份与正文冲突，按底本照录，不改数字。"
+
+  - slug: australian-pictorial-press
+    type: "term"
+    title: "澳大利亚画报群"
+    en: "Australian Pictorial Press"
+    sub_type: "press_genre"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "term_anchor"
+    loc: "第14章 L230"
+    desc: "以木版和钢版复制图像、以「描绘澳大利亚生活」为宗旨的一批插图刊物；1853 年《墨尔本新闻画报》为开端。"
+    trans:
+      name_original: "Australian Pictorial Press"
+      name_zh: "澳大利亚画报群"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记宗旨与刊名。"
+      "宗旨": "描绘澳大利亚生活的图景，并以木版和钢版复制的艺术形式呈现"
+      "开端": "始自1853年的《墨尔本新闻画报》"
+      "同类": "《墨尔本时代报画报》《墨尔本邮报插图版》《悉尼新闻画报》《澳大利亚邮政画报》《澳大利亚掠影》《澳大利亚画报》"
+      "技术转向": "越来越多地用照片取代版画"
+      "本章未载": "各刊存续年"
+    tags: [ch14, term, australia, press, illustration]
+    rel:
+      - ["publications/illustrated-australian-news.md", "exemplified_by", "其他一些带插图的杂志都有着这样的宗旨", "第14章 L230"]
+    note: "与《伦敦新闻画报》的关系是「追赶而不同」：编辑们强调本地生活的方方面面。"
+
+  - slug: australian-journal
+    type: "publication"
+    title: "《澳大利亚杂志》"
+    en: "Australian Journal"
+    sub_type: "periodical"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L226"
+    desc: "1865—1962，最初涵盖文学、科学与艺术，后来转向短篇小说；1899 年以 6 期的高标准纯艺术封面著称。"
+    trans:
+      name_original: "Australian Journal"
+      name_zh: "《澳大利亚杂志》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的范围变化与封面实验。"
+      "存续": "1865—1962"
+      "内容": "原本包括文学、科学以及艺术，后强调短篇小说"
+      "封面": "1899 年持续 6 期的纯艺术封面"
+      "本章未载": "主编、发行量"
+    tags: [ch14, publication, australia, press, literature]
+    rel:
+      - ["persons/george-lambert.md", "associated_person", "《澳大利亚杂志》设定了一种所谓纯艺术封面设计的高标准，但它仅在1899年持续了6期", "第14章 L228"]
+    note: "「6 期」这个数字是本节对殖民地高端设计市场规模的唯一量化。"
+
+  - slug: george-lambert
+    type: "person"
+    title: "乔治·兰伯特"
+    en: "George Lambert"
+    sub_type: "painter"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "key_person"
+    loc: "第14章 L228"
+    desc: "1873—1930，为《澳大利亚杂志》画红白相间的封面（骑马裸体男子），后来成为著名画家，也曾在《公报》发表漫画。"
+    trans:
+      name_original: "George Lambert"
+      name_zh: "乔治·兰伯特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与两处刊物的关系。"
+      "生卒": "1873—1930"
+      "封面": "红白相间，绘一骑马的裸体男子"
+      "比较": "使人想到美国「小杂志」的封面（斯隆、布拉德利、潘菲尔德）"
+      "本章未载": "油画作品"
+    tags: [ch14, person, australia, illustration, painting]
+    rel:
+      - ["publications/australian-journal.md", "contributor_to", "乔治·兰伯特（George Lambert, 1873—1930年）曾经画了一幅红白相间的封面，上面有一个骑马的裸体男子", "第14章 L228"]
+      - ["publications/the-bulletin.md", "contributor_to", "乔治·兰伯特（George Lambert, 1873—1930年），后来成为著名画家", "第14章 L240"]
+    note: "同一人横跨「纯艺术杂志」与《公报》两条线，卡片把两处关系都记上。"
+
+  - slug: ruby-lind
+    type: "person"
+    title: "鲁比·琳达"
+    en: "Ruby Lind"
+    sub_type: "illustrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "key_person"
+    loc: "第14章 L228"
+    desc: "1885—1919，画家与自由插画家，威尔·戴森之妻；为《牛虻》《克拉里恩》等画封面与黑白插图，也设计招贴。"
+    trans:
+      name_original: "Ruby Lind"
+      name_zh: "鲁比·琳达"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的刊物与风格来源。"
+      "生卒": "1885—1919"
+      "本名": "Ruby Lind née Lindsay"
+      "刊物": "《牛虻》（The Gadfly）、《克拉里恩》"
+      "风格": "与工艺美术运动和新艺术运动颇有渊源；对女性的浪漫描绘"
+      "其他": "黑白插图、招贴设计"
+    tags: [ch14, person, australia, illustration, periodical]
+    rel:
+      - ["persons/will-dyson.md", "associated_person", "但嫁给了威尔·戴森的画家和自由插画家鲁比·琳达", "第14章 L228"]
+    note: "底本写「嫁给了威尔·戴森」，此处按原文记名，不补戴森生卒。"
+
+  - slug: the-bulletin
+    type: "publication"
+    title: "《公报》"
+    en: "The Bulletin"
+    sub_type: "weekly"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "source_text"
+    loc: "第14章 L238"
+    desc: "1880 年由阿奇博尔德与海恩斯在悉尼创办的周刊；民族主义纲领、种族主义的「白人的澳大利亚」刊头语，培养了澳大利亚一批最重要的漫画家。"
+    trans:
+      name_original: "The Bulletin"
+      name_zh: "《公报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的纲领、刊头语与视觉形象。"
+      "创办": "1880，悉尼，两名新闻记者"
+      "纲领": "脱离英国、支持联邦、宣传本土工业及关税保护、颂扬内陆生活"
+      "绰号": "布须曼人的圣经"
+      "刊头语": "白人的澳大利亚"
+      "种族主义": "反对亚洲移民，支持反犹观点"
+      "形式": "先为对开报纸，后改杂志，红色封面"
+      "本章未载": "发行量、停刊年"
+    tags: [ch14, publication, australia, press, nationalism]
+    rel:
+      - ["persons/j-f-archibald.md", "created_by", "这家悉尼期刊是由两名新闻记者在1880年创建的", "第14章 L238"]
+      - ["persons/john-haynes.md", "created_by", "他们是J.F.阿奇博尔德（J.F.Archibald,1856—1919年）和约翰·海恩斯（John Haynes,1850—1917年）", "第14章 L238"]
+      - ["terms/white-australia-policy.md", "associated_work", "它的刊头语是“白人的澳大利亚”，这是还没有正式成形的白人澳大利亚政策的证供", "第14章 L238"]
+    note: "本节分量最重的刊物：它同时是民族主义纲领、种族主义文本和漫画家学校。"
+
+  - slug: j-f-archibald
+    type: "person"
+    title: "J. F. 阿奇博尔德"
+    en: "J. F. Archibald"
+    sub_type: "editor"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "key_person"
+    loc: "第14章 L238"
+    desc: "1856—1919，新闻记者，1880 年与海恩斯共同创办《公报》。"
+    trans:
+      name_original: "J. F. Archibald"
+      name_zh: "J. F. 阿奇博尔德"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与合作关系。"
+      "生卒": "1856—1919"
+      "身份": "新闻记者"
+      "本章未载": "编辑方针的具体主张"
+    tags: [ch14, person, australia, press, editor]
+    rel:
+      - ["publications/the-bulletin.md", "creator_of", "这家悉尼期刊是由两名新闻记者在1880年创建的", "第14章 L238"]
+    note: "只建关系。"
+
+  - slug: john-haynes
+    type: "person"
+    title: "约翰·海恩斯"
+    en: "John Haynes"
+    sub_type: "editor"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L238"
+    desc: "1850—1917，新闻记者，1880 年与阿奇博尔德共同创办《公报》。"
+    trans:
+      name_original: "John Haynes"
+      name_zh: "约翰·海恩斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与合作关系。"
+      "生卒": "1850—1917"
+      "身份": "新闻记者"
+      "本章未载": "分工"
+    tags: [ch14, person, australia, press, editor]
+    rel:
+      - ["publications/the-bulletin.md", "creator_of", "和约翰·海恩斯（John Haynes,1850—1917年）", "第14章 L238"]
+    note: "只建关系。"
+
+  - slug: white-australia-policy
+    type: "term"
+    title: "白人的澳大利亚"
+    en: "White Australia Policy"
+    sub_type: "policy"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "term_anchor"
+    loc: "第14章 L238"
+    desc: "19 世纪末尚未正式成形的排亚移民政策；《公报》的刊头语是它的「证供」。"
+    trans:
+      name_original: "White Australia Policy"
+      name_zh: "白人的澳大利亚"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与《公报》的关系。"
+      "形态": "还没有正式成形的政策"
+      "文本证据": "《公报》刊头语「白人的澳大利亚」"
+      "配套立场": "反对亚洲移民，支持反犹观点"
+      "本章未载": "立法过程（1901 年移民限制法未提及）"
+    tags: [ch14, term, australia, politics, press]
+    rel:
+      - ["publications/the-bulletin.md", "associated_work", "《公报》带有种族主义倾向，它反对亚洲移民，并支持反犹观点", "第14章 L238"]
+    note: "本章对殖民地设计的批判落在这条上：民族主义的图像与排外的法律同源。"
+
+  - slug: henry-lawson
+    type: "person"
+    title: "亨利·劳森"
+    en: "Henry Lawson"
+    sub_type: "writer"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L238"
+    desc: "《公报》培植的民族文学的代表作家之一。"
+    trans:
+      name_original: "Henry Lawson"
+      name_zh: "亨利·劳森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他被《公报》出版与褒扬。"
+      "身份": "作家"
+      "与《公报》": "作品被出版和褒扬"
+      "本章未载": "生卒、作品名"
+    tags: [ch14, person, australia, literature, press]
+    rel:
+      - ["publications/the-bulletin.md", "contributor_to", "同时出版和褒扬一些作家的作品，诸如亨利·劳森(Henry Lawson)", "第14章 L238"]
+    note: "底本未给生卒，卡片不补。"
+
+  - slug: banjo-patterson
+    type: "person"
+    title: "「班卓琴」帕特森"
+    en: "Andrew Barton \"Banjo\" Paterson"
+    sub_type: "writer"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L238"
+    desc: "安德鲁·巴顿·「班卓琴」·帕特森，《公报》培植的民族文学代表作家之一。"
+    trans:
+      name_original: "Andrew Barton \"Banjo\" Paterson"
+      name_zh: "「班卓琴」帕特森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与《公报》的关系。"
+      "全名": "Andrew Barton “Banjo” Patterson"
+      "身份": "作家"
+      "与《公报》": "作品被出版和褒扬"
+      "本章未载": "生卒、作品名"
+    tags: [ch14, person, australia, literature, press]
+    rel:
+      - ["publications/the-bulletin.md", "contributor_to", "安得鲁·巴顿·“班卓琴”·帕特森（Andrew Barton “Banjo” Patterson）", "第14章 L238"]
+    note: "只建关系。"
+
+  - slug: livingston-hopkins
+    type: "person"
+    title: "利文斯顿·「跳」·霍普金斯"
+    en: "Livingston \"Hop\" Hopkins"
+    sub_type: "cartoonist"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "key_person"
+    loc: "第14章 L240"
+    desc: "1846—1927，美国人，来澳前已功成名就；《公报》首席画家，专画内陆人漫画形象，《来自曼利的小男孩》为其代表作。"
+    trans:
+      name_original: "Livingston \"Hop\" Hopkins"
+      name_zh: "利文斯顿·「跳」·霍普金斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的资历与职务。"
+      "生卒": "1846—1927"
+      "国籍": "美国"
+      "职务": "《公报》首席画家"
+      "题材": "几种内陆人的漫画形象"
+      "本章未载": "在美期间的刊物"
+    tags: [ch14, person, australia, cartoon, press]
+    rel:
+      - ["publications/the-bulletin.md", "contributor_to", "作为《公报》的首席画家，他专事几种内陆人的漫画形象", "第14章 L240"]
+      - ["works/little-boy-from-manly.md", "creator_of", "《来自曼利的小男孩》（Little Boy from Manly）是他的作品之一", "第14章 L240"]
+    note: "《公报》的头几年靠外国漫画家撑起版面，这是本节的一个反讽。"
+
+  - slug: phil-may
+    type: "person"
+    title: "菲尔·梅"
+    en: "Phil May"
+    sub_type: "cartoonist"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "key_person"
+    loc: "第14章 L240"
+    desc: "1864—1903，英国人，《公报》早期最突出的外国漫画家之一。"
+    trans:
+      name_original: "Phil May"
+      name_zh: "菲尔·梅"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的国籍与位置。"
+      "生卒": "1864—1903"
+      "国籍": "英国"
+      "本章未载": "在澳停留时间、后期作品"
+    tags: [ch14, person, australia, cartoon, press]
+    rel:
+      - ["publications/the-bulletin.md", "contributor_to", "和英国人菲尔·梅（Phil May, 1864—1903年）", "第14章 L240"]
+    note: "只建关系。"
+
+  - slug: little-boy-from-manly
+    type: "work"
+    title: "《来自曼利的小男孩》"
+    en: "Little Boy from Manly"
+    sub_type: "cartoon"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "artifact"
+    loc: "第14章 L240"
+    desc: "霍普金斯 1905 年的素描；联邦建立后年轻的澳大利亚民族的象征（图 14.13）。"
+    trans:
+      name_original: "Little Boy from Manly"
+      name_zh: "《来自曼利的小男孩》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的作者、年份与象征义。"
+      "作者": "利文斯顿·「跳」·霍普金斯"
+      "年代": "1905，素描"
+      "图版": "图 14.13"
+      "象征": "联邦建立后年轻的澳大利亚民族"
+      "本章未载": "发表刊物、尺寸"
+    tags: [ch14, work, australia, cartoon, symbol]
+    rel:
+      - ["persons/livingston-hopkins.md", "creator_of", "这张画是联邦建立后年轻的澳大利亚民族的象征（图14.13）", "第14章 L240"]
+      - ["events/australian-federation-1901.md", "associated_work", "这张画是联邦建立后年轻的澳大利亚民族的象征", "第14章 L240"]
+    note: "民族形象由一个外国人画成，这是本章反复出现的模式。"
+
+  - slug: benjamin-edward-minns
+    type: "person"
+    title: "本杰明·爱德华·明斯"
+    en: "Benjamin Edward Minns"
+    sub_type: "illustrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L240"
+    desc: "1863—1927，水彩画家；其澳大利亚原住民漫画符合《公报》的种族主义政策。"
+    trans:
+      name_original: "Benjamin Edward Minns"
+      name_zh: "本杰明·爱德华·明斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的画种与题材立场。"
+      "生卒": "1863—1927"
+      "画种": "水彩"
+      "题材": "澳大利亚原住民漫画"
+      "本章未载": "作品名"
+    tags: [ch14, person, australia, cartoon, race]
+    rel:
+      - ["publications/the-bulletin.md", "contributor_to", "水彩画家本杰明·爱德华·明斯（Benjamin Edward Minns, 1863—1927年）", "第14章 L240"]
+    note: "底本把他与「符合《公报》的种族主义政策」直接连起来，卡片保留这个判断。"
+
+  - slug: david-henry-souter
+    type: "person"
+    title: "戴维·亨利·苏特"
+    en: "David Henry Souter"
+    sub_type: "cartoonist"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L240"
+    desc: "1862—1935，专画家庭幽默的《公报》投稿画家。"
+    trans:
+      name_original: "David Henry Souter"
+      name_zh: "戴维·亨利·苏特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的题材。"
+      "生卒": "1862—1935"
+      "题材": "家庭幽默"
+      "本章未载": "作品名"
+    tags: [ch14, person, australia, cartoon, press]
+    rel:
+      - ["publications/the-bulletin.md", "contributor_to", "戴维·亨利·苏特（David Henry Souter, 1862—1935年），专画家庭幽默", "第14章 L240"]
+    note: "只建关系。"
+
+  - slug: frank-mahony
+    type: "person"
+    title: "弗兰克·马奥尼"
+    en: "Frank Mahony"
+    sub_type: "illustrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L240"
+    desc: "1862—1917，常把钢笔素描与水彩渲染结合，画各种内陆人形象的《公报》画家。"
+    trans:
+      name_original: "Frank Mahony"
+      name_zh: "弗兰克·马奥尼"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的技法与题材。"
+      "生卒": "1862—1917"
+      "技法": "钢笔素描与水彩渲染结合"
+      "题材": "内陆人形象"
+      "本章未载": "作品名"
+    tags: [ch14, person, australia, illustration, press]
+    rel:
+      - ["publications/the-bulletin.md", "contributor_to", "弗兰克·马奥尼（Frank Mahony, 1862—1917年）", "第14章 L240"]
+    note: "只建关系。"
+
+  - slug: will-dyson
+    type: "person"
+    title: "威尔·戴森"
+    en: "Will Dyson"
+    sub_type: "cartoonist"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "associated_person"
+    loc: "第14章 L224"
+    desc: "1880—1938，《公报》一系刊物上发表作品的画家；鲁比·琳达之夫。底本此处 OCR 只留「Will」，姓氏据通名补。"
+    trans:
+      name_original: "Will Dyson"
+      name_zh: "威尔·戴森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的生卒与家庭关系。"
+      "生卒": "1880—1938"
+      "底本写法": "「威尔·戴森（Will, 1880—1938年）」——OCR 漏姓氏"
+      "家庭": "妻为鲁比·琳达"
+      "本章未载": "作品"
+    tags: [ch14, person, australia, cartoon, press]
+    rel:
+      - ["terms/bulletin-cartoonist-cohort.md", "member_of", "威尔·戴森（Will, 1880—1938年）", "第14章 L224"]
+      - ["persons/ruby-lind.md", "associated_person", "但嫁给了威尔·戴森的画家和自由插画家鲁比·琳达", "第14章 L228"]
+    note: "姓氏在底本被漏掉，卡片在 fields 里如实标注，不改原文。"
+
+  - slug: bulletin-cartoonist-cohort
+    type: "term"
+    title: "《公报》一系的画家群"
+    en: "The Bulletin's Illustrator Cohort"
+    sub_type: "professional_group"
+    sec: "ch14.S03"
+    topic: "ch14-s03-press"
+    role: "term_anchor"
+    loc: "第14章 L224"
+    desc: "在不同时代向《潘趣》《公报》一系刊物投稿的插画家群体：班克斯、戴森兄弟、利森、萨斯、「大叔」怀特，以及更早的谢瓦利埃、卡林顿、斯科特。"
+    trans:
+      name_original: "The Bulletin's Illustrator Cohort"
+      name_zh: "《公报》一系的画家群"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记名单与代际。"
+      "较早": "谢瓦利埃、卡林顿、斯科特——在木版上作画，交刻工处理"
+      "较晚": "J. C. 班克斯（1889—1952）、威尔·戴森（1880—1938）、安布罗斯·戴森（1876—1913）"
+      "再晚": "珀西·利森（1889—1959）、亚历克·萨斯（1877—1922）、塞西尔·「大叔」·怀特（1900—1986）"
+      "共同点": "为文字笑话配图，因此比一般漫画更有节制"
+      "本章未载": "各人代表作"
+    tags: [ch14, term, australia, illustration, press]
+    rel:
+      - ["publications/the-bulletin.md", "associated_work", "这就是为什么许多杂志的投稿者说自己是艺术家的原因", "第14章 L240"]
+    note: "「投稿者说自己是艺术家」是底本对这批人的定性：职业身份靠刊物取得。"
+
+  - slug: poster-lithography-australia
+    type: "procedure"
+    title: "澳大利亚海报平版印刷"
+    en: "Poster Lithography in Australia"
+    sub_type: "printing"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "term_anchor"
+    loc: "第14章 L249"
+    desc: "从排字版转向平版印刷的商业海报工艺；印刷商用大型木质标准字体（Egyptian、Fat Face、gothic、Tuscan）拼版。"
+    trans:
+      name_original: "Poster Lithography in Australia"
+      name_zh: "澳大利亚海报平版印刷"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记工艺转向与字库。"
+      "前身": "正规印刷的墙上公告"
+      "转向": "从排字到平版印刷，因为广告客户愿意将文字和插画结合"
+      "字体": "Egyptian、Fat Face、gothic、Tuscan 及几种较新的字体"
+      "限制": "能有多少种字体看印刷商的库存"
+      "本章未载": "石版机型号、套色数"
+    tags: [ch14, procedure, australia, printing, advertising]
+    rel:
+      - ["persons/charles-troedel.md", "introduced_by", "在澳大利亚各殖民地，最早的平版印刷始自于查尔斯·绰德尔（Charles Troedel，约1836—1906年）", "第14章 L247"]
+      - ["institutions/troedel-and-co.md", "procedure_used_by", "包括演艺海报和商业广告海报、广告卡片、信笺、股票、商业标签，以及书籍插图", "第14章 L247"]
+    note: "工艺归 `procedures/`：它的关键变量是字库库存与石版设备，不是风格。"
+
+  - slug: charles-troedel
+    type: "person"
+    title: "查尔斯·绰德尔"
+    en: "Charles Troedel"
+    sub_type: "lithographer"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "key_person"
+    loc: "第14章 L247"
+    desc: "约 1836—1906，德国人，1860 年到墨尔本，1863 年创立绰德尔有限公司，是澳大利亚各殖民地最早引进平版印刷的人。"
+    trans:
+      name_original: "Charles Troedel"
+      name_zh: "查尔斯·绰德尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的来历与创业。"
+      "生卒": "约 1836—1906"
+      "国籍": "德国"
+      "到墨尔本": "1860"
+      "创业": "1863，绰德尔有限公司"
+      "本章未载": "师承、设备"
+    tags: [ch14, person, australia, printing, entrepreneur]
+    rel:
+      - ["institutions/troedel-and-co.md", "creator_of", "1863年，他创立了自己的企业，称为绰德尔有限公司", "第14章 L247"]
+    note: "移民技师是殖民地印刷业的主要入口，与加拿大的阿伦森、布里格登同型。"
+
+  - slug: troedel-and-co
+    type: "institution"
+    title: "绰德尔有限公司"
+    en: "Troedel and Co."
+    sub_type: "printing_firm"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "producer"
+    loc: "第14章 L247"
+    desc: "墨尔本的平版印刷企业，1863 年创立，1910 年后更名绰德尔和库珀公司；产品覆盖海报、广告卡、信笺、股票、标签与书籍插图。"
+    trans:
+      name_original: "Troedel and Co."
+      name_zh: "绰德尔有限公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产品线与名称变更。"
+      "创立": "1863，墨尔本"
+      "更名": "1910 年后为绰德尔和库珀公司"
+      "产品": "演艺海报、商业广告海报、广告卡片、信笺、股票、商业标签、书籍插图"
+      "本章未载": "规模、雇员"
+    tags: [ch14, institution, australia, printing, advertising]
+    rel:
+      - ["persons/charles-troedel.md", "created_by", "称为绰德尔有限公司，1910年后更名为绰德尔和库珀公司", "第14章 L247"]
+      - ["procedures/poster-lithography-australia.md", "uses_procedure", "年复一年，公司制作出各种各样的平版印刷品", "第14章 L247"]
+    note: "它是本节「墨尔本成为海报艺术中心」的物质原因。"
+
+  - slug: sydney-art-society-poster-exhibition-1897
+    type: "event"
+    title: "悉尼艺术家协会海报展"
+    en: "Sydney Art Society Poster Exhibition 1897"
+    sub_type: "exhibition"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "event_anchor"
+    loc: "第14章 L251"
+    desc: "1897 年在悉尼举办，展出欧美著名设计师的海报，意在说明艺术可以走出画廊、进入商业领域。"
+    trans:
+      name_original: "Sydney Art Society Poster Exhibition 1897"
+      name_zh: "悉尼艺术家协会海报展"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的意图与展品来源。"
+      "时间": "1897"
+      "主办": "悉尼艺术家协会"
+      "意图": "说明艺术可以走出专业画廊，进入商业领域"
+      "展品": "朱尔斯·谢雷、阿尔丰斯·穆夏、杜德利·哈代、J.C.莱恩德克"
+      "本章未载": "展品数量、观众"
+    tags: [ch14, event, australia, exhibition, poster]
+    rel:
+      - ["persons/jules-cheret.md", "associated_person", "展出的海报中包含一些欧洲和美国的著名设计师的作品——朱尔斯·谢雷（Jules Chéret）", "第14章 L251"]
+      - ["persons/alphonse-mucha.md", "associated_person", "阿尔丰斯·穆夏（Alphonse Mucha）、杜德利·哈代（Dudley Hardy）", "第14章 L251"]
+    note: "展览是「输入的现代主义」：殖民地先看欧洲海报，再自己生产。"
+
+  - slug: blamire-young
+    type: "person"
+    title: "布拉迈尔·杨"
+    en: "Blamire Young"
+    sub_type: "poster_designer"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "key_person"
+    loc: "第14章 L253"
+    desc: "1862—1935，英国人，原为数学教师；1893 年回英随拜格斯塔夫兄弟学木刻版画，1897—1899 任南方自行车代理公司广告部经理，1899 年在墨尔本创办海报工作室。"
+    trans:
+      name_original: "Blamire Young"
+      name_zh: "布拉迈尔·杨"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的技法来源与任职。"
+      "生卒": "1862—1935"
+      "国籍": "英国"
+      "技法来源": "拜格斯塔夫兄弟的木刻版画技巧，形成粗重黑色轮廓"
+      "任职": "1897—1899，南方自行车代理公司广告部经理"
+      "代表作": "栎树茶公司海报；自行车骑行木版画（彩图50）"
+      "本章未载": "后期绘画"
+    tags: [ch14, person, australia, poster, advertising]
+    rel:
+      - ["institutions/young-poster-studio.md", "creator_of", "杨于1899年在墨尔本成立的海报工作室", "第14章 L255"]
+      - ["procedures/poster-lithography-australia.md", "procedure_used_by", "用木版印了一些海报，以平版印刷印了另一些", "第14章 L255"]
+    note: "「数学教师→广告部经理→海报工作室」这条路径说明殖民地商业艺术的从业者来源。"
+
+  - slug: young-poster-studio
+    type: "institution"
+    title: "杨的海报工作室"
+    en: "Blamire Young's Poster Studio"
+    sub_type: "design_studio"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "producer"
+    loc: "第14章 L255"
+    desc: "1899 年成立于墨尔本，昙花一现；成员包括韦斯顿、诺尔曼·林赛与莱昂内尔·林赛，曾为维多利亚警察部队作两张海报。"
+    trans:
+      name_original: "Blamire Young's Poster Studio"
+      name_zh: "杨的海报工作室"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成员与订单。"
+      "成立": "1899，墨尔本"
+      "成员": "布拉迈尔·杨、哈利·韦斯顿、诺尔曼·林赛、莱昂内尔·林赛"
+      "工艺": "部分木版、部分平版"
+      "订单": "维多利亚警察部队两张（《招之即来》）"
+      "本章未载": "存续时间"
+    tags: [ch14, institution, australia, poster, studio]
+    rel:
+      - ["persons/blamire-young.md", "created_by", "杨于1899年在墨尔本成立的海报工作室昙花一现", "第14章 L255"]
+      - ["persons/norman-lindsay.md", "associated_person", "诺尔曼·林赛（Norman Lindsay, 1879—1969年）", "第14章 L255"]
+    note: "工作室只维持了很短时间，但它是澳大利亚第一个有署名的海报团体。"
+
+  - slug: norman-lindsay
+    type: "person"
+    title: "诺尔曼·林赛"
+    en: "Norman Lindsay"
+    sub_type: "illustrator"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "key_person"
+    loc: "第14章 L255"
+    desc: "1879—1969，杨的海报工作室成员，与兄莱昂内尔合作设计维多利亚警察部队海报《招之即来》。"
+    trans:
+      name_original: "Norman Lindsay"
+      name_zh: "诺尔曼·林赛"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的成员身份与作品。"
+      "生卒": "1879—1969"
+      "兄": "莱昂内尔·林赛（1874—1961）"
+      "作品": "维多利亚警察部队海报《招之即来》"
+      "本章未载": "小说与版画创作"
+    tags: [ch14, person, australia, poster, illustration]
+    rel:
+      - ["institutions/young-poster-studio.md", "member_of", "以及他的哥哥莱昂内尔（Lionel, 1874—1961年）", "第14章 L255"]
+    note: "《招之即来》「绘画风格传统，平面背景与黑色轮廓又呈现现代气息」——过渡期的样本。"
+
+  - slug: samuel-thomas-gill
+    type: "person"
+    title: "塞缪尔·托马斯·吉尔"
+    en: "Samuel Thomas Gill"
+    sub_type: "commercial_artist"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "key_person"
+    loc: "第14章 L257"
+    desc: "1818—1880，英国人，1839 年赴澳；1852 年移居墨尔本后展开商业艺术：为澳大拉西亚殖民银行设计纸币、为出版商 J.R.克拉克工作、与艾伦和怀斯利合作。"
+    trans:
+      name_original: "Samuel Thomas Gill"
+      name_zh: "塞缪尔·托马斯·吉尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的业务范围与技法。"
+      "生卒": "1818—1880"
+      "国籍": "英国"
+      "赴澳": "1839；1852 移居墨尔本"
+      "委托": "澳大拉西亚殖民银行纸币设计（以素描刻版）"
+      "合作": "出版商 J.R.克拉克；平版公司艾伦和怀斯利"
+      "技法": "在石板上直接作画"
+      "本章未载": "作品目录"
+    tags: [ch14, person, australia, commercial_art, lithography]
+    rel:
+      - ["procedures/poster-lithography-australia.md", "procedure_used_by", "他在石板上直接作画的技巧日趋圆熟", "第14章 L257"]
+    note: "底本的判断是「他是一位艺术家，靠商业艺术谋生而已」：职业身份与艺术身份的分离。"
+
+  - slug: australian-trademark-imagery
+    type: "term"
+    title: "澳大利亚商标的本土图样"
+    en: "Australian Trademark Imagery"
+    sub_type: "visual_repertoire"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "term_anchor"
+    loc: "第14章 L259"
+    desc: "1860—80 年代商标法推行后形成的图样库：袋鼠、鸸鹋、琴鸟、笑翠鸟、丁狗，最终袋鼠与鸸鹋进入国徽。"
+    trans:
+      name_original: "Australian Trademark Imagery"
+      name_zh: "澳大利亚商标的本土图样"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图样与制度动因。"
+      "制度动因": "19 世纪 60—80 年代政府立法要求注册商标，以防止复制"
+      "图样": "袋鼠、鸸鹋、琴鸟、笑翠鸟、丁狗（野狗）"
+      "商品": "自行车、红酒和白酒、肥皂、食品、镜框"
+      "归宿": "袋鼠与鸸鹋最终成为澳大利亚国徽"
+      "本章未载": "具体注册数量"
+    tags: [ch14, term, australia, trademark, identity]
+    rel:
+      - ["works/billy-tea.md", "exemplified_by", "袋鼠还被用作比利茶这种著名产品的商标", "第14章 L259"]
+    note: "商标法先于民族图像：法律要求「可识别的标记」，殖民地才去找自己的动物。"
+
+  - slug: billy-tea
+    type: "work"
+    title: "比利茶商标"
+    en: "Billy Tea"
+    sub_type: "brand_mark"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "artifact"
+    loc: "第14章 L259"
+    desc: "杰姆斯英格利斯有限公司 1888 年推出的品牌；原创商标是新月围绕宝塔的热带图像，随即被「带铺盖和铁壶的流浪袋鼠」取代。"
+    trans:
+      name_original: "Billy Tea"
+      name_zh: "比利茶商标"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的商标替换与器物。"
+      "推出": "1888，杰姆斯英格利斯有限公司"
+      "原商标": "一弯新月围绕一个宝塔的图像，背景为热带地区"
+      "改后": "带着铺盖和铁壶的流浪袋鼠"
+      "器物": "比利壶（在火上煮茶的铁皮壶）"
+      "广告": "流浪汉向流浪袋鼠打招呼：「我总以为你只是比利茶广告」"
+      "本章未载": "销售数据"
+    tags: [ch14, work, australia, trademark, brand]
+    rel:
+      - ["institutions/james-inglis-and-co.md", "created_by", "杰姆斯英格利斯有限公司在1888年将比利茶作为一种品牌引入市场", "第14章 L259"]
+      - ["terms/australian-trademark-imagery.md", "instantiates", "这种商标立即被带着铺盖和铁壶的流浪袋鼠或袋鼠的形象所取代", "第14章 L259"]
+    note: "从「热带宝塔」到「流浪袋鼠」，一次商标替换就是一次本土化。"
+
+  - slug: james-inglis-and-co
+    type: "institution"
+    title: "杰姆斯英格利斯有限公司"
+    en: "James Inglis and Co."
+    sub_type: "food_company"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "producer"
+    loc: "第14章 L259"
+    desc: "1888 年把比利茶作为品牌推入市场的茶叶公司。"
+    trans:
+      name_original: "James Inglis and Co."
+      name_zh: "杰姆斯英格利斯有限公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与比利茶的关系。"
+      "年份": "1888"
+      "产品": "比利茶（Billy Tea）"
+      "本章未载": "创立年、规模"
+    tags: [ch14, institution, australia, food, brand]
+    rel:
+      - ["works/billy-tea.md", "creator_of", "杰姆斯英格利斯有限公司在1888年将比利茶作为一种品牌引入市场", "第14章 L259"]
+    note: "只建关系。"
+
+  - slug: aboriginal-imagery-in-advertising
+    type: "term"
+    title: "广告中的原住民形象"
+    en: "Aboriginal Imagery in Advertising"
+    sub_type: "visual_repertoire"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "term_anchor"
+    loc: "第14章 L265"
+    desc: "原住民形象被用在与其文化毫不相干的产品上：成药、出口肉类、茶叶、黄油；语言亦被征用（Coo-ee）。"
+    trans:
+      name_original: "Aboriginal Imagery in Advertising"
+      name_zh: "广告中的原住民形象"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记用法与底本的判断。"
+      "用法": "与土著文化毫不相干的产品上，带有刻意的反讽"
+      "品类": "成药、出口肉类、茶叶、黄油"
+      "形象": "男子为主，常被描绘成要投掷飞镖或投枪的架势；漫画式或写实"
+      "语言": "「Coo-ee」被用作香烟、番茄酱、可乐的品牌名"
+      "底本判断": "强调常被称为「奥布」的原住民的原始属性"
+      "本章未载": "原住民的反对意见"
+    tags: [ch14, term, australia, advertising, race]
+    rel:
+      - ["works/graziers-meat-export-trademark.md", "exemplified_by", "这些产品包括成药、出口肉类、茶叶和黄油", "第14章 L265"]
+      - ["works/oceania-window.md", "associated_work", "那就是被称为“澳洲”（Oceania）的女子形象", "第14章 L265"]
+    note: "这是本章对文化挪用最直接的一段，卡片保留「反讽」这个措辞。"
+
+  - slug: graziers-meat-export-trademark
+    type: "work"
+    title: "格雷齐尔肉类出口公司商标"
+    en: "Graziers Meat Export Co. Trademark"
+    sub_type: "trademark"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "artifact"
+    loc: "第14章 L262"
+    desc: "1896 年的肉类出口商标，图 14.14；以原住民形象标记出口产品，是本节「形象与产品不相干」的图证。"
+    trans:
+      name_original: "Graziers Meat Export Co. Trademark"
+      name_zh: "格雷齐尔肉类出口公司商标"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图版信息。"
+      "年代": "1896，商标"
+      "图版": "图 14.14"
+      "图片来源": "Courtesy Mimmo Cozzolino"
+      "本章未载": "构图细节（底本正文未描述）"
+    tags: [ch14, work, australia, trademark, export]
+    rel:
+      - ["terms/aboriginal-imagery-in-advertising.md", "instantiates", "图 14.14: 格雷齐尔肉类出口公司，商标，1896 年", "第14章 L263"]
+    note: "底本只用图注交代这件商标，正文未描述图样，卡片照此处理。"
+
+  - slug: oceania-window
+    type: "work"
+    title: "悉尼市政厅「澳洲」彩窗"
+    en: "Oceania Window, Sydney Town Hall"
+    sub_type: "stained_glass"
+    sec: "ch14.S03"
+    topic: "ch14-s03-commercial-art"
+    role: "artifact"
+    loc: "第14章 L265"
+    desc: "吕西安·亨利 1888 年设计的悉尼市政厅彩色玻璃窗，以女子形象「澳洲」（Oceania）暗示民族形象。"
+    trans:
+      name_original: "Oceania Window, Sydney Town Hall"
+      name_zh: "悉尼市政厅「澳洲」彩窗"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记作者、年代与题材。"
+      "设计者": "吕西安·亨利"
+      "年代": "1888"
+      "位置": "悉尼市政厅彩色玻璃窗"
+      "形象": "女子形象「澳洲」（Oceania）"
+      "本章未载": "尺寸、制作工坊"
+    tags: [ch14, work, australia, glass, symbol]
+    rel:
+      - ["persons/lucien-henry.md", "creator_of", "她出现在吕西安·亨利（Lucien Henry）在1888年设计的悉尼市政厅的彩色玻璃窗上", "第14章 L265"]
+    note: "底本的判断：殖民地缺少约翰牛、山姆大叔那样的历史形象，只能造一个「澳洲」女子。"
