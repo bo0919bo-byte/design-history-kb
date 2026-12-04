@@ -3,8 +3,10 @@ node_type: topic
 topic_code: print-later
 title: 后续进展
 primary_domain: world-design-history
+primary_chapter: ch06
 primary_dimension: B
 parent_theme: B.1
+parent_section: ch06.S07
 secondary_themes: []
 status: active
 source_chapter: 第6章 L570–L583
@@ -24,3 +26,5 @@ Level 4 Topic，依据本章 `## 后续进展` 子节（第6章 L570–L583）�
 - [《通告——报道或新闻报》（1604）](../../units/publications/avisa-relation-oder-zeitung-1604.md)
 - [《伦敦宪报》（1666）](../../units/publications/london-gazette-1666.md)
 - [报纸（Newspaper）](../../units/terms/newspaper.md)
+
+本节在 v3 主干中归属 `ch06.S07`；v2 的 Theme 字段保留为历史层级，不再作为主导航。

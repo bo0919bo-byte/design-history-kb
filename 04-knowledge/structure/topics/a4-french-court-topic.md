@@ -3,8 +3,10 @@ node_type: topic
 topic_code: a4-french-court
 title: 法国（宫廷工坊）
 primary_domain: world-design-history
+primary_chapter: ch06
 primary_dimension: A
 parent_theme: A.4
+parent_section: ch06.S05
 secondary_themes: []
 status: active
 source_chapter: 第6章 L114–L137
@@ -28,3 +30,5 @@ Level 4 Topic，与 Theme A.4 同粒度。本章 `## ·法国` 节无子标题�
 - [布勒镶嵌（Boulle Marquetry）](../../units/procedures/boulle-marquetry.md)
 - [布勒风格（Boulle Style）](../../units/terms/boulle-style.md)
 - [《家具和物品的铜质与镶嵌细工新设计》](../../units/publications/nouveaux-deisseins-de-meubles.md)
+
+本节在 v3 主干中归属 `ch06.S05`；v2 的 Theme 字段保留为历史层级，不再作为主导航。

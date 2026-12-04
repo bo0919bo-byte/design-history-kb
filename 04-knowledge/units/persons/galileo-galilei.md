@@ -4,6 +4,17 @@ name_en: Galileo Galilei
 name_original: Galileo Galilei
 language_original: Italian
 type: person
+primary_domain: world-design-history
+secondary_domains: []
+primary_chapter: ch06
+secondary_chapters: []
+primary_section: ch06.S01
+secondary_sections: []
+role_in_section: key_person
+topic_memberships:
+  - topic: topics/ch06-s01-mechanical-arts.md
+    role: key_person
+    primary: true
 sub_type: scholar
 tags: [ch06, person, science, mechanics]
 sources:
@@ -69,12 +80,12 @@ relations:
 
 ## 在层级体系中的位置
 
-- primary_domain:
-- primary_dimension:
-- primary_theme:
-- topic_memberships:
-- role_in_theme:
-- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+- primary_domain: world-design-history
+- primary_chapter: ch06
+- primary_section: ch06.S01
+- topic_memberships: ch06-s01-mechanical-arts（key_person）
+- role_in_section: key_person
+- hierarchy_scope_note: 本章 v3 主干挂载；层级不改变置信度、共识或验证状态。
 
 ## 相关知识元
 

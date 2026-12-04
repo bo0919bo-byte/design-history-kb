@@ -1,0 +1,146 @@
+# 第6章 v3 主干回填规格（一次性）
+#
+# 第 6 章是全书唯一的 v2 时代章节：144 张卡只有 primary_dimension / primary_theme，
+# 没有 v3 的 primary_chapter / primary_section。本轮补章节点与 8 个节节点后，
+# 用本规格把 17 个 v2 专题挂到节下，并把 144 张卡挂到节上。
+#
+# 校验：每个 topic 的 source_chapter 行范围必须落在其 section 的行范围内。
+
+chapter: ch06
+
+sections:
+  - code: ch06.S01
+    file: sections/ch06-s01-preamble.md
+    range: [5, 37]
+    title: 章首总论：机械艺术的重估与劳动分工
+  - code: ch06.S02
+    file: sections/ch06-s02-italy.md
+    range: [39, 88]
+    title: 意大利
+  - code: ch06.S03
+    file: sections/ch06-s03-iberia.md
+    range: [89, 107]
+    title: 葡萄牙和西班牙
+  - code: ch06.S04
+    file: sections/ch06-s04-netherlands.md
+    range: [108, 113]
+    title: 荷兰
+  - code: ch06.S05
+    file: sections/ch06-s05-france.md
+    range: [114, 137]
+    title: 法国
+  - code: ch06.S06
+    file: sections/ch06-s06-england.md
+    range: [138, 163]
+    title: 英国
+  - code: ch06.S07
+    file: sections/ch06-s07-printing.md
+    range: [164, 583]
+    title: 印刷业与文艺复兴理念的传播
+  - code: ch06.S08
+    file: sections/ch06-s08-ottoman.md
+    range: [584, 684]
+    title: 奥斯曼帝国
+
+# v2 专题（17 个已有 + 2 个本轮新建）
+topics:
+  - slug: a1-italian-renaissance-topic
+    section: ch06.S02
+    range: [39, 88]
+  - slug: a2-iberian-expansion-topic
+    section: ch06.S03
+    range: [89, 107]
+  - slug: a3-dutch-republic-topic
+    section: ch06.S04
+    range: [108, 113]
+  - slug: a4-french-court-topic
+    section: ch06.S05
+    range: [114, 137]
+  - slug: a5-england-topic
+    section: ch06.S06
+    range: [138, 163]
+  - slug: a6-ottoman-rise-topic
+    section: ch06.S08
+    range: [584, 603]
+  - slug: iznik-tilemaking-topic
+    section: ch06.S08
+    range: [604, 613]
+  - slug: ottoman-metalwork-topic
+    section: ch06.S08
+    range: [614, 619]
+  - slug: ottoman-weapons-ships-topic
+    section: ch06.S08
+    range: [620, 641]
+  - slug: calligraphy-book-printing-topic
+    section: ch06.S08
+    range: [642, 684]
+  - slug: print-germany-topic
+    section: ch06.S07
+    range: [166, 309]
+  - slug: print-italy-topic
+    section: ch06.S07
+    range: [310, 419]
+  - slug: print-france-topic
+    section: ch06.S07
+    range: [420, 532]
+  - slug: print-england-topic
+    section: ch06.S07
+    range: [533, 551]
+  - slug: print-low-countries-topic
+    section: ch06.S07
+    range: [552, 561]
+  - slug: print-hebrew-topic
+    section: ch06.S07
+    range: [562, 569]
+  - slug: print-later-topic
+    section: ch06.S07
+    range: [570, 583]
+  - slug: ch06-s01-mechanical-arts
+    section: ch06.S01
+    range: [19, 29]
+  - slug: ch06-s01-labour-division
+    section: ch06.S01
+    range: [31, 37]
+
+# 10 张 v2 阶段没有挂到任何专题的卡：显式指定归属与角色
+orphan_cards:
+  terms/humanism.md:
+    section: ch06.S01
+    topic: topics/ch06-s01-mechanical-arts.md
+    role: term_anchor
+  terms/division-of-labour.md:
+    section: ch06.S01
+    topic: topics/ch06-s01-labour-division.md
+    role: term_anchor
+  persons/francis-bacon.md:
+    section: ch06.S01
+    topic: topics/ch06-s01-mechanical-arts.md
+    role: key_person
+  persons/galileo-galilei.md:
+    section: ch06.S01
+    topic: topics/ch06-s01-mechanical-arts.md
+    role: key_person
+  persons/william-petty.md:
+    section: ch06.S01
+    topic: topics/ch06-s01-labour-division.md
+    role: key_person
+  publications/bacon-great-instauration.md:
+    section: ch06.S01
+    topic: topics/ch06-s01-mechanical-arts.md
+    role: source_publication
+  publications/ramelli-diverse-machines-1588.md:
+    section: ch06.S01
+    topic: topics/ch06-s01-mechanical-arts.md
+    role: source_publication
+  publications/zonca-theater-of-machines-1607.md:
+    section: ch06.S01
+    topic: topics/ch06-s01-mechanical-arts.md
+    role: source_publication
+  institutions/medici-family.md:
+    section: ch06.S02
+    topic: topics/a1-italian-renaissance-topic.md
+    role: key_institution
+  works/psalter-hymnal-1480.md:
+    section: ch06.S07
+    topic: topics/print-italy-topic.md
+    role: representative_work

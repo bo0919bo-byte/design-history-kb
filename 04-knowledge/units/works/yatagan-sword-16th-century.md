@@ -4,6 +4,11 @@ name_en: Yatagan Sword
 type: work
 primary_domain: world-design-history
 secondary_domains: []
+primary_chapter: ch06
+secondary_chapters: []
+primary_section: ch06.S08
+secondary_sections: []
+role_in_section: representative_work
 primary_dimension: A
 secondary_dimensions: []
 primary_theme: A.6
@@ -55,12 +60,13 @@ verification_level: L0
 
 ## 在层级体系中的位置
 
-- primary_domain:
-- primary_dimension:
-- primary_theme:
-- topic_memberships:
-- role_in_theme:
-- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+- primary_domain: world-design-history
+- primary_chapter: ch06
+- primary_section: ch06.S08
+- topic_memberships: ottoman-weapons-ships-topic（representative_work）
+- role_in_section: representative_work
+- v2 遗留层级: dimension A ／ theme A.6（保留可追溯，不作主导航）
+- hierarchy_scope_note: "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
 
 ## 相关知识元
 

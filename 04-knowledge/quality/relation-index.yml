@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-12-04
-# total: 1169
-# sources: {'explicit': 356, 'inferred_by_rule': 813}
+# total: 1189
+# sources: {'explicit': 356, 'inferred_by_rule': 833}
 
 - source: persons/adam-lucas.md
   source_type: person
@@ -61,11 +61,11 @@
   review_status: auto_validated
 - source: persons/albrecht-durer.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -83,11 +83,11 @@
   review_status: auto_validated
 - source: persons/aldus-manutius.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -122,11 +122,11 @@
   review_status: evidence_backed_relation
 - source: persons/andre-charles-boulle.md
   source_type: person
-  target: structure/themes/a-4-france.md
-  target_type: theme
+  target: structure/sections/ch06-s05-france.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -144,11 +144,11 @@
   review_status: auto_validated
 - source: persons/andrea-del-verrocchio.md
   source_type: person
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -200,11 +200,11 @@
   review_status: evidence_backed_relation
 - source: persons/anton-koberger.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -273,11 +273,11 @@
   review_status: evidence_backed_relation
 - source: persons/arnold-pannartz.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -295,11 +295,11 @@
   review_status: auto_validated
 - source: persons/benvenuto-cellini.md
   source_type: person
-  target: structure/themes/a-4-france.md
-  target_type: theme
+  target: structure/sections/ch06-s05-france.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -334,11 +334,11 @@
   review_status: evidence_backed_relation
 - source: persons/charles-le-brun.md
   source_type: person
-  target: structure/themes/a-4-france.md
-  target_type: theme
+  target: structure/sections/ch06-s05-france.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -390,11 +390,11 @@
   review_status: evidence_backed_relation
 - source: persons/christophe-plantin.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -451,11 +451,11 @@
   review_status: auto_validated
 - source: persons/christopher-van-dyck.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -490,11 +490,11 @@
   review_status: evidence_backed_relation
 - source: persons/claude-garamond.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -512,11 +512,11 @@
   review_status: auto_validated
 - source: persons/colard-mansion.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -551,11 +551,11 @@
   review_status: evidence_backed_relation
 - source: persons/conrad-sweynheym.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -663,11 +663,11 @@
   review_status: evidence_backed_relation
 - source: persons/daniel-bomberg.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -758,11 +758,11 @@
   review_status: evidence_backed_relation
 - source: persons/erhard-ratdolt.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -797,11 +797,11 @@
   review_status: evidence_backed_relation
 - source: persons/francesco-griffo.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -817,13 +817,35 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/francis-bacon.md
+  source_type: person
+  target: structure/sections/ch06-s01-preamble.md
+  target_type: section
+  relation_type: member_of
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/francis-bacon.md
+  source_type: person
+  target: structure/topics/ch06-s01-mechanical-arts.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: persons/francis-i.md
   source_type: person
-  target: structure/themes/a-4-france.md
-  target_type: theme
+  target: structure/sections/ch06-s05-france.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -873,13 +895,35 @@
   relation_source: explicit
   bidirectional_required: true
   review_status: evidence_backed_relation
+- source: persons/galileo-galilei.md
+  source_type: person
+  target: structure/sections/ch06-s01-preamble.md
+  target_type: section
+  relation_type: member_of
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/galileo-galilei.md
+  source_type: person
+  target: structure/topics/ch06-s01-mechanical-arts.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: persons/geoffroy-tory.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -897,11 +941,11 @@
   review_status: auto_validated
 - source: persons/gherardo-di-giovanni.md
   source_type: person
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -919,11 +963,11 @@
   review_status: auto_validated
 - source: persons/giorgio-vasari.md
   source_type: person
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -941,11 +985,11 @@
   review_status: auto_validated
 - source: persons/gregorio-de-gregori.md
   source_type: person
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -963,11 +1007,11 @@
   review_status: auto_validated
 - source: persons/hans-holbein-the-younger.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1075,11 +1119,11 @@
   review_status: auto_validated
 - source: persons/ibrahim-muteferrika.md
   source_type: person
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1097,11 +1141,11 @@
   review_status: auto_validated
 - source: persons/jan-moretus.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1119,11 +1163,11 @@
   review_status: auto_validated
 - source: persons/jean-baptiste-colbert.md
   source_type: person
-  target: structure/themes/a-4-france.md
-  target_type: theme
+  target: structure/sections/ch06-s05-france.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1158,11 +1202,11 @@
   review_status: evidence_backed_relation
 - source: persons/johann-froben.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1180,11 +1224,11 @@
   review_status: auto_validated
 - source: persons/johann-fust.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1219,11 +1263,11 @@
   review_status: evidence_backed_relation
 - source: persons/johann-gutenberg.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1258,11 +1302,11 @@
   review_status: evidence_backed_relation
 - source: persons/john-fell.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1336,11 +1380,11 @@
   review_status: evidence_backed_relation
 - source: persons/kara-memi.md
   source_type: person
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1358,11 +1402,11 @@
   review_status: auto_validated
 - source: persons/leon-battista-alberti.md
   source_type: person
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1380,11 +1424,11 @@
   review_status: auto_validated
 - source: persons/leonardo-da-vinci.md
   source_type: person
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1497,11 +1541,11 @@
   review_status: evidence_backed_relation
 - source: persons/lucas-cranach-the-elder.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1519,11 +1563,11 @@
   review_status: auto_validated
 - source: persons/martin-luther.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1575,11 +1619,11 @@
   review_status: evidence_backed_relation
 - source: persons/mehmed-ii.md
   source_type: person
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1597,11 +1641,11 @@
   review_status: auto_validated
 - source: persons/michael-wohlgemut.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1658,11 +1702,11 @@
   review_status: auto_validated
 - source: persons/nicolas-jaugeon.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1680,11 +1724,11 @@
   review_status: auto_validated
 - source: persons/nicolas-jenson.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1702,11 +1746,11 @@
   review_status: auto_validated
 - source: persons/orban.md
   source_type: person
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1724,11 +1768,11 @@
   review_status: auto_validated
 - source: persons/peter-schoffer.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1763,11 +1807,11 @@
   review_status: evidence_backed_relation
 - source: persons/philippe-grandjean.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1921,11 +1965,11 @@
   review_status: evidence_backed_relation
 - source: persons/sah-kulu.md
   source_type: person
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -1999,11 +2043,11 @@
   review_status: evidence_backed_relation
 - source: persons/suleiman-the-magnificent.md
   source_type: person
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2060,11 +2104,11 @@
   review_status: auto_validated
 - source: persons/wilhelm-pleydenwurff.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2082,11 +2126,11 @@
   review_status: auto_validated
 - source: persons/william-caxton.md
   source_type: person
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_person'
-  evidence: 'hierarchy.role_in_theme: key_person'
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2102,13 +2146,35 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/william-petty.md
+  source_type: person
+  target: structure/sections/ch06-s01-preamble.md
+  target_type: section
+  relation_type: member_of
+  note: 'hierarchy Section role: key_person'
+  evidence: 'hierarchy.role_in_section: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/william-petty.md
+  source_type: person
+  target: structure/topics/ch06-s01-labour-division.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: institutions/aldine-press.md
   source_type: institution
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2177,11 +2243,11 @@
   review_status: evidence_backed_relation
 - source: institutions/dutch-east-india-company.md
   source_type: institution
-  target: structure/themes/a-3-netherlands.md
-  target_type: theme
+  target: structure/sections/ch06-s04-netherlands.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2233,11 +2299,11 @@
   review_status: evidence_backed_relation
 - source: institutions/elzevir-house.md
   source_type: institution
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2255,11 +2321,11 @@
   review_status: auto_validated
 - source: institutions/english-east-india-company.md
   source_type: institution
-  target: structure/themes/a-5-england.md
-  target_type: theme
+  target: structure/sections/ch06-s06-england.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2311,11 +2377,11 @@
   review_status: evidence_backed_relation
 - source: institutions/gobelins-manufactory.md
   source_type: institution
-  target: structure/themes/a-4-france.md
-  target_type: theme
+  target: structure/sections/ch06-s05-france.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2350,11 +2416,11 @@
   review_status: evidence_backed_relation
 - source: institutions/koberger-printing-house.md
   source_type: institution
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2389,11 +2455,11 @@
   review_status: evidence_backed_relation
 - source: institutions/leiden-university.md
   source_type: institution
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2409,13 +2475,35 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: institutions/medici-family.md
+  source_type: institution
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
+  relation_type: member_of
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/medici-family.md
+  source_type: institution
+  target: structure/topics/a1-italian-renaissance-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: institutions/medici-press.md
   source_type: institution
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2455,11 +2543,11 @@
   review_status: auto_validated
 - source: institutions/ottoman-court-workshop.md
   source_type: institution
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2477,11 +2565,11 @@
   review_status: auto_validated
 - source: institutions/oxford-university-press.md
   source_type: institution
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2533,11 +2621,11 @@
   review_status: evidence_backed_relation
 - source: institutions/plantin-press.md
   source_type: institution
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2752,11 +2840,11 @@
   review_status: evidence_backed_relation
 - source: institutions/tophane-foundry.md
   source_type: institution
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2808,11 +2896,11 @@
   review_status: evidence_backed_relation
 - source: institutions/venice-arsenal.md
   source_type: institution
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2864,11 +2952,11 @@
   review_status: evidence_backed_relation
 - source: institutions/verrocchio-workshop.md
   source_type: institution
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: key_institution'
-  evidence: 'hierarchy.role_in_theme: key_institution'
+  note: 'hierarchy Section role: key_institution'
+  evidence: 'hierarchy.role_in_section: key_institution'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2908,11 +2996,11 @@
   review_status: auto_validated
 - source: places/antwerp.md
   source_type: place
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
+  note: 'hierarchy Section role: geographical_context'
+  evidence: 'hierarchy.role_in_section: geographical_context'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -2969,11 +3057,11 @@
   review_status: auto_validated
 - source: places/basel.md
   source_type: place
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
+  note: 'hierarchy Section role: geographical_context'
+  evidence: 'hierarchy.role_in_section: geographical_context'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -3086,11 +3174,11 @@
   review_status: auto_validated
 - source: places/constantinople.md
   source_type: place
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
+  note: 'hierarchy Section role: geographical_context'
+  evidence: 'hierarchy.role_in_section: geographical_context'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -3259,11 +3347,11 @@
   review_status: auto_validated
 - source: places/florence.md
   source_type: place
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
+  note: 'hierarchy Section role: geographical_context'
+  evidence: 'hierarchy.role_in_section: geographical_context'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -3410,11 +3498,11 @@
   review_status: auto_validated
 - source: places/iznik.md
   source_type: place
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
+  note: 'hierarchy Section role: geographical_context'
+  evidence: 'hierarchy.role_in_section: geographical_context'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -3510,11 +3598,11 @@
   review_status: auto_validated
 - source: places/leiden.md
   source_type: place
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
+  note: 'hierarchy Section role: geographical_context'
+  evidence: 'hierarchy.role_in_section: geographical_context'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -3532,11 +3620,11 @@
   review_status: auto_validated
 - source: places/mainz.md
   source_type: place
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
+  note: 'hierarchy Section role: geographical_context'
+  evidence: 'hierarchy.role_in_section: geographical_context'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -3649,11 +3737,11 @@
   review_status: auto_validated
 - source: places/murano.md
   source_type: place
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
+  note: 'hierarchy Section role: geographical_context'
+  evidence: 'hierarchy.role_in_section: geographical_context'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -3766,11 +3854,11 @@
   review_status: auto_validated
 - source: places/nuremberg.md
   source_type: place
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
+  note: 'hierarchy Section role: geographical_context'
+  evidence: 'hierarchy.role_in_section: geographical_context'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -3978,11 +4066,11 @@
   review_status: auto_validated
 - source: places/subiaco.md
   source_type: place
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
+  note: 'hierarchy Section role: geographical_context'
+  evidence: 'hierarchy.role_in_section: geographical_context'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -4073,11 +4161,11 @@
   review_status: evidence_backed_relation
 - source: places/venice.md
   source_type: place
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: geographical_context'
-  evidence: 'hierarchy.role_in_theme: geographical_context'
+  note: 'hierarchy Section role: geographical_context'
+  evidence: 'hierarchy.role_in_section: geographical_context'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -4370,11 +4458,11 @@
   review_status: evidence_backed_relation
 - source: works/cellini-salt-cellar-1540-1543.md
   source_type: work
-  target: structure/themes/a-4-france.md
-  target_type: theme
+  target: structure/sections/ch06-s05-france.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: representative_work'
-  evidence: 'hierarchy.role_in_theme: representative_work'
+  note: 'hierarchy Section role: representative_work'
+  evidence: 'hierarchy.role_in_section: representative_work'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -4482,11 +4570,11 @@
   review_status: evidence_backed_relation
 - source: works/durer-nuremberg-coat-of-arms-1521.md
   source_type: work
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: representative_work'
-  evidence: 'hierarchy.role_in_theme: representative_work'
+  note: 'hierarchy Section role: representative_work'
+  evidence: 'hierarchy.role_in_section: representative_work'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -4538,11 +4626,11 @@
   review_status: evidence_backed_relation
 - source: works/great-turkish-bombard-1453.md
   source_type: work
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: representative_work'
-  evidence: 'hierarchy.role_in_theme: representative_work'
+  note: 'hierarchy Section role: representative_work'
+  evidence: 'hierarchy.role_in_section: representative_work'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -4706,11 +4794,11 @@
   review_status: evidence_backed_relation
 - source: works/holbein-dance-of-death-1538.md
   source_type: work
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: representative_work'
-  evidence: 'hierarchy.role_in_theme: representative_work'
+  note: 'hierarchy Section role: representative_work'
+  evidence: 'hierarchy.role_in_section: representative_work'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -4845,11 +4933,11 @@
   review_status: evidence_backed_relation
 - source: works/iznik-bowl-16th-century.md
   source_type: work
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: representative_work'
-  evidence: 'hierarchy.role_in_theme: representative_work'
+  note: 'hierarchy Section role: representative_work'
+  evidence: 'hierarchy.role_in_section: representative_work'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -4979,11 +5067,11 @@
   review_status: evidence_backed_relation
 - source: works/leonardo-aerial-screw-1489.md
   source_type: work
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: representative_work'
-  evidence: 'hierarchy.role_in_theme: representative_work'
+  note: 'hierarchy Section role: representative_work'
+  evidence: 'hierarchy.role_in_section: representative_work'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -5218,6 +5306,28 @@
   relation_source: explicit
   bidirectional_required: true
   review_status: evidence_backed_relation
+- source: works/psalter-hymnal-1480.md
+  source_type: work
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
+  relation_type: member_of
+  note: 'hierarchy Section role: representative_work'
+  evidence: 'hierarchy.role_in_section: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/psalter-hymnal-1480.md
+  source_type: work
+  target: structure/topics/print-italy-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: works/spear-bearer.md
   source_type: work
   target: persons/polykleitos.md
@@ -5271,11 +5381,11 @@
   review_status: evidence_backed_relation
 - source: works/suleiman-tughra-16th-century.md
   source_type: work
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: representative_work'
-  evidence: 'hierarchy.role_in_theme: representative_work'
+  note: 'hierarchy Section role: representative_work'
+  evidence: 'hierarchy.role_in_section: representative_work'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -5483,11 +5593,11 @@
   review_status: evidence_backed_relation
 - source: works/verrocchio-bronze-lamp-1468.md
   source_type: work
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: representative_work'
-  evidence: 'hierarchy.role_in_theme: representative_work'
+  note: 'hierarchy Section role: representative_work'
+  evidence: 'hierarchy.role_in_section: representative_work'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -5539,11 +5649,11 @@
   review_status: evidence_backed_relation
 - source: works/yatagan-sword-16th-century.md
   source_type: work
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: representative_work'
-  evidence: 'hierarchy.role_in_theme: representative_work'
+  note: 'hierarchy Section role: representative_work'
+  evidence: 'hierarchy.role_in_section: representative_work'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -5578,11 +5688,11 @@
   review_status: evidence_backed_relation
 - source: publications/alberti-on-the-art-of-building.md
   source_type: publication
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -5695,11 +5805,11 @@
   review_status: evidence_backed_relation
 - source: publications/alphabetum-arabicum-1591.md
   source_type: publication
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -5717,11 +5827,11 @@
   review_status: auto_validated
 - source: publications/avisa-relation-oder-zeitung-1604.md
   source_type: publication
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -5754,6 +5864,28 @@
   relation_source: explicit
   bidirectional_required: true
   review_status: evidence_backed_relation
+- source: publications/bacon-great-instauration.md
+  source_type: publication
+  target: structure/sections/ch06-s01-preamble.md
+  target_type: section
+  relation_type: member_of
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/bacon-great-instauration.md
+  source_type: publication
+  target: structure/topics/ch06-s01-mechanical-arts.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/caxton-game-and-play-of-the-chesse-1474.md
   source_type: publication
   target: persons/colard-mansion.md
@@ -5773,11 +5905,11 @@
   review_status: evidence_backed_relation
 - source: publications/caxton-game-and-play-of-the-chesse-1474.md
   source_type: publication
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -5812,11 +5944,11 @@
   review_status: evidence_backed_relation
 - source: publications/champ-fleury-1529.md
   source_type: publication
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -5851,11 +5983,11 @@
   review_status: evidence_backed_relation
 - source: publications/durer-underweysung-der-messung.md
   source_type: publication
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -5924,11 +6056,11 @@
   review_status: evidence_backed_relation
 - source: publications/gutenberg-bible-1455.md
   source_type: publication
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -5997,11 +6129,11 @@
   review_status: evidence_backed_relation
 - source: publications/hypnerotomachia-poliphili-1499.md
   source_type: publication
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -6053,11 +6185,11 @@
   review_status: evidence_backed_relation
 - source: publications/kitab-salat-al-sawai-1514.md
   source_type: publication
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -6075,11 +6207,11 @@
   review_status: auto_validated
 - source: publications/london-gazette-1666.md
   source_type: publication
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -6170,11 +6302,11 @@
   review_status: auto_validated
 - source: publications/muteferrika-discovery-of-america-1732.md
   source_type: publication
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -6209,11 +6341,11 @@
   review_status: evidence_backed_relation
 - source: publications/ninety-five-theses-1517.md
   source_type: publication
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -6248,11 +6380,11 @@
   review_status: evidence_backed_relation
 - source: publications/nouveaux-deisseins-de-meubles.md
   source_type: publication
-  target: structure/themes/a-4-france.md
-  target_type: theme
+  target: structure/sections/ch06-s05-france.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -6321,11 +6453,11 @@
   review_status: evidence_backed_relation
 - source: publications/nuremberg-chronicle-1493.md
   source_type: publication
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -6375,6 +6507,28 @@
   relation_source: explicit
   bidirectional_required: true
   review_status: evidence_backed_relation
+- source: publications/ramelli-diverse-machines-1588.md
+  source_type: publication
+  target: structure/sections/ch06-s01-preamble.md
+  target_type: section
+  relation_type: member_of
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/ramelli-diverse-machines-1588.md
+  source_type: publication
+  target: structure/topics/ch06-s01-mechanical-arts.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/republic.md
   source_type: publication
   target: persons/plato.md
@@ -6411,11 +6565,11 @@
   review_status: evidence_backed_relation
 - source: publications/utility-of-printing.md
   source_type: publication
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: source_publication'
-  evidence: 'hierarchy.role_in_theme: source_publication'
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -6423,6 +6577,28 @@
 - source: publications/utility-of-printing.md
   source_type: publication
   target: structure/topics/calligraphy-book-printing-topic.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/zonca-theater-of-machines-1607.md
+  source_type: publication
+  target: structure/sections/ch06-s01-preamble.md
+  target_type: section
+  relation_type: member_of
+  note: 'hierarchy Section role: source_publication'
+  evidence: 'hierarchy.role_in_section: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/zonca-theater-of-machines-1607.md
+  source_type: publication
+  target: structure/topics/ch06-s01-mechanical-arts.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: source_publication'
@@ -6562,11 +6738,11 @@
   review_status: auto_validated
 - source: terms/arabic-type.md
   source_type: term
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -6779,11 +6955,11 @@
   review_status: auto_validated
 - source: terms/boulle-style.md
   source_type: term
-  target: structure/themes/a-4-france.md
-  target_type: theme
+  target: structure/sections/ch06-s05-france.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -7064,11 +7240,11 @@
   review_status: auto_validated
 - source: terms/caravel.md
   source_type: term
-  target: structure/themes/a-2-iberia.md
-  target_type: theme
+  target: structure/sections/ch06-s03-iberia.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -7086,11 +7262,11 @@
   review_status: auto_validated
 - source: terms/carrack.md
   source_type: term
-  target: structure/themes/a-2-iberia.md
-  target_type: theme
+  target: structure/sections/ch06-s03-iberia.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -7147,11 +7323,11 @@
   review_status: auto_validated
 - source: terms/cassone.md
   source_type: term
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -7622,11 +7798,11 @@
   review_status: auto_validated
 - source: terms/disegno.md
   source_type: term
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -7642,13 +7818,35 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/division-of-labour.md
+  source_type: term
+  target: structure/sections/ch06-s01-preamble.md
+  target_type: section
+  relation_type: member_of
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/division-of-labour.md
+  source_type: term
+  target: structure/topics/ch06-s01-labour-division.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/diwani-script.md
   source_type: term
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -7873,11 +8071,11 @@
   review_status: auto_validated
 - source: terms/fell-types.md
   source_type: term
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -7895,11 +8093,11 @@
   review_status: auto_validated
 - source: terms/fluitschip.md
   source_type: term
-  target: structure/themes/a-3-netherlands.md
-  target_type: theme
+  target: structure/sections/ch06-s04-netherlands.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -8258,11 +8456,11 @@
   review_status: auto_validated
 - source: terms/hebrew-typography.md
   source_type: term
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -8326,6 +8524,28 @@
 - source: terms/hieroglyph.md
   source_type: term
   target: structure/topics/ch02-s04-writing-papyrus.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/humanism.md
+  source_type: term
+  target: structure/sections/ch06-s01-preamble.md
+  target_type: section
+  relation_type: member_of
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/humanism.md
+  source_type: term
+  target: structure/topics/ch06-s01-mechanical-arts.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -8448,11 +8668,11 @@
   review_status: auto_validated
 - source: terms/italic-type.md
   source_type: term
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -9174,11 +9394,11 @@
   review_status: auto_validated
 - source: terms/murassa.md
   source_type: term
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -9280,11 +9500,11 @@
   review_status: evidence_backed_relation
 - source: terms/newspaper.md
   source_type: term
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -9302,11 +9522,11 @@
   review_status: auto_validated
 - source: terms/nonesuch-chest.md
   source_type: term
-  target: structure/themes/a-5-england.md
-  target_type: theme
+  target: structure/sections/ch06-s06-england.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -9514,11 +9734,11 @@
   review_status: auto_validated
 - source: terms/ottoman-printing.md
   source_type: term
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -9938,11 +10158,11 @@
   review_status: evidence_backed_relation
 - source: terms/romain-du-roi.md
   source_type: term
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -10128,11 +10348,11 @@
   review_status: evidence_backed_relation
 - source: terms/roman-type.md
   source_type: term
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -10167,11 +10387,11 @@
   review_status: evidence_backed_relation
 - source: terms/saz-style.md
   source_type: term
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -10586,11 +10806,11 @@
   review_status: evidence_backed_relation
 - source: terms/textura.md
   source_type: term
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -10720,11 +10940,11 @@
   review_status: evidence_backed_relation
 - source: terms/tughra.md
   source_type: term
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -10932,11 +11152,11 @@
   review_status: auto_validated
 - source: terms/vargueno.md
   source_type: term
-  target: structure/themes/a-2-iberia.md
-  target_type: theme
+  target: structure/sections/ch06-s03-iberia.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: term_anchor'
-  evidence: 'hierarchy.role_in_theme: term_anchor'
+  note: 'hierarchy Section role: term_anchor'
+  evidence: 'hierarchy.role_in_section: term_anchor'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -11306,11 +11526,11 @@
   review_status: auto_validated
 - source: procedures/arsenal-shipbuilding.md
   source_type: procedure
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: procedure'
-  evidence: 'hierarchy.role_in_theme: procedure'
+  note: 'hierarchy Section role: procedure'
+  evidence: 'hierarchy.role_in_section: procedure'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -11440,11 +11660,11 @@
   review_status: evidence_backed_relation
 - source: procedures/boulle-marquetry.md
   source_type: procedure
-  target: structure/themes/a-4-france.md
-  target_type: theme
+  target: structure/sections/ch06-s05-france.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: procedure'
-  evidence: 'hierarchy.role_in_theme: procedure'
+  note: 'hierarchy Section role: procedure'
+  evidence: 'hierarchy.role_in_section: procedure'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -11462,11 +11682,11 @@
   review_status: auto_validated
 - source: procedures/cannon-casting.md
   source_type: procedure
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: procedure'
-  evidence: 'hierarchy.role_in_theme: procedure'
+  note: 'hierarchy Section role: procedure'
+  evidence: 'hierarchy.role_in_section: procedure'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -11623,11 +11843,11 @@
   review_status: auto_validated
 - source: procedures/glassblowing.md
   source_type: procedure
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: procedure'
-  evidence: 'hierarchy.role_in_theme: procedure'
+  note: 'hierarchy Section role: procedure'
+  evidence: 'hierarchy.role_in_section: procedure'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -11740,11 +11960,11 @@
   review_status: evidence_backed_relation
 - source: procedures/intaglio-engraving.md
   source_type: procedure
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: procedure'
-  evidence: 'hierarchy.role_in_theme: procedure'
+  note: 'hierarchy Section role: procedure'
+  evidence: 'hierarchy.role_in_section: procedure'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -11840,11 +12060,11 @@
   review_status: auto_validated
 - source: procedures/iznik-tilemaking.md
   source_type: procedure
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: procedure'
-  evidence: 'hierarchy.role_in_theme: procedure'
+  note: 'hierarchy Section role: procedure'
+  evidence: 'hierarchy.role_in_section: procedure'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -11957,11 +12177,11 @@
   review_status: auto_validated
 - source: procedures/lost-wax-bronze-casting.md
   source_type: procedure
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: procedure'
-  evidence: 'hierarchy.role_in_theme: procedure'
+  note: 'hierarchy Section role: procedure'
+  evidence: 'hierarchy.role_in_section: procedure'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -12052,11 +12272,11 @@
   review_status: evidence_backed_relation
 - source: procedures/movable-type-printing.md
   source_type: procedure
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: procedure'
-  evidence: 'hierarchy.role_in_theme: procedure'
+  note: 'hierarchy Section role: procedure'
+  evidence: 'hierarchy.role_in_section: procedure'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -12074,11 +12294,11 @@
   review_status: auto_validated
 - source: procedures/niello-inlay.md
   source_type: procedure
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: procedure'
-  evidence: 'hierarchy.role_in_theme: procedure'
+  note: 'hierarchy Section role: procedure'
+  evidence: 'hierarchy.role_in_section: procedure'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -12274,11 +12494,11 @@
   review_status: auto_validated
 - source: procedures/woodcut-printing.md
   source_type: procedure
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: procedure'
-  evidence: 'hierarchy.role_in_theme: procedure'
+  note: 'hierarchy Section role: procedure'
+  evidence: 'hierarchy.role_in_section: procedure'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -12296,11 +12516,11 @@
   review_status: auto_validated
 - source: events/colleoni-war.md
   source_type: event
-  target: structure/themes/a-1-italian-renaissance.md
-  target_type: theme
+  target: structure/sections/ch06-s02-italy.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: evidence_event'
-  evidence: 'hierarchy.role_in_theme: evidence_event'
+  note: 'hierarchy Section role: evidence_event'
+  evidence: 'hierarchy.role_in_section: evidence_event'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -12318,11 +12538,11 @@
   review_status: auto_validated
 - source: events/columbus-caribbean-voyage-1492.md
   source_type: event
-  target: structure/themes/a-2-iberia.md
-  target_type: theme
+  target: structure/sections/ch06-s03-iberia.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: evidence_event'
-  evidence: 'hierarchy.role_in_theme: evidence_event'
+  note: 'hierarchy Section role: evidence_event'
+  evidence: 'hierarchy.role_in_section: evidence_event'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -12357,11 +12577,11 @@
   review_status: evidence_backed_relation
 - source: events/dutch-east-india-company-founded-1602.md
   source_type: event
-  target: structure/themes/a-3-netherlands.md
-  target_type: theme
+  target: structure/sections/ch06-s04-netherlands.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: evidence_event'
-  evidence: 'hierarchy.role_in_theme: evidence_event'
+  note: 'hierarchy Section role: evidence_event'
+  evidence: 'hierarchy.role_in_section: evidence_event'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -12396,11 +12616,11 @@
   review_status: evidence_backed_relation
 - source: events/english-east-india-company-founded-1600.md
   source_type: event
-  target: structure/themes/a-5-england.md
-  target_type: theme
+  target: structure/sections/ch06-s06-england.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: evidence_event'
-  evidence: 'hierarchy.role_in_theme: evidence_event'
+  note: 'hierarchy Section role: evidence_event'
+  evidence: 'hierarchy.role_in_section: evidence_event'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -12435,11 +12655,11 @@
   review_status: evidence_backed_relation
 - source: events/fall-of-constantinople-1453.md
   source_type: event
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: evidence_event'
-  evidence: 'hierarchy.role_in_theme: evidence_event'
+  note: 'hierarchy Section role: evidence_event'
+  evidence: 'hierarchy.role_in_section: evidence_event'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -12474,11 +12694,11 @@
   review_status: evidence_backed_relation
 - source: events/first-arabic-movable-type-book-1514.md
   source_type: event
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: evidence_event'
-  evidence: 'hierarchy.role_in_theme: evidence_event'
+  note: 'hierarchy Section role: evidence_event'
+  evidence: 'hierarchy.role_in_section: evidence_event'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -12552,11 +12772,11 @@
   review_status: auto_validated
 - source: events/ottoman-venetian-war-1463-1479.md
   source_type: event
-  target: structure/themes/a-6-ottoman.md
-  target_type: theme
+  target: structure/sections/ch06-s08-ottoman.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: evidence_event'
-  evidence: 'hierarchy.role_in_theme: evidence_event'
+  note: 'hierarchy Section role: evidence_event'
+  evidence: 'hierarchy.role_in_section: evidence_event'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -12591,11 +12811,11 @@
   review_status: evidence_backed_relation
 - source: events/protestant-reformation-1517.md
   source_type: event
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: evidence_event'
-  evidence: 'hierarchy.role_in_theme: evidence_event'
+  note: 'hierarchy Section role: evidence_event'
+  evidence: 'hierarchy.role_in_section: evidence_event'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false
@@ -12613,11 +12833,11 @@
   review_status: auto_validated
 - source: events/spanish-expulsion-of-jews-1492.md
   source_type: event
-  target: structure/themes/b-1-printing.md
-  target_type: theme
+  target: structure/sections/ch06-s07-printing.md
+  target_type: section
   relation_type: member_of
-  note: 'hierarchy Theme role: evidence_event'
-  evidence: 'hierarchy.role_in_theme: evidence_event'
+  note: 'hierarchy Section role: evidence_event'
+  evidence: 'hierarchy.role_in_section: evidence_event'
   confidence: high
   relation_source: inferred_by_rule
   bidirectional_required: false

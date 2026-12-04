@@ -6,9 +6,15 @@ generated: 2026-12-04
 total_units: 144
 assigned: 134
 unassigned: 10
+status: resolved
+resolved: 2026-12-04
 ---
 
-# 层级挂载缺口登记（10 张）
+# 层级挂载缺口登记（10 张）——已关闭
+
+**2026-12-04 关闭。** 缺口的根因不是「漏挂」，而是第 6 章缺一个章首总论的节节点。本轮已建 `ch06` 章节点与 `ch06.S01`—`ch06.S08` 八个节节点，为 S01 新建两个专题（`ch06-s01-mechanical-arts`、`ch06-s01-labour-division`），10 张卡全部挂上，全库挂载率 350/350。解决方式与本文件当初拟定的「补建章首总论节点」一致，只是编码从暂拟的 `B.0` 改为 v3 的 `ch06.S01`。以下两节保留为缺口分析的历史记录。
+
+---
 
 `04-knowledge/units/` 下 144 个知识元中，134 个具备完整的 `primary_domain / primary_dimension / primary_theme / topic_memberships` 四字段，10 个缺失。审计口径见 `scripts/audit_repo.py` 的 `hierarchy_assignment`。
 

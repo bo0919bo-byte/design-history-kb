@@ -3,8 +3,9 @@ node_type: design_document
 doc: full-book-skeleton
 title: 全书骨架：设计史 → 37 章 → 章内节 → 专题
 scope: 《世界设计史》全书 37 章的结构层设计草案
-status: draft-pending-ch01-pilot
+status: active
 created: 2026-12-04
+updated: 2026-12-04
 ---
 
 # 全书骨架
@@ -184,3 +185,54 @@ L2 的名字必须照抄节标题，不要试图把主题型章的地区补出�
 - v2 → v3 迁移（第 6 章 27 节点、268 条 `member_of` 未动）。
 - 图 1—4 与报告未重算，现有图仍对应 144 卡状态。
 - `work` 的 `sub_type` 仍无枚举表（本轮新增 `stone_tool` 一个值，与第 6 章 8 个自造值同列）。
+
+---
+
+## 九、第 6 章主干补齐（2026-12-04 已完成）
+
+第 6 章是全书唯一的 v2 时代章节：144 张卡、17 个专题，却没有章节点与节节点，图谱从 ch02 直接跳到 ch06 的 theme 层。本轮按第五节的折叠方案补齐主干，**同时把原定「不在本版执行」的迁移做掉了**——理由见下。
+
+### 建了什么
+
+| 层 | 数量 | 文件 |
+|---|---|---|
+| Chapter | 1 | `chapters/ch06-renaissance-and-ottoman.md`（第6章 L5–L684，参考文献 L685–L737） |
+| Section | 8 | `sections/ch06-s01-preamble` … `ch06-s08-ottoman` |
+| Topic（新建） | 2 | `ch06-s01-mechanical-arts`（L19–L29）、`ch06-s01-labour-division`（L31–L37） |
+| Topic（改挂） | 17 | 原有 v2 专题补 `primary_chapter: ch06` + `parent_section: ch06.S0x` |
+| 卡片回填 | 144 | 补 `primary_chapter` / `primary_section` / `role_in_section`，并填实正文「在层级体系中的位置」段 |
+
+8 个节与 17 个 v2 专题的行范围严格对齐，无一重叠、无一缺口：
+
+- S01 L5–L37 → 2 个新专题
+- S02 L39–L88 → a1 意大利
+- S03 L89–L107 → a2 伊比利亚
+- S04 L108–L113 → a3 荷兰
+- S05 L114–L137 → a4 法国
+- S06 L138–L163 → a5 英国
+- S07 L164–L583 → print-* 七个（德、意、法、英、低地、希伯来、后续）
+- S08 L584–L684 → a6 奥斯曼 + 伊兹尼克、金属、武器船舶、书法印刷
+
+### 为什么这次把迁移做了
+
+第五节原写「等第 1—2 章跑通再一次性迁移，否则 member_of 与报告全要重算」。实际跑到第 3 章后，重算成本已经沉没——`relation-index.yml`、`translation-index.yml`、`knowledge-graph-data.json` 本来就是每章重建。真正的阻碍是「改 144 张卡的 frontmatter 会不会写坏」，这一条由回填脚本解决：只插入 4 个标量字段与 1 个正文段，不触碰 `relations`、`sources`、`confidence` 任何一行，且幂等可重跑。
+
+**v2 字段全部保留**（`primary_dimension` / `primary_theme` / `role_in_theme`），只是不再作为主导航。卡片的 v3 块插在 v2 块之前，图谱与审计都读 v3；`theme` 层的 7 个节点因此失去 `member_of` 挂载，成为纯历史节点——这是本次唯一的结构性损失，接受。
+
+### 实测数字
+
+| 指标 | 补齐前 | 补齐后 |
+|---|---|---|
+| KU 总数 | 350 | 350（不新建卡） |
+| 结构节点 | 94 | 105（+1 章 +8 节 +2 专题） |
+| 关系总数 | 1169（explicit 356） | 1189（explicit 356） |
+| 层级完整挂载 | 350/350（靠别名兼容） | 350/350（v3 原生字段） |
+| 断链 | 0 | 0 |
+| 规则漂移 | 23 | 23 |
+| 测试失败 | 6 | 6（与 HEAD 基线逐条一致） |
+
+结构节点 94→105 的 +11 里，1 章、8 节、2 个 S01 专题，一个不多。关系 1169→1189 的 +20 逐条对得上：`member_of` 从 609 增至 629，其中 section 目标 +144（第 6 章 144 张卡从 theme 改挂到 section）、topic 目标 +10（10 张悬空卡补上专题边）、theme 目标 −134（v2 theme 层不再接挂载）。非层级关系 560 条一条未动。
+
+### 一个遗留
+
+`build_relation_index.py` 的 `allowed_hierarchy_roles` 白名单不含第 3 章用到的 `context`、`representative_case`、`evidence_source` 三个角色，导致 42 张卡有 `topic_memberships` 却不生成 `member_of`。不影响审计（挂载判定看字段，不看关系），但图谱里这些卡少一条边。下一轮把三个角色加进白名单即可，代价是关系总数与图 1—4 再算一次。

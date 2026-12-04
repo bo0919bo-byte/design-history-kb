@@ -3,8 +3,10 @@ node_type: topic
 topic_code: print-low-countries
 title: 低地国家（印刷）
 primary_domain: world-design-history
+primary_chapter: ch06
 primary_dimension: B
 parent_theme: B.1
+parent_section: ch06.S07
 secondary_themes: []
 status: active
 source_chapter: 第6章 L552–L561
@@ -26,3 +28,5 @@ Level 4 Topic，依据本章 `## 低地国家` 子节（第6章 L552–L561）�
 - [莱顿大学（Leiden University）](../../units/institutions/leiden-university.md)
 - [莱顿（Leiden）](../../units/places/leiden.md)
 - [克里斯托弗·万·迪克（Christopher van Dyck）](../../units/persons/christopher-van-dyck.md)
+
+本节在 v3 主干中归属 `ch06.S07`；v2 的 Theme 字段保留为历史层级，不再作为主导航。

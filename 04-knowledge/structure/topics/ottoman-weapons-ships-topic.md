@@ -3,8 +3,10 @@ node_type: topic
 topic_code: ottoman-weapons-ships
 title: 武器和船舶
 primary_domain: world-design-history
+primary_chapter: ch06
 primary_dimension: A
 parent_theme: A.6
+parent_section: ch06.S08
 secondary_themes: []
 status: active
 source_chapter: 第6章 L620–L641
@@ -24,3 +26,5 @@ Level 4 Topic，依据本章 `## 武器和船舶` 子节（第6章 L620–L641�
 - [大土耳其射石炮（1453）](../../units/works/great-turkish-bombard-1453.md)
 - [托普哈内铸造厂（Tophane Foundry）](../../units/institutions/tophane-foundry.md)
 - [奥斯曼—威尼斯战争（1463—1479）](../../units/events/ottoman-venetian-war-1463-1479.md)
+
+本节在 v3 主干中归属 `ch06.S08`；v2 的 Theme 字段保留为历史层级，不再作为主导航。

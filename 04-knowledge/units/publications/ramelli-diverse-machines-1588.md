@@ -2,6 +2,17 @@
 title: 《阿戈斯蒂诺·拉梅利上校的多样人工机械》（1588）
 name_en: The Diverse and Artifactitious Machines of Captain Agostino Ramelli
 type: publication
+primary_domain: world-design-history
+secondary_domains: []
+primary_chapter: ch06
+secondary_chapters: []
+primary_section: ch06.S01
+secondary_sections: []
+role_in_section: source_publication
+topic_memberships:
+  - topic: topics/ch06-s01-mechanical-arts.md
+    role: source_publication
+    primary: true
 sub_type: monograph
 tags: [ch06, publication, machines, engineering]
 sources:
@@ -46,12 +57,12 @@ relations: []
 
 ## 在层级体系中的位置
 
-- primary_domain:
-- primary_dimension:
-- primary_theme:
-- topic_memberships:
-- role_in_theme:
-- hierarchy_scope_note: 第6章分类阶段仅完成类型归档，层级挂载留待后续建层级步骤。
+- primary_domain: world-design-history
+- primary_chapter: ch06
+- primary_section: ch06.S01
+- topic_memberships: ch06-s01-mechanical-arts（source_publication）
+- role_in_section: source_publication
+- hierarchy_scope_note: 本章 v3 主干挂载；层级不改变置信度、共识或验证状态。
 
 ## 相关知识元
 

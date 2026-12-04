@@ -3,8 +3,10 @@ node_type: topic
 topic_code: print-germany
 title: 德国（印刷）
 primary_domain: world-design-history
+primary_chapter: ch06
 primary_dimension: B
 parent_theme: B.1
+parent_section: ch06.S07
 secondary_themes: []
 status: active
 source_chapter: 第6章 L166–L309
@@ -45,3 +47,5 @@ Level 4 Topic，依据本章 `## 德国` 子节（第6章 L166–L309）。KU �
 - [霍尔拜因《死亡之舞》木刻系列（1538）](../../units/works/holbein-dance-of-death-1538.md)
 - [麦克·乌戈穆特（Micheal Wohlgemut）](../../units/persons/michael-wohlgemut.md)
 - [威尔海姆·普莱登沃夫（Wilhelm Pleydenwurff）](../../units/persons/wilhelm-pleydenwurff.md)
+
+本节在 v3 主干中归属 `ch06.S07`；v2 的 Theme 字段保留为历史层级，不再作为主导航。

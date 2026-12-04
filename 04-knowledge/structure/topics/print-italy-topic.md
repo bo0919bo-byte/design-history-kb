@@ -3,8 +3,10 @@ node_type: topic
 topic_code: print-italy
 title: 意大利（印刷）
 primary_domain: world-design-history
+primary_chapter: ch06
 primary_dimension: B
 parent_theme: B.1
+parent_section: ch06.S07
 secondary_themes: []
 status: active
 source_chapter: 第6章 L310–L419
@@ -30,3 +32,5 @@ Level 4 Topic，依据本章 `## 意大利` 子节（第6章 L310–L419）。KU
 - [斜体字（Italic Type）](../../units/terms/italic-type.md)
 - [《寻爱绮梦》（1499）](../../units/publications/hypnerotomachia-poliphili-1499.md)
 - [艾哈德·拉特多特（Erhard Ratdolt）](../../units/persons/erhard-ratdolt.md)
+
+本节在 v3 主干中归属 `ch06.S07`；v2 的 Theme 字段保留为历史层级，不再作为主导航。

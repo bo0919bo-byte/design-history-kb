@@ -3,8 +3,10 @@ node_type: topic
 topic_code: calligraphy-book-printing
 title: 书法、图书装饰与印刷
 primary_domain: world-design-history
+primary_chapter: ch06
 primary_dimension: A
 parent_theme: A.6
+parent_section: ch06.S08
 secondary_themes: []
 status: active
 source_chapter: 第6章 L642–L684
@@ -32,3 +34,5 @@ Level 4 Topic，依据本章 `## 书法、图书装饰与印刷` 子节（第6�
 - [梅蒂奇出版社（Medici Press）](../../units/institutions/medici-press.md)
 - [《阿拉伯语字母表》（1591）](../../units/publications/alphabetum-arabicum-1591.md)
 - [吉拉多·迪·吉尔瓦尼·弗拉（Gherardo di Giovanni del Fora）](../../units/persons/gherardo-di-giovanni.md)
+
+本节在 v3 主干中归属 `ch06.S08`；v2 的 Theme 字段保留为历史层级，不再作为主导航。

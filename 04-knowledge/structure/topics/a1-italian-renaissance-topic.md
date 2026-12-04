@@ -3,8 +3,10 @@ node_type: topic
 topic_code: a1-italian-renaissance
 title: 意大利（文艺复兴设计）
 primary_domain: world-design-history
+primary_chapter: ch06
 primary_dimension: A
 parent_theme: A.1
+parent_section: ch06.S02
 secondary_themes: []
 status: active
 source_chapter: 第6章 L39–L88
@@ -36,3 +38,5 @@ Level 4 Topic，与 Theme A.1 同粒度。本章 `## ·意大利` 节无子标�
 - [玻璃吹制（Glassblowing）](../../units/procedures/glassblowing.md)
 - [威尼斯军械厂（Venetian Arsenal）](../../units/institutions/venice-arsenal.md)
 - [军械厂造船流水线（Arsenal Shipbuilding）](../../units/procedures/arsenal-shipbuilding.md)
+
+本节在 v3 主干中归属 `ch06.S02`；v2 的 Theme 字段保留为历史层级，不再作为主导航。
