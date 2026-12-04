@@ -6,4 +6,5 @@
 |---|---|---|---|
 | `world-design-history-ch01` | 《世界设计史》第1章「史前时代」 | `world-design-history-ch01/full.md` | MinerU 解析稿，113 行；源文件 `F:/世界设计史/02解析结果/第1章史前时代_解析/full.md`。图片未随文本复制。解析缺陷见 `structure/chapters/ch01-prehistory.md`「解析质量注记」。 |
 | `world-design-history-ch02` | 《世界设计史》第2章「早期文明（前7000—前900）」 | `world-design-history-ch02/full.md` | MinerU 解析稿，272 行；源文件 `F:/世界设计史/02解析结果/第2章早期文明_解析/full.md`。图片未随文本复制。解析缺陷见 `structure/chapters/ch02-early-civilizations.md`「解析质量注记」。 |
+| `world-design-history-ch03` | 《世界设计史》第3章「古典时期和早期拜占庭（前900—后800）」 | `world-design-history-ch03/full.md` | MinerU 解析稿，181 行；源文件 `F:/世界设计史/02解析结果/第3章 古典时期和早期拜占庭_解析/full.md`。图片未随文本复制。解析缺陷见 `structure/chapters/ch03-classical-and-byzantium.md`「解析质量注记」。 |
 | `world-design-history-ch06` | 《世界设计史》第6章「欧洲文艺复兴与奥斯曼帝国（1200—1750）」 | `world-design-history-ch06/full.md` | MinerU 解析稿，736 行；原 PDF：`01原始文献/世界设计史I_章节切分/第6章 欧洲文艺复兴与奥斯曼帝国.pdf`。图片未随文本复制。 |

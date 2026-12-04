@@ -1,0 +1,2123 @@
+chapter:
+  slug: classical-and-byzantium
+  title: 第3章 古典时期和早期拜占庭
+  title_en: Chapter 3 Classical World and Early Byzantium
+  book_order: 3
+  period: 公元前900—公元800
+  source_doc: world-design-history-ch03
+  source_lines: 181
+  range: 第3章 L1–L138（正文 L4–L138，参考文献 L140–L182）
+  scope_note: 希腊与罗马如何把「器物制造者」认作一个统一阶层，又如何在轻蔑手艺的同时发明出公共图像、标识、字体与工程。
+  body: |
+    本章覆盖公元前 900 年到公元 800 年，主体是希腊（古风、古典、希腊化）与罗马，末尾接欧洲铁器时代与拜占庭。与第 2 章不同，本章的第一主题不是技术，而是**身份**：希腊人把所有设计或制造物品的人——建筑师、雕刻家、工程师、陶艺画家、修鞋匠——统统归入 `banausoi`（手艺人），这是设计史上第一次出现一个跨越工种的统一社会身份（L6、L10）。
+
+    第二个主题是**贬抑与成就的并存**。手艺人因从事体力劳动而被轻视，柏拉图说手工劳作压垮身体、呆板生活摧毁思想（L8），普鲁塔克说有天分的年轻人不会渴望成为伟大艺术家（L18）；但同一批城邦公民又为帕特农神庙与执矛人自豪（L10）。本章据此提出一个判断：希腊人对「创造美好事物」的骄傲，恰恰被他们对「手工艺术」的蔑视所掩盖。
+
+    第三个主题是**发明的理论化**。希腊人首次把发明理解为「设计新事物而非改进现有事物」的独立思想活动（L12）；菲隆、特西比乌斯、阿基米德、希罗这一批理论型发明家把力学原理与产品制造分开（L48–L50），这一分离被作者称为发明史上的变革性时刻。罗马人则把工程设计视为发明的一种形式，把精力投向道路、桥梁、沟渠与下水道（L12、L14）。
+
+    本章在全书的结构位置：上承第 2 章的文字、印章、货币与造船，下启第 4 章的中世纪与伊斯兰世界。三处跨章接点——腓尼基字母→希腊字母表（L64）、三排桨座战船（L60）、玻璃吹制（L84）——都在第 2 章已有对应实体。
+
+    **跨章共享实体的处理**：君士坦丁堡的城市卡已在第 6 章建立（`places/constantinople.md`），本章不重复建卡，只由拜占斯、康斯坦丁大帝、拜占庭帝国三张卡以关系指向它。这是全书图谱「同一实体只建一张卡」规则的第一个实例，后续各章照此办理：先查已有 slug，再决定新建还是引用。
+
+    ## 研究边界
+
+    本章要回答三个问题：为什么希腊能把众多工种合并为「手艺人」这一个身份，却又同时贬低它；文字、标识、海报这三种公共符号技术如何在罗马城市里成形；以及理论型发明家与工匠的分工，为何没有在古典世界转化为持续的技术进步。
+
+    ## 章内节（Level 3）
+
+    - `ch03.S01` 章首总论：手艺人、发明与罗马的实践精神（L4–L20）——本节有独立论点，抽卡
+    - `ch03.S02` 希腊手工艺品及发明（L22–L60）——公共图像、陶艺画家、家具、机械理论、攻城与战船
+    - `ch03.S03` 希腊文字（L62–L70）——腓尼基字母的改造、石刻与安色尔字体
+    - `ch03.S04` 罗马工艺品及工程建造（L72–L90）——水力、军工、金属模具、家具、玻璃
+    - `ch03.S05` 罗马标识、海报及字体（L92–L116）——商店标识、libelli 海报、碑文与造字师、字体分类
+    - `ch03.S06` 欧洲铁器时代及大迁徙时期（L118–L128）——哈尔斯塔特、拉坦诺、日耳曼铁器时代
+    - `ch03.S07` 拜占庭（L130–L138）——拜占斯、君士坦丁堡、星月市徽、菲隆的力学著作
+
+    ## S01 为何抽卡
+
+    与第 2 章的 S01 相反，本章的章首总论不是提要，而是**全章论证的骨架**：手艺人阶层（L6、L10）、技艺贬值（L8、L18）、发明作为独立活动（L12）、罗马的工程与法律（L14、L16）四个判断都在此首次出现，后文各节只是展开。为它抽卡不会与下游重复，反而是全章概念的上位锚点，因此 S01 设 2 个专题、10 张卡。
+
+    ## 解析质量注记
+
+    1. **L2 副标题残缺**：「(公元前 900 元元 800)」中「元元」疑为「至」，且缺「公元」，应为「公元前 900—公元 800」。本库按此建章范围，不照录残字。
+    2. **L28 跨图断句**：「事实上，陶艺画家不仅是一名技艺精湛的陶」→ 图 3.01（L30–L32）→ L34「49 器技师」，句子被图注切断，且 L34 开头的「49」是页码误入正文。
+    3. **L40 跨图断句**：「他们的设」→ 图 3.02（L42–L44）→ L46「计基于结构元素之间的关系」。
+    4. **L90 版权行与正文粘连**：「版权信息：PRISMA ARCHIVO/Alamy虽然这个画面带有神话色彩……」两段未分行。
+    5. **L104 段末以分号结束**，续文在 L114，中间插入图 3.06（L106–L108）与图 3.07（L110–L112）两张图的图注与版权行。
+    6. **图 3.04 年代矛盾**：图注作「公元前 538 年」，但查士丁尼为 6 世纪君主，且门楣铭文不会早于建筑；应为公元 538 年。本库照录并标存疑，不据此建年代字段。
+    7. **L76 译名误**：「弗吉尼亚无边便帽（Phrygian cap）」中 Phrygian 为弗里吉亚，非美国弗吉尼亚；原文译名有误。
+    8. **L122 拼写误**：「古讷斯楚普大锅（Gundestrip Cauldron）」应为 Gundestrup。
+    9. **L132 段末截断**：「在它矗」后无下文，紧随的 L134 另起一段讲市徽；原书此处应有一图，图未随解析给出。
+    10. **L144 文献综述粘连**：「R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in Classical Greece and Alison Burford）」把书名与下一位作者名连在一处，应为「……Classical Greece》及 Alison Burford」。
+
+sections:
+  - suffix: S01
+    short: preamble
+    title: 章首总论：手艺人、发明与罗马的实践精神
+    title_en: Introduction
+    lines: 第3章 L4–L20
+    lead: 全章论证的骨架：一个统一的手艺人阶层、对这种身份的普遍贬抑、发明作为独立思想活动，以及罗马以工程与法律立国的路径。
+    scope: 本节给出四个判断。其一，希腊罗马对所有器物制造者只有一种称呼 banausoi，工种差异被抹平（L6）。其二，这种统一身份伴随统一贬值：手艺人做体力不做脑力，无暇哲学与公民义务（L8）；工匠多为奴隶或被解放的奴隶（L10）。其三，希腊人最早认识到解释艺术与科技是理解社会运转的必要条件，发明因此成为「设计新事物」的独立活动（L12）。其四，罗马把工程设计视为发明的一种形式，成就集中在道路、桥梁、沟渠、下水道，并以法律体系支撑市场经济（L12、L16）。
+    points:
+      - 统一身份：banausoi 涵盖建筑师、雕刻家、工程师、陶艺画家、修鞋匠（L6）；共享「器物制造者」身份（L10）
+      - 统一贬值：体力／脑力之分（L8）；柏拉图《理想国》的批评（L8）；普鲁塔克的证言（L18）
+      - 骄傲的另一面：执矛人与帕特农神庙（L10）
+      - 发明的定义：设计新事物而非改进现有事物（L12）
+      - 罗马路径：工程即发明（L12）、帝国疆域（L14）、法律与市场（L16）
+    note: 本节抽卡 10 张。与第 2 章 S01 不同，这里不是提要而是论点，故设专题与卡。
+
+  - suffix: S02
+    short: greek-craft
+    title: 希腊手工艺品及发明
+    title_en: Greek Crafts and Inventions
+    lines: 第3章 L22–L60
+    lead: 全章篇幅最大的一节（39 行），从公共图像讲到陶艺画家、家具、机械理论与攻城器械。
+    scope: 本节的核心论点是「图像先于文本」：古风与古典早期读写能力弱，图像承担公共交流（L24）；雕像塑造公共价值，标示牌承担商业功能，两者是同一视觉系统的两端。陶艺画家处在这个系统的商业端，其作品随读写普及而衰退（L34）。家具一节则提出美学独立的判据——克里斯莫斯椅把「美」从叙事功能中分离出来（L46）。末段转入机械：理论型发明家把力学原理与制造分离（L50），而奴隶制是否阻碍省力机器的问题被作者留作开放讨论（L56）。
+    points:
+      - 公共图像：标示牌与雕像（L24）；神祇、英雄、运动员形象进入建筑与市集（L24）
+      - 器型与画家：双耳瓶、大酒壶、基里克斯（L26）；署名制度与埃克塞基亚斯、欧弗洛尼奥斯（L26）
+      - 制陶工艺：化妆土、烧前不可见、黑绘转红绘（L34）；图像随读写普及而消失（L34）
+      - 家具：仪式用椅与克里斯莫斯椅（L36）；前5世纪规格统一（L38）；X型折叠椅与结构装饰关系（L46）
+      - 机械：菲隆、特西比乌斯、阿基米德、希罗（L48）；汽转球（L48）；理论与制造分离（L50）
+      - 军事与船：投石器、龟盾攻城车、攻城槌（L58）；三排桨座战船（L60）
+    note: L28 与 L40 两处句子被图注切断，引用须跨图注（见章文件注记 2、3）。
+
+  - suffix: S03
+    short: greek-script
+    title: 希腊文字
+    title_en: Greek Writing
+    lines: 第3章 L62–L70
+    lead: 字母表的改造：把腓尼基的辅音符号变成元音，并固定书写方向。
+    scope: 本节只有三段，但给出字母史上的关键一步：前1000 年前后采用腓尼基字母并传至各城邦（L64）；把部分辅音改作元音，前400 年左右编成通行字母表（L64）；石刻家把字母做成结构对称的形态，与腓尼基的粗糙记号相区别（L66）；2 世纪出现安色尔字体，书写载体为莎草纸、木板、蜡板、泥板（L66）；书写方向由右起改为左起（L66）。
+    points:
+      - 采用与传播：前1000 年、腓尼基字母、各城邦（L64）
+      - 结构改造：辅音转元音、前400 年定本（L64）
+      - 形态：石刻家的对称字母（L66）、2 世纪安色尔字体（L66）
+      - 书写方向与载体（L66）
+    note: 图 3.04 年代有误（见章文件注记 6），本节不据图注建年代字段。
+
+  - suffix: S04
+    short: roman-craft
+    title: 罗马工艺品及工程建造
+    title_en: Roman Crafts and Engineering
+    lines: 第3章 L72–L90
+    lead: 水力、军工、模具与玻璃：罗马把工艺推向批量化，却在美学上退回装饰。
+    scope: 本节与希腊节构成对照。罗马人的贡献在系统而非形式：直轮水磨用于锯木、切石、锻铁（L74）；军工工厂按矿山位置布局（L76）；弩炮分化为床弩炮、轻弩炮、蝎式弩三个层级（L78）；金属加工以模具成型加车床修整，成为小件批量生产的基本方式（L80）。美学上作者明确判负：罗马陶器未在叙事性绘画上取得进展，家具转向浮华装饰（L82）。玻璃一节是例外——前1世纪吹制技术发明，加上切削浮雕，产出波特兰花瓶（L84）。
+    points:
+      - 水力：2 世纪前半叶直轮水磨普及（L74）；锯木、切石、锻铁（L74）
+      - 军工：装甲工厂与矿山布局（L76）；克罗斯比·加勒特头盔（L76）
+      - 攻城机械：床弩炮、轻弩炮、蝎式弩（L78）
+      - 金属：黄铜、锡、铁（L80）；模具与车床（L80）；批量生产（L80）
+      - 家具：克尔利斯椅、青铜装饰与美娜德半身像（L82）
+      - 玻璃：吹制（L84）、切削浮雕（L84）、波特兰花瓶（L84）
+    note: L90 版权行与正文粘连（见章文件注记 4）。
+
+  - suffix: S05
+    short: roman-signage
+    title: 罗马标识、海报及字体
+    title_en: Roman Signage, Posters and Letterforms
+    lines: 第3章 L92–L116
+    lead: 全书第一次正面处理平面设计：符号化的商店标识、可张贴的海报、以及被后世无法超越的碑铭字母。
+    scope: 本节三个层次。第一层是符号：商人把图形当象征标志，灌木＝酒馆、山羊＝奶制品、骡子＝面包师（L94），部分标识采用叙事策略，把产品嵌入故事（L98）。第二层是媒介：libelli 用于地产、债务、失物（L100），由专门书写员写在便笺上贴于柱子，传播受载体限制（L100）；碑铭则用方形大写字母，由「造字师」先画后由石匠刻（L102）。第三层是字体：罗马字母源自库迈／希腊系统，字母数由 24 减至 23，中世纪补 3 个成 26（L104、L114）；除方块大写外另有方形大写与简写大写两种非正式字体（L116）。
+    points:
+      - 符号系统：图形即标志（L94）；叙事性标志（L98）
+      - 遗存：赫库兰尼姆与庞贝（L96）；丘比特与鞋、巴克斯踩葡萄（L96）
+      - 海报：libelli 的三类用途（L100）；书写员、便笺、张贴（L100）
+      - 碑铭与分工：方形大写、造字师 ordinator、石匠（L102）；王室碑文的三重地位（L116）
+      - 字母史：库迈字母（L104）、24→23→26（L104、L114）
+      - 字体分类：方块大写、方形大写 capitalis quadrata、简写大写 capitalis rustica（L116）
+    note: L104 段末以分号结束，续文在 L114，中间隔两张图（见章文件注记 5）。
+
+  - suffix: S06
+    short: iron-age
+    title: 欧洲铁器时代及大迁徙时期
+    title_en: European Iron Age and the Migration Period
+    lines: 第3章 L118–L128
+    lead: 罗马之外的欧洲：哈尔斯塔特、拉坦诺两条铁器文化序列，以及大迁徙时期以武器为主的工艺。
+    scope: 本节的方法意义在于分期：考古学家按材质差异把欧洲铁器时代划为前罗马时期与罗马时期（L120）；哈尔斯塔特以铁剑匕首陪葬、青铜容器与马饰、曲线纹样为特征（L120）；拉坦诺前450—公元1世纪，凯尔特人与高卢人属之，古讷斯楚普大锅是其晚期金属制品的代表（L122）。罗马铁器时代指斯堪的纳维亚、德国北部、荷兰，反映帝国对日耳曼部族的影响，并形成动物肢体缠绕的装饰风格（L124）。大迁徙时期各族群把精力用于战争，工具制造未获大发展（L128）。
+    points:
+      - 分期方法：按出土材质差异划分（L120）
+      - 哈尔斯塔特：铁剑匕首陪葬、青铜容器、头盔、盾牌、马饰、曲线纹样（L120）
+      - 拉坦诺：前450—公元1世纪、凯尔特人与高卢人、古讷斯楚普大锅（L122）
+      - 罗马铁器时代与动物缠绕纹（L124）
+      - 日耳曼铁器时代：丹麦划艇、木质货车（L126）
+      - 大迁徙：族群名单、战事延续至 800 年、工具制造停滞（L126、L128）
+    note: L122 大锅名拼写为 Gundestrip，应为 Gundestrup（章文件注记 8）。
+
+  - suffix: S07
+    short: byzantium
+    title: 拜占庭
+    title_en: Byzantium
+    lines: 第3章 L130–L138
+    lead: 罗马的延伸：一座以地理位置立城的首都、一个源自苏美尔的市徽，以及菲隆的力学著作。
+    scope: 本节把拜占庭处理为罗马帝国的延续而非新文明（L132）。三条材料：城市起源（前667 年希腊殖民者以国王拜占斯命名；330 年康斯坦丁重建皇宫；337 年更名君士坦丁堡；1453 年陷落）（L132）；市徽（星月，可追溯至苏美尔，萨珊王朝先用于硬币）（L134）；技术（菲隆《力学纲要》把力学原理用于港口、大炮、堡垒与机械玩具；《气体力学》载水磨；自动倾倒酒壶装置）（L136、L138）。
+    points:
+      - 城市：拜占斯、前667、330 重建、337 更名、1453 陷落（L132）
+      - 市徽：星月、苏美尔源头、萨珊硬币（L134）
+      - 工程与著作：《力学纲要》的四类用途（L136）
+      - 装置：水磨、弩链、流体装置、自动酒壶（L138）
+    note: L132 段末截断（章文件注记 9）。
+
+topics:
+  - slug: ch03-s01-craftsman-class
+    title: 手艺人阶层的形成与技艺的贬值
+    section: ch03.S01
+    lines: 第3章 L6–L10, L18
+    lead: 设计史上第一次出现跨工种的统一身份，以及这个身份为何同时意味着低地位。
+    scope: 论证分两层。第一层是身份的合并：建筑师、雕刻家、工程师、陶艺画家、修鞋匠在希腊语中只有一个词 banausoi，指以技能为生的体力劳动者，青铜铸造者与制陶匠「并无区别」（L6）；这个阶层由此获得共享的社会身份——器物制造者（L10）。第二层是贬值的机制：手艺人从事体力而非脑力，无暇哲学思考与公民义务（L8）；工匠多为奴隶或被解放的奴隶，技艺靠家族或主人传授（L10）；普鲁塔克记载年轻人不愿成为艺术家，因为作品带来的愉悦不足以换取尊重（L18）。合并与贬值是同一件事的两面：正因为被归为一个阶层，才被整体地轻视。
+
+  - slug: ch03-s01-invention
+    title: 发明：从改进到新造
+    section: ch03.S01
+    lines: 第3章 L12, L14–L16
+    lead: 希腊人把「设计新事物」从「改进现有事物」中切出来，罗马人则把它落到工程上。
+    scope: 本节的核心定义在 L12：发明是「设计新事物而非改进现有事物的独特思想活动」，它在希腊虽未广泛实践，但已成为自发性活动。罗马的接法不同：把工程设计视为发明的一种形式，于是发明成果是道路、桥梁、沟渠、下水道这类大型技术项目（L12）。支撑这套工程能力的是法律与行政：罗马法为国内经济活动提供统一框架，保护契约与财产，裁决纠纷（L16），使远距离贸易成为可能。作者同时指出落差——两国都不重视发明创造，力学理论因此未被深入挖掘（L50）。
+
+  - slug: ch03-s02-public-image
+    title: 图像与公共传播
+    section: ch03.S02
+    lines: 第3章 L24
+    lead: 读写能力弱的社會里，图像承担了文本的功能；雕像与店铺标示牌是同一系统的两端。
+    scope: 本节提出三个判断。其一，古风与古典早期希腊民众读写能力较弱，图像在公共交流中尤其重要（L24）。其二，作家也依赖图像：阿里斯托芬、亚里士多德会参考悬挂在店铺上方的公共标示牌（L24）。其三，雕像与标示牌功能不同——标示牌标示商店、承担最早广告的职能，雕像则以物化形式塑造公共价值、树立行为典范（L24）。作者由此给出一个类比：雕像之于公共价值，正如广告之于商业，是同一机制在不同领域的运作。
+
+  - slug: ch03-s02-vase-painters
+    title: 陶艺画家与器型谱系
+    section: ch03.S02
+    lines: 第3章 L26–L34
+    lead: 商业性手工艺人的典型：署名、器型分工、以及随读写普及而消失的图像传统。
+    scope: 本节处理三件事。器型：双耳瓶（带凸起把手的大体量圆形贮存容器）、大酒壶（圆底、细颈、有壶口）、基里克斯（短颈宽面水杯）（L26）。作者身份：陶艺家与画家常署名，有时为同一人（埃克塞基亚斯），有时仅为画家（欧弗洛尼奥斯、缩写 A.D.）（L26）。工艺：画家须与化妆土打交道，烧前几乎看不见图案，烧后才显色；早期红底黑绘，后转为黑底红绘（L34）。结论是一条媒介史判断：陶器曾是记录、保存、传播文化的重要载体，随着读写普及，书籍取代了它，陶器上的神话故事在希腊晚期完全消失（L34）。
+
+  - slug: ch03-s02-furniture
+    title: 克里斯莫斯椅与家具美学
+    section: ch03.S02
+    lines: 第3章 L36–L46
+    lead: 美从叙事功能中分离出来——这是本章对设计美学最重要的一条判断。
+    scope: 本节以椅子为证据。埃及的家具多为王室生产，希腊同样只有执政官等权贵才能拥有仪式用椅（L36）；但希腊出现了与女性相关的新式椅克里斯莫斯椅与轻便座椅（L36）。其形制经长期实验，到前5世纪才规格统一（L38）；弧形椅背与曲形椅腿比例精巧，反映对结构元素间平衡的关注，与帕特农神庙同源（L38）。关键判断在 L46：从克里斯莫斯椅可以看出，美的观念已同叙事功能分离，装饰性元素依附于结构性设计，形态趋于流线型。X型折叠椅是旁证——轻便设计可能源于奴隶需在主人外出时携带（L46）。
+
+  - slug: ch03-s02-mechanics
+    title: 希腊发明家与机械理论
+    section: ch03.S02
+    lines: 第3章 L48–L56
+    lead: 四位理论型发明家，以及「理论与制造分离」为何是发明史上的转折。
+    scope: 本节列出四人：菲隆（前280—前220）最著名；特西比乌斯（前285—前222）写第一本压缩空气论著并造第一台气泵；阿基米德（前287—前212）提出机械原理并做出杠杆秤、滑轮组、蜗杆；希罗（约10—70）著《气体力学》《折光仪》《弹弩》《力学》，描述螺旋压榨机、风轮与汽转球（L48）。判断在 L50：这批人先构思理论再设计设备，与第一代工具制造者、匠人、工程师、建筑师的方法有本质差别；理论与产品制造的分离是发明史上的变革性时刻，也扩大了想象空间。作者随后给出反讽：两国都不重视发明，力学理论因此未被深入挖掘（L50）；而奴隶制是否阻碍省力机器，学界只有讨论没有结论（L56）。
+
+  - slug: ch03-s02-siege-and-ships
+    title: 攻城机械与战船
+    section: ch03.S02
+    lines: 第3章 L58–L60
+    lead: 军事需求驱动的机械改良，以及希腊造船对腓尼基与埃及的借用。
+    scope: 本节材料简短但方向明确：希腊人造出大量攻城机器，后被罗马采用并改进（L58）；投石器提高弓的投掷能力；龟盾攻城车以轮驱动、成角度木板如房顶，用于掩护攻城士兵；攻城槌借自亚述，以绳索悬挂木桩（L58）。造船一节承认技术来源：希腊对桨手战船与帆船多有革新，但大量借鉴腓尼基人与埃及人的早期设计，尤其是三排桨座战船（L60）。这条材料与第 2 章 S03 的造船节直接接续。
+
+  - slug: ch03-s03-alphabet
+    title: 希腊字母表的形成
+    section: ch03.S03
+    lines: 第3章 L64, L66
+    lead: 字母史上关键一步：辅音符号被改造成元音，书写方向被固定。
+    scope: 本节给出一条完整的改造链。借用：前1000 年前后早期希腊人采用腓尼基字母并传至周围城邦（L64）。改造：把一些腓尼基语辅音变成元音（L64）——这是字母表能完整记录语音的原因。定本：前400 年左右编成字母表，成为全希腊通用标准（L64）。形态：石刻家开发结构对称的字母，与腓尼基的粗糙记号相区别（L66）。方向：起初如腓尼基人自右向左，后调换顺序并率先使用拉丁字母（L66）。
+
+  - slug: ch03-s03-script-forms
+    title: 石刻、安色尔字体与书写载体
+    section: ch03.S03
+    lines: 第3章 L66–L70
+    lead: 书体随载体变化：石刻的对称字母与抄本的圆形安色尔字体。
+    scope: 本节把书体差异归因于制作者与载体。石刻家属手艺人阶层，与陶艺画家、家具制造者、建筑师同列，其贡献是把字母做成结构对称的形态（L66）。抄写员到 2 世纪创造出安色尔字体（uncials），即圆形文字，写在莎草纸手稿上，成为记录希腊思想的主要方式；字母也见于木板、蜡板、泥板（L66）。图 3.04 的查士丁尼门楣铭文是石刻一系的实例，但图注年代有误，本库不据其建年代。
+
+  - slug: ch03-s04-waterpower
+    title: 水力与直轮水磨
+    section: ch03.S04
+    lines: 第3章 L74
+    lead: 罗马比希腊更有意识地开发水力，并把它接入工业生产。
+    scope: 本节只有一句核心证据，但信息密度高：据亚当·卢卡斯，2 世纪前半叶直轮水磨开始在罗马帝国广泛应用（L74）；在工业上用于锯木厂、切割大理石与锻造厂制铁（L74）。这条材料的意义在于「能源进入生产」——水磨不是玩具，而是被三处重体力工序同时采用的原动机，这与希腊把汽转球停留在演示层面形成对照。
+
+  - slug: ch03-s04-metal
+    title: 罗马军工与金属加工
+    section: ch03.S04
+    lines: 第3章 L76–L82
+    lead: 按矿山布局的工厂、分层的弩炮体系，以及模具加车床的批量生产方式。
+    scope: 本节三条线索。布局：前100 年之前罗马在锡拉库扎、雷焦等城建大规模装甲工厂，此后迁至靠近金属矿山处（L76）。产品：盾牌、宝剑、头盔，克罗斯比·加勒特头盔为代表——带自然主义面具的青铜阅兵头盔，面甲似年轻男性，盔形近弗里吉亚帽，象征从专制中获得自由（L76）。机械：床弩炮射远程目标，轻弩炮由马车驱动可移动，蝎式弩可单人操作，三者构成火力层级（L78）。工艺：黄铜、锡、铁三种材料并用；先塑模再制模，铸后经车床反转与切割；模具制造成为小件批量生产的基本方式（L80）。
+
+  - slug: ch03-s04-furniture-glass
+    title: 罗马家具与玻璃复兴
+    section: ch03.S04
+    lines: 第3章 L82–L90
+    lead: 家具转向浮华装饰，玻璃则因吹制技术而重新兴起。
+    scope: 本节给出一次明确的美学判负与一次技术跃升。判负：罗马陶器未在叙事性绘画上取得实质进展，盆罐作为愉悦或教育性器物的认同度下降；家具缺乏希腊式的本质追求，转向浮华装饰，富人沙发以青铜雕刻动物头部与美娜德、萨提尔半身像装饰，作者认为这种风格预示了 1500 年后洛可可的盛行（L82）。跃升：前1世纪玻璃吹制技术发明，融化的玻璃由内而外吹胀成形，也可置模具中塑形（L84）；罗马人还精通玻璃切削，把表层做成浮雕；波特兰花瓶是紫罗兰双耳瓶外覆白色玻璃、雕一女性与数名裸体男性的实例（L84）。
+
+  - slug: ch03-s05-shop-signs
+    title: 商店标识与叙事性标志
+    section: ch03.S05
+    lines: 第3章 L94–L98
+    lead: 从象形符号到叙事图像：罗马商人的视觉识别系统。
+    scope: 本节描述一套成熟的商业符号系统。基础层是约定图形：灌木＝酒馆、山羊＝奶制品、拉磨的骡子＝面包师，商人把这些图形当作象征性标志，用于店铺、酒馆乃至整个商贸系统（L94）；这些符号可能由专业标识画家绘制（L94）。实物层是遗存：赫库兰尼姆与庞贝的标识有涂色者，也有石雕或赤陶浮雕者；约公元 70 年一块酒馆标识画两名奴隶搬运盛酒双耳壶，另一幅画巴克斯踩葡萄；赫库兰尼姆有一幅手绘标识画带一双鞋的丘比特，疑为鞋匠标志（L96）。进阶层是叙事：部分标识把产品嵌入故事，丘比特持女鞋与含情氛围相连，巴克斯踩葡萄把酒馆与神话相连（L98）。
+
+  - slug: ch03-s05-posters
+    title: 海报、碑文与公共书写
+    section: ch03.S05
+    lines: 第3章 L100–L102, L116
+    lead: 两种公共文本：可张贴的 libelli 与不可移动的碑铭。
+    scope: 本节对照两种媒介的制度条件。libelli 是罗马海报，用于宣传在售地产、公布潜逃债务人、招领失物（L100）；由专业文字书写员写在便笺上，张贴于柱子（L100）；传播效果受载体限制（L100）。庞贝废墟的墙面公告保留了同类文本：公共浴室开业、选举、商品广告、斗剑表演（L100）。碑铭则相反：用方形大写字母，石匠刻石（L102）；分工细致到出现「造字师」（ordinator），先用画笔把字母画在石上，再由石匠雕刻（L102）。王室碑文在 1—3 世纪兴起，地位来自三点：刻在赞美王权的公共古迹上、字母明显大于私人书写、书写与雕刻形态优美（L116）。
+
+  - slug: ch03-s05-letterforms
+    title: 罗马字母与字体分类
+    section: ch03.S05
+    lines: 第3章 L102–L116
+    lead: 从库迈字母到 26 个字母，以及碑铭体之外的两种非正式字体。
+    scope: 本节给出一条字母史与一套字体分类。来源：罗马字母曾称库迈字母，出自希腊文字系统的西方样式，经伊特鲁里亚人采用发展，再用于书写拉丁语（L104）。数量：罗马人修改部分字母，把字母数由 24 减至 23，中世纪补 3 个，成今 26 字母（L104、L114）。判断：罗马字母在发展早期已具备形式美感，后世字体设计师几乎无法超越（L102）。分类：除碑铭用的方块大写外，另有方形大写（capitalis quadrata）与简写大写（capitalis rustica），两者均用于非正式交流，见于庞贝与赫库兰尼姆墙面告示（L116）；图 3.07 的维吉尔梵蒂冈抄本即简写大写实例。
+
+  - slug: ch03-s06-hallstatt-latene
+    title: 哈尔斯塔特与拉坦诺
+    section: ch03.S06
+    lines: 第3章 L120–L122
+    lead: 罗马之外的两条铁器文化序列，以及一件产地成谜的银锅。
+    scope: 本节先给方法再给材料。方法：考古学家按出土工艺品材质与罗马后期器物的差异，把欧洲铁器时代划为前罗马时期与罗马时期（L120）。哈尔斯塔特：奥地利上奥地利州遗址，铁剑与匕首为死者陪葬品；青铜、铁、金制品以青铜容器、头盔、盾牌、马饰为特点，内部刻复杂曲线图案，部分为动物或植物形象（L120）。拉坦诺：前450—公元1世纪蓬勃发展，后被罗马征服；器物见于爱尔兰、英国、法国、西班牙、奥地利；凯尔特人与高卢人属之；制品出口地中海，古讷斯楚普大锅为代表——银制器皿出土于丹麦希默兰半岛，产地仍有争议，前1世纪，面板浮雕有希腊神灵头像与野猪、狗、飞马（L122）。
+
+  - slug: ch03-s06-migration
+    title: 大迁徙时期的技术与装饰
+    section: ch03.S06
+    lines: 第3章 L124–L128
+    lead: 战争主导的四个世纪：武器精进而工具停滞，装饰风格却跨区成形。
+    scope: 本节的时间骨架是罗马铁器时代→日耳曼铁器时代（＝民族大迁徙时期）→约 800 年（L126）。空间上，5 世纪罗马衰落时铁器已扩至法国、西班牙、葡萄牙、匈牙利、斯洛文尼亚、克罗地亚、斯堪的纳维亚与英国（L124）；「罗马铁器时代」特指斯堪的纳维亚、德国北部、荷兰，反映帝国对日耳曼部族的影响（L124）。技术上，斯堪的纳维亚人制铁工具也制铜器，形成动物四肢缠绕的复杂装饰风格（L124）；考古发现日耳曼铁器时代后期的丹麦划艇与木质货车（L126）。判断在 L128：各族群把精力用于战争，除宝剑、匕首、头盔、盾牌等武器外，工具制造未获大发展；部分族群开始用玻璃制容器，但因不关注哲学、科学与艺术，发展被局限于某一阶段。
+
+  - slug: ch03-s07-byzantium
+    title: 拜占庭：城市的延续与菲隆的力学
+    section: ch03.S07
+    lines: 第3章 L132–L138
+    lead: 唯一达到可与希腊罗马相匹敌水平的继承者，靠地理位置、市徽与工程著作立身。
+    scope: 本节把拜占庭定义为罗马的延伸（L132）。城市线索：前667 年希腊殖民者建城，以国王拜占斯命名；因地处欧亚之间而成为贸易城市；330 年康斯坦丁在此重建皇宫；337 年康斯坦丁去世后更名君士坦丁堡；延续千年，1453 年被奥斯曼土耳其攻陷（L132）。符号线索：拥有专属市徽的城市不多，拜占庭用星月，可追溯至苏美尔时期，萨珊王朝先把它做在硬币上（L134）。技术线索：菲隆编《力学纲要》，把力学一般原理用于港口、大炮、堡垒、机械玩具（L136）；《气体力学》载水磨、弩上链式装置、流体动力装置，以及右手持酒壶、左手放杯即自动倾倒的类人自动装置（L138）。
+
+cards:
+  # ---------------- S01 章首总论
+  - slug: banausoi
+    type: term
+    title: 手艺人（banausoi）
+    en: banausoi
+    sub_type: role_term
+    sec: ch03.S01
+    topic: ch03-s01-craftsman-class
+    role: term_anchor
+    loc: 第3章 L6
+    desc: 希腊语对手艺人的统称，指以一项技能为生的体力劳动者；建筑师、雕刻家、工程师、陶艺画家、修鞋匠都被归入其中，工种差异在此被抹平。
+    trans:
+      term_original: banausoi
+      term_zh: 手艺人
+      academic_translation_status: confirmed
+    fields:
+      scope_note: 本章用它指一个跨工种的统一社会身份，而非某一行业。
+      涵盖工种: 建筑师、雕刻家、工程师、陶艺画家、修鞋匠
+      语义要点: 以技能为生的体力劳动者；与脑力劳动者相对
+      相关_terms:
+        - 器物制造者（makers of things）
+        - 发明
+    tags: [ch03, term, craftsman, greece]
+    rel:
+      - [terms/invention.md, associated_work, 所有设计或制造物品的群体都被看作手艺人，不论他们是建筑师、雕刻家、工程师、陶艺画家还是修鞋匠, 第3章 L6]
+    note: 本章未给该词的词源与使用断代；「体力／脑力」之分是作者的概括，非古希腊原词义。
+
+  - slug: makers-of-things
+    type: term
+    title: 器物制造者（makers of things）
+    en: makers of things
+    sub_type: role_term
+    sec: ch03.S01
+    topic: ch03-s01-craftsman-class
+    role: concept
+    loc: 第3章 L10
+    desc: 本章用来概括希腊手艺人共享的社会身份：不同行业的手艺人在这一层上被视为同一类人，即制造器物的人。
+    trans:
+      term_original: makers of things
+      term_zh: 器物制造者
+      academic_translation_status: tentative
+    fields:
+      scope_note: 与 banausoi 同指，但强调身份认同而非职业分类。
+      与苏美尔埃及的差异: 希腊手艺人作为一个统一阶层获得身份认同
+      身份来源: 多為奴隶或被解放的奴隶，技艺由家族长辈或主人传授
+    tags: [ch03, term, craftsman, identity]
+    rel:
+      - [terms/banausoi.md, same_as, 前者作为一个统一的阶层获得了身份认同，即身处这一阶层中的各种行业手艺人共享了同一个社会身份——器物制造者, 第3章 L10]
+    note: 英文原词为作者行文用语，非史料术语；本章未给其在希腊语中的对应词。
+
+  - slug: plato
+    type: person
+    title: 柏拉图
+    en: Plato
+    sub_type: philosopher
+    sec: ch03.S01
+    topic: ch03-s01-craftsman-class
+    role: evidence_source
+    loc: 第3章 L8
+    desc: 本章引用其《理想国》中对体力劳动者的批评，作为希腊人贬抑手艺的文本证据。
+    trans:
+      name_original: Platon
+      language_original: 古希腊语
+    fields:
+      本章所载: 在《理想国》中提及体力劳动者，称手工劳作压垮身体、呆板生活摧毁思想
+      引用位置: 第3章 L8
+      本章未载: 生卒年、著作年代、其他相关论述
+    tags: [ch03, person, philosopher, greece]
+    rel:
+      - [publications/republic.md, author_of, 柏拉图在其哲学论著《理想国》中提及体力劳动者时说, 第3章 L8]
+      - [terms/banausoi.md, associated_person, 专注于表象层面的手工制造使这些手艺人几乎没有时间进行哲学思考, 第3章 L8]
+    note: 本章只给一句转述，未标《理想国》卷次；引文为作者译述，非直引。
+
+  - slug: republic
+    type: publication
+    title: 《理想国》
+    en: Republic
+    sub_type: philosophical_treatise
+    sec: ch03.S01
+    topic: ch03-s01-craftsman-class
+    role: evidence_source
+    loc: 第3章 L8
+    desc: 柏拉图的哲学论著，本章引用其中对体力劳动者的评价，说明手艺人为何被排除在哲学生活之外。
+    trans:
+      title_original: Politeia
+      title_original_language: 古希腊语
+      title_zh: 理想国
+    fields:
+      本章所载: 论及体力劳动者，称手工劳作压垮其身体、呆板生活摧毁其思想
+      本章未载: 成书年代、卷次、译本
+    tags: [ch03, publication, philosophy, greece]
+    rel:
+      - [persons/plato.md, authored_by, 柏拉图在其哲学论著《理想国》中提及体力劳动者时说, 第3章 L8]
+    note: 本章未给卷次与具体段落，引用时不能定位到原文。
+
+  - slug: polykleitos
+    type: person
+    title: 波留克列特斯
+    en: Polykleitos
+    sub_type: sculptor
+    sec: ch03.S01
+    topic: ch03-s01-craftsman-class
+    role: representative_case
+    loc: 第3章 L10, L18
+    desc: 希腊雕刻家，本章两次举其为例：一次作为「比例匀称」的代表，一次作为年轻人不愿效仿的艺术家。
+    trans:
+      name_original: Polykleitos
+      language_original: 古希腊语
+    fields:
+      本章所载: 设计执矛人；普鲁塔克文中与菲狄亚斯并列，被视为艺术家不受尊重的例证
+      本章未载: 生卒年、活动地、作品数量
+    tags: [ch03, person, sculptor, greece]
+    rel:
+      - [works/spear-bearer.md, creator_of, 波留克列特斯（Polykleitos）所设计的比例匀称的执矛人, 第3章 L10]
+      - [persons/plutarch.md, associated_person, 尤其当他们看过雕塑家菲狄亚斯（Phidias）或奥林匹亚的波留克列特斯（Polykleitos）抑或阿格斯（Argos）之后, 第3章 L18]
+    note: 本章未载其生卒年与活动年代；「奥林匹亚的」是本章给出的限定语。
+
+  - slug: spear-bearer
+    type: work
+    title: 执矛人
+    en: Spear Bearer
+    sub_type: sculpture
+    sec: ch03.S01
+    topic: ch03-s01-craftsman-class
+    role: representative_case
+    loc: 第3章 L10
+    desc: 波留克列特斯设计的雕像，本章以「比例匀称」称之，与帕特农神庙并列为希腊人为之自豪的创造。
+    trans:
+      title_original: Doryphoros
+      title_original_language: 古希腊语
+      title_zh: 执矛人
+    fields:
+      作者: 波留克列特斯
+      本章所载特征: 比例匀称
+      本章未载: 尺寸、材质、原作与摹本关系、收藏地
+    tags: [ch03, work, sculpture, greece]
+    rel:
+      - [persons/polykleitos.md, created_by, 波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）, 第3章 L10]
+    note: 本章未提其是否为罗马摹本；「比例匀称」是本章的唯一形式描述。
+
+  - slug: parthenon
+    type: work
+    title: 帕特农神庙
+    en: Parthenon
+    sub_type: building
+    sec: ch03.S01
+    topic: ch03-s01-craftsman-class
+    role: representative_case
+    loc: 第3章 L10, L38
+    desc: 雅典卫城神庙，本章两处引用：作为希腊人为之自豪的建筑，以及作为「结构元素平衡美」的比较对象。
+    trans:
+      title_original: Parthenon
+      title_original_language: 古希腊语
+      title_zh: 帕特农神庙
+    fields:
+      本章所载: 与执矛人并列为希腊创造力的代表；其设计关注结构元素间的平衡美，与克里斯莫斯椅同源
+      本章未载: 建造年代、建筑师、尺寸、柱式
+    tags: [ch03, work, architecture, greece]
+    rel:
+      - [terms/klismos.md, associated_work, 这种关注也体现在对帕特农神庙的设计上, 第3章 L38]
+    note: 本章未载建筑师与年代，也未提其柱式归属。
+
+  - slug: invention
+    type: term
+    title: 发明
+    en: invention
+    sub_type: concept
+    sec: ch03.S01
+    topic: ch03-s01-invention
+    role: term_anchor
+    loc: 第3章 L12
+    desc: 本章的定义：设计新事物而非改进现有事物的独特思想活动；希腊人最先把它从日常改良中分离出来。
+    trans:
+      term_original: invention
+      term_zh: 发明
+      academic_translation_status: confirmed
+    fields:
+      scope_note: 本章强调其与「改进」的区别，以及与工程设计的合流。
+      定义: 设计新事物而非改进现有事物
+      希腊的状况: 未广泛实践，但已成为自发性活动
+      罗马的接法: 把工程设计视为发明的一种形式
+    tags: [ch03, term, concept, invention]
+    rel:
+      - [institutions/roman-empire.md, associated_event, 罗马人把工程设计视为发明的一种形式，实现了一些前所未有的大型技术项目, 第3章 L12]
+      - [terms/banausoi.md, associated_work, 或许是希腊人最早认识到在理解社会运转的过程中有必要对艺术和科技进行阐释, 第3章 L12]
+    note: 本章未讨论该词在希腊语中的对应词（如 technē）；定义出自作者，不标古典出处。
+
+  - slug: roman-empire
+    type: institution
+    title: 罗马帝国
+    en: Roman Empire
+    sub_type: state
+    sec: ch03.S01
+    topic: ch03-s01-invention
+    role: context
+    loc: 第3章 L14, L16
+    desc: 以工程与法律立国的古代帝国，本章把它作为「发明被制度化为工程」的案例。
+    trans:
+      name_original: Imperium Romanum
+      name_original_language: 拉丁语
+    fields:
+      疆域: 至 2 世纪，从近东幼发拉底河至非洲北部，最北至苏格兰
+      经济基础: 统一且清晰的罗马法框架；远距离贸易区
+      治理特征: 精细的政府机构与行政结构
+      本章未载: 建城年代、行省数、人口
+    tags: [ch03, institution, state, rome]
+    rel:
+      - [places/rome.md, located_at, 到公元前6世纪，首都罗马已经成为活跃的贸易和运输中心, 第3章 L14]
+      - [terms/roman-law.md, associated_work, 罗马法律体系是市场经济发展的主要组成部分, 第3章 L16]
+      - [institutions/byzantine-empire.md, predecessor_of, 作为罗马帝国的延伸，只有拜占庭达到了能同希腊和罗马相匹敌的发展水平, 第3章 L132]
+    note: 本章未给帝国分期与行省制度细节；疆域描述为 2 世纪状态。
+
+  - slug: rome
+    type: place
+    title: 罗马城
+    en: Rome
+    sub_type: city
+    sec: ch03.S01
+    topic: ch03-s01-invention
+    role: context
+    loc: 第3章 L14
+    desc: 罗马帝国首都，前6世纪已成活跃的贸易与运输中心，此后以征战扩张构筑帝国。
+    trans:
+      name_original: Roma
+      name_original_language: 拉丁语
+    fields:
+      本章所载: 最初以务农为主；前6世纪成为贸易运输中心；一个世纪后向包括希腊在内的周边地区发动进攻
+      本章未载: 建城传说年代、人口、城界
+    tags: [ch03, place, city, rome]
+    rel:
+      - [institutions/roman-empire.md, location_of, 到公元前6世纪，首都罗马已经成为活跃的贸易和运输中心, 第3章 L14]
+    note: 本章未给建城年代；「以务农为主」指早期社会经济形态。
+
+  - slug: roman-law
+    type: term
+    title: 罗马法
+    en: Roman law
+    sub_type: legal_system
+    sec: ch03.S01
+    topic: ch03-s01-invention
+    role: term_anchor
+    loc: 第3章 L16
+    desc: 罗马帝国的法律体系，本章视其为市场经济的组成部分：给商贩自由、保护契约与财产、裁决纠纷。
+    trans:
+      term_original: ius Romanum
+      term_zh: 罗马法
+      academic_translation_status: confirmed
+    fields:
+      本章所载功能: 提供统一清晰的框架；给予个体商贩合理自由；严格保护契约与财产；裁决纠纷
+      经济后果: 促进遥远生产中心之间的贸易交换，形成广阔贸易区
+      本章未载: 法典编纂年代、具体条文
+    tags: [ch03, term, law, rome]
+    rel:
+      - [institutions/roman-empire.md, part_of, 罗马法律体系是市场经济发展的主要组成部分，因为它为罗马帝国国内经济活动提供了统一且清晰的框架, 第3章 L16]
+    note: 本章未提《十二表法》等具体法源；「市场经济」是作者的分析用语。
+
+  - slug: plutarch
+    type: person
+    title: 普鲁塔克
+    en: Plutarch
+    sub_type: writer
+    sec: ch03.S01
+    topic: ch03-s01-craftsman-class
+    role: evidence_source
+    loc: 第3章 L18
+    desc: 罗马时期传记作家，本章引其言说明年轻人不愿成为艺术家，理由是作品带来的愉悦不足以换取尊重。
+    trans:
+      name_original: Ploutarchos
+      language_original: 古希腊语
+    fields:
+      本章所载: 写道一个有天分的年轻人不会渴望成为伟大的艺术家，即使看过菲狄亚斯、波留克列特斯或阿格斯之后
+      本章未载: 生卒年、所引篇目
+    tags: [ch03, person, writer, rome]
+    rel:
+      - [persons/phidias.md, associated_person, 尤其当他们看过雕塑家菲狄亚斯（Phidias）, 第3章 L18]
+    note: 本章未标出处篇目；引文为作者译述。
+
+  - slug: phidias
+    type: person
+    title: 菲狄亚斯
+    en: Phidias
+    sub_type: sculptor
+    sec: ch03.S01
+    topic: ch03-s01-craftsman-class
+    role: representative_case
+    loc: 第3章 L18
+    desc: 希腊雕刻家，本章仅在普鲁塔克的引文中出现，作为「看过之后仍不愿成为艺术家」的例证。
+    trans:
+      name_original: Pheidias
+      language_original: 古希腊语
+    fields:
+      本章所载: 与波留克列特斯、阿格斯并列为青年不愿效仿的艺术家
+      本章未载: 生卒年、作品、活动地
+    tags: [ch03, person, sculptor, greece]
+    rel:
+      - [persons/plutarch.md, associated_person, 一个有天分的年轻人不会渴望成为一个伟大的艺术家，尤其当他们看过雕塑家菲狄亚斯（Phidias）, 第3章 L18]
+    note: 本章未载其代表作，也未提帕特农神庙的雕刻与之相关。
+
+  - slug: etruscans
+    type: term
+    title: 伊特鲁里亚人
+    en: Etruscans
+    sub_type: people
+    sec: ch03.S01
+    topic: ch03-s01-invention
+    role: term_anchor
+    loc: 第3章 L14, L104
+    desc: 意大利半岛中部的族群，本章两处提到：作为希腊字母传入罗马的中介，以及作为早期罗马统治者采用并发展该文字系统。
+    trans:
+      term_original: Etrusci
+      term_zh: 伊特鲁里亚人
+      academic_translation_status: confirmed
+    fields:
+      本章所载作用: 希腊人通过伊特鲁里亚人把字母表留给罗马人；早期罗马统治者采用并发展这一文字系统
+      本章未载: 起源、语言系属、城邦数量
+    tags: [ch03, term, people, italy]
+    rel:
+      - [terms/cumaean-alphabet.md, associated_work, 早期罗马统治者伊楚利亚人（Etruscans）采用和发展了这一文字系统, 第3章 L104]
+      - [terms/greek-alphabet.md, associated_work, 是希腊人通过伊特鲁亚人（Etruscans）留给罗马人极其重要的遗产, 第3章 L14]
+    note: 本章同一族群出现两种译名「伊特鲁亚人」（L14）与「伊楚利亚人」（L104），本库统一为伊特鲁里亚人并保留原译。
+
+  # ---------------- S02 希腊手工艺品及发明
+  - slug: amphora
+    type: term
+    title: 双耳瓶
+    en: amphora
+    sub_type: vessel_form
+    sec: ch03.S02
+    topic: ch03-s02-vase-painters
+    role: term_anchor
+    loc: 第3章 L26
+    desc: 带凸起把手的大体量圆形贮存容器，希腊陶器中最主要的器型之一，也是陶艺画家作画的主要载体。
+    trans:
+      term_original: amphora
+      term_zh: 双耳瓶
+      academic_translation_status: confirmed
+    fields:
+      形制: 带凸起把手、大体量、圆形
+      功能: 贮存容器
+      本章未载: 标准容量、高度区间、地域变体
+    tags: [ch03, term, pottery, vessel]
+    rel:
+      - [terms/kylix.md, associated_work, 双耳瓶是一个带有凸起把手的大体量圆形贮存容器, 第3章 L26]
+      - [terms/klismos.md, associated_work, 除了雕刻家，希腊文化中另一重要的视觉形象创造者是陶艺画家, 第3章 L26]
+    note: 本章只给形制与功能，未区分双耳瓶的地方类型。
+
+  - slug: kylix
+    type: term
+    title: 基里克斯（水杯）
+    en: kylix
+    sub_type: vessel_form
+    sec: ch03.S02
+    topic: ch03-s02-vase-painters
+    role: term_anchor
+    loc: 第3章 L26, L31
+    desc: 颈短面宽的水杯，希腊陶器中画面最集中的器型；本章以阿玛西斯绘制的实例配图说明。
+    trans:
+      term_original: kylix
+      term_zh: 基里克斯
+      academic_translation_status: confirmed
+    fields:
+      形制: 颈短、面宽
+      本章实例: 图 3.01，雅典赤陶基里克斯，杯面为马厩场景，约前540 年，画家阿玛西斯
+      本章未载: 标准尺寸、使用场合
+    tags: [ch03, term, pottery, vessel]
+    rel:
+      - [works/kylix-amasis-540-bce.md, exemplified_by, 基里克斯（kylix）是一种颈短面宽的水杯, 第3章 L26]
+    note: 本章未给杯高与直径；图注年代「约公元前 540 年」为约数。
+
+  - slug: exekias
+    type: person
+    title: 埃克塞基亚斯
+    en: Exekias
+    sub_type: potter_painter
+    sec: ch03.S02
+    topic: ch03-s02-vase-painters
+    role: representative_case
+    loc: 第3章 L26
+    desc: 希腊陶艺家兼画家，本章以他说明陶艺与绘画两种身份可由一人承担。
+    trans:
+      name_original: Exekias
+      language_original: 古希腊语
+    fields:
+      本章所载: 既是陶艺家也是画家，在容器上署名
+      本章未载: 生卒年、活动年代、代表作
+    tags: [ch03, person, pottery, greece]
+    rel:
+      - [terms/amphora.md, associated_work, 陶艺家及画家通常会在容器上署名，有时他们是同一个人, 第3章 L26]
+    note: 本章未载其活动年代与代表作品。
+
+  - slug: amasis
+    type: person
+    title: 阿玛西斯（陶艺画家）
+    en: Amasis
+    sub_type: potter_painter
+    sec: ch03.S02
+    topic: ch03-s02-vase-painters
+    role: representative_case
+    loc: 第3章 L31
+    desc: 图 3.01 基里克斯的绘制者，本章只在图注中出现其名。
+    trans:
+      name_original: Amasis
+      language_original: 古希腊语
+    fields:
+      本章所载: 画家，绘制约前540 年的雅典赤陶基里克斯
+      本章未载: 生卒年、作坊、其他作品
+    tags: [ch03, person, pottery, greece]
+    rel:
+      - [works/kylix-amasis-540-bce.md, creator_of, 作者为画家阿玛西斯（Amasis）, 第3章 L31]
+    note: 本章未说明其与埃及法老阿玛西斯二世是否有关，也未给活动年代。
+
+  - slug: kylix-amasis-540-bce
+    type: work
+    title: 阿玛西斯绘基里克斯（约前540）
+    en: Kylix by Amasis
+    sub_type: pottery
+    sec: ch03.S02
+    topic: ch03-s02-vase-painters
+    role: object_case
+    loc: 第3章 L31
+    desc: 雅典赤陶水杯，杯面画马厩内的四匹马与两名骑手，本章用它说明基里克斯的画面布局。
+    trans:
+      title_original: Kylix by Amasis
+      title_original_language: 英语
+      title_zh: 阿玛西斯绘基里克斯
+    fields:
+      材质: 赤陶
+      画面: 马厩场景，内有四匹马及两名骑手
+      年代: 约公元前 540 年
+      作者: 画家阿玛西斯
+      收藏: 大都会艺术博物馆，Norbert Schimmel 信托赠，1989（1989.281.62）
+    tags: [ch03, work, pottery, greece]
+    rel:
+      - [terms/kylix.md, instantiates, 希腊雅典赤陶基里克斯（水杯），杯面显示一个马厩的场景，马厩内有四匹马及两名骑手, 第3章 L31]
+      - [persons/amasis.md, created_by, 作者为画家阿玛西斯（Amasis）, 第3章 L31]
+    note: 本章未载尺寸与入藏年代；收藏信息取自图注版权行。
+
+  - slug: slip
+    type: term
+    title: 化妆土
+    en: slip
+    sub_type: material
+    sec: ch03.S02
+    topic: ch03-s02-vase-painters
+    role: term_anchor
+    loc: 第3章 L34
+    desc: 泥土与水的混合物，希腊陶艺画家作画的媒材；烧前几乎看不见所绘图案，烧后才显色。
+    trans:
+      term_original: slip
+      term_zh: 化妆土
+      academic_translation_status: confirmed
+    fields:
+      成分: 泥土和水的混合物
+      关键性质: 烧制前几乎看不清图案，烧制后才出现所需颜色
+      工艺后果: 画家必须在无法预览结果的情况下完成画面
+    tags: [ch03, term, material, pottery]
+    rel:
+      - [procedures/black-figure-red-figure.md, uses_procedure, 还需要跟化妆土（泥土和水的混合物）打交道, 第3章 L34]
+    note: 本章未给化妆土的配比与施涂工具。
+
+  - slug: black-figure-red-figure
+    type: procedure
+    title: 黑绘与红绘
+    en: black-figure and red-figure
+    sub_type: decoration_technique
+    sec: ch03.S02
+    topic: ch03-s02-vase-painters
+    role: term_anchor
+    loc: 第3章 L34
+    desc: 希腊陶器装饰的两种先后技法：早期在红陶上绘黑形，后来改为在黑陶上留出红形。
+    trans:
+      term_original: black-figure / red-figure
+      term_zh: 黑绘／红绘
+      academic_translation_status: confirmed
+    fields:
+      前期: 在红色陶器上绘制黑色图形
+      后期: 在黑色陶器上绘制红色图形
+      技术前提: 化妆土烧前不可见，烧后显色
+      本章未载: 两种技法的具体年代分界与作坊分布
+    tags: [ch03, procedure, pottery, technique]
+    rel:
+      - [terms/slip.md, uses_procedure, 早期画家在红色陶器上绘制黑色图形，但之后则变成了在黑色陶器上绘制红色图形, 第3章 L34]
+    note: 本章只说「之后则变成」，未给转折年代；学界通常以约前530 年为界，本章未载。
+
+  - slug: klismos
+    type: term
+    title: 克里斯莫斯椅
+    en: klismos
+    sub_type: furniture_form
+    sec: ch03.S02
+    topic: ch03-s02-furniture
+    role: term_anchor
+    loc: 第3章 L36, L38
+    desc: 希腊新式座椅，与女性相关，为居家舒适与美观而设计而非仪式所需；本章视其为「美与叙事分离」的关键证据。
+    trans:
+      term_original: klismos
+      term_zh: 克里斯莫斯椅
+      academic_translation_status: confirmed
+    fields:
+      形制: 弧形椅背、曲形椅腿，各部分比例精巧
+      用途: 居家舒适与美观，非仪式所需
+      定形: 前5世纪实现规格统一
+      美学判断: 装饰性元素依附于结构性设计，形态趋于流线型
+      本章未载: 尺寸、材质、传世实例
+    tags: [ch03, term, furniture, greece]
+    rel:
+      - [works/hegeso-stele-420-bce.md, visualized_in, 图3.02：赫格索（Hegeso）石碑上的克里斯莫斯椅浮雕, 第3章 L43]
+      - [works/parthenon.md, associated_work, 这种关注也体现在对帕特农神庙的设计上, 第3章 L38]
+      - [terms/x-stool.md, associated_work, 从克里斯莫斯椅和X型折叠椅上不难发现设计美学的萌芽, 第3章 L46]
+    note: 本章未载其尺寸与材质；「与女性相关」未给出图像或文献依据。
+
+  - slug: x-stool
+    type: term
+    title: X型折叠椅
+    en: X-form folding stool
+    sub_type: furniture_form
+    sec: ch03.S02
+    topic: ch03-s02-furniture
+    role: term_anchor
+    loc: 第3章 L46
+    desc: 交叉腿折叠座椅，与埃及早期椅子形制相近；本章推测其轻便是为了便于奴隶在主人外出时携带。
+    trans:
+      term_original: X-form folding stool
+      term_zh: X型折叠椅
+      academic_translation_status: tentative
+    fields:
+      形制: X 型交叉腿，可折叠，造型简单
+      前例: 与埃及早期椅子相似
+      便携推断: 依据一名希腊作家的记载，可能因奴隶需在主人外出时携带
+      本章未载: 尺寸、材质、具体出处
+    tags: [ch03, term, furniture, greece]
+    rel:
+      - [terms/klismos.md, associated_work, X型折叠椅同埃及早期的椅子具有相似之处，它的造型和克里斯莫斯椅一样简单, 第3章 L46]
+      - [terms/sella-curulis.md, associated_work, 这种X型折叠椅类似于埃及人和希腊人此前的设计, 第3章 L82]
+    note: 便携性只是「可能」，作者用「根据一名希腊作家记载」而未指名，本章未给出处。
+
+  - slug: hegeso-stele-420-bce
+    type: work
+    title: 赫格索石碑（约前420）
+    en: Grave Stele of Hegeso
+    sub_type: relief
+    sec: ch03.S02
+    topic: ch03-s02-furniture
+    role: object_case
+    loc: 第3章 L43
+    desc: 刻有克里斯莫斯椅浮雕的墓碑，本章用它作为座椅形制的图像证据。
+    trans:
+      title_original: Grave Stele of Hegeso
+      title_original_language: 英语
+      title_zh: 赫格索石碑
+    fields:
+      画面: 克里斯莫斯椅浮雕
+      年代: 约公元前 420 年
+      本章未载: 材质、尺寸、出土与收藏、墓主身份
+    tags: [ch03, work, relief, greece]
+    rel:
+      - [terms/klismos.md, visualizes, 图3.02：赫格索（Hegeso）石碑上的克里斯莫斯椅浮雕, 第3章 L43]
+    note: 本章只说「石碑上的浮雕」，未提其出土于雅典、也未给出收藏地。
+
+  - slug: philon
+    type: person
+    title: 菲隆（拜占庭）
+    en: Philon of Byzantium
+    sub_type: engineer
+    sec: ch03.S02
+    topic: ch03-s02-mechanics
+    role: representative_case
+    loc: 第3章 L48, L136
+    desc: 希腊化时期的机械理论家，本章称其为最著名的发明家；著《力学纲要》《气体力学》，设计水磨与自动装置。
+    trans:
+      name_original: Philon
+      language_original: 古希腊语
+    fields:
+      年代: 约公元前 280—公元前 220 年
+      著作: 《力学纲要》（Mechanike Syntaxis）、《气体力学》（Pneumatics）
+      设计: 水磨、弩上链式装置、流体动力装置、自动倾倒酒壶的类人装置
+      本章未载: 出生地、师承、著作卷数
+    tags: [ch03, person, engineer, greece]
+    rel:
+      - [publications/mechanike-syntaxis.md, author_of, 编撰了大型力学著作《力学纲要》（Mechanike Syntaxis）, 第3章 L136]
+      - [publications/pneumatics.md, author_of, 如首次出现在他所著的《气体力学》（Pneumatics）一书中的水磨, 第3章 L138]
+      - [procedures/automaton.md, associated_person, 他还对自动装置感兴趣，包括像机器人那样右手持有酒壶的类似人类的自动装置, 第3章 L138]
+    note: 本章先在 S02 称其「拜占庭的菲隆」，地址实为拜占庭（城），与 S07 的拜占庭节同源，勿与拜占庭帝国混同。
+
+  - slug: ctesibius
+    type: person
+    title: 特西比乌斯
+    en: Ctesibius of Alexandria
+    sub_type: engineer
+    sec: ch03.S02
+    topic: ch03-s02-mechanics
+    role: representative_case
+    loc: 第3章 L48
+    desc: 亚历山大里亚的机械工程师，撰写第一本关于压缩空气的论著，并制造第一台气泵。
+    trans:
+      name_original: Ktesibios
+      language_original: 古希腊语
+    fields:
+      年代: 公元前 285—公元前 222 年
+      本章所载: 第一本压缩空气论著；第一台气泵
+      本章未载: 著作名、其他装置
+    tags: [ch03, person, engineer, greece]
+    rel:
+      - [persons/philon.md, associated_person, 包括菲隆、特西比乌斯及希罗在内的一些希腊理论型发明家为机械装置运转构思新的理论, 第3章 L50]
+    note: 本章未给其著作名称；「第一台气泵」为作者的判断。
+
+  - slug: archimedes
+    type: person
+    title: 阿基米德
+    en: Archimedes
+    sub_type: mathematician
+    sec: ch03.S02
+    topic: ch03-s02-mechanics
+    role: representative_case
+    loc: 第3章 L48
+    desc: 以数学家知名，本章强调其另一面：发现机械原理并据此做出杠杆秤、滑轮组与蜗杆等模型。
+    trans:
+      name_original: Archimedes
+      language_original: 古希腊语
+    fields:
+      年代: 公元前 287—公元前 212 年
+      本章所载: 发现并提出机械原理；造杠杆秤、滑轮组、蜗杆模型
+      本章未载: 出生地、著作、著名器械
+    tags: [ch03, person, mathematician, greece]
+    rel:
+      - [persons/hero-of-alexandria.md, associated_person, 若大量使用阿基米德和希罗发明的采用新型机械原理及新能源（如蒸汽、风能和水能）设备, 第3章 L56]
+    note: 本章未提叙拉古、也未提其战时器械。
+
+  - slug: hero-of-alexandria
+    type: person
+    title: 希罗（亚历山大）
+    en: Hero of Alexandria
+    sub_type: engineer
+    sec: ch03.S02
+    topic: ch03-s02-mechanics
+    role: representative_case
+    loc: 第3章 L48, L53
+    desc: 理论家兼实验者，著《气体力学》《折光仪》《弹弩》《力学》，设计汽转球、风轮与螺旋压榨机。
+    trans:
+      name_original: Heron
+      language_original: 古希腊语
+    fields:
+      年代: 约 10—70 年
+      著作: 《气体力学》《折光仪》《弹弩》《力学》
+      装置: 螺旋压榨机、风轮、汽转球、自动装置
+      本章未载: 活动地、著作存佚
+    tags: [ch03, person, engineer, greece]
+    rel:
+      - [works/aeolipile.md, creator_of, 汽转球（aeolipile，也被称为希罗引擎）, 第3章 L48]
+      - [publications/pneumatics.md, author_of, 他的论著包括《气体力学》（Pneumatics）、《折光仪》（Dioptra）、《弹弩》（Belopoica）、《力学》（Mechanics）, 第3章 L48]
+      - [publications/hero-mechanics.md, author_of, 在《力学》一书中，希罗描述了螺旋压榨机如何把橄榄油从橄榄中压榨出来, 第3章 L48]
+    note: 本章把《力学》与《气体力学》并列为两部著作；两书关系（是否同书异名）本章未载。
+
+  - slug: aeolipile
+    type: work
+    title: 汽转球
+    en: aeolipile
+    sub_type: device
+    sec: ch03.S02
+    topic: ch03-s02-mechanics
+    role: object_case
+    loc: 第3章 L48, L53
+    desc: 希罗设计的蒸汽反冲装置：带底部热源的蓄水池、两喷嘴的旋转球与作为转轴的直管；许多学者视其为早期蒸汽机。
+    trans:
+      title_original: aeolipile
+      title_original_language: 希腊语／拉丁语
+      title_zh: 汽转球
+    fields:
+      结构: 蓄水池（带底部热源）、可旋转球体、两个喷嘴、作为旋转节点的直管
+      工作原理: 热水流入球体，蒸汽从喷嘴喷出产生助推力，使球体滚动
+      别称: 希罗引擎
+      学界评价: 许多学者认为是早期蒸汽机
+      本章未载: 尺寸、材质、实物遗存
+    tags: [ch03, work, device, steam]
+    rel:
+      - [persons/hero-of-alexandria.md, created_by, 汽转球，最初由希罗（亚历山大）设计，1 世纪, 第3章 L53]
+      - [terms/invention.md, exemplified_by, 他设想的其他装置还包括能够带动机械部件运转的风轮（风力驱动设备的雏形）及汽转球, 第3章 L48]
+    note: 图 3.03 年代作「1 世纪」，与希罗活动年代（约 10—70 年）一致；本章未说明其是否被实际使用。
+
+  - slug: hero-mechanics
+    type: publication
+    title: 《力学》
+    en: Mechanics
+    sub_type: treatise
+    sec: ch03.S02
+    topic: ch03-s02-mechanics
+    role: evidence_source
+    loc: 第3章 L48
+    desc: 希罗的机械学著作，本章引用其中对螺旋压榨机的描述：如何把橄榄油从橄榄中压出、如何从葡萄中萃取红酒。
+    trans:
+      title_original: Mechanica
+      title_original_language: 古希腊语
+      title_zh: 力学
+    fields:
+      本章所载内容: 螺旋压榨机用于榨油与萃取红酒
+      本章未载: 卷数、成书年代、译本
+    tags: [ch03, publication, mechanics, greece]
+    rel:
+      - [persons/hero-of-alexandria.md, authored_by, 在《力学》一书中，希罗描述了螺旋压榨机如何把橄榄油从橄榄中压榨出来, 第3章 L48]
+    note: 本章未给该书卷数与成书年代。
+
+  - slug: siege-machinery
+    type: term
+    title: 攻城机械（投石器、龟盾车、攻城槌）
+    en: siege machinery
+    sub_type: machine_class
+    sec: ch03.S02
+    topic: ch03-s02-siege-and-ships
+    role: term_anchor
+    loc: 第3章 L58
+    desc: 希腊人制造、罗马人改进的三类攻城装备：提高弓的投掷能力的投石器、掩护士兵接近城墙的龟盾攻城车、借自亚述的攻城槌。
+    trans:
+      term_original: siege machinery
+      term_zh: 攻城机械
+      academic_translation_status: tentative
+    fields:
+      投石器: 显著提高弓的投掷能力
+      龟盾攻城车: 以轮子驱动攻击要塞城墙，成一定角度的组装木板形似房顶，保护攻城士兵
+      攻城槌: 借自亚述，以绳索悬挂在木框上的大型木桩
+      流传: 后被罗马人采用并加以改进
+      本章未载: 尺寸、射程、编制
+    tags: [ch03, term, military, machine]
+    rel:
+      - [terms/ballista.md, predecessor_of, 希腊人的确制造了大量用于战争的攻城机器，它们后来被罗马人采用并加以改进, 第3章 L58]
+      - [terms/invention.md, exemplified_by, 这些设备包括能显著提高弓的投掷能力的投石器, 第3章 L58]
+    note: 本章把三件装备并称，未给各自名称的希腊语原词。
+
+  # ---------------- S03 希腊文字
+  - slug: greek-alphabet
+    type: term
+    title: 希腊字母表
+    en: Greek alphabet
+    sub_type: writing_system
+    sec: ch03.S03
+    topic: ch03-s03-alphabet
+    role: term_anchor
+    loc: 第3章 L64
+    desc: 前1000 年前后自腓尼基字母改造而成的音标字母系统：部分辅音被转用为元音，前400 年左右编成通行定本。
+    trans:
+      term_original: Greek alphabet
+      term_zh: 希腊字母表
+      academic_translation_status: confirmed
+    fields:
+      来源: 腓尼基字母，前1000 年前后采用并传至各城邦
+      关键改造: 把一些腓尼基语辅音变成元音
+      定本: 公元前400 年左右，全希腊通用
+      书写方向: 起初自右向左，后调换
+      组成: 音标与代表音节或单词的符号结合
+    tags: [ch03, term, writing, greece]
+    rel:
+      - [terms/phoenician-alphabet.md, derived_from, 大约在公元前1000年，早期希腊人采用了腓尼基字母并将它传播至周围的城邦, 第3章 L64]
+      - [terms/roman-square-capitals.md, predecessor_of, 罗马字母曾被称为库迈字母（Cumaean），这是从一种西方样式——希腊文字系统发展而来, 第3章 L104]
+      - [terms/uncials.md, associated_work, 到公元2世纪，希腊抄写员创造了更多被称为安色尔字体（uncials）的圆形文字, 第3章 L66]
+    note: 本章未给字母数量；「把辅音变成元音」的具体字母本章未列。
+
+  - slug: uncials
+    type: term
+    title: 安色尔字体
+    en: uncials
+    sub_type: script_form
+    sec: ch03.S03
+    topic: ch03-s03-script-forms
+    role: term_anchor
+    loc: 第3章 L66
+    desc: 2 世纪希腊抄写员创造的圆形文字，写在莎草纸手稿上，成为记录希腊思想的主要书写形式。
+    trans:
+      term_original: uncials
+      term_zh: 安色尔字体
+      academic_translation_status: confirmed
+    fields:
+      出现时间: 公元 2 世纪
+      形态: 圆形文字
+      载体: 莎草纸手稿；字母亦见于木板、蜡板、泥板
+      意义: 记录希腊思想的主要方式
+      本章未载: 字母表、书写工具、存世抄本
+    tags: [ch03, term, script, manuscript]
+    rel:
+      - [terms/greek-alphabet.md, derived_from, 到公元2世纪，希腊抄写员创造了更多被称为安色尔字体（uncials）的圆形文字, 第3章 L66]
+    note: 本章未说明安色尔字体与后世小写字母的演变关系。
+
+  - slug: justinian-lintel-inscription
+    type: work
+    title: 查士丁尼门楣铭文
+    en: Inscription on the Lintel of Justinian
+    sub_type: inscription
+    sec: ch03.S03
+    topic: ch03-s03-script-forms
+    role: object_case
+    loc: 第3章 L69
+    desc: 刻于大理石上的希腊文铭文，本章用作石刻字母形态的实例；图注年代存疑。
+    trans:
+      title_original: Inscription on the Lintel of Justinian
+      title_original_language: 英语
+      title_zh: 查士丁尼门楣铭文
+    fields:
+      材质: 大理石
+      图注年代: 公元前 538 年（存疑，见注）
+      本章未载: 出土地、尺寸、释文
+    tags: [ch03, work, inscription, byzantium]
+    rel:
+      - [terms/uncials.md, visualized_in, 查士丁尼大帝门楣上雕刻的铭文，大理石，公元前 538 年, 第3章 L69]
+    note: 图注「公元前 538 年」与查士丁尼（6 世纪）矛盾，应为公元 538 年；本库照录并标存疑，不据此建年代字段。
+
+  # ---------------- S04 罗马工艺品及工程建造
+  - slug: adam-lucas
+    type: person
+    title: 亚当·卢卡斯
+    en: Adam Lucas
+    sub_type: scholar
+    sec: ch03.S04
+    topic: ch03-s04-waterpower
+    role: evidence_source
+    loc: 第3章 L74
+    desc: 技术史学者，本章引用其研究说明 2 世纪前半叶直轮水磨在罗马帝国的广泛应用。
+    trans:
+      name_original: Adam Lucas
+      language_original: 英语
+    fields:
+      本章所载: 指出 2 世纪前半叶直轮水磨开始在罗马帝国广泛应用，并用于锯木、切石、锻铁
+      本章未载: 供职机构、著作名
+    tags: [ch03, person, scholar, technology]
+    rel:
+      - [terms/vertical-water-mill.md, associated_person, 正如亚当·卢卡斯（Adam Lucas）提到的, 第3章 L74]
+    note: 本章未给其著作名称，参考文献中亦未列。
+
+  - slug: vertical-water-mill
+    type: term
+    title: 直轮水磨
+    en: vertical-wheel water mill
+    sub_type: machine
+    sec: ch03.S04
+    topic: ch03-s04-waterpower
+    role: term_anchor
+    loc: 第3章 L74
+    desc: 以垂直水轮驱动的磨，2 世纪前半叶在罗马帝国广泛应用，并用于锯木、切割大理石与锻造制铁。
+    trans:
+      term_original: vertical-wheel water mill
+      term_zh: 直轮水磨
+      academic_translation_status: tentative
+    fields:
+      普及时间: 2 世纪前半叶
+      工业用途: 锯木厂、切割大理石、锻造厂制铁
+      本章未载: 结构、功率、遗址
+    tags: [ch03, term, machine, waterpower]
+    rel:
+      - [persons/adam-lucas.md, associated_person, 2世纪前半叶，直轮水磨开始在罗马帝国被广泛应用, 第3章 L74]
+      - [institutions/roman-empire.md, associated_institution, 在工业方面，它还被用于在锯木厂和切割大理石及锻造厂制铁, 第3章 L74]
+    note: 本章只有一句转述，未给结构图或遗址；「直轮」与「立轮」的术语差异本章未辨。
+
+  - slug: syracuse
+    type: place
+    title: 锡拉库扎
+    en: Syracuse
+    sub_type: city
+    sec: ch03.S04
+    topic: ch03-s04-metal
+    role: context
+    loc: 第3章 L76
+    desc: 西西里城市，前100 年之前罗马在此建造大规模装甲工厂，后工厂迁往靠近矿山处。
+    trans:
+      name_original: Syracusae
+      name_original_language: 拉丁语
+    fields:
+      本章所载: 罗马装甲工厂所在地之一
+      本章未载: 建城年代、人口、工厂规模
+    tags: [ch03, place, city, rome]
+    rel:
+      - [institutions/roman-empire.md, part_of, 他们在锡拉库扎（Syracuse）、雷焦（Reggio）及其他城市建造了大规模装甲工厂, 第3章 L76]
+    note: 本章只把它作为工厂地点提及，未涉及其历史。
+
+  - slug: reggio
+    type: place
+    title: 雷焦
+    en: Reggio
+    sub_type: city
+    sec: ch03.S04
+    topic: ch03-s04-metal
+    role: context
+    loc: 第3章 L76
+    desc: 意大利南部城市，与锡拉库扎并列为罗马早期装甲工厂的所在地。
+    trans:
+      name_original: Regium
+      name_original_language: 拉丁语
+    fields:
+      本章所载: 罗马装甲工厂所在地之一
+      本章未载: 建城年代、人口、工厂规模
+    tags: [ch03, place, city, rome]
+    rel:
+      - [places/syracuse.md, associated_work, 他们在锡拉库扎（Syracuse）、雷焦（Reggio）及其他城市建造了大规模装甲工厂, 第3章 L76]
+    note: 本章未说明是意大利本土的雷焦还是其他同名城市。
+
+  - slug: crosby-garrett-helmet
+    type: work
+    title: 克罗斯比·加勒特头盔
+    en: Crosby Garrett Helmet
+    sub_type: helmet
+    sec: ch03.S04
+    topic: ch03-s04-metal
+    role: object_case
+    loc: 第3章 L76
+    desc: 青铜阅兵头盔，带自然主义面具：面甲似年轻男性面庞，盔形近弗里吉亚帽，象征从专制中获得自由。
+    trans:
+      title_original: Crosby Garrett Helmet
+      title_original_language: 英语
+      title_zh: 克罗斯比·加勒特头盔
+    fields:
+      材质: 青铜
+      类型: 阅兵头盔
+      形制: 带自然主义面具；面甲似年轻男性面庞；盔形类似弗里吉亚无边便帽
+      象征: 从专制中获得自由
+      年代: 最早可追溯至 1 世纪或 2 世纪
+      本章未载: 出土时间地点、尺寸、收藏
+    tags: [ch03, work, helmet, rome]
+    rel:
+      - [procedures/mould-casting.md, uses_procedure, 它是一件带有自然主义特色面具的青铜阅兵头盔, 第3章 L76]
+    note: 本章译名作「弗吉尼亚无边便帽（Phrygian cap）」，Phrygian 应为弗里吉亚，译名有误（章文件注记 7）。
+
+  - slug: ballista
+    type: term
+    title: 床弩炮
+    en: ballista
+    sub_type: artillery
+    sec: ch03.S04
+    topic: ch03-s04-metal
+    role: term_anchor
+    loc: 第3章 L78
+    desc: 罗马射击远程目标的投射装置，属弩炮体系中的重火力；本章把它与轻弩炮、蝎式弩并列为三个层级。
+    trans:
+      term_original: ballista
+      term_zh: 床弩炮
+      academic_translation_status: confirmed
+    fields:
+      功能: 射击远程目标
+      体系位置: 与轻弩炮联合使用；蝎式弩为更小单位
+      本章未载: 尺寸、射程、弹药
+    tags: [ch03, term, artillery, rome]
+    rel:
+      - [terms/carroballista.md, associated_work, 包括一种射击远程目标的投射工具床弩炮（ballista）, 第3章 L78]
+      - [terms/siege-machinery.md, derived_from, 罗马工程师在军事科技方面投入了很多精力，例如各种型号的弹射器, 第3章 L78]
+    note: 本章未区分 ballista 的扭转式与张力式结构。
+
+  - slug: carroballista
+    type: term
+    title: 轻弩炮
+    en: carroballista
+    sub_type: artillery
+    sec: ch03.S04
+    topic: ch03-s04-metal
+    role: term_anchor
+    loc: 第3章 L78
+    desc: 由马车驱动的可移动火炮，与床弩炮联合使用，是罗马把火力机动化的装置。
+    trans:
+      term_original: carroballista
+      term_zh: 轻弩炮
+      academic_translation_status: confirmed
+    fields:
+      载具: 马车
+      特征: 可移动
+      战术: 与弩炮一起联合使用
+      本章未载: 数量编制、射程
+    tags: [ch03, term, artillery, rome]
+    rel:
+      - [terms/ballista.md, associated_work, 一类由马车驱动的可移动火炮，轻弩炮（carroballista），并且同弩炮一起联合使用, 第3章 L78]
+    note: 本章称其为「火炮」，实为机械投射装置，非火药武器。
+
+  - slug: scorpio
+    type: term
+    title: 蝎式弩
+    en: scorpio
+    sub_type: artillery
+    sec: ch03.S04
+    topic: ch03-s04-metal
+    role: term_anchor
+    loc: 第3章 L78
+    desc: 小型弩炮，形似弹弓，可单人操作，是罗马弩炮体系中最轻的一级。
+    trans:
+      term_original: scorpio
+      term_zh: 蝎式弩
+      academic_translation_status: confirmed
+    fields:
+      形制: 小型，类似弹弓
+      操作: 可单人操作
+      体系位置: 与其他各种弩炮相比最轻
+      本章未载: 尺寸、射程
+    tags: [ch03, term, artillery, rome]
+    rel:
+      - [terms/ballista.md, associated_work, 蝎式弩（scorpio），是一种小型类似弹弓的武器, 第3章 L78]
+    note: 本章未说明其名称由来。
+
+  - slug: mould-casting
+    type: procedure
+    title: 模具铸造与车床修整
+    en: mould casting and lathe finishing
+    sub_type: metalworking
+    sec: ch03.S04
+    topic: ch03-s04-metal
+    role: term_anchor
+    loc: 第3章 L80
+    desc: 罗马金属器的批量生产流程：先塑模再制模，铸后经车床反转与切割；本章视其为小件器物批量生产的基本方式。
+    trans:
+      term_original: mould casting
+      term_zh: 模具铸造
+      academic_translation_status: confirmed
+    fields:
+      步骤:
+        - 塑模（做出原型）
+        - 制出模具
+        - 浇铸
+        - 车床反转及切割修整
+      适用范围: 金属与陶瓷器物
+      意义: 成为批量生产小件器物的基本方式
+      本章未载: 模具材质、合金配比、作坊组织
+    tags: [ch03, procedure, metalworking, mass-production]
+    rel:
+      - [terms/lathe.md, uses_procedure, 铸造后的金属器件还需经过车床反转及切割, 第3章 L80]
+      - [works/crosby-garrett-helmet.md, procedure_used_by, 金属工匠的其中一项工作内容便是塑模，然后再制出模具, 第3章 L80]
+    note: 本章未区分失蜡法与范铸法；第 2 章的中国范铸可与此对照。
+
+  - slug: lathe
+    type: term
+    title: 车床
+    en: lathe
+    sub_type: machine_tool
+    sec: ch03.S04
+    topic: ch03-s04-metal
+    role: term_anchor
+    loc: 第3章 L80
+    desc: 用于旋转工件以便切削修整的机床，罗马金属器铸后须经其反转与切割。
+    trans:
+      term_original: lathe
+      term_zh: 车床
+      academic_translation_status: confirmed
+    fields:
+      用途: 铸造后反转及切割金属器件
+      动力: 本章未载
+      本章未载: 结构、尺寸、传动方式
+    tags: [ch03, term, machine-tool, rome]
+    rel:
+      - [procedures/mould-casting.md, procedure_used_by, 铸造后的金属器件还需经过车床反转及切割, 第3章 L80]
+    note: 本章未说明车床的动力来源（人力／水力），也未给图像。
+
+  - slug: sella-curulis
+    type: term
+    title: 克尔利斯椅
+    en: sella curulis
+    sub_type: furniture_form
+    sec: ch03.S04
+    topic: ch03-s04-furniture-glass
+    role: term_anchor
+    loc: 第3章 L82
+    desc: 罗马地方法官使用的公务折叠椅，X 型结构，形制类似埃及与希腊此前的设计。
+    trans:
+      term_original: sella curulis
+      term_zh: 克尔利斯椅
+      academic_translation_status: confirmed
+    fields:
+      使用者: 地方法官
+      类型: 公务家具
+      形制: X 型折叠椅
+      前例: 类似埃及人和希腊人此前的设计
+      本章未载: 材质、装饰、使用场合细节
+    tags: [ch03, term, furniture, rome]
+    rel:
+      - [terms/x-stool.md, derived_from, 如地方法官使用的克尔利斯椅（sella curulis），这种X型折叠椅类似于埃及人和希腊人此前的设计, 第3章 L82]
+    note: 本章未提其象征权力的制度含义。
+
+  - slug: glass-blowing
+    type: procedure
+    title: 玻璃吹制
+    en: glass blowing
+    sub_type: glassworking
+    sec: ch03.S04
+    topic: ch03-s04-furniture-glass
+    role: term_anchor
+    loc: 第3章 L84
+    desc: 前1世纪发明的方法：融化的玻璃由内而外吹胀成容器，也可置于模具中塑成特殊形状。
+    trans:
+      term_original: glass blowing
+      term_zh: 玻璃吹制
+      academic_translation_status: confirmed
+    fields:
+      发明时间: 公元前 1 世纪
+      原理: 融化玻璃由内而外吹胀
+      变体: 置于模具中塑成特殊形状
+      后果: 玻璃制品在罗马手工艺改革中再次兴起
+      本章未载: 工具、炉温、作坊分布
+    tags: [ch03, procedure, glass, rome]
+    rel:
+      - [works/portland-vase.md, procedure_used_by, 公元前1世纪期间，玻璃吹制技术的发明彻底改变了这一过程, 第3章 L84]
+      - [procedures/glass-cutting.md, associated_work, 人们有时也会将容器置于模具中塑成特殊形状, 第3章 L84]
+    note: 第 2 章 L74 称腓尼基人于「公元前50年左右」发明吹制玻璃，年代与此处「公元前1世纪」不矛盾但表述不同，两章均照录。
+
+  - slug: glass-cutting
+    type: procedure
+    title: 玻璃切削
+    en: glass cutting
+    sub_type: glassworking
+    sec: ch03.S04
+    topic: ch03-s04-furniture-glass
+    role: term_anchor
+    loc: 第3章 L84
+    desc: 罗马人掌握的玻璃装饰工艺：把玻璃表层制成立体浮雕图形，波特兰花瓶是典型实例。
+    trans:
+      term_original: glass cutting
+      term_zh: 玻璃切削
+      academic_translation_status: tentative
+    fields:
+      工艺: 将玻璃表层制成浮雕图形
+      实例: 波特兰花瓶
+      本章未载: 工具、工序、工匠分工
+    tags: [ch03, procedure, glass, rome]
+    rel:
+      - [works/portland-vase.md, procedure_used_by, 罗马人还精通玻璃切削，将玻璃表层制成浮雕图形, 第3章 L84]
+    note: 本章用「切削」一词，学界另有「浮雕玻璃」「套色玻璃」等称法，本章未辨。
+
+  - slug: portland-vase
+    type: work
+    title: 波特兰花瓶
+    en: Portland Vase
+    sub_type: glassware
+    sec: ch03.S04
+    topic: ch03-s04-furniture-glass
+    role: object_case
+    loc: 第3章 L84, L88
+    desc: 紫罗兰色双耳瓶，外层覆白色玻璃并雕刻人物：一名身体略斜的女性与侧面的数名裸体男性；本章视为玻璃切削的典范。
+    trans:
+      title_original: Portland Vase
+      title_original_language: 英语
+      title_zh: 波特兰花瓶
+    fields:
+      年代: 公元前 1 世纪（图注作 5—25 年）
+      形制: 紫罗兰色双耳瓶，外覆一层白色玻璃
+      装饰: 雕刻一名身体略微倾斜的女性与侧面的几名裸体男性
+      图像性质: 带神话色彩但人物不具特定性，不同于希腊陶器的具体神话叙事
+      本章未载: 尺寸、收藏、制作地
+    tags: [ch03, work, glass, rome]
+    rel:
+      - [procedures/glass-cutting.md, uses_procedure, 公元前1世纪的波特兰花瓶（Portland Vase）就是很好的例子, 第3章 L84]
+      - [procedures/glass-blowing.md, uses_procedure, 紫罗兰双耳瓶外层覆盖着一层坚硬的白色玻璃，玻璃上雕刻着一名身体略微倾斜的女性与侧面的几名裸体男性的画面, 第3章 L84]
+    note: 正文作「公元前1世纪」，图 3.05 图注作「5-25 年」，两处不一致；本章未载其尺寸与收藏地（实藏大英博物馆，本章未载，不外补）。
+
+  # ---------------- S05 罗马标识、海报及字体
+  - slug: shop-sign
+    type: term
+    title: 商店标识
+    en: shop sign
+    sub_type: signage
+    sec: ch03.S05
+    topic: ch03-s05-shop-signs
+    role: term_anchor
+    loc: 第3章 L94
+    desc: 罗马商人用以标示店铺、酒馆与商贸系统的图形标志：灌木示酒馆、山羊示奶制品、拉磨的骡子示面包师。
+    trans:
+      term_original: shop sign
+      term_zh: 商店标识
+      academic_translation_status: tentative
+    fields:
+      符号约定: 灌木＝酒馆；山羊＝奶制品；拉磨的骡子＝面包师
+      制作: 可能由专业标识画家绘制
+      遗存形式: 涂色、石雕、赤陶浮雕
+      本章未载: 尺寸、悬挂方式、法规
+    tags: [ch03, term, signage, rome]
+    rel:
+      - [terms/libelli.md, associated_work, 所有的罗马符号都由特定图形组成，但商人开始把这些图形当作象征性标志, 第3章 L94]
+      - [places/pompeii.md, associated_work, 赫库兰尼姆（Herculaneum）古城和庞贝（Pompeii）古城, 第3章 L96]
+    note: 本章未说明这些符号是否为行业通用、有无行会规定。
+
+  - slug: herculaneum
+    type: place
+    title: 赫库兰尼姆
+    en: Herculaneum
+    sub_type: city
+    sec: ch03.S05
+    topic: ch03-s05-shop-signs
+    role: context
+    loc: 第3章 L96
+    desc: 维苏威火山爆发时被掩埋的罗马城市，本章据其废墟出土的标识讨论商店符号与叙事性标志。
+    trans:
+      name_original: Herculaneum
+      name_original_language: 拉丁语
+    fields:
+      本章所载: 出土涂色、石雕与赤陶浮雕标识；发现手绘的「带一双鞋的丘比特」标识，疑为鞋匠标志
+      本章未载: 建城年代、人口、发掘史
+    tags: [ch03, place, city, rome]
+    rel:
+      - [places/pompeii.md, associated_work, 赫库兰尼姆（Herculaneum）古城和庞贝（Pompeii）古城的废墟中发现了一些标识, 第3章 L96]
+    note: 本章未给出土标识的编号与收藏。
+
+  - slug: pompeii
+    type: place
+    title: 庞贝
+    en: Pompeii
+    sub_type: city
+    sec: ch03.S05
+    topic: ch03-s05-shop-signs
+    role: context
+    loc: 第3章 L96, L100
+    desc: 公元 79 年被维苏威火山掩埋的罗马城市，本章据其墙面公告与标识讨论罗马的公共书写。
+    trans:
+      name_original: Pompeii
+      name_original_language: 拉丁语
+    fields:
+      本章所载: 出土标识与墙面公告；公告内容含公共浴室开业、选举、商品广告、斗剑表演
+      本章未载: 建城年代、人口、发掘史
+    tags: [ch03, place, city, rome]
+    rel:
+      - [places/herculaneum.md, associated_work, 在庞贝废墟中的房屋和商店墙壁上也发现了类似公告, 第3章 L100]
+      - [terms/libelli.md, host_of, 公元 79 年维苏威火山（Mt. Vesuvius）爆发，庞贝一片狼藉, 第3章 L100]
+    note: 本章未载维苏威火山爆发的具体日期。
+
+  - slug: libelli
+    type: term
+    title: 罗马海报（libelli）
+    en: libelli
+    sub_type: print_medium
+    sec: ch03.S05
+    topic: ch03-s05-posters
+    role: term_anchor
+    loc: 第3章 L100
+    desc: 写在便笺上的罗马海报，用于宣传在售地产、公布潜逃债务人、招领失物；由专业书写员书写后张贴于柱子。
+    trans:
+      term_original: libelli
+      term_zh: 海报／公告
+      academic_translation_status: confirmed
+    fields:
+      用途: 宣传在售地产、公布潜逃债务人、招领失物
+      制作: 专业文字书写员书写
+      载体: 便笺，张贴于柱子上
+      局限: 传播效果受载体限制
+      本章未载: 尺寸、发行量、价格
+    tags: [ch03, term, poster, rome]
+    rel:
+      - [terms/shop-sign.md, associated_work, 罗马人还设计了早期的海报用于公示信息及宣传贩售商品, 第3章 L100]
+      - [terms/ordinator.md, associated_work, 它们通常由专业文字书写员书写在某种材料的便笺上, 第3章 L100]
+    note: 本章未说明 libelli 与后来印刷海报的技术差别，只称其为「早期的海报」。
+
+  - slug: ordinator
+    type: term
+    title: 造字师（ordinator）
+    en: ordinator
+    sub_type: role_term
+    sec: ch03.S05
+    topic: ch03-s05-posters
+    role: term_anchor
+    loc: 第3章 L102
+    desc: 负责碑铭文字排布的人：先用画笔把字母形状画在石头上，再由石匠雕刻。
+    trans:
+      term_original: ordinator
+      term_zh: 造字师
+      academic_translation_status: confirmed
+    fields:
+      scope_note: 本章唯一一处把「排字」从「雕刻」中分出来的证据。
+      职责: 文字排布；以画笔在石上勾出字母形状
+      下游工序: 石匠雕刻
+      本章未载: 培养方式、社会地位、报酬
+    tags: [ch03, term, role, typography]
+    rel:
+      - [terms/roman-square-capitals.md, associated_person, 负责文字排布的人员被称为“造字师”（ordinator），他们先用画笔把字母形状画在石头上, 第3章 L102]
+    note: 本章未说明造字师是否也设计字母形态，或仅负责排布。
+
+  - slug: roman-square-capitals
+    type: term
+    title: 罗马方块大写字母
+    en: Roman square capitals
+    sub_type: script_form
+    sec: ch03.S05
+    topic: ch03-s05-letterforms
+    role: term_anchor
+    loc: 第3章 L102, L116
+    desc: 用于碑铭的方形大写字母，由造字师画稿、石匠刻石；本章认为其形式美感后世几乎无法超越。
+    trans:
+      term_original: Roman square capitals
+      term_zh: 罗马方块大写字母
+      academic_translation_status: confirmed
+    fields:
+      用途: 公共纪念碑上的皇家碑文，记录军事胜利与政府法令
+      分工: 造字师画形，石匠雕刻
+      评价: 发展早期已具备形式美感，此后字体设计师几乎无法超越
+      本章未载: 字母数、比例规则、存世实例
+    tags: [ch03, term, typography, rome]
+    rel:
+      - [terms/ordinator.md, associated_person, 碑文用方形大写字母书写，石匠把这些字母雕刻在石头上, 第3章 L102]
+      - [terms/capitalis-quadrata.md, variant_of, 罗马人还发明了用于书面文字的其他两种简略字体, 第3章 L116]
+    note: 本章未给出字母的比例与书写规则，只作美学评价。
+
+  - slug: capitalis-quadrata
+    type: term
+    title: 方形大写字体
+    en: capitalis quadrata
+    sub_type: script_form
+    sec: ch03.S05
+    topic: ch03-s05-letterforms
+    role: term_anchor
+    loc: 第3章 L116
+    desc: 罗马用于书面文字的正式大写字体之一，与碑铭方块大写并行，用于非正式交流以外的书写场合。
+    trans:
+      term_original: capitalis quadrata
+      term_zh: 方形大写字体
+      academic_translation_status: confirmed
+    fields:
+      用途: 书面文字
+      与碑铭体的关系: 同为大写体系，形态更适于书写
+      本章未载: 具体形态差别、存世抄本
+    tags: [ch03, term, typography, rome]
+    rel:
+      - [terms/roman-square-capitals.md, variant_of, 方形大写字体（capitalis quadrata）及简写大写字体（capitalis rustica, 第3章 L116]
+    note: 本章只列名称与用途，未描述笔形差异。
+
+  - slug: capitalis-rustica
+    type: term
+    title: 简写大写字体
+    en: capitalis rustica
+    sub_type: script_form
+    sec: ch03.S05
+    topic: ch03-s05-letterforms
+    role: term_anchor
+    loc: 第3章 L116, L111
+    desc: 罗马的简写大写字体，用于非正式交流，见于庞贝与赫库兰尼姆墙面告示；图 3.07 的维吉尔抄本为其实例。
+    trans:
+      term_original: capitalis rustica
+      term_zh: 简写大写字体
+      academic_translation_status: confirmed
+    fields:
+      用途: 非正式交流
+      实例: 图 3.07 维吉尔梵蒂冈抄本，约 400 年
+      本章未载: 笔形特征、存世抄本数量
+    tags: [ch03, term, typography, rome]
+    rel:
+      - [terms/roman-square-capitals.md, variant_of, 这两种字体均用于非正式交流，可见于庞贝和赫库兰尼姆古城墙壁上张贴的告示, 第3章 L116]
+      - [works/virgil-vatican-codex-400.md, visualized_in, 图 3.07:维吉尔梵蒂冈抄本上的简写大写字体，约 400 年, 第3章 L111]
+    note: 本章未说明其与后来小写字母的演化关系。
+
+  - slug: cumaean-alphabet
+    type: term
+    title: 库迈字母
+    en: Cumaean alphabet
+    sub_type: writing_system
+    sec: ch03.S05
+    topic: ch03-s05-letterforms
+    role: term_anchor
+    loc: 第3章 L104
+    desc: 罗马字母的旧称，出自希腊文字系统的西方样式，经伊特鲁里亚人采用发展后用于书写拉丁语。
+    trans:
+      term_original: Cumaean alphabet
+      term_zh: 库迈字母
+      academic_translation_status: confirmed
+    fields:
+      来源: 希腊文字系统的西方样式
+      中介: 伊特鲁里亚人采用并发展
+      去向: 罗马人进一步发展，用于书写拉丁语
+      本章未载: 字母数、与优卑亚字母的关系
+    tags: [ch03, term, writing, rome]
+    rel:
+      - [terms/greek-alphabet.md, derived_from, 罗马字母曾被称为库迈字母（Cumaean），这是从一种西方样式——希腊文字系统发展而来, 第3章 L104]
+      - [terms/etruscans.md, associated_work, 早期罗马统治者伊楚利亚人（Etruscans）采用和发展了这一文字系统, 第3章 L104]
+    note: 本章未提库迈（Cumae）城的位置，也未给与优卑亚字母的具体关系。
+
+  - slug: virgil-vatican-codex-400
+    type: work
+    title: 维吉尔梵蒂冈抄本（约400）
+    en: Vatican Vergil
+    sub_type: manuscript
+    sec: ch03.S05
+    topic: ch03-s05-letterforms
+    role: object_case
+    loc: 第3章 L111
+    desc: 约 400 年的维吉尔抄本，本章用其说明简写大写字体的形态。
+    trans:
+      title_original: Vatican Vergil
+      title_original_language: 英语
+      title_zh: 维吉尔梵蒂冈抄本
+    fields:
+      年代: 约 400 年
+      字体: 简写大写字体（capitalis rustica）
+      本章未载: 尺寸、页数、插图、收藏编号
+    tags: [ch03, work, manuscript, rome]
+    rel:
+      - [terms/capitalis-rustica.md, visualizes, 图 3.07:维吉尔梵蒂冈抄本上的简写大写字体，约 400 年, 第3章 L111]
+    note: 本章只说「梵蒂冈抄本」，未给收藏编号；也未提其插图。
+
+  - slug: bacchus
+    type: term
+    title: 巴克斯
+    en: Bacchus
+    sub_type: deity
+    sec: ch03.S05
+    topic: ch03-s05-shop-signs
+    role: term_anchor
+    loc: 第3章 L96, L98
+    desc: 罗马酒神，本章两处提到：酒馆标识画其踩葡萄的场景，用以把酒馆与神话联系起来。
+    trans:
+      term_original: Bacchus
+      term_zh: 巴克斯
+      academic_translation_status: confirmed
+    fields:
+      本章所载: 约公元 70 年的酒馆标识画其踩葡萄；该标识把酒馆与罗马神话相连
+      本章未载: 神话谱系、祭祀节期
+    tags: [ch03, term, deity, rome]
+    rel:
+      - [terms/shop-sign.md, visualized_in, 另一幅画的是酒神巴克斯（Bacchus）踩葡萄的场景, 第3章 L96]
+    note: 本章未提其希腊对应神狄俄尼索斯。
+
+  # ---------------- S06 欧洲铁器时代及大迁徙时期
+  - slug: hallstatt-culture
+    type: term
+    title: 哈尔斯塔特文化
+    en: Hallstatt culture
+    sub_type: archaeological_culture
+    sec: ch03.S06
+    topic: ch03-s06-hallstatt-latene
+    role: term_anchor
+    loc: 第3章 L120
+    desc: 欧洲早期铁器时代文化，以奥地利上奥地利州哈尔斯塔特遗址命名；铁剑与匕首用作陪葬，青铜容器、头盔、盾牌、马饰为典型器物。
+    trans:
+      term_original: Hallstatt culture
+      term_zh: 哈尔斯塔特文化
+      academic_translation_status: confirmed
+    fields:
+      命名地: 奥地利上奥地利州哈尔斯塔特遗址
+      葬俗: 铁剑和匕首是死者的陪葬品
+      典型器物: 青铜容器、头盔、盾牌、马饰
+      装饰: 内部刻复杂曲线图案，部分为动物或植物形象
+      本章未载: 年代上下限、分布范围
+    tags: [ch03, term, archaeology, iron-age]
+    rel:
+      - [terms/la-tene-culture.md, predecessor_of, 哈尔斯塔特文化之外的一个发现是拉坦诺（La Tène）文化, 第3章 L122]
+    note: 本章未给该文化的年代区间，只说属「前罗马时期」。
+
+  - slug: la-tene-culture
+    type: term
+    title: 拉坦诺文化
+    en: La Tène culture
+    sub_type: archaeological_culture
+    sec: ch03.S06
+    topic: ch03-s06-hallstatt-latene
+    role: term_anchor
+    loc: 第3章 L122
+    desc: 前450—公元1世纪繁荣的欧洲铁器文化，凯尔特人与高卢人属之，器物见于爱尔兰、英国、法国、西班牙、奥地利，并出口地中海。
+    trans:
+      term_original: La Tène culture
+      term_zh: 拉坦诺文化
+      academic_translation_status: confirmed
+    fields:
+      年代: 公元前 450 年到公元 1 世纪
+      族群: 凯尔特人、高卢人
+      分布: 爱尔兰部分地区、英国、法国、西班牙、奥地利
+      贸易: 手工艺品出口至地中海区域
+      本章未载: 分期、聚落形态
+    tags: [ch03, term, archaeology, iron-age]
+    rel:
+      - [terms/hallstatt-culture.md, successor_of, 哈尔斯塔特文化之外的一个发现是拉坦诺（La Tène）文化, 第3章 L122]
+      - [works/gundestrup-cauldron.md, associated_work, 其中最为鲜明的例子便是拉坦诺文化后期的金属制品古讷斯楚普大锅, 第3章 L122]
+      - [terms/celts.md, associated_work, 凯尔特人（Celts）和高卢人（Gauls）均属于已知的拉坦诺文化族群, 第3章 L122]
+    note: 本章未给该文化的分期（如早期／中期／晚期），只说「后期」有古讷斯楚普大锅。
+
+  - slug: celts
+    type: term
+    title: 凯尔特人
+    en: Celts
+    sub_type: people
+    sec: ch03.S06
+    topic: ch03-s06-hallstatt-latene
+    role: term_anchor
+    loc: 第3章 L122, L126
+    desc: 属拉坦诺文化的族群，本章在大迁徙时期的族群名单中再次列出。
+    trans:
+      term_original: Celts
+      term_zh: 凯尔特人
+      academic_translation_status: confirmed
+    fields:
+      本章所载: 属拉坦诺文化族群；大迁徙时期与西哥特人、东哥特人、汪达尔人、法兰克人、盎格鲁-撒克逊人、匈奴人并列
+      本章未载: 语言、分布、社会组织
+    tags: [ch03, term, people, iron-age]
+    rel:
+      - [terms/la-tene-culture.md, associated_work, 凯尔特人（Celts）和高卢人（Gauls）均属于已知的拉坦诺文化族群, 第3章 L122]
+    note: 本章未区分凯尔特人与高卢人的关系，只并列。
+
+  - slug: gundestrup-cauldron
+    type: work
+    title: 古讷斯楚普大锅
+    en: Gundestrup Cauldron
+    sub_type: vessel
+    sec: ch03.S06
+    topic: ch03-s06-hallstatt-latene
+    role: object_case
+    loc: 第3章 L122
+    desc: 银制大锅，出土于丹麦希默兰半岛，属拉坦诺文化晚期；面板浮雕有希腊神灵头像与野猪、狗、飞马等动物，产地仍有争议。
+    trans:
+      title_original: Gundestrup Cauldron
+      title_original_language: 英语
+      title_zh: 古讷斯楚普大锅
+    fields:
+      材质: 银
+      出土: 丹麦希默兰半岛（Himmerland）
+      年代: 公元前 1 世纪
+      装饰: 一系列带浮雕图形的面板，每张有希腊神灵头像，另有野猪、狗、飞马等动物
+      争议: 发源地仍极具争议
+      本章未载: 尺寸、重量、收藏
+    tags: [ch03, work, silver, iron-age]
+    rel:
+      - [terms/la-tene-culture.md, created_by, 其中最为鲜明的例子便是拉坦诺文化后期的金属制品古讷斯楚普大锅（Gundestrip Cauldron）, 第3章 L122]
+    note: 本章拼作 Gundestrip，应为 Gundestrup（章文件注记 8）；「拉坦诺文化后期」与「发源地仍有争议」并存，说明其归属未定。
+
+  - slug: himmerland
+    type: place
+    title: 希默兰半岛
+    en: Himmerland
+    sub_type: region
+    sec: ch03.S06
+    topic: ch03-s06-hallstatt-latene
+    role: context
+    loc: 第3章 L122
+    desc: 丹麦日德兰半岛北部的区域，古讷斯楚普大锅的出土地。
+    trans:
+      name_original: Himmerland
+      name_original_language: 丹麦语
+    fields:
+      本章所载: 古讷斯楚普大锅出土于此
+      本章未载: 面积、地貌、其他出土物
+    tags: [ch03, place, region, denmark]
+    rel:
+      - [works/gundestrup-cauldron.md, location_of, 这件银制器皿出土于丹麦希默兰半岛（Himmerland）, 第3章 L122]
+    note: 本章只把它作为出土地提及。
+
+  - slug: roman-iron-age
+    type: term
+    title: 罗马铁器时代
+    en: Roman Iron Age
+    sub_type: period
+    sec: ch03.S06
+    topic: ch03-s06-migration
+    role: term_anchor
+    loc: 第3章 L124
+    desc: 斯堪的纳维亚、德国北部与荷兰地区的铁器时代分期，反映罗马帝国对日耳曼部族的影响。
+    trans:
+      term_original: Roman Iron Age
+      term_zh: 罗马铁器时代
+      academic_translation_status: confirmed
+    fields:
+      地理范围: 斯堪的纳维亚半岛、德国北部、荷兰
+      含义: 反映罗马帝国对日耳曼部族的影响
+      工艺特征: 制铁工具与铜制品并作；动物四肢缠绕的复杂装饰风格
+      本章未载: 年代上下限
+    tags: [ch03, term, period, iron-age]
+    rel:
+      - [terms/germanic-iron-age.md, predecessor_of, 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期, 第3章 L126]
+      - [institutions/roman-empire.md, associated_event, 罗马铁器时代特指斯堪的纳维亚半岛、德国北部及荷兰, 第3章 L124]
+    note: 本章未给该分期的年代区间。
+
+  - slug: germanic-iron-age
+    type: term
+    title: 日耳曼铁器时代
+    en: Germanic Iron Age
+    sub_type: period
+    sec: ch03.S06
+    topic: ch03-s06-migration
+    role: term_anchor
+    loc: 第3章 L126
+    desc: 罗马铁器时代之后的分期，又称欧洲民族大迁徙时期；本章据其遗存举出丹麦划艇与木质货车。
+    trans:
+      term_original: Germanic Iron Age
+      term_zh: 日耳曼铁器时代
+      academic_translation_status: confirmed
+    fields:
+      别称: 欧洲民族大迁徙时期
+      遗存: 丹麦划艇、木质货车
+      下限: 约公元 800 年
+      本章未载: 年代上限、区域差异
+    tags: [ch03, term, period, migration]
+    rel:
+      - [terms/roman-iron-age.md, successor_of, 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期, 第3章 L126]
+      - [events/migration-period.md, same_as, 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期, 第3章 L126]
+    note: 本章只说「被称为」，未辨两个术语在考古学中的严格差别。
+
+  - slug: migration-period
+    type: event
+    title: 民族大迁徙
+    en: Migration Period
+    sub_type: historical_period
+    sec: ch03.S06
+    topic: ch03-s06-migration
+    role: term_anchor
+    loc: 第3章 L126, L128
+    desc: 罗马衰落后延续至约 800 年的战乱时期，参与者包括凯尔特人、西哥特人、东哥特人、汪达尔人、法兰克人、盎格鲁-撒克逊人与匈奴人。
+    trans:
+      term_original: Migration Period
+      term_zh: 民族大迁徙
+      academic_translation_status: confirmed
+    fields:
+      时间: 从罗马衰落到约公元 800 年
+      族群: 凯尔特人、西哥特人、东哥特人、汪达尔人、法兰克人、盎格鲁-撒克逊人、匈奴人
+      技术状况: 武器（宝剑、匕首、头盔、盾牌）精进，工具制造未获大发展
+      后果: 部分族群定居并形成基本政治体系，导向中世纪
+      本章未载: 具体事件年表、人口规模
+    tags: [ch03, event, migration, europe]
+    rel:
+      - [terms/germanic-iron-age.md, same_as, 这一时期持久的战事从罗马衰落起绵延到大约公元800年, 第3章 L126]
+      - [terms/hallstatt-culture.md, successor_of, 欧洲民族大迁徙时期一直持续到公元800年左右, 第3章 L126]
+    note: 本章把「大迁徙」与「中世纪早期」部分重合、又给出中世纪三段的划分（中期 1000—1300、后期 1300—1453），三套分期并存未统一。
+
+  - slug: danish-rowboat
+    type: work
+    title: 丹麦划艇
+    en: Danish rowing boat
+    sub_type: boat
+    sec: ch03.S06
+    topic: ch03-s06-migration
+    role: object_case
+    loc: 第3章 L126
+    desc: 日耳曼铁器时代后期的划艇，出土于斯堪的纳维亚，本章作为大迁徙时期少见的交通工具遗存列出。
+    trans:
+      title_original: Danish rowing boat
+      title_original_language: 英语
+      title_zh: 丹麦划艇
+    fields:
+      时期: 日耳曼铁器时代后期
+      出土地: 斯堪的纳维亚
+      本章未载: 尺寸、材质、建造方式、收藏
+    tags: [ch03, work, boat, migration]
+    rel:
+      - [events/migration-period.md, associated_work, 在斯堪的纳维亚发现的物品中还包括日耳曼铁器时代后期的丹麦划艇和木质货车, 第3章 L126]
+    note: 本章只有一句列举，无尺寸与结构信息。
+
+  - slug: wooden-wagon
+    type: work
+    title: 木质货车
+    en: wooden wagon
+    sub_type: vehicle
+    sec: ch03.S06
+    topic: ch03-s06-migration
+    role: object_case
+    loc: 第3章 L126
+    desc: 日耳曼铁器时代后期的木制货车，与丹麦划艇同出于斯堪的纳维亚，本章仅列名。
+    trans:
+      title_original: wooden wagon
+      title_original_language: 英语
+      title_zh: 木质货车
+    fields:
+      时期: 日耳曼铁器时代后期
+      出土地: 斯堪的纳维亚
+      本章未载: 尺寸、结构、用途细节、收藏
+    tags: [ch03, work, vehicle, migration]
+    rel:
+      - [works/danish-rowboat.md, associated_work, 在斯堪的纳维亚发现的物品中还包括日耳曼铁器时代后期的丹麦划艇和木质货车, 第3章 L126]
+    note: 本章未说明是四轮还是两轮，也未给载重。
+
+  # ---------------- S07 拜占庭
+  - slug: byzas
+    type: person
+    title: 拜占斯
+    en: Byzas
+    sub_type: legendary_founder
+    sec: ch03.S07
+    topic: ch03-s07-byzantium
+    role: representative_case
+    loc: 第3章 L132
+    desc: 希腊国王，传说前667 年希腊殖民者以其名命名后来成为拜占庭帝国首都的城市。
+    trans:
+      name_original: Byzas
+      language_original: 古希腊语
+    fields:
+      本章所载: 城以其名命名；建城年为公元前 667 年
+      本章未载: 生平、神话谱系、考古证据
+    tags: [ch03, person, founder, byzantium]
+    rel:
+      - [places/constantinople.md, associated_person, 他们以希腊国王“拜占斯”（Byzas）之名为其命名, 第3章 L132]
+    note: 本章未说明其为传说人物还是史实人物，也未给史料来源。
+
+  - slug: constantine
+    type: person
+    title: 康斯坦丁大帝
+    en: Constantine the Great
+    sub_type: emperor
+    sec: ch03.S07
+    topic: ch03-s07-byzantium
+    role: representative_case
+    loc: 第3章 L132
+    desc: 罗马皇帝，330 年在拜占斯重建皇宫，337 年去世后该城更名君士坦丁堡。
+    trans:
+      name_original: Constantinus
+      language_original: 拉丁语
+    fields:
+      本章所载: 330 年在此重建皇宫；337 年去世，城市随之更名
+      本章未载: 生年、在位起止、迁都动机、宗教政策
+    tags: [ch03, person, emperor, rome]
+    rel:
+      - [places/constantinople.md, associated_person, 康斯坦丁于330年在这里重建皇宫, 第3章 L132]
+      - [institutions/byzantine-empire.md, associated_person, 337年，康斯坦丁大帝去世后，这座城市更名为君士坦丁堡, 第3章 L132]
+    note: 本章未提迁都的政治与宗教背景，也未给其在位年代。
+
+  - slug: byzantine-empire
+    type: institution
+    title: 拜占庭帝国
+    en: Byzantine Empire
+    sub_type: state
+    sec: ch03.S07
+    topic: ch03-s07-byzantium
+    role: context
+    loc: 第3章 L130, L136
+    desc: 罗马帝国的东延部分，本章称其为唯一达到可与希腊罗马相匹敌发展水平的继承者。
+    trans:
+      name_original: Imperium Romanum Orientale
+      name_original_language: 拉丁语
+    fields:
+      定性: 作为罗马帝国的延伸
+      首都: 君士坦丁堡
+      技术成就: 基督教建筑与教会艺术；工程（港口、大炮、堡垒、机械玩具）
+      终结: 1453 年
+      本章未载: 疆域、行政制度、教堂实例
+    tags: [ch03, institution, state, byzantium]
+    rel:
+      - [institutions/roman-empire.md, successor_of, 作为罗马帝国的延伸，只有拜占庭达到了能同希腊和罗马相匹敌的发展水平, 第3章 L132]
+      - [places/constantinople.md, location_of, 它延续了千年之久，直到1453年奥斯曼土耳其对其发动进攻, 第3章 L132]
+      - [works/star-and-crescent-emblem.md, associated_work, 拥有专属市徽的城市并不常见，但拜占庭选择将星星和新月作为标志, 第3章 L134]
+    note: 本章未称其为「帝国」，只说「拜占庭」；本库按行文体例补足名称。
+
+  - slug: star-and-crescent-emblem
+    type: work
+    title: 星月市徽
+    en: star and crescent emblem
+    sub_type: emblem
+    sec: ch03.S07
+    topic: ch03-s07-byzantium
+    role: object_case
+    loc: 第3章 L134
+    desc: 拜占庭城的专属市徽，由星星与新月组成；本章称其可追溯至苏美尔时期，萨珊王朝先用于硬币。
+    trans:
+      title_original: star and crescent
+      title_original_language: 英语
+      title_zh: 星月市徽
+    fields:
+      构成: 星星与新月
+      源头: 可追溯至苏美尔时期
+      前例: 在出现于拜占庭货币之前，波斯萨珊王朝已将其做在硬币上
+      本章未载: 尺寸、材质、最早实物
+    tags: [ch03, work, emblem, byzantium]
+    rel:
+      - [institutions/byzantine-empire.md, associated_work, 拥有专属市徽的城市并不常见，但拜占庭选择将星星和新月作为标志, 第3章 L134]
+      - [institutions/sassanid-empire.md, derived_from, 在星月符号出现在拜占庭货币之前，波斯萨珊王朝（Sassanid Empire）就将它做在了硬币上, 第3章 L134]
+    note: 本章只说「可追溯至苏美尔时期」，未给中间传播链；也未说明其与后世伊斯兰世界星月标志的关系。
+
+  - slug: sassanid-empire
+    type: institution
+    title: 萨珊王朝
+    en: Sassanid Empire
+    sub_type: state
+    sec: ch03.S07
+    topic: ch03-s07-byzantium
+    role: context
+    loc: 第3章 L134
+    desc: 波斯帝国，本章只提到一件事：它先把星月符号做在硬币上，早于拜占庭货币。
+    trans:
+      name_original: Ērānshahr
+      name_original_language: 中古波斯语
+    fields:
+      本章所载: 星月符号在拜占庭货币之前已用于其硬币
+      本章未载: 年代、疆域、与罗马的关系
+    tags: [ch03, institution, state, persia]
+    rel:
+      - [works/star-and-crescent-emblem.md, associated_work, 波斯萨珊王朝（Sassanid Empire）就将它做在了硬币上, 第3章 L134]
+    note: 本章未给其起止年代（通常 224—651 年，本章未载，不外补）。
+
+  - slug: mechanike-syntaxis
+    type: publication
+    title: 《力学纲要》
+    en: Mechanike Syntaxis
+    sub_type: treatise
+    sec: ch03.S07
+    topic: ch03-s07-byzantium
+    role: evidence_source
+    loc: 第3章 L136
+    desc: 菲隆编撰的大型力学著作，宗旨是把力学的一般原理用于特定工程：港口、大炮、堡垒与机械玩具。
+    trans:
+      title_original: Mechanike Syntaxis
+      title_original_language: 古希腊语
+      title_zh: 力学纲要
+    fields:
+      作者: 菲隆（约前280—前220）
+      宗旨: 把力学一般原理用于特定工程
+      应用举例: 修建港口、制造大炮、建造堡垒、制作机械玩具
+      本章未载: 卷数、存佚、译本
+    tags: [ch03, publication, mechanics, byzantium]
+    rel:
+      - [persons/philon.md, authored_by, 编撰了大型力学著作《力学纲要》（Mechanike Syntaxis）, 第3章 L136]
+      - [publications/pneumatics.md, associated_work, 它旨在将力学的一般原理用于特定工程中, 第3章 L136]
+    note: 本章未说明该书与《气体力学》的关系，也未给其存世状况。
+
+  - slug: pneumatics
+    type: publication
+    title: 《气体力学》
+    en: Pneumatics
+    sub_type: treatise
+    sec: ch03.S07
+    topic: ch03-s07-byzantium
+    role: evidence_source
+    loc: 第3章 L48, L138
+    desc: 菲隆与希罗名下都出现的著作名，本章两处引用：前者载水磨，后者被列为希罗的论著之一。
+    trans:
+      title_original: Pneumatics
+      title_original_language: 古希腊语
+      title_zh: 气体力学
+    fields:
+      本章所载（菲隆）: 水磨首次出现在此书中
+      本章所载（希罗）: 列为希罗四部论著之一
+      本章未载: 成书年代、卷数、两者关系
+    tags: [ch03, publication, mechanics, greece]
+    rel:
+      - [persons/philon.md, authored_by, 如首次出现在他所著的《气体力学》（Pneumatics）一书中的水磨, 第3章 L138]
+      - [persons/hero-of-alexandria.md, authored_by, 他的论著包括《气体力学》（Pneumatics）、《折光仪》（Dioptra）, 第3章 L48]
+    note: 同名著作分属两人，本章未加区分；两书是否同源本章未载。
+
+  - slug: automaton
+    type: procedure
+    title: 自动装置
+    en: automaton
+    sub_type: mechanism_technique
+    sec: ch03.S07
+    topic: ch03-s07-byzantium
+    role: term_anchor
+    loc: 第3章 L138
+    desc: 依基础机械原理设计的自行动作装置，本章举菲隆的类人装置：右手持酒壶，把杯子放在左手即触发倾倒、按比例混酒。
+    trans:
+      term_original: automaton
+      term_zh: 自动装置
+      academic_translation_status: confirmed
+    fields:
+      实例: 类人装置，右手持酒壶，左手接杯后自动倾倒并按预期混合水与酒
+      原理: 依据基础机械原理设想多种应用方式
+      评价: 在物质世界建构多样化手工艺品的综合思考的早期案例
+      本章未载: 结构细节、动力来源、使用者
+    tags: [ch03, procedure, automaton, byzantium]
+    rel:
+      - [persons/philon.md, associated_person, 他还对自动装置感兴趣，包括像机器人那样右手持有酒壶的类似人类的自动装置, 第3章 L138]
+      - [procedures/glass-blowing.md, associated_work, 菲隆依据基础机械原理设想了多种应用方式, 第3章 L138]
+    note: 本章未说明该装置是否实际制造，也未给尺寸与材质。

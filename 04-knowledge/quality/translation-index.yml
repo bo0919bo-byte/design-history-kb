@@ -1,6 +1,12 @@
 generated: '2026-12-04'
-total: 209
+total: 274
 index:
+- slug: persons/adam-lucas
+  type: persons
+  name_en: '"Adam Lucas"'
+  title: '"亚当·卢卡斯"'
+  name_original: '"Adam Lucas"'
+  language_original: '"英语"'
 - slug: persons/ahiram
   type: persons
   name_en: Ahiram
@@ -19,6 +25,12 @@ index:
   title: 阿尔都斯·马努蒂乌斯（Aldus Manutius）
   name_original: Aldus Manutius
   language_original: Italian
+- slug: persons/amasis
+  type: persons
+  name_en: '"Amasis"'
+  title: '"阿玛西斯（陶艺画家）"'
+  name_original: '"Amasis"'
+  language_original: '"古希腊语"'
 - slug: persons/andre-charles-boulle
   type: persons
   name_en: André-Charles Boulle
@@ -37,6 +49,12 @@ index:
   title: 安东·克伯格（Anton Koberger）
   name_original: Anton Koberger
   language_original: German
+- slug: persons/archimedes
+  type: persons
+  name_en: '"Archimedes"'
+  title: '"阿基米德"'
+  name_original: '"Archimedes"'
+  language_original: '"古希腊语"'
 - slug: persons/arnold-pannartz
   type: persons
   name_en: Arnold Pannartz
@@ -49,6 +67,12 @@ index:
   title: 本韦努托·塞里尼（Benvenuto Cellini）
   name_original: Benvenuto Cellini
   language_original: Italian
+- slug: persons/byzas
+  type: persons
+  name_en: '"Byzas"'
+  title: '"拜占斯"'
+  name_original: '"Byzas"'
+  language_original: '"古希腊语"'
 - slug: persons/charles-le-brun
   type: persons
   name_en: Charles Le Brun
@@ -91,12 +115,24 @@ index:
   title: 康拉德·斯温海姆（Conrad Sweynheym）
   name_original: Conrad Sweynheym
   language_original: German
+- slug: persons/constantine
+  type: persons
+  name_en: '"Constantine the Great"'
+  title: '"康斯坦丁大帝"'
+  name_original: '"Constantinus"'
+  language_original: '"拉丁语"'
 - slug: persons/croesus
   type: persons
   name_en: Croesus
   title: 克罗伊斯（Croesus）
   name_original: Croesus
   language_original: Lydian（本章未标，据国别推定，待核）
+- slug: persons/ctesibius
+  type: persons
+  name_en: '"Ctesibius of Alexandria"'
+  title: '"特西比乌斯"'
+  name_original: '"Ktesibios"'
+  language_original: '"古希腊语"'
 - slug: persons/daniel-bomberg
   type: persons
   name_en: Daniel Bomberg
@@ -115,6 +151,12 @@ index:
   title: 艾哈德·拉特多特（Erhard Ratdolt）
   name_original: Erhard Ratdolt
   language_original: German
+- slug: persons/exekias
+  type: persons
+  name_en: '"Exekias"'
+  title: '"埃克塞基亚斯"'
+  name_original: '"Exekias"'
+  language_original: '"古希腊语"'
 - slug: persons/francesco-griffo
   type: persons
   name_en: Francesco Griffo
@@ -169,6 +211,12 @@ index:
   title: 小汉斯·霍尔拜因（Hans Holbein the Younger）
   name_original: Hans Holbein the Younger
   language_original: German
+- slug: persons/hero-of-alexandria
+  type: persons
+  name_en: '"Hero of Alexandria"'
+  title: '"希罗（亚历山大）"'
+  name_original: '"Heron"'
+  language_original: '"古希腊语"'
 - slug: persons/hetepheres
   type: persons
   name_en: Hetepheres
@@ -307,12 +355,42 @@ index:
   title: 皮特·舍弗（Peter Schöffer）
   name_original: Peter Schöffer
   language_original: German
+- slug: persons/phidias
+  type: persons
+  name_en: '"Phidias"'
+  title: '"菲狄亚斯"'
+  name_original: '"Pheidias"'
+  language_original: '"古希腊语"'
 - slug: persons/philippe-grandjean
   type: persons
   name_en: Philippe Grandjean
   title: 菲利普·格朗让（Philippe Grandjean）
   name_original: Philippe Grandjean
   language_original: French
+- slug: persons/philon
+  type: persons
+  name_en: '"Philon of Byzantium"'
+  title: '"菲隆（拜占庭）"'
+  name_original: '"Philon"'
+  language_original: '"古希腊语"'
+- slug: persons/plato
+  type: persons
+  name_en: '"Plato"'
+  title: '"柏拉图"'
+  name_original: '"Platon"'
+  language_original: '"古希腊语"'
+- slug: persons/plutarch
+  type: persons
+  name_en: '"Plutarch"'
+  title: '"普鲁塔克"'
+  name_original: '"Ploutarchos"'
+  language_original: '"古希腊语"'
+- slug: persons/polykleitos
+  type: persons
+  name_en: '"Polykleitos"'
+  title: '"波留克列特斯"'
+  name_original: '"Polykleitos"'
+  language_original: '"古希腊语"'
 - slug: persons/sah-kulu
   type: persons
   name_en: Sah Kulu
@@ -361,17 +439,41 @@ index:
   title: 阿舍利文化（Mode 2）
   name_original: ''
   language_original: ''
+- slug: terms/amphora
+  type: terms
+  name_en: '"amphora"'
+  title: '"双耳瓶"'
+  name_original: '"amphora"'
+  language_original: ''
 - slug: terms/arabic-type
   type: terms
   name_en: Arabic Type
   title: 阿拉伯字体（Arabic Type）
   name_original: ''
   language_original: ''
+- slug: terms/bacchus
+  type: terms
+  name_en: '"Bacchus"'
+  title: '"巴克斯"'
+  name_original: '"Bacchus"'
+  language_original: ''
+- slug: terms/ballista
+  type: terms
+  name_en: '"ballista"'
+  title: '"床弩炮"'
+  name_original: '"ballista"'
+  language_original: ''
 - slug: terms/bamboo-slip
   type: terms
   name_en: Bamboo Slips
   title: 竹简与木条
   name_original: bamboo slips
+  language_original: ''
+- slug: terms/banausoi
+  type: terms
+  name_en: '"banausoi"'
+  title: '"手艺人（banausoi）"'
+  name_original: '"banausoi"'
   language_original: ''
 - slug: terms/bireme
   type: terms
@@ -403,6 +505,18 @@ index:
   title: 金文
   name_original: 金文
   language_original: ''
+- slug: terms/capitalis-quadrata
+  type: terms
+  name_en: '"capitalis quadrata"'
+  title: '"方形大写字体"'
+  name_original: '"capitalis quadrata"'
+  language_original: ''
+- slug: terms/capitalis-rustica
+  type: terms
+  name_en: '"capitalis rustica"'
+  title: '"简写大写字体"'
+  name_original: '"capitalis rustica"'
+  language_original: ''
 - slug: terms/caravel
   type: terms
   name_en: Caravel
@@ -415,11 +529,23 @@ index:
   title: 克拉克大帆船（Carrack）
   name_original: ''
   language_original: ''
+- slug: terms/carroballista
+  type: terms
+  name_en: '"carroballista"'
+  title: '"轻弩炮"'
+  name_original: '"carroballista"'
+  language_original: ''
 - slug: terms/cassone
   type: terms
   name_en: Cassone
   title: 卡索奈长箱（Cassone）
   name_original: ''
+  language_original: ''
+- slug: terms/celts
+  type: terms
+  name_en: '"Celts"'
+  title: '"凯尔特人"'
+  name_original: '"Celts"'
   language_original: ''
 - slug: terms/city-state
   type: terms
@@ -444,6 +570,12 @@ index:
   name_en: Composite Tool
   title: 复合工具
   name_original: ''
+  language_original: ''
+- slug: terms/cumaean-alphabet
+  type: terms
+  name_en: '"Cumaean alphabet"'
+  title: '"库迈字母"'
+  name_original: '"Cumaean alphabet"'
   language_original: ''
 - slug: terms/cuneiform
   type: terms
@@ -499,6 +631,12 @@ index:
   title: 二里头文化
   name_original: Erlitou
   language_original: ''
+- slug: terms/etruscans
+  type: terms
+  name_en: '"Etruscans"'
+  title: '"伊特鲁里亚人"'
+  name_original: '"Etrusci"'
+  language_original: ''
 - slug: terms/fell-types
   type: terms
   name_en: Fell Types
@@ -517,11 +655,29 @@ index:
   title: 折叠椅
   name_original: folding stool
   language_original: ''
+- slug: terms/germanic-iron-age
+  type: terms
+  name_en: '"Germanic Iron Age"'
+  title: '"日耳曼铁器时代"'
+  name_original: '"Germanic Iron Age"'
+  language_original: ''
 - slug: terms/great-seal-script
   type: terms
   name_en: Great Seal Script
   title: 大篆
   name_original: 大篆
+  language_original: ''
+- slug: terms/greek-alphabet
+  type: terms
+  name_en: '"Greek alphabet"'
+  title: '"希腊字母表"'
+  name_original: '"Greek alphabet"'
+  language_original: ''
+- slug: terms/hallstatt-culture
+  type: terms
+  name_en: '"Hallstatt culture"'
+  title: '"哈尔斯塔特文化"'
+  name_original: '"Hallstatt culture"'
   language_original: ''
 - slug: terms/hand-axe
   type: terms
@@ -559,6 +715,12 @@ index:
   title: 印度河印模
   name_original: Indus seal
   language_original: ''
+- slug: terms/invention
+  type: terms
+  name_en: '"invention"'
+  title: '"发明"'
+  name_original: '"invention"'
+  language_original: ''
 - slug: terms/italic-type
   type: terms
   name_en: Italic Type
@@ -576,6 +738,36 @@ index:
   name_en: Kamares Ware
   title: 卡马瑞斯陶罐
   name_original: Kamares Ware
+  language_original: ''
+- slug: terms/klismos
+  type: terms
+  name_en: '"klismos"'
+  title: '"克里斯莫斯椅"'
+  name_original: '"klismos"'
+  language_original: ''
+- slug: terms/kylix
+  type: terms
+  name_en: '"kylix"'
+  title: '"基里克斯（水杯）"'
+  name_original: '"kylix"'
+  language_original: ''
+- slug: terms/la-tene-culture
+  type: terms
+  name_en: '"La Tène culture"'
+  title: '"拉坦诺文化"'
+  name_original: '"La Tène culture"'
+  language_original: ''
+- slug: terms/lathe
+  type: terms
+  name_en: '"lathe"'
+  title: '"车床"'
+  name_original: '"lathe"'
+  language_original: ''
+- slug: terms/libelli
+  type: terms
+  name_en: '"libelli"'
+  title: '"罗马海报（libelli）"'
+  name_original: '"libelli"'
   language_original: ''
 - slug: terms/linear-a
   type: terms
@@ -606,6 +798,12 @@ index:
   name_en: Longshan Culture
   title: 龙山文化
   name_original: Longshan
+  language_original: ''
+- slug: terms/makers-of-things
+  type: terms
+  name_en: '"makers of things"'
+  title: '"器物制造者（makers of things）"'
+  name_original: '"makers of things"'
   language_original: ''
 - slug: terms/microlith
   type: terms
@@ -666,6 +864,12 @@ index:
   name_en: Oracle Bone Script
   title: 甲骨文
   name_original: 甲骨文
+  language_original: ''
+- slug: terms/ordinator
+  type: terms
+  name_en: '"ordinator"'
+  title: '"造字师（ordinator）"'
+  name_original: '"ordinator"'
   language_original: ''
 - slug: terms/ottoman-printing
   type: terms
@@ -733,6 +937,24 @@ index:
   title: 皇家罗马字体（Romain du Roi）
   name_original: ''
   language_original: ''
+- slug: terms/roman-iron-age
+  type: terms
+  name_en: '"Roman Iron Age"'
+  title: '"罗马铁器时代"'
+  name_original: '"Roman Iron Age"'
+  language_original: ''
+- slug: terms/roman-law
+  type: terms
+  name_en: '"Roman law"'
+  title: '"罗马法"'
+  name_original: '"ius Romanum"'
+  language_original: ''
+- slug: terms/roman-square-capitals
+  type: terms
+  name_en: '"Roman square capitals"'
+  title: '"罗马方块大写字母"'
+  name_original: '"Roman square capitals"'
+  language_original: ''
 - slug: terms/roman-type
   type: terms
   name_en: Roman Type
@@ -745,11 +967,41 @@ index:
   title: 萨兹风格（Saz Style）
   name_original: ''
   language_original: ''
+- slug: terms/scorpio
+  type: terms
+  name_en: '"scorpio"'
+  title: '"蝎式弩"'
+  name_original: '"scorpio"'
+  language_original: ''
+- slug: terms/sella-curulis
+  type: terms
+  name_en: '"sella curulis"'
+  title: '"克尔利斯椅"'
+  name_original: '"sella curulis"'
+  language_original: ''
 - slug: terms/shang-dynasty
   type: terms
   name_en: Shang Dynasty
   title: 商朝
   name_original: Shang
+  language_original: ''
+- slug: terms/shop-sign
+  type: terms
+  name_en: '"shop sign"'
+  title: '"商店标识"'
+  name_original: '"shop sign"'
+  language_original: ''
+- slug: terms/siege-machinery
+  type: terms
+  name_en: '"siege machinery"'
+  title: '"攻城机械（投石器、龟盾车、攻城槌）"'
+  name_original: '"siege machinery"'
+  language_original: ''
+- slug: terms/slip
+  type: terms
+  name_en: '"slip"'
+  title: '"化妆土"'
+  name_original: '"slip"'
   language_original: ''
 - slug: terms/small-seal-script
   type: terms
@@ -793,6 +1045,12 @@ index:
   title: 奥贝德文化
   name_original: Ubaid
   language_original: ''
+- slug: terms/uncials
+  type: terms
+  name_en: '"uncials"'
+  title: '"安色尔字体"'
+  name_original: '"uncials"'
+  language_original: ''
 - slug: terms/urnfield-culture
   type: terms
   name_en: Urnfield Culture
@@ -811,6 +1069,12 @@ index:
   title: 雕花立橱（Vargueño）
   name_original: ''
   language_original: ''
+- slug: terms/vertical-water-mill
+  type: terms
+  name_en: '"vertical-wheel water mill"'
+  title: '"直轮水磨"'
+  name_original: '"vertical-wheel water mill"'
+  language_original: ''
 - slug: terms/wheeled-vehicle
   type: terms
   name_en: Wheeled Vehicle
@@ -822,6 +1086,12 @@ index:
   name_en: Writing System
   title: 书写系统
   name_original: ''
+  language_original: ''
+- slug: terms/x-stool
+  type: terms
+  name_en: '"X-form folding stool"'
+  title: '"X型折叠椅"'
+  name_original: '"X-form folding stool"'
   language_original: ''
 - slug: terms/yangshao-culture
   type: terms
@@ -901,6 +1171,12 @@ index:
   title: 42行《圣经》（1455）
   name_original: ''
   language_original: ''
+- slug: publications/hero-mechanics
+  type: publications
+  name_en: '"Mechanics"'
+  title: '"《力学》"'
+  name_original: '"Mechanica"'
+  language_original: '"古希腊语"'
 - slug: publications/hypnerotomachia-poliphili-1499
   type: publications
   name_en: Hypnerotomachia Poliphili
@@ -925,6 +1201,12 @@ index:
   title: 《伦敦宪报》（1666）
   name_original: ''
   language_original: ''
+- slug: publications/mechanike-syntaxis
+  type: publications
+  name_en: '"Mechanike Syntaxis"'
+  title: '"《力学纲要》"'
+  name_original: '"Mechanike Syntaxis"'
+  language_original: '"古希腊语"'
 - slug: publications/mumford-transformations-of-man
   type: publications
   name_en: The Transformations of Man
@@ -955,12 +1237,24 @@ index:
   title: 《纽伦堡纪事》（1493）
   name_original: ''
   language_original: ''
+- slug: publications/pneumatics
+  type: publications
+  name_en: '"Pneumatics"'
+  title: '"《气体力学》"'
+  name_original: '"Pneumatics"'
+  language_original: '"古希腊语"'
 - slug: publications/ramelli-diverse-machines-1588
   type: publications
   name_en: The Diverse and Artifactitious Machines of Captain Agostino Ramelli
   title: 《阿戈斯蒂诺·拉梅利上校的多样人工机械》（1588）
   name_original: ''
   language_original: ''
+- slug: publications/republic
+  type: publications
+  name_en: '"Republic"'
+  title: '"《理想国》"'
+  name_original: '"Politeia"'
+  language_original: '"古希腊语"'
 - slug: publications/utility-of-printing
   type: publications
   name_en: The Utility of Printing
@@ -973,6 +1267,12 @@ index:
   title: 《机械博览》（1607）
   name_original: ''
   language_original: ''
+- slug: works/aeolipile
+  type: works
+  name_en: '"aeolipile"'
+  title: '"汽转球"'
+  name_original: '"aeolipile"'
+  language_original: '"希腊语／拉丁语"'
 - slug: works/ahiram-sarcophagus-1000-bce
   type: works
   name_en: Sarcophagus of Ahiram
@@ -1009,6 +1309,18 @@ index:
   title: 黏土牛车模型（约前2400年）
   name_original: Clay bullock cart model
   language_original: English（图注用语）
+- slug: works/crosby-garrett-helmet
+  type: works
+  name_en: '"Crosby Garrett Helmet"'
+  title: '"克罗斯比·加勒特头盔"'
+  name_original: '"Crosby Garrett Helmet"'
+  language_original: '"英语"'
+- slug: works/danish-rowboat
+  type: works
+  name_en: '"Danish rowing boat"'
+  title: '"丹麦划艇"'
+  name_original: '"Danish rowing boat"'
+  language_original: '"英语"'
 - slug: works/durer-nuremberg-coat-of-arms-1521
   type: works
   name_en: Nuremberg Coat of Arms
@@ -1021,12 +1333,24 @@ index:
   title: 大土耳其射石炮（1453）
   name_original: ''
   language_original: ''
+- slug: works/gundestrup-cauldron
+  type: works
+  name_en: '"Gundestrup Cauldron"'
+  title: '"古讷斯楚普大锅"'
+  name_original: '"Gundestrup Cauldron"'
+  language_original: '"英语"'
 - slug: works/harvester-vase-1500-bce
   type: works
   name_en: The Harvester Vase
   title: 丰收者陶罐（约前1500年）
   name_original: the Harvester Vase
   language_original: English（本章括注）
+- slug: works/hegeso-stele-420-bce
+  type: works
+  name_en: '"Grave Stele of Hegeso"'
+  title: '"赫格索石碑（约前420）"'
+  name_original: '"Grave Stele of Hegeso"'
+  language_original: '"英语"'
 - slug: works/hetepheres-furniture-2686-2613-bce
   type: works
   name_en: Furniture of Hetepheres
@@ -1069,6 +1393,18 @@ index:
   title: 绳文陶制炊具（约前5000年）
   name_original: ''
   language_original: ''
+- slug: works/justinian-lintel-inscription
+  type: works
+  name_en: '"Inscription on the Lintel of Justinian"'
+  title: '"查士丁尼门楣铭文"'
+  name_original: '"Inscription on the Lintel of Justinian"'
+  language_original: '"英语"'
+- slug: works/kylix-amasis-540-bce
+  type: works
+  name_en: '"Kylix by Amasis"'
+  title: '"阿玛西斯绘基里克斯（约前540）"'
+  name_original: '"Kylix by Amasis"'
+  language_original: '"英语"'
 - slug: works/langdale-greenstone-axe-3500-2100-bce
   type: works
   name_en: Langdale Greenstone Axe
@@ -1099,12 +1435,36 @@ index:
   title: 甲骨卜辞（商朝）
   name_original: Oracle bone inscription
   language_original: English（图注用语）
+- slug: works/parthenon
+  type: works
+  name_en: '"Parthenon"'
+  title: '"帕特农神庙"'
+  name_original: '"Parthenon"'
+  language_original: '"古希腊语"'
+- slug: works/portland-vase
+  type: works
+  name_en: '"Portland Vase"'
+  title: '"波特兰花瓶"'
+  name_original: '"Portland Vase"'
+  language_original: '"英语"'
 - slug: works/psalter-hymnal-1480
   type: works
   name_en: Psalter-Hymnal
   title: 《韵文圣诗》（约1480）
   name_original: ''
   language_original: ''
+- slug: works/spear-bearer
+  type: works
+  name_en: '"Spear Bearer"'
+  title: '"执矛人"'
+  name_original: '"Doryphoros"'
+  language_original: '"古希腊语"'
+- slug: works/star-and-crescent-emblem
+  type: works
+  name_en: '"star and crescent emblem"'
+  title: '"星月市徽"'
+  name_original: '"star and crescent"'
+  language_original: '"英语"'
 - slug: works/suleiman-tughra-16th-century
   type: works
   name_en: Tughra of Suleiman
@@ -1141,6 +1501,18 @@ index:
   title: 韦罗基奥铜质灯台（1468—1469）
   name_original: ''
   language_original: ''
+- slug: works/virgil-vatican-codex-400
+  type: works
+  name_en: '"Vatican Vergil"'
+  title: '"维吉尔梵蒂冈抄本（约400）"'
+  name_original: '"Vatican Vergil"'
+  language_original: '"英语"'
+- slug: works/wooden-wagon
+  type: works
+  name_en: '"wooden wagon"'
+  title: '"木质货车"'
+  name_original: '"wooden wagon"'
+  language_original: '"英语"'
 - slug: works/yatagan-sword-16th-century
   type: works
   name_en: Yatagan Sword
@@ -1153,6 +1525,12 @@ index:
   title: 阿尔丁出版社（Aldine Press）
   name_original: Aldina
   language_original: Latin／Italian
+- slug: institutions/byzantine-empire
+  type: institutions
+  name_en: '"Byzantine Empire"'
+  title: '"拜占庭帝国"'
+  name_original: '"Imperium Romanum Orientale"'
+  language_original: '"拉丁语"'
 - slug: institutions/dutch-east-india-company
   type: institutions
   name_en: Dutch East India Company
@@ -1225,12 +1603,24 @@ index:
   title: 普拉丁印刷社（Plantin Press）
   name_original: Officina Plantiniana
   language_original: Latin
+- slug: institutions/roman-empire
+  type: institutions
+  name_en: '"Roman Empire"'
+  title: '"罗马帝国"'
+  name_original: '"Imperium Romanum"'
+  language_original: '"拉丁语"'
 - slug: institutions/royal-workshop-egypt
   type: institutions
   name_en: Egyptian Royal Workshop
   title: 埃及皇家工坊
   name_original: 本章未载
   language_original: Egyptian（本章未标，待核）
+- slug: institutions/sassanid-empire
+  type: institutions
+  name_en: '"Sassanid Empire"'
+  title: '"萨珊王朝"'
+  name_original: '"Ērānshahr"'
+  language_original: '"中古波斯语"'
 - slug: institutions/temple
   type: institutions
   name_en: Temple
