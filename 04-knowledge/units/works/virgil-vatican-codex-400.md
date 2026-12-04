@@ -11,10 +11,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S05
 secondary_sections: []
-role_in_section: object_case
+role_in_section: representative_work
 topic_memberships:
   - topic: topics/ch03-s05-letterforms.md
-    role: object_case
+    role: representative_work
     primary: true
     scope_note: "约 400 年的维吉尔抄本，本章用其说明简写大写字体的形态。"
 hierarchy_scope_note: "ch03.S05 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -66,8 +66,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S05
-- topic_memberships: ch03-s05-letterforms（object_case）
-- role_in_section: object_case
+- topic_memberships: ch03-s05-letterforms（representative_work）
+- role_in_section: representative_work
 
 ## 相关知识元
 

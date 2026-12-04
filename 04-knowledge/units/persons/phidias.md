@@ -10,10 +10,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S01
 secondary_sections: []
-role_in_section: representative_case
+role_in_section: representative_work
 topic_memberships:
   - topic: topics/ch03-s01-craftsman-class.md
-    role: representative_case
+    role: representative_work
     primary: true
     scope_note: "希腊雕刻家，本章仅在普鲁塔克的引文中出现，作为「看过之后仍不愿成为艺术家」的例证。"
 hierarchy_scope_note: "ch03.S01 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -64,8 +64,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S01
-- topic_memberships: ch03-s01-craftsman-class（representative_case）
-- role_in_section: representative_case
+- topic_memberships: ch03-s01-craftsman-class（representative_work）
+- role_in_section: representative_work
 
 ## 相关知识元
 

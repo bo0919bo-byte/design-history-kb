@@ -10,10 +10,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S04
 secondary_sections: []
-role_in_section: context
+role_in_section: historical_context
 topic_memberships:
   - topic: topics/ch03-s04-metal.md
-    role: context
+    role: historical_context
     primary: true
     scope_note: "西西里城市，前100 年之前罗马在此建造大规模装甲工厂，后工厂迁往靠近矿山处。"
 hierarchy_scope_note: "ch03.S04 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -64,8 +64,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S04
-- topic_memberships: ch03-s04-metal（context）
-- role_in_section: context
+- topic_memberships: ch03-s04-metal（historical_context）
+- role_in_section: historical_context
 
 ## 相关知识元
 

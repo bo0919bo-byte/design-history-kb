@@ -10,10 +10,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S01
 secondary_sections: []
-role_in_section: context
+role_in_section: historical_context
 topic_memberships:
   - topic: topics/ch03-s01-invention.md
-    role: context
+    role: historical_context
     primary: true
     scope_note: "罗马帝国首都，前6世纪已成活跃的贸易与运输中心，此后以征战扩张构筑帝国。"
 hierarchy_scope_note: "ch03.S01 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -64,8 +64,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S01
-- topic_memberships: ch03-s01-invention（context）
-- role_in_section: context
+- topic_memberships: ch03-s01-invention（historical_context）
+- role_in_section: historical_context
 
 ## 相关知识元
 

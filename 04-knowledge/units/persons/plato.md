@@ -10,10 +10,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S01
 secondary_sections: []
-role_in_section: evidence_source
+role_in_section: supporting_source
 topic_memberships:
   - topic: topics/ch03-s01-craftsman-class.md
-    role: evidence_source
+    role: supporting_source
     primary: true
     scope_note: "本章引用其《理想国》中对体力劳动者的批评，作为希腊人贬抑手艺的文本证据。"
 hierarchy_scope_note: "ch03.S01 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -75,8 +75,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S01
-- topic_memberships: ch03-s01-craftsman-class（evidence_source）
-- role_in_section: evidence_source
+- topic_memberships: ch03-s01-craftsman-class（supporting_source）
+- role_in_section: supporting_source
 
 ## 相关知识元
 

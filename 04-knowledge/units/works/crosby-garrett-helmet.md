@@ -11,10 +11,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S04
 secondary_sections: []
-role_in_section: object_case
+role_in_section: representative_work
 topic_memberships:
   - topic: topics/ch03-s04-metal.md
-    role: object_case
+    role: representative_work
     primary: true
     scope_note: "青铜阅兵头盔，带自然主义面具：面甲似年轻男性面庞，盔形近弗里吉亚帽，象征从专制中获得自由。"
 hierarchy_scope_note: "ch03.S04 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -69,8 +69,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S04
-- topic_memberships: ch03-s04-metal（object_case）
-- role_in_section: object_case
+- topic_memberships: ch03-s04-metal（representative_work）
+- role_in_section: representative_work
 
 ## 相关知识元
 

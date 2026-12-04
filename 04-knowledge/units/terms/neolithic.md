@@ -75,7 +75,7 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch01
 - primary_section: ch01.S04
-- topic_memberships: ch01-s05-neolithic-settlement（term_anchor，主）、ch01-s04-mode-system（historical_context）
+- topic_memberships: ch01-s05-neolithic-settlement（term_anchor，主）、ch01-s04-mode-system（term_anchor）
 - role_in_section: term_anchor
 
 ## 相关知识元

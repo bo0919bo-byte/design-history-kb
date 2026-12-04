@@ -11,10 +11,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S03
 secondary_sections: []
-role_in_section: object_case
+role_in_section: representative_work
 topic_memberships:
   - topic: topics/ch03-s03-script-forms.md
-    role: object_case
+    role: representative_work
     primary: true
     scope_note: "刻于大理石上的希腊文铭文，本章用作石刻字母形态的实例。"
 hierarchy_scope_note: "ch03.S03 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -66,8 +66,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S03
-- topic_memberships: ch03-s03-script-forms（object_case）
-- role_in_section: object_case
+- topic_memberships: ch03-s03-script-forms（representative_work）
+- role_in_section: representative_work
 
 ## 相关知识元
 

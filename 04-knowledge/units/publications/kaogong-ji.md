@@ -11,10 +11,10 @@ primary_chapter: ch02
 secondary_chapters: []
 primary_section: ch02.S07
 secondary_sections: []
-role_in_section: key_publication
+role_in_section: source_publication
 topic_memberships:
   - topic: topics/ch02-s07-iron-and-craft.md
-    role: key_publication
+    role: source_publication
     primary: true
     scope_note: 周代的《考工记》（工匠检测记录），中国手工业史上最早的书籍（L197）。
 hierarchy_scope_note: ch02.S07 提供主导航；本章只用它作分工制度的文本证据。
@@ -75,8 +75,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch02
 - primary_section: ch02.S07
-- topic_memberships: ch02-s07-iron-and-craft（key_publication）
-- role_in_section: key_publication
+- topic_memberships: ch02-s07-iron-and-craft（source_publication）
+- role_in_section: source_publication
 
 ## 相关知识元
 

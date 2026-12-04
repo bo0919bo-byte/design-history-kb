@@ -65,7 +65,7 @@ relations: []
 - primary_domain: world-design-history
 - primary_chapter: ch01
 - primary_section: ch01.S02
-- topic_memberships: ch01-s02-language-image-writing（term_anchor，主）、ch01-s06-cave-art（historical_context）
+- topic_memberships: ch01-s02-language-image-writing（term_anchor，主）、ch01-s06-cave-art（term_anchor）
 - role_in_section: term_anchor
 
 ## 相关知识元

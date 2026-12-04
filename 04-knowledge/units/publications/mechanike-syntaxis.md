@@ -11,10 +11,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S07
 secondary_sections: []
-role_in_section: evidence_source
+role_in_section: supporting_source
 topic_memberships:
   - topic: topics/ch03-s07-byzantium.md
-    role: evidence_source
+    role: supporting_source
     primary: true
     scope_note: "菲隆编撰的大型力学著作，宗旨是把力学的一般原理用于特定工程：港口、大炮、堡垒与机械玩具。"
 hierarchy_scope_note: "ch03.S07 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -77,8 +77,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S07
-- topic_memberships: ch03-s07-byzantium（evidence_source）
-- role_in_section: evidence_source
+- topic_memberships: ch03-s07-byzantium（supporting_source）
+- role_in_section: supporting_source
 
 ## 相关知识元
 

@@ -10,10 +10,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S06
 secondary_sections: []
-role_in_section: context
+role_in_section: historical_context
 topic_memberships:
   - topic: topics/ch03-s06-hallstatt-latene.md
-    role: context
+    role: historical_context
     primary: true
     scope_note: "丹麦日德兰半岛北部的区域，古讷斯楚普大锅的出土地。"
 hierarchy_scope_note: "ch03.S06 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -64,8 +64,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S06
-- topic_memberships: ch03-s06-hallstatt-latene（context）
-- role_in_section: context
+- topic_memberships: ch03-s06-hallstatt-latene（historical_context）
+- role_in_section: historical_context
 
 ## 相关知识元
 

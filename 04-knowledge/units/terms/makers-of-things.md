@@ -11,10 +11,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S01
 secondary_sections: []
-role_in_section: concept
+role_in_section: term_anchor
 topic_memberships:
   - topic: topics/ch03-s01-craftsman-class.md
-    role: concept
+    role: term_anchor
     primary: true
     scope_note: "与 banausoi 同指，但强调身份认同而非职业分类。"
 hierarchy_scope_note: "ch03.S01 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -66,8 +66,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S01
-- topic_memberships: ch03-s01-craftsman-class（concept）
-- role_in_section: concept
+- topic_memberships: ch03-s01-craftsman-class（term_anchor）
+- role_in_section: term_anchor
 
 ## 相关知识元
 

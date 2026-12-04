@@ -11,10 +11,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S02
 secondary_sections: []
-role_in_section: object_case
+role_in_section: representative_work
 topic_memberships:
   - topic: topics/ch03-s02-mechanics.md
-    role: object_case
+    role: representative_work
     primary: true
     scope_note: "希罗设计的蒸汽反冲装置：带底部热源的蓄水池、两喷嘴的旋转球与作为转轴的直管。"
 hierarchy_scope_note: "ch03.S02 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -78,8 +78,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S02
-- topic_memberships: ch03-s02-mechanics（object_case）
-- role_in_section: object_case
+- topic_memberships: ch03-s02-mechanics（representative_work）
+- role_in_section: representative_work
 
 ## 相关知识元
 

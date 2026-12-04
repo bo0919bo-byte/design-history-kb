@@ -11,10 +11,10 @@ primary_chapter: ch02
 secondary_chapters: []
 primary_section: ch02.S04
 secondary_sections: []
-role_in_section: key_publication
+role_in_section: source_publication
 topic_memberships:
   - topic: topics/ch02-s04-writing-papyrus.md
-    role: key_publication
+    role: source_publication
     primary: true
     scope_note: 放置于死者陵墓中、帮助死者在来世渡过难关的咒语集（L108）。
 hierarchy_scope_note: ch02.S04 提供主导航；本章只用它说明文本与图像的组合。
@@ -65,8 +65,8 @@ relations: []
 - primary_domain: world-design-history
 - primary_chapter: ch02
 - primary_section: ch02.S04
-- topic_memberships: ch02-s04-writing-papyrus（key_publication）
-- role_in_section: key_publication
+- topic_memberships: ch02-s04-writing-papyrus（source_publication）
+- role_in_section: source_publication
 
 ## 相关知识元
 

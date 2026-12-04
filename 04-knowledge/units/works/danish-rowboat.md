@@ -11,10 +11,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S06
 secondary_sections: []
-role_in_section: object_case
+role_in_section: representative_work
 topic_memberships:
   - topic: topics/ch03-s06-migration.md
-    role: object_case
+    role: representative_work
     primary: true
     scope_note: "日耳曼铁器时代后期的划艇，出土于斯堪的纳维亚，本章作为大迁徙时期少见的交通工具遗存列出。"
 hierarchy_scope_note: "ch03.S06 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -66,8 +66,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S06
-- topic_memberships: ch03-s06-migration（object_case）
-- role_in_section: object_case
+- topic_memberships: ch03-s06-migration（representative_work）
+- role_in_section: representative_work
 
 ## 相关知识元
 

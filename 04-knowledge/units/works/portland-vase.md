@@ -11,10 +11,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S04
 secondary_sections: []
-role_in_section: object_case
+role_in_section: representative_work
 topic_memberships:
   - topic: topics/ch03-s04-furniture-glass.md
-    role: object_case
+    role: representative_work
     primary: true
     scope_note: "紫罗兰色双耳瓶，外层覆白色玻璃并雕刻人物：一名身体略斜的女性与侧面的数名裸体男性。"
 hierarchy_scope_note: "ch03.S04 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -78,8 +78,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S04
-- topic_memberships: ch03-s04-furniture-glass（object_case）
-- role_in_section: object_case
+- topic_memberships: ch03-s04-furniture-glass（representative_work）
+- role_in_section: representative_work
 
 ## 相关知识元
 

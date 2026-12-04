@@ -10,10 +10,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S07
 secondary_sections: []
-role_in_section: representative_case
+role_in_section: representative_work
 topic_memberships:
   - topic: topics/ch03-s07-byzantium.md
-    role: representative_case
+    role: representative_work
     primary: true
     scope_note: "罗马皇帝，330 年在拜占斯重建皇宫，337 年去世后该城更名君士坦丁堡。"
 hierarchy_scope_note: "ch03.S07 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -74,8 +74,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S07
-- topic_memberships: ch03-s07-byzantium（representative_case）
-- role_in_section: representative_case
+- topic_memberships: ch03-s07-byzantium（representative_work）
+- role_in_section: representative_work
 
 ## 相关知识元
 

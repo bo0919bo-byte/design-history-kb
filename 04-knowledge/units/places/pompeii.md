@@ -10,10 +10,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S05
 secondary_sections: []
-role_in_section: context
+role_in_section: historical_context
 topic_memberships:
   - topic: topics/ch03-s05-shop-signs.md
-    role: context
+    role: historical_context
     primary: true
     scope_note: "公元 79 年被维苏威火山掩埋的罗马城市，本章据其墙面公告与标识讨论罗马的公共书写。"
 hierarchy_scope_note: "ch03.S05 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -74,8 +74,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S05
-- topic_memberships: ch03-s05-shop-signs（context）
-- role_in_section: context
+- topic_memberships: ch03-s05-shop-signs（historical_context）
+- role_in_section: historical_context
 
 ## 相关知识元
 

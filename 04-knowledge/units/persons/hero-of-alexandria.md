@@ -10,10 +10,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S02
 secondary_sections: []
-role_in_section: representative_case
+role_in_section: representative_work
 topic_memberships:
   - topic: topics/ch03-s02-mechanics.md
-    role: representative_case
+    role: representative_work
     primary: true
     scope_note: "理论家兼实验者，著《气体力学》《折光仪》《弹弩》《力学》，设计汽转球、风轮与螺旋压榨机。"
 hierarchy_scope_note: "ch03.S02 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -86,8 +86,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S02
-- topic_memberships: ch03-s02-mechanics（representative_case）
-- role_in_section: representative_case
+- topic_memberships: ch03-s02-mechanics（representative_work）
+- role_in_section: representative_work
 
 ## 相关知识元
 

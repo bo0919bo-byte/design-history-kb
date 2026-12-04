@@ -11,10 +11,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S02
 secondary_sections: []
-role_in_section: evidence_source
+role_in_section: supporting_source
 topic_memberships:
   - topic: topics/ch03-s02-mechanics.md
-    role: evidence_source
+    role: supporting_source
     primary: true
     scope_note: "希罗的机械学著作，本章引用其中对螺旋压榨机的描述：如何把橄榄油从橄榄中压出、如何从葡萄中萃取红酒。"
 hierarchy_scope_note: "ch03.S02 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -65,8 +65,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S02
-- topic_memberships: ch03-s02-mechanics（evidence_source）
-- role_in_section: evidence_source
+- topic_memberships: ch03-s02-mechanics（supporting_source）
+- role_in_section: supporting_source
 
 ## 相关知识元
 

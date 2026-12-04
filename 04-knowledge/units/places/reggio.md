@@ -10,10 +10,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S04
 secondary_sections: []
-role_in_section: context
+role_in_section: historical_context
 topic_memberships:
   - topic: topics/ch03-s04-metal.md
-    role: context
+    role: historical_context
     primary: true
     scope_note: "意大利南部城市，与锡拉库扎并列为罗马早期装甲工厂的所在地。"
 hierarchy_scope_note: "ch03.S04 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -64,8 +64,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S04
-- topic_memberships: ch03-s04-metal（context）
-- role_in_section: context
+- topic_memberships: ch03-s04-metal（historical_context）
+- role_in_section: historical_context
 
 ## 相关知识元
 

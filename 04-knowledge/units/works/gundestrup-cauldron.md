@@ -11,10 +11,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S06
 secondary_sections: []
-role_in_section: object_case
+role_in_section: representative_work
 topic_memberships:
   - topic: topics/ch03-s06-hallstatt-latene.md
-    role: object_case
+    role: representative_work
     primary: true
     scope_note: "银制大锅，出土于丹麦希默兰半岛，属拉坦诺文化晚期。"
 hierarchy_scope_note: "ch03.S06 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -69,8 +69,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S06
-- topic_memberships: ch03-s06-hallstatt-latene（object_case）
-- role_in_section: object_case
+- topic_memberships: ch03-s06-hallstatt-latene（representative_work）
+- role_in_section: representative_work
 
 ## 相关知识元
 

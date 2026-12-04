@@ -10,10 +10,10 @@ primary_chapter: ch03
 secondary_chapters: []
 primary_section: ch03.S02
 secondary_sections: []
-role_in_section: representative_case
+role_in_section: representative_work
 topic_memberships:
   - topic: topics/ch03-s02-mechanics.md
-    role: representative_case
+    role: representative_work
     primary: true
     scope_note: "以数学家知名，本章强调其另一面：发现机械原理并据此做出杠杆秤、滑轮组与蜗杆等模型。"
 hierarchy_scope_note: "ch03.S02 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
@@ -65,8 +65,8 @@ relations:
 - primary_domain: world-design-history
 - primary_chapter: ch03
 - primary_section: ch03.S02
-- topic_memberships: ch03-s02-mechanics（representative_case）
-- role_in_section: representative_case
+- topic_memberships: ch03-s02-mechanics（representative_work）
+- role_in_section: representative_work
 
 ## 相关知识元
 
