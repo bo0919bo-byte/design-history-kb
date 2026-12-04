@@ -1,6 +1,8 @@
 ---
 title: 阿尔布雷特·丢勒（Albrecht Dürer）
 name_en: Albrecht Dürer
+name_original: Albrecht Dürer
+language_original: German
 type: person
 primary_domain: world-design-history
 secondary_domains: []

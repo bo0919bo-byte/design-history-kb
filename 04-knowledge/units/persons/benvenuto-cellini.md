@@ -1,6 +1,8 @@
 ---
 title: 本韦努托·塞里尼（Benvenuto Cellini）
 name_en: Benvenuto Cellini
+name_original: Benvenuto Cellini
+language_original: Italian
 type: person
 primary_domain: world-design-history
 secondary_domains: []

@@ -1,6 +1,8 @@
 ---
 title: 约翰·古腾堡（Johann Gutenberg）
 name_en: Johann Gutenberg
+name_original: Johann Gutenberg
+language_original: German
 type: person
 primary_domain: world-design-history
 secondary_domains: []

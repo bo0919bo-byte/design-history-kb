@@ -1,6 +1,7 @@
 ---
 title: 吉拉多·迪·吉尔瓦尼·弗拉（Gherardo di Giovanni del Fora）
 name_en: Gherardo di Giovanni del Fora
+name_original: Gherardo di Giovanni del Fora
 type: person
 primary_domain: world-design-history
 secondary_domains: []

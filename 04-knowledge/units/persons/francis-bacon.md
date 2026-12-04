@@ -1,6 +1,8 @@
 ---
 title: 弗朗西斯·培根（Francis Bacon）
 name_en: Francis Bacon
+name_original: Francis Bacon
+language_original: English
 type: person
 sub_type: philosopher
 tags: [ch06, person, philosophy, science]

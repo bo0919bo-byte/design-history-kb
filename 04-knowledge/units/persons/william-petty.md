@@ -1,6 +1,8 @@
 ---
 title: 威廉·佩蒂（William Petty）
 name_en: William Petty
+name_original: William Petty
+language_original: English
 type: person
 sub_type: scholar
 tags: [ch06, person, division-of-labour, statistics]

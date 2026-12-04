@@ -1,6 +1,8 @@
 ---
 title: 威廉·卡克斯顿（William Caxton）
 name_en: William Caxton
+name_original: William Caxton
+language_original: English
 type: person
 primary_domain: world-design-history
 secondary_domains: []

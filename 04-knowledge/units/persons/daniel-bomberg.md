@@ -1,6 +1,8 @@
 ---
 title: 丹尼尔·鲍姆博格（Daniel Bomberg）
 name_en: Daniel Bomberg
+name_original: Daniel Bomberg
+language_original: Flemish／Latin
 type: person
 primary_domain: world-design-history
 secondary_domains: []

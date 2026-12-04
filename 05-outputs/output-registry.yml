@@ -136,3 +136,23 @@ records:
     artifact_patterns:
       - 05-outputs/drafts/专题史论论文-印刷术的三次分离.md
       - 05-outputs/exports/专题史论论文-印刷术的三次分离.docx
+  - output_id: type-boundary-review
+    output_type: report
+    used_units: 144
+    used_claims: 0
+    used_relations: 424
+    source_refs:
+      - 04-knowledge/units
+      - 01-domain/taxonomy-registry.md
+      - .agents/skills/01-intake/ingest/references/taxonomy.md
+      - .agents/skills/01-intake/ingest/references/knowledge-unit-field-contract.md
+      - 04-knowledge/quality/translation-index.yml
+    uncertain_points:
+      - "sub_type 为自由字符串，audit_repo.py 仅列为推荐字段、不校验取值，故越界值与自造值不会被审计发现；本审查改用脚本全量比对枚举"
+      - "term 类 19/23 标为 classification 是否名副其实，需逐卡读正文复核，本文件只提出问题未下结论"
+      - "work 类在 taxonomy.md 中无 sub_type 枚举，8 个在用值是既成事实而非规范"
+      - "place 只作关系靶、无出边（实测 78 条显式关系中 0 条以地点为源），该结论来自本库材料，不外推为类型规则"
+    candidate_refs: []
+    file_back_status: not_reviewed
+    artifact_patterns:
+      - 05-outputs/drafts/知识元类型边界审查.md

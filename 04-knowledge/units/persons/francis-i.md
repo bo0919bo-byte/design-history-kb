@@ -1,6 +1,8 @@
 ---
 title: 弗朗西斯一世（Francis I）
 name_en: Francis I
+name_original: François Ier
+language_original: French
 type: person
 primary_domain: world-design-history
 secondary_domains: []

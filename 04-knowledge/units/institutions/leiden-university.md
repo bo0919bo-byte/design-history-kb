@@ -1,6 +1,8 @@
 ---
 title: 莱顿大学（Leiden University）
 name_en: Leiden University
+name_original: Universiteit Leiden
+language_original: Dutch
 type: institution
 primary_domain: world-design-history
 secondary_domains: []

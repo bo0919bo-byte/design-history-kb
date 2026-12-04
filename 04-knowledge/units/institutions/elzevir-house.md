@@ -1,6 +1,8 @@
 ---
 title: 艾尔塞维尔家族出版社（House of Elzevir）
 name_en: House of Elzevir
+name_original: Huis Elzevir
+language_original: Dutch
 type: institution
 primary_domain: world-design-history
 secondary_domains: []

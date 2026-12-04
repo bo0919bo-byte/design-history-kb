@@ -1,6 +1,8 @@
 ---
 title: 奥斯曼宫廷画室（Ottoman Court Workshop）
 name_en: Ottoman Court Workshop
+name_original: Nakkashane
+language_original: Ottoman Turkish
 type: institution
 primary_domain: world-design-history
 secondary_domains: []

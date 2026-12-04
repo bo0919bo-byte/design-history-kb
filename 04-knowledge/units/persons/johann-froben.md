@@ -1,6 +1,8 @@
 ---
 title: 约翰·弗罗本（Johann Froben）
 name_en: Johann Froben
+name_original: Johann Froben
+language_original: German
 type: person
 primary_domain: world-design-history
 secondary_domains: []

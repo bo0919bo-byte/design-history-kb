@@ -1,6 +1,8 @@
 ---
 title: 梅蒂奇出版社（Medici Press）
 name_en: Medici Press
+name_original: Typographia Medicea
+language_original: Latin
 type: institution
 primary_domain: world-design-history
 secondary_domains: []

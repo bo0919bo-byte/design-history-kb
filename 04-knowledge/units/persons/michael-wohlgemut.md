@@ -1,6 +1,7 @@
 ---
 title: 麦克·乌戈穆特（Micheal Wohlgemut）
 name_en: Micheal Wohlgemut
+name_original: Micheal Wohlgemut
 type: person
 primary_domain: world-design-history
 secondary_domains: []

@@ -1,6 +1,8 @@
 ---
 title: 艾哈德·拉特多特（Erhard Ratdolt）
 name_en: Erhard Ratdolt
+name_original: Erhard Ratdolt
+language_original: German
 type: person
 primary_domain: world-design-history
 secondary_domains: []

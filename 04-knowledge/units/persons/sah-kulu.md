@@ -1,6 +1,8 @@
 ---
 title: 沙阿·库鲁（Sah Kulu）
 name_en: Sah Kulu
+name_original: Sah Kulu
+language_original: Ottoman Turkish
 type: person
 primary_domain: world-design-history
 secondary_domains: []

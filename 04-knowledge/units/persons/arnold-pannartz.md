@@ -1,6 +1,8 @@
 ---
 title: 阿诺德·帕纳茨（Arnold Pannartz）
 name_en: Arnold Pannartz
+name_original: Arnold Pannartz
+language_original: German
 type: person
 primary_domain: world-design-history
 secondary_domains: []

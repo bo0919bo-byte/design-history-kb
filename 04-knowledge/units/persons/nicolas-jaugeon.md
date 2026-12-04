@@ -1,6 +1,8 @@
 ---
 title: 尼古拉斯·加宗（Nicolas Jaugeon）
 name_en: Nicolas Jaugeon
+name_original: Nicolas Jaugeon
+language_original: French
 type: person
 primary_domain: world-design-history
 secondary_domains: []

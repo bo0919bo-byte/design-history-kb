@@ -1,6 +1,8 @@
 ---
 title: 托普哈内铸造厂（Tophane Foundry）
 name_en: Tophane Foundry
+name_original: Tophane
+language_original: Ottoman Turkish
 type: institution
 primary_domain: world-design-history
 secondary_domains: []

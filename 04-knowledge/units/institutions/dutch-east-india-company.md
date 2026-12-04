@@ -1,6 +1,8 @@
 ---
 title: 荷兰东印度公司（Dutch East India Company）
 name_en: Dutch East India Company
+name_original: Vereenigde Oostindische Compagnie
+language_original: Dutch
 type: institution
 primary_domain: world-design-history
 secondary_domains: []

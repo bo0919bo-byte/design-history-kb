@@ -1,6 +1,8 @@
 ---
 title: 莱昂·巴蒂斯塔·阿尔贝蒂（Leon Battista Alberti）
 name_en: Leon Battista Alberti
+name_original: Leon Battista Alberti
+language_original: Italian
 type: person
 primary_domain: world-design-history
 secondary_domains: []

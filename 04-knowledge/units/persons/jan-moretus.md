@@ -1,6 +1,8 @@
 ---
 title: 简·莫雷特斯（Jan Moretus）
 name_en: Jan Moretus
+name_original: Jan Moretus
+language_original: Flemish
 type: person
 primary_domain: world-design-history
 secondary_domains: []

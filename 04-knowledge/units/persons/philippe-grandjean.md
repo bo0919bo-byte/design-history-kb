@@ -1,6 +1,8 @@
 ---
 title: 菲利普·格朗让（Philippe Grandjean）
 name_en: Philippe Grandjean
+name_original: Philippe Grandjean
+language_original: French
 type: person
 primary_domain: world-design-history
 secondary_domains: []

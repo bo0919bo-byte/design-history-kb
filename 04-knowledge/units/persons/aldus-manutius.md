@@ -1,6 +1,8 @@
 ---
 title: 阿尔都斯·马努蒂乌斯（Aldus Manutius）
 name_en: Aldus Manutius
+name_original: Aldus Manutius
+language_original: Italian
 type: person
 primary_domain: world-design-history
 secondary_domains: []

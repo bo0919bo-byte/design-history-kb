@@ -1,6 +1,7 @@
 ---
 title: 克里斯托弗·万·迪克（Christopher van Dyck）
 name_en: Christopher van Dyck
+name_original: Christopher van Dyck
 type: person
 primary_domain: world-design-history
 secondary_domains: []
@@ -14,7 +15,7 @@ topic_memberships:
     role: key_person
     primary: true
 hierarchy_scope_note: "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
-sub_type: type_designer
+sub_type: designer
 tags: [ch06, person, type_design, netherlands, leiden]
 sources:
   - doc_id: world-design-history-ch06

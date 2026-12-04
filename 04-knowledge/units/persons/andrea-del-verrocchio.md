@@ -1,6 +1,8 @@
 ---
 title: 安德烈亚·德尔·韦罗基奥（Andrea del Verrocchio）
 name_en: Andrea del Verrocchio
+name_original: Andrea del Verrocchio
+language_original: Italian
 type: person
 primary_domain: world-design-history
 secondary_domains: []

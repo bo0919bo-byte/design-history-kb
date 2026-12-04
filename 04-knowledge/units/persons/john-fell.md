@@ -1,6 +1,8 @@
 ---
 title: 约翰·菲尔（John Fell）
 name_en: John Fell
+name_original: John Fell
+language_original: English
 type: person
 primary_domain: world-design-history
 secondary_domains: []

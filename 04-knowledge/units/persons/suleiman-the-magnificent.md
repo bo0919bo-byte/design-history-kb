@@ -1,6 +1,8 @@
 ---
 title: 苏莱曼大帝（Suleiman the Magnificent）
 name_en: Suleiman the Magnificent
+name_original: Suleiman
+language_original: Ottoman Turkish
 type: person
 primary_domain: world-design-history
 secondary_domains: []

@@ -1,6 +1,8 @@
 ---
 title: 易卜拉欣·穆特菲卡（Ibrahim Muteferrika）
 name_en: Ibrahim Muteferrika
+name_original: Ibrahim Muteferrika
+language_original: Ottoman Turkish
 type: person
 primary_domain: world-design-history
 secondary_domains: []

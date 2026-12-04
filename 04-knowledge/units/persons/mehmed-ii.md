@@ -1,6 +1,8 @@
 ---
 title: 穆罕默德二世（Mehmed II）
 name_en: Mehmed II
+name_original: Mehmed II
+language_original: Ottoman Turkish
 type: person
 primary_domain: world-design-history
 secondary_domains: []

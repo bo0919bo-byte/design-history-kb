@@ -1,6 +1,8 @@
 ---
 title: 马丁·路德（Martin Luther）
 name_en: Martin Luther
+name_original: Martin Luther
+language_original: German
 type: person
 primary_domain: world-design-history
 secondary_domains: []

@@ -1,6 +1,8 @@
 ---
 title: 小汉斯·霍尔拜因（Hans Holbein the Younger）
 name_en: Hans Holbein the Younger
+name_original: Hans Holbein the Younger
+language_original: German
 type: person
 primary_domain: world-design-history
 secondary_domains: []

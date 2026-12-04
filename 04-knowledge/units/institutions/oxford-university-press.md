@@ -1,6 +1,8 @@
 ---
 title: 牛津大学出版社（Oxford University Press）
 name_en: Oxford University Press
+name_original: Oxford University Press
+language_original: English
 type: institution
 primary_domain: world-design-history
 secondary_domains: []

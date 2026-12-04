@@ -1,6 +1,8 @@
 ---
 title: 尼古拉斯·简森（Nicolas Jenson）
 name_en: Nicolas Jenson
+name_original: Nicolas Jenson
+language_original: French
 type: person
 primary_domain: world-design-history
 secondary_domains: []

@@ -1,6 +1,8 @@
 ---
 title: 查尔斯·勒·布朗（Charles Le Brun）
 name_en: Charles Le Brun
+name_original: Charles Le Brun
+language_original: French
 type: person
 primary_domain: world-design-history
 secondary_domains: []

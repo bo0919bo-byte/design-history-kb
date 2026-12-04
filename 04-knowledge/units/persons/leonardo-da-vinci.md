@@ -1,6 +1,8 @@
 ---
 title: 李奥纳多·达·芬奇（Leonardo da Vinci）
 name_en: Leonardo da Vinci
+name_original: Leonardo da Vinci
+language_original: Italian
 type: person
 primary_domain: world-design-history
 secondary_domains: []

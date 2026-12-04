@@ -1,6 +1,8 @@
 ---
 title: 卡拉·梅米（Kara Memi）
 name_en: Kara Memi
+name_original: Kara Memi
+language_original: Ottoman Turkish
 type: person
 primary_domain: world-design-history
 secondary_domains: []

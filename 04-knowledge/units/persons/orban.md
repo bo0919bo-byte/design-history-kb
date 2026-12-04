@@ -1,6 +1,8 @@
 ---
 title: 奥班（Orban）
 name_en: Orban
+name_original: Orban
+language_original: Hungarian
 type: person
 primary_domain: world-design-history
 secondary_domains: []

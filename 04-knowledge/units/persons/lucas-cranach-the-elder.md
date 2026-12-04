@@ -1,6 +1,8 @@
 ---
 title: 老卢卡斯·克拉纳赫（Lucas Cranach the Elder）
 name_en: Lucas Cranach the Elder
+name_original: Lucas Cranach the Elder
+language_original: German
 type: person
 primary_domain: world-design-history
 secondary_domains: []

@@ -1,6 +1,8 @@
 ---
 title: 皮特·舍弗（Peter Schöffer）
 name_en: Peter Schöffer
+name_original: Peter Schöffer
+language_original: German
 type: person
 primary_domain: world-design-history
 secondary_domains: []

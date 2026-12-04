@@ -1,6 +1,8 @@
 ---
 title: 克劳德·加拉蒙（Claude Garamond）
 name_en: Claude Garamond
+name_original: Claude Garamond
+language_original: French
 type: person
 primary_domain: world-design-history
 secondary_domains: []

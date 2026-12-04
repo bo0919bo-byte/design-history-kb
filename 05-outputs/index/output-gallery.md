@@ -11,7 +11,7 @@
 | candidates_deferred | 0 |
 | candidates_ready | 0 |
 | filed_back | 0 |
-| not_reviewed | 6 |
+| not_reviewed | 7 |
 | rejected | 1 |
 | reviewed_no_candidates | 0 |
 
@@ -26,6 +26,7 @@
 | `knowledge-graph-static-snapshot` | visualization | 2 | 0 | 0 | rejected |
 | `ontology-structure-figure` | visualization | 1 | 3 | 0 | not_reviewed |
 | `subgraph-figures` | visualization | 3 | 3 | 0 | not_reviewed |
+| `type-boundary-review` | report | 1 | 4 | 0 | not_reviewed |
 
 ## Boundaries
 

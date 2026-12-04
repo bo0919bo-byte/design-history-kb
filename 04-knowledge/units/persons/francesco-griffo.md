@@ -1,6 +1,8 @@
 ---
 title: 弗兰西斯科·格里夫（Francesco Griffo）
 name_en: Francesco Griffo
+name_original: Francesco Griffo
+language_original: Italian
 type: person
 primary_domain: world-design-history
 secondary_domains: []

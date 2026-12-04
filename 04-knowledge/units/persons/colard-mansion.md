@@ -1,6 +1,8 @@
 ---
 title: 科拉德·曼森（Colard Mansion）
 name_en: Colard Mansion
+name_original: Colard Mansion
+language_original: French
 type: person
 primary_domain: world-design-history
 secondary_domains: []

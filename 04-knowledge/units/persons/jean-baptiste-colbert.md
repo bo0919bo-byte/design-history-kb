@@ -1,6 +1,8 @@
 ---
 title: 让-巴普蒂斯特·科博特（Jean-Baptiste Colbert）
 name_en: Jean-Baptiste Colbert
+name_original: Jean-Baptiste Colbert
+language_original: French
 type: person
 primary_domain: world-design-history
 secondary_domains: []

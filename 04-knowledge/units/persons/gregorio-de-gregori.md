@@ -1,6 +1,8 @@
 ---
 title: 格雷戈里奥·德·格里高利（Gregorio de Gregori）
 name_en: Gregorio de Gregori
+name_original: Gregorio de Gregori
+language_original: Italian
 type: person
 primary_domain: world-design-history
 secondary_domains: []

@@ -1,6 +1,8 @@
 ---
 title: 杰弗里·托里（Geoffroy Tory）
 name_en: Geoffroy Tory
+name_original: Geoffroy Tory
+language_original: French
 type: person
 primary_domain: world-design-history
 secondary_domains: []

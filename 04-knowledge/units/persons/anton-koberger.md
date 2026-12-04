@@ -1,6 +1,8 @@
 ---
 title: 安东·克伯格（Anton Koberger）
 name_en: Anton Koberger
+name_original: Anton Koberger
+language_original: German
 type: person
 primary_domain: world-design-history
 secondary_domains: []

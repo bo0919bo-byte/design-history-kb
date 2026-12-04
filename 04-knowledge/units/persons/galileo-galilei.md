@@ -1,6 +1,8 @@
 ---
 title: 伽利略·伽利莱（Galileo Galilei）
 name_en: Galileo Galilei
+name_original: Galileo Galilei
+language_original: Italian
 type: person
 sub_type: scholar
 tags: [ch06, person, science, mechanics]

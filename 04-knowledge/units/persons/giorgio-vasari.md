@@ -1,6 +1,8 @@
 ---
 title: 乔尔乔·瓦萨里（Giorgio Vasari）
 name_en: Giorgio Vasari
+name_original: Giorgio Vasari
+language_original: Italian
 type: person
 primary_domain: world-design-history
 secondary_domains: []

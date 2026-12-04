@@ -1,6 +1,8 @@
 ---
 title: 克里斯托弗·普拉丁（Christophe Plantin）
 name_en: Christophe Plantin
+name_original: Christophe Plantin
+language_original: French
 type: person
 primary_domain: world-design-history
 secondary_domains: []

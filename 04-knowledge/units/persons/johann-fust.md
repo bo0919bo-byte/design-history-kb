@@ -1,6 +1,8 @@
 ---
 title: 约翰·福斯特（Johann Fust）
 name_en: Johann Fust
+name_original: Johann Fust
+language_original: German
 type: person
 primary_domain: world-design-history
 secondary_domains: []

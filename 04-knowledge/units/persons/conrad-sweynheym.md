@@ -1,6 +1,8 @@
 ---
 title: 康拉德·斯温海姆（Conrad Sweynheym）
 name_en: Conrad Sweynheym
+name_original: Conrad Sweynheym
+language_original: German
 type: person
 primary_domain: world-design-history
 secondary_domains: []

@@ -1,6 +1,8 @@
 ---
 title: 安德烈-查尔斯·布勒（André-Charles Boulle）
 name_en: André-Charles Boulle
+name_original: André-Charles Boulle
+language_original: French
 type: person
 primary_domain: world-design-history
 secondary_domains: []
