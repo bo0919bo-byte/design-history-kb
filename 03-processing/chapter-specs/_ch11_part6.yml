@@ -1,0 +1,459 @@
+
+  - slug: budapest-museum-of-applied-art
+    type: "institution"
+    title: "布达佩斯应用艺术博物馆"
+    en: "Budapest Museum of Applied Art"
+    sub_type: "museum"
+    sec: "ch11.S06"
+    topic: "ch11-s06-budapest-institutions"
+    topics: ["ch11-s06-budapest-institutions", "ch11-s01-crystal-palace-lesson"]
+    role: "key_institution"
+    loc: "第11章 L183"
+    desc: "1872 年成立；它是本章「制度出口」链条上的第五站——伦敦、德国各馆、米兰、维也纳之后，轮到布达佩斯。"
+    trans:
+      name_original: "Budapest Museum of Applied Art"
+      name_zh: "布达佩斯应用艺术博物馆"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立年与前后序列。"
+      "成立": "1872 年"
+      "前序": "伦敦肯辛顿博物馆、德国的许多应用艺术博物馆、米兰皇家工业博物馆、维也纳的奥地利应用艺术博物馆"
+      "推动者": "作家与政治家约塞夫·巴郎·爱奥特沃斯"
+      "本章未载": "藏品、建筑、首任馆长"
+    tags: [ch11, institution, hungary, museum, budapest]
+    rel:
+      - ["persons/jozsef-eotvos.md", "associated_person", "在布达佩斯应用艺术博物馆的成立过程中，很有影响力的人物是著名作家和政治家约塞夫·巴郎·爱奥特沃斯", "第11章 L185"]
+      - ["institutions/austrian-museum-of-art-and-industry.md", "successor_of", "在伦敦肯辛顿博物馆、德国的许多应用艺术博物馆、米兰皇家工业博物馆、维也纳的奥地利应用艺术博物馆之后", "第11章 L183"]
+      - ["institutions/national-school-of-arts-and-crafts-hungary.md", "associated_institution", "国家艺术与手工艺学院（National School of Arts and Crafts）（后为应用艺术学院，School of Applied Arts）于1880年成立", "第11章 L183"]
+    note: "作者把成立顺序完整列了一遍，这条序列本身就是论点：博物馆是「可以按顺序被复制」的制度。卡片因此把「前序」当字段，不当背景。"
+
+  - slug: national-school-of-arts-and-crafts-hungary
+    type: "institution"
+    title: "匈牙利国家艺术与手工艺学院"
+    en: "National School of Arts and Crafts"
+    sub_type: "design_school"
+    sec: "ch11.S06"
+    topic: "ch11-s06-budapest-institutions"
+    role: "key_institution"
+    loc: "第11章 L183"
+    desc: "1880 年成立，后改称应用艺术学院；课程「尽可能多地融入英国艺术与手工艺运动的精神」，目标是造出「现代匈牙利风格」。"
+    trans:
+      name_original: "National School of Arts and Crafts"
+      name_zh: "国家艺术与手工艺学院"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立年、课程取向与目标。"
+      "成立": "1880 年"
+      "改名": "后为应用艺术学院（School of Applied Arts）"
+      "课程": "尽可能多地融入英国艺术与手工艺运动的精神"
+      "目标": "试图去创造现代匈牙利风格"
+      "本章未载": "校长、学制、学生数、校舍"
+    tags: [ch11, institution, hungary, design-school, arts-and-crafts]
+    rel:
+      - ["terms/arts-and-crafts.md", "influenced_by", "开设的课程尽可能多地融入英国艺术与手工艺运动的精神", "第11章 L183"]
+      - ["institutions/budapest-museum-of-applied-art.md", "associated_institution", "国家艺术与手工艺学院（National School of Arts and Crafts）（后为应用艺术学院，School of Applied Arts）于1880年成立", "第11章 L183"]
+      - ["terms/kunstgewerbe.md", "associated_person", "进而试图去创造现代匈牙利风格", "第11章 L183"]
+    note: "这是本章唯一一次把英国运动直接写进他国课程设置。注意作者的分寸：课「融入精神」，目标却是「创造现代匈牙利风格」——输入的是方法，不是样式。"
+
+  - slug: jozsef-eotvos
+    type: "person"
+    title: "约塞夫·巴郎·爱奥特沃斯"
+    en: "József Eötvös"
+    sub_type: "politician_writer"
+    sec: "ch11.S06"
+    topic: "ch11-s06-budapest-institutions"
+    role: "key_person"
+    loc: "第11章 L185"
+    desc: "匈牙利作家与政治家；1865 年就主张照英法先例改艺术教育，1872 年推动博物馆成立。"
+    trans:
+      name_original: "József Baron Eötvös de Vásárosnamény"
+      name_zh: "约塞夫·巴郎·爱奥特沃斯·瓦萨罗斯纳莫尼"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两项主张与一个年份。"
+      "生卒": "1813—1871 年"
+      "身份": "著名作家和政治家"
+      "1865": "竭力主张匈牙利通过模仿欧洲如英国和法国的先例，改革本国的艺术教育"
+      "1872": "在布达佩斯应用艺术博物馆的成立过程中很有影响力"
+      "本章未载": "官职、著作、政治活动"
+    tags: [ch11, person, hungary, politics, education]
+    rel:
+      - ["institutions/budapest-museum-of-applied-art.md", "associated_institution", "在布达佩斯应用艺术博物馆的成立过程中，很有影响力的人物是著名作家和政治家约塞夫·巴郎·爱奥特沃斯", "第11章 L185"]
+      - ["institutions/national-school-of-arts-and-crafts-hungary.md", "influenced", "他早在1865年就已经竭力主张匈牙利通过模仿欧洲如英国和法国先例，改革本国的艺术教育", "第11章 L185"]
+    note: "他的作用与拉贝德同类：都是「先写方案、后被兑现」的人。差别是拉贝德的方案等了四十年，爱奥特沃斯的方案七年就落地——因为他同时在政府里。"
+
+  - slug: hungarian-applied-arts-society
+    type: "institution"
+    title: "匈牙利应用艺术协会"
+    en: "Hungarian Applied Arts Society"
+    sub_type: "design_association"
+    sec: "ch11.S06"
+    topic: "ch11-s06-budapest-institutions"
+    role: "key_institution"
+    loc: "第11章 L185"
+    desc: "1885 年成立；爱奥特沃斯在成立时提出「只有工艺发展出美感，工业才能繁荣」，协会随即办刊。"
+    trans:
+      name_original: "Hungarian Applied Arts Society"
+      name_zh: "匈牙利应用艺术协会"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立与那句主张。"
+      "成立": "1885 年"
+      "主张": "只有工艺发展出美感的时候工业才能够繁荣"
+      "行动": "成立当年创办协会杂志《工业中的艺术》，以此推动艺术在工业中的应用"
+      "本章未载": "会员、展览、与政府的关系"
+    tags: [ch11, institution, hungary, association, applied-arts]
+    rel:
+      - ["persons/jozsef-eotvos.md", "associated_person", "1885年，在匈牙利应用艺术协会（Hungarian Applied Arts Society）的成立中，他主张只有工艺发展出美感的时候工业才能够繁荣", "第11章 L185"]
+      - ["publications/muveszi-ipar.md", "host_of", "在协会成立当年创办协会杂志《工业中的艺术》（Müvészi Ipar）", "第11章 L185"]
+    note: "「工艺有美感，工业才繁荣」这句话是本章对「为什么先办学校再办工厂」的唯一正面回答，出现在最穷的一个伙伴国里。卡片把这句放在字段，不放在 desc，因为它是引语不是概括。"
+
+  - slug: muveszi-ipar
+    type: "publication"
+    title: "《工业中的艺术》"
+    en: "Művészi Ipar"
+    sub_type: "journal"
+    sec: "ch11.S06"
+    topic: "ch11-s06-budapest-institutions"
+    role: "source_publication"
+    loc: "第11章 L185"
+    desc: "1885 年创办的协会刊物；它的战略目标是「把应用艺术与匈牙利本土手工艺结合起来」，办了 9 年。"
+    trans:
+      title_original: "Müvészi Ipar"
+      title_original_language: "Hungarian"
+      title_zh: "《工业中的艺术》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的目标、一次行动与结局。"
+      "创办": "1885 年，匈牙利应用艺术协会成立当年"
+      "战略目标": "将应用艺术与匈牙利本土手工艺结合起来"
+      "行动": "19 世纪 90 年代，编辑去英格兰待了一段时间，回国后在布达佩斯组织了一次英国应用艺术学校的作品展览"
+      "结局": "持续 9 年，随后被《匈牙利应用艺术》（Magyar Iparművészvet）取代；后者 1897 年创办，延续到 1944 年"
+      "本章未载": "主编姓名、期数、印量"
+    tags: [ch11, publication, hungary, journal, applied-arts]
+    rel:
+      - ["institutions/hungarian-applied-arts-society.md", "published_by", "在协会成立当年创办协会杂志《工业中的艺术》（Müvészi Ipar）", "第11章 L185"]
+      - ["terms/arts-and-crafts.md", "influenced_by", "回国后他在布达佩斯组织了一次英国应用艺术学校的作品展览", "第11章 L185"]
+    note: "一条完整的传播链：协会办刊 → 编辑去英国 → 回国办英国学校作品展。这是全书里少见的「一个人把一种做法搬回国」的案例，卡片把三个环节写成字段。"
+
+  - slug: ganz-and-company
+    type: "institution"
+    title: "岗茨公司"
+    en: "Ganz & Company"
+    sub_type: "electrical_firm"
+    sec: "ch11.S06"
+    topic: "ch11-s06-ganz"
+    role: "key_institution"
+    loc: "第11章 L187"
+    desc: "匈牙利电气公司；产品谱从电熨斗、通风电扇一路排到打蜡机与烘盘机，还建了第一个供应大城市电力的发电厂。"
+    trans:
+      name_original: "Ganz & Company"
+      name_zh: "岗茨公司"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产品谱与技术节点。"
+      "产品谱": "电熨斗、咖啡店饭店住宅的通风电扇、电钻、地板及鞋子打蜡机、雪茄打火机、烫发钳、烘盘机、其他厨房用具"
+      "1883": "为布达佩斯国家大剧院生产匈牙利第一个交流电白炽灯照明系统，点亮 1,000 个灯泡；该剧院是当时拥有电力系统的三处剧院之一（另两处在伦敦和捷克的布尔诺）"
+      "1885 前后": "发明用于长距离配电的变压器"
+      "1886": "建立罗马－瑟其（Rome-Cerchi）发电厂，第一个供应大城市电力的发电厂"
+      "1890": "齐博洛夫斯基获得电力发热工序专利，含电熨斗、厨具系列、散热器"
+      "1894": "匈牙利电器设备展览，展出许多在匈牙利或其他地方都没人见过的品类"
+      "1902": "在卡曼·坎多指导下，为意大利维尔提那拉运输公司安装整个电力系统，设计意大利第一条电力铁路"
+      "本章未载": "创办年、创始人、财务"
+    tags: [ch11, institution, hungary, electrical, mass-production]
+    rel:
+      - ["persons/karoly-zipernowsky.md", "operated_by", "一位约1878年加入到公司并开创电力部门的电气工程师", "第11章 L187"]
+      - ["persons/kalman-kando.md", "operated_by", "在工程师卡曼·坎多（Kálmán Kándo, 1869—1931年）的指导下", "第11章 L191"]
+      - ["events/great-exhibition-1851.md", "associated_institution", "在他的领导下，该公司成为匈牙利交流电行业的开拓者", "第11章 L187"]
+    note: "这张卡的核心是「产品谱」：同一套电气技术衍生出十几种器具，每一种都对应一个具体家务动作。作者不逐件建卡是对的，卡片照办——但把清单完整保留，因为它本身就是设计能力的证据。"
+
+  - slug: karoly-zipernowsky
+    type: "person"
+    title: "卡洛里·齐博洛夫斯基"
+    en: "Károly Zipernowsky"
+    sub_type: "engineer"
+    sec: "ch11.S06"
+    topic: "ch11-s06-ganz"
+    role: "key_person"
+    loc: "第11章 L187"
+    desc: "岗茨公司电力部门的开创者；变压器、发电厂、电热专利都出自他，最后去画 165 英里的电力火车。"
+    trans:
+      name_original: "Károly Zipernowsky"
+      name_zh: "卡洛里·齐博洛夫斯基"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的技术节点与一次未实现的计划。"
+      "生卒": "1853—1942 年"
+      "入公司": "约 1878 年，开创电力部门"
+      "合作者": "米科萨·戴瑞（Miksa Déry, 1854—1938 年）、奥托·布莱希（Ottó Bláthy, 1860—1931 年）"
+      "1885 前后": "三人一起发明用于长距离配电的变压器"
+      "1890": "获得电力发热工序专利，含电熨斗、厨具系列、散热器"
+      "1891": "发表时速 165 英里的电力火车计划，画出容纳 40 名乘客的车厢图纸；计划未实现"
+      "兴趣点": "1894 年展览上，他更感兴趣的是电动地板打蜡机的设计与制作——刷子被设计成能伸到家具下面、拐角处与难以接近的区域"
+      "本章未载": "教育、教职、其他专利"
+    tags: [ch11, person, hungary, electrical, engineering]
+    rel:
+      - ["institutions/ganz-and-company.md", "operated_by", "一位约1878年加入到公司并开创电力部门的电气工程师", "第11章 L187"]
+      - ["persons/kalman-kando.md", "associated_person", "在工程师卡曼·坎多（Kálmán Kándo, 1869—1931年）的指导下", "第11章 L191"]
+    note: "作者用打蜡机收尾很有意思：批评家赞的是雪茄打火机和烘盘机的「美学特征」，他关心的却是刷子能不能伸到家具底下。这条对比是本章对「什么是好设计」最接近表态的一次。"
+
+  - slug: kalman-kando
+    type: "person"
+    title: "卡曼·坎多"
+    en: "Kálmán Kándo"
+    sub_type: "engineer"
+    sec: "ch11.S06"
+    topic: "ch11-s06-ganz"
+    role: "key_person"
+    loc: "第11章 L191"
+    desc: "岗茨公司的电气工程师；齐博洛夫斯基的高速火车没做成，他 1902 年在意大利把第一条电力铁路做成了。"
+    trans:
+      name_original: "Kálmán Kándo"
+      name_zh: "卡曼·坎多"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他 1902 年在意大利的那项工程。"
+      "生卒": "1869—1931 年"
+      "身份": "工程师"
+      "1902": "在岗茨公司指导下，为维尔提那拉运输公司（Valtinella line）安装整个电力系统，设计意大利第一条电力铁路"
+      "本章未载": "教育、其他工程、匈牙利本国电气化"
+    tags: [ch11, person, hungary, italy, electrical]
+    rel:
+      - ["institutions/ganz-and-company.md", "operated_by", "在工程师卡曼·坎多（Kálmán Kándo, 1869—1931年）的指导下", "第11章 L191"]
+      - ["persons/karoly-zipernowsky.md", "associated_person", "齐博洛夫斯基的好奇心转向了创造飞驰于维也纳和布达佩斯之间的高速电力火车", "第11章 L191"]
+    note: "薄卡。它的价值在跨节：一个匈牙利公司替意大利建了第一条电力铁路（S08 意大利节正缺这条线）。卡片放在 S06，是因为原文在这里交代。"
+
+  - slug: czech-national-revival
+    type: "term"
+    title: "民族复兴"
+    en: "National Revival"
+    sub_type: "cultural_movement"
+    sec: "ch11.S07"
+    topic: "ch11-s07-skoda"
+    role: "term_anchor"
+    loc: "第11章 L195"
+    desc: "19 世纪初在捷克领土上开始的运动；它一边复兴语言与文化，一边「造成创建工厂的声势」。"
+    trans:
+      term_original: "National Revival"
+      term_zh: "民族复兴"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的两项内容。"
+      "起始": "19 世纪初期"
+      "地域": "捷克王室领地；奥匈帝国倒台后成为捷克斯洛伐克（Czechoslovakia）"
+      "内容一": "捷克语言与捷克文化的复兴"
+      "内容二": "一种创建工厂的声势"
+      "工业化标志": "一条布拉格和维也纳之间的铁路在 1845 年开通"
+      "本章未载": "代表人物、语言政策、政治诉求"
+    tags: [ch11, term, czech, nationalism, industrialization]
+    rel:
+      - ["institutions/skoda-works.md", "influenced", "除了捷克语言与捷克文化的复兴之外，还有一种创建工厂的声势", "第11章 L195"]
+      - ["institutions/sustala-and-company.md", "influenced", "作为现代工业化进程的一部分，一条布拉格和维也纳之间的铁路在1845年开通", "第11章 L195"]
+    note: "本章把「民族复兴」和「办工厂」写在同一句里，这是它区别于其他国家的关键：在捷克，文化运动与经济运动是同一件事。卡片保留这个并置，不拆成两条。"
+
+  - slug: skoda-works
+    type: "institution"
+    title: "斯柯达厂"
+    en: "Škoda Works"
+    sub_type: "arms_manufacturer"
+    sec: "ch11.S07"
+    topic: "ch11-s07-skoda"
+    role: "key_institution"
+    loc: "第11章 L195"
+    desc: "比尔森的军备企业；从一个工作了三年的小机器厂长成机器厂、锻造厂、模具店的合并体。"
+    trans:
+      name_original: "Škoda Works"
+      name_zh: "斯柯达厂"
+      name_original_language: "Czech"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的起点、产品与合并。"
+      "地点": "比尔森（Pilsen）"
+      "创办人": "艾米·瑞特·凡·斯柯达，德国工程师和工业家"
+      "起点": "一个他工作了三年的小机器厂"
+      "产品": "许多其他产品中，生产了一种给奥地利陆军的新型机枪（图 11.10，1893 年）"
+      "1899": "已积累机器厂、锻造厂和模具店，合并为斯柯达厂"
+      "后续": "一战与二战期间是几个主要武器生产商之一"
+      "本章未载": "雇员数、产值、战后国有化"
+    tags: [ch11, institution, czech, armaments, engineering]
+    rel:
+      - ["persons/emil-skoda.md", "created_by", "或许最为成功的是在比尔森成立的一家由艾米·瑞特·凡·斯柯达（Emil Ritter von Škoda, 1839—1900年）创办的工厂", "第11章 L195"]
+      - ["institutions/krupp.md", "associated_institution", "到1899年，他已经积累起一系列机器厂、锻造厂和模具店，并将它们合并为斯柯达厂（Škoda Works）", "第11章 L195"]
+    note: "它与克虏伯是同一条路上的两种规模：克虏伯从材料往上做，斯柯达从机器往下做。原文没有比较二者，卡片只在 note 里点一句，不写成「奥匈的克虏伯」。"
+
+  - slug: emil-skoda
+    type: "person"
+    title: "艾米·瑞特·凡·斯柯达"
+    en: "Emil Ritter von Škoda"
+    sub_type: "industrialist"
+    sec: "ch11.S07"
+    topic: "ch11-s07-skoda"
+    role: "key_person"
+    loc: "第11章 L195"
+    desc: "德国工程师与工业家；把小机器厂做成奥匈陆军的主要军备供应商。"
+    trans:
+      name_original: "Emil Ritter von Škoda"
+      name_zh: "艾米·瑞特·凡·斯柯达"
+      name_original_language: "Czech"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的身份与一次转型。"
+      "生卒": "1839—1900 年"
+      "身份": "德国工程师和工业家"
+      "作为": "将一个自己工作了三年的小机器厂转变为一个主要的军备生产企业"
+      "产品": "给奥地利陆军的新型机枪"
+      "本章未载": "出身、教育、家族"
+    tags: [ch11, person, czech, industry, armaments]
+    rel:
+      - ["institutions/skoda-works.md", "creator_of", "由艾米·瑞特·凡·斯柯达（Emil Ritter von Škoda, 1839—1900年）创办的工厂", "第11章 L195"]
+    note: "原文点明他是「德国工程师」，而厂在捷克、客户是奥地利陆军——一个人的三重身份，恰好是奥匈帝国的缩影。卡片保留这个细节。"
+
+  - slug: sustala-and-company
+    type: "institution"
+    title: "苏斯塔拉公司"
+    en: "Šustala and Company"
+    sub_type: "carriage_works"
+    sec: "ch11.S07"
+    topic: "ch11-s07-sustala-and-president"
+    role: "key_institution"
+    loc: "第11章 L201"
+    desc: "1850 年创办的四轮马车与车厢厂；1898 年造出中欧第一辆汽车「总裁」，后来改名泰脱拉。"
+    trans:
+      name_original: "Šustala and Company"
+      name_zh: "苏斯塔拉公司"
+      name_original_language: "Czech"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产品转向与两次改名。"
+      "创办": "1850 年，由伊格奈克·苏斯塔拉创办"
+      "原产品": "四轮马车和车厢"
+      "过渡产品": "在开始生产汽车之前，已经开始生产有轨汽车"
+      "改名一": "尼斯多夫马车制造厂（Nesseldorfer Wagenbau-Fabrikgesellschaft）——第一辆「总裁」被制造时公司用的正是这个名字"
+      "改名二": "一战后改名为泰脱拉公司（Tatra）"
+      "本章未载": "厂址、雇员、产量"
+    tags: [ch11, institution, czech, automobile, carriage]
+    rel:
+      - ["persons/ignac-sustala.md", "created_by", "制造出“总裁”的苏斯塔拉公司（Šustala and Company）是由伊格奈克·苏斯塔拉（Ignác Šustala, 1822—1891年）在1850年创办", "第11章 L201"]
+      - ["works/president-car.md", "created_by", "制造出“总裁”的苏斯塔拉公司（Šustala and Company）", "第11章 L201"]
+      - ["persons/hans-ledwinka.md", "associated_person", "正是在这个项目上，路德维卡开始起步", "第11章 L203"]
+    note: "「马车厂造汽车」这条路径值得记住：木制车体、钢架、马车式车轮——第一辆中欧汽车不是从机械厂里长出来的，是从车厢厂里长出来的。卡片把「原产品」单列，正是为了留住这层因果。"
+
+  - slug: ignac-sustala
+    type: "person"
+    title: "伊格奈克·苏斯塔拉"
+    en: "Ignác Šustala"
+    sub_type: "carriage_maker"
+    sec: "ch11.S07"
+    topic: "ch11-s07-sustala-and-president"
+    role: "key_person"
+    loc: "第11章 L201"
+    desc: "1850 年创办马车厂的人；他死後七年，这家厂造出了中欧第一辆汽车。"
+    trans:
+      name_original: "Ignác Šustala"
+      name_zh: "伊格奈克·苏斯塔拉"
+      name_original_language: "Czech"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他的生卒与创办。"
+      "生卒": "1822—1891 年"
+      "创办": "1850 年，四轮马车与车厢制造"
+      "本章未载": "学徒经历、家族、工厂规模"
+    tags: [ch11, person, czech, carriage, industry]
+    rel:
+      - ["institutions/sustala-and-company.md", "creator_of", "由伊格奈克·苏斯塔拉（Ignác Šustala, 1822—1891年）在1850年创办", "第11章 L201"]
+    note: "薄卡。他的意义只在一个时间差：1891 年去世，1898 年厂里造出汽车——转型发生在创始人之后，由受雇的设计师完成。"
+
+  - slug: president-car
+    type: "work"
+    title: "「总裁」汽车"
+    en: "Präsident"
+    sub_type: "automobile"
+    sec: "ch11.S07"
+    topic: "ch11-s07-sustala-and-president"
+    role: "representative_work"
+    loc: "第11章 L201"
+    desc: "1898 年造出，中欧第一辆汽车；木制车体、钢架、马车式车轮——「更像一个不用马的车」。"
+    trans:
+      title_original: "Präsident"
+      title_original_language: "German"
+      title_zh: "「总裁」"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的年份、来源与构造。"
+      "年代": "1898 年"
+      "制造": "苏斯塔拉公司（当时的名字为尼斯多夫马车制造厂）"
+      "启发": "卡尔·本茨在德国创造的辉腾汽车（Phaeton）"
+      "外观判断": "看起来更像是一个不用马的车，而不是一辆汽车"
+      "地位": "中欧生产的第一辆汽车，也是世界最早的几辆车之一"
+      "构造": "木制车体，设计源于公司以前制作木马车厢的经验，放在一个钢架上；车轮也遵循马车的先例"
+      "本章未载": "功率、时速、产量、现存车"
+    tags: [ch11, work, czech, automobile, carriage]
+    rel:
+      - ["institutions/sustala-and-company.md", "created_by", "制造出“总裁”的苏斯塔拉公司（Šustala and Company）", "第11章 L201"]
+      - ["persons/hans-ledwinka.md", "associated_person", "曾为“总裁”工作的几位设计师包括奥地利人汉斯·路德维卡", "第11章 L203"]
+      - ["persons/edmund-rumpler.md", "associated_person", "另外一位与路德维卡一起工作于修正版“总裁”的设计师是艾德蒙·路普乐", "第11章 L203"]
+    note: "作者的评价很具体：「更像一个不用马的车」。这句话比任何「过渡形态」的抽象说法都有用——它指出设计惯性留在车体与车轮上，而动力系统已经换了。"
+
+  - slug: hans-ledwinka
+    type: "person"
+    title: "汉斯·路德维卡"
+    en: "Hans Ledwinka"
+    sub_type: "automobile_designer"
+    sec: "ch11.S07"
+    topic: "ch11-s07-sustala-and-president"
+    role: "key_person"
+    loc: "第11章 L203"
+    desc: "奥地利设计师；从「总裁」起步，后来成为泰脱拉 77 及泰脱拉各车型的首席设计师。"
+    trans:
+      name_original: "Hans Ledwinka"
+      name_zh: "汉斯·路德维卡"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的起步与后续职位。"
+      "生卒": "1878—1967 年"
+      "国籍": "奥地利"
+      "起步": "在有轨汽车项目上开始起步，并曾为「总裁」工作"
+      "后续": "泰脱拉 77（Tatra 77）以及公司一战后改名泰脱拉后所生产其他车型的首席设计师"
+      "本章未载": "教育、技术主张、战后经历"
+    tags: [ch11, person, czech, automobile, design]
+    rel:
+      - ["works/president-car.md", "associated_person", "曾为“总裁”工作的几位设计师包括奥地利人汉斯·路德维卡（Austrian Hans Ledwinka, 1878—1967年）", "第11章 L203"]
+      - ["institutions/sustala-and-company.md", "associated_institution", "他后来成为泰脱拉77（Tatra 77）以及在公司“一战”后改名为泰脱拉公司后所生产其他车型的首席设计师", "第11章 L203"]
+    note: "一条完整的职业线：有轨汽车 → 「总裁」→ 泰脱拉 77。卡片把这条线写进字段，因为它是本章唯一一个「设计师在其公司内部成长」的样本。"
+
+  - slug: edmund-rumpler
+    type: "person"
+    title: "艾德蒙·路普乐"
+    en: "Edmund Rumpler"
+    sub_type: "automobile_designer"
+    sec: "ch11.S07"
+    topic: "ch11-s07-sustala-and-president"
+    role: "key_person"
+    loc: "第11章 L203"
+    desc: "奥地利设计师；参与修正版「总裁」，后来在德国为阿德勒设计流线型「药滴车」。"
+    trans:
+      name_original: "Edmund Rumpler"
+      name_zh: "艾德蒙·路普乐"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两件作品。"
+      "生卒": "1872—1940 年"
+      "国籍": "奥地利"
+      "捷克阶段": "与路德维卡一起工作于修正版「总裁」"
+      "德国阶段": "为阿德勒公司（Adler）设计了小型流线型汽车「药滴车」（Tropfenwagen）"
+      "本章未载": "航空背景、其他车型、公司经营"
+    tags: [ch11, person, czech, germany, automobile]
+    rel:
+      - ["works/president-car.md", "associated_person", "另外一位与路德维卡一起工作于修正版“总裁”的设计师是艾德蒙·路普乐（Edmund Rumpler, 1872—1940年）", "第11章 L203"]
+      - ["persons/hans-ledwinka.md", "associated_person", "另外一位与路德维卡一起工作于修正版“总裁”的设计师是艾德蒙·路普乐（Edmund Rumpler, 1872—1940年）", "第11章 L203"]
+    note: "「药滴车」这个名字是本章唯一出现「流线型」的地方，且出现在 1920 年代的德国——它不属于本章的年代范围，卡片只记事实，不提前引入第 17 章的流线型叙事，因此流线型没有建术语卡。"

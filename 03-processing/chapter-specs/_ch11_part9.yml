@@ -1,0 +1,516 @@
+
+  - slug: philiki-etaireia
+    type: "institution"
+    title: "友谊社"
+    en: "Philiki Etaireía"
+    sub_type: "secret_society"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-state"
+    role: "key_institution"
+    loc: "第11章 L312"
+    desc: "策划 1821 年独立战争的希腊秘密组织；本章的设计史从它开始，因为国家先于工业。"
+    trans:
+      name_original: "Philiki Etaireía"
+      name_zh: "友谊社"
+      name_original_language: "Greek"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立目的与后果。"
+      "成立": "由一群希腊人创建"
+      "目的": "协调反抗土耳其的武装起义"
+      "后果": "1821 年独立战争开始"
+      "后续": "1822 年通过一部建立在民主原则上的宪法；次年修改；1827 年第三部宪法，被第一任总统卡伯吉斯蒂亚斯废除"
+      "本章未载": "成员、组织方式、被解散过程"
+    tags: [ch11, institution, greece, independence, politics]
+    rel:
+      - ["terms/megali-idea.md", "influenced", "一场独立战争开始了，它是由“友谊社”（Philiki Etaireía）所策动的", "第11章 L312"]
+      - ["persons/king-othon.md", "associated_person", "1832年，希腊正式成为主权国家", "第11章 L314"]
+    note: "本章对希腊的设计史写法很特别：前面九节从博览会、铁路、工厂入手，这一节从宪法与政变入手。理由在 L330：批评家「没能认识到独立战争之后的希腊政治形式是如何的困难」。卡片按这个顺序建。"
+
+  - slug: king-othon
+    type: "person"
+    title: "奥森国王"
+    en: "King Othon"
+    sub_type: "ruler"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-state"
+    role: "key_person"
+    loc: "第11章 L314"
+    desc: "巴伐利亚王子，1832 年被列强任命为希腊国王；他的摄政团把欧洲制度搬进希腊，却「几乎没怎么注意」本土状况。"
+    trans:
+      name_original: "Otto von Wittelsbach"
+      name_zh: "奥托·凡·维特尔斯巴赫"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的任命、统治方式与 1844 年宪法的由来。"
+      "身份": "巴伐利亚国王路德维希的年幼儿子"
+      "任命": "1832 年，由签署条约的欧洲列强决定希腊应成为君主政体国家，并任命他为统治者"
+      "希腊称号": "奥森国王（King Othon）"
+      "统治方式": "摄政者代替他统治，引入欧洲的统治和教育模式，但对希腊本土的状况几乎没怎么注意"
+      "1844": "一场军事政变迫使他制定宪法；与之前的一样是一份相对自由的文件，尽管女性没有被允许选举"
+      "本章未载": "生卒、退位、流亡"
+    tags: [ch11, person, greece, monarchy, bavaria]
+    rel:
+      - ["terms/bavarokratia.md", "associated_person", "这个被称作“巴伐利亚统治”（Bavarokratia）的时期很困难", "第11章 L314"]
+      - ["institutions/athens-school-of-arts.md", "associated_person", "早在1837年，在奥森的第一统治时期，一个艺术学院在雅典建立起来", "第11章 L326"]
+    note: "「由一份欧洲列强所签署的条约而不是希腊自己所授权认定」——作者用这半句话定了希腊的起点：一个被设计的国家。这是全章唯一以这种方式开场的国家。"
+
+  - slug: bavarokratia
+    type: "term"
+    title: "巴伐利亚统治"
+    en: "Bavarokratia"
+    sub_type: "period_label"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-state"
+    role: "term_anchor"
+    loc: "第11章 L314"
+    desc: "奥森在位期间的希腊；欧洲制度被整套搬入，本土状况被忽略，结果是一场军事政变。"
+    trans:
+      term_original: "Bavarokratia"
+      term_zh: "巴伐利亚统治"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的性质与后果。"
+      "所指": "奥森国王统治时期"
+      "做法": "摄政者引入欧洲的统治和教育模式"
+      "问题": "对希腊本土的状况几乎没怎么注意"
+      "后果": "1844 年一场军事政变迫使奥森制定宪法；社会紧张"
+      "本章未载": "年段、摄政团成员、行政改革细节"
+    tags: [ch11, term, greece, monarchy, reform]
+    rel:
+      - ["persons/king-othon.md", "associated_person", "这个被称作“巴伐利亚统治”（Bavarokratia）的时期很困难", "第11章 L314"]
+      - ["terms/megali-idea.md", "associated_person", "在希腊当时所处的前现代传统社会里尝试植入一种欧洲风格的宪法民主，这在该国造成了相当大的紧张", "第11章 L316"]
+    note: "「把欧洲制度整套搬进来」这件事，在本章其他九节里都是褒义的（学校、博物馆、博览会），只有在这一节是贬义的。作者没说为什么，卡片把这条差异标出来。"
+
+  - slug: megali-idea
+    type: "term"
+    title: "伟大理想"
+    en: "Megali Idéa"
+    sub_type: "political_doctrine"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-state"
+    role: "term_anchor"
+    loc: "第11章 L316"
+    desc: "科勒提斯 1844 年提出的民族纲领：在一个国家范围内合并所有希腊人居住的地区，手段是军事＋文化宣传。"
+    trans:
+      term_original: "Megali Idéa"
+      term_zh: "伟大理想"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的提出与手段。"
+      "提出者": "总理伊奥尼斯·科勒提斯"
+      "时间": "1844 年宪法辩论期间"
+      "内容": "在希腊已经稳定下来的中东地区，将在一个州的范围内合并所有领域"
+      "手段一": "军事手段"
+      "手段二": "一项范围广泛的文化宣传项目"
+      "目的": "对那些仍然处在奥斯曼帝国统治下的广大希腊人灌输一种身份认同"
+      "本章未载": "后来的领土扩张、与 1922 年灾难的关系"
+    tags: [ch11, term, greece, nationalism, politics]
+    rel:
+      - ["persons/ioannis-kolettis.md", "created_by", "总理伊奥尼斯·科勒提斯（Ioannis Koléttis）公布了他的高见（Megali Idéa）", "第11章 L316"]
+      - ["terms/bavarokratia.md", "associated_person", "在希腊当时所处的前现代传统社会里尝试植入一种欧洲风格的宪法民主，这在该国造成了相当大的紧张", "第11章 L316"]
+    note: "「文化宣传项目」这半句是本章唯一把「设计/文化」直接写进国策的地方——虽然作者没有展开。卡片保留这半句，不补后来的宣传品分析。"
+
+  - slug: ioannis-kolettis
+    type: "person"
+    title: "伊奥尼斯·科勒提斯"
+    en: "Ioannis Koléttis"
+    sub_type: "politician"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-state"
+    role: "key_person"
+    loc: "第11章 L316"
+    desc: "希腊总理；1844 年提出「伟大理想」，把民族统一写成一项带文化宣传的国策。"
+    trans:
+      name_original: "Ioannis Koléttis"
+      name_zh: "伊奥尼斯·科勒提斯"
+      name_original_language: "Greek"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的职位与那次提出。"
+      "职位": "总理"
+      "1844": "在 1844 年宪法之前的辩论期间公布「伟大理想」"
+      "本章未载": "生卒、党派、其他政绩"
+    tags: [ch11, person, greece, politics, nationalism]
+    rel:
+      - ["terms/megali-idea.md", "creator_of", "总理伊奥尼斯·科勒提斯（Ioannis Koléttis）公布了他的高见（Megali Idéa）", "第11章 L316"]
+      - ["persons/kharilaos-trikoupis.md", "associated_person", "这两个政党相当不同。一方支持现代化和西方化，另一方试图保持传统的权力结构", "第11章 L318"]
+    note: "薄卡。他与特里库皮斯分属两党（传统派 vs 现代化派），作者只用一句话区分，卡片把这句话挂在两人之间，不写成党派史。"
+
+  - slug: kharilaos-trikoupis
+    type: "person"
+    title: "卡里拉斯·特科皮斯"
+    en: "Kharilaos Trikoúpis"
+    sub_type: "politician"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-state"
+    role: "key_person"
+    loc: "第11章 L318"
+    desc: "现代化政党党首；想推民族经济与工业化，1895 年退休前「没能获得多少成功」，1893 年国家破产。"
+    trans:
+      name_original: "Kharilaos Trikoúpis"
+      name_zh: "卡里拉斯·特科皮斯"
+      name_original_language: "Greek"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的主张、结局与一次破产。"
+      "身份": "现代化政党党首"
+      "主张": "不管来自反对党的阻力，试图广泛地促进民族经济和工业化发展"
+      "结局": "因为许多原因限制，在他 1895 年从政坛退休前没能获得多少成功"
+      "1893": "国家破产，促使许多希腊人移民国外；在大批逃离结束之前，大约六分之一的人口（大部分是男性）已经离开这个国家"
+      "本章未载": "生卒、修宪、铁路政策"
+    tags: [ch11, person, greece, politics, industrialization]
+    rel:
+      - ["persons/ioannis-kolettis.md", "associated_person", "这两个政党相当不同。一方支持现代化和西方化，另一方试图保持传统的权力结构", "第11章 L318"]
+      - ["institutions/athens-school-of-arts.md", "associated_person", "试图广泛地促进民族经济和工业化发展", "第11章 L318"]
+    note: "「六分之一的人口离开」是本章最重的一个数字，比任何产值都能说明小国工业化的代价。卡片把它放在破产字段下，因为作者是这么写的：破产 → 移民。"
+
+  - slug: artemis-yagou
+    type: "person"
+    title: "阿特密斯·雅格"
+    en: "Artemis Yagou"
+    sub_type: "historian"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-industry"
+    role: "supporting_source"
+    loc: "第11章 L322"
+    desc: "当代研究者；本章两次引她判断希腊工业的起点（1860 年代后期）与希腊馆的性质（原材料与手工艺）。"
+    trans:
+      name_original: "Artemis Yagou"
+      name_zh: "阿特密斯·雅格"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她被引用的两处判断。"
+      "判断一": "希腊工业直到 19 世纪 60 年代后期才开始起飞，在此之前并没有工业化，或者即使是原始的工业化"
+      "判断二": "在希腊馆里，突出的是原材料和手工艺产品"
+      "本章未载": "著作名、任职机构"
+    tags: [ch11, person, historiography, greece]
+    rel:
+      - ["works/greek-pavilion-1851.md", "commentator_on", "在希腊馆里，如阿特密斯·雅格所指出的，突出的是原材料和手工艺产品", "第11章 L328"]
+      - ["persons/kharilaos-trikoupis.md", "commentator_on", "阿特密斯·雅格（Artemis Yagou）认为，希腊工业直到19世纪60年代后期才开始起飞", "第11章 L322"]
+    note: "本章引了三位当代研究者（雅格论希腊、列奥尼达论字体、马斯特里迪斯论广告），希腊一节的骨架几乎全靠这三人。卡片按 supporting_source 建，不进入论证链。"
+
+  - slug: athens-school-of-arts
+    type: "institution"
+    title: "雅典艺术学院"
+    en: "School of Arts, Athens"
+    sub_type: "art_school"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-industry"
+    topics: ["ch11-s10-greek-industry", "ch11-s01-crystal-palace-lesson"]
+    role: "key_institution"
+    loc: "第11章 L326"
+    desc: "1837 年建立；三个系：非全日制工艺系、全日制工业技艺系、全日制美术系——希腊唯一的设计教育机构。"
+    trans:
+      name_original: "School of Arts"
+      name_zh: "雅典艺术学院"
+      name_original_language: "Greek"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的建立、三系与两次被提及。"
+      "建立": "1837 年，奥森第一统治时期"
+      "工艺系": "非全日制学生"
+      "工业技艺系": "全日制；教授冶金、木工、钟表制作和其他方面的课程"
+      "美术系": "全日制；教授绘画、雕塑和建筑；受到大部分人的关注，包括聘请曾跟随画家安格尔学习的法国艺术家执教油画"
+      "被引用一": "《伦敦画报》提到它，认为它的存在是为体现博览会推动艺术发展的目的、并为出于此种意图的学校作例证"
+      "被引用二": "水晶宫之后，英国政府送给学院一份多卷本展品目录；目录中工业产品的图片经常被当作学校木版画的表现对象"
+      "本章未载": "教师名单、学生数、校舍、后来的美院沿革"
+    tags: [ch11, institution, greece, design-school, athens]
+    rel:
+      - ["persons/king-othon.md", "associated_person", "早在1837年，在奥森的第一统治时期，一个艺术学院在雅典建立起来", "第11章 L326"]
+      - ["persons/agathangelos.md", "associated_institution", "艺术学院教授莱沃伦德·阿加森格罗斯（Reverend Agathangelos，生卒年不详）所做的教会木雕", "第11章 L328"]
+      - ["events/great-exhibition-1851.md", "associated_event", "在水晶宫博览会之后，英国政府送给艺术学院一份多卷本展品目录", "第11章 L332"]
+    note: "「目录被当作木版画的表现对象」这条比「送目录」本身重要：一份展品目录变成了教材与画稿库。这是本章对「技术转移」最细的一处描写，卡片单列字段。"
+
+  - slug: greek-pavilion-1851
+    type: "work"
+    title: "1851 年希腊馆"
+    en: "Greek Pavilion, 1851"
+    sub_type: "exhibition_pavilion"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-industry"
+    role: "representative_work"
+    loc: "第11章 L328"
+    desc: "水晶宫里的希腊展区；展的是原材料与手工艺，不是机器——批评家拿它和古典历史比较，却看漏了刺绣与造船。"
+    trans:
+      title_original: "Greek Pavilion"
+      title_original_language: "English"
+      title_zh: "希腊馆"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的展品结构与两种评价。"
+      "场合": "1851 年伦敦水晶宫展览"
+      "展品判断": "突出的是原材料和手工艺产品"
+      "名录亮点": "阿加森格罗斯的教会木雕（获一枚金牌）与另一位宗教人士的十字架雕刻"
+      "批评": "批评家忍不住把希腊光荣的古典历史与馆中贫乏的农业产品和民间手工艺作比较"
+      "被忽略的强项": "丰富的刺绣传统男性服装——审查委员对服装工艺印象很深，并把它与艺术学院的教育质量联系起来"
+      "更被忽略的": "海运和造船方面的高超技艺，显然没有在展览中展示"
+      "本章未载": "展馆面积、参展商数"
+    tags: [ch11, work, greece, exhibition, craft]
+    rel:
+      - ["events/great-exhibition-1851.md", "part_of", "对于希腊手工艺文化发展有贡献的第二件事是为1851年伦敦水晶宫展览中的希腊场馆（Greek Pavilion）所做的准备", "第11章 L328"]
+      - ["persons/agathangelos.md", "created_by", "艺术学院教授莱沃伦德·阿加森格罗斯（Reverend Agathangelos，生卒年不详）所做的教会木雕和另一位宗教人士的十字架雕刻", "第11章 L328"]
+      - ["persons/artemis-yagou.md", "commentator_on", "在希腊馆里，如阿特密斯·雅格所指出的，突出的是原材料和手工艺产品", "第11章 L328"]
+      - ["institutions/athens-school-of-arts.md", "associated_institution", "他们把这与生产这些服装的艺术学院的教育质量联系起来", "第11章 L330"]
+    note: "本章对「小国参展」最完整的一次记录：展错了东西（原材料而非机器）、被误读（拿古典比贫乏）、真本事没展出（造船）。三条判断都出自原作者，卡片照录，不替希腊辩护。"
+
+  - slug: agathangelos
+    type: "person"
+    title: "阿加森格罗斯"
+    en: "Reverend Agathangelos"
+    sub_type: "craftsman_priest"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-industry"
+    role: "key_person"
+    loc: "第11章 L328"
+    desc: "艺术学院教授、教士；他的教会木雕在 1851 年水晶宫得了金牌，是希腊馆里唯一被点名的获奖作品。"
+    trans:
+      name_original: "Reverend Agathangelos"
+      name_zh: "莱沃伦德·阿加森格罗斯"
+      name_original_language: "Greek"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的身份与那件作品。"
+      "生卒": "不详（原文作「生卒年不详」）"
+      "身份": "艺术学院教授；宗教人士"
+      "作品": "教会木雕，在 1851 年水晶宫展览的工艺品目录中令人瞩目，获一枚金牌"
+      "本章未载": "教区、作品名、技法"
+    tags: [ch11, person, greece, woodcarving, craft]
+    rel:
+      - ["institutions/athens-school-of-arts.md", "associated_institution", "艺术学院教授莱沃伦德·阿加森格罗斯（Reverend Agathangelos，生卒年不详）所做的教会木雕", "第11章 L328"]
+      - ["works/greek-pavilion-1851.md", "creator_of", "所做的教会木雕和另一位宗教人士的十字架雕刻，该教会木雕获得一枚金牌", "第11章 L328"]
+    note: "薄卡。他是本章唯一一个「以作品获奖」的个人，且身份是教士兼教授——教会手艺与学校教育在同一个人身上合流，这正是东正教传统里工艺传承的常态。"
+
+  - slug: olympia-exhibition
+    type: "event"
+    title: "奥林匹亚国家展"
+    en: "Olympia exhibition"
+    sub_type: "exhibition"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-industry"
+    role: "evidence_event"
+    loc: "第11章 L334"
+    desc: "1859 年起在雅典举办的国家展，共五届；目的是推销本国工业、农业与畜牧业产品。"
+    trans:
+      name_original: "Olympia"
+      name_zh: "奥林匹亚国家展"
+      name_original_language: "Greek"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的届次、目的与两个后果。"
+      "第一届": "1859 年，雅典"
+      "届次": "随后直到 1888 年举办了另外四次（共五届）；最初想办成年度展"
+      "目的": "推销希腊本国的工业、农业以及畜牧业产品"
+      "后果一": "水晶宫对希腊工业化尝试的一个显著影响"
+      "后果二": "确认希腊能够在欧洲国家找到一个自己的位置；这种不定时的成果对经济现代化有价值"
+      "本章未载": "场馆、参展数、奖项"
+    tags: [ch11, event, greece, exhibition, industry]
+    rel:
+      - ["events/great-exhibition-1851.md", "influenced_by", "对于尝试工业化的希腊来说，水晶宫的一个显著影响是被称作奥林匹亚的国家展览的组织", "第11章 L334"]
+      - ["institutions/athens-school-of-arts.md", "associated_institution", "该展览是为了推销希腊本国的工业、农业以及畜牧业产品", "第11章 L334"]
+    note: "「最初想办成年度展，结果二十九年只办了五届」——这个落差本身就是判断。作者没有评价，卡片把届次与原计划并列，读者自己会读出来。"
+
+  - slug: greek-typeface
+    type: "term"
+    title: "希腊字体"
+    en: "Greek typeface"
+    sub_type: "typeface_tradition"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-print"
+    role: "term_anchor"
+    loc: "第11章 L338"
+    desc: "15—20 世纪间设计的大量希腊字体，几乎全部出自外国印刷工之手；希腊自己「几乎没有生产出什么字体」。"
+    trans:
+      term_original: "Greek type"
+      term_zh: "希腊字体"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记字体谱系与两次技术难题。"
+      "总体判断": "大量希腊字体是在 15 世纪到 20 世纪之间设计的，但希腊自己几乎没有生产出什么字体"
+      "最初动力": "出版希腊古典文本"
+      "阿尔丁字体": "奥尔都斯·马努迪尔乌斯 15—16 世纪书籍中引入的希腊字体，以抄书吏罗斯塔特斯的手迹为基础；复制手迹的尝试没有变成一种成功的字体"
+      "加拉蒙": "克洛德·加拉蒙以另一位希腊书吏的手迹为基础，16 世纪 40 年代刻出三个尺寸的希腊字体；主导希腊字体设计直到 18 世纪"
+      "主要障碍": "复杂的连体字母，这个问题在后来的设计中才设法解决"
+      "迪多特": "1805 年完成，至少一个世纪里是希腊使用最广泛的字体"
+      "迪多特对希腊": "对希腊有着很深的热爱；训练了一名希腊印刷工；将他的第一批印刷机之一捐献给独立战争之后的希腊"
+      "字形判断": "如列奥尼达所指出的，传达出一种结实、开阔的感觉，是手写体特征与后来的现代希腊体理性主义特征的中和"
+      "图版": "图 11.16（迪多特，希腊字体）"
+      "本章未载": "字形表、字距、现代希腊字体设计"
+    tags: [ch11, term, greece, typography, typeface]
+    rel:
+      - ["persons/aldus-manutius.md", "created_by", "几种奥尔都斯·马努迪尔乌斯（Aldus Manutius）在15世纪和16世纪早期所出版的书籍中所引入的希腊字体", "第11章 L338"]
+      - ["persons/claude-garamond.md", "created_by", "克洛德·加拉蒙（Claude Garamond）以另外一位希腊书吏的手迹为基础进行设计，于16世纪40年代刻出了一种三个尺寸的希腊字体", "第11章 L338"]
+      - ["persons/firmin-didot.md", "created_by", "迪多特完成于1805年的字体在至少一个世纪里成为希腊使用最为广泛的字体", "第11章 L340"]
+      - ["persons/gerry-leonidas.md", "commentary_by", "如杰瑞·列奥尼达（Gerry Leonidas）所指出的，迪多特的希腊字体传达出一种结实、开阔的感觉", "第11章 L340"]
+    note: "这张卡是本章「小国路径」的第二个样本：字体是进口的，但接受史是完整的。作者的原话是「希腊自己几乎没有生产出什么字体」——卡片不把它改写成「希腊字体设计」，也不把外国印刷工写成希腊的成就。"
+
+  - slug: gerry-leonidas
+    type: "person"
+    title: "杰瑞·列奥尼达"
+    en: "Gerry Leonidas"
+    sub_type: "typographer"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-print"
+    role: "supporting_source"
+    loc: "第11章 L340"
+    desc: "当代字体研究者；本章借他的判断形容迪多特希腊字体的字形特征。"
+    trans:
+      name_original: "Gerry Leonidas"
+      name_zh: "杰瑞·列奥尼达"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他被引用的那一处判断。"
+      "身份": "字体研究者"
+      "被引内容": "迪多特的希腊字体传达出结实、开阔的感觉，是手写体特征与后来的现代希腊体理性主义特征的中和"
+      "本章未载": "任职、著作、其他论点"
+    tags: [ch11, person, historiography, typography]
+    rel:
+      - ["persons/firmin-didot.md", "commentator_on", "如杰瑞·列奥尼达（Gerry Leonidas）所指出的", "第11章 L340"]
+      - ["terms/greek-typeface.md", "commentator_on", "迪多特的希腊字体传达出一种结实、开阔的感觉", "第11章 L340"]
+    note: "本章引他只为一句字形描写。这类「一句话评论者」在书里统一作 supporting_source，不升格为论述参与者。"
+
+  - slug: ephemeris
+    type: "publication"
+    title: "《新闻》"
+    en: "Ephemeris"
+    sub_type: "newspaper"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-print"
+    role: "source_publication"
+    loc: "第11章 L342"
+    desc: "1790 年在维也纳出版的第一份希腊文报纸；希腊的印刷史从国境外开始。"
+    trans:
+      title_original: "Ephemeris"
+      title_original_language: "Greek"
+      title_zh: "《新闻》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的年份、地点与同期的国外刊物。"
+      "创刊": "1790 年"
+      "出版地": "维也纳，而不是多数希腊人生活的奥斯曼帝国"
+      "同期刊物": "文艺杂志《学者赫尔墨斯》（Hermes the Scholar），表达希腊启蒙运动（Greek Enlightenment）的思想"
+      "启蒙运动": "试图将欧洲启蒙运动的价值观和理想转译到希腊世界；许多在欧洲大学学习的希腊年轻人回国后推动了这一进程"
+      "本章未载": "期数、主编、内容"
+    tags: [ch11, publication, greece, newspaper, diaspora]
+    rel:
+      - ["terms/greek-typeface.md", "associated_person", "系统化印刷直到独立战争时才在希腊开始采用", "第11章 L342"]
+      - ["terms/megali-idea.md", "associated_person", "它表达了希腊启蒙运动（Greek Enlightenment）的思想", "第11章 L342"]
+    note: "「第一份希腊文报纸不在希腊出版」这条与字体史同构：技术、资本、读者都在国外，本土只有接受端。卡片不把维也纳写成希腊城市，只在字段里注明。"
+
+  - slug: salpinx-hellenike
+    type: "publication"
+    title: "《希腊号角》"
+    en: "Salpinx Hellenike"
+    sub_type: "newspaper"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-print"
+    role: "source_publication"
+    loc: "第11章 L362"
+    desc: "1821 年首次发行；独立战争后在新国家里出现的大量报纸的第一份。"
+    trans:
+      title_original: "Salpinx Hellenike"
+      title_original_language: "Greek"
+      title_zh: "《希腊号角》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创刊年与位置。"
+      "创刊": "1821 年"
+      "位置": "独立战争后开始出现在这个新国家中的大量报纸的第一份"
+      "本章未载": "主编、期数、政治立场"
+    tags: [ch11, publication, greece, newspaper]
+    rel:
+      - ["publications/ephemeris.md", "successor_of", "他们的努力促使了大量报纸在独立战争后开始出现在这个新国家中。第一份是《希腊号角》", "第11章 L344"]
+      - ["events/great-exhibition-1851.md", "associated_event", "他们的努力促使了大量报纸在独立战争后开始出现在这个新国家中", "第11章 L344"]
+    note: "薄卡。它与《新闻》构成「国外—国内」的对照：1790 年在维也纳，1821 年在希腊本土，中间隔着独立战争。"
+
+  - slug: hellenikos-tachydromos
+    type: "publication"
+    title: "《希腊邮报》"
+    en: "Hellenikos Tachydromos"
+    sub_type: "newspaper"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-print"
+    role: "source_publication"
+    loc: "第11章 L362"
+    desc: "1836 年创刊，起初一周两期；它刊出了希腊最早的报纸广告，也是本章观察广告设计的样本。"
+    trans:
+      title_original: "Hellenikos Tachydromos"
+      title_original_language: "Greek"
+      title_zh: "《希腊邮报》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的刊期与广告类型。"
+      "创刊": "1836 年"
+      "刊期": "起初一周两期"
+      "双语": "许多报纸是双语的"
+      "广告内容": "大部分是简单的宣告——印刷业者宣布成立新印刷企业；出版商或翻译宣告新书和报纸；销售人员推销各种商品"
+      "广告形式": "大部分只是方块形的文字稿件；从 19 世纪 40 年代开始，一些广告出现了边界和不同画家的装饰"
+      "设计影响": "受流行的维多利亚风格影响，尽管他们在尝试装饰时起初是很温和的"
+      "研究者": "如玛利亚·尼古拉斯（Maria Nicholas）所展示出来的"
+      "本章未载": "主编、发行量、版面尺寸"
+    tags: [ch11, publication, greece, newspaper, advertising]
+    rel:
+      - ["publications/salpinx-hellenike.md", "associated_person", "《希腊邮报》（Hellenikos Tachydromos）起初在1836年是一周两期，包含一些最早的报纸广告", "第11章 L362"]
+      - ["works/fix-beer.md", "associated_person", "19世纪时广告中的一种主流产品是菲克斯啤酒（Fix Beer）", "第11章 L362"]
+      - ["procedures/wood-engraving.md", "associated_person", "对于木刻技术有着广泛吸收", "第11章 L364"]
+    note: "「广告的设计受维多利亚风格影响，但起初很温和」——这句是本章对希腊广告最精确的判断：装饰是慢慢加上去的，不是一次到位的。卡片把「温和」写进字段，不用「朴素」这种评价词。"
+
+  - slug: fix-beer
+    type: "work"
+    title: "菲克斯啤酒"
+    en: "Fix Beer"
+    sub_type: "product"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-print"
+    role: "representative_work"
+    loc: "第11章 L362"
+    desc: "巴伐利亚人随奥森国王来到希腊后造的啤酒；19 世纪希腊报纸广告里出现最多的产品。"
+    trans:
+      title_original: "Fix Beer"
+      title_original_language: "Greek"
+      title_zh: "菲克斯啤酒"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的来历与广告地位。"
+      "制造者": "一位巴伐利亚人，在奥森国王到来时进入希腊"
+      "接受过程": "最开始在王室很受欢迎，后来很快在整个希腊赢得热衷者"
+      "广告地位": "19 世纪时广告中的一种主流产品"
+      "本章未载": "厂址、配方、商标设计"
+    tags: [ch11, work, greece, beer, advertising]
+    rel:
+      - ["persons/king-othon.md", "associated_event", "一种由一位巴伐利亚人所制造的啤酒，他在奥森国王到来时进入了希腊", "第11章 L362"]
+      - ["publications/hellenikos-tachydromos.md", "visualized_in", "19世纪时广告中的一种主流产品是菲克斯啤酒（Fix Beer）", "第11章 L362"]
+    note: "建这张卡是因为它串起了两节：巴伐利亚统治带来的人（S10 第一段）变成了报纸广告里的商品（S10 第三段）。一个产品把政治史与广告史接上，这类节点本章只有这一处。"
+
+  - slug: klimis-mastoridis
+    type: "person"
+    title: "克里米斯·马斯特里迪斯"
+    en: "Klimis Mastoridis"
+    sub_type: "historian"
+    sec: "ch11.S10"
+    topic: "ch11-s10-greek-print"
+    role: "supporting_source"
+    loc: "第11章 L364"
+    desc: "当代研究者；本章借他记录希腊印刷商在广告排版上用的一整套元素。"
+    trans:
+      name_original: "Klimis Mastoridis"
+      name_zh: "克里米斯·马斯特里迪斯"
+      name_original_language: "Greek"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他被引用的那处记录。"
+      "身份": "研究者"
+      "被引内容": "19 世纪后期对于木刻技术有着广泛吸收；许多印刷商使用一系列元素——厚尺子、排版装饰、不同尺寸的字体、边界和空白——以使广告与众不同"
+      "连带": "除迪多特体之外，成套式字体也被投入使用，尤其是出于展示目的的出版物刊头和启事"
+      "本章未载": "著作名、任职机构"
+    tags: [ch11, person, historiography, typography, greece]
+    rel:
+      - ["publications/hellenikos-tachydromos.md", "commentator_on", "如克里米斯·马斯特里迪斯（Klimis Mastoridis）所写的", "第11章 L364"]
+      - ["terms/greek-typeface.md", "commentator_on", "在此时期，除迪多特体之外，成套式字体也被投入使用", "第11章 L364"]
+    note: "他列的那五个元素（厚尺子、排版装饰、字号、边界、空白）是本章对「排版设计」最具体的一份清单——不是风格，是可操作的手段。卡片照录五项，不归纳成「版面语言」。"

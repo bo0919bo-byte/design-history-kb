@@ -1,0 +1,728 @@
+
+  - slug: napoleon-iii
+    type: "person"
+    title: "拿破仑三世"
+    en: "Napoleon III"
+    sub_type: "ruler"
+    sec: "ch11.S01"
+    topic: "ch11-s01-france-laborde"
+    role: "key_person"
+    loc: "第11章 L13"
+    desc: "第二帝国皇帝；把独裁与私营企业绑在一起，用公共工程、博览会与巴黎改造把法国做成工业强国。"
+    trans:
+      name_original: "Napoleon III"
+      name_zh: "拿破仑三世"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他 1852—1870 年的经济与文化政策。"
+      "在位": "1852 年被宣布为第二共和国皇帝，至 1870 年"
+      "统治方式": "独裁政权与私营企业的有利局势联合"
+      "政策": "推动公共建设；支持铁路；设贷款机构；监督巴黎重建"
+      "社会面": "对穷人怀有同情，创办社会福利机构，推动为劳动人民提供清洁住处"
+      "博览会": "1855 年法国第一次世界博览会"
+      "家具品位": "怀旧；让首席家具师复制路易十五、路易十六家具"
+      "本章未载": "帝国政治史、军事失败的过程"
+    tags: [ch11, person, france, politics, exposition]
+    rel:
+      - ["publications/de-lunion-des-arts-et-de-lindustrie.md", "associated_person", "1856年，在展览之后，里奥·德·拉贝德（Léon de Laborde），一位水晶宫展览批评家", "第11章 L15"]
+      - ["events/exposition-universelle-1855.md", "operated_by", "在拿破仑三世的指导下，法国1855年组织了该国的第一次世界博览会", "第11章 L15"]
+      - ["persons/baron-haussmann.md", "associated_person", "并监督现代巴黎的重建工作", "第11章 L13"]
+      - ["works/galerie-des-machines.md", "associated_person", "在 1867 年的世界博览会中，拿破仑三世对于贫民生活的担忧非常明显。", "第11章 L28"]
+    note: "作者对他有两句判词：经济上「成功」，家具品位上「怀旧」（L13、L30）。卡片两面都留，不写成单纯的现代化推手。"
+
+  - slug: leon-de-laborde
+    type: "person"
+    title: "里奥·德·拉贝德"
+    en: "Léon de Laborde"
+    sub_type: "critic_official"
+    sec: "ch11.S01"
+    topic: "ch11-s01-france-laborde"
+    role: "key_person"
+    loc: "第11章 L15"
+    desc: "水晶宫展览的批评者，1856 年写出法国第一份系统的国家设计政策方案；他的呼吁四十年后才被人兑现。"
+    trans:
+      name_original: "Léon de Laborde"
+      name_zh: "里奥·德·拉贝德"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的书与四条主张。"
+      "身份": "水晶宫展览批评家；国家设计政策的提出者与倡导者"
+      "著作": "《关于艺术与产业的联合》，1856 年"
+      "诊断": "法国装饰艺术与工业生产相互隔离"
+      "主张": "儿童制图教育；年轻人工作室培训；容纳 24,000 名学生的高级应用艺术学校；政府办出版、剧院、露天展示、城市设计与机器示范厂"
+      "思想来源": "工业美学以材料诚实为基础，与普金、科尔相似"
+      "本章未载": "生平、官职、书的篇幅"
+    tags: [ch11, person, france, criticism, policy]
+    rel:
+      - ["publications/de-lunion-des-arts-et-de-lindustrie.md", "author_of", "在一部不朽著作《关于艺术与产业的联合》（De l'Union des Arts et de l'Industrie）中探讨了应用艺术对于产业发展的贡献", "第11章 L15"]
+      - ["persons/henry-cole.md", "associated_person", "拉贝德所拥护的工业美学是以材料的诚实和那些与英国的普金和科尔的言论极为相似的事实为基础", "第11章 L22"]
+    note: "作者把他与柯尔贝尔相比：同样是「国家工业计划」的提出者，但「没有像柯尔贝尔那样接近权力」（L24），因此只是倡导者。这条比较决定了他的历史位置——思想先行，制度滞后。"
+
+  - slug: de-lunion-des-arts-et-de-lindustrie
+    type: "publication"
+    title: "《关于艺术与产业的联合》"
+    en: "De l'Union des Arts et de l'Industrie"
+    sub_type: "policy_treatise"
+    sec: "ch11.S01"
+    topic: "ch11-s01-france-laborde"
+    role: "source_publication"
+    loc: "第11章 L15"
+    desc: "1856 年出版；本章第一份「国家设计政策」文本，诊断是装饰艺术与工业生产隔离。"
+    trans:
+      title_original: "De l'Union des Arts et de l'Industrie"
+      title_original_language: "French"
+      title_zh: "《关于艺术与产业的联合》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的诊断与主张清单。"
+      "出版": "1856 年（1855 年博览会之后）"
+      "作者": "拉贝德"
+      "诊断": "法国装饰艺术与工业生产的隔离"
+      "主张": "制图教育、工作室培训、高级应用艺术学校、政府出版物与展示、城市设计、机器示范厂"
+      "后果": "法国中产阶级「并不怎么感兴趣」，把拿破仑的想法看作乌托邦"
+      "本章未载": "篇幅、出版者、再版"
+    tags: [ch11, publication, france, policy, design]
+    rel:
+      - ["persons/leon-de-laborde.md", "authored_by", "在一部不朽著作《关于艺术与产业的联合》（De l'Union des Arts et de l'Industrie）中探讨了应用艺术对于产业发展的贡献", "第11章 L15"]
+      - ["persons/napoleon-iii.md", "associated_person", "然而，法国中产阶级对此并不怎么感兴趣，并把拿破仑的想法看作是没有希望的乌托邦。", "第11章 L15"]
+    note: "这本书的地位与第 9 章欧文·琼斯的《装饰法则》相当：都是用一本书提出一套制度方案。差别在于琼斯谈形式规律，拉贝德谈国家组织。"
+
+  - slug: baron-haussmann
+    type: "person"
+    title: "奥斯曼"
+    en: "Baron Haussmann"
+    sub_type: "administrator"
+    sec: "ch11.S01"
+    topic: "ch11-s01-haussmann-and-department-stores"
+    role: "key_person"
+    loc: "第11章 L24"
+    desc: "第二帝国的巴黎改造负责人；他把城市按阶层切开，也用可关闭的林荫大道把城市变成可控空间。"
+    trans:
+      name_original: "Baron George-Eugène Hausmann"
+      name_zh: "奥斯曼"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两项城市手法。"
+      "生卒": "1809—1891 年"
+      "职务": "巴黎现代化负责人"
+      "标志建筑": "查尔斯·加尼叶歌剧院"
+      "手法一": "将各社会阶层隔离成不同的居住区"
+      "手法二": "引进可关闭干线以阻止民间骚乱的宽阔林荫大道系统"
+      "本章未载": "财政安排、任职年限、拆迁规模"
+    tags: [ch11, person, france, urbanism]
+    rel:
+      - ["works/palais-garnier.md", "associated_work", "这位官员以查尔斯·加尼叶歌剧院（Charles Garnier's Opera）为标志建筑建立起了一座现代化都市", "第11章 L24"]
+      - ["persons/napoleon-iii.md", "associated_person", "并监督现代巴黎的重建工作", "第11章 L13"]
+    note: "原文姓名作 `Hausmann`（通行 Haussmann），照录。卡片把「阶层隔离」与「可关闭干线」并列，因为作者是把它们当同一套治理技术写的。改巴黎的落点已另建 `places/paris`，本卡不再重复挂。"
+
+  - slug: palais-garnier
+    type: "work"
+    title: "加尼叶歌剧院"
+    en: "Palais Garnier"
+    sub_type: "building"
+    sec: "ch11.S01"
+    topic: "ch11-s01-haussmann-and-department-stores"
+    role: "supporting_source"
+    loc: "第11章 L24"
+    desc: "奥斯曼时代巴黎的标志建筑；本章只用它给「现代化都市」一个形象。"
+    trans:
+      title_original: "Charles Garnier's Opera"
+      title_original_language: "French"
+      title_zh: "加尼叶歌剧院"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记它的建筑师与地标地位。"
+      "建筑师": "查尔斯·加尼叶"
+      "地位": "奥斯曼改造巴黎的标志建筑"
+      "本章未载": "年代、风格、结构、观众厅"
+    tags: [ch11, work, france, architecture]
+    rel:
+      - ["persons/baron-haussmann.md", "associated_person", "这位官员以查尔斯·加尼叶歌剧院（Charles Garnier's Opera）为标志建筑建立起了一座现代化都市", "第11章 L24"]
+    note: "薄卡。原文没有给它的年代与风格判断，卡片不补「布杂艺术」这类风格标签。"
+
+  - slug: paris
+    type: "place"
+    title: "巴黎"
+    en: "Paris"
+    sub_type: "capital_city"
+    sec: "ch11.S01"
+    topic: "ch11-s01-haussmann-and-department-stores"
+    role: "geographical_context"
+    loc: "第11章 L24"
+    desc: "本章把巴黎当作一件被设计出来的东西：奥斯曼切开的街区、林荫大道、百货商店、四届博览会，最后是铁塔上俯瞰到的「极其现代的大都市」。"
+    trans:
+      name_original: "Paris"
+      name_zh: "巴黎"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在 1852—1889 年间的四次改造与展场功能。"
+      "改造者": "奥斯曼（1852—1870 年间负责）"
+      "空间手法": "阶层分区居住；可关闭干线的宽阔林荫大道系统"
+      "商业空间": "蓬马歇、罗浮宫、普兰当等百货商店开业，零售业革命"
+      "展场": "1855、1867、1878、1889 四届世界博览会"
+      "形象": "1889 年铁塔电梯把人送到高处，「俯瞰巴黎这个极其现代的大都市」"
+      "本章未载": "人口、面积、行政建制、公社事件的过程"
+    tags: [ch11, place, france, urbanism, exposition]
+    rel:
+      - ["persons/baron-haussmann.md", "associated_person", "与此同时，拿破仑三世开始了激进的巴黎城现代化，由巴恩·乔治－欧仁·奥斯曼（Baron George-Eugène Hausmann, 1809—1891年）负责", "第11章 L24"]
+      - ["persons/napoleon-iii.md", "associated_person", "并监督现代巴黎的重建工作", "第11章 L13"]
+      - ["institutions/bon-marche.md", "location_of", "作为现代化进程的一部分，巴黎经历了零售业的革命", "第11章 L26"]
+      - ["events/exposition-universelle-1889.md", "hosted_by", "在为庆祝法国大革命一百周年而举办的1889年博览会上", "第11章 L34"]
+      - ["works/eiffel-tower.md", "location_of", "在这里他们可以将视线越过博览会场，俯瞰巴黎这个极其现代的大都市", "第11章 L34"]
+    note: "建这张卡的理由：本章对巴黎的写法是「城市＝设计物」——街区被切开、大道可以关闭、商店布置成展场、铁塔给人一个俯瞰点。四处证据分工不同，卡片按这四件事建，不写城市通史。"
+
+  - slug: bon-marche
+    type: "institution"
+    title: "蓬马歇百货"
+    en: "Bon Marché"
+    sub_type: "department_store"
+    sec: "ch11.S01"
+    topic: "ch11-s01-haussmann-and-department-stores"
+    role: "key_institution"
+    loc: "第11章 L26"
+    desc: "巴黎第一批百货商店之一；铁与玻璃的室内由布洛瓦与埃菲尔合作，商店成了「商业＋文化」的场所。"
+    trans:
+      name_original: "Bon Marché"
+      name_zh: "蓬马歇"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的建筑与经营手法。"
+      "开业背景": "巴黎零售业革命"
+      "建筑": "钢铁与玻璃的现代室内，布洛瓦与埃菲尔合作设计"
+      "经营": "办音乐会、展览与其他活动以吸引顾客"
+      "作用": "作为商品汇集节点，促成中产阶级生活方式"
+      "本章未载": "创始人、营业额、楼层与卖场面积"
+    tags: [ch11, institution, france, retail, architecture]
+    rel:
+      - ["persons/louis-charles-boileau.md", "created_by", "用钢铁和玻璃构建起现代化室内的蓬马歇，是由著名建筑师路易斯－查尔斯·布洛瓦（Louis-Charles Boileau, 1837—1914年）", "第11章 L26"]
+      - ["persons/gustave-eiffel.md", "created_by", "与后来的埃菲尔铁塔工程师古斯塔夫·埃菲尔（Gustave Eifel, 1832—1923年）合作设计的", "第11章 L26"]
+      - ["terms/grands-magasins.md", "exemplified_by", "这些商店引领了文化与商业的融合", "第11章 L26"]
+    note: "这是全书第一次把「商店」当设计对象：建筑（铁与玻璃）、陈列（商品汇集）、活动（音乐会与展览）三件事合起来才构成百货商店。卡片因此不按「商业史」建，按「空间设计」建。"
+
+  - slug: printemps
+    type: "institution"
+    title: "普兰当百货"
+    en: "Printemps"
+    sub_type: "department_store"
+    sec: "ch11.S01"
+    topic: "ch11-s01-haussmann-and-department-stores"
+    role: "supporting_source"
+    loc: "第11章 L26"
+    desc: "巴黎百货之一；它的 1880 年产品目录成了本章判断「中产怀旧品位」的证据。"
+    trans:
+      name_original: "Printemps"
+      name_zh: "普兰当"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的目录与所反映的品位。"
+      "开业": "与蓬马歇、罗浮宫同期"
+      "证据": "1880 年左右产品目录中的长榻与脚凳"
+      "所反映的品位": "昂贵木雕、镀金流苏、饰边；参考过往样式又满足现代舒适"
+      "本章未载": "创始人、营业额、建筑"
+    tags: [ch11, institution, france, retail, furniture]
+    rel:
+      - ["persons/napoleon-iii.md", "associated_person", "他让首席家具师复制路易十五和路易十六时期的家具，这得到了他的妻子欧仁皇后的支持", "第11章 L30"]
+      - ["terms/grands-magasins.md", "exemplified_by", "以普兰当（Printemps）百货公司1880年左右产品目录中的长榻和脚凳为例", "第11章 L30"]
+    note: "它的目录在本章承担一个反证：中产阶级买的不是「现代设计」，而是「看起来有来历的现代舒适」。这条判断与本章的进步叙事相反，卡片照录。"
+
+  - slug: louis-charles-boileau
+    type: "person"
+    title: "路易斯－查尔斯·布洛瓦"
+    en: "Louis-Charles Boileau"
+    sub_type: "architect"
+    sec: "ch11.S01"
+    topic: "ch11-s01-haussmann-and-department-stores"
+    role: "supporting_source"
+    loc: "第11章 L26"
+    desc: "建筑师；蓬马歇的铁与玻璃室内出自他手，与埃菲尔合作。薄卡。"
+    trans:
+      name_original: "Louis-Charles Boileau"
+      name_zh: "路易斯－查尔斯·布洛瓦"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他与蓬马歇。"
+      "生卒": "1837—1914 年"
+      "身份": "建筑师"
+      "作品": "蓬马歇百货的铁与玻璃室内（与埃菲尔合作）"
+      "本章未载": "其他建筑、教育背景"
+    tags: [ch11, person, france, architecture]
+    rel:
+      - ["institutions/bon-marche.md", "creator_of", "用钢铁和玻璃构建起现代化室内的蓬马歇，是由著名建筑师路易斯－查尔斯·布洛瓦（Louis-Charles Boileau, 1837—1914年）", "第11章 L26"]
+    note: "薄卡。他与埃菲尔的分工原文没写，卡片不推测谁负责结构谁负责空间。"
+
+  - slug: gustave-eiffel
+    type: "person"
+    title: "古斯塔夫·埃菲尔"
+    en: "Gustave Eiffel"
+    sub_type: "engineer"
+    sec: "ch11.S01"
+    topic: "ch11-s01-french-expositions"
+    role: "key_person"
+    loc: "第11章 L26"
+    desc: "工程师；蓬马歇的室内与 1889 年的铁塔都与他有关，本章把他当作「工程美学」的代言人。"
+    trans:
+      name_original: "Gustave Eifel"
+      name_zh: "古斯塔夫·埃菲尔"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与蓬马歇、铁塔两件事。"
+      "生卒": "1832—1923 年"
+      "身份": "工程师"
+      "作品一": "蓬马歇百货的室内（与布洛瓦合作）"
+      "作品二": "1889 年博览会铁塔"
+      "本章未载": "桥梁作品、公司规模"
+    tags: [ch11, person, france, engineering, architecture]
+    rel:
+      - ["works/eiffel-tower.md", "creator_of", "由工程师亚历山大-古斯塔夫·埃菲尔（Alexandre-Gustave Eifel）构想的高耸铁塔（图11.02）", "第11章 L34"]
+      - ["institutions/bon-marche.md", "creator_of", "与后来的埃菲尔铁塔工程师古斯塔夫·埃菲尔（Gustave Eifel, 1832—1923年）合作设计的", "第11章 L26"]
+    note: "原文两处姓名都漏 f（`Eifel`），且 L26 作 Gustave、L34 作 Alexandre-Gustave；卡片 `en` 用 L26 的形式，全名留在字段外不补。"
+
+  - slug: eiffel-tower
+    type: "work"
+    title: "埃菲尔铁塔"
+    en: "Eiffel Tower"
+    sub_type: "structure"
+    sec: "ch11.S01"
+    topic: "ch11-s01-french-expositions"
+    role: "representative_work"
+    loc: "第11章 L34"
+    desc: "1889 年博览会的铁塔：15,000 个构件、984 英尺、世界最高记录保持 40 年；本章把它读作「技术的无限可能」。"
+    trans:
+      title_original: "tour Eiffel"
+      title_original_language: "French"
+      title_zh: "埃菲尔铁塔"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的数据、象征与游览方式。"
+      "年代": "1889 年（法国大革命一百周年博览会）"
+      "数据": "15,000 个铁制构件；984 英尺；现场组装"
+      "记录": "世界最高建筑，保持 40 年"
+      "象征": "技术的无限可能；对未来技术成就的期许"
+      "游览": "电梯把公众带到几个高度层级，可俯瞰巴黎"
+      "图版": "图 11.02"
+      "本章未载": "设计团队、争议、后来的用途"
+    tags: [ch11, work, france, engineering, exposition]
+    rel:
+      - ["persons/gustave-eiffel.md", "created_by", "由工程师亚历山大-古斯塔夫·埃菲尔（Alexandre-Gustave Eifel）构想的高耸铁塔（图11.02）", "第11章 L34"]
+      - ["events/exposition-universelle-1889.md", "associated_event", "在为庆祝法国大革命一百周年而举办的1889年博览会上", "第11章 L34"]
+    note: "作者对它的读法是「象征」而非「结构」：两句话都在讲技术信心（「直插云天，象征着技术的无限可能」）。卡片把这条与数据并列，不写成工程史条目。"
+
+  - slug: galerie-des-machines
+    type: "work"
+    title: "机械馆"
+    en: "Galerie des Machines"
+    sub_type: "exhibition_hall"
+    sec: "ch11.S01"
+    topic: "ch11-s01-french-expositions"
+    role: "representative_work"
+    loc: "第11章 L34"
+    desc: "1889 年博览会的机器馆，杜特与康泰明合作；1878 年那座的同名建筑则是「铁与玻璃＋无数排蒸汽机」。"
+    trans:
+      title_original: "Galerie des Machines"
+      title_original_language: "French"
+      title_zh: "机械馆"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记 1878 与 1889 两座同名建筑。"
+      "1878 年版": "铁与玻璃构成，内有无数据蒸汽机、发电机与第一个水力电梯"
+      "1889 年版": "建筑师杜特（1845—1906）与工程师康泰明（1840—1895）合作"
+      "本章未载": "跨度、材料用量、拆除时间"
+    tags: [ch11, work, france, engineering, exposition]
+    rel:
+      - ["events/exposition-universelle-1878.md", "associated_event", "在展览中同样有特色的是巨大的用铁和玻璃构成的“机器画廊”（Galerie des Machines）", "第11章 L32"]
+      - ["events/exposition-universelle-1889.md", "associated_event", "二是由建筑师费尔南德·杜特（Ferdinand Dutert, 1845—1906年）和工程师维克多·康泰明（Victor Contamin, 1840—1895年）合作设计的巨大的机械馆（Galerie des Machines）", "第11章 L34"]
+    note: "原文对两届用了两个译名：「机器画廊」（1878）与「机械馆」（1889），英文同名。卡片合为一卡、分字段记两座，因为作者是在讲同一件事的两次升级。"
+
+  - slug: exposition-universelle-1855
+    type: "event"
+    title: "1855 年巴黎世界博览会"
+    en: "Exposition Universelle, 1855"
+    sub_type: "world_exposition"
+    sec: "ch11.S01"
+    topic: "ch11-s01-french-expositions"
+    role: "evidence_event"
+    loc: "第11章 L15"
+    disambiguation: "同名组内的区分：1855 年是法国第一届，功能是宣示文明力量。与 1867（廉价设计）、1878（修复民族自尊）、1889（炫耀技术）不同届、不同用途。"
+    desc: "法国第一次世界博览会；与水晶宫不同，它明确宣示法国「作为一种文明力量」。"
+    trans:
+      name_original: "Exposition Universelle"
+      name_zh: "巴黎世界博览会"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的年份与定位。"
+      "年份": "1855 年"
+      "主办": "拿破仑三世治下的法国"
+      "定位": "与水晶宫不同，皇帝支持展览具有艺术特色，宣示法国作为文明力量"
+      "后续": "1856 年拉贝德的书即针对此展而写"
+      "本章未载": "场馆、参展国、观众数"
+    tags: [ch11, event, france, exposition]
+    rel:
+      - ["persons/napoleon-iii.md", "hosted_by", "在拿破仑三世的指导下，法国1855年组织了该国的第一次世界博览会", "第11章 L15"]
+      - ["publications/de-lunion-des-arts-et-de-lindustrie.md", "associated_event", "1856年，在展览之后", "第11章 L15"]
+    note: "它在本章的功能是「引出拉贝德」：博览会办完，批评才写出来。卡片把这条因果写进字段，不单独讲展品。"
+
+  - slug: exposition-universelle-1867
+    type: "event"
+    title: "1867 年巴黎世界博览会"
+    en: "Exposition Universelle, 1867"
+    sub_type: "world_exposition"
+    sec: "ch11.S01"
+    topic: "ch11-s01-french-expositions"
+    role: "evidence_event"
+    loc: "第11章 L28"
+    disambiguation: "同名组内的区分：1867 年这一届的功能是展示廉价设计与社会目的。与 1855、1878、1889 不同届、不同用途。"
+    desc: "第一次把「廉价设计」摆进国家博览会：焦点从风格质疑转成设计的社会目的。"
+    trans:
+      name_original: "Exposition Universelle"
+      name_zh: "巴黎世界博览会"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的社会转向与英国的反应。"
+      "年份": "1867 年"
+      "展品": "廉价的住房、家具、厨房用具、工具、衣服、书籍的新设计"
+      "示范": "一些示范性房屋；查德威克称之为「伟大的人民群众住房改善中非常重要的进步」"
+      "判断": "格林哈尔希：焦点从对风格的质疑转向设计的社会目的"
+      "规模": "500 家法国及其他国家公司展示廉价商品"
+      "后续": "此后每一次法国展览都含廉价设计展示"
+      "本章未载": "场馆、观众数、组织者"
+    tags: [ch11, event, france, exposition, social]
+    rel:
+      - ["persons/paul-greenhalgh.md", "commentary_by", "如历史学家保罗·格林哈尔希（Paul Greenhalgh）所注意到的，展览中对于为劳动阶级而设计的强调将焦点从对风格的质疑转向了设计的社会目的", "第11章 L28"]
+      - ["persons/edwin-chadwick.md", "commentary_by", "这在英国改革家埃德温·查德威克（Edwin Chadwick）的一篇报告中以“伟大的人民群众住房改善中非常重要的进步”予以称赞", "第11章 L28"]
+    note: "这一届是本章的分水岭：设计第一次在国家博览会上被当作「社会问题」而不是「趣味问题」。卡片把作者引用的两位评论者各建一卡，让这条判断有出处。"
+
+  - slug: exposition-universelle-1878
+    type: "event"
+    title: "1878 年巴黎世界博览会"
+    en: "Exposition Universelle, 1878"
+    sub_type: "world_exposition"
+    sec: "ch11.S01"
+    topic: "ch11-s01-french-expositions"
+    role: "evidence_event"
+    loc: "第11章 L32"
+    disambiguation: "同名组内的区分：1878 年由第三共和国主办，功能是修复普法战争后的民族自尊。与 1855、1867、1889 不同届、不同用途。"
+    desc: "第三共和国为修复战败与公社的创伤而办；机器画廊里有无数排蒸汽机与第一台水力电梯。"
+    trans:
+      name_original: "Exposition Universelle"
+      name_zh: "巴黎世界博览会"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的政治动机与两件展品。"
+      "年份": "1878 年"
+      "动机": "修复普法战败与 1871 年公社造成的民族自尊伤害"
+      "展出": "建筑、装饰艺术、美术品"
+      "机器画廊": "铁与玻璃；无数排蒸汽机、发电机；第一个水力电梯"
+      "本章未载": "场馆、观众数、参展国"
+    tags: [ch11, event, france, exposition]
+    rel:
+      - ["works/galerie-des-machines.md", "host_of", "在展览中同样有特色的是巨大的用铁和玻璃构成的“机器画廊”（Galerie des Machines）", "第11章 L32"]
+      - ["terms/third-republic.md", "associated_person", "第三共和国的领导人策划了另一场将于1878年举办的世界展览。", "第11章 L32"]
+    note: "作者给它的定语是「试图恢复法国民族的骄傲」——博览会是政治工具，这条判断在本章反复出现，卡片照录。"
+
+  - slug: exposition-universelle-1889
+    type: "event"
+    title: "1889 年巴黎世界博览会"
+    en: "Exposition Universelle, 1889"
+    sub_type: "world_exposition"
+    sec: "ch11.S01"
+    topic: "ch11-s01-french-expositions"
+    role: "evidence_event"
+    loc: "第11章 L34"
+    disambiguation: "同名组内的区分：1889 年纪念大革命一百周年，功能是炫耀技术（埃菲尔铁塔与机械馆）。与前三届不同届、不同用途。"
+    desc: "法国大革命一百周年展；铁塔与机械馆两座建筑把「技术实力」直接摆成国家形象。"
+    trans:
+      name_original: "Exposition Universelle"
+      name_zh: "巴黎世界博览会"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的两座标志建筑。"
+      "年份": "1889 年"
+      "名义": "庆祝法国大革命一百周年"
+      "两座建筑": "埃菲尔铁塔；机械馆（杜特与康泰明）"
+      "判断": "法国在技术上日益增长的实力比 1878 年时更为提升"
+      "本章未载": "场馆、观众数、参展国"
+    tags: [ch11, event, france, exposition, engineering]
+    rel:
+      - ["works/eiffel-tower.md", "host_of", "在为庆祝法国大革命一百周年而举办的1889年博览会上", "第11章 L34"]
+      - ["works/galerie-des-machines.md", "host_of", "二是由建筑师费尔南德·杜特（Ferdinand Dutert, 1845—1906年）和工程师维克多·康泰明（Victor Contamin, 1840—1895年）合作设计的巨大的机械馆（Galerie des Machines）", "第11章 L34"]
+      - ["institutions/schneider-et-cie.md", "host_of", "施耐德公司在1889年的博览会上因为它的两个巨大的科里斯蒸汽机获得了一枚金牌", "第11章 L52"]
+    note: "第三届与第四届的差别在「谁在展示什么」：1878 年展示机器，1889 年展示「技术的信心」。卡片把这条写进 note，不合并两届。"
+
+  - slug: schneider-et-cie
+    type: "institution"
+    title: "施耐德公司"
+    en: "Schneider et Cie"
+    sub_type: "industrial_company"
+    sec: "ch11.S01"
+    topic: "ch11-s01-schneider"
+    role: "key_institution"
+    loc: "第11章 L40"
+    desc: "1836 年成立的法国工业巨头；从机车、蒸汽船做到炮舰与加农炮，也把「工序标准化」做成了制度。"
+    trans:
+      name_original: "Schneider et Cie"
+      name_zh: "施耐德公司"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产品谱、实验室与组织方法。"
+      "成立": "1836 年，阿道夫与欧仁·施耐德兄弟"
+      "基地": "乐魁索（Le Creusot）铸造厂"
+      "产品": "蒸汽机车、铁轨、蒸汽船、桥梁、火车车皮、加农炮、鱼雷舰、浮动船坞、无后坐力炮"
+      "方法": "1850 年设实验室监督质量、考证工程师建议；追随美国做法将生产工序标准化"
+      "组织": "「将不断涌现的新产品合并为千变万化的组织结构」"
+      "规模对比": "在多元化程度与生产设施规模上与克虏伯相似"
+      "本章未载": "营收、雇员数、家族后续"
+    tags: [ch11, institution, france, industry, engineering]
+    rel:
+      - ["places/le-creusot.md", "located_at", "施耐德兄弟购买了乐魁索（Le Creusot）的一家铸造厂", "第11章 L42"]
+      - ["works/corliss-steam-engine.md", "created_by", "施耐德公司在1889年的博览会上因为它的两个巨大的科里斯蒸汽机获得了一枚金牌", "第11章 L52"]
+      - ["institutions/krupp.md", "associated_institution", "施耐德公司在其多元化程度和生产设施规模方面与克虏伯公司有着相似表现", "第11章 L40"]
+    note: "本章对它的评价是「管理示范」而不是「产品示范」：真正被记住的是「把新产品并入组织结构」的方法（L40）。卡片把这条放在字段第一行，避免读成军工企业史。"
+
+  - slug: le-creusot
+    type: "place"
+    title: "乐魁索"
+    en: "Le Creusot"
+    sub_type: "industrial_town"
+    sec: "ch11.S01"
+    topic: "ch11-s01-schneider"
+    role: "geographical_context"
+    loc: "第11章 L42"
+    desc: "施耐德的铸造厂所在地；本章只把它当作「厂即城」的地理注脚。"
+    trans:
+      name_original: "Le Creusot"
+      name_zh: "乐魁索"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记它与施耐德的关系。"
+      "所在": "法国"
+      "事件": "1836 年后成为施耐德铸造厂与主要工作室所在地"
+      "本章未载": "人口、矿业史、城市形态"
+    tags: [ch11, place, france, industry]
+    rel:
+      - ["institutions/schneider-et-cie.md", "location_of", "施耐德兄弟购买了乐魁索（Le Creusot）的一家铸造厂", "第11章 L42"]
+    note: "薄卡。原文两处提到它（L42、L52），都只作为厂址；卡片不补法国工业城市史。"
+
+  - slug: edwin-chadwick
+    type: "person"
+    title: "埃德温·查德威克"
+    en: "Edwin Chadwick"
+    sub_type: "reformer"
+    sec: "ch11.S01"
+    topic: "ch11-s01-french-expositions"
+    role: "supporting_source"
+    loc: "第11章 L28"
+    desc: "英国改革家；他对 1867 年博览会示范住房的那句称赞，是本章唯一来自英国的正面回应。"
+    trans:
+      name_original: "Edwin Chadwick"
+      name_zh: "埃德温·查德威克"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他在 1867 年博览会报告中的评价。"
+      "身份": "英国改革家"
+      "在本章": "在一篇报告中称博览会的示范住房为「伟大的人民群众住房改善中非常重要的进步」"
+      "本章未载": "生卒、公共卫生改革经历、报告全文"
+    tags: [ch11, person, britain, reform, housing]
+    rel:
+      - ["events/exposition-universelle-1867.md", "commentator_on", "这在英国改革家埃德温·查德威克（Edwin Chadwick）的一篇报告中以“伟大的人民群众住房改善中非常重要的进步”予以称赞", "第11章 L28"]
+    note: "薄卡。他是英国公共卫生改革者，但本章只用他一句评语；卡片不补其《劳动人口卫生状况报告》。"
+
+  - slug: paul-greenhalgh
+    type: "person"
+    title: "保罗·格林哈尔希"
+    en: "Paul Greenhalgh"
+    sub_type: "historian"
+    sec: "ch11.S01"
+    topic: "ch11-s01-french-expositions"
+    role: "supporting_source"
+    loc: "第11章 L28"
+    desc: "展览史学者；本章两次引他，一次讲 1867 年的社会转向，一次讲此后每届都设廉价设计。"
+    trans:
+      name_original: "Paul Greenhalgh"
+      name_zh: "保罗·格林哈尔希"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他的两条判断。"
+      "身份": "历史学家（展览史）"
+      "判断一": "1867 年博览会把焦点从风格质疑转向设计的社会目的"
+      "判断二": "1867 年之后的每一次法国展览都包含廉价设计展示"
+      "本章未载": "著作、生卒、其他研究"
+    tags: [ch11, person, historiography, exposition]
+    rel:
+      - ["events/exposition-universelle-1867.md", "commentator_on", "如历史学家保罗·格林哈尔希（Paul Greenhalgh）所注意到的", "第11章 L28"]
+    note: "本章引了三位当代学者（格林哈尔希、施瓦茨、海斯科特、雅格、尼古拉斯、马斯特里迪斯、列奥尼达），都属「用二手判断搭框架」的一层；卡片统一建为 `supporting_source`，不建为人物志。"
+
+  - slug: jean-leon-gerome
+    type: "person"
+    title: "让－莱恩·杰罗姆"
+    en: "Jean-Léon Gérôme"
+    sub_type: "painter"
+    sec: "ch11.S01"
+    topic: "ch11-s01-haussmann-and-department-stores"
+    role: "boundary_case"
+    loc: "第11章 L30"
+    desc: "东方主义画家；本章用他的沙龙绘画说明「奇幻的东方奢侈品」如何进入中产家庭的品位。"
+    trans:
+      name_original: "Jean-Léon Gérôme"
+      name_zh: "让－莱恩·杰罗姆"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他的画与「东方」品位的关系。"
+      "身份": "东方主义画家"
+      "在本章": "其沙龙绘画中的「奇幻的东方奢侈品」是普兰当目录里那份品位的来源之一"
+      "本章未载": "生卒、作品名、教学"
+    tags: [ch11, person, france, painting, orientalism]
+    rel:
+      - ["terms/orientalisme.md", "associated_person", "这可以从东方主义画家让－莱恩·杰罗姆（Jean-Léon Gérôme）的沙龙绘画中看到", "第11章 L30"]
+    note: "薄卡。他的作用是给「东方主义」这个术语一个具体作者；卡片不展开东方主义批评理论，那超出底本。"
+
+  - slug: corliss-steam-engine
+    type: "work"
+    title: "科里斯蒸汽机"
+    en: "Corliss steam engine"
+    sub_type: "machine"
+    sec: "ch11.S01"
+    topic: "ch11-s01-schneider"
+    role: "representative_work"
+    loc: "第11章 L52"
+    desc: "1876 年费城首展、1889 年由施耐德造出两台并获金牌；「截至当时最大的发动机」。"
+    trans:
+      title_original: "Corliss steam engine"
+      title_original_language: "English"
+      title_zh: "科里斯蒸汽机"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的两次出场与用途。"
+      "首展": "1876 年费城一百周年博览会"
+      "规模": "截至当时最大的发动机"
+      "1889 年": "施耐德造的两台在巴黎博览会获金牌"
+      "用途": "为施耐德在乐魁索的主要工作室与办公室提供照明动力"
+      "本章未载": "功率、尺寸、制造者"
+    tags: [ch11, work, machine, engineering]
+    rel:
+      - ["institutions/schneider-et-cie.md", "created_by", "施耐德公司在1889年的博览会上因为它的两个巨大的科里斯蒸汽机获得了一枚金牌", "第11章 L52"]
+      - ["events/exposition-universelle-1889.md", "associated_event", "施耐德公司在1889年的博览会上因为它的两个巨大的科里斯蒸汽机获得了一枚金牌", "第11章 L52"]
+    note: "这台机器在本章的作用是反证：施耐德能造世界最大的发动机，却做不出「装饰与结构合一」的产品（L54）。卡片把这条对照写进 note。"
+
+  - slug: second-empire
+    type: "term"
+    title: "第二帝国"
+    en: "Second Empire"
+    sub_type: "period_label"
+    sec: "ch11.S01"
+    topic: "ch11-s01-france-laborde"
+    role: "term_anchor"
+    loc: "第11章 L13"
+    desc: "1852—1870 年的法国政体；本章把它当作「国家主导设计」的制度条件。"
+    trans:
+      term_original: "Second Empire"
+      term_zh: "第二帝国"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与设计政策的关系。"
+      "时段": "1852—1870 年"
+      "特征": "独裁政权与私营企业的有利局势联合"
+      "设计后果": "公共工程、博览会、巴黎改造、社会福利机构同时推进"
+      "本章未载": "政治史、外交、战争"
+    tags: [ch11, term, france, politics, period]
+    rel:
+      - ["persons/napoleon-iii.md", "associated_person", "1852年，拿破仑三世被正式宣布为第二共和国皇帝", "第11章 L13"]
+      - ["events/exposition-universelle-1855.md", "associated_event", "在拿破仑三世的指导下，法国1855年组织了该国的第一次世界博览会", "第11章 L15"]
+    note: "本章用「第二帝国」解释法国为什么是「政府主导型」：政策由皇帝一人推动，所以拉贝德只能倡导、不能执行。卡片把这条因果写进字段。"
+
+  - slug: third-republic
+    type: "term"
+    title: "第三共和国"
+    en: "Third Republic"
+    sub_type: "period_label"
+    sec: "ch11.S01"
+    topic: "ch11-s01-french-expositions"
+    role: "term_anchor"
+    loc: "第11章 L32"
+    desc: "1870 年之后的法国政体；它办 1878 年博览会的目的不是炫耀，而是修复民族自尊。"
+    trans:
+      term_original: "Third Republic"
+      term_zh: "第三共和国"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与 1878 年博览会的关系。"
+      "背景": "普法战败；1871 年巴黎公社"
+      "动作": "策划 1878 年世界展览，展出建筑、装饰艺术、美术品"
+      "目的": "恢复法国民族的骄傲"
+      "本章未载": "政体结构、总统名单、殖民政策"
+    tags: [ch11, term, france, politics, period]
+    rel:
+      - ["events/exposition-universelle-1878.md", "associated_event", "第三共和国的领导人策划了另一场将于1878年举办的世界展览。", "第11章 L32"]
+    note: "同一个国家、两届博览会、两种动机：第二帝国为「宣示文明」，第三共和国为「修复自尊」。两张 term 卡分立，正是为了让这条差别可见。"
+
+  - slug: grands-magasins
+    type: "term"
+    title: "百货商店"
+    en: "grands magasins"
+    sub_type: "retail_type"
+    sec: "ch11.S01"
+    topic: "ch11-s01-haussmann-and-department-stores"
+    role: "term_anchor"
+    loc: "第11章 L26"
+    desc: "19 世纪中期的巴黎新商业空间；它把购物变成文化活动，也因此成为室内设计的第一批大项目。"
+    trans:
+      term_original: "grands magasins"
+      term_zh: "百货商店"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的空间与经营特征。"
+      "代表": "蓬马歇、罗浮宫、普兰当"
+      "建筑": "钢铁与玻璃的现代室内"
+      "经营": "办音乐会、展览与其他活动"
+      "作用": "商品汇集节点；促成中产阶级生活方式"
+      "本章未载": "百货业在英美的平行发展"
+    tags: [ch11, term, france, retail, interior]
+    rel:
+      - ["institutions/bon-marche.md", "exemplified_by", "百货商店或大型百货商场如蓬马歇（Bon Marché）、罗浮宫（Louvre）、普兰当（Printemps）等纷纷开业", "第11章 L26"]
+      - ["institutions/printemps.md", "exemplified_by", "以普兰当（Printemps）百货公司1880年左右产品目录中的长榻和脚凳为例", "第11章 L30"]
+    note: "「百货商店」在本章是设计史的正面对象（空间＋陈列＋活动），不是消费文化的批判对象；卡片按设计对象建，不引理论。"
+
+  - slug: orientalisme
+    type: "term"
+    title: "东方主义"
+    en: "Orientalism"
+    sub_type: "art_style_label"
+    sec: "ch11.S01"
+    topic: "ch11-s01-haussmann-and-department-stores"
+    role: "term_anchor"
+    loc: "第11章 L30"
+    desc: "本章只把它当作「中产家具品位的来源之一」：普兰当目录里的东方奢侈品与杰罗姆的沙龙画同源。"
+    trans:
+      term_original: "Orientalism"
+      term_zh: "东方主义"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在家具品位上的表现。"
+      "表现": "「奇幻的东方奢侈品」进入百货目录与中产家庭"
+      "同源": "东方主义画家的沙龙绘画"
+      "本章未载": "萨义德之后的批评理论、文学与殖民背景"
+    tags: [ch11, term, france, style, orientalism]
+    rel:
+      - ["persons/jean-leon-gerome.md", "associated_person", "这可以从东方主义画家让－莱恩·杰罗姆（Jean-Léon Gérôme）的沙龙绘画中看到", "第11章 L30"]
+      - ["institutions/printemps.md", "associated_institution", "这些参考不仅来自过去的法国，也包括奇幻的东方奢侈品", "第11章 L30"]
+    note: "底本用「东方主义画家」这个说法时没有批评意图；卡片照录，不把后殖民理论塞进 19 世纪的材料里。"

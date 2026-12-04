@@ -148,6 +148,8 @@ def frontmatter(spec: Spec, card: dict) -> str:
         ]
     if not card["topics"]:
         out[-1] = "topic_memberships: []"
+    if card.get("disambiguation"):
+        out.append(f"disambiguation: {s(card['disambiguation'])}")
     out += [
         f"hierarchy_scope_note: {s(card['sec'] + ' 提供主导航；' + card['hint'])}",
         f"sub_type: {card['sub_type']}",

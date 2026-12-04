@@ -1,0 +1,617 @@
+
+  - slug: magasin-pittoresque
+    type: "publication"
+    title: "《如画杂志》"
+    en: "Magasin Pittoresque"
+    sub_type: "illustrated_magazine"
+    sec: "ch11.S02"
+    topic: "ch11-s02-illustrated-press"
+    role: "source_publication"
+    loc: "第11章 L58"
+    desc: "1830 年代初创办的法国第一份插图月刊；头两年的插图直接来自伦敦杂志的英文版，第三年才开始与法国艺术家合作。"
+    trans:
+      title_original: "Magasin Pittoresque"
+      title_original_language: "French"
+      title_zh: "《如画杂志》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办、图源与教育定位。"
+      "创办": "19 世纪 30 年代初期，法国最早的月刊"
+      "创办人": "艾多德·查顿"
+      "图源": "最初插图来自伦敦杂志的英文版；第二年后改与法国艺术家合作以改善法文版质量"
+      "同期刊物": "《环球杂志》（Le Magazin Universel）、《家庭博物馆》（Musée des Familles）"
+      "内容": "科学发现、旅行，以及其他开启大众对世界想象的主题"
+      "定位": "宽泛的教育目标，与英国《便士杂志》同类"
+      "本章未载": "印数、定价、停刊年"
+    tags: [ch11, publication, france, illustrated-press, education]
+    rel:
+      - ["persons/edouard-charton.md", "created_by", "由艾多德·查顿（Édouard Charton, 1807—1890年）创办", "第11章 L58"]
+      - ["publications/penny-magazine.md", "influenced_by", "对于画报逐渐增长的兴趣，如英国的《便士杂志》（Penny Magazine）。在法国同样明显", "第11章 L58"]
+      - ["publications/l-illustration.md", "influenced", "在 1833 至 1893 年间，一种画报的后续形式出现了", "第11章 L62"]
+    note: "本节最硬的事实是「先译后创」：技术与图源都从英国来，两年后才本地化。卡片因此把「图源」单列一段，不把这份杂志写成法国的原创发明。"
+
+  - slug: edouard-charton
+    type: "person"
+    title: "艾多德·查顿"
+    en: "Édouard Charton"
+    sub_type: "editor"
+    sec: "ch11.S02"
+    topic: "ch11-s02-illustrated-press"
+    role: "key_person"
+    loc: "第11章 L58"
+    desc: "法国插图报刊的创办人；一生办两份刊物，一份给大众看世界，一份给艺术家画世界。"
+    trans:
+      name_original: "Édouard Charton"
+      name_zh: "艾多德·查顿"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他创办的两份刊物。"
+      "生卒": "1807—1890 年"
+      "刊物一": "《如画杂志》，19 世纪 30 年代初期，法国最早的插图月刊"
+      "刊物二": "《世界旅行》，1860 年，由法国最知名艺术家刻版的新式旅行画报"
+      "本章未载": "政治活动、教育官职、其他出版物"
+    tags: [ch11, person, france, publishing, illustrated-press]
+    rel:
+      - ["publications/magasin-pittoresque.md", "author_of", "由艾多德·查顿（Édouard Charton, 1807—1890年）创办", "第11章 L58"]
+      - ["publications/tour-du-monde.md", "author_of", "1860年，艾多德·查顿（Édouard Charton）开始出版《世界旅行》（Tour du Monde）", "第11章 L62"]
+    note: "两份刊物的分工很清楚：前者是「教育大众」，后者是「给最知名的艺术家提供刻版活」。卡片把这条分工写进字段，不合并成「出版家传记」。"
+
+  - slug: l-illustration
+    type: "publication"
+    title: "《插图》"
+    en: "L'Illustration"
+    sub_type: "illustrated_magazine"
+    sec: "ch11.S02"
+    topic: "ch11-s02-illustrated-press"
+    role: "source_publication"
+    loc: "第11章 L62"
+    desc: "1843 年创办的法国画报；它出现后，一批同型刊物在两三年内跟进，法国画报由此成为一个门类。"
+    trans:
+      title_original: "L'Illustration"
+      title_original_language: "French"
+      title_zh: "《插图》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为「后续形式」出现的年份与跟随者。"
+      "创办": "1843 年"
+      "跟随者": "《画报》（Journal Illustré）、《世界画报》（Le Monde Illustré）、《巴黎画报》（Paris Illustré）、《插图年代》（L'Année Illustré）"
+      "本章未载": "创办人、印数、政治立场"
+    tags: [ch11, publication, france, illustrated-press]
+    rel:
+      - ["publications/magasin-pittoresque.md", "successor_of", "《插图》（L'Illustration）始于 1843 年，被众多刊物中的《画报》（Journal Illustré）、《世界画报》（Le Monde Illustré）、《巴黎画报》（Paris Illustré）、《插图年代》（L'Année Illustré）所追随", "第11章 L62"]
+    note: "这条关系的方向容易写反：是《插图》继承了《如画杂志》的形式，不是相反。原文用「后续形式」一词，卡片照此定方向。"
+
+  - slug: tour-du-monde
+    type: "publication"
+    title: "《世界旅行》"
+    en: "Tour du Monde"
+    sub_type: "illustrated_magazine"
+    sec: "ch11.S02"
+    topic: "ch11-s02-illustrated-press"
+    role: "representative_work"
+    loc: "第11章 L62"
+    desc: "1860 年创办的旅行画报；它的特点是「由法国最知名的艺术家刻版」，把插图质量当卖点。"
+    trans:
+      title_original: "Tour du Monde"
+      title_original_language: "French"
+      title_zh: "《世界旅行》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的年份与刻版方式。"
+      "创办": "1860 年"
+      "创办人": "艾多德·查顿"
+      "特点": "由法国最知名艺术家刻版的新式旅行画报"
+      "本章未载": "期数、地图、连载内容"
+    tags: [ch11, publication, france, illustrated-press, travel]
+    rel:
+      - ["persons/edouard-charton.md", "created_by", "1860年，艾多德·查顿（Édouard Charton）开始出版《世界旅行》（Tour du Monde），一份由法国最知名艺术家刻版的新式旅行画报", "第11章 L62"]
+    note: "薄卡。它的意义在于把「艺术家署名」带进画报：刻版者从工匠变成名人，这条变化为后面谢雷特式的「艺术家海报」铺了路。"
+
+  - slug: gil-blas
+    type: "work"
+    title: "《吉尔·布拉斯》"
+    en: "Gil Blas"
+    sub_type: "illustrated_book"
+    sec: "ch11.S02"
+    topic: "ch11-s02-illustrated-press"
+    role: "representative_work"
+    loc: "第11章 L64"
+    desc: "第一部以复杂插图为特色的书；吉吉斯的 600 幅木版插图让它成为插图本书籍的起点。"
+    trans:
+      title_original: "Gil Blas"
+      title_original_language: "French"
+      title_zh: "《吉尔·布拉斯》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的插图数量与作者的出身。"
+      "原作者": "西班牙人拉泽里·德·托马斯（Lazarillo de Tormes）"
+      "插图": "让·吉吉斯所画 600 幅"
+      "插图者出身": "因给《如画杂志》画插图而首次得到公众关注"
+      "地位": "首部以复杂插图为特色的书籍"
+      "本章未载": "出版者、版本、售价"
+    tags: [ch11, work, france, book-illustration]
+    rel:
+      - ["works/don-quichotte.md", "predecessor_of", "吉吉斯为《吉尔·布拉斯》刻的木版启发了塞万提斯（Miguel Cervantes）小说《堂·吉诃德》（Don Quichotte）在1836年的出版", "第11章 L64"]
+    note: "原文把作者写成「西班牙人拉泽里·德·托马斯（Lazarillo de Tormes）」——这是把书名当人名、把《小癞子》的作者安到《吉尔·布拉斯》上（该书实为勒萨日）。照录原文，同时在此注明，不据通行说法改字段。"
+
+  - slug: don-quichotte
+    type: "work"
+    title: "《堂·吉诃德》插图本"
+    en: "Don Quichotte"
+    sub_type: "illustrated_book"
+    sec: "ch11.S02"
+    topic: "ch11-s02-illustrated-press"
+    role: "representative_work"
+    loc: "第11章 L64"
+    desc: "1836 年版，约翰诺绘近 800 幅插图；它的销量与方法一起，成了插图本图书的生产范式。"
+    trans:
+      title_original: "Don Quichotte"
+      title_original_language: "French"
+      title_zh: "《堂·吉诃德》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记插图数量、出版年与销售。"
+      "原作者": "塞万提斯（Miguel Cervantes）"
+      "出版": "1836 年"
+      "插图": "托尼·约翰诺绘制近 800 幅"
+      "销售": "相当好"
+      "方法意义": "为其他插图刻工的书提供了一种方法"
+      "本章未载": "译者、出版商、装帧"
+    tags: [ch11, work, france, book-illustration]
+    rel:
+      - ["persons/tony-johannot.md", "illustrated_by", "该书有托尼·约翰诺（Tony Johannot, 1803—1852年）绘制的接近800幅插图", "第11章 L64"]
+      - ["works/gil-blas.md", "derived_from", "吉吉斯为《吉尔·布拉斯》刻的木版启发了塞万提斯（Miguel Cervantes）小说《堂·吉诃德》（Don Quichotte）在1836年的出版", "第11章 L64"]
+      - ["works/don-quichotte-poster.md", "has_subject", "如托尼·约翰诺为塞万提斯的《堂·吉诃德》所画海报", "第11章 L66"]
+    note: "「800 幅」这个数字是本章对插图本生产规模的唯一量化；卡片保留原数，不折算成「每册多少幅」。"
+
+  - slug: don-quichotte-poster
+    type: "work"
+    title: "《堂·吉诃德》石版海报"
+    en: "Don Quichotte poster"
+    sub_type: "poster"
+    sec: "ch11.S02"
+    topic: "ch11-s02-illustrated-press"
+    role: "representative_work"
+    loc: "第11章 L66"
+    desc: "1836 年，约翰诺用书中插图放大做成促销海报，贴在书店玻璃窗前与路边；插图第一次被当作广告用。"
+    trans:
+      title_original: "Don Quichotte, lithographic poster"
+      title_original_language: "French"
+      title_zh: "《堂·吉诃德》石版海报"
+      translation_status: "translated"
+    fields:
+      "scope_note": "本章只记它的用途与位置。"
+      "年代": "1836 年"
+      "作者": "托尼·约翰诺"
+      "手法": "放大书中的插图作为主题"
+      "投放": "书店玻璃窗前和路边的小海报"
+      "效果": "提升了阅读体验，但没有营造出像海报那样的强烈印象"
+      "消退": "19 世纪 50 年代中期以后，这种把插图用作图书促销手段的做法逐渐减少"
+      "本章未载": "尺寸、印量、现存件数"
+    tags: [ch11, work, france, poster, book-illustration]
+    rel:
+      - ["persons/tony-johannot.md", "created_by", "如托尼·约翰诺为塞万提斯的《堂·吉诃德》所画海报（图11.03）", "第11章 L66"]
+      - ["works/don-quichotte.md", "derived_from", "这些海报的特色是放大书中的插图作为主题", "第11章 L66"]
+    note: "这张卡是「海报前史」的界碑：它证明在谢雷特之前，插图已经被当广告用，但只是「放大插图」，还没有独立的海报语言。作者说它「没有营造出强烈印象」，正好标出谢雷特改了什么。"
+
+  - slug: tony-johannot
+    type: "person"
+    title: "托尼·约翰诺"
+    en: "Tony Johannot"
+    sub_type: "illustrator"
+    sec: "ch11.S02"
+    topic: "ch11-s02-illustrated-press"
+    role: "key_person"
+    loc: "第11章 L64"
+    desc: "法国最受欢迎的插图师；他的木刻恢复了木版作为插图技术的传统，也把插图带进了广告。"
+    trans:
+      name_original: "Tony Johannot"
+      name_zh: "托尼·约翰诺"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的插图量与两项影响。"
+      "生卒": "1803—1852 年"
+      "地位": "法国最受欢迎的插图师"
+      "代表作": "《堂·吉诃德》1836 年版，近 800 幅插图"
+      "贡献一": "对恢复木刻作为一种插图技术的传统有很大贡献"
+      "贡献二": "以书中插图放大做图书促销海报"
+      "本章未载": "师承、其他书名、版税"
+    tags: [ch11, person, france, illustration, wood-engraving]
+    rel:
+      - ["works/don-quichotte.md", "illustrator_of", "该书有托尼·约翰诺（Tony Johannot, 1803—1852年）绘制的接近800幅插图", "第11章 L64"]
+      - ["works/don-quichotte-poster.md", "creator_of", "如托尼·约翰诺为塞万提斯的《堂·吉诃德》所画海报（图11.03）", "第11章 L66"]
+      - ["procedures/wood-engraving.md", "contributed_by", "他的成就对于恢复木刻作为一种插图技术的传统有很大贡献", "第11章 L64"]
+    note: "如果只记「最受欢迎的插图师」，他是名人；作者给的理由是「恢复木刻传统」——技术判断而非市场判断。卡片按技术判断建。"
+
+  - slug: j-j-grandville
+    type: "person"
+    title: "J.J. 格兰维尔"
+    en: "J.J. Grandville"
+    sub_type: "illustrator"
+    sec: "ch11.S02"
+    topic: "ch11-s02-illustrated-press"
+    role: "key_person"
+    loc: "第11章 L64"
+    desc: "以木版插图给《格列佛游记》与《拉封丹寓言》作画；他的位置在「经典作品的插图师」这一群里。"
+    trans:
+      name_original: "J.J. Grandville"
+      name_zh: "J.J. 格兰维尔"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他插的两部书。"
+      "生卒": "1803—1847 年"
+      "插图": "《格列佛游记》（Gulliver's Travels）、《拉封丹寓言》（Fables of La Fontaine）"
+      "技法": "木版画插图"
+      "本章未载": "真名、其他作品、政治经历"
+    tags: [ch11, person, france, illustration, wood-engraving]
+    rel:
+      - ["procedures/wood-engraving.md", "associated_person", "给《格列佛游记》（Gulliver's Travels）和《拉封丹寓言》（Fables of La Fontaine）做过木版画插图", "第11章 L64"]
+    note: "本章只用一句话把他列进「经典版插图师」名单，没有评价。两部被插图的书没有单独建卡——它们在本章只出现一次，且不承担任何论证；书名留在字段里即可。"
+
+  - slug: paul-gavarni
+    type: "person"
+    title: "保罗·加瓦尔尼"
+    en: "Paul Gavarni"
+    sub_type: "illustrator"
+    sec: "ch11.S02"
+    topic: "ch11-s02-illustrated-press"
+    role: "key_person"
+    loc: "第11章 L64"
+    desc: "为经典版作品增色的插图师之一；原文把他放在名单末尾，用「像法国其他插图师一样」一句带过。"
+    trans:
+      name_original: "Paul Gavarni"
+      name_zh: "保罗·加瓦尔尼"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他的生卒与工作性质。"
+      "生卒": "1804—1866 年"
+      "工作": "木版插图，为经典版作品增色"
+      "本章未载": "真名、石版画系列、社会观察题材"
+    tags: [ch11, person, france, illustration]
+    rel:
+      - ["procedures/wood-engraving.md", "associated_person", "他的木版插图像法国其他插图师一样在为一些经典版作品增色", "第11章 L64"]
+    note: "薄卡。通行说法里加瓦尔尼以石版画的社会类型画著名，本章只提他的木版插图——卡片照本章，不扩写。"
+
+  - slug: imprimerie-chaix
+    type: "institution"
+    title: "柴思公司"
+    en: "Imprimerie Chaix"
+    sub_type: "printing_house"
+    sec: "ch11.S02"
+    topic: "ch11-s02-cheret"
+    role: "key_institution"
+    loc: "第11章 L74"
+    desc: "巴黎的石版印刷厂；谢雷特把自办企业卖给它是本章的关键转折——印刷厂从此掌握客户，艺术家变成接单者。"
+    trans:
+      name_original: "Imprimerie Chaix"
+      name_zh: "柴思公司"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与谢雷特及其他海报画家的关系。"
+      "性质": "石版印刷企业"
+      "与谢雷特": "谢雷特把自办印刷企业卖给柴思，随后作为独立艺术家与其合作"
+      "客户机制": "印刷厂能吸引很多客户，因此谢雷特的海报客户种类多样"
+      "旗下画家": "乔治·穆涅（Georges Meunier, 1869—1942年）、亨利·鲍朗格（Henri Boulanger，即亨利·盖瑞 Henri Gray, 1858—1924年）、雷恩·皮恩（Rène Pean, 1875—1940年）"
+      "工序": "海报的字体经常是后来添加的，艺术家最可能的做法是留出空间让别人补字"
+      "本章未载": "创办年、规模、设备"
+    tags: [ch11, institution, france, printing, poster]
+    rel:
+      - ["persons/jules-cheret.md", "associated_person", "他将企业卖给了一个印刷商——柴思公司（Imprimerie Chaix），随后作为独立艺术家与其合作", "第11章 L74"]
+      - ["procedures/chromolithography.md", "operates", "对于柴思和其他生产海报的石版印刷企业来说，海报的字体经常是后来添加的", "第11章 L74"]
+    note: "这张卡的解释力在「谁掌握客户」：艺术家自办印刷时按自己的趣味接单，卖给印刷厂后按厂里的客户群接单。作者用这一点解释谢雷特作品的题材为什么那么杂。卡片把机制写进字段，不写厂史。"
+
+  - slug: moulin-rouge-poster
+    type: "work"
+    title: "《红磨坊》海报"
+    en: "Moulin Rouge poster"
+    sub_type: "poster"
+    sec: "ch11.S02"
+    topic: "ch11-s02-lautrec-and-steinlen"
+    role: "representative_work"
+    loc: "第11章 L84"
+    desc: "1891 年，劳特累克的第一张海报；点彩与纯黑剪影并置，把夜总会的身体做成平面图形。"
+    trans:
+      title_original: "Moulin Rouge"
+      title_original_language: "French"
+      title_zh: "《红磨坊》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的技法与招牌人物。"
+      "年代": "1891 年"
+      "场所": "蒙马特尔的夜总会红磨坊"
+      "招牌人物": "舞者拉·古留（La Goulue，本名露易丝·韦伯 Louise Weber）与舞伴「无骨人瓦伦汀」（Valentin the Boneless）"
+      "技法": "沿用谢雷特探索出的点画法，但让点彩部分与其他顾客的纯黑剪影形成对比"
+      "风格来源": "自 19 世纪 70 年代起影响他和欧洲艺术家的浮世绘版画"
+      "文字": "看起来是后来添加的、粗糙地叠印在画面上，破坏整体视觉效果"
+      "本章未载": "尺寸、印数、印刷厂"
+    tags: [ch11, work, france, poster, montmartre]
+    rel:
+      - ["persons/toulouse-lautrec.md", "created_by", "劳特累克的第一张海报是1891年为《红磨坊》所画的", "第11章 L84"]
+      - ["terms/ukiyo-e.md", "influenced_by", "他的构图和强烈的色彩特征令人想起自19世纪70年代起影响了他和其他欧洲艺术家的浮世绘版画", "第11章 L84"]
+      - ["procedures/chromolithography.md", "instantiates", "劳特累克使用了一些谢雷特探索出来的技术效果，如点画法", "第11章 L84"]
+    note: "「文字后加」这件事在这张海报上被写成了缺点（叠印粗糙、破坏整体）——但它同时是当时工序的常态。卡片两面都记，不把它写成劳特累克的个人失误。"
+
+  - slug: toulouse-lautrec
+    type: "person"
+    title: "劳特累克"
+    en: "Henri de Toulouse-Lautrec"
+    sub_type: "artist"
+    sec: "ch11.S02"
+    topic: "ch11-s02-lautrec-and-steinlen"
+    role: "key_person"
+    loc: "第11章 L84"
+    desc: "只画了 30 余张海报，却把巴黎夜生活的具体身体留了下来；数量远少于谢雷特，可信度高于谢雷特。"
+    trans:
+      name_original: "Pierre Bonnard Henri de Toulouse-Lautrec"
+      name_zh: "亨利·德·图拉索·劳特累克"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的海报作品与数量对比。"
+      "生卒": "1864—1901 年"
+      "第一张海报": "1891 年《红磨坊》"
+      "产量": "刚刚超过 30 张（谢雷特近 1,000 幅）"
+      "常画人物": "珍妮·阿芙莉（Jane Avril）、依薇·吉尔伯特（Yvette Guilbert）、阿里斯蒂德·布里昂（Aristide Bruant）"
+      "评价": "相对于谢雷特的招贴，提供了更多令人相信的巴黎夜生活场景"
+      "本章未载": "贵族家世、绘画作品、疾病与早逝"
+    tags: [ch11, person, france, poster, montmartre]
+    rel:
+      - ["works/moulin-rouge-poster.md", "creator_of", "劳特累克的第一张海报是1891年为《红磨坊》所画的", "第11章 L84"]
+      - ["persons/jules-cheret.md", "influenced_by", "劳特累克使用了一些谢雷特探索出来的技术效果，如点画法", "第11章 L84"]
+      - ["terms/ukiyo-e.md", "associated_person", "他的构图和强烈的色彩特征令人想起自19世纪70年代起影响了他和其他欧洲艺术家的浮世绘版画", "第11章 L84"]
+    note: "原文姓名作 `Pierre Bonnard Henri de Toulouse-Lautrec`——把勃纳尔的名字并了进来，属 OCR/编辑错误。卡片 `name_original` 照录，`en` 用通行写法，并在 `name_zh` 保留原文译名「图拉索」。数量对比（30 余张 vs 近 1,000 张）是全章唯一一处两位画家的直接比较，卡片保留原数。"
+
+  - slug: alphonse-mucha
+    type: "person"
+    title: "阿方斯·穆查"
+    en: "Alphonse Mucha"
+    sub_type: "artist"
+    sec: "ch11.S02"
+    topic: "ch11-s02-lautrec-and-steinlen"
+    role: "key_person"
+    loc: "第11章 L84"
+    desc: "本章只把他列为「第三位重要海报艺术家」之一，并点明他与新艺术运动关系紧密。"
+    trans:
+      name_original: "Alfonse Mucha"
+      name_zh: "阿方斯·穆查"
+      name_original_language: "Czech"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他的位置。"
+      "定位": "与谢雷特、劳特累克并列的「第三位重要海报艺术家」之一"
+      "关系": "与新艺术运动关系紧密"
+      "本章未载": "生平、捷克身份、巴黎成名经过、装饰板系列"
+    tags: [ch11, person, france, poster, art-nouveau]
+    rel:
+      - ["persons/theophile-steinlen.md", "associated_person", "那个时期的第三位重要海报艺术家是泰奥菲勒-亚历山大·斯泰因勒（Théophile-Alexandre Steinlen, 1859—1901年）", "第11章 L90"]
+      - ["persons/toulouse-lautrec.md", "associated_person", "他的个人作品为美术家绘制海报创造了条件，如皮埃尔·伯纳德·亨利·德·图拉索·劳特累克", "第11章 L84"]
+    note: "薄卡。原文把他放在括号式的插入语里，只给了「与新艺术运动关系紧密」一个判断——这句判断留在字段里，`art-nouveau` 的卡等到第 12 章再建，本章不越界建术语。"
+
+  - slug: theophile-steinlen
+    type: "person"
+    title: "斯泰因勒"
+    en: "Théophile-Alexandre Steinlen"
+    sub_type: "artist"
+    sec: "ch11.S02"
+    topic: "ch11-s02-lautrec-and-steinlen"
+    role: "key_person"
+    loc: "第11章 L90"
+    desc: "从瑞士来巴黎的社会主义者画家；他的海报画的是巴黎社会从劳动者到富人的一个横截面。"
+    trans:
+      name_original: "Théophile-Alexandre Steinlen"
+      name_zh: "泰奥菲勒-亚历山大·斯泰因勒"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的立场、题材与两件作品。"
+      "生卒": "原文作 1859—1901 年（通行 1859—1923）"
+      "来处": "年轻时从瑞士来到巴黎"
+      "立场": "社会主义者，同情被压榨和压迫者"
+      "思想来源": "左拉（Emile Zola）的现实主义社会小说"
+      "印刷商": "查尔斯·沃尼（Charles Verneau）"
+      "题材": "巴黎社会类型中从劳动者到富人的横截面"
+      "模特": "常让小女儿柯莱特做模特"
+      "动物": "猫与狗；1905 年为彻让大夫（Dr.Chéron）的动物诊所画海报"
+      "本章未载": "真名全称以外的生活史、油画作品"
+    tags: [ch11, person, france, poster, socialism]
+    rel:
+      - ["works/gilliott-milk-poster.md", "creator_of", "把她画在1894年为吉略特兄弟公司消毒牛奶的海报上", "第11章 L90"]
+      - ["persons/jules-cheret.md", "associated_person", "与其他人如谢雷特和劳特累克不一样，斯泰因勒在选择主题时有着社会原因", "第11章 L90"]
+    note: "生卒年原文作 1859—1901，与通行的 1859—1923 不符；照录原文并在字段里注明。作者给他的判词是「选择主题时有着社会原因」，这是他区别于谢雷特与劳特累克的地方，卡片以立场而非风格立卡。"
+
+  - slug: gilliott-milk-poster
+    type: "work"
+    title: "吉略特兄弟消毒牛奶海报"
+    en: "Gilliott sterilized milk poster"
+    sub_type: "poster"
+    sec: "ch11.S02"
+    topic: "ch11-s02-lautrec-and-steinlen"
+    role: "representative_work"
+    loc: "第11章 L90"
+    desc: "1894 年，斯泰因勒把女儿柯莱特和三只讨奶的猫画进广告；商业海报第一次有了「社会观察」的分量。"
+    trans:
+      title_original: "Gilliott frères, lait stérilisé"
+      title_original_language: "French"
+      title_zh: "吉略特兄弟消毒牛奶海报"
+      translation_status: "translated"
+    fields:
+      "scope_note": "本章只记它的年份、模特与图像。"
+      "年代": "1894 年"
+      "广告主": "吉略特兄弟公司（消毒牛奶）"
+      "模特": "斯泰因勒的小女儿柯莱特"
+      "图像": "三只弓着背乞求一口牛奶的猫"
+      "本章未载": "尺寸、印刷商、投放地点"
+    tags: [ch11, work, france, poster, advertising]
+    rel:
+      - ["persons/theophile-steinlen.md", "created_by", "把她画在1894年为吉略特兄弟公司消毒牛奶的海报上（图11.05）", "第11章 L90"]
+    note: "卡片的落点是「用自家孩子做模特」：这条把商业海报从「类型化的美人」拉到「具体的孩子与猫」。作者用同一句带出猫与狗，说明他的图像符号是稳定的。"
+
+  - slug: j-k-huysmans
+    type: "person"
+    title: "于斯曼"
+    en: "J.K. Huysmans"
+    sub_type: "critic"
+    sec: "ch11.S02"
+    topic: "ch11-s02-cheret"
+    role: "key_person"
+    loc: "第11章 L76"
+    desc: "1880 年第一个把谢雷特的海报当艺术来评的批评家；他的判断是「比沙龙里的学院派绘画好」。"
+    trans:
+      name_original: "J.K. Huysmans"
+      name_zh: "于斯曼"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他 1880 年的那次评论。"
+      "年份": "1880 年"
+      "身份": "小说家和批评家"
+      "判断": "这些海报要比他在沙龙上看到的学院派绘画好"
+      "本章未载": "生卒、著作、与象征主义的关系"
+    tags: [ch11, person, france, criticism, poster]
+    rel:
+      - ["persons/jules-cheret.md", "commentator_on", "1880年，谢雷特的海报被小说家和批评家于思曼（J.K.Huysmans）注意到了", "第11章 L76"]
+    note: "「小说家和批评家」两个身份并列很重要：他不是设计圈内人，是从文学界过来给海报立价值的。卡片保留这个双重身份。"
+
+  - slug: ernest-maindron
+    type: "person"
+    title: "欧内斯特·马德隆"
+    en: "Ernest Maindron"
+    sub_type: "critic"
+    sec: "ch11.S02"
+    topic: "ch11-s02-cheret"
+    role: "key_person"
+    loc: "第11章 L76"
+    desc: "写第一篇法国海报评论、出第一本现代海报书的人；海报收藏潮由他的书点燃。"
+    trans:
+      name_original: "Ernest Maindron"
+      name_zh: "欧内斯特·马德隆"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两件文本。"
+      "论文": "1884 年，《美术报》（Gazette des Beaux-Arts），法国第一篇关于海报的评论文章"
+      "专书": "两年后出版《插图海报》（Les Afches Illustrés）"
+      "后果": "19 世纪 90 年代激起从法国到欧洲大陆其他国家、一直到美国的海报收藏风潮"
+      "本章未载": "生卒、其他著作"
+    tags: [ch11, person, france, criticism, poster]
+    rel:
+      - ["publications/les-affiches-illustrees.md", "author_of", "两年后，他出版了一部关于现代海报的书《插图海报》（Les Afches Illustrés）", "第11章 L76"]
+      - ["persons/jules-cheret.md", "commentator_on", "1884年，批评家欧内斯特·马德隆（Ernest Maindron）在《美术报》（Gazette des Beaux-Arts）上发表了他在法国的第一篇关于海报的评论文章", "第11章 L76"]
+    note: "《美术报》那篇文章没有单独建卡，理由：它是一次发表行为，不是独立的设计对象；把它写进本卡字段比多建一张 publication 更能说明「批评先出现」这个序列。"
+
+  - slug: les-affiches-illustrees
+    type: "publication"
+    title: "《插图海报》"
+    en: "Les Affiches Illustrées"
+    sub_type: "design_history_book"
+    sec: "ch11.S02"
+    topic: "ch11-s02-cheret"
+    role: "source_publication"
+    loc: "第11章 L76"
+    desc: "1886 年出版的第一部现代海报专著；它把海报从「墙上的画」变成「可以收藏的东西」。"
+    trans:
+      title_original: "Les Afches Illustrés"
+      title_original_language: "French"
+      title_zh: "《插图海报》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的出版年与后果。"
+      "出版": "1886 年（1884 年那篇文章之后两年）"
+      "作者": "欧内斯特·马德隆"
+      "后果": "在 19 世纪 90 年代激起了从法国到欧洲大陆其他国家、一直到美国的海报收藏风潮"
+      "本章未载": "篇幅、图版数、出版社"
+    tags: [ch11, publication, france, poster, collecting]
+    rel:
+      - ["persons/ernest-maindron.md", "authored_by", "两年后，他出版了一部关于现代海报的书《插图海报》（Les Afches Illustrés）", "第11章 L76"]
+    note: "书名原文 OCR 作 `Les Afches Illustrés`（应为 `Les Affiches Illustrées`）；`title_original` 照录，`en` 用通行拼写。这张卡在全书的地位特殊：它是「设计史写作」自身的一个早期样本——第一本把海报当对象的书。收藏潮那件事写进字段，不另建「海报收藏」术语卡。"
+
+  - slug: belle-epoque
+    type: "term"
+    title: "美好年代"
+    en: "Belle Époque"
+    sub_type: "period_label"
+    sec: "ch11.S02"
+    topic: "ch11-s02-cheret"
+    role: "term_anchor"
+    loc: "第11章 L86"
+    desc: "本章用「可人儿」这个形象来定义它：一个父权国家里，女性在墙上的样子。"
+    trans:
+      term_original: "Belle Epoque"
+      term_zh: "美好年代"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为「形象史标签」的用法。"
+      "载体": "谢雷特笔下的「可人儿」形象"
+      "社会背景": "19 世纪晚期的法国依然是父权国家，没有几个女性在家庭之外具有公众作用"
+      "图像机制": "男性艺术家为公众的审视而表现女性"
+      "本章未载": "年代下限、政治史、文学与音乐上的用法"
+    tags: [ch11, term, france, poster, gender]
+    rel:
+      - ["terms/cherettes.md", "associated_person", "成为“美好年代”（Belle Epoque）热情的代表", "第11章 L86"]
+      - ["persons/jules-cheret.md", "associated_person", "他们在19世纪晚期的法国促成了一个神奇女人形象的形成", "第11章 L86"]
+    note: "作者对这个标签是带批判的：他紧接着说这是「父权国家」里「男性对于放纵感官刺激的想象」。卡片保留这层批判，不把「美好年代」写成中性的风格分期。"
+
+  - slug: cherettes
+    type: "term"
+    title: "「可人儿」"
+    en: "chérettes"
+    sub_type: "image_type"
+    sec: "ch11.S02"
+    topic: "ch11-s02-cheret"
+    role: "term_anchor"
+    loc: "第11章 L86"
+    desc: "谢雷特海报里那种「活生生的女人」的统称；一个画家笔下的人物成了整个时代的形象符号。"
+    trans:
+      term_original: "chérettes"
+      term_zh: "可人儿"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的形象特征与社会含义。"
+      "来源": "谢雷特笔下的女性形象，通常被称作「可人儿」"
+      "特征": "活生生的、丰满而细腰（L96 语）"
+      "用途": "音乐厅、舞会、照明用油、香烟纸的广告"
+      "社会含义": "在一个父权国家里，为女性提供了一种「墙上的公众形象」"
+      "同期的另一面": "大量法国海报画家还表现种族主义主题，被夸张描画的黑人作为陪衬"
+      "本章未载": "词源、具体模特、图像在后续广告中的演变"
+    tags: [ch11, term, france, poster, gender, image]
+    rel:
+      - ["persons/jules-cheret.md", "created_by", "谢雷特笔下那活生生的女人，通常被称作“可人儿”（chérettes）", "第11章 L86"]
+      - ["terms/belle-epoque.md", "associated_person", "成为“美好年代”（Belle Epoque）热情的代表", "第11章 L86"]
+      - ["works/opera-masquerade-poster.md", "visualized_in", "在他1894年为由歌剧院（Téâtre de l'Opéra）举办的化装舞会所画的狂欢节海报中，谢雷特在前景中表现了一个戴面具的女性形象", "第11章 L86"]
+    note: "同一个词条里要放两件事：正面的「可人儿」与同期的种族主义图像（L96）。作者是并置写的，卡片也并置，不把后者藏进附注。"
+
+  - slug: opera-masquerade-poster
+    type: "work"
+    title: "歌剧院化装舞会海报"
+    en: "Bal masqué de l'Opéra"
+    sub_type: "poster"
+    sec: "ch11.S02"
+    topic: "ch11-s02-cheret"
+    role: "representative_work"
+    loc: "第11章 L86"
+    desc: "1894 年；谢雷特简化形象、加大色块的转折点——戴面具的女人在前景，狂欢者在后景模糊。"
+    trans:
+      title_original: "Bal masqué du Théâtre de l'Opéra"
+      title_original_language: "French"
+      title_zh: "歌剧院化装舞会海报"
+      translation_status: "translated"
+    fields:
+      "scope_note": "本章只记它的构图与用色。"
+      "年代": "1894 年"
+      "委托": "歌剧院（原文作 Téâtre de l'Opéra）举办的化装舞会"
+      "构图": "前景一个戴面具的女性形象，一个小丑所羡慕的，以逐渐模糊的狂欢者为背景"
+      "用色": "强烈的红色或黄色色点，与前面戴面具女人的粉色长裙和海报上大量涂抹的蓝色形成鲜明对比"
+      "趋势": "随着所用色彩数量快速增加，谢雷特逐渐简化了他的创作"
+      "本章未载": "尺寸、印数、现存收藏"
+    tags: [ch11, work, france, poster, color]
+    rel:
+      - ["persons/jules-cheret.md", "created_by", "在他1894年为由歌剧院（Téâtre de l'Opéra）举办的化装舞会所画的狂欢节海报中", "第11章 L86"]
+      - ["terms/cherettes.md", "visualizes", "谢雷特在前景中表现了一个戴面具的女性形象", "第11章 L86"]
+    note: "这张卡与《红磨坊》正好构成一组对照：同一时期，一个把背景画糊、一个把背景压成黑剪影。作者没有比较二者，卡片只并列事实。"

@@ -1,0 +1,480 @@
+
+  - slug: habsburg-monarchy
+    type: "institution"
+    title: "哈布斯堡王朝"
+    en: "Habsburg Monarchy"
+    sub_type: "dynasty"
+    sec: "ch11.S04"
+    topic: "ch11-s04-habsburg-dual-monarchy"
+    role: "key_institution"
+    loc: "第11章 L137"
+    desc: "1804 年起统治奥地利帝国的家族；1866 年战败后被挤出德意志联邦，转向东方的多民族帝国。"
+    trans:
+      name_original: "Habsburg"
+      name_zh: "哈布斯堡"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的领土、民族构成与两次转折。"
+      "起点": "1804 年起，奥地利帝国成为受哈布斯堡家族统治的领土"
+      "早期地位": "在很多年里，奥地利引领着德国各州"
+      "转折一": "1866 年奥－普战争失利，奥地利被排除在德意志联邦之外"
+      "转折二": "1867 年匈牙利获得与奥地利帝国相等的地位，两者联盟称双元帝国"
+      "民族构成": "匈牙利人、捷克人、罗马尼亚人及其他民族；其他民族群体包括捷克人、波西米亚人和摩拉维亚人"
+      "君主": "弗兰茨·约瑟夫皇帝"
+      "本章未载": "王朝世系、行政建制、1918 年解体"
+    tags: [ch11, institution, austria, dynasty, empire]
+    rel:
+      - ["events/austro-prussian-war-1866.md", "associated_event", "随着 1866 年“奥－普战争”（Austro-Prussian War）的失利，奥地利被排除在德意志联邦（German Confederation）之外", "第11章 L137"]
+      - ["terms/dual-monarchy.md", "associated_person", "1867年，匈牙利获得了与奥地利帝国相等的地位", "第11章 L137"]
+      - ["institutions/skoda-works.md", "associated_institution", "在捷克，除了少量例外，包括作为支柱企业的制造武器的斯柯达厂（Škoda）", "第11章 L139"]
+    note: "作者对帝国的判断是「统治区大、民族多、工业几乎没有」——三个短句把后面的三节分工定死了：奥地利是中心、匈牙利是对等伙伴、捷克是唯一的工业飞地。"
+
+  - slug: austro-prussian-war-1866
+    type: "event"
+    title: "奥普战争"
+    en: "Austro-Prussian War"
+    sub_type: "war"
+    sec: "ch11.S04"
+    topic: "ch11-s04-habsburg-dual-monarchy"
+    role: "evidence_event"
+    loc: "第11章 L137"
+    desc: "1866 年；奥地利战败后被排除出德意志联邦，从此把注意力转向东方的多民族帝国与巴尔干。"
+    trans:
+      name_original: "Austro-Prussian War"
+      name_zh: "奥普战争"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的两个后果。"
+      "年代": "1866 年"
+      "后果一": "奥地利被排除在德意志联邦（German Confederation）之外"
+      "后果二": "弗兰茨·约瑟夫转向巩固东方的广阔「多民族」帝国"
+      "连带": "1867 年匈牙利获得对等地位，双元帝国成立"
+      "本章未载": "战役、参战方、和约条款"
+    tags: [ch11, event, austria, prussia, war]
+    rel:
+      - ["institutions/habsburg-monarchy.md", "associated_institution", "随着 1866 年“奥－普战争”（Austro-Prussian War）的失利，奥地利被排除在德意志联邦（German Confederation）之外", "第11章 L137"]
+      - ["terms/dual-monarchy.md", "associated_person", "1867年，匈牙利获得了与奥地利帝国相等的地位", "第11章 L137"]
+    note: "在这场战争里，克虏伯的钢制后膛炮对法军的前装铜炮（L125），奥地利的失利与普鲁士的工业能力是同一件事的两面。作者没有把两处连起来写，卡片靠 `associated_institution` 把它们放在同一张图上。"
+
+  - slug: dual-monarchy
+    type: "term"
+    title: "双元帝国"
+    en: "Dual Monarchy"
+    sub_type: "state_form"
+    sec: "ch11.S04"
+    topic: "ch11-s04-habsburg-dual-monarchy"
+    role: "term_anchor"
+    loc: "第11章 L137"
+    desc: "1867 年后的奥匈联盟；它让维也纳、布达佩斯、布拉格三地各自发展出一套设计制度。"
+    trans:
+      term_original: "Dual Monarchy"
+      term_zh: "双元帝国"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立与两个后果。"
+      "成立": "1867 年，匈牙利获得与奥地利帝国相等的地位"
+      "别称": "奥匈帝国（Austro-Hungarian Empire）"
+      "后果一": "奥地利改变对外政策，从欧洲中心国家转向包含亚洲，1873 年办维也纳世界博览会"
+      "后果二": "匈牙利在 1872—1880 年间自建博物馆与学院"
+      "本章未载": "二元制的宪制安排、共同财政、1918 年解体"
+    tags: [ch11, term, austria, hungary, state]
+    rel:
+      - ["events/wien-weltausstellung-1873.md", "associated_event", "1867年建立二元制的一个后果是奥地利选择改变其对外政策", "第11章 L166"]
+      - ["institutions/budapest-museum-of-applied-art.md", "associated_institution", "1867年，匈牙利获得了与奥地利帝国相等的地位", "第11章 L137"]
+    note: "「双元」在设计史上的后果很具体：同一套帝国资源被分成两个首都使用，于是维也纳办博览会、布达佩斯建博物馆。作者只写政治，卡片把设计后果补上。"
+
+  - slug: michael-thonet
+    type: "person"
+    title: "迈克尔·索耐特"
+    en: "Michael Thonet"
+    sub_type: "furniture_maker"
+    sec: "ch11.S05"
+    topic: "ch11-s05-thonet"
+    role: "key_person"
+    loc: "第11章 L143"
+    desc: "把椅子从「作品」做成「产品」的人：1842 年把构件从 10 个减到 5 个，此后每一步都在降成本。"
+    trans:
+      name_original: "Michael Thonet"
+      name_zh: "迈克尔·索耐特"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的技术路线与关键年份。"
+      "生卒": "1796—1871 年"
+      "出身": "受训于德国「莱茵之舞」（原文作 Bopped-am-Rheine，应为 Boppard am Rhein）风格的传统细木工"
+      "1830": "开始将木材弯成弧形，作为切割板材的替代方式；把木板条放在胶中煮沸以软化"
+      "1841": "在科布伦茨展览，引起奥地利总理美特涅亲王的注意，被鼓励去维也纳开工作室"
+      "1842": "把椅子上所需的独立构件从 10 个减少到 5 个，降低生产成本"
+      "1851": "在伦敦水晶宫展示椅子，获一枚奖牌，但仍被认为是「稀奇的」"
+      "1852": "获得关于弯曲木材方法的专利"
+      "1853": "创建公司，以儿子之名命名为「格布鲁德·索耐特」"
+      "本章未载": "学徒经历、家族成员、晚年"
+    tags: [ch11, person, austria, furniture, bentwood]
+    rel:
+      - ["institutions/thonet.md", "associated_institution", "其简洁性特征为一家由迈克尔·索耐特（Michael Thonet, 1796—1871年）创办的家具公司确立了先例", "第11章 L143"]
+      - ["procedures/bentwood.md", "introducer_of", "1852年，他获得了关于弯曲木材方法的专利", "第11章 L145"]
+      - ["terms/biedermeier.md", "associated_person", "他最初的结构简单的椅子与素净的比德迈美学相像，但表现性的弧形和木材的卷曲是其与比德迈美学相背离的明显之处", "第11章 L143"]
+      - ["works/thonet-no-14.md", "creator_of", "最能代表索耐特设计战略和哲学的是第14号椅", "第11章 L160"]
+    note: "作者给他的第一条判词不是「美」，是「10 个构件减到 5 个」——先降成本，再谈形式。卡片因此把构件数、专利年、奖牌放在同一层，不把水晶宫的奖牌写成荣誉，而写成「仍被认为是稀奇的」这个半失败的证据。"
+
+  - slug: gebrueder-thonet
+    type: "institution"
+    title: "格布鲁德·索耐特公司"
+    en: "Gebrüder Thonet"
+    sub_type: "furniture_manufacturer"
+    sec: "ch11.S05"
+    topic: "ch11-s05-thonet"
+    role: "key_institution"
+    loc: "第11章 L145"
+    desc: "1853 年成立的曲木家具公司；1857 年开出第一家不雇工匠的工厂，1860 年年产 50,000 件。"
+    trans:
+      name_original: "Gebrüder Thonet"
+      name_zh: "格布鲁德·索耐特"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的工厂制度、产量与市场。"
+      "成立": "1853 年，以索耐特儿子的名字命名"
+      "出口": "椅子可以独立构件运输、在接收地组装，非常适宜于出口"
+      "1855": "巴黎世界博览会获得好评，海外订单大幅增加"
+      "1857": "第一个没有雇用工匠和细木工的工厂；训练当地工人组装一系列不同但有关联的部件，工作取决于计时和团队合作"
+      "分工": "男性做切割、弯曲等重体力工作；女性和孩子负责打磨、抛光、密封与包装"
+      "工艺选择": "椅面采用密封而非衬垫，进一步减少耗费"
+      "产量": "到 1860 年，最初的工厂每年生产 50,000 件家具"
+      "市场": "最大的市场不是家庭而是咖啡馆和饭店；一些样式成为典型的维也纳咖啡馆椅子"
+      "本章未载": "分厂地点、雇员数、财务"
+    tags: [ch11, institution, austria, furniture, mass-production]
+    rel:
+      - ["institutions/thonet.md", "same_as", "下一年里，他创建了一家公司，以他儿子的名字命名为“格布鲁德·索耐特”（Gebrüder Thonet）", "第11章 L145"]
+      - ["persons/michael-thonet.md", "created_by", "他创建了一家公司，以他儿子的名字命名为“格布鲁德·索耐特”（Gebrüder Thonet）", "第11章 L145"]
+      - ["works/thonet-no-14.md", "created_by", "它包含有6块弯曲木板，10个螺丝钉，以及两个垫圈", "第11章 L160"]
+      - ["terms/assembly-line.md", "instantiates", "1857年，格布鲁德·索耐特公司开设了他们的第一个没有雇用工匠和细木工的工厂", "第11章 L149"]
+      - ["events/great-exhibition-1851.md", "associated_event", "索耐特已经在伦敦水晶宫展示了他的椅子", "第11章 L145"]
+    note: "它证明的不是「机器取代手工」，而是「工序取代手艺」：工人不需要会做椅子，只需要会做自己那一步。作者用「计时和团队合作」六个字说完了这件事，卡片把它单列成字段。"
+
+  - slug: thonet-no-14
+    type: "work"
+    title: "第 14 号椅"
+    en: "Thonet No. 14"
+    sub_type: "furniture"
+    sec: "ch11.S05"
+    topic: "ch11-s05-thonet"
+    role: "representative_work"
+    loc: "第11章 L160"
+    desc: "6 块弯板、10 个螺钉、2 个垫圈；到 1890 年卖出约 4,000 万把，被称为「第一把消费者的椅子」。"
+    trans:
+      title_original: "Stuhl Nr. 14"
+      title_original_language: "German"
+      title_zh: "第 14 号椅"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的构件数、销量与定位。"
+      "年代": "1859 年（图 11.08）"
+      "构件": "6 块弯曲木板、10 个螺钉、2 个垫圈"
+      "销量": "到 1890 年约 4,000 万把"
+      "定位": "在索耐特的作品中被称为「第一把消费者的椅子」"
+      "意义": "能够很容易生产并以便宜的价格销售；代表索耐特的设计战略与哲学"
+      "本章未载": "设计者署名、变体型号、现存收藏"
+    tags: [ch11, work, austria, furniture, bentwood]
+    rel:
+      - ["persons/michael-thonet.md", "created_by", "最能代表索耐特设计战略和哲学的是第14号椅（图11.08）", "第11章 L160"]
+      - ["institutions/gebrueder-thonet.md", "created_by", "它包含有6块弯曲木板，10个螺丝钉，以及两个垫圈，能够很容易生产并以便宜的价格销售", "第11章 L160"]
+      - ["procedures/bentwood.md", "instantiates", "用许多拧在一起的小构件组装成椅子的思路是家居产品工业化的早期尝试", "第11章 L158"]
+    note: "「6 块板、10 个螺钉、2 个垫圈」是本章唯一一件被拆到零件级的产品。卡片保留全部三个数字——它们一起才构成「可计算的设计」，少一个就退化成「简约风格」。"
+
+  - slug: bentwood
+    type: "procedure"
+    title: "曲木工艺"
+    en: "bentwood"
+    sub_type: "woodworking_technique"
+    sec: "ch11.S05"
+    topic: "ch11-s05-thonet"
+    role: "procedure"
+    loc: "第11章 L143"
+    desc: "把木条煮沸软化后弯成弧形的工艺；1852 年索耐特拿到专利，此后 17 年独享，过期后被 50 余家公司抄走。"
+    trans:
+      term_original: "bentwood"
+      term_zh: "曲木"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记工艺要点与专利周期。"
+      "方法": "把木板条放在胶中煮沸以软化，再将木条塑造成富有表现力的形式"
+      "替代对象": "切割板材"
+      "专利": "1852—1869 年间，索耐特的专利赋予公司生产曲木家具的独家权利"
+      "专利到期后果": "贾科布公司（Jacob）、约瑟夫·科恩（Joseph Kohn）、奥地利原创曲木家具公司等开始拷贝；到 1893 年有超过 50 家曲木家具公司遍及欧洲以及俄罗斯"
+      "应对": "索耐特通过引进附加设计、用其他材料制作、邀请公认的建筑师与设计师做独家产品来维持运营"
+      "本章未载": "蒸汽弯木设备、模具、含水率"
+    tags: [ch11, procedure, austria, wood, patent]
+    rel:
+      - ["persons/michael-thonet.md", "introduced_by", "1852年，他获得了关于弯曲木材方法的专利", "第11章 L145"]
+      - ["works/thonet-no-14.md", "instantiates", "它包含有6块弯曲木板，10个螺丝钉，以及两个垫圈", "第11章 L160"]
+      - ["institutions/gebrueder-thonet.md", "procedure_used_by", "在1852至1869年间，索耐特的专利赋予他的公司以生产曲木家具的独家权利", "第11章 L162"]
+    note: "这张卡的落点是「专利 17 年」：技术本身不难，难的是把技术锁住 17 年，再用这 17 年把产量做到 4,000 万。作者写「一旦专利过期……就会拷贝」，语气是平实的，卡片不加道德判断。"
+
+  - slug: wien-weltausstellung-1873
+    type: "event"
+    title: "1873 年维也纳世界博览会"
+    en: "Weltausstellung 1873"
+    sub_type: "exhibition"
+    sec: "ch11.S05"
+    topic: "ch11-s05-vienna-1873"
+    role: "evidence_event"
+    loc: "第11章 L166"
+    desc: "双元制后奥地利外交转向的产物；办展时环城大道还在施工，城市本身就是展品。"
+    trans:
+      name_original: "Weltausstellung 1873"
+      name_zh: "1873 年维也纳世界博览会"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的动因、场馆与参展国。"
+      "动因": "1867 年建立二元制后，奥地利改变对外政策，从欧洲中心国家转向包含亚洲；为与更工业化的欧洲国家竞争、并与亚洲国家建立关系"
+      "场馆": "工业主场馆之外，另有为机械、美术和农业设立的独立场馆，以及很多更小的场馆"
+      "参展": "近东和中东地区的国家，以及亚洲国家的广泛参与"
+      "同期城市": "环城大道正处于建设之中"
+      "本章未载": "参观人数、财务结果、建筑拆除"
+    tags: [ch11, event, austria, exhibition, vienna]
+    rel:
+      - ["terms/dual-monarchy.md", "associated_person", "1867年建立二元制的一个后果是奥地利选择改变其对外政策", "第11章 L166"]
+      - ["works/ringstrasse.md", "associated_work", "博览会举办时恰逢维也纳引人注目的环城大道或环形林荫大道正处于建设之中", "第11章 L168"]
+      - ["institutions/austrian-museum-of-art-and-industry.md", "associated_institution", "包括议会大厦、市政厅、国家歌剧院、美术学院，大学建筑和艺术与工业博物馆", "第11章 L168"]
+    note: "这届博览会的意义不在展品，而在「城市同期成为展品」：博览会、环城大道、博物馆、学校四件事挤在同几年。卡片用「同期城市」这个字段把这条关系固定下来。"
+
+  - slug: ringstrasse
+    type: "work"
+    title: "环城大道"
+    en: "Ringstrasse"
+    sub_type: "urban_plan"
+    sec: "ch11.S05"
+    topic: "ch11-s05-vienna-1873"
+    role: "representative_work"
+    loc: "第11章 L168"
+    desc: "维也纳的环形林荫大道；沿线一排公共建筑（议会、市政厅、歌剧院、大学、博物馆）构成一次完整的城市设计。"
+    trans:
+      title_original: "Ringstraße"
+      title_original_language: "German"
+      title_zh: "环城大道"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的性质与沿线建筑。"
+      "性质": "环形林荫大道；博览会举办时正处于建设之中"
+      "住宅": "城市里到处都是为城市中产阶级而建的公寓套房"
+      "沿线公共建筑": "议会大厦、市政厅、国家歌剧院、美术学院、大学建筑、艺术与工业博物馆"
+      "本章未载": "长度、宽度、规划者、建设年段"
+    tags: [ch11, work, austria, urbanism, vienna]
+    rel:
+      - ["events/wien-weltausstellung-1873.md", "associated_event", "博览会举办时恰逢维也纳引人注目的环城大道或环形林荫大道正处于建设之中", "第11章 L168"]
+      - ["institutions/austrian-museum-of-art-and-industry.md", "location_of", "包括议会大厦、市政厅、国家歌剧院、美术学院，大学建筑和艺术与工业博物馆", "第11章 L168"]
+      - ["persons/theophilus-hansen.md", "created_by", "他是位于环城大道上的奥地利议会大厅的设计师", "第11章 L174"]
+    note: "与巴黎的对照：奥斯曼的林荫大道是为了「可以关闭」，维也纳的环城大道是为了「放一排公共建筑」。两条大道，两种城市设计意图，卡片不把它们合并成「19 世纪城市改造」。"
+
+  - slug: austrian-museum-of-art-and-industry
+    type: "institution"
+    title: "奥地利艺术与工业博物馆"
+    en: "Österreichisches Museum für Kunst und Industrie"
+    sub_type: "museum"
+    sec: "ch11.S05"
+    topic: "ch11-s05-vienna-1873"
+    role: "key_institution"
+    loc: "第11章 L168"
+    desc: "环城大道上的博物馆，埃特尔伯格是首任负责人；建成四年后附设应用艺术学校。"
+    trans:
+      name_original: "Österreichisches Museum für Kunst und Industrie"
+      name_zh: "奥地利艺术与工业博物馆"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的位置、主持人与其附属学校。"
+      "位置": "维也纳环城大道"
+      "建筑师兼首任负责人": "鲁道夫·埃特尔伯格，欧洲第一批艺术史教授之一"
+      "附属学校": "博物馆建成之后的四年，应用艺术学校（Kunstgewerbeschule）作为它的附属建成"
+      "范本": "肯辛顿博物馆影响下的艺术与工业博物馆；英国的设计学校是维也纳应用艺术学校的指引来源"
+      "本章未载": "建馆年、藏品、建筑风格"
+    tags: [ch11, institution, austria, museum, vienna]
+    rel:
+      - ["persons/rudolf-eitelberger.md", "created_by", "后者的建筑师是鲁道夫·埃特尔伯格（Rudolf Eitelberger），欧洲第一批艺术史教授之一，他成为博物馆的最初负责人", "第11章 L168"]
+      - ["institutions/kunstgewerbeschule-vienna.md", "host_of", "在博物馆建成之后的四年，应用艺术学校（Kunstgewerbeschule）作为它的附属建成", "第11章 L168"]
+      - ["institutions/south-kensington-museum.md", "influenced_by", "如同在肯辛顿博物馆的影响之下的艺术与工业博物馆的建立", "第11章 L168"]
+      - ["works/ringstrasse.md", "located_at", "包括议会大厦、市政厅、国家歌剧院、美术学院，大学建筑和艺术与工业博物馆", "第11章 L168"]
+    note: "它与柏林那座（L107）正好配对：同一范本（南肯辛顿）、同一种「博物馆＋学校」结构，但两位主持人立场相反。这条对照是本章的方法论主轴，卡片靠 `challenged_by` 与 `influenced_by` 两条边同时挂住。"
+
+  - slug: kunstgewerbeschule-vienna
+    type: "institution"
+    title: "维也纳应用艺术学校"
+    en: "Kunstgewerbeschule Wien"
+    sub_type: "design_school"
+    sec: "ch11.S05"
+    topic: "ch11-s05-vienna-1873"
+    topics: ["ch11-s05-vienna-1873", "ch11-s01-crystal-palace-lesson"]
+    role: "key_institution"
+    loc: "第11章 L168"
+    desc: "奥地利艺术与工业博物馆的附属学校，建成于博物馆之后四年；英国的设计学校是它的指引来源。"
+    trans:
+      name_original: "Kunstgewerbeschule"
+      name_zh: "应用艺术学校"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与博物馆、英国学校的关系。"
+      "成立": "博物馆建成之后的四年，作为其附属"
+      "来源": "英国的设计学校无疑是维也纳应用艺术学校的指引来源"
+      "本章未载": "课程、教师、学生数"
+    tags: [ch11, institution, austria, design-school, vienna]
+    rel:
+      - ["institutions/austrian-museum-of-art-and-industry.md", "member_of", "在博物馆建成之后的四年，应用艺术学校（Kunstgewerbeschule）作为它的附属建成", "第11章 L168"]
+      - ["institutions/government-school-of-design.md", "influenced_by", "英国的设计学校无疑是维也纳的应用艺术学校的指引来源", "第11章 L168"]
+    note: "薄卡。它证明「博物馆＋附属学校」不是英国独有的组合，而是可以被整套搬走的制度包——这正是本章第一节说的「制度出口」。"
+
+  - slug: rudolf-eitelberger
+    type: "person"
+    title: "鲁道夫·埃特尔伯格"
+    en: "Rudolf Eitelberger"
+    sub_type: "art_historian"
+    sec: "ch11.S05"
+    topic: "ch11-s05-eitelberger-and-lobmeyr"
+    role: "key_person"
+    loc: "第11章 L168"
+    desc: "维也纳艺术史教授、博物馆首任负责人；他主张「历史典范是现代工业艺术的资源」，与柏林的莱辛正相反。"
+    trans:
+      name_original: "Rudolf Eitelberger"
+      name_zh: "鲁道夫·埃特尔伯格"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的立场、职位与影响对象。"
+      "身份": "欧洲第一批艺术史教授之一；奥地利艺术与工业博物馆建筑师与最初负责人"
+      "立场": "相信将历史上的美术典范作为现代工业艺术的一种资源的重要性"
+      "期望": "艺术史的传统能够指引工业和美术之间建立的新关联"
+      "对手": "柏林应用艺术博物馆负责人尤利乌斯·莱辛，主张看现代生产流程"
+      "影响": "罗伯麦公司遵循他关于依赖历史风格的建议"
+      "本章未载": "著作、教学、具体收藏政策"
+    tags: [ch11, person, austria, art-history, museum]
+    rel:
+      - ["institutions/austrian-museum-of-art-and-industry.md", "creator_of", "后者的建筑师是鲁道夫·埃特尔伯格（Rudolf Eitelberger）", "第11章 L168"]
+      - ["institutions/lobmeyr.md", "influenced", "公司遵循埃特尔伯格关于依赖于历史风格的建议", "第11章 L174"]
+      - ["persons/mitchell-schwarzer.md", "commentary_by", "如艺术史学者米切尔·施瓦茨（Mitchell Schwarzer）所注意到的，埃特尔伯格期望艺术史的传统能够指引工业和美术之间建立的新关联", "第11章 L170"]
+      - ["terms/neo-renaissance.md", "associated_person", "埃特尔伯格相信将历史上的美术典范作为现代工业艺术的一种资源的重要性", "第11章 L170"]
+    note: "他与莱辛的对立是本章唯一一次「观点对观点」的关系（方向见 `julius-lessing` 卡）。作者用「对手」一词，卡片照录，不把它美化成「两种学术传统」。"
+
+  - slug: lobmeyr
+    type: "institution"
+    title: "罗伯麦公司"
+    en: "J. & L. Lobmeyr"
+    sub_type: "glassworks"
+    sec: "ch11.S05"
+    topic: "ch11-s05-eitelberger-and-lobmeyr"
+    role: "key_institution"
+    loc: "第11章 L172"
+    desc: "1823 年成立的维也纳玻璃厂；它把埃特尔伯格「历史是资源」的主张做成了产品线，也就是「维也纳风格」。"
+    trans:
+      name_original: "J. & L. Lobmeyr"
+      name_zh: "罗伯麦公司"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办、客户与设计师阵容。"
+      "成立": "1823 年，由玻璃设计师约瑟夫·罗伯麦创办"
+      "早期客户": "帝国王室；1835 年为费迪南皇帝生产巨大的餐桌；1848 年为法兰茨·约瑟夫皇帝设计加冕典礼宴会服务"
+      "出口转向": "1855 年起将玻璃枝形吊灯出口给土耳其、埃及、印度和美国的富有客户"
+      "产品": "大量玻璃套件和独立产品；符合传统技术方法的雕花玻璃器"
+      "设计来源": "丹麦建筑师西奥菲勒斯·汉森；建筑师弗里德里克·凡·施密特（哥特复兴）；约瑟夫·凡·施多尔克（Kunstgewerbereform）"
+      "本章未载": "规模、雇员、至今的经营状况"
+    tags: [ch11, institution, austria, glass, historicism]
+    rel:
+      - ["persons/josef-lobmeyr.md", "created_by", "一家由天才玻璃设计师约瑟夫·罗伯麦（Josef Lobmeyr, 1792—1855年）于1823年成立的玻璃制造厂", "第11章 L172"]
+      - ["persons/rudolf-eitelberger.md", "influenced_by", "公司遵循埃特尔伯格关于依赖于历史风格的建议", "第11章 L174"]
+      - ["persons/theophilus-hansen.md", "contributed_by", "在为公司工作的设计师中，有丹麦建筑师西奥菲勒斯·汉森（Teophilus Hansen, 1813—1891 年）", "第11章 L174"]
+      - ["persons/josef-von-storck.md", "contributed_by", "一位遵循埃特尔伯格形式思想（Kunstgewerbereform）的建筑师，他试图将来自于历史形式的灵感与一种现代情感结合起来", "第11章 L174"]
+    note: "这家公司是本章「理论—产品」链条唯一走通的一次：理论家说要历史，厂家照做，做出一套叫「维也纳风格」的东西。卡片把设计师名单写进字段，因为正是这批建筑师把建筑语言搬到了玻璃上。"
+
+  - slug: josef-lobmeyr
+    type: "person"
+    title: "约瑟夫·罗伯麦"
+    en: "Josef Lobmeyr"
+    sub_type: "glass_designer"
+    sec: "ch11.S05"
+    topic: "ch11-s05-eitelberger-and-lobmeyr"
+    role: "key_person"
+    loc: "第11章 L172"
+    desc: "1823 年创办罗伯麦玻璃厂的玻璃设计师；他的两个儿子把厂子从王室供应商做成出口商。"
+    trans:
+      name_original: "Josef Lobmeyr"
+      name_zh: "约瑟夫·罗伯麦"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的创办与两个儿子。"
+      "生卒": "1792—1855 年"
+      "身份": "玻璃设计师；公司创办人"
+      "儿子一": "路德维格（Ludwig, 1829—1917 年），同为设计师；父亲死后成为负责人，继续设计玻璃器"
+      "儿子二": "约瑟夫（Josef, 1828—1864 年），1855 年成为企业负责人，开始出口枝形吊灯"
+      "客户": "帝国王室；费迪南皇帝；法兰茨·约瑟夫皇帝"
+      "本章未载": "学徒经历、工坊规模"
+    tags: [ch11, person, austria, glass, design]
+    rel:
+      - ["institutions/lobmeyr.md", "creator_of", "一家由天才玻璃设计师约瑟夫·罗伯麦（Josef Lobmeyr, 1792—1855年）于1823年成立的玻璃制造厂", "第11章 L172"]
+      - ["persons/theophilus-hansen.md", "associated_person", "最初，他和同样是设计师的儿子路德维格（Ludwig, 1829—1917年）为帝国的王室工作", "第11章 L172"]
+    note: "两个儿子同名不同命：一个（1828—1864）负责把吊灯卖到土耳其埃及印度，一个（1829—1917）负责把器形做下去。作者用一句话交代了交接，卡片保留两个生卒年以免混淆。"
+
+  - slug: theophilus-hansen
+    type: "person"
+    title: "西奥菲勒斯·汉森"
+    en: "Theophilus Hansen"
+    sub_type: "architect"
+    sec: "ch11.S05"
+    topic: "ch11-s05-eitelberger-and-lobmeyr"
+    role: "key_person"
+    loc: "第11章 L174"
+    desc: "丹麦建筑师，奥地利议会大厅的设计者；他把「维也纳风格」从建筑外形一路做到玻璃器的最小细节。"
+    trans:
+      name_original: "Teophilus Hansen"
+      name_zh: "西奥菲勒斯·汉森"
+      name_original_language: "Danish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两处作品与风格定位。"
+      "生卒": "1813—1891 年"
+      "国籍": "丹麦"
+      "建筑": "环城大道上的奥地利议会大厅"
+      "风格定位": "维也纳新文艺复兴历史主义风格的杰出代表，这种风格又称维也纳风格"
+      "表现范围": "大型建筑的外形、室内设计中最小的细节，以及罗伯麦的玻璃器"
+      "本章未载": "雅典建筑作品、师承、著作"
+    tags: [ch11, person, austria, architecture, historicism]
+    rel:
+      - ["works/ringstrasse.md", "creator_of", "他是位于环城大道上的奥地利议会大厅的设计师", "第11章 L174"]
+      - ["institutions/lobmeyr.md", "contributor_to", "在为公司工作的设计师中，有丹麦建筑师西奥菲勒斯·汉森（Teophilus Hansen, 1813—1891 年）", "第11章 L174"]
+      - ["terms/neo-renaissance.md", "associated_person", "汉森成为维也纳新文艺复兴历史主义风格的杰出代表", "第11章 L174"]
+    note: "「维也纳风格」在本章只出现这一次，作者用「又称」把它挂在汉森名下。卡片不另立术语，把这条别名写进汉森的字段——一个风格名如果只在一句话里出现，建卡会制造空节点。"
+
+  - slug: josef-von-storck
+    type: "person"
+    title: "约瑟夫·凡·施多尔克"
+    en: "Josef von Storck"
+    sub_type: "architect"
+    sec: "ch11.S05"
+    topic: "ch11-s05-eitelberger-and-lobmeyr"
+    role: "key_person"
+    loc: "第11章 L174"
+    desc: "维也纳建筑师；他试图把「历史形式的灵感」与「现代情感」接起来，是本章对历史主义唯一的正面表述。"
+    trans:
+      name_original: "Josef von Storck"
+      name_zh: "约瑟夫·凡·施多尔克"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的立场与所属路线。"
+      "生卒": "1830—1902 年"
+      "身份": "建筑师"
+      "路线": "遵循埃特尔伯格形式思想（Kunstgewerbereform）"
+      "主张": "试图将来自于历史形式的灵感与一种现代情感结合起来"
+      "合作": "为罗伯麦公司设计"
+      "本章未载": "建筑作品、教学职务"
+    tags: [ch11, person, austria, architecture, applied-arts-reform]
+    rel:
+      - ["persons/rudolf-eitelberger.md", "influenced_by", "一位遵循埃特尔伯格形式思想（Kunstgewerbereform）的建筑师", "第11章 L174"]
+      - ["institutions/lobmeyr.md", "contributor_to", "他试图将来自于历史形式的灵感与一种现代情感结合起来", "第11章 L174"]
+    note: "「Kunstgewerbereform」（应用艺术改革）这个词在本章只出现一次，挂在施多尔克身上；它是通往第 12 章新艺术运动的接口，但本章不给它建卡，卡片只在 note 里留记号。"

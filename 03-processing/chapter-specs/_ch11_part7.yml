@@ -1,0 +1,506 @@
+
+  - slug: risorgimento
+    type: "term"
+    title: "复兴运动"
+    en: "Risorgimento"
+    sub_type: "political_movement"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-industrialization"
+    role: "term_anchor"
+    loc: "第11章 L211"
+    desc: "意大利统一运动；本章把它当工业文化的推力用——「对于统一的动力」帮了 1860—1880 年代的工业文化。"
+    trans:
+      term_original: "Risorgimento"
+      term_zh: "复兴运动"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它对工业文化的作用。"
+      "性质": "统一运动；对于统一的动力"
+      "作用": "对 19 世纪 60 年代持续到 80 年代的工业文化在意大利的形成，是一种很有价值的推动"
+      "背景判断": "意大利的艺术与手工艺传统或许是欧洲最强大的，但文艺复兴作坊的水平在统一之前的几个世纪里并没有稳定地发展"
+      "本章未载": "人物、战争、统一过程"
+    tags: [ch11, term, italy, politics, unification]
+    rel:
+      - ["institutions/royal-industrial-museum-turin.md", "associated_event", "“复兴运动”（Risorgimento）的活力或者说对于统一的动力，对于19世纪60年代持续到80年代的工业文化在意大利的形成是一种很有价值的推动", "第11章 L211"]
+      - ["persons/eugenio-cassina.md", "associated_person", "意大利的艺术与手工艺传统或许是欧洲最为强大的", "第11章 L211"]
+    note: "本章对意大利的写法很特别：先承认它是「传统最强的地方」，再说这传统「没有稳定发展」。这句自我否定是全章对「传统能不能自动变成产业」的否定回答。"
+
+  - slug: ansaldo
+    type: "institution"
+    title: "安萨尔多厂"
+    en: "Ansaldo"
+    sub_type: "engineering_firm"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-industrialization"
+    role: "key_institution"
+    loc: "第11章 L215"
+    desc: "桑佩多纳的机车厂；1861—1884 年意大利买的 1,296 节机车里，它造了大部分——而全国自造只有 231 节。"
+    trans:
+      name_original: "Ansaldo"
+      name_zh: "安萨尔多"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的位置、产品与市场份额。"
+      "地点": "桑佩多纳（Sampierdarena）"
+      "产品": "机车（图 11.11，1880 年）、铁路设备"
+      "市场背景": "1861—1884 年间，意大利铁路公司购买 1,296 节机车，其中只有 231 节在意大利制造，且主要在这段时间的后期"
+      "另一供货商": "那不勒斯的皮塔萨（Pietarsa）厂"
+      "政策转折": "1885 年铁路法偏爱意大利产品，市场不确定性减少"
+      "本章未载": "创办年、规模、后来转型"
+    tags: [ch11, institution, italy, locomotive, railway]
+    rel:
+      - ["institutions/italian-railway-system.md", "associated_institution", "桑佩多纳（Sampierdarena）的安萨尔多（Ansaldo）厂生产了大部分", "第11章 L215"]
+      - ["institutions/krupp.md", "associated_institution", "在 1861 至 1884 年间，意大利铁路公司购买了1,296节机车，其中只有231节是在意大利制造的", "第11章 L215"]
+    note: "1,296 与 231 是本章最锋利的一组数字：二十三年里，一个国家的铁路几乎全靠进口。作者不评论，卡片也不评论，只把两个数字并排放。"
+
+  - slug: italian-railway-system
+    type: "institution"
+    title: "意大利铁路系统"
+    en: "Italian railway system"
+    sub_type: "infrastructure"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-industrialization"
+    role: "key_institution"
+    loc: "第11章 L213"
+    desc: "意大利工业化的主要因素，也是它最大的进口方；早期由米兰的小工程公司支撑，产品达不到机车的要求。"
+    trans:
+      name_original: "Italian railway system"
+      name_zh: "意大利铁路系统"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的建立、供货结构与政策。"
+      "地位": "意大利工业化进程的一个主要因素；其发展期间经历的改变是意大利迈向现代化中巨大变化的标志"
+      "第一条铁路": "由米兰的一些小工程公司所支持，它们生产铁路设备与其他公司所需的小机器"
+      "局限": "产品不能达到更大型机器或蒸汽机车的要求；有限的产品序列不能给企业家多少选择，只能购买国外机器与额外设备"
+      "采购": "1861—1884 年间购买 1,296 节机车，其中 231 节国产"
+      "政策": "1885 年铁路法偏爱意大利产品"
+      "1900 年结果": "意大利的机车产品已经自给自足，质量跟欧洲任何国家的一样好"
+      "本章未载": "里程、轨距、国有化"
+    tags: [ch11, institution, italy, railway, infrastructure]
+    rel:
+      - ["institutions/ansaldo.md", "associated_institution", "两个主要供货商制造了意大利的机车", "第11章 L215"]
+      - ["institutions/ernesto-breda.md", "associated_institution", "成立于1886年的恩斯托·布雷达公司（Ernesto Breda & Co.），发展出生产蒸汽机车、锅炉和铁路设备的新技术", "第11章 L215"]
+      - ["institutions/franco-tosi.md", "associated_institution", "如成立于1881年的佛朗哥·托西公司（Franco Tosi & Co.）", "第11章 L215"]
+    note: "这条卡解释的是「需求如何造出产业」：先有铁路的采购量，再有 1885 年的采购法，最后才有 1900 年的自给。顺序不能倒，这也是本章对「后发国家怎么补课」的标准答案。"
+
+  - slug: franco-tosi
+    type: "institution"
+    title: "佛朗哥·托西公司"
+    en: "Franco Tosi & Co."
+    sub_type: "engineering_firm"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-industrialization"
+    role: "key_institution"
+    loc: "第11章 L215"
+    desc: "1881 年成立；1885 年铁路法之后长起来的一批机车厂之一，做蒸汽机车、锅炉与铁路设备。"
+    trans:
+      name_original: "Franco Tosi & Co."
+      name_zh: "佛朗哥·托西公司"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立年与技术门类。"
+      "成立": "1881 年"
+      "契机": "1885 年铁路法偏爱意大利产品，市场不确定性减少"
+      "技术": "生产蒸汽机车、锅炉和铁路设备的新技术"
+      "本章未载": "创办人、厂址、规模"
+    tags: [ch11, institution, italy, locomotive, engineering]
+    rel:
+      - ["institutions/italian-railway-system.md", "associated_institution", "如成立于1881年的佛朗哥·托西公司（Franco Tosi & Co.）", "第11章 L215"]
+      - ["institutions/ernesto-breda.md", "associated_institution", "一些新的机车厂家，如成立于1881年的佛朗哥·托西公司（Franco Tosi & Co.）和成立于1886年的恩斯托·布雷达公司（Ernesto Breda & Co.）", "第11章 L215"]
+    note: "薄卡。它与布雷达同年段成立、同类产品，作者并列写；建两张卡而不是一张，是因为二者后来走了不同的产品路线，合并会抹掉这层差别。"
+
+  - slug: ernesto-breda
+    type: "institution"
+    title: "恩斯托·布雷达公司"
+    en: "Ernesto Breda & Co."
+    sub_type: "engineering_firm"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-industrialization"
+    role: "key_institution"
+    loc: "第11章 L215"
+    desc: "1886 年成立；与托西同批长起来的机车厂，做蒸汽机车、锅炉与铁路设备。"
+    trans:
+      name_original: "Ernesto Breda & Co."
+      name_zh: "恩斯托·布雷达公司"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立年与技术门类。"
+      "成立": "1886 年"
+      "契机": "1885 年铁路法之后的采购保护"
+      "技术": "生产蒸汽机车、锅炉和铁路设备的新技术"
+      "本章未载": "创办人、厂址、后来的军备转向"
+    tags: [ch11, institution, italy, locomotive, engineering]
+    rel:
+      - ["institutions/italian-railway-system.md", "associated_institution", "和成立于1886年的恩斯托·布雷达公司（Ernesto Breda & Co.）", "第11章 L215"]
+      - ["institutions/franco-tosi.md", "associated_institution", "一些新的机车厂家", "第11章 L215"]
+    note: "薄卡。与托西同年段、同产品，卡片保持同构；差别留在 note 里（布雷达后来转向军备），不写进本章没有的依据。"
+
+  - slug: societa-dincorragiamento
+    type: "institution"
+    title: "米兰艺术与手工艺激励协会"
+    en: "Società d'Incoraggiamento per le Arti e Mestieri"
+    sub_type: "design_association"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-industrialization"
+    role: "key_institution"
+    loc: "第11章 L223"
+    desc: "1851 年由米兰制造商成立；它办技术培训、促成高等技术研究院，最终长成米兰理工大学。"
+    trans:
+      name_original: "Società d'Incorragiamento per le Arti e Mestieri di Milano"
+      name_zh: "米兰艺术与手工艺激励协会"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立、目的与两项副产品。"
+      "成立": "1851 年，由一群米兰制造商成立"
+      "目的": "提供化学、工业物理、应用力学以及丝绸机械化生产方面的高级技术培训"
+      "副产品一": "推动「高等技术研究院」（Advanced Technical Institute）成立，最终成为米兰理工大学"
+      "副产品二": "在布雷拉宫（Brera Palace）办工业展览，给许多发明发奖章；1830 年该展览成为关于机器样品的永久展览，供工匠与擅长机械艺术的人参观"
+      "本章未载": "会员、经费、与政府关系"
+    tags: [ch11, institution, italy, association, technical-education]
+    rel:
+      - ["institutions/politecnico-di-milano.md", "predecessor_of", "这推动了“高等技术研究院”（Advanced Technical Institute）的成立，它最终成为米兰理工大学（Politecnico di Milano）", "第11章 L223"]
+      - ["terms/kunstgewerbe.md", "associated_person", "对于高产的工业文化的发展来说，一个障碍是缺乏对于能够与工业家合作的工程师或设计师的培养", "第11章 L223"]
+    note: "意大利的补课方式与德国不同：德国是「协会办展、博物馆收藏」，意大利是「制造商出钱办技术培训」。前者管趣味，后者管人。作者没有比较，卡片把这个差别留在字段里。"
+
+  - slug: politecnico-di-milano
+    type: "institution"
+    title: "米兰理工大学"
+    en: "Politecnico di Milano"
+    sub_type: "technical_university"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-industrialization"
+    role: "key_institution"
+    loc: "第11章 L223"
+    desc: "由 1851 年协会推动的「高等技术研究院」长成；意大利补「工程师与设计师」缺口的那一步。"
+    trans:
+      name_original: "Politecnico di Milano"
+      name_zh: "米兰理工大学"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记它的前身与功能。"
+      "前身": "高等技术研究院（Advanced Technical Institute）"
+      "推动者": "米兰艺术与手工艺激励协会，1851 年"
+      "功能": "培养能够与工业家合作的工程师或设计师"
+      "本章未载": "建校年、院系、建筑师"
+    tags: [ch11, institution, italy, technical-education]
+    rel:
+      - ["institutions/societa-dincorragiamento.md", "successor_of", "它最终成为米兰理工大学（Politecnico di Milano）", "第11章 L223"]
+    note: "薄卡。它的意义是把「设计师的缺口」变成一所学校——本章唯一一处把教育机构直接写成解决方案的地方。"
+
+  - slug: royal-industrial-museum-turin
+    type: "institution"
+    title: "都灵皇家工业博物馆"
+    en: "Royal Industrial Museum, Turin"
+    sub_type: "museum"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-industrialization"
+    topics: ["ch11-s08-italian-industrialization", "ch11-s01-crystal-palace-lesson"]
+    role: "key_institution"
+    loc: "第11章 L225"
+    desc: "1862 年在都灵建立；展各国工业产品，办工程与艺术双主题讲座，是水晶宫效应的意大利版本。"
+    trans:
+      name_original: "Royal Industrial Museum"
+      name_zh: "皇家工业博物馆"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的建立、活动与同类馆。"
+      "建立": "1862 年，都灵"
+      "影响来源": "水晶宫展览及与其相关的活动，如设计学院的成立和南肯辛顿博物馆的建立"
+      "展览": "不同国家工业界的产品"
+      "讲座": "一系列同时与工程和艺术相关的主题讲座，工业装饰是其中艺术方面的主题之一"
+      "同类馆": "1874 年罗马的类似博物馆；1879 年那不勒斯的重要工业博物馆，兼并了一所教授构图与造型课程的学校，并在校内设陶瓷、铜、银、木材工作室，以及平版印刷与金属木版雕刻工作室"
+      "本章未载": "馆长、藏品、建筑"
+    tags: [ch11, institution, italy, museum, industrial-arts]
+    rel:
+      - ["events/great-exhibition-1851.md", "influenced_by", "水晶宫展览及与其相关的活动，如设计学院的成立和南肯辛顿博物馆的建立，对意大利在应用艺术方面的行动有着强大的影响", "第11章 L225"]
+      - ["institutions/south-kensington-museum.md", "influenced_by", "如设计学院的成立和南肯辛顿博物馆的建立", "第11章 L225"]
+    note: "都灵、罗马、那不勒斯三座馆只建都灵一座，理由与德国那节相同：只有都灵这座在原文里带活动内容（讲座与主题）。那不勒斯那所的「工作室制」写进字段，因为它比馆本身更像一所学校。"
+
+  - slug: pirelli
+    type: "institution"
+    title: "倍特力公司"
+    en: "Pirelli"
+    sub_type: "manufacturer"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-industrialization"
+    role: "key_institution"
+    loc: "第11章 L227"
+    desc: "1872 年成立的橡胶厂，作者用一句话定位它：「与美国的固特异相似」。"
+    trans:
+      name_original: "Pirelli Company"
+      name_zh: "倍特力公司"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记它的成立年与类比。"
+      "成立": "1872 年"
+      "产品": "橡胶产品"
+      "类比对象": "美国的固特异公司（Goodyear）"
+      "本章未载": "创办人、电缆业务、轮胎设计"
+    tags: [ch11, institution, italy, rubber, industry]
+    rel:
+      - ["institutions/italian-railway-system.md", "associated_institution", "在19世纪70年代和80年代的成功企业中有倍特力公司（Pirelli Company）", "第11章 L227"]
+    note: "薄卡。作者只给了一个类比（固特异），没有给产品细节。卡片保持这个颗粒度——不补轮胎史，因为本章的论点是「意大利也有成功的现代企业」，不是「倍特力多成功」。"
+
+  - slug: ignazio-porro
+    type: "person"
+    title: "伊格纳西奥·保罗"
+    en: "Ignazio Porro"
+    sub_type: "engineer"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-industrialization"
+    role: "key_person"
+    loc: "第11章 L227"
+    desc: "前军官，发明棱镜双筒望远镜；约 1865 年创办光学厂，用半工业化方式生产光学器具。"
+    trans:
+      name_original: "Ignacio Porro"
+      name_zh: "伊格纳西奥·保罗"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的发明与创办。"
+      "生卒": "1801—1875 年"
+      "身份": "前军官"
+      "发明": "棱镜双筒望远镜"
+      "创办": "约 1865 年，拉·奥菲那·菲乐特柯尼卡公司（原文译名），以半工业化方式生产光学器具"
+      "后继": "1870 年由学生安吉拉·萨马拉奇（Angelo Salmoiraghi, 1848—1939 年）接管，改名奥菲那·萨马拉奇（Ofcina Salmoiraghi），发展为光学与精密仪器行业的主要生产商"
+      "本章未载": "军事生涯、其他光学专利"
+    tags: [ch11, person, italy, optics, precision]
+    rel:
+      - ["institutions/officina-salmoiraghi.md", "created_by", "它是由一位发明棱镜双筒望远镜的前军官伊格纳西奥·保罗（Ignacio Porro, 1801—1875年）约于1865年创建", "第11章 L227"]
+    note: "公司名的原文译名在底本里已经糊成「拉·奥菲那·菲乐特柯尼卡」，卡片照录并在此注明；学生的接管与改名写进字段，因为那是这家厂真正变成产业的一段。"
+
+  - slug: eugenio-cassina
+    type: "person"
+    title: "尤金诺·卡西诺"
+    en: "Eugenio Cassina"
+    sub_type: "furniture_maker"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-industrialization"
+    role: "key_person"
+    loc: "第11章 L229"
+    desc: "从「有轨车厢家具」做起，把公司做成意大利主要的家庭与办公家具企业——交通工具内部先于住宅。"
+    trans:
+      name_original: "Eugenio Cassina"
+      name_zh: "尤金诺·卡西诺"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的转行路径。"
+      "生卒": "不详（原文作「生卒年不详」）"
+      "第一步": "建立针对有轨车厢家具设计的业务"
+      "第二步": "将公司转变为意大利主要的家庭和办公室家具生产企业"
+      "产业背景": "家具生产早在 19 世纪 50 年代就发展成重要组成部分，主要由小规模企业中的工匠完成，大多来自自己家的作坊"
+      "本章未载": "公司名、厂址、产品图"
+    tags: [ch11, person, italy, furniture, transport]
+    rel:
+      - ["institutions/italian-railway-system.md", "associated_institution", "尤金诺·卡西诺（Eugenio Cassina，生卒年不详）建立起了针对有轨车厢家具设计的业务", "第11章 L229"]
+      - ["institutions/gebrueder-thonet.md", "associated_person", "家具生产早在19世纪50年代就开始发展成重要组成部分，主要由小规模企业中的工匠完成", "第11章 L229"]
+    note: "这条路径与捷克的「总裁」是同一种转移：先做交通工具的内部/车体，再把它搬到民用产品上。作者写意大利时用的是「车厢家具 → 家庭办公家具」，方向正好相反，但机制一样。"
+
+  - slug: milan-national-exhibition-1881
+    type: "event"
+    title: "1881 年米兰国家展"
+    en: "Esposizione Nazionale di Milano 1881"
+    sub_type: "exhibition"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-industrialization"
+    role: "counterexample"
+    loc: "第11章 L231"
+    desc: "提升手工艺水平的一次尝试；但展品「依然是数量占优势的高度装饰和矫揉造作的物品」。"
+    trans:
+      name_original: "Esposizione Nazionale di Milano"
+      name_zh: "米兰国家展"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的年份与一句评语。"
+      "年代": "1881 年"
+      "定位": "与开设技术课程、成立工业博物馆并列的提升手工艺水平的尝试"
+      "评语": "在展品中，人们看到的依然是数量占优势的高度装饰和矫揉造作的物品"
+      "诊断": "意大利依然没有关于应用艺术实践的理论基础"
+      "本章未载": "场馆、参展数、奖项"
+    tags: [ch11, event, italy, exhibition, applied-arts]
+    rel:
+      - ["institutions/royal-industrial-museum-turin.md", "associated_institution", "各种努力比如技术课程的开设、工业博物馆的成立，以及展览如1881年的米兰国家展的推动", "第11章 L231"]
+      - ["terms/orientalisme.md", "challenged_by", "人们看到的依然是数量占优势的高度装饰和矫揉造作的物品", "第11章 L231"]
+    note: "这是本章少见的「反例卡」：办展、办馆、办课都做了，作者仍然判它失败，理由是「没有理论基础」。这句判断与他对英国的褒扬形成对照——制度可以搬，理论不能。"
+
+  - slug: lillustrazione-italiana
+    type: "publication"
+    title: "《意大利图画》"
+    en: "L'Illustrazione Italiana"
+    sub_type: "illustrated_magazine"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-magazines"
+    role: "source_publication"
+    loc: "第11章 L237"
+    desc: "1873 年由特乌斯在米兰创办的意大利第一份画报周刊；最初叫《新世界图画》，两年后改名。"
+    trans:
+      title_original: "L'Illustrazione Italiana"
+      title_original_language: "Italian"
+      title_zh: "《意大利图画》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办、改名与供稿人。"
+      "创办": "1873 年，米兰"
+      "创办人": "艾米利·特乌斯"
+      "原名": "《新世界图画》（Nuova Illustrazione Universale），发行两年后改名"
+      "读者": "意大利资产阶级（borghesia）或者说中产阶级"
+      "供稿艺术家": "伦基·伯庞德（Luigi Bompard, 1879—1953 年）、彼得罗·科佩特（Pietro Scoppetta, 1863—1920 年）、埃托雷·希梅内斯（Ettore Ximenes, 1855—1926 年）"
+      "本章未载": "印数、期数、停刊"
+    tags: [ch11, publication, italy, illustrated-press, milan]
+    rel:
+      - ["persons/emilio-treves.md", "created_by", "这些杂志中的第一份是《意大利图画》（L'Illustrazione Italiana），由艾米利·特乌斯（Emilio Treves, 1834—1916年）1873年在米兰创办", "第11章 L237"]
+      - ["publications/the-studio.md", "influenced_by", "他受19世纪晚期杂志如英国的《工作室》杂志和德国的《青年》杂志影响", "第11章 L239"]
+    note: "供稿人名单里有一个细节：伯庞德「受英国《工作室》与德国《青年》影响」——这条把意大利画报接进了本章 S02 的期刊网络，也是全书里第 10 章《黄书》那条线的延长。"
+
+  - slug: emilio-treves
+    type: "person"
+    title: "艾米利·特乌斯"
+    en: "Emilio Treves"
+    sub_type: "publisher"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-magazines"
+    role: "key_person"
+    loc: "第11章 L239"
+    desc: "出版商、编辑、记者；1863 年开出版公司，1873 年办《意大利图画》，把中产阶级当读者来养作者。"
+    trans:
+      name_original: "Emilio Treves"
+      name_zh: "艾米利·特乌斯"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的三重身份与办刊方针。"
+      "生卒": "1834—1916 年"
+      "身份": "出版商、编辑以及记者"
+      "1863": "成立一家出版公司"
+      "1873": "在米兰创办《意大利图画》，任首席编辑"
+      "方针": "将意大利资产阶级（borghesia）视为读者，因此培养优秀的作家和艺术家作为撰稿人"
+      "本章未载": "出版书目、家族、政治立场"
+    tags: [ch11, person, italy, publishing, magazine]
+    rel:
+      - ["publications/lillustrazione-italiana.md", "author_of", "由艾米利·特乌斯（Emilio Treves, 1834—1916年）1873年在米兰创办", "第11章 L237"]
+      - ["persons/edouard-charton.md", "associated_person", "作为一名严肃的出版人，他将意大利资产阶级（borghesia）或者说中产阶级视为他杂志的读者", "第11章 L239"]
+    note: "「培养作家和艺术家作为撰稿人」是本章对编辑工作最具体的一句描述，与法国查顿的做法同型：先定读者，再养作者，最后才有刊物。"
+
+  - slug: la-tribuna-illustrata
+    type: "publication"
+    title: "《论坛画报》"
+    en: "La Tribuna Illustrata"
+    sub_type: "illustrated_magazine"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-magazines"
+    role: "source_publication"
+    loc: "第11章 L241"
+    desc: "1890 年在罗马创办的周刊，报纸副刊；以封面彩色平版与内页大量插图为特色。"
+    trans:
+      title_original: "La Tribuna Illustrata"
+      title_original_language: "Italian"
+      title_zh: "《论坛画报》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办方式与版面特征。"
+      "创办": "1890 年，作为《论坛》报的副刊在罗马出版"
+      "版面": "封面上引人注目的彩色平版印刷，杂志里面无数的插图"
+      "供稿": "许多在插图方面很有天分的画家；如阿雷多·特兹（Alerdo Terzi, 1870—1943 年），最初是米兰海报公司「办公室图画记录」的海报设计师"
+      "另一供稿人": "毕沙罗·卡斯切拉（Basilio Cascella, 1860—1950 年），现实主义画家，自办「阿布鲁奇图画」与「南意大利图画」两家插图出版公司"
+      "本章未载": "期数、主编、停刊"
+    tags: [ch11, publication, italy, illustrated-press, rome]
+    rel:
+      - ["institutions/officine-grafiche-ricordi.md", "associated_institution", "他最初是著名的米兰海报公司“办公室图画记录”（Officine Graphiche Ricordi）的海报设计师", "第11章 L241"]
+      - ["publications/lillustrazione-italiana.md", "associated_person", "像《意大利画报》（L'Ilustrazione Italiana）一样，《论坛画报》以其封面上引人注目的彩色平版印刷和杂志里面无数的插图为特色", "第11章 L241"]
+    note: "「副刊」这个出身值得记：它不是独立刊物，是报纸的周日附赠品——这决定了它的封面必须抢眼。作者把彩色平版与封面并列，正是在说这件事。"
+
+  - slug: la-domenica-del-corriere
+    type: "publication"
+    title: "《星期天邮报》"
+    en: "La Domenica del Corriere"
+    sub_type: "illustrated_magazine"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-magazines"
+    role: "representative_work"
+    loc: "第11章 L243"
+    desc: "1899 年创刊的《夜晚邮报》周日副刊，发行 90 年；封面插图由贝尔特拉姆画了 40 多年。"
+    trans:
+      title_original: "La Domenica del Corriere"
+      title_original_language: "Italian"
+      title_zh: "《星期天邮报》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办、寿命与封面画家。"
+      "创办": "1899 年，米兰《夜晚邮报》（Corriere della Sera）的周日副刊"
+      "寿命": "发行 90 年"
+      "特色": "戏剧性的封面插图"
+      "画家": "阿奇·贝尔特拉姆（Achille Beltrame, 1871—1945 年），绘制 40 多年；与阿雷多·特兹一样，也曾在「办公室图画记录」公司做海报艺术家（彩图 37）"
+      "本章未载": "发行量、主编、停刊原因"
+    tags: [ch11, publication, italy, illustrated-press, milan]
+    rel:
+      - ["institutions/officine-grafiche-ricordi.md", "associated_institution", "他同阿雷多·特兹一样，也曾在“办公室图画记录”公司做一名海报艺术家", "第11章 L243"]
+      - ["publications/la-tribuna-illustrata.md", "associated_person", "始于19世纪后期的第三份主要画报杂志是《星期天邮报》（La Domenica del Corriere）", "第11章 L243"]
+    note: "「一个画家画 40 年封面」是本章对期刊设计最硬的一条：刊物的视觉识别可以由一个人承担到这种程度。卡片保留「90 年」「40 多年」两个数字。"
+
+  - slug: officine-grafiche-ricordi
+    type: "institution"
+    title: "办公室图画记录"
+    en: "Officine Grafiche Ricordi"
+    sub_type: "printing_house"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-magazines"
+    role: "key_institution"
+    loc: "第11章 L241"
+    desc: "米兰的海报与石版印刷公司；意大利画报的三位主力插图师都从这里出来——海报训练班成了画报的人才库。"
+    trans:
+      name_original: "Officine Graphiche Ricordi"
+      name_zh: "办公室图画记录"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与两位插图师的关系。"
+      "地点": "米兰"
+      "性质": "海报公司；石版印刷"
+      "出身的人": "阿雷多·特兹（海报设计师）、阿奇·贝尔特拉姆（海报艺术家）"
+      "本章未载": "创办年、创办人、与音乐出版业的关系"
+    tags: [ch11, institution, italy, poster, printing]
+    rel:
+      - ["publications/la-tribuna-illustrata.md", "associated_institution", "他最初是著名的米兰海报公司“办公室图画记录”（Officine Graphiche Ricordi）的海报设计师", "第11章 L241"]
+      - ["publications/la-domenica-del-corriere.md", "associated_institution", "也曾在“办公室图画记录”公司做一名海报艺术家", "第11章 L243"]
+      - ["procedures/chromolithography.md", "operates", "以其封面上引人注目的彩色平版印刷和杂志里面无数的插图为特色", "第11章 L241"]
+    note: "这家公司把 S02（海报）与 S08（画报）缝在一起：同一批人在石版上画海报，再被画报请去画封面。作者没有点明这层转岗，卡片用两条边把它固定下来。"
+
+  - slug: officina-salmoiraghi
+    type: "institution"
+    title: "奥菲那·萨马拉奇"
+    en: "Officina Salmoiraghi"
+    sub_type: "optical_firm"
+    sec: "ch11.S08"
+    topic: "ch11-s08-italian-industrialization"
+    role: "key_institution"
+    loc: "第11章 L227"
+    desc: "由保罗创办的光学厂，1870 年被学生萨马拉奇接管改名；从半工业化做到光学与精密仪器的主要生产商。"
+    trans:
+      name_original: "Ofcina Salmoiraghi"
+      name_zh: "奥菲那·萨马拉奇"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的两段：创办与接管。"
+      "原名": "拉·奥菲那·菲乐特柯尼卡（原文译名，已讹）"
+      "创办": "约 1865 年，由伊格纳西奥·保罗创办"
+      "生产方式": "半工业化方式生产光学器具"
+      "1870": "被保罗的学生安吉拉·萨马拉奇（Angelo Salmoiraghi, 1848—1939 年）接管，改名为奥菲那·萨马拉奇"
+      "结果": "发展为光学与精密仪器行业的主要生产商"
+      "本章未载": "厂址、产品型号、后来的军工转向"
+    tags: [ch11, institution, italy, optics, precision]
+    rel:
+      - ["persons/ignazio-porro.md", "predecessor_of", "1870年，公司被他的一个学生安吉拉·萨马拉奇（Angelo Salmoiraghi, 1848—1939年）接管，他将公司的名字改为奥菲那·萨马拉奇（Ofcina Salmoiraghi）", "第11章 L227"]
+      - ["institutions/pirelli.md", "associated_institution", "在19世纪70年代和80年代的成功企业中有倍特力公司（Pirelli Company）", "第11章 L227"]
+    note: "「学生接管老师的企业」是本章唯一一次技术传承的完整交代：师傅发明棱镜双筒望远镜，学生把它做成产业。原文公司名三处拼写不一（菲乐特柯尼卡／Ofcina Salmoiraghi），照录并注明。"

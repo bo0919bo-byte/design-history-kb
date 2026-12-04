@@ -1,0 +1,681 @@
+
+  - slug: deutscher-zollverein
+    type: "institution"
+    title: "德意志关税同盟"
+    en: "Deutscher Zollverein"
+    sub_type: "economic_union"
+    sec: "ch11.S03"
+    topic: "ch11-s03-zollverein-and-grunderzeit"
+    role: "key_institution"
+    loc: "第11章 L99"
+    desc: "1834 年由多数德意志邦国组成的关税同盟；德国先统一市场、后统一国家，顺序与法国相反。"
+    trans:
+      name_original: "Deutscher Zollverein"
+      name_zh: "德意志关税同盟"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成员范围、展品与参展策略。"
+      "成立": "1834 年"
+      "成员": "德意志联邦成员的大部分州，除奥地利和其他几个州之外"
+      "结合方式": "没有政治统一的要求，只因经济合作而组成"
+      "水晶宫展品": "除了一些加农炮和来自皇家工厂的瓷器外，没有什么可以展出"
+      "参展策略": "把自己限定于参加其他国家的展览，不办自己的国际博览会（与法国相反）"
+      "本章未载": "关税条款、成员数、解体过程"
+    tags: [ch11, institution, germany, economy, zollverein]
+    rel:
+      - ["events/great-exhibition-1851.md", "associated_event", "他们一起在水晶宫进行了展览，但除了一些加农炮和来自皇家工厂的瓷器外，他们没有什么可以展出", "第11章 L99"]
+      - ["terms/kunstgewerbe.md", "associated_person", "没有政治统一的要求而只是因为经济合作的原因组成了德意志关税同盟", "第11章 L99"]
+    note: "这条卡的用处是解释「德国为什么没有像法国那样办展」：同盟是个经济机构，不是国家，没有人能代表它宣示文明。作者用一句「他们把自己限定于参加其他国家的展览」把差别说完了。"
+
+  - slug: august-borsig
+    type: "person"
+    title: "奥古斯都·博西格"
+    en: "August Borsig"
+    sub_type: "industrialist"
+    sec: "ch11.S03"
+    topic: "ch11-s03-zollverein-and-grunderzeit"
+    role: "key_person"
+    loc: "第11章 L99"
+    desc: "关税同盟时期最成功的企业家之一；他的机车厂到 1858 年已经造了 1,000 辆火车机车。"
+    trans:
+      name_original: "August Borsig"
+      name_zh: "奥古斯都·博西格"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记产量这一个数字。"
+      "企业": "机车厂"
+      "产量": "到 1858 年已生产 1,000 辆火车机车"
+      "时期定位": "水晶宫展览到 1871 年国家统一之间的 20 年"
+      "本章未载": "生卒、厂址、蒸汽机技术细节"
+    tags: [ch11, person, germany, locomotive, industry]
+    rel:
+      - ["institutions/deutscher-zollverein.md", "associated_institution", "这个时期最成功的企业之一是奥古斯都·博西格（August Borsig）的机车厂，这家企业到1858年时已经生产了1,000辆火车机车", "第11章 L99"]
+    note: "薄卡。它的作用是给「20 年里经济发展相当大」一个可核的数字：1,000 辆机车。作者没有评价他的设计，卡片也不替他升格为「设计师」。"
+
+  - slug: kunstgewerbe
+    type: "term"
+    title: "实用艺术"
+    en: "Kunstgewerbe"
+    sub_type: "discipline_term"
+    sec: "ch11.S03"
+    topic: "ch11-s03-zollverein-and-grunderzeit"
+    role: "term_anchor"
+    loc: "第11章 L101"
+    desc: "19 世纪 60 年代在德国关于「如何在世界市场有效竞争」的讨论中被广泛使用的术语；它是德国版「应用艺术」。"
+    trans:
+      term_original: "Kunstgewerbe"
+      term_zh: "实用艺术"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的使用场合与对应的英国范本。"
+      "流行期": "19 世纪 60 年代"
+      "语境": "德国关于如何在世界市场进行有效竞争的讨论"
+      "英国范本（1886 年研究列举）": "国家艺术学校——设计学院的建立；南肯辛顿博物馆的成立；边远地区艺术学校与博物馆的创造力；设计奖项与设计竞赛的设立"
+      "德国判断": "所有这些举措看起来都很具实用性"
+      "本章未载": "词源、与 Kunstindustrie 的分工、后来的制造联盟用法"
+    tags: [ch11, term, germany, applied-arts, policy]
+    rel:
+      - ["terms/art-manufactures.md", "associated_person", "“实用艺术”（Kunstgewerbe）这个术语在德国关于如何在世界市场进行有效竞争的讨论中被广泛使用", "第11章 L101"]
+      - ["institutions/south-kensington-museum.md", "associated_institution", "1886年的一份关于英国发展的研究注意到了国家艺术学校——设计学院的建立，南肯辛顿博物馆的成立", "第11章 L101"]
+    note: "这个术语本身就是一条证据：德国人不用「设计」（design），用「实用艺术」——问题被定义成「艺术如何进入产业」，而不是「产品如何被设计」。作者没有点破这层，卡片把它留作术语卡的落点。"
+
+  - slug: grunderzeit
+    type: "term"
+    title: "创建期"
+    en: "Gründerzeit"
+    sub_type: "period_label"
+    sec: "ch11.S03"
+    topic: "ch11-s03-zollverein-and-grunderzeit"
+    role: "term_anchor"
+    loc: "第11章 L103"
+    desc: "普法战争胜利后德国的经济繁荣期，也是大量新公司成立的时期；本章用它解释「谁在买新文艺复兴家具」。"
+    trans:
+      term_original: "Gründerzeit"
+      term_zh: "创建期"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成因与两个后果。"
+      "起因": "1870—1871 年普法战争的对法胜利，以及其后几年德意志民族表现出的创造力"
+      "性质": "经济繁荣时期；大量新公司成立的时期"
+      "后果一": "富裕的德国中产阶级企业家建立起自己的产业"
+      "后果二": "他们的城市套房和乡村别墅需要各类陈设，家具业因此生产大量新文艺复兴风格家具"
+      "本章未载": "起止年、股市崩盘、建筑上的「创建期风格」"
+    tags: [ch11, term, germany, economy, period]
+    rel:
+      - ["terms/kunstgewerbe.md", "associated_person", "带领德国进入了一个被称作是“创建期”（Gründerzeit）的经济繁荣时期", "第11章 L103"]
+      - ["terms/neo-renaissance.md", "associated_person", "在19世纪80年代期间，家具行业生产了大量新文艺复兴风格的家具，以满足富裕的德国中产阶级企业家", "第11章 L109"]
+    note: "本章唯一一个「经济周期」概念，卡片按术语建而非按时期建：它在本章的功能是解释需求端（谁买家具），不是给德国分期。"
+
+  - slug: bayerischer-kunstgewerbeverein
+    type: "institution"
+    title: "巴伐利亚应用艺术协会"
+    en: "Bayerischer Kunstgewerbeverein"
+    sub_type: "design_association"
+    sec: "ch11.S03"
+    topic: "ch11-s03-zollverein-and-grunderzeit"
+    role: "key_institution"
+    loc: "第11章 L103"
+    desc: "1876 年组织「德国艺术与工业博览会」的协会；德国的设计政策从协会办展开始，不从政府指令开始。"
+    trans:
+      name_original: "Bayerischer Kunstgewerbeverein"
+      name_zh: "巴伐利亚应用艺术协会"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它办的那一届博览会与目的。"
+      "所在地": "巴伐利亚（慕尼黑）"
+      "行动": "1876 年组织「德国艺术与工业博览会」"
+      "目的": "改善德国在应用艺术方面的状况"
+      "本章未载": "成立年、会员数、与后来德国应用艺术协会的关系"
+    tags: [ch11, institution, germany, association, exhibition]
+    rel:
+      - ["events/deutsche-kunst-und-kunstindustrie-ausstellung-1876.md", "host_of", "巴伐利亚应用艺术协会（Bayerischer Kunstgewerbeverein）在1876年组织了“德国艺术与工业博览会”（Die Deutsche Kunst und Kunstindustrie-Ausstellung）", "第11章 L103"]
+    note: "与法国的对照：法国的方案由官员写（拉贝德），德国的方案由协会办（巴伐利亚协会、后来的 41 家协会）。同一个目标，两种组织形态。"
+
+  - slug: deutsche-kunst-und-kunstindustrie-ausstellung-1876
+    type: "event"
+    title: "德国艺术与工业博览会"
+    en: "Die Deutsche Kunst und Kunstindustrie-Ausstellung"
+    sub_type: "exhibition"
+    sec: "ch11.S03"
+    topic: "ch11-s03-zollverein-and-grunderzeit"
+    role: "evidence_event"
+    loc: "第11章 L103"
+    desc: "1876 年在慕尼黑举办；它的「历史板块」收集大量德国旧物，只为回答一个问题——民族风格能不能从文艺复兴里长出来。"
+    trans:
+      name_original: "Die Deutsche Kunst und Kunstindustrie-Ausstellung"
+      name_zh: "德国艺术与工业博览会"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的历史板块与两种解读。"
+      "年代": "1876 年"
+      "主办": "巴伐利亚应用艺术协会"
+      "历史板块": "收集极大量数的德国过去物品，以评估它们与一种民族风格的创造之间的相关性"
+      "解读一": "依据森佩尔的理论断定：博览会提出了一个强有力的观点，即文艺复兴对这一意图提供了良好的基础"
+      "解读二": "再一次证明了德国仍然有成功将其产品引入世界市场的方法"
+      "反证": "德国板块在同年的费城百年纪念博览会上表现糟糕，加强了解读二"
+      "本章未载": "展期、展品数、观众数"
+    tags: [ch11, event, germany, exhibition, national-style]
+    rel:
+      - ["institutions/bayerischer-kunstgewerbeverein.md", "hosted_by", "巴伐利亚应用艺术协会（Bayerischer Kunstgewerbeverein）在1876年组织了“德国艺术与工业博览会”", "第11章 L103"]
+      - ["persons/gottfried-semper.md", "influenced_by", "一些观察者依据戈特弗里德·森佩尔（Gottfried Semper）的理论断定", "第11章 L103"]
+      - ["terms/neo-renaissance.md", "associated_person", "即文艺复兴对这一意图提供了良好的基础", "第11章 L103"]
+    note: "同一届博览会，两种读法：一种是「找到民族风格的基础」，一种是「证明还能卖东西」。作者把两种并列，卡片也并列——这正是 19 世纪博览会评价的标准分歧。"
+
+  - slug: deutsche-kunstgewerbeverein
+    type: "institution"
+    title: "德国应用艺术协会"
+    en: "Deutsche Kunstgewerbeverein"
+    sub_type: "design_association"
+    sec: "ch11.S03"
+    topic: "ch11-s03-schools-and-museums"
+    topics: ["ch11-s03-schools-and-museums", "ch11-s01-crystal-palace-lesson"]
+    role: "key_institution"
+    loc: "第11章 L107"
+    desc: "1886 年成立的全国性联合体，拥有 41 个成员协会；它把 1876 年大会的提案变成了网络。"
+    trans:
+      name_original: "Deutsche Kunstgewerbeverein"
+      name_zh: "德国应用艺术协会"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立年与规模。"
+      "成立": "1886 年"
+      "规模": "41 个成员协会"
+      "来源": "1876 年与博览会配合的大会所提的倡议——协会应在德国所有主要城市中创建，以激励艺术家、工匠及其赞助人"
+      "本章未载": "章程、会刊、与地方协会的权责"
+    tags: [ch11, institution, germany, association]
+    rel:
+      - ["institutions/bayerischer-kunstgewerbeverein.md", "successor_of", "到1886年时该倡议实现了，“德国应用艺术协会”（Deutsche Kunstgewerbeverein）拥有41个成员协会", "第11章 L107"]
+      - ["events/deutsche-kunst-und-kunstindustrie-ausstellung-1876.md", "derived_from", "一次与“德国艺术与工业博览会”（German Art and Industry Exhibition）相配合的大会认为，艺术学校应该设立在所有的工业区里", "第11章 L105"]
+    note: "41 这个数字是本章对德国组织化程度的唯一量化：一件全国性的事，靠 41 个地方协会拼起来。作者没有说这算强还是弱，卡片只记数。"
+
+  - slug: julius-lessing
+    type: "person"
+    title: "尤利乌斯·莱辛"
+    en: "Julius Lessing"
+    sub_type: "museum_director"
+    sec: "ch11.S03"
+    topic: "ch11-s03-schools-and-museums"
+    role: "key_person"
+    loc: "第11章 L107"
+    desc: "柏林应用艺术博物馆负责人；他反对用历史经典当现代设计的范本，主张看现代生产流程——本章最重要的一次方法论表态。"
+    trans:
+      name_original: "Julius Lessing"
+      name_zh: "尤利乌斯·莱辛"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的立场与职位。"
+      "生卒": "1843—1908 年"
+      "职位": "柏林应用艺术博物馆负责人；艺术史学家"
+      "立场": "反对历史经典对于现代设计的作用"
+      "主张": "应用艺术家的灵感应当来自现代工业生产流程，而不是历史"
+      "对立面": "维也纳的埃特尔伯格主张历史典范（L170）"
+      "本章未载": "著作、购藏政策、与学校的关系"
+    tags: [ch11, person, germany, museum, design-theory]
+    rel:
+      - ["institutions/berlin-applied-arts-museum.md", "operated_by", "德国应用艺术博物馆的负责人，如柏林的艺术史学家尤利乌斯·莱辛（Julius Lessing, 1843—1908年）", "第11章 L107"]
+      - ["persons/rudolf-eitelberger.md", "challenged_by", "莱辛反对历史经典对于现代设计的作用，相反，他坚持认为对于应用艺术家的灵感而言，他们所应当注意的是现代工业生产流程而不是历史", "第11章 L107"]
+    note: "本章最重要的一次方法论冲突：莱辛（柏林）看流程，埃特尔伯格（维也纳）看历史。两张卡靠 `challenged_by` 互指——这是全章唯一一条「观点对观点」的关系，不用 `associated_person` 糊过去。"
+
+  - slug: justus-brinckmann
+    type: "person"
+    title: "贾斯特斯·布林克曼"
+    en: "Justus Brinckmann"
+    sub_type: "museum_director"
+    sec: "ch11.S03"
+    topic: "ch11-s03-schools-and-museums"
+    role: "key_person"
+    loc: "第11章 L107"
+    desc: "汉堡应用艺术博物馆负责人；与莱辛并列，是德国应用艺术全国讨论的另一个支点。"
+    trans:
+      name_original: "Justus Brinckmann"
+      name_zh: "贾斯特斯·布林克曼"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他的职位与并列关系。"
+      "生卒": "1843—1915 年"
+      "职位": "汉堡应用艺术博物馆负责人"
+      "作用": "在德国应用艺术的全国讨论中起着重要作用"
+      "本章未载": "购藏、著作、与莱辛观点的异同"
+    tags: [ch11, person, germany, museum]
+    rel:
+      - ["persons/julius-lessing.md", "associated_person", "如柏林的艺术史学家尤利乌斯·莱辛（Julius Lessing, 1843—1908年）和汉堡的贾斯特斯·布里克曼（Justus Brinckmann, 1843—1915年）", "第11章 L107"]
+    note: "两人同岁（1843），作者并列写；原文把名字译作「布里克曼」，与通行的「布林克曼」不同，`name_zh` 用通行译名，原文译名留在 note。汉堡博物馆没有单独建卡：本章对它只给了「负责人」一个信息，建卡会变成空壳。"
+
+  - slug: berlin-applied-arts-museum
+    type: "institution"
+    title: "柏林应用艺术博物馆"
+    en: "Berlin Museum of Applied Arts"
+    sub_type: "museum"
+    sec: "ch11.S03"
+    topic: "ch11-s03-schools-and-museums"
+    role: "key_institution"
+    loc: "第11章 L107"
+    desc: "德国四座应用艺术博物馆之一；莱辛在此主持，把「现代生产流程」而非历史风格立为收藏与教学的标准。"
+    trans:
+      name_original: "Kunstgewerbemuseum Berlin"
+      name_zh: "柏林应用艺术博物馆"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在博物馆网络中的位置与主持人。"
+      "建立": "统一之前的 19 世纪 60 年代起，博物馆在所有主要城市建立，包括柏林、慕尼黑、莱比锡和科隆"
+      "范本": "伦敦南肯辛顿博物馆的先例"
+      "主持人": "艺术史学家尤利乌斯·莱辛"
+      "收藏逻辑": "召集 19 世纪的理论家（包括森佩尔）所相信的、对现代设计有范例价值的各种历史文物"
+      "本章未载": "建馆年、藏品数、建筑"
+    tags: [ch11, institution, germany, museum, applied-arts]
+    rel:
+      - ["persons/julius-lessing.md", "operated_by", "德国应用艺术博物馆的负责人，如柏林的艺术史学家尤利乌斯·莱辛（Julius Lessing, 1843—1908年）", "第11章 L107"]
+      - ["institutions/south-kensington-museum.md", "successor_of", "遵循着伦敦南肯辛顿博物馆的先例，应用艺术博物馆的建立也在逐步进行", "第11章 L107"]
+      - ["publications/kunstgewerbeblatt.md", "associated_institution", "应用艺术博物馆的影响被几份关于应用艺术的杂志扩大了", "第11章 L107"]
+      - ["persons/gottfried-semper.md", "influenced_by", "他们召集了许多19世纪的理论家，包括森宝（Semper）", "第11章 L107"]
+    note: "四座博物馆只建柏林一座，理由：只有柏林这一座在原文里带了主持人与立场（莱辛）。其余三座只在句子里被列举，建卡会变成同类项的机械复制。原文把 Semper 译作「森宝」，与第 9 章的「森佩尔」是同一人。"
+
+  - slug: neo-renaissance
+    type: "term"
+    title: "新文艺复兴风格"
+    en: "Neo-Renaissance"
+    sub_type: "style_label"
+    sec: "ch11.S03"
+    topic: "ch11-s03-zollverein-and-grunderzeit"
+    role: "term_anchor"
+    loc: "第11章 L109"
+    desc: "创建期德国中产家庭的标准陈设风格；它同时是「民族风格能否从文艺复兴长出来」这个问题的答案。"
+    trans:
+      term_original: "Neo-Renaissance"
+      term_zh: "新文艺复兴风格"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在德国的两种用法。"
+      "用法一（博览会）": "1876 年博览会的观察者依据森佩尔的理论断定：文艺复兴对「创造民族风格」这一意图提供了良好的基础"
+      "用法二（家具）": "19 世纪 80 年代家具业大量生产此类风格，供给创建期致富的中产企业家，供其城市套房与乡村别墅陈设"
+      "普及度": "收入稍低的中产阶级也能买到便宜的此类风格玻璃器皿和其他物品"
+      "本章未载": "起源、在建筑上的表现、与英国 Renaissance revival 的关系"
+    tags: [ch11, term, germany, style, furniture]
+    rel:
+      - ["events/deutsche-kunst-und-kunstindustrie-ausstellung-1876.md", "associated_event", "即文艺复兴对这一意图提供了良好的基础", "第11章 L103"]
+      - ["terms/grunderzeit.md", "associated_person", "在19世纪80年代期间，家具行业生产了大量新文艺复兴风格的家具，以满足富裕的德国中产阶级企业家", "第11章 L109"]
+      - ["persons/gottfried-semper.md", "influenced_by", "一些观察者依据戈特弗里德·森佩尔（Gottfried Semper）的理论断定", "第11章 L103"]
+      - ["terms/kunstgewerbe.md", "associated_person", "即使是收入稍低的中产阶级也能够获得便宜的此类风格的玻璃器皿和其他物品", "第11章 L109"]
+    note: "同一风格在本章出现两次，两次的功能不同：一次是「民族风格的历史依据」（博览会），一次是「中产家庭的现货」（家具目录）。卡片把两种用法并列——这正是 19 世纪风格讨论的常态：理论上的历史主义，市场上的折衷主义。"
+
+  - slug: mitchell-schwarzer
+    type: "person"
+    title: "米歇尔·施瓦茨"
+    en: "Mitchell Schwarzer"
+    sub_type: "historian"
+    sec: "ch11.S03"
+    topic: "ch11-s03-schools-and-museums"
+    role: "supporting_source"
+    loc: "第11章 L107"
+    desc: "当代艺术史学者；本章借他的研究转述莱辛的立场，作者自己没有直接引莱辛的原话。"
+    trans:
+      name_original: "Mitchell Schwarzer"
+      name_zh: "米歇尔·施瓦茨"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他被引用的那一处判断。"
+      "身份": "艺术史学者"
+      "被引内容": "莱辛反对历史经典对于现代设计的作用，主张看现代工业生产流程"
+      "本章未载": "著作名、任职机构、其他论点"
+    tags: [ch11, person, historiography, germany]
+    rel:
+      - ["persons/julius-lessing.md", "commentator_on", "艺术史学者米歇尔·施瓦茨（Mitchell Schwarzer）注意到，莱辛反对历史经典对于现代设计的作用", "第11章 L107"]
+    note: "这张卡记录的是「本章如何知道莱辛的立场」：作者没有引 19 世纪文本，而是引当代研究。这类卡在书里通常只作 supporting_source，不进入论证链。"
+
+  - slug: kunstgewerbeblatt
+    type: "publication"
+    title: "《应用艺术文丛》"
+    en: "Kunstgewerbeblatt"
+    sub_type: "journal"
+    sec: "ch11.S03"
+    topic: "ch11-s03-schools-and-museums"
+    role: "source_publication"
+    loc: "第11章 L107"
+    desc: "博物馆办的期刊；编辑大多出身馆员，因此「博物馆的看法」得以按月传播到全国。"
+    trans:
+      title_original: "Kunstgewerbeblatt"
+      title_original_language: "German"
+      title_zh: "《应用艺术文丛》"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的编辑来源与同类刊物。"
+      "同类": "《艺术与工业》（Kunst und Gewerbe）"
+      "编辑构成": "大部分出身于博物馆工作人员"
+      "作用": "扩大应用艺术博物馆的影响"
+      "本章未载": "创刊年、刊期、发行量"
+    tags: [ch11, publication, germany, journal, museum]
+    rel:
+      - ["institutions/berlin-applied-arts-museum.md", "contributed_by", "应用艺术博物馆的影响被几份关于应用艺术的杂志扩大了", "第11章 L107"]
+      - ["persons/julius-lessing.md", "associated_person", "其编辑大部分出身于博物馆工作人员", "第11章 L107"]
+    note: "这条事实解释了德国设计讨论为什么集中：办刊的人就是管藏品的人。作者只写一句「编辑大部分出身于博物馆工作人员」，卡片把机制点出来，不扩写成出版史。"
+
+  - slug: john-heskett
+    type: "person"
+    title: "约翰·海斯科特"
+    en: "John Heskett"
+    sub_type: "historian"
+    sec: "ch11.S03"
+    topic: "ch11-s03-schools-and-museums"
+    role: "supporting_source"
+    loc: "第11章 L111"
+    desc: "设计史学者；本章用他的判断概括德国的问题：技术进步与「寻找合适视觉风格」之间存在巨大分歧。"
+    trans:
+      name_original: "John Heskett"
+      name_zh: "约翰·海斯科特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他被引用的那一处判断。"
+      "身份": "历史学者"
+      "被引内容": "在技术进步和对一种适宜的视觉风格的寻求中，许多德国产品类别都存在着巨大的分歧"
+      "举例": "家具业依然是小规模、以手工艺为基础的，而机械化严重威胁着密切关联的手工艺行会"
+      "本章未载": "著作名、任职、其他论点"
+    tags: [ch11, person, historiography, germany]
+    rel:
+      - ["terms/kunstgewerbe.md", "commentator_on", "在技术进步和对一种适宜的视觉风格的寻求中，许多德国产品类别都存在着巨大的分歧", "第11章 L111"]
+    note: "这句话是本章对德国（以及后面几国）的总诊断：不是「风格不好」，是「技术与形式各走一路」。它与施耐德那条线（L40–L54）是同一个病的两种说法。"
+
+  - slug: siemens-halske
+    type: "institution"
+    title: "西门子－哈尔斯克公司"
+    en: "Siemens & Halske"
+    sub_type: "electrical_firm"
+    sec: "ch11.S03"
+    topic: "ch11-s03-siemens-and-krupp"
+    role: "key_institution"
+    loc: "第11章 L113"
+    desc: "1847 年成立的电机小厂，做到电力设备的世界领导权；它的设计史意义是「把电做成一套系统」。"
+    trans:
+      name_original: "Siemens & Halske"
+      name_zh: "西门子－哈尔斯克公司"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的技术节点与量产能力。"
+      "成立": "1847 年，最初是电机领域里的小工厂"
+      "1866": "维纳·西门子发明发电机，开启廉价电力的时代"
+      "1874": "设计铺设跨大西洋电报电缆的船舶"
+      "1877": "接到为德国生产电话机的订单（以贝尔的电话机原型为基础）"
+      "量产": "作为批量化生产的早期拥护者，每天生产多达 200 部电话机"
+      "1881": "建立德国第一个电话局"
+      "1878—1883": "差分弧光灯；柏林交易会第一条电气铁路；第一辆有轨电车；柏林第一批电力路灯"
+      "本章未载": "财务、专利、与 AEG 的竞争"
+    tags: [ch11, institution, germany, electrical, mass-production]
+    rel:
+      - ["persons/werner-siemens.md", "created_by", "工程师及创办人之一，维纳·西门子（Werner Siemens, 1816—1892年）发明了发电机", "第11章 L113"]
+      - ["works/berlin-electric-tram.md", "created_by", "1881年，公司建造了第一辆有轨电车，随后在城市电力交通设计方面起到了巨大作用", "第11章 L119"]
+      - ["institutions/krupp.md", "associated_institution", "西门子-哈尔斯克（Siemens & Halske）公司和克虏伯公司在新兴的电力设备和武器装备领域里建立起了世界性的领导权", "第11章 L113"]
+    note: "它的「设计」不在单个产品上：发电机—电缆—电话—电车—路灯构成一张网，产品只有在网里才有意义。这与施耐德的单件系统（炮舰、机车）不同，卡片因此把技术节点按年份排成字段，而不总结成「风格」。"
+
+  - slug: werner-siemens
+    type: "person"
+    title: "维纳·西门子"
+    en: "Werner Siemens"
+    sub_type: "engineer"
+    sec: "ch11.S03"
+    topic: "ch11-s03-siemens-and-krupp"
+    role: "key_person"
+    loc: "第11章 L113"
+    desc: "工程师兼创办人之一；1866 年的发电机让电力变便宜，也因此让电器设计成为可能。"
+    trans:
+      name_original: "Werner Siemens"
+      name_zh: "维纳·西门子"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的身份与 1866 年那一件发明。"
+      "生卒": "1816—1892 年"
+      "身份": "工程师；公司创办人之一"
+      "1866": "发明发电机，开启廉价电力的时代"
+      "本章未载": "其他发明、家族成员、电报事业"
+    tags: [ch11, person, germany, electrical, engineering]
+    rel:
+      - ["institutions/siemens-halske.md", "creator_of", "工程师及创办人之一，维纳·西门子（Werner Siemens, 1816—1892年）发明了发电机", "第11章 L113"]
+    note: "薄卡。作者只给了一件发明和一句后果（廉价电力），卡片不加「电气时代之父」这类封号。"
+
+  - slug: berlin-electric-tram
+    type: "work"
+    title: "柏林第一辆有轨电车"
+    en: "Berlin electric tram"
+    sub_type: "vehicle"
+    sec: "ch11.S03"
+    topic: "ch11-s03-siemens-and-krupp"
+    role: "representative_work"
+    loc: "第11章 L119"
+    desc: "1881 年由西门子－哈尔斯克建造；它把「电」从实验室和电报线搬到街道上，此后城市交通成为设计对象。"
+    trans:
+      title_original: "elektrische Straßenbahn"
+      title_original_language: "German"
+      title_zh: "有轨电车"
+      translation_status: "translated"
+    fields:
+      "scope_note": "本章只记年份与后续影响。"
+      "年代": "1881 年"
+      "制造": "西门子－哈尔斯克公司"
+      "前一年": "1879 年在柏林交易会推出第一条电气铁路"
+      "后续": "在城市电力交通设计方面起到了巨大作用"
+      "图版": "图 11.06（1882 年，有轨电车）"
+      "本章未载": "线路、电压、车厢结构"
+    tags: [ch11, work, germany, transport, electrical]
+    rel:
+      - ["institutions/siemens-halske.md", "created_by", "1881年，公司建造了第一辆有轨电车", "第11章 L119"]
+    note: "选它而不选差分弧光灯，理由是它把电从「设备」变成「城市基础设施」——这是本章判断设计的分界线：能改城市的东西才算系统设计。"
+
+  - slug: krupp
+    type: "institution"
+    title: "克虏伯公司"
+    en: "Krupp"
+    sub_type: "arms_manufacturer"
+    sec: "ch11.S03"
+    topic: "ch11-s03-siemens-and-krupp"
+    role: "key_institution"
+    loc: "第11章 L121"
+    desc: "1812 年的一家钢厂，做到世界最大军备制造商之一；它的产品线从钢弹簧一路长到 50 吨攻城炮。"
+    trans:
+      name_original: "Krupp"
+      name_zh: "克虏伯公司"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记产品线与关键节点。"
+      "起点": "1812 年的一家钢铁厂（原文如此；通行说法作 1811 年）"
+      "1843": "维也纳附近开设钢制餐具厂；埃森工厂生产钢弹簧和机器零件"
+      "武器": "步枪、加农炮，后来的海船"
+      "突破产品": "无缝钢火车车轮——比当时现有的钢车轮更结实，弥补了外部铁轮与内沿焊接时的不足"
+      "1850": "钢轴与曲轴成为世界铁路与蒸汽船公司的抢手货"
+      "1867": "巴黎世界博览会展示能发射 1,000 磅炮弹的 50 吨级加农炮，世界上有史以来最大的大炮"
+      "1870": "为完成军队订单增雇 3,000 名工人"
+      "1896": "购买基尔造船厂，开启船舶建造项目"
+      "本章未载": "家族史、战后命运、雇员总数"
+    tags: [ch11, institution, germany, steel, armaments]
+    rel:
+      - ["persons/alfred-krupp.md", "operated_by", "在弗里德里克·克虏伯（Friedrich Krupp）去世之后，他的儿子阿尔弗雷德继续着公司的钢铁生意", "第11章 L121"]
+      - ["institutions/kiel-shipyard.md", "member_of", "在1896年购买基尔造船厂（Kiel shipyard）之后", "第11章 L127"]
+      - ["terms/breech-loading-ordnance.md", "instantiates", "装备着他们的前装式铜炮的法军无法对抗普鲁士陆军的钢制后膛炮", "第11章 L125"]
+      - ["institutions/siemens-halske.md", "associated_institution", "西门子-哈尔斯克（Siemens & Halske）公司和克虏伯公司在新兴的电力设备和武器装备领域里建立起了世界性的领导权", "第11章 L113"]
+    note: "「1812 年」与通行的 1811 年不同，照录。克虏伯是本章第二个「系统设计」样本，但方向与西门子相反：西门子把产品连成网，克虏伯把一种材料（钢）铺满全部产品线。卡片在 note 里点明这层对照。"
+
+  - slug: alfred-krupp
+    type: "person"
+    title: "阿尔弗雷德·克虏伯"
+    en: "Alfred Krupp"
+    sub_type: "industrialist"
+    sec: "ch11.S03"
+    topic: "ch11-s03-siemens-and-krupp"
+    role: "key_person"
+    loc: "第11章 L121"
+    desc: "把父亲的钢厂做成军备帝国的人；他的方法是「一种材料，全部产品线」，外加一个自负盈亏的研发部门。"
+    trans:
+      name_original: "Alfred Krupp"
+      name_zh: "阿尔弗雷德·克虏伯"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的产品决策与组织主张。"
+      "继承": "父亲弗里德里克·克虏伯去世后接手钢铁生意"
+      "1843": "在维也纳附近开设钢制餐具厂，同年开始生产武器装备，在火枪筒上获得竞争性优势"
+      "加农炮": "尺寸迅速增长；六磅加农炮在水晶宫博览会上轰动一时；1859 年普鲁士军方预定超过 300 门"
+      "对手": "英国威克士公司（Vickers）与阿姆斯特朗公司（Armstrong）"
+      "出口": "向东欧、西欧、中东，甚至非洲南部许多国家出售枪支"
+      "组织主张": "在与威廉一世和德国政府的辩论中，认为需要保持一个大型的研究和开发部门，以保持普鲁士在武器设计上的霸权"
+      "后继": "儿子弗里茨（Fritz）在威廉二世的海军计划下把船舶建造列入产品名单"
+      "本章未载": "生卒、家族内部纠纷、战后审判"
+    tags: [ch11, person, germany, steel, armaments]
+    rel:
+      - ["institutions/krupp.md", "operated_by", "他的儿子阿尔弗雷德继续着公司的钢铁生意", "第11章 L121"]
+      - ["persons/kaiser-wilhelm-ii.md", "associated_person", "这促使阿尔弗雷德的儿子弗里茨（Fritz）将船舶建造列入了公司产品的名单", "第11章 L127"]
+      - ["events/great-exhibition-1851.md", "associated_event", "他的六磅加农炮在水晶宫博览会上轰动一时", "第11章 L123"]
+    note: "本章唯一明确写出「研发部门」的人：他把设计能力当成需要长期供养的机构，而不是订单的附庸。这条与拉贝德「政府应办示范厂」的主张是同一件事的两种实现路径，卡片不合并。"
+
+  - slug: kaiser-wilhelm-ii
+    type: "person"
+    title: "威廉二世"
+    en: "Kaiser Wilhelm II"
+    sub_type: "ruler"
+    sec: "ch11.S03"
+    topic: "ch11-s03-siemens-and-krupp"
+    role: "key_person"
+    loc: "第11章 L127"
+    desc: "1888 年即位；他要一支能与英国比拟的海军，这条国策直接把克虏伯推上船台，也推出一批远洋客轮。"
+    trans:
+      name_original: "Kaiser Wilhelm II"
+      name_zh: "威廉二世"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他 1888 年即位后的两项海军与航运政策。"
+      "即位": "1888 年"
+      "海军": "想建立一支与英国相比拟的海军"
+      "后果一": "克虏伯把船舶建造列入产品名单，1896 年购买基尔造船厂"
+      "后果二": "德国在远洋客轮上与英国争夺霸权；他的热情促使北德劳埃德公司预订德国第一艘大型远洋客轮"
+      "本章未载": "生卒、第一次世界大战、内政"
+    tags: [ch11, person, germany, politics, navy]
+    rel:
+      - ["institutions/krupp.md", "associated_institution", "当威廉二世1888年登上王位后，他想建立一支与英国相比拟的海军", "第11章 L127"]
+      - ["works/kaiser-wilhelm-der-grosse.md", "associated_event", "稳定增长的移民交通和威廉的热情促使北德国劳埃德公司向什切青（Stettin）的伏尔甘船厂（Vulcan Shipyards）预订了德国的第一艘大型远洋客轮", "第11章 L129"]
+    note: "他是本章唯一一个「用国策直接改写产品线」的君主：一句海军计划，让钢厂变成船厂。卡片只记这条因果，不写政治史。"
+
+  - slug: kiel-shipyard
+    type: "institution"
+    title: "基尔造船厂"
+    en: "Kiel shipyard"
+    sub_type: "shipyard"
+    sec: "ch11.S03"
+    topic: "ch11-s03-siemens-and-krupp"
+    role: "supporting_source"
+    loc: "第11章 L127"
+    desc: "1896 年被克虏伯买下；钢厂靠它进入造船，船舶建造项目在此后几年成熟。"
+    trans:
+      name_original: "Kiel shipyard"
+      name_zh: "基尔造船厂"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记收购年与后果。"
+      "收购": "1896 年，由克虏伯购入"
+      "后果": "开启船舶建造项目，在接下来的世纪的头几年得以成熟"
+      "本章未载": "建立年、船台数、雇员"
+    tags: [ch11, institution, germany, shipbuilding]
+    rel:
+      - ["institutions/krupp.md", "member_of", "在1896年购买基尔造船厂（Kiel shipyard）之后，阿尔弗雷德开启了一项船舶建造项目", "第11章 L127"]
+    note: "薄卡。它是「钢—船」这条转移链上的关节：材料商买下船厂，才把炮钢的手艺接到船体上。"
+
+  - slug: kaiser-wilhelm-der-grosse
+    type: "work"
+    title: "威廉大王号"
+    en: "Kaiser Wilhelm der Grosse"
+    sub_type: "ship"
+    sec: "ch11.S03"
+    topic: "ch11-s03-ocean-liners"
+    role: "representative_work"
+    loc: "第11章 L129"
+    desc: "1897 年下水的德国第一艘大型远洋客轮；世界最大最长，四个烟囱，室内由建筑师波佩设计。"
+    trans:
+      title_original: "Kaiser Wilhelm der Grosse"
+      title_original_language: "German"
+      title_zh: "威廉大王号"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的尺度、外形与室内。"
+      "下水": "1897 年"
+      "订造": "北德劳埃德公司向什切青的伏尔甘船厂预订，为德国第一艘大型远洋客轮"
+      "尺度": "当时世界上最大最长的船舶；不如布鲁塞尔的大东方号（Great Eastern）大，但大东方号在它建成时已退役"
+      "外形": "四个大烟囱，比之前任何船舶都多"
+      "室内": "由建筑师约翰·波佩做室内设计"
+      "本章未载": "吨位、航速、蓝飘带纪录、服役与沉没"
+    tags: [ch11, work, germany, ship, interior]
+    rel:
+      - ["persons/johann-poppe.md", "created_by", "同样吸引乘客的是由著名建筑师约翰·波佩（Johann Poppe, 1837—1915年）所做的室内设计", "第11章 L131"]
+      - ["persons/kaiser-wilhelm-ii.md", "associated_event", "稳定增长的移民交通和威廉的热情促使北德国劳埃德公司向什切青（Stettin）的伏尔甘船厂（Vulcan Shipyards）预订了德国的第一艘大型远洋客轮", "第11章 L129"]
+      - ["terms/bremen-baroque.md", "visualized_in", "他的风格被称作“不莱梅的巴洛克”（Bremen Baroque）", "第11章 L133"]
+    note: "选它建卡的理由是「四个烟囱」：那是纯粹为视觉威慑而加的构件，与推进效率无关。作者把它和波佩的室内并列写，说明这艘船的外形与内里是两套设计语言。"
+
+  - slug: johann-poppe
+    type: "person"
+    title: "约翰·波佩"
+    en: "Johann Poppe"
+    sub_type: "architect"
+    sec: "ch11.S03"
+    topic: "ch11-s03-ocean-liners"
+    role: "key_person"
+    loc: "第11章 L131"
+    desc: "北德劳埃德 1881—1907 年的首席室内设计师；德国船上的「室内设计」这个职位由他确立。"
+    trans:
+      name_original: "Johann Poppe"
+      name_zh: "约翰·波佩"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的职位、作品与两项设计手法。"
+      "生卒": "1837—1915 年"
+      "职位": "北德劳埃德远洋公司 1881—1907 年间远洋客轮的首席室内设计师；公司第一位非海军的卓越建筑师，负责整艘船的内部设计"
+      "陆上作品": "柏林公共建筑，如不莱梅自来水厂和城市图书馆"
+      "博览会": "为 1890 年西北德国贸易与工艺博览会（Nordwestdeutsche Gewerbe und Industrieausstellung）设计场馆建筑，该博览会为当时德国最大的工业博览会"
+      "手法一": "把一等餐厅放在客船的中心，高度约两到三层甲板，借巨大天窗采光"
+      "手法二": "「不莱梅的巴洛克」：巨大台柱、镀金栏杆、大型雕塑"
+      "评价变化": "最初受富有乘客欢迎；1900 年后这类乘客变少，加上青年风格的影响，他的室内被看作浮夸、过于华丽"
+      "本章未载": "教育背景、事务所、其他船名"
+    tags: [ch11, person, germany, interior-design, ship]
+    rel:
+      - ["works/kaiser-wilhelm-der-grosse.md", "creator_of", "由著名建筑师约翰·波佩（Johann Poppe, 1837—1915年）所做的室内设计", "第11章 L131"]
+      - ["terms/bremen-baroque.md", "created_by", "他的风格被称作“不莱梅的巴洛克”（Bremen Baroque）", "第11章 L133"]
+    note: "本章唯一被称为「首席室内设计师」的人；这个职位与第 9 章的艺术总监同属「流程负责人」一类——不是画图的人，是决定整艘船内部口径的人。作者的判词是「浮夸」，卡片保留这个贬义。"
+
+  - slug: bremen-baroque
+    type: "term"
+    title: "不莱梅的巴洛克"
+    en: "Bremen Baroque"
+    sub_type: "style_label"
+    sec: "ch11.S03"
+    topic: "ch11-s03-ocean-liners"
+    role: "term_anchor"
+    loc: "第11章 L133"
+    desc: "波佩船上室内的风格名；特征是巨大台柱、镀金栏杆与大型雕塑——一种为「海上宫殿」造出来的折衷风格。"
+    trans:
+      term_original: "Bremen Baroque"
+      term_zh: "不莱梅的巴洛克"
+      academic_translation_status: "confirmed"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的形式特征与评价变化。"
+      "命名对象": "波佩为北德劳埃德客轮所做的室内"
+      "特征": "充满丰富装饰的巨大台柱、镀金栏杆、大型雕塑"
+      "接受": "最初受富有乘客欢迎；1900 年后这类乘客变少"
+      "批评": "部分受青年风格影响，被看作浮夸并过于华丽"
+      "本章未载": "与陆上巴洛克复兴的关系、具体船名清单"
+    tags: [ch11, term, germany, style, interior]
+    rel:
+      - ["persons/johann-poppe.md", "created_by", "他的风格被称作“不莱梅的巴洛克”（Bremen Baroque）", "第11章 L133"]
+    note: "一个以城市命名的风格，实际只存在于船上——这是本章最小的一个风格单位，恰好说明「风格」在 19 世纪末可以是为一类客户定制出来的。"
