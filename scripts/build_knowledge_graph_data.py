@@ -101,6 +101,8 @@ def build_structure(base: Path) -> dict[str, list[dict]]:
     root = base / "04-knowledge" / "structure"
     folders = {
         "domains": "domain",
+        "chapters": "chapter",
+        "sections": "section",
         "dimensions": "dimension",
         "themes": "theme",
         "topics": "topic",
@@ -175,6 +177,8 @@ def build_graph(base: Path = BASE) -> dict:
                 "secondary_domains": safe_list(frontmatter.get("secondary_domains")),
                 "primary_dimension": safe_str(frontmatter.get("primary_dimension")),
                 "primary_theme": safe_str(frontmatter.get("primary_theme")),
+                "primary_chapter": safe_str(frontmatter.get("primary_chapter")),
+                "primary_section": safe_str(frontmatter.get("primary_section")),
                 "secondary_themes": safe_list(frontmatter.get("secondary_themes")),
                 "role_in_theme": safe_str(frontmatter.get("role_in_theme")),
                 "topic_memberships": safe_topic_memberships(frontmatter.get("topic_memberships")),
@@ -210,9 +214,12 @@ def build_graph(base: Path = BASE) -> dict:
         "dimension_assigned": sum(bool(node["primary_dimension"]) for node in nodes),
         "theme_assigned": sum(bool(node["primary_theme"] or node["secondary_themes"]) for node in nodes),
         "topic_assigned": sum(bool(node["topic_memberships"]) for node in nodes),
+        "chapter_assigned": sum(bool(node["primary_chapter"]) for node in nodes),
+        "section_assigned": sum(bool(node["primary_section"]) for node in nodes),
     }
     # structure_layer: 27 个结构节点 + 268 条 member_of（KU -> 结构节点），并列第三键，不影响 nodes/links 计数
-    structure_level = {"domains": 1, "dimensions": 2, "themes": 3, "topics": 4}
+    # v3 spine: chapters=2 / sections=3；v2 spine: dimensions=2 / themes=3。两者同层，互不重叠。
+    structure_level = {"domains": 1, "chapters": 2, "sections": 3, "dimensions": 2, "themes": 3, "topics": 4}
     structure_layer_nodes = []
     for folder, items in structure.items():
         for item in items:

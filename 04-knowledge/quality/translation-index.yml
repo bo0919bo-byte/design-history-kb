@@ -1,5 +1,5 @@
 generated: '2026-12-04'
-total: 114
+total: 136
 index:
 - slug: persons/albrecht-durer
   type: persons
@@ -55,6 +55,12 @@ index:
   title: 克里斯托弗·普拉丁（Christophe Plantin）
   name_original: Christophe Plantin
   language_original: French
+- slug: persons/christopher-stringer
+  type: persons
+  name_en: Christopher Stringer
+  title: 克里斯托弗·斯特林格（Christopher Stringer）
+  name_original: Christopher Stringer
+  language_original: English
 - slug: persons/christopher-van-dyck
   type: persons
   name_en: Christopher van Dyck
@@ -85,6 +91,12 @@ index:
   title: 丹尼尔·鲍姆博格（Daniel Bomberg）
   name_original: Daniel Bomberg
   language_original: Flemish／Latin
+- slug: persons/daniel-wilson
+  type: persons
+  name_en: Daniel Wilson
+  title: 丹尼尔·威尔逊（Daniel Wilson）
+  name_original: Daniel Wilson
+  language_original: English
 - slug: persons/erhard-ratdolt
   type: persons
   name_en: Erhard Ratdolt
@@ -187,6 +199,12 @@ index:
   title: 约翰·菲尔（John Fell）
   name_original: John Fell
   language_original: English
+- slug: persons/jurgensen-thomsen
+  type: persons
+  name_en: Jurgensen Thomsen
+  title: 克里斯蒂安·托姆森（Jurgensen Thomsen）
+  name_original: Jurgensen Thomsen
+  language_original: Danish
 - slug: persons/kara-memi
   type: persons
   name_en: Kara Memi
@@ -205,6 +223,18 @@ index:
   title: 李奥纳多·达·芬奇（Leonardo da Vinci）
   name_original: Leonardo da Vinci
   language_original: Italian
+- slug: persons/lewis-mumford
+  type: persons
+  name_en: Lewis Mumford
+  title: 刘易斯·芒福德（Lewis Mumford）
+  name_original: Lewis Mumford
+  language_original: English
+- slug: persons/louis-leakey
+  type: persons
+  name_en: Louis Leakey
+  title: 路易斯·利基（Louis Leakey）
+  name_original: Louis Leakey
+  language_original: English
 - slug: persons/lucas-cranach-the-elder
   type: persons
   name_en: Lucas Cranach the Elder
@@ -229,6 +259,12 @@ index:
   title: 麦克·乌戈穆特（Micheal Wohlgemut）
   name_original: Micheal Wohlgemut
   language_original: German
+- slug: persons/milford-wolpoff
+  type: persons
+  name_en: Milford Wolpoff
+  title: 米尔福德·沃尔波夫（Milford Wolpoff）
+  name_original: Milford Wolpoff
+  language_original: English
 - slug: persons/nicolas-jaugeon
   type: persons
   name_en: Nicolas Jaugeon
@@ -289,6 +325,12 @@ index:
   title: 威廉·佩蒂（William Petty）
   name_original: William Petty
   language_original: English
+- slug: terms/acheulean
+  type: terms
+  name_en: Acheulean
+  title: 阿舍利文化（Mode 2）
+  name_original: ''
+  language_original: ''
 - slug: terms/arabic-type
   type: terms
   name_en: Arabic Type
@@ -317,6 +359,12 @@ index:
   type: terms
   name_en: Cassone
   title: 卡索奈长箱（Cassone）
+  name_original: ''
+  language_original: ''
+- slug: terms/composite-tool
+  type: terms
+  name_en: Composite Tool
+  title: 复合工具
   name_original: ''
   language_original: ''
 - slug: terms/disegno
@@ -349,6 +397,12 @@ index:
   title: 快速平底船（Fluitschip）
   name_original: ''
   language_original: ''
+- slug: terms/hand-axe
+  type: terms
+  name_en: Hand Axe
+  title: 手斧（两面器）
+  name_original: ''
+  language_original: ''
 - slug: terms/hebrew-typography
   type: terms
   name_en: Hebrew Typography
@@ -367,10 +421,28 @@ index:
   title: 斜体字（Italic Type）
   name_original: ''
   language_original: ''
+- slug: terms/microlith
+  type: terms
+  name_en: Microlith
+  title: 细石器
+  name_original: ''
+  language_original: ''
+- slug: terms/multiregional-origin-hypothesis
+  type: terms
+  name_en: Multiregional Origin Hypothesis
+  title: 多地区起源假说
+  name_original: ''
+  language_original: ''
 - slug: terms/murassa
   type: terms
   name_en: Murassa
   title: 珍贵宝石装饰（Murassa）
+  name_original: ''
+  language_original: ''
+- slug: terms/neolithic
+  type: terms
+  name_en: Neolithic
+  title: 新石器时代
   name_original: ''
   language_original: ''
 - slug: terms/newspaper
@@ -385,10 +457,22 @@ index:
   title: 无双柜（Nonesuch Chest）
   name_original: ''
   language_original: ''
+- slug: terms/oldowan
+  type: terms
+  name_en: Oldowan
+  title: 奥杜韦文化（Mode 1）
+  name_original: ''
+  language_original: ''
 - slug: terms/ottoman-printing
   type: terms
   name_en: Ottoman Printing
   title: 奥斯曼印刷（Ottoman Printing）
+  name_original: ''
+  language_original: ''
+- slug: terms/out-of-africa-theory
+  type: terms
+  name_en: Out of Africa Theory
+  title: 走出非洲理论
   name_original: ''
   language_original: ''
 - slug: terms/romain-du-roi
@@ -409,10 +493,22 @@ index:
   title: 萨兹风格（Saz Style）
   name_original: ''
   language_original: ''
+- slug: terms/stone-age
+  type: terms
+  name_en: Stone Age
+  title: 石器时代
+  name_original: ''
+  language_original: ''
 - slug: terms/textura
   type: terms
   name_en: Textura
   title: 织体字体（Textura）
+  name_original: ''
+  language_original: ''
+- slug: terms/three-age-system
+  type: terms
+  name_en: Three-Age System
+  title: 三时代体系
   name_original: ''
   language_original: ''
 - slug: terms/tughra
@@ -425,6 +521,12 @@ index:
   type: terms
   name_en: Vargueno
   title: 雕花立橱（Vargueño）
+  name_original: ''
+  language_original: ''
+- slug: terms/writing-system
+  type: terms
+  name_en: Writing System
+  title: 书写系统
   name_original: ''
   language_original: ''
 - slug: publications/alberti-on-the-art-of-building
@@ -493,6 +595,12 @@ index:
   title: 《伦敦宪报》（1666）
   name_original: ''
   language_original: ''
+- slug: publications/mumford-transformations-of-man
+  type: publications
+  name_en: The Transformations of Man
+  title: 《人类的转变》
+  name_original: ''
+  language_original: ''
 - slug: publications/muteferrika-discovery-of-america-1732
   type: publications
   name_en: Tarih-i Hind-i-garbi
@@ -559,10 +667,28 @@ index:
   title: 霍尔拜因《死亡之舞》木刻系列（1538）
   name_original: ''
   language_original: ''
+- slug: works/holmgaard-bow-9000-bce
+  type: works
+  name_en: Holmgaard Bow
+  title: 候姆皋弓（约前9000年）
+  name_original: ''
+  language_original: ''
 - slug: works/iznik-bowl-16th-century
   type: works
   name_en: Iznik Bowl
   title: 伊兹尼克瓷碗（16世纪）
+  name_original: ''
+  language_original: ''
+- slug: works/jomon-cooking-pot-5000-bce
+  type: works
+  name_en: Jomon Pottery
+  title: 绳文陶制炊具（约前5000年）
+  name_original: ''
+  language_original: ''
+- slug: works/langdale-greenstone-axe-3500-2100-bce
+  type: works
+  name_en: Langdale Greenstone Axe
+  title: 兰代尔绿岩斧（前3500—前2100年）
   name_original: ''
   language_original: ''
 - slug: works/leonardo-aerial-screw-1489
@@ -649,6 +775,12 @@ index:
   title: 梅蒂奇出版社（Medici Press）
   name_original: Typographia Medicea
   language_original: Latin
+- slug: institutions/national-museum-denmark
+  type: institutions
+  name_en: National Museum of Denmark
+  title: 丹麦国家博物馆
+  name_original: ''
+  language_original: ''
 - slug: institutions/ottoman-court-workshop
   type: institutions
   name_en: Ottoman Court Workshop

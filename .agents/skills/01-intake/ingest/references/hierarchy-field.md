@@ -88,3 +88,58 @@ Theme 文件必须声明 `node_type: theme`、唯一 `theme_code`、`primary_dom
 - 旧 `parent_theme`、`parent_cluster` 空字段停止使用；不得从旧空字段推断任何归属。
 - 历史 KU 的 Topic membership 必须逐对象语义审查，不得按 tag、Cluster、文件名或共现自动回填。
 - Topic、Theme 或 KU 名称相同且边界相同视为重复，必须合并或记录明确的上位/下位差异。
+
+---
+
+# 附录 A：v3.0 主干（书 → 章 → 节 → 专题）
+
+v2 的 `Domain -> Dimension -> Theme -> Topic -> KU` 在语义上把 L2/L3 绑定为「分析轴 / 问题群」，套不到一本按章叙事的设计史。v3 把这两层换成书自身的结构，其余不变：
+
+```text
+Domain（这一本书） -> Chapter（章） -> Section（章内节） -> Topic（专题） -> KU
+```
+
+`Domain` 仍是总问题域，不再解释为「文明圈」；`Chapter` 对应书的章；`Section` 对应解析稿的 `## ` 标题；`Topic` 与 v2 完全一致。
+
+## A.1 KU 顶层字段（v3）
+
+```yaml
+primary_domain: world-design-history
+secondary_domains: []
+primary_chapter: ch01
+secondary_chapters: []
+primary_section: ch01.S04
+secondary_sections: []
+role_in_section: term_anchor
+topic_memberships:
+  - topic: topics/ch01-s04-mode-system.md
+    role: term_anchor
+    primary: true
+    scope_note: "Mode 1 的考古学文化名，技术序列的起点。"
+hierarchy_scope_note: "ch01.S04 提供主导航；跨节材料在 topic_memberships 中以不同 role 表达。"
+```
+
+| v2 | v3 |
+|---|---|
+| `primary_dimension` | `primary_chapter` |
+| `primary_theme` | `primary_section` |
+| `role_in_theme` | `role_in_section` |
+| Topic 文件 `parent_theme` | `parent_section` |
+
+## A.2 节点文件字段
+
+Chapter：`node_type: chapter`、`chapter_code`、`primary_domain`、`book_order`、`source_chapter`。
+
+Section：`node_type: section`、`section_code`（必须以 `primary_chapter` 开头）、`primary_domain`、`primary_chapter`、`source_chapter`。
+
+Topic：`node_type: topic`、`topic_code`、`primary_domain`、`primary_chapter`、`parent_section`。
+
+## A.3 迁移期共存
+
+两套字段在迁移完成前并存，`audit_repo.py` 的 `LEVEL_ALIASES` 对同一层级接受任一别名：Domain 认 `primary_domain`；L2 认 `primary_chapter` 或 `primary_dimension`；L3 认 `primary_section` 或 `primary_theme`。`build_relation_index.py` 的 `_materialized_theme_target` 同时按 `theme_code`（`themes/`）与 `section_code`（`sections/`）解析。
+
+**同一张 KU 不得同时写 v2 与 v3 字段**——双写会让 `field_coverage` 失真，且难以判断哪一套才是真归属。
+
+## A.4 完整性判据
+
+与 v2 相同：三个导航层各有一个值（或其一别名），加至少一个同时含 `topic` 与 `role` 的 membership。区别仅在于 v3 的 L2/L3 是 `chapter`/`section`。

@@ -62,7 +62,16 @@ TYPE_DIR_MAP = {
     "ideas": "[DEPRECATED] idea",
 }
 
-STRUCTURE_DIRS = ["domains", "dimensions", "themes", "topics"]
+STRUCTURE_DIRS = ["domains", "chapters", "sections", "dimensions", "themes", "topics"]
+
+# Spine v3（书 → 章 → 节 → 专题）用 primary_chapter / primary_section，
+# Spine v2（Domain → Dimension → Theme → Topic）用 primary_dimension / primary_theme。
+# 两套字段在迁移期并存，审计对同一层级接受任一别名。
+LEVEL_ALIASES = {
+    "domain": ("primary_domain",),
+    "chapter": ("primary_chapter", "primary_dimension"),
+    "section": ("primary_section", "primary_theme"),
+}
 
 REQUIRED_FIELDS = [
     "title",
@@ -230,10 +239,7 @@ def structure_node_type_issues(base: Path) -> list[dict]:
 
 def hierarchy_assignment_check(snapshots: list[UnitSnapshot]) -> dict:
     scalar_fields = ("primary_domain", "primary_dimension", "primary_theme")
-    present = {
-        field: sum(bool(scalar_frontmatter_field(snapshot.text, field)) for snapshot in snapshots)
-        for field in scalar_fields
-    }
+    present = {field: 0 for field in scalar_fields}
     valid_topic_memberships = 0
     complete = 0
     for snapshot in snapshots:
@@ -241,6 +247,10 @@ def hierarchy_assignment_check(snapshots: list[UnitSnapshot]) -> dict:
             data = yaml.safe_load(snapshot.frontmatter) or {}
         except yaml.YAMLError:
             data = {}
+        for level, aliases in LEVEL_ALIASES.items():
+            if any(scalar_frontmatter_field(snapshot.text, field) for field in aliases):
+                canonical = {"domain": "primary_domain", "chapter": "primary_dimension", "section": "primary_theme"}[level]
+                present[canonical] += 1
         memberships = data.get("topic_memberships") or [] if isinstance(data, dict) else []
         has_valid_membership = isinstance(memberships, list) and any(
             isinstance(item, dict) and str(item.get("topic") or "").strip() and str(item.get("role") or "").strip()
@@ -248,7 +258,10 @@ def hierarchy_assignment_check(snapshots: list[UnitSnapshot]) -> dict:
         )
         valid_topic_memberships += int(has_valid_membership)
         complete += int(
-            all(scalar_frontmatter_field(snapshot.text, field) for field in scalar_fields)
+            all(
+                any(scalar_frontmatter_field(snapshot.text, field) for field in aliases)
+                for aliases in LEVEL_ALIASES.values()
+            )
             and has_valid_membership
         )
     total = len(snapshots)
@@ -265,12 +278,61 @@ def hierarchy_assignment_check(snapshots: list[UnitSnapshot]) -> dict:
 
 
 def hierarchy_structure_issues(base: Path) -> list[dict]:
-    """Validate the five-level spine without treating Cluster candidates as nodes."""
+    """Validate the spine (chapter/section for v3, dimension/theme for v2 legacy)."""
     structure = base / "04-knowledge" / "structure"
     theme_files = sorted((structure / "themes").glob("*.md"))
+    section_files = sorted((structure / "sections").glob("*.md"))
     topic_files = sorted((structure / "topics").glob("*.md"))
+    chapter_files = sorted((structure / "chapters").glob("*.md"))
+    dimension_files = sorted((structure / "dimensions").glob("*.md"))
     theme_codes: dict[str, dict] = {}
     issues: list[dict] = []
+
+    # Spine v3: 章必须有唯一 chapter_code，节必须挂在已存在的章代码下
+    chapter_codes: set[str] = set()
+    for path in chapter_files:
+        if path.name.lower() == "readme.md":
+            continue
+        try:
+            data = yaml.safe_load(extract_frontmatter(read_text(path))) or {}
+        except yaml.YAMLError as exc:
+            issues.append({"file": path.relative_to(base).as_posix(), "issue": "invalid_chapter_frontmatter", "detail": str(exc)})
+            continue
+        code = str(data.get("chapter_code") or "").strip()
+        if not code:
+            issues.append({"file": path.relative_to(base).as_posix(), "issue": "missing_chapter_code"})
+            continue
+        if code in chapter_codes:
+            issues.append({"file": path.relative_to(base).as_posix(), "issue": "duplicate_chapter_code", "chapter_code": code})
+        chapter_codes.add(code)
+
+    dimension_codes = set()
+    for path in dimension_files:
+        if path.name.lower() == "readme.md":
+            continue
+        data = yaml.safe_load(extract_frontmatter(read_text(path))) or {}
+        code = str(data.get("dimension_code") or "").strip()
+        if code:
+            dimension_codes.add(code)
+
+    for path in section_files:
+        if path.name.lower() == "readme.md":
+            continue
+        try:
+            data = yaml.safe_load(extract_frontmatter(read_text(path))) or {}
+        except yaml.YAMLError as exc:
+            issues.append({"file": path.relative_to(base).as_posix(), "issue": "invalid_section_frontmatter", "detail": str(exc)})
+            continue
+        code = str(data.get("section_code") or "").strip()
+        chapter = str(data.get("primary_chapter") or "").strip()
+        if not code:
+            issues.append({"file": path.relative_to(base).as_posix(), "issue": "missing_section_code"})
+            continue
+        if code in theme_codes:
+            issues.append({"file": path.relative_to(base).as_posix(), "issue": "duplicate_section_code", "section_code": code})
+        theme_codes[code] = {"path": path, "owner": chapter}
+        if not chapter or not code.startswith(f"{chapter}."):
+            issues.append({"file": path.relative_to(base).as_posix(), "issue": "section_chapter_mismatch", "section_code": code, "primary_chapter": chapter})
 
     for path in theme_files:
         if path.name.lower() == "readme.md":
@@ -287,7 +349,7 @@ def hierarchy_structure_issues(base: Path) -> list[dict]:
             continue
         if code in theme_codes:
             issues.append({"file": path.relative_to(base).as_posix(), "issue": "duplicate_theme_code", "theme_code": code})
-        theme_codes[code] = {"path": path, "dimension": dimension}
+        theme_codes[code] = {"path": path, "owner": dimension}
         if not dimension or not code.startswith(f"{dimension}."):
             issues.append({"file": path.relative_to(base).as_posix(), "issue": "theme_dimension_mismatch", "theme_code": code, "primary_dimension": dimension})
 
@@ -299,12 +361,12 @@ def hierarchy_structure_issues(base: Path) -> list[dict]:
         except yaml.YAMLError as exc:
             issues.append({"file": path.relative_to(base).as_posix(), "issue": "invalid_topic_frontmatter", "detail": str(exc)})
             continue
-        parent = str(data.get("parent_theme") or "").strip()
-        dimension = str(data.get("primary_dimension") or "").strip()
+        parent = str(data.get("parent_section") or data.get("parent_theme") or "").strip()
+        owner = str(data.get("primary_chapter") or data.get("primary_dimension") or "").strip()
         if parent not in theme_codes:
             issues.append({"file": path.relative_to(base).as_posix(), "issue": "unknown_parent_theme", "parent_theme": parent or "missing"})
-        elif dimension != theme_codes[parent]["dimension"]:
-            issues.append({"file": path.relative_to(base).as_posix(), "issue": "topic_dimension_mismatch", "parent_theme": parent, "primary_dimension": dimension})
+        elif owner != theme_codes[parent]["owner"]:
+            issues.append({"file": path.relative_to(base).as_posix(), "issue": "topic_dimension_mismatch", "parent_theme": parent, "primary_dimension": owner})
     return issues
 
 

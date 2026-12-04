@@ -25,6 +25,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "evidence_event",
       "topic_memberships": [
@@ -60,6 +62,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.2",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "evidence_event",
       "topic_memberships": [
@@ -95,6 +99,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.3",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "evidence_event",
       "topic_memberships": [
@@ -130,6 +136,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.5",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "evidence_event",
       "topic_memberships": [
@@ -165,6 +173,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "evidence_event",
       "topic_memberships": [
@@ -200,6 +210,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "evidence_event",
       "topic_memberships": [
@@ -235,6 +247,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "evidence_event",
       "topic_memberships": [
@@ -270,6 +284,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "evidence_event",
       "topic_memberships": [
@@ -305,6 +321,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "evidence_event",
       "topic_memberships": [
@@ -340,6 +358,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_institution",
       "topic_memberships": [
@@ -375,6 +395,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.3",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_institution",
       "topic_memberships": [
@@ -410,6 +432,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_institution",
       "topic_memberships": [
@@ -445,6 +469,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.5",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_institution",
       "topic_memberships": [
@@ -480,6 +506,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.4",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_institution",
       "topic_memberships": [
@@ -515,6 +543,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_institution",
       "topic_memberships": [
@@ -550,6 +580,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_institution",
       "topic_memberships": [
@@ -585,6 +617,8 @@
       "secondary_domains": [],
       "primary_dimension": "",
       "primary_theme": "",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "",
       "topic_memberships": [],
@@ -615,6 +649,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_institution",
       "topic_memberships": [
@@ -624,6 +660,43 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "institutions:national-museum-denmark",
+      "title": "丹麦国家博物馆",
+      "name_en": "National Museum of Denmark",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "ch01",
+        "institution",
+        "museum",
+        "denmark",
+        "archaeology"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "museum",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "丹麦的国家博物馆。本章只在威尔逊一段提及：威尔逊以三时代系统为依据，在此模仿托姆森的古器排列方式。可见该馆是三时代体系从分类表变为陈列秩序的场所。",
+      "path": "institutions/national-museum-denmark.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；本章只记威尔逊在此仿效排列一事。"
     },
     {
       "id": "institutions:ottoman-court-workshop",
@@ -650,6 +723,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_institution",
       "topic_memberships": [
@@ -685,6 +760,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_institution",
       "topic_memberships": [
@@ -720,6 +797,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_institution",
       "topic_memberships": [
@@ -755,6 +834,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_institution",
       "topic_memberships": [
@@ -790,6 +871,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_institution",
       "topic_memberships": [
@@ -825,6 +908,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_institution",
       "topic_memberships": [
@@ -860,6 +945,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -895,6 +982,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -929,6 +1018,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.4",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -964,6 +1055,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -999,6 +1092,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1034,6 +1129,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1068,6 +1165,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.4",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1103,6 +1202,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.4",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1138,6 +1239,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1147,6 +1250,42 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "persons:christopher-stringer",
+      "title": "克里斯托弗·斯特林格（Christopher Stringer）",
+      "name_en": "Christopher Stringer",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "ch01",
+        "person",
+        "palaeoanthropology",
+        "out-of-africa"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "古人类学家，本章唯一以姓名出现的\"走出非洲\"理论提出者。本书对其理论只作转述，未展开论证过程。",
+      "path": "persons/christopher-stringer.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S03",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s03-human-origins.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S03 提供主导航；该人物在 ch01.S04 的技术序列中无独立材料，不跨节挂载。"
     },
     {
       "id": "persons:christopher-van-dyck",
@@ -1164,7 +1303,7 @@
       ],
       "confidence": "medium",
       "consensus": "tentative",
-      "sub_type": "type_designer",
+      "sub_type": "designer",
       "source_count": "1",
       "evidence_status": "source_backed",
       "description": "荷兰字体设计师，供职于艾尔塞维尔家族企业，其设计帮助荷兰字体确立了欧洲市场地位。",
@@ -1173,6 +1312,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1208,6 +1349,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1243,6 +1386,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1278,6 +1423,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1313,6 +1460,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1322,6 +1471,43 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "persons:daniel-wilson",
+      "title": "丹尼尔·威尔逊（Daniel Wilson）",
+      "name_en": "Daniel Wilson",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "ch01",
+        "person",
+        "archaeology",
+        "scotland",
+        "three-age-system"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "苏格兰考古学家，1816—1892 年。以三时代系统为依据，在丹麦国家博物馆仿照托姆森的古器排列方式，并于 1851 年出版专著，向英语读者引入\"史前\"一词。",
+      "path": "persons/daniel-wilson.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；本章只记其 1851 年专著与博物馆排列工作。"
     },
     {
       "id": "persons:erhard-ratdolt",
@@ -1348,6 +1534,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1382,6 +1570,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1416,6 +1606,8 @@
       "secondary_domains": [],
       "primary_dimension": "",
       "primary_theme": "",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "",
       "topic_memberships": [],
@@ -1446,6 +1638,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.4",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1480,6 +1674,8 @@
       "secondary_domains": [],
       "primary_dimension": "",
       "primary_theme": "",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "",
       "topic_memberships": [],
@@ -1510,6 +1706,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1545,6 +1743,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1579,6 +1779,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1614,6 +1816,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1649,6 +1853,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1684,6 +1890,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1719,6 +1927,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1753,6 +1963,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.4",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1788,6 +2000,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1822,6 +2036,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1856,6 +2072,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1891,6 +2109,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1900,6 +2120,43 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "persons:jurgensen-thomsen",
+      "title": "克里斯蒂安·托姆森（Jurgensen Thomsen）",
+      "name_en": "Jurgensen Thomsen",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "ch01",
+        "person",
+        "archaeology",
+        "denmark",
+        "three-age-system"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "丹麦考古学家，19 世纪初系统总结石器、青铜、铁三时代体系。本章明确指出该体系的目的不是编年，而是\"找到一个为不同地区、不同时代制造的史前古器物进行分类的体系\"（L65）。",
+      "path": "persons/jurgensen-thomsen.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；本章只记其分类工作，未涉及其博物馆职务细节。"
     },
     {
       "id": "persons:kara-memi",
@@ -1926,6 +2183,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1960,6 +2219,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -1994,6 +2255,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -2003,6 +2266,80 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "persons:lewis-mumford",
+      "title": "刘易斯·芒福德（Lewis Mumford）",
+      "name_en": "Lewis Mumford",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "ch01",
+        "person",
+        "historian",
+        "civilization",
+        "culture"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "本章引用的学者，著《人类的转变》（The Transformations of Man）。他把早期文明相关的活动视作文明的表现，而把文化定义为\"与组织化生活方式的分离\"——后者指狩猎采集者组成的小社会。本章据此划定\"史前\"的叙述起点。",
+      "path": "persons/lewis-mumford.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S01",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s01-design-origin.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S01 提供主导航；本章只引其一部著作的一句论断。"
+    },
+    {
+      "id": "persons:louis-leakey",
+      "title": "路易斯·利基（Louis Leakey）",
+      "name_en": "Louis Leakey",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "ch01",
+        "person",
+        "archaeology",
+        "oldowan",
+        "east-africa"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "考古学家，20 世纪 30 年代在坦桑尼亚奥杜韦峡谷发现第一批奥杜韦文化石器。本章以这次发现作为 Mode 1 得以成立的经验起点。",
+      "path": "persons/louis-leakey.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；本章只在奥杜韦一段出现，未涉及其后续研究。"
     },
     {
       "id": "persons:lucas-cranach-the-elder",
@@ -2029,6 +2366,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -2063,6 +2402,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -2098,6 +2439,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -2133,6 +2476,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -2142,6 +2487,42 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "persons:milford-wolpoff",
+      "title": "米尔福德·沃尔波夫（Milford Wolpoff）",
+      "name_en": "Milford Wolpoff",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "ch01",
+        "person",
+        "palaeoanthropology",
+        "multiregional"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "古人类学家，提出与\"走出非洲\"相对的多地区起源理论。本章将其记为\"与之对抗的理论\"，并在同段以 DNA 证据判定\"走出非洲\"具有真实性。",
+      "path": "persons/milford-wolpoff.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S03",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s03-human-origins.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S03 提供主导航；本章对其理论的记载仅一句，未涉及证据链。"
     },
     {
       "id": "persons:nicolas-jaugeon",
@@ -2167,6 +2548,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -2202,6 +2585,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -2237,6 +2622,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -2271,6 +2658,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -2306,6 +2695,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -2341,6 +2732,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -2376,6 +2769,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -2411,6 +2806,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -2446,6 +2843,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "key_person",
       "topic_memberships": [
@@ -2480,10 +2879,49 @@
       "secondary_domains": [],
       "primary_dimension": "",
       "primary_theme": "",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "",
       "topic_memberships": [],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "places:altamira",
+      "title": "阿尔塔米拉洞窟",
+      "name_en": "Altamira",
+      "type": "place",
+      "type_zh": "地点",
+      "color": "#06B6D4",
+      "tags": [
+        "ch01",
+        "place",
+        "spain",
+        "cave-art",
+        "palaeolithic"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "archaeological_site",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "西班牙北部的洞穴岩画遗址，与拉斯科并列为本章\"首批岩画\"的代表。本章第二次提及时把它与撒哈拉阿杰尔高原的岩画对比：前者描绘狩猎，后者描绘畜牧。",
+      "path": "places/altamira.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S05",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s06-cave-art.md",
+          "role": "geographical_context"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S05 提供主导航；本章只在两处提及，未展开描述。"
     },
     {
       "id": "places:antwerp",
@@ -2510,6 +2948,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "geographical_context",
       "topic_memberships": [
@@ -2545,6 +2985,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "geographical_context",
       "topic_memberships": [
@@ -2579,6 +3021,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "geographical_context",
       "topic_memberships": [
@@ -2613,6 +3057,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "geographical_context",
       "topic_memberships": [
@@ -2648,6 +3094,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "geographical_context",
       "topic_memberships": [
@@ -2657,6 +3105,43 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "places:lascaux",
+      "title": "拉斯科洞窟",
+      "name_en": "Lascaux",
+      "type": "place",
+      "type_zh": "地点",
+      "color": "#06B6D4",
+      "tags": [
+        "ch01",
+        "place",
+        "france",
+        "cave-art",
+        "palaeolithic"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "archaeological_site",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "法国西南部的洞穴岩画遗址，与佩什摩尔、哥姆洞穴并列，被本章列为\"发现的首批岩画\"之一；其年代归入旧石器时代晚期，约前 40000—前 10000 年。",
+      "path": "places/lascaux.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S05",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s06-cave-art.md",
+          "role": "geographical_context"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S05 提供主导航；本章未载其发现年份与洞窟结构。"
     },
     {
       "id": "places:leiden",
@@ -2683,6 +3168,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "geographical_context",
       "topic_memberships": [
@@ -2718,6 +3205,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "geographical_context",
       "topic_memberships": [
@@ -2752,6 +3241,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "geographical_context",
       "topic_memberships": [
@@ -2787,6 +3278,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "geographical_context",
       "topic_memberships": [
@@ -2796,6 +3289,80 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "places:olduvai-gorge",
+      "title": "奥杜韦峡谷",
+      "name_en": "Olduvai Gorge",
+      "type": "place",
+      "type_zh": "地点",
+      "color": "#06B6D4",
+      "tags": [
+        "ch01",
+        "place",
+        "tanzania",
+        "oldowan",
+        "archaeology"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "archaeological_site",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "坦桑尼亚的峡谷遗址，奥杜韦文化因之得名。20 世纪 30 年代利基在此发现第一批该类工具，此后成为 Mode 1 命名的经验依据。",
+      "path": "places/olduvai-gorge.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "geographical_context"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；本章未载其地理坐标与地层细节。"
+    },
+    {
+      "id": "places:saint-acheul",
+      "title": "圣阿舍利",
+      "name_en": "Saint-Acheul",
+      "type": "place",
+      "type_zh": "地点",
+      "color": "#06B6D4",
+      "tags": [
+        "ch01",
+        "place",
+        "france",
+        "amiens",
+        "acheulean"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "archaeological_site",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "法国亚眠的郊区，19 世纪在此发现阿舍利工具样品，阿舍利文化因之得名。本章用它说明一个反例：技术发展于非洲，命名却取自欧洲的发现地。",
+      "path": "places/saint-acheul.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "geographical_context"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；本章只用它说明命名惯例。"
     },
     {
       "id": "places:subiaco",
@@ -2822,6 +3389,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "geographical_context",
       "topic_memberships": [
@@ -2857,6 +3426,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "geographical_context",
       "topic_memberships": [
@@ -2892,6 +3463,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "procedure",
       "topic_memberships": [
@@ -2927,6 +3500,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.4",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "procedure",
       "topic_memberships": [
@@ -2962,6 +3537,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "procedure",
       "topic_memberships": [
@@ -2997,6 +3574,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "procedure",
       "topic_memberships": [
@@ -3032,6 +3611,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "procedure",
       "topic_memberships": [
@@ -3067,6 +3648,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "procedure",
       "topic_memberships": [
@@ -3076,6 +3659,43 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "procedures:levallois-technique",
+      "title": "勒瓦卢瓦技术",
+      "name_en": "Levallois Technique",
+      "type": "procedure",
+      "type_zh": "程序",
+      "color": "#EC4899",
+      "tags": [
+        "ch01",
+        "procedure",
+        "levallois",
+        "mousterian",
+        "mode-3"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "manufacturing",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "一种预制岩心的复杂工序，即\"Mode 3\"（莫斯特类型）的技术特征：先对鳞片石石芯作通体修整（本章形容为\"像龟甲一样通体磨光\"），再从预制好的岩心上剥取具有预定形状的石片。本章将其与穴居人（尼安德特人）相关联。",
+      "path": "procedures/levallois-technique.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "procedure"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；本章只记其原理一句，未涉及其变体。"
     },
     {
       "id": "procedures:lost-wax-bronze-casting",
@@ -3102,6 +3722,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "procedure",
       "topic_memberships": [
@@ -3137,6 +3759,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "procedure",
       "topic_memberships": [
@@ -3172,6 +3796,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "procedure",
       "topic_memberships": [
@@ -3181,6 +3807,80 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "procedures:polished-stone-grinding",
+      "title": "磨制石器工艺",
+      "name_en": "Polished Stone Tool Making",
+      "type": "procedure",
+      "type_zh": "程序",
+      "color": "#EC4899",
+      "tags": [
+        "ch01",
+        "procedure",
+        "grinding",
+        "polishing",
+        "neolithic"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "manufacturing",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "对不适合打制取片的石料（玄武岩、绿岩等）作打磨与抛光的工序，新石器时代的标志。与打制不同，它改变的是石材表面而非断裂面，因此能处理硬度高、颗粒粗的原料。",
+      "path": "procedures/polished-stone-grinding.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s05-neolithic-settlement.md",
+          "role": "procedure"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S05 提供主导航；S04 的技术序列中作为终点出现，材料归本节。"
+    },
+    {
+      "id": "procedures:stone-knapping",
+      "title": "石片打制",
+      "name_en": "Stone Knapping",
+      "type": "procedure",
+      "type_zh": "程序",
+      "color": "#EC4899",
+      "tags": [
+        "ch01",
+        "procedure",
+        "knapping",
+        "stone-tools",
+        "core-flake"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "manufacturing",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "以石锤击打岩心、剥取鳞片石以取得利缘的工序。本章把它作为\"工具制造\"的最小技术单元：鳞片石的利缘用于切割，剩余岩心用于砍砸。奥杜韦与阿舍利共用这一底层逻辑，差别在打击对象（鹅卵石／天然岩石）与是否作对称修整。",
+      "path": "procedures/stone-knapping.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "procedure"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；该工序贯穿 Mode 1—4，不限于奥杜韦。"
     },
     {
       "id": "procedures:woodcut-printing",
@@ -3207,6 +3907,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "procedure",
       "topic_memberships": [
@@ -3241,6 +3943,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3276,6 +3980,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3311,6 +4017,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3345,6 +4053,8 @@
       "secondary_domains": [],
       "primary_dimension": "",
       "primary_theme": "",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "",
       "topic_memberships": [],
@@ -3375,6 +4085,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3410,6 +4122,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3445,6 +4159,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3480,6 +4196,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3515,6 +4233,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3550,6 +4270,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3585,6 +4307,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3594,6 +4318,43 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "publications:mumford-transformations-of-man",
+      "title": "《人类的转变》",
+      "name_en": "The Transformations of Man",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "ch01",
+        "publication",
+        "monograph",
+        "civilization",
+        "culture"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "芒福德的著作，本章引其区分\"文化\"与\"文明\"：文明指城市居民定居群体在农业、贸易、交通、技术、科学、法律、艺术与文字等方面的成就；文化则被定义为与组织化生活方式的分离，指狩猎采集者的小社会。",
+      "path": "publications/mumford-transformations-of-man.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S01",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s01-design-origin.md",
+          "role": "supporting_source"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S01 提供主导航；本章只引一句论断，未涉全书结构。"
     },
     {
       "id": "publications:muteferrika-discovery-of-america-1732",
@@ -3620,6 +4381,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3655,6 +4418,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3690,6 +4455,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.4",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3724,6 +4491,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3758,6 +4527,8 @@
       "secondary_domains": [],
       "primary_dimension": "",
       "primary_theme": "",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "",
       "topic_memberships": [],
@@ -3788,6 +4559,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "source_publication",
       "topic_memberships": [
@@ -3822,10 +4595,49 @@
       "secondary_domains": [],
       "primary_dimension": "",
       "primary_theme": "",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "",
       "topic_memberships": [],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "terms:acheulean",
+      "title": "阿舍利文化（Mode 2）",
+      "name_en": "Acheulean",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "ch01",
+        "term",
+        "stone-tools",
+        "hand-axe",
+        "mode-2"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "classification",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "奥杜韦之后的新式石器技术，约 170 万年前开始传播于非洲、亚洲与欧洲大部分地区，又称\"Mode 2\"。特征是岩石两端对称加工（\"两面器\"），器型按心形、锥形、卵形划分。",
+      "path": "terms/acheulean.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；该术语在 S01 中无独立材料。"
     },
     {
       "id": "terms:arabic-type",
@@ -3852,6 +4664,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -3887,6 +4701,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.4",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -3922,6 +4738,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.2",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -3957,6 +4775,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.2",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -3992,6 +4812,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4001,6 +4823,43 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "terms:composite-tool",
+      "title": "复合工具",
+      "name_en": "Composite Tool",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "ch01",
+        "term",
+        "composite-tool",
+        "hafting",
+        "mode-5"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept_name",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "由两种及以上不同材料结合而成的工具。本章的判据表述是\"由两种不同材料结合在一起组成\"（L63），典型为矛与箭——石质尖端以树脂、动物筋或皮条绑缚在木质、骨质杆上。",
+      "path": "terms/composite-tool.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；本章把它同时用于矛、箭、扁斧、镰刀，跨 S05 的定居议题。"
     },
     {
       "id": "terms:disegno",
@@ -4026,6 +4885,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4060,6 +4921,8 @@
       "secondary_domains": [],
       "primary_dimension": "",
       "primary_theme": "",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "",
       "topic_memberships": [],
@@ -4090,6 +4953,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4125,6 +4990,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4160,6 +5027,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.3",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4169,6 +5038,43 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "terms:hand-axe",
+      "title": "手斧（两面器）",
+      "name_en": "Hand Axe",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "ch01",
+        "term",
+        "stone-tools",
+        "hand-axe",
+        "symmetry"
+      ],
+      "confidence": "medium",
+      "consensus": "disputed",
+      "sub_type": "concept_name",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "阿舍利技术中的对称加工石器，因岩石两端作对称处理又称\"两面器\"。按形状分为心形（梨状带圆头）、锥形（尖头）、卵形（浑圆、刃与柄无明显区分）三类。",
+      "path": "terms/hand-axe.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；本章对其象征性用途的讨论属推测，未升级为断言。"
     },
     {
       "id": "terms:hebrew-typography",
@@ -4195,6 +5101,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4229,6 +5137,8 @@
       "secondary_domains": [],
       "primary_dimension": "",
       "primary_theme": "",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "",
       "topic_memberships": [],
@@ -4259,6 +5169,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4268,6 +5180,79 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "terms:microlith",
+      "title": "细石器",
+      "name_en": "Microlith",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "ch01",
+        "term",
+        "stone-tools",
+        "mode-5",
+        "microlith"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept_name",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "由小块石头制成的小型石器，即\"Mode 5\"。用作矛等狩猎武器的尖端，后亦作箭头；以树脂、动物筋或皮条绑缚固定于木质或骨质杆上，故属复合工具的一部分。",
+      "path": "terms/microlith.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；本章对细石器的记载仅一段，未涉及其区域差异。"
+    },
+    {
+      "id": "terms:multiregional-origin-hypothesis",
+      "title": "多地区起源假说",
+      "name_en": "Multiregional Origin Hypothesis",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "ch01",
+        "term",
+        "palaeoanthropology",
+        "multiregional"
+      ],
+      "confidence": "medium",
+      "consensus": "disputed",
+      "sub_type": "theoretical_framework",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "主张人类在世界各地由当地早期物种独立演化而来的理论。本章记其为\"与「走出非洲」对抗\"的一方，并在同段以 DNA 证据判其不成立。",
+      "path": "terms/multiregional-origin-hypothesis.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S03",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s03-human-origins.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S03 提供主导航；本章对其只有一句转述，无证据链。"
     },
     {
       "id": "terms:murassa",
@@ -4294,6 +5279,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4303,6 +5290,47 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "terms:neolithic",
+      "title": "新石器时代",
+      "name_en": "Neolithic",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "ch01",
+        "term",
+        "periodisation",
+        "neolithic",
+        "settlement"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "classification",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "石器时代末段，本章定为公元前 7000—前 2300 年。判据不是器物形制而是生计方式：从狩猎采集的游牧群体转向耕作、驯养与固定居所的定居社群（L73）。",
+      "path": "terms/neolithic.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s05-neolithic-settlement.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "historical_context"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S05 提供主导航；同时在 ch01-s04-mode-system 承担 historical_context，不重复计入主归属。"
     },
     {
       "id": "terms:newspaper",
@@ -4329,6 +5357,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4364,6 +5394,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.5",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4373,6 +5405,43 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "terms:oldowan",
+      "title": "奥杜韦文化（Mode 1）",
+      "name_en": "Oldowan",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "ch01",
+        "term",
+        "stone-tools",
+        "palaeolithic",
+        "mode-1"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "classification",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "与能人及东非直立人、直立猿人相关的石器工具制造，因坦桑尼亚奥杜韦峡谷得名，又称\"Mode 1\"。判据是\"岩心—鳞片石\"关系：以石锤击打岩心取得薄鳞片石，鳞片的利缘用于切割，岩心用于砍砸。",
+      "path": "terms/oldowan.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；该术语在 S01 的「设计起源」论证中被用作例证，但无独立材料，不跨节挂载。"
     },
     {
       "id": "terms:ottoman-printing",
@@ -4399,6 +5468,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4408,6 +5479,43 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "terms:out-of-africa-theory",
+      "title": "走出非洲理论",
+      "name_en": "Out of Africa Theory",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "ch01",
+        "term",
+        "palaeoanthropology",
+        "out-of-africa",
+        "dna"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "theoretical_framework",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "现代人类单一起源于非洲、随后迁出的理论。本章给出的内容是：现代人类起源于 10 万多年前的非洲，并在 10 万至 5 万年间迁移至大陆内外；澳大利亚与美拉尼西亚土著 DNA 样本比对后判其\"具有真实性\"，且智人迁出后未与当地早期物种发生基因混合。",
+      "path": "terms/out-of-africa-theory.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S03",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s03-human-origins.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S03 提供主导航；该理论为 S04 的工具序列提供「谁在制造」的前提，但不重复挂载。"
     },
     {
       "id": "terms:romain-du-roi",
@@ -4434,6 +5542,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4469,6 +5579,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4504,6 +5616,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4513,6 +5627,42 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "terms:stone-age",
+      "title": "石器时代",
+      "name_en": "Stone Age",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "ch01",
+        "term",
+        "periodisation",
+        "stone-age"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "classification",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "三时代体系中的第一段，以石器为主要工具材料。本章将其进一步三分：旧石器时代（200 万年前—前 10000 年）、中石器时代（前 10000—前 7000 年）、新石器时代（前 7000—前 2300 年）。",
+      "path": "terms/stone-age.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；S01 用它讨论「史前」界限，但材料归 ch01-s01-design-origin。"
     },
     {
       "id": "terms:textura",
@@ -4539,6 +5689,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4548,6 +5700,43 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "terms:three-age-system",
+      "title": "三时代体系",
+      "name_en": "Three-Age System",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "ch01",
+        "term",
+        "periodisation",
+        "denmark",
+        "archaeology"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "classification",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "以主要工具材质划分史前史的框架：石器时代、青铜时代、铁器时代。托姆森于 19 世纪初系统总结，目的在于建立可按外观、材料等因素联系相似器物的分类体系，而非单纯编年。",
+      "path": "terms/three-age-system.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；S01 讨论史前界限时亦依赖该框架，但材料归 ch01-s01-design-origin。"
     },
     {
       "id": "terms:tughra",
@@ -4574,6 +5763,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4609,6 +5800,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.2",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "term_anchor",
       "topic_memberships": [
@@ -4618,6 +5811,47 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "terms:writing-system",
+      "title": "书写系统",
+      "name_en": "Writing System",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "ch01",
+        "term",
+        "writing",
+        "mesopotamia",
+        "notation"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "classification",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "把意义分解为独立元素、再按规则重组以表达更广内容的符号系统。本章的关键区分是：单幅图像只能表达一个整体情境，书写系统则\"将意义分解为独立的元素，并把这些元素灵活地组织起来\"（L23）。",
+      "path": "terms/writing-system.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S02",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s02-language-image-writing.md",
+          "role": "term_anchor"
+        },
+        {
+          "topic": "topics/ch01-s06-cave-art.md",
+          "role": "historical_context"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S02 提供主导航；在 ch01-s06-cave-art 承担 historical_context。"
     },
     {
       "id": "works:cellini-salt-cellar-1540-1543",
@@ -4644,6 +5878,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.4",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "representative_work",
       "topic_memberships": [
@@ -4679,6 +5915,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "representative_work",
       "topic_memberships": [
@@ -4714,6 +5952,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "representative_work",
       "topic_memberships": [
@@ -4749,6 +5989,8 @@
       "secondary_domains": [],
       "primary_dimension": "B",
       "primary_theme": "B.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "representative_work",
       "topic_memberships": [
@@ -4758,6 +6000,43 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "works:holmgaard-bow-9000-bce",
+      "title": "候姆皋弓（约前9000年）",
+      "name_en": "Holmgaard Bow",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "ch01",
+        "work",
+        "bow",
+        "denmark",
+        "composite-tool"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "weapon",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "丹麦出土的完整木弓，约前 9000 年，现存最古老完好的弓。本章用它说明\"复合工具\"的设计难点：木条须由大木块削制、塑形以获得拉伸强度，制作者必须预知拉弓时各部分如何协同。",
+      "path": "works/holmgaard-bow-9000-bce.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s04-mode-system.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S04 提供主导航；本章只用它作技术复杂度例证，未涉及其出土情境。"
     },
     {
       "id": "works:iznik-bowl-16th-century",
@@ -4784,6 +6063,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "representative_work",
       "topic_memberships": [
@@ -4793,6 +6074,80 @@
         }
       ],
       "hierarchy_scope_note": "Topic 文件显式材料链接经本批逐对象语义复读确认；层级挂载不改变置信度、共识或验证状态。"
+    },
+    {
+      "id": "works:jomon-cooking-pot-5000-bce",
+      "title": "绳文陶制炊具（约前5000年）",
+      "name_en": "Jomon Pottery",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "ch01",
+        "work",
+        "pottery",
+        "japan",
+        "jomon"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "ceramic",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本绳文文化早期陶制炊具，图 1.05 标注约前 5000 年；正文将绳文陶器（约前 12000—前 300 年）列为世界最古老陶器之一。本章用它说明陶器与工具的根本差别：陶罐不是身体的延伸，而是先构想用途、再找到泥土技术的容器。",
+      "path": "works/jomon-cooking-pot-5000-bce.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s05-neolithic-settlement.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S05 提供主导航；本章只在陶器一段出现。"
+    },
+    {
+      "id": "works:langdale-greenstone-axe-3500-2100-bce",
+      "title": "兰代尔绿岩斧（前3500—前2100年）",
+      "name_en": "Langdale Greenstone Axe",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "ch01",
+        "work",
+        "axe",
+        "greenstone",
+        "neolithic"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "stone_tool",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国湖区兰代尔派克斧头工场以绿岩制成的抛光石斧，新石器时代，前 3500—前 2100 年。本章用它说明硬石产地与磨制工艺的关系：湖区是提取硬石生产抛光斧与扁斧的诸多地区之一。",
+      "path": "works/langdale-greenstone-axe-3500-2100-bce.md",
+      "primary_domain": "world-design-history",
+      "secondary_domains": [],
+      "primary_dimension": "",
+      "primary_theme": "",
+      "primary_chapter": "ch01",
+      "primary_section": "ch01.S04",
+      "secondary_themes": [],
+      "role_in_theme": "",
+      "topic_memberships": [
+        {
+          "topic": "topics/ch01-s05-neolithic-settlement.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "ch01.S05 提供主导航；本章未载该工场的产量与流通范围。"
     },
     {
       "id": "works:leonardo-aerial-screw-1489",
@@ -4819,6 +6174,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "representative_work",
       "topic_memberships": [
@@ -4854,6 +6211,8 @@
       "secondary_domains": [],
       "primary_dimension": "",
       "primary_theme": "",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "",
       "topic_memberships": [],
@@ -4884,6 +6243,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "representative_work",
       "topic_memberships": [
@@ -4919,6 +6280,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.1",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "representative_work",
       "topic_memberships": [
@@ -4954,6 +6317,8 @@
       "secondary_domains": [],
       "primary_dimension": "A",
       "primary_theme": "A.6",
+      "primary_chapter": "",
+      "primary_section": "",
       "secondary_themes": [],
       "role_in_theme": "representative_work",
       "topic_memberships": [
@@ -5045,6 +6410,19 @@
       }
     },
     {
+      "source": "persons:christopher-stringer",
+      "target": "terms:out-of-africa-theory",
+      "relation_type": "introducer_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L29"
+      }
+    },
+    {
       "source": "persons:claude-garamond",
       "target": "persons:geoffroy-tory",
       "relation_type": "associated_person",
@@ -5068,6 +6446,32 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L312"
+      }
+    },
+    {
+      "source": "persons:daniel-wilson",
+      "target": "persons:jurgensen-thomsen",
+      "relation_type": "influenced_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L65"
+      }
+    },
+    {
+      "source": "persons:daniel-wilson",
+      "target": "institutions:national-museum-denmark",
+      "relation_type": "associated_institution",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L65"
       }
     },
     {
@@ -5149,6 +6553,19 @@
       }
     },
     {
+      "source": "persons:jurgensen-thomsen",
+      "target": "terms:three-age-system",
+      "relation_type": "introducer_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L65"
+      }
+    },
+    {
       "source": "persons:kara-memi",
       "target": "persons:sah-kulu",
       "relation_type": "associated_person",
@@ -5159,6 +6576,32 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L602"
+      }
+    },
+    {
+      "source": "persons:louis-leakey",
+      "target": "places:olduvai-gorge",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L37"
+      }
+    },
+    {
+      "source": "persons:louis-leakey",
+      "target": "terms:oldowan",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L37"
       }
     },
     {
@@ -5198,6 +6641,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L630"
+      }
+    },
+    {
+      "source": "persons:milford-wolpoff",
+      "target": "terms:multiregional-origin-hypothesis",
+      "relation_type": "introducer_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L29"
       }
     },
     {
@@ -5695,6 +7151,19 @@
       }
     },
     {
+      "source": "publications:mumford-transformations-of-man",
+      "target": "persons:lewis-mumford",
+      "relation_type": "authored_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L15"
+      }
+    },
+    {
       "source": "publications:ninety-five-theses-1517",
       "target": "persons:martin-luther",
       "relation_type": "authored_by",
@@ -5773,6 +7242,123 @@
       }
     },
     {
+      "source": "terms:acheulean",
+      "target": "places:saint-acheul",
+      "relation_type": "derived_from",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L41"
+      }
+    },
+    {
+      "source": "terms:acheulean",
+      "target": "terms:hand-axe",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L41"
+      }
+    },
+    {
+      "source": "terms:acheulean",
+      "target": "terms:oldowan",
+      "relation_type": "derived_from",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L41"
+      }
+    },
+    {
+      "source": "terms:composite-tool",
+      "target": "works:holmgaard-bow-9000-bce",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L63"
+      }
+    },
+    {
+      "source": "terms:composite-tool",
+      "target": "works:langdale-greenstone-axe-3500-2100-bce",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L75"
+      }
+    },
+    {
+      "source": "terms:hand-axe",
+      "target": "procedures:stone-knapping",
+      "relation_type": "uses_procedure",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L43"
+      }
+    },
+    {
+      "source": "terms:microlith",
+      "target": "terms:composite-tool",
+      "relation_type": "part_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L63"
+      }
+    },
+    {
+      "source": "terms:multiregional-origin-hypothesis",
+      "target": "persons:milford-wolpoff",
+      "relation_type": "associated_person",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L29"
+      }
+    },
+    {
+      "source": "terms:neolithic",
+      "target": "procedures:polished-stone-grinding",
+      "relation_type": "uses_procedure",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L75"
+      }
+    },
+    {
       "source": "terms:newspaper",
       "target": "publications:avisa-relation-oder-zeitung-1604",
       "relation_type": "exemplified_by",
@@ -5796,6 +7382,45 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L580"
+      }
+    },
+    {
+      "source": "terms:oldowan",
+      "target": "places:olduvai-gorge",
+      "relation_type": "derived_from",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L37"
+      }
+    },
+    {
+      "source": "terms:oldowan",
+      "target": "procedures:stone-knapping",
+      "relation_type": "uses_procedure",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L39"
+      }
+    },
+    {
+      "source": "terms:out-of-africa-theory",
+      "target": "terms:multiregional-origin-hypothesis",
+      "relation_type": "challenged_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L29"
       }
     },
     {
@@ -5851,6 +7476,19 @@
       }
     },
     {
+      "source": "terms:stone-age",
+      "target": "terms:neolithic",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L67"
+      }
+    },
+    {
       "source": "terms:textura",
       "target": "publications:gutenberg-bible-1455",
       "relation_type": "exemplified_by",
@@ -5861,6 +7499,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L176"
+      }
+    },
+    {
+      "source": "terms:three-age-system",
+      "target": "terms:stone-age",
+      "relation_type": "contains",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L65"
       }
     },
     {
@@ -5903,6 +7554,19 @@
       }
     },
     {
+      "source": "procedures:levallois-technique",
+      "target": "terms:acheulean",
+      "relation_type": "derived_from",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L59"
+      }
+    },
+    {
       "source": "procedures:movable-type-printing",
       "target": "procedures:woodcut-printing",
       "relation_type": "derived_from",
@@ -5913,6 +7577,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L168"
+      }
+    },
+    {
+      "source": "procedures:polished-stone-grinding",
+      "target": "works:langdale-greenstone-axe-3500-2100-bce",
+      "relation_type": "exemplified_by",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L75"
       }
     },
     {
@@ -6059,6 +7736,19 @@
       }
     },
     {
+      "source": "terms:out-of-africa-theory",
+      "target": "persons:christopher-stringer",
+      "relation_type": "introduced_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L29"
+      }
+    },
+    {
       "source": "persons:geoffroy-tory",
       "target": "persons:claude-garamond",
       "relation_type": "associated_person",
@@ -6082,6 +7772,32 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L312"
+      }
+    },
+    {
+      "source": "persons:jurgensen-thomsen",
+      "target": "persons:daniel-wilson",
+      "relation_type": "influenced",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L65"
+      }
+    },
+    {
+      "source": "institutions:national-museum-denmark",
+      "target": "persons:daniel-wilson",
+      "relation_type": "associated_institution",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L65"
       }
     },
     {
@@ -6163,6 +7879,19 @@
       }
     },
     {
+      "source": "terms:three-age-system",
+      "target": "persons:jurgensen-thomsen",
+      "relation_type": "introduced_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L65"
+      }
+    },
+    {
       "source": "persons:sah-kulu",
       "target": "persons:kara-memi",
       "relation_type": "associated_person",
@@ -6173,6 +7902,32 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L602"
+      }
+    },
+    {
+      "source": "places:olduvai-gorge",
+      "target": "persons:louis-leakey",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L37"
+      }
+    },
+    {
+      "source": "terms:oldowan",
+      "target": "persons:louis-leakey",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L37"
       }
     },
     {
@@ -6212,6 +7967,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L630"
+      }
+    },
+    {
+      "source": "terms:multiregional-origin-hypothesis",
+      "target": "persons:milford-wolpoff",
+      "relation_type": "introduced_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L29"
       }
     },
     {
@@ -6709,6 +8477,19 @@
       }
     },
     {
+      "source": "persons:lewis-mumford",
+      "target": "publications:mumford-transformations-of-man",
+      "relation_type": "author_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L15"
+      }
+    },
+    {
       "source": "persons:martin-luther",
       "target": "publications:ninety-five-theses-1517",
       "relation_type": "author_of",
@@ -6787,6 +8568,123 @@
       }
     },
     {
+      "source": "places:saint-acheul",
+      "target": "terms:acheulean",
+      "relation_type": "source_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L41"
+      }
+    },
+    {
+      "source": "terms:hand-axe",
+      "target": "terms:acheulean",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L41"
+      }
+    },
+    {
+      "source": "terms:oldowan",
+      "target": "terms:acheulean",
+      "relation_type": "source_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L41"
+      }
+    },
+    {
+      "source": "works:holmgaard-bow-9000-bce",
+      "target": "terms:composite-tool",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L63"
+      }
+    },
+    {
+      "source": "works:langdale-greenstone-axe-3500-2100-bce",
+      "target": "terms:composite-tool",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L75"
+      }
+    },
+    {
+      "source": "procedures:stone-knapping",
+      "target": "terms:hand-axe",
+      "relation_type": "procedure_used_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L43"
+      }
+    },
+    {
+      "source": "terms:composite-tool",
+      "target": "terms:microlith",
+      "relation_type": "contains",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L63"
+      }
+    },
+    {
+      "source": "persons:milford-wolpoff",
+      "target": "terms:multiregional-origin-hypothesis",
+      "relation_type": "associated_person",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L29"
+      }
+    },
+    {
+      "source": "procedures:polished-stone-grinding",
+      "target": "terms:neolithic",
+      "relation_type": "procedure_used_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L75"
+      }
+    },
+    {
       "source": "publications:avisa-relation-oder-zeitung-1604",
       "target": "terms:newspaper",
       "relation_type": "instantiates",
@@ -6810,6 +8708,45 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L580"
+      }
+    },
+    {
+      "source": "places:olduvai-gorge",
+      "target": "terms:oldowan",
+      "relation_type": "source_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L37"
+      }
+    },
+    {
+      "source": "procedures:stone-knapping",
+      "target": "terms:oldowan",
+      "relation_type": "procedure_used_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L39"
+      }
+    },
+    {
+      "source": "terms:multiregional-origin-hypothesis",
+      "target": "terms:out-of-africa-theory",
+      "relation_type": "challenges_claim",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L29"
       }
     },
     {
@@ -6865,6 +8802,19 @@
       }
     },
     {
+      "source": "terms:neolithic",
+      "target": "terms:stone-age",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L67"
+      }
+    },
+    {
       "source": "publications:gutenberg-bible-1455",
       "target": "terms:textura",
       "relation_type": "instantiates",
@@ -6875,6 +8825,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L176"
+      }
+    },
+    {
+      "source": "terms:stone-age",
+      "target": "terms:three-age-system",
+      "relation_type": "member_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L65"
       }
     },
     {
@@ -6917,6 +8880,19 @@
       }
     },
     {
+      "source": "terms:acheulean",
+      "target": "procedures:levallois-technique",
+      "relation_type": "source_of",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L59"
+      }
+    },
+    {
       "source": "procedures:woodcut-printing",
       "target": "procedures:movable-type-printing",
       "relation_type": "source_of",
@@ -6927,6 +8903,19 @@
         "doc_id": "world-design-history-ch06",
         "source_file": "02-sources/world-design-history-ch06/full.md",
         "location": "第6章 L168"
+      }
+    },
+    {
+      "source": "works:langdale-greenstone-axe-3500-2100-bce",
+      "target": "procedures:polished-stone-grinding",
+      "relation_type": "instantiates",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": {
+        "doc_id": "world-design-history-ch01",
+        "source_file": "02-sources/world-design-history-ch01/full.md",
+        "location": "第1章 L75"
       }
     },
     {
@@ -7009,6 +8998,88 @@
         "secondary_themes": [],
         "summary": "",
         "path": "domains/world-design-history.md"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch01-prehistory",
+        "code": "ch01",
+        "title": "第1章 史前时代",
+        "name_en": "",
+        "core_question": "",
+        "primary_domain": "world-design-history",
+        "primary_dimension": "",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "本章要回答的是：在既无\"设计\"一词、也无专业分工的时代，把打制石器、陶器、洞穴壁画纳入\"设计\"是否成立；以及史前史以何时为界、以何为分期依据。",
+        "path": "chapters/ch01-prehistory.md"
+      }
+    ],
+    "sections": [
+      {
+        "id": "ch01-s01-intro",
+        "code": "ch01.S01",
+        "title": "简介",
+        "name_en": "",
+        "core_question": "",
+        "primary_domain": "world-design-history",
+        "primary_dimension": "",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "为什么可以把能人（Homo habilis）以来的工具制造称为\"设计\"；\"史前\"与\"历史\"的界线如何划定；石器／青铜／铁三时代体系与\"文明\"概念的关系。芒福德对\"文化\"与\"文明\"的区分是本节的解释框架。",
+        "path": "sections/ch01-s01-intro.md"
+      },
+      {
+        "id": "ch01-s02-language",
+        "code": "ch01.S02",
+        "title": "语言的发端",
+        "name_en": "",
+        "core_question": "",
+        "primary_domain": "world-design-history",
+        "primary_dimension": "",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "口语起源于手势还是交谈之争；声音如何固定为词、词如何与视觉符号对等；图像为何通向书写系统而非相反。书写系统的首批例证（前 3200 年美索不达米亚、前 1800 年中国、前 600 年中美洲）作为本节的时间锚点。",
+        "path": "sections/ch01-s02-language.md"
+      },
+      {
+        "id": "ch01-s03-migration",
+        "code": "ch01.S03",
+        "title": "石器时代的迁徙",
+        "name_en": "",
+        "core_question": "",
+        "primary_domain": "world-design-history",
+        "primary_dimension": "",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "\"走出非洲\"（Stringer）与多地区起源（Wolpoff）两种理论的对立及 DNA 证据的裁决；文化发展为何不能写成线性演变叙事。本节不含器物描述，卡片以人物、理论术语与地理节点为主。",
+        "path": "sections/ch01-s03-migration.md"
+      },
+      {
+        "id": "ch01-s04-earliest-tools",
+        "code": "ch01.S04",
+        "title": "最早的工具",
+        "name_en": "",
+        "core_question": "",
+        "primary_domain": "world-design-history",
+        "primary_dimension": "",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "工具作为\"身体的延伸或弥补\"这一命题；Mode 1（奥杜韦）到 Mode 5（细石器）五段技术序列的判据；托姆森三时代体系与其后的旧／中／新石器三分；新石器时代的磨制石器、镰刀与陶器如何标志\"定居—农业\"的转折。",
+        "path": "sections/ch01-s04-earliest-tools.md"
+      },
+      {
+        "id": "ch01-s05-cave-art",
+        "code": "ch01.S05",
+        "title": "洞穴和岩石绘画",
+        "name_en": "",
+        "core_question": "",
+        "primary_domain": "world-design-history",
+        "primary_dimension": "",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "最早图像的年代与地点之争（印度礼堂洞穴石刻、澳大利亚欧莱里与阿纳姆地、法国拉斯科与哥姆、西班牙阿尔塔米拉与卡斯蒂约）；图像意义的三种解释（狩猎巫术、宗教场所、对实际观察的描述）及近年取舍；岩画与文字系统之间的连续性问题。",
+        "path": "sections/ch01-s05-cave-art.md"
       }
     ],
     "dimensions": [
@@ -7225,6 +9296,84 @@
         "path": "topics/calligraphy-book-printing-topic.md"
       },
       {
+        "id": "ch01-s01-design-origin",
+        "code": "ch01-s01-design-origin",
+        "title": "工具制造能否称为\"设计",
+        "name_en": "",
+        "core_question": "",
+        "primary_domain": "world-design-history",
+        "primary_dimension": "",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "作者给出的合法性依据是\"目的性\"的相似（L9），而非技法或组织形式的相似；反例是 18 世纪以后生存含义的改变与批量生产（L9）。芒福德的\"文化／文明\"之分（L15）为分期提供判据。",
+        "path": "topics/ch01-s01-design-origin.md"
+      },
+      {
+        "id": "ch01-s02-language-image-writing",
+        "code": "ch01-s02-language-image-writing",
+        "title": "从语言到书写系统",
+        "name_en": "",
+        "core_question": "",
+        "primary_domain": "world-design-history",
+        "primary_dimension": "",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "口语起源的两说（手势先行／交谈为基础，L21）；图像作为\"不同于语言交流的传播方式\"（L23）；书写系统把意义拆成可重组的独立元素，这是单幅图像做不到的（L23）。三条年代锚点：前 3200 年美索不达米亚、前 1800 年中国、前 600 年中美洲（L25）。",
+        "path": "topics/ch01-s02-language-image-writing.md"
+      },
+      {
+        "id": "ch01-s03-human-origins",
+        "code": "ch01-s03-human-origins",
+        "title": "走出非洲与多地区起源之争",
+        "name_en": "",
+        "core_question": "",
+        "primary_domain": "world-design-history",
+        "primary_dimension": "",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "Stringer 的\"走出非洲\"（现代人类 10 万年前源于非洲，10 万—5 万年间迁出）与 Wolpoff 的多地区独立演化（L29）；澳大利亚与美拉尼西亚样本的线粒体证据结论（L29）；由此推出的方法论警告——文化现象不可写成线性演变（L31）。",
+        "path": "topics/ch01-s03-human-origins.md"
+      },
+      {
+        "id": "ch01-s04-mode-system",
+        "code": "ch01-s04-mode-system",
+        "title": "Mode 1—5 石器技术序列",
+        "name_en": "",
+        "core_question": "",
+        "primary_domain": "world-design-history",
+        "primary_dimension": "",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "Mode 1 奥杜韦（L37–L39）／Mode 2 阿舍利（L41–L45）／Mode 3 莫斯特—勒瓦卢瓦（L59）／Mode 4 奥瑞纳（L61）／Mode 5 细石器（L63）。判据是\"岩心—鳞片石\"关系与二次加工方式，不是年代或地区。三时代体系（L65）与旧／中／新石器三分（L67）是与之并行的另一套分期，两者不可混用。",
+        "path": "topics/ch01-s04-mode-system.md"
+      },
+      {
+        "id": "ch01-s05-neolithic-settlement",
+        "code": "ch01-s05-neolithic-settlement",
+        "title": "新石器定居、磨制石器与陶器",
+        "name_en": "",
+        "core_question": "",
+        "primary_domain": "world-design-history",
+        "primary_dimension": "",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "定居转折的意义（L73）：为农业与城市空间组织提供先例。磨制与抛光（玄武岩、绿岩）为何替代打制（L75）；扁斧作为复合工具在定居社群中的用途（L75）；镰刀的拉锯式使用与后世金属镰的扫除式收割之别（L77）。陶器的特殊性在于——它不是身体的延伸，而是先有构想、后有材料技术的容器（L83），日本绳文陶与湖南 18000 年前陶片提供年代上限。",
+        "path": "topics/ch01-s05-neolithic-settlement.md"
+      },
+      {
+        "id": "ch01-s06-cave-art",
+        "code": "ch01-s06-cave-art",
+        "title": "洞穴岩画的意义之争",
+        "name_en": "",
+        "core_question": "",
+        "primary_domain": "world-design-history",
+        "primary_dimension": "",
+        "parent_theme": "",
+        "secondary_themes": [],
+        "summary": "年代与地点：印度礼堂洞穴石刻（至少 29 万年，或达 70 万年，L87）、澳大利亚欧莱里与阿纳姆地（L87）、法国拉斯科／哥姆／佩什摩尔与西班牙阿尔塔米拉／卡斯蒂约（前 40000—前 10000 年，L89）。解释的三说：狩猎巫术、洞穴朝拜、对狩猎者实际观察的描述（L91），近年倾向第三说。与文字系统的连续性：两者同为\"群体经验的可视化\"，但过渡非必然（L101）。",
+        "path": "topics/ch01-s06-cave-art.md"
+      },
+      {
         "id": "iznik-tilemaking-topic",
         "code": "iznik-tilemaking",
         "title": "伊兹尼克瓷砖与陶瓷",
@@ -7366,6 +9515,48 @@
         "level": 1
       },
       {
+        "id": "structure/chapters/ch01-prehistory.md",
+        "type": "chapter",
+        "title": "第1章 史前时代",
+        "code": "ch01",
+        "level": 2
+      },
+      {
+        "id": "structure/sections/ch01-s01-intro.md",
+        "type": "section",
+        "title": "简介",
+        "code": "ch01.S01",
+        "level": 3
+      },
+      {
+        "id": "structure/sections/ch01-s02-language.md",
+        "type": "section",
+        "title": "语言的发端",
+        "code": "ch01.S02",
+        "level": 3
+      },
+      {
+        "id": "structure/sections/ch01-s03-migration.md",
+        "type": "section",
+        "title": "石器时代的迁徙",
+        "code": "ch01.S03",
+        "level": 3
+      },
+      {
+        "id": "structure/sections/ch01-s04-earliest-tools.md",
+        "type": "section",
+        "title": "最早的工具",
+        "code": "ch01.S04",
+        "level": 3
+      },
+      {
+        "id": "structure/sections/ch01-s05-cave-art.md",
+        "type": "section",
+        "title": "洞穴和岩石绘画",
+        "code": "ch01.S05",
+        "level": 3
+      },
+      {
         "id": "structure/dimensions/a-geography-civilization.md",
         "type": "dimension",
         "title": "地域与文明圈",
@@ -7475,6 +9666,48 @@
         "type": "topic",
         "title": "书法、图书装饰与印刷",
         "code": "calligraphy-book-printing",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/ch01-s01-design-origin.md",
+        "type": "topic",
+        "title": "工具制造能否称为\"设计",
+        "code": "ch01-s01-design-origin",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/ch01-s02-language-image-writing.md",
+        "type": "topic",
+        "title": "从语言到书写系统",
+        "code": "ch01-s02-language-image-writing",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/ch01-s03-human-origins.md",
+        "type": "topic",
+        "title": "走出非洲与多地区起源之争",
+        "code": "ch01-s03-human-origins",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/ch01-s04-mode-system.md",
+        "type": "topic",
+        "title": "Mode 1—5 石器技术序列",
+        "code": "ch01-s04-mode-system",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/ch01-s05-neolithic-settlement.md",
+        "type": "topic",
+        "title": "新石器定居、磨制石器与陶器",
+        "code": "ch01-s05-neolithic-settlement",
+        "level": 4
+      },
+      {
+        "id": "structure/topics/ch01-s06-cave-art.md",
+        "type": "topic",
+        "title": "洞穴岩画的意义之争",
+        "code": "ch01-s06-cave-art",
         "level": 4
       },
       {
@@ -7640,6 +9873,16 @@
         "relation_type": "member_of"
       },
       {
+        "source": "persons:christopher-stringer",
+        "target": "structure/sections/ch01-s03-migration.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:christopher-stringer",
+        "target": "structure/topics/ch01-s03-human-origins.md",
+        "relation_type": "member_of"
+      },
+      {
         "source": "persons:christopher-van-dyck",
         "target": "structure/themes/b-1-printing.md",
         "relation_type": "member_of"
@@ -7687,6 +9930,16 @@
       {
         "source": "persons:daniel-bomberg",
         "target": "structure/topics/print-hebrew-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:daniel-wilson",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:daniel-wilson",
+        "target": "structure/topics/ch01-s04-mode-system.md",
         "relation_type": "member_of"
       },
       {
@@ -7840,6 +10093,16 @@
         "relation_type": "member_of"
       },
       {
+        "source": "persons:jurgensen-thomsen",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:jurgensen-thomsen",
+        "target": "structure/topics/ch01-s04-mode-system.md",
+        "relation_type": "member_of"
+      },
+      {
         "source": "persons:kara-memi",
         "target": "structure/themes/a-6-ottoman.md",
         "relation_type": "member_of"
@@ -7867,6 +10130,26 @@
       {
         "source": "persons:leonardo-da-vinci",
         "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:lewis-mumford",
+        "target": "structure/sections/ch01-s01-intro.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:lewis-mumford",
+        "target": "structure/topics/ch01-s01-design-origin.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:louis-leakey",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:louis-leakey",
+        "target": "structure/topics/ch01-s04-mode-system.md",
         "relation_type": "member_of"
       },
       {
@@ -7907,6 +10190,16 @@
       {
         "source": "persons:michael-wohlgemut",
         "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:milford-wolpoff",
+        "target": "structure/sections/ch01-s03-migration.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "persons:milford-wolpoff",
+        "target": "structure/topics/ch01-s03-human-origins.md",
         "relation_type": "member_of"
       },
       {
@@ -8080,6 +10373,16 @@
         "relation_type": "member_of"
       },
       {
+        "source": "institutions:national-museum-denmark",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "institutions:national-museum-denmark",
+        "target": "structure/topics/ch01-s04-mode-system.md",
+        "relation_type": "member_of"
+      },
+      {
         "source": "institutions:ottoman-court-workshop",
         "target": "structure/themes/a-6-ottoman.md",
         "relation_type": "member_of"
@@ -8140,6 +10443,16 @@
         "relation_type": "member_of"
       },
       {
+        "source": "places:altamira",
+        "target": "structure/sections/ch01-s05-cave-art.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:altamira",
+        "target": "structure/topics/ch01-s06-cave-art.md",
+        "relation_type": "member_of"
+      },
+      {
         "source": "places:antwerp",
         "target": "structure/themes/b-1-printing.md",
         "relation_type": "member_of"
@@ -8190,6 +10503,16 @@
         "relation_type": "member_of"
       },
       {
+        "source": "places:lascaux",
+        "target": "structure/sections/ch01-s05-cave-art.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:lascaux",
+        "target": "structure/topics/ch01-s06-cave-art.md",
+        "relation_type": "member_of"
+      },
+      {
         "source": "places:leiden",
         "target": "structure/themes/b-1-printing.md",
         "relation_type": "member_of"
@@ -8227,6 +10550,26 @@
       {
         "source": "places:nuremberg",
         "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:olduvai-gorge",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:olduvai-gorge",
+        "target": "structure/topics/ch01-s04-mode-system.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:saint-acheul",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "places:saint-acheul",
+        "target": "structure/topics/ch01-s04-mode-system.md",
         "relation_type": "member_of"
       },
       {
@@ -8290,6 +10633,16 @@
         "relation_type": "member_of"
       },
       {
+        "source": "works:holmgaard-bow-9000-bce",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:holmgaard-bow-9000-bce",
+        "target": "structure/topics/ch01-s04-mode-system.md",
+        "relation_type": "member_of"
+      },
+      {
         "source": "works:iznik-bowl-16th-century",
         "target": "structure/themes/a-6-ottoman.md",
         "relation_type": "member_of"
@@ -8297,6 +10650,26 @@
       {
         "source": "works:iznik-bowl-16th-century",
         "target": "structure/topics/iznik-tilemaking-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:jomon-cooking-pot-5000-bce",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:jomon-cooking-pot-5000-bce",
+        "target": "structure/topics/ch01-s05-neolithic-settlement.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:langdale-greenstone-axe-3500-2100-bce",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "works:langdale-greenstone-axe-3500-2100-bce",
+        "target": "structure/topics/ch01-s05-neolithic-settlement.md",
         "relation_type": "member_of"
       },
       {
@@ -8440,6 +10813,16 @@
         "relation_type": "member_of"
       },
       {
+        "source": "publications:mumford-transformations-of-man",
+        "target": "structure/sections/ch01-s01-intro.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "publications:mumford-transformations-of-man",
+        "target": "structure/topics/ch01-s01-design-origin.md",
+        "relation_type": "member_of"
+      },
+      {
         "source": "publications:muteferrika-discovery-of-america-1732",
         "target": "structure/themes/a-6-ottoman.md",
         "relation_type": "member_of"
@@ -8487,6 +10870,16 @@
       {
         "source": "publications:utility-of-printing",
         "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:acheulean",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:acheulean",
+        "target": "structure/topics/ch01-s04-mode-system.md",
         "relation_type": "member_of"
       },
       {
@@ -8537,6 +10930,16 @@
       {
         "source": "terms:cassone",
         "target": "structure/topics/a1-italian-renaissance-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:composite-tool",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:composite-tool",
+        "target": "structure/topics/ch01-s04-mode-system.md",
         "relation_type": "member_of"
       },
       {
@@ -8580,6 +10983,16 @@
         "relation_type": "member_of"
       },
       {
+        "source": "terms:hand-axe",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:hand-axe",
+        "target": "structure/topics/ch01-s04-mode-system.md",
+        "relation_type": "member_of"
+      },
+      {
         "source": "terms:hebrew-typography",
         "target": "structure/themes/b-1-printing.md",
         "relation_type": "member_of"
@@ -8597,6 +11010,26 @@
       {
         "source": "terms:italic-type",
         "target": "structure/topics/print-italy-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:microlith",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:microlith",
+        "target": "structure/topics/ch01-s04-mode-system.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:multiregional-origin-hypothesis",
+        "target": "structure/sections/ch01-s03-migration.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:multiregional-origin-hypothesis",
+        "target": "structure/topics/ch01-s03-human-origins.md",
         "relation_type": "member_of"
       },
       {
@@ -8610,6 +11043,21 @@
         "relation_type": "member_of"
       },
       {
+        "source": "terms:neolithic",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:neolithic",
+        "target": "structure/topics/ch01-s05-neolithic-settlement.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:neolithic",
+        "target": "structure/topics/ch01-s04-mode-system.md",
+        "relation_type": "member_of"
+      },
+      {
         "source": "terms:newspaper",
         "target": "structure/themes/b-1-printing.md",
         "relation_type": "member_of"
@@ -8630,6 +11078,16 @@
         "relation_type": "member_of"
       },
       {
+        "source": "terms:oldowan",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:oldowan",
+        "target": "structure/topics/ch01-s04-mode-system.md",
+        "relation_type": "member_of"
+      },
+      {
         "source": "terms:ottoman-printing",
         "target": "structure/themes/a-6-ottoman.md",
         "relation_type": "member_of"
@@ -8637,6 +11095,16 @@
       {
         "source": "terms:ottoman-printing",
         "target": "structure/topics/calligraphy-book-printing-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:out-of-africa-theory",
+        "target": "structure/sections/ch01-s03-migration.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:out-of-africa-theory",
+        "target": "structure/topics/ch01-s03-human-origins.md",
         "relation_type": "member_of"
       },
       {
@@ -8670,6 +11138,16 @@
         "relation_type": "member_of"
       },
       {
+        "source": "terms:stone-age",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:stone-age",
+        "target": "structure/topics/ch01-s04-mode-system.md",
+        "relation_type": "member_of"
+      },
+      {
         "source": "terms:textura",
         "target": "structure/themes/b-1-printing.md",
         "relation_type": "member_of"
@@ -8677,6 +11155,16 @@
       {
         "source": "terms:textura",
         "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:three-age-system",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:three-age-system",
+        "target": "structure/topics/ch01-s04-mode-system.md",
         "relation_type": "member_of"
       },
       {
@@ -8697,6 +11185,21 @@
       {
         "source": "terms:vargueno",
         "target": "structure/topics/a2-iberian-expansion-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:writing-system",
+        "target": "structure/sections/ch01-s02-language.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:writing-system",
+        "target": "structure/topics/ch01-s02-language-image-writing.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "terms:writing-system",
+        "target": "structure/topics/ch01-s06-cave-art.md",
         "relation_type": "member_of"
       },
       {
@@ -8760,6 +11263,16 @@
         "relation_type": "member_of"
       },
       {
+        "source": "procedures:levallois-technique",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:levallois-technique",
+        "target": "structure/topics/ch01-s04-mode-system.md",
+        "relation_type": "member_of"
+      },
+      {
         "source": "procedures:lost-wax-bronze-casting",
         "target": "structure/themes/a-1-italian-renaissance.md",
         "relation_type": "member_of"
@@ -8787,6 +11300,26 @@
       {
         "source": "procedures:niello-inlay",
         "target": "structure/topics/print-germany-topic.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:polished-stone-grinding",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:polished-stone-grinding",
+        "target": "structure/topics/ch01-s05-neolithic-settlement.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:stone-knapping",
+        "target": "structure/sections/ch01-s04-earliest-tools.md",
+        "relation_type": "member_of"
+      },
+      {
+        "source": "procedures:stone-knapping",
+        "target": "structure/topics/ch01-s04-mode-system.md",
         "relation_type": "member_of"
       },
       {
@@ -8892,31 +11425,35 @@
     ]
   },
   "stats": {
-    "total_nodes": 144,
-    "total_links": 156,
-    "relation_index_total": 424,
-    "skipped_non_unit_relations": 268,
+    "total_nodes": 173,
+    "total_links": 204,
+    "relation_index_total": 532,
+    "skipped_non_unit_relations": 328,
     "by_type": {
-      "person": 48,
-      "institution": 15,
-      "place": 11,
-      "work": 10,
-      "publication": 18,
-      "term": 23,
-      "procedure": 10,
+      "person": 54,
+      "institution": 16,
+      "place": 15,
+      "work": 13,
+      "publication": 19,
+      "term": 34,
+      "procedure": 13,
       "event": 9
     },
     "hierarchy": {
-      "domain_assigned": 134,
+      "domain_assigned": 163,
       "dimension_assigned": 134,
       "theme_assigned": 134,
-      "topic_assigned": 134
+      "topic_assigned": 163,
+      "chapter_assigned": 29,
+      "section_assigned": 29
     },
     "structure_nodes": {
       "domains": 1,
+      "chapters": 1,
+      "sections": 5,
       "dimensions": 2,
       "themes": 7,
-      "topics": 17
+      "topics": 23
     }
   }
 }

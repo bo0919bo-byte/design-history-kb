@@ -310,7 +310,10 @@ def check_structure_theme_targets(base: Path = BASE) -> list[dict]:
     target_pattern = re.compile(
         r"(?P<target>(?:\.\./\.\./units/)?(?:persons|institutions|places|works|publications|terms|procedures|events|ideas|propositions|arguments|concepts|techniques|cases)/[a-z0-9-]+\.md)"
     )
-    for path in sorted(theme_dir.glob("*.md")):
+    # v3 spine 的 Section 文件与 Theme 文件承担同一职责，一并校验
+    section_dir = base / "04-knowledge" / "structure" / "sections"
+    scan_dirs = [theme_dir] + ([section_dir] if section_dir.exists() else [])
+    for path in sorted([p for d in scan_dirs for p in d.glob("*.md")]):
         relative = path.relative_to(base).as_posix()
         for match in target_pattern.finditer(read_text(path)):
             target = match.group("target")

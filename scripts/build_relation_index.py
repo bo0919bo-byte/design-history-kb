@@ -138,26 +138,27 @@ def _materialized_structure_target(value):
     normalized = value.replace("\\", "/").strip().strip('"').strip("'")
     if normalized.startswith("structure/"):
         normalized = normalized.split("structure/", 1)[1]
-    allowed = ("topics/", "themes/", "domains/", "dimensions/")
+    allowed = ("topics/", "themes/", "sections/", "domains/", "dimensions/", "chapters/")
     if not normalized.startswith(allowed) or not normalized.endswith(".md"):
         return ""
     return normalized if (STRUCTURE / normalized).is_file() else ""
 
 
 def _materialized_theme_target(theme_code):
-    """Resolve a Theme code through frontmatter; never fabricate a filename."""
+    """Resolve a Theme (v2) or Section (v3) code through frontmatter; never fabricate a filename."""
     code = str(theme_code or "").strip().strip('"').strip("'")
     if not code:
         return ""
-    for path in sorted((STRUCTURE / "themes").glob("*.md")):
-        if path.name.lower() == "readme.md":
-            continue
-        try:
-            data = yaml.safe_load(get_fm(path.read_text(encoding="utf-8"))) or {}
-        except yaml.YAMLError:
-            continue
-        if str(data.get("theme_code") or "").strip() == code:
-            return f"themes/{path.name}"
+    for folder, code_field in (("themes", "theme_code"), ("sections", "section_code")):
+        for path in sorted((STRUCTURE / folder).glob("*.md")):
+            if path.name.lower() == "readme.md":
+                continue
+            try:
+                data = yaml.safe_load(get_fm(path.read_text(encoding="utf-8"))) or {}
+            except yaml.YAMLError:
+                continue
+            if str(data.get(code_field) or "").strip() == code:
+                return f"{folder}/{path.name}"
     return ""
 
 def _finalize(source, stype, rel, src):
@@ -246,15 +247,16 @@ for f, dname in iter_all_units():
         "historical_context", "counterexample", "boundary_case", "supporting_source",
         "contested_claim",
     }
-    role = str(fm_data.get("role_in_theme") or "").strip()
-    theme_target = _materialized_theme_target(fm_data.get("primary_theme"))
+    role = str(fm_data.get("role_in_section") or fm_data.get("role_in_theme") or "").strip()
+    theme_target = _materialized_theme_target(fm_data.get("primary_section") or fm_data.get("primary_theme"))
     if theme_target and role in allowed_hierarchy_roles:
         relations.append({
             "source": source_rel, "source_type": source_type,
-            "target": f"structure/{theme_target}", "target_type": "theme",
+            "target": f"structure/{theme_target}",
+            "target_type": "section" if theme_target.startswith("sections/") else "theme",
             "relation_type": "member_of",
-            "note": f"hierarchy Theme role: {role}",
-            "evidence": f"hierarchy.role_in_theme: {role}",
+            "note": f"hierarchy Section role: {role}" if theme_target.startswith("sections/") else f"hierarchy Theme role: {role}",
+            "evidence": f"hierarchy.role_in_section: {role}" if theme_target.startswith("sections/") else f"hierarchy.role_in_theme: {role}",
             "confidence": "high",
             "relation_source": "inferred_by_rule",
             "bidirectional_required": False,
