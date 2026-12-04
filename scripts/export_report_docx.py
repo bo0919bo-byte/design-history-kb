@@ -141,9 +141,9 @@ def png_size(path: Path) -> tuple[int, int]:
     return width, height
 
 
-def image_paragraph(path: Path, rel_id: str, doc_pr_id: int) -> str:
+def image_paragraph(path: Path, rel_id: str, doc_pr_id: int, width_cm: float | None = None) -> str:
     width_px, height_px = png_size(path)
-    cx = int(MAX_IMAGE_CM * EMU_PER_CM)
+    cx = int((width_cm if width_cm else MAX_IMAGE_CM) * EMU_PER_CM)
     cy = int(cx * height_px / width_px)
     drawing = (
         "<w:drawing>"
@@ -203,9 +203,17 @@ def table_block(rows: list[list[str]]) -> str:
         f"<w:tblGrid>{grid}</w:tblGrid>"
     ]
 
+    row_count = len(rows)
     for row_index, cells in enumerate([header] + body):
         is_head = row_index == 0
-        tr_pr = "<w:trPr><w:tblHeader/></w:trPr>" if is_head else ""
+        is_last = row_index == row_count - 1
+        # cantSplit 保证单行不被页缝切开；表头行再加 tblHeader 以便跨页时重复。
+        # 末行以外各行的段落加 keepNext，使整张表尽量作为一个整体移动；
+        # 若表高超过一页，Word 会放弃该约束，此时表头重复仍能保证可读。
+        tr_bits = ["<w:cantSplit/>"]
+        if is_head:
+            tr_bits.append("<w:tblHeader/>")
+        tr_pr = "<w:trPr>" + "".join(tr_bits) + "</w:trPr>"
         out.append(f"<w:tr>{tr_pr}")
         for col in range(cols):
             raw = cells[col] if col < len(cells) else ""
@@ -216,6 +224,7 @@ def table_block(rows: list[list[str]]) -> str:
                 space_before=20,
                 space_after=20,
                 line=260,
+                keep_next=not is_last,
             )
             out.append(
                 f'<w:tc><w:tcPr><w:tcW w:w="{int(8300 * pct[col] / 100)}" w:type="dxa"/>{shading}'
@@ -256,17 +265,22 @@ def build_body(markdown: str, media: list[tuple[str, Path]]) -> tuple[str, int]:
             index += 1
             continue
 
-        # image
+        # image；alt 末尾可用 {w=13} 指定宽（厘米），用于个别需压高度的图
         match = re.match(r"!\[(.*?)\]\((.*?)\)", stripped)
         if match:
             caption, rel_path = match.group(1), match.group(2)
+            width_cm = None
+            width_tag = re.search(r"\{w=([\d.]+)\}\s*$", caption)
+            if width_tag:
+                width_cm = float(width_tag.group(1))
+                caption = caption[: width_tag.start()].strip()
             target = (SOURCE.parent / rel_path).resolve()
             if not target.exists():
                 raise FileNotFoundError(target)
             image_count += 1
             rel_id = f"rIdImg{len(media) + 1}"
             media.append((rel_id, target))
-            body.append(image_paragraph(target, rel_id, image_count))
+            body.append(image_paragraph(target, rel_id, image_count, width_cm))
             chain = 0
             index += 1
             continue
@@ -302,7 +316,7 @@ def build_body(markdown: str, media: list[tuple[str, Path]]) -> tuple[str, int]:
                 chain = 1
             else:
                 body.append(para(inline(text, size=28, font=HEAD_FONT), style="Heading2", space_before=220,
-                                 space_after=100, line=280, keep_next=True))
+                                 space_after=100, line=280, keep_next=True, page_break=pb))
                 chain = 0
             index += 1
             continue
