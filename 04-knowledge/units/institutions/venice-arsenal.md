@@ -2,7 +2,7 @@
 title: 威尼斯军械厂（Venetian Arsenal）
 name_en: Venetian Arsenal
 name_original: Arsenale di Venezia
-language_original: Italian
+name_original_language: Italian
 type: institution
 primary_domain: world-design-history
 secondary_domains: []

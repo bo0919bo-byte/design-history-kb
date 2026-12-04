@@ -2,7 +2,7 @@
 title: 英国东印度公司（English East India Company）
 name_en: East India Company
 name_original: East India Company
-language_original: English
+name_original_language: English
 type: institution
 primary_domain: world-design-history
 secondary_domains: []

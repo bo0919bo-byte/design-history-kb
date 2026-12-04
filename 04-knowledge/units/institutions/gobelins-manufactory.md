@@ -2,7 +2,7 @@
 title: 哥白林厂（Gobelins Manufactory）
 name_en: Gobelins Manufactory
 name_original: Manufacture des Gobelins
-language_original: French
+name_original_language: French
 type: institution
 primary_domain: world-design-history
 secondary_domains: []

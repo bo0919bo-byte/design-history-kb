@@ -2,6 +2,7 @@
 title: 克里斯托弗·万·迪克（Christopher van Dyck）
 name_en: Christopher van Dyck
 name_original: Christopher van Dyck
+language_original: Dutch
 type: person
 primary_domain: world-design-history
 secondary_domains: []

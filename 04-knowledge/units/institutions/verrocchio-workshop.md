@@ -2,7 +2,7 @@
 title: 韦罗基奥工坊（Verrocchio Workshop）
 name_en: Verrocchio Workshop
 name_original: Bottega di Andrea del Verrocchio
-language_original: Italian
+name_original_language: Italian
 type: institution
 primary_domain: world-design-history
 secondary_domains: []

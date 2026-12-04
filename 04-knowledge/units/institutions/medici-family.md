@@ -2,7 +2,7 @@
 title: 梅蒂奇家族（House of Medici）
 name_en: House of Medici
 name_original: House of Medici
-language_original: Italian
+name_original_language: Italian
 type: institution
 sub_type: other
 tags: [ch06, institution, patronage, florence, banking]

@@ -2,7 +2,7 @@
 title: 普拉丁印刷社（Plantin Press）
 name_en: Plantin Press
 name_original: Officina Plantiniana
-language_original: Latin
+name_original_language: Latin
 type: institution
 primary_domain: world-design-history
 secondary_domains: []

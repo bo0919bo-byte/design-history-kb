@@ -2,6 +2,7 @@
 title: 威尔海姆·普莱登沃夫（Wilhelm Pleydenwurff）
 name_en: Wilhelm Pleydenwurff
 name_original: Wilhelm Pleydenwurff
+language_original: German
 type: person
 primary_domain: world-design-history
 secondary_domains: []

@@ -2,7 +2,7 @@
 title: 克伯格印刷公司（Koberger Printing House）
 name_en: Koberger Printing House
 name_original: Kobergerische Druckerei
-language_original: German
+name_original_language: German
 type: institution
 primary_domain: world-design-history
 secondary_domains: []

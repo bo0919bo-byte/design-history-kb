@@ -2,7 +2,7 @@
 title: 阿尔丁出版社（Aldine Press）
 name_en: Aldine Press
 name_original: Aldina
-language_original: Latin／Italian
+name_original_language: Latin／Italian
 type: institution
 primary_domain: world-design-history
 secondary_domains: []

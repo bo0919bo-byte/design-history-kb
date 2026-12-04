@@ -14,6 +14,22 @@ OUT = BASE / "04-knowledge" / "quality" / "translation-index.yml"
 TRANSLATION_UNIT_TYPES = ["persons", "terms", "publications", "works", "institutions"]
 
 
+def _pick(frontmatter: str, *keys: str) -> str:
+    """按优先级取第一个非空字段值。
+
+    同一语义在不同类型卡上用了不同字段名：人物/机构用 name_original，
+    作品与出版物用 title_original，术语用 term_original；语种字段在人物卡是
+    language_original、在机构卡是 name_original_language、在作品与出版物卡是
+    title_original_language。索引只保留一组通用键，取第一个非空值即可，
+    这样索引口径与 audit_repo.py 的 translation_health 一致。
+    """
+    for key in keys:
+        match = re.search(rf"^{key}:\s*(.+)", frontmatter, re.MULTILINE)
+        if match and match.group(1).strip():
+            return match.group(1).strip()
+    return ""
+
+
 def build_index(base: Path = BASE) -> list[dict[str, str]]:
     units = base / "04-knowledge" / "units"
     index = []
@@ -25,15 +41,15 @@ def build_index(base: Path = BASE) -> list[dict[str, str]]:
             frontmatter = path.read_text(encoding="utf-8").split("---")[1]
             name_en = re.search(r"^name_en:\s*(.+)", frontmatter, re.MULTILINE)
             title = re.search(r"^title:\s*(.+)", frontmatter, re.MULTILINE)
-            name_original = re.search(r"^name_original:\s*(.+)", frontmatter, re.MULTILINE)
-            language_original = re.search(r"^language_original:\s*(.+)", frontmatter, re.MULTILINE)
             index.append({
                 "slug": f"{dir_name}/{path.stem}",
                 "type": dir_name,
                 "name_en": name_en.group(1).strip() if name_en else "",
                 "title": title.group(1).strip()[:100] if title else "",
-                "name_original": name_original.group(1).strip() if name_original else "",
-                "language_original": language_original.group(1).strip() if language_original else "",
+                "name_original": _pick(frontmatter, "name_original", "title_original", "term_original"),
+                "language_original": _pick(
+                    frontmatter, "language_original", "name_original_language", "title_original_language"
+                ),
             })
     return index
 
