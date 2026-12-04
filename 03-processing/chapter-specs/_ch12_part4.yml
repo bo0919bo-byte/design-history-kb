@@ -1,0 +1,279 @@
+
+  - slug: henry-van-de-velde
+    type: "person"
+    title: "亨利·凡·德·维尔德"
+    en: "Henry van de Velde"
+    sub_type: "architect_designer"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "key_person"
+    loc: "第12章 L51"
+    desc: "画家出身的设计师与理论家；主张「线是一种力量」，1893 年扶手椅是这句主张的实物，1895 年自建「居住的房子」。"
+    trans:
+      name_original: "Henry van de Velde"
+      name_zh: "亨利·凡·德·维尔德"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的线、他的房子与他的理论身份。"
+      "生卒": "1863—1957 年"
+      "训练": "画家；毕其一生是活跃的建筑师"
+      "最知名的身份": "应用艺术专家"
+      "政治立场": "社会主义者"
+      "转向理由": "相信艺术应该与日常生活有一种联系，如莫里斯所做"
+      "演讲": "《为艺术清理道路》，1894 年"
+      "名言": "功用自身就能够使美再生"
+      "核心主张": "线是一种力量；线应该是对象结构中不可缺少的一部分而不是外部的装饰"
+      "1893 年扶手椅": "弧形椅背的线性张力、圆形座位、微曲椅腿"
+      "1896 年": "受宾邀请为他的「新艺术」商店设计一套房间"
+      "1897 年": "在德国首次展出作品"
+      "1899 年": "在于克勒开办亨利·凡·德·维尔德工作室，用当地工匠生产家具"
+      "本章未载": "魏玛时期的任职、著作全集"
+    tags: [ch12, person, belgium, design_theory, furniture]
+    rel:
+      - ["publications/le-deblaiement-dart.md", "author_of", "正像他在早期的一次重要演讲——1894年的“为艺术清理道路”（“Le Déblaiement d'Art”）中所指出的", "第12章 L53"]
+      - ["works/van-de-velde-chair-1893.md", "creator_of", "这个信念在他设计于1893年的扶手椅上得到呈现", "第12章 L53"]
+      - ["works/bloemenwerf.md", "creator_of", "这个房子是他1895年至1896年间在于克勒（Uccle）乡间为自己和妻子设计和建造的", "第12章 L59"]
+      - ["institutions/les-vingt.md", "member_of", "1888年，亨利·凡·德·维尔德（Henry van de Velde, 1863—1957年）加入了这个团体。", "第12章 L29"]
+      - ["persons/siegfried-bing.md", "associated_person", "最初是法国艺术品商人希格菲尔德·宾，他1896年邀请维尔德为他的“新艺术”商店设计了一套房间", "第12章 L51"]
+      - ["events/congo-exhibition-1897.md", "associated_event", "凡·德·维尔德和瑟瑞－博威一同在展览上设计和建造展厅", "第12章 L65"]
+      - ["persons/william-morris.md", "influenced_by", "他从绘画转向了应用艺术是因为相信莫里斯所做的那样，艺术应该与日常生活有一种联系", "第12章 L53"]
+    note: "作者给他一句定位：「他是一个有才华的设计师，但他更是一个强大的理论家」（L53）。卡片因此把演讲与名言放在作品之前。刚果展那一段（L65–L77）与他的社会主义立场冲突，卡片不删。"
+
+  - slug: le-deblaiement-dart
+    type: "publication"
+    title: "《为艺术清理道路》"
+    en: "Le Déblaiement d'Art"
+    sub_type: "lecture"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "source_publication"
+    loc: "第12章 L53"
+    desc: "1894 年的演讲；一句「功用自身就能够使美再生」，把功能写成了美的来源。"
+    trans:
+      title_original: "Le Déblaiement d'Art"
+      title_zh: "为艺术清理道路"
+      title_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记一句被引的话。"
+      "年份": "1894 年"
+      "形式": "演讲"
+      "作者": "凡·德·维尔德"
+      "被引句": "功用自身就能够使美再生"
+      "本章未载": "全文、出版情况、听众"
+    tags: [ch12, publication, belgium, design_theory, function]
+    rel:
+      - ["persons/henry-van-de-velde.md", "authored_by", "正像他在早期的一次重要演讲——1894年的“为艺术清理道路”（“Le Déblaiement d'Art”）中所指出的", "第12章 L53"]
+      - ["terms/art-nouveau.md", "contributor_to", "“功用自身就能够使美再生。”", "第12章 L53"]
+    note: "这句话在本章的功能是给「装饰」找一个非装饰的理由（L53）。它与卢斯后来的「装饰即罪恶」之间只隔十几年，方向却相反。"
+
+  - slug: van-de-velde-chair-1893
+    type: "work"
+    title: "凡·德·维尔德扶手椅（1893）"
+    en: "Van de Velde Armchair, 1893"
+    sub_type: "furniture"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "representative_work"
+    loc: "第12章 L53"
+    desc: "1893 年设计；弧形椅背的线性张力、圆形座位、微曲椅腿，是「线是一种力量」的实物版本。"
+    trans:
+      name_original: "Fauteuil, 1893"
+      name_zh: "凡·德·维尔德扶手椅"
+      name_original_language: "French"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记三个构件与它对应的主张。"
+      "年份": "1893 年"
+      "构件": "弧形椅背上的线性元素、圆形的座位、微曲的椅子腿"
+      "原理": "线性元素中的均衡性张力"
+      "对应主张": "线是一种力量"
+      "蜡染椅套": "由荷兰设计师约翰·桑-普力克设计的图案延续了线与线的动态关系"
+      "本章未载": "材料、尺寸、生产数量"
+    tags: [ch12, work, belgium, furniture, line]
+    rel:
+      - ["persons/henry-van-de-velde.md", "created_by", "这个信念在他设计于1893年的扶手椅上得到呈现", "第12章 L53"]
+      - ["terms/whiplash-line.md", "instantiates", "椅子由弧形椅背上线性元素中的均衡性张力、圆形的座位和微曲的椅子腿组成。", "第12章 L53"]
+    note: "本章用它证明「抽象线」不是纹样而是结构（L53）。与霍塔的铁卷须相比，这把椅子的线不模仿植物，只承担受力。"
+
+  - slug: bloemenwerf
+    type: "work"
+    title: "居住的房子"
+    en: "Bloemenwerf"
+    sub_type: "house"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "representative_work"
+    loc: "第12章 L59"
+    desc: "1895—1896 年凡·德·维尔德在于克勒为自己与妻子建的住宅；从房子到家具到妻子的一条长裙，全部由他一人设计。"
+    trans:
+      name_original: "Bloemenwerf"
+      name_zh: "居住的房子"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的「一人设计全部」与英国来源。"
+      "年份": "1895—1896 年"
+      "地点": "于克勒（Uccle）乡间"
+      "业主": "凡·德·维尔德与妻子"
+      "被比作": "莫里斯的红屋"
+      "差别": "莫里斯邀请朋友合作，凡·德·维尔德自己设计了所有的东西"
+      "设计范围": "房子、所有家具、室内设计，甚至妻子的一件长裙"
+      "外观来源": "更接近韦伯和沃塞的英国乡村建筑，而不是霍塔的都市别墅"
+      "室内": "妻子玛利亚设计的抽象花卉壁纸；约曼风格橡木餐桌与简洁椅子"
+      "作用": "吸引很多著名的外国参观者，拓展了他的国际业务"
+      "本章未载": "造价、面积、现存状态"
+    tags: [ch12, work, belgium, architecture, interior]
+    rel:
+      - ["persons/henry-van-de-velde.md", "created_by", "这个房子是他1895年至1896年间在于克勒（Uccle）乡间为自己和妻子设计和建造的", "第12章 L59"]
+      - ["works/red-house.md", "variant_of", "“居住的房子”被比作威廉·莫里斯的“红屋”", "第12章 L59"]
+    note: "它是「整体艺术」在比利时的一次实践：一个人包办全部（L59）。与红屋的差别被作者写得极清楚——合作 vs 独揽，这就是本章后面卢斯要反讽的那种控制。"
+
+  - slug: viollet-le-duc
+    type: "person"
+    title: "维欧勒·勒·杜克"
+    en: "Eugène Viollet-le-Duc"
+    sub_type: "architect_theorist"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "supporting_source"
+    loc: "第12章 L47"
+    desc: "法国建筑师与思想家；主张通过铁的可见性呈现结构，霍塔的理性主义由他而来。"
+    trans:
+      name_original: "Eugène Viollet-le-Duc"
+      name_zh: "维欧勒·勒·杜克"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他关于铁的一条准则。"
+      "生卒": "1814—1879 年"
+      "身份": "法国建筑师与思想家"
+      "准则": "通过铁的可见性应用强调建筑的结构，而不是将它隐藏起来"
+      "对装饰性铁支架的支持": "在被铁树叶缠绕的哥特式拱门上很明显"
+      "著作": "《建筑访谈》，1872 年"
+      "本章未载": "修复工程、哥特复兴立场、教学"
+    tags: [ch12, person, france, architecture, theory, iron]
+    rel:
+      - ["publications/entretiens-sur-larchitecture.md", "author_of", "这种样式在他影响深远的1872年的书籍《建筑访谈》（Entretiens sur l'Architecture）中绘有插图。", "第12章 L47"]
+      - ["persons/victor-horta.md", "influenced", "霍塔的设计意识显示了对法国建筑师和思想家魏欧勒·勒·杜克（Eugène Viollet-le-Duc, 1814—1879年）的准则的致敬", "第12章 L47"]
+    note: "他是本章唯一被当作「技术合法性来源」引用的理论家（L47）。霍塔的铁之所以不是任性，是因为有他这套「结构可见」的准则在后面。"
+
+  - slug: entretiens-sur-larchitecture
+    type: "publication"
+    title: "《建筑访谈》"
+    en: "Entretiens sur l'Architecture"
+    sub_type: "treatise"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "source_publication"
+    loc: "第12章 L47"
+    desc: "1872 年出版；书里画出了被铁树叶缠绕的哥特式拱门，是霍塔式铁装饰的图纸先例。"
+    trans:
+      title_original: "Entretiens sur l'Architecture"
+      title_zh: "建筑访谈"
+      title_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份与一张插图。"
+      "年份": "1872 年"
+      "作者": "维欧勒·勒·杜克"
+      "插图内容": "被铁树叶缠绕的哥特式拱门"
+      "本章评价": "影响深远"
+      "本章未载": "卷数、讲稿来源、译本"
+    tags: [ch12, publication, france, architecture, treatise]
+    rel:
+      - ["persons/viollet-le-duc.md", "authored_by", "这种样式在他影响深远的1872年的书籍《建筑访谈》", "第12章 L47"]
+    note: "本章只用它证明「铁做装饰」在 1872 年已经有图纸依据（L47）。这一点使霍塔的卷须从「任性」变成「有出处」。"
+
+  - slug: a-rebours
+    type: "publication"
+    title: "《逆天》"
+    en: "À rebours"
+    sub_type: "novel"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "supporting_source"
+    loc: "第12章 L47"
+    desc: "于斯曼的小说；主人公把自己关进纯净的房子培育感觉，是霍塔式表现性室内的文学先例。"
+    trans:
+      title_original: "À rebours"
+      title_zh: "逆天"
+      title_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与霍塔室内的关系。"
+      "作者": "于斯曼"
+      "主人公": "德·泽森特（Des Esseintes）"
+      "情节": "自我隔绝在纯净的房子里，将生活用于培育感觉"
+      "在建筑上的位置": "霍塔表现性室内设计的一个很好的先例"
+      "霍塔与他的差别": "霍塔保持了潜在的理性主义，没有像德·泽森特那样将感性淹没"
+      "本章未载": "出版年、文学史地位"
+    tags: [ch12, publication, france, literature, interior]
+    rel:
+      - ["persons/j-k-huysmans.md", "authored_by", "对于霍塔的表现性室内设计而言的一个很好的先例是法国作家于斯曼（J. K. Huysman）的小说《逆天》（À rebours）", "第12章 L47"]
+      - ["persons/victor-horta.md", "influenced", "霍塔保持了一种潜在的理性主义", "第12章 L47"]
+    note: "本章用它给霍塔的室内一个文学出处，同时立刻划界（L47）。这条「先例—划界」的写法，是本章处理文学影响的固定套路。"
+
+  - slug: congo-exhibition-1897
+    type: "event"
+    title: "布鲁塞尔国际博览会刚果展"
+    en: "Congo Exhibition, Brussels 1897"
+    sub_type: "colonial_exhibition"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "evidence_event"
+    loc: "第12章 L65"
+    desc: "1897 年布鲁塞尔国际博览会里的专属展区，由比利时主要新艺术建筑师设计，用刚果木材展出殖民企业的「商业可能性」。"
+    trans:
+      name_original: "Exposition du Congo, Bruxelles 1897"
+      name_zh: "布鲁塞尔国际博览会刚果展"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与新艺术设计师的关系。"
+      "年份": "1897 年"
+      "场合": "大型的布鲁塞尔国际博览会"
+      "创作者": "比利时的主要新艺术建筑师和设计师"
+      "具体参与者": "凡·德·维尔德与瑟瑞·博威一同设计和建造展厅"
+      "展出内容": "使比利时殖民地企业显得荣耀的物品和原料"
+      "被剥削的资源": "象牙、橡胶和异国木材"
+      "展品的双重性": "嵌板、家具与展示单元都用刚果进口木材做成新艺术弧线形"
+      "同时被赞扬的": "非洲部落工艺品中的原始纯真"
+      "本章未载": "参观人数、展馆面积、刚果方面的记录"
+    tags: [ch12, event, belgium, colonialism, exhibition]
+    rel:
+      - ["persons/henry-van-de-velde.md", "associated_person", "凡·德·维尔德和瑟瑞－博威一同在展览上设计和建造展厅", "第12章 L65"]
+      - ["persons/gustave-serrurier-bovy.md", "associated_person", "凡·德·维尔德和瑟瑞－博威一同在展览上设计和建造展厅", "第12章 L65"]
+      - ["terms/art-nouveau.md", "associated_event", "刚果展的创作者是比利时的主要新艺术建筑师和设计师。", "第12章 L65"]
+    note: "本章对它的判断是一句反讽：为劳动者设计的人，同时为殖民展做展厅（L65–L77）。引艾米·欧哥塔的观察作证：展览赞扬了「原始纯真」。卡片不为设计师辩解。"
+
+  - slug: georges-lemmen
+    type: "person"
+    title: "乔治·莱曼"
+    en: "Georges Lemmen"
+    sub_type: "painter_designer"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-graphic"
+    role: "key_person"
+    loc: "第12章 L92"
+    desc: "以印象主义风格绘画，但平面作品更有表现力；1891 年「二十人」目录封面上，字体被做成了太阳。"
+    trans:
+      name_original: "Georges Lemmen"
+      name_zh: "乔治·莱曼"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记两件平面作品。"
+      "生卒": "1865—1916 年"
+      "绘画风格": "印象主义"
+      "平面作品": "包括字母和字体设计，更具表现力"
+      "1891 年「二十人」目录封面": "波浪线描绘海面波光、太阳与波浪形光束；太阳黑色球形里的字体使太阳成为「二十人集团」的象征"
+      "意义": "将形式元素和字体融为一体，与字体和插图之间的习惯性划分决裂"
+      "「自由美学」年度展海报": "字体叠加在他源于印象派的图画和绘画上"
+      "本章未载": "招贴以外的插图、书籍装帧"
+    tags: [ch12, person, belgium, graphic_design, typography]
+    rel:
+      - ["institutions/les-vingt.md", "associated_institution", "在他为1891年的“二十人集团”展览设计的目录封面上的波浪线", "第12章 L92"]
+      - ["institutions/la-libre-esthetique.md", "associated_institution", "在莱曼为“自由美学”的年度展做的海报", "第12章 L94"]
+    note: "作者对他的评价是「很尴尬，但……意味着决裂」（L92）：把字体塞进太阳里并不好看，但它取消了字体与插图的等级。卡片保留这层「难看但重要」。"

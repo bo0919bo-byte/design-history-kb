@@ -9,7 +9,7 @@ type: person
 primary_domain: world-design-history
 secondary_domains: []
 primary_chapter: ch10
-secondary_chapters: []
+secondary_chapters: [ch12]
 primary_section: ch10.S07
 secondary_sections: []
 role_in_section: supporting_source
@@ -47,6 +47,36 @@ relations:
       doc_id: world-design-history-ch10
       source_file: 02-sources/world-design-history-ch10/full.md
       location: "第10章 L244"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: works/riemerschmid-chair-1899.md
+    relation_type: creator_of
+    evidence: "1898至1899年设计的椅子（图12.20）展示了他对家具中简单线形的特色。"
+    evidence_ref:
+      doc_id: world-design-history-ch12
+      source_file: 02-sources/world-design-history-ch12/full.md
+      location: "第12章 L365"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: terms/maschinenmoebel.md
+    relation_type: creator_of
+    evidence: "正是瑞莫施密特对“机器家具”(Maschinenmöbel)的想法和设计"
+    evidence_ref:
+      doc_id: world-design-history-ch12
+      source_file: 02-sources/world-design-history-ch12/full.md
+      location: "第12章 L365"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: institutions/vereinigte-werkstaetten.md
+    relation_type: member_of
+    evidence: "理查德·瑞莫施密特（Richard Riemerschmid, 1868—1957年）"
+    evidence_ref:
+      doc_id: world-design-history-ch12
+      source_file: 02-sources/world-design-history-ch12/full.md
+      location: "第12章 L363"
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation

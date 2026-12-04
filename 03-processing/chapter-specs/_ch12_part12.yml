@@ -1,0 +1,847 @@
+
+  - slug: vienna-secession
+    type: "institution"
+    title: "维也纳分离派"
+    en: "Vienna Secession"
+    sub_type: "artist_association"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "key_institution"
+    loc: "第12章 L385"
+    desc: "1897 年由克里姆特领导成立的艺术家组织；格言「每个时代有它自己的艺术」，1900 年的第八届展把苏格兰带进维也纳。"
+    trans:
+      name_original: "Secession"
+      name_zh: "维也纳分离派"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记成立、格言、展览与影响。"
+      "成立": "1897 年"
+      "起因": "「维也纳美术家协会」执行委员会拒绝外国艺术家在该组织展览中展出"
+      "动作": "起义，占领维也纳唯一的现代艺术展览场所「艺术家博物馆」"
+      "领导者": "画家古斯塔夫·克里姆特"
+      "关键成员": "奥布里兹、霍夫曼、穆萨"
+      "格言": "每个时代有它自己的艺术，艺术有它的自由"
+      "展览量": "1898—1905 年间组织了超过 20 场展览"
+      "第八届": "1900 年秋，以欧洲其他地区新艺术的典型作品为特色"
+      "本章未载": "会员数、分裂经过、会刊发行量"
+    tags: [ch12, institution, austria, association, exhibition]
+    rel:
+      - ["persons/gustav-klimt.md", "associated_person", "起义是由画家古斯塔夫·克里姆特（Gustav Klimt, 1862—1918年）领导的", "第12章 L385"]
+      - ["persons/joseph-maria-olbrich.md", "associated_person", "该组织的关键成员是建筑师约瑟夫·玛利亚·奥布里兹（Joseph Maria Olbrich）", "第12章 L385"]
+      - ["persons/josef-hoffmann.md", "associated_person", "约瑟夫·霍夫曼（Joseph Hofmann, 1870—1956年）", "第12章 L385"]
+      - ["persons/koloman-moser.md", "associated_person", "以及艺术家卡拉曼·穆萨（Koloman Moser, 1868—1918年）", "第12章 L385"]
+      - ["works/secession-building.md", "associated_work", "奥布里奇设计了一座专门用于“分离派”展览的建筑。", "第12章 L391"]
+      - ["events/vienna-secession-8th-exhibition-1900.md", "host_of", "最值得纪念的是1900年秋天举办的第八届分离派展览", "第12章 L393"]
+    note: "本章把 1897 年写成一次「占楼」（L385）：不是发宣言，是抢展览场地。这条细节决定了分离派的性质——它首先是一个展览机构，其次才是风格团体。"
+
+  - slug: gustav-klimt
+    type: "person"
+    title: "古斯塔夫·克里姆特"
+    en: "Gustav Klimt"
+    sub_type: "painter"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "key_person"
+    loc: "第12章 L385"
+    desc: "分离派起义的领导者；首展海报用特修斯与米诺陶罗斯比喻新老两代，并留出前所未有的大块空白。"
+    trans:
+      name_original: "Gustav Klimt"
+      name_zh: "古斯塔夫·克里姆特"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的三段：起义、海报、壁画。"
+      "生卒": "1862—1918 年"
+      "身份": "画家"
+      "1897 年": "领导分离派起义"
+      "首展海报": "描绘分离派艺术家与「艺术家之家」老一代之间的斗争，像特修斯与米诺陶罗斯之战；雅典娜旁观"
+      "海报构图": "上部搏斗、底部字母，中间留下前所未有的大块白色空间"
+      "装饰字母的来源": "鲁道夫·凡·拉里奇的正负空间理论"
+      "斯托克雷特宫": "餐厅的马赛克壁画"
+      "本章未载": "绘画作品、维也纳大学壁画争议"
+    tags: [ch12, person, austria, painting, secession]
+    rel:
+      - ["institutions/vienna-secession.md", "associated_person", "起义是由画家古斯塔夫·克里姆特（Gustav Klimt, 1862—1918年）领导的", "第12章 L385"]
+      - ["works/klimt-secession-poster.md", "creator_of", "古斯塔夫·克里姆特为第一届“分离派”展览所做的海报", "第12章 L441"]
+      - ["works/palais-stoclet.md", "creator_of", "餐厅里古斯塔夫·克里姆特的马赛克壁画", "第12章 L429"]
+      - ["persons/rudolf-von-larisch.md", "influenced_by", "克里姆特对装饰字母的兴趣源于鲁道夫·凡·拉里奇(Rudolf von Larisch, 1856—1934年)的理论", "第12章 L443"]
+    note: "本章对他的记载集中在两件平面作品上（L441、L443），而不是绘画。卡片照此：他在本章的身份是「会用空白与字母的画家」。"
+
+  - slug: joseph-maria-olbrich
+    type: "person"
+    title: "约瑟夫·玛利亚·奥布里兹"
+    en: "Joseph Maria Olbrich"
+    sub_type: "architect"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "key_person"
+    loc: "第12章 L385"
+    desc: "瓦格纳的学生；设计分离派馆（1898，绰号「卷心菜」），后去达姆施塔特建婚礼塔与艺术家居室。"
+    trans:
+      name_original: "Joseph Maria Olbrich"
+      name_zh: "约瑟夫·玛利亚·奥布里兹"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两个建筑现场：维也纳与达姆施塔特。"
+      "生卒": "1867—1908 年"
+      "身份": "建筑师"
+      "师承": "维也纳美术学院，奥托·瓦格纳的学生和宠儿"
+      "1898 年": "分离派馆落成；结构遵循瓦格纳拥护的朴素形式，顶部是一个巨大的金属球"
+      "绰号": "维也纳人开玩笑地把它称作「卷心菜」"
+      "去向": "受恩斯特·路德维希大公召唤去了达姆施塔特"
+      "达姆施塔特": "建婚礼塔、一个工作室与大多数艺术家的居室"
+      "本章未载": "其他建筑、早逝原因"
+    tags: [ch12, person, austria, architecture, secession]
+    rel:
+      - ["works/secession-building.md", "creator_of", "奥布里奇设计了一座专门用于“分离派”展览的建筑。", "第12章 L391"]
+      - ["persons/otto-wagner.md", "influenced_by", "奥布里兹和霍夫曼都曾是维也纳美术学院建筑系主任奥托·瓦格纳（Otto Wagner, 1841—1918）的学生和宠儿。", "第12章 L387"]
+      - ["institutions/vienna-secession.md", "associated_person", "该组织的关键成员是建筑师约瑟夫·玛利亚·奥布里兹（Joseph Maria Olbrich）", "第12章 L385"]
+      - ["works/hochzeitsturm.md", "creator_of", "被邀请建造一座被称作“婚礼塔”（Hochzeitsturm）的大型展览空间", "第12章 L375"]
+    note: "他是本章唯一在两国留下主要作品的人（L391、L375）。卡片把「卷心菜」这个绰号留在字段里，因为它是本章少数几条观众反应记录。"
+
+  - slug: josef-hoffmann
+    type: "person"
+    title: "约瑟夫·霍夫曼"
+    en: "Josef Hoffmann"
+    sub_type: "architect_designer"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "key_person"
+    loc: "第12章 L385"
+    desc: "瓦格纳的学生、分离派创始人之一、维也纳工作室的艺术指导；把「方块」做成自己的签名，绰号「小方块」。"
+    trans:
+      name_original: "Josef Hoffmann"
+      name_zh: "约瑟夫·霍夫曼"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的方块、三件建筑与一条晚年判断。"
+      "生卒": "1870—1956 年"
+      "师承": "奥托·瓦格纳的学生和宠儿"
+      "1900 年": "与穆萨同被任命为应用艺术学院教授"
+      "1903 年": "与穆萨、威尔恩多佛创建维也纳工作室，任艺术指导"
+      "方块": "把方块当作装饰图案，受麦金托什启发，但按自己的美学做出；绰号「小方块」（Quadratl）"
+      "采用方块的理由": "后来才注意到，是因为它与以往的任何风格都没有关联"
+      "建筑与工作室的关系": "从一开始就把建筑实践与工作室融合，以建筑委托让全部职员参与"
+      "代表作": "普科斯多夫疗养院；斯托克雷特宫（1904—1911）"
+      "材料": "乌木、蔷薇木，有时包括珍珠母和象牙镶嵌"
+      "家具形态": "倾向于正方形或长方形，而不是像别处的新艺术家具的曲线形"
+      "晚年": "继续受官方委托（1900 巴黎、1911 罗马、1914 科隆制造同盟展的奥地利馆），但已陷入不朽古典风格"
+      "本章未载": "教学细节、战后作品"
+    tags: [ch12, person, austria, architecture, furniture, grid]
+    rel:
+      - ["institutions/wiener-werkstaette.md", "creator_of", "由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛（Fritz Wärndorfer, 1868—1939年）于1903年创建", "第12章 L397"]
+      - ["procedures/gitterwerk.md", "introduced_by", "他们用于这些物品的技术被称作“格子架”（Gitterwerk）", "第12章 L403"]
+      - ["works/purkersdorf-sanatorium.md", "creator_of", "其中的第一个是普科斯多夫疗养院（Purkersdorf Sanatorium）", "第12章 L411"]
+      - ["works/palais-stoclet.md", "creator_of", "一座由霍夫曼设计“维也纳工作室”在1904至1911年间着手布置，位于布鲁塞尔的豪华别墅", "第12章 L423"]
+      - ["persons/adolf-loos.md", "challenged_by", "嘲笑了霍夫曼想要掌控室内整个美学氛围的想法", "第12章 L433"]
+      - ["persons/charles-rennie-mackintosh.md", "influenced_by", "霍夫曼将方块作为一种装饰图案的做法无疑是受麦金托什启发", "第12章 L403"]
+      - ["persons/otto-wagner.md", "influenced_by", "奥布里兹和霍夫曼都曾是维也纳美术学院建筑系主任奥托·瓦格纳（Otto Wagner, 1841—1918）的学生和宠儿。", "第12章 L387"]
+    note: "本章给他的评语是双面的：方块「与以往任何风格都没有关联」，但他晚年又「陷入不朽古典风格」（L403、L435）。卡片把这条首尾对照留在字段里。"
+
+  - slug: koloman-moser
+    type: "person"
+    title: "卡拉曼·穆萨"
+    en: "Koloman Moser"
+    sub_type: "designer_painter"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "key_person"
+    loc: "第12章 L385"
+    desc: "分离派创始人之一、维也纳工作室共同创办人；与霍夫曼共同执教，也在《圣春》上做插图与封面。"
+    trans:
+      name_original: "Koloman Moser"
+      name_zh: "卡拉曼·穆萨"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与霍夫曼的并行身份。"
+      "生卒": "1868—1918 年"
+      "身份": "艺术家；分离派关键成员"
+      "1900 年": "与霍夫曼同被任命为应用艺术学院教授"
+      "1903 年": "维也纳工作室共同创办人、艺术指导"
+      "家具": "用昂贵木材，如乌木与蔷薇木，有时有珍珠母与象牙镶嵌"
+      "1903 年作品": "金钟柏扶手椅，镶嵌椴木和黄铜"
+      "平面": "《圣春》的图画与装饰；1901 年为里尔克诗作做插图；后期分离派海报"
+      "本章未载": "他的绘画、1907 年退出工作室的原因"
+    tags: [ch12, person, austria, design, furniture]
+    rel:
+      - ["institutions/vienna-secession.md", "associated_person", "以及艺术家卡拉曼·穆萨（Koloman Moser, 1868—1918年）", "第12章 L385"]
+      - ["institutions/wiener-werkstaette.md", "creator_of", "由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛", "第12章 L397"]
+      - ["publications/ver-sacrum.md", "contributor_to", "克里姆特、奥布里兹、霍夫曼和穆萨就像一些少为人知的人一样，都为该杂志创作了图画和装饰设计", "第12章 L439"]
+      - ["persons/rudolf-von-larisch.md", "influenced_by", "凡·拉里奇的理论在卡拉曼·穆萨和阿尔弗莱德·罗勒为“分离派”后期设计的海报中也很明显", "第12章 L443"]
+    note: "本章把他的名字写作「穆萨」（L385），通行译作「莫泽」。`name_original` 照录 Koloman Moser，译名差异进 note。"
+
+  - slug: otto-wagner
+    type: "person"
+    title: "奥托·瓦格纳"
+    en: "Otto Wagner"
+    sub_type: "architect"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "key_person"
+    loc: "第12章 L387"
+    desc: "第一位从历史主义里跳出来的维也纳建筑师；30 多座城市铁路车站比吉玛德的地铁入口克制，也早于他。"
+    trans:
+      name_original: "Otto Wagner"
+      name_zh: "奥托·瓦格纳"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的车站、著作与教学。"
+      "生卒": "1841—1918 年"
+      "身份": "维也纳美术学院建筑系主任"
+      "早期": "用历史性风格为维也纳环城大道设计建筑"
+      "转向": "或许是第一位从令人倒胃口的历史主义中跳出来的维也纳建筑师"
+      "城市铁路": "1894—1901 年为维也纳新的城市铁路系统设计超过 30 座车站，以及高架桥、桥梁和隧道"
+      "与吉玛德比较": "参与公共城市建筑早于吉玛德在巴黎的同类活动；车站比吉玛德的地铁入口要节制，与已有建筑几乎没产生断裂"
+      "著作": "《现代建筑》，1895 年"
+      "教学影响": "对随后一代建筑师产生强大影响，最重要的是奥布里兹与霍夫曼"
+      "学生的去向": "麦德亚兹（匈牙利）、科特拉（捷克）都曾随他学习"
+      "本章未载": "其他建筑、晚期风格争议"
+    tags: [ch12, person, austria, architecture, urban]
+    rel:
+      - ["publications/moderne-architektur.md", "author_of", "瓦格纳1895年的书籍《现代建筑》（Moderne Architektur）", "第12章 L391"]
+      - ["works/vienna-stadtbahn.md", "creator_of", "1894至1901年间，他为维也纳新的城市铁路系统设计了超过30座车站", "第12章 L389"]
+      - ["persons/joseph-maria-olbrich.md", "influenced", "奥布里兹和霍夫曼都曾是维也纳美术学院建筑系主任奥托·瓦格纳（Otto Wagner, 1841—1918）的学生和宠儿。", "第12章 L387"]
+      - ["persons/josef-hoffmann.md", "influenced", "奥布里兹和霍夫曼都曾是维也纳美术学院建筑系主任奥托·瓦格纳（Otto Wagner, 1841—1918）的学生和宠儿。", "第12章 L387"]
+      - ["persons/hector-guimard.md", "predecessor_of", "瓦格纳参与公共城市建筑早于吉玛德在巴黎的同类活动。", "第12章 L389"]
+    note: "本章给他一个精确的比较（L389）：两人都做城市交通构件，但瓦格纳「有节制、不制造断裂」，吉玛德「奇怪、被很多人不喜欢」。这一对是本章解释「同一运动不同政治」的又一个样本。"
+
+  - slug: moderne-architektur
+    type: "publication"
+    title: "《现代建筑》"
+    en: "Moderne Architektur"
+    sub_type: "treatise"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "source_publication"
+    loc: "第12章 L391"
+    desc: "1895 年出版；与瓦格纳在美术学院的教学一起，塑造了奥布里兹与霍夫曼这一代。"
+    trans:
+      title_original: "Moderne Architektur"
+      title_zh: "现代建筑"
+      title_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份与影响。"
+      "年份": "1895 年"
+      "作者": "奥托·瓦格纳"
+      "影响方式": "书与他在美术学院的教学一起，对随后一代建筑师产生强大影响"
+      "受影响者": "奥布里兹、霍夫曼"
+      "本章未载": "篇幅、版次、核心论点"
+    tags: [ch12, publication, austria, architecture, treatise]
+    rel:
+      - ["persons/otto-wagner.md", "authored_by", "瓦格纳1895年的书籍《现代建筑》（Moderne Architektur）", "第12章 L391"]
+      - ["persons/joseph-maria-olbrich.md", "influenced", "对随后一代建筑师产生了强大的影响，其中最重要的是奥布里奇和霍夫曼", "第12章 L391"]
+    note: "本章只把它当「影响的载体」（L391），不引其中任何一句。卡片因此不写内容摘要，只写它和教学一起起的作用。"
+
+  - slug: vienna-stadtbahn
+    type: "work"
+    title: "维也纳城市铁路车站"
+    en: "Wiener Stadtbahn"
+    sub_type: "infrastructure"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "representative_work"
+    loc: "第12章 L389"
+    desc: "1894—1901 年建；30 多座车站连同高架桥、桥梁与隧道，是维也纳公共空间里第一次出现现代情感。"
+    trans:
+      name_original: "Wiener Stadtbahn"
+      name_zh: "维也纳城市铁路车站"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记规模与效果。"
+      "年份": "1894—1901 年"
+      "设计者": "奥托·瓦格纳"
+      "规模": "超过 30 座车站，以及许多高架桥、桥梁和隧道"
+      "效果": "为维也纳公共空间加入一种现代情感"
+      "与吉玛德的差别": "普遍比吉玛德的巴黎地铁入口要有节制，与已有建筑几乎没产生断裂"
+      "本章未载": "线路长度、车站名单、现存状态"
+    tags: [ch12, work, austria, infrastructure, urban]
+    rel:
+      - ["persons/otto-wagner.md", "created_by", "1894至1901年间，他为维也纳新的城市铁路系统设计了超过30座车站", "第12章 L389"]
+      - ["works/paris-metro-entrances.md", "predecessor_of", "瓦格纳参与公共城市建筑早于吉玛德在巴黎的同类活动。", "第12章 L389"]
+    note: "本章用它做一组对照的另一半（L389）：同样是城市交通构件，维也纳的处理是「融进街景」，巴黎的处理是「让街景惊讶」。这两个选择背后是两种城市政治。"
+
+  - slug: secession-building
+    type: "work"
+    title: "分离派馆"
+    en: "Secession Building"
+    sub_type: "exhibition_building"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "representative_work"
+    loc: "第12章 L391"
+    desc: "1898 年开放；朴素结构加顶上一个巨大金属球，被维也纳人叫作「卷心菜」。"
+    trans:
+      name_original: "Secessionsgebäude"
+      name_zh: "分离派馆"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记结构与那个球。"
+      "开放": "1898 年"
+      "设计者": "奥布里兹"
+      "结构": "遵循瓦格纳所拥护的朴素形式"
+      "顶部": "一个巨大的金属球，想把建筑塑造成献给艺术而不是宗教的现代寺庙"
+      "绰号": "卷心菜"
+      "本章未载": "平面、壁画、重建"
+    tags: [ch12, work, austria, architecture, exhibition]
+    rel:
+      - ["persons/joseph-maria-olbrich.md", "created_by", "奥布里奇设计了一座专门用于“分离派”展览的建筑。", "第12章 L391"]
+      - ["institutions/vienna-secession.md", "part_of", "奥布里奇设计了一座专门用于“分离派”展览的建筑。", "第12章 L391"]
+    note: "本章对它的描述停在一句话上：结构朴素、顶上有个球、被叫作卷心菜（L391）。卡片照此，不补建筑史评价。"
+
+  - slug: vienna-secession-8th-exhibition-1900
+    type: "event"
+    title: "第八届维也纳分离派展"
+    en: "8th Vienna Secession Exhibition"
+    sub_type: "art_exhibition"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "evidence_event"
+    loc: "第12章 L393"
+    desc: "1900 年秋办；把巴黎的现代之家、阿什比的英国手工艺、凡·德·维尔德与格拉斯哥四人的苏格兰屋放在一起。"
+    trans:
+      name_original: "VIII. Ausstellung der Vereinigung bildender Künstler Österreichs"
+      name_zh: "第八届维也纳分离派展"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记时间与参展方。"
+      "时间": "1900 年秋"
+      "性质": "以欧洲其他地区新艺术的典型作品为特色"
+      "参展方": "麦耶-格拉非的「现代之家」物品；阿什比的「英国手工艺协会」物品；凡·德·维尔德的作品；格拉斯哥四人的「苏格兰屋」"
+      "历史评价": "在 1898—1905 年超过 20 场展览中最值得纪念的一场"
+      "本章未载": "展期、观众数、展场布置"
+    tags: [ch12, event, austria, exhibition, international]
+    rel:
+      - ["institutions/vienna-secession.md", "hosted_by", "最值得纪念的是1900年秋天举办的第八届分离派展览", "第12章 L393"]
+      - ["works/scottish-room-1900.md", "host_of", "和“格拉斯哥四人”的“苏格兰屋”（Scottish Room）", "第12章 L393"]
+      - ["institutions/la-maison-moderne.md", "associated_institution", "这次展品包括来自于麦耶-格拉非以巴黎为基础的商店“现代之家”（La Maison Moderne）的物品", "第12章 L393"]
+      - ["persons/henry-van-de-velde.md", "associated_person", "亨利·凡·德·维尔德的作品", "第12章 L393"]
+    note: "它是本章的「总汇演」（L393）：法国、比利时、英国、苏格兰的东西同场，维也纳只提供场地。本章因此说维也纳的新艺术是「选出来的」，不是「长出来的」。"
+
+  - slug: scottish-room-1900
+    type: "work"
+    title: "苏格兰屋"
+    en: "Scottish Room"
+    sub_type: "exhibition_interior"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "representative_work"
+    loc: "第12章 L393"
+    desc: "1900 年第八届展中的室内装置；麦金托什的白墙、他的家具、玛格丽特拉长的女性嵌板，直接影响了维也纳家具方向。"
+    trans:
+      name_original: "Scottish Room"
+      name_zh: "苏格兰屋"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的构成与影响。"
+      "年份": "1900 年"
+      "展出场合": "第八届维也纳分离派展"
+      "设计": "麦金托什；墙面嵌板以玛格丽特·麦克唐纳拉长的女性人物为特色"
+      "室内": "白色的墙与他自己的家具；茶馆式的室内设计"
+      "维也纳批评家的评语": "房子的装饰是「以一种精神诉求做出来的」"
+      "影响": "强烈影响了现代维也纳家具和设计的方向"
+      "本章未载": "尺寸、图纸、拆展后的去向"
+    tags: [ch12, work, austria, interior, exhibition]
+    rel:
+      - ["persons/charles-rennie-mackintosh.md", "created_by", "麦金托什创作了有着白色的墙和他自己家具的茶馆室内设计。", "第12章 L393"]
+      - ["persons/margaret-macdonald.md", "creator_of", "墙上的嵌板以玛格丽特·麦克唐纳拉长的女性人物为特色。", "第12章 L393"]
+      - ["events/vienna-secession-8th-exhibition-1900.md", "part_of", "和“格拉斯哥四人”的“苏格兰屋”（Scottish Room）", "第12章 L393"]
+    note: "本章把它定为「影响维也纳的那一件」（L393）：维也纳人看了这间屋子，才有了后来的方格子与白墙。这条因果使 S05 与 S07 接上。"
+
+  - slug: wiener-werkstaette
+    type: "institution"
+    title: "维也纳工作室"
+    en: "Wiener Werkstätte"
+    sub_type: "workshop"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "key_institution"
+    loc: "第12章 L397"
+    desc: "1903 年成立；约 100 名工人含 37 名大师，不反对机器但保护工匠，主要为富有的文化精英做家居物品。"
+    trans:
+      name_original: "Wiener Werkstätte"
+      name_zh: "维也纳工作室"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记组织、规模、产品与立场。"
+      "成立": "1903 年"
+      "创办人": "霍夫曼、穆萨，以及他们的富有顾客威尔恩多佛"
+      "前身": "1902 年的「家庭中的维也纳艺术」小组很可能启发了它的想法"
+      "受谁影响": "慕尼黑的工作室联合会、英国艺术与手工艺运动"
+      "与两者的差别一": "不反对机器本身，但试图保护工匠的范畴，没有像联合会那样全面接受机器"
+      "与两者的差别二": "更少谈为大众生产美，专心为富有的维也纳文化精英设计优雅的家居物品"
+      "规模": "一度雇用大约 100 名工人，其中包括 37 名大师；大师决定是否设计并生产自己的作品"
+      "产品": "书籍装帧、纺织品、皮革制品、家具、金属制品、搪瓷、珠宝、服装"
+      "销售": "建起展示间，向公众出售物品"
+      "1905 年日程": "成立工作室是为了提供「一个任何拉斯金和威廉莫里斯的信徒都将受到欢迎的安静的中心」"
+      "本章未载": "资本、存续到何时、财务报表"
+    tags: [ch12, institution, austria, workshop, luxury]
+    rel:
+      - ["persons/josef-hoffmann.md", "operated_by", "由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛（Fritz Wärndorfer, 1868—1939年）于1903年创建", "第12章 L397"]
+      - ["persons/fritz-waerndorfer.md", "associated_person", "由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛", "第12章 L397"]
+      - ["procedures/gitterwerk.md", "procedure_used_by", "他们用于这些物品的技术被称作“格子架”（Gitterwerk）", "第12章 L403"]
+      - ["institutions/vereinigte-werkstaetten.md", "influenced_by", "尽管“维也纳工作室”受到了慕尼黑的“工作室联合会”以及英国艺术与手工艺运动的影响", "第12章 L397"]
+      - ["works/palais-stoclet.md", "associated_institution", "一座由霍夫曼设计“维也纳工作室”在1904至1911年间着手布置", "第12章 L423"]
+      - ["institutions/wiener-kunst-im-hause.md", "successor_of", "很有可能应该归功于“维也纳工作室”（Wiener Werkstätte）的想法", "第12章 L397"]
+    note: "本章给它的判词最锋利：它「比英国先行者更少谈为大众生产美」（L397）。也就是说，同一句「艺术属于所有人」在维也纳被改成了「艺术属于有教养的人」。"
+
+  - slug: fritz-waerndorfer
+    type: "person"
+    title: "弗里茨·威尔恩多佛"
+    en: "Fritz Wärndorfer"
+    sub_type: "patron"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "key_person"
+    loc: "第12章 L397"
+    desc: "维也纳工作室的三个创办人之一，身份是「富有的顾客」——本章把赞助人写成创办人。"
+    trans:
+      name_original: "Fritz Wärndorfer"
+      name_zh: "弗里茨·威尔恩多佛"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的创办人身份。"
+      "生卒": "1868—1939 年"
+      "身份": "霍夫曼与穆萨的富有顾客"
+      "1903 年": "与两人共同创建维也纳工作室"
+      "本章未载": "产业背景、出资额、收藏"
+    tags: [ch12, person, austria, patronage, workshop]
+    rel:
+      - ["institutions/wiener-werkstaette.md", "creator_of", "由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛（Fritz Wärndorfer, 1868—1939年）于1903年创建", "第12章 L397"]
+    note: "薄卡。他在本章的价值是「结构性的」：一家标榜艺术的工作室，资本来自一个顾客（L397）。"
+
+  - slug: gitterwerk
+    type: "procedure"
+    title: "格子架"
+    en: "Gitterwerk"
+    sub_type: "metalwork_technique"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "procedure"
+    loc: "第12章 L403"
+    desc: "把金属片切割出方形格子再成型的做法；维也纳工作室用它做小篮子、托盘与容器，是「方块」的工艺基础。"
+    trans:
+      name_original: "Gitterwerk"
+      name_zh: "格子架"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记工序与产品。"
+      "做法": "金属片被切割出方形，形成格子，再成型"
+      "产品": "霍夫曼的小篮子、托盘和容器"
+      "优势": "这些是「能够更容易获得的设计」"
+      "与方块的关系": "方块作为装饰图案的工艺基础"
+      "本章未载": "材料厚度、焊接方式、工时"
+    tags: [ch12, procedure, austria, metalwork, technique]
+    rel:
+      - ["persons/josef-hoffmann.md", "procedure_used_by", "他们用于这些物品的技术被称作“格子架”（Gitterwerk）", "第12章 L403"]
+      - ["institutions/wiener-werkstaette.md", "procedure_used_by", "这起因于有着因为切割方形金属而形成的格子的金属片", "第12章 L403"]
+    note: "本章把它写成「便宜的那一档」（L403）：工作室里最贵的家具用乌木与象牙，最容易买到的用品用切割金属片。这条价格分层是维也纳工作室的真实结构。"
+
+  - slug: purkersdorf-sanatorium
+    type: "work"
+    title: "普科斯多夫疗养院"
+    en: "Purkersdorf Sanatorium"
+    sub_type: "sanatorium"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "representative_work"
+    loc: "第12章 L411"
+    desc: "维也纳郊外的疗养院，服务「遭受精神刺激或神经紧张的富有市民」；霍夫曼第一次让工作室全体职员参与一栋建筑。"
+    trans:
+      name_original: "Purkersdorf Sanatorium"
+      name_zh: "普科斯多夫疗养院"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记客户、形式与一次组织实验。"
+      "地点": "维也纳市郊"
+      "客户": "遭受精神刺激或神经紧张的富有市民"
+      "社会背景": "精神痛苦能够被社会认可，得益于弗洛伊德理论的成功"
+      "形式": "对称式长方形连体建筑；可调节窗户表现他对格子的喜好；直线形式也用于装饰瓷砖、照明设备和家具"
+      "餐厅": "优雅更适合于一个大饭店而不是心力衰竭的疗养院；家具与照明由霍夫曼设计、维也纳工作室生产"
+      "组织意义": "霍夫曼第一次以建筑委托为途径，让工作室全部职员参与"
+      "本章未载": "建造年、床位、现存状态"
+    tags: [ch12, work, austria, architecture, health]
+    rel:
+      - ["persons/josef-hoffmann.md", "created_by", "其中的第一个是普科斯多夫疗养院（Purkersdorf Sanatorium）", "第12章 L411"]
+      - ["institutions/wiener-werkstaette.md", "associated_institution", "包括由霍夫曼设计、“维也纳工作室”生产的家具和照明设备", "第12章 L413"]
+      - ["persons/sigmund-freud.md", "associated_person", "精神痛苦能够被社会认可得益于西格蒙·弗洛伊德（Sigmund Freud）理论的成功", "第12章 L411"]
+    note: "本章给它的评语带刺：餐厅「更适合于一个大饭店而不是心力衰竭的疗养院」（L413）。这句是卡片里唯一的价值判断，保留。"
+
+  - slug: sigmund-freud
+    type: "person"
+    title: "西格蒙·弗洛伊德"
+    en: "Sigmund Freud"
+    sub_type: "physician"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "supporting_source"
+    loc: "第12章 L411"
+    desc: "维也纳医生；本章只借他的理论解释一件事——为什么 1900 年代的富人会住进精神疗养院。"
+    trans:
+      name_original: "Sigmund Freud"
+      name_zh: "西格蒙·弗洛伊德"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他的理论与疗养院客户的关系。"
+      "身份": "维也纳医生"
+      "理论": "以与遭受精神痛苦的人对话为基础发展精神分析"
+      "在本章的作用": "使精神痛苦能够被社会认可，从而解释了疗养院的客户群"
+      "本章未载": "生卒、著作、临床细节"
+    tags: [ch12, person, austria, medicine, context]
+    rel:
+      - ["works/purkersdorf-sanatorium.md", "associated_person", "精神痛苦能够被社会认可得益于西格蒙·弗洛伊德（Sigmund Freud）理论的成功", "第12章 L411"]
+    note: "薄卡。本章只用他一句（L411），但这一句把一栋建筑和一套医学话语接了起来。卡片不加发挥。"
+
+  - slug: sitzmachine
+    type: "work"
+    title: "坐的机器"
+    en: "Sitzmachine"
+    sub_type: "furniture"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "representative_work"
+    loc: "第12章 L421"
+    desc: "霍夫曼为疗养院设计的椅子；方形网格当装饰，椅背调节的疙瘩与扶手下方的木球都是构件，后由科恩公司生产。"
+    trans:
+      name_original: "Sitzmachine"
+      name_zh: "坐的机器"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记构件与生产者。"
+      "设计者": "霍夫曼"
+      "用途": "疗养院公共区域的大尺度家具"
+      "特征": "方形网格；椅背调整的疙瘩；座位和扶手下方的圆形木球，同时起装饰作用"
+      "生产者": "雅各布&约瑟夫·科恩公司（Jacob & Joseph Kohn），维也纳主要的现代家具生产商"
+      "年份": "图注作 1905 年"
+      "本章未载": "材料、尺寸、产量"
+    tags: [ch12, work, austria, furniture, production]
+    rel:
+      - ["persons/josef-hoffmann.md", "created_by", "包括他的“坐的机器”（Sitzmachine）", "第12章 L421"]
+      - ["works/purkersdorf-sanatorium.md", "part_of", "其他公共区域设计了大尺度的家具", "第12章 L421"]
+    note: "它的名字本身就是论点（L421）：椅子被叫作「机器」。本章没有解释这个名字，卡片也不解释——但它与瑞莫施密特的「机器家具」是同一年的同一件事。"
+
+  - slug: palais-stoclet
+    type: "work"
+    title: "斯托克雷特宫"
+    en: "Palais Stoclet"
+    sub_type: "villa"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "representative_work"
+    loc: "第12章 L423"
+    desc: "1904—1911 年布鲁塞尔的豪华别墅；不计花费的材料与克里姆特壁画，被确认为「比利时新艺术的结束」。"
+    trans:
+      name_original: "Palais Stoclet"
+      name_zh: "斯托克雷特宫"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记业主、材料、三处空间与一句历史判断。"
+      "时间": "1904—1911 年"
+      "地点": "布鲁塞尔"
+      "业主": "比利时商人阿道夫·斯特克利特，不计花费"
+      "设计": "霍夫曼；维也纳工作室着手布置"
+      "与希尔住宅的比较": "同样关注整体环境，但用的是比布兰奇所认可的更丰富、更奢侈的元素"
+      "材料": "各类大理石墙面；蔷薇木等稀有材料"
+      "外观": "成组的直线连同网格窗户；支撑四座海格力斯雕像的塔，暗示一座艺术的神殿"
+      "室内": "餐厅的克里姆特马赛克壁画、风格化小地毯、嵌花地板、大理石墙壁"
+      "历史判断": "它的出现被确认为比利时新艺术的结束"
+      "矛盾": "霍夫曼与穆萨宣称工作室的目的是表现莫里斯和拉斯金的精神，但在斯托克雷特宫中放弃了这个理想，代之以凡尔赛资产阶级的特色"
+      "本章未载": "面积、造价、现存状态"
+    tags: [ch12, work, austria, architecture, luxury]
+    rel:
+      - ["persons/josef-hoffmann.md", "created_by", "一座由霍夫曼设计“维也纳工作室”在1904至1911年间着手布置，位于布鲁塞尔的豪华别墅", "第12章 L423"]
+      - ["persons/gustav-klimt.md", "creator_of", "餐厅里古斯塔夫·克里姆特的马赛克壁画", "第12章 L429"]
+      - ["works/hill-house.md", "variant_of", "尽管它对整体环境的关注令人联想起麦金托什的希尔住宅", "第12章 L429"]
+      - ["institutions/wiener-werkstaette.md", "associated_institution", "由霍夫曼设计“维也纳工作室”在1904至1911年间着手布置", "第12章 L423"]
+      - ["terms/gesamtkunstwerk.md", "instantiates", "霍夫曼用同样丰富的材料创造了所有的室内空间", "第12章 L429"]
+    note: "本章用它给「整体艺术」写下限（L429–L433）：控制到极致，结果是「凡尔赛资产阶级」。这句批评比卢斯的讽刺更早，也更冷。"
+
+  - slug: adolf-loos
+    type: "person"
+    title: "阿道夫·卢斯"
+    en: "Adolf Loos"
+    sub_type: "architect_critic"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "key_person"
+    loc: "第12章 L433"
+    desc: "霍夫曼的对手；在美国待过三年，写寓言讽刺「整体艺术」，用索耐特椅和朴素材料做室内。"
+    trans:
+      name_original: "Adolf Loos"
+      name_zh: "阿道夫·卢斯"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的反对、三个室内与一条接受史。"
+      "生卒": "1870—1933 年"
+      "经历": "在返回奥地利之前曾在美国待过三年"
+      "立场": "不喜欢艺术性的做作，尤其反对分离派所信奉的整体性艺术观念"
+      "写作": "在维也纳《自由新闻》上发表一系列讽刺 19 世纪 90 年代维也纳建筑和设计的文章"
+      "寓言": "《可怜的小富翁》"
+      "室内一": "1907 年美国酒吧"
+      "室内二": "1910 年古德曼与萨拉齐男士用品店"
+      "材料偏好": "英国处理木头和皮革的做法"
+      "住宅": "1910 年斯坦纳住宅，试图将质朴的信念应用于实践"
+      "家具": "喜欢索耐特椅的线性形式；1899 年为咖啡博物馆设计的椅子直接借鉴索耐特的曲木形式"
+      "接受史": "反对装饰的论辩为他在国外赢得了比在国内更多的拥护者"
+      "本章未载": "《装饰与罪恶》一文、战后住宅区"
+    tags: [ch12, person, austria, architecture, criticism]
+    rel:
+      - ["publications/the-poor-little-rich-man.md", "author_of", "在他的寓言“可怜的小富翁”（The Poor Little Rich Man）中", "第12章 L433"]
+      - ["persons/josef-hoffmann.md", "challenges_claim", "卢斯不喜欢艺术性的做作，尤其反对“分离派”所信奉的整体性艺术观念。", "第12章 L433"]
+      - ["terms/gesamtkunstwerk.md", "challenged_by", "卢斯不喜欢艺术性的做作，尤其反对“分离派”所信奉的整体性艺术观念。", "第12章 L433"]
+      - ["procedures/bentwood.md", "uses_procedure", "对于家具，卢斯喜欢索耐特椅的线性形式。", "第12章 L435"]
+      - ["works/steiner-house.md", "creator_of", "在他 1910 年的“斯坦纳住宅”（Steiner House）中", "第12章 L435"]
+    note: "本章把他放在「反方」位置上（L433–L435），但他不是外人：他也用索耐特、也做整体室内。卡片保留这条复杂——他反的是「艺术化的控制」，不是「设计」。"
+
+  - slug: the-poor-little-rich-man
+    type: "publication"
+    title: "《可怜的小富翁》"
+    en: "The Poor Little Rich Man"
+    sub_type: "satirical_fable"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "source_publication"
+    loc: "第12章 L433"
+    desc: "卢斯的寓言：富人买了一双拖鞋，建筑师不许他穿，因为与装饰冲突——一句话拆掉「整体艺术」。"
+    trans:
+      title_original: "The Poor Little Rich Man"
+      title_zh: "可怜的小富翁"
+      title_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记情节与讽刺对象。"
+      "作者": "卢斯"
+      "体裁": "寓言"
+      "情节": "一个富人买了一双拖鞋，却不被建筑师允许穿，因为它们与他的装饰相冲突"
+      "讽刺对象": "霍夫曼想要掌控室内整个美学氛围的想法"
+      "本章未载": "发表年份、篇幅、收于哪本文集"
+    tags: [ch12, publication, austria, satire, criticism]
+    rel:
+      - ["persons/adolf-loos.md", "authored_by", "在他的寓言“可怜的小富翁”（The Poor Little Rich Man）中", "第12章 L433"]
+      - ["persons/josef-hoffmann.md", "challenges_claim", "嘲笑了霍夫曼想要掌控室内整个美学氛围的想法", "第12章 L433"]
+    note: "它是本章对「整体艺术」唯一一次正面反驳（L433）。情节极简：一双拖鞋。卡片把情节完整保留，因为它本身就是论证。"
+
+  - slug: steiner-house
+    type: "work"
+    title: "斯坦纳住宅"
+    en: "Steiner House"
+    sub_type: "house"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "representative_work"
+    loc: "第12章 L435"
+    desc: "1910 年；卢斯把「质朴的信念」用于实践的一栋住宅，与斯托克雷特宫正好站在两端。"
+    trans:
+      name_original: "Haus Steiner"
+      name_zh: "斯坦纳住宅"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份与主张。"
+      "年份": "1910 年"
+      "设计者": "卢斯"
+      "主张": "试图将质朴的信念应用于实践之中"
+      "对立面": "斯托克雷特宫的大理石与蔷薇木"
+      "本章未载": "外观描述、业主、现存状态"
+    tags: [ch12, work, austria, architecture, simplicity]
+    rel:
+      - ["persons/adolf-loos.md", "created_by", "在他 1910 年的“斯坦纳住宅”（Steiner House）中", "第12章 L435"]
+      - ["works/palais-stoclet.md", "challenged_by", "他试图将质朴的信念应用于实践之中", "第12章 L435"]
+    note: "本章只用一句介绍它（L435）。卡片的价值在于把它与斯托克雷特宫并列：同一年代、同一城市圈、两种材料伦理。"
+
+  - slug: wiener-kunst-im-hause
+    type: "institution"
+    title: "家庭中的维也纳艺术"
+    en: "Wiener Kunst im Hause"
+    sub_type: "designer_group"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-secession"
+    role: "key_institution"
+    loc: "第12章 L397"
+    desc: "1902 年霍夫曼与穆萨的 10 个学生组成，男女各半；男性做房间与家具，女性做小毯、亚麻、瓷器和银器。"
+    trans:
+      name_original: "Wiener Kunst im Hause"
+      name_zh: "家庭中的维也纳艺术"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记组成、分工与男女成员。"
+      "成立": "1902 年"
+      "成员": "霍夫曼和穆萨教过的 10 个学生，男女各半"
+      "工作": "创造出在不同展览中展出的一体化室内设计"
+      "分工": "男性成员组织房间并设计家具；女性成员设计小毯子、亚麻制品、瓷器和银器"
+      "女性成员": "昂格尔、付科·凡·利林斯顿、斯卡、苔森、裴福思"
+      "与工作室的关系": "很有可能应该归功于维也纳工作室的想法"
+      "本章未载": "展览清单、存续时间"
+    tags: [ch12, institution, austria, interior, gender]
+    rel:
+      - ["persons/josef-hoffmann.md", "associated_person", "1902年，霍夫曼和穆萨教过的10个学生，男女各半", "第12章 L397"]
+      - ["institutions/wiener-werkstaette.md", "predecessor_of", "很有可能应该归功于“维也纳工作室”（Wiener Werkstätte）的想法", "第12章 L397"]
+    note: "本章在这里给了一个罕见的具体分工（L397）：男人做房间，女人做织物与器物。卡片照录，不评价——但它与格拉斯哥的「男女并置」正好是两种处理。"
+
+  - slug: ver-sacrum
+    type: "publication"
+    title: "《圣春》"
+    en: "Ver Sacrum"
+    sub_type: "periodical"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-graphic"
+    role: "key_institution"
+    loc: "第12章 L439"
+    desc: "1897—1903 年分离派的会刊；给艺术家极宽的封面自由，正文用浓重衬线体，四周是花、螺旋与方块的几何图案。"
+    trans:
+      title_original: "Ver Sacrum"
+      title_zh: "圣春"
+      title_original_language: "Latin"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的存续、内容与读者。"
+      "存续": "1897—1903 年"
+      "主办": "分离派"
+      "目标": "推广分离派的理想和计划；目标是广大公众，但从未获得大量读者"
+      "效果": "鼓动了环城大道市民们对于荒谬艺术的强烈抗议"
+      "封面": "对不同艺术家给予很宽泛的范围"
+      "正文": "大部分是诗和散文，以浓重的衬线体排版"
+      "装饰": "被从花到螺旋线以及方块组成的几何图案包围"
+      "作者": "克里姆特、奥布里兹、霍夫曼、穆萨；以及鲍尔、利斯塔、罗勒、埃克斯讷"
+      "本章未载": "期数、印量、装帧版本"
+    tags: [ch12, publication, austria, periodical, typography]
+    rel:
+      - ["institutions/vienna-secession.md", "published_by", "维也纳的平面艺术基本局限于“分离派”于1897至1903年出版的艺术杂志《圣春》（Ver Sacrum）", "第12章 L439"]
+      - ["persons/koloman-moser.md", "contributor_to", "克里姆特、奥布里兹、霍夫曼和穆萨就像一些少为人知的人一样，都为该杂志创作了图画和装饰设计", "第12章 L439"]
+      - ["persons/alfred-roller.md", "contributor_to", "阿尔弗雷德·罗勒（Alfred Roller, 1864—1935年）和他的学生诺拉·埃克斯讷", "第12章 L439"]
+      - ["publications/pan.md", "associated_work", "维也纳的《沃·萨克鲁》（Ver Sacrum）", "第12章 L285"]
+    note: "本章给它的判断很悲观：「在其他地方几乎没有影响的复杂视觉风格，并且几年之内就消失了」（L439）。卡片因此不把它写成影响源头，只写它 1903 年停下。"
+
+  - slug: rudolf-von-larisch
+    type: "person"
+    title: "鲁道夫·凡·拉里奇"
+    en: "Rudolf von Larisch"
+    sub_type: "typographer_teacher"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-graphic"
+    role: "key_person"
+    loc: "第12章 L443"
+    desc: "应用艺术学校的字体与纹章学教师；提出正负空间理论，把字母做成稠密的纹理，影响克里姆特与穆萨。"
+    trans:
+      name_original: "Rudolf von Larisch"
+      name_zh: "鲁道夫·凡·拉里奇"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的理论与两本书。"
+      "生卒": "1856—1934 年"
+      "教职": "应用艺术学校，教授字体排印学和纹章学"
+      "同校教师": "霍夫曼与穆萨也曾在这里执教"
+      "理论": "正负空间——前景和背景的图画价值相等，因此表现为字母所形成的稠密纹理区域"
+      "著作一": "《艺术字体范例》，多卷本，第一卷 1900 年面世"
+      "著作二": "《装饰字体指导》，1905 年手稿，含学生的原创字母表样本"
+      "影响": "克里姆特的装饰字母；穆萨与罗勒的后期分离派海报"
+      "本章未载": "生平、纹章学著作"
+    tags: [ch12, person, austria, typography, teaching]
+    rel:
+      - ["publications/beispiele-kuenstlerischer-schrift.md", "author_of", "他将自己的理论出版在一个多卷本研究专著《艺术字体范例》（Beispiele künstlerischer Schrift）之中", "第12章 L443"]
+      - ["persons/gustav-klimt.md", "influenced", "克里姆特对装饰字母的兴趣源于鲁道夫·凡·拉里奇(Rudolf von Larisch, 1856—1934年)的理论", "第12章 L443"]
+      - ["persons/koloman-moser.md", "influenced", "凡·拉里奇的理论在卡拉曼·穆萨和阿尔弗莱德·罗勒为“分离派”后期设计的海报中也很明显", "第12章 L443"]
+    note: "他的理论是本章唯一一条「可教」的字体原理（L443）：前景与背景等价。这条原理让维也纳的字母变成图案，也让它们变得难读。"
+
+  - slug: beispiele-kuenstlerischer-schrift
+    type: "publication"
+    title: "《艺术字体范例》"
+    en: "Beispiele künstlerischer Schrift"
+    sub_type: "type_specimen"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-graphic"
+    role: "source_publication"
+    loc: "第12章 L443"
+    desc: "多卷本研究专著，第一卷 1900 年出版；把「正负空间」的字体理论做成可看的范例。"
+    trans:
+      title_original: "Beispiele künstlerischer Schrift"
+      title_zh: "艺术字体范例"
+      title_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记卷数、年份与作者。"
+      "作者": "凡·拉里奇"
+      "形态": "多卷本研究专著"
+      "第一卷": "1900 年面世"
+      "内容": "字体理论的正负空间范例"
+      "本章未载": "总卷数、图版数、出版者"
+    tags: [ch12, publication, austria, typography, manual]
+    rel:
+      - ["persons/rudolf-von-larisch.md", "authored_by", "他将自己的理论出版在一个多卷本研究专著《艺术字体范例》（Beispiele künstlerischer Schrift）之中", "第12章 L443"]
+      - ["terms/whiplash-line.md", "challenges_claim", "使前景和背景的图画价值相等", "第12章 L443"]
+    note: "本章只给它两句（L443）。它与格拉谢特的《字体装饰》同型：都是把字体做成可翻阅的样本册，差别在理论深度。"
+
+  - slug: alfred-roller
+    type: "person"
+    title: "阿尔弗雷德·罗勒"
+    en: "Alfred Roller"
+    sub_type: "designer_teacher"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-graphic"
+    role: "key_person"
+    loc: "第12章 L439"
+    desc: "《圣春》的图画与装饰作者之一；后期分离派海报体现凡·拉里奇的正负空间理论。"
+    trans:
+      name_original: "Alfred Roller"
+      name_zh: "阿尔弗雷德·罗勒"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两处平面工作。"
+      "生卒": "1864—1935 年"
+      "《圣春》": "为其创作图画和装饰设计"
+      "学生": "诺拉·埃克斯讷"
+      "海报": "后期分离派海报体现凡·拉里奇的理论"
+      "本章未载": "舞台设计、教学职务"
+    tags: [ch12, person, austria, graphic_design, typography]
+    rel:
+      - ["publications/ver-sacrum.md", "contributor_to", "阿尔弗雷德·罗勒（Alfred Roller, 1864—1935年）和他的学生诺拉·埃克斯讷", "第12章 L439"]
+      - ["persons/rudolf-von-larisch.md", "influenced_by", "凡·拉里奇的理论在卡拉曼·穆萨和阿尔弗莱德·罗勒为“分离派”后期设计的海报中也很明显", "第12章 L443"]
+    note: "薄卡。他的位置是「理论的执行者」（L439、L443）：凡·拉里奇给原理，他给海报。"
+
+  - slug: klimt-secession-poster
+    type: "work"
+    title: "第一届分离派展海报"
+    en: "Secession First Exhibition Poster"
+    sub_type: "poster"
+    sec: "ch12.S07"
+    topic: "ch12-s07-vienna-graphic"
+    role: "representative_work"
+    loc: "第12章 L441"
+    desc: "克里姆特作；特修斯杀米诺陶罗斯，雅典娜旁观，中间留下前所未有的大块白色空间。"
+    trans:
+      name_original: "Plakat der I. Secessionsausstellung"
+      name_zh: "第一届分离派展海报"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记画面与构图手法。"
+      "设计者": "克里姆特"
+      "画面": "分离派艺术家与「艺术家之家」老一代之间的斗争，像特修斯与米诺陶罗斯之战；艺术的保护神雅典娜旁观"
+      "构图": "上部正在搏斗的特修斯、底部的字母，中间留出前所未有的大块白色空间"
+      "后续变化": "短短几年之内，分离派海报就变得华丽得多，装饰性也增强"
+      "本章未载": "尺寸、印刷商、张贴地点"
+    tags: [ch12, work, austria, poster, secession]
+    rel:
+      - ["persons/gustav-klimt.md", "created_by", "古斯塔夫·克里姆特为第一届“分离派”展览所做的海报", "第12章 L441"]
+      - ["institutions/vienna-secession.md", "associated_work", "古斯塔夫·克里姆特为第一届“分离派”展览所做的海报", "第12章 L441"]
+    note: "本章的重点不是神话，是「空白」（L441）：在 1898 年的海报上留一大块白，是一种排版主张。这句话把维也纳平面与法国的满版海报分开了。"

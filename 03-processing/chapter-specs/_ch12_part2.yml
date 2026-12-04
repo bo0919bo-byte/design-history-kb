@@ -1,0 +1,239 @@
+
+  - slug: art-nouveau
+    type: "term"
+    title: "新艺术运动"
+    en: "Art Nouveau"
+    sub_type: "design_movement"
+    sec: "ch12.S01"
+    topic: "ch12-s01-new-art-name"
+    role: "term_anchor"
+    loc: "第12章 L7"
+    desc: "1895 年由宾在巴黎的店铺命名、1884 年由慕斯先行自称的一场泛欧运动；本章的核心判断是它从来没有形成一种统一的风格。"
+    trans:
+      name_original: "Art Nouveau"
+      name_zh: "新艺术运动"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记「名称史—判据」这条线；各国变体另有专卡。"
+      "名称首次传播": "1895 年，宾把它作为巴黎一家门店的名字"
+      "更早的使用": "1884 年，慕斯与其他人自称 Art Nouveau 的追随者"
+      "地理范围": "欧洲，加上孤立的美国"
+      "统一风格": "没有形成"
+      "共同立场": "成为自己时代的主宰，而不是传统的传送者"
+      "不是什么": "不是对传统形式与风格的完全拒绝，而是对现状而非过往的承诺"
+      "文化现代性三特征": "对当代性的反映；主观性与原创性；象征主义的内心体验"
+      "本章定位": "现代设计的第一次展现"
+      "被质疑处": "很多物品由工匠而非机器生产，为社会上层而非批量生产"
+      "本章未载": "各国变体的具体形态（见 S02–S13）"
+    tags: [ch12, term, europe, movement, modernity]
+    rel:
+      - ["persons/siegfried-bing.md", "introduced_by", "德国艺术品商人希格弗里德·宾（Siegfried Bing）将它作为他在巴黎的一家门店的名字", "第12章 L7"]
+      - ["persons/octave-maus.md", "introduced_by", "比利时艺术推动者奥克特瓦·慕斯（Octave Maus）和其他合作者将他们自己称作“Art Nouveau”的追随者", "第12章 L7"]
+      - ["terms/cultural-modernity.md", "instantiates", "因此，19世纪晚期的新艺术是一种文化现代性的早期表现。", "第12章 L11"]
+      - ["terms/whiplash-line.md", "exemplified_by", "这经常被认为是新艺术美学的特征", "第12章 L23"]
+      - ["persons/victor-horta.md", "associated_person", "从比利时建筑师维克多·霍塔（Victor Horta）的塔赛尔饭店（Tassel House）上扭曲的铁制植物卷须", "第12章 L9"]
+      - ["persons/charles-rennie-mackintosh.md", "associated_person", "到苏格兰建筑师查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh）椅子上整洁的方格子", "第12章 L9"]
+    note: "作者用两件并置物否掉「鞭形线＝新艺术」的通行定义（L9、L23）。这张卡因此不写风格特征，只写名称史与判据。第 11 章的「艺术与手工艺」是它的前身，但不是它的内容。"
+
+  - slug: cultural-modernity
+    type: "term"
+    title: "文化现代性"
+    en: "Cultural Modernity"
+    sub_type: "period_concept"
+    sec: "ch12.S01"
+    topic: "ch12-s01-new-art-name"
+    role: "term_anchor"
+    loc: "第12章 L11"
+    desc: "本章用来判断「新艺术算不算现代」的三条件组合：当代性、主观性（原创）、象征主义；三条都齐，才叫现代设计的第一次展现。"
+    trans:
+      name_original: "Cultural Modernity"
+      name_zh: "文化现代性"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "这是本章自建的分析框架，作者未定义术语，只给三条线索。"
+      "第一条件": "对当代性的反映——美是特定环境的产物，可从「时代、时装、道德和品位」中得出"
+      "第二条件": "主观性——艺术家的身份不只由技术证实，还包括对某种东西的原创能力"
+      "第三条件": "象征主义——把「内心不可见世界」当作表达对象"
+      "对立面": "把美看成不朽的传统美学"
+      "代价": "想要转变已有的美学观念，可能要冒着震惊公众的风险"
+      "判断句": "19 世纪晚期的新装饰艺术有着上述所有特征，因此成为现代设计的第一次展现"
+      "本章未载": "与「社会现代性」「工业现代性」的区分"
+    tags: [ch12, term, europe, modernity, framework]
+    rel:
+      - ["persons/charles-baudelaire.md", "associated_person", "法国诗人查尔斯·波德莱尔（Charles Baudelaire）在其1863年颇有影响的文章《现代时期的画家》", "第12章 L11"]
+      - ["publications/the-painter-of-modern-life.md", "derived_from", "通过论证美也是特定环境下的一种产物，可以从“时代、时装、道德和品位”中得出", "第12章 L11"]
+      - ["persons/stendhal.md", "associated_person", "他关于现代性的思考比波德莱尔早了几十年", "第12章 L13"]
+    note: "作者把三条线索当作判据，而不是当作定义（L11、L13、L15、L17）。这张卡的作用是给后面十二节提供同一把尺，因此字段里只放条件，不放例子。"
+
+  - slug: charles-baudelaire
+    type: "person"
+    title: "查尔斯·波德莱尔"
+    en: "Charles Baudelaire"
+    sub_type: "critic_poet"
+    sec: "ch12.S01"
+    topic: "ch12-s01-new-art-name"
+    role: "key_person"
+    loc: "第12章 L11"
+    desc: "1863 年以《现代时期的画家》论证美是时代、时装、道德与品位的产物，把「当代生活」变成美学的合法来源。"
+    trans:
+      name_original: "Charles Baudelaire"
+      name_zh: "查尔斯·波德莱尔"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他 1863 年那篇文章的论点。"
+      "身份": "法国诗人"
+      "文章": "《现代时期的画家》，1863 年"
+      "核心论点": "美也是特定环境下的一种产物"
+      "挑战对象": "传统美学把美看成不朽的观念"
+      "历史位置": "最早几个为当代艺术品辩护的批评家之一"
+      "本章的判断": "他认为美学不过是当代生活的产物"
+      "本章未载": "诗集、生平、与象征主义诗人的关系"
+    tags: [ch12, person, france, criticism, modernity]
+    rel:
+      - ["publications/the-painter-of-modern-life.md", "author_of", "在其1863年颇有影响的文章《现代时期的画家》（The Painter of Modern Life）中", "第12章 L11"]
+      - ["terms/cultural-modernity.md", "contributor_to", "波德莱尔是最早的几个为当代艺术品辩护的批评家之一，这是很有价值的", "第12章 L11"]
+    note: "他在本章不是作为诗人出场，而是作为「当代性」这条判据的立法者（L11）。卡片只留这一面。"
+
+  - slug: the-painter-of-modern-life
+    type: "publication"
+    title: "《现代时期的画家》"
+    en: "The Painter of Modern Life"
+    sub_type: "critical_essay"
+    sec: "ch12.S01"
+    topic: "ch12-s01-new-art-name"
+    role: "source_publication"
+    loc: "第12章 L11"
+    desc: "1863 年的评论文章；本章引用它作为「美是时代产物」这一命题的出处。"
+    trans:
+      title_original: "Le Peintre de la vie moderne"
+      title_zh: "现代时期的画家"
+      title_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记文章的一条论点与年份。"
+      "年份": "1863 年"
+      "作者": "波德莱尔"
+      "被引论点": "美可以从「时代、时装、道德和品位」中得出"
+      "在本章的作用": "文化现代性第一条件（当代性）的出处"
+      "本章未载": "全文结构、所论画家、发表刊物"
+    tags: [ch12, publication, france, criticism, modernity]
+    rel:
+      - ["persons/charles-baudelaire.md", "authored_by", "法国诗人查尔斯·波德莱尔（Charles Baudelaire）在其1863年颇有影响的文章", "第12章 L11"]
+      - ["terms/cultural-modernity.md", "contributor_to", "通过论证美也是特定环境下的一种产物", "第12章 L11"]
+    note: "本章只把它当「出处」用，不作文本分析。作者连它的影响都用「颇有影响」四个字带过（L11）。"
+
+  - slug: stendhal
+    type: "person"
+    title: "司汤达"
+    en: "Stendhal"
+    sub_type: "writer"
+    sec: "ch12.S01"
+    topic: "ch12-s01-new-art-name"
+    role: "supporting_source"
+    loc: "第12章 L13"
+    desc: "比波德莱尔早几十年想到现代性问题的法国小说家；本章用他证明「震惊公众」是现代的常态代价。"
+    trans:
+      name_original: "Stendhal"
+      name_zh: "司汤达"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记一句关于现代性的判断。"
+      "身份": "法国小说家"
+      "时间关系": "关于现代性的思考比波德莱尔早了几十年"
+      "判断": "想要转变现代一些艺术家已有的对美学的观念，可能要冒着震惊公众的风险"
+      "推论": "他们所创造的艺术、文学或装饰品是过去的经验所没有准备好去理解的"
+      "本章未载": "小说作品、生平"
+    tags: [ch12, person, france, literature, modernity]
+    rel:
+      - ["terms/cultural-modernity.md", "contributor_to", "他们所创造出来的艺术、文学或装饰品是过去的经验所没有准备好去理解的。", "第12章 L13"]
+    note: "本章把他放在「主观性」这条线索上，而不是放在文学史上（L13）。他与波德莱尔构成一条时间链：先有对公众趣味的怀疑，后有对美的不朽性的否定。"
+
+  - slug: symbolism
+    type: "term"
+    title: "象征主义"
+    en: "Symbolism"
+    sub_type: "art_movement"
+    sec: "ch12.S01"
+    topic: "ch12-s01-new-art-name"
+    role: "term_anchor"
+    loc: "第12章 L15"
+    desc: "始于 19 世纪 80 年代；把「内心不可见世界」当作表达对象，是文化现代性第三条（主观性）的直接结果。"
+    trans:
+      name_original: "Symbolism"
+      name_zh: "象征主义"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为新艺术第三条判据的身份。"
+      "起始": "19 世纪 80 年代"
+      "表达对象": "内心体验；「内心不可见世界」"
+      "与主观性的关系": "是对于主观性强调的一个结果"
+      "反面": "描绘世界的可观察到的现象"
+      "代表画家": "奥迪隆·雷东"
+      "本章未载": "诗歌领域的象征主义、具体社团与刊物"
+    tags: [ch12, term, europe, movement, subjectivity]
+    rel:
+      - ["terms/cultural-modernity.md", "part_of", "这也是对于主观性强调的一个结果。", "第12章 L15"]
+      - ["persons/robert-goldwater.md", "commentary_by", "如艺术史家罗伯特·哥德瓦尔特（Robert Goldwater）对它的特征所归纳的", "第12章 L15"]
+    note: "象征主义在本章承担一个专门功能：证明「装饰」可以有不可见的内容（L15）。因此它不是风格词，是内容词。"
+
+  - slug: robert-goldwater
+    type: "person"
+    title: "罗伯特·哥德瓦尔特"
+    en: "Robert Goldwater"
+    sub_type: "art_historian"
+    sec: "ch12.S01"
+    topic: "ch12-s01-new-art-name"
+    role: "supporting_source"
+    loc: "第12章 L15"
+    desc: "艺术史家；本章借他对象征主义的归纳——表达「内心不可见世界」的冲动——来定义象征主义。"
+    trans:
+      name_original: "Robert Goldwater"
+      name_zh: "罗伯特·哥德瓦尔特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他一句归纳。"
+      "身份": "艺术史家"
+      "被引判断": "象征主义来自于表达「内心不可见世界」的冲动"
+      "在本章的作用": "为象征主义提供一句可引的定义"
+      "本章未载": "著作名、生平、其他论点"
+    tags: [ch12, person, america, art-history, source]
+    rel:
+      - ["terms/symbolism.md", "commentator_on", "如艺术史家罗伯特·哥德瓦尔特（Robert Goldwater）对它的特征所归纳的", "第12章 L15"]
+    note: "他是本章唯一被点名的艺术史家，用来给「象征主义」一句可引的定义（L15）。卡片按 secondary source 处理，不写他的学术立场。"
+
+  - slug: whiplash-line
+    type: "term"
+    title: "鞭形线"
+    en: "Whiplash Line"
+    sub_type: "formal_motif"
+    sec: "ch12.S01"
+    topic: "ch12-s01-new-art-name"
+    role: "boundary_case"
+    loc: "第12章 L23"
+    desc: "常被当作新艺术的定义性母题，但本章明确说它不能当定义：设计师借鉴的来源各不相同，包括 18 世纪法国家具师。"
+    trans:
+      name_original: "Whiplash Line"
+      name_zh: "鞭形线"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记它「被误当定义」这件事。"
+      "形态": "来源于自然的形式，表现为植物卷须"
+      "通行说法": "经常被认为是新艺术美学的特征"
+      "本章的反对": "事实上，设计师借鉴了不同的来源"
+      "被举出的其他来源": "历史上的范例，比如法国 18 世纪的家具师或者细木家"
+      "在霍塔作品中的位置": "从植物世界向有着曲线美的铁支架的转化"
+      "本章的收束": "新艺术最终表现为一系列基本图案，如鞭形线，但仍然以不同的形式表现出持续的现代性的努力"
+      "本章未载": "纹样的形式分类学"
+    tags: [ch12, term, form, motif, contested]
+    rel:
+      - ["persons/victor-horta.md", "associated_person", "他在新艺术中的地位很大程度上是因为他对鞭形线从植物世界向有着曲线美的铁支架的转化", "第12章 L39"]
+      - ["terms/art-nouveau.md", "part_of", "尽管新艺术最终表现为一系列基本图案，如鞭形线", "第12章 L25"]
+      - ["persons/charles-rennie-mackintosh.md", "challenged_by", "到苏格兰建筑师查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh）椅子上整洁的方格子", "第12章 L9"]
+    note: "这张卡是本章的五条主论点之一：鞭形线是结果不是定义（L23、L25）。role 取 boundary_case，因为它标记的正是「通说成立到什么程度为止」。"

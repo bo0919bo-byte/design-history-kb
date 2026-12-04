@@ -1,0 +1,622 @@
+
+  - slug: nieuwe-kunst
+    type: "term"
+    title: "荷兰新艺术"
+    en: "Nieuwe Kunst"
+    sub_type: "design_movement"
+    sec: "ch12.S04"
+    topic: "ch12-s04-dutch-decorative"
+    role: "term_anchor"
+    loc: "第12章 L226"
+    desc: "荷兰的新艺术；与比利时把殖民地当原料不同，它把荷属东印度的图案——尤其爪哇蜡染——直接搬进了装饰。"
+    trans:
+      name_original: "Nieuwe Kunst"
+      name_zh: "荷兰新艺术"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与殖民地的关系这一条。"
+      "本地名称": "Nieuwe Kunst"
+      "经济基础": "1890 年威廉明娜女王登基时，荷兰已有超过 20 年的现代化、贸易扩张与航运复兴"
+      "殖民地收入": "一部分来自荷属东印度所担负的严厉税收体系"
+      "借用的东西": "视觉图案和形式，尤其是复杂的蜡染布图案"
+      "与比利时的差别": "比利时把刚果资源看作可塑为欧洲产品的原材料；尼德兰借的是图案"
+      "流行节点": "1883 年阿姆斯特丹殖民地博览会之后"
+      "两条技术路线": "手工艺人与艺术家用传统染布技术试验；另一些人简化染制过程以适应批量化产品"
+      "本章未载": "与其他国家新艺术的风格比较"
+    tags: [ch12, term, netherlands, movement, colonialism]
+    rel:
+      - ["procedures/batik.md", "exemplified_by", "尤其是复杂的蜡染布图案——爪哇的手工染纺织品", "第12章 L226"]
+      - ["terms/wayang.md", "exemplified_by", "爪哇人的瓦扬（wayang），这是一种木偶影子戏", "第12章 L226"]
+      - ["events/colonial-exhibition-amsterdam-1883.md", "associated_event", "蜡染图案在1883年的阿姆斯特丹殖民地博览会（Colonial Exhibition in Amsterdam）后非常流行", "第12章 L226"]
+      - ["terms/art-nouveau.md", "variant_of", "一个以文化形式影响了被称作“新艺术”（Nieuwe Kunst）的荷兰新艺术风格面貌的地区", "第12章 L226"]
+    note: "本章给尼德兰的判词是「借图案、不借结构」（L226、L228）：装饰艺术家借殖民地，建筑师借维欧勒。这条分裂是本节的核心。"
+
+  - slug: batik
+    type: "procedure"
+    title: "蜡染"
+    en: "Batik"
+    sub_type: "textile_technique"
+    sec: "ch12.S04"
+    topic: "ch12-s04-dutch-decorative"
+    role: "procedure"
+    loc: "第12章 L226"
+    desc: "爪哇的手工染纺织品；本章里它是荷兰新艺术最主要的图案来源，也是「传统技术 vs 批量生产」的试验场。"
+    trans:
+      name_original: "Batik"
+      name_zh: "蜡染"
+      name_original_language: "Javanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为图案来源与生产难题的两面。"
+      "产地": "爪哇"
+      "性质": "手工染纺织品"
+      "在荷兰的用途": "新装饰风格的视觉图案来源；书籍封面；壁纸与织物"
+      "技术分歧": "一些手工艺人和艺术家用传统染布技术进行试验；其他人寻求简化染制过程以适应批量化产品"
+      "本章未载": "防染剂配方、工序步骤、纹样分类"
+    tags: [ch12, procedure, netherlands, textile, colonial]
+    rel:
+      - ["terms/nieuwe-kunst.md", "procedure_used_by", "借用了荷属东印度的视觉图案和形式，尤其是复杂的蜡染布图案", "第12章 L226"]
+      - ["persons/g-w-dijsselhof.md", "procedure_used_by", "由迪塞霍夫（Dijsselhof）受蜡染启发所设计的封面", "第12章 L232"]
+      - ["persons/chris-lebeau.md", "procedure_used_by", "他为荷兰自由作家路易斯·库普勒斯（Louis Couperus）以荷兰东印度公司为背景的小说《隐藏的力量》（De Stille Kracht）做了蜡染封面和装帧", "第12章 L240"]
+    note: "本章把蜡染写成「图案免费、工艺不免费」的样本：纹样可以照搬，手工染的速度跟不上批量（L226）。这条矛盾后来在德国与奥地利被成套家具解决。"
+
+  - slug: wayang
+    type: "term"
+    title: "瓦扬影戏"
+    en: "Wayang"
+    sub_type: "performance_form"
+    sec: "ch12.S04"
+    topic: "ch12-s04-dutch-decorative"
+    role: "term_anchor"
+    loc: "第12章 L226"
+    desc: "爪哇的木偶影子戏；托岁普把被拉长的木偶人物搬进海报，成为荷兰新艺术最有辨识度的轮廓。"
+    trans:
+      name_original: "Wayang"
+      name_zh: "瓦扬影戏"
+      name_original_language: "Javanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的形态与在平面上的转用。"
+      "地区": "爪哇"
+      "形式": "木偶影子戏"
+      "被借用的部分": "被拉长的木偶人物轮廓"
+      "使用者": "托岁普；以弯曲的线将拉长的爪哇木偶人物组合起来"
+      "本章未载": "剧目、乐器、表演场合"
+    tags: [ch12, term, netherlands, performance, colonial]
+    rel:
+      - ["persons/jan-toorop.md", "associated_person", "他的海报以弯曲的线将拉长的爪哇木偶人物组合起来", "第12章 L236"]
+      - ["terms/nieuwe-kunst.md", "part_of", "爪哇人的瓦扬（wayang），这是一种木偶影子戏", "第12章 L226"]
+    note: "它与蜡染分工明确：蜡染给「面」，瓦扬给「影」（L226、L236）。合起来才是荷兰新艺术的完整语汇。"
+
+  - slug: colonial-exhibition-amsterdam-1883
+    type: "event"
+    title: "阿姆斯特丹殖民地博览会"
+    en: "Colonial Exhibition, Amsterdam 1883"
+    sub_type: "colonial_exhibition"
+    sec: "ch12.S04"
+    topic: "ch12-s04-dutch-decorative"
+    role: "evidence_event"
+    loc: "第12章 L226"
+    desc: "1883 年办；蜡染图案在此之后在荷兰「非常流行」，是殖民地物品变成设计语汇的转折点。"
+    trans:
+      name_original: "Wereldtentoonstelling van 1883"
+      name_zh: "阿姆斯特丹殖民地博览会"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它对图案传播的作用。"
+      "年份": "1883 年"
+      "地点": "阿姆斯特丹"
+      "性质": "殖民地博览会"
+      "后果": "蜡染图案此后非常流行"
+      "本章未载": "展馆、参观人数、展品清单"
+    tags: [ch12, event, netherlands, colonialism, exhibition]
+    rel:
+      - ["procedures/batik.md", "popularized_by", "蜡染图案在1883年的阿姆斯特丹殖民地博览会（Colonial Exhibition in Amsterdam）后非常流行", "第12章 L226"]
+      - ["terms/nieuwe-kunst.md", "associated_event", "蜡染图案在1883年的阿姆斯特丹殖民地博览会（Colonial Exhibition in Amsterdam）后非常流行", "第12章 L226"]
+    note: "它与 1897 年布鲁塞尔刚果展正好对照：一个展出原料，一个传播图案（L226、L65）。本章把这两场展并列，用来区分两种殖民关系。"
+
+  - slug: p-j-h-cuypers
+    type: "person"
+    title: "库帕斯"
+    en: "P. J. H. Cuypers"
+    sub_type: "architect"
+    sec: "ch12.S04"
+    topic: "ch12-s04-dutch-decorative"
+    role: "key_person"
+    loc: "第12章 L228"
+    desc: "阿姆斯特丹国立博物馆的建筑师；在维欧勒手下学过，把「形式的理性主义」而不是装饰带进了荷兰建筑教育。"
+    trans:
+      name_original: "P. J. H. Cuypers"
+      name_zh: "库帕斯"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两处影响：博物馆与学院。"
+      "生卒": "1827—1921 年"
+      "代表作": "阿姆斯特丹国立博物馆，1876—1885 年"
+      "师承": "曾在法国在维欧勒·勒·杜克的指导下学习"
+      "取用的部分": "维欧勒对于形式方面的理性主义，而不是装饰"
+      "教育影响": "创建工业艺术学院（Rijksschool voor Kunstnijverheid）"
+      "学院基础": "以维欧勒·勒·杜克的理性主义思想为基础，当时国立博物馆正在建造"
+      "本章未载": "其他作品、天主教建筑、与贝尔拉格的师承细节"
+    tags: [ch12, person, netherlands, architecture, education]
+    rel:
+      - ["works/rijksmuseum.md", "creator_of", "库帕斯（P. J. H. Cuypers, 1827—1921年）在1876年至1885年间设计阿姆斯特丹国立博物馆", "第12章 L228"]
+      - ["persons/viollet-le-duc.md", "influenced_by", "曾在法国在维欧勒·勒·杜克的指导下学习", "第12章 L228"]
+      - ["institutions/rijksschool-voor-kunstnijverheid.md", "creator_of", "他们都在库帕斯创建的工业艺术学院（Rijksschool voor Kunstnijverheid）中接受过训练", "第12章 L230"]
+    note: "本章把他当作一条「理性主义的入口」（L228）：维欧勒的思想经由他进入荷兰，先落在博物馆，再落在学院，最后落在贝尔拉格。"
+
+  - slug: rijksmuseum
+    type: "work"
+    title: "阿姆斯特丹国立博物馆"
+    en: "Rijksmuseum"
+    sub_type: "museum_building"
+    sec: "ch12.S04"
+    topic: "ch12-s04-dutch-decorative"
+    role: "representative_work"
+    loc: "第12章 L228"
+    desc: "1876—1885 年由库帕斯设计；在荷兰，它是「形式理性主义而非装饰」的第一个大规模样本。"
+    trans:
+      name_original: "Rijksmuseum"
+      name_zh: "阿姆斯特丹国立博物馆"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的设计与建造时间。"
+      "年份": "1876—1885 年"
+      "设计者": "库帕斯"
+      "取用的原则": "维欧勒对于形式方面的理性主义而不是装饰"
+      "建造中的连带效应": "工业艺术学院在博物馆建造期间以同一套理性主义为基础办学"
+      "本章未载": "藏品、平面、改造工程"
+    tags: [ch12, work, netherlands, architecture, museum]
+    rel:
+      - ["persons/p-j-h-cuypers.md", "created_by", "在1876年至1885年间设计阿姆斯特丹国立博物馆", "第12章 L228"]
+      - ["persons/viollet-le-duc.md", "instantiates", "运用了维欧勒对于形式方面的理性主义而不是装饰", "第12章 L228"]
+    note: "本章用它证明荷兰的新艺术在建筑上「不装饰」（L228）。这与它在书籍封面上「满装饰」正好相反，是本节要保留的第一处矛盾。"
+
+  - slug: h-p-berlage
+    type: "person"
+    title: "亨德里克·贝尔拉格"
+    en: "Hendrik Petrus Berlage"
+    sub_type: "architect"
+    sec: "ch12.S04"
+    topic: "ch12-s04-dutch-decorative"
+    role: "key_person"
+    loc: "第12章 L228"
+    desc: "把建筑看成「总体艺术」的荷兰建筑师；交易所突出结构，社会主义立场又让他做便宜家具，但项目没成。"
+    trans:
+      name_original: "Hendrik Petrus Berlage"
+      name_zh: "亨德里克·贝尔拉格"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章记他三条：交易所、总体艺术、为劳动阶级的尝试。"
+      "生卒": "1856—1934 年"
+      "代表作": "阿姆斯特丹证券交易所，1897—1903 年"
+      "建筑观": "把建筑看作一种总体的艺术（Gesamtkunstwerk）"
+      "合作者": "雕塑家兹吉、壁画家托岁普与罗兰·霍斯特、彩绘玻璃的德肯德仁"
+      "家具观": "一件家具包含着将部分组合成一个坚实整体的结构，部分的作用就像镶嵌板的框架"
+      "政治立场": "社会主义者；注意作为潜在客户的劳动阶级"
+      "1900 年": "开办宾恩会斯工作室，制作朴实的便宜家具；项目没有成功"
+      "书籍设计": "为库帕斯的历史小说《高王牌》设计封面和装帧"
+      "本章未载": "城市规划著作、后期作品"
+    tags: [ch12, person, netherlands, architecture, socialism]
+    rel:
+      - ["works/berlage-beurs.md", "creator_of", "于1897年至1903年间设计的阿姆斯特丹证券交易所（Amsterdam Beurs）", "第12章 L228"]
+      - ["institutions/binnenhuis.md", "creator_of", "他开办了一个名为宾恩会斯（Binnenhuis）的工作室以制作朴实的便宜家具", "第12章 L230"]
+      - ["terms/gesamtkunstwerk.md", "instantiates", "贝尔拉格（Berlage, 1856—1934年）将建筑看作是一种总体的艺术（Gesamtkunstwerk）", "第12章 L228"]
+      - ["persons/jan-toorop.md", "associated_person", "绘制装饰壁画的扬·托岁普（Jan Toorop, 1858—1928年）", "第12章 L228"]
+      - ["persons/p-j-h-cuypers.md", "influenced_by", "追随着库帕斯，亨德里克·皮塔斯·贝尔拉格", "第12章 L228"]
+    note: "本章给他的判词有两面：结构上他反装饰，社会上他要做便宜家具，结果「这个项目并没有成功」（L230）。卡片把失败也写进字段，不写成先锋的胜利。"
+
+  - slug: berlage-beurs
+    type: "work"
+    title: "阿姆斯特丹证券交易所"
+    en: "Amsterdam Beurs"
+    sub_type: "public_building"
+    sec: "ch12.S04"
+    topic: "ch12-s04-dutch-decorative"
+    role: "representative_work"
+    loc: "第12章 L228"
+    desc: "1897—1903 年建；结构外露、装饰退后，是荷兰「理性主义进建筑」的样板，也是一次总体艺术的合作。"
+    trans:
+      name_original: "Beurs van Berlage"
+      name_zh: "阿姆斯特丹证券交易所"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记结构与合作两件事。"
+      "年份": "1897—1903 年"
+      "设计者": "贝尔拉格"
+      "特征": "突出建造结构而不是装饰"
+      "合作分工": "兹吉做雕塑；托岁普与罗兰·霍斯特画装饰壁画；德肯德仁做彩绘玻璃"
+      "家具": "贝尔拉格自己设计"
+      "本章未载": "砖构造细节、争议过程、现状"
+    tags: [ch12, work, netherlands, architecture, structure]
+    rel:
+      - ["persons/h-p-berlage.md", "created_by", "于1897年至1903年间设计的阿姆斯特丹证券交易所（Amsterdam Beurs）", "第12章 L228"]
+      - ["terms/gesamtkunstwerk.md", "instantiates", "在建造交易所时，他与一群艺术家合作", "第12章 L228"]
+    note: "本章用它给「总体艺术」一个不靠装饰的版本（L228）：众人合作，但每个人只管自己那一门，最后仍服从结构。"
+
+  - slug: binnenhuis
+    type: "institution"
+    title: "宾恩会斯"
+    en: "Binnenhuis"
+    sub_type: "workshop"
+    sec: "ch12.S04"
+    topic: "ch12-s04-dutch-decorative"
+    role: "key_institution"
+    loc: "第12章 L230"
+    desc: "1900 年贝尔拉格办的家具工作室；目标是给劳动阶级做朴实的便宜家具，项目因多方面原因没有成功。"
+    trans:
+      name_original: "Binnenhuis"
+      name_zh: "宾恩会斯"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记目标与结果。"
+      "成立": "1900 年，在交易所建设期间"
+      "创办人": "贝尔拉格"
+      "目标": "制作朴实的便宜家具"
+      "客户定位": "劳动阶级"
+      "结果": "因为多方面原因，这个项目并没有成功"
+      "本章未载": "产品线、价格、失败的具体原因"
+    tags: [ch12, institution, netherlands, furniture, socialism]
+    rel:
+      - ["persons/h-p-berlage.md", "operated_by", "他开办了一个名为宾恩会斯（Binnenhuis）的工作室以制作朴实的便宜家具", "第12章 L230"]
+      - ["institutions/van-wisselingh.md", "associated_institution", "凡·韦斯林公司（E. J. Van Wisselingh & Co.）的工作室在阿姆斯特丹成立，为居住在城市运河沿岸的富有市民设计豪华家具和室内", "第12章 L230"]
+    note: "它与同节的凡·韦斯林工作室构成一组对照：同一年代、同一城市，一个做穷人、一个做富人，前者失败（L230）。"
+
+  - slug: van-wisselingh
+    type: "institution"
+    title: "凡·韦斯林公司工作室"
+    en: "E. J. Van Wisselingh & Co."
+    sub_type: "design_studio"
+    sec: "ch12.S04"
+    topic: "ch12-s04-dutch-decorative"
+    role: "key_institution"
+    loc: "第12章 L230"
+    desc: "1898 年在阿姆斯特丹成立；为运河沿岸的富商做豪华家具与室内，由迪塞霍夫、科柴特、纽文惠斯三人负责。"
+    trans:
+      name_original: "E. J. Van Wisselingh & Co."
+      name_zh: "凡·韦斯林公司工作室"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记定位与三位设计师。"
+      "成立": "1898 年"
+      "地点": "阿姆斯特丹"
+      "客户": "居住在城市运河沿岸的富有市民"
+      "产品": "豪华家具和室内"
+      "三位负责人": "迪塞霍夫、科柴特、纽文惠斯"
+      "共同训练": "都在库帕斯创建的工业艺术学院受训"
+      "本章未载": "公司规模、存续时间、作品目录"
+    tags: [ch12, institution, netherlands, furniture, interior]
+    rel:
+      - ["persons/g-w-dijsselhof.md", "associated_person", "工作室由三位明显与新艺术风格相关的设计师负责：格瑞特·威尔姆·迪塞霍夫", "第12章 L230"]
+      - ["institutions/rijksschool-voor-kunstnijverheid.md", "associated_institution", "他们都在库帕斯创建的工业艺术学院（Rijksschool voor Kunstnijverheid）中接受过训练", "第12章 L230"]
+      - ["persons/klaas-groesbeek.md", "associated_person", "以及凡·韦斯林（Van Wisselingh）艺术商店的负责人", "第12章 L238"]
+    note: "本章用它说明荷兰新艺术的商业基础是「运河边的富商」（L230）。这与比利时的工业资产阶级不同：一个是老钱，一个是新钱。"
+
+  - slug: g-w-dijsselhof
+    type: "person"
+    title: "格瑞特·威尔姆·迪塞霍夫"
+    en: "Gerrit Willem Dijsselhof"
+    sub_type: "designer"
+    sec: "ch12.S04"
+    topic: "ch12-s04-dutch-decorative"
+    role: "key_person"
+    loc: "第12章 L230"
+    desc: "凡·韦斯林工作室三位负责人之一；为克兰《装饰艺术的主张》荷译本设计受蜡染启发的封面。"
+    trans:
+      name_original: "Gerrit Willem Dijsselhof"
+      name_zh: "格瑞特·威尔姆·迪塞霍夫"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与蜡染、与克兰书的关系。"
+      "生卒": "1866—1924 年"
+      "职位": "凡·韦斯林工作室三位负责人之一"
+      "训练": "库帕斯创建的工业艺术学院"
+      "书籍作品": "克兰《装饰艺术的主张》荷兰语版的封面与木刻小插图"
+      "封面来源": "受蜡染启发"
+      "本章未载": "绘画、室内作品、后期风格"
+    tags: [ch12, person, netherlands, book_design, batik]
+    rel:
+      - ["institutions/van-wisselingh.md", "associated_institution", "工作室由三位明显与新艺术风格相关的设计师负责：格瑞特·威尔姆·迪塞霍夫（Gerrit Willem Dijsselhof, 1866—1924年）", "第12章 L230"]
+      - ["publications/the-claims-of-decorative-art.md", "illustrator_of", "出版时有着装饰性木刻小插图和由迪塞霍夫（Dijsselhof）受蜡染启发所设计的封面", "第12章 L232"]
+      - ["procedures/batik.md", "uses_procedure", "由迪塞霍夫（Dijsselhof）受蜡染启发所设计的封面", "第12章 L232"]
+    note: "他是「蜡染从织物转到书」的关键人（L232、L240）。本章用他说明荷兰的书籍复兴是从封面开始的，而封面是从一块布来的。"
+
+  - slug: rijksschool-voor-kunstnijverheid
+    type: "institution"
+    title: "工业艺术学院"
+    en: "Rijksschool voor Kunstnijverheid"
+    sub_type: "art_school"
+    sec: "ch12.S04"
+    topic: "ch12-s04-dutch-decorative"
+    role: "key_institution"
+    loc: "第12章 L230"
+    desc: "库帕斯创建的国立工艺学校；以维欧勒的理性主义为基础，培养出后来「想解放自己」的一代新艺术设计师。"
+    trans:
+      name_original: "Rijksschool voor Kunstnijverheid"
+      name_zh: "工业艺术学院"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的办学基础与后果。"
+      "创建者": "库帕斯"
+      "办学基础": "维欧勒·勒·杜克的理性主义思想"
+      "创办时机": "国立博物馆正在建造之中"
+      "学生": "迪塞霍夫、科柴特、纽文惠斯等"
+      "后果": "在那里接受理性主义学习的新艺术风格设计师，后来又寻求解放他们自己"
+      "本章未载": "成立年份、学制、课程"
+    tags: [ch12, institution, netherlands, education, rationalism]
+    rel:
+      - ["persons/p-j-h-cuypers.md", "creator_of", "他们都在库帕斯创建的工业艺术学院（Rijksschool voor Kunstnijverheid）中接受过训练", "第12章 L230"]
+      - ["persons/viollet-le-duc.md", "derived_from", "学院是以维欧勒·勒·杜克的理性主义思想为基础", "第12章 L230"]
+    note: "本章对它的记载有一句反讽：学校教理性主义，学生毕业后的第一件事是「解放他们自己」（L230）。荷兰的新艺术因此是教育的逆子，不是教育的产物。"
+
+  - slug: the-claims-of-decorative-art-dutch
+    type: "publication"
+    title: "《装饰艺术的主张》荷兰语版"
+    en: "The Claims of Decorative Art (Dutch edition)"
+    sub_type: "translation"
+    sec: "ch12.S04"
+    topic: "ch12-s04-dutch-decorative"
+    role: "source_publication"
+    loc: "第12章 L232"
+    desc: "克兰这本书 1894 年被译成荷兰语；封面与木刻小插图由迪塞霍夫做，成了荷兰书籍设计的范本。"
+    trans:
+      title_original: "The Claims of Decorative Art"
+      title_zh: "装饰艺术的主张（荷兰语版）"
+      title_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记译本这一件事。"
+      "原作者": "瓦尔特·克兰"
+      "译年": "1894 年"
+      "设计者": "迪塞霍夫：装饰性木刻小插图与封面"
+      "封面来源": "受蜡染启发"
+      "影响": "克兰的社会主义视角在新艺术风格设计师中找到兴趣相投的读者"
+      "本章未载": "译者、出版社、印量"
+    tags: [ch12, publication, netherlands, translation, socialism]
+    rel:
+      - ["publications/the-claims-of-decorative-art.md", "translation_of", "尤其是通过瓦尔特·克兰的《装饰艺术的主张》（The Claims of Decorative Art）一书", "第12章 L232"]
+      - ["persons/walter-crane.md", "authored_by", "尤其是通过瓦尔特·克兰的《装饰艺术的主张》（The Claims of Decorative Art）一书", "第12章 L232"]
+      - ["persons/g-w-dijsselhof.md", "illustrator_of", "出版时有着装饰性木刻小插图和由迪塞霍夫（Dijsselhof）受蜡染启发所设计的封面", "第12章 L232"]
+    note: "本章把它当作「一本书带动一国设计」的案例（L232）。它与第 10 章的原版是同一部书，卡片另立是因为译本有独立的设计与影响。"
+
+  - slug: vank
+    type: "institution"
+    title: "荷兰艺术与手工艺协会"
+    en: "V.A.N.K."
+    sub_type: "design_association"
+    sec: "ch12.S04"
+    topic: "ch12-s04-dutch-decorative"
+    role: "key_institution"
+    loc: "第12章 L232"
+    desc: "1904 年成立；继续推动英国设计运动的理想在荷兰扩散。"
+    trans:
+      name_original: "Vereeniging voor Ambachts- en Nijverheidskunst"
+      name_zh: "荷兰艺术与手工艺协会"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记成立年与宗旨。"
+      "成立": "1904 年"
+      "缩写": "V.A.N.K."
+      "作用": "推动英国设计运动理想的扩散"
+      "本章未载": "会员、出版物、展览"
+    tags: [ch12, institution, netherlands, association, arts_and_crafts]
+    rel:
+      - ["terms/arts-and-crafts.md", "associated_institution", "同样推动了那场英国设计运动理想的扩散", "第12章 L232"]
+    note: "它是本章第三个「1904 年」：同年维也纳工作室成立、波兰艺术合作社成立（L232、L409、L473）。本章没有解释这个巧合，卡片也不解释。"
+
+  - slug: jan-toorop
+    type: "person"
+    title: "扬·托岁普"
+    en: "Jan Toorop"
+    sub_type: "artist_designer"
+    sec: "ch12.S04"
+    topic: "ch12-s04-book-design"
+    role: "key_person"
+    loc: "第12章 L236"
+    desc: "生于爪哇的荷兰艺术家；代尔夫特色拉油海报把爪哇木偶的拉长轮廓变成荷兰新艺术最著名的图像。"
+    trans:
+      name_original: "Jan Toorop"
+      name_zh: "扬·托岁普"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的海报、书籍封面与《工作室》这一条线。"
+      "生卒": "1858—1928 年"
+      "出身": "生于爪哇，年轻时就吸收了那里的文化"
+      "代表作": "代尔夫特色拉油海报"
+      "手法": "以弯曲的线将拉长的爪哇木偶人物组合起来；可能源于他对象征主义的兴趣"
+      "绘画": "《三座桥》，1893 年发表于英国《工作室》"
+      "《三座桥》的影响": "推动艺术与手工艺运动在欧洲大陆产生影响，特别是对麦金托什与玛格丽特·麦克唐纳"
+      "书籍封面": "库普勒斯的《心智》等；显示同样的爪哇蜡染与影子木偶来源"
+      "本章未载": "他的宗教转向、后期作品"
+    tags: [ch12, person, netherlands, poster, symbolism]
+    rel:
+      - ["works/delftsche-slaolie-poster.md", "creator_of", "最为人知的新艺术范例或许是由艺术家扬·托岁普（Jan Toorop）为代尔夫特色拉油（Delftsche Slaolie）所设计的海报", "第12章 L236"]
+      - ["terms/wayang.md", "associated_person", "他的海报以弯曲的线将拉长的爪哇木偶人物组合起来", "第12章 L236"]
+      - ["publications/the-studio.md", "contributor_to", "1893年，特鲁普的神秘绘画《三座桥》（The Tree Brides）发表在英国设计杂志《工作室》（The Studio）中", "第12章 L236"]
+      - ["persons/charles-rennie-mackintosh.md", "influenced", "特别是对格拉斯哥的查尔斯·雷尼·麦金托什和玛格丽特·麦克唐纳产生了强烈影响", "第12章 L236"]
+      - ["persons/h-p-berlage.md", "associated_person", "绘制装饰壁画的扬·托岁普（Jan Toorop, 1858—1928年）", "第12章 L228"]
+    note: "同一人在本章有两种译名：L236 作「托岁普」，同段又作「特鲁普」（L236、L240）。`name_original` 照录 Toorop，差异进 note。他的《三座桥》是本章唯一一条「荷兰→苏格兰」的影响链。"
+
+  - slug: delftsche-slaolie-poster
+    type: "work"
+    title: "代尔夫特色拉油海报"
+    en: "Delftsche Slaolie Poster"
+    sub_type: "poster"
+    sec: "ch12.S04"
+    topic: "ch12-s04-book-design"
+    role: "representative_work"
+    loc: "第12章 L236"
+    desc: "托岁普最著名的商业海报；两个女人的长发与长袍是主导图案，她们却把油泼在一碗莴苣上。"
+    trans:
+      name_original: "Delftsche Slaolie"
+      name_zh: "代尔夫特色拉油海报"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记画面与它的性质。"
+      "设计者": "托岁普"
+      "产品": "代尔夫特色拉油"
+      "画面": "两个女人飘逸的长发和拖地的长袍；内省的目光；把油泼在一碗莴苣上"
+      "效果": "神秘的目光与生活化的动作形成奇怪的对比"
+      "性质": "对神秘主义的兴趣在商业上的罕见表现"
+      "本章未载": "年份、印刷商、尺寸"
+    tags: [ch12, work, netherlands, poster, advertising]
+    rel:
+      - ["persons/jan-toorop.md", "created_by", "最为人知的新艺术范例或许是由艺术家扬·托岁普（Jan Toorop）为代尔夫特色拉油（Delftsche Slaolie）所设计的海报", "第12章 L236"]
+      - ["terms/symbolism.md", "visualized_in", "代尔夫特色拉油是特罗普对于神秘主义的兴趣在商业上的罕见表现。", "第12章 L236"]
+    note: "本章对它的分析停在「奇怪的对比」上（L236）：宗教性的目光 + 拌沙拉的动作。这句评价比任何风格描述都更准确地说明了荷兰新艺术的气质。"
+
+  - slug: klaas-groesbeek
+    type: "person"
+    title: "卡拉斯·格罗斯伯格"
+    en: "Klaas Groesbeek"
+    sub_type: "publisher"
+    sec: "ch12.S04"
+    topic: "ch12-s04-book-design"
+    role: "key_person"
+    loc: "第12章 L238"
+    desc: "荷兰书籍复兴的中心人物；同时管着出版社与艺术商店，靠委托把「整体设计一本书」变成行规。"
+    trans:
+      name_original: "Klaas Groesbeek"
+      name_zh: "卡拉斯·格罗斯伯格"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两个职位与一次委托。"
+      "生卒": "1858—1936 年"
+      "职位一": "舍特曼·恩·豪克玛图书公司的负责人"
+      "职位二": "凡·韦斯林艺术商店的负责人"
+      "委托": "请迪塞霍夫设计克兰《装饰艺术的主张》荷译本的封面与插图"
+      "影响": "他对书籍设计的一体化方法成为其他新艺术风格设计师的范本"
+      "本章未载": "出版书目、他与设计师的分成"
+    tags: [ch12, person, netherlands, publishing, book_design]
+    rel:
+      - ["institutions/scheltema-en-holkema.md", "associated_institution", "他是阿姆斯特丹一家出版公司舍特曼·恩·豪克玛图书公司（Scheltema en Holkema's Boekhandel）", "第12章 L238"]
+      - ["institutions/van-wisselingh.md", "associated_institution", "以及凡·韦斯林（Van Wisselingh）艺术商店的负责人", "第12章 L238"]
+      - ["persons/g-w-dijsselhof.md", "commissioner_of", "他对书籍设计的一体化方法成为其他新艺术风格设计师的范本", "第12章 L240"]
+    note: "他的位置与宾相同：不是设计师，是「下单的人」（L238）。本章里荷兰的书籍艺术因此和法国的海报一样，都是商人的产品。"
+
+  - slug: scheltema-en-holkema
+    type: "institution"
+    title: "舍特曼·恩·豪克玛图书公司"
+    en: "Scheltema en Holkema's Boekhandel"
+    sub_type: "publisher"
+    sec: "ch12.S04"
+    topic: "ch12-s04-book-design"
+    role: "key_institution"
+    loc: "第12章 L238"
+    desc: "阿姆斯特丹的出版公司；格罗斯伯格在此任负责人，是荷兰限量版书籍的主要出品方。"
+    trans:
+      name_original: "Scheltema en Holkema's Boekhandel"
+      name_zh: "舍特曼·恩·豪克玛图书公司"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记它与格罗斯伯格的关系。"
+      "地点": "阿姆斯特丹"
+      "性质": "出版公司"
+      "关键人物": "格罗斯伯格任负责人"
+      "本章未载": "成立年份、书目、规模"
+    tags: [ch12, institution, netherlands, publishing]
+    rel:
+      - ["persons/klaas-groesbeek.md", "associated_person", "他是阿姆斯特丹一家出版公司舍特曼·恩·豪克玛图书公司（Scheltema en Holkema's Boekhandel）", "第12章 L238"]
+    note: "薄卡。本章只出现一次，作用是把「出版社」这个位置留给格罗斯伯格（L238）。"
+
+  - slug: chris-lebeau
+    type: "person"
+    title: "科里斯·勒博"
+    en: "Chris Lebeau"
+    sub_type: "book_designer"
+    sec: "ch12.S04"
+    topic: "ch12-s04-book-design"
+    role: "key_person"
+    loc: "第12章 L240"
+    desc: "荷兰书籍设计师；为库普勒斯写东印度公司的小说《隐藏的力量》做蜡染封面与装帧。"
+    trans:
+      name_original: "Chris Lebeau"
+      name_zh: "科里斯·勒博"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一本书。"
+      "生卒": "1878—1945 年"
+      "身份": "书籍设计师"
+      "作品": "《隐藏的力量》（De Stille Kracht）的蜡染封面和装帧"
+      "作者": "路易斯·库普勒斯；以荷兰东印度公司为背景的小说"
+      "图案来源": "爪哇蜡染中的有机设计"
+      "本章未载": "其他书籍、织物设计、战时经历"
+    tags: [ch12, person, netherlands, book_design, batik]
+    rel:
+      - ["publications/de-stille-kracht.md", "creator_of", "他为荷兰自由作家路易斯·库普勒斯（Louis Couperus）以荷兰东印度公司为背景的小说《隐藏的力量》（De Stille Kracht）做了蜡染封面和装帧", "第12章 L240"]
+      - ["procedures/batik.md", "uses_procedure", "爪哇蜡染中的有机设计也启发了书籍设计师", "第12章 L240"]
+    note: "本章用他证明「殖民地题材 + 殖民地工艺 + 荷兰装帧」可以闭环（L240）：小说写东印度公司，封面用爪哇蜡染。"
+
+  - slug: de-stille-kracht
+    type: "publication"
+    title: "《隐藏的力量》"
+    en: "De Stille Kracht"
+    sub_type: "novel"
+    sec: "ch12.S04"
+    topic: "ch12-s04-book-design"
+    role: "supporting_source"
+    loc: "第12章 L240"
+    desc: "库普勒斯以荷兰东印度公司为背景的小说；勒博给它做了蜡染封面，是「书的题材与工艺同源」的一例。"
+    trans:
+      title_original: "De Stille Kracht"
+      title_zh: "隐藏的力量"
+      title_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为装帧对象。"
+      "作者": "路易斯·库普勒斯"
+      "题材": "以荷兰东印度公司为背景"
+      "装帧": "勒博的蜡染封面"
+      "本章未载": "出版年、情节、译本"
+    tags: [ch12, publication, netherlands, novel, colonial]
+    rel:
+      - ["persons/chris-lebeau.md", "illustrated_by", "以荷兰东印度公司为背景的小说《隐藏的力量》（De Stille Kracht）做了蜡染封面和装帧", "第12章 L240"]
+    note: "本章只用它作为「装帧对象」（L240）。卡片不讨论文学，只保留「题材在东印度、工艺也在东印度」这层对应。"
+
+  - slug: sjoerd-de-roos
+    type: "person"
+    title: "德·罗斯"
+    en: "Sjoerd H. De Roos"
+    sub_type: "book_designer"
+    sec: "ch12.S04"
+    topic: "ch12-s04-book-design"
+    role: "key_person"
+    loc: "第12章 L242"
+    desc: "荷兰书籍设计师中的异类：不要封面装饰，要版面；被一些学者看作荷兰现代风格的基础。"
+    trans:
+      name_original: "Sjoerd H. De Roos"
+      name_zh: "德·罗斯"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与「装饰封面」相反的做法。"
+      "生卒": "1877—1962 年"
+      "主张": "字体排印和书页设计要比封面重要"
+      "第一本重要书籍": "1903 年莫里斯《艺术与社会》的荷兰语转译版"
+      "字体选择": "当时荷兰印刷厂没有多少现代字体，出版社选了佩格诺公司的法国格罗塞体；德·罗斯后来放弃"
+      "与莫里斯的关系": "受莫里斯的高标准强烈影响，但舍弃他的中世纪主义"
+      "参照的现代路线": "美国的布鲁斯·罗杰斯与乌普代克、英格兰的艾莫瑞·沃克"
+      "历史评价": "一些学者把他看作是为荷兰现代风格建立基础的书籍设计师"
+      "本章未载": "他的字体设计、出版社任职"
+    tags: [ch12, person, netherlands, typography, book_design]
+    rel:
+      - ["publications/kunst-en-maatschappij.md", "creator_of", "他的第一本重要书籍是1903年威廉·莫里斯的《艺术与社会》（Kunst en Maatschappij）的荷兰语转译版", "第12章 L242"]
+      - ["persons/william-morris.md", "influenced_by", "尽管受到了莫里斯的高标准的强烈影响，德·罗斯舍弃他的中世纪主义", "第12章 L242"]
+      - ["persons/bruce-rogers.md", "influenced_by", "这种方式由美国的布鲁斯·罗杰斯（Bruce Rogers）和乌普代克（D. B. Updike）", "第12章 L242"]
+    note: "本章把德·罗斯当「反例」用：其他新艺术书籍设计师只做封面，他做版面（L242）。这条差别在十几年后会变成主流，所以学者才说他「建立了基础」。"

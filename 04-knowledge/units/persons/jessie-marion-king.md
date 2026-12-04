@@ -9,7 +9,7 @@ type: person
 primary_domain: world-design-history
 secondary_domains: []
 primary_chapter: ch10
-secondary_chapters: []
+secondary_chapters: [ch12]
 primary_section: ch10.S07
 secondary_sections: []
 role_in_section: key_person
@@ -57,6 +57,16 @@ relations:
       doc_id: world-design-history-ch10
       source_file: 02-sources/world-design-history-ch10/full.md
       location: "第10章 L242"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: institutions/glasgow-school-of-art.md
+    relation_type: associated_institution
+    evidence: "她们都曾是格拉斯哥艺术学院的学生"
+    evidence_ref:
+      doc_id: world-design-history-ch12
+      source_file: 02-sources/world-design-history-ch12/full.md
+      location: "第12章 L250"
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation

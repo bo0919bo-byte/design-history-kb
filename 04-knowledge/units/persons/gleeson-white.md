@@ -9,7 +9,7 @@ type: person
 primary_domain: world-design-history
 secondary_domains: []
 primary_chapter: ch10
-secondary_chapters: []
+secondary_chapters: [ch12]
 primary_section: ch10.S10
 secondary_sections: []
 role_in_section: supporting_source
@@ -57,6 +57,16 @@ relations:
       doc_id: world-design-history-ch10
       source_file: 02-sources/world-design-history-ch10/full.md
       location: "第10章 L327"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: terms/glasgow-style.md
+    relation_type: introducer_of
+    evidence: "被称作“格拉斯哥风格”"
+    evidence_ref:
+      doc_id: world-design-history-ch12
+      source_file: 02-sources/world-design-history-ch12/full.md
+      location: "第12章 L248"
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation

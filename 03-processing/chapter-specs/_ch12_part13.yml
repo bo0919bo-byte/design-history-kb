@@ -1,0 +1,717 @@
+
+  - slug: godollo-colony
+    type: "institution"
+    title: "葛德乐艺术家聚居地"
+    en: "Gödöllő Artists' Colony"
+    sub_type: "artists_colony"
+    sec: "ch12.S07"
+    topic: "ch12-s07-hungary"
+    role: "key_institution"
+    loc: "第12章 L455"
+    desc: "1901 年前后在布达佩斯近郊成立；把民间传统做成可生产的民族风格，到 1906 年雇了 40—50 名当地女孩织墙帷。"
+    trans:
+      name_original: "Gödöllői művésztelep"
+      name_zh: "葛德乐艺术家聚居地"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记成立、成员、生产与结局。"
+      "成立": "大约 1901 年"
+      "地点": "离布达佩斯不远的葛德乐"
+      "创办人": "克洛索夫-克里奇"
+      "成员": "桑多·纳齐、麦德亚兹、塔罗兹凯-魏干德、马里斯卡·伍迪"
+      "主要工匠": "纺织工人里奥·贝尔蒙特"
+      "思想来源": "拉斯金与莫里斯的写作；托尔斯泰对农民的理想主义"
+      "目的": "雇佣手工艺人，作为一种创造融洽的精神社区的方式"
+      "社会主张": "保护现有的工艺传统，帮助农民变成手工艺人，以提高他们谋生的能力"
+      "产品": "挂毯、地毯、陶瓷、玻璃、金属制品、书籍装帧、工人公寓用的标准化家具"
+      "主要成果": "一个编织工作室；到 1906 年雇用了 40 到 50 名当地女孩"
+      "1906 年": "在米兰的展览上因一个室内设计引起公众注意；此后到一战接到一系列政府订单"
+      "结局": "克洛索夫-克里奇 1920 年去世，加上政治气候改变与更实用主义的态度，一战后衰落"
+      "本章未载": "地块、建筑、财务"
+    tags: [ch12, institution, hungary, colony, folk_art]
+    rel:
+      - ["persons/aladar-korosfoi-kriesch.md", "creator_of", "一个位于离布达佩斯不远的葛德乐（Gödöllő）市，大约成立于1901年的艺术家聚居地创办人和领导者", "第12章 L455"]
+      - ["persons/sandor-nagy.md", "member_of", "该聚居地的其他成员包括平面艺术家及设计师桑多·纳齐（Sándor Nagy, 1868—1950年）", "第12章 L455"]
+      - ["persons/istvan-medgyaszay.md", "member_of", "奥托·瓦格纳在维也纳时的学生，建筑师伊斯特凡·麦德亚兹（István Medgyaszay, 1877—1959年）", "第12章 L455"]
+      - ["persons/ede-toroczkai-wigand.md", "member_of", "建筑师艾德·塔罗兹凯－魏干德（Ede Toroczkai-Wigand, 1878—1945年）", "第12章 L455"]
+      - ["persons/mariska-undi.md", "member_of", "艺术家马里斯卡·伍迪（Mariska Undi, 1878—1945 年）", "第12章 L455"]
+      - ["publications/a-magyar-nep-muveszete.md", "associated_work", "葛德乐艺术家为《匈牙利人民艺术》（A magyar nép művészete）绘制了很多图画", "第12章 L459"]
+    note: "本章给它的判词是「把民间艺术做成可生产的东西」（L457–L459）。与英国同类组织的差别正在此：英国人保护手艺，匈牙利人把手艺变成产品线。"
+
+  - slug: aladar-korosfoi-kriesch
+    type: "person"
+    title: "阿拉达·克洛索夫-克里奇"
+    en: "Aladár Körösfői-Kriesch"
+    sub_type: "artist_organizer"
+    sec: "ch12.S07"
+    topic: "ch12-s07-hungary"
+    role: "key_person"
+    loc: "第12章 L455"
+    desc: "拉斯金与莫里斯在匈牙利最强的追随者；葛德乐聚居地的创办人与领导者，1920 年去世后团体随之衰落。"
+    trans:
+      name_original: "Aladár Körösfői-Kriesch"
+      name_zh: "阿拉达·克洛索夫-克里奇"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的组织者身份与结局。"
+      "生卒": "1863—1920 年"
+      "身份": "艺术家"
+      "定位": "拉斯金和莫里斯最强有力的追随者"
+      "创办": "葛德乐艺术家聚居地"
+      "主张": "以对匈牙利民间艺术的热爱为基础，努力创造一种公共生活方式"
+      "结局": "1920 年去世，聚居地在一战后衰落"
+      "本章未载": "绘画作品、教学"
+    tags: [ch12, person, hungary, folk_art, colony]
+    rel:
+      - ["institutions/godollo-colony.md", "creator_of", "拉斯金和莫里斯最强有力的追随者是艺术家", "第12章 L455"]
+      - ["persons/john-ruskin.md", "influenced_by", "拉斯金和莫里斯最强有力的追随者是艺术家阿拉达·克洛索夫-克里奇", "第12章 L455"]
+      - ["persons/william-morris.md", "influenced_by", "拉斯金和莫里斯最强有力的追随者是艺术家阿拉达·克洛索夫-克里奇", "第12章 L455"]
+    note: "本章把他的死当作一个机构的时间点（L459）：一个人的去世结束了一个团体的历史。卡片保留这条因果，因为它是本章唯一一次「个人生死决定机构存亡」的例子。"
+
+  - slug: sandor-nagy
+    type: "person"
+    title: "桑多·纳齐"
+    en: "Sándor Nagy"
+    sub_type: "graphic_designer"
+    sec: "ch12.S07"
+    topic: "ch12-s07-hungary"
+    role: "supporting_source"
+    loc: "第12章 L455"
+    desc: "葛德乐聚居地的平面艺术家与设计师。"
+    trans:
+      name_original: "Sándor Nagy"
+      name_zh: "桑多·纳齐"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他的团体与门类。"
+      "生卒": "1868—1950 年"
+      "身份": "平面艺术家及设计师"
+      "团体": "葛德乐艺术家聚居地"
+      "本章未载": "作品、壁画、彩绘玻璃"
+    tags: [ch12, person, hungary, graphic_design, colony]
+    rel:
+      - ["institutions/godollo-colony.md", "member_of", "该聚居地的其他成员包括平面艺术家及设计师桑多·纳齐（Sándor Nagy, 1868—1950年）", "第12章 L455"]
+    note: "薄卡。本章只给姓名、生卒与门类（L455）。"
+
+  - slug: istvan-medgyaszay
+    type: "person"
+    title: "伊斯特凡·麦德亚兹"
+    en: "István Medgyaszay"
+    sub_type: "architect"
+    sec: "ch12.S07"
+    topic: "ch12-s07-hungary"
+    role: "key_person"
+    loc: "第12章 L455"
+    desc: "瓦格纳在维也纳的学生，回国后把民间元素放进建筑与室内——本章「同一师门、不同民族答案」的例子。"
+    trans:
+      name_original: "István Medgyaszay"
+      name_zh: "伊斯特凡·麦德亚兹"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的师承与做法。"
+      "生卒": "1877—1959 年"
+      "身份": "建筑师"
+      "师承": "奥托·瓦格纳在维也纳时的学生"
+      "做法": "将民间元素纳入他们设计的建筑、未来的房子以及室内的建议之中"
+      "本章未载": "具体建筑、混凝土技术研究"
+    tags: [ch12, person, hungary, architecture, folk_art]
+    rel:
+      - ["persons/otto-wagner.md", "influenced_by", "奥托·瓦格纳在维也纳时的学生，建筑师伊斯特凡·麦德亚兹（István Medgyaszay, 1877—1959年）", "第12章 L455"]
+      - ["institutions/godollo-colony.md", "member_of", "奥托·瓦格纳在维也纳时的学生，建筑师伊斯特凡·麦德亚兹", "第12章 L455"]
+    note: "他是本章「师门相同、政体不同」的第三个样本（L455）：瓦格纳的学生在维也纳做车站，在布拉格做公寓，在布达佩斯做民间屋顶。"
+
+  - slug: ede-toroczkai-wigand
+    type: "person"
+    title: "艾德·塔罗兹凯-魏干德"
+    en: "Ede Toroczkai-Wigand"
+    sub_type: "architect"
+    sec: "ch12.S07"
+    topic: "ch12-s07-hungary"
+    role: "key_person"
+    loc: "第12章 L455"
+    desc: "葛德乐的建筑师；在一次工人家庭家具竞赛中得头奖，图纸里的朴素木件看得出农民用具的影子。"
+    trans:
+      name_original: "Ede Toroczkai-Wigand"
+      name_zh: "艾德·塔罗兹凯-魏干德"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的建筑与那次竞赛。"
+      "生卒": "1878—1945 年"
+      "身份": "建筑师"
+      "团体": "葛德乐艺术家聚居地"
+      "做法": "将民间元素纳入建筑、未来的房子与室内"
+      "竞赛": "在一次适用于工人阶级家庭的家具竞赛中获得头奖"
+      "结果不明": "尚不清楚他的设计是否曾经投入生产；图纸暗示朴素木制件中源于农民用具的借鉴"
+      "本章未载": "建筑作品、著作"
+    tags: [ch12, person, hungary, architecture, furniture]
+    rel:
+      - ["institutions/godollo-colony.md", "member_of", "建筑师艾德·塔罗兹凯－魏干德（Ede Toroczkai-Wigand, 1878—1945年）", "第12章 L455"]
+    note: "本章对他最诚实的一句是「尚不清楚是否投产」（L459）。卡片保留这句不确定，因为它是本章少有的「图纸与产品之间断掉」的记录。"
+
+  - slug: mariska-undi
+    type: "person"
+    title: "马里斯卡·伍迪"
+    en: "Mariska Undi"
+    sub_type: "designer_painter"
+    sec: "ch12.S07"
+    topic: "ch12-s07-hungary"
+    role: "key_person"
+    loc: "第12章 L455"
+    desc: "葛德乐的艺术家；把民间图案放进自己的绘画，也放进她设计的儿童玩具。"
+    trans:
+      name_original: "Mariska Undi"
+      name_zh: "马里斯卡·伍迪"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的用法。"
+      "生卒": "1878—1945 年"
+      "身份": "艺术家"
+      "团体": "葛德乐艺术家聚居地"
+      "做法": "将民间图案纳入自己的绘画以及她所设计的儿童玩具"
+      "本章未载": "作品、织物设计、教学"
+    tags: [ch12, person, hungary, folk_art, toys]
+    rel:
+      - ["institutions/godollo-colony.md", "member_of", "艺术家马里斯卡·伍迪（Mariska Undi, 1878—1945 年）", "第12章 L455"]
+    note: "薄卡。她的「儿童玩具」是本章唯一提到的玩具类产品（L455），与捷克的合作社产品线可以对照。"
+
+  - slug: a-magyar-nep-muveszete
+    type: "publication"
+    title: "《匈牙利人民艺术》"
+    en: "A magyar nép művészete"
+    sub_type: "scholarly_series"
+    sec: "ch12.S07"
+    topic: "ch12-s07-hungary"
+    role: "source_publication"
+    loc: "第12章 L459"
+    desc: "五卷本；马拉亚主编，葛德乐艺术家画了大量图版，内容包括民间服装、刺绣、木刻图案、家具与乡村建筑。"
+    trans:
+      title_original: "A magyar nép művészete"
+      title_zh: "匈牙利人民艺术"
+      title_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记规模、编者与内容。"
+      "形态": "五卷本学术作品"
+      "编辑与主要写作人": "艺术作家丹索·马拉亚"
+      "图版作者": "葛德乐艺术家，绘制了很多图画"
+      "内容": "民间服装、刺绣及木刻用图案、家具设计、关于乡村建筑的广泛信息"
+      "用途": "成员把这些材料运用到自己的作品中，以巨大壁画、彩绘玻璃、挂毯和建筑为特色"
+      "本章未载": "出版年、出版社、卷次结构"
+    tags: [ch12, publication, hungary, folk_art, scholarship]
+    rel:
+      - ["institutions/godollo-colony.md", "associated_institution", "葛德乐艺术家为《匈牙利人民艺术》（A magyar nép művészete）绘制了很多图画", "第12章 L459"]
+      - ["persons/dezso-malonyay.md", "authored_by", "编辑及主要写作人是艺术作家丹索·马拉亚（Dezső Malonyay）", "第12章 L459"]
+    note: "本章把这部书当作「素材库」（L459）：先编五卷民间图案，再从中取形做壁画与建筑。这条「研究→生产」的顺序是匈牙利路径的核心。"
+
+  - slug: dezso-malonyay
+    type: "person"
+    title: "丹索·马拉亚"
+    en: "Dezső Malonyay"
+    sub_type: "art_writer"
+    sec: "ch12.S07"
+    topic: "ch12-s07-hungary"
+    role: "supporting_source"
+    loc: "第12章 L459"
+    desc: "艺术作家；《匈牙利人民艺术》五卷本的编辑与主要写作人。"
+    trans:
+      name_original: "Dezső Malonyay"
+      name_zh: "丹索·马拉亚"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他的编者身份。"
+      "身份": "艺术作家"
+      "工作": "《匈牙利人民艺术》的编辑及主要写作人"
+      "本章未载": "生卒、其他著作"
+    tags: [ch12, person, hungary, scholarship, folk_art]
+    rel:
+      - ["publications/a-magyar-nep-muveszete.md", "author_of", "编辑及主要写作人是艺术作家丹索·马拉亚（Dezső Malonyay）", "第12章 L459"]
+    note: "薄卡。他与哥德瓦尔特同类：本章只用他一句「编了一部书」，但这部书是整条匈牙利路径的起点。"
+
+  - slug: zsolnay
+    type: "institution"
+    title: "乔纳伊陶瓷公司"
+    en: "Zsolnay"
+    sub_type: "manufactory"
+    sec: "ch12.S07"
+    topic: "ch12-s07-hungary"
+    role: "key_institution"
+    loc: "第12章 L461"
+    desc: "1853 年创办于佩奇；以「伊红」虹彩釉与对比色著称，1878 年巴黎博览会之后开始接国际订单。"
+    trans:
+      name_original: "Zsolnay"
+      name_zh: "乔纳伊陶瓷公司"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记创办、技术与市场。"
+      "创办": "1853 年，由米克洛斯·乔纳伊创办"
+      "产品演变": "19 世纪 80—90 年代生产从建筑嵌板、瓷砖到花瓶、碗、盘子和茶托的现代陶瓷器物"
+      "技术特征": "明显的对比颜色；被称作「伊红」（eosin）的丰富虹彩釉"
+      "市场转折": "1878 年巴黎博览会获得巨大成功之后，继续为国际客户生产，包括维也纳罗斯柴尔德家族"
+      "合作艺术家": "茱莉亚·乔纳伊、泰德·斯库斯基、约瑟夫·里坡-罗奈"
+      "建筑用途": "生产的瓷砖和装饰品被采用新艺术风格的匈牙利建筑师融合到建筑外表和室内"
+      "本章未载": "工厂规模、雇工数、现当代产品线"
+    tags: [ch12, institution, hungary, ceramics, manufactory]
+    rel:
+      - ["persons/julia-zsolnay.md", "associated_person", "为公司设计了很多图案的公司创办人的女儿茱莉亚·乔纳伊", "第12章 L461"]
+      - ["persons/jozsef-rippl-ronai.md", "associated_person", "公司还与著名的匈牙利艺术家约瑟夫·里坡－罗奈（Jószef Rippl-Rónai, 1861—1927 年）合作", "第12章 L461"]
+      - ["events/exposition-universelle-1900.md", "associated_event", "在1878年的巴黎博览会上获得巨大成功之后", "第12章 L461"]
+    note: "本章把它写成「民族风格的工业底座」（L461）：没有这家厂，匈牙利的民间图案就没有瓷砖和花瓶可落。与 WMF 同型，规模不同。"
+
+  - slug: julia-zsolnay
+    type: "person"
+    title: "茱莉亚·乔纳伊"
+    en: "Júlia Zsolnay"
+    sub_type: "designer"
+    sec: "ch12.S07"
+    topic: "ch12-s07-hungary"
+    role: "key_person"
+    loc: "第12章 L461"
+    desc: "公司创办人的女儿；为公司设计了很多图案，1900 年用兰花图案做了一套咖啡与茶具。"
+    trans:
+      name_original: "Júlia Zsolnay"
+      name_zh: "茱莉亚·乔纳伊"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的身份与一件作品。"
+      "生卒": "1856—1950 年"
+      "身份": "公司创办人的女儿；为公司设计图案"
+      "代表作": "用兰花图案设计的一套咖啡及茶器具，图注作 1900 年"
+      "丈夫": "泰德·斯库斯基，为乔纳伊公司工作的人中最著名的艺术家之一"
+      "本章未载": "设计数量、其他门类"
+    tags: [ch12, person, hungary, ceramics, gender]
+    rel:
+      - ["institutions/zsolnay.md", "associated_person", "为公司设计了很多图案的公司创办人的女儿茱莉亚·乔纳伊（Júlia Zsolnay, 1856—1950 年）", "第12章 L461"]
+    note: "她是本章「家族企业里的女性设计师」样本（L461）：不是受雇，是继承。这与维也纳工作室的女性工作室是两种安排。"
+
+  - slug: jozsef-rippl-ronai
+    type: "person"
+    title: "约瑟夫·里坡-罗奈"
+    en: "József Rippl-Rónai"
+    sub_type: "painter_designer"
+    sec: "ch12.S07"
+    topic: "ch12-s07-hungary"
+    role: "supporting_source"
+    loc: "第12章 L461"
+    desc: "匈牙利画家；为乔纳伊公司做陶瓷图案，花卉与新艺术陶瓷有相似性。"
+    trans:
+      name_original: "József Rippl-Rónai"
+      name_zh: "约瑟夫·里坡-罗奈"
+      name_original_language: "Hungarian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与陶瓷公司的合作。"
+      "生卒": "1861—1927 年"
+      "身份": "匈牙利艺术家"
+      "合作": "与乔纳伊陶瓷公司合作"
+      "图案特征": "花卉图案与欧洲其他地区所做的新艺术风格陶瓷图案有一定的相似性"
+      "本章未载": "绘画作品、与纳比派的关系"
+    tags: [ch12, person, hungary, ceramics, painting]
+    rel:
+      - ["institutions/zsolnay.md", "associated_person", "公司还与著名的匈牙利艺术家约瑟夫·里坡－罗奈（Jószef Rippl-Rónai, 1861—1927 年）合作", "第12章 L461"]
+    note: "薄卡。本章用一句「有一定相似性」（L461）就把匈牙利陶瓷接进了国际新艺术——不夸大影响，也不切断。"
+
+  - slug: prague-jubilee-exhibition-1891
+    type: "event"
+    title: "布拉格波西米亚王国周年纪念展"
+    en: "Jubilee Exhibition, Prague 1891"
+    sub_type: "national_exhibition"
+    sec: "ch12.S07"
+    topic: "ch12-s07-czech"
+    role: "evidence_event"
+    loc: "第12章 L469"
+    desc: "1891 年办；捷克用来回应别国国际博览会的展览，靠大量展厅宣传新专利与发明，提振经济文化士气。"
+    trans:
+      name_original: "Jubilejní zemská výstava"
+      name_zh: "布拉格波西米亚王国周年纪念展"
+      name_original_language: "Czech"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与国际博览会的关系。"
+      "年份": "1891 年"
+      "地点": "布拉格"
+      "性质": "捷克对其他地区国际博览会的回应；19 世纪 90 年代三个主要展览中的第一个"
+      "做法": "通过大量展厅宣传捷克的成就，包括新专利和发明"
+      "效果": "提升了公众在经济和文化领域里的士气"
+      "本章未载": "参观人数、展馆清单"
+    tags: [ch12, event, czech, exhibition, nationalism]
+    rel:
+      - ["institutions/topic-salon.md", "predecessor_of", "1891年在布拉格举办的波西米亚王国周年纪念展", "第12章 L469"]
+      - ["institutions/manes-society.md", "associated_event", "1891年在布拉格举办的波西米亚王国周年纪念展", "第12章 L469"]
+    note: "本章把它当「国家补课」（L469）：别国有万国博览会，捷克自己办一个。这条动机解释了为什么捷克的新艺术从一开始就是制度性的——学校、博物馆、展览三件套。"
+
+  - slug: topic-salon
+    type: "institution"
+    title: "话题沙龙"
+    en: "Topic Salon"
+    sub_type: "gallery"
+    sec: "ch12.S07"
+    topic: "ch12-s07-czech"
+    role: "key_institution"
+    loc: "第12章 L471"
+    desc: "1894 年起在布拉格经营；与出版公司和商店相连，把全欧洲的风格趋势带进来，1898 年办了穆夏大型个展。"
+    trans:
+      name_original: "Topic Salon"
+      name_zh: "话题沙龙"
+      name_original_language: "Czech"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的性质与两次展览。"
+      "开始": "1894 年的晚些时候"
+      "地点": "布拉格"
+      "性质": "私人画廊，与出版公司和商店相联系"
+      "功能": "推销来自整个欧洲的各类风格趋势的现代艺术品"
+      "1896 年展": "包括图卢兹-劳特累克与比利时象征主义艺术家罗普斯的作品"
+      "1898 年展": "关于穆夏绘画、图画和海报的大型展览"
+      "副作用": "展览的刺激使许多艺术家进入商业平面艺术，一些人甚至为它工作"
+      "本章未载": "经营者、存续时间、销售记录"
+    tags: [ch12, institution, czech, gallery, exhibition]
+    rel:
+      - ["persons/alphonse-mucha.md", "associated_person", "一个关于穆夏绘画、图画和海报的大型展览在1898年展出", "第12章 L471"]
+      - ["persons/felicien-rops.md", "associated_person", "比利时象征主义艺术家费里西安·罗普斯（Felicien Rops, 1833—1898年）", "第12章 L471"]
+      - ["persons/jules-cheret.md", "associated_person", "1896年的一次展览中包括了图卢兹－劳特累克", "第12章 L471"]
+    note: "本章把它写成「接收端的机构」（L471）：一国的新艺术不一定自己发明，可以靠一家画廊把别人的东西排进来。这与布拉格的应用艺术学校、博物馆构成三位一体。"
+
+  - slug: felicien-rops
+    type: "person"
+    title: "费里西安·罗普斯"
+    en: "Félicien Rops"
+    sub_type: "artist"
+    sec: "ch12.S07"
+    topic: "ch12-s07-czech"
+    role: "supporting_source"
+    loc: "第12章 L471"
+    desc: "比利时象征主义艺术家；1896 年与劳特累克一起在布拉格话题沙龙展出。"
+    trans:
+      name_original: "Félicien Rops"
+      name_zh: "费里西安·罗普斯"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只在一次展览名单中出现。"
+      "生卒": "1833—1898 年"
+      "身份": "比利时象征主义艺术家"
+      "展出": "1896 年布拉格话题沙龙的展览"
+      "本章未载": "版画作品、与波德莱尔的关系"
+    tags: [ch12, person, belgium, symbolism, print]
+    rel:
+      - ["institutions/topic-salon.md", "associated_person", "1896年的一次展览中包括了图卢兹－劳特累克和比利时象征主义艺术家费里西安·罗普斯", "第12章 L471"]
+      - ["terms/symbolism.md", "associated_person", "比利时象征主义艺术家费里西安·罗普斯（Felicien Rops, 1833—1898年）", "第12章 L471"]
+    note: "薄卡。他的作用是「象征主义进入布拉格」的具体证据（L471）。"
+
+  - slug: manes-society
+    type: "institution"
+    title: "马内斯协会"
+    en: "Mánes Society"
+    sub_type: "artist_association"
+    sec: "ch12.S07"
+    topic: "ch12-s07-czech"
+    role: "key_institution"
+    loc: "第12章 L471"
+    desc: "1887 年成立的捷克艺术家组织；办《自由趋势》杂志，推「现代的」这一新风格，1908 年衍生出艺术合作社。"
+    trans:
+      name_original: "Spolek výtvarných umělců Mánes"
+      name_zh: "马内斯协会"
+      name_original_language: "Czech"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立、刊物与两个后果。"
+      "成立": "1887 年"
+      "刊物": "《自由趋势》，有分离派精神"
+      "办展立场": "反对传统取向和等级制的艺术，代之以新的现代捷克风格「现代的」（Moderna）"
+      "后果一": "1908 年成立「艺术合作社」"
+      "主要成员": "建筑师扬·科特拉"
+      "本章未载": "会员数、展览场所、与维也纳分离派的往来"
+    tags: [ch12, institution, czech, association, periodical]
+    rel:
+      - ["publications/volne-smeri.md", "creator_of", "开始发行一本有着“分离派”精神的杂志，被称作《自由趋势》（Volné Směry）", "第12章 L471"]
+      - ["persons/jan-kotera.md", "associated_person", "“马内斯协会”的一位主要成员是建筑师扬·科特拉", "第12章 L473"]
+      - ["institutions/artel-cooperative.md", "predecessor_of", "这场运动的一个结果是在一个类似于“维也纳工作室”的基础上于1908年成立的“艺术合作社”", "第12章 L471"]
+    note: "本章给它三个动作：办刊、办展、办合作社（L471）。三件事合起来，是一套完整的「制度替代风格」的路线。"
+
+  - slug: volne-smeri
+    type: "publication"
+    title: "《自由趋势》"
+    en: "Volné Směry"
+    sub_type: "periodical"
+    sec: "ch12.S07"
+    topic: "ch12-s07-czech"
+    role: "source_publication"
+    loc: "第12章 L471"
+    desc: "马内斯协会的杂志，带分离派精神；宣传「现代的」这一新捷克风格。"
+    trans:
+      title_original: "Volné Směry"
+      title_zh: "自由趋势"
+      title_original_language: "Czech"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记主办与主张。"
+      "主办": "马内斯协会"
+      "精神": "分离派"
+      "主张": "反对传统取向和等级制的艺术，推「现代的」（Moderna）"
+      "本章未载": "创刊年、期数、编辑"
+    tags: [ch12, publication, czech, periodical, secession]
+    rel:
+      - ["institutions/manes-society.md", "published_by", "开始发行一本有着“分离派”精神的杂志，被称作《自由趋势》（Volné Směry）", "第12章 L471"]
+    note: "它与《圣春》《潘》同类，但有一点不同：它明确提出了一个本地风格的名称（Moderna）（L471）。"
+
+  - slug: artel-cooperative
+    type: "institution"
+    title: "艺术合作社"
+    en: "Artěl Cooperative"
+    sub_type: "workshop_cooperative"
+    sec: "ch12.S07"
+    topic: "ch12-s07-czech"
+    role: "key_institution"
+    loc: "第12章 L471"
+    desc: "1908 年成立，仿维也纳工作室；生产家具、玻璃、陶瓷、玩具、珠宝等用于现代室内的物品。"
+    trans:
+      name_original: "Artěl"
+      name_zh: "艺术合作社"
+      name_original_language: "Czech"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记成立、原型与产品。"
+      "成立": "1908 年"
+      "原型": "类似于维也纳工作室"
+      "产品": "家具、玻璃、陶瓷、玩具、珠宝和其他用于现代室内的物品"
+      "本章未载": "成员、规模、存续时间"
+    tags: [ch12, institution, czech, cooperative, workshop]
+    rel:
+      - ["institutions/wiener-werkstaette.md", "variant_of", "在一个类似于“维也纳工作室”的基础上于1908年成立的“艺术合作社”", "第12章 L471"]
+      - ["institutions/manes-society.md", "successor_of", "这场运动的一个结果是在一个类似于“维也纳工作室”的基础上于1908年成立的“艺术合作社”", "第12章 L471"]
+    note: "它是本章「工作室模式向东扩散」的证据（L471）：维也纳 1903 年，布拉格 1908 年，五年之差。"
+
+  - slug: jan-kotera
+    type: "person"
+    title: "扬·科特拉"
+    en: "Jan Kotěra"
+    sub_type: "architect"
+    sec: "ch12.S07"
+    topic: "ch12-s07-czech"
+    role: "key_person"
+    loc: "第12章 L473"
+    desc: "瓦格纳的学生；回国后执教并推捷克现代建筑，从公寓、住宅群一直设计到电车车厢。"
+    trans:
+      name_original: "Jan Kotěra"
+      name_zh: "扬·科特拉"
+      name_original_language: "Czech"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的师承、职务与作品范围。"
+      "生卒": "1871—1923 年"
+      "师承": "曾在维也纳跟随奥托·瓦格纳学习建筑"
+      "职务": "在布拉格应用艺术学院执教"
+      "处境": "是一位重要人物，虽然他并不总是一个受欢迎的人"
+      "原则": "遵循瓦格纳对合理结构的强调"
+      "建筑": "皮特卡公寓、贝西涅的摩卡公馆、洛乌尼的铁路职员住宅群"
+      "设计范围": "餐具、玻璃、家具、室内、地毯、油毡、壁纸装饰，甚至布拉格的电车车厢与客车车厢"
+      "本章未载": "其他建筑、教学影响"
+    tags: [ch12, person, czech, architecture, design]
+    rel:
+      - ["persons/otto-wagner.md", "influenced_by", "他曾在维也纳跟随奥托·瓦格纳学习建筑", "第12章 L473"]
+      - ["institutions/manes-society.md", "member_of", "“马内斯协会”的一位主要成员是建筑师扬·科特拉（Jan Kotěra, 1871—1923年）", "第12章 L473"]
+    note: "本章用他显示「一个人覆盖一条产品线」（L473）：从公寓到电车车厢都做。这与伯恩斯在德国的多重身份是同一现象。"
+
+  - slug: stanislaw-wyspianski
+    type: "person"
+    title: "斯坦尼斯拉夫·沃斯皮安斯基"
+    en: "Stanisław Wyspiański"
+    sub_type: "artist_playwright"
+    sec: "ch12.S07"
+    topic: "ch12-s07-poland"
+    role: "key_person"
+    loc: "第12章 L477"
+    desc: "克拉卡夫新艺术的中心人物；看遍西欧北欧大教堂后带回行会理想，做壁画、彩绘玻璃、书籍与舞台。"
+    trans:
+      name_original: "Stanisław Wyspiański"
+      name_zh: "斯坦尼斯拉夫·沃斯皮安斯基"
+      name_original_language: "Polish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的旅行、主张与门类。"
+      "生卒": "1869—1907 年"
+      "身份": "艺术家；克拉卡夫成为新艺术中心的原因之一"
+      "旅行": "参观西欧和北欧的大教堂之后，拥护中世纪手工艺协会的理想与对艺术综合性的信念"
+      "壁画与玻璃": "绘制壁画，为一些教堂设计彩绘玻璃窗"
+      "主张": "鼓励批量化生产的产品能够被良好设计的观点"
+      "书籍": "为文化杂志《生活》设计花卉图案；为《荷马史诗》做插图"
+      "其他": "为剧院工作，为自己的戏剧做服装和舞台设计"
+      "本章未载": "剧作、绘画、早逝"
+    tags: [ch12, person, poland, stained_glass, book_design]
+    rel:
+      - ["publications/zycie.md", "illustrator_of", "他为文化杂志《生活》（Zycie）设计的花卉图案", "第12章 L477"]
+    note: "本章给他一条少见的主张（L477）：一个做壁画与彩绘玻璃的人，同时「鼓励批量化生产的产品被良好设计」。这条主张把他与英国工艺运动分开了。"
+
+  - slug: stanislaw-przybyszewski
+    type: "person"
+    title: "斯坦尼斯拉夫·普利兹贝斯沃斯基"
+    en: "Stanisław Przybyszewski"
+    sub_type: "writer"
+    sec: "ch12.S07"
+    topic: "ch12-s07-poland"
+    role: "supporting_source"
+    loc: "第12章 L477"
+    desc: "波兰作家；与沃斯皮安斯基一起使克拉卡夫成为新艺术的中心。"
+    trans:
+      name_original: "Stanisław Przybyszewski"
+      name_zh: "斯坦尼斯拉夫·普利兹贝斯沃斯基"
+      name_original_language: "Polish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他与克拉卡夫的关系。"
+      "生卒": "1868—1927 年"
+      "身份": "作家"
+      "在本章的作用": "由于他与沃斯皮安斯基在克拉卡夫的出现，克拉卡夫成为新艺术的中心"
+      "本章未载": "作品、柏林时期、与《幻想》的关系"
+    tags: [ch12, person, poland, literature]
+    rel:
+      - ["publications/chimera.md", "associated_person", "由于斯坦尼斯拉夫·普利兹贝斯沃斯基（Stanislaw Przybyszowski, 1868—1927年）和斯坦尼斯拉夫·沃斯皮安斯基", "第12章 L477"]
+    note: "薄卡。本章只给他一个位置：让一座城市成为中心的人之一（L477）。"
+
+  - slug: zycie
+    type: "publication"
+    title: "《生活》"
+    en: "Życie"
+    sub_type: "periodical"
+    sec: "ch12.S07"
+    topic: "ch12-s07-poland"
+    role: "source_publication"
+    loc: "第12章 L477"
+    desc: "克拉卡夫的文化杂志；沃斯皮安斯基为它设计花卉图案。"
+    trans:
+      title_original: "Życie"
+      title_zh: "生活"
+      title_original_language: "Polish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它是沃斯皮安斯基的平面作品载体。"
+      "性质": "文化杂志"
+      "地点": "克拉卡夫"
+      "沃斯皮安斯基的工作": "为它设计花卉图案"
+      "本章未载": "创刊年、期数、编辑"
+    tags: [ch12, publication, poland, periodical]
+    rel:
+      - ["persons/stanislaw-wyspianski.md", "illustrated_by", "他为文化杂志《生活》（Zycie）设计的花卉图案", "第12章 L477"]
+    note: "薄卡。《生活》与《幻想》是波兰的两本杂志，本章只用它们各自一句话（L477、L479）。"
+
+  - slug: jan-bukowski
+    type: "person"
+    title: "让·布考斯基"
+    en: "Jan Bukowski"
+    sub_type: "book_designer"
+    sec: "ch12.S07"
+    topic: "ch12-s07-poland"
+    role: "key_person"
+    loc: "第12章 L479"
+    desc: "波兰书籍设计师；莫里斯的信徒，1904 年成为克拉卡夫大学印刷厂负责人。"
+    trans:
+      name_original: "Jan Bukowski"
+      name_zh: "让·布考斯基"
+      name_original_language: "Polish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的师承与职位。"
+      "生卒": "1873—1943 年"
+      "身份": "把装饰艺术带入书籍设计与插图的艺术家"
+      "思想来源": "对威廉·莫里斯的作品有着强烈的兴趣"
+      "1904 年": "成为克拉卡夫大学印刷厂的负责人"
+      "本章未载": "书籍作品、插图、教学"
+    tags: [ch12, person, poland, book_design, printing]
+    rel:
+      - ["persons/william-morris.md", "influenced_by", "他对威廉·莫里斯的作品有着强烈的兴趣", "第12章 L479"]
+      - ["institutions/university-of-cracow-printing-house.md", "associated_institution", "并于1904年成为克拉卡夫大学印刷厂的负责人", "第12章 L479"]
+    note: "他的位置与格罗斯伯格、莫里斯相同：一个印刷厂的管理者，决定了书籍长什么样（L479）。"
+
+  - slug: university-of-cracow-printing-house
+    type: "institution"
+    title: "克拉卡夫大学印刷厂"
+    en: "Jagiellonian University Printing House"
+    sub_type: "printery"
+    sec: "ch12.S07"
+    topic: "ch12-s07-poland"
+    role: "supporting_source"
+    loc: "第12章 L479"
+    desc: "1904 年起由布考斯基负责；波兰书籍艺术的生产端。"
+    trans:
+      name_original: "Drukarnia Uniwersytetu Jagiellońskiego"
+      name_zh: "克拉卡夫大学印刷厂"
+      name_original_language: "Polish"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "薄卡：本章只记负责人。"
+      "地点": "克拉卡夫"
+      "1904 年": "布考斯基成为负责人"
+      "本章未载": "成立年、设备、出版书目"
+    tags: [ch12, institution, poland, printing]
+    rel:
+      - ["persons/jan-bukowski.md", "associated_person", "并于1904年成为克拉卡夫大学印刷厂的负责人", "第12章 L479"]
+    note: "薄卡。本章只出现一次（L479），作用是把「莫里斯式书籍」落到一座具体的印刷厂上。"
+
+  - slug: chimera
+    type: "publication"
+    title: "《幻想》"
+    en: "Chimera"
+    sub_type: "periodical"
+    sec: "ch12.S07"
+    topic: "ch12-s07-poland"
+    role: "key_institution"
+    loc: "第12章 L479"
+    desc: "1901 年在华沙创办的文学艺术杂志；宣扬「为艺术而艺术」，1907 年因被看作精英主义而停刊。"
+    trans:
+      title_original: "Chimera"
+      title_zh: "幻想"
+      title_original_language: "Polish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记创办、立场与停刊。"
+      "创办": "1901 年"
+      "地点": "华沙"
+      "性质": "小杂志，出版书籍、海报、插图和装饰图案"
+      "立场": "宣扬「为艺术而艺术」"
+      "参与者": "麦赫夫（书籍、海报、插图、装饰图案）；沃凯维茨；戴比克；欧坤"
+      "停刊": "1907 年"
+      "停刊原因": "被看作精英主义的，并与新出现的民族主义观点不一致"
+      "本章未载": "期数、主编、印量"
+    tags: [ch12, publication, poland, periodical, aestheticism]
+    rel:
+      - ["persons/edward-okun.md", "illustrator_of", "以及书籍插图师爱德华·欧坤（Edward Okun, 1872—1945年）", "第12章 L479"]
+      - ["persons/stanislaw-przybyszewski.md", "associated_person", "这是另一个成立于1901年，出版于华沙的小杂志", "第12章 L479"]
+    note: "它的停刊理由是本章最好的一句政治判断（L479）：纯艺术在民族主义高涨的地方，会被当成不爱国。卡片把这句完整保留。"
+
+  - slug: edward-okun
+    type: "person"
+    title: "爱德华·欧坤"
+    en: "Edward Okuń"
+    sub_type: "illustrator"
+    sec: "ch12.S07"
+    topic: "ch12-s07-poland"
+    role: "key_person"
+    loc: "第12章 L479"
+    desc: "《幻想》的书籍插图师；拉长的弧形线强烈暗示比亚兹莱，1902 年做了封面。"
+    trans:
+      name_original: "Edward Okuń"
+      name_zh: "爱德华·欧坤"
+      name_original_language: "Polish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的线条来源与一件封面。"
+      "生卒": "1872—1945 年"
+      "身份": "书籍插图师"
+      "刊物": "《幻想》"
+      "线条": "拉长的弧形线，强烈暗示奥博利·比亚兹莱的图画"
+      "作品": "《幻想》封面，图注作 1902 年"
+      "本章未载": "绘画、其他插图"
+    tags: [ch12, person, poland, illustration, book_design]
+    rel:
+      - ["publications/chimera.md", "illustrator_of", "以及书籍插图师爱德华·欧坤（Edward Okun, 1872—1945年）", "第12章 L479"]
+      - ["persons/aubrey-beardsley.md", "influenced_by", "他拉长的弧形线强烈暗示了奥博利·比亚兹莱的图画", "第12章 L479"]
+    note: "他是本章「比亚兹莱的第二条线」（L479）：第一条在法国（德·弗赫、格拉谢特），第二条在波兰。这条线索说明插图风格的传播比建筑快得多。"

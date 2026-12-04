@@ -1,0 +1,484 @@
+
+  - slug: glasgow-school-of-art
+    type: "institution"
+    title: "格拉斯哥艺术学院"
+    en: "Glasgow School of Art"
+    sub_type: "art_school"
+    sec: "ch12.S05"
+    topic: "ch12-s05-glasgow-school"
+    role: "key_institution"
+    loc: "第12章 L248"
+    desc: "约 1840 年成立的公立设计院校；1885 年纽伯瑞任校长后脱离伦敦系统，因支持女性而做出「格拉斯哥风格」。"
+    trans:
+      name_original: "Glasgow School of Art"
+      name_zh: "格拉斯哥艺术学院"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记制度层面的三件事：归属、校长、女性。"
+      "成立": "大约 1840 年"
+      "原属": "英国公立设计院校系统的一部分，处于伦敦的控制之下"
+      "差异": "与其他一些英国学校的不同之处在于它对女性艺术家和设计师所给予的支持"
+      "1885 年": "弗朗西斯·纽伯瑞任校长"
+      "转向": "在纽伯瑞的指导和主持下，该校从英国系统中分离出来"
+      "结果": "作为一种新艺术中心的格拉斯哥艺术学院获得了国际声誉"
+      "1908 年": "10 名女性教员"
+      "1896 年": "新校舍设计项目由麦金托什获得；他负责阳台设计一直到 1909 年"
+      "本章未载": "课程结构、学生人数、与伦敦的经费关系"
+    tags: [ch12, institution, scotland, education, gender]
+    rel:
+      - ["persons/francis-newbery.md", "associated_person", "在1885年任该校校长的弗朗西斯·纽伯瑞（Francis Newbery, 1853—1946年）的指导和主持下", "第12章 L248"]
+      - ["terms/glasgow-style.md", "associated_institution", "作为一种新艺术中心的格拉斯哥艺术学院获得了国际声誉", "第12章 L248"]
+      - ["works/glasgow-school-of-art-building.md", "associated_work", "在成功获得新格拉斯哥艺术学院大楼的设计项目后", "第12章 L258"]
+      - ["persons/margaret-macdonald.md", "associated_institution", "她们都曾是格拉斯哥艺术学院的学生", "第12章 L250"]
+    note: "本章给的因果是制度性的：学校允许女性执教，才有「格拉斯哥风格」（L248–L250）。卡片因此把「10 名女性教员」当核心字段，不当花絮。"
+
+  - slug: francis-newbery
+    type: "person"
+    title: "弗朗西斯·纽伯瑞"
+    en: "Francis Newbery"
+    sub_type: "educator"
+    sec: "ch12.S05"
+    topic: "ch12-s05-glasgow-school"
+    role: "key_person"
+    loc: "第12章 L248"
+    desc: "1885 年任格拉斯哥艺术学院校长；社会主义者，主张培养大众品位而不是迎合需求，任内女性大量进入教学。"
+    trans:
+      name_original: "Francis Newbery"
+      name_zh: "弗朗西斯·纽伯瑞"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的教育主张与两项制度动作。"
+      "生卒": "1853—1946 年"
+      "职务": "1885 年起任格拉斯哥艺术学院校长"
+      "政治立场": "坚定的社会主义者"
+      "教育主张": "艺术和设计有社会角色；应该培养大众的品位而不只是迎合流行需求"
+      "制度动作一": "让学校从英国公立设计院校系统中分离出来"
+      "制度动作二": "让女性（学生与教师）在学校中发挥积极作用"
+      "结果": "到 1908 年有 10 名女性教员"
+      "推动展出的动机": "希望推动格拉斯哥学院发展，因此把「四人」送到欧洲大陆展出"
+      "本章未载": "他的绘画、任期长度、与格拉斯哥商人的关系"
+    tags: [ch12, person, scotland, education, socialism]
+    rel:
+      - ["institutions/glasgow-school-of-art.md", "associated_institution", "在1885年任该校校长的弗朗西斯·纽伯瑞（Francis Newbery, 1853—1946年）的指导和主持下", "第12章 L248"]
+      - ["persons/jessie-newbery.md", "associated_person", "杰西·纽伯瑞（Jessie Newbery, 1864—1928年），弗朗西斯的妻子", "第12章 L250"]
+    note: "他是本章唯一一位「靠改制度而不是靠作品」改变设计史的人（L248–L250）。卡片把两个制度动作放在最前，作品字段留空。"
+
+  - slug: glasgow-style
+    type: "term"
+    title: "格拉斯哥风格"
+    en: "Glasgow Style"
+    sub_type: "regional_style"
+    sec: "ch12.S05"
+    topic: "ch12-s05-glasgow-school"
+    role: "term_anchor"
+    loc: "第12章 L248"
+    desc: "格里森·怀特给格拉斯哥这一派起的绰号；特征是「男性化与女性化元素的统一」，来源是校内男女合作的制度。"
+    trans:
+      name_original: "Glasgow Style"
+      name_zh: "格拉斯哥风格"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记命名者与一条成因判断。"
+      "别名": "「苏格兰-大陆」新艺术"
+      "命名者": "《工作室》杂志编辑格里森·怀特"
+      "核心特征": "对已经被传统地分别看作是男性化和女性化元素的统一"
+      "成因": "格拉斯哥艺术学院中男性与女性之间更为开放的关系"
+      "对照": "与欧洲大陆设计师中盛行的男权观念形成鲜明对比"
+      "海外名声的来源": "「格拉斯哥四人」在欧洲大陆的展出"
+      "本章未载": "形式分析、与大陆新艺术的风格比较"
+    tags: [ch12, term, scotland, style, gender]
+    rel:
+      - ["persons/gleeson-white.md", "introduced_by", "格里森·怀特（Gleeson White）在《工作室》中写过几篇赞许他们的文章，给他们起了个“格拉斯哥四人”（Glasgow Four）的绰号", "第12章 L252"]
+      - ["institutions/glasgow-school-of-art.md", "derived_from", "这种结合是格拉斯哥艺术学院中男性与女性之间更为开放关系的结果", "第12章 L270"]
+      - ["terms/art-nouveau.md", "variant_of", "这种新艺术被称作“苏格兰-大陆”新艺术", "第12章 L248"]
+    note: "本章对这一风格的解释不是形式而是制度（L270）：男女同校 → 两种趣味并置 → 被外人看成一种风格。这条因果链是本节最硬的判断。"
+
+  - slug: gleeson-white
+    type: "person"
+    title: "格里森·怀特"
+    en: "Gleeson White"
+    sub_type: "editor_critic"
+    sec: "ch12.S05"
+    topic: "ch12-s05-glasgow-school"
+    role: "supporting_source"
+    loc: "第12章 L252"
+    desc: "《工作室》杂志编辑；给格拉斯哥这一派起名「格拉斯哥风格」与「格拉斯哥四人」。"
+    trans:
+      name_original: "Gleeson White"
+      name_zh: "格里森·怀特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他命名与写文章。"
+      "身份": "《工作室》杂志编辑"
+      "动作": "在《工作室》中写过几篇赞许「四人」的文章"
+      "命名的两个词": "格拉斯哥风格；格拉斯哥四人"
+      "本章未载": "生平、其他编辑工作"
+    tags: [ch12, person, britain, criticism, periodical]
+    rel:
+      - ["publications/the-studio.md", "contributor_to", "格里森·怀特（Gleeson White）在《工作室》中写过几篇赞许他们的文章", "第12章 L252"]
+      - ["terms/glasgow-style.md", "introducer_of", "被称作“格拉斯哥风格”", "第12章 L248"]
+    note: "薄卡。它记录一个常见机制：风格的名字往往由伦敦的编辑给出，而不是由本地人自己起（L248、L252）。"
+
+  - slug: margaret-macdonald
+    type: "person"
+    title: "玛格丽特·麦克唐纳"
+    en: "Margaret Macdonald"
+    sub_type: "designer"
+    sec: "ch12.S05"
+    topic: "ch12-s05-glasgow-school"
+    role: "key_person"
+    loc: "第12章 L250"
+    desc: "格拉斯哥四人之一；1896—1899 与姊妹弗朗西斯共用工作室，做海报、绣花板、镶嵌玻璃与浮雕金属。"
+    trans:
+      name_original: "Margaret Macdonald"
+      name_zh: "玛格丽特·麦克唐纳"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的工作室、门类与「更神秘折中」的情感。"
+      "生卒": "1865—1933 年"
+      "工作室": "1896—1899 年与姊妹弗朗西斯在格拉斯哥共用"
+      "门类": "海报、绣花板、铅条镶嵌窗玻璃、浮雕金属工艺制品"
+      "婚姻": "嫁给同窗麦金托什；二人经常合作"
+      "风格": "作品中显示出更为神秘和折中的情感"
+      "视觉来源": "凯尔特神话、象征主义绘画、日本艺术、比亚兹莱的图画"
+      "具体作品": "柳茶室中受罗塞蒂十四行诗启发的石膏板"
+      "本章未载": "独立作品年表、与麦金托什的署名分工"
+    tags: [ch12, person, scotland, design, gender]
+    rel:
+      - ["persons/frances-macdonald.md", "associated_person", "玛格丽特·麦克唐纳（Margaret Macdonald）和她的姊妹弗朗西斯（Frances）于1896年至1899年间在格拉斯哥拥有自己的工作室", "第12章 L250"]
+      - ["persons/charles-rennie-mackintosh.md", "associated_person", "她们嫁给了同窗查尔斯·雷尼·麦金托什", "第12章 L252"]
+      - ["works/willow-tea-rooms.md", "creator_of", "包括玛格丽特·麦克唐纳受英国艺术家但丁·迦百利·罗塞蒂的十四行诗所启发的石膏板", "第12章 L272"]
+      - ["terms/symbolism.md", "associated_person", "她的视觉形式参考了包括凯尔特神话（Celtic mythology）、象征主义绘画、日本艺术和奥博利·比亚兹莱的图画", "第12章 L264"]
+    note: "本章反复强调她与麦金托什「经常合作」（L264）。卡片不把她的作品归到麦金托什名下，也不夸大独立作者身份——两人署名的边界本章没写。"
+
+  - slug: frances-macdonald
+    type: "person"
+    title: "弗朗西斯·麦克唐纳"
+    en: "Frances Macdonald"
+    sub_type: "designer"
+    sec: "ch12.S05"
+    topic: "ch12-s05-glasgow-school"
+    role: "key_person"
+    loc: "第12章 L250"
+    desc: "玛格丽特的妹妹；同工作室、同门类，嫁给麦克奈尔，是「四人」中的第二位女性。"
+    trans:
+      name_original: "Frances Macdonald"
+      name_zh: "弗朗西斯·麦克唐纳"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她与姊妹的共同工作室、婚姻与展出去向。"
+      "生卒": "1873—1921 年"
+      "工作室": "1896—1899 年与姊妹玛格丽特共用"
+      "门类": "海报、绣花板、铅条镶嵌窗玻璃、浮雕金属工艺制品"
+      "婚姻": "嫁给同窗赫伯特·麦克奈尔"
+      "展出": "1895 年列日、1900 年维也纳第八届、1902 年都灵、1904 年德累斯顿"
+      "本章未载": "后期在利物浦的教学、独立作品"
+    tags: [ch12, person, scotland, design, gender]
+    rel:
+      - ["persons/margaret-macdonald.md", "associated_person", "玛格丽特·麦克唐纳（Margaret Macdonald）和她的姊妹弗朗西斯（Frances）于1896年至1899年间在格拉斯哥拥有自己的工作室", "第12章 L250"]
+      - ["persons/herbert-macnair.md", "associated_person", "她们嫁给了同窗查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh, 1868—1928年）和赫伯特·麦克奈尔（Herbert MacNair, 1870—1945年）", "第12章 L252"]
+    note: "本章对她与姐姐不作区分，两人共用一个工作室、一份门类清单（L250）。卡片照此并列，不虚构差别。"
+
+  - slug: herbert-macnair
+    type: "person"
+    title: "赫伯特·麦克奈尔"
+    en: "Herbert MacNair"
+    sub_type: "designer_architect"
+    sec: "ch12.S05"
+    topic: "ch12-s05-glasgow-school"
+    role: "key_person"
+    loc: "第12章 L252"
+    desc: "格拉斯哥四人之一；与两位麦克唐纳、麦金托什共同设计 1896 年学院展览海报，娶弗朗西斯。"
+    trans:
+      name_original: "Herbert MacNair"
+      name_zh: "赫伯特·麦克奈尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的团体位置与一张海报。"
+      "生卒": "1870—1945 年"
+      "团体": "格拉斯哥四人；与麦金托什同为「同窗」"
+      "合作作品": "1896 年格拉斯哥美术学院展览海报，与玛格丽特、弗朗西斯共同设计"
+      "海报画面": "身体修长的女性被一个中性的裸体人物所包围，后者长长的弧形头发成为背景图案的一部分"
+      "婚姻": "娶弗朗西斯·麦克唐纳"
+      "本章未载": "建筑作品、后期在利物浦的活动"
+    tags: [ch12, person, scotland, design, gender]
+    rel:
+      - ["persons/frances-macdonald.md", "associated_person", "赫伯特·麦克奈尔、玛格丽特·麦克唐纳和弗朗西斯·麦克唐纳为该市主要文化机构之一，格拉斯哥美术学院1896年展览所设计的海报", "第12章 L270"]
+      - ["terms/glasgow-style.md", "associated_person", "更为流畅的性别认同融合在赫伯特·麦克奈尔、玛格丽特·麦克唐纳和弗朗西斯·麦克唐纳", "第12章 L270"]
+    note: "本章把那张海报当作「性别融合」的证据（L270）：一个修长女性、一个中性裸体、头发变成背景图案。卡片保留这段画面描述，因为它是本节唯一的形式分析。"
+
+  - slug: jessie-marion-king
+    type: "person"
+    title: "杰西·玛丽安·金"
+    en: "Jessie Marion King"
+    sub_type: "illustrator"
+    sec: "ch12.S05"
+    topic: "ch12-s05-glasgow-school"
+    role: "supporting_source"
+    loc: "第12章 L250"
+    desc: "格拉斯哥艺术学院出身；在伦敦为「自由协会」工作，以书籍插图获得认可。"
+    trans:
+      name_original: "Jessie Marion King"
+      name_zh: "杰西·玛丽安·金"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记她的学校出身与出路。"
+      "出身": "格拉斯哥艺术学院的学生"
+      "工作地": "伦敦"
+      "雇主": "自由协会"
+      "成名方式": "作为书籍插图师获得认可"
+      "本章未载": "生卒、作品、与麦克唐纳姐妹的关系"
+    tags: [ch12, person, scotland, illustration, gender]
+    rel:
+      - ["institutions/glasgow-school-of-art.md", "associated_institution", "她们都曾是格拉斯哥艺术学院的学生", "第12章 L250"]
+      - ["institutions/liberty-and-co.md", "associated_institution", "在伦敦花费时间为“自由协会”工作", "第12章 L250"]
+    note: "薄卡。本章用她说明一件事：格拉斯哥培养的女性设计师，出路常常在伦敦（L250）。"
+
+  - slug: jessie-newbery
+    type: "person"
+    title: "杰西·纽伯瑞"
+    en: "Jessie Newbery"
+    sub_type: "designer_educator"
+    sec: "ch12.S05"
+    topic: "ch12-s05-glasgow-school"
+    role: "key_person"
+    loc: "第12章 L250"
+    desc: "弗朗西斯·纽伯瑞的妻子；在格拉斯哥艺术学院创办新系，改革刺绣教学。"
+    trans:
+      name_original: "Jessie Newbery"
+      name_zh: "杰西·纽伯瑞"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她在校内的两项作为。"
+      "生卒": "1864—1928 年"
+      "婚姻": "弗朗西斯·纽伯瑞的妻子"
+      "校内动作一": "在格拉斯哥艺术学院里创办了一个新系"
+      "校内动作二": "对刺绣教学进行了改革"
+      "本章未载": "刺绣作品、系名、学生"
+    tags: [ch12, person, scotland, embroidery, education]
+    rel:
+      - ["institutions/glasgow-school-of-art.md", "associated_institution", "在格拉斯哥艺术学院里创办了一个新系", "第12章 L250"]
+      - ["persons/francis-newbery.md", "associated_person", "杰西·纽伯瑞（Jessie Newbery, 1864—1928年），弗朗西斯的妻子", "第12章 L250"]
+    note: "她是「制度内的女性」这一条的第二个样本（L250）：不办工作室，改课程。刺绣因此从手艺变成一门系科。"
+
+  - slug: glasgow-school-of-art-building
+    type: "work"
+    title: "格拉斯哥艺术学院大楼"
+    en: "Glasgow School of Art Building"
+    sub_type: "school_building"
+    sec: "ch12.S05"
+    topic: "ch12-s05-mackintosh"
+    role: "representative_work"
+    loc: "第12章 L258"
+    desc: "1896 年获设计项目；不对称石块群与成排高窗，阳台设计一直做到 1909 年，装饰严格从属于结构。"
+    trans:
+      name_original: "Glasgow School of Art"
+      name_zh: "格拉斯哥艺术学院大楼"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记立面、阳台与装饰原则。"
+      "年份": "1896 年获项目；图注作 1896—1899 年；阳台设计延续到 1909 年"
+      "设计者": "麦金托什"
+      "立面": "不对称的石块群；成排的高大工作室窗户；形式暗示神秘的、崛起的铁窗框"
+      "与大陆的差别": "引入了一种与大陆上的新艺术有着极大不同的情感"
+      "装饰原则": "装饰是有节制的，严格从属于建筑甚至是一件家具的结构"
+      "与纽伯瑞的合作": "尝试使有限数量的装饰主题在金属工艺制品、家具甚至图书馆照明设施中实现一致"
+      "本章未载": "内部平面、材料、后来的火灾与重建"
+    tags: [ch12, work, scotland, architecture, structure]
+    rel:
+      - ["persons/charles-rennie-mackintosh.md", "created_by", "在成功获得新格拉斯哥艺术学院大楼的设计项目后", "第12章 L258"]
+      - ["institutions/glasgow-school-of-art.md", "part_of", "在成功获得新格拉斯哥艺术学院大楼的设计项目后", "第12章 L258"]
+      - ["persons/francis-newbery.md", "associated_person", "麦金托什和纽伯瑞，后者坚信以艺术与手工艺的方式整合室内和室外元素", "第12章 L258"]
+    note: "本章用它立起全章第一组对立（L258、L9）：麦金托什的装饰「从属于结构」，霍塔的装饰「就是结构」。这句话是本章的开篇论点在这里落地。"
+
+  - slug: haus-eines-kunstfreundes
+    type: "work"
+    title: "艺术爱好者之家"
+    en: "Haus eines Kunstfreundes"
+    sub_type: "competition_design"
+    sec: "ch12.S05"
+    topic: "ch12-s05-mackintosh"
+    role: "representative_work"
+    loc: "第12章 L264"
+    desc: "1901 年竞赛项目；音乐室里直线垂直的理性与拉长的「托洛普式女人」曲线并置，是两种性别的合成试验。"
+    trans:
+      name_original: "Haus eines Kunstfreundes"
+      name_zh: "艺术爱好者之家"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的发起人与音乐室的处理。"
+      "年份": "1901 年"
+      "性质": "竞赛项目"
+      "发起人": "亚历山大·科赫，达姆施塔特《室内设计杂志》的出版商"
+      "直线部分": "椅背、花架、支撑对称式排列方形设备的照明设备"
+      "曲线部分": "室内设计中拉长的托洛普式女人的曲线形象使墙显得优雅"
+      "图案": "玫瑰图案被嵌入照明灯具中，并以其他形式分布于房间总体设计"
+      "后续": "其中许多元素被吸收到希尔住宅"
+      "本章未载": "竞赛名次、图纸数量、是否建成"
+    tags: [ch12, work, scotland, interior, competition]
+    rel:
+      - ["persons/charles-rennie-mackintosh.md", "created_by", "在1901年的竞赛项目“艺术爱好者之家”（Haus eines Kunstfreundes）中", "第12章 L264"]
+      - ["persons/alexander-koch.md", "commissioned_by", "该项目由达姆施塔特（Darmstadt）的德国装饰艺术杂志《室内设计杂志》（Zeitschrift für Innendekoration）的出版商亚历山大·科赫", "第12章 L264"]
+      - ["works/hill-house.md", "predecessor_of", "“艺术爱好者之家”中的许多元素被吸收到麦金托什为出版商瓦尔特·布兰奇（Walter Blackie）设计的“希尔住宅”（Hill House）中", "第12章 L266"]
+    note: "本章用它说明「性别合成」不是口号而是构图（L264、L270）：垂直线给理性，长曲线给优雅。这也是麦金托什与玛格丽特合作的直接产物。"
+
+  - slug: alexander-koch
+    type: "person"
+    title: "亚历山大·科赫"
+    en: "Alexander Koch"
+    sub_type: "publisher"
+    sec: "ch12.S05"
+    topic: "ch12-s05-mackintosh"
+    role: "key_person"
+    loc: "第12章 L264"
+    desc: "达姆施塔特《室内设计杂志》的出版商；1901 年发起「艺术爱好者之家」竞赛，把苏格兰的方案带进德国。"
+    trans:
+      name_original: "Alexander Koch"
+      name_zh: "亚历山大·科赫"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的刊物与这次竞赛。"
+      "生卒": "原文作 186C—1939 年（OCR 坏字）"
+      "地点": "达姆施塔特"
+      "刊物": "《室内设计杂志》（Zeitschrift für Innendekoration）"
+      "身份": "德国装饰艺术杂志的出版商"
+      "1901 年": "发起「艺术爱好者之家」竞赛项目"
+      "本章未载": "他的出版社规模、其他竞赛、与艺术家领地的关系"
+    tags: [ch12, person, germany, publishing, competition]
+    rel:
+      - ["works/haus-eines-kunstfreundes.md", "commissioner_of", "该项目由达姆施塔特（Darmstadt）的德国装饰艺术杂志《室内设计杂志》（Zeitschrift für Innendekoration）的出版商亚历山大·科赫", "第12章 L264"]
+      - ["persons/charles-rennie-mackintosh.md", "associated_person", "在1901年的竞赛项目“艺术爱好者之家”（Haus eines Kunstfreundes）中，麦金托什对于这两种情感的结合很明显", "第12章 L264"]
+    note: "他在 S05 与 S06 都出现（L264、L359）：一次作为竞赛发起人，一次作为达姆施塔特的刊物主办者。生年 OCR 作 186C，卡片照录并说明。"
+
+  - slug: hill-house
+    type: "work"
+    title: "希尔住宅"
+    en: "Hill House"
+    sub_type: "house"
+    sec: "ch12.S05"
+    topic: "ch12-s05-mackintosh"
+    role: "representative_work"
+    loc: "第12章 L266"
+    desc: "为出版商布兰奇设计；外观接近沃塞的乡村别墅，室内由麦金托什与玛格丽特包办，卧室里放着网格梯背椅。"
+    trans:
+      name_original: "Hill House"
+      name_zh: "希尔住宅"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记外观来源、室内分工与一件家具。"
+      "业主": "出版商瓦尔特·布兰奇（Walter Blackie）"
+      "结识缘由": "布兰奇出版公司的书籍设计师托文·莫里斯"
+      "外观来源": "在简洁性方面与沃塞的英国乡村别墅一致"
+      "原创性所在": "不规则形式、窗户设置以及其他独特元素"
+      "类型关联": "与苏格兰贵族密集的传统城堡的惯例有强烈联系"
+      "室内": "麦金托什与玛格丽特一起设计家具、装饰性墙壁嵌板、窗帘，甚至一个大厅钟"
+      "家具": "卧室的网格梯背椅"
+      "本章未载": "建造年份（图注作 1904 年）、结构、现存状态"
+    tags: [ch12, work, scotland, architecture, interior]
+    rel:
+      - ["persons/charles-rennie-mackintosh.md", "created_by", "麦金托什为出版商瓦尔特·布兰奇（Walter Blackie）设计的“希尔住宅”（Hill House）", "第12章 L266"]
+      - ["works/ladder-back-chair.md", "contains", "包括卧室的网格梯背椅", "第12章 L266"]
+      - ["persons/c-f-a-voysey.md", "influenced_by", "“希尔住宅”的外观在一定程度上在简洁性方面与查尔斯·艾奈斯立·沃塞的英国乡村别墅一致", "第12章 L266"]
+      - ["persons/margaret-macdonald.md", "associated_person", "麦金托什与玛格丽特一起，为室内设计了家具", "第12章 L266"]
+    note: "本章对它的处理是「三重来源」：沃塞的简洁、苏格兰城堡的密集、麦金托什的原创（L266）。卡片保留这三句并置，不收成「风格成熟」一句。"
+
+  - slug: ladder-back-chair
+    type: "work"
+    title: "梯背椅"
+    en: "Ladder-back Chair"
+    sub_type: "furniture"
+    sec: "ch12.S05"
+    topic: "ch12-s05-mackintosh"
+    role: "representative_work"
+    loc: "第12章 L266"
+    desc: "希尔住宅卧室里的网格梯背椅（1904 年）；「方格子」在椅子上最纯粹的一次出现。"
+    trans:
+      name_original: "Ladder-back chair"
+      name_zh: "梯背椅"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与「方格子」的关系。"
+      "年份": "图注作 1904 年"
+      "所在": "希尔住宅卧室"
+      "形式": "网格状梯背"
+      "对应论点": "麦金托什「因其而闻名的方格子」"
+      "本章未载": "材料、尺寸、产量"
+    tags: [ch12, work, scotland, furniture, grid]
+    rel:
+      - ["works/hill-house.md", "part_of", "包括卧室的网格梯背椅", "第12章 L266"]
+      - ["persons/charles-rennie-mackintosh.md", "created_by", "包括卧室的网格梯背椅", "第12章 L266"]
+      - ["terms/whiplash-line.md", "challenges_claim", "椅子上整洁的方格子", "第12章 L9"]
+    note: "本章开篇就用这把椅子对掉霍塔的卷须（L9）。卡片因此把它写成「反命题的实物」，而不只是一件家具。"
+
+  - slug: catherine-cranston
+    type: "person"
+    title: "凯瑟琳·克兰斯顿"
+    en: "Catherine Cranston"
+    sub_type: "patron_businesswoman"
+    sec: "ch12.S05"
+    topic: "ch12-s05-mackintosh"
+    role: "key_person"
+    loc: "第12章 L272"
+    desc: "格拉斯哥的茶馆经营者；1901—1917 年委托麦金托什设计四个公共茶馆，给设计师提供了家用市场不允许的想象力。"
+    trans:
+      name_original: "Catherine Cranston"
+      name_zh: "凯瑟琳·克兰斯顿"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她作为赞助人的作用。"
+      "生卒": "1849—1934 年"
+      "身份": "格拉斯哥女性赞助人中的领头人物"
+      "委托期": "1901 至 1917 年间"
+      "委托内容": "四个公共茶馆"
+      "委托的意义": "茶馆家具为设计师提供了比家用家具市场所能接受的更具想象力的可能"
+      "本章未载": "茶馆经营规模、其他委托的建筑师"
+    tags: [ch12, person, scotland, patronage, gender]
+    rel:
+      - ["works/willow-tea-rooms.md", "commissioner_of", "在1901至1917年间，她委托麦金托什设计了四个公共茶馆", "第12章 L272"]
+      - ["persons/charles-rennie-mackintosh.md", "commissioner_of", "在1901至1917年间，她委托麦金托什设计了四个公共茶馆", "第12章 L272"]
+    note: "本章把「女性作为赞助人」单列一段（L272），与前面「女性作为设计师」并列。卡片因此把她写成 key_person 而不是 Note。她的委托是麦金托什最有想象力的家具的唯一出口。"
+
+  - slug: willow-tea-rooms
+    type: "work"
+    title: "柳茶室"
+    en: "Willow Tea Rooms"
+    sub_type: "commercial_interior"
+    sec: "ch12.S05"
+    topic: "ch12-s05-mackintosh"
+    role: "representative_work"
+    loc: "第12章 L272"
+    desc: "克兰斯顿的茶馆之一；杨柳树与叶的图案出现在铁件、配件与石膏雕塑上，包括玛格丽特做的罗塞蒂主题石膏板。"
+    trans:
+      name_original: "Willow Tea Rooms"
+      name_zh: "柳茶室"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记装饰元素与生产限制。"
+      "业主": "凯瑟琳·克兰斯顿"
+      "设计": "麦金托什；部分装饰由玛格丽特·麦克唐纳完成"
+      "装饰母题": "杨柳树和杨柳叶，见于铁制品、各种配件和石膏雕塑"
+      "石膏板": "玛格丽特受罗塞蒂十四行诗启发所作"
+      "生产限制": "当时多功能家具的生产足以满足茶馆布置，但这些设计从未面向更广泛的大众批量化生产"
+      "本章未载": "开设年份、分店、现状"
+    tags: [ch12, work, scotland, interior, commercial]
+    rel:
+      - ["persons/catherine-cranston.md", "commissioned_by", "在1901至1917年间，她委托麦金托什设计了四个公共茶馆", "第12章 L272"]
+      - ["persons/charles-rennie-mackintosh.md", "created_by", "在柳茶茶馆（Willow Tea Rooms）中，其装饰元素详细表现了杨柳树和杨柳叶", "第12章 L272"]
+      - ["persons/margaret-macdonald.md", "creator_of", "包括玛格丽特·麦克唐纳受英国艺术家但丁·迦百利·罗塞蒂的十四行诗所启发的石膏板", "第12章 L272"]
+    note: "本章对它的判断落在「没量产」上（L272）：这是麦金托什最好的一批家具，也是从来没进入市场的一批。这句与 S06 德国的人数字形成直接对照。"

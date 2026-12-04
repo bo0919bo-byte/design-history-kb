@@ -1,0 +1,485 @@
+
+  - slug: jugendstil
+    type: "term"
+    title: "青年风格"
+    en: "Jugendstil"
+    sub_type: "design_movement"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "term_anchor"
+    loc: "第12章 L279"
+    desc: "德国的「新艺术」；名字取自 1896 年慕尼黑的《青年》杂志，思想背景是尼采对启蒙理性主义的挑战。"
+    trans:
+      name_original: "Jugendstil"
+      name_zh: "青年风格"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记名称来源与思想背景。"
+      "名称来源": "首次出版于 1896 年的慕尼黑文学杂志《青年》"
+      "思想背景": "启蒙理性主义受到尼采哲学的挑战；他对个体的狂热与对中产阶级文化的批评为青年风格做好了准备"
+      "产业前提": "1873—1913 年间德国迅速成长为产业力量；但非工业化部分欠发达，超过两百万人仍在传统手工企业工作"
+      "本章未载": "与比利时、法国新艺术的形式比较"
+    tags: [ch12, term, germany, movement, modernity]
+    rel:
+      - ["publications/jugend.md", "derived_from", "该运动的名字取自首次出版于1896年的慕尼黑的文学杂志《青年》（Jugend）", "第12章 L283"]
+      - ["persons/friedrich-nietzsche.md", "derived_from", "启蒙理性主义（Enlightenment rationalism）受到了弗里德里希·尼采（Friedrich Nietzsche）的哲学的挑战", "第12章 L279"]
+      - ["terms/art-nouveau.md", "variant_of", "相当于德国人的新艺术风格（Art Nouveau）", "第12章 L279"]
+    note: "本章给德国设了一个双重前提：工厂比欧洲大部分都现代，手工企业里还养着两百万人（L279）。这条并存解释了为什么德国的青年风格同时长出了字体工业和三千人的金属厂。"
+
+  - slug: friedrich-nietzsche
+    type: "person"
+    title: "弗里德里希·尼采"
+    en: "Friedrich Nietzsche"
+    sub_type: "philosopher"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "supporting_source"
+    loc: "第12章 L279"
+    desc: "本章把他当作青年风格的思想前提：对个体的狂热与对中产阶级文化的批评，替一场反理性主义的装饰运动开了路。"
+    trans:
+      name_original: "Friedrich Nietzsche"
+      name_zh: "弗里德里希·尼采"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他被引的两个论点。"
+      "身份": "哲学家"
+      "被挑战的对象": "启蒙理性主义"
+      "两个论点": "对个体的狂热；对中产阶级文化的批评"
+      "本章的判断": "在某种意义上为青年风格做好了准备"
+      "在本章的另一处": "因色-沃莱革公司早期印过他的《查拉图斯特拉如是说》与《看这个人》"
+      "本章未载": "著作年表、与瓦格纳的关系"
+    tags: [ch12, person, germany, philosophy, modernity]
+    rel:
+      - ["terms/jugendstil.md", "influenced", "他对个体的狂热和对中产阶级文化的批评在某种意义上为“青年风格”", "第12章 L279"]
+      - ["publications/also-sprach-zarathustra.md", "author_of", "因色－沃莱革公司在早期几年所印刷的主要书籍有弗里德里希·尼采的《查拉图斯特拉如是说》", "第12章 L341"]
+    note: "本章把他放在两个位置上：一次是青年风格的思想前提（L279），一次是凡·德·维尔德 1908 年装帧的对象（L341）。卡片把两处都留着。"
+
+  - slug: jugend
+    type: "publication"
+    title: "《青年》"
+    en: "Jugend"
+    sub_type: "periodical"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "key_institution"
+    loc: "第12章 L283"
+    desc: "1896 年慕尼黑的文学杂志；每期换封面与新报头，让插图师直接设计刊头——青年风格的名字由此而来。"
+    trans:
+      title_original: "Jugend"
+      title_zh: "青年"
+      title_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办、版面机制与作者群。"
+      "创刊": "1896 年，慕尼黑"
+      "创办者与编辑": "乔治·赫斯"
+      "内容": "艺术和文学中的新动向，以及精神性主题，如自然崇拜"
+      "版面机制": "每一期的封面都要更换；允许艺术家设计一个与封面设计相一致的新报头"
+      "主要艺术家与插图师": "克里斯坦森、布鲁诺·保罗、凡·祖博世、伯恩斯、艾克曼、雷曼施密特、潘考克"
+      "作者的兼业": "他们所有人也都非常活跃地从事装饰艺术"
+      "本章未载": "印量、停刊年、出版方"
+    tags: [ch12, publication, germany, periodical, typography]
+    rel:
+      - ["persons/george-hirth.md", "created_by", "该杂志由艺术家和哲学家乔治·赫斯（George Hirth, 1841—1916年）创办并任编辑", "第12章 L283"]
+      - ["terms/jugendstil.md", "source_of", "该运动的名字取自首次出版于1896年的慕尼黑的文学杂志《青年》（Jugend）", "第12章 L283"]
+      - ["persons/otto-eckmann.md", "contributor_to", "主要艺术家和插图师有汉斯·克里斯坦森", "第12章 L283"]
+      - ["persons/bruno-paul.md", "contributor_to", "主要艺术家和插图师有汉斯·克里斯坦森（Hans Christensen, 1866—1945年）、布鲁诺·保罗", "第12章 L283"]
+      - ["persons/peter-behrens.md", "contributor_to", "皮特·伯恩斯（Peter Behrens, 1868—1940年）", "第12章 L283"]
+    note: "它的机制比它的内容重要：每期换封面、每期换报头（L283）。这让一批插图师变成了刊头设计师，再变成字体设计师——本章那条「杂志→铸造厂→字体」的链条从这里开始。"
+
+  - slug: george-hirth
+    type: "person"
+    title: "乔治·赫斯"
+    en: "George Hirth"
+    sub_type: "editor"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "key_person"
+    loc: "第12章 L283"
+    desc: "《青年》的创办者与编辑；艺术家兼哲学家，把杂志做成一场运动的名字来源。"
+    trans:
+      name_original: "George Hirth"
+      name_zh: "乔治·赫斯"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他与杂志。"
+      "生卒": "1841—1916 年"
+      "身份": "艺术家和哲学家"
+      "职务": "《青年》的创办者与编辑"
+      "本章未载": "其他出版活动、政治立场"
+    tags: [ch12, person, germany, publishing, periodical]
+    rel:
+      - ["publications/jugend.md", "creator_of", "该杂志由艺术家和哲学家乔治·赫斯（George Hirth, 1841—1916年）创办并任编辑", "第12章 L283"]
+    note: "薄卡。本章对他只有一句介绍（L283），但这一句决定了整场运动的名称。"
+
+  - slug: otto-eckmann
+    type: "person"
+    title: "奥托·艾克曼"
+    en: "Otto Eckmann"
+    sub_type: "designer_typographer"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "key_person"
+    loc: "第12章 L285"
+    desc: "《潘》的书页小插图作者；用扁形笔写字，1900 年做出艾克曼体——德国第一种反映现代感性的字体。"
+    trans:
+      name_original: "Otto Eckmann"
+      name_zh: "奥托·艾克曼"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的小插图、笔与字体。"
+      "生卒": "1865—1902 年"
+      "为《潘》所做": "书页边缘小插图，是该刊的第一个"
+      "工具": "用扁形笔写字母，与奥理奥勒相似"
+      "影响来源": "与欧洲其他地方的新艺术艺术家一样，受日本美学影响"
+      "字体": "艾克曼体，1900 年由鲁哈德斯铸造厂铸成"
+      "字体特征": "不是直接从罗马字体发展而来；带德文黑体的不规则与交角因素，也有传统罗马字母表里没有的优美笔触"
+      "适用": "相对于正文更适合书籍、杂志的标题与题头"
+      "历史评价": "很可能是德国第一种反映出现代感性的字体"
+      "1901 年": "出版《艾克曼体范例》，进一步传播他的字体设计想法"
+      "本章未载": "绘画、室内设计、早逝原因"
+    tags: [ch12, person, germany, typography, illustration]
+    rel:
+      - ["publications/pan.md", "illustrator_of", "《潘》以新艺术风格的平面艺术家奥托·艾克曼（Otto Eckmann）首次做出来的书页边缘小插图为特色", "第12章 L285"]
+      - ["terms/eckmann-typeface.md", "creator_of", "将一种艾克曼字母表铸造成金属字体，被称作艾克曼体", "第12章 L285"]
+      - ["terms/japonisme.md", "associated_person", "艾克曼也是用扁形笔写字母，反映出与欧洲其他地方的新艺术的艺术家同样的受到了日本美学的影响。", "第12章 L305"]
+    note: "本章把他与奥理奥勒并列（L305）：两人都用扁形笔、都受日本影响、字体都由铸造厂接手。差别在字形归属——一个走向罗马体，一个留在黑体与罗马之间。"
+
+  - slug: eckmann-typeface
+    type: "term"
+    title: "艾克曼体"
+    en: "Eckmann"
+    sub_type: "typeface"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "term_anchor"
+    loc: "第12章 L285"
+    desc: "1900 年鲁哈德斯铸造厂铸成；德国第一种现代感性字体，也是通往无衬线体的中间站。"
+    trans:
+      name_original: "Eckmann"
+      name_zh: "艾克曼体"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记铸造、字形来源与历史位置。"
+      "年份": "1900 年"
+      "铸造厂": "鲁哈德斯铸造厂（Rudhard'sche Foundry），后为柯林斯坡铸造厂"
+      "设计者": "奥托·艾克曼"
+      "连带产品": "铸造厂还铸了他的一些装饰，把《潘》的装饰美学传播到更广泛的出版物"
+      "字形来源": "不是直接来自罗马字体；混有德文黑体的不规则与交角，也有罗马字母表没有的笔触"
+      "历史位置": "很可能是德国第一种反映出现代感性的字体；通向 1906 年的阿克兹登兹·格罗塔斯克体，再通向福图拉体与卡贝体"
+      "本章未载": "字符集、字重、销售数据"
+    tags: [ch12, term, germany, typography, typeface]
+    rel:
+      - ["persons/otto-eckmann.md", "created_by", "将一种艾克曼字母表铸造成金属字体，被称作艾克曼体", "第12章 L285"]
+      - ["institutions/klingspor-foundry.md", "created_by", "1900年，鲁哈德斯铸造厂（Rudhard'sche Foundry）将一种艾克曼字母表铸造成金属字体", "第12章 L285"]
+      - ["terms/auriol-typeface.md", "variant_of", "与奥理奥勒体相似，艾克曼体不是直接从罗马字体中发展出来的", "第12章 L305"]
+    note: "本章用它给德国字体排了一条线：艾克曼体（1900）→ 阿克兹登兹·格罗塔斯克体（1906）→ 福图拉体与卡贝体（约 1920 年代）（L305）。这条线是本章唯一一处跨二十年的技术演化叙述。"
+
+  - slug: klingspor-foundry
+    type: "institution"
+    title: "柯林斯坡铸造厂"
+    en: "Klingspor Foundry"
+    sub_type: "type_foundry"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "key_institution"
+    loc: "第12章 L285"
+    desc: "原鲁哈德斯铸造厂，厂长卡尔·柯林斯坡；铸了艾克曼体与伯恩斯-施密特体，把青年风格的字体做成商品。"
+    trans:
+      name_original: "Klingspor Foundry"
+      name_zh: "柯林斯坡铸造厂"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的两次铸字与一次改名。"
+      "原名": "鲁哈德斯铸造厂（Rudhard'sche Foundry）"
+      "地点": "美因河畔奥芬巴赫"
+      "厂长": "卡尔·柯林斯坡"
+      "改名": "工厂不久也变成柯林斯坡铸造厂"
+      "1900 年": "铸造艾克曼体"
+      "1902 年": "发布伯恩斯-施密特体"
+      "本章未载": "成立年、规模、其他字体"
+    tags: [ch12, institution, germany, typography, foundry]
+    rel:
+      - ["terms/eckmann-typeface.md", "creator_of", "1900年，鲁哈德斯铸造厂（Rudhard'sche Foundry）将一种艾克曼字母表铸造成金属字体", "第12章 L285"]
+      - ["terms/behrens-typeface.md", "creator_of", "随着艾克曼体的成功，卡尔·柯林斯坡决定发布另一种由青年风格设计师设计的字体伯恩斯－施密特体", "第12章 L331"]
+      - ["persons/otto-eckmann.md", "associated_person", "该厂厂长为卡尔·柯林斯坡（Karl Klingspor）", "第12章 L285"]
+    note: "它与法国的培诺特公司同型：艺术家画线，铸造厂铸金属，字体挂艺术家的名（L285、L331）。两家厂在两年内先后成立这条产品线，说明这是行业动作而不是个人趣味。"
+
+  - slug: boecklin-typeface
+    type: "term"
+    title: "博科林体"
+    en: "Böcklin"
+    sub_type: "typeface"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "term_anchor"
+    loc: "第12章 L313"
+    desc: "1908 年斯图加特奥托·韦斯特铸造厂发布；以画家博科林命名，把比利时与法国的流畅线条搬到字体上。"
+    trans:
+      name_original: "Böcklin"
+      name_zh: "博科林体"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的发布者、命名与来源。"
+      "年份": "图注作 1908 年"
+      "铸造厂": "斯图加特的奥托·韦斯特铸造厂（Schriftgiesserei Otto Weisert）"
+      "设计者": "韦斯特亲自设计"
+      "命名": "以德国象征主义画家阿诺德·博科林命名，他在该字体发布前几年去世"
+      "字形来源": "把比利时和法国新艺术的流畅线条转移到字体上；形式也受标准罗马衬线体启发"
+      "传播": "或许是这类新奇字体中传播最广泛的一种"
+      "本章未载": "字符集、销售范围、改刻版本"
+    tags: [ch12, term, germany, typography, typeface]
+    rel:
+      - ["persons/arnold-boecklin.md", "associated_person", "以德国象征主义画家阿诺德·博科林（Arnold Böcklin）的名字命名", "第12章 L313"]
+      - ["terms/art-nouveau.md", "derived_from", "设计师将比利时和法国新艺术的流畅线条转移到字体上", "第12章 L313"]
+    note: "本章对它的判断是「折衷主义」（L313）：线条是法国和比利时的，骨架是罗马衬线的，名字是德国画家的。这种拼合正是「新奇字体」的定义。"
+
+  - slug: arnold-boecklin
+    type: "person"
+    title: "阿诺德·博科林"
+    en: "Arnold Böcklin"
+    sub_type: "painter"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "supporting_source"
+    loc: "第12章 L313"
+    desc: "德国象征主义画家；一种字体以他的名字命名，而他在字体发布前几年已去世。"
+    trans:
+      name_original: "Arnold Böcklin"
+      name_zh: "阿诺德·博科林"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他是象征主义画家、被用作字体名。"
+      "身份": "德国象征主义画家"
+      "与本卡的关系": "博科林体以他的名字命名"
+      "时间": "在该字体发布之前几年去世"
+      "本章未载": "生卒、代表作、与瑞士的关系"
+    tags: [ch12, person, germany, painting, symbolism]
+    rel:
+      - ["terms/boecklin-typeface.md", "name_authority_for", "以德国象征主义画家阿诺德·博科林（Arnold Böcklin）的名字命名", "第12章 L313"]
+    note: "薄卡。本章用他说明「字体命名的对象常常与字体无关」：一个已故画家成了畅销字体的商标（L313）。"
+
+  - slug: behrens-typeface
+    type: "term"
+    title: "伯恩斯-施密特体"
+    en: "Behrens-Schrift"
+    sub_type: "typeface"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "term_anchor"
+    loc: "第12章 L331"
+    desc: "1902 年柯林斯坡铸造厂发布、伯恩斯设计；用钢笔写的介于罗马体与哥特体之间的字体，正文稠密如乔叟体。"
+    trans:
+      name_original: "Behrens-Schrift"
+      name_zh: "伯恩斯-施密特体"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的工序、字形与比较对象。"
+      "年份": "图注作 1902 年"
+      "铸造厂": "柯林斯坡铸造厂"
+      "设计者": "皮特·伯恩斯"
+      "工具": "钢笔；与艾克曼的扁形笔相反"
+      "结果": "一种不太流畅的风格，看起来像传统罗马体或安色尔体和德国哥特体字母的混合"
+      "正文效果": "有一种与威廉·莫里斯的乔叟体相似的稠密感"
+      "引起来源": "伯恩斯为《青年》所作的首字母与装饰吸引了柯林斯坡的注意"
+      "本章未载": "字符集、字重、销售数据"
+    tags: [ch12, term, germany, typography, typeface]
+    rel:
+      - ["persons/peter-behrens.md", "created_by", "由建筑师皮特·伯恩斯（图12.18）设计", "第12章 L331"]
+      - ["institutions/klingspor-foundry.md", "created_by", "卡尔·柯林斯坡决定发布另一种由青年风格设计师设计的字体伯恩斯－施密特体", "第12章 L331"]
+    note: "它与艾克曼体是一对：同一家铸造厂、同一年代、两种笔（扁形笔 vs 钢笔）（L305、L331）。本章用它证明「德国字体」不是一种方向，而是两条同时进行的路。"
+
+  - slug: peter-behrens
+    type: "person"
+    title: "皮特·伯恩斯"
+    en: "Peter Behrens"
+    sub_type: "architect_designer"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "key_person"
+    loc: "第12章 L283"
+    desc: "从《青年》的插图师到伯恩斯-施密特体，再到达姆施塔特自宅与因色-沃莱革的标志——本章里跨门类最多的人。"
+    trans:
+      name_original: "Peter Behrens"
+      name_zh: "皮特·伯恩斯"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他四个身份：插图师、字体设计者、自宅设计者、标志设计者。"
+      "生卒": "1868—1940 年"
+      "身份一": "《青年》的主要艺术家与插图师；为杂志做首字母与装饰"
+      "身份二": "伯恩斯-施密特体的设计者，1902 年"
+      "身份三": "达姆施塔特艺术家领地成员；自宅被设想为一项整体艺术"
+      "身份四": "因色-沃莱革公司的标志设计者：圆圈里的一艘帆船"
+      "家具特征": "摈弃外部装饰，但形式更具表现性；餐厅椅扶手、背板、椅腿与支架都有弧线"
+      "瓷与玻璃": "为房子设计瓷器和玻璃器，其中一些被大量生产并出售"
+      "1903 年": "离开达姆施塔特"
+      "本章未载": "AEG 时期的工业设计、教学"
+    tags: [ch12, person, germany, architecture, typography, design]
+    rel:
+      - ["terms/behrens-typeface.md", "creator_of", "由建筑师皮特·伯恩斯（图12.18）设计", "第12章 L331"]
+      - ["publications/jugend.md", "contributor_to", "皮特·伯恩斯（Peter Behrens, 1868—1940年）", "第12章 L283"]
+      - ["institutions/insel-verlag.md", "creator_of", "伯恩斯设计了公司的标志，一艘在圆圈里的帆船", "第12章 L341"]
+      - ["works/behrens-house-darmstadt.md", "creator_of", "皮特·伯恩斯被从慕尼黑召唤到达姆施塔特，他在这里设计了自己的家", "第12章 L375"]
+      - ["terms/gesamtkunstwerk.md", "instantiates", "他的这个家被设想为一项整体艺术（Gesamtkunstwerk）", "第12章 L375"]
+    note: "他在本章是「一个人覆盖四条生产线」的样本（L283、L331、L341、L375）。作者没有把他写成先驱，只把他写成「多才多艺」——但四条线合起来，正好是后来工业设计事务所的雏形。"
+
+  - slug: pan
+    type: "publication"
+    title: "《潘》"
+    en: "Pan"
+    sub_type: "periodical"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "source_publication"
+    loc: "第12章 L285"
+    desc: "1895—1900 年在柏林发行；第一份记录德国新艺术与文学的杂志，艾克曼为它做了第一批书页边缘小插图。"
+    trans:
+      title_original: "Pan"
+      title_zh: "潘"
+      title_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创刊、定位与图版贡献。"
+      "年份": "1895—1900 年"
+      "地点": "柏林"
+      "创建人之一": "朱尔斯·麦耶-格拉非，他在杂志面世不久后去了巴黎"
+      "定位": "第一份记录德国新艺术和文学、与国外类似做法相呼应的杂志"
+      "图版贡献": "奥托·艾克曼首次做出书页边缘小插图"
+      "同类刊物": "布鲁塞尔的《凡·努·恩·斯塔克斯》、维也纳的《圣春》"
+      "历史作用": "新的平面装饰和字体为后来主流印刷和书籍设计准备好了道路"
+      "本章未载": "期数、出版社、撰稿人名单"
+    tags: [ch12, publication, germany, periodical, typography]
+    rel:
+      - ["persons/julius-meier-graefe.md", "creator_of", "创建人之一是艺术批评家朱尔斯·麦耶-格拉非", "第12章 L285"]
+      - ["persons/otto-eckmann.md", "associated_person", "《潘》以新艺术风格的平面艺术家奥托·艾克曼（Otto Eckmann）首次做出来的书页边缘小插图为特色", "第12章 L285"]
+      - ["publications/ver-sacrum.md", "associated_work", "或维也纳的《沃·萨克鲁》（Ver Sacrum）", "第12章 L285"]
+      - ["publications/van-nu-en-straks.md", "associated_work", "布鲁塞尔的《凡·努·恩·斯塔克斯》（Van Nu en Straks）", "第12章 L285"]
+    note: "本章把《潘》放进一个「小杂志网络」：布鲁塞尔、维也纳、柏林三地的刊物互相呼应（L285）。这条网络是本章解释「为什么各国同时出现同一种装饰」的答案之一。"
+
+  - slug: die-insel
+    type: "publication"
+    title: "《岛》"
+    en: "Die Insel"
+    sub_type: "periodical"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "source_publication"
+    loc: "第12章 L341"
+    desc: "1899—1902 年的杂志；本身「肤浅」，却繁衍出莱比锡的因色-沃莱革出版公司。"
+    trans:
+      title_original: "Die Insel"
+      title_zh: "岛"
+      title_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份、作者群与它衍生出的公司。"
+      "年份": "1899—1902 年"
+      "德国作者": "维斯（E. R. Weiss），与德国从青年风格向现代设计转变相关联"
+      "外国作者": "法国的沃勒顿、丹尼斯、霍斯曼；英格兰的威廉·尼克尔森（贝加斯塔夫兄弟之一）"
+      "本章评价": "是一份肤浅出版物"
+      "衍生": "莱比锡出版公司因色-沃莱革"
+      "本章未载": "期数、印刷商、停刊原因"
+    tags: [ch12, publication, germany, periodical]
+    rel:
+      - ["institutions/insel-verlag.md", "predecessor_of", "虽然《岛》是一份肤浅出版物，但它却繁衍出了莱比锡出版公司因色－沃莱革（Insel-Verlag）", "第12章 L341"]
+      - ["persons/e-r-weiss.md", "contributor_to", "以德国艺术家，如维斯（E. R. Weiss, 1875—1942年）", "第12章 L341"]
+    note: "本章对它的评价很损：「肤浅」但「繁衍出了」一家名社（L341）。卡片保留这两个词，因为它们说明刊物与出版社在本章是两种不同的历史角色。"
+
+  - slug: e-r-weiss
+    type: "person"
+    title: "维斯"
+    en: "E. R. Weiss"
+    sub_type: "designer_typographer"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "supporting_source"
+    loc: "第12章 L341"
+    desc: "《岛》的主要设计者；本章把他标为「与德国从青年风格向现代设计转变相关联」的艺术家。"
+    trans:
+      name_original: "E. R. Weiss"
+      name_zh: "维斯"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记身份与关联。"
+      "生卒": "1875—1942 年"
+      "身份": "艺术家和出版物设计师"
+      "关联": "与德国从青年风格向现代设计的转变相关联"
+      "作品": "《岛》的主要设计"
+      "本章未载": "字体作品、教学、其他刊物"
+    tags: [ch12, person, germany, typography, periodical]
+    rel:
+      - ["publications/die-insel.md", "contributor_to", "以德国艺术家，如维斯（E. R. Weiss, 1875—1942年）", "第12章 L341"]
+    note: "薄卡。本章用他一句「转变中的人」概括一代设计师的位置（L341），卡片不加评价。"
+
+  - slug: insel-verlag
+    type: "institution"
+    title: "因色-沃莱革出版公司"
+    en: "Insel-Verlag"
+    sub_type: "publisher"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "key_institution"
+    loc: "第12章 L341"
+    desc: "莱比锡的出版社；以「设计良好的现代书籍」闻名，标志是伯恩斯画的圆圈里的一艘帆船。"
+    trans:
+      name_original: "Insel-Verlag"
+      name_zh: "因色-沃莱革出版公司"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的标志与两本书。"
+      "地点": "莱比锡"
+      "来源": "从杂志《岛》繁衍而来"
+      "名声": "以设计良好的现代书籍而闻名"
+      "标志": "一艘在圆圈里的帆船，由伯恩斯设计"
+      "标志的用途": "封面设计、版权标记、标签、水印"
+      "早期主要书籍": "尼采《查拉图斯特拉如是说》《看这个人》，均由凡·德·维尔德设计，1908 年出版"
+      "本章未载": "成立年、书目规模、经营者"
+    tags: [ch12, institution, germany, publishing, book_design]
+    rel:
+      - ["persons/peter-behrens.md", "associated_person", "伯恩斯设计了公司的标志，一艘在圆圈里的帆船", "第12章 L341"]
+      - ["publications/die-insel.md", "successor_of", "但它却繁衍出了莱比锡出版公司因色－沃莱革（Insel-Verlag）", "第12章 L341"]
+      - ["persons/henry-van-de-velde.md", "associated_person", "这两本书都是由亨利·凡·德·维尔德设计，出版于1908年", "第12章 L341"]
+      - ["publications/also-sprach-zarathustra.md", "publisher_of", "因色－沃莱革公司在早期几年所印刷的主要书籍有弗里德里希·尼采的《查拉图斯特拉如是说》", "第12章 L341"]
+    note: "它是本章「出版社替代杂志成为设计载体」的样本（L341）：标志、封面、版权页、水印，一套视觉系统由一家出版社统一。"
+
+  - slug: also-sprach-zarathustra
+    type: "publication"
+    title: "《查拉图斯特拉如是说》"
+    en: "Also Sprach Zarathustra"
+    sub_type: "book"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "representative_work"
+    loc: "第12章 L341"
+    desc: "1908 年因色-沃莱革版；凡·德·维尔德设计装帧与装饰，字体由莱曼创造——一本比利时人做的德国书。"
+    trans:
+      title_original: "Also Sprach Zarathustra"
+      title_zh: "查拉图斯特拉如是说"
+      title_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一版的装帧与分工。"
+      "作者": "尼采"
+      "版本": "因色-沃莱革，1908 年"
+      "装帧设计": "凡·德·维尔德：抽象装饰、装饰图案与字体"
+      "字体": "由比利时同胞乔治·莱曼创造"
+      "本章未载": "开本、印量、插图"
+    tags: [ch12, publication, germany, book_design, typography]
+    rel:
+      - ["persons/henry-van-de-velde.md", "creator_of", "这两本书都是由亨利·凡·德·维尔德设计，出版于1908年", "第12章 L341"]
+      - ["persons/georges-lemmen.md", "creator_of", "《查拉图斯特拉如是说》的字体由比利时同胞乔治·莱曼（Georges Lemmen）所创造", "第12章 L341"]
+      - ["institutions/insel-verlag.md", "published_by", "因色－沃莱革公司在早期几年所印刷的主要书籍", "第12章 L341"]
+      - ["persons/friedrich-nietzsche.md", "authored_by", "弗里德里希·尼采的《查拉图斯特拉如是说》（Also Sprach Zarathustra）", "第12章 L341"]
+    note: "本章用它说明「国别标签的不可靠」（L341）：德国出版社、德国哲学家、比利时设计师与比利时字体。卡片把这条写进 note，不写「德国书籍设计」。"

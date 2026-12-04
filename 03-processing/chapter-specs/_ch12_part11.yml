@@ -1,0 +1,877 @@
+
+  - slug: simplicissimus
+    type: "publication"
+    title: "《同步画派》"
+    en: "Simplicissimus"
+    sub_type: "satirical_periodical"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "key_institution"
+    loc: "第12章 L345"
+    desc: "1896 年慕尼黑创刊的讽刺周刊；与《青年》同年，但走政治卡通路线，不画神秘人物与抽象装饰。"
+    trans:
+      title_original: "Simplicissimus"
+      title_zh: "同步画派"
+      title_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创刊、路线与人物。"
+      "创刊": "1896 年，慕尼黑；与《青年》同一年"
+      "类型": "讽刺周刊"
+      "路线": "传统幽默插图和政治卡通，而不是神秘人物或抽象装饰"
+      "主要人物": "黑恩（主要人物）；兰根（出版人）；布鲁诺·保罗（画了数百幅卡通）"
+      "其他绘图者": "古尔布朗森、斯卡特勒、普利特留斯"
+      "本章未载": "期数、被查禁的记录、发行量"
+    tags: [ch12, publication, germany, periodical, caricature]
+    rel:
+      - ["persons/thomas-theodor-heine.md", "associated_person", "《同步画派》联合创办人汤姆斯·西奥多·黑恩", "第12章 L345"]
+      - ["persons/albert-langen.md", "published_by", "他的合伙人是出版商阿尔伯特·兰根（Albert Langen, 1869—1909年）", "第12章 L345"]
+      - ["persons/bruno-paul.md", "illustrator_of", "后者为杂志画了数百幅卡通画，同时还从事家具和其他家用物品的设计。", "第12章 L345"]
+      - ["publications/jugend.md", "associated_work", "1896年首次发行于慕尼黑，与《青年》杂志同一年", "第12章 L345"]
+    note: "本章用它与《青年》对照（L345）：同年、同城、两种图像——一个神秘装饰，一个政治讽刺。这条对照否掉了「青年风格＝一种趣味」的说法。"
+
+  - slug: thomas-theodor-heine
+    type: "person"
+    title: "汤姆斯·西奥多·黑恩"
+    en: "Thomas Theodor Heine"
+    sub_type: "cartoonist"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "key_person"
+    loc: "第12章 L345"
+    desc: "《同步画派》的联合创办人与背后主笔；图画与促销海报把中产阶级、贵族到军人一起讽刺。"
+    trans:
+      name_original: "Thomas Theodor Heine"
+      name_zh: "汤姆斯·西奥多·黑恩"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的位置与讽刺对象。"
+      "生卒": "1867—1948 年"
+      "角色": "《同步画派》联合创办人，杂志背后的主要人物"
+      "作品形式": "图画与促销海报"
+      "讽刺对象": "从中产阶级和贵族阶级到军人的所有人"
+      "本章未载": "流亡经历、绘画、与其他刊物的关系"
+    tags: [ch12, person, germany, caricature, periodical]
+    rel:
+      - ["publications/simplicissimus.md", "creator_of", "《同步画派》联合创办人汤姆斯·西奥多·黑恩（Thomas Theodore Heine, 1867—1948年）是杂志背后的主要人物", "第12章 L345"]
+    note: "他是本章唯一一个「以讽刺为职业」的设计相关人物（L345）。卡片保留他的讽刺范围，因为这句话解释了《同步画派》为什么在风格上与《青年》无关。"
+
+  - slug: albert-langen
+    type: "person"
+    title: "阿尔伯特·兰根"
+    en: "Albert Langen"
+    sub_type: "publisher"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "supporting_source"
+    loc: "第12章 L345"
+    desc: "《同步画派》的出版人；后来成为包豪斯书籍的发行人。"
+    trans:
+      name_original: "Albert Langen"
+      name_zh: "阿尔伯特·兰根"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记两个身份。"
+      "生卒": "1869—1909 年"
+      "身份一": "黑恩的合伙人、《同步画派》的出版人"
+      "身份二": "后来成为包豪斯书籍的发行人"
+      "本章未载": "出版社沿革、其他刊物"
+    tags: [ch12, person, germany, publishing]
+    rel:
+      - ["publications/simplicissimus.md", "associated_person", "他的合伙人是出版商阿尔伯特·兰根（Albert Langen, 1869—1909年）", "第12章 L345"]
+    note: "薄卡。本章用他把 1896 年的讽刺周刊与十几年后的包豪斯出版接上（L345），这条线是本章唯一一处跨到 1920 年代的伏笔。"
+
+  - slug: bruno-paul
+    type: "person"
+    title: "布鲁诺·保罗"
+    en: "Bruno Paul"
+    sub_type: "designer_cartoonist"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "key_person"
+    loc: "第12章 L283"
+    desc: "同时是《青年》的插图师与《同步画派》的漫画家；画了数百幅卡通，也设计家具与家用物品。"
+    trans:
+      name_original: "Bruno Paul"
+      name_zh: "布鲁诺·保罗"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他跨两份刊物、跨两个门类。"
+      "生卒": "1874—1968 年"
+      "身份一": "《青年》的主要艺术家与插图师"
+      "身份二": "《同步画派》绘图者，画了数百幅卡通画"
+      "另一门类": "家具和其他家用物品的设计"
+      "本章未载": "教学、慕尼黑以外的执业"
+    tags: [ch12, person, germany, caricature, furniture]
+    rel:
+      - ["publications/jugend.md", "contributor_to", "主要艺术家和插图师有汉斯·克里斯坦森（Hans Christensen, 1866—1945年）、布鲁诺·保罗", "第12章 L283"]
+      - ["publications/simplicissimus.md", "illustrator_of", "后者为杂志画了数百幅卡通画", "第12章 L345"]
+    note: "他是两份敌对趣味的刊物之间唯一的重叠（L283、L345）。卡片因此把他当「桥梁」而不是「风格代表」。"
+
+  - slug: van-nu-en-straks
+    type: "publication"
+    title: "《今天和明天》"
+    en: "Van Nu en Straks"
+    sub_type: "periodical"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-graphic"
+    role: "supporting_source"
+    loc: "第12章 L83"
+    desc: "弗兰芒语的小文学杂志；凡·德·维尔德 1893 年为它做首字母，目标是把这个语言从省级地位提到国际认可。"
+    trans:
+      title_original: "Van Nu en Straks"
+      title_zh: "今天和明天"
+      title_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与凡·德·维尔德的首字母、以及它的语言目标。"
+      "性质": "小文学杂志"
+      "语言": "弗兰芒语"
+      "目标": "将弗兰芒语文学从省级地位提升到国际认可"
+      "凡·德·维尔德的工作": "1893 年为其创作首字母"
+      "首字母的工序": "刻成用于印刷的木版之前是用刷子画出来的"
+      "在别处的提及": "与《潘》《圣春》并列为小型文学杂志"
+      "本章未载": "期数、编辑、停刊年"
+    tags: [ch12, publication, belgium, periodical, typography]
+    rel:
+      - ["persons/henry-van-de-velde.md", "illustrated_by", "他最初在1893年时为一个小文学杂志《今天和明天》（Van Nu en Straks）创作过这样的作品", "第12章 L83"]
+      - ["publications/pan.md", "associated_work", "布鲁塞尔的《凡·努·恩·斯塔克斯》（Van Nu en Straks）", "第12章 L285"]
+    note: "它是本章「小杂志网络」里的布鲁塞尔节点（L285），本身只有两处记载（L83、L285）。卡片把「语言政治」写进字段，因为那是它与其他刊物唯一的差别。"
+
+  - slug: dresden-international-exhibition-1897
+    type: "event"
+    title: "德累斯顿国际博览会"
+    en: "Dresden International Exhibition 1897"
+    sub_type: "trade_exhibition"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "evidence_event"
+    loc: "第12章 L353"
+    desc: "1897 年办；宾与麦耶-格拉非在此把凡·德·维尔德介绍给德国公众，开启了他在德国的事业。"
+    trans:
+      name_original: "Internationale Kunstausstellung Dresden 1897"
+      name_zh: "德累斯顿国际博览会"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它对凡·德·维尔德的作用。"
+      "年份": "1897 年"
+      "地点": "德累斯顿"
+      "展出者": "宾与麦耶-格拉非，当时两人都以巴黎为基地"
+      "展品": "凡·德·维尔德为宾的「新艺术之家」所独创的家具，以及其他新设计"
+      "后果": "开启了凡·德·维尔德在德国的事业"
+      "本章判断": "他在德累斯顿的存在，对维护「一体化室内设计作为未来设计倾向」的重要性很有影响"
+      "本章未载": "展馆、参观人数、德国方面的评论"
+    tags: [ch12, event, germany, exhibition, international]
+    rel:
+      - ["persons/henry-van-de-velde.md", "associated_event", "在1897年的德累斯顿国际博览会（Dresden International Exhibition）上", "第12章 L353"]
+      - ["persons/siegfried-bing.md", "associated_person", "希格菲尔德·宾和朱尔斯·麦耶-格拉非，当时他们都以巴黎为基地", "第12章 L353"]
+      - ["persons/julius-meier-graefe.md", "associated_person", "希格菲尔德·宾和朱尔斯·麦耶-格拉非，当时他们都以巴黎为基地", "第12章 L353"]
+    note: "本章用它说明德国的新艺术是「进口再本土化」（L353）：比利时人做的家具，由两个住在巴黎的商人运到德累斯顿，然后德国才开始自己的生产线。"
+
+  - slug: dekorative-kunst
+    type: "publication"
+    title: "《装饰艺术》"
+    en: "Dekorative Kunst"
+    sub_type: "periodical"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "source_publication"
+    loc: "第12章 L355"
+    desc: "1897 年麦耶-格拉非在慕尼黑办的杂志；宾在此发表三段论，为「冷静的美学」立了基础。"
+    trans:
+      title_original: "Dekorative Kunst"
+      title_zh: "装饰艺术"
+      title_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办与宾那篇文章。"
+      "创办": "1897 年，慕尼黑"
+      "创办人": "麦耶-格拉非；同年他也在办「现代之家」"
+      "功能": "传播来自德国及国外的新艺术文章的媒介"
+      "宾的文章": "三个主要部分；主张一个对象的结构与制造可能性一定要在考虑外部装饰之前解决掉"
+      "文章的意义": "为一种冷静的美学建立了基础"
+      "本章未载": "期数、编辑团队、发行量"
+    tags: [ch12, publication, germany, periodical, theory]
+    rel:
+      - ["persons/julius-meier-graefe.md", "creator_of", "同一年，麦耶-格拉非在慕尼黑开办了一份重要杂志——《装饰艺术》（Dekorative Kunst）", "第12章 L355"]
+      - ["persons/siegfried-bing.md", "contributor_to", "在这份杂志里，麦耶-格拉非发表了由宾所写的一篇含有三个主要部分的文章。", "第12章 L355"]
+    note: "宾那篇文章是本章的一份关键文献（L355）：它把「结构先于装饰」写成了德国式的判据，也把宾自己的「为艺术而艺术」立场反过来了。"
+
+  - slug: herman-obrist
+    type: "person"
+    title: "赫曼·奥布里斯特"
+    en: "Herman Obrist"
+    sub_type: "designer_embroiderer"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "key_person"
+    loc: "第12章 L357"
+    desc: "在慕尼黑展示刺绣、被称为「新应用艺术的诞生」的人；后来与德布茨办学校，1913 年又嫌别人太实用。"
+    trans:
+      name_original: "Herman Obrist"
+      name_zh: "赫曼·奥布里斯特"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章记他三件事：刺绣展、联合工作室、德布茨学校。"
+      "生卒": "1862—1927 年"
+      "刺绣展": "在慕尼黑展示一系列刺绣，被一些人宣称是「新应用艺术的诞生」"
+      "佛罗伦萨时期": "1894 年返回慕尼黑之前，已在佛罗伦萨经营一个刺绣工作室"
+      "方法": "像盖勒那样孜孜不倦地研究自然，从中获取对装饰的理解"
+      "影响": "恩代尔认识他之后放弃学术研究而变成艺术家"
+      "1897 年": "参与创建慕尼黑手工艺术工作室联合会"
+      "1902 年": "与德布茨一起成立应用艺术学校（德布茨学校）"
+      "1913 年": "批评联合会其他设计师的家具过于实用"
+      "本章未载": "刺绣作品、教学细节"
+    tags: [ch12, person, germany, embroidery, education]
+    rel:
+      - ["institutions/vereinigte-werkstaetten.md", "creator_of", "奥布里斯特和恩代尔都参与了慕尼黑的", "第12章 L361"]
+      - ["institutions/debschitz-school.md", "creator_of", "1902年，奥布里斯特与一位教育家威廉·凡·德布茨（Wilhelm von Debschitz, 1871—1948年）一起成立了一所应用艺术学校", "第12章 L371"]
+      - ["persons/august-endell.md", "influenced", "他在认识奥布里斯特之后放弃了学术研究而变成一名艺术家", "第12章 L359"]
+      - ["persons/emile-galle.md", "associated_person", "他就像其他艺术家，如法国的埃米尔·盖勒那样孜孜不倦地研究自然", "第12章 L359"]
+    note: "本章给他的弧线很有意思：1896 年前后他是「新应用艺术」的旗手，1913 年他反过来说同事「过于实用」（L357、L371）。卡片保留这条反转，因为它标记了慕尼黑内部的分裂。"
+
+  - slug: august-endell
+    type: "person"
+    title: "奥古斯特·恩代尔"
+    en: "August Endell"
+    sub_type: "architect_designer"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "key_person"
+    loc: "第12章 L359"
+    desc: "放弃学术研究转做艺术；艾薇拉工作室的石膏「龙」被批评家指责与朴素建筑无关——正是宾反对的那一类。"
+    trans:
+      name_original: "August Endell"
+      name_zh: "奥古斯特·恩代尔"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的转向与一件作品。"
+      "生卒": "1871—1925 年"
+      "转向": "认识奥布里斯特之后放弃学术研究，变成一名艺术家"
+      "代表作": "艾薇拉工作室（1897—1898）的建筑外观与室内"
+      "被批评处": "变幻不定的石膏「龙」装饰与支撑它的朴素建筑之间缺乏关联"
+      "室内": "耀眼灯光与扭曲花卉图案的起伏楼梯"
+      "归属": "应被列入宾的「为艺术而艺术」一类"
+      "本章未载": "其他建筑、理论著作"
+    tags: [ch12, person, germany, architecture, ornament]
+    rel:
+      - ["works/atelier-elvira.md", "creator_of", "恩代尔为一个慕尼黑摄影师的工作室“艾薇拉工作室”（Atelier Elvira）设计的建筑外观和室内设计", "第12章 L359"]
+      - ["persons/herman-obrist.md", "influenced_by", "他在认识奥布里斯特之后放弃了学术研究而变成一名艺术家", "第12章 L359"]
+      - ["institutions/vereinigte-werkstaetten.md", "creator_of", "奥布里斯特和恩代尔都参与了慕尼黑的", "第12章 L361"]
+    note: "本章把他当作「宾的反面教材」（L355、L359）：装饰脱离结构，正是宾那篇文章要反对的。卡片因此把他与宾写成一对，而不是与奥布里斯特写成一对。"
+
+  - slug: atelier-elvira
+    type: "work"
+    title: "艾薇拉工作室"
+    en: "Atelier Elvira"
+    sub_type: "studio_building"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "representative_work"
+    loc: "第12章 L359"
+    desc: "1897—1898 年为慕尼黑摄影师做的建筑外观与室内；石膏「龙」装饰与扭曲花卉楼梯，是「为艺术而艺术」的极端例子。"
+    trans:
+      name_original: "Atelier Elvira"
+      name_zh: "艾薇拉工作室"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记外观争议与室内。"
+      "年份": "1897—1898 年"
+      "业主": "慕尼黑的一位摄影师"
+      "设计者": "恩代尔"
+      "外观": "变幻不定的石膏「龙」装饰，附在朴素无华的建筑上"
+      "批评": "当时的批评家指责装饰与建筑之间缺乏关联"
+      "室内": "耀眼灯光与扭曲花卉图案的起伏楼梯"
+      "归类": "与宾对冷静「实用艺术」的呼吁背道而驰"
+      "本章未载": "地址、面积、毁于何时"
+    tags: [ch12, work, germany, architecture, ornament]
+    rel:
+      - ["persons/august-endell.md", "created_by", "恩代尔为一个慕尼黑摄影师的工作室“艾薇拉工作室”（Atelier Elvira）设计的建筑外观和室内设计", "第12章 L359"]
+      - ["terms/abstract-naturalism.md", "challenged_by", "有着耀眼灯光和扭曲花卉图案的起伏楼梯与宾对一种冷静的“实用艺术”的呼吁背道而驰", "第12章 L359"]
+    note: "本章用它给「装饰过度」一个具体地址（L359）。它与格拉斯哥艺术学院大楼正好相反：同一时代，一个装饰从属结构，一个装饰压过结构。"
+
+  - slug: vereinigte-werkstaetten
+    type: "institution"
+    title: "手工艺术工作室联合会"
+    en: "Vereinigte Werkstätten für Kunst im Handwerk"
+    sub_type: "workshop_cooperative"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "key_institution"
+    loc: "第12章 L361"
+    desc: "1897 年慕尼黑成立；既要批量生产把新装饰带给大众，也要对抗外国货——到 1907 年有 600 名雇员。"
+    trans:
+      name_original: "Vereinigte Werkstätten für Kunst im Handwerk"
+      name_zh: "手工艺术工作室联合会"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记成立、双重目的、生产与规模。"
+      "成立": "1897 年，在慕尼黑「玻璃宫」应用艺术展之后"
+      "双重目的": "经济上把新装饰艺术带给大众；民族上把这些新东西当作与充斥德国市场的国外流行产品战斗"
+      "对工艺的态度": "赞赏莫里斯和阿什比的工作室精神，但对工艺产品没有浪漫想法；倾向以手工或机器的方式生产高质量商品"
+      "生产": "家具、玻璃器、陶瓷、刺绣和其他商品"
+      "组织变化": "初期把设计外包，后来建立自己的工作室"
+      "1907 年": "600 名雇员；因高质量的中产阶级家具建立良好声誉"
+      "风格": "像宾所提倡的那样，冷静而有理性"
+      "本章未载": "资本、股东、销售渠道"
+    tags: [ch12, institution, germany, workshop, production]
+    rel:
+      - ["persons/herman-obrist.md", "associated_person", "奥布里斯特和恩代尔都参与了慕尼黑的", "第12章 L361"]
+      - ["persons/richard-riemerschmid.md", "member_of", "创立成员包括皮特·伯恩斯（Peter Behrens）、伯纳德·潘考克（Bernhard Pankok）、布鲁诺·保罗（Bruno Paul）和理查德·瑞莫施密特", "第12章 L363"]
+      - ["persons/margarethe-von-brauchitsch.md", "associated_person", "玛格丽特·凡·布劳希奇（Margarethe von Brauchitsch，创立者中的一位女性，1865—1957年）掌管着工作室的装饰设计女性工作室", "第12章 L363"]
+      - ["persons/william-morris.md", "influenced_by", "虽然他们赞赏莫里斯和阿什比的艺术与手工艺工作室的精神", "第12章 L361"]
+    note: "本章给它的定性很明确：目的「既是经济的也是民族主义的」（L361）。这一句把德国的新艺术与英国的工艺运动彻底分开——后者反机器，它不反。"
+
+  - slug: margarethe-von-brauchitsch
+    type: "person"
+    title: "玛格丽特·凡·布劳希奇"
+    en: "Margarethe von Brauchitsch"
+    sub_type: "designer"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "key_person"
+    loc: "第12章 L363"
+    desc: "联合会创立者中的女性，掌管装饰设计女性工作室；以刺绣知名，也做彩绘玻璃、壁纸、瓷砖与妇幼服装。"
+    trans:
+      name_original: "Margarethe von Brauchitsch"
+      name_zh: "玛格丽特·凡·布劳希奇"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的职位与门类。"
+      "生卒": "1865—1957 年"
+      "身份": "联合会的创立者之一，也是创立者中的一位女性"
+      "职位": "掌管工作室的装饰设计女性工作室"
+      "最知名手艺": "刺绣"
+      "其他门类": "彩绘玻璃、壁纸、瓷砖、妇幼服装设计"
+      "1909 年": "为弗里德里希·威廉亲王号蒸汽船做纺织墙板"
+      "本章未载": "教育背景、作品数量"
+    tags: [ch12, person, germany, embroidery, gender]
+    rel:
+      - ["institutions/vereinigte-werkstaetten.md", "associated_institution", "掌管着工作室的装饰设计女性工作室", "第12章 L363"]
+    note: "本章给她的信息里最重要的一条是「女性工作室」（L363）：在一个 600 人的生产机构里，女性有独立的设计部门。这与格拉斯哥的「10 名女教员」是两种不同的制度解法。"
+
+  - slug: richard-riemerschmid
+    type: "person"
+    title: "理查德·瑞莫施密特"
+    en: "Richard Riemerschmid"
+    sub_type: "designer_architect"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "key_person"
+    loc: "第12章 L365"
+    desc: "联合会里最多才多艺的人；「机器家具」的想法让他把简单家具与合理价格接在一起，被批评家称为家具界革命。"
+    trans:
+      name_original: "Richard Riemerschmid"
+      name_zh: "理查德·瑞莫施密特"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的多门类、椅子与机器家具。"
+      "生卒": "1868—1957 年"
+      "门类": "家具、陶瓷、金属工艺品、玻璃器、纺织品"
+      "生产方": "工作室联合会、慕尼黑的工厂，以及德国其他地方的公司"
+      "定位": "被认为是慕尼黑青年风格的分支「功能主义」的领导者"
+      "1898—1899 年椅子": "为一位钢琴制造商所作，作为音乐室的一部分；在德累斯顿国际博览会首次发布"
+      "椅子的去向": "最初由联合会制造，设计后授权给伦敦的「自由协会」生产"
+      "机器家具": "由德累斯顿工作室最早的慕尼黑分支生产；成套用于起居室、卧室、厨房，能以几种不同价格区间出售"
+      "批评界的评价": "因为简洁性、明确的结构、对材料的真实和适当的价格，把这种做法看作家具界革命"
+      "1913 年的处境": "他的看法成为慕尼黑设计协会主流，奥布里斯特反过来批评其他人「过于实用」"
+      "本章未载": "教学、后期在慕尼黑的应用艺术学校任职"
+    tags: [ch12, person, germany, furniture, mass_production]
+    rel:
+      - ["works/riemerschmid-chair-1899.md", "creator_of", "1898至1899年设计的椅子（图12.20）展示了他对家具中简单线形的特色。", "第12章 L365"]
+      - ["terms/maschinenmoebel.md", "creator_of", "正是瑞莫施密特对“机器家具”(Maschinenmöbel)的想法和设计", "第12章 L365"]
+      - ["institutions/vereinigte-werkstaetten.md", "member_of", "理查德·瑞莫施密特（Richard Riemerschmid, 1868—1957年）", "第12章 L363"]
+      - ["institutions/liberty-and-co.md", "associated_institution", "其设计后来被授权给伦敦的“自由协会”生产", "第12章 L365"]
+    note: "本章用他落实整章的第四条论点（L365）：印刷与字体之外，成套家具是「新艺术能否批量」的第二个考场。他的答案是先算价格，再谈形式。"
+
+  - slug: riemerschmid-chair-1899
+    type: "work"
+    title: "瑞莫施密特椅（1899）"
+    en: "Riemerschmid Chair, 1899"
+    sub_type: "furniture"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "representative_work"
+    loc: "第12章 L365"
+    desc: "为钢琴制造商的音乐室设计；简单线形、可机器生产，后授权给伦敦自由协会。"
+    trans:
+      name_original: "Musikzimmerstuhl"
+      name_zh: "瑞莫施密特椅"
+      name_original_language: "German"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记委托、首发与授权。"
+      "年份": "1898—1899 年设计；图注作 1899 年"
+      "委托": "一位钢琴制造商，作为音乐室的一部分"
+      "用途": "音乐家的座位"
+      "特征": "简单线形"
+      "首发": "德累斯顿国际博览会"
+      "制造": "最初由工作室联合会制造"
+      "授权": "设计后来授权给伦敦的「自由协会」生产"
+      "本章未载": "材料、尺寸、售价"
+    tags: [ch12, work, germany, furniture, mass_production]
+    rel:
+      - ["persons/richard-riemerschmid.md", "created_by", "1898至1899年设计的椅子（图12.20）展示了他对家具中简单线形的特色。", "第12章 L365"]
+      - ["institutions/liberty-and-co.md", "commissioned_by", "其设计后来被授权给伦敦的“自由协会”生产", "第12章 L365"]
+      - ["terms/maschinenmoebel.md", "instantiates", "展示了他对家具中简单线形的特色", "第12章 L365"]
+    note: "本章的写法是把「一把椅子」和「一条生产线」放在同一段（L365）。卡片因此把授权写进字段：它同时是作品和许可。"
+
+  - slug: maschinenmoebel
+    type: "term"
+    title: "机器家具"
+    en: "Maschinenmöbel"
+    sub_type: "production_concept"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "term_anchor"
+    loc: "第12章 L365"
+    desc: "瑞莫施密特的概念：用机器做成套家具，按几种价格区间出售——把「简洁」变成一门生意。"
+    trans:
+      name_original: "Maschinenmöbel"
+      name_zh: "机器家具"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的内容与评价。"
+      "提出者": "瑞莫施密特"
+      "产品": "由机器制造的成套家具，用于起居室、卧室和厨房"
+      "价格策略": "能够以几种不同价格区间出售"
+      "生产方": "德累斯顿工作室最早的慕尼黑分支"
+      "批评界评价": "因为简洁性、明确的结构、对材料的真实和适当的价格，被看作家具界革命"
+      "本章未载": "具体型号、目录、销量"
+    tags: [ch12, term, germany, furniture, mass_production]
+    rel:
+      - ["persons/richard-riemerschmid.md", "introduced_by", "正是瑞莫施密特对“机器家具”(Maschinenmöbel)的想法和设计", "第12章 L365"]
+      - ["institutions/dresdner-werkstaetten.md", "associated_institution", "由“德累斯顿工作室”（Dresdner Werkstätten）最早的慕尼黑工作室的分支生产", "第12章 L365"]
+    note: "这个词是本章「德国路线」的核心（L365）：不是把手工做得更好，是把家具当工业品设计。它与英国工艺运动的距离在这里最清楚。"
+
+  - slug: dresdner-werkstaetten
+    type: "institution"
+    title: "德累斯顿工作室"
+    en: "Dresdner Werkstätten"
+    sub_type: "workshop"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "key_institution"
+    loc: "第12章 L365"
+    desc: "从慕尼黑工作室分出的生产机构；机器家具由它制造，1904 年还展出过格拉斯哥四人的作品。"
+    trans:
+      name_original: "Dresdner Werkstätten"
+      name_zh: "德累斯顿工作室"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与机器家具、与格拉斯哥展出的关系。"
+      "来源": "最早的慕尼黑工作室的分支"
+      "产品": "机器制造的成套家具"
+      "1904 年": "在德累斯顿展出格拉斯哥四人的作品"
+      "本章未载": "成立年、规模、与联合会的资本关系"
+    tags: [ch12, institution, germany, workshop, furniture]
+    rel:
+      - ["terms/maschinenmoebel.md", "associated_institution", "由“德累斯顿工作室”（Dresdner Werkstätten）最早的慕尼黑工作室的分支生产", "第12章 L365"]
+      - ["persons/charles-rennie-mackintosh.md", "associated_institution", "1904年德国德累斯顿工作室（Dresden Workshops in Germany）展览上被展出", "第12章 L252"]
+    note: "它在两处出现：一处是生产线（L365），一处是格拉斯哥四人的展场（L252）。这两件事合起来，说明德累斯顿是德国新艺术的「中转站」。"
+
+  - slug: debschitz-school
+    type: "institution"
+    title: "德布茨学校"
+    en: "Debschitz School"
+    sub_type: "art_school"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "key_institution"
+    loc: "第12章 L371"
+    desc: "1902 年成立；德国第一所质疑国家专业化体系的学校，先上初步课程再进专业，是包豪斯的先声。"
+    trans:
+      name_original: "Debschitz School"
+      name_zh: "德布茨学校"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的课程结构与历史位置。"
+      "成立": "1902 年"
+      "创办人": "奥布里斯特与教育家威廉·凡·德布茨"
+      "正式名称": "应用艺术和美术教学与实验工作室"
+      "历史位置": "或许是德国第一个质疑国家专门化专业体系的学校"
+      "目标": "建立艺术和商业世界之间的联系"
+      "经营": "校长德布茨开办商店和业务，推销并出售学生的作品"
+      "课程结构": "所有学生先学初步课程，再进入绘画、平面艺术、室内设计、金属工艺、纺织、木工艺、陶瓷、摄影等高级课程"
+      "与包豪斯的关系": "与几年后出现的包豪斯相似"
+      "结局": "1914 年出售"
+      "学生": "索菲亚·陶柏、保罗·伦纳"
+      "本章未载": "学生人数、师资、课程年限"
+    tags: [ch12, institution, germany, education, curriculum]
+    rel:
+      - ["persons/herman-obrist.md", "creator_of", "奥布里斯特与一位教育家威廉·凡·德布茨（Wilhelm von Debschitz, 1871—1948年）一起成立了一所应用艺术学校", "第12章 L371"]
+      - ["persons/wilhelm-von-debschitz.md", "associated_person", "作为校长的凡·德布茨设法开办商店和业务以推销并出售他的学生们的作品。", "第12章 L371"]
+      - ["persons/paul-renner.md", "associated_person", "还有保罗·伦纳（Paul Renner, 1878—1956年），设计了福图拉（Futura）体的字体设计师。", "第12章 L371"]
+    note: "本章把它写成「包豪斯之前的那一所」（L371）：初步课程 + 专业工作室 + 售卖学生作品。三件事后来都被包豪斯继承。"
+
+  - slug: wilhelm-von-debschitz
+    type: "person"
+    title: "威廉·凡·德布茨"
+    en: "Wilhelm von Debschitz"
+    sub_type: "educator"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "key_person"
+    loc: "第12章 L371"
+    desc: "教育家；1902 年与奥布里斯特办校并任校长，靠开店卖学生作品来维持学校。"
+    trans:
+      name_original: "Wilhelm von Debschitz"
+      name_zh: "威廉·凡·德布茨"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的校长身份与经营手法。"
+      "生卒": "1871—1948 年"
+      "身份": "教育家"
+      "1902 年": "与奥布里斯特一起成立应用艺术学校"
+      "职务": "校长"
+      "经营手法": "开办商店和业务，推销并出售学生们的作品"
+      "本章未载": "他的绘画、学校出售后的去向"
+    tags: [ch12, person, germany, education, business]
+    rel:
+      - ["institutions/debschitz-school.md", "creator_of", "奥布里斯特与一位教育家威廉·凡·德布茨（Wilhelm von Debschitz, 1871—1948年）一起成立了一所应用艺术学校", "第12章 L371"]
+    note: "本章给他的唯一动作是「卖学生的作品」（L371）。这条细节把设计教育直接接到了市场上，比任何课程表都更能说明这所学校的性质。"
+
+  - slug: paul-renner
+    type: "person"
+    title: "保罗·伦纳"
+    en: "Paul Renner"
+    sub_type: "typographer"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "supporting_source"
+    loc: "第12章 L371"
+    desc: "德布茨学校的学生；后来设计福图拉体，是本章那条字体演化线的终点人物。"
+    trans:
+      name_original: "Paul Renner"
+      name_zh: "保罗·伦纳"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他的学校出身与字体。"
+      "生卒": "1878—1956 年"
+      "学校": "德布茨学校，1914 年学校出售之前的学生"
+      "成就": "设计了福图拉（Futura）体的字体设计师"
+      "本章未载": "教学、著作、与包豪斯的关系"
+    tags: [ch12, person, germany, typography, education]
+    rel:
+      - ["institutions/debschitz-school.md", "associated_institution", "在学校1914年出售之前所培养出来的学生中有索菲亚·陶柏", "第12章 L371"]
+      - ["terms/eckmann-typeface.md", "associated_work", "其他无衬线福图拉体(Futura)和卡贝体(Kabel)", "第12章 L305"]
+    note: "薄卡。他在本章的作用是「闭环」（L305、L371）：艾克曼体通向的那条无衬线路线，终点是德布茨学校的学生做出来的。"
+
+  - slug: deutsche-kunst-und-dekoration
+    type: "publication"
+    title: "《德国艺术与装饰》"
+    en: "Deutsche Kunst und Dekoration"
+    sub_type: "periodical"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "source_publication"
+    loc: "第12章 L373"
+    desc: "1897 年科赫在达姆施塔特成立；他是第一批向德国介绍英国工艺运动与格拉斯哥新艺术的出版人。"
+    trans:
+      title_original: "Deutsche Kunst und Dekoration"
+      title_zh: "德国艺术与装饰"
+      title_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记创办与推广内容。"
+      "成立": "1897 年"
+      "创办人": "亚历山大·科赫"
+      "地点": "达姆施塔特"
+      "同年对照": "同一年麦耶-格拉非在慕尼黑开始发行《装饰艺术》"
+      "推广内容": "英国艺术与手工艺运动、格拉斯哥新艺术趋势"
+      "历史位置": "科赫是第一批推广这两者的德国人之一"
+      "本章未载": "期数、发行量、撰稿人"
+    tags: [ch12, publication, germany, periodical, britain]
+    rel:
+      - ["persons/alexander-koch.md", "creator_of", "出版商亚历山大·科赫于1897年成立了“德国艺术与装饰”（Deutsche Kunst und Dekoration）", "第12章 L373"]
+      - ["terms/arts-and-crafts.md", "popularized_by", "科赫是第一批推广英国艺术与手工艺运动和格拉斯哥新艺术趋势的德国人之一。", "第12章 L373"]
+      - ["terms/glasgow-style.md", "popularized_by", "科赫是第一批推广英国艺术与手工艺运动和格拉斯哥新艺术趋势的德国人之一。", "第12章 L373"]
+    note: "它与《装饰艺术》是 1897 年的双刊（L373）：一份在慕尼黑、一份在达姆施塔特，两份都在推外国的东西。德国的青年风格因此有很强的一层「转口」性质。"
+
+  - slug: m-h-baillie-scott
+    type: "person"
+    title: "麦克·休·贝列-司各特"
+    en: "Mackay Hugh Baillie Scott"
+    sub_type: "architect"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "key_person"
+    loc: "第12章 L373"
+    desc: "英国工艺风格建筑师；给达姆施塔特大公重做宫殿室内，作用相当于韦伯的红屋在英格兰。"
+    trans:
+      name_original: "Mackay Hugh Baillie Scott"
+      name_zh: "麦克·休·贝列-司各特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的委托与历史类比。"
+      "风格": "艺术与手工艺风格建筑师"
+      "1901 年": "「艺术爱好者之家」竞赛的追加奖章获得者"
+      "委托": "四年前受黑森林和北莱茵大公恩斯特·路德维希委托，重新装饰达姆施塔特宫"
+      "工作内容": "重新装饰并布置其中的一些房间"
+      "历史类比": "以新的理性主义装饰艺术方法取代折中主义，起到与韦伯在英格兰的红屋相类似的作用"
+      "本章未载": "生卒、其他住宅作品"
+    tags: [ch12, person, britain, architecture, interior]
+    rel:
+      - ["works/haus-eines-kunstfreundes.md", "associated_person", "一位追加的奖章获得者是艺术与手工艺风格建筑师麦克·休·贝列-司各特", "第12章 L373"]
+      - ["works/darmstadt-palace.md", "creator_of", "对他的达姆施塔特宫（Darmstadt Palace）进行重新装饰", "第12章 L373"]
+      - ["works/red-house.md", "associated_work", "起到了与菲利普·韦伯在英格兰的“红屋”那样相类似的作用", "第12章 L375"]
+    note: "他是本章「英国→德国」这条线上最具体的一环（L373–L375）：一个英国人先把大公的宫殿改了一遍，大公才想到请七个艺术家建一个村。"
+
+  - slug: darmstadt-palace
+    type: "work"
+    title: "达姆施塔特宫重装"
+    en: "Darmstadt Palace Interior"
+    sub_type: "palace_interior"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "representative_work"
+    loc: "第12章 L373"
+    desc: "大公委托贝列-司各特重做的宫殿室内；用理性主义的装饰方法取代折中主义，是「艺术家领地」的前奏。"
+    trans:
+      name_original: "Darmstadt Palace"
+      name_zh: "达姆施塔特宫重装"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记委托人与它的历史作用。"
+      "业主": "黑森林和北莱茵大公恩斯特·路德维希"
+      "时间": "1897 年前后（文中作「四年前」，相对于 1901 年）"
+      "设计者": "贝列-司各特"
+      "方法": "协调的室内设计，取代当时统治德国的折中主义"
+      "历史类比": "在德国起到与红屋在英格兰相类似的作用"
+      "后续": "1898—1899 年大公把委托扩展为「艺术家领地」"
+      "本章未载": "房间数、家具清单、现存状态"
+    tags: [ch12, work, germany, interior, patronage]
+    rel:
+      - ["persons/m-h-baillie-scott.md", "created_by", "对他的达姆施塔特宫（Darmstadt Palace）进行重新装饰", "第12章 L373"]
+      - ["events/darmstadt-artists-colony-1898.md", "predecessor_of", "从而将自己的委托扩展为一种新的艺术形式", "第12章 L375"]
+    note: "本章把它当作「艺术家领地」的引子（L373–L375）：先改一座宫殿，再建一个村。这一步的顺序很重要——德国的整体艺术是从宫廷赞助开始的。"
+
+  - slug: darmstadt-artists-colony-1898
+    type: "event"
+    title: "达姆施塔特艺术家领地"
+    en: "Künstler-Kolonie Darmstadt"
+    sub_type: "artists_colony"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "evidence_event"
+    loc: "第12章 L375"
+    desc: "1898—1899 年大公邀七位艺术家在马蒂登荷亥建村；德国第一次「把一个社区当作整体艺术」的尝试。"
+    trans:
+      name_original: "Künstler-Kolonie"
+      name_zh: "达姆施塔特艺术家领地"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记发起、成员与结局。"
+      "时间": "1898—1899 年间"
+      "发起人": "大公恩斯特·路德维希"
+      "规模": "七名艺术家、建筑师和设计师"
+      "地点": "达姆施塔特郊外的马蒂登荷亥"
+      "历史意义": "德国人第一次尝试将创建一个社区作为一项整体艺术"
+      "核心建筑": "奥布里兹的婚礼塔、工作室与大多数艺术家的居室；伯恩斯的自宅"
+      "成员变动": "伯恩斯 1903 年离开"
+      "存续": "成员有所变动，但一直保持活跃到 1914 年"
+      "本章的评价": "没有形成独特的视觉风格；也没有拥护工业到联合会那种程度"
+      "本章未载": "地块面积、建筑数量、经费来源"
+    tags: [ch12, event, germany, colony, gesamtkunstwerk]
+    rel:
+      - ["persons/joseph-maria-olbrich.md", "associated_person", "奥地利建筑师约瑟夫·玛利亚·奥布里兹（Joseph Maria Olbrich, 1867—1908年）被邀请建造一座被称作“婚礼塔”", "第12章 L375"]
+      - ["persons/peter-behrens.md", "associated_person", "皮特·伯恩斯被从慕尼黑召唤到达姆施塔特，他在这里设计了自己的家。", "第12章 L375"]
+      - ["works/hochzeitsturm.md", "contains", "被邀请建造一座被称作“婚礼塔”（Hochzeitsturm）的大型展览空间", "第12章 L375"]
+      - ["terms/gesamtkunstwerk.md", "instantiates", "这是德国人第一次尝试将创建一个社区作为一项整体艺术。", "第12章 L375"]
+      - ["works/darmstadt-palace.md", "successor_of", "从而将自己的委托扩展为一种新的艺术形式", "第12章 L375"]
+    note: "本章对它的判断是「失败了但不空」（L375–L377）：没形成风格，也没走工业路线。卡片保留这两条否定，因为它们正是它与慕尼黑联合会的区别。"
+
+  - slug: hochzeitsturm
+    type: "work"
+    title: "婚礼塔"
+    en: "Hochzeitsturm"
+    sub_type: "exhibition_building"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "representative_work"
+    loc: "第12章 L375"
+    desc: "奥布里兹为艺术家领地建的大型展览空间；同批还有工作室与大多数艺术家的居室。"
+    trans:
+      name_original: "Hochzeitsturm"
+      name_zh: "婚礼塔"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记功能与设计者。"
+      "设计者": "约瑟夫·玛利亚·奥布里兹"
+      "功能": "大型展览空间"
+      "同批建筑": "一个工作室与大多数艺术家的居室"
+      "本章未载": "高度、材料、建造年份"
+    tags: [ch12, work, germany, architecture, exhibition]
+    rel:
+      - ["persons/joseph-maria-olbrich.md", "created_by", "被邀请建造一座被称作“婚礼塔”（Hochzeitsturm）的大型展览空间", "第12章 L375"]
+      - ["events/darmstadt-artists-colony-1898.md", "part_of", "被邀请建造一座被称作“婚礼塔”（Hochzeitsturm）的大型展览空间", "第12章 L375"]
+    note: "本章只用一句介绍它（L375）。卡片不补充形式描述——作者没写，就不替作者写。"
+
+  - slug: behrens-house-darmstadt
+    type: "work"
+    title: "伯恩斯自宅（达姆施塔特）"
+    en: "Behrens House, Darmstadt"
+    sub_type: "house"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "representative_work"
+    loc: "第12章 L375"
+    desc: "伯恩斯在艺术家领地的自宅；家具、陶瓷、灯具与天花板装饰全部协调，是他「整体艺术」的宣言。"
+    trans:
+      name_original: "Haus Behrens"
+      name_zh: "伯恩斯自宅"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的整体性与家具特征。"
+      "地点": "达姆施塔特艺术家领地"
+      "设计者": "伯恩斯"
+      "性质": "被设想为一项整体艺术（Gesamtkunstwerk）"
+      "范围": "所有家具、陶瓷、灯具和天花板装饰协调一致"
+      "家具特征": "摈弃外部装饰，但形式更具表现性；餐厅椅的扶手、背板、椅腿与支架都有弧线"
+      "瓷与玻璃": "他还为房子设计了瓷器和玻璃器，其中一些以及奥布里兹的设计被大量生产并出售"
+      "本章未载": "建造年、面积、现状"
+    tags: [ch12, work, germany, architecture, gesamtkunstwerk]
+    rel:
+      - ["persons/peter-behrens.md", "created_by", "皮特·伯恩斯被从慕尼黑召唤到达姆施塔特，他在这里设计了自己的家。", "第12章 L375"]
+      - ["terms/gesamtkunstwerk.md", "instantiates", "他的这个家被设想为一项整体艺术（Gesamtkunstwerk）", "第12章 L375"]
+      - ["events/darmstadt-artists-colony-1898.md", "part_of", "皮特·伯恩斯被从慕尼黑召唤到达姆施塔特，他在这里设计了自己的家。", "第12章 L375"]
+    note: "本章把它与居住的房子、斯托克雷特宫并列为「整体艺术」的三个样本（L59、L375、L415）。三者的差别在业主：一个自己、一个艺术家、一个银行家。"
+
+  - slug: gesamtkunstwerk
+    type: "term"
+    title: "整体艺术"
+    en: "Gesamtkunstwerk"
+    sub_type: "design_concept"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "term_anchor"
+    loc: "第12章 L375"
+    desc: "本章的第五个论点：把建筑、家具、器物、灯具当成一件作品；既是方法，也是争议（卢斯反的就是它）。"
+    trans:
+      name_original: "Gesamtkunstwerk"
+      name_zh: "整体艺术"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在四个国家的四种用法。"
+      "荷兰版本": "贝尔拉格把建筑看作一种总体的艺术，与一群艺术家分工合作"
+      "德国版本": "伯恩斯的自宅；艺术家领地是「把一个社区当作整体艺术」"
+      "比利时版本": "居住的房子：一个人设计房子、家具、室内与妻子的长裙"
+      "奥地利版本": "维也纳工作室与斯托克雷特宫：控制到每一个细节"
+      "共同点": "所有部件服从同一个构想"
+      "反对方": "卢斯《可怜的小富翁》；他用反讽拆掉这套控制"
+      "本章未载": "瓦格纳与森佩尔的原始定义"
+    tags: [ch12, term, europe, concept, interior]
+    rel:
+      - ["persons/h-p-berlage.md", "associated_person", "贝尔拉格（Berlage, 1856—1934年）将建筑看作是一种总体的艺术（Gesamtkunstwerk）", "第12章 L228"]
+      - ["persons/peter-behrens.md", "associated_person", "他的这个家被设想为一项整体艺术（Gesamtkunstwerk）", "第12章 L375"]
+      - ["persons/adolf-loos.md", "challenged_by", "在他的寓言“可怜的小富翁”（The Poor Little Rich Man）中", "第12章 L429"]
+      - ["works/bloemenwerf.md", "instantiates", "凡·德·维尔德则自己设计了所有的东西", "第12章 L59"]
+    note: "这是全章唯一一个跨四国的概念（L59、L228、L375、L415）。卡片把它建成 term 而不是某国的风格词，因为本章的用法是「方法同名、政治不同」。"
+
+  - slug: wmf
+    type: "institution"
+    title: "符腾堡金属制品厂"
+    en: "Württembergische Metallwarenfabrik"
+    sub_type: "manufactory"
+    sec: "ch12.S06"
+    topic: "ch12-s06-decorative-cities"
+    role: "key_institution"
+    loc: "第12章 L377"
+    desc: "盖斯林根的金属厂，约 3,000 人；1900 年后把几乎全部产品线改成新艺术风格，是本章商业化最成功的一例。"
+    trans:
+      name_original: "Württembergische Metallwarenfabrik"
+      name_zh: "符腾堡金属制品厂"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记规模、产品与转向。"
+      "地点": "盖斯林根（Geislingen），莱茵兰另一座城市"
+      "规模": "雇用了大约 3,000 人"
+      "产品": "用纯金属或镀金制造一系列家用产品"
+      "1900 年前的风格": "新文艺复兴风格、洛可可风格等早已确立的传统风格"
+      "1900 年后的转向": "把几乎所有的产品——葡萄酒壶、高脚杯、餐具、镜子、烛架——转化为流行的新艺术风格"
+      "本章评价": "或许是对青年艺术最成功地进行商业传播的企业"
+      "本章未载": "成立年、出口市场、设计师姓名"
+    tags: [ch12, institution, germany, metalwork, mass_production]
+    rel:
+      - ["terms/jugendstil.md", "associated_institution", "该厂以法国和比利时的新艺术风格和德国青年风格生产各种类型的金属制品", "第12章 L379"]
+      - ["terms/art-nouveau.md", "associated_institution", "该厂以法国和比利时的新艺术风格和德国青年风格生产各种类型的金属制品", "第12章 L379"]
+    note: "本章把它放在全节的最后一句（L377–L379），用意很清楚：一场以「不做传统的传送者」自命的运动，最后靠一家三千人的工厂完成了传播。卡片不评价，只记数字。"
+
+  - slug: stefan-george
+    type: "person"
+    title: "斯特凡·乔治"
+    en: "Stefan George"
+    sub_type: "poet"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "supporting_source"
+    loc: "第12章 L343"
+    desc: "与法国象征主义有关的诗人；用自己的字体出版诗集，1907 年由柏林铸造厂以四点的尺寸发布。"
+    trans:
+      name_original: "Stefan George"
+      name_zh: "斯特凡·乔治"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与字体。"
+      "生卒": "1868—1933 年"
+      "身份": "诗人；与法国象征主义运动有关联"
+      "试验对象": "诗音步、标点和模糊图像"
+      "字体": "「斯特凡-乔治-思瑞福特」体，以无衬线的圆形字母为特色"
+      "发布": "1907 年由奥托·凡·霍顿在柏林的字体铸造厂以四点的尺寸发布"
+      "本章未载": "诗集名、文学圈、政治争议"
+    tags: [ch12, person, germany, poetry, typography]
+    rel:
+      - ["terms/george-typeface.md", "name_authority_for", "他用自己的“斯特凡－乔治－思瑞福特”体出版了几本诗集", "第12章 L343"]
+      - ["terms/symbolism.md", "associated_person", "与法国象征主义运动有关联的诗人斯特凡·乔治（Stefan George, 1868—1933年）", "第12章 L343"]
+    note: "他是本章唯一「诗人自己造字体」的例子（L343）。卡片保留「四点尺寸」这个细节：它说明这套字体是给私印诗集用的，不是给商业排版的。"
+
+  - slug: george-typeface
+    type: "term"
+    title: "乔治体"
+    en: "Stefan-George-Schrift"
+    sub_type: "typeface"
+    sec: "ch12.S06"
+    topic: "ch12-s06-jugend-and-pan"
+    role: "term_anchor"
+    loc: "第12章 L343"
+    desc: "1907 年由柏林铸造厂发布；无衬线圆形字母，为一位诗人的私印诗集而做。"
+    trans:
+      name_original: "Stefan-George-Schrift"
+      name_zh: "乔治体"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记发布与字形。"
+      "年份": "1907 年"
+      "发布者": "奥托·凡·霍顿，在柏林的字体铸造厂"
+      "尺寸": "以四点的尺寸发布"
+      "字形": "无衬线的圆形字母"
+      "用途": "乔治用自己的这套字体出版了几本诗集"
+      "本章未载": "字符集、设计者是否为乔治本人"
+    tags: [ch12, term, germany, typography, typeface]
+    rel:
+      - ["persons/stefan-george.md", "created_by", "他用自己的“斯特凡－乔治－思瑞福特”体出版了几本诗集", "第12章 L343"]
+    note: "本章对这套字体的记载只有两句（L343）。与艾克曼体、伯恩斯体相比，它是「私用字体」——不面向市场，只面向一个人的诗集。"

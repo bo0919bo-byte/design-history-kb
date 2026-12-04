@@ -9,7 +9,7 @@ type: event
 primary_domain: world-design-history
 secondary_domains: []
 primary_chapter: ch10
-secondary_chapters: []
+secondary_chapters: [ch12]
 primary_section: ch10.S10
 secondary_sections: []
 role_in_section: evidence_event
@@ -57,6 +57,26 @@ relations:
       doc_id: world-design-history-ch10
       source_file: 02-sources/world-design-history-ch10/full.md
       location: "第10章 L329"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: persons/enrico-thovez.md
+    relation_type: operated_by
+    evidence: "特瓦兹和他的同事们还于1902年在都灵组织了一次重要展览。"
+    evidence_ref:
+      doc_id: world-design-history-ch12
+      source_file: 02-sources/world-design-history-ch12/full.md
+      location: "第12章 L511"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: works/snail-room.md
+    relation_type: host_of
+    evidence: "在都灵博览会上，布加迪因为他的被称作蜗牛屋（Snail Room）的室内设计赢得了一块金牌。"
+    evidence_ref:
+      doc_id: world-design-history-ch12
+      source_file: 02-sources/world-design-history-ch12/full.md
+      location: "第12章 L515"
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation

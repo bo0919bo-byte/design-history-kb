@@ -1,0 +1,224 @@
+
+  - slug: gisbert-combaz
+    type: "person"
+    title: "吉伯特·康巴斯"
+    en: "Gisbert Combaz"
+    sub_type: "artist_scholar"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-graphic"
+    role: "key_person"
+    loc: "第12章 L94"
+    desc: "艺术家兼亚洲艺术学者；1897—1903 年为「自由美学」做海报，把手写文本压进插图下方的框里，颜色来自日本版画。"
+    trans:
+      name_original: "Gisbert Combaz"
+      name_zh: "吉伯特·康巴斯"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的海报构图与来源。"
+      "生卒": "1869—1941 年"
+      "双重身份": "艺术家；亚洲艺术学者"
+      "海报年代": "1897—1903 年间为「自由美学」设计"
+      "构图手法": "总是把手写文本放在插图下方的框中"
+      "颜色与图案来源": "更多源于日本版画，而不是其他比利时艺术家所做的海报"
+      "本章未载": "他的亚洲艺术研究著作、教学"
+    tags: [ch12, person, belgium, poster, japan]
+    rel:
+      - ["institutions/la-libre-esthetique.md", "associated_institution", "在他1897年至1903年间为“自由美学”所设计的海报中", "第12章 L94"]
+      - ["terms/art-nouveau.md", "associated_person", "肥硕的图案和图画上的颜色更多源于日本版画而不是其他比利时艺术家所做的海报", "第12章 L94"]
+    note: "本章用他的学者身份解释他的构图：懂亚洲艺术的人，才会把文字当成图版的一部分（L94）。他与莱曼的差别是「框住文字」与「文字即图形」。"
+
+  - slug: theo-van-rysselberghe
+    type: "person"
+    title: "奥·凡·瑞赛博格"
+    en: "Théo van Rysselberghe"
+    sub_type: "painter"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-graphic"
+    role: "supporting_source"
+    loc: "第12章 L94"
+    desc: "「自由美学」海报设计者之一；作品令人想起法国后印象派。"
+    trans:
+      name_original: "Théo van Rysselberghe"
+      name_zh: "奥·凡·瑞赛博格"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他为「自由美学」做海报这一条。"
+      "生卒": "1862—1926 年"
+      "身份": "画家、海报设计者"
+      "海报特征": "作品令人想起法国后印象派"
+      "本章未载": "点彩时期、肖像画、藏书票"
+    tags: [ch12, person, belgium, poster, post_impressionism]
+    rel:
+      - ["institutions/la-libre-esthetique.md", "associated_institution", "其他为“自由美学”设计海报的艺术家包括奥·凡·瑞赛博格（Téo van Rysselberghe, 1862—1926年）", "第12章 L94"]
+    note: "他在本章是「后印象派进入海报」的样本（L94）。名字在本章有 Téo／Théo 两种拼法，`name_original` 照录正文。"
+
+  - slug: leo-jo
+    type: "person"
+    title: "里奥·周"
+    en: "Léo Jo"
+    sub_type: "cartoonist"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-graphic"
+    role: "key_person"
+    loc: "第12章 L94"
+    desc: "本名雷奥汀·哲利斯；「二十人」与「自由美学」里不多的女艺术家，以漫画发表于巴黎《笑声》与柏林《同步画派》。"
+    trans:
+      name_original: "Léontine Joris"
+      name_zh: "里奥·周"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的笔名、性别位置与发表渠道。"
+      "本名": "雷奥汀·哲利斯（Léontine Joris）"
+      "生卒": "1870—1962 年"
+      "笔名": "里奥·周（Léo Jo）"
+      "团体位置": "活跃在「二十人」或「自由美学」里不多的女艺术家"
+      "最知名的身份": "漫画家"
+      "发表刊物": "巴黎《笑声》（Le Rire）、柏林《同步画派》（Simplicissimus）"
+      "本章未载": "作品数量、后期转向"
+    tags: [ch12, person, belgium, cartoon, gender]
+    rel:
+      - ["institutions/les-vingt.md", "member_of", "是活跃在“二十人集团”或“自由美学”里不多的女艺术家", "第12章 L94"]
+      - ["publications/simplicissimus.md", "contributor_to", "包括巴黎的《笑声》（Le Rire）和柏林的《同步画派》（Simplicissimus）", "第12章 L94"]
+    note: "本章只用一句话提她，但这句话里有两个信息：她是女性，她的画进了欧洲主要漫画杂志（L94）。卡片两条都留，因为本章在后面（S05、S07）反复数女性从业者的人数。"
+
+  - slug: privat-livemont
+    type: "person"
+    title: "普瑞沃特·利弗曼特"
+    en: "Privat Livemont"
+    sub_type: "poster_designer"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-graphic"
+    role: "key_person"
+    loc: "第12章 L103"
+    desc: "比利时广告海报的代表；常被当作穆夏的追随者，实际靠对平板石印的认识做出自己的丰富构图。"
+    trans:
+      name_original: "Privat Livemont"
+      name_zh: "普瑞沃特·利弗曼特"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与穆夏的差别。"
+      "生卒": "1861—1936 年"
+      "训练": "曾在巴黎学习艺术"
+      "通行说法": "学者经常把他看作是穆夏的追随者"
+      "本章的反对": "事实上他形成了自己的丰富构图"
+      "构图特征": "几乎总是以一个有魅力的女子为特征"
+      "技术基础": "对平板石印技术的深刻认识"
+      "广告对象": "香烟、酒、可可、用于紧身胸衣上的香水、煤气灯"
+      "与穆夏的差别": "在多样化装饰元素上不同，归功于他的构图和在字体设计上的老练"
+      "本章未载": "工作室规模、委托客户名单"
+    tags: [ch12, person, belgium, poster, lithography]
+    rel:
+      - ["works/rajah-poster.md", "creator_of", "他为Rajah咖啡所设计的海报上展示了一个身着戏剧服装的女人手拿一杯咖啡", "第12章 L109"]
+      - ["persons/alphonse-mucha.md", "challenged_by", "虽然学者们经常把曾在巴黎学习艺术的普瑞沃特·利弗曼特看作是穆夏的追随者", "第12章 L103"]
+      - ["procedures/lithography.md", "uses_procedure", "这一特色又因为他对平板石印技术的深刻认识而提升", "第12章 L103"]
+    note: "本章用他推翻一个通说：比利时海报不是法国海报的附庸（L103）。同段列出的克里斯宾、穆涅、米奈特、拉森福斯被他一句「应更多归因于艺术家的社团而不是法国绘画」统住。"
+
+  - slug: rajah-poster
+    type: "work"
+    title: "Rajah 咖啡海报"
+    en: "Rajah Coffee Poster"
+    sub_type: "poster"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-graphic"
+    role: "representative_work"
+    loc: "第12章 L109"
+    desc: "1898 年利弗曼特为 Rajah 咖啡做的海报；女子手拿咖啡杯，热气升起来变成产品名字。"
+    trans:
+      name_original: "Rajah"
+      name_zh: "Rajah 咖啡海报"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记画面与手法。"
+      "年份": "图注作 1898 年"
+      "设计者": "利弗曼特"
+      "画面": "身着戏剧服装的女人手拿一杯咖啡"
+      "手法": "咖啡的热气形成了产品名字"
+      "本章未载": "尺寸、印量、客户"
+    tags: [ch12, work, belgium, poster, advertising]
+    rel:
+      - ["persons/privat-livemont.md", "created_by", "他为Rajah咖啡所设计的海报上展示了一个身着戏剧服装的女人手拿一杯咖啡", "第12章 L109"]
+      - ["procedures/lithography.md", "procedure_used_by", "咖啡的热气形成了产品名字", "第12章 L109"]
+    note: "它是本章「文字即图像」这条线的极端例子：产品名不是被写在图上，而是由热气生成（L109）。"
+
+  - slug: adolphe-crespin
+    type: "person"
+    title: "阿道夫·克里斯宾"
+    en: "Adolph Crespin"
+    sub_type: "poster_designer"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-graphic"
+    role: "supporting_source"
+    loc: "第12章 L96"
+    desc: "比利时广告海报设计者之一；本章把他归入「社团产物」而不是法国绘画的支流。"
+    trans:
+      name_original: "Adolph Crespin"
+      name_zh: "阿道夫·克里斯宾"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只在名单中出现。"
+      "生卒": "1859—1944 年"
+      "身份": "广告海报设计者"
+      "本章的归属判断": "比利时广告海报应更多归因于艺术家的社团，而不是法国绘画"
+      "本章未载": "具体作品、师承"
+    tags: [ch12, person, belgium, poster]
+    rel:
+      - ["institutions/les-vingt.md", "associated_institution", "应更多归因于艺术家的社团而不是法国绘画", "第12章 L96"]
+    note: "他与穆涅、米奈特、拉森福斯被并列，本章对四人的共同判断是「社团产物」（L96、L103）。卡片只承载这一条归属判断。"
+
+  - slug: henri-meunier
+    type: "person"
+    title: "亨利·穆涅"
+    en: "Henri Meunier"
+    sub_type: "poster_designer"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-graphic"
+    role: "supporting_source"
+    loc: "第12章 L96"
+    desc: "比利时广告海报设计者之一；与克里斯宾、米奈特、拉森福斯同列。"
+    trans:
+      name_original: "Henri Meunier"
+      name_zh: "亨利·穆涅"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只在名单中出现。"
+      "生卒": "1873—1922 年"
+      "身份": "广告海报设计者"
+      "本章的归属判断": "比利时广告海报应更多归因于艺术家的社团，而不是法国绘画"
+      "本章未载": "具体作品、石印技术细节"
+    tags: [ch12, person, belgium, poster]
+    rel:
+      - ["institutions/les-vingt.md", "associated_institution", "应更多归因于艺术家的社团而不是法国绘画", "第12章 L96"]
+    note: "薄卡。他与克里斯宾的区别本章未写，只并列（L96）。"
+
+  - slug: armand-rassenfosse
+    type: "person"
+    title: "阿曼德·拉森福斯"
+    en: "Armand Rassenfosse"
+    sub_type: "poster_designer"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-graphic"
+    role: "supporting_source"
+    loc: "第12章 L96"
+    desc: "比利时广告海报设计者之一；与克里斯宾、穆涅、米奈特同列。"
+    trans:
+      name_original: "Armand Rassenfosse"
+      name_zh: "阿曼德·拉森福斯"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只在名单中出现。"
+      "生卒": "1862—1934 年"
+      "身份": "广告海报设计者"
+      "本章的归属判断": "比利时广告海报应更多归因于艺术家的社团，而不是法国绘画"
+      "本章未载": "与列日印刷业的关系、藏书票"
+    tags: [ch12, person, belgium, poster]
+    rel:
+      - ["institutions/les-vingt.md", "associated_institution", "应更多归因于艺术家的社团而不是法国绘画", "第12章 L96"]
+    note: "薄卡。列日出身这一点本章未提，卡片不补。"

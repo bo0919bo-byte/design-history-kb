@@ -1,0 +1,543 @@
+
+  - slug: eugene-grasset
+    type: "person"
+    title: "尤金·格拉谢特"
+    en: "Eugène Grasset"
+    sub_type: "designer_teacher"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "key_person"
+    loc: "第12章 L186"
+    desc: "瑞士建筑师出身、定居巴黎；把一本书做成一个整体，也是第一个被铸造厂用自己名字命名字体的人。"
+    trans:
+      name_original: "Eugène Grasset"
+      name_zh: "尤金·格拉谢特"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章记他三条线：书籍、海报、教学与字体。"
+      "生卒": "1841—1917 年"
+      "出身": "瑞士建筑师和艺术家，定居巴黎"
+      "历史位置": "19 世纪 90 年代新艺术风格平面艺术的重要先驱"
+      "知识背景": "对日本艺术和中世纪艺术有广泛的了解"
+      "代表书": "《埃蒙四子之史》，1883 年"
+      "书籍观": "把每一章的开篇看作一个单元；把书页设想为完整的作品，整合文本、插图与装饰性书边"
+      "海报起点": "第一份创作于 1885 年，经常以中世纪主题为特征"
+      "女性形象": "身体纤弱，穿早期缓缓垂下的长裙；与谢雷特的「可人儿」不同"
+      "其他门类": "壁纸、挂毯、家具、陶瓷、珠宝"
+      "教学": "在设计师范学校授课，该校 1881 年成立"
+      "著作": "《植物及其装饰化应用》1897；《字体装饰》1894"
+      "本章未载": "他的建筑实践、瑞士时期"
+    tags: [ch12, person, france, graphic_design, typography, teaching]
+    rel:
+      - ["publications/histoire-de-quatre-fils-aymon.md", "author_of", "他开创性的书籍《埃蒙四子之史》（Histoire de Quatre Fils Aymon）的插图", "第12章 L186"]
+      - ["publications/la-plante-et-ses-applications-ornementales.md", "author_of", "并将他的理论发表于1897年面世的《植物及其装饰化应用》", "第12章 L194"]
+      - ["publications/ornaments-typographiques.md", "author_of", "三年前，他已经为印刷行业出版了来自于他标本书中关于细节繁杂的题头、尾花和源自于自然装饰的三打套装书", "第12章 L194"]
+      - ["institutions/ecole-normale-denseignement-du-dessin.md", "associated_institution", "该理念是格拉谢特在设计师范学校（Normal School for Design Instruction）授课时的一个主题", "第12章 L194"]
+      - ["terms/grasset-typeface.md", "name_authority_for", "他们将这种字体称作“格拉谢特”，这或许是第一个以设计师命名的字体", "第12章 L192"]
+      - ["persons/georges-auriol.md", "influenced", "在法国，对于年轻艺术家而言，格拉谢特被证明是比穆夏更好的引路人", "第12章 L213"]
+      - ["persons/georges-de-feure.md", "influenced", "受到了尤金·格拉谢特（Eugène Grasset）和奥博利·比亚兹莱（Aubrey Beardsley）作品的影响", "第12章 L186"]
+      - ["persons/jules-cheret.md", "challenged_by", "他笔下的女人，与朱尔斯·谢雷特更为现代的“可人儿”（chérettes）不一样", "第12章 L188"]
+    note: "本章给他的判词是「可教、可铸、可卖」三条都占（L186–L194）。与穆夏相比，作者的偏心很明确：「格拉谢特被证明是比穆夏更好的引路人」（L213）。"
+
+  - slug: histoire-de-quatre-fils-aymon
+    type: "publication"
+    title: "《埃蒙四子之史》"
+    en: "Histoire de Quatre Fils Aymon"
+    sub_type: "illustrated_book"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "representative_work"
+    loc: "第12章 L186"
+    desc: "1883 年出版的中世纪行吟故事集；格拉谢特把文本、插图与书边整合成整体，为法国书籍设计立了新标准。"
+    trans:
+      title_original: "Histoire de Quatre Fils Aymon"
+      title_zh: "埃蒙四子之史"
+      title_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的版面处理与历史评价。"
+      "年份": "1883 年"
+      "体裁": "中世纪行吟故事集"
+      "版面手法": "每一章的开篇被当作一个单元；书页被设想为完整作品，整合文本、插图与装饰性书边"
+      "比较对象": "有许多威廉·莫里斯后期在凯尔姆斯特印刷厂所设计的书的优点"
+      "历史评价": "为法国书籍设计建立起新的标准"
+      "本章未载": "印量、印刷商、插图数量"
+    tags: [ch12, publication, france, book_design, illustration]
+    rel:
+      - ["persons/eugene-grasset.md", "authored_by", "他开创性的书籍《埃蒙四子之史》（Histoire de Quatre Fils Aymon）的插图", "第12章 L186"]
+      - ["institutions/kelmscott-press.md", "associated_institution", "有许多威廉·莫里斯后期在凯尔姆斯特印刷厂所设计的书的优点", "第12章 L186"]
+    note: "本章用它证明法国书籍设计不是从莫里斯抄来的，而是同时到达同一个结论（L186）。这句「有许多凯尔姆斯特的优点」是全章唯一一处把两国书籍艺术并列的话。"
+
+  - slug: la-plante-et-ses-applications-ornementales
+    type: "publication"
+    title: "《植物及其装饰化应用》"
+    en: "La Plante et ses Applications Ornementales"
+    sub_type: "design_manual"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "source_publication"
+    loc: "第12章 L194"
+    desc: "1897 年出版；把「植物是装饰的源泉」写成可教的理论，是法国新艺术最系统的一本装饰教材。"
+    trans:
+      title_original: "La Plante et ses Applications Ornementales"
+      title_zh: "植物及其装饰化应用"
+      title_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份与论点。"
+      "年份": "1897 年"
+      "作者": "格拉谢特"
+      "论点": "自然的植物是装饰的一个源泉"
+      "性质": "教学理论的出版物"
+      "本章未载": "图版数、分册结构、英译本"
+    tags: [ch12, publication, france, ornament, manual]
+    rel:
+      - ["persons/eugene-grasset.md", "authored_by", "并将他的理论发表于1897年面世的《植物及其装饰化应用》", "第12章 L194"]
+      - ["terms/abstract-naturalism.md", "challenges_claim", "他对自然形式的直接参照类似于葛莱的做法，但与吉玛德的“抽象自然主义”不同", "第12章 L194"]
+    note: "它与吉玛德的「抽象自然主义」正好是一对：一个教人照植物画，一个教人把植物抽成线（L194、L139）。"
+
+  - slug: ornaments-typographiques
+    type: "publication"
+    title: "《字体装饰》"
+    en: "Ornaments Typographiques"
+    sub_type: "type_specimen"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "source_publication"
+    loc: "第12章 L194"
+    desc: "1894 年出版；三打套装书，给出题头、尾花与源自自然的装饰，供印刷行业直接使用。"
+    trans:
+      title_original: "Ornaments Typographiques"
+      title_zh: "字体装饰"
+      title_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份、内容与用途。"
+      "年份": "1894 年"
+      "作者": "格拉谢特"
+      "内容": "细节繁杂的题头、尾花和源自于自然装饰"
+      "规模": "三打套装书"
+      "对象": "印刷行业"
+      "来源": "他的标本书"
+      "本章未载": "开本、印刷方式、售价"
+    tags: [ch12, publication, france, typography, ornament]
+    rel:
+      - ["persons/eugene-grasset.md", "authored_by", "三年前，他已经为印刷行业出版了来自于他标本书中关于细节繁杂的题头、尾花和源自于自然装饰的三打套装书", "第12章 L194"]
+    note: "它是「装饰可以被买走」的证据（L194）：把标本变成货样，印刷厂拿去就能用。这一手比任何风格宣言都更能解释新艺术的扩散。"
+
+  - slug: ecole-normale-denseignement-du-dessin
+    type: "institution"
+    title: "设计师范学校"
+    en: "Normal School for Design Instruction"
+    sub_type: "art_school"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "key_institution"
+    loc: "第12章 L194"
+    desc: "1881 年成立的私立艺术学校；格拉谢特在此授课，把「一切平面作品都是装饰艺术」当成教学主题。"
+    trans:
+      name_original: "École Normale d'Enseignement du Dessin"
+      name_zh: "设计师范学校"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记成立年、性质与格拉谢特的教学主题。"
+      "成立": "1881 年"
+      "性质": "私立艺术学校"
+      "格拉谢特的角色": "授课教师"
+      "教学主题": "海报、书籍插图、家具、壁纸等一切平面与实用作品都被看作装饰艺术"
+      "本章未载": "学制、学生数、课程表"
+    tags: [ch12, institution, france, education, design]
+    rel:
+      - ["persons/eugene-grasset.md", "associated_person", "该理念是格拉谢特在设计师范学校（Normal School for Design Instruction）授课时的一个主题", "第12章 L194"]
+    note: "它与第 11 章各国的设计学校同型，但性质是私立（L194）。本章用它说明法国的「装饰艺术」观念是靠一所学校教出来的，不是靠政策推出来的。"
+
+  - slug: grasset-typeface
+    type: "term"
+    title: "格拉谢特体"
+    en: "Grasset"
+    sub_type: "typeface"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "term_anchor"
+    loc: "第12章 L192"
+    desc: "1898 年由佩诺特公司铸造；被称为「第一个以设计师命名的字体」，在法国出版界引起轰动。"
+    trans:
+      name_original: "Grasset"
+      name_zh: "格拉谢特体"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的铸造、命名与传播。"
+      "年份": "1898 年"
+      "铸造者": "培诺特公司（Peignot et Cie）"
+      "设计者": "格拉谢特"
+      "内容": "一种由艺术家设计的装饰字体以及装饰"
+      "历史地位": "或许是第一个以设计师命名的字体"
+      "反应": "在法国出版界引起了相当大的轰动"
+      "采用者": "麦耶-格拉非把它用在《现代之家》的出版物中"
+      "展出": "1900 年巴黎世界博览会上广泛展出"
+      "本章未载": "字符数、字重、后续改刻"
+    tags: [ch12, term, france, typography, typeface]
+    rel:
+      - ["persons/eugene-grasset.md", "created_by", "铸造了一种由艺术家设计的装饰字体以及装饰", "第12章 L192"]
+      - ["institutions/peignot-et-cie.md", "created_by", "由乔治·培诺特（Georges Peignot, 1872—1915 年）领导的一家巴黎铸造厂", "第12章 L192"]
+      - ["persons/julius-meier-graefe.md", "popularized_by", "朱尔斯·麦耶－格拉非把这种字体予以吸收后用在《现代之家》的出版物中", "第12章 L192"]
+    note: "它的意义不在字形，在命名方式：字体第一次挂设计师的名字（L192）。这一步把设计师从「画图的人」变成「可以被铸造厂署名的人」。"
+
+  - slug: peignot-et-cie
+    type: "institution"
+    title: "培诺特公司"
+    en: "Peignot et Cie"
+    sub_type: "type_foundry"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "key_institution"
+    loc: "第12章 L192"
+    desc: "乔治·培诺特领导的巴黎铸造厂；1898 年铸出格拉谢特体，1901 年又铸奥理奥勒体。"
+    trans:
+      name_original: "Peignot et Cie"
+      name_zh: "培诺特公司"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它铸的两款字体。"
+      "性质": "巴黎铸造厂"
+      "领导者": "乔治·培诺特"
+      "1898 年": "铸造格拉谢特体"
+      "1901 年": "铸造并销售奥理奥勒体"
+      "做法": "请艺术家设计字体与装饰，再由印刷工人配合铸出"
+      "本章未载": "成立年份、规模、其他字体"
+    tags: [ch12, institution, france, typography, foundry]
+    rel:
+      - ["terms/grasset-typeface.md", "creator_of", "铸造了一种由艺术家设计的装饰字体以及装饰", "第12章 L192"]
+      - ["terms/auriol-typeface.md", "creator_of", "最成功的还是他1901年铸造并销售的奥理奥勒体（Auriol）", "第12章 L217"]
+      - ["persons/georges-peignot.md", "associated_person", "由乔治·培诺特（Georges Peignot, 1872—1915 年）领导的一家巴黎铸造厂", "第12章 L192"]
+    note: "这家厂在本章出现两次，两次都是「请艺术家画、由厂铸」（L192、L217）。它因此成为法国新艺术字体真正的生产端。"
+
+  - slug: georges-peignot
+    type: "person"
+    title: "乔治·培诺特"
+    en: "Georges Peignot"
+    sub_type: "type_founder"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "key_person"
+    loc: "第12章 L192"
+    desc: "巴黎铸造厂主；1898 年铸格拉谢特体，1901 年请奥理奥勒做奥理奥勒体——两次都用设计师的名字命名。"
+    trans:
+      name_original: "Georges Peignot"
+      name_zh: "乔治·培诺特"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他两次下单。"
+      "生卒": "1872—1915 年"
+      "身份": "巴黎铸造厂培诺特公司的领导者"
+      "1898 年": "铸出格拉谢特体"
+      "1901 年": "要求奥理奥勒为他的铸造厂创造新式字体与装饰，同年铸造销售奥理奥勒体"
+      "本章未载": "家族铸字史、其他字体、经营数据"
+    tags: [ch12, person, france, typography, business]
+    rel:
+      - ["institutions/peignot-et-cie.md", "associated_institution", "由乔治·培诺特（Georges Peignot, 1872—1915 年）领导的一家巴黎铸造厂", "第12章 L192"]
+      - ["persons/georges-auriol.md", "commissioner_of", "乔治·佩格诺（Georges Peignot）要求奥理奥勒为他的铸造厂创造一种新式字体以及装饰", "第12章 L217"]
+    note: "同一人在本章有两种译名：L192 作「培诺特」，L217 作「佩格诺」，字体名都叫「奥理奥勒／奥理奥勒体」。`name_original` 用原文，两个译名进 note。"
+
+  - slug: emmanuel-orazi
+    type: "person"
+    title: "哀默努尔·奥拉茨"
+    en: "Emmanuel Orazi"
+    sub_type: "illustrator"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "supporting_source"
+    loc: "第12章 L184"
+    desc: "意大利艺术家；为麦耶-格拉非的「现代之家」做海报，画一个侧面的神秘女人站在商品前。"
+    trans:
+      name_original: "Emmanuel Orazi"
+      name_zh: "哀默努尔·奥拉茨"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记这一张海报。"
+      "生卒": "1860—1934 年"
+      "国籍": "意大利"
+      "作品": "为「现代之家」创作的海报"
+      "画面": "一些商店所出售的物品前面有侧面的神秘女人"
+      "新艺术特征所在": "她衣服的装饰、物品的外观和程式化的字体"
+      "本章未载": "其他海报、书籍插图、在巴黎的执业"
+    tags: [ch12, person, france, poster, illustration]
+    rel:
+      - ["institutions/la-maison-moderne.md", "associated_institution", "创作了一幅海报，海报呈现的是一个在一些商店所出售的物品前面有侧面的神秘女人", "第12章 L184"]
+    note: "薄卡。他与莱曼构成对照：宾请比利时人做开业海报，麦耶-格拉非请意大利人做门面（L184）。"
+
+  - slug: la-dame-aux-camelias-poster
+    type: "work"
+    title: "《茶花女》海报"
+    en: "La Dame aux Camélias Poster"
+    sub_type: "poster"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "representative_work"
+    loc: "第12章 L198"
+    desc: "1896 年穆夏为贝恩哈特做的歌剧海报；白衣女子站在繁星蓝底前，字体从标准罗马体一路变到曲线体。"
+    trans:
+      name_original: "La Dame aux Camélias"
+      name_zh: "茶花女"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记画面与字体处理。"
+      "年份": "图注作 1896 年"
+      "设计者": "穆夏"
+      "委托背景": "以贝恩哈特为主顾"
+      "幅面": "长而窄"
+      "画面": "扮演妓女角色的贝恩哈特身着白色服装，站在繁星点点的蓝色背景前"
+      "字体": "从无衬线体标准罗马体的变体，变化到更风格化的曲线形字体"
+      "边框": "借用鞭形线，这或许来自吉玛德，用作文本与贝恩哈特本人的边框"
+      "本章未载": "印刷商、印量、张贴地点"
+    tags: [ch12, work, france, poster, typography]
+    rel:
+      - ["persons/alphonse-mucha.md", "created_by", "在《茶花女》（La Dame aux Camélias）的海报中", "第12章 L198"]
+      - ["terms/whiplash-line.md", "visualized_in", "穆夏借用了鞭形线，这或许来自于吉玛德，将它作为文本和贝恩哈特自己的边框。", "第12章 L198"]
+    note: "本章用它说明「字体与画面恰到好处的区分」（L198）：字形既不是图，也不是纯文字，而是边框——这正是法国海报的技术核心。"
+
+  - slug: ferdinand-champenois
+    type: "person"
+    title: "费迪南·香槟"
+    en: "Ferdinand Champenois"
+    sub_type: "printer_publisher"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "key_person"
+    loc: "第12章 L200"
+    desc: "平版印刷商；把穆夏的海报之外的无字插图印成装饰嵌板，再改编成日历、菜单与明信片。"
+    trans:
+      name_original: "Ferdinand Champenois"
+      name_zh: "费迪南·香槟"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他把一张图变成多条产品线。"
+      "身份": "销售穆夏设计的平版印刷商"
+      "做法一": "印刷穆夏的海报"
+      "做法二": "建议出版穆夏可以用作无文字装饰嵌板的插图"
+      "材料转换": "再次运用于丝绸、天鹅绒或昂贵的纸上，作为家庭和商店的图画框出售"
+      "产品线延伸": "日历、菜单、明信片"
+      "本章未载": "印刷厂规模、销售渠道、版税安排"
+    tags: [ch12, person, france, printing, commerce]
+    rel:
+      - ["persons/alphonse-mucha.md", "associated_person", "穆夏开始了与销售他的设计的平版印刷商费迪南·香槟（Ferdinand Champenois）的业务合作。", "第12章 L200"]
+      - ["procedures/lithography.md", "associated_institution", "除了印刷穆夏的海报外，他还建议出版了穆夏的一些可以用作无文字装饰嵌板的插图", "第12章 L200"]
+    note: "本章把「新艺术如何变成日用品」的答案放在他身上（L200）：不是设计师想到的，是印刷商想到的。"
+
+  - slug: combinaisons-ornementales
+    type: "publication"
+    title: "《装饰组合》"
+    en: "Combinaisons Ornementales"
+    sub_type: "pattern_book"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "source_publication"
+    loc: "第12章 L211"
+    desc: "1900 年穆夏与奥理奥勒、沃讷维尔合著的图案书；把鞭形线与装饰字体打包成任何人可用的素材。"
+    trans:
+      title_original: "Combinaisons Ornementales"
+      title_zh: "装饰组合"
+      title_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份、作者与合作者。"
+      "年份": "1900 年"
+      "作者": "穆夏；与乔治·奥理奥勒、毛里斯·沃讷维尔合著"
+      "内容": "鞭形线、装饰字体以及从中衍生出来的装饰图案"
+      "性质": "商业化汇集的图案书籍"
+      "后果": "使新艺术装饰对即使最普通的艺术家也成为可能，逐步瓦解了它更为原则性的基础"
+      "本章未载": "图版数、再版、译本"
+    tags: [ch12, publication, france, ornament, pattern_book]
+    rel:
+      - ["persons/alphonse-mucha.md", "authored_by", "他将鞭形线和装饰字体以及从中衍生出来的装饰图案商业化地汇集于一些图案书籍中", "第12章 L211"]
+      - ["persons/georges-auriol.md", "authored_by", "与乔治·奥理奥勒（Georges Auriol, 1863—1938年）和毛里斯·沃讷维尔（Maurice Verneuil, 1869—1942年）合著", "第12章 L211"]
+    note: "本章对它的判断是反讽的：图案书让新艺术普及，同时拆掉了它的原则（L211）。这句是全章对「商业化」最重的一次批评。"
+
+  - slug: documents-decoratifs
+    type: "publication"
+    title: "《装饰文档》"
+    en: "Documents Décoratifs"
+    sub_type: "pattern_book"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "source_publication"
+    loc: "第12章 L211"
+    desc: "1902 年穆夏的图案书；与《装饰组合》同属把风格拆成可售零件的出版物。"
+    trans:
+      title_original: "Documents Décoratifs"
+      title_zh: "装饰文档"
+      title_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份与性质。"
+      "年份": "1902 年"
+      "作者": "穆夏"
+      "性质": "图案书籍"
+      "本章未载": "图版数、分册、用途"
+    tags: [ch12, publication, france, ornament, pattern_book]
+    rel:
+      - ["persons/alphonse-mucha.md", "authored_by", "以及1902年的《装饰文档》（Documents Décoratifs）", "第12章 L211"]
+    note: "它与《装饰组合》成对，相差两年（L211）。本章不区分两书的图版内容，只记它们共同的商业功能。"
+
+  - slug: georges-auriol
+    type: "person"
+    title: "乔治·奥理奥勒"
+    en: "Georges Auriol"
+    sub_type: "illustrator_type_designer"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "key_person"
+    loc: "第12章 L213"
+    desc: "格拉谢特带出来的字体设计师；用毛笔画字，为拉鲁斯与以诺做封面，1901 年铸出以自己命名的奥理奥勒体。"
+    trans:
+      name_original: "Georges Auriol"
+      name_zh: "乔治·奥理奥勒"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章记他三条线：封面、毛笔字、字体。"
+      "生卒": "1863—1938 年"
+      "入门": "在黑猫（Chat Noir）卡巴莱餐馆认识格拉谢特；该餐馆出版一份文学杂志，他帮忙做编辑"
+      "兴趣转向": "通过格拉谢特对字体和字体排印产生兴趣"
+      "工具": "因为对日本主义的兴趣，绘制字体时用毛笔而不是钢笔"
+      "长期客户": "拉鲁斯（Larousse），先做月刊封面字体，后扩到书籍封面与活页乐谱"
+      "产量": "为流行歌曲出版商以诺（Enoch）完成超过 200 个封面设计"
+      "技术": "熟练掌握石印技术"
+      "图案字母": "从 1901 年《印章、标志和图案式组合字母第一书》开始，出了两本这方面的书"
+      "对风格的态度": "许多批评家把他看作新艺术风格艺术家，但他不承认；一旦有机会就批评这种风格"
+      "字体": "奥理奥勒体，1901 年"
+      "本章未载": "他的绘画、晚年教学"
+    tags: [ch12, person, france, typography, illustration]
+    rel:
+      - ["persons/eugene-grasset.md", "influenced_by", "在法国，对于年轻艺术家而言，格拉谢特被证明是比穆夏更好的引路人", "第12章 L213"]
+      - ["terms/auriol-typeface.md", "name_authority_for", "最成功的还是他1901年铸造并销售的奥理奥勒体（Auriol）", "第12章 L217"]
+      - ["publications/le-premier-livre-des-cachets.md", "author_of", "他出版了两本这方面内容的书。", "第12章 L215"]
+      - ["terms/japonisme.md", "associated_person", "因为他对日本艺术，或者当时在巴黎又被称作“日本主义”（Japonisme）的兴趣", "第12章 L213"]
+      - ["procedures/lithography.md", "uses_procedure", "他熟练掌握了石印技术，并以此为凭借逐渐为他的商业插图获得了认可。", "第12章 L215"]
+    note: "本章给他的最有趣一句是「他不承认自己是新艺术」（L217）。卡片的 role 仍是 key_person，note 里保留这条否认——它是本章对「风格标签」的一次自嘲。"
+
+  - slug: auriol-typeface
+    type: "term"
+    title: "奥理奥勒体"
+    en: "Auriol"
+    sub_type: "typeface"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "term_anchor"
+    loc: "第12章 L217"
+    desc: "1901 年由培诺特公司铸造销售；毛笔画出、再与印刷工人磨合铸成，被称为世纪之交法国最具表现性的字体。"
+    trans:
+      name_original: "Auriol"
+      name_zh: "奥理奥勒体"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的工序与评价。"
+      "年份": "1901 年"
+      "铸造者": "培诺特公司"
+      "设计者": "奥理奥勒"
+      "工序": "先用毛笔和墨水画出字体与相关装饰，再与印刷工人紧密合作，保证铸出的字体符合要求"
+      "难点": "泪滴效果与大多数字母线条中的微小差距"
+      "命名先例": "在格拉谢特之后，继续以设计师的名字命名"
+      "评价": "它是在世纪之交的法国所铸造的最具表现性的字体"
+      "设计者的态度": "奥理奥勒不承认自己属于新艺术风格，一旦有机会就批评这种风格"
+      "本章未载": "字符集、字重、销售数据"
+    tags: [ch12, term, france, typography, typeface]
+    rel:
+      - ["persons/georges-auriol.md", "created_by", "最成功的还是他1901年铸造并销售的奥理奥勒体（Auriol）", "第12章 L217"]
+      - ["institutions/peignot-et-cie.md", "created_by", "乔治·佩格诺（Georges Peignot）要求奥理奥勒为他的铸造厂创造一种新式字体以及装饰", "第12章 L217"]
+      - ["terms/grasset-typeface.md", "successor_of", "这一做法是在格拉谢特之后遵循了对他的字体命名的先例", "第12章 L217"]
+    note: "它是本章唯一一款连「设计者否认」都被记下来的字体（L217）。这条否认恰好证明：以设计师命名的字体，最终归铸造厂与市场所有。"
+
+  - slug: le-premier-livre-des-cachets
+    type: "publication"
+    title: "《印章、标志和图案式组合字母第一书》"
+    en: "Le Premier Livre des Cachets, Marques et Monogrammes"
+    sub_type: "pattern_book"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "source_publication"
+    loc: "第12章 L215"
+    desc: "1901 年出版；把艺术家签名式的图案字母做成可供他人使用的图册，共出了两本。"
+    trans:
+      title_original: "Le Premier Livre des Cachets, Marques et Monogrammes"
+      title_zh: "印章、标志和图案式组合字母第一书"
+      title_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份、内容与来源。"
+      "年份": "1901 年"
+      "作者": "奥理奥勒"
+      "内容": "为艺术家朋友和其他客户设计的图案式组合字母"
+      "来源": "对日本版画艺术家标记作品的个人签名的兴趣"
+      "规模": "从此书开始共出两本"
+      "本章未载": "图版数、使用者"
+    tags: [ch12, publication, france, monogram, ornament]
+    rel:
+      - ["persons/georges-auriol.md", "authored_by", "从1901年的《印章、标志和图案式组合字母第一书》（Le Premier Livre des Cachets, Marques et Monogrammes）开始", "第12章 L215"]
+      - ["terms/japonisme.md", "derived_from", "大概是通过他对日本版画艺术家创造出来以标记他们作品的个人签名的兴趣", "第12章 L215"]
+    note: "本章用它把「日本版画的落款」接到「法国商业标志」上（L215）。一条很细的线，但它是本章少数几条能追到具体来源的影响链。"
+
+  - slug: abstract-naturalism
+    type: "term"
+    title: "抽象自然主义"
+    en: "Abstract Naturalism"
+    sub_type: "design_concept"
+    sec: "ch12.S03"
+    topic: "ch12-s03-paris"
+    role: "term_anchor"
+    loc: "第12章 L139"
+    desc: "吉玛德的做法：不模仿自然的形式，而表达自然的生命力；与葛莱「复制自然」正好相反。"
+    trans:
+      name_original: "Abstract Naturalism"
+      name_zh: "抽象自然主义"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记它与「复制自然」的对立。"
+      "提出者": "吉玛德"
+      "定义": "表达着生命的充沛活力，而不是模仿自然形式"
+      "对立面": "葛莱与格拉谢特对自然形式的直接参照"
+      "在作品中的表现": "铸铁喷泉里看起来像从边缘溢出的水的元素；地铁入口的巨大铁制拱形茎"
+      "本章未载": "术语的来源、与他人的论辩"
+    tags: [ch12, term, france, nature, abstraction]
+    rel:
+      - ["persons/hector-guimard.md", "created_by", "他偏好于采用一种表达着生命的充沛活力而不是模仿自然形式的“抽象自然主义”", "第12章 L139"]
+      - ["persons/emile-galle.md", "challenged_by", "他不太关心抽象结构方面的创新，而关注于创造表现自然的技术", "第12章 L176"]
+    note: "本章用这一个词把法国新艺术劈成两半：巴黎抽象、南锡复制（L139、L176、L194）。三条证据分别落在吉玛德、葛莱、格拉谢特身上。"
+
+  - slug: japonisme
+    type: "term"
+    title: "日本主义"
+    en: "Japonisme"
+    sub_type: "style_influence"
+    sec: "ch12.S03"
+    topic: "ch12-s03-french-graphic"
+    role: "term_anchor"
+    loc: "第12章 L213"
+    desc: "当时巴黎对日本艺术的兴趣的称呼；在奥理奥勒身上具体表现为「用毛笔画字」这一动作。"
+    trans:
+      name_original: "Japonisme"
+      name_zh: "日本主义"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在平面艺术里的两处落点。"
+      "当时称谓": "在巴黎又被称作「日本主义」"
+      "落点一": "奥理奥勒绘制字体时用毛笔而不是钢笔"
+      "落点二": "康巴斯海报的图案与颜色更多源于日本版画"
+      "更早的渠道": "宾的《风雅日本》1888 年"
+      "本章未载": "与浮世绘收藏史的关系、其他国家的对应现象"
+    tags: [ch12, term, france, japan, influence]
+    rel:
+      - ["persons/georges-auriol.md", "influenced", "因为他对日本艺术，或者当时在巴黎又被称作“日本主义”（Japonisme）的兴趣", "第12章 L213"]
+      - ["publications/le-japon-artistique.md", "popularized_by", "1888年他发行了一本名为《风雅日本》（Le Japon Artistique）的杂志", "第12章 L117"]
+    note: "本章只给两处落点，都很具体：一支毛笔、一张海报的配色（L213、L94）。卡片不把它写成泛泛的「东方影响」。"

@@ -1,0 +1,263 @@
+
+  - slug: octave-maus
+    type: "person"
+    title: "奥克托瓦·麦斯"
+    en: "Octave Maus"
+    sub_type: "lawyer_impresario"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "key_person"
+    loc: "第12章 L29"
+    desc: "律师出身的艺术推动者；1881 年办《现代艺术》，后任「二十人」秘书，把象征主义与后印象派引进布鲁塞尔的展览。"
+    trans:
+      name_original: "Octave Maus"
+      name_zh: "奥克托瓦·麦斯"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他办刊与办展两件事。"
+      "生卒": "1856—1919 年"
+      "职业": "律师"
+      "刊物": "《现代艺术》，1881 年创办"
+      "刊物主张": "艺术对生活各个层面的渗透，就像威廉·莫里斯所做的那样"
+      "组织职务": "「二十人」的秘书"
+      "组织规模": "由 20 位艺术家组成"
+      "引进的国外艺术家": "勒东、修拉、图鲁斯·劳特累克、塞尚、凡·高"
+      "更早的用词": "1884 年与其他人自称 Art Nouveau 的追随者"
+      "本章未载": "他的法律生涯、组织章程、财务"
+    tags: [ch12, person, belgium, institution_builder, exhibition]
+    rel:
+      - ["publications/larte-moderne.md", "creator_of", "他于1881年创办了评论《现代艺术》（L'Arte Moderne）", "第12章 L29"]
+      - ["institutions/les-vingt.md", "associated_institution", "麦斯成为一个新艺术家组织“二十人”（Société les Vingt，也被称作Les Vingt）的秘书", "第12章 L29"]
+      - ["terms/art-nouveau.md", "introducer_of", "比利时艺术推动者奥克特瓦·慕斯（Octave Maus）和其他合作者将他们自己称作“Art Nouveau”的追随者", "第12章 L7"]
+      - ["persons/gustave-serrurier-bovy.md", "associated_person", "该组织由20位艺术家组成，他们将自己的作品与著名象征主义艺术家和国外后印象派艺术家如勒东（Redon）、修拉（Seurat）", "第12章 L29"]
+    note: "他的位置是「组织者」而不是「创作者」：本章给他的每一句都关于刊物、协会、展览（L29、L31）。第 11 章的法国靠国家博览会推运动，比利时靠一个律师办展推运动，这是本章第一条制度对照。"
+
+  - slug: larte-moderne
+    type: "publication"
+    title: "《现代艺术》"
+    en: "L'Arte Moderne"
+    sub_type: "periodical"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "source_publication"
+    loc: "第12章 L29"
+    desc: "1881 年由麦斯创办的评论；主张艺术渗透生活各层面，是比利时这条线的起点。"
+    trans:
+      title_original: "L'Arte Moderne"
+      title_zh: "现代艺术"
+      title_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份、创办人与主张。"
+      "年份": "1881 年"
+      "创办人": "麦斯"
+      "主张": "艺术对生活各个层面的渗透"
+      "思想来源": "威廉·莫里斯"
+      "本章未载": "刊期、撰稿人、版面"
+    tags: [ch12, publication, belgium, periodical]
+    rel:
+      - ["persons/octave-maus.md", "created_by", "他于1881年创办了评论《现代艺术》（L'Arte Moderne）", "第12章 L29"]
+      - ["persons/william-morris.md", "influenced_by", "他倡导艺术对生活各个层面的渗透，就像威廉·莫里斯所做的那样", "第12章 L29"]
+    note: "它与第 11 章法国的《装饰艺术》同类：都是先有刊物，后有协会（L29）。差别在读者：法国刊物面向国家官员，比利时刊物面向收藏家与艺术家。"
+
+  - slug: les-vingt
+    type: "institution"
+    title: "二十人"
+    en: "Les Vingt"
+    sub_type: "artist_society"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "key_institution"
+    loc: "第12章 L29"
+    desc: "由 20 位艺术家组成的布鲁塞尔展览团体；把本国作品与象征主义、后印象派并列展出，1888 年后开始展应用艺术。"
+    trans:
+      name_original: "Société les Vingt"
+      name_zh: "二十人"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的组成、展览策略与转型。"
+      "别名": "Les Vingt；Société les Vingt"
+      "规模": "20 位艺术家"
+      "秘书": "麦斯"
+      "展览策略": "本国作品与著名象征主义艺术家、国外后印象派艺术家同场"
+      "转折": "1888 年凡·德·维尔德加入后，开始展览应用艺术"
+      "结局": "1894 年转变为「自由美学」"
+      "本章未载": "成立年份、章程、历届参展名单"
+    tags: [ch12, institution, belgium, artist_society, exhibition]
+    rel:
+      - ["persons/octave-maus.md", "associated_person", "麦斯成为一个新艺术家组织“二十人”（Société les Vingt，也被称作Les Vingt）的秘书", "第12章 L29"]
+      - ["persons/henry-van-de-velde.md", "member_of", "1888年，亨利·凡·德·维尔德（Henry van de Velde, 1863—1957年）加入了这个团体。", "第12章 L29"]
+      - ["institutions/la-libre-esthetique.md", "predecessor_of", "到 1894 年，当 “二十人” 转变为一个新组织 “自由美学”", "第12章 L31"]
+      - ["persons/georges-lemmen.md", "associated_person", "在他为1891年的“二十人集团”展览设计的目录封面上的波浪线", "第12章 L92"]
+    note: "它的做法是「把外国人请进来」——象征主义与后印象派在此与比利时人同场（L29）。这条策略解释了为什么比利时的新艺术一开始就带象征主义色彩，而不是从装饰纹样长出来。"
+
+  - slug: la-libre-esthetique
+    type: "institution"
+    title: "自由美学"
+    en: "La Libre Esthétique"
+    sub_type: "artist_society"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "key_institution"
+    loc: "第12章 L31"
+    desc: "1894 年由「二十人」转变而来；强化应用艺术，按英国想象办「乡村风格家庭生活」的系列展。"
+    trans:
+      name_original: "La Libre Esthétique"
+      name_zh: "自由美学"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与「二十人」的差别。"
+      "成立": "1894 年，由「二十人」转变而来"
+      "倾向": "英国艺术与手工艺设计的强力倡导者"
+      "推动的人": "凡·德·罗、瑟瑞·博威、霍塔"
+      "展览特征": "以一种英国想象为基础，主张乡村风格画面里的家庭生活"
+      "首次展": "1894 年，瑟瑞·博威展出全套家具"
+      "海报": "1897—1903 年间由康巴斯设计"
+      "本章未载": "会员名单、财务、与政府的关系"
+    tags: [ch12, institution, belgium, artist_society, applied_arts]
+    rel:
+      - ["institutions/les-vingt.md", "successor_of", "到 1894 年，当 “二十人” 转变为一个新组织 “自由美学”（La Libre Esthétique）的时候", "第12章 L31"]
+      - ["persons/gustave-serrurier-bovy.md", "associated_person", "在1894年的第一次“自由美学”展上，瑟瑞·博威展出了一项全套家具", "第12章 L33"]
+      - ["persons/victor-horta.md", "associated_person", "也是凡·德·罗、古斯塔夫·色瑞·博威（Gustave Serrurier-Bovy, 1858—1910 年）和维克多·霍塔（1861—1947 年）作品的推动者", "第12章 L31"]
+      - ["persons/gisbert-combaz.md", "associated_person", "在他1897年至1903年间为“自由美学”所设计的海报中", "第12章 L94"]
+    note: "名称从「二十人」变成「自由美学」，重点也从「请外国人」变成「推应用艺术」（L31）。这一步把比利时从画家的展览会变成设计师的展览会。"
+
+  - slug: gustave-serrurier-bovy
+    type: "person"
+    title: "古斯塔夫·瑟瑞·博威"
+    en: "Gustave Serrurier-Bovy"
+    sub_type: "architect_designer"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "key_person"
+    loc: "第12章 L33"
+    desc: "1884 年访英后回列日开店卖自由行会产品，再做整套英式家具；他坚持新艺术要对所有阶层开放，1905 年做出劳动者住宅模型。"
+    trans:
+      name_original: "Gustave Serrurier-Bovy"
+      name_zh: "古斯塔夫·瑟瑞·博威"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章记他三件事：列日商店、整套家具、为劳动者设计。"
+      "生卒": "1858—1910 年"
+      "身份": "建筑师与家具设计师"
+      "转折点": "1884 年访问英国，受拉斯金哲学与莫里斯作品影响"
+      "列日商店": "出售伦敦自由行会的产品，尤其是瓷器和纺织品"
+      "自设工作室": "19 世纪 90 年代早期在列日建立，生产成套英国风格家具"
+      "1894 年首次「自由美学」展": "展出一项全套家具，所有家具构成一套或一个整体"
+      "1895 年「工匠之家」": "天花板横梁、墙壁花纹饰带、房子拐角处的壁炉，都是忠于英国乡村风格的证据"
+      "1895 年「艺术品」展": "在列日开幕，展比利时、法国、荷兰、英国艺术家的插图版书、海报、壁纸、陶器、金属器与建筑项目"
+      "1896 年的自我定位": "宣称已从运动的形式影响中解放出来"
+      "形式创新": "有意识地融入不对称的运用，把家具的几个部分组合在一个单个设计里"
+      "1905 年": "创造了一个劳动者家庭的模型"
+      "本章未载": "他的公司规模、价格、工人数"
+    tags: [ch12, person, belgium, furniture, socialism]
+    rel:
+      - ["institutions/la-libre-esthetique.md", "member_of", "在1894年的第一次“自由美学”展上，瑟瑞·博威展出了一项全套家具", "第12章 L33"]
+      - ["works/chambre-dartisan.md", "creator_of", "在“自由美学”展中所展出的“工匠之家”（Chambre d'Artisan）表现出了更多他最初忠于英国乡村风格的证据", "第12章 L33"]
+      - ["persons/john-ruskin.md", "influenced_by", "建筑师与家具设计师瑟瑞·博威对拉斯金的哲学和莫里斯的作品产生了深刻印象", "第12章 L33"]
+      - ["persons/william-morris.md", "influenced_by", "建筑师与家具设计师瑟瑞·博威对拉斯金的哲学和莫里斯的作品产生了深刻印象", "第12章 L33"]
+      - ["events/congo-exhibition-1897.md", "associated_event", "凡·德·维尔德和瑟瑞－博威一同在展览上设计和建造展厅", "第12章 L65"]
+      - ["terms/art-nouveau.md", "associated_person", "瑟瑞·博威注意到只有新艺术对所有阶层都开放，新艺术才可以开花结果。", "第12章 L35"]
+    note: "本章给他的判词是「为劳动者设计」与「为殖民展做展厅」并存（L35、L65、L77）。卡片两件都记，不替他调和——这是 S02 的 note 指定的做法。"
+
+  - slug: chambre-dartisan
+    type: "work"
+    title: "工匠之家"
+    en: "Chambre d'Artisan"
+    sub_type: "interior"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "representative_work"
+    loc: "第12章 L33"
+    desc: "1895 年「自由美学」展上的室内装置；天花板横梁、墙面饰带与拐角壁炉，是瑟瑞·博威忠于英国乡村风格的证据。"
+    trans:
+      name_original: "Chambre d'Artisan"
+      name_zh: "工匠之家"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一件室内装置与其英国来源。"
+      "年份": "1895 年"
+      "场合": "「自由美学」展"
+      "设计者": "瑟瑞·博威"
+      "三处证据": "天花板横梁、墙壁上的花纹饰带、房子拐角处的壁炉"
+      "本章未载": "尺寸、材料、观众反应"
+    tags: [ch12, work, belgium, interior, exhibition]
+    rel:
+      - ["persons/gustave-serrurier-bovy.md", "created_by", "在“自由美学”展中所展出的“工匠之家”（Chambre d'Artisan）表现出了更多他最初忠于英国乡村风格的证据", "第12章 L33"]
+      - ["institutions/la-libre-esthetique.md", "part_of", "在下一年里，在“自由美学”展中所展出的“工匠之家”", "第12章 L33"]
+    note: "它的功能是把「英国乡村」搬进布鲁塞尔的展厅（L33）。本章用它证明比利时的起点是英国的，而不是法国的。"
+
+  - slug: victor-horta
+    type: "person"
+    title: "维克多·霍塔"
+    en: "Victor Horta"
+    sub_type: "architect"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "key_person"
+    loc: "第12章 L39"
+    desc: "把鞭形线从植物转成曲线铁支架的建筑师；塔赛尔公馆是他的样板，他的理性主义与象征主义的颓废正好相反。"
+    trans:
+      name_original: "Victor Horta"
+      name_zh: "维克多·霍塔"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的铁、他的室内一体化与他的思想来源。"
+      "生卒": "1861—1947 年"
+      "身份": "比利时建筑师"
+      "核心贡献": "把鞭形线从植物世界转化为有着曲线美的铁支架"
+      "代表作": "塔塞尔公馆（Hôtel Tassel），为工程师埃米尔·塔赛尔设计"
+      "室内手法": "鞭形线同时出现在铁栏杆、一层到二层的弧形楼梯、灯具与天窗彩绘玻璃上"
+      "与英国的分歧": "铁卷须是拉斯金与伊斯特列克「忠诚于材料」断言的对立面"
+      "思想来源": "象征主义者对技巧的理念；于斯曼《逆天》"
+      "与颓废的差别": "保持了一种潜在的理性主义；鞭形线经常被直线或拱形框起来"
+      "技术先例": "维欧勒·勒·杜克，强调通过铁的可见性呈现结构而不是隐藏"
+      "对吉玛德说的话": "我舍弃了花和叶，而选择了茎"
+      "历史意义": "在宏大的民族主题之内创造一种本土化现代风格"
+      "本章未载": "作品年表、布鲁塞尔以外的项目、教学"
+    tags: [ch12, person, belgium, architecture, iron]
+    rel:
+      - ["works/tassel-house.md", "creator_of", "他为工程师和同胞共济会设计的住所塔塞尔公馆（Hôtel Tassel）", "第12章 L39"]
+      - ["terms/whiplash-line.md", "associated_person", "他在新艺术中的地位很大程度上是因为他对鞭形线从植物世界向有着曲线美的铁支架的转化", "第12章 L39"]
+      - ["persons/viollet-le-duc.md", "influenced_by", "霍塔的设计意识显示了对法国建筑师和思想家魏欧勒·勒·杜克（Eugène Viollet-le-Duc, 1814—1879年）的准则的致敬", "第12章 L47"]
+      - ["publications/a-rebours.md", "associated_work", "对于霍塔的表现性室内设计而言的一个很好的先例是法国作家于斯曼（J. K. Huysman）的小说《逆天》（À rebours）", "第12章 L47"]
+      - ["persons/john-ruskin.md", "challenged_by", "霍塔的铁卷须是英国设计哲学的对立面，尤其是拉斯金和查尔斯·伊斯特列克", "第12章 L41"]
+      - ["persons/hector-guimard.md", "influenced", "或许正是法国建筑师赫克托·吉玛德（Hector Guimard）在19世纪90年代时在巴黎对霍塔的鞭形线的吸收", "第12章 L47"]
+      - ["institutions/la-libre-esthetique.md", "associated_institution", "和维克多·霍塔（1861—1947 年）作品的推动者，他们是比利时新艺术的领导人物", "第12章 L31"]
+    note: "作者对他有一句关键的限定：他在新艺术名下涵盖的东西「远远超过了他对一种突出的风格化主题——鞭形线的吸收」（L49）。卡片因此把「民族风格」与「理性主义」写进字段，避免把他缩成一个纹样。"
+
+  - slug: tassel-house
+    type: "work"
+    title: "塔塞尔公馆"
+    en: "Hôtel Tassel"
+    sub_type: "townhouse"
+    sec: "ch12.S02"
+    topic: "ch12-s02-belgium-decorative"
+    role: "representative_work"
+    loc: "第12章 L39"
+    desc: "布鲁塞尔住宅；鞭形线贯穿铁栏杆、弧形楼梯、灯具与天窗彩绘玻璃，是「一体化室内」的第一个样板。"
+    trans:
+      name_original: "Hôtel Tassel"
+      name_zh: "塔塞尔公馆"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为一体化室内的样板。"
+      "地点": "布鲁塞尔"
+      "业主": "工程师埃米尔·塔赛尔"
+      "设计者": "霍塔"
+      "鞭形线的四处": "铁栏杆、一层到二层的弧形楼梯、灯具、天窗彩绘玻璃"
+      "构图特征": "鞭形线经常被直线或拱形框起来"
+      "年份": "图注作 1893 年，正文不给年份"
+      "本章未载": "平面、材料清单、业主的职业细节"
+    tags: [ch12, work, belgium, architecture, interior]
+    rel:
+      - ["persons/victor-horta.md", "created_by", "他为工程师和同胞共济会设计的住所塔塞尔公馆（Hôtel Tassel）", "第12章 L39"]
+      - ["terms/whiplash-line.md", "visualized_in", "鞭形线不仅在铁栏杆上很明显，从一楼到二楼的弧形楼梯上也是如此", "第12章 L39"]
+    note: "本章对它的用法是「证明一体化室内可行」，不是审美赞美（L39、L47）。图注给 1893 年，正文不给年份，卡片照此把年份放进「本章未载」。"

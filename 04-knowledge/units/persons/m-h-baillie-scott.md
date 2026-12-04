@@ -9,7 +9,7 @@ type: person
 primary_domain: world-design-history
 secondary_domains: []
 primary_chapter: ch10
-secondary_chapters: []
+secondary_chapters: [ch12]
 primary_section: ch10.S06
 secondary_sections: []
 role_in_section: key_person
@@ -57,6 +57,36 @@ relations:
       doc_id: world-design-history-ch10
       source_file: 02-sources/world-design-history-ch10/full.md
       location: "第10章 L242"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: works/haus-eines-kunstfreundes.md
+    relation_type: associated_person
+    evidence: "一位追加的奖章获得者是艺术与手工艺风格建筑师麦克·休·贝列-司各特"
+    evidence_ref:
+      doc_id: world-design-history-ch12
+      source_file: 02-sources/world-design-history-ch12/full.md
+      location: "第12章 L373"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: works/darmstadt-palace.md
+    relation_type: creator_of
+    evidence: "对他的达姆施塔特宫（Darmstadt Palace）进行重新装饰"
+    evidence_ref:
+      doc_id: world-design-history-ch12
+      source_file: 02-sources/world-design-history-ch12/full.md
+      location: "第12章 L373"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: works/red-house.md
+    relation_type: associated_work
+    evidence: "起到了与菲利普·韦伯在英格兰的“红屋”那样相类似的作用"
+    evidence_ref:
+      doc_id: world-design-history-ch12
+      source_file: 02-sources/world-design-history-ch12/full.md
+      location: "第12章 L375"
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation

@@ -1,0 +1,708 @@
+
+  - slug: peredvizhniki
+    type: "institution"
+    title: "巡回画派"
+    en: "Peredvizhniki"
+    sub_type: "artist_group"
+    sec: "ch12.S08"
+    topic: "ch12-s08-craft-colonies"
+    role: "historical_context"
+    loc: "第12章 L487"
+    desc: "1863 年农奴解放后，圣彼得堡艺术学院的一群艺术家首次开始画农民题材——本章所有「民间」话语的起点。"
+    trans:
+      name_original: "Передвижники"
+      name_zh: "巡回画派"
+      name_original_language: "Russian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与农民题材的关系。"
+      "时间": "1863 年农奴解放之后"
+      "来源": "圣彼得堡艺术学院的艺术家"
+      "做法": "首次开始绘制以农民为主题的作品"
+      "思想前提": "许多 19 世纪晚期的知识分子把农民浪漫化，当作真实俄罗斯灵魂的拥有者"
+      "本章未载": "展览巡展制度、代表画家、与官方学院的关系"
+    tags: [ch12, institution, russia, painting, peasantry]
+    rel:
+      - ["institutions/abramtsevo.md", "predecessor_of", "一群自称为“巡回画派”（Peredvizhniki）的圣彼得堡艺术学院（St. Petersburg Academy of Art）的艺术家首次开始绘制以农民为主题的作品。", "第12章 L487"]
+    note: "本章只给它一句（L487），但这一句是整节的意识形态前提：先有「农民＝俄罗斯灵魂」，才有后面的木工工作室与套娃。"
+
+  - slug: savva-mamontov
+    type: "person"
+    title: "萨瓦·马蒙托夫"
+    en: "Savva Mamontov"
+    sub_type: "industrialist_patron"
+    sec: "ch12.S08"
+    topic: "ch12-s08-craft-colonies"
+    role: "key_person"
+    loc: "第12章 L487"
+    desc: "铁路大亨；对农民文化持浪漫主义观点，1876 年在庄园办木工工作室，也是《世界艺术》最初的赞助人。"
+    trans:
+      name_original: "Savva Mamontov"
+      name_zh: "萨瓦·马蒙托夫"
+      name_original_language: "Russian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章记他两个身份：庄园主人与杂志赞助人。"
+      "生卒": "1841—1918 年"
+      "身份": "铁路大亨"
+      "立场": "对俄罗斯农民文化持有一种浪漫主义观点"
+      "1876 年": "在莫斯科附近的庄园成立木工工作室「阿布拉姆采沃」，训练附近的年轻农民"
+      "赞助": "《世界艺术》最初的赞助者之一"
+      "同代富商": "休金与莫里索夫成为法国现代艺术的狂热收藏家；马蒙托夫走的是民间路线"
+      "本章未载": "他的铁路生意、私人歌剧团"
+    tags: [ch12, person, russia, patronage, craft]
+    rel:
+      - ["institutions/abramtsevo.md", "creator_of", "1876年，萨瓦·马蒙托夫在他莫斯科附近的庄园中成立了一个木工工作室“阿布拉姆采沃”", "第12章 L489"]
+      - ["publications/mir-iskusstva.md", "associated_person", "萨瓦·马蒙托夫和台尼舍娃公主都是一份发行于1898年的新艺术杂志《世界艺术》（Mir Iskusstva）的最初赞助者", "第12章 L493"]
+    note: "本章把他与休金、莫里索夫并列（L487）：同一批靠铁路与工厂发财的人，一半去买法国画，一半去办农民工作室。这条分叉是俄国新艺术的政治底色。"
+
+  - slug: abramtsevo
+    type: "institution"
+    title: "阿布拉姆采沃"
+    en: "Abramtsevo"
+    sub_type: "craft_workshop"
+    sec: "ch12.S08"
+    topic: "ch12-s08-craft-colonies"
+    role: "key_institution"
+    loc: "第12章 L489"
+    desc: "1876 年马蒙托夫在庄园办的木工工作室；男孩做家具卖给富客，运营三十多年，却始终没适应新需求。"
+    trans:
+      name_original: "Абрамцево"
+      name_zh: "阿布拉姆采沃"
+      name_original_language: "Russian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的分工、生存方式与结局。"
+      "成立": "1876 年"
+      "创办人": "马蒙托夫"
+      "地点": "莫斯科附近的庄园"
+      "目的": "训练附近的年轻农民"
+      "负责人": "艺术家泼勒诺娃，在试验一段时间后加入"
+      "女生工作室": "泼勒诺娃另立一个由女孩组成的工作室，以补充男孩的工作室；约一年后女孩转学编织、缝纫和刺绣"
+      "生存方式": "男孩木工工作室的成功，来自获得给富有顾客制作家具和其他产品的支持"
+      "存续": "运营超过 30 年"
+      "局限": "对历史上的农民设计保持不变的忠诚，没能适应新的需求和体验"
+      "本章未载": "产品目录、产量、工匠人数"
+    tags: [ch12, institution, russia, craft, woodwork]
+    rel:
+      - ["persons/savva-mamontov.md", "operated_by", "1876年，萨瓦·马蒙托夫在他莫斯科附近的庄园中成立了一个木工工作室“阿布拉姆采沃”", "第12章 L489"]
+      - ["persons/elena-polenova.md", "associated_person", "他让艺术家艾琳娜·泼勒诺娃（Elena Polenova, 1850—1898年）加入进来，成为工作室的负责人", "第12章 L489"]
+      - ["institutions/talashkino.md", "successor_of", "紧密追随阿布拉姆采沃的是另一个复杂的工作室“塔拉什基诺”", "第12章 L491"]
+    note: "本章对它的评价是「忠诚但僵化」（L489）：三十年不改，最后被新需求甩下。这句与塔拉什基诺的「不盈利」形成对照——两个工作室各有各的死法。"
+
+  - slug: elena-polenova
+    type: "person"
+    title: "艾琳娜·泼勒诺娃"
+    en: "Elena Polenova"
+    sub_type: "designer"
+    sec: "ch12.S08"
+    topic: "ch12-s08-craft-colonies"
+    role: "key_person"
+    loc: "第12章 L489"
+    desc: "阿布拉姆采沃的负责人；以俄罗斯民间艺术为据设计新家具，另立女生工作室，自己却走进男性主导的家具设计。"
+    trans:
+      name_original: "Elena Polenova"
+      name_zh: "艾琳娜·泼勒诺娃"
+      name_original_language: "Russian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的设计依据与那条性别分岔。"
+      "生卒": "1850—1898 年"
+      "身份": "艺术家；阿布拉姆采沃的负责人"
+      "设计依据": "以俄罗斯民间艺术的例子为基础，设计了一系列新家具"
+      "女生工作室": "最初成立一个由女孩组成的工作室，以补充男孩的工作室"
+      "一年之后": "女孩们转而学习农民手工艺中的编织、缝纫和刺绣；泼勒诺娃自己进入了男性世界的家具设计"
+      "本章未载": "她的绘画、插画、早逝原因"
+    tags: [ch12, person, russia, furniture, gender]
+    rel:
+      - ["institutions/abramtsevo.md", "associated_person", "他让艺术家艾琳娜·泼勒诺娃（Elena Polenova, 1850—1898年）加入进来，成为工作室的负责人", "第12章 L489"]
+    note: "本章把她的一段经历写得很清楚（L489）：她给女孩办了工作室，一年后女孩去做编织，她自己去做家具。这条记录比任何「女性参与」的概述都具体。"
+
+  - slug: talashkino
+    type: "institution"
+    title: "塔拉什基诺"
+    en: "Talashkino"
+    sub_type: "craft_colony"
+    sec: "ch12.S08"
+    topic: "ch12-s08-craft-colonies"
+    role: "key_institution"
+    loc: "第12章 L491"
+    desc: "1898 年台尼舍娃在斯摩棱斯克城外办的庄园工作室；有木工、刺绣、陶瓷与莫斯科零售店，目的不是盈利。"
+    trans:
+      name_original: "Талашкино"
+      name_zh: "塔拉什基诺"
+      name_original_language: "Russian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的构成与动机。"
+      "成立": "大约 1898 年"
+      "创办人": "玛利亚·台尼舍娃公主"
+      "地点": "斯摩棱斯克城外庄园"
+      "构成": "木工、刺绣和陶瓷工作室，以及一个在莫斯科的零售店"
+      "指导艺术家": "谢尔盖·马留汀"
+      "动机": "不是为了盈利；遵循一种更为浪漫主义和道德化的动机"
+      "目的": "通过零售店复制并散布表现为物质形式的俄罗斯特色的精髓"
+      "本章未载": "规模、产品、存续时间"
+    tags: [ch12, institution, russia, craft, colony]
+    rel:
+      - ["persons/maria-tenisheva.md", "creator_of", "由玛利亚·台尼舍娃公主（Princess Maria Tenisheva, 1867—1928）大约于1898年在她斯摩棱斯克（Smolensk）城外的庄园中创建", "第12章 L491"]
+      - ["persons/sergei-maliutin.md", "associated_person", "台尼舍娃公主引入了艺术家谢尔盖·马留汀（Sergei Maliutin, 1859—1937年）", "第12章 L491"]
+      - ["institutions/abramtsevo.md", "successor_of", "紧密追随阿布拉姆采沃的是另一个复杂的工作室“塔拉什基诺”", "第12章 L491"]
+    note: "本章把它与阿布拉姆采沃的差别定在「卖与不卖」（L489、L491）：一个靠富客订单活了三十年，一个明确不为盈利。这条差别决定了两个工作室各自的内容。"
+
+  - slug: maria-tenisheva
+    type: "person"
+    title: "玛利亚·台尼舍娃"
+    en: "Maria Tenisheva"
+    sub_type: "patron"
+    sec: "ch12.S08"
+    topic: "ch12-s08-craft-colonies"
+    role: "key_person"
+    loc: "第12章 L491"
+    desc: "公主、赞助人；办塔拉什基诺，也是《世界艺术》最初的赞助者。"
+    trans:
+      name_original: "Maria Tenisheva"
+      name_zh: "玛利亚·台尼舍娃"
+      name_original_language: "Russian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她两笔赞助。"
+      "生卒": "1867—1928 年"
+      "身份": "公主；艺术赞助人"
+      "1898 年": "在斯摩棱斯克城外庄园创建塔拉什基诺"
+      "赞助": "《世界艺术》最初的赞助者之一"
+      "本章未载": "她的收藏、 enamel 工作室、回忆录"
+    tags: [ch12, person, russia, patronage, craft]
+    rel:
+      - ["institutions/talashkino.md", "creator_of", "由玛利亚·台尼舍娃公主（Princess Maria Tenisheva, 1867—1928）大约于1898年在她斯摩棱斯克（Smolensk）城外的庄园中创建", "第12章 L491"]
+      - ["publications/mir-iskusstva.md", "associated_person", "萨瓦·马蒙托夫和台尼舍娃公主都是一份发行于1898年的新艺术杂志《世界艺术》（Mir Iskusstva）的最初赞助者", "第12章 L493"]
+    note: "她与马蒙托夫构成一对（L487–L493）：两个富人都办庄园工作室，也都出钱办同一本杂志。俄国的「民族风格」因此是庄园的产物，不是城市的。"
+
+  - slug: sergei-maliutin
+    type: "person"
+    title: "谢尔盖·马留汀"
+    en: "Sergei Maliutin"
+    sub_type: "artist_designer"
+    sec: "ch12.S08"
+    topic: "ch12-s08-craft-colonies"
+    role: "key_person"
+    loc: "第12章 L491"
+    desc: "塔拉什基诺的指导艺术家；1891 年设计并绘制了第一套俄罗斯套娃。"
+    trans:
+      name_original: "Sergei Maliutin"
+      name_zh: "谢尔盖·马留汀"
+      name_original_language: "Russian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与套娃。"
+      "生卒": "1859—1937 年"
+      "身份": "艺术家"
+      "职务": "为指导工作室，台尼舍娃把他引入塔拉什基诺"
+      "1891 年": "设计并绘画了第一套俄罗斯套娃（matrioshka）"
+      "本章未载": "其他作品、舞台设计"
+    tags: [ch12, person, russia, toy, folk_art]
+    rel:
+      - ["institutions/talashkino.md", "associated_person", "为指导工作室，台尼舍娃公主引入了艺术家谢尔盖·马留汀（Sergei Maliutin, 1859—1937年）", "第12章 L491"]
+    note: "套娃是本章唯一一件「从工作室长成国民符号」的产品（L491）。卡片把它写成 1891 年的一件设计，不写后来的产业史。"
+
+  - slug: mir-iskusstva
+    type: "publication"
+    title: "《世界艺术》"
+    en: "Mir Iskusstva"
+    sub_type: "periodical"
+    sec: "ch12.S08"
+    topic: "ch12-s08-mir-iskusstva"
+    role: "key_institution"
+    loc: "第12章 L493"
+    desc: "1898 年发行；目标消除美术与应用艺术的边界，视觉上回到 18 世纪书籍风格——纤细装饰与优雅字体。"
+    trans:
+      name_original: "Мир искусства"
+      name_zh: "世界艺术"
+      name_original_language: "Russian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的赞助、主张与视觉风格。"
+      "发行": "1898 年"
+      "赞助者": "马蒙托夫、台尼舍娃公主"
+      "发行者": "一个采用相同名字的艺术家团体"
+      "创办人": "贝诺斯与佳吉列夫为首"
+      "抱负": "消除美术和应用艺术的边界，推动一种俄罗斯式的为艺术而艺术"
+      "内容": "既发表斯拉夫复兴方面的文章，也支持欧洲的新艺术，如象征主义、高更、塞尚"
+      "视觉风格": "凭借 18 世纪的书籍艺术风格，以纤细的装饰和优雅的字体为特色"
+      "插图作者": "贝诺斯、索莫夫、兰瑟雷、比利宾"
+      "本章未载": "期数、印量、停刊年"
+    tags: [ch12, publication, russia, periodical, book_design]
+    rel:
+      - ["persons/alexander-benois.md", "creator_of", "以亚历山大·贝诺斯（Alexander Benois, 1870—1960年）和谢尔盖·佳吉列夫（Sergei Diaghilev, 1872—1929年）为首的杂志创办人", "第12章 L493"]
+      - ["persons/sergei-diaghilev.md", "creator_of", "以亚历山大·贝诺斯（Alexander Benois, 1870—1960年）和谢尔盖·佳吉列夫（Sergei Diaghilev, 1872—1929年）为首的杂志创办人", "第12章 L493"]
+      - ["persons/savva-mamontov.md", "supported_by", "萨瓦·马蒙托夫和台尼舍娃公主都是一份发行于1898年的新艺术杂志《世界艺术》（Mir Iskusstva）的最初赞助者", "第12章 L493"]
+      - ["persons/ivan-bilibin.md", "illustrator_of", "他融合俄罗斯民间艺术的图案、色彩和风格绘制了很多儿童书籍插图", "第12章 L493"]
+    note: "本章给它的定位是「两种主张同时登在同一本刊物上」（L493）：斯拉夫复兴与欧洲象征主义。这条并存解释了为什么俄国的「民族风格」看起来并不土。"
+
+  - slug: alexander-benois
+    type: "person"
+    title: "亚历山大·贝诺斯"
+    en: "Alexander Benois"
+    sub_type: "artist_critic"
+    sec: "ch12.S08"
+    topic: "ch12-s08-mir-iskusstva"
+    role: "key_person"
+    loc: "第12章 L493"
+    desc: "《世界艺术》的创办人之一与插图作者；主张消除美术与应用艺术的边界。"
+    trans:
+      name_original: "Alexander Benois"
+      name_zh: "亚历山大·贝诺斯"
+      name_original_language: "Russian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的创办与插图。"
+      "生卒": "1870—1960 年"
+      "身份": "艺术家；杂志创办人之一"
+      "主张": "消除美术和应用艺术的边界，推动俄罗斯式的为艺术而艺术"
+      "插图": "为《世界艺术》绘制插图"
+      "同伴": "佳吉列夫"
+      "本章未载": "绘画、舞台设计、著作"
+    tags: [ch12, person, russia, periodical, illustration]
+    rel:
+      - ["publications/mir-iskusstva.md", "creator_of", "以亚历山大·贝诺斯（Alexander Benois, 1870—1960年）和谢尔盖·佳吉列夫（Sergei Diaghilev, 1872—1929年）为首的杂志创办人", "第12章 L493"]
+    note: "薄卡。他与佳吉列夫是本章「杂志 + 芭蕾」两条输出线的两个头部（L493、L495）。"
+
+  - slug: sergei-diaghilev
+    type: "person"
+    title: "谢尔盖·佳吉列夫"
+    en: "Sergei Diaghilev"
+    sub_type: "impresario"
+    sec: "ch12.S08"
+    topic: "ch12-s08-mir-iskusstva"
+    role: "key_person"
+    loc: "第12章 L493"
+    desc: "《世界艺术》创办人之一；1909 年把俄罗斯芭蕾带到巴黎，把整套异域图像输入法国设计。"
+    trans:
+      name_original: "Sergei Diaghilev"
+      name_zh: "谢尔盖·佳吉列夫"
+      name_original_language: "Russian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两个输出：杂志与芭蕾。"
+      "生卒": "1872—1929 年"
+      "身份": "艺术经纪人；杂志创办人之一"
+      "1898 年": "与贝诺斯一起办《世界艺术》"
+      "1909 年": "在巴黎首演芭蕾舞剧《露西斯》"
+      "后果": "把一种很快将被法国装饰家和时装设计师吸收的异域元素引入法国文化圈"
+      "本章未载": "舞团经营、与斯特拉文斯基的合作、后期巡演"
+    tags: [ch12, person, russia, ballet, export]
+    rel:
+      - ["publications/mir-iskusstva.md", "creator_of", "以亚历山大·贝诺斯（Alexander Benois, 1870—1960年）和谢尔盖·佳吉列夫（Sergei Diaghilev, 1872—1929年）为首的杂志创办人", "第12章 L493"]
+      - ["events/ballet-russes-1909.md", "creator_of", "当佳吉列夫1909年在巴黎首演芭蕾舞剧《露西斯》（Russes）时", "第12章 L495"]
+      - ["persons/leon-bakst.md", "commissioner_of", "舞台布景和服装是由俄罗斯艺术家如雷奥·巴克斯特（Léon Bakst, 1866—1924）设计", "第12章 L495"]
+    note: "本章对他的判断是「输出」而非「创作」（L493–L495）：杂志输出趣味，芭蕾输出图像。这句话是全章对俄国位置的总结。"
+
+  - slug: ballet-russes-1909
+    type: "event"
+    title: "佳吉列夫芭蕾舞团巴黎首演"
+    en: "Ballets Russes, Paris 1909"
+    sub_type: "performance"
+    sec: "ch12.S08"
+    topic: "ch12-s08-mir-iskusstva"
+    role: "evidence_event"
+    loc: "第12章 L495"
+    desc: "1909 年巴黎首演《露西斯》；布景服装由巴克斯特等人设计，把异域元素注入法国装饰与时装。"
+    trans:
+      name_original: "Ballets Russes"
+      name_zh: "佳吉列夫芭蕾舞团巴黎首演"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记首演与它的设计后果。"
+      "年份": "1909 年"
+      "地点": "巴黎"
+      "首演剧目": "《露西斯》"
+      "布景与服装": "由俄罗斯艺术家如巴克斯特设计"
+      "其他剧目": "《彼得鲁什卡》《火鸟》，经常以俄罗斯民间传说为基础"
+      "后果": "把一种很快将被法国装饰家和时装设计师吸收的异域元素引入法国文化圈"
+      "本章未载": "演出季、舞者、音乐"
+    tags: [ch12, event, russia, ballet, export]
+    rel:
+      - ["persons/sergei-diaghilev.md", "operated_by", "当佳吉列夫1909年在巴黎首演芭蕾舞剧《露西斯》（Russes）时", "第12章 L495"]
+      - ["persons/leon-bakst.md", "associated_person", "舞台布景和服装是由俄罗斯艺术家如雷奥·巴克斯特（Léon Bakst, 1866—1924）设计", "第12章 L495"]
+      - ["terms/biedermeier.md", "challenged_by", "他将一种将很快被法国装饰家和时装设计师吸收的异域元素引入法国文化圈中", "第12章 L495"]
+    note: "本章把它当作「反向输出」（L495）：不是俄国学法国，是法国拿俄国的图像去做时装与室内。这条方向在第 12 章里只出现这一次。"
+
+  - slug: leon-bakst
+    type: "person"
+    title: "雷奥·巴克斯特"
+    en: "Léon Bakst"
+    sub_type: "stage_designer"
+    sec: "ch12.S08"
+    topic: "ch12-s08-mir-iskusstva"
+    role: "key_person"
+    loc: "第12章 L495"
+    desc: "芭蕾舞团的布景与服装设计师；把俄罗斯民间传说变成巴黎舞台上的颜色。"
+    trans:
+      name_original: "Léon Bakst"
+      name_zh: "雷奥·巴克斯特"
+      name_original_language: "Russian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的职务与作品。"
+      "生卒": "1866—1924 年"
+      "身份": "舞台布景与服装设计师"
+      "作品": "《彼得鲁什卡》《火鸟》等，经常以俄罗斯民间传说为基础"
+      "后果": "他的颜色与图形被法国装饰家和时装设计师吸收"
+      "本章未载": "绘画、与佳吉列夫的合约"
+    tags: [ch12, person, russia, stage, costume]
+    rel:
+      - ["events/ballet-russes-1909.md", "associated_person", "舞台布景和服装是由俄罗斯艺术家如雷奥·巴克斯特（Léon Bakst, 1866—1924）设计", "第12章 L495"]
+    note: "薄卡。他在本章的作用是「图像供应商」（L495）：一个做舞台的人，最终影响了室内与服装。"
+
+  - slug: ivan-bilibin
+    type: "person"
+    title: "伊万·比利宾"
+    en: "Ivan Bilibin"
+    sub_type: "illustrator"
+    sec: "ch12.S08"
+    topic: "ch12-s08-mir-iskusstva"
+    role: "supporting_source"
+    loc: "第12章 L493"
+    desc: "《世界艺术》的插图作者之一；融合俄罗斯民间艺术的图案、色彩与风格，画了很多儿童书插图。"
+    trans:
+      name_original: "Ivan Bilibin"
+      name_zh: "伊万·比利宾"
+      name_original_language: "Russian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他的插图来源。"
+      "生卒": "1876—1942 年"
+      "身份": "插图作者"
+      "做法": "融合俄罗斯民间艺术的图案、色彩和风格"
+      "作品": "很多儿童书籍插图"
+      "本章未载": "具体书目、舞台设计、流亡经历"
+    tags: [ch12, person, russia, illustration, folk_art]
+    rel:
+      - ["publications/mir-iskusstva.md", "illustrator_of", "他融合俄罗斯民间艺术的图案、色彩和风格绘制了很多儿童书籍插图", "第12章 L493"]
+    note: "薄卡。本章原文把他的名字与生卒写错（把兰瑟雷的生卒重复给他），卡片按通行写法记 1876—1942，并在此说明。"
+
+  - slug: torvald-bindesboell
+    type: "person"
+    title: "托瓦尔·宾德斯波尔"
+    en: "Torvald Bindesbøll"
+    sub_type: "designer"
+    sec: "ch12.S09"
+    topic: "ch12-s09-denmark"
+    role: "key_person"
+    loc: "第12章 L499"
+    desc: "丹麦设计师；用强烈颜色的粗犷旋曲陶器样式挑战餐具的典雅传统。"
+    trans:
+      name_original: "Thorvald Bindesbøll"
+      name_zh: "托瓦尔·宾德斯波尔"
+      name_original_language: "Danish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两处工作地与一种风格。"
+      "生卒": "1846—1908 年"
+      "风格": "有着强烈颜色的粗犷旋曲陶器样式"
+      "挑战对象": "餐具的典雅传统"
+      "工作地一": "乌特斯莱乌的沃曼陶器厂"
+      "工作地二": "渥尔比的科本哈文·莱沃瑞法布里克"
+      "本章未载": "建筑作品、家具、平面"
+    tags: [ch12, person, denmark, ceramics, ornament]
+    rel:
+      - ["terms/art-nouveau.md", "associated_person", "创作出有着强烈颜色的粗犷旋曲陶器样式，挑战了餐具的典雅传统", "第12章 L499"]
+    note: "本章给他的只有一个动作：把餐具「做粗」（L499）。这条与葛莱的「复制自然」不同——丹麦的路径是改变手感，不是改变题材。"
+
+  - slug: georg-jensen
+    type: "person"
+    title: "乔治·杰森"
+    en: "Georg Jensen"
+    sub_type: "silversmith"
+    sec: "ch12.S09"
+    topic: "ch12-s09-denmark"
+    role: "key_person"
+    loc: "第12章 L499"
+    desc: "丹麦银匠；1904 年在哥本哈根开工作室，银器用雕刻细节做装饰，图案直接来自自然。"
+    trans:
+      name_original: "Georg Jensen"
+      name_zh: "乔治·杰森"
+      name_original_language: "Danish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的起步与装饰来源。"
+      "生卒": "1866—1935 年"
+      "身份": "丹麦银匠"
+      "起步": "先用新艺术风格制作首饰"
+      "1904 年": "在哥本哈根开办自己的工作室，生产银器和餐具"
+      "协助者": "约翰·罗德"
+      "装饰": "广泛运用雕刻细节做丰富的装饰；装饰直接根据自然而创造"
+      "本章未载": "公司规模、出口、后期设计"
+    tags: [ch12, person, denmark, silver, craft]
+    rel:
+      - ["persons/johan-rohde.md", "associated_person", "他得到了约翰·罗德（Johan Rohde, 1856—1935年）的鼎力协助。", "第12章 L499"]
+      - ["terms/art-nouveau.md", "associated_person", "在哥本哈根1904年开办自己的工作室生产银器和餐具之前，开始用新艺术风格制作首饰", "第12章 L499"]
+    note: "本章把他写成「从首饰到餐具」的升级（L499）：先做小件，再做日用品。这条路径与丹麦的工厂传统配套。"
+
+  - slug: johan-rohde
+    type: "person"
+    title: "约翰·罗德"
+    en: "Johan Rohde"
+    sub_type: "silversmith"
+    sec: "ch12.S09"
+    topic: "ch12-s09-denmark"
+    role: "supporting_source"
+    loc: "第12章 L499"
+    desc: "丹麦银匠；杰森创业时的鼎力协助者。"
+    trans:
+      name_original: "Johan Rohde"
+      name_zh: "约翰·罗德"
+      name_original_language: "Danish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他与杰森的关系。"
+      "生卒": "1856—1935 年"
+      "身份": "银匠"
+      "关系": "杰森 1904 年开工作室时得到他的鼎力协助"
+      "本章未载": "独立作品、为杰森公司做的设计"
+    tags: [ch12, person, denmark, silver]
+    rel:
+      - ["persons/georg-jensen.md", "associated_person", "他得到了约翰·罗德（Johan Rohde, 1856—1935年）的鼎力协助。", "第12章 L499"]
+    note: "薄卡。本章只有一句（L499），作用是把「一个天才开店」改写成「两个人开店」。"
+
+  - slug: finnish-pavilion-1900
+    type: "work"
+    title: "1900 年巴黎博览会芬兰馆"
+    en: "Finnish Pavilion, Paris 1900"
+    sub_type: "exhibition_pavilion"
+    sec: "ch12.S09"
+    topic: "ch12-s09-finland"
+    role: "representative_work"
+    loc: "第12章 L501"
+    desc: "格塞利乌斯、林格伦、沙里宁设计；中央大厅有卡伦-卡勒拉的爱国壁画与维京船头式木雕，是小国的文化声明。"
+    trans:
+      name_original: "Suomen paviljonki"
+      name_zh: "1900 年巴黎博览会芬兰馆"
+      name_original_language: "Finnish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记建筑、壁画与室内三部分。"
+      "年份": "1900 年"
+      "场合": "巴黎国际博览会"
+      "设计": "格塞利乌斯、林格伦、沙里宁的建筑公司"
+      "中央大厅": "传统教堂的拱形穹顶"
+      "壁画": "卡伦-卡勒拉所画的受芬兰历史和文化启发的爱国主义壁画"
+      "木雕": "令人联想起维京船头的木雕图案"
+      "家具": "或许增色了古老北欧部落会议厅的质朴家具"
+      "鸢尾花屋": "由斯派尔在波尔沃成立的鸢尾花工作室搭建"
+      "本章未载": "面积、拆除时间、芬兰国内反应"
+    tags: [ch12, work, finland, exhibition, nationalism]
+    rel:
+      - ["persons/eliel-saarinen.md", "created_by", "为1900年的法国国际博览会所设计的芬兰馆中央大厅", "第12章 L501"]
+      - ["persons/akseli-gallen-kallela.md", "creator_of", "由艺术家阿克塞利·卡伦-卡勒拉（Akseli Gallen-Kallela, 1865—1931年）所画的受芬兰历史和文化所启发的爱国主义壁画", "第12章 L501"]
+      - ["institutions/iris-workshop.md", "associated_institution", "展馆里的鸢尾花屋（Iris Room）是由鸢尾花工作室搭建的", "第12章 L501"]
+      - ["events/exposition-universelle-1900.md", "part_of", "为1900年的法国国际博览会所设计的芬兰馆中央大厅", "第12章 L501"]
+    note: "本章把芬兰与希腊并列（S09 note）：小国在博览会上用「文化」代替「工业」。芬兰馆比希腊馆晚五十年，手法一样，规模大得多。"
+
+  - slug: eliel-saarinen
+    type: "person"
+    title: "埃利尔·沙里宁"
+    en: "Eliel Saarinen"
+    sub_type: "architect"
+    sec: "ch12.S09"
+    topic: "ch12-s09-finland"
+    role: "key_person"
+    loc: "第12章 L501"
+    desc: "芬兰建筑师；与格塞利乌斯、林格伦合伙设计 1900 年芬兰馆，1902 年自建维特拉斯科工作室住宅。"
+    trans:
+      name_original: "Eliel Saarinen"
+      name_zh: "埃利尔·沙里宁"
+      name_original_language: "Finnish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两处建筑。"
+      "生卒": "1873—1950 年"
+      "身份": "建筑师"
+      "合伙": "与格塞利乌斯、林格伦组成建筑公司"
+      "1900 年": "设计巴黎博览会芬兰馆中央大厅"
+      "1902 年": "在赫尔辛基城外建维特拉斯科住所与工作室"
+      "本章未载": "后来的美国时期、城市规划"
+    tags: [ch12, person, finland, architecture, nationalism]
+    rel:
+      - ["works/finnish-pavilion-1900.md", "creator_of", "为1900年的法国国际博览会所设计的芬兰馆中央大厅", "第12章 L501"]
+      - ["works/hvittraesk.md", "creator_of", "在他们1902年为自己在赫尔辛基城外修建的被称作“维特拉斯科”（Hvitrask）的复杂住所和工作室中", "第12章 L507"]
+    note: "本章只记他 1900 与 1902 两年（L501、L507）。卡片不写他后来的美国事业，因为本章没写。"
+
+  - slug: akseli-gallen-kallela
+    type: "person"
+    title: "阿克塞利·卡伦-卡勒拉"
+    en: "Akseli Gallen-Kallela"
+    sub_type: "painter_designer"
+    sec: "ch12.S09"
+    topic: "ch12-s09-finland"
+    role: "key_person"
+    loc: "第12章 L501"
+    desc: "芬兰画家；为芬兰馆画爱国主义壁画，也为鸢尾花屋做家具、瓷砖壁炉与「瑞吉」地毯。"
+    trans:
+      name_original: "Akseli Gallen-Kallela"
+      name_zh: "阿克塞利·卡伦-卡勒拉"
+      name_original_language: "Finnish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的壁画与室内作品。"
+      "生卒": "1865—1931 年"
+      "身份": "艺术家"
+      "壁画": "芬兰馆中央大厅拱顶；受芬兰历史和文化启发的爱国主义题材"
+      "鸢尾花屋": "做了很多设计，尤其是家具、瓷砖壁炉和传统的毛绒地毯「瑞吉」（ryijy rug）"
+      "本章未载": "绘画、插图、与西贝柳斯的关系"
+    tags: [ch12, person, finland, painting, interior]
+    rel:
+      - ["works/finnish-pavilion-1900.md", "creator_of", "由艺术家阿克塞利·卡伦-卡勒拉（Akseli Gallen-Kallela, 1865—1931年）所画的受芬兰历史和文化所启发的爱国主义壁画", "第12章 L501"]
+      - ["institutions/iris-workshop.md", "associated_person", "卡伦－卡勒拉为鸢尾花屋做了很多设计，尤其是家具、瓷砖壁炉和传统的毛绒地毯“瑞吉”", "第12章 L501"]
+    note: "他在本章是「一个人包办一间屋」的例子（L501）：壁画、家具、壁炉、地毯都归他。这与芬兰馆的「整体艺术」主张一致。"
+
+  - slug: iris-workshop
+    type: "institution"
+    title: "鸢尾花工作室"
+    en: "Iris Workshop"
+    sub_type: "craft_workshop"
+    sec: "ch12.S09"
+    topic: "ch12-s09-finland"
+    role: "key_institution"
+    loc: "第12章 L501"
+    desc: "1897—1902 年在波尔沃；斯派尔照英国样板办，只生产芬奇设计的简单装饰陶器、家具与金属制品。"
+    trans:
+      name_original: "Iris"
+      name_zh: "鸢尾花工作室"
+      name_original_language: "Swedish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办、期限与产品。"
+      "创办人": "瑞典人肯特·路易斯·斯派尔"
+      "地点": "芬兰东部小城波尔沃（Porvoo）"
+      "运转": "1897 至 1902 年"
+      "产品": "仅生产由威利·芬奇设计的简单装饰的陶器，以及家具和金属制品"
+      "样板": "斯派尔把清楚记得的英国装饰艺术运动作为自己公司的范例"
+      "展厅": "为 1900 年芬兰馆搭建鸢尾花屋"
+      "本章未载": "雇工数、产量、关闭原因"
+    tags: [ch12, institution, finland, craft, ceramics]
+    rel:
+      - ["persons/louis-sparre.md", "creator_of", "该工作室由瑞典人肯特·路易斯·斯派尔（Count Louis Sparre, 1863—1964年）在芬兰东部小城波尔沃（Porvoo）成立", "第12章 L501"]
+      - ["works/finnish-pavilion-1900.md", "associated_work", "展馆里的鸢尾花屋（Iris Room）是由鸢尾花工作室搭建的", "第12章 L501"]
+      - ["persons/akseli-gallen-kallela.md", "associated_person", "卡伦－卡勒拉为鸢尾花屋做了很多设计", "第12章 L501"]
+    note: "本章给它的细节很具体（L501）：只做一个人的设计、只运转五年、给博览会搭一间屋。它是「小国工艺运动」的典型规模。"
+
+  - slug: louis-sparre
+    type: "person"
+    title: "肯特·路易斯·斯派尔"
+    en: "Louis Sparre"
+    sub_type: "designer_painter"
+    sec: "ch12.S09"
+    topic: "ch12-s09-finland"
+    role: "key_person"
+    loc: "第12章 L501"
+    desc: "瑞典人；看过利伯提百货与莫里斯红屋后，在芬兰办鸢尾花工作室，照英国样板做。"
+    trans:
+      name_original: "Louis Sparre"
+      name_zh: "肯特·路易斯·斯派尔"
+      name_original_language: "Swedish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的英国来源与在芬兰的动作。"
+      "生卒": "1863—1964 年"
+      "国籍": "瑞典"
+      "经历": "之前已经参观过利伯提百货公司和莫里斯红屋"
+      "做法": "把清楚记得的英国装饰艺术运动作为自己公司的范例"
+      "创办": "在波尔沃成立鸢尾花工作室，运转 1897—1902 年"
+      "本章未载": "绘画、在芬兰的其他职务"
+    tags: [ch12, person, finland, craft, britain]
+    rel:
+      - ["institutions/iris-workshop.md", "creator_of", "该工作室由瑞典人肯特·路易斯·斯派尔（Count Louis Sparre, 1863—1964年）在芬兰东部小城波尔沃（Porvoo）成立", "第12章 L501"]
+      - ["institutions/liberty-and-co.md", "influenced_by", "之前已经参观过利伯提百货公司和莫里斯红屋的斯派尔", "第12章 L501"]
+      - ["works/red-house.md", "influenced_by", "之前已经参观过利伯提百货公司和莫里斯红屋的斯派尔", "第12章 L501"]
+    note: "他是本章「英国经验被带回北欧」的具体人证（L501）。卡片保留「清楚记得」这个措辞——它说明这是一次记忆的移植，不是文本的传播。"
+
+  - slug: hvittraesk
+    type: "work"
+    title: "维特拉斯科"
+    en: "Hvitträsk"
+    sub_type: "house_studio"
+    sec: "ch12.S09"
+    topic: "ch12-s09-finland"
+    role: "representative_work"
+    loc: "第12章 L507"
+    desc: "1902 年三位建筑师在赫尔辛基城外自建的住所与工作室群；受红屋影响，也靠朋友的天赋做家具与地毯。"
+    trans:
+      name_original: "Hvitträsk"
+      name_zh: "维特拉斯科"
+      name_original_language: "Swedish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的组成与来源。"
+      "年份": "1902 年"
+      "地点": "赫尔辛基城外"
+      "业主与设计者": "格塞利乌斯、林格伦、沙里宁"
+      "构成": "一系列连接在一起的建筑，用于居住和他们自己的建筑练习"
+      "意图": "组建一个工作社区"
+      "影响": "艺术与手工艺运动，尤其是韦伯的红屋"
+      "做法": "像莫里斯和他的朋友们一样，依赖朋友如卡伦-卡勒拉的天赋，设计家具、地毯与室内"
+      "本章未载": "面积、现存状态、参观信息"
+    tags: [ch12, work, finland, architecture, community]
+    rel:
+      - ["persons/eliel-saarinen.md", "created_by", "在他们1902年为自己在赫尔辛基城外修建的被称作“维特拉斯科”（Hvitrask）的复杂住所和工作室中", "第12章 L507"]
+      - ["works/red-house.md", "variant_of", "可以看到格塞利乌斯、林格伦和沙里宁受到了“艺术与手工艺运动”，尤其是韦伯“红屋”的影响", "第12章 L507"]
+      - ["persons/akseli-gallen-kallela.md", "associated_person", "依赖于他们的朋友如卡伦－卡勒拉的天赋", "第12章 L507"]
+    note: "本章把它与红屋、居住的房子并列为「一群人的房子」（L507）。三者的差别在人数：红屋是莫里斯与朋友，居住的房子是一个人，维特拉斯科是三个合伙人。"
+
+  - slug: kunst-en-maatschappij
+    type: "publication"
+    title: "《艺术与社会》荷兰语版"
+    en: "Kunst en Maatschappij"
+    sub_type: "translation"
+    sec: "ch12.S04"
+    topic: "ch12-s04-book-design"
+    role: "source_publication"
+    loc: "第12章 L242"
+    desc: "1903 年莫里斯《艺术与社会》的荷兰语转译版；德·罗斯的第一本重要书籍，也是他放弃中世纪主义的起点。"
+    trans:
+      title_original: "Kunst en Maatschappij"
+      title_zh: "艺术与社会（荷兰语版）"
+      title_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记版本与它的设计史位置。"
+      "年份": "1903 年"
+      "原作者": "威廉·莫里斯"
+      "设计者": "德·罗斯"
+      "字体": "当时荷兰印刷厂没有多少现代字体，出版社选了佩格诺公司的法国格罗塞体；德·罗斯后来放弃"
+      "意义": "德·罗斯的第一本重要书籍；他受莫里斯高标准影响，却舍弃其中世纪主义"
+      "本章未载": "译者、出版社、印量"
+    tags: [ch12, publication, netherlands, translation, typography]
+    rel:
+      - ["persons/william-morris.md", "associated_person", "他的第一本重要书籍是1903年威廉·莫里斯的《艺术与社会》（Kunst en Maatschappij）的荷兰语转译版", "第12章 L242"]
+      - ["persons/sjoerd-de-roos.md", "creator_of", "他的第一本重要书籍是1903年威廉·莫里斯的《艺术与社会》（Kunst en Maatschappij）的荷兰语转译版", "第12章 L242"]
+      - ["institutions/peignot-et-cie.md", "associated_institution", "莫里斯书籍的出版商选择了佩格诺公司的法国格罗塞体", "第12章 L242"]
+    note: "本章用它把荷兰与法国接上（L242）：一本英国书的荷兰译本，用的是法国铸造厂的字体。这条「三国合成」是本章书籍设计部分的常态。"
+
+  - slug: bruce-rogers
+    type: "person"
+    title: "布鲁斯·罗杰斯"
+    en: "Bruce Rogers"
+    sub_type: "book_designer"
+    sec: "ch12.S04"
+    topic: "ch12-s04-book-design"
+    role: "supporting_source"
+    loc: "第12章 L242"
+    desc: "美国书籍设计师；与乌普代克一起，代表德·罗斯所转向的那种「更现代的书籍设计方式」。"
+    trans:
+      name_original: "Bruce Rogers"
+      name_zh: "布鲁斯·罗杰斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "薄卡：本章只记他被引作参照。"
+      "国籍": "美国"
+      "身份": "书籍设计师"
+      "在本章的作用": "与乌普代克一起，代表一种对书籍设计而言更为现代的方式"
+      "同列者": "乌普代克（美国）、艾莫瑞·沃克（英格兰）"
+      "本章未载": "生卒、代表作、任职"
+    tags: [ch12, person, america, book_design, typography]
+    rel:
+      - ["persons/sjoerd-de-roos.md", "influenced", "这种方式由美国的布鲁斯·罗杰斯（Bruce Rogers）和乌普代克（D. B. Updike）", "第12章 L242"]
+    note: "薄卡。他与乌普代克、沃克在原文里只占一行（L242），但这一行是荷兰书籍设计转向「版面」的外部依据。"
