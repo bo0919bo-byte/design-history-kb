@@ -49,6 +49,7 @@ TYPE_DIRS = {
 TRANS_KEYS = (
     "name_original",
     "language_original",
+    "name_zh",
     "title_original",
     "title_original_language",
     "name_original_language",
@@ -56,6 +57,7 @@ TRANS_KEYS = (
     "term_zh",
     "title_zh",
     "academic_translation_status",
+    "translation_status",
 )
 
 

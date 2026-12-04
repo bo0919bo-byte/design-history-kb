@@ -1,5 +1,5 @@
 generated: '2026-12-04'
-total: 369
+total: 467
 index:
 - slug: persons/abd-al-malik
   type: persons
@@ -73,6 +73,12 @@ index:
   title: 阿诺德·帕纳茨（Arnold Pannartz）
   name_original: Arnold Pannartz
   language_original: German
+- slug: persons/ashoka
+  type: persons
+  name_en: '"Ashoka"'
+  title: '"阿育王"'
+  name_original: '"Ashoka"'
+  language_original: '"Sanskrit"'
 - slug: persons/behzad
   type: persons
   name_en: '"Kamal ud-Din Behzad"'
@@ -85,6 +91,12 @@ index:
   title: 本韦努托·塞里尼（Benvenuto Cellini）
   name_original: Benvenuto Cellini
   language_original: Italian
+- slug: persons/bi-sheng
+  type: persons
+  name_en: '"Bi Sheng"'
+  title: '"毕昇"'
+  name_original: '"Bi Sheng"'
+  language_original: '"Chinese"'
 - slug: persons/bint-al-ibari
   type: persons
   name_en: '"Bint al-Ibari"'
@@ -97,6 +109,12 @@ index:
   title: '"拜占斯"'
   name_original: '"Byzas"'
   language_original: '"古希腊语"'
+- slug: persons/cai-lun
+  type: persons
+  name_en: '"Cai Lun"'
+  title: '"蔡伦"'
+  name_original: '"Cai Lun"'
+  language_original: '"Chinese"'
 - slug: persons/catherine-of-aragon
   type: persons
   name_en: '"Catherine of Aragon"'
@@ -223,6 +241,18 @@ index:
   title: 弗朗西斯一世（Francis I）
   name_original: François Ier
   language_original: French
+- slug: persons/fujiwara-sukemasa
+  type: persons
+  name_en: '"Fujiwara no Sukemasa"'
+  title: '"藤原佐理"'
+  name_original: '"Fujiwara Sukemasa"'
+  language_original: '"Japanese"'
+- slug: persons/fujiwara-yukinari
+  type: persons
+  name_en: '"Fujiwara no Yukinari"'
+  title: '"藤原行成"'
+  name_original: '"Fujiwara Yukinari"'
+  language_original: '"Japanese"'
 - slug: persons/galileo-galilei
   type: persons
   name_en: Galileo Galilei
@@ -253,6 +283,12 @@ index:
   title: 格雷戈里奥·德·格里高利（Gregorio de Gregori）
   name_original: Gregorio de Gregori
   language_original: Italian
+- slug: persons/h-w-warrington-smyth
+  type: persons
+  name_en: '"H. Warrington Smyth"'
+  title: '"H. 沃灵顿·史密斯"'
+  name_original: '"H. Warrington Smyth"'
+  language_original: '"English"'
 - slug: persons/hans-holbein-the-younger
   type: persons
   name_en: Hans Holbein the Younger
@@ -277,6 +313,18 @@ index:
   title: 赫特弗瑞丝（Hetepheres）
   name_original: Hetepheres
   language_original: Egyptian（本章未标，据国别推定，待核）
+- slug: persons/huai-su
+  type: persons
+  name_en: '"Huai Su"'
+  title: '"怀素"'
+  name_original: '"Huai Su"'
+  language_original: '"Chinese"'
+- slug: persons/huang-tingjian
+  type: persons
+  name_en: '"Huang Tingjian"'
+  title: '"黄庭坚"'
+  name_original: '"Huang Tingjian"'
+  language_original: '"Chinese"'
 - slug: persons/ibn-al-bawwab
   type: persons
   name_en: '"Ibn al-Bawwab"'
@@ -337,6 +385,12 @@ index:
   title: 约翰·菲尔（John Fell）
   name_original: John Fell
   language_original: English
+- slug: persons/joseph-needham
+  type: persons
+  name_en: '"Joseph Needham"'
+  title: '"李约瑟"'
+  name_original: '"Joseph Needham"'
+  language_original: '"English"'
 - slug: persons/jurgensen-thomsen
   type: persons
   name_en: Jurgensen Thomsen
@@ -415,12 +469,24 @@ index:
   title: 米尔福德·沃尔波夫（Milford Wolpoff）
   name_original: Milford Wolpoff
   language_original: English
+- slug: persons/minamoto-yoritomo
+  type: persons
+  name_en: '"Minamoto no Yoritomo"'
+  title: '"源赖朝"'
+  name_original: '"Minamoto Yoritomo"'
+  language_original: '"Japanese"'
 - slug: persons/muhammad
   type: persons
   name_en: '"Muhammad"'
   title: '"穆罕默德"'
   name_original: '"Muhammad"'
   language_original: '"阿拉伯语"'
+- slug: persons/murasaki-shikibu
+  type: persons
+  name_en: '"Murasaki Shikibu"'
+  title: '"紫式部"'
+  name_original: '"Murasaki Shikibu"'
+  language_original: '"Japanese"'
 - slug: persons/nicolas-jaugeon
   type: persons
   name_en: Nicolas Jaugeon
@@ -433,6 +499,12 @@ index:
   title: 尼古拉斯·简森（Nicolas Jenson）
   name_original: Nicolas Jenson
   language_original: French
+- slug: persons/ono-no-michikaze
+  type: persons
+  name_en: '"Ono no Michikaze"'
+  title: '"小野道风"'
+  name_original: '"Ono Michikaze"'
+  language_original: '"Japanese"'
 - slug: persons/orban
   type: persons
   name_en: Orban
@@ -481,6 +553,12 @@ index:
   title: '"波留克列特斯"'
   name_original: '"Polykleitos"'
   language_original: '"古希腊语"'
+- slug: persons/qin-shihuang
+  type: persons
+  name_en: '"Qin Shi Huang"'
+  title: '"秦始皇"'
+  name_original: '"Qin Shi Huang"'
+  language_original: '"Chinese"'
 - slug: persons/robert-grosseteste
   type: persons
   name_en: '"Robert Grosseteste"'
@@ -505,12 +583,24 @@ index:
   title: 莎拉·艾兰（Sarah Allan）
   name_original: Sarah Allan
   language_original: English
+- slug: persons/sei-shonagon
+  type: persons
+  name_en: '"Sei Shōnagon"'
+  title: '"清少纳言"'
+  name_original: '"Sei Shonagon"'
+  language_original: '"Japanese"'
 - slug: persons/shazi
   type: persons
   name_en: '"Shazi"'
   title: '"沙兹"'
   name_original: '"Shazi"'
   language_original: '"阿拉伯语"'
+- slug: persons/shen-kuo
+  type: persons
+  name_en: '"Shen Kuo"'
+  title: '"沈括"'
+  name_original: '"Shen Kuo"'
+  language_original: '"Chinese"'
 - slug: persons/suleiman-the-magnificent
   type: persons
   name_en: Suleiman the Magnificent
@@ -523,6 +613,12 @@ index:
   title: 图坦卡蒙（Tutankhamen）
   name_original: Tutankhamen
   language_original: Egyptian（本章未标，据国别推定，待核）
+- slug: persons/vijaya-ramaswamy
+  type: persons
+  name_en: '"Vijaya Ramaswamy"'
+  title: '"维贾雅·拉马斯瓦米"'
+  name_original: '"Vijaya Ramaswamy"'
+  language_original: '"English"'
 - slug: persons/villard-de-honnecourt
   type: persons
   name_en: '"Villard de Honnecourt"'
@@ -541,6 +637,12 @@ index:
   title: '"沃尔特·格罗皮乌斯"'
   name_original: '"Walter Gropius"'
   language_original: '"德语"'
+- slug: persons/wang-zhen
+  type: persons
+  name_en: '"Wang Zhen"'
+  title: '"王祯"'
+  name_original: '"Wang Zhen"'
+  language_original: '"Chinese"'
 - slug: persons/wilhelm-pleydenwurff
   type: persons
   name_en: Wilhelm Pleydenwurff
@@ -571,11 +673,23 @@ index:
   title: '"雅古特·穆斯泰阿绥米"'
   name_original: '"Yaqut al-Mustasimi"'
   language_original: '"阿拉伯语"'
+- slug: persons/zhang-xu
+  type: persons
+  name_en: '"Zhang Xu"'
+  title: '"张旭"'
+  name_original: '"Zhang Xu"'
+  language_original: '"Chinese"'
 - slug: terms/acheulean
   type: terms
   name_en: Acheulean
   title: 阿舍利文化（Mode 2）
   name_original: ''
+  language_original: ''
+- slug: terms/ainu
+  type: terms
+  name_en: '"Ainu"'
+  title: '"阿伊努人"'
+  name_original: '"Ainu"'
   language_original: ''
 - slug: terms/al-khatt-al-mansub
   type: terms
@@ -619,6 +733,12 @@ index:
   title: '"阿拉姆语字母表"'
   name_original: '"Aramaic alphabet"'
   language_original: ''
+- slug: terms/assembly-line
+  type: terms
+  name_en: '"Assembly line"'
+  title: '"装配线"'
+  name_original: '"assembly line"'
+  language_original: ''
 - slug: terms/automatic-fountain
   type: terms
   name_en: '"automatic fountain"'
@@ -655,11 +775,23 @@ index:
   title: '"手艺人（banausoi）"'
   name_original: '"banausoi"'
   language_original: ''
+- slug: terms/bantu-iron-age
+  type: terms
+  name_en: '"Bantu Iron Age"'
+  title: '"班图铁器时代文化"'
+  name_original: '"Bantu Iron Age"'
+  language_original: ''
 - slug: terms/bireme
   type: terms
   name_en: Bireme
   title: 双排桨快艇
   name_original: bireme
+  language_original: ''
+- slug: terms/blue-and-white
+  type: terms
+  name_en: '"Blue-and-white ware"'
+  title: '"青花"'
+  name_original: '"blue-and-white"'
   language_original: ''
 - slug: terms/book-of-hours
   type: terms
@@ -672,6 +804,18 @@ index:
   name_en: Boulle Style
   title: 布勒风格（Boulle Style）
   name_original: ''
+  language_original: ''
+- slug: terms/brahmi
+  type: terms
+  name_en: '"Brahmi"'
+  title: '"婆罗米文"'
+  name_original: '"Brahmi"'
+  language_original: ''
+- slug: terms/breast-harness
+  type: terms
+  name_en: '"Breast harness"'
+  title: '"胸带马具"'
+  name_original: '"breast harness"'
   language_original: ''
 - slug: terms/bronze-ding
   type: terms
@@ -751,11 +895,23 @@ index:
   title: 卡索奈长箱（Cassone）
   name_original: ''
   language_original: ''
+- slug: terms/caste-system
+  type: terms
+  name_en: '"Caste system"'
+  title: '"种姓制度"'
+  name_original: '"caste system"'
+  language_original: ''
 - slug: terms/cathedral-architect
   type: terms
   name_en: '"cathedral architect"'
   title: '"大教堂建筑师"'
   name_original: '"cathedral architect"'
+  language_original: ''
+- slug: terms/celadon
+  type: terms
+  name_en: '"Celadon"'
+  title: '"青瓷"'
+  name_original: '"celadon"'
   language_original: ''
 - slug: terms/celts
   type: terms
@@ -781,6 +937,12 @@ index:
   title: 文明（本章定义）
   name_original: civilization
   language_original: ''
+- slug: terms/cizhou-kiln
+  type: terms
+  name_en: '"Cizhou kiln"'
+  title: '"磁州窑"'
+  name_original: '"Cizhou ware"'
+  language_original: ''
 - slug: terms/coinage
   type: terms
   name_en: Coinage
@@ -805,6 +967,12 @@ index:
   title: '"公司公章"'
   name_original: '"corporate seal"'
   language_original: ''
+- slug: terms/cotton-textile
+  type: terms
+  name_en: '"Indian cotton cloth"'
+  title: '"印度棉布"'
+  name_original: '"cotton cloth"'
+  language_original: ''
 - slug: terms/cumaean-alphabet
   type: terms
   name_en: '"Cumaean alphabet"'
@@ -817,17 +985,41 @@ index:
   title: 楔形文字
   name_original: cuneiform
   language_original: ''
+- slug: terms/curved-shaft-plough
+  type: terms
+  name_en: '"Curved-shaft plough"'
+  title: '"曲辕犁"'
+  name_original: '"curved-shaft plough"'
+  language_original: ''
 - slug: terms/cylinder-seal
   type: terms
   name_en: Seal
   title: 印章（含圆柱印章）
   name_original: seal / cylinder seal
   language_original: ''
+- slug: terms/damascus-steel
+  type: terms
+  name_en: '"Damascus steel"'
+  title: '"大马士革钢"'
+  name_original: '"Damascus steel"'
+  language_original: ''
 - slug: terms/dawenkou-culture
   type: terms
   name_en: Dawenkou Culture
   title: 大汶口文化
   name_original: Dawenkou
+  language_original: ''
+- slug: terms/devanagari
+  type: terms
+  name_en: '"Devanagari"'
+  title: '"天城体（梵文字母）"'
+  name_original: '"Devanagari"'
+  language_original: ''
+- slug: terms/ding-kiln
+  type: terms
+  name_en: '"Ding kiln"'
+  title: '"定窑"'
+  name_original: '"Ding ware"'
   language_original: ''
 - slug: terms/disegno
   type: terms
@@ -846,6 +1038,12 @@ index:
   name_en: Diwani Script
   title: 迪瓦尼体（Diwani Script）
   name_original: ''
+  language_original: ''
+- slug: terms/dorset-culture
+  type: terms
+  name_en: '"Dorset culture"'
+  title: '"多塞特文化"'
+  name_original: '"Dorset culture"'
   language_original: ''
 - slug: terms/egyptian-scripts
   type: terms
@@ -901,6 +1099,12 @@ index:
   title: 折叠椅
   name_original: folding stool
   language_original: ''
+- slug: terms/geez
+  type: terms
+  name_en: '"Ge''ez"'
+  title: '"吉兹语"'
+  name_original: '"Geez"'
+  language_original: ''
 - slug: terms/germanic-iron-age
   type: terms
   name_en: '"Germanic Iron Age"'
@@ -930,6 +1134,24 @@ index:
   name_en: '"guild"'
   title: '"行会"'
   name_original: '"guild"'
+  language_original: ''
+- slug: terms/gunpowder-weapons
+  type: terms
+  name_en: '"Gunpowder weapons"'
+  title: '"火药武器"'
+  name_original: '"gunpowder weapons"'
+  language_original: ''
+- slug: terms/gunpowder
+  type: terms
+  name_en: '"Gunpowder"'
+  title: '"火药"'
+  name_original: '"gunpowder"'
+  language_original: ''
+- slug: terms/gupta-script
+  type: terms
+  name_en: '"Gupta script"'
+  title: '"笈多文"'
+  name_original: '"Gupta script"'
   language_original: ''
 - slug: terms/half-uncial
   type: terms
@@ -978,6 +1200,12 @@ index:
   name_en: Hieroglyph
   title: 埃及象形文字
   name_original: hieroglyph
+  language_original: ''
+- slug: terms/hiragana
+  type: terms
+  name_en: '"Hiragana"'
+  title: '"平假名"'
+  name_original: '"hiragana"'
   language_original: ''
 - slug: terms/horse-collar
   type: terms
@@ -1039,6 +1267,12 @@ index:
   title: 斜体字（Italic Type）
   name_original: ''
   language_original: ''
+- slug: terms/japanese-sword
+  type: terms
+  name_en: '"Japanese sword"'
+  title: '"日本刀"'
+  name_original: '"Japanese sword"'
+  language_original: ''
 - slug: terms/jomon-culture
   type: terms
   name_en: Jomon Culture
@@ -1051,11 +1285,35 @@ index:
   title: '"雇佣工"'
   name_original: '"journeyman"'
   language_original: ''
+- slug: terms/junk
+  type: terms
+  name_en: '"Junk"'
+  title: '"中式帆船"'
+  name_original: '"junk"'
+  language_original: ''
 - slug: terms/kamares-ware
   type: terms
   name_en: Kamares Ware
   title: 卡马瑞斯陶罐
   name_original: Kamares Ware
+  language_original: ''
+- slug: terms/kanji
+  type: terms
+  name_en: '"Kanji"'
+  title: '"汉字"'
+  name_original: '"kanji"'
+  language_original: ''
+- slug: terms/katakana
+  type: terms
+  name_en: '"Katakana"'
+  title: '"片假名"'
+  name_original: '"katakana"'
+  language_original: ''
+- slug: terms/kharosthi
+  type: terms
+  name_en: '"Kharosthi"'
+  title: '"佉卢文"'
+  name_original: '"Kharosthi"'
   language_original: ''
 - slug: terms/klismos
   type: terms
@@ -1117,6 +1375,12 @@ index:
   title: 长历法
   name_original: Long Count
   language_original: ''
+- slug: terms/longquan-kiln
+  type: terms
+  name_en: '"Longquan kiln"'
+  title: '"龙泉窑"'
+  name_original: '"Longquan ware"'
+  language_original: ''
 - slug: terms/longshan-culture
   type: terms
   name_en: Longshan Culture
@@ -1140,6 +1404,18 @@ index:
   name_en: '"master craftsman"'
   title: '"行会大师"'
   name_original: '"master craftsman"'
+  language_original: ''
+- slug: terms/maya-civilization
+  type: terms
+  name_en: '"Maya civilization"'
+  title: '"玛雅文明"'
+  name_original: '"Maya"'
+  language_original: ''
+- slug: terms/maya-script
+  type: terms
+  name_en: '"Maya script"'
+  title: '"玛雅象形文字"'
+  name_original: '"Maya script"'
   language_original: ''
 - slug: terms/medieval-cupboard
   type: terms
@@ -1165,6 +1441,12 @@ index:
   title: '"商人阶级"'
   name_original: '"merchant class"'
   language_original: ''
+- slug: terms/meroitic-script
+  type: terms
+  name_en: '"Meroitic script"'
+  title: '"麦罗埃文"'
+  name_original: '"Meroitic script"'
+  language_original: ''
 - slug: terms/microlith
   type: terms
   name_en: Microlith
@@ -1182,6 +1464,18 @@ index:
   name_en: Minoan Civilization
   title: 米诺斯文明
   name_original: Minoan civilization
+  language_original: ''
+- slug: terms/moche-culture
+  type: terms
+  name_en: '"Moche culture"'
+  title: '"莫希文化"'
+  name_original: '"Moche"'
+  language_original: ''
+- slug: terms/modular-production
+  type: terms
+  name_en: '"Modular production"'
+  title: '"模块化生产"'
+  name_original: '"modular production"'
   language_original: ''
 - slug: terms/muhaqqaq
   type: terms
@@ -1201,6 +1495,12 @@ index:
   title: 珍贵宝石装饰（Murassa）
   name_original: ''
   language_original: ''
+- slug: terms/muslin
+  type: terms
+  name_en: '"Muslin"'
+  title: '"薄纱（编织的风）"'
+  name_original: '"woven wind"'
+  language_original: ''
 - slug: terms/neolithic
   type: terms
   name_en: Neolithic
@@ -1212,6 +1512,12 @@ index:
   name_en: Newspaper
   title: 报纸（Newspaper）
   name_original: ''
+  language_original: ''
+- slug: terms/nok-culture
+  type: terms
+  name_en: '"Nok culture"'
+  title: '"诺克文化"'
+  name_original: '"Nok culture"'
   language_original: ''
 - slug: terms/nonesuch-chest
   type: terms
@@ -1230,6 +1536,12 @@ index:
   name_en: Olmec Culture
   title: 奥尔梅克文化
   name_original: Olmec
+  language_original: ''
+- slug: terms/onnade
+  type: terms
+  name_en: '"Onnade"'
+  title: '"女手"'
+  name_original: '"onnade"'
   language_original: ''
 - slug: terms/oracle-bone-script
   type: terms
@@ -1255,17 +1567,35 @@ index:
   title: 走出非洲理论
   name_original: ''
   language_original: ''
+- slug: terms/paddle-wheel-ship
+  type: terms
+  name_en: '"Paddle-wheel ship"'
+  title: '"明轮船"'
+  name_original: '"paddle-wheel ship"'
+  language_original: ''
 - slug: terms/painted-pottery
   type: terms
   name_en: Painted Pottery
   title: 彩陶
   name_original: painted pottery
   language_original: ''
+- slug: terms/paper-money
+  type: terms
+  name_en: '"Paper money"'
+  title: '"纸币"'
+  name_original: '"paper money"'
+  language_original: ''
 - slug: terms/papyrus
   type: terms
   name_en: Papyrus
   title: 纸莎草纸
   name_original: papyrus
+  language_original: ''
+- slug: terms/partnership-company
+  type: terms
+  name_en: '"Partnership company"'
+  title: '"合伙与股份公司"'
+  name_original: '"partnership and joint-stock company"'
   language_original: ''
 - slug: terms/pharaoh
   type: terms
@@ -1291,17 +1621,35 @@ index:
   title: 犁
   name_original: plough
   language_original: ''
+- slug: terms/porcelain
+  type: terms
+  name_en: '"Porcelain"'
+  title: '"瓷器"'
+  name_original: '"porcelain"'
+  language_original: ''
 - slug: terms/potters-wheel
   type: terms
   name_en: '"Potter''s Wheel"'
   title: 陶轮与快轮
   name_original: '"potter''s wheel"'
   language_original: ''
+- slug: terms/printed-calendar
+  type: terms
+  name_en: '"Printed calendar"'
+  title: '"印本日历"'
+  name_original: '"printed calendar"'
+  language_original: ''
 - slug: terms/proto-bantu
   type: terms
   name_en: Proto-Bantu
   title: 原始班图语
   name_original: proto-Bantu
+  language_original: ''
+- slug: terms/quetzal
+  type: terms
+  name_en: '"Quetzal"'
+  title: '"绿咬鹃"'
+  name_original: '"quetzal"'
   language_original: ''
 - slug: terms/regular-script
   type: terms
@@ -1339,6 +1687,24 @@ index:
   title: 罗马字体（Roman Type）
   name_original: ''
   language_original: ''
+- slug: terms/rotating-typesetter
+  type: terms
+  name_en: '"Rotating typecase"'
+  title: '"转轮排字盘"'
+  name_original: '"rotating typecase"'
+  language_original: ''
+- slug: terms/saggar
+  type: terms
+  name_en: '"Saggar"'
+  title: '"筒形窑具"'
+  name_original: '"saggar"'
+  language_original: ''
+- slug: terms/samurai
+  type: terms
+  name_en: '"Samurai"'
+  title: '"武士"'
+  name_original: '"samurai"'
+  language_original: ''
 - slug: terms/saz-style
   type: terms
   name_en: Saz Style
@@ -1362,6 +1728,18 @@ index:
   name_en: '"scrittore"'
   title: '"作家（scrittore）"'
   name_original: '"scrittore"'
+  language_original: ''
+- slug: terms/scroll
+  type: terms
+  name_en: '"Scroll"'
+  title: '"卷轴"'
+  name_original: '"scroll"'
+  language_original: ''
+- slug: terms/seedling-horse
+  type: terms
+  name_en: '"Seedling horse"'
+  title: '"秧马"'
+  name_original: '"yangma (seedling horse)"'
   language_original: ''
 - slug: terms/sella-curulis
   type: terms
@@ -1399,6 +1777,18 @@ index:
   title: 小篆
   name_original: 小篆
   language_original: ''
+- slug: terms/song-iron-industry
+  type: terms
+  name_en: '"Song iron industry"'
+  title: '"宋代钢铁业"'
+  name_original: '"Song iron industry"'
+  language_original: ''
+- slug: terms/soninke
+  type: terms
+  name_en: '"Soninke"'
+  title: '"索宁克人"'
+  name_original: '"Soninke"'
+  language_original: ''
 - slug: terms/spinning-wheel
   type: terms
   name_en: '"spinning wheel"'
@@ -1410,6 +1800,18 @@ index:
   name_en: '"standardisation"'
   title: '"标准化"'
   name_original: '"standardisation"'
+  language_original: ''
+- slug: terms/standing-navy
+  type: terms
+  name_en: '"Standing navy"'
+  title: '"常设水军"'
+  name_original: '"standing navy"'
+  language_original: ''
+- slug: terms/stirrup-spout
+  type: terms
+  name_en: '"Stirrup spout"'
+  title: '"马镫形壶嘴"'
+  name_original: '"stirrup spout"'
   language_original: ''
 - slug: terms/stirrup
   type: terms
@@ -1423,6 +1825,12 @@ index:
   title: 石器时代
   name_original: ''
   language_original: ''
+- slug: terms/temple-economy
+  type: terms
+  name_en: '"Temple economy"'
+  title: '"寺庙经济"'
+  name_original: '"temple economy"'
+  language_original: ''
 - slug: terms/textura
   type: terms
   name_en: Textura
@@ -1434,6 +1842,18 @@ index:
   name_en: Three-Age System
   title: 三时代体系
   name_original: ''
+  language_original: ''
+- slug: terms/thule-culture
+  type: terms
+  name_en: '"Thule culture"'
+  title: '"图勒文化"'
+  name_original: '"Thule"'
+  language_original: ''
+- slug: terms/tifinagh
+  type: terms
+  name_en: '"Tifinagh"'
+  title: '"提非纳文"'
+  name_original: '"Tifinagh"'
   language_original: ''
 - slug: terms/town-revival
   type: terms
@@ -1513,11 +1933,35 @@ index:
   title: '"维京人"'
   name_original: '"Vikings"'
   language_original: ''
+- slug: terms/vishwakarma
+  type: terms
+  name_en: '"Vishwakarma"'
+  title: '"维什瓦卡玛"'
+  name_original: '"Vishwakarma"'
+  language_original: ''
+- slug: terms/waterwheel
+  type: terms
+  name_en: '"Waterwheel"'
+  title: '"水车与水轮机"'
+  name_original: '"waterwheel"'
+  language_original: ''
 - slug: terms/wheeled-vehicle
   type: terms
   name_en: Wheeled Vehicle
   title: 轮车与战车
   name_original: wheeled vehicle / chariot
+  language_original: ''
+- slug: terms/white-ware
+  type: terms
+  name_en: '"White ware"'
+  title: '"白陶"'
+  name_original: '"white pottery"'
+  language_original: ''
+- slug: terms/woodland-period
+  type: terms
+  name_en: '"Woodland period"'
+  title: '"林地时期"'
+  name_original: '"Woodland period"'
   language_original: ''
 - slug: terms/writing-system
   type: terms
@@ -1536,6 +1980,12 @@ index:
   name_en: Yangshao Culture
   title: 仰韶文化
   name_original: Yangshao
+  language_original: ''
+- slug: terms/zapotec-culture
+  type: terms
+  name_en: '"Zapotec culture"'
+  title: '"萨巴特克文化"'
+  name_original: '"Zapotec"'
   language_original: ''
 - slug: terms/zhou-dynasty
   type: terms
@@ -1675,6 +2125,12 @@ index:
   title: '"《力学纲要》"'
   name_original: '"Mechanike Syntaxis"'
   language_original: '"古希腊语"'
+- slug: publications/mengxi-bitan
+  type: publications
+  name_en: '"Dream Pool Essays"'
+  title: '"《梦溪笔谈》"'
+  name_original: '"梦溪笔谈"'
+  language_original: '"Chinese"'
 - slug: publications/mumford-transformations-of-man
   type: publications
   name_en: The Transformations of Man
@@ -1735,6 +2191,12 @@ index:
   title: 《印刷的效用》（1729）
   name_original: ''
   language_original: ''
+- slug: publications/wujing-zongyao
+  type: publications
+  name_en: '"Wujing Zongyao"'
+  title: '"《武经总要》"'
+  name_original: '"武经总要"'
+  language_original: '"Chinese"'
 - slug: publications/zonca-theater-of-machines-1607
   type: publications
   name_en: Theater of Machines
@@ -1753,6 +2215,12 @@ index:
   title: 阿希雷姆石棺（前10世纪）
   name_original: Sarcophagus of Ahiram
   language_original: English（图注用语）
+- slug: works/ashoka-pillar-varanasi
+  type: works
+  name_en: '"Ashoka pillar at Sarnath"'
+  title: '"沙那阿育王石柱"'
+  name_original: '"沙那阿育王石柱"'
+  language_original: '"Chinese"'
 - slug: works/athenian-trireme-relief-400-bce
   type: works
   name_en: Athenian Trireme Relief
@@ -1789,6 +2257,12 @@ index:
   title: 塞里尼黄金盐罐（1540—1543）
   name_original: ''
   language_original: ''
+- slug: works/cizhou-pillow-northern-song
+  type: works
+  name_en: '"Cizhou ware pillow"'
+  title: '"磁州窑瓷枕"'
+  name_original: '"磁州窑瓷枕"'
+  language_original: '"Chinese"'
 - slug: works/clay-bullock-cart-2400-bce
   type: works
   name_en: Clay Bullock Cart Model
@@ -1813,6 +2287,12 @@ index:
   title: '"丹麦划艇"'
   name_original: '"Danish rowing boat"'
   language_original: '"英语"'
+- slug: works/diamond-sutra-868
+  type: works
+  name_en: '"Diamond Sutra"'
+  title: '"《金刚经》"'
+  name_original: '"金刚经"'
+  language_original: '"Chinese"'
 - slug: works/durer-nuremberg-coat-of-arms-1521
   type: works
   name_en: Nuremberg Coat of Arms
@@ -1825,6 +2305,12 @@ index:
   title: '"眼镜"'
   name_original: '"eyeglasses"'
   language_original: '"英语"'
+- slug: works/genji-monogatari
+  type: works
+  name_en: '"The Tale of Genji"'
+  title: '"《源氏物语》"'
+  name_original: '"源氏物语"'
+  language_original: '"Chinese"'
 - slug: works/great-turkish-bombard-1453
   type: works
   name_en: Great Turkish Bombard
@@ -1837,6 +2323,12 @@ index:
   title: '"古讷斯楚普大锅"'
   name_original: '"Gundestrup Cauldron"'
   language_original: '"英语"'
+- slug: works/gushi-sitie
+  type: works
+  name_en: '"Four Poems in Cursive Script"'
+  title: '"《古诗四帖》"'
+  name_original: '"古诗四帖"'
+  language_original: '"Chinese"'
 - slug: works/harvester-vase-1500-bce
   type: works
   name_en: The Harvester Vase
@@ -1867,6 +2359,18 @@ index:
   title: 候姆皋弓（约前9000年）
   name_original: ''
   language_original: ''
+- slug: works/hyakumanto-dharani-764
+  type: works
+  name_en: '"Hyakumantō Darani"'
+  title: '"百万塔陀罗尼"'
+  name_original: '"百万塔陀罗尼"'
+  language_original: '"Chinese"'
+- slug: works/igbo-ukwu-bronze-vessel-9c
+  type: works
+  name_en: '"Igbo-Ukwu bronze vessel"'
+  title: '"伊博乌科渥青铜器皿"'
+  name_original: '"Igbo-Ukwu bronze vessel"'
+  language_original: '"English"'
 - slug: works/indus-seal-2500-1700-bce
   type: works
   name_en: Indus Seal
@@ -1915,12 +2419,24 @@ index:
   title: 达·芬奇飞行器螺旋桨草图（1489）
   name_original: ''
   language_original: ''
+- slug: works/lianpo-linxiangru-1095
+  type: works
+  name_en: '"Biographies of Lian Po and Lin Xiangru"'
+  title: '"《廉颇蔺相如列传》"'
+  name_original: '"廉颇蔺相如列传"'
+  language_original: '"Chinese"'
 - slug: works/lydian-coin-560-546-bce
   type: works
   name_en: Lydian Coin
   title: 吕底亚金币（前560—前546年）
   name_original: Lydian coin
   language_original: English
+- slug: works/maya-vase-600-900
+  type: works
+  name_en: '"Maya palace scene vase"'
+  title: '"玛雅宫廷场景花瓶"'
+  name_original: '"Maya palace scene vase"'
+  language_original: '"English"'
 - slug: works/mechanical-clock
   type: works
   name_en: '"Mechanical clock"'
@@ -1933,6 +2449,12 @@ index:
   title: '"机械鹰"'
   name_original: '"mechanical eagle"'
   language_original: '"法语"'
+- slug: works/moche-portrait-vessel
+  type: works
+  name_en: '"Moche portrait vessel"'
+  title: '"莫希肖像容器"'
+  name_original: '"Moche portrait vessel"'
+  language_original: '"English"'
 - slug: works/mycenaean-dagger-1500-bce
   type: works
   name_en: Mycenaean Inlaid Dagger
@@ -1951,6 +2473,12 @@ index:
   title: '"帕特农神庙"'
   name_original: '"Parthenon"'
   language_original: '"古希腊语"'
+- slug: works/pillow-book
+  type: works
+  name_en: '"The Pillow Book"'
+  title: '"《枕草子》"'
+  name_original: '"枕草子"'
+  language_original: '"Chinese"'
 - slug: works/portland-vase
   type: works
   name_en: '"Portland Vase"'
@@ -1993,6 +2521,12 @@ index:
   title: 苏美尔圆柱印章（前2350—前2150年）
   name_original: Sumerian cylinder seal
   language_original: English
+- slug: works/terracotta-army
+  type: works
+  name_en: '"Terracotta Army"'
+  title: '"秦始皇兵马俑"'
+  name_original: '"兵马俑"'
+  language_original: '"Chinese"'
 - slug: works/tres-riches-heures
   type: works
   name_en: '"Les Très Riches Heures du Duc de Berry"'
@@ -2047,6 +2581,12 @@ index:
   title: 亚塔安弯刀（16世纪）
   name_original: ''
   language_original: ''
+- slug: works/zapotec-urn-2c
+  type: works
+  name_en: '"Zapotec funerary urn"'
+  title: '"萨巴特克瓮棺"'
+  name_original: '"Zapotec funerary urn"'
+  language_original: '"English"'
 - slug: institutions/aldine-press
   type: institutions
   name_en: Aldine Press
@@ -2101,18 +2641,54 @@ index:
   title: 英国东印度公司（English East India Company）
   name_original: East India Company
   language_original: English
+- slug: institutions/fatimid-caliphate
+  type: institutions
+  name_en: '"Fatimid Caliphate"'
+  title: '"法蒂玛王朝"'
+  name_original: '"Fatimid Caliphate"'
+  language_original: '"Arabic"'
+- slug: institutions/ghana-empire
+  type: institutions
+  name_en: '"Ghana Empire"'
+  title: '"加纳帝国"'
+  name_original: '"Ghana Empire"'
+  language_original: '"English"'
 - slug: institutions/gobelins-manufactory
   type: institutions
   name_en: Gobelins Manufactory
   title: 哥白林厂（Gobelins Manufactory）
   name_original: Manufacture des Gobelins
   language_original: French
+- slug: institutions/great-mosque-kairouan
+  type: institutions
+  name_en: '"Great Mosque of Kairouan"'
+  title: '"凯鲁万大清真寺"'
+  name_original: '"Great Mosque of Kairouan"'
+  language_original: '"Arabic"'
+- slug: institutions/han-imperial-workshop
+  type: institutions
+  name_en: '"Han imperial lacquer workshop"'
+  title: '"汉代官营漆器工坊"'
+  name_original: '"Han imperial lacquer workshop"'
+  language_original: '"English"'
 - slug: institutions/herat-school
   type: institutions
   name_en: '"Herat school"'
   title: '"赫拉特学院"'
   name_original: '"Herat school"'
   language_original: '"波斯语"'
+- slug: institutions/kamakura-shogunate
+  type: institutions
+  name_en: '"Kamakura shogunate"'
+  title: '"镰仓幕府"'
+  name_original: '"Kamakura bakufu"'
+  language_original: '"Japanese"'
+- slug: institutions/kanem-empire
+  type: institutions
+  name_en: '"Kanem Empire"'
+  title: '"加涅姆王国"'
+  name_original: '"Kanem Empire"'
+  language_original: '"English"'
 - slug: institutions/kelmscott-press
   type: institutions
   name_en: '"Kelmscott Press"'
@@ -2173,6 +2749,12 @@ index:
   title: 普拉丁印刷社（Plantin Press）
   name_original: Officina Plantiniana
   language_original: Latin
+- slug: institutions/qin-imperial-kiln
+  type: institutions
+  name_en: '"Qin imperial kiln"'
+  title: '"秦代官窑"'
+  name_original: '"Qin imperial kiln"'
+  language_original: '"English"'
 - slug: institutions/roman-empire
   type: institutions
   name_en: '"Roman Empire"'
@@ -2203,6 +2785,12 @@ index:
   title: 托普哈内铸造厂（Tophane Foundry）
   name_original: Tophane
   language_original: Ottoman Turkish
+- slug: institutions/umayyad-caliphate
+  type: institutions
+  name_en: '"Umayyad Caliphate"'
+  title: '"倭马亚王朝"'
+  name_original: '"Umayyad Caliphate"'
+  language_original: '"Arabic"'
 - slug: institutions/venice-arsenal
   type: institutions
   name_en: Venetian Arsenal
