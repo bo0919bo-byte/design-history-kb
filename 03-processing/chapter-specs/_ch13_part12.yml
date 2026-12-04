@@ -1,0 +1,852 @@
+
+  - slug: harper-and-brothers
+    type: "institution"
+    title: "哈珀兄弟公司"
+    en: "Harper & Brothers"
+    sub_type: "publisher"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "producer"
+    loc: "第13章 L505"
+    desc: "1833 年以书籍出版起家，1880 年代转为拥有《哈珀新月刊》《哈珀周刊》《时尚芭莎》《哈珀少年》的出版集团；可能是第一个雇佣艺术总监的出版商。"
+    trans:
+      name_original: "Harper & Brothers"
+      name_zh: "哈珀兄弟公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的刊物群与编辑制度。"
+      "起家": "1833 年，书籍出版"
+      "转型": "1880 年代成为出版集团，旗下拥有一大批杂志"
+      "刊物": "《哈珀新月刊》1850、《哈珀周刊》1857、《时尚芭莎》1867、《哈珀少年》1879"
+      "制度": "可能第一个雇佣艺术总监的出版商；1863 年查尔斯·帕森斯加入"
+      "团队": "帕森斯之外雇 6 到 8 名艺术家与美术编辑，监管自由职业者的作品"
+      "书籍": "《哈珀彩色精装新图版圣经》1843—1846，含 1600 幅历史版画"
+    tags: [ch13, institution, america, publishing, periodical]
+    rel:
+      - ["publications/harpers-weekly.md", "published_by", "《哈珀周刊》(Harper's Weekly)出现在1857年", "第13章 L512"]
+      - ["publications/harpers-new-monthly.md", "published_by", "《哈珀新月刊》比其他期刊更具文学性", "第13章 L512"]
+      - ["persons/charles-parsons.md", "host_of", "在1863年，曾在柯里尔和艾伍兹公司旗下的查尔斯·帕森斯加入了哈珀兄弟公司", "第13章 L514"]
+    note: 「第一个艺术总监」这个判断底本用了「可能」，卡片保留不确定语气。
+
+  - slug: harpers-new-monthly
+    type: "publication"
+    title: "《哈珀新月刊》"
+    en: "Harper's New Monthly Magazine"
+    sub_type: "periodical"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "source_text"
+    loc: "第13章 L512"
+    desc: "1850 年创刊，比《哈珀周刊》更具文学性：连载英美好小说、收名家文章，配木版插画且配置得当。"
+    trans:
+      name_original: "Harper's New Monthly Magazine"
+      name_zh: "《哈珀新月刊》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的内容取向。"
+      "创刊": "1850 年"
+      "取向": "比其他期刊更具文学性"
+      "内容": "连载许多英国和美国的小说，收纳当时著名作家的文章"
+      "插图": "为小说和文章配木版插画，配置得十分得当"
+      "本章未载": "发行量、编辑名单"
+    tags: [ch13, publication, america, periodical, literature]
+    rel:
+      - ["institutions/harper-and-brothers.md", "published_by", "《哈珀新月刊》比其他期刊更具文学性", "第13章 L512"]
+      - ["procedures/wood-engraving.md", "visualized_in", "杂志还为小说和文章配了木版插画，这些画配置得十分得当", "第13章 L512"]
+    note: 它与《哈珀周刊》分工：一个做文学，一个做图片新闻。这条分工是本节的结构。
+
+  - slug: harpers-weekly
+    type: "publication"
+    title: "《哈珀周刊》"
+    en: "Harper's Weekly"
+    sub_type: "periodical"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "source_text"
+    loc: "第13章 L512"
+    desc: "1857 年创刊，早期「图片新闻」的典范：封面只登有新闻价值事件的木刻或木版插画，内页图像作为报道的有机组成部分（图 13.19）。"
+    trans:
+      name_original: "Harper's Weekly"
+      name_zh: "《哈珀周刊》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的编辑方针与两位主将。"
+      "创刊": "1857 年"
+      "定位": "早期「图片新闻」的典范"
+      "封面": "除报头外只刊登有新闻价值事件的木刻或木版插画"
+      "内页": "使用相似图像，作为报道的有机组成部分"
+      "主将": "温斯洛·霍默（内战）、托马斯·纳斯特（政治卡通）"
+      "图版": "图 13.19，1867 年 11 月 16 日封面"
+    tags: [ch13, publication, america, periodical, picture_news]
+    rel:
+      - ["institutions/harper-and-brothers.md", "published_by", "《哈珀周刊》(Harper's Weekly)出现在1857年", "第13章 L512"]
+      - ["terms/picture-news.md", "instantiates", "相比之下，《哈珀周刊》是早期“图片新闻”的典范", "第13章 L512"]
+      - ["persons/winslow-homer.md", "contributed_by", "他关于内战的描绘使杂志的发行量骤增", "第13章 L516"]
+      - ["persons/thomas-nast.md", "contributed_by", "《哈珀周刊》的另一位以夸大报道内战起家的画家是托马斯·纳斯特", "第13章 L518"]
+    note: 封面与内页的分工写进字段：封面卖新闻，内页做叙事。
+
+  - slug: harpers-bazar
+    type: "publication"
+    title: "《时尚芭莎》"
+    en: "Harper's Bazar"
+    sub_type: "periodical"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "source_text"
+    loc: "第13章 L512"
+    desc: "哈珀公司 1867 年增添的女性杂志；本书只在一句里列名。"
+    trans:
+      name_original: "Harper's Bazar"
+      name_zh: "《时尚芭莎》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它属于哈珀刊物群。"
+      "创刊": "1867 年"
+      "定位": "女性杂志"
+      "本章未载": "内容、编辑、图版"
+    tags: [ch13, publication, america, periodical, women]
+    rel:
+      - ["institutions/harper-and-brothers.md", "published_by", "女性杂志《时尚芭莎》（Harper's Bazar）出现于1867年", "第13章 L512"]
+    note: 只建关系。
+
+  - slug: harpers-young-people
+    type: "publication"
+    title: "《哈珀少年》"
+    en: "Harper's Young People"
+    sub_type: "periodical"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "source_text"
+    loc: "第13章 L512"
+    desc: "1879 年哈珀公司增添的儿童期刊，后改名《哈珀圆桌》。"
+    trans:
+      name_original: "Harper's Young People"
+      name_zh: "《哈珀少年》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创刊与改名。"
+      "创刊": "1879 年"
+      "性质": "儿童期刊"
+      "改名": "《哈珀圆桌》（Harper's Round Table）"
+      "本章未载": "编辑、栏目"
+    tags: [ch13, publication, america, periodical, children]
+    rel:
+      - ["institutions/harper-and-brothers.md", "published_by", "而在1879该公司又增添了一种儿童期刊——《哈珀少年》", "第13章 L512"]
+    note: 只建关系。
+
+  - slug: picture-news
+    type: "term"
+    title: "图片新闻"
+    en: "Picture News"
+    sub_type: "journalistic_form"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "term_anchor"
+    loc: "第13章 L512"
+    desc: "为说明新闻报道中图像的大肆使用而铸的词；《哈珀周刊》是它的早期典范。"
+    trans:
+      name_original: "Picture news"
+      name_zh: "图片新闻"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这个词的用途与代表刊物。"
+      "造词目的": "说明新闻报道中图像的大肆使用"
+      "典范": "《哈珀周刊》"
+      "技术前提": "木刻／木版插画可以上机大批印刷"
+      "本章未载": "新闻学定义、与画报的区别"
+    tags: [ch13, term, america, journalism, image]
+    rel:
+      - ["publications/harpers-weekly.md", "exemplified_by", "相比之下，《哈珀周刊》是早期“图片新闻”的典范", "第13章 L512"]
+    note: 卡片把它当作一个可操作的形式判断，而不是文体概念。
+
+  - slug: charles-parsons
+    type: "person"
+    title: "查尔斯·帕森斯"
+    en: "Charles Parsons"
+    sub_type: "art_director"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "key_person"
+    loc: "第13章 L514"
+    desc: "1821—1910，原在柯里尔和艾伍兹旗下，1863 年加入哈珀兄弟公司二十六年，分派与监管书籍杂志插画，以发现和培养新人著称。"
+    trans:
+      name_original: "Charles Parsons"
+      name_zh: "查尔斯·帕森斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的艺术总监角色。"
+      "生卒": "1821—1910"
+      "前职": "柯里尔和艾伍兹公司"
+      "入职": "1863 年加入哈珀兄弟公司，共 26 年"
+      "职责": "分派、监管公司书籍和杂志插画的创作"
+      "能力": "发现和培养初出茅庐者"
+      "门下": "艾比、弗罗斯特、肯伯、派尔、雷明顿"
+    tags: [ch13, person, america, art_director, publishing]
+    rel:
+      - ["institutions/harper-and-brothers.md", "member_of", "在1863年，曾在柯里尔和艾伍兹公司旗下的查尔斯·帕森斯加入了哈珀兄弟公司", "第13章 L514"]
+      - ["institutions/currier-and-ives.md", "member_of", "曾在柯里尔和艾伍兹公司旗下的查尔斯·帕森斯", "第13章 L514"]
+      - ["persons/howard-pyle.md", "associated_person", "在那些帕森斯雇佣过的艺术家中，有些人后来成就了一番事业", "第13章 L514"]
+    note: 这是美国艺术总监制度的起点，卡片把它当制度节点而不是画家。
+
+  - slug: edwin-austin-abbey
+    type: "person"
+    title: "埃德温·奥斯丁·艾比"
+    en: "Edwin Austin Abbey"
+    sub_type: "illustrator"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "associated_person"
+    loc: "第13章 L514"
+    desc: "1852—1911，帕森斯雇过的插画家之一，后来成就一番事业。"
+    trans:
+      name_original: "Edwin Austin Abbey"
+      name_zh: "埃德温·奥斯丁·艾比"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他出自哈珀的插画团队。"
+      "生卒": "1852—1911"
+      "身份": "插画家"
+      "关系": "帕森斯雇佣过的艺术家之一"
+      "本章未载": "代表作、壁画"
+    tags: [ch13, person, america, illustrator]
+    rel:
+      - ["institutions/harper-and-brothers.md", "associated_institution", "在那些帕森斯雇佣过的艺术家中，有些人后来成就了一番事业，包括埃德温·奥斯丁·艾比", "第13章 L514"]
+    note: 只建关系。
+
+  - slug: howard-pyle
+    type: "person"
+    title: "霍华德·派尔"
+    en: "Howard Pyle"
+    sub_type: "illustrator"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "associated_person"
+    loc: "第13章 L514"
+    desc: "1853—1911，哈珀插画团队出身的插画家与教师；本书只列名。"
+    trans:
+      name_original: "Howard Pyle"
+      name_zh: "霍华德·派尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的出身。"
+      "生卒": "1853—1911"
+      "身份": "插画家"
+      "关系": "帕森斯雇佣过的艺术家之一"
+      "本章未载": "教学、作品"
+    tags: [ch13, person, america, illustrator]
+    rel:
+      - ["institutions/harper-and-brothers.md", "associated_institution", "霍华德·派尔（Howard Pyle, 1853—1911年）", "第13章 L514"]
+    note: 只建关系。
+
+  - slug: frederic-remington
+    type: "person"
+    title: "弗雷德里克·雷明顿"
+    en: "Frederic Remington"
+    sub_type: "illustrator"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "associated_person"
+    loc: "第13章 L514"
+    desc: "1861—1909，西部画家，哈珀插画团队出身。"
+    trans:
+      name_original: "Frederic Remington"
+      name_zh: "弗雷德里克·雷明顿"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的出身与题材。"
+      "生卒": "1861—1909"
+      "身份": "西部画家"
+      "关系": "帕森斯雇佣过的艺术家之一"
+      "本章未载": "具体作品"
+    tags: [ch13, person, america, illustrator, west]
+    rel:
+      - ["institutions/harper-and-brothers.md", "associated_institution", "西部画家弗雷德里克·雷明顿（Frederic Remington, 1861—1909）", "第13章 L514"]
+    note: 只建关系。
+
+  - slug: winslow-homer
+    type: "person"
+    title: "温斯洛·霍默"
+    en: "Winslow Homer"
+    sub_type: "painter"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "key_person"
+    loc: "第13章 L516"
+    desc: "1836—1910，画家兼记者，《哈珀周刊》首席插画家；内战素描使杂志发行量骤增，其战场感比摄影更强。"
+    trans:
+      name_original: "Winslow Homer"
+      name_zh: "温斯洛·霍默"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的战地插画与效果。"
+      "生卒": "1836—1910"
+      "身份": "画家兼记者"
+      "职位": "《哈珀周刊》首席插画家"
+      "做法": "带素描从前线归来，由杂志雇佣的雕工刻成木版画"
+      "效果": "关于内战的描绘使杂志发行量骤增"
+      "比较": "对战争激烈感的表达比摄影师做得更好"
+    tags: [ch13, person, america, painter, civil_war]
+    rel:
+      - ["publications/harpers-weekly.md", "contributor_to", "他关于内战的描绘使杂志的发行量骤增", "第13章 L516"]
+      - ["procedures/wood-engraving.md", "uses_procedure", "而这些画很快就会被许多杂志雇佣的雕工刻成木版画", "第13章 L516"]
+      - ["persons/mathew-brady.md", "associated_person", "但他们对战争的激烈感的表达却比那些摄影师们做得更好", "第13章 L516"]
+    note: 「比摄影更好」是本书的一个判断：技术的即时性不等于表现力。
+
+  - slug: mathew-brady
+    type: "person"
+    title: "马修·布雷迪"
+    en: "Mathew Brady"
+    sub_type: "photographer"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "associated_person"
+    loc: "第13章 L516"
+    desc: "内战摄影师，用笨重的干板相机，受限而难以拍摄阵亡者与士兵军官肖像；本书以他作霍默的反衬。"
+    trans:
+      name_original: "Mathew Brady"
+      name_zh: "马修·布雷迪"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的设备限制。"
+      "身份": "摄影师"
+      "设备": "笨重的干板相机"
+      "限制": "对阵亡者的拍摄、为士兵和军官造像都受制约"
+      "比较": "在战争激烈感的表达上不如画家"
+      "本章未载": "工作室、作品集"
+    tags: [ch13, person, america, photographer, civil_war]
+    rel:
+      - ["persons/winslow-homer.md", "associated_person", "如一位名叫马修·布雷迪（Mathew Brady）的摄影师，他架设了一部笨重的干板相机", "第13章 L516"]
+    note: 卡片不贬低摄影，只记录当时设备对现场的限制。
+
+  - slug: thomas-nast
+    type: "person"
+    title: "托马斯·纳斯特"
+    en: "Thomas Nast"
+    sub_type: "cartoonist"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "key_person"
+    loc: "第13章 L518"
+    desc: "1840—1902，《哈珀周刊》政治卡通画家；1863 年《解放》被林肯称为「我们最棒的雇佣兵」，1870 年代攻击坦慕尼协会，造出民主驴与共和象。"
+    trans:
+      name_original: "Thomas Nast"
+      name_zh: "托马斯·纳斯特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的三组作品与符号贡献。"
+      "生卒": "1840—1902"
+      "政治立场": "热烈拥护联邦事业的自由党党员"
+      "1863": "素描《解放》，强烈谴责奴隶制，林肯称他「我们最棒的雇佣兵」"
+      "1870 年代": "政治卡通攻击特威德的坦慕尼协会"
+      "符号": "民主之驴、共和之象，成为两大党的永久性形象"
+      "本章未载": "晚年际遇、其他刊物"
+    tags: [ch13, person, america, cartoonist, politics]
+    rel:
+      - ["publications/harpers-weekly.md", "contributor_to", "《哈珀周刊》的另一位以夸大报道内战起家的画家是托马斯·纳斯特", "第13章 L518"]
+      - ["works/nast-emancipation.md", "creator_of", "他1863年的素描《解放》(Emancipation)强烈谴责了奴隶制", "第13章 L518"]
+      - ["works/nast-tweed-cartoon.md", "creator_of", "纳斯特把特威德画成一位罗马君王", "第13章 L518"]
+    note: 卡片把「符号制造」单列：驴与象比任何一篇社论活得更久。
+
+  - slug: nast-emancipation
+    type: "work"
+    title: "《解放》"
+    en: "Emancipation"
+    sub_type: "drawing"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "artifact"
+    loc: "第13章 L518"
+    desc: "纳斯特 1863 年的素描，强烈谴责奴隶制；林肯因此称他为「我们最棒的雇佣兵」。"
+    trans:
+      name_original: "Emancipation"
+      name_zh: "《解放》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的年代与政治效果。"
+      "作者": "托马斯·纳斯特"
+      "年代": "1863"
+      "主题": "谴责奴隶制"
+      "反应": "林肯称他「我们最棒的雇佣兵」"
+      "本章未载": "尺寸、发表页、图像细节"
+    tags: [ch13, work, america, cartoon, abolition]
+    rel:
+      - ["persons/thomas-nast.md", "created_by", "他1863年的素描《解放》(Emancipation)强烈谴责了奴隶制", "第13章 L518"]
+    note: 只建关系。
+
+  - slug: nast-tweed-cartoon
+    type: "work"
+    title: "《罗马斗兽场中的博斯·特威德》"
+    en: "Boss Tweed in the Roman Colosseum"
+    sub_type: "cartoon"
+    sec: "ch13.S14"
+    topic: "ch13-s14-harper"
+    role: "artifact"
+    loc: "第13章 L518"
+    desc: "纳斯特把特威德画成罗马君王，为坦慕尼老虎亵渎自由而鼓掌大笑（图 13.20）；本书判断它比任何文字都更能煽动公众。"
+    trans:
+      name_original: "Boss Tweed in the Roman Colosseum"
+      name_zh: "《罗马斗兽场中的博斯·特威德》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图像内容与政治效果。"
+      "作者": "托马斯·纳斯特"
+      "发表": "《哈珀周刊》"
+      "年代": "1871（图 13.20）"
+      "图像": "特威德被画成罗马君王，为坦慕尼老虎亵渎自由而鼓掌大笑"
+      "效果": "或许比任何文字都更能够煽动公众去反对坦慕尼协会"
+      "版权": "Courtesy of Ohio State University Billy Ireland Cartoon Library and Museum"
+    tags: [ch13, work, america, cartoon, politics]
+    rel:
+      - ["persons/thomas-nast.md", "created_by", "纳斯特把特威德画成一位罗马君王", "第13章 L518"]
+      - ["publications/harpers-weekly.md", "visualized_in", "图 13.20: 托马斯·纳斯特，罗马斗兽场中的博斯·特威德漫画，《哈珀周刊》，1871 年。", "第13章 L523"]
+    note: 图注给的是 1871 年，正文只说「70 年代」，卡片以图注为准。
+
+  - slug: godeys-ladys-book
+    type: "publication"
+    title: "《戈迪淑女》"
+    en: "Godey's Lady's Book"
+    sub_type: "periodical"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rival-illustrateds"
+    role: "source_text"
+    loc: "第13章 L520"
+    desc: "先于《哈珀周刊》强调插画的女性杂志，把插画称作「点缀」。"
+    trans:
+      name_original: "Godey's Lady's Book"
+      name_zh: "《戈迪淑女》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它对插画的态度。"
+      "定位": "先于《哈珀周刊》强调插画的杂志"
+      "说法": "把插画称作「点缀」"
+      "本章未载": "创刊年、发行量、编辑"
+    tags: [ch13, publication, america, periodical, women]
+    rel:
+      - ["terms/picture-news.md", "predecessor_of", "有一些杂志先于《哈珀周刊》强调插画的重要性，包括《戈迪淑女》", "第13章 L520"]
+    note: 「点缀」这个词是本节的关键：插画尚未成为报道本身。
+
+  - slug: grahams-magazine
+    type: "publication"
+    title: "《格雷厄姆绅士淑女杂志》"
+    en: "Graham's Lady's and Gentleman's Magazine"
+    sub_type: "periodical"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rival-illustrateds"
+    role: "source_text"
+    loc: "第13章 L520"
+    desc: "另一家先于《哈珀周刊》强调插画的杂志，雇用了约翰·萨廷并让他只为这家公司工作。"
+    trans:
+      name_original: "Graham's Lady's and Gentleman's Magazine"
+      name_zh: "《格雷厄姆绅士淑女杂志》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的人事安排。"
+      "定位": "与《戈迪淑女》并列的先驱"
+      "专聘": "约翰·萨廷，且只为这家公司工作"
+      "本章未载": "创刊年、发行量"
+    tags: [ch13, publication, america, periodical]
+    rel:
+      - ["persons/john-sartain.md", "host_of", "尽管格雷厄姆公司雇用了英国出生的约翰·萨廷（John Sartain, 1808—1897年）", "第13章 L520"]
+    note: 只建关系。
+
+  - slug: john-sartain
+    type: "person"
+    title: "约翰·萨廷"
+    en: "John Sartain"
+    sub_type: "engraver"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rival-illustrateds"
+    role: "associated_person"
+    loc: "第13章 L520"
+    desc: "1808—1897，英国出生，当时最著名的油画家与版画家之一，只为《格雷厄姆》一家公司工作。"
+    trans:
+      name_original: "John Sartain"
+      name_zh: "约翰·萨廷"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的专聘关系。"
+      "生卒": "1808—1897"
+      "出身": "英国出生"
+      "技艺": "油画家与版画家，当时最著名者之一"
+      "任职": "只为《格雷厄姆绅士淑女杂志》工作"
+      "本章未载": "具体版画作品"
+    tags: [ch13, person, america, engraver, periodical]
+    rel:
+      - ["publications/grahams-magazine.md", "member_of", "尽管格雷厄姆公司雇用了英国出生的约翰·萨廷（John Sartain, 1808—1897年）", "第13章 L520"]
+    note: 只建关系。
+
+  - slug: gleasons-pictorial
+    type: "publication"
+    title: "《格里森画室伴侣》"
+    en: "Gleason's Pictorial Drawing-Room Companion"
+    sub_type: "periodical"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rival-illustrateds"
+    role: "source_text"
+    loc: "第13章 L520"
+    desc: "美国历史上第一个画刊，1851 年出现，受《伦敦新闻画报》启示；创办者强调画风泼辣的木刻插图甚于内容质量。"
+    trans:
+      name_original: "Gleason's Pictorial Drawing-Room Companion"
+      name_zh: "《格里森画室伴侣》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的首创地位与取向。"
+      "创刊": "1851 年"
+      "地位": "美国历史上的第一个画刊"
+      "来源": "受《伦敦新闻画报》（Illustrated London News）启示"
+      "取向": "不大注意内容质量，强调画风泼辣的木刻插图"
+      "本章未载": "停刊年、发行量"
+    tags: [ch13, publication, america, periodical, illustration]
+    rel:
+      - ["persons/frederick-gleason.md", "published_by", "它的创建者弗雷德里克·格里森（Frederick Gleason）倡导杂志的创办", "第13章 L520"]
+      - ["publications/illustrated-london-news.md", "derived_from", "毫无疑问是受到了《伦敦新闻画报》（Illustrated London News）的启示", "第13章 L520"]
+    note: 「第一个画刊」是本书的定位，卡片照录。
+
+  - slug: frederick-gleason
+    type: "person"
+    title: "弗雷德里克·格里森"
+    en: "Frederick Gleason"
+    sub_type: "publisher"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rival-illustrateds"
+    role: "associated_person"
+    loc: "第13章 L520"
+    desc: "《格里森画室伴侣》的创办者，重插图轻内容。"
+    trans:
+      name_original: "Frederick Gleason"
+      name_zh: "弗雷德里克·格里森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的办刊取向。"
+      "创办": "《格里森画室伴侣》1851"
+      "取向": "不大注意杂志内容的质量，反而很强调其画风泼辣的木刻插图"
+      "本章未载": "生平、其他刊物"
+    tags: [ch13, person, america, publisher, periodical]
+    rel:
+      - ["publications/gleasons-pictorial.md", "creator_of", "它的创建者弗雷德里克·格里森（Frederick Gleason）倡导杂志的创办", "第13章 L520"]
+    note: 只建关系。
+
+  - slug: illustrated-london-news
+    type: "publication"
+    title: "《伦敦新闻画报》"
+    en: "Illustrated London News"
+    sub_type: "periodical"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rival-illustrateds"
+    role: "source_text"
+    loc: "第13章 L520"
+    desc: "英国画报，美国第一个画刊的模板；莱斯利年轻时也曾向它投寄画稿。"
+    trans:
+      name_original: "Illustrated London News"
+      name_zh: "《伦敦新闻画报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它对美国画报的示范作用。"
+      "地位": "英国画报，美国画刊的直接来源"
+      "影响": "《格里森画室伴侣》与莱斯利都受其影响"
+      "本章未载": "创刊年、发行量"
+    tags: [ch13, publication, britain, periodical, illustration]
+    rel:
+      - ["publications/gleasons-pictorial.md", "influenced", "毫无疑问是受到了《伦敦新闻画报》（Illustrated London News）的启示", "第13章 L520"]
+      - ["persons/frank-leslie.md", "associated_work", "他在年轻时曾向《伦敦新闻画报》投寄画稿", "第13章 L540"]
+    note: 跨章实体可能已建（第 10 章），若已存在则只建关系。
+
+  - slug: frank-leslies-illustrated-newspaper
+    type: "publication"
+    title: "《弗兰克·莱斯利图报》"
+    en: "Frank Leslie's Illustrated Newspaper"
+    sub_type: "periodical"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rival-illustrateds"
+    role: "source_text"
+    loc: "第13章 L540"
+    desc: "1855 年末首现，声誉长期高于《哈珀周刊》，内战爆发后因哈珀财力更雄厚而被反超；以曝光猪食牛奶丑闻闻名（图 13.21）。"
+    trans:
+      name_original: "Frank Leslie's Illustrated Newspaper"
+      name_zh: "《弗兰克·莱斯利图报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的竞争史与扒粪报道。"
+      "首现": "1855 年末"
+      "优势期": "声誉一直高于《哈珀周刊》，直到内战爆发"
+      "转折": "哈珀兄弟财力更雄厚，在战争报道上超过它"
+      "代表作": "1858—1859 年曝光猪食牛奶丑闻"
+      "图版": "图 13.21，1858 年 5 月 22 日"
+    tags: [ch13, publication, america, periodical, muckraking]
+    rel:
+      - ["persons/frank-leslie.md", "creator_of", "创建者是英国人亨利·卡特（Henry Carter, 1821—1880年）", "第13章 L540"]
+      - ["terms/muckraking.md", "instantiates", "《莱斯利》有着强烈的社会责任感，其激荡人心的报道也成为所谓“扒粪”（muckraking）的范例", "第13章 L542"]
+      - ["events/pig-milk-scandal.md", "commentary_by", "在1858至1859年期间，《莱斯利》以曝光猪食牛奶丑闻名声大噪", "第13章 L542"]
+    note: 与《哈珀周刊》成对：一个靠资本赢，一个靠丑闻赢。
+
+  - slug: frank-leslie
+    type: "person"
+    title: "弗兰克·莱斯利"
+    en: "Frank Leslie"
+    sub_type: "publisher"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rival-illustrateds"
+    role: "key_person"
+    loc: "第13章 L540"
+    desc: "本名亨利·卡特（1821—1880），英国人，年轻时以「弗兰克·莱斯利」为名向《伦敦新闻画报》投稿，后移居美国创办《弗兰克·莱斯利图报》。"
+    trans:
+      name_original: "Frank Leslie"
+      name_zh: "弗兰克·莱斯利"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的本名与办刊。"
+      "本名": "亨利·卡特（Henry Carter）"
+      "生卒": "1821—1880"
+      "国籍": "英国，后移居美国"
+      "笔名来历": "年轻时向《伦敦新闻画报》投寄画稿时用「弗兰克·莱斯利」"
+      "创办": "《弗兰克·莱斯利图报》1855 年末"
+      "本章未载": "后来的出版帝国与家族经营"
+    tags: [ch13, person, america, publisher, periodical]
+    rel:
+      - ["publications/frank-leslies-illustrated-newspaper.md", "creator_of", "创建者是英国人亨利·卡特（Henry Carter, 1821—1880年）", "第13章 L540"]
+      - ["publications/illustrated-london-news.md", "contributor_to", "他在年轻时曾向《伦敦新闻画报》投寄画稿", "第13章 L540"]
+    note: 卡片把「本名—笔名—刊名」三者写清：刊名就是笔名。
+
+  - slug: muckraking
+    type: "term"
+    title: "扒粪"
+    en: "Muckraking"
+    sub_type: "journalistic_practice"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rival-illustrateds"
+    role: "term_anchor"
+    loc: "第13章 L542"
+    desc: "即「挖出肮脏丑恶的东西」；《莱斯利》1858—1859 年的猪食牛奶报道被本书列为范例。"
+    trans:
+      name_original: "Muckraking"
+      name_zh: "扒粪"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记定义与范例。"
+      "释义": "挖出肮脏丑恶的东西"
+      "范例": "《莱斯利》曝光猪食牛奶丑闻（1858—1859）"
+      "前提": "画报有能力派记者实地调查并把结果图像化"
+      "本章未载": "20 世纪初黑幕揭发运动"
+    tags: [ch13, term, america, journalism, reform]
+    rel:
+      - ["publications/frank-leslies-illustrated-newspaper.md", "exemplified_by", "其激荡人心的报道也成为所谓“扒粪”（muckraking）的范例", "第13章 L542"]
+    note: 词在 20 世纪初才流行，本书把它回溯到 1858 年——卡片照录这个回溯。
+
+  - slug: pig-milk-scandal
+    type: "event"
+    title: "猪食牛奶丑闻"
+    en: "Swill Milk Scandal"
+    sub_type: "scandal"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rival-illustrateds"
+    role: "event_anchor"
+    loc: "第13章 L542"
+    desc: "1858—1859 年《莱斯利》曝光的纽约乳业丑闻：奶牛吃酿酒残渣以刺激产量，导致溃疡并最终死亡。"
+    trans:
+      name_original: "Swill milk scandal"
+      name_zh: "猪食牛奶丑闻"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记报道揭示的事实。"
+      "时间": "1858—1859"
+      "报道者": "《弗兰克·莱斯利图报》"
+      "事实": "生产大部分纽约牛奶的奶牛吃酿酒残渣；残渣刺激产量，却造成开放式溃疡并致牛死亡"
+      "图版": "图 13.21"
+      "本章未载": "立法后果、涉事企业"
+    tags: [ch13, event, america, scandal, public_health]
+    rel:
+      - ["publications/frank-leslies-illustrated-newspaper.md", "commentary_by", "《莱斯利》以曝光猪食牛奶丑闻名声大噪", "第13章 L542"]
+    note: 这是「图像报道能推动公共事务」的最早美国案例之一。
+
+  - slug: scribners-monthly
+    type: "publication"
+    title: "《斯克里布纳月刊》"
+    en: "Scribner's Monthly"
+    sub_type: "periodical"
+    sec: "ch13.S14"
+    topic: "ch13-s14-century-and-devinne"
+    role: "source_text"
+    loc: "第13章 L544"
+    desc: "1870 年由霍兰德与史密斯创办，查尔斯·斯克里布纳之子图书公司出版，德雷克任艺术总监；十年后停刊，原班人马另办《世纪》。"
+    trans:
+      name_original: "Scribner's Monthly"
+      name_zh: "《斯克里布纳月刊》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办、人事与结局。"
+      "创办": "1870 年，J.C. 霍兰德与罗斯威尔·史密斯"
+      "出版": "查尔斯·斯克里布纳之子图书公司"
+      "艺术总监": "亚历山大·威尔逊·德雷克"
+      "结局": "创建十年后终止出版"
+      "后继": "《世纪》1881"
+    tags: [ch13, publication, america, periodical]
+    rel:
+      - ["publications/the-century.md", "predecessor_of", "创建十年后，杂志终止了出版，而史密斯和霍兰德又启动了新的出版物《世纪》", "第13章 L544"]
+      - ["persons/alexander-wilson-drake.md", "host_of", "它的艺术总监是亚历山大·威尔逊·德雷克（Alexander Wilson Drake, 1843—1916年）", "第13章 L544"]
+    note: 刊名与人马都换了，只有艺术总监没换——这条连续性写进字段。
+
+  - slug: the-century
+    type: "publication"
+    title: "《世纪》"
+    en: "The Century"
+    sub_type: "periodical"
+    sec: "ch13.S14"
+    topic: "ch13-s14-century-and-devinne"
+    role: "source_text"
+    loc: "第13章 L544"
+    desc: "1881 年首发的图文刊物，连载传记与小说，因拿破仑传记受追捧；德·文尼印，本顿改封面，外观大改但未入经典书籍封面之列。"
+    trans:
+      name_original: "The Century"
+      name_zh: "《世纪》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的内容与印制。"
+      "首发": "1881 年"
+      "内容": "专门连载传记和小说，插图精美；因刊载拿破仑传记受到追捧"
+      "争议内容": "乔尔·钱德勒·哈里斯的方言小说，以老黑人雷默斯大叔讲述"
+      "印刷": "德·文尼在纽约的印刷厂"
+      "改版": "德·文尼不满旧式单薄风格，委托本顿做更厚重、更清晰的封面"
+      "评价": "外观极大改变，尽管从未进入经典书籍封面的行列"
+    tags: [ch13, publication, america, periodical, typography]
+    rel:
+      - ["publications/scribners-monthly.md", "successor_of", "而史密斯和霍兰德又启动了新的出版物《世纪》", "第13章 L544"]
+      - ["persons/theodore-low-de-vinne.md", "published_by", "《斯克里布纳》(Scribner)和《世纪》由西奥多·娄·德·文尼（Theodore Low De Vinne, 1824—1914年）在纽约的印刷厂印刷", "第13章 L544"]
+      - ["persons/linn-boyd-benton.md", "contributed_by", "他委托林·博伊德·本顿（Linn Boyd Benton, 1844—1932年）做了一个颜色更为厚重，也更为清晰可读的封面", "第13章 L544"]
+    note: 「未入经典」这句保留了本书的克制评价，卡片不拔高。
+
+  - slug: alexander-wilson-drake
+    type: "person"
+    title: "亚历山大·威尔逊·德雷克"
+    en: "Alexander Wilson Drake"
+    sub_type: "art_director"
+    sec: "ch13.S14"
+    topic: "ch13-s14-century-and-devinne"
+    role: "key_person"
+    loc: "第13章 L544"
+    desc: "1843—1916，油画家与木版画家，《斯克里布纳月刊》与《世纪》两刊的艺术总监。"
+    trans:
+      name_original: "Alexander Wilson Drake"
+      name_zh: "亚历山大·威尔逊·德雷克"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两任艺术总监。"
+      "生卒": "1843—1916"
+      "技艺": "油画家、木版画家"
+      "职位": "《斯克里布纳月刊》艺术总监；《世纪》再度充任同一角色"
+      "本章未载": "具体版面设计"
+    tags: [ch13, person, america, art_director, periodical]
+    rel:
+      - ["publications/the-century.md", "member_of", "德雷克又一次充任了艺术总监的角色", "第13章 L544"]
+      - ["publications/scribners-monthly.md", "member_of", "它的艺术总监是亚历山大·威尔逊·德雷克（Alexander Wilson Drake, 1843—1916年）", "第13章 L544"]
+    note: 只建关系。
+
+  - slug: theodore-low-de-vinne
+    type: "person"
+    title: "西奥多·娄·德·文尼"
+    en: "Theodore Low De Vinne"
+    sub_type: "printer"
+    sec: "ch13.S14"
+    topic: "ch13-s14-century-and-devinne"
+    role: "key_person"
+    loc: "第13章 L544"
+    desc: "1824—1914，学者型印刷商，以 19 世纪批量杂志的严肃外观受赞誉；印《世纪》，主持《世纪词典与百科全书》的版式。"
+    trans:
+      name_original: "Theodore Low De Vinne"
+      name_zh: "西奥多·娄·德·文尼"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的印刷成就与两部代表作。"
+      "生卒": "1824—1914"
+      "身份": "学者型印刷商，纽约"
+      "声誉": "因 19 世纪领衔批量发行杂志的严肃外观而受到赞誉"
+      "改版": "不满《世纪》的单薄旧式风格，委托本顿做厚重清晰的封面"
+      "代表作": "《世纪词典与百科全书》六卷本，1889—1891"
+      "本章未载": "印刷厂规模、字体设计"
+    tags: [ch13, person, america, printer, typography]
+    rel:
+      - ["publications/the-century.md", "published_by", "《斯克里布纳》(Scribner)和《世纪》由西奥多·娄·德·文尼（Theodore Low De Vinne, 1824—1914年）在纽约的印刷厂印刷", "第13章 L544"]
+      - ["publications/century-dictionary.md", "creator_of", "德·文尼作为印刷商的最伟大的成就是《世纪词典与百科全书》", "第13章 L546"]
+    note: 他是本章「印刷商作为设计者」的代表，卡片把判断权写进职责。
+
+  - slug: linn-boyd-benton
+    type: "person"
+    title: "林·博伊德·本顿"
+    en: "Linn Boyd Benton"
+    sub_type: "type_designer"
+    sec: "ch13.S14"
+    topic: "ch13-s14-century-and-devinne"
+    role: "associated_person"
+    loc: "第13章 L544"
+    desc: "1844—1932，受德·文尼委托为《世纪》做更厚重、更清晰可读的封面。"
+    trans:
+      name_original: "Linn Boyd Benton"
+      name_zh: "林·博伊德·本顿"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这次委托。"
+      "生卒": "1844—1932"
+      "受托": "为《世纪》做封面：颜色更厚重、更清晰可读"
+      "本章未载": "铸字机发明、字体作品"
+    tags: [ch13, person, america, type_designer]
+    rel:
+      - ["publications/the-century.md", "contributor_to", "他委托林·博伊德·本顿（Linn Boyd Benton, 1844—1932年）做了一个颜色更为厚重，也更为清晰可读的封面", "第13章 L544"]
+    note: 只建关系。
+
+  - slug: century-dictionary
+    type: "publication"
+    title: "《世纪词典与百科全书》"
+    en: "Century Dictionary and Cyclopedia"
+    sub_type: "reference_work"
+    sec: "ch13.S14"
+    topic: "ch13-s14-century-and-devinne"
+    role: "source_text"
+    loc: "第13章 L546"
+    desc: "六卷本，1889—1891 初印；本书称其为早期信息图形的杰作，制作需成百上千次设计选择（图 13.22）。"
+    trans:
+      name_original: "Century Dictionary and Cyclopedia"
+      name_zh: "《世纪词典与百科全书》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的规模与版式工作。"
+      "版本": "六卷本，1889—1891 初印"
+      "评价": "早期信息图形的杰作"
+      "设计选择": "条目样式、语音拼写、进一步参考、古语出处、义项数量"
+      "插图": "木刻插画包罗万象：海贝、建筑立面、技术图解、数学运算"
+      "图版": "图 13.22"
+      "版权": "University of California Libraries"
+    tags: [ch13, publication, america, reference, typography]
+    rel:
+      - ["persons/theodore-low-de-vinne.md", "published_by", "德·文尼作为印刷商的最伟大的成就是《世纪词典与百科全书》", "第13章 L546"]
+      - ["procedures/wood-engraving.md", "visualized_in", "那些木刻插画也包罗万象，从海贝到建筑立面，直至技术图解、数学运算以及其他复杂的现象", "第13章 L546"]
+    note: 底本 L556–L731 是词典页的 OCR 乱码块（hare- 词条），正是这本书的正文残片，卡片不引用那些行。

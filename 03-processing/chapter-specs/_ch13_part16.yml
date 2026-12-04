@@ -1,0 +1,581 @@
+
+  - slug: commercial-art
+    type: "term"
+    title: "商业艺术"
+    en: "Commercial Art"
+    sub_type: "profession"
+    sec: "ch13.S15"
+    topic: "ch13-s15-goudy-and-bradley"
+    role: "term_anchor"
+    loc: "第13章 L822"
+    desc: "19 世纪末，商业画家受雇于五个行业：印刷、书籍报刊出版、平版印刷与招贴、广告代理、商业艺术工作室；本章用它标记「设计师」这一职业的成形。"
+    trans:
+      name_original: "Commercial art"
+      name_zh: "商业艺术"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记汤姆森的五分法与它的意义。"
+      "提出者": "艾伦·马祖尔·汤姆森"
+      "五个行业": "印刷；书籍报刊出版；平版印刷和招贴；广告代理；商业艺术工作室"
+      "现实": "并非所有商业画家都涉及全部类型"
+      "分工例": "在印刷所或平版印刷所工作的艺术家专攻把油画和素描转成木版"
+      "本章未载": "职业协会、薪酬"
+    tags: [ch13, term, america, profession, design]
+    rel:
+      - ["persons/ellen-mazur-thomson.md", "introduced_by", "正如艾伦·马祖尔·汤姆森（Ellen Mazur Thomson）所说，19世纪末，商业画家受雇于五个行业", "第13章 L822"]
+      - ["persons/frederic-goudy.md", "exemplified_by", "高迪作为印刷商和设计师的各类活动开始显现出一名自由商业艺术家的事业可能呈现的样子", "第13章 L834"]
+    note: 本章的结论是：设计不是一个新行业，而是五个旧行业交叉处的一小块空地。
+
+  - slug: ellen-mazur-thomson
+    type: "person"
+    title: "艾伦·马祖尔·汤姆森"
+    en: "Ellen Mazur Thomson"
+    sub_type: "historian"
+    sec: "ch13.S15"
+    topic: "ch13-s15-goudy-and-bradley"
+    role: "key_person"
+    loc: "第13章 L822"
+    desc: "设计史家，提出 19 世纪末商业画家受雇于五个行业的分析框架；本书用它给「职业平面设计」下定义。"
+    trans:
+      name_original: "Ellen Mazur Thomson"
+      name_zh: "艾伦·马祖尔·汤姆森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的五分法。"
+      "身份": "设计史家"
+      "贡献": "商业画家受雇的五个行业"
+      "本章未载": "著作名、其他论点"
+    tags: [ch13, person, historian, design, profession]
+    rel:
+      - ["terms/commercial-art.md", "creator_of", "正如艾伦·马祖尔·汤姆森（Ellen Mazur Thomson）所说", "第13章 L822"]
+    note: 只建关系。
+
+  - slug: frederic-goudy
+    type: "person"
+    title: "弗雷德里克·高迪"
+    en: "Frederic Goudy"
+    sub_type: "type_designer"
+    sec: "ch13.S15"
+    topic: "ch13-s15-goudy-and-bradley"
+    role: "key_person"
+    loc: "第13章 L830"
+    desc: "1865—1947，一生设计 122 种字体；1890 年到芝加哥，1894 年合伙开办宣传册印刷所，后与妻子贝莎经营魏乐志印刷所。"
+    trans:
+      name_original: "Frederic Goudy"
+      name_zh: "弗雷德里克·高迪"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的字体数量与事业线。"
+      "字体总数": "122 种"
+      "谋生": "主要靠字体设计，同时是商业艺术家与版画家"
+      "影响来源": "凯姆斯科特印刷所与其他英国私人印刷所的书"
+      "1890": "到芝加哥，在麦克勒格盖尔书店看到这些书"
+      "1894": "与人合伙开办宣传册印刷所；为《小伙子》排版"
+      "1903": "设计魏乐志字体（Village font），很大程度归功于莫里斯的戈尔登字体"
+      "1904": "迁魏乐志印刷所至欣厄姆；后迁纽约；1908 年火灾后复兴"
+      "本章未载": "具体字体名目"
+    tags: [ch13, person, america, type_designer, press]
+    rel:
+      - ["persons/bertha-goudy.md", "associated_person", "他与妻子贝莎（Bertha, 1869—1935年）共同掌管这家企业", "第13章 L830"]
+      - ["institutions/village-press.md", "creator_of", "高迪设计魏乐志字体与魏乐志印刷所的建立是紧密相关的", "第13章 L830"]
+      - ["terms/village-typeface.md", "creator_of", "算不上他在1903年设计的魏乐志字体（Village font）的前身", "第13章 L830"]
+      - ["persons/william-morris.md", "influenced_by", "而那种字体在很大程度上归功于莫里斯的戈尔登字体", "第13章 L830"]
+    note: 卡片把他写成「靠字体谋生的自由职业者」：这是本章职业化论点的样本。
+
+  - slug: bertha-goudy
+    type: "person"
+    title: "贝莎·高迪"
+    en: "Bertha Goudy"
+    sub_type: "typographer"
+    sec: "ch13.S15"
+    topic: "ch13-s15-goudy-and-bradley"
+    role: "key_person"
+    loc: "第13章 L830"
+    desc: "1869—1935，高迪的妻子与合伙人，专攻排版；几乎在魏乐志印刷所出版的所有书籍中使用高迪的魏乐志字体，偏好洁净平正的版面。"
+    trans:
+      name_original: "Bertha Goudy"
+      name_zh: "贝莎·高迪"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的排版工作。"
+      "生卒": "1869—1935"
+      "角色": "合伙人，共同掌管魏乐志印刷所"
+      "专长": "排版；也做书籍装订，但更喜欢排版"
+      "风格": "倾向洁净平正的版面，尽管高迪的字体在页面上留下厚重的黑色印记"
+      "评价": "威尔·兰塞姆称她「从一开始就表现出一种页面构图的天赋」"
+      "本章未载": "独立作品署名"
+    tags: [ch13, person, america, typographer, women]
+    rel:
+      - ["persons/frederic-goudy.md", "associated_person", "他与妻子贝莎（Bertha, 1869—1935年）共同掌管这家企业", "第13章 L830"]
+      - ["institutions/village-press.md", "member_of", "贝莎专攻排版，几乎在印刷所出版的所有书籍中，她都使用高迪的魏乐志字体", "第13章 L830"]
+      - ["terms/village-typeface.md", "procedure_used_by", "几乎在印刷所出版的所有书籍中，她都使用高迪的魏乐志字体", "第13章 L830"]
+    note: 与第 12 章麦克唐纳姐妹并置：本章第二次出现「妻子做排版、丈夫署名」的模式。
+
+  - slug: village-press
+    type: "institution"
+    title: "魏乐志印刷所"
+    en: "Village Press"
+    sub_type: "press"
+    sec: "ch13.S15"
+    topic: "ch13-s15-goudy-and-bradley"
+    role: "institution"
+    loc: "第13章 L836"
+    desc: "高迪夫妇的印刷所，与魏乐志字体同期建立；1904 年因《手工艺》上的一篇文章迁至欣厄姆，后迁纽约，1908 年遭火灾后复兴。"
+    trans:
+      name_original: "Village Press"
+      name_zh: "魏乐志印刷所"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的迁徙与命运。"
+      "创建": "与魏乐志字体同期，高迪夫妇共同掌管"
+      "1904": "读到《手工艺》上关于「魏乐志手工艺」的文章，迁至马萨诸塞州欣厄姆"
+      "再迁": "无法在那里生存，迁往机会更多的纽约"
+      "1908": "火灾毁掉印刷所，夫妇继续事业并使之复兴"
+      "经济实况": "高迪主要靠字体设计赚钱谋生"
+      "本章未载": "书目、印量"
+    tags: [ch13, institution, america, press, arts_and_crafts]
+    rel:
+      - ["persons/frederic-goudy.md", "associated_institution", "高迪设计魏乐志字体与魏乐志印刷所的建立是紧密相关的", "第13章 L830"]
+      - ["persons/bertha-goudy.md", "associated_institution", "他与妻子贝莎（Bertha, 1869—1935年）共同掌管这家企业", "第13章 L830"]
+      - ["publications/handicraft.md", "influenced_by", "当高迪夫妇在波士顿工艺美术社团的杂志《手工艺》上读到了一篇关于“魏乐志手工艺”的文章时", "第13章 L836"]
+    note: 这张卡解释了一个反讽：印刷所靠字体设计养活。
+
+  - slug: village-typeface
+    type: "term"
+    title: "魏乐志体"
+    en: "Village"
+    sub_type: "typeface"
+    sec: "ch13.S15"
+    topic: "ch13-s15-goudy-and-bradley"
+    role: "term_anchor"
+    loc: "第13章 L830"
+    desc: "高迪 1903 年设计的字体，很大程度归功于莫里斯的戈尔登体；贝莎几乎用它排了印刷所的所有书。"
+    trans:
+      name_original: "Village"
+      name_zh: "魏乐志体"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的来源与用法。"
+      "设计": "1903 年，高迪"
+      "来源": "很大程度归功于莫里斯的戈尔登字体"
+      "用法": "贝莎用于印刷所几乎所有书籍"
+      "效果": "在页面上留下厚重的黑色印记"
+      "本章未载": "字重、铸造者"
+    tags: [ch13, term, america, typeface, goudy]
+    rel:
+      - ["persons/frederic-goudy.md", "creator_of", "他在1903年设计的魏乐志字体（Village font）", "第13章 L830"]
+      - ["persons/bertha-goudy.md", "procedure_used_by", "几乎在印刷所出版的所有书籍中，她都使用高迪的魏乐志字体", "第13章 L830"]
+      - ["persons/william-morris.md", "derived_from", "而那种字体在很大程度上归功于莫里斯的戈尔登字体", "第13章 L830"]
+    note: 与杉多尔体对照：一个回到 15 世纪，一个回到莫里斯。
+
+  - slug: will-bradley
+    type: "person"
+    title: "威尔·布拉德利"
+    en: "Will Bradley"
+    sub_type: "designer"
+    sec: "ch13.S15"
+    topic: "ch13-s15-goudy-and-bradley"
+    role: "key_person"
+    loc: "第13章 L845"
+    desc: "1868—1962，自学成才的绘图师，兼做插画、排字、字体、书籍设计与版式；1894 年为《尹兰德印刷》设计封面，后创韦赛德印刷所。"
+    trans:
+      name_original: "Will Bradley"
+      name_zh: "威尔·布拉德利"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的业务范围与三个节点。"
+      "生卒": "1868—1962"
+      "出身": "自学成才的艺术家"
+      "业务": "插画、排字、字体、书籍设计、版式格局，不受限于其中任何一项"
+      "1894": "受《尹兰德印刷》邀请设计永久性封面，后改为每月更换，1894—1896 印了 12 套"
+      "斯通和金博尔": "一系列宣传《小伙子》的招贴，如「双妹」与黑白飞马"
+      "1895": "创立韦赛德印刷所，或受凯姆斯科特启发"
+      "图版": "图 13.27，布拉德利字体，1897"
+    tags: [ch13, person, america, designer, poster]
+    rel:
+      - ["publications/inland-printer.md", "contributor_to", "芝加哥一家名为《尹兰德印刷》（Inland Printer）的印刷业期刊邀请他设计永久性封面", "第13章 L847"]
+      - ["institutions/stone-and-kimball.md", "contributor_to", "布拉德利还从斯通和金博尔公司接到了很多项目", "第13章 L849"]
+      - ["institutions/wayside-press.md", "creator_of", "一年以后，他创立了韦赛德印刷所", "第13章 L851"]
+      - ["works/bradley-typeface.md", "creator_of", "图 13.27: 威尔·布拉德利，选自《印刷字体样本》的布拉德利字体", "第13章 L840"]
+    note: 他是本章「自由设计师」的完整样本：一个人覆盖五个行业。
+
+  - slug: bradley-typeface
+    type: "work"
+    title: "布拉德利体"
+    en: "Bradley"
+    sub_type: "typeface_specimen"
+    sec: "ch13.S15"
+    topic: "ch13-s15-goudy-and-bradley"
+    role: "artifact"
+    loc: "第13章 L840"
+    desc: "布拉德利设计的字体，见《印刷字体样本》，1897 年，图 13.27。"
+    trans:
+      name_original: "Bradley"
+      name_zh: "布拉德利体"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图版信息。"
+      "设计者": "威尔·布拉德利"
+      "出处": "《印刷字体样本》，美国字体创建者"
+      "年代": "1897"
+      "图版": "图 13.27"
+      "版权": "University of California Libraries"
+    tags: [ch13, work, america, typeface, specimen]
+    rel:
+      - ["persons/will-bradley.md", "created_by", "图 13.27: 威尔·布拉德利，选自《印刷字体样本》的布拉德利字体", "第13章 L840"]
+    note: 字体样本本身是一种广告载体，卡片把它当作品而非文献。
+
+  - slug: wayside-press
+    type: "institution"
+    title: "韦赛德印刷所"
+    en: "Wayside Press"
+    sub_type: "press"
+    sec: "ch13.S15"
+    topic: "ch13-s15-goudy-and-bradley"
+    role: "institution"
+    loc: "第13章 L851"
+    desc: "布拉德利 1895 年在斯普林菲尔德创立，或受凯姆斯科特启发；主要出版物是文学与艺术期刊。"
+    trans:
+      name_original: "Wayside Press"
+      name_zh: "韦赛德印刷所"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创建与出版方向。"
+      "创建": "1895 年，布拉德利，马萨诸塞州斯普林菲尔德"
+      "启发": "或许是受了莫里斯的凯姆斯科特印刷所启发"
+      "出版": "文学和艺术期刊"
+      "本章未载": "存续时间、书目"
+    tags: [ch13, institution, america, press, arts_and_crafts]
+    rel:
+      - ["persons/will-bradley.md", "associated_institution", "一年以后，他创立了韦赛德印刷所", "第13章 L851"]
+      - ["institutions/kelmscott-press.md", "influenced_by", "这或许是受了威廉·莫里斯的凯姆斯科特印刷所的启发", "第13章 L851"]
+    note: 「或许」保留底本的不确定。
+
+  - slug: inland-printer
+    type: "publication"
+    title: "《尹兰德印刷》"
+    en: "The Inland Printer"
+    sub_type: "periodical"
+    sec: "ch13.S15"
+    topic: "ch13-s15-goudy-and-bradley"
+    role: "source_text"
+    loc: "第13章 L847"
+    desc: "芝加哥的印刷业期刊，1894 年请布拉德利设计永久性封面，后改为每月更换，1894—1896 年间印了他设计的 12 套封面。"
+    trans:
+      name_original: "The Inland Printer"
+      name_zh: "《尹兰德印刷》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与布拉德利的合作。"
+      "性质": "印刷业期刊，芝加哥"
+      "1894": "邀请布拉德利设计永久性封面"
+      "变化": "又说服出版商每月更换封面"
+      "产出": "1894—1896 年间 12 套封面"
+      "本章未载": "发行量、主编"
+    tags: [ch13, publication, america, periodical, printing]
+    rel:
+      - ["persons/will-bradley.md", "commissioned_by", "芝加哥一家名为《尹兰德印刷》（Inland Printer）的印刷业期刊邀请他设计永久性封面", "第13章 L847"]
+    note: 这张卡说明行业刊物是设计实验的第一现场。
+
+  - slug: lakeside-press
+    type: "institution"
+    title: "湖畔印刷所"
+    en: "Lakeside Press"
+    sub_type: "press"
+    sec: "ch13.S15"
+    topic: "ch13-s15-goudy-and-bradley"
+    role: "institution"
+    loc: "第13章 L824"
+    desc: "芝加哥的主要印刷机构，与小型出版社、工艺美术运动兴趣一起支撑了 1890 年代芝加哥的设计群体。"
+    trans:
+      name_original: "Lakeside Press"
+      name_zh: "湖畔印刷所"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在芝加哥设计生态中的位置。"
+      "地点": "芝加哥"
+      "作用": "主要印刷需求来源之一"
+      "本章未载": "建厂年、出版物"
+    tags: [ch13, institution, america, press, chicago]
+    rel:
+      - ["persons/frederic-goudy.md", "associated_institution", "得益于一些主要的印刷上的需求，如湖畔印刷所（Lakeside Press）", "第13章 L824"]
+    note: 只建关系。
+
+  - slug: packaging
+    type: "term"
+    title: "包装"
+    en: "Packaging"
+    sub_type: "design_category"
+    sec: "ch13.S15"
+    topic: "ch13-s15-packaging-and-trademarks"
+    role: "term_anchor"
+    loc: "第13章 L855"
+    desc: "罐藏工序与制罐机器成熟后，包装取代散装货品，成为产品新的广告空间，并催生名称与商标。"
+    trans:
+      name_original: "Packaging"
+      name_zh: "包装"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的技术与商业前提。"
+      "前史": "货品装在各种集装箱里，用笨重木箱远途运输"
+      "技术前提": "罐藏工序完善；能生产物美价廉包装罐的机器"
+      "转变": "包装货品取代散装货品"
+      "后果": "包装成为产品新的广告空间；激发名称与商标开发"
+      "本章未载": "材料史、专利"
+    tags: [ch13, term, america, packaging, advertising]
+    rel:
+      - ["terms/trademark.md", "predecessor_of", "包装好的东西直接销售给顾客，其包装物激发了那些诱人的名称和商标的开发", "第13章 L857"]
+    note: 包装是本章把「设计」扩展到容器本身的入口。
+
+  - slug: trademark
+    type: "term"
+    title: "商标"
+    en: "Trademark"
+    sub_type: "legal_commercial_device"
+    sec: "ch13.S15"
+    topic: "ch13-s15-packaging-and-trademarks"
+    role: "term_anchor"
+    loc: "第13章 L859"
+    desc: "两种形态：以单词表示一种产品，或以图像描绘小叙事场景、呈现产品特征；本章用李维斯、「主人的声音」与尤尼塔饼干三种说明。"
+    trans:
+      name_original: "Trademark"
+      name_zh: "商标"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记两种形态与三个例子。"
+      "词标": "用一个单词表示一种产品"
+      "图标": "描绘一个小叙事场景，呈现产品特征，或代表它的通俗形象"
+      "例一": "李维·斯特劳斯：两匹马用力拉开牛仔裤，强调结实"
+      "例二": "主人的声音：狗听留声机，源自巴罗的画"
+      "例三": "尤尼塔饼干：披雨衣的小男孩抱着一包饼干"
+      "本章未载": "商标法、注册制度"
+    tags: [ch13, term, america, trademark, branding]
+    rel:
+      - ["works/levis-trademark.md", "exemplified_by", "后者既描绘了一个小的叙事场景，呈现出产品的一些特征，或是能够代表它的一个或几个通俗形象", "第13章 L871"]
+      - ["works/his-masters-voice.md", "exemplified_by", "在“主人的声音”（His Master's Voice）商标里，也显现出类似的夸张", "第13章 L871"]
+      - ["works/uneeda-biscuit-trademark.md", "exemplified_by", "并创制了它的商标：一个披着雨衣的小男孩把一包饼干抱在", "第13章 L877"]
+    note: 商标的两种形态对应两种说服：词语命名，图像叙事。
+
+  - slug: frank-robinson
+    type: "person"
+    title: "弗兰克·罗宾逊"
+    en: "Frank Robinson"
+    sub_type: "copywriter"
+    sec: "ch13.S15"
+    topic: "ch13-s15-packaging-and-trademarks"
+    role: "associated_person"
+    loc: "第13章 L857"
+    desc: "可口可乐名称的拟定者；本书只在一句里提到。"
+    trans:
+      name_original: "Frank Robinson"
+      name_zh: "弗兰克·罗宾逊"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的命名。"
+      "贡献": "「可口可乐」这个名称由他拟定"
+      "身份": "公司创建者或为其工作的雇员一类"
+      "本章未载": "生平、职位"
+    tags: [ch13, person, america, advertising, naming]
+    rel:
+      - ["terms/trademark.md", "associated_person", "如“可口可乐”这个名称是由弗兰克·罗宾逊（Frank Robinson）", "第13章 L857"]
+    note: 底本句在此被截断，卡片只记命名这一事实。
+
+  - slug: levis-trademark
+    type: "work"
+    title: "李维·斯特劳斯商标"
+    en: "Levi Strauss & Co. Trademark"
+    sub_type: "trademark"
+    sec: "ch13.S15"
+    topic: "ch13-s15-packaging-and-trademarks"
+    role: "artifact"
+    loc: "第13章 L871"
+    desc: "两匹马用力拉开一条李维斯牛仔裤的图像商标，1897 年（图 13.28），以夸张强调结实程度。"
+    trans:
+      name_original: "Levi Strauss & Co. trademark"
+      name_zh: "李维·斯特劳斯商标"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图像与修辞。"
+      "图像": "两匹马在用力将一条李维斯牛仔裤拉开"
+      "修辞": "典型的 19 世纪倾向：用夸张手法强调产品质量"
+      "年代": "1897（图 13.28）"
+      "版权": "Library of Congress"
+    tags: [ch13, work, america, trademark, clothing]
+    rel:
+      - ["terms/trademark.md", "instantiates", "后者既描绘了一个小的叙事场景，呈现出产品的一些特征，或是能够代表它的一个或几个通俗形象", "第13章 L871"]
+    note: 图版上还印有「EMPLOY OVER 350 GIRLS」，卡片不引申。
+
+  - slug: his-masters-voice
+    type: "work"
+    title: "《主人的声音》"
+    en: "His Master's Voice"
+    sub_type: "painting_trademark"
+    sec: "ch13.S15"
+    topic: "ch13-s15-packaging-and-trademarks"
+    role: "artifact"
+    loc: "第13章 L871"
+    desc: "巴罗 1889 年的画，1901 年被维克多留声机公司采用为商标；与李维斯商标共享同一种夸张修辞。"
+    trans:
+      name_original: "His Master's Voice"
+      name_zh: "《主人的声音》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记作者、年代与采用。"
+      "作者": "法兰西斯·巴罗（Francis Barraud, 1856—1924）"
+      "年代": "1889（图 13.29）"
+      "采用": "维克多留声机公司 1901 年采用为商标"
+      "修辞": "与李维斯商标类似的夸张"
+      "版权": "© Bettmann/CORBIS"
+    tags: [ch13, work, america, trademark, music]
+    rel:
+      - ["persons/francis-barraud.md", "created_by", "它源自维克多留声机公司在1901年从英国画家法兰西斯·巴罗（Francis Barraud, 1856—1924年", "第13章 L871"]
+      - ["terms/trademark.md", "instantiates", "在“主人的声音”（His Master's Voice）商标里，也显现出类似的夸张", "第13章 L871"]
+    note: 一幅画变成商标，作者名却留在括号里——卡片把这条关系写清。
+
+  - slug: francis-barraud
+    type: "person"
+    title: "法兰西斯·巴罗"
+    en: "Francis Barraud"
+    sub_type: "painter"
+    sec: "ch13.S15"
+    topic: "ch13-s15-packaging-and-trademarks"
+    role: "associated_person"
+    loc: "第13章 L871"
+    desc: "1856—1924，英国画家，《主人的声音》的作者；1901 年该画被维克多留声机公司采用为商标。"
+    trans:
+      name_original: "Francis Barraud"
+      name_zh: "法兰西斯·巴罗"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与商标的关系。"
+      "生卒": "1856—1924"
+      "国籍": "英国"
+      "作品": "《主人的声音》1889"
+      "本章未载": "其他作品"
+    tags: [ch13, person, britain, painter, trademark]
+    rel:
+      - ["works/his-masters-voice.md", "creator_of", "从英国画家法兰西斯·巴罗（Francis Barraud, 1856—1924年", "第13章 L871"]
+    note: 只建关系。
+
+  - slug: n-w-ayer
+    type: "institution"
+    title: "N.W. 艾尔公司"
+    en: "N.W. Ayer & Son"
+    sub_type: "advertising_agency"
+    sec: "ch13.S15"
+    topic: "ch13-s15-packaging-and-trademarks"
+    role: "producer"
+    loc: "第13章 L877"
+    desc: "广告代理，为国家饼干公司的新产品拟名「尤尼塔」并创制其商标。"
+    trans:
+      name_original: "N.W. Ayer & Son"
+      name_zh: "N.W. 艾尔公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一件委托。"
+      "业务": "广告代理"
+      "委托": "国家饼干公司新产品的命名与商标"
+      "产出": "名称「尤尼塔饼干」；披雨衣小男孩抱饼干罐的商标"
+      "本章未载": "公司史、其他客户"
+    tags: [ch13, institution, america, advertising, branding]
+    rel:
+      - ["works/uneeda-biscuit-trademark.md", "creator_of", "如N.W.艾尔公司（N.W.Ayer）就想出了国家饼干公司新产品的名称，尤尼塔饼干，并创制了它的商标", "第13章 L877"]
+      - ["institutions/national-biscuit-company.md", "associated_institution", "国家饼干公司新产品的名称，尤尼塔饼干", "第13章 L877"]
+    note: 这是本章「代理公司做命名与商标」的唯一年份不明实例。
+
+  - slug: national-biscuit-company
+    type: "institution"
+    title: "国家饼干公司"
+    en: "National Biscuit Company"
+    sub_type: "corporation"
+    sec: "ch13.S15"
+    topic: "ch13-s15-packaging-and-trademarks"
+    role: "producer"
+    loc: "第13章 L877"
+    desc: "尤尼塔饼干的出品方，委托 N.W. 艾尔公司命名与设计商标。"
+    trans:
+      name_original: "National Biscuit Company"
+      name_zh: "国家饼干公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这次新品上市。"
+      "产品": "尤尼塔饼干"
+      "代理": "N.W. 艾尔公司"
+      "本章未载": "公司史、工厂"
+    tags: [ch13, institution, america, food, branding]
+    rel:
+      - ["works/uneeda-biscuit-trademark.md", "commissioned_by", "国家饼干公司新产品的名称，尤尼塔饼干", "第13章 L877"]
+    note: 只建关系。
+
+  - slug: uneeda-biscuit-trademark
+    type: "work"
+    title: "尤尼塔饼干商标"
+    en: "Uneeda Biscuit Trademark"
+    sub_type: "trademark"
+    sec: "ch13.S15"
+    topic: "ch13-s15-packaging-and-trademarks"
+    role: "artifact"
+    loc: "第13章 L877"
+    desc: "披雨衣的小男孩抱着一包饼干的商标，由 N.W. 艾尔公司为国家饼干公司创制；本书用它说明商标的「人情味」策略。"
+    trans:
+      name_original: "Uneeda Biscuit trademark"
+      name_zh: "尤尼塔饼干商标"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图像与策略。"
+      "图像": "一个披着雨衣的小男孩把一包饼干抱在怀里"
+      "策略": "选择平民人物作为商标，营造产品的人情味"
+      "创制": "N.W. 艾尔公司"
+      "本章未载": "注册年、包装设计"
+    tags: [ch13, work, america, trademark, food]
+    rel:
+      - ["institutions/n-w-ayer.md", "created_by", "就想出了国家饼干公司新产品的名称，尤尼塔饼干，并创制了它的商标", "第13章 L877"]
+      - ["terms/trademark.md", "instantiates", "一个披着雨衣的小男孩把一包饼干抱在", "第13章 L877"]
+    note: 底本句尾被截断，卡片不补「怀里」以外的细节。
+
+  - slug: racial-stereotype-trademark
+    type: "term"
+    title: "商标中的种族定型"
+    en: "Racial Stereotyping in Trademarks"
+    sub_type: "critical_concept"
+    sec: "ch13.S15"
+    topic: "ch13-s15-packaging-and-trademarks"
+    role: "term_anchor"
+    loc: "第13章 L879"
+    desc: "19 世纪末美国产品商标中的种族隔离因素：印第安人作高贵武士以示可靠，中国人形象被用于灭鼠药广告。"
+    trans:
+      name_original: "Racial stereotyping in trademarks"
+      name_zh: "商标中的种族定型"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记两类形象与功能。"
+      "总体判断": "美国制造业的种族隔离因素在许多产品商标中显而易见"
+      "印第安人": "常被表现为高贵的武士，往往表示产品的真实可靠"
+      "中国人": "灭鼠药广告以留辫子的中国人形象标示，以「吃掉老鼠」的方式灭鼠"
+      "黑人": "早期商标的黑人造型选择（底本在此转入下一节）"
+      "本章未载": "20 世纪的广告批判理论"
+    tags: [ch13, term, america, trademark, race]
+    rel:
+      - ["terms/trademark.md", "part_of", "19世纪末，美国制造业的种族隔离因素在许多产品商标中都显而易见", "第13章 L879"]
+    note: 这张卡是本章的批判收尾：商标不只卖货，也分配谁被看见、以什么方式被看见。

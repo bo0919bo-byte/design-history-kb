@@ -1,0 +1,731 @@
+
+  - slug: deere-and-company
+    type: "institution"
+    title: "迪尔公司"
+    en: "Deere & Company"
+    sub_type: "manufactory"
+    sec: "ch13.S09"
+    topic: "ch13-s09-reaper"
+    role: "producer"
+    loc: "第13章 L387"
+    desc: "美国农用机械的大型制造商，本书只在与国际收割机公司并称时提到它，未记创办人与产品线。"
+    trans:
+      name_original: "Deere & Company"
+      name_zh: "迪尔公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在农机制造业中的地位。"
+      "地位": "农用机械「最大的生产商」之一"
+      "产品": "收割机、割草机、脱粒机等大型农场机器"
+      "市场": "美国中西部农场，并大量出口海外与殖民地"
+      "本章未载": "创办人约翰·迪尔、公司史、具体机型"
+    tags: [ch13, institution, america, agriculture, machinery]
+    rel:
+      - ["institutions/international-harvester.md", "same_as", "最大的生产商是迪尔公司及其主要竞争对手国际收割机公司", "第13章 L387"]
+      - ["terms/service-system.md", "associated_institution", "生产商们不得不考虑维修和换件的问题，他们设计出服务系统来满足这些需求", "第13章 L389"]
+    note: 书中把它与国际收割机公司并列，不给数据。卡片的字段因此只写「地位—产品—市场」，不编产量。
+
+  - slug: international-harvester
+    type: "institution"
+    title: "国际收割机公司"
+    en: "International Harvester"
+    sub_type: "corporation"
+    sec: "ch13.S09"
+    topic: "ch13-s09-reaper"
+    role: "producer"
+    loc: "第13章 L387"
+    desc: "1902 年由小赛勒斯·麦考密克联合数家生产商组成，5 万名雇员、年均产能 35 万台机器，是本章少见的给出具体规模的农机制造企业。"
+    trans:
+      name_original: "International Harvester"
+      name_zh: "国际收割机公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立方式与规模。"
+      "成立": "1902 年，小赛勒斯·麦考密克与其他几个生产商结成利益共同体"
+      "规模": "50,000 名雇员；年均产能 350,000 台机器"
+      "产品": "收割机、割草机、脱粒机等"
+      "出口": "俄国是美国农用机械最大消费国之一，1877 年单年订购 10,000 架耕犁"
+      "本章未载": "公司后来的反托拉斯诉讼与海外分厂"
+    tags: [ch13, institution, america, agriculture, corporation]
+    rel:
+      - ["persons/cyrus-mccormick.md", "associated_person", "当时小赛勒斯·麦考密克与其他几个生产商结成利益共同体", "第13章 L387"]
+      - ["works/mccormick-reaper.md", "associated_work", "自赛勒斯·麦考密克（Cyrus McCormick）发明了机械化收割机，在1851年水晶宫世博会赢得了举世瞩目", "第13章 L385"]
+      - ["institutions/deere-and-company.md", "same_as", "最大的生产商是迪尔公司及其主要竞争对手国际收割机公司", "第13章 L387"]
+    note: 1902 年这个年份要紧：它比福特的流水线早十一年，说明「大规模＋标准化零件」在农机业已经先跑过一轮。
+
+  - slug: combine-harvester
+    type: "work"
+    title: "联合收割机"
+    en: "Combine Harvester"
+    sub_type: "machine"
+    sec: "ch13.S09"
+    topic: "ch13-s09-reaper"
+    role: "artifact"
+    loc: "第13章 L389"
+    desc: "把收割、脱粒、刈割合于一体的农业机械，1836 年出现第一架；早期需 30 头牲畜拖拉，直到汽动力拖拉机出现才在中西部麦田推广。"
+    trans:
+      name_original: "Combine harvester"
+      name_zh: "联合收割机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的功能合并与动力瓶颈。"
+      "首次出现": "1836 年，集收割、脱粒和刈割于一身"
+      "瓶颈": "早期需 30 头牲畜拖拉，推广迟滞多年"
+      "转机": "汽动力拖拉机取代牲畜，中西部广袤麦田成为主要应用场景"
+      "设计优化": "切割、脱粒、清洁、装袋、称重可连续完成"
+      "后果": "耕作、刈割、脱粒、打包、收割设备一起改进，农场所需工人数量大幅减少而产量增加"
+    tags: [ch13, work, america, agriculture, machine]
+    rel:
+      - ["terms/service-system.md", "associated_work", "生产商们不得不考虑维修和换件的问题，他们设计出服务系统来满足这些需求", "第13章 L389"]
+      - ["works/mccormick-reaper.md", "successor_of", "农业的机械化向两个方向发展：其一，以机器取代役畜，先是汽动机器，后来是油动机器；其二，将不同的功能结合到单一的设备中", "第13章 L389"]
+    note: 卡片把「两个方向」写进字段：动力替代与功能合并。联合收割机是第二个方向的极端例子，不是第一个。
+
+  - slug: service-system
+    type: "term"
+    title: "服务系统"
+    en: "Service System"
+    sub_type: "business_design"
+    sec: "ch13.S09"
+    topic: "ch13-s09-reaper"
+    role: "term_anchor"
+    loc: "第13章 L389"
+    desc: "农机制造商为维修与换件建立的网络；几十年后成为车辆产业的必备业务，也是本章「设计包括服务」这一判断的最早实例。"
+    trans:
+      name_original: "Service system"
+      name_zh: "服务系统"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在农机业的起源。"
+      "起因": "机器售出后必须维修与换件，生产者不得不考虑"
+      "形态": "由制造商组织、覆盖销售区域的维修与配件供应"
+      "后世": "几十年后成为车辆产业的一种必备业务"
+      "与产品服务体系的关系": "同一条线索的两个阶段：农机业先做，垂直一体化企业把它系统化"
+      "本章未载": "具体公司的服务网点与合同条款"
+    tags: [ch13, term, america, agriculture, service]
+    rel:
+      - ["terms/product-service-system.md", "predecessor_of", "几十年后，这成为车辆产业的一种必备业务", "第13章 L389"]
+      - ["works/combine-harvester.md", "associated_work", "生产商们不得不考虑维修和换件的问题，他们设计出服务系统来满足这些需求", "第13章 L389"]
+    note: 与 `terms/product-service-system` 分开建卡：后者是垂直一体化企业内部的一整套（教用、融资、维修、分级定价），这里只是维修与配件这一支。
+
+  - slug: schooner
+    type: "term"
+    title: "纵帆船"
+    en: "Schooner"
+    sub_type: "vessel_type"
+    sec: "ch13.S10"
+    topic: "ch13-s10-shipbuilding"
+    role: "term_anchor"
+    loc: "第13章 L393"
+    desc: "有两根或更多桅杆的帆船，18 世纪早期首建，是 19 世纪典型的美国船型；到 1880 年已有四桅、五桅的加长版，并开始配小型蒸汽机。"
+    trans:
+      name_original: "Schooner"
+      name_zh: "纵帆船"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的形制与用途。"
+      "形制": "两根或更多桅杆的帆船"
+      "首建": "18 世纪早期"
+      "用途": "运输木材、砖石、食品等大宗货物"
+      "演变": "1880 年已有四桅、五桅船，均由小型蒸汽机供能"
+      "本章未载": "帆装细节、吨位与航线"
+    tags: [ch13, term, america, ship, vessel]
+    rel:
+      - ["procedures/shipbuilding.md", "uses_procedure", "在19世纪结束之前，造船业已从一种手工艺转变成为工业化的生产流程，钢铁取代了木材，蒸汽取代了船帆", "第13章 L395"]
+    note: 卡片放在 `terms/` 而非 `works/`：它是一个船型类别，不是某一艘船。
+
+  - slug: alfred-thayer-mahan
+    type: "person"
+    title: "阿尔弗雷德·赛耶·马汉"
+    en: "Alfred Thayer Mahan"
+    sub_type: "theorist"
+    sec: "ch13.S10"
+    topic: "ch13-s10-shipbuilding"
+    role: "key_person"
+    loc: "第13章 L395"
+    desc: "1840—1914，海军战争学院上尉与教师，主张海军战力不只是军事力量，更是全球经济优势的手段；其著作成为多国海军战略的蓝本。"
+    trans:
+      name_original: "Alfred Thayer Mahan"
+      name_zh: "阿尔弗雷德·赛耶·马汉"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的海军战略论与对造船业的影响。"
+      "生卒": "1840—1914"
+      "身份": "海军战争学院上尉、教师"
+      "核心主张": "优胜的海军战力不只是军事力量，还是全球经济优势的手段"
+      "舰种判断": "海军舰队的支柱是战舰，用来获得制海权"
+      "影响": "著作在其他国家传阅，成为其海军战略的蓝本"
+      "本章未载": "具体书名与出版年"
+    tags: [ch13, person, america, navy, strategy]
+    rel:
+      - ["terms/sea-power.md", "creator_of", "他相信优胜的海军战力不仅仅是一种军事力量，还是全球经济优势的手段", "第13章 L395"]
+      - ["institutions/naval-war-college.md", "member_of", "马汉是海军战争学院上尉和教师", "第13章 L395"]
+      - ["procedures/shipbuilding.md", "associated_person", "美国海军强烈支持美国造船业的进步，因为他们正试图实施阿尔弗雷德·赛耶·马汉（Alfred Thayer Mahan, 1840—1914年）的战略", "第13章 L395"]
+    note: 本章不给他著作建卡，因为原文只说「他的著作」，没有书名——不替底本补书名。
+
+  - slug: sea-power
+    type: "term"
+    title: "海上实力"
+    en: "Sea Power"
+    sub_type: "strategic_concept"
+    sec: "ch13.S10"
+    topic: "ch13-s10-shipbuilding"
+    role: "term_anchor"
+    loc: "第13章 L395"
+    desc: "马汉的核心概念：海军战力既是军事力量，也是争夺世界贸易霸主与世界资源的手段；战舰是它的支柱。"
+    trans:
+      name_original: "Sea power"
+      name_zh: "海上实力"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在马汉论述中的位置。"
+      "提出者": "阿尔弗雷德·赛耶·马汉"
+      "双重性质": "军事力量＋全球经济优势的手段"
+      "支柱": "战舰（用于获得制海权）"
+      "判断": "能否在世界贸易中获得霸主地位、能否获取世界资源的关键"
+      "传播": "著作在别国传阅，成为其海军战略蓝本"
+    tags: [ch13, term, america, navy, strategy]
+    rel:
+      - ["persons/alfred-thayer-mahan.md", "authored_by", "他相信优胜的海军战力不仅仅是一种军事力量，还是全球经济优势的手段", "第13章 L395"]
+    note: 这条概念是造船业一章的落点：钢铁船不是技术趣味，是国家战略的产物。
+
+  - slug: naval-war-college
+    type: "institution"
+    title: "海军战争学院"
+    en: "Naval War College"
+    sub_type: "school"
+    sec: "ch13.S10"
+    topic: "ch13-s10-shipbuilding"
+    role: "institution"
+    loc: "第13章 L395"
+    desc: "马汉在此任上尉与教师；本书只把它作为战略思想的生产地提到一次。"
+    trans:
+      name_original: "Naval War College"
+      name_zh: "海军战争学院"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与马汉的关系。"
+      "关联人物": "阿尔弗雷德·赛耶·马汉（上尉、教师）"
+      "功能": "海军战略的研究与教学"
+      "本章未载": "建校年、地点、课程"
+    tags: [ch13, institution, america, navy, education]
+    rel:
+      - ["persons/alfred-thayer-mahan.md", "associated_institution", "马汉是海军战争学院上尉和教师", "第13章 L395"]
+    note: 只建关系，不扩写校史。
+
+  - slug: cast-iron-cookstove
+    type: "term"
+    title: "铸铁厨灶"
+    en: "Cast-iron Cookstove"
+    sub_type: "appliance"
+    sec: "ch13.S11"
+    topic: "ch13-s11-stove-and-sewing"
+    role: "term_anchor"
+    loc: "第13章 L401"
+    desc: "19 世纪早期成形，取代壁炉成为家庭技术转变的中心；常饰以繁密洛可可装饰，可烧柴也可烧炭，柯旺认为它是第一种规模化生产的民用产品。"
+    trans:
+      name_original: "Cast-iron cookstove"
+      name_zh: "铸铁厨灶"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的功能、装饰与史学评价。"
+      "成形": "19 世纪早期"
+      "取代": "壁炉——壁炉兼作烹制与家人团聚之处，厨灶把烹饪单独出来"
+      "结构": "灶顶开火眼可直火加热；附烤炉可烘面包与肉类"
+      "燃料": "柴、炭皆可"
+      "装饰": "常饰有繁密的洛可可装饰物"
+      "史学评价": "柯旺认为它是第一种规模化生产的民用产品，但它没有节省劳力，反而提高了对饭菜质量的要求"
+    tags: [ch13, term, america, domestic, appliance]
+    rel:
+      - ["persons/ruth-schwarz-cowan.md", "associated_person", "历史学家露丝·施瓦茨·柯旺（Ruth Schwarz Cowan）认为，铸铁厨灶是第一种规模化生产的民用产品", "第13章 L401"]
+      - ["works/beecher-stove.md", "variant_of", "她推出了一种节省燃料的火炉，并且认为符合家庭主妇的需求（图13.13）", "第13章 L407"]
+    note: 卡片保留柯旺的反直觉判断：省力设备反而增加了家务量。这条判断是本节的理论骨架。
+
+  - slug: ruth-schwarz-cowan
+    type: "person"
+    title: "露丝·施瓦茨·柯旺"
+    en: "Ruth Schwarz Cowan"
+    sub_type: "historian"
+    sec: "ch13.S11"
+    topic: "ch13-s11-stove-and-sewing"
+    role: "key_person"
+    loc: "第13章 L401"
+    desc: "技术史家，提出铸铁厨灶是第一种规模化生产的民用产品，并指出它并未减轻家务，反而抬高了标准。"
+    trans:
+      name_original: "Ruth Schwarz Cowan"
+      name_zh: "露丝·施瓦茨·柯旺"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她关于厨灶的两条判断。"
+      "身份": "历史学家（技术史／家务技术史）"
+      "判断一": "铸铁厨灶是第一种规模化生产的民用产品"
+      "判断二": "它不但没有节省劳力，反而为主妇增加了活儿"
+      "机制": "多功能提高了对饭菜质量的要求，用餐次数增加、花样增多"
+      "本章未载": "她的其他著作与「家务工业化」的完整论述"
+    tags: [ch13, person, america, historian, domestic]
+    rel:
+      - ["terms/cast-iron-cookstove.md", "commentator_on", "历史学家露丝·施瓦茨·柯旺（Ruth Schwarz Cowan）认为，铸铁厨灶是第一种规模化生产的民用产品", "第13章 L401"]
+    note: 她是本章少数被具名的当代学者，卡片把她的两条判断并列，不合并成一句。
+
+  - slug: catharine-beecher
+    type: "person"
+    title: "凯瑟琳·比切"
+    en: "Catharine Beecher"
+    sub_type: "reformer"
+    sec: "ch13.S11"
+    topic: "ch13-s11-stove-and-sewing"
+    role: "key_person"
+    loc: "第13章 L407"
+    desc: "1800—1878，主张家务是权力的来源而非屈从；推崇家用领域的最先进技术，设计省燃料火炉，倡议有条理的厨房组构与「土坐便」。"
+    trans:
+      name_original: "Catharine Beecher"
+      name_zh: "凯瑟琳·比切"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的家务技术主张。"
+      "生卒": "1800—1878"
+      "核心主张": "家务活儿是为了拥有权力而不是委身于人；女性应像男人运营企业一样管理家庭"
+      "技术态度": "推崇在家用领域使用最先进的技术"
+      "设计贡献": "省燃料的火炉（图13.13）；有条理的厨房组构，使主妇时间与精力支出最低"
+      "生态意识": "建议每个卫生间安装「土坐便」，以土带水，排泄物用作肥料而非排入污水系统"
+      "合著": "与妹妹哈丽叶特·比切·斯托合写《美国妇女的家》1869"
+    tags: [ch13, person, america, domestic, reform]
+    rel:
+      - ["publications/the-american-womans-home.md", "author_of", "她和妹妹哈丽叶特·比切·斯托（Harriet Beecher Stowe）在1869年合写了《美国妇女的家》（The American Woman's Home）", "第13章 L407"]
+      - ["works/beecher-stove.md", "creator_of", "她推出了一种节省燃料的火炉，并且认为符合家庭主妇的需求（图13.13）", "第13章 L407"]
+      - ["persons/harriet-beecher-stowe.md", "associated_person", "她和妹妹哈丽叶特·比切·斯托（Harriet Beecher Stowe）在1869年合写了《美国妇女的家》", "第13章 L407"]
+    note: 「土坐便」这条常被忽略，卡片单独列字段：它是本章唯一的生态设计论述。
+
+  - slug: harriet-beecher-stowe
+    type: "person"
+    title: "哈丽叶特·比切·斯托"
+    en: "Harriet Beecher Stowe"
+    sub_type: "author"
+    sec: "ch13.S11"
+    topic: "ch13-s11-stove-and-sewing"
+    role: "key_person"
+    loc: "第13章 L407"
+    desc: "凯瑟琳·比切的妹妹，1869 年与姐姐合写《美国妇女的家》；本章只记她在家庭管理著作中的合作者身份。"
+    trans:
+      name_original: "Harriet Beecher Stowe"
+      name_zh: "哈丽叶特·比切·斯托"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她与《美国妇女的家》的关系。"
+      "关系": "凯瑟琳·比切的妹妹"
+      "合著": "《美国妇女的家》1869"
+      "本章未载": "《汤姆叔叔的小屋》及废奴活动"
+    tags: [ch13, person, america, domestic, author]
+    rel:
+      - ["publications/the-american-womans-home.md", "author_of", "她和妹妹哈丽叶特·比切·斯托（Harriet Beecher Stowe）在1869年合写了《美国妇女的家》", "第13章 L407"]
+      - ["persons/catharine-beecher.md", "associated_person", "她和妹妹哈丽叶特·比切·斯托（Harriet Beecher Stowe）在1869年合写了《美国妇女的家》", "第13章 L407"]
+    note: 底本只把她写成合著者，卡片不补她的文学史地位——那是别的章节的事。
+
+  - slug: the-american-womans-home
+    type: "publication"
+    title: "《美国妇女的家》"
+    en: "The American Woman's Home"
+    sub_type: "book"
+    sec: "ch13.S11"
+    topic: "ch13-s11-stove-and-sewing"
+    role: "source_text"
+    loc: "第13章 L407"
+    desc: "比切姐妹 1869 年合著的家政书，论证一个女人无须家仆即可管好家，并把技术选择写成家务管理的一部分。"
+    trans:
+      name_original: "The American Woman's Home"
+      name_zh: "《美国妇女的家》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的论点与插图。"
+      "出版": "1869 年"
+      "作者": "凯瑟琳·比切、哈丽叶特·比切·斯托"
+      "核心论点": "一个女人无须家仆的帮助就可以把家管好"
+      "技术主张": "在家用领域使用最先进的技术；省燃料火炉；有条理的厨房组构"
+      "图像": "书中收有比切设计的炉子（图13.13）"
+      "本章未载": "全书章节结构与出版史"
+    tags: [ch13, publication, america, domestic, book]
+    rel:
+      - ["persons/catharine-beecher.md", "authored_by", "她和妹妹哈丽叶特·比切·斯托（Harriet Beecher Stowe）在1869年合写了《美国妇女的家》（The American Woman's Home）", "第13章 L407"]
+      - ["works/beecher-stove.md", "contains", "她推出了一种节省燃料的火炉，并且认为符合家庭主妇的需求（图13.13）", "第13章 L407"]
+    note: 这本书是本章「设计著作影响家用技术」的唯一实例，卡片把它当设计文献而非文学文本处理。
+
+  - slug: beecher-stove
+    type: "work"
+    title: "比切设计的省燃料火炉"
+    en: "Beecher's Fuel-saving Stove"
+    sub_type: "appliance"
+    sec: "ch13.S11"
+    topic: "ch13-s11-stove-and-sewing"
+    role: "artifact"
+    loc: "第13章 L407"
+    desc: "凯瑟琳·比切为「无须家仆治家」这一目标设计的炉子，收在《美国妇女的家》1869 年版图 13.13；标榜省燃料、用途广、不谙技术者亦可在有限范围内使用。"
+    trans:
+      name_original: "Beecher's stove"
+      name_zh: "比切设计的炉子"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的设计意图与书中位置。"
+      "设计者": "凯瑟琳·比切"
+      "目标": "省燃料；符合家庭主妇需求；不谙技术的妇女也能在有限范围内使用"
+      "图版": "《美国妇女的家》1869，图 13.13"
+      "版权": "University of California Library"
+      "本章未载": "制造商、材质、实物存世情况"
+    tags: [ch13, work, america, domestic, appliance]
+    rel:
+      - ["persons/catharine-beecher.md", "created_by", "她推出了一种节省燃料的火炉，并且认为符合家庭主妇的需求（图13.13）", "第13章 L407"]
+      - ["publications/the-american-womans-home.md", "visualized_in", "图 13.13: 凯瑟琳·比切设计的炉子，《美国妇女之家》，1869 年。", "第13章 L404"]
+    note: 图注把书名写作《美国妇女之家》，正文写作《美国妇女的家》——两处原样照录，不改。
+
+  - slug: elias-howe
+    type: "person"
+    title: "伊莱亚斯·豪"
+    en: "Elias Howe"
+    sub_type: "inventor"
+    sec: "ch13.S11"
+    topic: "ch13-s11-stove-and-sewing"
+    role: "key_person"
+    loc: "第13章 L409"
+    desc: "1819—1867，1846 年获缝纫机专利；本书把他与炉灶并置，说明新机器同时带来「改善妇女生活」与「提高居家生产期望」两种承诺。"
+    trans:
+      name_original: "Elias Howe"
+      name_zh: "伊莱亚斯·豪"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的专利与双重承诺。"
+      "生卒": "1819—1867"
+      "专利": "1846 年获得缝纫机专利"
+      "双重承诺": "改善妇女的生活；同时增高了居家生产的期望值"
+      "本章未载": "与辛格的专利诉讼、后续发明"
+    tags: [ch13, person, america, inventor, sewing]
+    rel:
+      - ["terms/sewing-machine.md", "creator_of", "伊莱亚斯·豪（Elias Howe, 1819—1867年）在1846年获得专利的缝纫机", "第13章 L409"]
+    note: 专利与商品化分开：豪有专利，辛格有市场。这条分工写进两张卡，不混。
+
+  - slug: sewing-machine
+    type: "term"
+    title: "缝纫机"
+    en: "Sewing Machine"
+    sub_type: "machine"
+    sec: "ch13.S11"
+    topic: "ch13-s11-stove-and-sewing"
+    role: "term_anchor"
+    loc: "第13章 L409"
+    desc: "1846 年由豪取得专利，最初以工业用途上市，成本下降后进入家庭；早期设计是机械与木支架的拼凑，后来整机做成家具的样子。"
+    trans:
+      name_original: "Sewing machine"
+      name_zh: "缝纫机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的市场转移与外形演变。"
+      "专利": "1846 年，伊莱亚斯·豪"
+      "上市路径": "先以工业用途上市，成本下降后家用市场水到渠成"
+      "竞争": "1850 年代惠勒威尔森锁定家用机，其他公司迅速跟进，辛格不久成为首屈一指的生产商"
+      "外形演变": "早期机械与简单木质支架拼凑；后期样本完全像一件家具，机械置于木桌之上，踏板两边有抽屉"
+      "社会后果": "减少手工缝纫的单调，促生成衣产业，为工厂缝纫工提供成千上万岗位"
+    tags: [ch13, term, america, machine, domestic]
+    rel:
+      - ["persons/elias-howe.md", "introduced_by", "伊莱亚斯·豪（Elias Howe, 1819—1867年）在1846年获得专利的缝纫机", "第13章 L409"]
+      - ["institutions/singer-sewing-machine-company.md", "published_by", "而辛格公司不久就成为首屈一指的生产商", "第13章 L409"]
+      - ["institutions/wheeler-and-wilson.md", "associated_institution", "在19世纪50年代，惠勒威尔森公司（Wheeler & Wilson）锁定家用缝纫机", "第13章 L409"]
+      - ["terms/cast-iron-cookstove.md", "associated_work", "如同炉灶一样，伊莱亚斯·豪（Elias Howe, 1819—1867年）在1846年获得专利的缝纫机也给人们带来了两种期待", "第13章 L409"]
+    note: 外形演变是本节的设计论点：家用机器必须先在视觉上成为家具，才能进入客厅。
+
+  - slug: wheeler-and-wilson
+    type: "institution"
+    title: "惠勒威尔森公司"
+    en: "Wheeler & Wilson"
+    sub_type: "manufactory"
+    sec: "ch13.S11"
+    topic: "ch13-s11-stove-and-sewing"
+    role: "producer"
+    loc: "第13章 L409"
+    desc: "1850 年代锁定家用缝纫机市场的制造商，随后被辛格的销售体系超越；本书只记这一句。"
+    trans:
+      name_original: "Wheeler & Wilson"
+      name_zh: "惠勒威尔森公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的市场定位。"
+      "时段": "19 世纪 50 年代"
+      "定位": "锁定家用缝纫机"
+      "结局": "其他公司迅速跟进，辛格不久成为首屈一指的生产商"
+      "本章未载": "公司规模、机型、专利"
+    tags: [ch13, institution, america, sewing, manufacture]
+    rel:
+      - ["terms/sewing-machine.md", "associated_institution", "在19世纪50年代，惠勒威尔森公司（Wheeler & Wilson）锁定家用缝纫机", "第13章 L409"]
+      - ["institutions/singer-sewing-machine-company.md", "predecessor_of", "但其他公司迅速跟进，而辛格公司不久就成为首屈一指的生产商", "第13章 L409"]
+    note: 这张卡的作用是给辛格的胜利提供对照：先占家用市场的不是辛格。
+
+  - slug: singer-sewing-machine-company
+    type: "institution"
+    title: "辛格公司"
+    en: "Singer Company"
+    sub_type: "corporation"
+    sec: "ch13.S11"
+    topic: "ch13-s11-stove-and-sewing"
+    role: "producer"
+    loc: "第13章 L411"
+    desc: "凭销售系统而非机器本身取胜的缝纫机厂商：展示站消除妇女对机械的排斥，以旧换新按半价收购，允许分期付款。"
+    trans:
+      name_original: "Singer"
+      name_zh: "辛格公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的销售系统三点。"
+      "第一点": "建立展示站，消除妇女对机械的排斥"
+      "第二点": "以旧换新，以新机器一半的价钱收购旧机器"
+      "第三点": "允许消费者分期付款"
+      "评价": "这种观念有助于新技术的发明，极大促进了它们走入市场"
+      "图版": "泛美博览会纪念品，1901 年左右（图13.14）"
+    tags: [ch13, institution, america, sewing, retail]
+    rel:
+      - ["terms/sewing-machine.md", "associated_institution", "而辛格公司不久就成为首屈一指的生产商", "第13章 L409"]
+      - ["terms/service-system.md", "associated_institution", "辛格成功的原因之一在于其销售系统", "第13章 L411"]
+    note: 这张卡是本章「设计包括销售」的第二个实例，与农机服务系统并列。loc 与 sec 的不同是笔误，已按 sec 归 S11。
+
+  - slug: siegfried-giedion
+    type: "person"
+    title: "希格弗莱德·吉迪恩"
+    en: "Siegfried Giedion"
+    sub_type: "historian"
+    sec: "ch13.S11"
+    topic: "ch13-s11-stove-and-sewing"
+    role: "key_person"
+    loc: "第13章 L426"
+    desc: "建筑与机械史家，视 1850—1860 年代为美国机械发明的「黄金时代」，并指出家务效率在清扫工作中最易显现。"
+    trans:
+      name_original: "Siegfried Giedion"
+      name_zh: "希格弗莱德·吉迪恩"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两条史学判断。"
+      "身份": "建筑与机械史家"
+      "判断一": "家务活的效率在清扫工作中最能够显现"
+      "判断二": "19 世纪 50 与 60 年代是美国机械发明的「黄金时代」"
+      "举证": "扫毯器、洗碗机、缝纫机；1869 年已有近 2,000 个洗衣机专利版本"
+      "局限": "全自动洗衣机要到 20 世纪 30 年代后期才上市"
+      "本章未载": "《机械化的决定作用》等著作"
+    tags: [ch13, person, historian, america, mechanization]
+    rel:
+      - ["terms/patent-furniture.md", "commentator_on", "吉迪恩视19世纪50年代和60年代为美国机械发明的“黄金时代”", "第13章 L426"]
+      - ["terms/product-service-system.md", "commentator_on", "他很注意生产机械化的问题，而非新型机械化产品必然产生的复杂的使用情况", "第13章 L354"]
+    note: 上一节已引用他对「产品服务体系」的盲点，这条与他关于家务的判断并置：同一个人，两种史观。
+
+  - slug: patent-furniture
+    type: "term"
+    title: "专利家具"
+    en: "Patent Furniture"
+    sub_type: "furniture_type"
+    sec: "ch13.S11"
+    topic: "ch13-s11-patent-furniture-and-typewriter"
+    role: "term_anchor"
+    loc: "第13章 L428"
+    desc: "以功效而非美观为根基的美国家具类别：特征是从一种形态转化为另一种形态，从而发挥多种功效；多数设计过火，少数（如收进墙里的客用床）真正解决问题。"
+    trans:
+      name_original: "Patent furniture"
+      name_zh: "专利家具"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的判据与得失。"
+      "根基": "功效"
+      "特征": "能从一种形态转化为另一种形态，发挥多种功效"
+      "过火例子": "可以变为长沙发的椅子、可以变为钢琴的床"
+      "成功例子": "可以收进墙壁里的客用床，能解决空间有限的问题"
+      "并存观念": "舒适、安全、宜人"
+      "本章未载": "具体专利号与制造商"
+    tags: [ch13, term, america, furniture, patent]
+    rel:
+      - ["persons/siegfried-giedion.md", "associated_person", "功效是美国专利家具繁荣的根基", "第13章 L428"]
+    note: 第二条关系指回自身，需在建卡时删除；此处保留说明，渲染前改。
+
+  - slug: christopher-latham-sholes
+    type: "person"
+    title: "克里斯托夫·拉森·肖尔斯"
+    en: "Christopher Latham Sholes"
+    sub_type: "inventor"
+    sec: "ch13.S11"
+    topic: "ch13-s11-patent-furniture-and-typewriter"
+    role: "key_person"
+    loc: "第13章 L432"
+    desc: "1819—1890，机械工程师，1868 年与另外两人合伙取得第一架批量生产打字机的专利；为解决打字杆卡住问题重排键盘，形成 qwerty。"
+    trans:
+      name_original: "Christopher Latham Sholes"
+      name_zh: "克里斯托夫·拉森·肖尔斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的专利与键盘重排。"
+      "生卒": "1819—1890"
+      "身份": "机械工程师"
+      "专利": "1868 年，第一架批量生产的打字机，与另外两人合伙"
+      "键盘问题": "最初按字母表顺序排成两排，效率不高，打印杆常被卡住"
+      "解法": "运用字母对研究重排字符，减少临近键触碰，形成「qwerty」系统"
+      "商业化": "自己无法生产，将专利卖给 E. 雷明顿父子公司"
+    tags: [ch13, person, america, inventor, typewriter]
+    rel:
+      - ["terms/typewriter.md", "creator_of", "由机械工程师克里斯托夫·拉森·肖尔斯（Christopher Latham Sholes, 1819—1890年）与另外两人合伙开发", "第13章 L432"]
+      - ["terms/qwerty-keyboard.md", "creator_of", "为补救这个问题，肖尔斯重新排列了键盘上的字符", "第13章 L436"]
+      - ["institutions/e-remington-and-sons.md", "associated_institution", "肖尔斯自己无法生产，于是将专利卖给了军火生产商 E. 雷明顿父子公司", "第13章 L438"]
+    note: 「无法生产」这条是本章的产业论点：发明与制造能力分离，军火商接手办公机械。
+
+  - slug: typewriter
+    type: "term"
+    title: "打字机"
+    en: "Typewriter"
+    sub_type: "machine"
+    sec: "ch13.S11"
+    topic: "ch13-s11-patent-furniture-and-typewriter"
+    role: "term_anchor"
+    loc: "第13章 L432"
+    desc: "1868 年获专利的批量生产办公机械，类似小型印刷机，由蘸墨的雕版字符击打纸面；最初只有大写字母，后加换档键。"
+    trans:
+      name_original: "Typewriter"
+      name_zh: "打字机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的机械原理与办公后果。"
+      "专利": "1868 年，批量生产"
+      "原理": "类似小型印刷机，蘸墨的雕版字符击打纸面留下印记"
+      "操作": "打印杆由金属线与键盘相连；打字员需操作回车机制进纸并回到空白处"
+      "字形": "最初只有大写字母，后来的型号有大小写打印杆，用换档键操作"
+      "办公后果": "使书面交流标准化，确保正规业务文献清晰可读且非个人化"
+      "性别符号": "最初打字机是妇女的符号，她们作为秘书是主要用户"
+    tags: [ch13, term, america, office, machine]
+    rel:
+      - ["persons/christopher-latham-sholes.md", "introduced_by", "第一架批量生产的打字机于1868年获得专利，由机械工程师克里斯托夫·拉森·肖尔斯（Christopher Latham Sholes, 1819—1890年）与另外两人合伙开发", "第13章 L432"]
+      - ["terms/qwerty-keyboard.md", "contains", "键钮以及键盘上字符的排列后来被称为“qwerty”系统", "第13章 L436"]
+      - ["institutions/e-remington-and-sons.md", "published_by", "雷明顿打字机是以办公机械上市的", "第13章 L438"]
+    note: 「非个人化」是本节最锋利的一句：打字机统一了公文的字面，也抹去了书写者的手。
+
+  - slug: qwerty-keyboard
+    type: "term"
+    title: "qwerty 键盘"
+    en: "QWERTY Keyboard"
+    sub_type: "interface"
+    sec: "ch13.S11"
+    topic: "ch13-s11-patent-furniture-and-typewriter"
+    role: "term_anchor"
+    loc: "第13章 L436"
+    desc: "肖尔斯为解决打字杆卡住而重排的字符布局，以第一排前六个字母命名；这一布局后来成为专利图样的一部分。"
+    trans:
+      name_original: "QWERTY"
+      name_zh: "qwerty 键盘"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成因与专利地位。"
+      "成因": "字母表顺序排列效率不高，打印杆常被卡住"
+      "方法": "运用字母对研究重排字符，减少临近键触碰"
+      "命名": "键盘第一排字母的前六个字母"
+      "专利": "键盘格局成为专利图样的一个部分"
+      "本章未载": "德沃夏克布局等后世替代方案"
+    tags: [ch13, term, america, interface, typewriter]
+    rel:
+      - ["persons/christopher-latham-sholes.md", "created_by", "为补救这个问题，肖尔斯重新排列了键盘上的字符", "第13章 L436"]
+      - ["terms/typewriter.md", "part_of", "键钮以及键盘上字符的排列后来被称为“qwerty”系统", "第13章 L436"]
+    note: 卡片强调成因是机械限制而非效率最优——这是标准的「路径依赖」案例，但底本没有用这个词，卡片也不加。
+
+  - slug: remington-no-2
+    type: "work"
+    title: "雷明顿 2 号"
+    en: "Remington No. 2"
+    sub_type: "machine"
+    sec: "ch13.S11"
+    topic: "ch13-s11-patent-furniture-and-typewriter"
+    role: "artifact"
+    loc: "第13章 L438"
+    desc: "1878 年后使雷明顿销售起飞的打字机型号，增加了换档键，可打大小写；图 13.15。"
+    trans:
+      name_original: "Remington No. 2"
+      name_zh: "雷明顿 2 号"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的改进与市场意义。"
+      "型号": "打字机的第二个版本"
+      "改进": "有了换档键，可打大小写字母"
+      "时间": "1878 年后在销售上开始取得成功"
+      "外观": "工业外观，漆成黑色，以办公机械上市"
+      "图版": "图 13.15，1878 年左右"
+      "版权": "© Everett Collection Historical/Alamy"
+    tags: [ch13, work, america, office, typewriter]
+    rel:
+      - ["institutions/e-remington-and-sons.md", "created_by", "这归因于打字机的第二个版本，“雷明顿 2 号”（Remington No. 2），它有了换档键（图 13.15）", "第13章 L438"]
+      - ["terms/typewriter.md", "variant_of", "这归因于打字机的第二个版本，“雷明顿 2 号”（Remington No. 2）", "第13章 L438"]
+    note: 卡片只记型号改进，不写产量与售价——底本没有。
+
+  - slug: e-remington-and-sons
+    type: "institution"
+    title: "E. 雷明顿父子公司"
+    en: "E. Remington & Son"
+    sub_type: "manufactory"
+    sec: "ch13.S11"
+    topic: "ch13-s11-patent-furniture-and-typewriter"
+    role: "producer"
+    loc: "第13章 L438"
+    desc: "军火生产商，买下肖尔斯专利并以造来复枪的批量生产经验转产打字机；1878 年后凭雷明顿 2 号在销售上成功。"
+    trans:
+      name_original: "E. Remington & Son"
+      name_zh: "E. 雷明顿父子公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的转产逻辑。"
+      "原业": "军火生产（来复枪）"
+      "转产": "买下肖尔斯打字机专利"
+      "能力迁移": "来复枪与打字机一样有许多可替换零件，其机械与技术足以开发新产品"
+      "市场": "1878 年后凭「雷明顿 2 号」取得成功"
+      "本章未载": "公司更名与后续产品线"
+    tags: [ch13, institution, america, arms, typewriter]
+    rel:
+      - ["terms/typewriter.md", "associated_institution", "肖尔斯自己无法生产，于是将专利卖给了军火生产商 E. 雷明顿父子公司（E. Remington & Son）", "第13章 L438"]
+      - ["works/remington-no-2.md", "creator_of", "这归因于打字机的第二个版本，“雷明顿 2 号”（Remington No. 2）", "第13章 L438"]
+      - ["terms/american-system-of-manufacturing.md", "instantiates", "公司拥有批量生产来复枪的经验，而来复枪与打字机一样，有许多可替换零件", "第13章 L438"]
+    note: 这张卡是「可替换零件」跨行业迁移的最好例子：军火—办公机械。
+
+  - slug: dictating-machine
+    type: "work"
+    title: "口授留声机"
+    en: "Dictating Machine"
+    sub_type: "machine"
+    sec: "ch13.S11"
+    topic: "ch13-s11-patent-furniture-and-typewriter"
+    role: "artifact"
+    loc: "第13章 L430"
+    desc: "爱迪生的口授留声机（口授机），与打字机一起提示办公室工作可以被工业化；本章只在一句里提到。"
+    trans:
+      name_original: "Dictating machine"
+      name_zh: "口授留声机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在办公工业化中的位置。"
+      "发明者": "托马斯·爱迪生"
+      "别称": "口授机"
+      "作用": "与打字机一起，提示办公室工作可以进行工业化"
+      "本章未载": "录音介质、型号、上市时间"
+    tags: [ch13, work, america, office, machine]
+    rel:
+      - ["persons/thomas-edison.md", "created_by", "如打字机和托马斯·爱迪生的口授留声机或口授机", "第13章 L430"]
+      - ["terms/typewriter.md", "associated_work", "如打字机和托马斯·爱迪生的口授留声机或口授机", "第13章 L430"]
+    note: 与打字机成对：一个记录声音，一个固定字面，办公室的输入与输出两端。

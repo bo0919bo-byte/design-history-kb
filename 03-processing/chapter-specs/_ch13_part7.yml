@@ -1,0 +1,444 @@
+
+  - slug: elbert-hubbard
+    type: "person"
+    title: "阿尔伯特·哈伯德"
+    en: "Elbert Hubbard"
+    sub_type: "entrepreneur"
+    sec: "ch13.S06"
+    topic: "ch13-s06-hubbard"
+    role: "key_person"
+    loc: "第13章 L237–L320"
+    desc: "美国企业家，1894 年参观莫里斯的默顿修道院后转向工艺美术，在东奥罗拉建立手工艺社群「皇家佃农」，办《非利士人》，把行会做成了景点加邮购生意。"
+    trans:
+      name_original: "Elbert Hubbard"
+      name_zh: "阿尔伯特·哈伯德"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的企业与出版。"
+      "生卒": "1856—1915 年"
+      "前职": "肥皂推销员"
+      "转折": "1894 年参观莫里斯的默顿修道院"
+      "社群": "东奥罗拉（布法罗附近）的手工艺者与学徒社群，松散仿照阿什比的祁坪凯姆敦行会"
+      "刊物": "《非利士人》1895 年创办"
+      "定位": "对出售「皇家佃农」产品的兴趣大于提升公众品位与社会观念"
+      "本章未载": "他的《给加西亚的信》、卢西塔尼亚号遇难"
+    tags: [ch13, person, america, arts_and_crafts, publishing]
+    rel:
+      - ["institutions/roycroft.md", "creator_of", "在东奥罗拉，哈伯德建立起手工艺者和学徒的工作社群", "第13章 L318"]
+      - ["publications/the-philistine.md", "creator_of", "在1895年，他创办了《非利士人》（The Philistine）", "第13章 L316"]
+      - ["persons/william-morris.md", "influenced_by", "在1894年参观了莫里斯的默顿修道院后迷恋上了工艺美术美学和生活方式", "第13章 L237"]
+      - ["persons/c-r-ashbee.md", "influenced_by", "它以最为松散的方式仿照了阿什比的英国祁坪凯姆敦的手工艺行会", "第13章 L318"]
+    note: 他与斯蒂克利正好相反：一个把工艺美术做成中产商品，一个把它做成观光与出版。卡片在 note 里点明这条对照。
+  - slug: roycroft
+    type: "institution"
+    title: "罗伊克罗夫特（东奥罗拉社群）"
+    en: "Roycroft"
+    sub_type: "craft_community"
+    sec: "ch13.S06"
+    topic: "ch13-s06-hubbard"
+    role: "key_institution"
+    loc: "第13章 L318"
+    desc: "哈伯德在东奥罗拉建立的手工艺者与学徒社群；雇员称「皇家佃农」，生产「布道」家具的变体、皮革制品与金属工艺品，并做手工印刷。"
+    trans:
+      name_original: "Roycroft"
+      name_zh: "罗伊克罗夫特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产品与用工。"
+      "地点": "纽约东奥罗拉（布法罗附近）"
+      "模式": "手工艺者与学徒的工作社群，松散仿照阿什比的行会"
+      "雇员": "被称为「皇家佃农」"
+      "产品": "布道家具的变体、皮革制品、金属工艺品、手工印刷书籍"
+      "管理": "工作环境体面，但对企业保持严格管控"
+      "本章未载": "成立年份、规模、存续"
+    tags: [ch13, institution, america, arts_and_crafts, community]
+    rel:
+      - ["persons/elbert-hubbard.md", "created_by", "在东奥罗拉，哈伯德建立起手工艺者和学徒的工作社群", "第13章 L318"]
+      - ["persons/dard-hunter.md", "member_of", "哈伯德手下工匠的才能良莠不齐，但达得·亨特（Dard Hunter, 1883—1966年）的设计却十分出众", "第13章 L318"]
+    note: 「皇家佃农」这个称呼本身说明了它的性质：不是行会，是庄园。
+  - slug: the-philistine
+    type: "publication"
+    title: "《非利士人》"
+    en: "The Philistine"
+    sub_type: "periodical"
+    sec: "ch13.S06"
+    topic: "ch13-s06-hubbard"
+    role: "key_source"
+    loc: "第13章 L316"
+    desc: "哈伯德 1895 年创办的刊物，由一本小众文学杂志演化成他个人思想的传播媒介，把拉斯金等人的文字调和其中，通俗易懂地传播新艺术思想。"
+    trans:
+      name_original: "The Philistine"
+      name_zh: "非利士人"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的演变与功能。"
+      "创办": "1895 年"
+      "演变": "从小众文学杂志演化成哈伯德自身思想的传播媒介"
+      "内容": "把他的思想与拉斯金等人的文字调和在一起"
+      "特征": "十分通俗易懂，把新的艺术思想带给全国读者"
+      "本章未载": "期数、印量、停刊"
+    tags: [ch13, publication, america, arts_and_crafts, periodical]
+    rel:
+      - ["persons/elbert-hubbard.md", "created_by", "在1895年，他创办了《非利士人》（The Philistine）", "第13章 L316"]
+      - ["persons/john-ruskin.md", "associated_person", "他信手拈来，将这些思想与拉斯金等人的文字调和在一起", "第13章 L316"]
+    note: 它是本章「一个人的杂志」的极端例子：编辑、作者、发行人都是同一个人。
+  - slug: dard-hunter
+    type: "person"
+    title: "达得·亨特"
+    en: "Dard Hunter"
+    sub_type: "designer"
+    sec: "ch13.S06"
+    topic: "ch13-s06-hubbard"
+    role: "key_person"
+    loc: "第13章 L318"
+    desc: "罗伊克罗夫特的工匠，被哈伯德派去纽约学铅条镶嵌玻璃，回国后制造枝形吊灯、壁灯与台灯（图 13.10）；他的图样来自自然图像与欧洲杂志。"
+    trans:
+      name_original: "Dard Hunter"
+      name_zh: "达得·亨特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他在罗伊克罗夫特的灯具设计。"
+      "生卒": "1883—1966 年"
+      "训练": "被哈伯德派去纽约学习铅条镶嵌玻璃的制作"
+      "产品": "枝形吊灯、壁灯、台灯（图 13.10）"
+      "图样来源": "自然图像（花朵、蜻蜓）；欧洲杂志的集合图样（《装饰艺术》《德国艺术与装饰》）"
+      "本章未载": "他后来成为造纸史学者"
+    tags: [ch13, person, america, lighting, arts_and_crafts]
+    rel:
+      - ["institutions/roycroft.md", "member_of", "哈伯德手下工匠的才能良莠不齐，但达得·亨特（Dard Hunter, 1883—1966年）的设计却十分出众", "第13章 L318"]
+      - ["publications/dekorative-kunst.md", "associated_work", "以及无疑是从一些欧洲杂志上收集来的集合图样，如哈伯德订阅的《装饰艺术》(Dekorative Kunst)和《德国艺术与装饰》(Deutsche Kunst und Dekoration)", "第13章 L318"]
+    note: 他的图样来源是「订阅的德国杂志」——这一条把美国的工艺美术与第 12 章的德国青年风格接上了。
+  - slug: house-beautiful
+    type: "publication"
+    title: "《美丽的家》"
+    en: "House Beautiful"
+    sub_type: "magazine"
+    sec: "ch13.S06"
+    topic: "ch13-s06-magazines-and-morris-chair"
+    role: "key_source"
+    loc: "第13章 L322"
+    desc: "美国大众性家居杂志，与《淑女之家杂志》一起把工艺美术运动的趣味推广到全国中产家庭。"
+    trans:
+      name_original: "House Beautiful"
+      name_zh: "美丽的家"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为传播渠道的角色。"
+      "类型": "大众性杂志"
+      "作用": "推广工艺美术运动的趣味"
+      "同伴": "《淑女之家杂志》"
+      "本章未载": "创办年、主编、发行量"
+    tags: [ch13, publication, america, magazine, domestic]
+    rel:
+      - ["institutions/tobey-furniture-company.md", "associated_work", "工艺美术运动的趣味得以推广的另一种方式是大众性杂志，如《美丽的家》（House Beautiful）和《淑女之家杂志》（Ladies' Home Journal）", "第13章 L322"]
+      - ["publications/ladies-home-journal.md", "associated_work", "工艺美术运动的趣味得以推广的另一种方式是大众性杂志", "第13章 L322"]
+    note: 薄卡。原文只并列提到一次，卡片不扩写。
+  - slug: ladies-home-journal
+    type: "publication"
+    title: "《淑女之家杂志》"
+    en: "Ladies' Home Journal"
+    sub_type: "magazine"
+    sec: "ch13.S06"
+    topic: "ch13-s06-magazines-and-morris-chair"
+    role: "key_source"
+    loc: "第13章 L322"
+    desc: "美国妇女杂志，由爱德华·博克编辑；它先改良火车车厢装饰，再推动居家装饰，配《有品位和没品位》册页与布拉德利的室内图。"
+    trans:
+      name_original: "Ladies' Home Journal"
+      name_zh: "淑女之家杂志"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的两次运动。"
+      "编辑": "爱德华·博克（1863—1930）"
+      "第一次": "改进美国火车车厢的过分华丽的装饰"
+      "第二次": "呼吁居家装饰的改进，出《有品位和没品位》册页"
+      "视觉": "指派威尔·布拉德利画室内图，模仿沃塞与贝利·司各特的风格"
+      "本章未载": "创办年、发行量、栏目"
+    tags: [ch13, publication, america, magazine, domestic]
+    rel:
+      - ["persons/edward-bok.md", "operated_by", "这位设计改革家在《淑女之家杂志》成功地发起了一场运动，改进了美国火车车厢的过分华丽的装饰", "第13章 L322"]
+      - ["publications/good-taste-and-bad-taste.md", "contains", "发布了名为《有品位和没品位》（Good Taste and Bad Taste）的系列册页", "第13章 L329"]
+      - ["persons/will-bradley.md", "contributed_by", "他指派平面设计师威尔·布拉德利（Will Bradley）画了一系列室内图", "第13章 L329"]
+    note: 「先改火车车厢再改住宅」这个顺序很有意思：杂志的第一次设计运动发生在交通工具上，不在家里。
+  - slug: edward-bok
+    type: "person"
+    title: "爱德华·博克"
+    en: "Edward Bok"
+    sub_type: "editor"
+    sec: "ch13.S06"
+    topic: "ch13-s06-magazines-and-morris-chair"
+    role: "key_person"
+    loc: "第13章 L329"
+    desc: "《淑女之家杂志》编辑，设计改革家；他在杂志上发起改进火车车厢装饰的运动，随后推动居家装饰，出《有品位和没品位》系列册页。"
+    trans:
+      name_original: "Edward Bok"
+      name_zh: "爱德华·博克"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的两次编辑行动。"
+      "生卒": "1863—1930 年"
+      "职务": "《淑女之家杂志》编辑"
+      "第一次运动": "改进美国火车车厢的过分华丽的装饰"
+      "第二次运动": "《有品位和没品位》册页，向读者解释为什么某些家居设计得好而其他的设计得不好"
+      "偏好": "钟爱工艺美术运动的样式"
+      "本章未载": "他的自传、其他编辑职务"
+    tags: [ch13, person, america, editor, domestic]
+    rel:
+      - ["publications/ladies-home-journal.md", "operated_by", "这位设计改革家在《淑女之家杂志》成功地发起了一场运动，改进了美国火车车厢的过分华丽的装饰", "第13章 L322"]
+      - ["publications/good-taste-and-bad-taste.md", "creator_of", "发布了名为《有品位和没品位》（Good Taste and Bad Taste）的系列册页", "第13章 L329"]
+      - ["persons/will-bradley.md", "associated_person", "他指派平面设计师威尔·布拉德利（Will Bradley）画了一系列室内图", "第13章 L329"]
+    note: 他是本章把「设计批评」做成大众读物的第一人：不是论战，是册页。
+  - slug: good-taste-and-bad-taste
+    type: "publication"
+    title: "《有品位和没品位》"
+    en: "Good Taste and Bad Taste"
+    sub_type: "pamphlet_series"
+    sec: "ch13.S06"
+    topic: "ch13-s06-magazines-and-morris-chair"
+    role: "key_source"
+    loc: "第13章 L329"
+    desc: "博克在《淑女之家杂志》发布的系列册页，用对照的方式向读者解释为什么某些家居设计得好而其他的设计得不好。"
+    trans:
+      name_original: "Good Taste and Bad Taste"
+      name_zh: "有品位和没品位"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的形式与目的。"
+      "发布者": "爱德华·博克，《淑女之家杂志》"
+      "形式": "系列册页"
+      "方法": "对照：解释为什么某些家居设计得好而其他的设计得不好"
+      "本章未载": "册数、发行量"
+    tags: [ch13, publication, america, pamphlet, domestic]
+    rel:
+      - ["persons/edward-bok.md", "creator_of", "发布了名为《有品位和没品位》（Good Taste and Bad Taste）的系列册页", "第13章 L329"]
+      - ["publications/ladies-home-journal.md", "part_of", "发布了名为《有品位和没品位》（Good Taste and Bad Taste）的系列册页", "第13章 L329"]
+    note: 薄卡。「好／坏」二分是 19 世纪设计教育的标准修辞，本章把它当作传播手段记，不当作理论。
+  - slug: morris-chair
+    type: "work"
+    title: "莫里斯椅"
+    en: "Morris Chair"
+    sub_type: "furniture"
+    sec: "ch13.S06"
+    topic: "ch13-s06-magazines-and-morris-chair"
+    role: "representative_work"
+    loc: "第13章 L331"
+    desc: "美国大众市场仿制的舒适扶手椅，仿自韦伯为莫里斯公司设计的椅子；笨重、厚扶手、斜靠背，常以天鹅绒或皮革包裹，是家具产业卖得最好的商品之一。"
+    trans:
+      name_original: "Morris chair"
+      name_zh: "莫里斯椅"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记美国的大众化版本。"
+      "原型": "飞利浦·韦伯为莫里斯公司设计的椅子（见第 10 章）"
+      "形态": "笨重的家具，厚重的扶手与椅腿，斜靠的椅背"
+      "面料": "通常以天鹅绒或皮革包裹"
+      "市场": "家具产业卖得最好的商品之一"
+      "本章未载": "尺寸、专利、售价"
+    tags: [ch13, work, america, furniture, arts_and_crafts]
+    rel:
+      - ["persons/philip-webb.md", "derived_from", "因为它仿造了飞利浦·韦伯（Phillip Webb）为莫里斯公司（Morris & Co.）设计的一种椅子（见第10章）", "第13章 L331"]
+      - ["institutions/morris-marshall-faulkner-and-co.md", "derived_from", "因为它仿造了飞利浦·韦伯（Phillip Webb）为莫里斯公司（Morris & Co.）设计的一种椅子（见第10章）", "第13章 L331"]
+      - ["terms/arts-and-crafts.md", "associated_work", "在受工艺美术运动启示，为大众市场生产的家具中，有一种舒适的椅子，人们称之为“莫里斯椅”", "第13章 L331"]
+    note: 它是「运动变成商品」的标本：一件英国手工艺的设计，在美国成了流水线的畅销品。
+  - slug: tobey-furniture-company
+    type: "institution"
+    title: "托比家具公司"
+    en: "Tobey Furniture Company"
+    sub_type: "furniture_retailer"
+    sec: "ch13.S06"
+    topic: "ch13-s06-magazines-and-morris-chair"
+    role: "key_institution"
+    loc: "第13章 L333"
+    desc: "芝加哥家具公司，先销售斯蒂克利的「布道」家具，后推出泰曼的产品；店内有莫里斯纪念室，陈列莫里斯及其公司成员的壁纸、织物、彩色玻璃与家具。"
+    trans:
+      name_original: "Tobey Furniture Company"
+      name_zh: "托比家具公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产品线与纪念室。"
+      "地点": "芝加哥"
+      "产品线": "先销售一批斯蒂克利设计的「布道」家具，后推泰曼的产品"
+      "莫里斯纪念室": "满置莫里斯及其公司成员设计的壁纸、织物、纺织品、彩色玻璃与家具"
+      "定位": "销售更为货真价实的工艺美术运动风格家具"
+      "本章未载": "成立年份、规模"
+    tags: [ch13, institution, america, furniture, retail]
+    rel:
+      - ["persons/joseph-twyman.md", "member_of", "泰曼自1898年开始统领托比公司的装饰部", "第13章 L333"]
+      - ["persons/william-morris.md", "associated_person", "他还在托比公司的门店里设立了莫里斯纪念室", "第13章 L333"]
+      - ["institutions/craftsman-workshops.md", "associated_institution", "一开始，托比公司销售了一个批次的古斯塔夫·斯蒂克利设计的“布道”家具", "第13章 L333"]
+    note: 「莫里斯纪念室」是本章最直接的一处「把英国运动做成零售场景」的证据。
+  - slug: joseph-twyman
+    type: "person"
+    title: "约瑟夫·泰曼"
+    en: "Joseph Twyman"
+    sub_type: "designer"
+    sec: "ch13.S06"
+    topic: "ch13-s06-magazines-and-morris-chair"
+    role: "key_person"
+    loc: "第13章 L333"
+    desc: "托比公司装饰部主管（1898 起），工艺美术运动理念在美国最杰出的诠释者之一；芝加哥威廉·莫里斯社团的创始者。"
+    trans:
+      name_original: "Joseph Twyman"
+      name_zh: "约瑟夫·泰曼"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的职务与社团身份。"
+      "生卒": "1842—1904 年"
+      "职务": "托比公司装饰部（1898 年起）"
+      "评价": "工艺美术运动理念在美国最杰出的诠释者"
+      "社团": "芝加哥威廉·莫里斯社团创始者（与特里格斯）"
+      "本章未载": "他的作品清单"
+    tags: [ch13, person, america, furniture, arts_and_crafts]
+    rel:
+      - ["institutions/tobey-furniture-company.md", "member_of", "泰曼自1898年开始统领托比公司的装饰部", "第13章 L333"]
+      - ["persons/oscar-lovell-triggs.md", "associated_person", "泰曼与奥斯卡·洛弗尔·特里格斯（Oscar Lovell Triggs）都是芝加哥威廉·莫里斯社团的创始者", "第13章 L333"]
+      - ["persons/william-morris.md", "associated_person", "他费尽心力地向公司的客户们介绍莫里斯风格的家具装饰", "第13章 L333"]
+    note: 原文给他一个很高的评价（「最杰出的诠释者」），但没有给作品。卡片照实写：评价在，作品缺。
+  - slug: frank-lloyd-wright
+    type: "person"
+    title: "弗兰克·劳埃德·赖特"
+    en: "Frank Lloyd Wright"
+    sub_type: "architect"
+    sec: "ch13.S06"
+    topic: "ch13-s06-wright-lecture"
+    role: "key_person"
+    loc: "第13章 L335–L340"
+    desc: "美国建筑师，1901 年在霍尔馆讲「机器的工艺美术」，主张机器用得好也能创造审美品质；他为自宅设计家具，把室内看作统一的空间。"
+    trans:
+      name_original: "Frank Lloyd Wright"
+      name_zh: "弗兰克·劳埃德·赖特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记 1901 年演讲与罗比住宅的家具。"
+      "生卒": "1867—1959 年"
+      "演讲": "1901 年 3 月 6 日在霍尔馆对芝加哥工艺美术运动社团讲「机器的工艺美术」"
+      "论点": "机器如果用得好，也可以创造出极具审美品质的东西；以此反驳莫里斯对机器的抵触"
+      "批判对象": "盛行于大众市场的镂刻——「伤害它的（木料的）的那种精纯」"
+      "室内观": "把室内设计看作统一的空间，桌椅、灯具、壁柜、橱柜与彩色玻璃窗交相辉映"
+      "本章未载": "草原学派、流水别墅、晚期著作"
+    tags: [ch13, person, america, architecture, machine]
+    rel:
+      - ["works/robbie-house.md", "creator_of", "这在他为芝加哥的罗比住宅设计的餐厅套件中显而易见，这幢房子建于1908年至1910年（图13.11）", "第13章 L340"]
+      - ["institutions/chicago-arts-and-crafts-society.md", "associated_institution", "这篇 1901 年 3 月 6 日在霍尔馆对芝加哥工艺美术运动社团所做的演讲堪称开山之作", "第13章 L335"]
+      - ["persons/charles-rennie-mackintosh.md", "associated_person", "这颇似当时一些欧洲建筑师的设计，如格拉斯哥的查尔斯·伦尼·麦金托什（Charles Rennie Mackintosh）和维也纳的约瑟夫·霍夫曼（Josef Hoffmann）", "第13章 L340"]
+      - ["persons/josef-hoffmann.md", "associated_person", "这颇似当时一些欧洲建筑师的设计，如格拉斯哥的查尔斯·伦尼·麦金托什（Charles Rennie Mackintosh）和维也纳的约瑟夫·霍夫曼（Josef Hoffmann）", "第13章 L340"]
+    note: 赖特在这里的身份是「理论事件的发起者」，不是「草原学派的开创者」。卡片只承担本章给他的这一个角色。
+  - slug: robbie-house
+    type: "work"
+    title: "罗比住宅"
+    en: "Robie House"
+    sub_type: "building"
+    sec: "ch13.S06"
+    topic: "ch13-s06-wright-lecture"
+    role: "representative_work"
+    loc: "第13章 L340"
+    desc: "赖特 1908—1910 年在芝加哥设计的住宅（图 13.11）；它的餐厅套件体现了赖特「平正家具」的偏好——板条椅背与桌架，室内被当作统一空间。"
+    trans:
+      name_original: "Robie House"
+      name_zh: "罗比住宅"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记餐厅家具与室内观。"
+      "年份": "1908—1910 年"
+      "地点": "芝加哥"
+      "家具": "餐厅套件；平正家具，有些椅背和桌子支架上用了板条（图 13.11）"
+      "合作者": "乔治·聂德肯（1878—1945），聂德肯-沃尔布里奇公司，负责设计图、透视图与装修监督"
+      "本章未载": "建筑结构、业主、现藏"
+    tags: [ch13, work, america, architecture, interior]
+    rel:
+      - ["persons/frank-lloyd-wright.md", "created_by", "这在他为芝加哥的罗比住宅设计的餐厅套件中显而易见，这幢房子建于1908年至1910年（图13.11）", "第13章 L340"]
+      - ["persons/george-niedecken.md", "contributed_by", "赖特还与乔治·聂德肯（George Niedecken, 1878—1945年）合作", "第13章 L340"]
+    note: 图注写「1908-1910 年」，正文一致。卡片以图注与正文共同的年份为准。
+  - slug: george-niedecken
+    type: "person"
+    title: "乔治·聂德肯"
+    en: "George Niedecken"
+    sub_type: "interior_designer"
+    sec: "ch13.S06"
+    topic: "ch13-s06-wright-lecture"
+    role: "supporting_person"
+    loc: "第13章 L340"
+    desc: "密尔沃基聂德肯-沃尔布里奇公司的合伙人，为赖特的住宅做设计图、透视图并监督装修的生产与安装。"
+    trans:
+      name_original: "George Niedecken"
+      name_zh: "乔治·聂德肯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与赖特的合作。"
+      "生卒": "1878—1945 年"
+      "公司": "聂德肯-沃尔布里奇公司（密尔沃基）"
+      "职能": "制作设计图与透视图；监督装修的生产与安装"
+      "本章未载": "他的其他委托"
+    tags: [ch13, person, america, interior, architecture]
+    rel:
+      - ["works/robbie-house.md", "contributor_to", "赖特还与乔治·聂德肯（George Niedecken, 1878—1945年）合作", "第13章 L340"]
+      - ["persons/frank-lloyd-wright.md", "associated_person", "赖特还与乔治·聂德肯（George Niedecken, 1878—1945年）合作", "第13章 L340"]
+    note: 薄卡。他的存在说明赖特的「统一空间」不是一个人完成的，有专门的室内事务所做落地。
+  - slug: democratic-art
+    type: "term"
+    title: "民主艺术"
+    en: "Democratic Art"
+    sub_type: "design_ideal"
+    sec: "ch13.S06"
+    topic: "ch13-s06-stickley"
+    role: "term_anchor"
+    loc: "第13章 L233"
+    desc: "斯蒂克利对自家家具的定位：让中产阶级买得起、能自己动手做的好家具；它的具体做法是公开设计图与木料清单，而不是降低标准。"
+    trans:
+      name_original: "Democratic art"
+      name_zh: "民主艺术"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记斯蒂克利这一支的用法。"
+      "出处": "斯蒂克利在《手工艺者》中论其家具"
+      "含义": "家具是俭朴生活的关键；人们应建立自己的家园、制作自己的家具"
+      "做法": "公开商业生产家具的设计图与木料清单；连载自建家居图纸"
+      "前提": "中产阶级消费者；开放式格局与起居室"
+      "本章未载": "与后来「民主设计」概念的谱系关系"
+    tags: [ch13, term, america, arts_and_crafts, ideal]
+    rel:
+      - ["persons/gustav-stickley.md", "associated_person", "他在杂志中大谈其作为“民主艺术”（democratic art）的家具", "第13章 L233"]
+      - ["publications/the-craftsman.md", "associated_work", "他在杂志上提供了他所有主要的商业生产家具的设计图和木料清单", "第13章 L233"]
+      - ["terms/arts-and-crafts.md", "variant_of", "他想要“推广莫里斯所建立的原则，无论是在艺术层面上，还是在社会主义层面上”", "第13章 L229"]
+    note: 它与莫里斯的「社会主义」不是一回事：斯蒂克利要的是「买得起」，不是「共同所有」。字段里要写清这条区别。
+  - slug: eileen-boris
+    type: "person"
+    title: "埃琳·鲍里斯"
+    en: "Eileen Boris"
+    sub_type: "historian"
+    sec: "ch13.S06"
+    topic: "ch13-s06-stickley"
+    role: "supporting_source"
+    loc: "第13章 L235"
+    desc: "历史学家，指出斯蒂克利像大多数工艺美术运动中的人物一样，并没有挑战家庭宗法结构：他把起居室定义为男性禁脔，同时为厨房设计家具。"
+    trans:
+      name_original: "Eileen Boris"
+      name_zh: "埃琳·鲍里斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的这条判断。"
+      "身份": "历史学家"
+      "判断": "斯蒂克利没有挑战家庭宗法结构；起居室是男性禁脔，厨房是女性工作场所"
+      "补充": "他让读者了解少数族裔（犹太人、黑人、华人、印第安人）的工艺品，但只赞颂技艺，不赞颂其生活方式的设计"
+      "本章未载": "她的其他著作"
+    tags: [ch13, person, america, historiography, gender]
+    rel:
+      - ["persons/gustav-stickley.md", "challenged_by", "像大多数工艺美术运动中的人物一样，斯蒂克利并没有挑战家庭宗法结构", "第13章 L235"]
+      - ["terms/democratic-art.md", "associated_work", "他将起居室定义为男性禁脔，同时为厨房设计家具，以便其成为一个舒适的供女性工作的场所", "第13章 L235"]
+    note: 这条判断是本章对斯蒂克利最重要的批评： 「民主艺术」的「民主」不包括家庭内部的性别分工。

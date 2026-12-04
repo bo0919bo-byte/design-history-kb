@@ -9,7 +9,7 @@ type: term
 primary_domain: world-design-history
 secondary_domains: []
 primary_chapter: ch08
-secondary_chapters: []
+secondary_chapters: [ch13]
 primary_section: ch08.S02
 secondary_sections: []
 role_in_section: term_anchor
@@ -57,6 +57,36 @@ relations:
       doc_id: world-design-history-ch08
       source_file: 02-sources/world-design-history-ch08/full.md
       location: "第8章 L365"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: works/levis-trademark.md
+    relation_type: associated_work
+    evidence: "后者既描绘了一个小的叙事场景，呈现出产品的一些特征，或是能够代表它的一个或几个通俗形象"
+    evidence_ref:
+      doc_id: world-design-history-ch13
+      source_file: 02-sources/world-design-history-ch13/full.md
+      location: "第13章 L859"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: works/his-masters-voice.md
+    relation_type: associated_work
+    evidence: "在“主人的声音”（His Master's Voice）商标里，也显现出类似的夸张"
+    evidence_ref:
+      doc_id: world-design-history-ch13
+      source_file: 02-sources/world-design-history-ch13/full.md
+      location: "第13章 L871"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: works/uneeda-biscuit-trademark.md
+    relation_type: associated_work
+    evidence: "并创制了它的商标：一个披着雨衣的小男孩把一包饼干抱在"
+    evidence_ref:
+      doc_id: world-design-history-ch13
+      source_file: 02-sources/world-design-history-ch13/full.md
+      location: "第13章 L877"
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation

@@ -1,0 +1,438 @@
+
+  - slug: the-two-paths
+    type: "publication"
+    title: "《两条道路》"
+    en: "The Two Paths"
+    sub_type: "book"
+    sec: "ch13.S06"
+    topic: "ch13-s06-two-paths"
+    role: "key_source"
+    loc: "第13章 L219"
+    desc: "拉斯金唯一写给装饰艺术的出版物；1859 年在美国出版，到 1892 年之间再版 19 次，是工艺美术运动在美国传播最广的一本书。"
+    trans:
+      name_original: "The Two Paths"
+      name_zh: "两条道路"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的美国出版与再版次数。"
+      "作者": "约翰·拉斯金"
+      "年份": "1859 年在美国出版"
+      "再版": "1859—1892 年间再版 19 次"
+      "性质": "他唯一写给装饰艺术的出版物"
+      "本章未载": "原书讲稿的场合、篇目"
+    tags: [ch13, publication, britain, arts_and_crafts, book]
+    rel:
+      - ["persons/john-ruskin.md", "authored_by", "拉斯金的《两条道路》（The Two Paths）一书，同时也是他唯一写给装饰艺术的出版物，于1859年在美国出版", "第13章 L219"]
+      - ["terms/arts-and-crafts.md", "associated_work", "作为一种道德力量，拉斯金、莫里斯、阿什比以及其他人的创作和文字宣扬着美的理想和对于手工工坊的回归", "第13章 L217"]
+    note: 「再版 19 次」这个数字比任何评论都有力：它说明工艺美术运动在美国先是一本书的传播，才是一场运动。
+  - slug: boston-society-of-arts-and-crafts
+    type: "institution"
+    title: "波士顿工艺美术社团"
+    en: "Boston Society of Arts and Crafts"
+    sub_type: "craft_society"
+    sec: "ch13.S06"
+    topic: "ch13-s06-two-paths"
+    role: "key_institution"
+    loc: "第13章 L221"
+    desc: "19 世纪 90 年代建立的工艺美术社团，举办讲座、开设课程、组织展览；经营门市，成员作品经评审委员会认可后可在那里出售，1902—1904 年出版《手工艺》。"
+    trans:
+      name_original: "Boston Society of Arts and Crafts"
+      name_zh: "波士顿工艺美术社团"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的活动形式与门市制度。"
+      "建立": "19 世纪 90 年代"
+      "活动": "讲座、课程、展览"
+      "门市": "经评审委员会认可后，成员作品可在门市出售"
+      "出版": "1902—1904 年出版《手工艺》（Handicraft）"
+      "本章未载": "创始成员、会员数"
+    tags: [ch13, institution, america, arts_and_crafts, society]
+    rel:
+      - ["publications/handicraft.md", "published_by", "在1902年至1904年之间，社团出版了一种名为《手工艺》（Handicraft）的小型期刊", "第13章 L221"]
+      - ["institutions/chicago-arts-and-crafts-society.md", "associated_institution", "19世纪90年代，工艺美术社团在波士顿、芝加哥和其他城市中建立起来", "第13章 L221"]
+    note: 「评审委员会 + 门市」这套机制是工艺美术运动在美国的制度发明：它把「好手艺」变成可销售的资格。
+  - slug: chicago-arts-and-crafts-society
+    type: "institution"
+    title: "芝加哥工艺美术社团"
+    en: "Chicago Arts and Crafts Society"
+    sub_type: "craft_society"
+    sec: "ch13.S06"
+    topic: "ch13-s06-two-paths"
+    role: "key_institution"
+    loc: "第13章 L223"
+    desc: "芝加哥的工艺美术社团，与霍尔馆结为联盟；特里格斯与泰曼都是它的成员/创始者，赖特 1901 年在此做「机器的工艺美术」演讲。"
+    trans:
+      name_original: "Chicago Arts and Crafts Society"
+      name_zh: "芝加哥工艺美术社团"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的结盟对象与两次事件。"
+      "结盟": "与霍尔馆结为联盟"
+      "成员": "特里格斯（工业艺术联盟创建者）、泰曼（威廉·莫里斯社团创始者）"
+      "事件": "1901 年 3 月 6 日赖特在此讲「机器的工艺美术」"
+      "本章未载": "成立年份、规模"
+    tags: [ch13, institution, america, arts_and_crafts, chicago]
+    rel:
+      - ["institutions/hull-house.md", "associated_institution", "在芝加哥，工艺美术社团与霍尔馆结为联盟", "第13章 L223"]
+      - ["persons/frank-lloyd-wright.md", "host_of", "这篇 1901 年 3 月 6 日在霍尔馆对芝加哥工艺美术运动社团所做的演讲堪称开山之作", "第13章 L335"]
+      - ["persons/oscar-lovell-triggs.md", "member_of", "此人是芝加哥工艺美术社团的一位成员以及芝加哥大学的英文教授", "第13章 L225"]
+    note: 它与波士顿那所的分工不同：波士顿做门市与评审，芝加哥做讲座与联盟。
+  - slug: handicraft
+    type: "publication"
+    title: "《手工艺》"
+    en: "Handicraft"
+    sub_type: "periodical"
+    sec: "ch13.S06"
+    topic: "ch13-s06-two-paths"
+    role: "key_source"
+    loc: "第13章 L221"
+    desc: "波士顿工艺美术社团 1902—1904 年出版的小型期刊，进一步展现这场运动的思想；高迪夫妇正是读到它上面关于「魏乐志手工艺」的文章才决定迁址。"
+    trans:
+      name_original: "Handicraft"
+      name_zh: "手工艺"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与两个机构的关系。"
+      "出版者": "波士顿工艺美术社团"
+      "年份": "1902—1904 年"
+      "作用": "展现运动思想；高迪夫妇据此迁魏乐志印刷所至欣厄姆"
+      "本章未载": "主编、期数、开本"
+    tags: [ch13, publication, america, arts_and_crafts, periodical]
+    rel:
+      - ["institutions/boston-society-of-arts-and-crafts.md", "published_by", "在1902年至1904年之间，社团出版了一种名为《手工艺》（Handicraft）的小型期刊", "第13章 L221"]
+      - ["institutions/village-press.md", "influenced", "当高迪夫妇在波士顿工艺美术社团的杂志《手工艺》上读到了一篇关于“魏乐志手工艺”的文章时", "第13章 L836"]
+    note: 它与 S15 的魏乐志印刷所隔着 30 行，但因果关系明确：一本小期刊把两个人从波士顿推到马萨诸塞乡间。
+  - slug: hull-house
+    type: "institution"
+    title: "霍尔馆"
+    en: "Hull House"
+    sub_type: "settlement_house"
+    sec: "ch13.S06"
+    topic: "ch13-s06-two-paths"
+    role: "key_institution"
+    loc: "第13章 L223"
+    desc: "简·亚当斯与艾伦·盖茨·斯塔尔建立的慈善安居会，服务芝加哥移民；它请手工艺者展示手艺、办工坊教木刻家具与金属工艺，1899 年增设装订厂。"
+    trans:
+      name_original: "Hull House"
+      name_zh: "霍尔馆"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的工艺教学与装订厂。"
+      "建立": "简·亚当斯与艾伦·盖茨·斯塔尔"
+      "对象": "芝加哥移民"
+      "工艺活动": "邀请当地手工艺者展示手艺；工坊向周围年轻人教授木刻、家具制作、金属工艺"
+      "1902 年": "教师与学生团队在生产家具、纺织品、金属工艺品方面有独特建树，并在新装修的馆内向公众出售"
+      "装订厂": "1899 年由斯塔尔建立，向科布登-桑德森取经"
+      "本章未载": "建立年份、建筑、经费"
+    tags: [ch13, institution, america, settlement, arts_and_crafts]
+    rel:
+      - ["persons/jane-addams.md", "created_by", "该馆是简·亚当斯（Jane Addams）和艾伦·盖茨·斯塔尔（Ellen Gates Starr）建立的慈善安居会", "第13章 L223"]
+      - ["persons/ellen-gates-starr.md", "created_by", "该馆是简·亚当斯（Jane Addams）和艾伦·盖茨·斯塔尔（Ellen Gates Starr）建立的慈善安居会", "第13章 L223"]
+      - ["institutions/chicago-arts-and-crafts-society.md", "associated_institution", "在芝加哥，工艺美术社团与霍尔馆结为联盟", "第13章 L223"]
+    note: 霍尔馆是本章把「工艺美术运动」与「社会救济」接起来的唯一机构。卡片要在字段里写清「移民」这个对象，否则会被当成一般的手工艺学校。
+  - slug: jane-addams
+    type: "person"
+    title: "简·亚当斯"
+    en: "Jane Addams"
+    sub_type: "social_worker"
+    sec: "ch13.S06"
+    topic: "ch13-s06-two-paths"
+    role: "key_person"
+    loc: "第13章 L223"
+    desc: "美国社工，霍尔馆创办人之一；她不是工匠，但把工艺美术的课程改造成适合芝加哥移民特定需求的方案。"
+    trans:
+      name_original: "Jane Addams"
+      name_zh: "简·亚当斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她与霍尔馆的工艺教育。"
+      "身份": "社工"
+      "行动": "建立霍尔馆；修改政府原则（课程原则）以适应芝加哥移民的特定需求"
+      "方式": "邀请当地手工艺者展示手艺；建立由几位住客掌管的工坊"
+      "本章未载": "生卒、诺贝尔和平奖、著作"
+    tags: [ch13, person, america, settlement, social_reform]
+    rel:
+      - ["institutions/hull-house.md", "creator_of", "该馆是简·亚当斯（Jane Addams）和艾伦·盖茨·斯塔尔（Ellen Gates Starr）建立的慈善安居会", "第13章 L223"]
+      - ["persons/ellen-gates-starr.md", "associated_person", "该馆是简·亚当斯（Jane Addams）和艾伦·盖茨·斯塔尔（Ellen Gates Starr）建立的慈善安居会", "第13章 L223"]
+    note: 原文特意说她「不是工匠」——这句话把「工艺美术运动在美国」的参与者结构点明了：社工、教育家、企业家比工匠多。
+  - slug: ellen-gates-starr
+    type: "person"
+    title: "艾伦·盖茨·斯塔尔"
+    en: "Ellen Gates Starr"
+    sub_type: "social_reformer"
+    sec: "ch13.S06"
+    topic: "ch13-s06-two-paths"
+    role: "key_person"
+    loc: "第13章 L223"
+    desc: "霍尔馆创办人之一；1899 年赴英向科布登-桑德森取经，回国建立霍尔馆装订厂，强调手工产品必须包括「其完善所带来的快乐」。"
+    trans:
+      name_original: "Ellen Gates Starr"
+      name_zh: "艾伦·盖茨·斯塔尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的装订厂与那句判断。"
+      "身份": "社会改革者，霍尔馆创办人之一"
+      "取经": "去英国向工艺美术装订商科布登-桑德森学习"
+      "建厂": "1899 年建立霍尔馆装订厂"
+      "判断": "书籍装订成本高、只为富人做手工产品，但工作本身重要：手工产品必须包括「其完善所带来的快乐」"
+      "本章未载": "生卒、其他社会活动"
+    tags: [ch13, person, america, settlement, bookbinding]
+    rel:
+      - ["institutions/hull-house.md", "creator_of", "该馆是简·亚当斯（Jane Addams）和艾伦·盖茨·斯塔尔（Ellen Gates Starr）建立的慈善安居会", "第13章 L223"]
+      - ["persons/t-j-cobden-sanderson.md", "influenced_by", "艾伦·盖茨·斯塔尔去了一次英国，向工艺美术装订商T.J.科布登·桑德森（T.J.Cobden-Sanderson,1859—1940年）取经", "第13章 L223"]
+    note: 她的判断里有一个矛盾：明知装订只为富人服务，仍要做，理由是工作过程本身的价值。这是工艺美术运动在美国最难辩护的一处。
+  - slug: t-j-cobden-sanderson
+    type: "person"
+    title: "T.J. 科布登-桑德森"
+    en: "T. J. Cobden-Sanderson"
+    sub_type: "bookbinder"
+    sec: "ch13.S06"
+    topic: "ch13-s06-two-paths"
+    role: "supporting_person"
+    loc: "第13章 L223"
+    desc: "英国工艺美术装订商，斯塔尔 1890 年代向他取经，回国建立了霍尔馆装订厂。"
+    trans:
+      name_original: "T. J. Cobden-Sanderson"
+      name_zh: "T.J. 科布登-桑德森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他作为技术来源的角色。"
+      "生卒": "1859—1940 年（原文）"
+      "身份": "工艺美术装订商"
+      "影响": "斯塔尔向他取经后建霍尔馆装订厂"
+      "本章未载": "多夫斯装订坊、他的字体"
+    tags: [ch13, person, britain, bookbinding, arts_and_crafts]
+    rel:
+      - ["persons/ellen-gates-starr.md", "associated_person", "艾伦·盖茨·斯塔尔去了一次英国，向工艺美术装订商T.J.科布登·桑德森（T.J.Cobden-Sanderson,1859—1940年）取经", "第13章 L223"]
+      - ["institutions/hull-house.md", "associated_institution", "回来后在1899年建立了霍尔馆装订厂", "第13章 L223"]
+    note: 原文把他的生卒写作 1859—1940（通行 1840—1922）。`fields` 照录原文并标注「原文」，不改数字。
+  - slug: oscar-lovell-triggs
+    type: "person"
+    title: "奥斯卡·洛弗尔·特里格斯"
+    en: "Oscar Lovell Triggs"
+    sub_type: "professor"
+    sec: "ch13.S06"
+    topic: "ch13-s06-two-paths"
+    role: "key_person"
+    loc: "第13章 L225"
+    desc: "芝加哥工艺美术社团成员、芝加哥大学英文教授，提出「新工业制度」，1899 年创建工业艺术联盟，1902 年出版《工艺美术运动的篇章》。"
+    trans:
+      name_original: "Oscar Lovell Triggs"
+      name_zh: "奥斯卡·洛弗尔·特里格斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的「新工业制度」与两个组织。"
+      "生卒": "1865—1930 年"
+      "身份": "芝加哥工艺美术社团成员；芝加哥大学英文教授"
+      "主张": "把工艺美术运动视作「跃出工厂阶段」的一条道路；为消费者提供美的产品"
+      "组织一": "1899 年创建工业艺术联盟"
+      "组织二": "1904 年筹建人民工业学院（未实现），1907 年去加利福尼亚"
+      "本章未载": "他的其他著作"
+    tags: [ch13, person, america, arts_and_crafts, reform]
+    rel:
+      - ["institutions/industrial-art-alliance.md", "creator_of", "为了这个目的，他在1899年创建了工业艺术联盟", "第13章 L225"]
+      - ["publications/chapters-arts-and-crafts-history.md", "author_of", "1902年，特里格斯出版了一本著作，名为《工艺美术运动的篇章》（Chapters in the History of the Arts and Crafts Movement）", "第13章 L225"]
+      - ["institutions/chicago-arts-and-crafts-society.md", "member_of", "此人是芝加哥工艺美术社团的一位成员以及芝加哥大学的英文教授", "第13章 L225"]
+    note: 他是本章最激进的一个：要把工坊做成「新工业制度」，而不是让它停留在手工艺的怀旧里。
+  - slug: industrial-art-alliance
+    type: "institution"
+    title: "工业艺术联盟"
+    en: "Industrial Art League"
+    sub_type: "craft_organization"
+    sec: "ch13.S06"
+    topic: "ch13-s06-two-paths"
+    role: "key_institution"
+    loc: "第13章 L225"
+    desc: "特里格斯 1899 年创建的联盟，主办手工培训班、建立几个手工工坊生产不同款式的家具，一直维持到 1904 年。"
+    trans:
+      name_original: "Industrial Art League"
+      name_zh: "工业艺术联盟"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的存续与业务。"
+      "创建": "1899 年，特里格斯"
+      "业务": "手工培训班；几个手工工坊，生产不同款式的家具"
+      "存续": "至 1904 年"
+      "后续": "特里格斯转筹建人民工业学院（未实现）"
+      "本章未载": "成员、产量、地点"
+    tags: [ch13, institution, america, arts_and_crafts, reform]
+    rel:
+      - ["persons/oscar-lovell-triggs.md", "created_by", "为了这个目的，他在1899年创建了工业艺术联盟", "第13章 L225"]
+      - ["terms/arts-and-crafts.md", "associated_institution", "特里格斯将工艺美术运动视作“跃出工厂阶段”的一条道路", "第13章 L225"]
+    note: 它只活了五年，但它提出的问题（工坊能否成为「新工业制度」）在本章一直没有答案。
+  - slug: chapters-arts-and-crafts-history
+    type: "publication"
+    title: "《工艺美术运动的篇章》"
+    en: "Chapters in the History of the Arts and Crafts Movement"
+    sub_type: "book"
+    sec: "ch13.S06"
+    topic: "ch13-s06-two-paths"
+    role: "key_source"
+    loc: "第13章 L225"
+    desc: "特里格斯 1902 年的著作，诠释卡莱尔、拉斯金、莫里斯等前辈的思想，是美国对这场运动最早的系统叙述之一。"
+    trans:
+      name_original: "Chapters in the History of the Arts and Crafts Movement"
+      name_zh: "工艺美术运动的篇章"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的年份与内容范围。"
+      "年份": "1902 年"
+      "作者": "奥斯卡·洛弗尔·特里格斯"
+      "内容": "诠释卡莱尔、拉斯金、莫里斯以及其他前辈的思想"
+      "本章未载": "篇幅、出版社、评价"
+    tags: [ch13, publication, america, arts_and_crafts, book]
+    rel:
+      - ["persons/oscar-lovell-triggs.md", "authored_by", "1902年，特里格斯出版了一本著作，名为《工艺美术运动的篇章》（Chapters in the History of the Arts and Crafts Movement）", "第13章 L225"]
+      - ["persons/william-morris.md", "associated_person", "他在书中诠释了卡莱尔、拉斯金、莫里斯以及其他前辈的思想", "第13章 L225"]
+    note: 书名很长，`name_original` 照录；它在书里把美国这场运动接到了英国的思想谱系上。
+  - slug: gustav-stickley
+    type: "person"
+    title: "古斯塔夫·斯蒂克利"
+    en: "Gustav Stickley"
+    sub_type: "furniture_maker"
+    sec: "ch13.S06"
+    topic: "ch13-s06-stickley"
+    role: "key_person"
+    loc: "第13章 L229–L235"
+    desc: "美国工艺美术运动最成功的家具制造商；1901 年重建公司为手艺人工坊，推出「布道」家具与《手工艺者》杂志，把莫里斯的原则做成中产阶级买得起的产品。"
+    trans:
+      name_original: "Gustav Stickley"
+      name_zh: "古斯塔夫·斯蒂克利"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的公司、家具与杂志。"
+      "生卒": "1857—1942 年"
+      "1901 年": "回国后重建纽约锡拉丘兹的公司，初名联合工艺（United Crafts），后更名手艺人工坊（Craftsman Workshops）"
+      "宗旨": "「推广莫里斯所建立的原则，无论是在艺术层面上，还是在社会主义层面上」"
+      "制度": "员工利益共享计划；工作环境优于大型家具制造厂"
+      "风格来源": "1876 年百年博览会上看到的震颤派家具"
+      "本章未载": "他的早期经历、晚年破产"
+    tags: [ch13, person, america, furniture, arts_and_crafts]
+    rel:
+      - ["institutions/craftsman-workshops.md", "creator_of", "在1901年回国后，斯蒂克利重建了他在纽约锡拉丘兹的公司", "第13章 L229"]
+      - ["publications/the-craftsman.md", "creator_of", "斯蒂克利在1901年创办了自己的杂志", "第13章 L233"]
+      - ["terms/mission-style.md", "associated_person", "斯蒂克利将其称作“布道”（Mission）", "第13章 L231"]
+      - ["terms/shakers.md", "influenced_by", "斯蒂克利公司生产的家具的简朴品位缘起于他在1876年百年博览会上看到的震颤派家具", "第13章 L231"]
+    note: 他与特里格斯的差别不在理念，在规模：一个要做「新工业制度」，一个要做「买得起」。卡片在 note 里点明这条对照。
+  - slug: craftsman-workshops
+    type: "institution"
+    title: "手艺人工坊"
+    en: "Craftsman Workshops"
+    sub_type: "furniture_workshop"
+    sec: "ch13.S06"
+    topic: "ch13-s06-stickley"
+    role: "key_institution"
+    loc: "第13章 L229"
+    desc: "斯蒂克利 1901 年在纽约锡拉丘兹重建的公司（初名联合工艺），有员工利益共享计划，生产「布道」家具；它不是严格意义上的社会主义企业。"
+    trans:
+      name_original: "Craftsman Workshops"
+      name_zh: "手艺人工坊"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的制度与产品。"
+      "前身": "联合工艺（United Crafts）"
+      "地点": "纽约锡拉丘兹"
+      "制度": "员工利益共享计划；工作环境优于大型家具制造厂"
+      "产品": "「布道」家具：大型橡木椅子、桌子、靠椅、柜子"
+      "本章未载": "雇工人数、产量、售价"
+    tags: [ch13, institution, america, furniture, arts_and_crafts]
+    rel:
+      - ["persons/gustav-stickley.md", "operated_by", "在1901年回国后，斯蒂克利重建了他在纽约锡拉丘兹的公司", "第13章 L229"]
+      - ["terms/mission-style.md", "associated_institution", "这些家具是按中世纪庄园的自耕农风格设计而成的，它们有结实的框架和略薄的板条做椅背和柜门", "第13章 L231"]
+    note: 「不是严格意义上的社会主义企业」这句要写在字段里：它解释了斯蒂克利与莫里斯之间那道不能跨过的线。
+  - slug: the-craftsman
+    type: "publication"
+    title: "《手工艺者》"
+    en: "The Craftsman"
+    sub_type: "periodical"
+    sec: "ch13.S06"
+    topic: "ch13-s06-stickley"
+    role: "key_source"
+    loc: "第13章 L233"
+    desc: "斯蒂克利 1901 年创办的杂志，刊登他的家具与生活方式观点，提供商业生产家具的设计图与木料清单，并连载自建家居图纸。"
+    trans:
+      name_original: "The Craftsman"
+      name_zh: "手工艺者"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的三项内容。"
+      "创办": "1901 年，斯蒂克利"
+      "主张": "家具是「民主艺术」（democratic art），是俭朴生活的关键"
+      "服务": "提供所有主要商业生产家具的设计图与木料清单，供读者自制"
+      "连载": "一系列自建家居图纸，专为中产阶级设计，采用并普及开放式格局和起居室"
+      "发行": "遍及美国各地"
+      "本章未载": "期数、印量、主编"
+    tags: [ch13, publication, america, arts_and_crafts, periodical]
+    rel:
+      - ["persons/gustav-stickley.md", "created_by", "斯蒂克利在1901年创办了自己的杂志", "第13章 L233"]
+      - ["terms/democratic-art.md", "associated_work", "他在杂志中大谈其作为“民主艺术”（democratic art）的家具", "第13章 L233"]
+      - ["persons/frank-lloyd-wright.md", "associated_person", "诸如弗兰克·劳埃德·赖特（Frank Lloyd Wright）一类的建筑师已开始为他们那些有钱的客户们设计这种格局和起居室了", "第13章 L233"]
+    note: 原文此处 OCR 作「《手《工艺者》」，卡片按通行书名《手工艺者》写，`name_original` 用 `The Craftsman`，不复制 OCR 坏字。
+  - slug: mission-style
+    type: "term"
+    title: "布道风格"
+    en: "Mission Style"
+    sub_type: "furniture_style"
+    sec: "ch13.S06"
+    topic: "ch13-s06-stickley"
+    role: "term_anchor"
+    loc: "第13章 L231"
+    desc: "斯蒂克利对自家家具的命名，可能源自加利福尼亚西班牙布道所的厚重家具；按中世纪庄园自耕农风格设计，结实框架加略薄的板条。"
+    trans:
+      name_original: "Mission style"
+      name_zh: "布道风格"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记命名来源与形式特征。"
+      "命名": "斯蒂克利称作「布道」（Mission）"
+      "可能来源": "加利福尼亚的西班牙布道所那厚重的家具"
+      "形式": "中世纪庄园自耕农风格；结实框架；略薄的板条做椅背与柜门"
+      "扩散": "其他生产商很快采用和推广，包括他的两个兄弟利奥波德与 J. 乔治（制作与材料略逊）"
+      "本章未载": "与西班牙殖民复兴风格的关系"
+    tags: [ch13, term, america, furniture, style]
+    rel:
+      - ["persons/gustav-stickley.md", "associated_person", "斯蒂克利将其称作“布道”（Mission）", "第13章 L231"]
+      - ["institutions/craftsman-workshops.md", "associated_work", "这些家具是按中世纪庄园的自耕农风格设计而成的，它们有结实的框架和略薄的板条做椅背和柜门", "第13章 L231"]
+      - ["terms/shakers.md", "derived_from", "斯蒂克利公司生产的家具的简朴品位缘起于他在1876年百年博览会上看到的震颤派家具", "第13章 L231"]
+    note: 「兄弟仿制但略逊一筹」这一条要写进字段：它是本章少见的、点明「同一风格的质量分层」的地方。
+  - slug: craftsman-catalogue-1909
+    type: "work"
+    title: "《手工艺者》目录页"
+    en: "Craftsman Catalogue Pages, c. 1909"
+    sub_type: "catalogue"
+    sec: "ch13.S06"
+    topic: "ch13-s06-stickley"
+    role: "representative_work"
+    loc: "第13章 L314"
+    desc: "约 1909 年的手艺人工坊目录页（图 13.09）：编号 317、318、219、218 的扶手摇椅、扶手椅与长靠椅，标注面料、价格与尺寸。"
+    trans:
+      name_original: "Craftsman catalogue"
+      name_zh: "手工艺者目录"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为销售媒介的性质。"
+      "图版": "图 13.09，约 1909 年；Courtesy The Winterthur Library"
+      "编号与价格": "No. 317 扶手摇椅 16.50 美元；No. 318 扶手椅 16.50；No. 219 长靠椅 41.50；No. 218 长靠椅 35.00"
+      "标注": "面料（羊皮、天鹅绒、棉绒、Craftsman 帆布）、背高、座高、座宽与座深"
+      "本章未载": "目录总页数、发行量"
+    tags: [ch13, work, america, furniture, catalogue]
+    rel:
+      - ["institutions/craftsman-workshops.md", "created_by", "图 13.09: 古斯塔夫·斯蒂克利，目录页，1909 年左右", "第13章 L314"]
+      - ["terms/mission-style.md", "visualized_in", "图 13.09: 古斯塔夫·斯蒂克利，目录页，1909 年左右", "第13章 L314"]
+    note: L243–L311 是这份目录的 OCR（编号、面料、价格、尺寸逐行），不作正文引用；本卡只用图注 L314 与 L233 的叙述。

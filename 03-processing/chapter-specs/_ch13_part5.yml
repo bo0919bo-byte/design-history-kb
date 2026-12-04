@@ -1,0 +1,788 @@
+
+  - slug: alexander-jackson-davis
+    type: "person"
+    title: "亚历山大·杰克逊·戴维斯"
+    en: "Alexander Jackson Davis"
+    sub_type: "architect"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "key_person"
+    loc: "第13章 L155"
+    desc: "美国建筑师，为哈德逊河畔的林德赫斯特别墅设计入口处的桌子和椅子；椅背形似沙特尔主教座堂的彩色玻璃窗，把教堂建筑元素压缩到民用家具尺度。"
+    trans:
+      name_original: "Alexander Jackson Davis"
+      name_zh: "亚历山大·杰克逊·戴维斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记林德赫斯特的那几件家具。"
+      "生卒": "1803—1892 年"
+      "委托": "为威廉·波尔丁的哥特复兴风格别墅「林德赫斯特」设计入口处的桌子和椅子"
+      "手法": "椅背形似沙特尔主教座堂的彩色玻璃窗；石质窗花格做成木质椅背拉撑（图 13.06）"
+      "本章未载": "他的建筑作品清单"
+    tags: [ch13, person, america, architecture, gothic_revival]
+    rel:
+      - ["works/lyndhurst-side-chair.md", "creator_of", "建筑师亚历山大·杰克逊·戴维斯（Alexander JacksonDavis, 1803—1892年）为威廉·波尔丁（William Paulding）的哥特复兴风格别墅设计了房屋入口处的桌子和椅子", "第13章 L155"]
+      - ["terms/gothic-revival.md", "associated_work", "有些生产商无疑是受到A.W.N.皮金（A.W.N.Pugin）著作的影响，他们以哥特复兴风格来制作家具", "第13章 L155"]
+    note: 他是本章「建筑师做家具」的第一个案例，与第 12 章麦金托什、霍夫曼是同一条线，但时间更早、手法更直接（把教堂构件按比例缩小）。
+  - slug: lyndhurst-side-chair
+    type: "work"
+    title: "林德赫斯特别墅无扶手单人椅"
+    en: "Side Chair for Lyndhurst"
+    sub_type: "furniture"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "representative_work"
+    loc: "第13章 L155"
+    desc: "戴维斯约 1838 年为林德赫斯特别墅设计的单人椅（图 13.06）；椅背取沙特尔主教座堂彩色玻璃窗的形，窗花格被译成木质拉撑。"
+    trans:
+      name_original: "Side chair for Lyndhurst"
+      name_zh: "林德赫斯特别墅单人椅"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记形式来源。"
+      "图版": "图 13.06，约 1838 年，纽约塔里敦"
+      "形式来源": "沙特尔主教座堂的大幅彩色玻璃窗户；石质窗花格 → 木质椅背拉撑"
+      "现藏": "大都会艺术博物馆（1995 年 Jane B. Davies 捐赠）"
+      "本章未载": "材质、尺寸"
+    tags: [ch13, work, america, furniture, gothic_revival]
+    rel:
+      - ["persons/alexander-jackson-davis.md", "created_by", "建筑师亚历山大·杰克逊·戴维斯（Alexander JacksonDavis, 1803—1892年）为威廉·波尔丁（William Paulding）的哥特复兴风格别墅设计了房屋入口处的桌子和椅子", "第13章 L155"]
+      - ["persons/augustus-welby-northmore-pugin.md", "influenced_by", "有些生产商无疑是受到A.W.N.皮金（A.W.N.Pugin）著作的影响", "第13章 L155"]
+    note: 图注给的年份是「1838 年左右」，正文说这是林德赫斯特的家具。两者一致，卡片用图注年份。
+  - slug: john-henry-belter
+    type: "person"
+    title: "约翰·亨利·贝尔特"
+    en: "John Henry Belter"
+    sub_type: "cabinetmaker"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "key_person"
+    loc: "第13章 L157"
+    desc: "德裔美国家具师，1844 年到纽约，成为洛可可复兴的领军人物；发明层叠弯曲红木技术，雇用大批德国雕刻师。"
+    trans:
+      name_original: "John Henry Belter"
+      name_zh: "约翰·亨利·贝尔特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的技术与风格定位。"
+      "生卒": "1804—1863 年"
+      "到美": "1844 年到纽约"
+      "风格": "专门做洛可可风格，主要是座椅和长沙发椅；洛可可复兴自 19 世纪 50 年代至 60 年代早期占据重要位置"
+      "技术": "薄红木木板黏合、热蒸、模压弯曲（图 13.07）"
+      "用工": "雇用大批德国雕刻师"
+      "本章未载": "他的专利争议、工厂规模"
+    tags: [ch13, person, america, germany, furniture]
+    rel:
+      - ["works/belter-rosewood-sofa.md", "creator_of", "贝尔特发明了一种生产曲线形态的技巧，他将薄红木木板黏合在一起，热蒸，然后用模子弯曲成一定的形状（图13.07）", "第13章 L157"]
+      - ["procedures/laminated-wood-bending.md", "introduced_by", "贝尔特发明了一种生产曲线形态的技巧，他将薄红木木板黏合在一起，热蒸，然后用模子弯曲成一定的形状（图13.07）", "第13章 L157"]
+    note: 他的技术与第 11 章索耐特的曲木是两条不同的路：索耐特用蒸汽软化整根木材，贝尔特把薄板层叠模压。卡片用关系区分，不合并。
+  - slug: belter-rosewood-sofa
+    type: "work"
+    title: "贝尔特镂花层叠红木沙发"
+    en: "Belter Laminated Rosewood Sofa"
+    sub_type: "furniture"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "representative_work"
+    loc: "第13章 L157"
+    desc: "约 1856 年的层叠红木沙发（图 13.07）：椅背镂刻精细，椅座与靠背以马鬃填充、高档丝绸覆盖。"
+    trans:
+      name_original: "Laminated rosewood sofa"
+      name_zh: "镂花层叠红木沙发"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记材料与工艺。"
+      "图版": "图 13.07，1856 年左右"
+      "材料": "层叠红木；马鬃填充；高档丝绸覆盖"
+      "工艺": "薄板黏合、热蒸、模压弯曲；手工镂刻"
+      "现藏": "维多利亚与阿尔伯特博物馆"
+      "本章未载": "尺寸、产量"
+    tags: [ch13, work, america, furniture, rococo_revival]
+    rel:
+      - ["persons/john-henry-belter.md", "created_by", "贝尔特发明了一种生产曲线形态的技巧，他将薄红木木板黏合在一起，热蒸，然后用模子弯曲成一定的形状（图13.07）", "第13章 L157"]
+      - ["procedures/laminated-wood-bending.md", "instantiates", "他将薄红木木板黏合在一起，热蒸，然后用模子弯曲成一定的形状", "第13章 L157"]
+    note: 图注写「镂花层叠红木沙发」，`fields` 里给出三种材料，这是判断它属「奢侈品市场」的依据。
+  - slug: laminated-wood-bending
+    type: "procedure"
+    title: "层叠弯曲木技术"
+    en: "Laminated Wood Bending"
+    sub_type: "woodworking_technique"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "procedure"
+    loc: "第13章 L157"
+    desc: "把薄木板黏合、热蒸后用模子压成曲线形态的技术；贝尔特用它做洛可可复兴家具的曲线椅背，成本高，因此只服务奢侈品市场。"
+    trans:
+      name_original: "Laminated wood bending"
+      name_zh: "层叠弯曲木"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记贝尔特这一支。"
+      "步骤": "薄板黏合 → 热蒸 → 模子弯曲"
+      "使用者": "贝尔特及其德国雕刻师团队"
+      "市场": "奢侈品；劳动密集，几乎不受家具工业机器化的影响"
+      "与曲木的区别": "曲木（bentwood）软化整根木材；层叠弯曲把薄板叠成所需厚度"
+      "本章未载": "胶的种类、压力、干燥时间"
+    tags: [ch13, procedure, america, woodworking, furniture]
+    rel:
+      - ["persons/john-henry-belter.md", "introduced_by", "贝尔特发明了一种生产曲线形态的技巧，他将薄红木木板黏合在一起，热蒸，然后用模子弯曲成一定的形状（图13.07）", "第13章 L157"]
+      - ["procedures/bentwood.md", "variant_of", "贝尔特和其他为奢侈品市场生产家具的制造商采用劳动密集型生产", "第13章 L165"]
+    note: 与 `procedures/bentwood` 的关系要写清：一个是整木软化弯曲，一个是薄板层叠模压，两者都做曲线，但成本与市场完全不同。
+  - slug: thomas-day
+    type: "person"
+    title: "托马斯·戴"
+    en: "Thomas Day"
+    sub_type: "cabinetmaker"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "key_person"
+    loc: "第13章 L163"
+    desc: "获得自由的黑人家具师，19 世纪 20 年代中叶至 60 年代在北卡罗来纳州密尔顿经营家具企业，为富有客户做全套家具，作品具有激越的曲线与华饰。"
+    trans:
+      name_original: "Thomas Day"
+      name_zh: "托马斯·戴"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的企业与形式特点。"
+      "生卒": "约 1801—1861 年"
+      "身份": "获得自由的黑人"
+      "地点": "北卡罗来纳州密尔顿"
+      "经营期": "19 世纪 20 年代中叶至 60 年代"
+      "产品": "椅子、长靠椅、桌子、床、梳妆台（富有客户）"
+      "形式": "激越的曲线和华饰，见于栏杆的球形把手、窗框与常规家具（图 13.08）"
+      "本章未载": "他的工坊规模、奴隶工匠的使用"
+    tags: [ch13, person, america, black_artisan, furniture]
+    rel:
+      - ["terms/rococo-revival.md", "associated_work", "尽管学者们还没有在戴的作品中看出特定的非洲美学，但它们还是具有激越的曲线和华饰", "第13章 L163"]
+    note: 作者特意说「学者们还没有在戴的作品中看出特定的非洲美学」——卡片照录这句，不替他追认非洲源流，也不否认真实的形式特征。
+  - slug: charles-eastlake
+    type: "person"
+    title: "查尔斯·伊斯特莱克"
+    en: "Charles Eastlake"
+    sub_type: "design_reformer"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "key_person"
+    loc: "第13章 L173"
+    desc: "英国设计改革运动的核心人物，追随拉斯金，呼吁材料的真实，鼓吹家具设计的简洁与功能性；《家居品位点津》1872 年在美国首版，五年后在英国再版。"
+    trans:
+      name_original: "Charles Eastlake"
+      name_zh: "查尔斯·伊斯特莱克"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的书在美国的传播与四种市场。"
+      "身份": "英国设计改革运动中的翘楚"
+      "主张": "材料的真实；家具设计的简洁与功能性"
+      "著作": "《家居品位点津》（Household Taste），1872 年美国首版，五年后英国再版"
+      "接受": "麦迪根指出受其影响的家具有四种市场"
+      "本章未载": "生卒、他作为建筑师的作品"
+    tags: [ch13, person, britain, design_reform, furniture]
+    rel:
+      - ["publications/household-taste.md", "author_of", "查尔斯·伊斯特莱克（Charles Eastlake）的《家居品位点津》(Household Taste)一书就是早期的求新求变的呼吁", "第13章 L173"]
+      - ["persons/john-ruskin.md", "influenced_by", "伊斯特莱克是英国设计改革运动中的翘楚，他追随拉斯金", "第13章 L173"]
+      - ["institutions/herter-brothers.md", "influenced", "一家高级家具公司受到伊斯特莱克的书籍的启示，这就是纽约赫特兄弟装饰公司", "第13章 L175"]
+    note: 一本书先在美国出版、再回英国再版，这是本章「美国不是接收端」的一个反例。
+  - slug: household-taste
+    type: "publication"
+    title: "《家居品位点津》"
+    en: "Household Taste"
+    sub_type: "book"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "key_source"
+    loc: "第13章 L173"
+    desc: "伊斯特莱克的设计改革著作，1872 年在美国首次出版、五年后在英国再版；它把「简洁与功能性」变成可销售的风格，并在美国分出四种市场。"
+    trans:
+      name_original: "Household Taste"
+      name_zh: "家居品位点津"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的出版顺序与四种市场。"
+      "年份": "1872 年美国首版；五年后英国再版"
+      "主张": "材料的真实；简洁与功能性"
+      "四种市场": "家具公司与高级装饰公司的个件；直销商的小批量中价款；批发市场的工厂货；卖给劳工阶层的廉价家具"
+      "本章未载": "篇幅、插图数量"
+    tags: [ch13, publication, britain, design_reform, book]
+    rel:
+      - ["persons/charles-eastlake.md", "authored_by", "查尔斯·伊斯特莱克（Charles Eastlake）的《家居品位点津》(Household Taste)一书就是早期的求新求变的呼吁", "第13章 L173"]
+      - ["terms/arts-and-crafts.md", "associated_work", "伊斯特莱克是英国设计改革运动中的翘楚，他追随拉斯金，呼吁材料的真实，鼓吹家具设计的简洁与功能性", "第13章 L173"]
+    note: 「四种市场」是麦迪根的划分，卡片把它写进字段时标明来源，不当作伊斯特莱克本人的说法。
+  - slug: herter-brothers
+    type: "institution"
+    title: "赫特兄弟装饰公司"
+    en: "Herter Brothers"
+    sub_type: "interior_design_firm"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "key_institution"
+    loc: "第13章 L175"
+    desc: "纽约高级装饰公司，70 年代专做受伊斯特莱克启示的家具；客户包括古尔德、霍普金斯、摩根与范德比尔特，为住家与银行做整间的家具、组装与装修。"
+    trans:
+      name_original: "Herter Brothers"
+      name_zh: "赫特兄弟装饰公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的客户结构与设计来源。"
+      "创办": "古斯塔夫·赫特（1830—1898）与同父异母兄弟克里斯蒂安·赫特（1840—1883），均为德国移民"
+      "客户": "杰伊·古尔德、马克·霍普金斯、J. 皮尔庞特·摩根、康内留斯·范德比尔特"
+      "业务": "住家与银行的整间家具、组装与装修"
+      "设计来源": "散蒂耶引入葛德文的英日风格与塔尔伯特等不列颠艺术运动设计师的范例"
+      "中产线": "白枫木卧室家具组合（用瓷砖）"
+      "本章未载": "公司规模、停业时间"
+    tags: [ch13, institution, america, germany, interior]
+    rel:
+      - ["persons/gustave-herter.md", "created_by", "古斯塔夫·赫特（Gustave Herter, 1830—1898年）与他的同父异母兄弟克里斯蒂安·赫特（Christian Herter, 1840—1883年）都是从德国移民至美国的", "第13章 L175"]
+      - ["persons/alexander-sandier.md", "member_of", "公司的首席设计师之一亚历山大·散蒂耶（Alexander Sandier, 1843—1916年）采用了E.W.葛德文（E.W. Godwin）的英日风格设计", "第13章 L175"]
+      - ["persons/charles-eastlake.md", "influenced_by", "一家高级家具公司受到伊斯特莱克的书籍的启示，这就是纽约赫特兄弟装饰公司", "第13章 L175"]
+      - ["persons/edward-william-godwin.md", "influenced_by", "公司的首席设计师之一亚历山大·散蒂耶（Alexander Sandier, 1843—1916年）采用了E.W.葛德文（E.W. Godwin）的英日风格设计", "第13章 L175"]
+    note: 它的重要性在「整间」：家具、装修、五金一起做，这是美国版的整体室内，比第 12 章的欧洲案例更商业化。
+  - slug: gustave-herter
+    type: "person"
+    title: "古斯塔夫·赫特"
+    en: "Gustave Herter"
+    sub_type: "interior_designer"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "key_person"
+    loc: "第13章 L175"
+    desc: "德国移民，赫特兄弟装饰公司创办人之一（与同父异母兄弟克里斯蒂安），公司一直像贝尔特那样雇用德裔工匠。"
+    trans:
+      name_original: "Gustave Herter"
+      name_zh: "古斯塔夫·赫特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的移民背景与公司。"
+      "生卒": "1830—1898 年"
+      "来历": "德国移民"
+      "公司": "赫特兄弟装饰公司"
+      "用工": "像贝尔特那样雇用德裔工匠"
+      "本章未载": "他在德国的训练、单体作品"
+    tags: [ch13, person, america, germany, interior]
+    rel:
+      - ["institutions/herter-brothers.md", "creator_of", "古斯塔夫·赫特（Gustave Herter, 1830—1898年）与他的同父异母兄弟克里斯蒂安·赫特（Christian Herter, 1840—1883年）都是从德国移民至美国的", "第13章 L175"]
+    note: 兄弟两人合一张机构卡、只给古斯塔夫单独建卡，是因为原文把公司归在「赫特兄弟」名下，个人细节只在古斯塔夫这里稍多。
+  - slug: alexander-sandier
+    type: "person"
+    title: "亚历山大·散蒂耶"
+    en: "Alexander Sandier"
+    sub_type: "designer"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "key_person"
+    loc: "第13章 L175"
+    desc: "赫特兄弟装饰公司首席设计师之一，采用葛德文的英日风格与塔尔伯特等不列颠设计师的范例，并把它们改造为适合富有客户的版本。"
+    trans:
+      name_original: "Alexander Sandier"
+      name_zh: "亚历山大·散蒂耶"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的风格来源与改造。"
+      "生卒": "1843—1916 年"
+      "职务": "赫特兄弟装饰公司首席设计师之一"
+      "风格来源": "E.W. 葛德文的英日风格；布鲁斯·塔尔伯特等不列颠艺术运动设计师"
+      "改造": "针对富有的客户群，加镂花嵌板与其他装饰，弥补葛德文较为简陋的设计"
+      "本章未载": "他的其他委托、著作"
+    tags: [ch13, person, america, interior, anglo_japanese]
+    rel:
+      - ["institutions/herter-brothers.md", "member_of", "公司的首席设计师之一亚历山大·散蒂耶（Alexander Sandier, 1843—1916年）采用了E.W.葛德文（E.W. Godwin）的英日风格设计", "第13章 L175"]
+      - ["persons/edward-william-godwin.md", "influenced_by", "采用了E.W.葛德文（E.W. Godwin）的英日风格设计以及其他不列颠艺术运动的设计师的范例", "第13章 L175"]
+    note: 原文写 `Alexander Sandier`，通行拼法是 Sandier／Sandier 存疑，`name_original` 照录原文，不改。
+  - slug: office-furniture
+    type: "term"
+    title: "办公家具"
+    en: "Office Furniture"
+    sub_type: "furniture_category"
+    sec: "ch13.S05"
+    topic: "ch13-s05-office-furniture"
+    role: "term_anchor"
+    loc: "第13章 L183–L189"
+    desc: "随行政阶层扩张而分化的家具类别：拉盖书桌、旋转办公椅、打字员专用椅、按部门配置的办公桌；它把「职员的自主性」逐步替换为「可替换性」。"
+    trans:
+      name_original: "Office furniture"
+      name_zh: "办公家具"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记 19 世纪后期的形态。"
+      "前提": "制造业扩张带来行政阶层扩张，行政管理专业化"
+      "代表形态": "拉盖书桌（多抽屉、文件架、圆筒形拉盖可上锁）；可旋转办公椅；只能左右转的打字员椅"
+      "设计逻辑": "从「职员自主」到「工序分工」"
+      "本章未载": "20 世纪的办公系统家具"
+    tags: [ch13, term, america, furniture, office]
+    rel:
+      - ["institutions/a-h-andrews-and-co.md", "associated_institution", "随着美国制造业的扩张，办公场所也在扩张，以容纳新的行政阶层", "第13章 L183"]
+      - ["works/wootton-secretary-desk.md", "associated_work", "这里展出的一件非同寻常的家具，是一张由印第安纳波利斯伍顿桌椅公司（Wooton Desk Company of Indianapolis）所生产的秘书办公桌（图13.03）", "第13章 L80"]
+      - ["works/andrews-school-desk.md", "associated_work", "安德鲁公司特色产品之一是课桌，前面有一张橡木折叠椅，后面有写字台", "第13章 L187"]
+    note: 「只能左右转而不能做其他动作」的打字员椅是本节最锋利的一句：家具形态直接编码了工种限制。
+  - slug: phoenix-manufacturing-company
+    type: "institution"
+    title: "凤凰制造公司"
+    en: "Phoenix Manufacturing Company"
+    sub_type: "furniture_manufacturer"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "key_institution"
+    loc: "第13章 L177"
+    desc: "大急流城在内战后建立的第一家大型家具企业，1868 年由威廉·伯基创建；肯德尔 1879 年加入，成为第一代设计师的代表。"
+    trans:
+      name_original: "Phoenix Manufacturing Company"
+      name_zh: "凤凰制造公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在大急流城的起点地位。"
+      "创建": "1868 年，威廉·伯基（生卒年不详）"
+      "地点": "密歇根州大急流城"
+      "地位": "大急流城战后第一家大型家具企业"
+      "设计师": "戴维·W. 肯德尔 1879 年加入"
+      "本章未载": "产量、产品线、停业"
+    tags: [ch13, institution, america, furniture, manufacturer]
+    rel:
+      - ["persons/david-w-kendall.md", "member_of", "戴维·W.肯德尔（David W. Kendall, 1851—1910年）是第一代设计师中的一位，他在1879年加入凤凰家具公司", "第13章 L181"]
+      - ["institutions/grand-rapids-chair-company.md", "associated_institution", "大急流城在内战之后建立的第一个大型的家具企业就是凤凰制造公司（Phoenix Manufacturing Company）", "第13章 L177"]
+    note: 大急流城的企业群在原文里点了五家，卡片只建第一家（凤凰）与最大的一家（座椅公司），其余写进字段。
+  - slug: grand-rapids-chair-company
+    type: "institution"
+    title: "大急流城座椅公司"
+    en: "Grand Rapids Chair Company"
+    sub_type: "furniture_manufacturer"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "key_institution"
+    loc: "第13章 L177"
+    desc: "大急流城家具企业，到 1900 年已在生产 3,000 种样式的家具；它与同城企业一起，使大急流城成为全国家具业的商业利润领头羊。"
+    trans:
+      name_original: "Grand Rapids Chair Company"
+      name_zh: "大急流城座椅公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的样式规模。"
+      "1900 年": "已生产 3,000 种样式的家具"
+      "同城企业": "维德科姆家具公司、纳尔逊-马特公司、伯基和盖伊公司"
+      "产业地位": "全国商业利润的领头羊；70 年代起买家开始光顾工厂，推动每半年一次的家具交易会"
+      "本章未载": "成立年份、雇工人数"
+    tags: [ch13, institution, america, furniture, manufacturer]
+    rel:
+      - ["terms/office-furniture.md", "associated_institution", "以及到1900年时已经在生产3,000种样式家具的大急流城座椅公司（Grand Rapids Chair Company）", "第13章 L177"]
+      - ["institutions/phoenix-manufacturing-company.md", "associated_institution", "大急流城在内战之后建立的第一个大型的家具企业就是凤凰制造公司（Phoenix Manufacturing Company）", "第13章 L177"]
+    note: 「3,000 种样式」这个数字是本节的核心证据：大急流城的策略是样式数量，不是设计质量。
+  - slug: david-w-kendall
+    type: "person"
+    title: "戴维·W. 肯德尔"
+    en: "David W. Kendall"
+    sub_type: "furniture_designer"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "key_person"
+    loc: "第13章 L181"
+    desc: "大急流城第一代家具设计师的代表，1879 年加入凤凰家具公司；设计麦金利椅，并建立了一所培养家具设计师的学校。"
+    trans:
+      name_original: "David W. Kendall"
+      name_zh: "戴维·W. 肯德尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的职业形态与那件椅子。"
+      "生卒": "1851—1910 年"
+      "入职": "1879 年加入凤凰家具公司"
+      "评价": "被撰稿人称为大急流城家具设计师的标尺"
+      "能力": "常去欧洲旅行，熟悉家居风格的历史沿革；也做工艺美术运动与新艺术运动风格"
+      "教育": "建立了一所培养家具设计师的学校"
+      "本章未载": "他的完整作品清单"
+    tags: [ch13, person, america, furniture, designer]
+    rel:
+      - ["institutions/phoenix-manufacturing-company.md", "member_of", "戴维·W.肯德尔（David W. Kendall, 1851—1910年）是第一代设计师中的一位，他在1879年加入凤凰家具公司", "第13章 L181"]
+      - ["works/mckinley-chair.md", "creator_of", "他设计的麦金利椅子常常被人们仿制，这种椅子因总统威廉·麦金利（William McKinley）的购买而得名", "第13章 L181"]
+    note: 「建立了一所培养家具设计师的学校」这一条要保住：它是美国家具业自发做设计教育的少数例子，与第 4 节的公立体系不同路。
+  - slug: mckinley-chair
+    type: "work"
+    title: "麦金利椅"
+    en: "McKinley Chair"
+    sub_type: "furniture"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "representative_work"
+    loc: "第13章 L181"
+    desc: "肯德尔设计的椅子，因总统威廉·麦金利的购买而得名，常被仿制；特征是平正的藤条椅背与椅座、宽平的扶手、两侧各四个垂直的线性支撑物。"
+    trans:
+      name_original: "McKinley chair"
+      name_zh: "麦金利椅"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的形式特征与命名由来。"
+      "命名": "因总统威廉·麦金利的购买而得名"
+      "特征": "平正的藤条椅背和椅座；宽平的扶手；两边各有四个垂直的线性支撑物"
+      "传播": "常常被人们仿制"
+      "本章未载": "尺寸、产量、售价"
+    tags: [ch13, work, america, furniture, design]
+    rel:
+      - ["persons/david-w-kendall.md", "created_by", "他设计的麦金利椅子常常被人们仿制，这种椅子因总统威廉·麦金利（William McKinley）的购买而得名", "第13章 L181"]
+    note: 这张椅子的史料价值在「被仿制」：它说明大急流城的设计一旦被市场接受，就立刻进入无授权的复制链。
+  - slug: a-h-andrews-and-co
+    type: "institution"
+    title: "A.H. 安德鲁有限公司"
+    en: "A.H. Andrews & Co."
+    sub_type: "furniture_manufacturer"
+    sec: "ch13.S05"
+    topic: "ch13-s05-office-furniture"
+    role: "key_institution"
+    loc: "第13章 L185"
+    desc: "芝加哥最大的商业家具制造公司，1865 年由阿尔弗雷德·H. 安德鲁创建；80 年代初员工达 500 人，分部门服务办公室、银行、学校、教堂与住宅。"
+    trans:
+      name_original: "A.H. Andrews & Co."
+      name_zh: "A.H. 安德鲁有限公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的部门化与产品谱。"
+      "创建": "1865 年，阿尔弗雷德·H. 安德鲁（生卒年不详）"
+      "规模": "80 年代初员工 500 人，芝加哥最大的家具企业"
+      "部门": "办公室、银行、学校、教堂、住宅"
+      "业务范围": "家具、室内木制品、五金、彩色玻璃；法庭、饭店、教堂、办公大楼的装饰与装修"
+      "目录": "1886 年产品目录有上百种图样"
+      "本章未载": "工厂面积、年产值"
+    tags: [ch13, institution, america, furniture, office]
+    rel:
+      - ["persons/alfred-h-andrews.md", "created_by", "芝加哥最大的商业家具制造公司是A.H.安德鲁有限公司（A.H.Andrews & Co.），由阿尔弗雷德·H.安德鲁（Alfred H.Andrews，生卒年不详）创建于1865年", "第13章 L185"]
+      - ["works/andrews-school-desk.md", "creator_of", "安德鲁公司特色产品之一是课桌，前面有一张橡木折叠椅，后面有写字台", "第13章 L187"]
+      - ["terms/office-furniture.md", "associated_institution", "分别服务于办公室、银行、学校、教堂和住宅", "第13章 L189"]
+    note: 它是本章「识别新市场并组织生产向新市场进军」的唯一完整案例：部门化本身就是设计管理。
+  - slug: andrews-school-desk
+    type: "work"
+    title: "安德鲁课桌"
+    en: "Andrews School Desk"
+    sub_type: "furniture"
+    sec: "ch13.S05"
+    topic: "ch13-s05-office-furniture"
+    role: "representative_work"
+    loc: "第13章 L187"
+    desc: "安德鲁公司的特色产品：课桌前面有一张橡木折叠椅、后面有写字台，二者合于哥特式的铸铁支架；折叠原理后来被移用到「歌剧院」座椅。"
+    trans:
+      name_original: "Andrews school desk"
+      name_zh: "安德鲁课桌"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记结构与原理移用。"
+      "结构": "橡木折叠椅 + 写字台，合于哥特式铸铁支架"
+      "原理移用": "折叠原理用于带折叠座的「歌剧院」座椅，供礼堂、剧院与其他公共空间"
+      "本章未载": "尺寸、专利、产量"
+    tags: [ch13, work, america, furniture, school]
+    rel:
+      - ["institutions/a-h-andrews-and-co.md", "created_by", "安德鲁公司特色产品之一是课桌，前面有一张橡木折叠椅，后面有写字台", "第13章 L187"]
+      - ["terms/office-furniture.md", "instantiates", "随着课桌成功用于教学，安德鲁公司将这种折叠原理用于带有折叠座的“歌剧院”座椅的生产", "第13章 L187"]
+    note: 「折叠原理从课桌移到剧院座椅」是本章少见的、明确写出「原理移用」的设计史叙述。
+  - slug: alfred-h-andrews
+    type: "person"
+    title: "阿尔弗雷德·H. 安德鲁"
+    en: "Alfred H. Andrews"
+    sub_type: "industrialist"
+    sec: "ch13.S05"
+    topic: "ch13-s05-office-furniture"
+    role: "supporting_person"
+    loc: "第13章 L185"
+    desc: "A.H. 安德鲁有限公司创建者；此前是舍伍德学校家具公司的销售员，1865 年自立门户。"
+    trans:
+      name_original: "Alfred H. Andrews"
+      name_zh: "阿尔弗雷德·H. 安德鲁"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的出身与创业。"
+      "生卒": "生卒年不详"
+      "前职": "舍伍德学校家具公司的销售员（该公司早成立 9 年）"
+      "创业": "1865 年创建 A.H. 安德鲁有限公司"
+      "本章未载": "他的其他投资"
+    tags: [ch13, person, america, furniture, industrialist]
+    rel:
+      - ["institutions/a-h-andrews-and-co.md", "creator_of", "由阿尔弗雷德·H.安德鲁（Alfred H.Andrews，生卒年不详）创建于1865年", "第13章 L185"]
+    note: 「销售员出身」这一条解释了公司的强项：识别市场，而不是工艺。
+  - slug: rookwood-pottery
+    type: "institution"
+    title: "鲁克伍德陶瓷厂"
+    en: "Rookwood Pottery"
+    sub_type: "pottery"
+    sec: "ch13.S05"
+    topic: "ch13-s05-wilde-and-ceramics"
+    role: "key_institution"
+    loc: "第13章 L203"
+    desc: "1880 年由尼克尔斯在辛辛那提创办的艺术陶瓷厂，源于麦克劳林的法国釉下彩试验；产品以釉彩的微妙色调著称，商业成功由经理泰勒实现。"
+    trans:
+      name_original: "Rookwood Pottery"
+      name_zh: "鲁克伍德陶瓷厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的创办、风格与用工。"
+      "创办": "1880 年，玛丽亚·朗沃思·尼克尔斯，得父亲资助"
+      "技术来源": "麦克劳林的法国釉下彩试验"
+      "风格": "早期程式化，后转向自然主义的植物与动物描绘；不如釉彩色调动人"
+      "经营": "尼克尔斯负责艺术，经理威廉·沃茨·泰勒负责商业"
+      "用工": "泰勒赶走一些女性业余画工，试图以男画工取代，但因女性工资低而保留部分女画工（含劳拉·弗莱）"
+      "本章未载": "产量、存续时间、现藏"
+    tags: [ch13, institution, america, ceramics, women]
+    rel:
+      - ["persons/maria-longworth-nichols.md", "created_by", "促使玛丽亚·朗沃思·尼克尔斯（Maria Longworth Nichols, 1849—1932年）在1880年建立了鲁克伍德陶瓷厂", "第13章 L203"]
+      - ["persons/marie-louise-mclaughlin.md", "derived_from", "玛丽·路易丝·麦克劳林（Marie Louise McLaughlin, 1847—1939年）的法国釉下彩技术的试验促使玛丽亚·朗沃思·尼克尔斯（Maria Longworth Nichols, 1849—1932年）在1880年建立了鲁克伍德陶瓷厂", "第13章 L203"]
+      - ["persons/william-watts-taylor.md", "operated_by", "她将商务事宜交托给经理威廉·沃茨·泰勒（William Watts Taylor）", "第13章 L203"]
+    note: 这张卡必须写明用工的性别政治：泰勒既赶走女工又依赖女工，理由是工资低。作者把这层写得很实，卡片不能略。
+  - slug: maria-longworth-nichols
+    type: "person"
+    title: "玛丽亚·朗沃思·尼克尔斯"
+    en: "Maria Longworth Nichols"
+    sub_type: "entrepreneur"
+    sec: "ch13.S05"
+    topic: "ch13-s05-wilde-and-ceramics"
+    role: "key_person"
+    loc: "第13章 L203"
+    desc: "鲁克伍德陶瓷厂创办人（1880），女性创业者，得父亲资助以绕开中产阶级妇女受限的工作环境；对日本美学有强烈兴趣。"
+    trans:
+      name_original: "Maria Longworth Nichols"
+      name_zh: "玛丽亚·朗沃思·尼克尔斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的创业与审美取向。"
+      "生卒": "1849—1932 年"
+      "创业": "1880 年创办鲁克伍德陶瓷厂，得父亲资助"
+      "意义": "绕开妇女甚至中产阶级妇女所从属的受限工作环境"
+      "审美": "对日本美学有强烈兴趣；产品往往更具图解性，而非日本式的形式简约"
+      "本章未载": "她的陶艺训练、家族背景"
+    tags: [ch13, person, america, ceramics, women]
+    rel:
+      - ["institutions/rookwood-pottery.md", "creator_of", "促使玛丽亚·朗沃思·尼克尔斯（Maria Longworth Nichols, 1849—1932年）在1880年建立了鲁克伍德陶瓷厂", "第13章 L203"]
+      - ["persons/marie-louise-mclaughlin.md", "associated_person", "玛丽·路易丝·麦克劳林（Marie Louise McLaughlin, 1847—1939年）的法国釉下彩技术的试验促使玛丽亚·朗沃思·尼克尔斯（Maria Longworth Nichols, 1849—1932年）在1880年建立了鲁克伍德陶瓷厂", "第13章 L203"]
+    note: 「父亲资助」是这张卡的关键：她的创业不是体制内的晋升，是家庭资本的一次绕道。
+  - slug: marie-louise-mclaughlin
+    type: "person"
+    title: "玛丽·路易丝·麦克劳林"
+    en: "Marie Louise McLaughlin"
+    sub_type: "ceramicist"
+    sec: "ch13.S05"
+    topic: "ch13-s05-wilde-and-ceramics"
+    role: "key_person"
+    loc: "第13章 L203"
+    desc: "美国陶瓷艺术家，试验法国釉下彩技术，直接促成鲁克伍德陶瓷厂的建立；1876 年博览会陶瓷展使她留下深刻印象，并使辛辛那提成为女性陶瓷画工中心。"
+    trans:
+      name_original: "Marie Louise McLaughlin"
+      name_zh: "玛丽·路易丝·麦克劳林"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的技术试验与影响。"
+      "生卒": "1847—1939 年"
+      "技术": "法国釉下彩"
+      "影响": "促成鲁克伍德陶瓷厂；使辛辛那提成为女性陶瓷画工中心"
+      "本章未载": "她的著作、作品"
+    tags: [ch13, person, america, ceramics, women]
+    rel:
+      - ["institutions/rookwood-pottery.md", "influenced", "玛丽·路易丝·麦克劳林（Marie Louise McLaughlin, 1847—1939年）的法国釉下彩技术的试验促使玛丽亚·朗沃思·尼克尔斯（Maria Longworth Nichols, 1849—1932年）在1880年建立了鲁克伍德陶瓷厂", "第13章 L203"]
+      - ["events/centennial-exhibition-1876.md", "associated_event", "百年博览会的陶瓷展给玛丽·路易丝·麦克劳林留下了深刻的印象", "第13章 L205"]
+    note: 她是「技术发明者」，尼克尔斯是「创业者」，两张卡分开：本章的因果是技术先于企业。
+  - slug: william-watts-taylor
+    type: "person"
+    title: "威廉·沃茨·泰勒"
+    en: "William Watts Taylor"
+    sub_type: "manager"
+    sec: "ch13.S05"
+    topic: "ch13-s05-wilde-and-ceramics"
+    role: "supporting_person"
+    loc: "第13章 L203"
+    desc: "鲁克伍德陶瓷厂经理，使陶瓷在商业上取得成功；他赶走一些女性业余画工并试图以男画工取代，但因女性工资低而保留部分女工。"
+    trans:
+      name_original: "William Watts Taylor"
+      name_zh: "威廉·沃茨·泰勒"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的经营与用工决策。"
+      "职务": "鲁克伍德陶瓷厂经理"
+      "成绩": "使陶瓷在商业上取得成功"
+      "用工": "赶走部分女性业余画工，试图以男画工取代；因女性工资低而保留部分女工（含劳拉·弗莱）"
+      "本章未载": "生卒、此前经历"
+    tags: [ch13, person, america, ceramics, management]
+    rel:
+      - ["institutions/rookwood-pottery.md", "operated_by", "她将商务事宜交托给经理威廉·沃茨·泰勒（William Watts Taylor）", "第13章 L203"]
+      - ["persons/maria-longworth-nichols.md", "associated_person", "尼克尔斯醉心于企业的艺术层面，她将商务事宜交托给经理威廉·沃茨·泰勒（William Watts Taylor）", "第13章 L203"]
+    note: 他的用工决策是本节性别分析的关键证据：不是偏见，也不是善意，是成本核算。
+  - slug: ott-and-brewer
+    type: "institution"
+    title: "奥特和布鲁尔公司"
+    en: "Ott and Brewer"
+    sub_type: "pottery"
+    sec: "ch13.S05"
+    topic: "ch13-s05-wilde-and-ceramics"
+    role: "supporting_institution"
+    loc: "第13章 L201"
+    desc: "新泽西州特伦顿的陶瓷厂商，1876 年时期美国最成功的陶瓷厂商之一；它的瓷瓶形状与装饰显示出对日本极简主义与空间布置的吸收。"
+    trans:
+      name_original: "Ott and Brewer"
+      name_zh: "奥特和布鲁尔公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的日本影响。"
+      "所在地": "新泽西州特伦顿"
+      "地位": "博览会时期美国最成功的陶瓷厂商之一"
+      "风格": "认可日本设计的特性，接受极简主义与聪敏的空间布置"
+      "本章未载": "成立年份、产量"
+    tags: [ch13, institution, america, ceramics, japan]
+    rel:
+      - ["events/centennial-exhibition-1876.md", "associated_event", "这在奥特和布鲁尔公司（Ott and Brewer）生产的瓷瓶的形状和装饰中显而易见", "第13章 L201"]
+      - ["terms/japonisme.md", "associated_work", "美国的陶瓷设计师认可日本设计的特性，接受那种极简主义和聪敏的空间布置", "第13章 L201"]
+    note: 它是「现有商业厂改良」这一支的代表，与鲁克伍德的「新建艺术厂」相对。
+  - slug: society-of-decorative-arts
+    type: "institution"
+    title: "装饰艺术协会"
+    en: "Society of Decorative Art"
+    sub_type: "arts_organization"
+    sec: "ch13.S05"
+    topic: "ch13-s05-wheeler"
+    role: "key_institution"
+    loc: "第13章 L207"
+    desc: "惠勒在百年博览会次年于纽约建立，目的是「鼓励拥有艺术才华的女性从事盈利产业」；第一年年终约 2,000 名妇女寄来作品，在门市部销售。"
+    trans:
+      name_original: "Society of Decorative Art"
+      name_zh: "装饰艺术协会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的宗旨与运作方式。"
+      "建立": "百年博览会之后的第二年，纽约，惠勒"
+      "宗旨": "鼓励拥有艺术才华的女性从事盈利产业"
+      "门类": "绘画与雕塑、木刻、陶瓷、针织和织锦"
+      "规模": "第一年年终约 2,000 名妇女寄来作品"
+      "组织性质": "从未成为正规企业；董事会主要由富有女性组成，参与属慈善而非投资"
+      "本章未载": "存续时间、分支机构数量"
+    tags: [ch13, institution, america, women, craft]
+    rel:
+      - ["persons/candace-wheeler.md", "created_by", "百年博览会之后的第二年，惠勒在纽约建立了装饰艺术协会", "第13章 L207"]
+      - ["institutions/associated-artists.md", "successor_of", "1883年，惠勒与蒂芙尼分道扬镳，并建立了艺术家联盟", "第13章 L213"]
+    note: 「从未成为正规企业」这一条要保住：它解释了为什么这条路走不通——慈善不能替代投资。
+  - slug: candace-wheeler
+    type: "person"
+    title: "坎迪斯·惠勒"
+    en: "Candace Wheeler"
+    sub_type: "designer_entrepreneur"
+    sec: "ch13.S05"
+    topic: "ch13-s05-wheeler"
+    role: "key_person"
+    loc: "第13章 L205"
+    desc: "美国染织设计师与女性设计事业的推动者；受伦敦皇家艺术刺绣学校启发，建装饰艺术协会（1877 后）与艺术家联盟（1883），并曾与蒂芙尼合作。"
+    trans:
+      name_original: "Candace Wheeler"
+      name_zh: "坎迪斯·惠勒"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的三个组织与一次合作。"
+      "生卒": "1827—1923 年"
+      "启发": "伦敦皇家艺术刺绣学校的女学生刺绣展；她看重的是女性赋权这一时代主题"
+      "组织一": "装饰艺术协会（百年博览会次年后，纽约）"
+      "合作": "1879 年起与蒂芙尼合作；她负责刺绣工坊，设计主要来自蒂芙尼；雇 40 到 50 名女性"
+      "组织二": "艺术家联盟（1883—1907），主要经营染织设计"
+      "本章未载": "她的著作、家族背景"
+    tags: [ch13, person, america, women, textile]
+    rel:
+      - ["institutions/society-of-decorative-arts.md", "creator_of", "百年博览会之后的第二年，惠勒在纽约建立了装饰艺术协会", "第13章 L207"]
+      - ["institutions/associated-artists.md", "creator_of", "1883年，惠勒与蒂芙尼分道扬镳，并建立了艺术家联盟", "第13章 L213"]
+      - ["institutions/royal-school-of-art-needlework.md", "influenced_by", "伦敦的皇家艺术刺绣学校的女学生做的刺绣展对坎迪斯·惠勒（Candace Wheeler, 1827—1923年）来说有着天翻地覆的影响", "第13章 L205"]
+      - ["persons/louis-comfort-tiffany.md", "associated_person", "到了1879年，惠勒已经与路易斯·康福特·蒂芙尼（Louis Comfort Tiffany）合作", "第13章 L209"]
+    note: 她与蒂芙尼的分工要写清：蒂芙尼给概念，她管工坊与生产。这与第 12 章蒂芙尼工作室的组织方式一致。
+  - slug: associated-artists
+    type: "institution"
+    title: "艺术家联盟"
+    en: "Associated Artists"
+    sub_type: "design_firm"
+    sec: "ch13.S05"
+    topic: "ch13-s05-wheeler"
+    role: "key_institution"
+    loc: "第13章 L213"
+    desc: "惠勒 1883 年与蒂芙尼分道扬镳后建立的公司，1883—1907 年成功运作，主要经营染织设计，产品包括高档服装面料与廉价印花棉布。"
+    trans:
+      name_original: "Associated Artists"
+      name_zh: "艺术家联盟"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产品谱与人员。"
+      "建立": "1883 年，惠勒"
+      "运作期": "1883—1907 年"
+      "产品": "高档服装面料与廉价印花棉布；设计如「戏水的鲤鱼」印在丝绸与棉布上"
+      "人员": "卡洛琳·汤森德（首席设计师之一）、伊达·F. 克拉克（总设计师之一）"
+      "目标": "培养女性的经济自立；帮助女性雇员开发自身的设计技能"
+      "本章未载": "年营业额、客户名单"
+    tags: [ch13, institution, america, women, textile]
+    rel:
+      - ["persons/candace-wheeler.md", "created_by", "1883年，惠勒与蒂芙尼分道扬镳，并建立了艺术家联盟", "第13章 L213"]
+      - ["institutions/royal-school-of-art-needlework.md", "associated_institution", "惠勒与鲁克伍德陶瓷厂有所不同，她帮助她的女性雇员开发她们自身的设计技能", "第13章 L213"]
+    note: 与鲁克伍德对照：惠勒培养女工的设计能力，泰勒只按工资留人。这一对照要写进 note。
+  - slug: royal-school-of-art-needlework
+    type: "institution"
+    title: "皇家艺术刺绣学校"
+    en: "Royal School of Art Needlework"
+    sub_type: "craft_school"
+    sec: "ch13.S05"
+    topic: "ch13-s05-wheeler"
+    role: "supporting_institution"
+    loc: "第13章 L205"
+    desc: "1872 年创建于伦敦，意在培养出身书香门第而又时运不济的妇女，使她们靠出售「女红」谋生；它的美国版本成为惠勒事业的模板。"
+    trans:
+      name_original: "Royal School of Art Needlework"
+      name_zh: "皇家艺术刺绣学校"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的宗旨与对惠勒的影响。"
+      "创建": "1872 年，伦敦"
+      "对象": "出身书香门第而又时运不济的妇女"
+      "目的": "使她们靠出售「女红」谋生"
+      "影响": "惠勒把它看作女性赋权之场所，据此建美国的对应机构"
+      "本章未载": "创办人、课程、存续"
+    tags: [ch13, institution, britain, women, craft]
+    rel:
+      - ["persons/candace-wheeler.md", "influenced", "惠勒将皇家艺术刺绣学校看作是女性赋权之场所", "第13章 L205"]
+      - ["institutions/society-of-decorative-arts.md", "predecessor_of", "如同这所学校在伦敦的那些创始者们一样，惠勒想要培养那些受过教育的中产阶级妇女", "第13章 L205"]
+    note: 它的美国移植者（史密斯）对它的评价是负面的：「使得她们变得不男不女并试图插手男性事物」——这句要写进字段，它暴露了当时的分歧。
+
+  - slug: rococo-revival
+    type: "term"
+    title: "洛可可复兴"
+    en: "Rococo Revival"
+    sub_type: "style_revival"
+    sec: "ch13.S05"
+    topic: "ch13-s05-furniture-revival"
+    role: "term_anchor"
+    loc: "第13章 L157–L163"
+    desc: "19 世纪 50 年代至 60 年代早期在美国占主导的家具风格，以曲线、镂刻与昂贵材料为特征；贝尔特是它的领军人物，托马斯·戴的形式也常被归入这一趣味。"
+    trans:
+      name_original: "Rococo revival"
+      name_zh: "洛可可复兴"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在美国家具业的时段与代表。"
+      "时段": "19 世纪 50 年代至 60 年代早期"
+      "代表": "约翰·亨利·贝尔特（座椅与长沙发椅）"
+      "特征": "曲线体量、精细镂刻、马鬃填充与丝绸覆盖"
+      "市场": "奢侈品；劳动密集，受机器化影响小"
+      "本章未载": "与欧洲洛可可原型的风格学比较"
+    tags: [ch13, term, america, furniture, revival]
+    rel:
+      - ["persons/john-henry-belter.md", "associated_person", "洛可可复兴自19世纪50年代至60年代早期在美国家具制造领域占据着重要的位置", "第13章 L157"]
+      - ["persons/thomas-day.md", "associated_person", "尽管学者们还没有在戴的作品中看出特定的非洲美学，但它们还是具有激越的曲线和华饰", "第13章 L163"]
+      - ["terms/gothic-revival.md", "associated_work", "在此之前，希腊复兴风格尤为流行，尽管为了求新，希腊样式的家具常常夹杂着一些哥特式和洛可可式的细节", "第13章 L155"]
+    note: 它与 `terms/gothic-revival` 是同一批复兴风格里的两支。卡片把两者的先后写进字段：希腊复兴在前，哥特与洛可可在后。

@@ -1,0 +1,389 @@
+
+  - slug: riverside-press
+    type: "institution"
+    title: "河畔印刷所"
+    en: "Riverside Press"
+    sub_type: "press"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rogers-and-updike"
+    role: "institution"
+    loc: "第13章 L770"
+    desc: "霍顿·米夫林公司旗下的印刷所；1896 年罗杰斯到此开始书籍设计师的生涯，公司给他很大的自由。"
+    trans:
+      name_original: "Riverside Press"
+      name_zh: "河畔印刷所"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为罗杰斯的起点。"
+      "隶属": "霍顿·米夫林公司"
+      "地点": "波士顿"
+      "1896": "罗杰斯来此，开始书籍设计师的生涯"
+      "条件": "公司给予他很大的自由去发挥自己的想法"
+      "本章未载": "建厂年、设备、出版书目"
+    tags: [ch13, institution, america, press, book]
+    rel:
+      - ["institutions/houghton-mifflin.md", "part_of", "它是霍顿·米夫林公司（Houghton Mifflin & Company）的子公司", "第13章 L770"]
+      - ["persons/bruce-rogers.md", "host_of", "1896年，罗杰斯来到河畔印刷所", "第13章 L770"]
+    note: 这张卡是「印刷所—出版社」关系的实例：设计自由来自母公司的财力。
+
+  - slug: houghton-mifflin
+    type: "institution"
+    title: "霍顿·米夫林公司"
+    en: "Houghton Mifflin & Company"
+    sub_type: "publisher"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rogers-and-updike"
+    role: "institution"
+    loc: "第13章 L770"
+    desc: "波士顿出版社，河畔印刷所的母公司；本书只在一句里提到。"
+    trans:
+      name_original: "Houghton Mifflin & Company"
+      name_zh: "霍顿·米夫林公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与河畔印刷所的隶属关系。"
+      "地点": "波士顿"
+      "子公司": "河畔印刷所"
+      "本章未载": "创办年、书目"
+    tags: [ch13, institution, america, publisher]
+    rel:
+      - ["institutions/riverside-press.md", "operates", "它是霍顿·米夫林公司（Houghton Mifflin & Company）的子公司", "第13章 L770"]
+    note: 只建关系。
+
+  - slug: modern-art-magazine
+    type: "publication"
+    title: "《现代艺术》"
+    en: "Modern Art"
+    sub_type: "periodical"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rogers-and-updike"
+    role: "source_text"
+    loc: "第13章 L752"
+    desc: "J.M. 鲍尔斯的杂志，罗杰斯为它做兼职版式设计；后被 L. 普朗公司并购。"
+    trans:
+      name_original: "Modern Art"
+      name_zh: "《现代艺术》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与罗杰斯的关系。"
+      "主办": "J.M. 鲍尔斯"
+      "罗杰斯的角色": "兼职版式设计师"
+      "归属变化": "为 L. 普朗公司所并购"
+      "本章未载": "期数、内容"
+    tags: [ch13, publication, america, periodical, design]
+    rel:
+      - ["persons/j-m-bowles.md", "published_by", "为J.M.鲍尔斯（J.M.Bowles）的杂志《现代艺术》（Modern Art）做兼职版式设计师", "第13章 L752"]
+      - ["institutions/l-prang-and-company.md", "merged_into", "该杂志为L.普朗公司（L.Prang and Company）所并购", "第13章 L752"]
+      - ["persons/bruce-rogers.md", "contributor_to", "为J.M.鲍尔斯（J.M.Bowles）的杂志《现代艺术》（Modern Art）做兼职版式设计师", "第13章 L752"]
+    note: 罗杰斯的第一份设计工作不在印刷所，而在杂志社。
+
+  - slug: j-m-bowles
+    type: "person"
+    title: "J.M. 鲍尔斯"
+    en: "J.M. Bowles"
+    sub_type: "editor"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rogers-and-updike"
+    role: "associated_person"
+    loc: "第13章 L752"
+    desc: "《现代艺术》杂志的主办者；本书只在一句里提到。"
+    trans:
+      name_original: "J.M. Bowles"
+      name_zh: "J.M. 鲍尔斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与杂志的关系。"
+      "杂志": "《现代艺术》"
+      "本章未载": "生平"
+    tags: [ch13, person, america, editor]
+    rel:
+      - ["publications/modern-art-magazine.md", "associated_person", "为J.M.鲍尔斯（J.M.Bowles）的杂志《现代艺术》（Modern Art）做兼职版式设计师", "第13章 L752"]
+    note: 只建关系。
+
+  - slug: montaigne-typeface
+    type: "term"
+    title: "蒙台涅体"
+    en: "Montaigne"
+    sub_type: "typeface"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rogers-and-updike"
+    role: "term_anchor"
+    loc: "第13章 L772"
+    desc: "罗杰斯的第一种字体，依据詹森的先例；十二年后他又做出杉多尔体。"
+    trans:
+      name_original: "Montaigne"
+      name_zh: "蒙台涅体"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的先后关系。"
+      "设计者": "布鲁斯·罗杰斯"
+      "依据": "尼古拉斯·詹森的先例"
+      "次序": "先于杉多尔体 12 年"
+      "本章未载": "字重、字号、铸造者"
+    tags: [ch13, term, america, typeface, rogers]
+    rel:
+      - ["persons/bruce-rogers.md", "creator_of", "这种超越在他的第二种字体杉多尔中表现出来，这是在蒙台涅12年之后设计的", "第13章 L772"]
+      - ["terms/centaur-typeface.md", "predecessor_of", "这是在蒙台涅12年之后设计的", "第13章 L772"]
+      - ["persons/nicholas-jenson.md", "derived_from", "尽管又一次依靠了詹森的先例", "第13章 L772"]
+    note: 卡片把「12 年」写进字段：两种字体是同一路线的两次尝试。
+
+  - slug: centaur-typeface
+    type: "term"
+    title: "杉多尔体"
+    en: "Centaur"
+    sub_type: "typeface"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rogers-and-updike"
+    role: "term_anchor"
+    loc: "第13章 L772"
+    desc: "罗杰斯的第二种字体，仍依詹森先例而「青出于蓝」；用于排印莫里斯·德·盖兰的《杉多尔》，1915 年（图 13.23）。"
+    trans:
+      name_original: "Centaur"
+      name_zh: "杉多尔体"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的来源与代表作。"
+      "设计者": "布鲁斯·罗杰斯"
+      "依据": "尼古拉斯·詹森的古老字体"
+      "评价": "创造出一种精美的字体，青出于蓝而胜于蓝"
+      "代表作": "莫里斯·德·盖兰《杉多尔》，1915（图 13.23）"
+      "本章未载": "字重、商业发行"
+    tags: [ch13, term, america, typeface, rogers]
+    rel:
+      - ["persons/bruce-rogers.md", "creator_of", "这种超越在他的第二种字体杉多尔中表现出来", "第13章 L772"]
+      - ["publications/the-centaur.md", "visualized_in", "图 13.23: 莫里斯·德·盖兰的《杉多尔》，以布鲁斯·罗杰斯的杉多尔字体排印，1915 年。", "第13章 L764"]
+      - ["terms/montaigne-typeface.md", "successor_of", "这是在蒙台涅12年之后设计的", "第13章 L772"]
+    note: 图注把书名与字体名都写作「杉多尔」，卡片用英文区分 Centaur 与 The Centaur。
+
+  - slug: the-centaur
+    type: "publication"
+    title: "《杉多尔》"
+    en: "The Centaur"
+    sub_type: "book"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rogers-and-updike"
+    role: "source_text"
+    loc: "第13章 L764"
+    desc: "莫里斯·德·盖兰的作品，1915 年以罗杰斯的杉多尔体排印，见本书图 13.23。"
+    trans:
+      name_original: "The Centaur"
+      name_zh: "《杉多尔》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的排印与图版。"
+      "作者": "莫里斯·德·盖兰"
+      "英译": "乔治·B. 艾夫斯（George B. Ives）"
+      "排印": "布鲁斯·罗杰斯的杉多尔体"
+      "年代": "1915"
+      "版权": "Beinecke Rare Book and Manuscript Library, Yale University"
+    tags: [ch13, publication, america, book, typography]
+    rel:
+      - ["persons/bruce-rogers.md", "published_by", "图 13.23: 莫里斯·德·盖兰的《杉多尔》，以布鲁斯·罗杰斯的杉多尔字体排印，1915 年。", "第13章 L764"]
+      - ["terms/centaur-typeface.md", "instantiates", "以布鲁斯·罗杰斯的杉多尔字体排印", "第13章 L764"]
+    note: 图版文字为英文原版扉页，卡片照录译者名。
+
+  - slug: daniel-berkeley-updike
+    type: "person"
+    title: "丹尼尔·伯克利·阿普迪克"
+    en: "Daniel Berkeley Updike"
+    sub_type: "printer"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rogers-and-updike"
+    role: "key_person"
+    loc: "第13章 L782"
+    desc: "1860—1941，先在河畔印刷所工作，1893 年离开并创建乐山印刷所，成为美国历史上首屈一指的印刷厂；1922 年出版《印刷字体拾遗》。"
+    trans:
+      name_original: "Daniel Berkeley Updike"
+      name_zh: "丹尼尔·伯克利·阿普迪克"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的印刷所与著作。"
+      "生卒": "1860—1941"
+      "前职": "河畔印刷所（罗杰斯到任之前）"
+      "创业": "1893 年离开，创建乐山印刷所"
+      "地位": "美国历史上首屈一指的印刷厂"
+      "风格转向": "从工艺美术运动的厚重装饰，转向文艺复兴书籍的理性秩序"
+      "著作": "《印刷字体拾遗：历史、形式和应用》两卷本，1922"
+    tags: [ch13, person, america, printer, typography]
+    rel:
+      - ["institutions/riverside-press.md", "member_of", "在罗杰斯到河畔印刷所之前，丹尼尔·伯克利·阿普迪克（Daniel Berkeley Updike, 1860—1941年）在那里工作", "第13章 L782"]
+      - ["institutions/merrymount-press.md", "creator_of", "他在1893年离开，并创建了乐山印刷所", "第13章 L782"]
+      - ["publications/printing-types.md", "author_of", "阿普迪克在1922年出版了两卷本的《印刷字体拾遗：历史、形式和应用》", "第13章 L788"]
+      - ["publications/altar-book.md", "commissioned_by", "《圣坛之书》显现出阿普迪克对工艺美术运动的痴迷", "第13章 L786"]
+    note: 卡片保留他的风格转向：从莫里斯式厚重到文艺复兴秩序，这是本章的收束论点。
+
+  - slug: merrymount-press
+    type: "institution"
+    title: "乐山印刷所"
+    en: "Merrymount Press"
+    sub_type: "press"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rogers-and-updike"
+    role: "institution"
+    loc: "第13章 L782"
+    desc: "阿普迪克 1893 年创建于波士顿，本书称其为美国历史上首屈一指的印刷厂。"
+    trans:
+      name_original: "Merrymount Press"
+      name_zh: "乐山印刷所"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的地位与代表作。"
+      "创建": "1893 年，阿普迪克"
+      "地点": "波士顿"
+      "地位": "美国历史上首屈一指的印刷厂"
+      "代表作": "《圣坛之书》，古德休设计，三年完成"
+      "风格": "受英国圣公会与工艺美术运动影响，后转向文艺复兴秩序"
+      "本章未载": "设备、工匠人数、书目"
+    tags: [ch13, institution, america, press, book]
+    rel:
+      - ["persons/daniel-berkeley-updike.md", "associated_institution", "他在1893年离开，并创建了乐山印刷所", "第13章 L782"]
+      - ["publications/altar-book.md", "published_by", "用三年时间完成（图13.24）", "第13章 L784"]
+    note: 只建关系，印刷所史留给阿普迪克卡。
+
+  - slug: altar-book
+    type: "publication"
+    title: "《圣坛之书》"
+    en: "The Altar Book"
+    sub_type: "book"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rogers-and-updike"
+    role: "source_text"
+    loc: "第13章 L784"
+    desc: "阿普迪克主持、古德休设计，用三年完成（图 13.24）；古德休为此设计「乐山」字体，依据詹森的古老字体。"
+    trans:
+      name_original: "The Altar Book"
+      name_zh: "《圣坛之书》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的设计与字体。"
+      "出版": "乐山印刷所"
+      "设计": "伯特伦·格罗夫纳·古德休，用三年时间完成"
+      "字体": "「乐山」，依据尼古拉斯·詹森的古老字体设计"
+      "图版": "图 13.24，1896"
+      "意义": "显现出阿普迪克对工艺美术运动的痴迷，此后他改换这种厚重装饰风格"
+    tags: [ch13, publication, america, book, typography]
+    rel:
+      - ["institutions/merrymount-press.md", "published_by", "用三年时间完成（图13.24）", "第13章 L784"]
+      - ["persons/bertram-grosvenor-goodhue.md", "illustrated_by", "古德休为这本书设计了一种特殊的字体——“乐山”", "第13章 L784"]
+      - ["terms/merrymount-typeface.md", "contains", "古德休为这本书设计了一种特殊的字体——“乐山”", "第13章 L784"]
+      - ["persons/herbert-horne.md", "associated_person", "最后，他还请来了英国设计师赫伯特·霍恩", "第13章 L786"]
+    note: 这本书是「工艺美术运动在美国印刷上的顶点」，也是阿普迪克转向的起点。
+
+  - slug: merrymount-typeface
+    type: "term"
+    title: "乐山体"
+    en: "Merrymount"
+    sub_type: "typeface"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rogers-and-updike"
+    role: "term_anchor"
+    loc: "第13章 L784"
+    desc: "古德休为《圣坛之书》设计的字体，与当时许多字体一样依据尼古拉斯·詹森的古老字体。"
+    trans:
+      name_original: "Merrymount"
+      name_zh: "乐山体"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的来源。"
+      "设计者": "伯特伦·格罗夫纳·古德休"
+      "场合": "《圣坛之书》"
+      "依据": "尼古拉斯·詹森的古老字体，与当时许多其他字体相同"
+      "本章未载": "字重、铸造者"
+    tags: [ch13, term, america, typeface, book]
+    rel:
+      - ["persons/bertram-grosvenor-goodhue.md", "creator_of", "古德休为这本书设计了一种特殊的字体——“乐山”", "第13章 L784"]
+      - ["persons/nicholas-jenson.md", "derived_from", "它是依据尼古拉斯·詹森的古老字体设计的", "第13章 L784"]
+    note: 与杉多尔体同源（詹森），但一个是英国设计师在美国，一个是美国人自造。
+
+  - slug: nicholas-jenson
+    type: "person"
+    title: "尼古拉斯·詹森"
+    en: "Nicolas Jenson"
+    sub_type: "printer"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rogers-and-updike"
+    role: "associated_person"
+    loc: "第13章 L784"
+    desc: "15 世纪威尼斯印刷商，其字体成为罗杰斯与古德休等人反复回到的源头；本书只作参照提到。"
+    trans:
+      name_original: "Nicolas Jenson"
+      name_zh: "尼古拉斯·詹森"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他作为字体源头的位置。"
+      "时代": "15 世纪"
+      "地点": "威尼斯"
+      "影响": "杉多尔体、乐山体都依据其字体"
+      "本章未载": "生卒、印刷书目"
+    tags: [ch13, person, typography, renaissance]
+    rel:
+      - ["terms/centaur-typeface.md", "influenced", "尽管又一次依靠了詹森的先例", "第13章 L772"]
+      - ["terms/merrymount-typeface.md", "influenced", "它是依据尼古拉斯·詹森的古老字体设计的", "第13章 L784"]
+    note: 只建关系。
+
+  - slug: herbert-horne
+    type: "person"
+    title: "赫伯特·霍恩"
+    en: "Herbert Horne"
+    sub_type: "designer"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rogers-and-updike"
+    role: "associated_person"
+    loc: "第13章 L786"
+    desc: "英国设计师，阿普迪克在《圣坛之书》之后请他来参与设计。"
+    trans:
+      name_original: "Herbert Horne"
+      name_zh: "赫伯特·霍恩"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这次邀请。"
+      "国籍": "英国"
+      "身份": "设计师"
+      "关系": "阿普迪克请他来参与《圣坛之书》之后的工作"
+      "本章未载": "生平、作品"
+    tags: [ch13, person, britain, designer, book]
+    rel:
+      - ["publications/altar-book.md", "associated_person", "最后，他还请来了英国设计师赫伯特·霍恩", "第13章 L786"]
+      - ["persons/daniel-berkeley-updike.md", "associated_person", "最后，他还请来了英国设计师赫伯特·霍恩", "第13章 L786"]
+    note: 只建关系。
+
+  - slug: printing-types
+    type: "publication"
+    title: "《印刷字体拾遗：历史、形式和应用》"
+    en: "Printing Types: Their History, Forms and Use"
+    sub_type: "book"
+    sec: "ch13.S14"
+    topic: "ch13-s14-rogers-and-updike"
+    role: "source_text"
+    loc: "第13章 L788"
+    desc: "阿普迪克 1922 年的两卷本著作，本书称其「为印刷业树碑立传」。"
+    trans:
+      name_original: "Printing Types: Their History, Forms and Use"
+      name_zh: "《印刷字体拾遗：历史、形式和应用》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的规模与评价。"
+      "出版": "1922 年，两卷本"
+      "作者": "丹尼尔·伯克利·阿普迪克"
+      "评价": "为印刷业树碑立传"
+      "内容": "重估古德休的乐山字体以及其他「艺术」字体"
+      "本章未载": "具体版本、插图"
+    tags: [ch13, publication, america, typography, book]
+    rel:
+      - ["persons/daniel-berkeley-updike.md", "authored_by", "阿普迪克在1922年出版了两卷本的《印刷字体拾遗：历史、形式和应用》", "第13章 L788"]
+      - ["terms/merrymount-typeface.md", "commentator_on", "至此，他已重估了古德休的乐山字体以及其他“艺术”字体", "第13章 L788"]
+    note: 这本书把本章的字体线索收束为史学：设计者开始写自己的历史。

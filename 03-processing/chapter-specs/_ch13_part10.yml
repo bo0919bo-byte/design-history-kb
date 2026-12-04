@@ -1,0 +1,525 @@
+
+  - slug: worlds-columbian-exposition-1893
+    type: "event"
+    title: "世界哥伦比亚博览会"
+    en: "World's Columbian Exposition"
+    sub_type: "worlds_fair"
+    sec: "ch13.S12"
+    topic: "ch13-s12-white-city"
+    role: "event_anchor"
+    loc: "第13章 L446–L458"
+    desc: "1893 年芝加哥的世博会，又称「怀特城」；本书以它为一个时代的分界：蒸汽机时代在此终结，电器时代开始。"
+    trans:
+      name_original: "World's Columbian Exposition"
+      name_zh: "世界哥伦比亚博览会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的象征意义与空间构成。"
+      "时间地点": "1893 年，芝加哥"
+      "别称": "怀特城（White City）"
+      "象征": "蒸汽机时代终结，电器时代开始；学院风格建筑未反映新时代，电灯的光芒却昭示未来"
+      "电力": "西屋电气建成世界上最大的发电厂，产能据称相当于芝加哥商业区用电量的两到三倍"
+      "空间": "电器大楼、爱迪生光之塔、妇女馆、达荷美村、开罗街"
+      "殖民面": "工业世界与殖民地土著社会被并置展示"
+    tags: [ch13, event, america, exposition, electricity]
+    rel:
+      - ["persons/daniel-burnham.md", "operated_by", "博览会上丹尼尔·彭汉（Daniel Burnham, 1846—1912年）领军的学院风格的建筑并没有反映出这个新时代", "第13章 L446"]
+      - ["institutions/westinghouse-electric.md", "host_of", "西屋电气公司（Westinghouse Company）建立了世界上最大的发电厂", "第13章 L446"]
+      - ["works/womens-building-1893.md", "host_of", "芝加哥博览会也有一个妇女馆，其室内环境由坎迪斯·惠勒（Candace Wheeler）规划和设计", "第13章 L454"]
+      - ["events/dahomey-village-1893.md", "host_of", "达荷美村的表演就是一个例子", "第13章 L456"]
+      - ["works/edison-light-tower.md", "host_of", "凤凰玻璃公司建造了爱迪生光之塔", "第13章 L448"]
+    note: 底本 L446 把 1876 年的博览会也写作「世界哥伦比亚博览会」，与前文费城百年博览会矛盾；卡片按 1893 年立，把矛盾留在章级注记里。
+
+  - slug: daniel-burnham
+    type: "person"
+    title: "丹尼尔·彭汉"
+    en: "Daniel Burnham"
+    sub_type: "architect"
+    sec: "ch13.S12"
+    topic: "ch13-s12-white-city"
+    role: "key_person"
+    loc: "第13章 L446"
+    desc: "1846—1912，芝加哥世博会建筑的总负责人；其学院风格建筑被本书判为「没有反映出新时代」，与电灯形成对照。"
+    trans:
+      name_original: "Daniel Burnham"
+      name_zh: "丹尼尔·彭汉"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他在 1893 年世博会中的角色与本书的评价。"
+      "生卒": "1846—1912"
+      "角色": "领军博览会建筑"
+      "风格": "学院风格（Beaux-Arts）"
+      "评价": "并没有反映出这个新时代，哪怕是少许的光芒"
+      "对照": "每晚将夜空照得通亮的电灯「明白地昭示了未来」"
+      "本章未载": "芝加哥规划、个体建筑作品"
+    tags: [ch13, person, america, architect, exposition]
+    rel:
+      - ["events/worlds-columbian-exposition-1893.md", "associated_event", "博览会上丹尼尔·彭汉（Daniel Burnham, 1846—1912年）领军的学院风格的建筑并没有反映出这个新时代", "第13章 L446"]
+    note: 卡片保留本书的负面判断：建筑与时代错位，这是全章对「风格滞后于技术」最直接的一次表态。
+
+  - slug: edison-light-tower
+    type: "work"
+    title: "爱迪生光之塔"
+    en: "Edison Tower of Light"
+    sub_type: "installation"
+    sec: "ch13.S12"
+    topic: "ch13-s12-white-city"
+    role: "artifact"
+    loc: "第13章 L448"
+    desc: "凤凰玻璃公司为 1893 年世博会电器大楼建造的灯光装置：78 英尺高中轴，饰彩色光球，闪光时呈现不同图案，塔顶冠一只刻花玻璃白炽灯。"
+    trans:
+      name_original: "Tower of Light"
+      name_zh: "爱迪生光之塔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的形制与位置。"
+      "建造者": "凤凰玻璃公司"
+      "位置": "电器大楼"
+      "形制": "78 英尺高的中轴，饰以各种彩色光球，闪光时可呈现不同图案"
+      "塔顶": "一只巨大的用刻花玻璃制成的白炽灯"
+      "图版": "图 13.16"
+      "版权": "Library of Congress"
+    tags: [ch13, work, america, electricity, exhibition]
+    rel:
+      - ["institutions/phoenix-glass-company.md", "created_by", "凤凰玻璃公司建造了爱迪生光之塔", "第13章 L448"]
+      - ["events/worlds-columbian-exposition-1893.md", "located_at", "凤凰玻璃公司建造了爱迪生光之塔，它拥有78英尺高的中轴", "第13章 L448"]
+      - ["persons/thomas-edison.md", "associated_person", "图 13.16: 托马斯·爱迪生，光之塔，电器大楼，世界哥伦比亚博览会，1893 年。", "第13章 L451"]
+    note: 图注把塔归到爱迪生名下，正文说是凤凰玻璃公司建造——卡片把建造者与冠名者分开写。
+
+  - slug: phoenix-glass-company
+    type: "institution"
+    title: "凤凰玻璃公司"
+    en: "Phoenix Glass Company"
+    sub_type: "manufactory"
+    sec: "ch13.S12"
+    topic: "ch13-s12-white-city"
+    role: "producer"
+    loc: "第13章 L448"
+    desc: "为 1893 年世博会建造爱迪生光之塔的玻璃制造商；本书只记这一件事。"
+    trans:
+      name_original: "Phoenix Glass Company"
+      name_zh: "凤凰玻璃公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它建造光之塔。"
+      "作品": "爱迪生光之塔（电器大楼，1893）"
+      "工艺": "刻花玻璃（塔顶白炽灯罩）"
+      "本章未载": "公司史、其他产品"
+    tags: [ch13, institution, america, glass, exhibition]
+    rel:
+      - ["works/edison-light-tower.md", "creator_of", "凤凰玻璃公司建造了爱迪生光之塔", "第13章 L448"]
+    note: 只建关系，不扩写公司史。
+
+  - slug: womens-building-1893
+    type: "work"
+    title: "1893 年世博会妇女馆"
+    en: "Women's Building, 1893"
+    sub_type: "building"
+    sec: "ch13.S12"
+    topic: "ch13-s12-white-city"
+    role: "artifact"
+    loc: "第13章 L454"
+    desc: "芝加哥世博会的妇女馆，室内由坎迪斯·惠勒规划；展品以艺术与工艺为主，本书把它读作妇女在经济中被边缘化的证据。"
+    trans:
+      name_original: "Women's Building"
+      name_zh: "妇女馆"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的室内设计与展品取向。"
+      "室内": "坎迪斯·惠勒规划和设计"
+      "展品目录": "《妇女馆的艺术与工艺》，莫德·豪·埃利奥特编"
+      "展品取向": "艺术与工艺；没有妇女参与技术革新的痕迹"
+      "史学判断": "对艺术与工艺的强调再次说明妇女在美国经济中处于边缘地位"
+      "政治后果": "筹划者维护了宗法社会的秩序：妇女可在工艺领域生产，却不在国家新兴产业的圆桌上"
+    tags: [ch13, work, america, exposition, women]
+    rel:
+      - ["persons/candace-wheeler.md", "created_by", "芝加哥博览会也有一个妇女馆，其室内环境由坎迪斯·惠勒（Candace Wheeler）规划和设计", "第13章 L454"]
+      - ["publications/art-and-handicraft-in-the-womens-building.md", "visualized_in", "莫德·豪·埃利奥特（Maud Howe Elliott）编辑了名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录", "第13章 L454"]
+      - ["terms/womens-pavilion-1876.md", "successor_of", "追随费城百年博览会的脚步，芝加哥博览会也有一个妇女馆", "第13章 L454"]
+    note: 与 1876 年妇女馆成对：两届都把妇女放在「艺术与工艺」，本书把这条延续读成退化而非进步。
+
+  - slug: art-and-handicraft-in-the-womens-building
+    type: "publication"
+    title: "《妇女馆的艺术与工艺》"
+    en: "Art and Handicraft in the Women's Building"
+    sub_type: "exhibition_catalogue"
+    sec: "ch13.S12"
+    topic: "ch13-s12-white-city"
+    role: "source_text"
+    loc: "第13章 L454"
+    desc: "1893 年世博会妇女馆的展品目录，莫德·豪·埃利奥特编；本书用它证明目录里没有妇女参与技术革新的痕迹。"
+    trans:
+      name_original: "Art and Handicraft in the Women's Building"
+      name_zh: "《妇女馆的艺术与工艺》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的编者与史料价值。"
+      "性质": "展品目录"
+      "编者": "莫德·豪·埃利奥特"
+      "内容取向": "艺术与工艺"
+      "史料判断": "目录上没有妇女参与技术革新的痕迹"
+      "本章未载": "出版者、页数、具体展品清单"
+    tags: [ch13, publication, america, women, catalogue]
+    rel:
+      - ["persons/maud-howe-elliott.md", "compiled_by", "莫德·豪·埃利奥特（Maud Howe Elliott）编辑了名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录", "第13章 L454"]
+      - ["works/womens-building-1893.md", "source_of", "莫德·豪·埃利奥特（Maud Howe Elliott）编辑了名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录", "第13章 L454"]
+    note: 这本书是本章「缺席的证据」：用目录证明没有的东西，比用展品证明更难。
+
+  - slug: maud-howe-elliott
+    type: "person"
+    title: "莫德·豪·埃利奥特"
+    en: "Maud Howe Elliott"
+    sub_type: "editor"
+    sec: "ch13.S12"
+    topic: "ch13-s12-white-city"
+    role: "key_person"
+    loc: "第13章 L454"
+    desc: "1893 年世博会妇女馆展品目录的编者；本书只记她的编辑身份。"
+    trans:
+      name_original: "Maud Howe Elliott"
+      name_zh: "莫德·豪·埃利奥特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她与目录的关系。"
+      "角色": "展品目录编者"
+      "关联机构": "1893 年世博会妇女馆"
+      "本章未载": "生平、其他著作"
+    tags: [ch13, person, america, women, editor]
+    rel:
+      - ["publications/art-and-handicraft-in-the-womens-building.md", "compiler_of", "莫德·豪·埃利奥特（Maud Howe Elliott）编辑了名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录", "第13章 L454"]
+    note: 只建关系。
+
+  - slug: dahomey-village-1893
+    type: "event"
+    title: "达荷美村表演"
+    en: "Dahomey Village"
+    sub_type: "ethnographic_display"
+    sec: "ch13.S12"
+    topic: "ch13-s12-white-city"
+    role: "event_anchor"
+    loc: "第13章 L456"
+    desc: "1893 年世博会的殖民地展示项目，以舞蹈、仪式、歌唱、吟诵与作战呐喊作为「异域风情」表演；本书把它作为博览会殖民面的例证。"
+    trans:
+      name_original: "Dahomey Village"
+      name_zh: "达荷美村"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的表演内容与批判位置。"
+      "内容": "舞蹈和其他仪式，歌唱、吟诵，以及作战时的呐喊"
+      "售卖物": "奇特古雅的手工雕刻、家用器具、彪悍的武器"
+      "对照": "与工业世界展品的机器、艺术、农产品并置，形成「天差地别」的分野"
+      "批判": "利用土著人的表演为殖民关系涂脂抹粉，辩称不必让科学技术惠及他们"
+      "本章未载": "展期、组织者、观众人数"
+    tags: [ch13, event, america, colonialism, exposition]
+    rel:
+      - ["events/worlds-columbian-exposition-1893.md", "part_of", "达荷美村的表演就是一个例子", "第13章 L456"]
+    note: 这张卡是本章殖民批判的落点，与第 12 章刚果展、爪哇蜡染构成跨章的一条线。
+
+  - slug: lawrence-godkin
+    type: "person"
+    title: "劳伦斯·戈德金"
+    en: "Lawrence Godkin"
+    sub_type: "editor"
+    sec: "ch13.S13"
+    topic: "ch13-s13-print-technology"
+    role: "key_person"
+    loc: "第13章 L462"
+    desc: "《民族报》编辑，1874 年造出「多彩文明」一词描述美国文化的没落；本书用他代表对印刷图像扩散的精英焦虑。"
+    trans:
+      name_original: "Lawrence Godkin"
+      name_zh: "劳伦斯·戈德金"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的造词与判断。"
+      "身份": "《民族报》（The Nation）编辑"
+      "时间": "1874 年一篇文章"
+      "造词": "「多彩文明」（chromo-civilization）"
+      "判断": "印刷图像的生产，尤其是美术图像的生产，标示着社会的堕落"
+      "本章未载": "生平、其他政论"
+    tags: [ch13, person, america, editor, criticism]
+    rel:
+      - ["terms/chromo-civilization.md", "creator_of", "《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）创造了“多彩文明”（chromo-civilization）这个词", "第13章 L462"]
+      - ["publications/the-nation.md", "associated_work", "《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）", "第13章 L462"]
+    note: 他的判断与本章立场相反：本章认为图像扩散是结构转变，他只看到堕落。
+
+  - slug: chromo-civilization
+    type: "term"
+    title: "多彩文明"
+    en: "Chromo-civilization"
+    sub_type: "polemic_term"
+    sec: "ch13.S13"
+    topic: "ch13-s13-print-technology"
+    role: "term_anchor"
+    loc: "第13章 L462"
+    desc: "戈德金 1874 年造的贬义词，由彩色平版印刷（「多彩石印版」）衍生，用来指美国文化的没落。"
+    trans:
+      name_original: "Chromo-civilization"
+      name_zh: "多彩文明"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的来源与所指。"
+      "造词者": "劳伦斯·戈德金，1874"
+      "词源": "彩色平版印刷／「多彩石印版」，一种因平版印刷术而可能的批量彩色印刷"
+      "所指": "美国文化的没落"
+      "逻辑": "图像（尤其美术图像）的批量生产＝社会堕落"
+      "本章用法": "作为反证：这种焦虑本身标志着一项重大转变"
+    tags: [ch13, term, america, print, criticism]
+    rel:
+      - ["persons/lawrence-godkin.md", "introduced_by", "《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）创造了“多彩文明”（chromo-civilization）这个词", "第13章 L462"]
+      - ["procedures/chromolithography.md", "derived_from", "这个词衍生于彩色平版印刷或“多彩石印版”，这是一种批量生产的彩色印刷，因平版印刷术而成为可能", "第13章 L462"]
+    note: 一个贬义词成了本章的关键词：卡片保留它的贬义，不中性化。
+
+  - slug: the-nation
+    type: "publication"
+    title: "《民族报》"
+    en: "The Nation"
+    sub_type: "periodical"
+    sec: "ch13.S13"
+    topic: "ch13-s13-print-technology"
+    role: "source_text"
+    loc: "第13章 L462"
+    desc: "美国政论周刊，戈德金任编辑；本书只在一句里提到它。"
+    trans:
+      name_original: "The Nation"
+      name_zh: "《民族报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与戈德金的关系。"
+      "性质": "政论报刊"
+      "关联人物": "劳伦斯·戈德金（编辑）"
+      "本章未载": "创办年、立场、发行量"
+    tags: [ch13, publication, america, periodical]
+    rel:
+      - ["persons/lawrence-godkin.md", "host_of", "《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）", "第13章 L462"]
+    note: 只建关系。
+
+  - slug: linotype
+    type: "work"
+    title: "整行铸排机"
+    en: "Linotype"
+    sub_type: "machine"
+    sec: "ch13.S13"
+    topic: "ch13-s13-print-technology"
+    role: "artifact"
+    loc: "第13章 L466"
+    desc: "马金撒勒 1866 年发明的机器排字设备，一次排一整行；用铜制铸模与快干合金铸出金属字符，并以打字机键盘操作。"
+    trans:
+      name_original: "Linotype"
+      name_zh: "整行铸排机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的原理与效率意义。"
+      "发明": "沃特玛·马金撒勒，1866 年"
+      "原理": "铜制铸模与熔化的快干金属合金贴合，生产金属字符"
+      "操作": "采用打字机键盘的方法，操作员从键盘激活铸模排字，字符分布于文章各行"
+      "单位": "一次排一行字"
+      "后果": "以机器排字取代手工排字，印刷工序大幅提速"
+    tags: [ch13, work, america, print, machine]
+    rel:
+      - ["persons/ottmar-mergenthaler.md", "created_by", "沃特玛·马金撒勒（Ottmar Mergenthaler, 1854—1899年）在1866年发明了整行铸排机", "第13章 L466"]
+      - ["procedures/movable-type-printing.md", "successor_of", "以机器排字取代了手工排字，从而使得印刷工序大幅提速", "第13章 L466"]
+    note: 底本记作 1866 年；通行史多记 1886 年。卡片照录底本年月，不改。
+
+  - slug: ottmar-mergenthaler
+    type: "person"
+    title: "沃特玛·马金撒勒"
+    en: "Ottmar Mergenthaler"
+    sub_type: "inventor"
+    sec: "ch13.S13"
+    topic: "ch13-s13-print-technology"
+    role: "key_person"
+    loc: "第13章 L466"
+    desc: "1854—1899，整行铸排机的发明者；把铸模、合金与键盘三件事接在一起，使排字从手艺变成机器工序。"
+    trans:
+      name_original: "Ottmar Mergenthaler"
+      name_zh: "沃特玛·马金撒勒"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的发明。"
+      "生卒": "1854—1899"
+      "发明": "整行铸排机（1866 年，据底本）"
+      "技术组合": "铜制铸模＋快干金属合金＋打字机式键盘"
+      "后果": "排字提速，手工排字被取代"
+      "本章未载": "移民背景、专利纠纷"
+    tags: [ch13, person, america, inventor, print]
+    rel:
+      - ["works/linotype.md", "creator_of", "沃特玛·马金撒勒（Ottmar Mergenthaler, 1854—1899年）在1866年发明了整行铸排机", "第13章 L466"]
+    note: 卡片把「键盘」这一环单列：排字机借用了打字机的界面，这是本章技术迁移的第三次。
+
+  - slug: monotype
+    type: "work"
+    title: "自动铸字机"
+    en: "Monotype"
+    sub_type: "machine"
+    sec: "ch13.S13"
+    topic: "ch13-s13-print-technology"
+    role: "artifact"
+    loc: "第13章 L468"
+    desc: "蓝斯顿 1885 年获专利的排字机，像打字机一样铸出单个字符；键盘更大、可用四种字体，速度慢但更适于复杂版面。"
+    trans:
+      name_original: "Monotype"
+      name_zh: "自动铸字机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的特点与适用面。"
+      "发明": "托尔伯·蓝斯顿，1885 年获专利"
+      "单位": "单个字符的版面，像打字机一样"
+      "键盘": "更大，操作员可用四种字体"
+      "比较": "用途更多但速度更慢；更适于含数学方程式、化学公式等特殊符号的复杂版面"
+      "本章未载": "与整行铸排机的市场份额之争"
+    tags: [ch13, work, britain, print, machine]
+    rel:
+      - ["persons/tolbert-lanston.md", "created_by", "英国人托尔伯·蓝斯顿（Tolbert Lanston, 1844—1913年）于1885获得此项发明的专利", "第13章 L468"]
+      - ["works/linotype.md", "successor_of", "尽管自动铸字机比整行铸排机的用途更多，它的速度却更慢", "第13章 L468"]
+    note: 两台机器不是替代关系而是分工：整行机抢报纸，单字机守复杂版面。
+
+  - slug: tolbert-lanston
+    type: "person"
+    title: "托尔伯·蓝斯顿"
+    en: "Tolbert Lanston"
+    sub_type: "inventor"
+    sec: "ch13.S13"
+    topic: "ch13-s13-print-technology"
+    role: "key_person"
+    loc: "第13章 L468"
+    desc: "1844—1913，英国人，1885 年获自动铸字机专利。"
+    trans:
+      name_original: "Tolbert Lanston"
+      name_zh: "托尔伯·蓝斯顿"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的专利。"
+      "生卒": "1844—1913"
+      "国籍": "英国"
+      "专利": "1885 年，自动铸字机"
+      "本章未载": "生平、公司"
+    tags: [ch13, person, britain, inventor, print]
+    rel:
+      - ["works/monotype.md", "creator_of", "英国人托尔伯·蓝斯顿（Tolbert Lanston, 1844—1913年）于1885获得此项发明的专利", "第13章 L468"]
+    note: 只建关系。
+
+  - slug: alexander-anderson
+    type: "person"
+    title: "亚历山大·安德森"
+    en: "Alexander Anderson"
+    sub_type: "engraver"
+    sec: "ch13.S13"
+    topic: "ch13-s13-print-technology"
+    role: "key_person"
+    loc: "第13章 L472"
+    desc: "1775—1870，美国木版印刷的第一位推广者；1804 年为美国版《四足动物通史》复制 200 多张比尤伊克木版，一生为该领域翘楚。"
+    trans:
+      name_original: "Alexander Anderson"
+      name_zh: "亚历山大·安德森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的推广工作与作品范围。"
+      "生卒": "1775—1870"
+      "地位": "比尤伊克木版技术在美国的第一个推广者"
+      "1804 年工作": "为美国版《四足动物通史》复制 200 多张比尤伊克木版，制作 100 多种补白图案花饰"
+      "作品范围": "歌谣、启蒙读物、商业名片、烟盒、扑克牌包装、文凭、报纸、杂志、科学论文、大开本《圣经》"
+      "评价者": "印刷史家 W.J. 林登"
+    tags: [ch13, person, america, engraver, print]
+    rel:
+      - ["procedures/wood-engraving.md", "popularizer_of", "其在美国的第一个推广者是亚历山大·安德森（Alexander Anderson, 1775—1870年）", "第13章 L472"]
+      - ["persons/thomas-bewick.md", "associated_person", "为在1804年印制美国版的比尤伊克（Bewick）《四足动物通史》（General History of Quadrupeds）", "第13章 L472"]
+      - ["publications/general-history-of-quadrupeds.md", "illustrated_by", "为在1804年印制美国版的比尤伊克（Bewick）《四足动物通史》（General History of Quadrupeds），安德森复制了200多张比尤伊克木版", "第13章 L472"]
+    note: 卡片把「量」写进字段：200 多张木版、100 多种花饰，这是木刻在美国产业化的起点。
+
+  - slug: montgomery-ward
+    type: "institution"
+    title: "蒙哥马利－沃德公司"
+    en: "Montgomery Ward"
+    sub_type: "corporation"
+    sec: "ch13.S13"
+    topic: "ch13-s13-print-technology"
+    role: "producer"
+    loc: "第13章 L474"
+    desc: "芝加哥邮购商行，1875 年首次把货物的木刻插图纳入产品目录，1880 年代目录已有近 4,000 种产品。"
+    trans:
+      name_original: "Montgomery Ward"
+      name_zh: "蒙哥马利－沃德公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与木刻插图目录的关系。"
+      "业态": "邮购商行，把货品邮寄销售给乡下人"
+      "首创": "1875 年首次将货物的木刻插图纳入产品目录"
+      "规模": "1880 年代目录已有将近 4,000 种产品"
+      "结局": "1900 年被西尔斯·罗巴克超越"
+      "本章未载": "创办人、芝加哥总部建筑"
+    tags: [ch13, institution, america, retail, catalogue]
+    rel:
+      - ["institutions/sears-roebuck.md", "predecessor_of", "到了1900年，西尔斯·罗巴克公司已超越了沃德公司，成为全国最大的邮购商行", "第13章 L474"]
+      - ["procedures/wood-engraving.md", "operates", "蒙哥马利－沃德公司在1875年首次将货物的木刻插图纳入其产品目录", "第13章 L474"]
+    note: 邮购目录是本章「印刷技术改变消费」的关键载体，卡片把它写成技术的应用端。
+
+  - slug: sears-roebuck
+    type: "institution"
+    title: "西尔斯·罗巴克公司"
+    en: "Sears, Roebuck and Company"
+    sub_type: "corporation"
+    sec: "ch13.S13"
+    topic: "ch13-s13-print-technology"
+    role: "producer"
+    loc: "第13章 L474"
+    desc: "芝加哥邮购商行，1900 年超越沃德成为全国最大邮购商行，其产品目录成为美国文化的一部分（图 13.17）。"
+    trans:
+      name_original: "Sears, Roebuck and Company"
+      name_zh: "西尔斯·罗巴克公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的市场地位与目录。"
+      "业态": "邮购商行（芝加哥）"
+      "时间点": "1900 年超越沃德公司，成为全国最大的邮购商行"
+      "文化地位": "其产品目录成为美国文化的一部分"
+      "图版": "图 13.17，《消费者指南》，1898 年"
+      "本章未载": "创办人、辛普森—西尔斯之争"
+    tags: [ch13, institution, america, retail, catalogue]
+    rel:
+      - ["institutions/montgomery-ward.md", "successor_of", "到了1900年，西尔斯·罗巴克公司已超越了沃德公司，成为全国最大的邮购商行", "第13章 L474"]
+      - ["publications/sears-consumers-guide.md", "commissioned_by", "而其产品目录也成为美国文化的一部分（图13.17）", "第13章 L474"]
+    note: 与沃德成对：同一座城市、同一门生意、同一个印刷技术。
+
+  - slug: sears-consumers-guide
+    type: "publication"
+    title: "《消费者指南》"
+    en: "Sears Consumers Guide"
+    sub_type: "catalogue"
+    sec: "ch13.S13"
+    topic: "ch13-s13-print-technology"
+    role: "source_text"
+    loc: "第13章 L478"
+    desc: "西尔斯·罗巴克的邮购目录，1898 年版见本书图 13.17；本书视其为美国文化的一部分。"
+    trans:
+      name_original: "Consumers Guide"
+      name_zh: "《消费者指南》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的图版与性质。"
+      "性质": "邮购商品目录"
+      "版本": "1898 年（图 13.17）"
+      "版权": "Winterthur Library: Printed Book and Periodical Collection"
+      "本章未载": "页数、印量、定价"
+    tags: [ch13, publication, america, retail, catalogue]
+    rel:
+      - ["institutions/sears-roebuck.md", "published_by", "而其产品目录也成为美国文化的一部分（图13.17）", "第13章 L474"]
+    note: 图注文字接在正文句中被截断（L478 前半为图注），卡片只按图注本身取信息。

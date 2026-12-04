@@ -1,0 +1,579 @@
+
+  - slug: american-bank-note-company
+    type: "institution"
+    title: "美国钞票公司"
+    en: "American Bank Note Company"
+    sub_type: "corporation"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "producer"
+    loc: "第13章 L476"
+    desc: "1858 年建立，由多家刻版公司合并而成；本书用它标志美国钞票制版从分散作坊走向集中，并提到刻版业对黑人画家的排斥。"
+    trans:
+      name_original: "American Bank Note Company"
+      name_zh: "美国钞票公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的成立与行业地位。"
+      "成立": "1858 年，数家刻版公司合并"
+      "技术": "铜板起，后转用更耐久的钢板"
+      "声誉": "19 世纪中叶美国钞票制版已享誉世界，国内公司为外国政府做大量工作"
+      "社会面": "刻版是鲜有黑人画家参与的技术；里曾为政府刻版，但有些公司因种族拒绝雇佣他"
+      "本章未载": "具体纸币设计、印量"
+    tags: [ch13, institution, america, engraving, banknote]
+    rel:
+      - ["persons/asher-b-durand.md", "associated_person", "阿舍·B. 杜兰德（Asher B. Durand, 1796—1886年）", "第13章 L476"]
+      - ["persons/patrick-henry-reason.md", "associated_person", "里曾为政府刻版，但有些公司因为他的种族拒绝雇佣他", "第13章 L476"]
+      - ["procedures/intaglio-engraving.md", "operates", "最初是刻在铜板上，但不久以后刻版师就转用更为耐久的钢板了", "第13章 L476"]
+    note: 卡片把「合并」与「排斥」并列：同一家公司的两个面向，缺一就不成立。
+
+  - slug: asher-b-durand
+    type: "person"
+    title: "阿舍·B. 杜兰德"
+    en: "Asher B. Durand"
+    sub_type: "engraver"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "key_person"
+    loc: "第13章 L476"
+    desc: "1796—1886，钞票刻版师出身，日后成为哈德逊画派领军人物；本书用他说明刻版业与绘画界的通道。"
+    trans:
+      name_original: "Asher B. Durand"
+      name_zh: "阿舍·B. 杜兰德"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的刻版出身与后来的画派身份。"
+      "生卒": "1796—1886"
+      "职业起点": "钞票刻版师（杜兰德公司）"
+      "后来身份": "哈德逊画派领军人物"
+      "本章未载": "具体作品、美国钞票公司的职位"
+    tags: [ch13, person, america, engraving, painting]
+    rel:
+      - ["institutions/american-bank-note-company.md", "associated_institution", "阿舍·B. 杜兰德（Asher B. Durand, 1796—1886年）", "第13章 L476"]
+      - ["procedures/intaglio-engraving.md", "procedure_used_by", "最初是刻在铜板上，但不久以后刻版师就转用更为耐久的钢板了", "第13章 L476"]
+    note: 这条关系链是本章的隐线：刻版训练出了美国第一批风景画家。
+
+  - slug: patrick-henry-reason
+    type: "person"
+    title: "帕特里克·亨利·里曾"
+    en: "Patrick Henry Reason"
+    sub_type: "engraver"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "key_person"
+    loc: "第13章 L476"
+    desc: "1816—1898，铜版与石版画家，作品见于期刊与书籍扉页；以一幅跪着的戴镣铐奴隶铜版画闻名，该画成为废奴运动标志。"
+    trans:
+      name_original: "Patrick Henry Reason"
+      name_zh: "帕特里克·亨利·里曾"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的技术身份与那张版画。"
+      "生卒": "1816—1898"
+      "技术": "铜版画、石版画"
+      "发表处": "期刊与书籍扉页，尤其是有关奴隶的故事"
+      "代表作": "跪着、戴镣铐的男性奴隶，配文「难道我不是一个人和一个上帝的子民吗？」"
+      "历史作用": "成为废奴运动的标志"
+      "处境": "为政府刻版，但有些公司因为他的种族拒绝雇佣他"
+    tags: [ch13, person, america, engraving, abolition]
+    rel:
+      - ["works/am-i-not-a-man-and-a-brother.md", "creator_of", "他以一幅铜版画闻名，这幅画描绘了一个下跪的戴着镣铐的男性奴隶", "第13章 L476"]
+      - ["procedures/intaglio-engraving.md", "procedure_used_by", "帕特里克·亨利·里曾（Patrick Henry Reason, 1816—1898年）是一位铜版画家和石版画家", "第13章 L476"]
+      - ["institutions/american-bank-note-company.md", "associated_institution", "里曾为政府刻版，但有些公司因为他的种族拒绝雇佣他", "第13章 L476"]
+    note: 卡片保留「拒绝雇佣」这句：技术能力与准入是两件事。
+
+  - slug: am-i-not-a-man-and-a-brother
+    type: "work"
+    title: "《难道我不是一个人和一个上帝的子民吗？》"
+    en: "Am I Not a Man and a Brother?"
+    sub_type: "print"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "artifact"
+    loc: "第13章 L476"
+    desc: "里曾的铜版画：一个下跪、戴镣铐的男性奴隶发问；本书记它成为废奴运动的标志。"
+    trans:
+      name_original: "Am I Not a Man and a Brother?"
+      name_zh: "《难道我不是一个人和一个上帝的子民吗？》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图像内容与历史作用。"
+      "作者": "帕特里克·亨利·里曾"
+      "技术": "铜版画"
+      "图像": "下跪的、戴着镣铐的男性奴隶"
+      "配文": "难道我不是一个人和一个上帝的子民吗？"
+      "作用": "成为废奴运动的标志"
+      "本章未载": "尺寸、印数、出版者"
+    tags: [ch13, work, america, print, abolition]
+    rel:
+      - ["persons/patrick-henry-reason.md", "created_by", "他以一幅铜版画闻名，这幅画描绘了一个下跪的戴着镣铐的男性奴隶", "第13章 L476"]
+    note: 标题沿用废奴图像的传统英文题名，底本只给中文引语。
+
+  - slug: rotary-press
+    type: "work"
+    title: "轮转印刷机"
+    en: "Rotary Press"
+    sub_type: "machine"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "artifact"
+    loc: "第13章 L479"
+    desc: "理查德·霍 1846 年发明，与锌板的使用一起加速印刷品生产，使彩色平版印刷的规模化在经济上成为可能。"
+    trans:
+      name_original: "Rotary press"
+      name_zh: "轮转印刷机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的发明与后果。"
+      "发明": "理查德·霍，1846 年"
+      "配套": "锌板取代沉重石板"
+      "后果": "加速印刷品生产，使彩色平版印刷规模化在经济上可能"
+      "本章未载": "机型结构、转速"
+    tags: [ch13, work, america, print, machine]
+    rel:
+      - ["persons/richard-hoe.md", "created_by", "锌板的使用和理查德·霍（Richard Hoe）在1846年发明的轮转印刷机加速了印刷品的生产", "第13章 L479"]
+      - ["procedures/chromolithography.md", "operationalizes", "使得彩色平版印刷品的规模化生产在经济上成为可能", "第13章 L479"]
+    note: 它是彩印的经济前提，不是彩印本身——两张卡分开。
+
+  - slug: richard-hoe
+    type: "person"
+    title: "理查德·霍"
+    en: "Richard Hoe"
+    sub_type: "inventor"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "key_person"
+    loc: "第13章 L479"
+    desc: "1846 年轮转印刷机的发明者；本书只在一句里提到他。"
+    trans:
+      name_original: "Richard Hoe"
+      name_zh: "理查德·霍"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的发明。"
+      "发明": "轮转印刷机，1846"
+      "本章未载": "生卒、公司、后续改进"
+    tags: [ch13, person, america, inventor, print]
+    rel:
+      - ["works/rotary-press.md", "creator_of", "锌板的使用和理查德·霍（Richard Hoe）在1846年发明的轮转印刷机加速了印刷品的生产", "第13章 L479"]
+    note: 只建关系。
+
+  - slug: currier-and-ives
+    type: "institution"
+    title: "柯里尔和艾伍兹公司"
+    en: "Currier and Ives"
+    sub_type: "print_publisher"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "producer"
+    loc: "第13章 L483"
+    desc: "美国早期平版印刷公司中的佼佼者，出版 7,000 多幅版画，题材从名画复制到刺杀林肯的传单；其版画取代客厅墙上的原创绘画。"
+    trans:
+      name_original: "Currier and Ives"
+      name_zh: "柯里尔和艾伍兹公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的产量、题材与市场位置。"
+      "成立": "柯里尔 1834 年纽约创业，1857 年与艾伍兹合伙"
+      "产量": "7,000 多幅平版印刷品"
+      "主要工艺": "黑白版画，再由大批妇女手工染色，一张约一便士"
+      "题材": "名画复制、乡土风俗画、新闻事件传单（如刺杀林肯）、城市景观、赛马、火车与轮船图册"
+      "市场": "价位很低，几乎人人买得起；取代了客厅墙壁上的原创绘画"
+      "史学评价": "成为一部 19 世纪美国社会生活的百科全书"
+    tags: [ch13, institution, america, lithography, print]
+    rel:
+      - ["persons/nathaniel-currier.md", "associated_person", "纳撒尼尔·柯里尔（Nathaniel Currier, 1813—1888年）于1834年在纽约创业", "第13章 L483"]
+      - ["persons/james-ives.md", "associated_person", "而后在1857年与詹姆斯·艾伍兹（James Ives, 1824—1895年）合伙", "第13章 L483"]
+      - ["persons/fanny-palmer.md", "contributed_by", "帕尔莫是一位英国女性，她画过200多幅石版画的原画", "第13章 L485"]
+      - ["procedures/chromolithography.md", "operates", "早期平版印刷公司中的佼佼者是柯里尔和艾伍兹公司（Currier and Ives）", "第13章 L483"]
+    note: 「取代客厅原创绘画」是本节最重要的设计判断：批量图像第一次挤掉了墙上唯一的原作。
+
+  - slug: nathaniel-currier
+    type: "person"
+    title: "纳撒尼尔·柯里尔"
+    en: "Nathaniel Currier"
+    sub_type: "publisher"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "key_person"
+    loc: "第13章 L483"
+    desc: "1813—1888，1834 年在纽约创业，1857 年与艾伍兹合伙，是柯里尔和艾伍兹公司的创办者。"
+    trans:
+      name_original: "Nathaniel Currier"
+      name_zh: "纳撒尼尔·柯里尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的创业与合伙。"
+      "生卒": "1813—1888"
+      "创业": "1834 年，纽约"
+      "合伙": "1857 年与詹姆斯·艾伍兹"
+      "本章未载": "早年学徒经历、公司内部署"
+    tags: [ch13, person, america, publisher, lithography]
+    rel:
+      - ["institutions/currier-and-ives.md", "creator_of", "纳撒尼尔·柯里尔（Nathaniel Currier, 1813—1888年）于1834年在纽约创业", "第13章 L483"]
+    note: 只建关系。
+
+  - slug: james-ives
+    type: "person"
+    title: "詹姆斯·艾伍兹"
+    en: "James Ives"
+    sub_type: "publisher"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "key_person"
+    loc: "第13章 L483"
+    desc: "1824—1895，1857 年与柯里尔合伙，公司因此得名。"
+    trans:
+      name_original: "James Ives"
+      name_zh: "詹姆斯·艾伍兹"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记合伙关系。"
+      "生卒": "1824—1895"
+      "合伙": "1857 年，与纳撒尼尔·柯里尔"
+      "本章未载": "此前职业、公司内分工"
+    tags: [ch13, person, america, publisher, lithography]
+    rel:
+      - ["institutions/currier-and-ives.md", "creator_of", "而后在1857年与詹姆斯·艾伍兹（James Ives, 1824—1895年）合伙", "第13章 L483"]
+    note: 只建关系。
+
+  - slug: fanny-palmer
+    type: "person"
+    title: "凡尼·帕尔莫"
+    en: "Fanny Palmer"
+    sub_type: "lithographer"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "key_person"
+    loc: "第13章 L485"
+    desc: "1812—1876，英国女性，为柯里尔和艾伍兹画过 200 多幅石版画原画，题材覆盖城景、狩猎与火车。"
+    trans:
+      name_original: "Fanny Palmer"
+      name_zh: "凡尼·帕尔莫"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的产量与题材。"
+      "生卒": "1812—1876"
+      "国籍": "英国"
+      "产量": "200 多幅石版画的原画"
+      "题材": "城景、狩猎场面、火车等柯里尔和艾伍兹出版的各种版画类型"
+      "图版": "图 13.18，《美国农耕场景：1 号》，1853"
+    tags: [ch13, person, britain, lithography, women]
+    rel:
+      - ["institutions/currier-and-ives.md", "contributor_to", "帕尔莫是一位英国女性，她画过200多幅石版画的原画", "第13章 L485"]
+      - ["works/palmer-american-farming-scene.md", "creator_of", "图 13.18: 凡尼·帕尔莫，美国农耕场景：1 号，柯里尔和艾伍兹，1853 年。", "第13章 L492"]
+    note: 她是本章少见的具名女性创作者，与 1893 年妇女馆的「边缘化」判断形成对照。
+
+  - slug: palmer-american-farming-scene
+    type: "work"
+    title: "《美国农耕场景：1 号》"
+    en: "American Farming Scene No. 1"
+    sub_type: "print"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "artifact"
+    loc: "第13章 L492"
+    desc: "凡尼·帕尔莫为柯里尔和艾伍兹画的石版画，1853 年，见本书图 13.18。"
+    trans:
+      name_original: "American Farming Scene No. 1"
+      name_zh: "《美国农耕场景：1 号》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图版信息。"
+      "作者": "凡尼·帕尔莫"
+      "出版者": "柯里尔和艾伍兹"
+      "年代": "1853"
+      "图版": "图 13.18"
+      "版权": "Library of Congress, LC-DIG-pga-03624"
+    tags: [ch13, work, america, print, lithography]
+    rel:
+      - ["persons/fanny-palmer.md", "created_by", "图 13.18: 凡尼·帕尔莫，美国农耕场景：1 号，柯里尔和艾伍兹，1853 年。", "第13章 L492"]
+      - ["institutions/currier-and-ives.md", "published_by", "图 13.18: 凡尼·帕尔莫，美国农耕场景：1 号，柯里尔和艾伍兹，1853 年。", "第13章 L492"]
+    note: 图注是本节唯一给出作品名的地方，卡片照录，不补系列中的其他编号。
+
+  - slug: louis-prang
+    type: "person"
+    title: "路易斯·普朗"
+    en: "Louis Prang"
+    sub_type: "publisher"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "key_person"
+    loc: "第13章 L487"
+    desc: "1824—1909，德国移民，1860 年在波士顿创建 L. 普朗公司；以美术复制、内战场景与地图起家，靠节日贺卡把小纸片变成美国大众文化。"
+    trans:
+      name_original: "Louis Prang"
+      name_zh: "路易斯·普朗"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的公司与产品线。"
+      "生卒": "1824—1909"
+      "出身": "德国移民，约 1850 年迁居波士顿"
+      "创业": "1860 年，L. 普朗公司"
+      "产品": "美术复制品、内战场景、地图；小型成套卡片（「小纸片」）"
+      "商业贡献": "开发圣诞节、复活节、情人节、生日、新年的卡片序列；不是第一个做的人，但使它们在美国流行"
+      "本章未载": "彩色石印的技术细节、公司与贺卡业的关系"
+    tags: [ch13, person, america, lithography, greeting_card]
+    rel:
+      - ["institutions/l-prang-and-company.md", "creator_of", "路易斯·普朗（Louis Prang, 1824—1909年）于1860在那里创建了印刷旗舰公司，名为L.普朗公司（L. Prang and Company）", "第13章 L487"]
+      - ["terms/trade-cards.md", "popularizer_of", "他不是第一个设计生产这些卡片的人，但他使它们在美国流行起来", "第13章 L487"]
+    note: 卡片强调「不是第一个，但使之流行」——这是本章反复出现的产业化模式。
+
+  - slug: l-prang-and-company
+    type: "institution"
+    title: "L. 普朗公司"
+    en: "L. Prang and Company"
+    sub_type: "print_publisher"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "producer"
+    loc: "第13章 L487"
+    desc: "1860 年创立于波士顿的彩色平版印刷公司，本书称其为该领域的「印刷旗舰公司」。"
+    trans:
+      name_original: "L. Prang and Company"
+      name_zh: "L. 普朗公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的地位与产品。"
+      "创立": "1860 年，波士顿"
+      "地位": "彩色平版印刷的旗舰公司"
+      "产品": "美术复制品、内战场景、地图、贺卡与「小纸片」"
+      "本章未载": "公司规模、后续并入"
+    tags: [ch13, institution, america, lithography, publishing]
+    rel:
+      - ["persons/louis-prang.md", "associated_institution", "路易斯·普朗（Louis Prang, 1824—1909年）于1860在那里创建了印刷旗舰公司", "第13章 L487"]
+      - ["procedures/chromolithography.md", "operates", "平版套色印刷术立足波士顿，路易斯·普朗（Louis Prang, 1824—1909年）于1860在那里创建了印刷旗舰公司", "第13章 L487"]
+    note: 只建关系，公司史留给普朗卡。
+
+  - slug: trade-cards
+    type: "term"
+    title: "小纸片"
+    en: "Trade Cards"
+    sub_type: "ephemera"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "term_anchor"
+    loc: "第13章 L487"
+    desc: "印有精炼花卉、动物、儿童、鸟类图样的小型成套卡片，被大众搜集，成为 19 世纪美国大众文化的主要工艺品之一。"
+    trans:
+      name_original: "Trade cards"
+      name_zh: "小纸片"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的形制与文化地位。"
+      "形制": "小型成套卡片，印花卉、动物、儿童、鸟类图样"
+      "工艺": "彩色平版印刷"
+      "接受": "大家都搜集它们"
+      "地位": "19 世纪大众文化的主要工艺品之一"
+      "商业化": "普朗开发节日序列（圣诞、复活节、情人节、生日、新年）"
+    tags: [ch13, term, america, print, ephemera]
+    rel:
+      - ["persons/louis-prang.md", "popularized_by", "他不是第一个设计生产这些卡片的人，但他使它们在美国流行起来", "第13章 L487"]
+      - ["procedures/chromolithography.md", "instantiates", "他还生产小型成套卡片，上面印有精炼的花卉、动物、儿童和鸟类图样", "第13章 L487"]
+    note: 收藏行为本身是本章的论点：图像进入了日常交换，而不只是墙面。
+
+  - slug: grafton-tyler-brown
+    type: "person"
+    title: "格拉夫顿·泰勒·布朗"
+    en: "Grafton Tyler Brown"
+    sub_type: "lithographer"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "key_person"
+    loc: "第13章 L489"
+    desc: "1841—1918，黑人石版画家，父母是宾夕法尼亚获自由的奴隶；1867 年在西海岸自建 G.T. 布朗公司，兼做商业印件与风景图册。"
+    trans:
+      name_original: "Grafton Tyler Brown"
+      name_zh: "格拉夫顿·泰勒·布朗"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的出身、公司与业务范围。"
+      "生卒": "1841—1918"
+      "出身": "黑人，父母是宾夕法尼亚获得自由的奴隶"
+      "迁居": "随黑人向加利福尼亚移民的潮流西行"
+      "创业": "1867 年，G.T. 布朗公司"
+      "师承": "很可能与德国出生的石版画家 C.C. 基克尔同去旧金山，是为其工作的第一位黑人职业画家"
+      "业务": "空白单据、股票、标签、乐谱、信纸、采矿地图、街道地图；《圣马特奥县历史图册》"
+    tags: [ch13, person, america, lithography, black]
+    rel:
+      - ["institutions/gt-brown-and-co.md", "creator_of", "格拉夫顿·泰勒·布朗（Grafton Tyler Brown, 1841—1918年）在1867年建立了自己的平版印刷公司，名为G.T.布朗公司（G.T. Brown & Co.）", "第13章 L489"]
+      - ["persons/c-c-kuchel.md", "associated_person", "他很有可能和德国出生的石版画家C.C.基克尔（C.C. Kuchel, 1820—约1865年）一起去了旧金山地区", "第13章 L489"]
+    note: 与里曾并置：两位黑人版画家，一个在东岸被拒雇，一个在西岸自建公司。
+
+  - slug: gt-brown-and-co
+    type: "institution"
+    title: "G.T. 布朗公司"
+    en: "G.T. Brown & Co."
+    sub_type: "print_publisher"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "producer"
+    loc: "第13章 L489"
+    desc: "1867 年由布朗在西海岸建立的石版印刷公司，业务从空白单据、股票到地图与地方史图册。"
+    trans:
+      name_original: "G.T. Brown & Co."
+      name_zh: "G.T. 布朗公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的业务范围。"
+      "创立": "1867 年"
+      "地点": "西海岸（旧金山地区）"
+      "常规业务": "空白单据、股票、标签、乐谱、信纸、采矿地图、街道地图"
+      "代表项目": "《圣马特奥县历史图册》，为书中画了许多农场和城镇风景"
+      "本章未载": "公司规模、存续时间"
+    tags: [ch13, institution, america, lithography, print]
+    rel:
+      - ["persons/grafton-tyler-brown.md", "associated_institution", "在1867年建立了自己的平版印刷公司，名为G.T.布朗公司（G.T. Brown & Co.）", "第13章 L489"]
+      - ["publications/illustrated-history-of-san-mateo-county.md", "published_by", "他最为雄心勃勃的项目是《圣马特奥县历史图册》", "第13章 L489"]
+    note: 商业印件与风景图册并置，说明这家公司靠日常业务养着艺术项目。
+
+  - slug: c-c-kuchel
+    type: "person"
+    title: "C.C. 基克尔"
+    en: "C.C. Kuchel"
+    sub_type: "lithographer"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "associated_person"
+    loc: "第13章 L489"
+    desc: "1820—约 1865，德国出生的石版画家，在旧金山开业；布朗很可能是随他西行并为他工作的第一位黑人职业画家。"
+    trans:
+      name_original: "C.C. Kuchel"
+      name_zh: "C.C. 基克尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与布朗的关系。"
+      "生卒": "1820—约 1865"
+      "出身": "德国出生的石版画家"
+      "地点": "旧金山地区"
+      "关系": "布朗很可能是随他西行、并为他工作的第一位黑人职业画家"
+      "本章未载": "公司名、作品"
+    tags: [ch13, person, america, lithography]
+    rel:
+      - ["persons/grafton-tyler-brown.md", "associated_person", "他很有可能和德国出生的石版画家C.C.基克尔（C.C. Kuchel, 1820—约1865年）一起去了旧金山地区", "第13章 L489"]
+    note: 「很可能」是底本的措辞，卡片照留这个不确定度。
+
+  - slug: illustrated-history-of-san-mateo-county
+    type: "publication"
+    title: "《圣马特奥县历史图册》"
+    en: "Illustrated History of San Mateo County"
+    sub_type: "book"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "source_text"
+    loc: "第13章 L489"
+    desc: "布朗最雄心勃勃的项目，他为这本书画了许多农场和城镇的风景；书名在底本中被图版说明截断，后半见 L495。"
+    trans:
+      name_original: "Illustrated History of San Mateo County"
+      name_zh: "《圣马特奥县历史图册》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的性质与插图。"
+      "类型": "地方史图册"
+      "插图": "许多农场和城镇的风景画"
+      "出版者": "G.T. 布朗公司"
+      "文本状况": "书名跨 L489 与 L495，中间被图 13.18 的说明切断"
+    tags: [ch13, publication, america, lithography, local_history]
+    rel:
+      - ["institutions/gt-brown-and-co.md", "published_by", "他最为雄心勃勃的项目是《圣马特奥县历史图册》", "第13章 L489"]
+      - ["persons/grafton-tyler-brown.md", "illustrated_by", "他为这本书画了许多农场和城镇的风景画", "第13章 L495"]
+    note: 这条卡记录了底本的一处排版事故：书名被图注腰斩。
+
+  - slug: halftone
+    type: "term"
+    title: "网版"
+    en: "Halftone"
+    sub_type: "printing_process"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "term_anchor"
+    loc: "第13章 L499"
+    desc: "把照片分解为大小不同的点以营造色调的制版工序；1880 年首次用于印黑白照片，蚀刻玻璃屏的引入又改进了品质。"
+    trans:
+      name_original: "Halftone"
+      name_zh: "网版"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的原理与关键年份。"
+      "原理": "把图像分解成大大小小的点，以营造色调"
+      "前身": "莫斯的照相凸版术；吉洛特父子的照相浮雕技术"
+      "实用化": "1878 年，弗里德里克·艾夫斯开发出第一个实用性网版工序"
+      "首次应用": "1880 年《纽约每日画报》印出第一张黑白照片"
+      "改进": "蚀刻玻璃屏的引入"
+      "彩色": "第一张出自照相软片的全彩图像在 1881 年印出；工序像样要再等几十年，得益于 20 世纪初的平版胶印术"
+    tags: [ch13, term, america, print, photography]
+    rel:
+      - ["persons/frederic-ives.md", "introduced_by", "1878年，弗里德里克·艾夫斯（Frederic Ives, 1856—1937年）开发出第一个实用性网版工序", "第13章 L499"]
+      - ["publications/new-york-daily-graphic.md", "visualized_in", "《纽约每日画报》（New York Daily Graphic）又于1880年用网版印刷出第一张黑白照片", "第13章 L499"]
+      - ["procedures/wood-engraving.md", "successor_of", "到了19世纪末期，属于这个世纪的木刻师和平版技师已经找不到活儿干了", "第13章 L497"]
+    note: 网版是本章的技术终点：图像第一次可以像文字一样被机械化复制。
+
+  - slug: frederic-ives
+    type: "person"
+    title: "弗里德里克·艾夫斯"
+    en: "Frederic Ives"
+    sub_type: "inventor"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "key_person"
+    loc: "第13章 L499"
+    desc: "1856—1937，1878 年开发出第一个实用性网版工序，使照片的凸版印刷成为可能。"
+    trans:
+      name_original: "Frederic Ives"
+      name_zh: "弗里德里克·艾夫斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的专利性贡献。"
+      "生卒": "1856—1937"
+      "贡献": "1878 年，第一个实用性网版工序"
+      "后果": "照片的凸版印刷成为可能，图样可转制到金属印刷版"
+      "本章未载": "公司、后续改良"
+    tags: [ch13, person, america, inventor, halftone]
+    rel:
+      - ["terms/halftone.md", "creator_of", "1878年，弗里德里克·艾夫斯（Frederic Ives, 1856—1937年）开发出第一个实用性网版工序", "第13章 L499"]
+    note: 只建关系。
+
+  - slug: new-york-daily-graphic
+    type: "publication"
+    title: "《纽约每日画报》"
+    en: "New York Daily Graphic"
+    sub_type: "newspaper"
+    sec: "ch13.S13"
+    topic: "ch13-s13-lithography-and-halftone"
+    role: "source_text"
+    loc: "第13章 L499"
+    desc: "1880 年首次用网版印出黑白照片的报纸；本书用它标记照片进入日报的时点。"
+    trans:
+      name_original: "New York Daily Graphic"
+      name_zh: "《纽约每日画报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的技术首例。"
+      "首例": "1880 年用网版印刷第一张黑白照片"
+      "意义": "照片可以被分解为点并上机印刷"
+      "本章未载": "创办年、发行量、编辑"
+    tags: [ch13, publication, america, newspaper, halftone]
+    rel:
+      - ["terms/halftone.md", "associated_work", "《纽约每日画报》（New York Daily Graphic）又于1880年用网版印刷出第一张黑白照片", "第13章 L499"]
+    note: 只建关系。

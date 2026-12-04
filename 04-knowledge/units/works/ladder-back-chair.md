@@ -5,6 +5,7 @@ name_original: "Ladder-back chair"
 name_zh: "梯背椅"
 name_original_language: "English"
 translation_status: "confirmed"
+disambiguation: "同名组内的区分：本条是具体作品（work），记某一实例的收藏与图版；与 `terms/ladder-back-chair.md` 的类型条目分开。"
 type: work
 primary_domain: world-design-history
 secondary_domains: []

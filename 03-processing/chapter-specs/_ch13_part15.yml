@@ -1,0 +1,452 @@
+
+  - slug: volney-b-palmer
+    type: "person"
+    title: "沃尔尼·B. 帕尔默"
+    en: "Volney B. Palmer"
+    sub_type: "advertising_agent"
+    sec: "ch13.S15"
+    topic: "ch13-s15-advertising-agencies"
+    role: "key_person"
+    loc: "第13章 L794"
+    desc: "美国第一代广告代理商之一，19 世纪 40 年代早期开始运作；不制作广告，只从客户处接受广告并置于不同刊物。"
+    trans:
+      name_original: "Volney B. Palmer"
+      name_zh: "沃尔尼·B. 帕尔默"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的业务模式。"
+      "起步": "19 世纪 40 年代早期"
+      "模式": "不制作广告，从客户那里接受广告，置于不同的刊物之上"
+      "演进": "从中介做起，逐步提供协调文案人才等其他服务"
+      "本章未载": "生卒、公司名、佣金比例"
+    tags: [ch13, person, america, advertising, agency]
+    rel:
+      - ["terms/advertising-agency.md", "creator_of", "美国第一代广告代理商沃尔尼·B.帕尔默（Volney B. Palmer）和约翰·L.胡坡（John L. Hooper）是在19世纪40年代早期开始运作的", "第13章 L794"]
+      - ["persons/john-l-hooper.md", "associated_person", "沃尔尼·B.帕尔默（Volney B. Palmer）和约翰·L.胡坡（John L. Hooper）", "第13章 L794"]
+    note: 底本说「不知道谁是最先开始的」，卡片不排先后。
+
+  - slug: john-l-hooper
+    type: "person"
+    title: "约翰·L. 胡坡"
+    en: "John L. Hooper"
+    sub_type: "advertising_agent"
+    sec: "ch13.S15"
+    topic: "ch13-s15-advertising-agencies"
+    role: "associated_person"
+    loc: "第13章 L794"
+    desc: "与帕尔默同时起步的美国第一代广告代理商；本书只在一句里并列。"
+    trans:
+      name_original: "John L. Hooper"
+      name_zh: "约翰·L. 胡坡"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与帕尔默的并列关系。"
+      "起步": "19 世纪 40 年代早期"
+      "业务": "接受广告并置于不同刊物"
+      "本章未载": "生卒、公司"
+    tags: [ch13, person, america, advertising, agency]
+    rel:
+      - ["terms/advertising-agency.md", "associated_person", "美国第一代广告代理商沃尔尼·B.帕尔默（Volney B. Palmer）和约翰·L.胡坡（John L. Hooper）", "第13章 L794"]
+    note: 只建关系。
+
+  - slug: advertising-agency
+    type: "term"
+    title: "广告代理"
+    en: "Advertising Agency"
+    sub_type: "business_institution"
+    sec: "ch13.S15"
+    topic: "ch13-s15-advertising-agencies"
+    role: "term_anchor"
+    loc: "第13章 L794"
+    desc: "19 世纪 40 年代出现的中介机构：先只做版面买卖，后扩展到文案、图像与全套服务；本章把它作为「设计职业化」的制度前提。"
+    trans:
+      name_original: "Advertising agency"
+      name_zh: "广告代理"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的出现与职能扩张。"
+      "出现": "19 世纪 40 年代早期"
+      "初始职能": "从客户接受广告，置于不同的刊物之上"
+      "扩张职能": "协调文案人才等"
+      "制度意义": "把广告从「写」变成「买版面＋组织内容」"
+      "本章未载": "佣金制度、具体公司史"
+    tags: [ch13, term, america, advertising, business]
+    rel:
+      - ["persons/volney-b-palmer.md", "introduced_by", "美国第一代广告代理商沃尔尼·B.帕尔默（Volney B. Palmer）", "第13章 L794"]
+      - ["procedures/lithography.md", "uses_procedure", "他们中有些人还是充分利用了套色印刷术，在色彩丰富的叙事语境下呈现他们的产品", "第13章 L796"]
+    note: 本章的论证是「设计职业化先有中介，后有设计师」。
+
+  - slug: lithographic-poster
+    type: "term"
+    title: "平版印刷海报"
+    en: "Lithographic Poster"
+    sub_type: "medium"
+    sec: "ch13.S15"
+    topic: "ch13-s15-posters"
+    role: "term_anchor"
+    loc: "第13章 L800"
+    desc: "1860—1900 年间达到黄金时代的大众广告媒介：套色石印、可拼贴成巨幅、张贴于墙面；1900 年后因彩色摄影与期刊广告而退潮。"
+    trans:
+      name_original: "Lithographic poster"
+      name_zh: "平版印刷海报"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的时段与产业规模。"
+      "黄金时代": "约 1860—1900 年"
+      "起点": "1860 年套色印刷术的地位确立"
+      "终点": "1900 年彩色摄影带来竞争，广告客户转向期刊广告"
+      "产业规模": "1860—1890 年，美国平版印刷公司从 60 家增至 700 家，增长 10 倍"
+      "用法": "墙面张贴；裁成几块拼贴后格外巨大，是大型广告牌的前身"
+      "本章未载": "具体印厂的报价与技术细节"
+    tags: [ch13, term, america, poster, lithography]
+    rel:
+      - ["procedures/chromolithography.md", "instantiates", "平版印刷海报的黄金时代大约是在1860年至1900年之间", "第13章 L800"]
+      - ["terms/advertising-agency.md", "associated_work", "制造商们开始不太愿意使用图像，并且偏好主要由文字构成的广告", "第13章 L796"]
+    note: 「10 倍」是本章唯一的产业规模数据，卡片照录。
+
+  - slug: narrative-poster
+    type: "term"
+    title: "叙事海报"
+    en: "Narrative Poster"
+    sub_type: "composition_principle"
+    sec: "ch13.S15"
+    topic: "ch13-s15-posters"
+    role: "term_anchor"
+    loc: "第13章 L802"
+    desc: "海报构图的重大转变：从把产品当主打元素，到把产品纳入一则叙事，由故事给它附加意义与卖点。"
+    trans:
+      name_original: "Narrative poster"
+      name_zh: "叙事海报"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一转变的机制。"
+      "转变前": "产品或事件作为海报中的主打元素"
+      "转变后": "将其纳入一则叙事或故事之中"
+      "效果": "叙事赋予它额外的意义，并为它增加卖点"
+      "成因": "叙事绘画本是平版印刷海报的雏形"
+      "后果": "产品植入叙事场景后来被广告导演与文案用得游刃有余"
+    tags: [ch13, term, america, poster, advertising]
+    rel:
+      - ["terms/lithographic-poster.md", "part_of", "广告海报构图方面的一次重大转变是从将产品或事件的作为海报中的主打元素到将其纳入一则叙事或故事之中", "第13章 L802"]
+    note: 卡片把「成因」与「后果」分开：先有叙事画，后有广告策略。
+
+  - slug: sam-uncles-ranch-poster
+    type: "work"
+    title: "《山姆大叔牧场》海报"
+    en: "Uncle Sam's Ranch"
+    sub_type: "poster"
+    sec: "ch13.S15"
+    topic: "ch13-s15-posters"
+    role: "artifact"
+    loc: "第13章 L804"
+    desc: "阿本德罗思兄弟为 1876 年百年博览会绘制的爱国主义海报，画中出现黑人仆役——本章用它说明海报里的种族分工。"
+    trans:
+      name_original: "Uncle Sam's Ranch"
+      name_zh: "《山姆大叔牧场》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的作者、场合与图像政治。"
+      "作者": "纽约的阿本德罗思兄弟"
+      "场合": "纪念 1876 年百年博览会"
+      "性质": "爱国主义海报"
+      "图像": "画中有一位黑人仆役，作为这种生活方式「隐形的」支撑者"
+      "本章未载": "尺寸、印量、收藏地"
+    tags: [ch13, work, america, poster, race]
+    rel:
+      - ["institutions/abendroth-brothers.md", "created_by", "由纽约的阿本德罗思（Abendroth）兄弟绘制", "第13章 L804"]
+      - ["terms/lithographic-poster.md", "instantiates", "如有一幅描绘“山姆大叔牧场”的爱国主义海报", "第13章 L804"]
+    note: 底本在 L804 末被截断，卡片只用可读部分。
+
+  - slug: abendroth-brothers
+    type: "institution"
+    title: "阿本德罗思兄弟公司"
+    en: "Abendroth Brothers"
+    sub_type: "print_publisher"
+    sec: "ch13.S15"
+    topic: "ch13-s15-posters"
+    role: "producer"
+    loc: "第13章 L804"
+    desc: "纽约的平版印刷商，绘制《山姆大叔牧场》海报；本书只在一句里提到。"
+    trans:
+      name_original: "Abendroth Brothers"
+      name_zh: "阿本德罗思兄弟公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一件作品。"
+      "地点": "纽约"
+      "作品": "《山姆大叔牧场》海报，1876"
+      "本章未载": "公司规模、存续"
+    tags: [ch13, institution, america, lithography, poster]
+    rel:
+      - ["works/sam-uncles-ranch-poster.md", "creator_of", "由纽约的阿本德罗思（Abendroth）兄弟绘制", "第13章 L804"]
+    note: 只建关系。
+
+  - slug: edward-penfield
+    type: "person"
+    title: "爱德华·潘菲尔德"
+    en: "Edward Penfield"
+    sub_type: "illustrator"
+    sec: "ch13.S15"
+    topic: "ch13-s15-posters"
+    role: "key_person"
+    loc: "第13章 L808"
+    desc: "1866—1925，《哈珀月刊》1893 年起每月一张海报的承包人；其女性形象保守、少有表情，风格松弛，背景有时粗糙。"
+    trans:
+      name_original: "Edward Penfield"
+      name_zh: "爱德华·潘菲尔德"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的哈珀海报与风格。"
+      "生卒": "1866—1925"
+      "委托": "《哈珀月刊》1893 年起，每月一张海报"
+      "女性形象": "保守：长裙、接壤下额的高领罩衫、几乎没有表情（与谢雷的无忧无虑形成对比）"
+      "风格": "松弛的绘画风格，有时绘出粗糙的背景"
+      "影响": "在哈珀引领下，其他月刊纷纷按规律定制招贴"
+      "图版": "图 13.25，哈珀杂志招贴，1897"
+    tags: [ch13, person, america, illustrator, poster]
+    rel:
+      - ["publications/harpers-monthly.md", "commissioned_by", "《哈珀月刊》的编辑们在1893年决定以每月一张海报的方式推广他们的杂志", "第13章 L808"]
+      - ["persons/jules-cheret.md", "associated_person", "较之于谢雷刻画的那些无忧无虑的妇女，潘菲尔德为哈珀描绘的女性是保守的", "第13章 L810"]
+      - ["works/harpers-magazine-poster.md", "creator_of", "图 13.25: 爱德华·潘菲尔德，哈珀杂志，招贴，1897 年。", "第13章 L813"]
+    note: 与谢雷的对比是本节的核心判断：美国海报把法国海报的享乐感换成了克制。
+
+  - slug: harpers-monthly
+    type: "publication"
+    title: "《哈珀月刊》"
+    en: "Harper's Monthly"
+    sub_type: "periodical"
+    sec: "ch13.S15"
+    topic: "ch13-s15-posters"
+    role: "source_text"
+    loc: "第13章 L808"
+    desc: "哈珀的月刊，1893 年起以每月一张海报推广自己，把海报变成期刊营销的常规手段。"
+    trans:
+      name_original: "Harper's Monthly"
+      name_zh: "《哈珀月刊》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的海报策略。"
+      "动作": "1893 年起，每月一张海报推广杂志"
+      "承包人": "爱德华·潘菲尔德"
+      "示范效应": "其他月刊纷纷按规律定制招贴"
+      "本章未载": "与《哈珀新月刊》的关系、发行量"
+    tags: [ch13, publication, america, periodical, poster]
+    rel:
+      - ["persons/edward-penfield.md", "commissioned_by", "他们把这一任务交给爱德华·潘菲尔德（Edward Penfield, 1866—1925年）", "第13章 L808"]
+      - ["terms/lithographic-poster.md", "associated_work", "《哈珀月刊》的编辑们在1893年决定以每月一张海报的方式推广他们的杂志", "第13章 L808"]
+    note: 底本同时出现《哈珀新月刊》与《哈珀月刊》，卡片按后者立，不合并。
+
+  - slug: harpers-magazine-poster
+    type: "work"
+    title: "哈珀杂志招贴"
+    en: "Harper's Magazine Poster"
+    sub_type: "poster"
+    sec: "ch13.S15"
+    topic: "ch13-s15-posters"
+    role: "artifact"
+    loc: "第13章 L813"
+    desc: "潘菲尔德为哈珀杂志所作的招贴，1897 年，见本书图 13.25。"
+    trans:
+      name_original: "Harper's Magazine poster"
+      name_zh: "哈珀杂志招贴"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图版信息。"
+      "作者": "爱德华·潘菲尔德"
+      "年代": "1897"
+      "图版": "图 13.25"
+      "版权": "Library of Congress, LC-USZC4-1014"
+    tags: [ch13, work, america, poster, periodical]
+    rel:
+      - ["persons/edward-penfield.md", "created_by", "图 13.25: 爱德华·潘菲尔德，哈珀杂志，招贴，1897 年。", "第13章 L813"]
+      - ["publications/harpers-monthly.md", "associated_work", "《哈珀月刊》的编辑们在1893年决定以每月一张海报的方式推广他们的杂志", "第13章 L808"]
+    note: 只建关系。
+
+  - slug: will-carqueville
+    type: "person"
+    title: "威尔·卡尔科威尔"
+    en: "Will Carqueville"
+    sub_type: "illustrator"
+    sec: "ch13.S15"
+    topic: "ch13-s15-posters"
+    role: "associated_person"
+    loc: "第13章 L816"
+    desc: "1871—1946，为《利平科特》设计海报。"
+    trans:
+      name_original: "Will Carqueville"
+      name_zh: "威尔·卡尔科威尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的委托方。"
+      "生卒": "1871—1946"
+      "委托": "《利平科特》"
+      "本章未载": "其他作品"
+    tags: [ch13, person, america, illustrator, poster]
+    rel:
+      - ["publications/lippincotts-monthly.md", "contributor_to", "有为《利平科特》工作的威尔·卡尔科威尔（Will Carqueville, 1871—1946年）", "第13章 L816"]
+    note: 只建关系。
+
+  - slug: maxfield-parrish
+    type: "person"
+    title: "马克斯菲尔德·帕里什"
+    en: "Maxfield Parrish"
+    sub_type: "illustrator"
+    sec: "ch13.S15"
+    topic: "ch13-s15-posters"
+    role: "associated_person"
+    loc: "第13章 L816"
+    desc: "1870—1966，为《斯克里布纳》设计海报。"
+    trans:
+      name_original: "Maxfield Parrish"
+      name_zh: "马克斯菲尔德·帕里什"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的委托方。"
+      "生卒": "1870—1966"
+      "委托": "《斯克里布纳》"
+      "本章未载": "其他作品"
+    tags: [ch13, person, america, illustrator, poster]
+    rel:
+      - ["publications/scribners-magazine.md", "contributor_to", "为《斯克里布纳》工作的马克斯菲尔德·帕里什（Maxfield Parrish, 1870—1966年）", "第13章 L816"]
+    note: 只建关系。
+
+  - slug: c-allan-gilbert
+    type: "person"
+    title: "C. 艾伦·吉尔伯特"
+    en: "C. Allan Gilbert"
+    sub_type: "illustrator"
+    sec: "ch13.S15"
+    topic: "ch13-s15-posters"
+    role: "associated_person"
+    loc: "第13章 L816"
+    desc: "1873—1929，与帕里什同为《斯克里布纳》设计海报。"
+    trans:
+      name_original: "C. Allan Gilbert"
+      name_zh: "C. 艾伦·吉尔伯特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的委托方。"
+      "生卒": "1873—1929"
+      "委托": "《斯克里布纳》"
+      "本章未载": "其他作品"
+    tags: [ch13, person, america, illustrator, poster]
+    rel:
+      - ["publications/scribners-magazine.md", "contributor_to", "和C.艾伦·吉尔伯特（C. Allan Gilbert, 1873—1929年）", "第13章 L816"]
+    note: 只建关系。
+
+  - slug: louis-rhead
+    type: "person"
+    title: "刘易斯·里德"
+    en: "Louis Rhead"
+    sub_type: "illustrator"
+    sec: "ch13.S15"
+    topic: "ch13-s15-posters"
+    role: "associated_person"
+    loc: "第13章 L816"
+    desc: "1857—1926，为《世纪》设计海报。"
+    trans:
+      name_original: "Louis Rhead"
+      name_zh: "刘易斯·里德"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的委托方。"
+      "生卒": "1857—1926"
+      "委托": "《世纪》"
+      "本章未载": "其他作品"
+    tags: [ch13, person, america, illustrator, poster]
+    rel:
+      - ["publications/the-century.md", "contributor_to", "以及为《世纪》工作的刘易斯·里德（Louis Rhead, 1857—1926年）", "第13章 L816"]
+    note: 只建关系。
+
+  - slug: lippincotts-monthly
+    type: "publication"
+    title: "《利平科特》"
+    en: "Lippincott's Monthly"
+    sub_type: "periodical"
+    sec: "ch13.S15"
+    topic: "ch13-s15-posters"
+    role: "source_text"
+    loc: "第13章 L816"
+    desc: "大发行量杂志，委托卡尔科威尔设计海报；本书只列名。"
+    trans:
+      name_original: "Lippincott's"
+      name_zh: "《利平科特》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的海报委托。"
+      "性质": "大发行量杂志"
+      "海报作者": "威尔·卡尔科威尔"
+      "本章未载": "出版者、发行量"
+    tags: [ch13, publication, america, periodical, poster]
+    rel:
+      - ["persons/will-carqueville.md", "commissioned_by", "有为《利平科特》工作的威尔·卡尔科威尔（Will Carqueville, 1871—1946年）", "第13章 L816"]
+    note: 只建关系。
+
+  - slug: scribners-magazine
+    type: "publication"
+    title: "《斯克里布纳》"
+    en: "Scribner's Magazine"
+    sub_type: "periodical"
+    sec: "ch13.S15"
+    topic: "ch13-s15-posters"
+    role: "source_text"
+    loc: "第13章 L816"
+    desc: "大发行量杂志，帕里什与吉尔伯特为其设计海报。"
+    trans:
+      name_original: "Scribner's Magazine"
+      name_zh: "《斯克里布纳》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的海报作者。"
+      "性质": "大发行量杂志"
+      "海报作者": "马克斯菲尔德·帕里什、C. 艾伦·吉尔伯特"
+      "本章未载": "与《斯克里布纳月刊》的承继关系"
+    tags: [ch13, publication, america, periodical, poster]
+    rel:
+      - ["persons/maxfield-parrish.md", "commissioned_by", "为《斯克里布纳》工作的马克斯菲尔德·帕里什", "第13章 L816"]
+      - ["persons/c-allan-gilbert.md", "commissioned_by", "和C.艾伦·吉尔伯特（C. Allan Gilbert, 1873—1929年）", "第13章 L816"]
+    note: 底本只写《斯克里布纳》，卡片不与 1870 年的《斯克里布纳月刊》合并。
+
+  - slug: small-magazine-poster-series
+    type: "term"
+    title: "小杂志海报系列"
+    en: "Little Magazine Poster Series"
+    sub_type: "publishing_practice"
+    sec: "ch13.S15"
+    topic: "ch13-s15-posters"
+    role: "term_anchor"
+    loc: "第13章 L818"
+    desc: "斯通和金博尔等小型印刷所仿效大发行量期刊，请不同艺术家绘制海报系列来促销《小伙子》等小杂志。"
+    trans:
+      name_original: "Little magazine poster series"
+      name_zh: "小杂志海报系列"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一做法与参与者。"
+      "发起": "斯通和金博尔"
+      "做法": "开创一个海报系列，由不同的艺术家绘制，以促销《小伙子》"
+      "仿效者": "《回声》《猫头鹰》《心情》《红字》《云雀》等小型杂志"
+      "意义": "小出版社用海报进入大众视觉市场"
+      "本章未载": "各系列的具体张数"
+    tags: [ch13, term, america, poster, little_magazine]
+    rel:
+      - ["institutions/stone-and-kimball.md", "introduced_by", "斯通和金博尔开创一个海报系列，由不同的艺术家绘制，以促销《小伙子》杂志", "第13章 L818"]
+      - ["publications/the-chap-book.md", "associated_work", "以促销《小伙子》杂志", "第13章 L818"]
+    note: 这条线索把 S14 的小出版社与 S15 的海报连起来。

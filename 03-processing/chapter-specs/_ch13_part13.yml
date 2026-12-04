@@ -1,0 +1,464 @@
+
+  - slug: new-york-herald
+    type: "publication"
+    title: "《纽约先驱报》"
+    en: "New York Herald"
+    sub_type: "newspaper"
+    sec: "ch13.S14"
+    topic: "ch13-s14-newspapers-and-ethnic-press"
+    role: "source_text"
+    loc: "第13章 L550"
+    desc: "贝内特主持的分币报纸，第一个把新闻图画作为报道的一部分；1845 年刊出第一版全页日报图画，描绘杰克逊总统葬礼。"
+    trans:
+      name_original: "New York Herald"
+      name_zh: "《纽约先驱报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的图像策略与转折。"
+      "主持": "詹姆斯·戈登·贝内特"
+      "首创": "第一个将新闻图画作为其报道的一部分"
+      "1845": "第一版全页日报图画，描绘安德鲁·杰克逊总统的葬礼"
+      "另创": "描绘在世的人——只要他们被牵涉到当天的新闻之中"
+      "转向": "约 1850 年不再印图片，把版面留给新闻与付费广告"
+      "本章未载": "发行量、编辑部规模"
+    tags: [ch13, publication, america, newspaper, picture_news]
+    rel:
+      - ["persons/james-gordon-bennett.md", "associated_work", "的《纽约先驱报》（New York Herald）第一个将新闻图画作为其报道的一部分", "第13章 L552"]
+      - ["works/jackson-funeral-page.md", "published_by", "并且在1845年刊发了第一版全页日报图画，描绘安德鲁·杰克逊总统的葬礼", "第13章 L552"]
+    note: 底本 L550 被分行切断，卡片引证从「的《纽约先驱报》」起，避开断点。
+
+  - slug: james-gordon-bennett
+    type: "person"
+    title: "詹姆斯·戈登·贝内特"
+    en: "James Gordon Bennett"
+    sub_type: "editor"
+    sec: "ch13.S14"
+    topic: "ch13-s14-newspapers-and-ethnic-press"
+    role: "key_person"
+    loc: "第13章 L552"
+    desc: "《纽约先驱报》主笔，以「报道当天任何地点发生的新闻」为编辑策略，并用足量木版插画支撑它；约 1850 年又主动放弃图片。"
+    trans:
+      name_original: "James Gordon Bennett"
+      name_zh: "詹姆斯·戈登·贝内特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的编辑策略。"
+      "报纸": "《纽约先驱报》"
+      "目标": "使报纸卓尔不群，能够报道当天任何地点发生的新闻"
+      "手段": "以足量的木版插画强调这种编辑策略"
+      "转向": "约 1850 年不再印图片，倾向用版面刊载更多新闻和付费广告"
+      "代价": "对手因此批评他，他仍继续这样做直到 1850 年左右"
+    tags: [ch13, person, america, editor, newspaper]
+    rel:
+      - ["publications/new-york-herald.md", "associated_person", "贝内特试图使他的报纸卓尔不群，能够报道当天任何地点发生的新闻", "第13章 L552"]
+    note: 他的转向说明图片不是不可逆的进步，而是成本与版面的权衡。
+
+  - slug: jackson-funeral-page
+    type: "work"
+    title: "杰克逊葬礼全页图画"
+    en: "Full-page Picture of Jackson's Funeral"
+    sub_type: "newspaper_page"
+    sec: "ch13.S14"
+    topic: "ch13-s14-newspapers-and-ethnic-press"
+    role: "artifact"
+    loc: "第13章 L552"
+    desc: "1845 年《纽约先驱报》刊出的第一版全页日报图画，描绘安德鲁·杰克逊总统的葬礼。"
+    trans:
+      name_original: "Full-page picture of Jackson's funeral"
+      name_zh: "杰克逊葬礼全页图画"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的首例地位。"
+      "年代": "1845"
+      "载体": "日报整版"
+      "题材": "安德鲁·杰克逊总统的葬礼"
+      "地位": "美国第一版全页日报图画"
+      "本章未载": "画师、印量、版式"
+    tags: [ch13, work, america, newspaper, picture]
+    rel:
+      - ["publications/new-york-herald.md", "published_by", "并且在1845年刊发了第一版全页日报图画，描绘安德鲁·杰克逊总统的葬礼", "第13章 L552"]
+    note: 与「图画故事」这一体裁的出现同一年，卡片不分开。
+
+  - slug: new-york-world
+    type: "publication"
+    title: "《纽约世界报》"
+    en: "New York World"
+    sub_type: "newspaper"
+    sec: "ch13.S14"
+    topic: "ch13-s14-newspapers-and-ethnic-press"
+    role: "source_text"
+    loc: "第13章 L552"
+    desc: "普利策的报纸，1880 年代重启图片印刷以增加发行量，让公众觉得新奇。"
+    trans:
+      name_original: "New York World"
+      name_zh: "《纽约世界报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它重启图片印刷。"
+      "主持人": "约瑟夫·普利策"
+      "时间": "1880 年代"
+      "动作": "重启图片印刷以增加发行量"
+      "反应": "公众都为之震惊，觉得新奇"
+      "背景": "1850 至 1880 年代，首要日报刊载的新闻图像都很少，图片新闻留给周刊"
+      "本章未载": "黄色报纸竞争、发行量数字"
+    tags: [ch13, publication, america, newspaper, picture]
+    rel:
+      - ["persons/joseph-pulitzer.md", "associated_work", "当约瑟夫·普利策（Joseph Pulitzer）的《纽约世界报》（New York World）在80年代重启图片印刷以增加发行量时", "第13章 L552"]
+    note: 这张卡标记日报重新接纳图像的时刻：中间隔了三十年。
+
+  - slug: joseph-pulitzer
+    type: "person"
+    title: "约瑟夫·普利策"
+    en: "Joseph Pulitzer"
+    sub_type: "publisher"
+    sec: "ch13.S14"
+    topic: "ch13-s14-newspapers-and-ethnic-press"
+    role: "key_person"
+    loc: "第13章 L552"
+    desc: "《纽约世界报》主持人，1880 年代用图片印刷换发行量。"
+    trans:
+      name_original: "Joseph Pulitzer"
+      name_zh: "约瑟夫·普利策"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与图片印刷的关系。"
+      "报纸": "《纽约世界报》"
+      "时间": "1880 年代"
+      "动作": "重启图片印刷"
+      "本章未载": "生平、普利策奖"
+    tags: [ch13, person, america, publisher, newspaper]
+    rel:
+      - ["publications/new-york-world.md", "associated_person", "当约瑟夫·普利策（Joseph Pulitzer）的《纽约世界报》（New York World）在80年代重启图片印刷以增加发行量时", "第13章 L552"]
+    note: 只建关系。
+
+  - slug: ethnic-press
+    type: "term"
+    title: "族裔报刊"
+    en: "Ethnic Press"
+    sub_type: "press_category"
+    sec: "ch13.S14"
+    topic: "ch13-s14-newspapers-and-ethnic-press"
+    role: "term_anchor"
+    loc: "第13章 L554"
+    desc: "锁定特定民族群落的出版物，19 世纪后期随大规模移民潮蓬勃发展；对象包括欧洲移民、华人、黑人、墨西哥人、波多黎各人。"
+    trans:
+      name_original: "Ethnic press"
+      name_zh: "族裔报刊"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的对象与规模判断。"
+      "起因": "19 世纪后期大规模的移民潮，来自欧洲、中国以及世界其他地区"
+      "对象": "欧洲移民、华人、1863 年获得自由的黑人、墨西哥人、波多黎各人"
+      "特征": "生产成本很低，读者群相对较小"
+      "技术": "早期中文报纸以毛笔书写后平版复制，后来改用金属活字"
+      "本章未载": "具体刊物的存续与发行量"
+    tags: [ch13, term, america, press, immigration]
+    rel:
+      - ["publications/golden-hills-news.md", "exemplified_by", "在50年代早期，中文报纸《金山新闻》（Golden Hills News）的文字部分是用毛笔书写而成的", "第13章 L556"]
+      - ["publications/kawkab-amrika.md", "exemplified_by", "第一份阿拉伯文报纸名为《美国之星》（Kawkab Amrika）", "第13章 L556"]
+    note: 这一支是本章对「阅读民族」最直接的解释：读者不是同质的公众。
+
+  - slug: golden-hills-news
+    type: "publication"
+    title: "《金山新闻》"
+    en: "Golden Hills News"
+    sub_type: "newspaper"
+    sec: "ch13.S14"
+    topic: "ch13-s14-newspapers-and-ethnic-press"
+    role: "source_text"
+    loc: "第13章 L556"
+    desc: "1850 年代早期的中文报纸，文字部分用毛笔书写后以平版印刷复制；后来的中文报纸改用金属活字。"
+    trans:
+      name_original: "Golden Hills News"
+      name_zh: "《金山新闻》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的排印方式。"
+      "时间": "1850 年代早期"
+      "语言": "中文"
+      "工艺": "文字以毛笔书写，再以平版印刷复制"
+      "演变": "后来的中文报纸都采用金属活字印刷"
+      "本章未载": "出版地、主编、期数"
+    tags: [ch13, publication, america, chinese, newspaper]
+    rel:
+      - ["procedures/lithography.md", "uses_procedure", "文字部分是用毛笔书写而成的，而后以平版印刷复制", "第13章 L556"]
+      - ["terms/ethnic-press.md", "part_of", "在50年代早期，中文报纸《金山新闻》（Golden Hills News）", "第13章 L556"]
+    note: 手写＋石印是一种过渡形态：它绕开了汉字活字的排字难题。
+
+  - slug: kawkab-amrika
+    type: "publication"
+    title: "《美国之星》"
+    en: "Kawkab Amrika"
+    sub_type: "newspaper"
+    sec: "ch13.S14"
+    topic: "ch13-s14-newspapers-and-ethnic-press"
+    role: "source_text"
+    loc: "第13章 L734"
+    desc: "第一份阿拉伯文报纸，1892 年出现，以阿拉伯字体印刷；字体只有从奥斯曼苏丹阿卜杜勒·哈米德二世处才能得到。"
+    trans:
+      name_original: "Kawkab Amrika"
+      name_zh: "《美国之星》"
+      name_original_language: "Arabic"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的首创与排版条件。"
+      "地位": "第一份阿拉伯文报纸"
+      "时间": "1892 年（据 L734，正文在 L556 被图版切断）"
+      "排印": "以阿拉伯字体印刷"
+      "字体来源": "出版商只能从奥斯曼帝国苏丹阿卜杜勒·哈米德二世那里弄到"
+      "本章未载": "出版地、编者、存续"
+    tags: [ch13, publication, america, arabic, newspaper]
+    rel:
+      - ["terms/ethnic-press.md", "part_of", "第一份阿拉伯文报纸名为《美国之星》（Kawkab Amrika）", "第13章 L556"]
+    note: 卡片保留「字体要向苏丹要」这个细节：它说明族裔报刊的技术依赖是政治性的。
+
+  - slug: harpers-illuminated-bible
+    type: "publication"
+    title: "《哈珀彩色精装新图版圣经》"
+    en: "Harper's Illuminated and New Pictorial Bible"
+    sub_type: "book"
+    sec: "ch13.S14"
+    topic: "ch13-s14-book-publishing"
+    role: "source_text"
+    loc: "第13章 L742"
+    desc: "1843—1846 年出版，含 1600 幅历史版画；本书用它说明哈珀公司对书籍外在品质的注重。"
+    trans:
+      name_original: "Harper's Illuminated and New Pictorial Bible"
+      name_zh: "《哈珀彩色精装新图版圣经》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的规模与意义。"
+      "出版": "1843—1846 年"
+      "规模": "1600 幅历史版画"
+      "判断": "哈珀公司注重书籍的外在品质，在这方面出类拔萃"
+      "本章未载": "印数、定价、装帧材料"
+    tags: [ch13, publication, america, book, illustration]
+    rel:
+      - ["institutions/harper-and-brothers.md", "published_by", "如出版于1843至1846年之间的《哈珀彩色精装新图版圣经》（Harper's Illuminated and New Pictorial Bible）", "第13章 L742"]
+    note: 1600 幅是本章少见的量化指标，卡片照录。
+
+  - slug: copeland-and-day
+    type: "institution"
+    title: "科普蓝和戴公司"
+    en: "Copeland & Day"
+    sub_type: "publisher"
+    sec: "ch13.S14"
+    topic: "ch13-s14-book-publishing"
+    role: "producer"
+    loc: "第13章 L744"
+    desc: "波士顿的小型文学出版社，在美国分销《黄面志》与比亚兹莱插图的《莎乐美》，推动了美国对比亚兹莱的接纳；整体设计趋于保守。"
+    trans:
+      name_original: "Copeland & Day"
+      name_zh: "科普蓝和戴公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的分销与设计取向。"
+      "地点": "波士顿"
+      "分销": "《黄面志》，以及配有比亚兹莱插图的王尔德《莎乐美》"
+      "作用": "促进了美国对于比亚兹莱的接纳"
+      "设计": "整体设计策略趋于保守；早期书籍多由古德休依据凯姆斯科特理念设计装饰"
+      "本章未载": "创立者、存续时间"
+    tags: [ch13, institution, america, publisher, book]
+    rel:
+      - ["publications/the-yellow-book.md", "associated_institution", "科普蓝和戴公司在美国分销《黄面志》（The Yellow Book）", "第13章 L744"]
+      - ["persons/aubrey-beardsley.md", "associated_person", "以及配有奥博利·比亚兹莱（Aubrey Beardsley）那摄人心魄的插图的奥斯卡·王尔德的《莎乐美》", "第13章 L744"]
+      - ["persons/bertram-grosvenor-goodhue.md", "associated_person", "他们早期的许多书籍都是由伯特伦·格罗夫纳·古德休（Bertram Grosvenor Goodhue, 1869—1924年）依据凯姆斯科特印刷所的理念进行设计和装饰的", "第13章 L744"]
+    note: 卡片把「分销外国刊物」与「自己设计保守」并列：输入比输出更激进。
+
+  - slug: bertram-grosvenor-goodhue
+    type: "person"
+    title: "伯特伦·格罗夫纳·古德休"
+    en: "Bertram Grosvenor Goodhue"
+    sub_type: "designer"
+    sec: "ch13.S14"
+    topic: "ch13-s14-book-publishing"
+    role: "key_person"
+    loc: "第13章 L744"
+    desc: "1869—1924，建筑师兼书籍设计师，本书称他「或许是莫里斯在美国最为忠心耿耿的追随者」；为科普蓝和戴设计早期书籍。"
+    trans:
+      name_original: "Bertram Grosvenor Goodhue"
+      name_zh: "伯特伦·格罗夫纳·古德休"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的书籍设计与乐山字体。"
+      "生卒": "1869—1924"
+      "身份": "建筑师、书籍设计师"
+      "评价": "或许是莫里斯在美国最为忠心耿耿的追随者"
+      "工作": "为科普蓝和戴依据凯姆斯科特理念设计装饰；为《圣坛之书》设计「乐山」字体"
+      "本章未载": "建筑作品"
+    tags: [ch13, person, america, designer, book]
+    rel:
+      - ["institutions/copeland-and-day.md", "contributor_to", "他们早期的许多书籍都是由伯特伦·格罗夫纳·古德休（Bertram Grosvenor Goodhue, 1869—1924年）依据凯姆斯科特印刷所的理念进行设计和装饰的", "第13章 L744"]
+      - ["publications/altar-book.md", "creator_of", "古德休为这本书设计了一种特殊的字体——“乐山”", "第13章 L784"]
+    note: 他的判断来自本书，卡片照录「或许」二字。
+
+  - slug: stone-and-kimball
+    type: "institution"
+    title: "斯通和金博尔公司"
+    en: "Stone & Kimball"
+    sub_type: "publisher"
+    sec: "ch13.S14"
+    topic: "ch13-s14-book-publishing"
+    role: "producer"
+    loc: "第13章 L746"
+    desc: "1890 年代早期从波士顿迁至芝加哥的小型出版社，出版叶芝、梅特林克、易卜生、坡与桑塔亚纳，并办《小伙子》杂志。"
+    trans:
+      name_original: "Stone & Kimball"
+      name_zh: "斯通和金博尔公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的作者群与刊物。"
+      "迁移": "1890 年代早期从波士顿迁至芝加哥"
+      "作者": "叶芝、梅特林克、易卜生、爱伦·坡、桑塔亚纳"
+      "杂志": "《小伙子》（The Chap Book），介绍当时欧美所有文学与艺术运动"
+      "版式": "斯通选卡斯隆字体设计大部分书籍；书装委托布拉德利与罗杰斯"
+      "本章未载": "公司结局"
+    tags: [ch13, institution, america, publisher, book]
+    rel:
+      - ["persons/herbert-stone.md", "associated_institution", "领导公司的两位年轻人赫伯特·斯通（Herbert Stone）和英戈尔斯·金博尔（Ingalls Kimball）", "第13章 L746"]
+      - ["persons/ingalls-kimball.md", "associated_institution", "领导公司的两位年轻人赫伯特·斯通（Herbert Stone）和英戈尔斯·金博尔（Ingalls Kimball）", "第13章 L746"]
+      - ["publications/the-chap-book.md", "published_by", "斯通和金博尔公司也出版了颇为成功的90年代的“小杂志”（little magazine），名为《小伙子》（The Chap Book）", "第13章 L748"]
+    note: 这家公司是「小杂志—小出版社—设计师」这条链的枢纽。
+
+  - slug: herbert-stone
+    type: "person"
+    title: "赫伯特·斯通"
+    en: "Herbert Stone"
+    sub_type: "publisher"
+    sec: "ch13.S14"
+    topic: "ch13-s14-book-publishing"
+    role: "key_person"
+    loc: "第13章 L746"
+    desc: "斯通和金博尔公司的两位主事者之一，选卡斯隆字体设计大部分书籍；后来把《小伙子》的排版差事交给高迪。"
+    trans:
+      name_original: "Herbert Stone"
+      name_zh: "赫伯特·斯通"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的选字与提携。"
+      "公司": "斯通和金博尔"
+      "字体选择": "卡斯隆体，用于大部分书籍"
+      "提携": "给高迪《小伙子》杂志的排版差事"
+      "本章未载": "生平"
+    tags: [ch13, person, america, publisher, typography]
+    rel:
+      - ["institutions/stone-and-kimball.md", "member_of", "领导公司的两位年轻人赫伯特·斯通（Herbert Stone）", "第13章 L746"]
+      - ["terms/caslon-typeface.md", "procedure_used_by", "斯通选择了卡斯隆字体设计了大部分的书籍", "第13章 L748"]
+    note: 只建关系，不重复公司卡的信息。
+
+  - slug: ingalls-kimball
+    type: "person"
+    title: "英戈尔斯·金博尔"
+    en: "Ingalls Kimball"
+    sub_type: "publisher"
+    sec: "ch13.S14"
+    topic: "ch13-s14-book-publishing"
+    role: "key_person"
+    loc: "第13章 L746"
+    desc: "斯通和金博尔公司的另一位主事者，「全心全意要把书做得很好」。"
+    trans:
+      name_original: "Ingalls Kimball"
+      name_zh: "英戈尔斯·金博尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的办社态度。"
+      "公司": "斯通和金博尔"
+      "态度": "全心全意要把书做得很好，因此吸引了一系列有声望的作家"
+      "本章未载": "生平、后续事业"
+    tags: [ch13, person, america, publisher, book]
+    rel:
+      - ["institutions/stone-and-kimball.md", "member_of", "英戈尔斯·金博尔（Ingalls Kimball）全心全意要把书做得很好", "第13章 L746"]
+    note: 只建关系。
+
+  - slug: the-chap-book
+    type: "publication"
+    title: "《小伙子》"
+    en: "The Chap Book"
+    sub_type: "periodical"
+    sec: "ch13.S14"
+    topic: "ch13-s14-book-publishing"
+    role: "source_text"
+    loc: "第13章 L748"
+    desc: "1890 年代成功的小杂志，介绍当时欧美所有文学与艺术运动；插图作者包括斯隆、布拉德利、布拉格登与比尔博姆。"
+    trans:
+      name_original: "The Chap Book"
+      name_zh: "《小伙子》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的定位与插图阵容。"
+      "类型": "1890 年代的「小杂志」"
+      "内容": "介绍当时美国和欧洲所有的文学和艺术运动"
+      "插图": "约翰·斯隆、威尔·布拉德利、克劳德·费耶特·布拉格登的素描与版画；马克斯·比尔博姆的讽刺画"
+      "排版": "一度由高迪承担"
+      "本章未载": "期数、主编"
+    tags: [ch13, publication, america, periodical, little_magazine]
+    rel:
+      - ["institutions/stone-and-kimball.md", "published_by", "斯通和金博尔公司也出版了颇为成功的90年代的“小杂志”（little magazine），名为《小伙子》（The Chap Book）", "第13章 L748"]
+      - ["persons/will-bradley.md", "contributor_to", "《小伙子》还刊登了画家约翰·斯隆（John Sloan, 1871—1951年）、威尔·布拉德利（Will Bradley, 1868—1962年）", "第13章 L748"]
+    note: 卡片把「介绍所有运动」写进字段：这是美国第一次同步接收欧洲前卫信息。
+
+  - slug: way-and-williams
+    type: "institution"
+    title: "韦和威廉姆斯公司"
+    en: "Way & Williams"
+    sub_type: "publisher"
+    sec: "ch13.S14"
+    topic: "ch13-s14-book-publishing"
+    role: "producer"
+    loc: "第13章 L748"
+    desc: "短命的小型出版社，比斯通和金博尔更受英国印刷所影响，但生产出一些原创的高品质书籍，尤其罗杰斯设计的那几本。"
+    trans:
+      name_original: "Way & Williams"
+      name_zh: "韦和威廉姆斯公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的取向与评价。"
+      "特征": "比较短命，也没有斯通和金博尔那么成功"
+      "取向": "同样信奉凯姆斯科特精神，但更多受到英国印刷所的影响"
+      "产出": "一些原创的高品质书籍，尤其是布鲁斯·罗杰斯设计的几本"
+      "本章未载": "创立者、存续年"
+    tags: [ch13, institution, america, publisher, book]
+    rel:
+      - ["persons/bruce-rogers.md", "host_of", "布拉德利和罗杰斯同时也为韦和威廉姆斯公司做设计和装饰", "第13章 L748"]
+      - ["persons/will-bradley.md", "host_of", "布拉德利和罗杰斯同时也为韦和威廉姆斯公司做设计和装饰", "第13章 L748"]
+    note: 与斯通和金博尔成对：一个重内容，一个重工艺。
+
+  - slug: caslon-typeface
+    type: "term"
+    title: "卡斯隆体"
+    en: "Caslon"
+    sub_type: "typeface"
+    sec: "ch13.S14"
+    topic: "ch13-s14-book-publishing"
+    role: "term_anchor"
+    loc: "第13章 L748"
+    desc: "斯通为斯通和金博尔大部分书籍选用的字体；本章只在一句里提到，不作字体史展开。"
+    trans:
+      name_original: "Caslon"
+      name_zh: "卡斯隆体"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的使用场合。"
+      "使用者": "赫伯特·斯通"
+      "场合": "斯通和金博尔公司的大部分书籍"
+      "本章未载": "设计者、年代、字号体系"
+    tags: [ch13, term, america, typeface, book]
+    rel:
+      - ["persons/herbert-stone.md", "procedure_used_by", "斯通选择了卡斯隆字体设计了大部分的书籍", "第13章 L748"]
+    note: 与后文罗杰斯自造「蒙台涅」「杉多尔」形成对照：一个用旧字体，一个造新字体。

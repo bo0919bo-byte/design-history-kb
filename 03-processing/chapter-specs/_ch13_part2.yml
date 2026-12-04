@@ -1,0 +1,473 @@
+
+  - slug: american-civil-war
+    type: "event"
+    title: "美国内战"
+    en: "American Civil War"
+    sub_type: "war"
+    sec: "ch13.S01"
+    topic: "ch13-s01-nation-and-industry"
+    role: "historical_context"
+    loc: "第13章 L8"
+    desc: "1861—1865 年，南方以奴隶制为基础的种植园经济与北方的小农场加制造业之间的冲突；北方胜利后，全国市场与工厂体系才真正成形。"
+    trans:
+      name_original: "American Civil War"
+      name_zh: "美国内战"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为工业化前提的作用。"
+      "年代": "1860 年南方退出联邦，1865 年北方胜利"
+      "起因": "南方的种植园奴隶制经济与北方的制造业经济对立；北方要禁止西部领土的奴隶制"
+      "后果": "南北统一，美国进入技术进步与经济增长期，世纪之末成为世界工厂"
+      "本章未载": "战役、伤亡、重建时期"
+    tags: [ch13, event, america, politics, industrialization]
+    rel:
+      - ["terms/american-system-of-manufacturing.md", "associated_event", "这成为南方在1860年退出联邦以及发动内战的主要原因", "第13章 L8"]
+    note: 卡片只承担「工业化前提」这一个角色。战争本身的过程与重建时期不在本章范围。
+  - slug: homestead-act-1862
+    type: "event"
+    title: "1862 年《移居法》"
+    en: "Homestead Act"
+    sub_type: "legislation"
+    sec: "ch13.S01"
+    topic: "ch13-s01-nation-and-industry"
+    role: "historical_context"
+    loc: "第13章 L12"
+    desc: "允许开拓者以微薄资金从政府购得西部大片土地耕作，把农业扩张与工业扩张绑在同一条时间线上。"
+    trans:
+      name_original: "Homestead Act"
+      name_zh: "移居法"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与西迁的关系。"
+      "年份": "1862 年"
+      "内容": "开拓者以微薄的资金从政府购得大片土地耕作"
+      "本章未载": "具体条款、授地面积、与太平洋铁路法案的关系"
+    tags: [ch13, event, america, legislation, agriculture]
+    note: 薄卡。原文只给一句，卡片不扩写条款。
+  - slug: american-system-of-manufacturing
+    type: "term"
+    title: "美国制造体系"
+    en: "American System of Manufacturing"
+    sub_type: "production_system"
+    sec: "ch13.S01"
+    topic: "ch13-s01-nation-and-industry"
+    role: "term_anchor"
+    loc: "第13章 L14–L64"
+    desc: "以标准化机械与可互换部件为基础的批量生产体系；保罗·约翰逊把它列为美国工业化加速的四条原因之一。"
+    trans:
+      name_original: "American System of Manufacturing"
+      name_zh: "美国制造体系"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与「省工机械」的关系。"
+      "核心": "标准化机械与部件生产系统"
+      "配套条件": "农业的工业化、能源的充足、广阔的国内市场"
+      "效果": "规模化生产效率大幅提高，分销无须应对欧洲小国的贸易复杂性"
+      "本章未载": "与英国「美国体系」讨论的学术史"
+    tags: [ch13, term, america, production, standardization]
+    rel:
+      - ["persons/paul-johnson.md", "associated_person", "他也提及美国的标准化机械和部件生产系统，加之农业的工业化和能源的充足，使得规模化生产的效率大幅提高", "第13章 L64"]
+      - ["events/american-civil-war.md", "associated_event", "这成为南方在1860年退出联邦以及发动内战的主要原因", "第13章 L8"]
+      - ["terms/vertical-integration.md", "predecessor_of", "这些企业集团实行垂直一体化，也就是说他们会掌管许多不同的活动，涉及货品的生产与分销", "第13章 L348"]
+    note: 这是本章少数几个「体系」级术语卡之一。它不与 `terms/arts-and-crafts` 对立建卡，两条线在本章是并行的，不是替代关系。
+  - slug: horatio-greenough
+    type: "person"
+    title: "霍拉肖·格里诺"
+    en: "Horatio Greenough"
+    sub_type: "sculptor_theorist"
+    sec: "ch13.S01"
+    topic: "ch13-s01-machine-versus-decoration"
+    role: "key_person"
+    loc: "第13章 L20–L22"
+    desc: "美国雕塑家，提出「简洁」是美国设计美学的根基，批判古典与哥特复兴，主张建筑应基于实用与功能。"
+    trans:
+      name_original: "Horatio Greenough"
+      name_zh: "霍拉肖·格里诺"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的设计论点与那本 1852 年的文集。"
+      "生卒": "1805—1852 年"
+      "核心主张": "简洁是美国设计美学的根基；批判古典样式与哥特样式的复兴"
+      "造船论": "1831 年论文把造船描述为建筑师的范例，因为设计与功能完美融合"
+      "自然论": "把进化适应的法则看作对设计有用的一则隐喻"
+      "著作": "《一个美国佬石匠的旅行、观察与经历》（1852），一个世纪后再版时名为《形式与功能》"
+      "本章未载": "他的雕塑作品、与爱默生的关系"
+    tags: [ch13, person, america, theory, function]
+    rel:
+      - ["publications/yankee-stonecutter-travels.md", "author_of", "在出版于 1852 年，一部名为《一个美国佬石匠的旅行、观察与经历》（The Travels, Observations, and Experience of a Yankee Stonecutter）的文集中", "第13章 L22"]
+      - ["terms/form-and-function.md", "associated_person", "这本书在一个世纪之后再次出版，时名为《形式与功能》（Form and Function）", "第13章 L22"]
+    note: 「形式与功能」这个书名是 1930 年代再版时才有的。卡片在字段里标明，不把这句话当成 1852 年的原话。
+  - slug: yankee-stonecutter-travels
+    type: "publication"
+    title: "《一个美国佬石匠的旅行、观察与经历》"
+    en: "The Travels, Observations, and Experience of a Yankee Stonecutter"
+    sub_type: "book"
+    sec: "ch13.S01"
+    topic: "ch13-s01-machine-versus-decoration"
+    role: "key_source"
+    loc: "第13章 L22"
+    desc: "格里诺 1852 年的文集，充分表达了他关于简洁、功能与自然的学习的设计观点；一个世纪后再版，改名《形式与功能》，成为功能主义在美国的早期文本。"
+    trans:
+      name_original: "The Travels, Observations, and Experience of a Yankee Stonecutter"
+      name_zh: "一个美国佬石匠的旅行、观察与经历"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的出版与再版改名。"
+      "年份": "1852 年"
+      "作者": "霍拉肖·格里诺"
+      "再版": "一个世纪之后以《形式与功能》为名再版"
+      "本章未载": "篇目、出版社、当时的销量"
+    tags: [ch13, publication, america, theory, book]
+    rel:
+      - ["persons/horatio-greenough.md", "authored_by", "在出版于 1852 年，一部名为《一个美国佬石匠的旅行、观察与经历》（The Travels, Observations, and Experience of a Yankee Stonecutter）的文集中", "第13章 L22"]
+      - ["terms/form-and-function.md", "successor_of", "这本书在一个世纪之后再次出版，时名为《形式与功能》（Form and Function）", "第13章 L22"]
+    note: 书名很长，`name_original` 照录；中文书名按原文译名，不加「等」字。
+  - slug: form-and-function
+    type: "term"
+    title: "形式与功能"
+    en: "Form and Function"
+    sub_type: "design_principle"
+    sec: "ch13.S01"
+    topic: "ch13-s01-machine-versus-decoration"
+    role: "term_anchor"
+    loc: "第13章 L22"
+    desc: "格里诺文集在 1930 年代再版时使用的书名，后来成为功能主义的口号；它在美国的源头比欧洲的「形式追随功能」更早，但当时并未形成运动。"
+    trans:
+      name_original: "Form and Function"
+      name_zh: "形式与功能"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为书名的来源。"
+      "来源": "格里诺 1852 年文集《一个美国佬石匠的旅行、观察与经历》的再版书名"
+      "时间差": "原书 1852 年，改名再版在一个世纪之后"
+      "本章未载": "与沙利文「形式追随功能」的关系"
+    tags: [ch13, term, america, theory, function]
+    rel:
+      - ["persons/horatio-greenough.md", "associated_person", "这本书在一个世纪之后再次出版，时名为《形式与功能》（Form and Function）", "第13章 L22"]
+      - ["publications/yankee-stonecutter-travels.md", "predecessor_of", "这本书在一个世纪之后再次出版，时名为《形式与功能》（Form and Function）", "第13章 L22"]
+    note: 卡片要标明时间差：1852 年的文本，1930 年代的书名。把两者混为一谈是常见的误读。
+  - slug: paul-johnson
+    type: "person"
+    title: "保罗·约翰逊"
+    en: "Paul Johnson"
+    sub_type: "historian"
+    sec: "ch13.S01"
+    topic: "ch13-s01-nation-and-industry"
+    role: "supporting_source"
+    loc: "第13章 L64"
+    desc: "历史学家，给出美国制造业快速扩张的四条原因：自由专利法、省工机械、标准化与部件互换、广阔的国内市场。"
+    trans:
+      name_original: "Paul Johnson"
+      name_zh: "保罗·约翰逊"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他给出的四条原因。"
+      "身份": "历史学家"
+      "四条原因": "自由专利法；省工机械；标准化机械与部件生产系统；广阔市场"
+      "专利数据": "1790—1860 年 36,000 项；1860—1890 年 440,000 项"
+      "本章未载": "他的其他著作"
+    tags: [ch13, person, america, historiography]
+    rel:
+      - ["terms/american-system-of-manufacturing.md", "associated_person", "他也提及美国的标准化机械和部件生产系统，加之农业的工业化和能源的充足，使得规模化生产的效率大幅提高", "第13章 L64"]
+    note: 他是本章唯一被点名引用其解释框架的历史学家，卡片按「论点来源」建，不按「人物传记」建。
+  - slug: shakers
+    type: "term"
+    title: "震颤派"
+    en: "Shakers"
+    sub_type: "religious_community"
+    sec: "ch13.S02"
+    topic: "ch13-s02-ann-lee-and-communities"
+    role: "term_anchor"
+    loc: "第13章 L26–L36"
+    desc: "1774 年由安·李带到纽约的宗教群体，以「不做多余的东西」为教义，在 1820—1850 年的高峰期做出美国设计史上最完整的一套简约家具与工具。"
+    trans:
+      name_original: "Shakers"
+      name_zh: "震颤派"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的教义、发明与家具。"
+      "起源": "安·李 1774 年从曼彻斯特带一小群追随者到纽约"
+      "规模": "至 1840 年，4,000 至 6,000 人，遍及缅因州和肯塔基州的 18 个定居点"
+      "教义": "美是一种使用的功能，由此拒绝过度装饰；工作是对神的侍奉"
+      "与机器的关系": "在小范围内接受工业并采用机器，只要这些东西能提高工作效率"
+      "本章未载": "神学体系、与其他千禧年运动的关系"
+    tags: [ch13, term, america, religion, craft]
+    rel:
+      - ["persons/ann-lee.md", "created_by", "震颤派是一个宗教群体，由一位名为安·李（Ann Lee）的英国妇女创建", "第13章 L26"]
+      - ["persons/tabitha-babbitt.md", "member_of", "第一把环形锯是由一位名叫塔比瑟·巴比特（Tabitha Babbitt, 1779—1853年）的妇女于1810年发明的", "第13章 L28"]
+      - ["terms/ladder-back-chair.md", "associated_work", "或许震颤派家具最为著名的例子是梯式靠背椅或板条靠背椅", "第13章 L36"]
+      - ["institutions/new-lebanon-shaker-community.md", "part_of", "纽约的新黎巴嫩震颤派群落是家具制作的中心", "第13章 L42"]
+    note: 震颤派不是卢德派：他们用机器，但不追求产量。这一条必须在字段里写清，否则会被误读成「反工业的手工艺复兴」。
+  - slug: ann-lee
+    type: "person"
+    title: "安·李"
+    en: "Ann Lee"
+    sub_type: "religious_leader"
+    sec: "ch13.S02"
+    topic: "ch13-s02-ann-lee-and-communities"
+    role: "key_person"
+    loc: "第13章 L26"
+    desc: "震颤派创建者，英国曼彻斯特人，无法接受快速工业化带来的恶劣生活环境，1774 年带追随者到纽约组织自给自足的宗教团体。"
+    trans:
+      name_original: "Ann Lee"
+      name_zh: "安·李"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的出身、动机与迁移。"
+      "出身": "英国工业城市之一曼彻斯特"
+      "动机": "无法接受快速工业化带来的恶劣生活环境"
+      "行动": "1774 年带一小群追随者到纽约，组织小规模的自给自足宗教团体"
+      "本章未载": "生卒、教义细节"
+    tags: [ch13, person, america, britain, religion]
+    rel:
+      - ["terms/shakers.md", "creator_of", "震颤派是一个宗教群体，由一位名为安·李（Ann Lee）的英国妇女创建", "第13章 L26"]
+    note: 她的动机是本章把「工业化」与「设计」接起来的第一处因果：不是审美选择，是生活环境的反应。
+  - slug: joseph-meacham
+    type: "person"
+    title: "约瑟夫·米查姆"
+    en: "Joseph Meacham"
+    sub_type: "religious_leader"
+    sec: "ch13.S02"
+    topic: "ch13-s02-ann-lee-and-communities"
+    role: "supporting_source"
+    loc: "第13章 L32"
+    desc: "震颤派重要人物，在《路标》（约 1790 年）中写下震颤派的制作准则：「力求诚恳而精良，但也要朴实有度——既不张扬也不粗陋。」"
+    trans:
+      name_original: "Joseph Meacham"
+      name_zh: "约瑟夫·米查姆"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与《路标》的那句引文。"
+      "身份": "震颤派教徒、重要人物"
+      "著作": "《路标》（Way-Marks），约 1790 年"
+      "引文": "我们在教会中从事的(所有)工作、制作的所有物品，都应该力求诚恳而精良，但也要朴实有度——既不张扬也不粗陋。"
+      "本章未载": "生卒、在教派中的职任"
+    tags: [ch13, person, america, religion, craft]
+    rel:
+      - ["publications/way-marks.md", "author_of", "教徒约瑟夫·米查姆（Joseph Meacham）在他的著作《路标》（Way-Marks）（1790年左右）中写道", "第13章 L32"]
+      - ["terms/shakers.md", "member_of", "震颤派的重要人物之一，教徒约瑟夫·米查姆（Joseph Meacham）", "第13章 L32"]
+    note: 这句引文是本章唯一一处震颤派自己的设计准则，卡片原文照录，包括「(所有)」这个括号。
+  - slug: way-marks
+    type: "publication"
+    title: "《路标》"
+    en: "Way-Marks"
+    sub_type: "treatise"
+    sec: "ch13.S02"
+    topic: "ch13-s02-ann-lee-and-communities"
+    role: "key_source"
+    loc: "第13章 L32"
+    desc: "米查姆约 1790 年的著作，提出震颤派制作物品的三条标准：诚恳、精良、朴实有度。"
+    trans:
+      name_original: "Way-Marks"
+      name_zh: "路标"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记那一句准则。"
+      "年份": "约 1790 年"
+      "作者": "约瑟夫·米查姆"
+      "引文": "我们在教会中从事的(所有)工作、制作的所有物品，都应该力求诚恳而精良，但也要朴实有度——既不张扬也不粗陋。"
+      "本章未载": "全书结构、版本"
+    tags: [ch13, publication, america, religion, treatise]
+    rel:
+      - ["persons/joseph-meacham.md", "authored_by", "教徒约瑟夫·米查姆（Joseph Meacham）在他的著作《路标》（Way-Marks）（1790年左右）中写道", "第13章 L32"]
+      - ["terms/shakers.md", "associated_work", "震颤派的重要人物之一，教徒约瑟夫·米查姆（Joseph Meacham）在他的著作《路标》（Way-Marks）（1790年左右）中写道", "第13章 L32"]
+    note: 薄卡。书名 `Way-Marks` 带连字符，`name_original` 照录。
+  - slug: tabitha-babbitt
+    type: "person"
+    title: "塔比瑟·巴比特"
+    en: "Tabitha Babbitt"
+    sub_type: "inventor"
+    sec: "ch13.S02"
+    topic: "ch13-s02-ann-lee-and-communities"
+    role: "key_person"
+    loc: "第13章 L28"
+    desc: "震颤派妇女，1810 年发明第一把环形锯，创意来自她的手纺车；这项发明促生了刨床，彻底改变了木料加工流程。"
+    trans:
+      name_original: "Tabitha Babbitt"
+      name_zh: "塔比瑟·巴比特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记环形锯这一件发明。"
+      "生卒": "1779—1853 年"
+      "年份": "1810 年"
+      "创意来源": "她的手纺车"
+      "连锁后果": "促生刨床，彻底改变木料加工流程"
+      "本章未载": "她的其他发明、专利记录"
+    tags: [ch13, person, america, women, invention]
+    rel:
+      - ["procedures/circular-saw.md", "creator_of", "第一把环形锯是由一位名叫塔比瑟·巴比特（Tabitha Babbitt, 1779—1853年）的妇女于1810年发明的", "第13章 L28"]
+      - ["terms/shakers.md", "member_of", "第一把环形锯是由一位名叫塔比瑟·巴比特（Tabitha Babbitt, 1779—1853年）的妇女于1810年发明的", "第13章 L28"]
+    note: 原文说她「认识到水能驱动的环形锯锯起木料来会比人操作的手锯更为迅速」，这是「省工」逻辑的女性版本，与第 3 节的男性发明家形成对照。
+  - slug: circular-saw
+    type: "procedure"
+    title: "环形锯"
+    en: "Circular Saw"
+    sub_type: "woodworking_machine"
+    sec: "ch13.S02"
+    topic: "ch13-s02-ann-lee-and-communities"
+    role: "procedure"
+    loc: "第13章 L28"
+    desc: "水能驱动的木工机械，1810 年由震颤派的巴比特发明；它使锯木速度超过手锯，并促生了刨床，改变了整个木料加工流程。"
+    trans:
+      name_original: "Circular Saw"
+      name_zh: "环形锯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在木料加工中的位置。"
+      "年份": "1810 年"
+      "动力": "水能驱动"
+      "发明者": "塔比瑟·巴比特"
+      "连锁后果": "促生刨床"
+      "本章未载": "齿形、直径、转速等技术参数"
+    tags: [ch13, procedure, america, woodworking, machine]
+    rel:
+      - ["persons/tabitha-babbitt.md", "created_by", "第一把环形锯是由一位名叫塔比瑟·巴比特（Tabitha Babbitt, 1779—1853年）的妇女于1810年发明的", "第13章 L28"]
+      - ["procedures/wood-engraving.md", "associated_work", "这种机械彻底改变了木料加工流程", "第13章 L28"]
+    note: 按「技术归 procedures/」建在工艺目录，不放 `terms/`。它与木刻（`procedures/wood-engraving`）不是同一件事：一个锯木，一个刻版。
+  - slug: david-rowley
+    type: "person"
+    title: "大卫·罗利"
+    en: "David Rowley"
+    sub_type: "furniture_maker"
+    sec: "ch13.S02"
+    topic: "ch13-s02-shaker-furniture"
+    role: "key_person"
+    loc: "第13章 L42"
+    desc: "新黎巴嫩震颤派群落首要的家具制作者，以多产著称；同群落的成员还有奥伦·哈斯金斯与杰姆斯·卡尔沃。"
+    trans:
+      name_original: "David Rowley"
+      name_zh: "大卫·罗利"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的身份与产量特点。"
+      "生卒": "1779—1855 年"
+      "所在地": "纽约新黎巴嫩"
+      "特点": "以多产而著称"
+      "同侪": "奥伦·哈斯金斯（1815—1892）、杰姆斯·卡尔沃（1839—1913）"
+      "本章未载": "具体作品清单"
+    tags: [ch13, person, america, furniture, craft]
+    rel:
+      - ["institutions/new-lebanon-shaker-community.md", "member_of", "他以多产而著称，其中的成员还包括奥伦·哈斯金斯（Orren Haskins, 1815—1892 年）", "第13章 L42"]
+      - ["works/shaker-ladder-back-chair.md", "creator_of", "纽约的新黎巴嫩震颤派群落是家具制作的中心", "第13章 L42"]
+    note: 原文没有把他与梯背椅直接绑定，卡片只在 note 里说明这层推断，不作为证据关系。
+  - slug: new-lebanon-shaker-community
+    type: "institution"
+    title: "新黎巴嫩震颤派群落"
+    en: "New Lebanon Shaker Community"
+    sub_type: "religious_community_settlement"
+    sec: "ch13.S02"
+    topic: "ch13-s02-shaker-furniture"
+    role: "key_institution"
+    loc: "第13章 L42"
+    desc: "纽约州的震颤派定居点，也是震颤派家具制作的中心；大卫·罗利、奥伦·哈斯金斯与杰姆斯·卡尔沃都在此工作。"
+    trans:
+      name_original: "New Lebanon"
+      name_zh: "新黎巴嫩"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为家具制作中心的地位。"
+      "位置": "纽约州"
+      "功能": "震颤派家具制作的中心"
+      "代表制作者": "大卫·罗利、奥伦·哈斯金斯、杰姆斯·卡尔沃"
+      "本章未载": "建立年份、人数、存续时间"
+    tags: [ch13, institution, america, religion, furniture]
+    rel:
+      - ["terms/shakers.md", "part_of", "纽约的新黎巴嫩震颤派群落是家具制作的中心", "第13章 L42"]
+      - ["persons/david-rowley.md", "associated_person", "他以多产而著称，其中的成员还包括奥伦·哈斯金斯（Orren Haskins, 1815—1892 年）", "第13章 L42"]
+    note: 18 个定居点里只有新黎巴嫩被点名，卡片只建这一个，不建「震颤派定居点」总类。
+  - slug: ladder-back-chair
+    type: "term"
+    title: "梯背椅（类型）"
+    en: "Ladder-back Chair"
+    sub_type: "furniture_type"
+    sec: "ch13.S02"
+    topic: "ch13-s02-shaker-furniture"
+    role: "term_anchor"
+    loc: "第13章 L36"
+    desc: "椅背由若干横向板条构成的椅子类型；震颤派把它做成美国设计史上最著名的一件「形式完全由使用推出」的家具。"
+    trans:
+      name_original: "Ladder-back chair"
+      name_zh: "梯背椅"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记震颤派的这一支。"
+      "构件": "木钉支撑的圆腿、编织坐垫、微曲的支撑椅背板条"
+      "变体": "摇椅、缩小版的儿童椅"
+      "同名提醒": "第 12 章麦金托什的「网格梯背椅」是另一件作品（`works/ladder-back-chair`），本章的震颤派版本另建 `works/shaker-ladder-back-chair`"
+      "本章未载": "欧洲同类椅型的谱系"
+    tags: [ch13, term, america, furniture, craft]
+    rel:
+      - ["works/shaker-ladder-back-chair.md", "associated_work", "或许震颤派家具最为著名的例子是梯式靠背椅或板条靠背椅，它由一些部件组成：木钉支撑的圆腿、编织坐垫以及微曲的支撑椅背板条（图13.01）", "第13章 L36"]
+      - ["terms/shakers.md", "associated_work", "或许震颤派家具最为著名的例子是梯式靠背椅或板条靠背椅", "第13章 L36"]
+    note: 本卡是「类型」，`works/shaker-ladder-back-chair` 是「作品」。两者分开建，避免把类型当作品。第 12 章已有一张同名的麦金托什作品卡，本卡在字段里点名这层区别。
+  - slug: shaker-ladder-back-chair
+    type: "work"
+    title: "震颤派梯背椅"
+    en: "Shaker Ladder-back Chair"
+    sub_type: "furniture"
+    sec: "ch13.S02"
+    topic: "ch13-s02-shaker-furniture"
+    role: "representative_work"
+    loc: "第13章 L36–L40"
+    desc: "震颤派家具最著名的例子（图 13.01，佚名）：木钉支撑的圆腿、编织坐垫、微曲的板条椅背；另有摇椅与儿童椅两种变体。"
+    trans:
+      name_original: "Shaker ladder-back chair"
+      name_zh: "震颤派梯背椅"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记构件与变体。"
+      "图版": "图 13.01，佚名，震颤派座椅"
+      "构件": "圆腿（木钉支撑）、编织坐垫、微曲的板条椅背"
+      "变体": "摇椅、儿童椅"
+      "产地": "新黎巴嫩"
+      "本章未载": "尺寸、木材种类、现藏地"
+    tags: [ch13, work, america, furniture, craft]
+    rel:
+      - ["terms/ladder-back-chair.md", "instantiates", "或许震颤派家具最为著名的例子是梯式靠背椅或板条靠背椅，它由一些部件组成：木钉支撑的圆腿、编织坐垫以及微曲的支撑椅背板条（图13.01）", "第13章 L36"]
+      - ["institutions/new-lebanon-shaker-community.md", "created_by", "纽约的新黎巴嫩震颤派群落是家具制作的中心", "第13章 L42"]
+      - ["terms/shakers.md", "associated_work", "或许震颤派家具最为著名的例子是梯式靠背椅或板条靠背椅", "第13章 L36"]
+    note: 与第 12 章麦金托什的梯背椅（`works/ladder-back-chair`）同名不同物。本卡在 `fields` 里给了「同名提醒」，图注作者佚名，`created_by` 只能指社群，不指个人。
+  - slug: shaker-washing-machine
+    type: "work"
+    title: "震颤派改良型洗衣机"
+    en: "Shaker Improved Washing Machine"
+    sub_type: "machine"
+    sec: "ch13.S02"
+    topic: "ch13-s02-shaker-furniture"
+    role: "representative_work"
+    loc: "第13章 L46"
+    desc: "1876 年费城百年博览会上获金奖的震颤派发明；同一展台上还有他们的家具与获得专利的发明。"
+    trans:
+      name_original: "Improved washing machine"
+      name_zh: "改良型洗衣机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记获奖这一件事。"
+      "年份": "1876 年"
+      "场合": "费城百年博览会"
+      "结果": "获博览会金奖"
+      "同台展品": "家具与获得专利的发明"
+      "本章未载": "结构、专利权人、售价"
+    tags: [ch13, work, america, machine, exhibition]
+    rel:
+      - ["events/centennial-exhibition-1876.md", "visualized_in", "1876年，他们在费城百年博览会上的确以家具和获得专利的发明吸引了人们的目光。其设计的“改良型洗衣机”获博览会金奖。", "第13章 L46"]
+      - ["terms/shakers.md", "created_by", "其设计的“改良型洗衣机”获博览会金奖", "第13章 L46"]
+    note: 这张卡的意义在于反驳「震颤派只有家具」的读法：他们在博览会上得奖的是一台机器。

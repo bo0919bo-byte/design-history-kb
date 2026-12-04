@@ -1,0 +1,627 @@
+
+  - slug: new-york-crystal-palace-1853
+    type: "event"
+    title: "纽约水晶宫博览会"
+    en: "New York Crystal Palace Exhibition"
+    sub_type: "exhibition"
+    sec: "ch13.S03"
+    topic: "ch13-s03-two-reports"
+    role: "historical_context"
+    loc: "第13章 L50"
+    desc: "美国追随伦敦水晶宫建造的样板展馆；它引来英国政府两位观察员（惠特沃斯与瓦利斯），留下两份关于美国技术与设计水准的关键报告。"
+    trans:
+      name_original: "New York Crystal Palace"
+      name_zh: "纽约水晶宫"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与两份英国报告的关系。"
+      "缘起": "追随 1851 年伦敦水晶宫博览会的脚步"
+      "英国反应": "派惠特沃斯（技术）与瓦利斯（设计）两位观察员"
+      "本章未载": "届次、展期、参观人数、建筑细节"
+    tags: [ch13, event, america, exhibition, 1850s]
+    rel:
+      - ["persons/joseph-whitworth.md", "host_of", "这个展览引起英国政府的注意，他们派了两位观察员，前来评估美国的技术和设计水准", "第13章 L50"]
+      - ["persons/george-wallis.md", "host_of", "另一位是乔治·瓦利斯（George Wallis）——伯明翰公立艺术和设计学校的校长", "第13章 L50"]
+      - ["events/great-exhibition-1851.md", "successor_of", "追随伦敦水晶宫博览会的脚步，美国急匆匆地在纽约建起了自己的样板", "第13章 L50"]
+    note: 这一届的史料价值不在展品，在那两份报告。卡片按「报告的场合」建，不按「博览会」建。
+  - slug: joseph-whitworth
+    type: "person"
+    title: "约瑟夫·惠特沃斯"
+    en: "Joseph Whitworth"
+    sub_type: "engineer"
+    sec: "ch13.S03"
+    topic: "ch13-s03-two-reports"
+    role: "key_person"
+    loc: "第13章 L50"
+    desc: "英国一流机床制造家，1853 年赴美评估技术；他惊叹于美国制造机器的老练，并预言美国生产商不久将成为出口商。"
+    trans:
+      name_original: "Joseph Whitworth"
+      name_zh: "约瑟夫·惠特沃斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的判断，不记他的机床成就。"
+      "身份": "英国一流的机床制造家，工程师"
+      "报告分工": "负责技术方面"
+      "核心判断": "机器的巧夺天工已司空见惯；美国生产商不久将成为出口商，向英国出口"
+      "特别关注": "军火工业——美国军火商在机械使用上落后，但生产流程的设计出类拔萃"
+      "与瓦利斯的分歧": "他确信美国的机械发明文化会使它最终超越英国"
+      "本章未载": "他的螺纹标准、机床专利"
+    tags: [ch13, person, britain, engineering, report]
+    rel:
+      - ["events/new-york-crystal-palace-1853.md", "associated_event", "这个展览引起英国政府的注意，他们派了两位观察员，前来评估美国的技术和设计水准", "第13章 L50"]
+      - ["persons/george-wallis.md", "associated_person", "其中一位是才华横溢的工程师约瑟夫·惠特沃斯（Joseph Whitworth）——英国一流的机床制造家", "第13章 L50"]
+      - ["terms/american-system-of-manufacturing.md", "associated_person", "恐怕不久以后美国的生产商们就要成为出口商了，不但要向其他国家出口，还要向英国出口", "第13章 L50"]
+    note: 他预言的是「生产体系」的胜利，不是「设计」的胜利。卡片要守住这条区分，否则会把他读成美国设计的赞赏者。
+  - slug: george-wallis
+    type: "person"
+    title: "乔治·瓦利斯"
+    en: "George Wallis"
+    sub_type: "design_educator"
+    sec: "ch13.S03"
+    topic: "ch13-s03-two-reports"
+    role: "key_person"
+    loc: "第13章 L50–L58"
+    desc: "伯明翰公立艺术和设计学校的校长，1853 年赴美评估设计；他承认美国机器的高效，却断定美国「没有任何试图打造民族风格的端倪」。"
+    trans:
+      name_original: "George Wallis"
+      name_zh: "乔治·瓦利斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的品位判断与那句关键评语。"
+      "身份": "伯明翰公立艺术和设计学校的校长"
+      "报告分工": "负责设计方面"
+      "核心判断": "美国趣味仍旧是欧洲范例的翻版；「没有任何试图打造民族风格的端倪」"
+      "方法论局限": "把设计看作是艺术形式的赋予，因此看不到生产体系的力量"
+      "与惠特沃斯的分歧": "他认为美国的成功部分归功于移民来的欧洲工人，美国是共享市场的机遇而非威胁"
+      "本章未载": "他在英国设计教育中的具体职务与著作"
+    tags: [ch13, person, britain, design_education, report]
+    rel:
+      - ["events/new-york-crystal-palace-1853.md", "associated_event", "另一位是乔治·瓦利斯（George Wallis）——伯明翰公立艺术和设计学校的校长", "第13章 L50"]
+      - ["persons/joseph-whitworth.md", "associated_person", "其中一位是才华横溢的工程师约瑟夫·惠特沃斯（Joseph Whitworth）——英国一流的机床制造家", "第13章 L50"]
+      - ["persons/henry-cole.md", "associated_person", "这种概念自从《1836年英国议会报告》（British Parliamentary Reports of 1836）发布以来就一直为亨利·科尔（Henry Cole）所推崇", "第13章 L58"]
+    note: 本章对他的评价不客气：「瓦利斯没有能够看到这种力量，很大程度上是由于他将设计看作是艺术形式的赋予」（L58）。卡片把这句写进 note，不让他的判断显得权威。
+  - slug: centennial-exhibition-1876
+    type: "event"
+    title: "1876 年费城百年博览会"
+    en: "Centennial Exhibition, Philadelphia 1876"
+    sub_type: "worlds_fair"
+    sec: "ch13.S03"
+    topic: "ch13-s03-centennial"
+    role: "historical_context"
+    loc: "第13章 L66–L78"
+    desc: "为纪念美国独立一百周年举办的产品交易会，13,720 个参展者；它改变了其他工业国把美国看作二流国家的认知，也是美国机器设计的一次集中展示。"
+    trans:
+      name_original: "Centennial Exhibition"
+      name_zh: "百年博览会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与机器设计、妇女馆的关系。"
+      "年份": "1876 年"
+      "地点": "费城"
+      "规模": "国内外 13,720 个参展者"
+      "象征物": "科利斯蒸汽机"
+      "专门展厅": "艺术、农业、制造业等；妇女馆为国际展会首度设立"
+      "本章未载": "展期、参观人数、财务结果"
+    tags: [ch13, event, america, exhibition, 1870s]
+    rel:
+      - ["persons/george-corliss.md", "associated_person", "展会的象征物是世界上最大的蒸汽机——庞大的科利斯蒸汽机", "第13章 L68"]
+      - ["works/wootton-secretary-desk.md", "host_of", "这里展出的一件非同寻常的家具，是一张由印第安纳波利斯伍顿桌椅公司（Wooton Desk Company of Indianapolis）所生产的秘书办公桌（图13.03）", "第13章 L80"]
+      - ["institutions/pratt-and-whitney.md", "host_of", "例如普拉特惠特尼有限公司（Pratt & Whitney Co.）展出的各式工具", "第13章 L72"]
+      - ["works/shaker-washing-machine.md", "host_of", "1876年，他们在费城百年博览会上的确以家具和获得专利的发明吸引了人们的目光", "第13章 L46"]
+      - ["events/exposition-universelle-1900.md", "predecessor_of", "它从许多方面来讲都是一个大事件，至少它改变了其他工业国先前将美国看作是一个二流国家的认知", "第13章 L66"]
+    note: 这届博览会的核心展品是机器，不是家具。卡片在 note 里点明：家具展区的评价是「做工近于完美，缺少原创性」。
+  - slug: george-corliss
+    type: "person"
+    title: "乔治·科利斯"
+    en: "George Corliss"
+    sub_type: "engineer"
+    sec: "ch13.S03"
+    topic: "ch13-s03-centennial"
+    role: "key_person"
+    loc: "第13章 L68–L70"
+    desc: "美国蒸汽机工程师，1876 年百年博览会上世界最大蒸汽机的设计者；他对瓦特早期发明做过重大改进。"
+    trans:
+      name_original: "George Corliss"
+      name_zh: "乔治·科利斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记那台蒸汽机。"
+      "生卒": "1817—1888 年"
+      "贡献": "对詹姆斯·瓦特早期发明做出巨大改进"
+      "1876 年展品": "世界最大的蒸汽机，驱动展会机械厅里几百架机器"
+      "本章未载": "他的阀门专利、公司规模"
+    tags: [ch13, person, america, engineering, steam]
+    rel:
+      - ["works/corliss-steam-engine.md", "creator_of", "展会的象征物是世界上最大的蒸汽机——庞大的科利斯蒸汽机", "第13章 L68"]
+      - ["persons/james-watt.md", "associated_person", "他曾经为改进詹姆斯·瓦特（James Watt）的早期发明（图13.02）做出巨大贡献", "第13章 L70"]
+      - ["events/centennial-exhibition-1876.md", "associated_event", "展会的象征物是世界上最大的蒸汽机——庞大的科利斯蒸汽机", "第13章 L68"]
+    note: 与第 8 章的瓦特形成一条「蒸汽机改进」的线：瓦特是起点，科利斯是美国的终点，也是蒸汽时代在博览会上的最后一次亮相。
+  - slug: corliss-steam-engine
+    type: "work"
+    title: "科利斯蒸汽机"
+    en: "Corliss Steam Engine"
+    sub_type: "machine"
+    sec: "ch13.S03"
+    topic: "ch13-s03-centennial"
+    role: "representative_work"
+    loc: "第13章 L68–L70"
+    desc: "1876 年百年博览会的象征物，世界最大的蒸汽机（图 13.02）；它发动几英里长的传动轴，驱动机械厅里几百架机器，被巴特勒迪评为「具有了人体的美和优雅」。"
+    trans:
+      name_original: "Corliss steam engine"
+      name_zh: "科利斯蒸汽机"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在博览会上的角色与那句评语。"
+      "场合": "1876 年费城百年博览会"
+      "规模": "世界最大的蒸汽机；发动几英里长的传动轴"
+      "负载": "驱动展会机械厅里的几百架机器"
+      "评语": "巴特勒迪：「整架机器的构造非常和谐，乃至于它具有了人体的美和优雅。」"
+      "本章未载": "功率、尺寸、制造厂"
+    tags: [ch13, work, america, machine, steam]
+    rel:
+      - ["persons/george-corliss.md", "created_by", "展会的象征物是世界上最大的蒸汽机——庞大的科利斯蒸汽机", "第13章 L68"]
+      - ["events/centennial-exhibition-1876.md", "visualized_in", "那台科利斯蒸汽机发动了几英里长的传动轴，驱动着展会机械厅里的几百架机器", "第13章 L70"]
+      - ["persons/frederic-bartholdi.md", "associated_person", "整架机器的构造非常和谐，乃至于它具有了人体的美和优雅", "第13章 L70"]
+    note: 这是本章少数几处把机器当美学对象来评的地方。巴特勒迪的评语必须写进字段，否则这台机器会被当成纯技术展品。
+  - slug: frederic-bartholdi
+    type: "person"
+    title: "弗雷德里克·巴特勒迪"
+    en: "Frédéric Bartholdi"
+    sub_type: "sculptor"
+    sec: "ch13.S03"
+    topic: "ch13-s03-centennial"
+    role: "supporting_source"
+    loc: "第13章 L70"
+    desc: "法国雕塑家，自由女神像的创造者；他在 1876 年百年博览会上评科利斯蒸汽机「具有了人体的美和优雅」。"
+    trans:
+      name_original: "Frédéric Bartholdi"
+      name_zh: "弗雷德里克·巴特勒迪"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他那句评语。"
+      "身份": "自由女神像的创造者"
+      "评语": "整架机器的构造非常和谐，乃至于它具有了人体的美和优雅。"
+      "本章未载": "生卒、自由女神像的建造过程"
+    tags: [ch13, person, france, sculpture, exhibition]
+    rel:
+      - ["works/corliss-steam-engine.md", "associated_work", "整架机器的构造非常和谐，乃至于它具有了人体的美和优雅", "第13章 L70"]
+    note: 薄卡。他在这里的作用是「外部见证者」：一个雕塑家把机器读成了人体。
+  - slug: pratt-and-whitney
+    type: "institution"
+    title: "普拉特惠特尼公司"
+    en: "Pratt & Whitney Co."
+    sub_type: "machine_tool_manufacturer"
+    sec: "ch13.S03"
+    topic: "ch13-s03-centennial"
+    role: "key_institution"
+    loc: "第13章 L72"
+    desc: "美国机床制造商，1876 年展出铣床、多轴钻机、动力剪切机以及制造缝纫机、枪械和弹壳的专用工具；评判者称其机器有「一种思维和修复的能力」。"
+    trans:
+      name_original: "Pratt & Whitney Co."
+      name_zh: "普拉特惠特尼公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它在百年博览会上的展品。"
+      "展品": "铣床、多轴钻机、动力剪切机；缝纫机、枪械、弹壳的专用工具"
+      "评判": "「一种思维和修复的能力」；「时刻准备着以成功来抵御任何不完美的冲击」"
+      "本章未载": "成立年份、创始人、后来的航空发动机业务"
+    tags: [ch13, institution, america, machine_tools, exhibition]
+    rel:
+      - ["events/centennial-exhibition-1876.md", "associated_event", "例如普拉特惠特尼有限公司（Pratt & Whitney Co.）展出的各式工具", "第13章 L72"]
+    note: 卡片只记 1876 年的展品与评语，不写它后来的航空业务——那是第 28 章的范围。
+  - slug: wootton-secretary-desk
+    type: "work"
+    title: "伍顿秘书办公桌"
+    en: "Wooton Secretary Desk"
+    sub_type: "furniture"
+    sec: "ch13.S03"
+    topic: "ch13-s03-exhibits"
+    role: "representative_work"
+    loc: "第13章 L80"
+    desc: "印第安纳波利斯伍顿桌椅公司生产的多功能办公桌（图 13.03）：合起来像哥特式餐柜，打开是完整的归档系统；外观与内部组构的脱节被作者当作「设计理解支离破碎」的证据。"
+    trans:
+      name_original: "Wooton secretary desk"
+      name_zh: "伍顿秘书办公桌"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的结构与那句批评。"
+      "图版": "图 13.03，1876 年"
+      "制造": "印第安纳波利斯伍顿桌椅公司"
+      "结构": "合起像笨重的哥特式餐柜；打开有隔间、抽屉、搁架、文件柜"
+      "批评": "「桌子的衍生外观与它独具匠心的内置组构之间缺少连贯」，说明设计理解支离破碎"
+      "本章未载": "尺寸、售价、产量"
+    tags: [ch13, work, america, furniture, office]
+    rel:
+      - ["events/centennial-exhibition-1876.md", "visualized_in", "这里展出的一件非同寻常的家具，是一张由印第安纳波利斯伍顿桌椅公司（Wooton Desk Company of Indianapolis）所生产的秘书办公桌（图13.03）", "第13章 L80"]
+      - ["terms/office-furniture.md", "instantiates", "桌子的衍生外观与它独具匠心的内置组构之间缺少连贯，这说明制造商对于设计的理解是支离破碎的", "第13章 L80"]
+    note: 这张卡的价值在「批评」而不在「赞美」：它是本章唯一一处对美国设计做出结构性批评的展品。
+  - slug: b-frank-palmer
+    type: "person"
+    title: "B. 弗兰克·帕尔默"
+    en: "B. Frank Palmer"
+    sub_type: "inventor_entrepreneur"
+    sec: "ch13.S03"
+    topic: "ch13-s03-exhibits"
+    role: "key_person"
+    loc: "第13章 L82–L88"
+    desc: "费城的假肢发明家与企业家，1846 年为一只人造腿申请专利，内战期间政府提供给致残士兵的假肢有一半出自他的公司。"
+    trans:
+      name_original: "B. Frank Palmer"
+      name_zh: "B. 弗兰克·帕尔默"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的假肢与那半数的份额。"
+      "生卒": "生年不详—1870 年"
+      "年份": "1846 年为人造腿申请专利，1849 年再申请"
+      "改进": "引入活动的残余肢体的「安全槽」"
+      "规模": "内战时政府提供给致残士兵的假肢中有一半由他的公司生产"
+      "身份判断": "发明家兼企业家，不是今天所说的设计师"
+      "本章未载": "公司名称、工厂位置"
+    tags: [ch13, person, america, invention, prosthetics]
+    rel:
+      - ["works/palmer-artificial-leg.md", "creator_of", "在1846年，帕尔默为一只人造腿申请了专利", "第13章 L82"]
+      - ["events/centennial-exhibition-1876.md", "associated_event", "费城的B.弗兰克·帕尔默（B. FrankPalmer，生年不详—1870年）所开发的假肢独占鳌头", "第13章 L82"]
+    note: 作者明确说「并不是我们今天所说的设计师」。卡片照这句话写，不把「设计师」的帽子扣给他。
+  - slug: palmer-artificial-leg
+    type: "work"
+    title: "帕尔默假腿"
+    en: "Palmer Artificial Leg"
+    sub_type: "prosthetic"
+    sec: "ch13.S03"
+    topic: "ch13-s03-exhibits"
+    role: "representative_work"
+    loc: "第13章 L82"
+    desc: "1846 年获专利的人造腿（图 13.04），以其形似人腿而备受关注；1849 年再申请时加入活动残余肢体的「安全槽」。"
+    trans:
+      name_original: "Palmer artificial leg"
+      name_zh: "帕尔默假腿"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记专利年份与结构特点。"
+      "图版": "图 13.04，假腿专利，1846 年"
+      "专利": "1846 年，1849 年再申请"
+      "特点": "形似人腿；「安全槽」容纳残余肢体"
+      "需求背景": "内战遗留成千上万残肢伤兵"
+      "本章未载": "材料、重量、佩戴方式"
+    tags: [ch13, work, america, prosthetics, patent]
+    rel:
+      - ["persons/b-frank-palmer.md", "created_by", "在1846年，帕尔默为一只人造腿申请了专利", "第13章 L82"]
+      - ["events/centennial-exhibition-1876.md", "visualized_in", "费城的B.弗兰克·帕尔默（B. FrankPalmer，生年不详—1870年）所开发的假肢独占鳌头", "第13章 L82"]
+      - ["events/american-civil-war.md", "derived_from", "内战刺激了对于假肢修复的广泛需求，这场战争遗留了成千上万的残肢伤兵", "第13章 L82"]
+    note: 「derived_from 内战」这条关系是本章的一种典型因果：战争造成需求，需求推动设计。
+  - slug: s-s-white-dental-manufacturing-company
+    type: "institution"
+    title: "S.S. 怀特牙科设备制造公司"
+    en: "S.S. White Dental Manufacturing Company"
+    sub_type: "manufacturer"
+    sec: "ch13.S03"
+    topic: "ch13-s03-exhibits"
+    role: "key_institution"
+    loc: "第13章 L88"
+    desc: "费城的牙科设备制造商，号称世界最大；1876 年展出假牙、器械、手术椅与可发动各种牙钻和抛光装置的「口腔科电动机」。"
+    trans:
+      name_original: "S.S. White Dental Manufacturing Company"
+      name_zh: "S.S. 怀特牙科设备制造公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的展品与「世界最大」的地位。"
+      "所在地": "费城"
+      "地位": "号称世界最大牙科设备生产商"
+      "展品": "假牙、牙科器械、牙科手术椅、「口腔科电动机」"
+      "本章未载": "成立年份、创始人全名"
+    tags: [ch13, institution, america, medical, exhibition]
+    rel:
+      - ["events/centennial-exhibition-1876.md", "associated_event", "牙科设备的领衔参展商是S.S.怀特牙科设备生产制造公司（S.S. White Dental Manufacturing Company），厂址也在费城", "第13章 L88"]
+    note: 与帕尔默并列，构成「医疗与牙科器械」这一组：两者都是发明家兼企业家，都建了工厂与销售组织。
+  - slug: george-pullman
+    type: "person"
+    title: "乔治·铂尔曼"
+    en: "George Pullman"
+    sub_type: "industrialist"
+    sec: "ch13.S03"
+    topic: "ch13-s03-exhibits"
+    role: "key_person"
+    loc: "第13章 L96–L107"
+    desc: "美国铁路车厢制造商，1863 年在芝加哥生产卧铺车厢，1868 年推出第一列餐车「德尔莫尼科」；1879 年已生产四类车厢，世纪末收购竞争者进入二等卧铺市场。"
+    trans:
+      name_original: "George Pullman"
+      name_zh: "乔治·铂尔曼"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的四类车厢与两次市场动作。"
+      "生卒": "1831—1897 年"
+      "起点": "1863 年开始在芝加哥生产卧铺车厢"
+      "餐车": "1868 年第一列餐车「德尔莫尼科」，取自纽约一家著名餐馆的名字"
+      "1879 年产品线": "卧铺、起居、餐车、豪华酒店式四类"
+      "市场动作": "10 年后收购所有主要竞争者，进入二等卧铺车厢市场"
+      "两个关键": "可折叠成不同形状的机械家具；豪华的欧式室内装饰"
+      "本章未载": "普尔曼镇的劳资冲突"
+    tags: [ch13, person, america, railway, industrialist]
+    rel:
+      - ["works/pullman-dining-car.md", "creator_of", "铂尔曼的第一列餐车车厢于1868年上市，取名德尔莫尼科（Delmonico）", "第13章 L98"]
+      - ["institutions/baldwin-locomotive-works.md", "associated_institution", "诸如鲍德温公司之类的制造商生产的大型机车与铂尔曼公司制造的各种车厢合璧", "第13章 L107"]
+      - ["events/centennial-exhibition-1876.md", "associated_event", "这种车辆的首位设计师是乔治·铂尔曼（George Pullman, 1831—1897年）", "第13章 L96"]
+    note: 他的两个关键（机械家具与欧式装饰）正好是本章「机械」与「装饰」两条线的合体，卡片必须在字段里点明这一点。
+  - slug: pullman-dining-car
+    type: "work"
+    title: "铂尔曼餐车「德尔莫尼科」"
+    en: "Pullman Dining Car Delmonico"
+    sub_type: "railway_car"
+    sec: "ch13.S03"
+    topic: "ch13-s03-exhibits"
+    role: "representative_work"
+    loc: "第13章 L98"
+    desc: "1868 年上市的第一列铂尔曼餐车，取名自纽约著名餐馆；摩洛哥皮椅、华贵车垫与紧凑高效的厨房并存，十年内大多数铁路都用上了类似餐车（图 13.05）。"
+    trans:
+      name_original: "Delmonico"
+      name_zh: "德尔莫尼科"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记外观与厨房效能。"
+      "图版": "图 13.05，铂尔曼餐车车厢招贴"
+      "年份": "1868 年"
+      "内饰": "摩洛哥皮椅、华贵的车垫、优质的老龄服务"
+      "厨房": "精巧紧凑，由铂尔曼的设计团队构思，空间效能巧夺天工"
+      "扩散": "此后十年之内，大多数铁路上都使用着类似的餐车"
+      "本章未载": "车厢长度、座位数、菜单"
+    tags: [ch13, work, america, railway, interior]
+    rel:
+      - ["persons/george-pullman.md", "created_by", "铂尔曼的第一列餐车车厢于1868年上市，取名德尔莫尼科（Delmonico）", "第13章 L98"]
+      - ["terms/pullman-car.md", "instantiates", "到了1879年，铂尔曼公司已在生产四类车厢了：卧铺、起居、餐车以及豪华酒店式车厢", "第13章 L100"]
+    note: 「空间效能巧夺天工」是作者对厨房的评语，卡片照录：这是全章少数几处对「内部布局」做出正面评价的地方。
+  - slug: baldwin-locomotive-works
+    type: "institution"
+    title: "鲍德温机车厂"
+    en: "Baldwin Locomotive Works"
+    sub_type: "manufacturer"
+    sec: "ch13.S03"
+    topic: "ch13-s03-exhibits"
+    role: "key_institution"
+    loc: "第13章 L96–L107"
+    desc: "美国机车制造商，1876 年展出包括「1876」号在内的火车头；世纪末与铂尔曼的车厢合成完整的铁路客运系统。"
+    trans:
+      name_original: "Baldwin Locomotive Works"
+      name_zh: "鲍德温机车厂"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的展品与和铂尔曼的配套关系。"
+      "1876 年展品": "20 多个火车头，包括「1876」号"
+      "技术趋势": "火车头在规格上增大，应对载货加大与更长路程"
+      "世纪末角色": "与铂尔曼车厢合成铁路客运系统，价位从适中到昂贵"
+      "本章未载": "成立年份、产量、出口"
+    tags: [ch13, institution, america, railway, manufacturer]
+    rel:
+      - ["events/centennial-exhibition-1876.md", "associated_event", "包括“1876”，这是一台由鲍德温机车厂(Baldwin Locomotive Works)制造的火车机车", "第13章 L96"]
+      - ["persons/george-pullman.md", "associated_person", "诸如鲍德温公司之类的制造商生产的大型机车与铂尔曼公司制造的各种车厢合璧", "第13章 L107"]
+    note: 卡片只承担「机车一侧」，车厢一侧由铂尔曼承担。两者合成系统这件事写在关系里，不合并成一张卡。
+  - slug: emma-allison
+    type: "person"
+    title: "艾玛·埃里森"
+    en: "Emma Allison"
+    sub_type: "engineer"
+    sec: "ch13.S03"
+    topic: "ch13-s03-womens-pavilion-1876"
+    role: "key_person"
+    loc: "第13章 L109"
+    desc: "1876 年百年博览会妇女馆的蒸汽机操作者，她操纵的蒸汽机可以发动六台织布机和一台印刷机；她的回应成为妇女馆最著名的一句话。"
+    trans:
+      name_original: "Emma Allison"
+      name_zh: "艾玛·埃里森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她在妇女馆的操作与那句回应。"
+      "生卒": "约 1845—1914 年"
+      "操作对象": "一架蒸汽机，可发动六台织布机和一台印刷机"
+      "回应": "蒸汽机比小孩好管多了，操控机车也远不如围着锅台转那么累人"
+      "本章未载": "她的训练背景、后续职业"
+    tags: [ch13, person, america, women, engineering]
+    rel:
+      - ["events/centennial-exhibition-1876.md", "associated_event", "艾玛·埃里森（Emma Allison，约1845—1914年）操纵了一架蒸汽机，它可以发动六台织布机和一台印刷机", "第13章 L109"]
+    note: 她的话是对「女性不宜操作机器」这一偏见的现场反驳，卡片原文照录，不加解释。
+  - slug: martha-coston
+    type: "person"
+    title: "玛莎·科斯顿"
+    en: "Martha Coston"
+    sub_type: "inventor"
+    sec: "ch13.S03"
+    topic: "ch13-s03-womens-pavilion-1876"
+    role: "key_person"
+    loc: "第13章 L113"
+    desc: "美国发明家，设计三色烟火信号；内战期间美国政府买下专利权并与她签约生产海军闪光信号灯，她还向至少五个欧洲国家出售专利权。"
+    trans:
+      name_original: "Martha Coston"
+      name_zh: "玛莎·科斯顿"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的信号弹与专利交易。"
+      "生卒": "1826—1904 年"
+      "发明": "三色烟火信号"
+      "交易": "内战期间美国政府购买专利权，与她签约生产海军闪光信号灯"
+      "海外": "获得海外专利，至少向五个欧洲国家出售专利权"
+      "本章未载": "她的早期经历、公司名称"
+    tags: [ch13, person, america, women, invention]
+    rel:
+      - ["works/coston-signal-flare.md", "creator_of", "玛莎·科斯顿（Martha Coston, 1826—1904年）的三色烟火信号", "第13章 L113"]
+      - ["events/american-civil-war.md", "associated_event", "美国政府在内战期间购买了专利权，而后和她签约，生产海军闪光信号灯", "第13章 L113"]
+    note: 她的发明不是家用器具，这一条很重要：妇女馆里 75 位发明家中，只有她这一类把技术卖给了军方与外国政府。
+  - slug: coston-signal-flare
+    type: "work"
+    title: "科斯顿三色信号弹"
+    en: "Coston Signal Flare"
+    sub_type: "signal_device"
+    sec: "ch13.S03"
+    topic: "ch13-s03-womens-pavilion-1876"
+    role: "representative_work"
+    loc: "第13章 L113"
+    desc: "三色烟火信号装置，用于海军通信；美国政府在内战期间买下专利权，科斯顿的公司据此生产海军闪光信号灯。"
+    trans:
+      name_original: "Coston signal flare"
+      name_zh: "科斯顿信号弹"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的军用用途与专利归属。"
+      "类型": "三色烟火信号"
+      "使用者": "美国海军（闪光信号灯）"
+      "专利": "美国政府内战期间购买；另有海外专利"
+      "本章未载": "燃烧时长、颜色配方、结构"
+    tags: [ch13, work, america, military, signal]
+    rel:
+      - ["persons/martha-coston.md", "created_by", "玛莎·科斯顿（Martha Coston, 1826—1904年）的三色烟火信号", "第13章 L113"]
+      - ["events/american-civil-war.md", "associated_event", "美国政府在内战期间购买了专利权，而后和她签约，生产海军闪光信号灯", "第13章 L113"]
+      - ["terms/womens-pavilion-1876.md", "visualized_in", "以75位女性机械师和发明家的展品为主导", "第13章 L111"]
+    note: 与家用发明并列，这张卡证明妇女馆不是「家务馆」：科斯顿的产品卖给了军方与五个欧洲国家。
+  - slug: mary-florence-potts
+    type: "person"
+    title: "玛丽·佛罗伦萨·波茨"
+    en: "Mary Florence Potts"
+    sub_type: "inventor"
+    sec: "ch13.S03"
+    topic: "ch13-s03-womens-pavilion-1876"
+    role: "supporting_person"
+    loc: "第13章 L111"
+    desc: "美国发明家，1876 年在妇女馆展出一种可长时间使用、无须重新加热的熨斗，装可拆卸木质手柄，手柄过热时可自动冷却。"
+    trans:
+      name_original: "Mary Florence Potts"
+      name_zh: "玛丽·佛罗伦萨·波茨"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记那件熨斗。"
+      "生卒": "1851—卒年不详"
+      "展品": "可长时间使用、无须重新加热的熨斗"
+      "结构": "装有可拆卸木质手柄，手柄过热时可以自动冷却"
+      "本章未载": "专利号、产量、售价"
+    tags: [ch13, person, america, women, invention]
+    rel:
+      - ["terms/womens-pavilion-1876.md", "associated_person", "玛丽·佛罗伦萨·波茨（Mary Florence Potts, 1851-卒年不详）发明了一种熨斗", "第13章 L111"]
+    note: 薄卡。「可拆卸手柄」是这类发明的共同逻辑：把热源与手分开，与后来电熨斗的思路一致。
+  - slug: elizabeth-w-stiles
+    type: "person"
+    title: "伊丽莎白·W. 斯泰尔斯"
+    en: "Elizabeth W. Stiles"
+    sub_type: "inventor"
+    sec: "ch13.S03"
+    topic: "ch13-s03-womens-pavilion-1876"
+    role: "supporting_person"
+    loc: "第13章 L111"
+    desc: "美国发明家，设计可折叠的书桌与书架组合，白天供几个人使用、晚上折起；另设计轮转式墨水瓶架，桌面升降时墨水不泄漏。"
+    trans:
+      name_original: "Elizabeth W. Stiles"
+      name_zh: "伊丽莎白·W. 斯泰尔斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记那两件发明。"
+      "生卒": "生卒年不详"
+      "发明一": "书桌与书架组合，白天供几个人使用，晚上可以折叠"
+      "发明二": "轮转式墨水瓶架，桌子折叠板升降时墨水不泄漏"
+      "本章未载": "专利号、制造商"
+    tags: [ch13, person, america, women, invention]
+    rel:
+      - ["terms/womens-pavilion-1876.md", "associated_person", "伊丽莎白·W.斯泰尔斯（Elizabeth W. Stiles，生卒年不详）设计的书桌和书架组合也很有意思", "第13章 L111"]
+      - ["terms/patent-furniture.md", "associated_work", "伊丽莎白·W.斯泰尔斯（Elizabeth W. Stiles，生卒年不详）设计的书桌和书架组合也很有意思", "第13章 L111"]
+    note: 她的两件发明都属「转换形态」一族，与第 11 节的专利家具是同一条逻辑，卡片用关系把两处接起来。
+  - slug: carriage-assembly-production
+    type: "procedure"
+    title: "马车装配生产"
+    en: "Carriage Assembly Production"
+    sub_type: "assembly_production"
+    sec: "ch13.S03"
+    topic: "ch13-s03-exhibits"
+    role: "procedure"
+    loc: "第13章 L90"
+    desc: "19 世纪 70 年代早期辛辛那提制造商的方法：从供应商购买所有部件，只做组装、修整、上漆，从而大幅降低轻便马车的成本；欧洲观察家因此说美国「没有真正的马车建造者」。"
+    trans:
+      name_original: "Carriage assembly production"
+      name_zh: "马车装配生产"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这种组织方式与那句批评。"
+      "时间": "19 世纪 70 年代早期"
+      "地点": "辛辛那提"
+      "做法": "从供应商购买所有专用部件，组装、修整、上漆"
+      "效果": "大幅度降低轻便马车的生产成本，吸引已有拉车马的农户"
+      "批评": "「那些自称为马车制造者的人是商人，而不是技工」"
+      "本章未载": "具体厂商、产量"
+    tags: [ch13, procedure, america, production, carriage]
+    rel:
+      - ["terms/american-system-of-manufacturing.md", "part_of", "他们简化了轻型车辆的生产方式，从供应商那里购买所有的部件，由此成为装配商", "第13章 L90"]
+      - ["procedures/wood-engraving-assembly-line.md", "predecessor_of", "在19世纪，马车的制造已从小作坊进化到装配线生产了", "第13章 L90"]
+    note: 这是本章「装配」概念最早的实例，比福特早三十年。卡片按「生产组织」建在工艺目录，不建在术语目录。
+  - slug: pullman-car
+    type: "term"
+    title: "铂尔曼式车厢"
+    en: "Pullman Car"
+    sub_type: "railway_car_type"
+    sec: "ch13.S03"
+    topic: "ch13-s03-exhibits"
+    role: "term_anchor"
+    loc: "第13章 L96–L107"
+    desc: "铂尔曼公司生产的四类铁路车厢（卧铺、起居、餐车、豪华酒店式）的通称；到 1879 年已成系列，世纪末随二等卧铺的推出而下移到中产与工薪乘客。"
+    trans:
+      name_original: "Pullman car"
+      name_zh: "铂尔曼式车厢"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记四类车厢与两个关键。"
+      "四类": "卧铺、起居、餐车、豪华酒店式（1879 年）"
+      "两个关键": "可折叠成不同形状的机械家具；豪华的欧式室内装饰"
+      "民主化": "10 年后收购主要竞争者，进入二等卧铺市场"
+      "本章未载": "编号体系、租赁模式、普尔曼镇"
+    tags: [ch13, term, america, railway, interior]
+    rel:
+      - ["persons/george-pullman.md", "created_by", "到了1879年，铂尔曼公司已在生产四类车厢了：卧铺、起居、餐车以及豪华酒店式车厢", "第13章 L100"]
+      - ["works/pullman-dining-car.md", "associated_work", "铂尔曼的第一列餐车车厢于1868年上市，取名德尔莫尼科（Delmonico）", "第13章 L98"]
+      - ["institutions/baldwin-locomotive-works.md", "associated_institution", "诸如鲍德温公司之类的制造商生产的大型机车与铂尔曼公司制造的各种车厢合璧", "第13章 L107"]
+    note: 这是「类型」卡，`works/pullman-dining-car` 是「作品」卡。卧铺与起居车厢不单独建作品卡，放在本卡字段里。
+  - slug: womens-pavilion-1876
+    type: "term"
+    title: "1876 年妇女馆"
+    en: "Women's Pavilion, 1876"
+    sub_type: "exhibition_hall"
+    sec: "ch13.S03"
+    topic: "ch13-s03-womens-pavilion-1876"
+    role: "term_anchor"
+    loc: "第13章 L72–L113"
+    desc: "费城百年博览会中首度出现的、完全为展示女性成就而设的展馆；馆员清一色女性，展品以 75 位获专利的女性机械师与发明家为主导。"
+    trans:
+      name_original: "Women's Pavilion"
+      name_zh: "妇女馆"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记 1876 年这一届，与 1893 年的妇女馆分开。"
+      "首例": "国际展会中首度出现、完全为展示女性成就而设"
+      "馆员": "清一色女性"
+      "规模": "75 位女性机械师和发明家，均以发明获得过专利；三分之一在生产自己的产品"
+      "展品谱": "洗衣机、熨斗、婴儿床、火炉、烤箱、自动洗碗机、书桌书架组合、三色信号弹、教学用具、缝纫机针"
+      "本章未载": "建筑面积、参观人数、组织者名单"
+    tags: [ch13, term, america, women, exhibition]
+    rel:
+      - ["events/centennial-exhibition-1876.md", "part_of", "其中还有妇女馆，这是在国际展会中首度出现且完全为展示女性成就而设立的展馆", "第13章 L72"]
+      - ["persons/emma-allison.md", "associated_person", "艾玛·埃里森（Emma Allison，约1845—1914年）操纵了一架蒸汽机，它可以发动六台织布机和一台印刷机", "第13章 L109"]
+      - ["persons/martha-coston.md", "associated_person", "玛莎·科斯顿（Martha Coston, 1826—1904年）的三色烟火信号", "第13章 L113"]
+      - ["works/womens-building-1893.md", "predecessor_of", "追随费城百年博览会的脚步，芝加哥博览会也有一个妇女馆", "第13章 L454"]
+    note: 与 1893 年的妇女馆（`works/womens-building-1893`）分开建：1876 年的展品以机器与专利为主，1893 年的展品退回「艺术与工艺」，这是本章的一条重要退化线。
+
+

@@ -1,0 +1,624 @@
+
+  - slug: vertical-integration
+    type: "term"
+    title: "垂直一体化"
+    en: "Vertical Integration"
+    sub_type: "business_structure"
+    sec: "ch13.S07"
+    topic: "ch13-s07-vertical-integration"
+    role: "term_anchor"
+    loc: "第13章 L348"
+    desc: "美国大企业把原材料购买、生产、分销与直销合于一体；历史学家格伦·波特称之为「多种功能的统一」，即垂直成长。"
+    trans:
+      name_original: "Vertical integration"
+      name_zh: "垂直一体化"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的组织形式与驱动力。"
+      "定义": "掌管许多不同的活动，涉及货品的生产与分销；管控延伸至原材料购买与产品直销"
+      "别称": "格伦·波特称之为「多种功能的统一」，即垂直成长"
+      "驱动力": "新型机械产品（收割机、缝纫机、打字机、收银机）的复杂性与高成本"
+      "后果": "企业自建展示、说明、信贷、维修体系；批发式分销体系无法承担"
+      "本章未载": "反托拉斯法、具体的公司案例"
+    tags: [ch13, term, america, business, production]
+    rel:
+      - ["persons/glen-porter.md", "associated_person", "历史学家格伦·波特（Glen Porter）将这种过程称作多种功能的统一，即垂直成长", "第13章 L348"]
+      - ["terms/product-service-system.md", "derived_from", "垂直成长的一个动力来自于许多新型的机械产品的复杂性与高成本", "第13章 L348"]
+      - ["terms/american-system-of-manufacturing.md", "successor_of", "这些企业集团实行垂直一体化，也就是说他们会掌管许多不同的活动，涉及货品的生产与分销", "第13章 L348"]
+    note: 这是本章的产业论核心术语，卡片要给足定义与驱动力，不给公司名单（名单在 S08 各卡里）。
+  - slug: product-service-system
+    type: "term"
+    title: "产品服务体系"
+    en: "Product-Service System"
+    sub_type: "business_design"
+    sec: "ch13.S07"
+    topic: "ch13-s07-vertical-integration"
+    role: "term_anchor"
+    loc: "第13章 L352"
+    desc: "美国大企业围绕复杂产品建立的一整套服务：教顾客使用、帮助融资、承诺维修、按批次区分质量并差别定价；当时没有人把这叫设计，多年后却成了新产品策划的标准做法。"
+    trans:
+      name_original: "Product service system"
+      name_zh: "产品服务体系"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的构成与历史评价。"
+      "构成": "教授产品知识与用途；帮助融资购买；承诺维修责任；按批次区分质量并差别定价"
+      "判断": "大型企业并没有把这看作是设计，但多年以后人们仍按这种方式策划新产品的服务体系"
+      "史学盲点": "吉迪恩等研究机械化的历史学家注意生产机械化，忽略产品必然产生的复杂使用情况"
+      "本章未载": "20 世纪的服务设计理论"
+    tags: [ch13, term, america, business, design]
+    rel:
+      - ["terms/vertical-integration.md", "derived_from", "垂直一体化的一个结果就是认可每一种产品或产品批次，无论是缝纫机还是工业机械，都要要求其自身的技术支持", "第13章 L352"]
+      - ["persons/siegfried-giedion.md", "associated_person", "他很注意生产机械化的问题，而非新型机械化产品必然产生的复杂的使用情况", "第13章 L354"]
+    note: 这张卡是本章对「设计」定义的一次扩张：服务也是被设计出来的东西，只是当时没人给它命名。
+  - slug: production-engineering
+    type: "term"
+    title: "生产工程"
+    en: "Production Engineering"
+    sub_type: "discipline"
+    sec: "ch13.S07"
+    topic: "ch13-s07-vertical-integration"
+    role: "term_anchor"
+    loc: "第13章 L352"
+    desc: "结合工程与管理知识的新领域，目的是把许多产品同时高效生产；H.R. 唐恩在它的形成中起了很大作用。"
+    trans:
+      name_original: "Production engineering"
+      name_zh: "生产工程"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的定义与代表人物。"
+      "定义": "结合工程与管理的知识，目的是将许多产品同时进行高效生产"
+      "代表": "H.R. 唐恩"
+      "产生背景": "大型企业中的复杂性管理促生了与产品创制相关的职业"
+      "本章未载": "泰勒制、福特流水线"
+    tags: [ch13, term, america, engineering, management]
+    rel:
+      - ["persons/h-r-towne.md", "associated_person", "H.R.唐恩（H.R.Towne,1844—1924年）在生产工程的发展上起了很大作用", "第13章 L352"]
+      - ["terms/vertical-integration.md", "derived_from", "大型企业中的复杂性管理促生了与产品创制相关的职业", "第13章 L352"]
+    note: 薄卡。它与「设计」的关系是负的：这一行越成熟，独立设计师的位置越窄。
+  - slug: h-r-towne
+    type: "person"
+    title: "H.R. 唐恩"
+    en: "H. R. Towne"
+    sub_type: "engineer"
+    sec: "ch13.S07"
+    topic: "ch13-s07-vertical-integration"
+    role: "key_person"
+    loc: "第13章 L352"
+    desc: "美国工程师，生产工程的推动者；1868 年左右把为生产耶鲁杠杆锁而建的工厂转型，生产电动升降机、测试机与起重机，成为这一新领域的示范。"
+    trans:
+      name_original: "H. R. Towne"
+      name_zh: "H.R. 唐恩"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的工厂转型。"
+      "生卒": "1844—1924 年"
+      "贡献": "在生产工程的发展上起了很大作用"
+      "示范": "1868 年左右把莱纳斯·耶鲁的杠杆锁工厂转型，生产电动升降机、测试机与起重机"
+      "公司": "唐恩制造公司"
+      "本章未载": "他在 ASME 的职务与论文"
+    tags: [ch13, person, america, engineering, management]
+    rel:
+      - ["terms/production-engineering.md", "associated_person", "H.R.唐恩（H.R.Towne,1844—1924年）在生产工程的发展上起了很大作用", "第13章 L352"]
+      - ["persons/linus-yale.md", "associated_person", "唐恩在1868年左右将为生产莱纳斯·耶鲁（LinusYale）的杠杆锁而建立的工厂转型", "第13章 L352"]
+    note: 薄卡。原文只给一个工厂转型的例子，卡片不扩写成传记。
+  - slug: glen-porter
+    type: "person"
+    title: "格伦·波特"
+    en: "Glen Porter"
+    sub_type: "historian"
+    sec: "ch13.S07"
+    topic: "ch13-s07-vertical-integration"
+    role: "supporting_source"
+    loc: "第13章 L348"
+    desc: "历史学家，把美国大企业的整合过程称为「多种功能的统一」，即垂直成长。"
+    trans:
+      name_original: "Glen Porter"
+      name_zh: "格伦·波特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的这个概念。"
+      "身份": "历史学家"
+      "概念": "多种功能的统一，即垂直成长"
+      "本章未载": "他的著作"
+    tags: [ch13, person, america, historiography, business]
+    rel:
+      - ["terms/vertical-integration.md", "associated_person", "历史学家格伦·波特（Glen Porter）将这种过程称作多种功能的统一，即垂直成长", "第13章 L348"]
+    note: 薄卡。他与 S01 的保罗·约翰逊是本章两个「解释框架提供者」。
+  - slug: michael-faraday
+    type: "person"
+    title: "迈克尔·法拉第"
+    en: "Michael Faraday"
+    sub_type: "scientist"
+    sec: "ch13.S08"
+    topic: "ch13-s08-telegraph-telephone"
+    role: "key_person"
+    loc: "第13章 L358"
+    desc: "英国科学家，1820—1831 年间研发出以磁场产生电流的方法，使发明家的思维超乎机械重复，创造出新生的电力装置。"
+    trans:
+      name_original: "Michael Faraday"
+      name_zh: "迈克尔·法拉第"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他作为电力技术前提的位置。"
+      "国籍": "英国"
+      "贡献期": "1820—1831 年"
+      "贡献": "以磁场产生电流的方法"
+      "后果": "电力装置可以复制和传输声音与光，与蒸汽能的物理过程不同"
+      "本章未载": "生卒、电磁感应定律的表述、皇家研究所"
+    tags: [ch13, person, britain, science, electricity]
+    rel:
+      - ["persons/thomas-edison.md", "influenced", "爱迪生是迈克尔·法拉第的崇拜者，他专事靠电来发动的装置", "第13章 L364"]
+      - ["terms/morse-code.md", "associated_work", "英国人迈克尔·法拉第（Michael Faraday）在1820年至1831年之间研发出以磁场产生电流的方法", "第13章 L358"]
+    note: 他是本章唯一一个不涉及设计外观的人物，卡片只承担「技术前提」这一个角色。
+  - slug: samuel-morse
+    type: "person"
+    title: "萨缪尔·F.B. 摩尔斯"
+    en: "Samuel F. B. Morse"
+    sub_type: "inventor"
+    sec: "ch13.S08"
+    topic: "ch13-s08-telegraph-telephone"
+    role: "key_person"
+    loc: "第13章 L358"
+    desc: "美国发明家，19 世纪 30 年代后期获得电报专利，设计由点、横与空格组成的电码；1844 年建成华盛顿到巴尔的摩的第一条电报线。"
+    trans:
+      name_original: "Samuel F. B. Morse"
+      name_zh: "萨缪尔·F.B. 摩尔斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记电报与电码。"
+      "生卒": "1791—1872 年"
+      "专利": "19 世纪 30 年代后期"
+      "编码": "点、横和空格组成的系统，作为对英语语言的模拟"
+      "首条线路": "1844 年，华盛顿到巴尔的摩，由国会授权建成"
+      "本章未载": "他的绘画生涯、专利诉讼"
+    tags: [ch13, person, america, telegraph, invention]
+    rel:
+      - ["terms/morse-code.md", "creator_of", "莫尔斯设计了一个点、横和空格组成的系统，人们称之为“莫尔斯电码”", "第13章 L358"]
+      - ["events/first-telegraph-line-1844.md", "associated_event", "为了传输他的第一封电报，他不得不等到了1844年，届时美国国会授权建成了从华盛顿到巴尔的摩的电报线", "第13章 L358"]
+    note: 电码是「对英语语言的模拟」，这句话要写进字段：它解释了为什么电码不是任意的符号系统。
+  - slug: morse-code
+    type: "term"
+    title: "莫尔斯电码"
+    en: "Morse Code"
+    sub_type: "encoding_system"
+    sec: "ch13.S08"
+    topic: "ch13-s08-telegraph-telephone"
+    role: "term_anchor"
+    loc: "第13章 L358"
+    desc: "由点、横与空格组成的电码，作为对英语语言的模拟；1851 年欧洲国家会议创建「国际莫尔斯电码」变体，被认为比原设计更简单精确。"
+    trans:
+      name_original: "Morse code"
+      name_zh: "莫尔斯电码"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它与语言的关系及国际变体。"
+      "构成": "点、横和空格"
+      "设计逻辑": "作为对英语语言的模拟"
+      "国际变体": "1851 年欧洲国家会议创建，现在人们仍认为它比莫尔斯原本的设计更简单、更精确"
+      "本章未载": "码表、传输速率"
+    tags: [ch13, term, america, telegraph, encoding]
+    rel:
+      - ["persons/samuel-morse.md", "created_by", "莫尔斯设计了一个点、横和空格组成的系统，人们称之为“莫尔斯电码”", "第13章 L358"]
+      - ["persons/michael-faraday.md", "associated_work", "英国人迈克尔·法拉第（Michael Faraday）在1820年至1831年之间研发出以磁场产生电流的方法", "第13章 L358"]
+    note: 「对英语的模拟」是它与后来二进制编码的根本区别。卡片在字段里点明，不把它当成通用编码。
+  - slug: first-telegraph-line-1844
+    type: "event"
+    title: "1844 年华盛顿—巴尔的摩电报线"
+    en: "Washington-Baltimore Telegraph Line"
+    sub_type: "infrastructure"
+    sec: "ch13.S08"
+    topic: "ch13-s08-telegraph-telephone"
+    role: "historical_context"
+    loc: "第13章 L358"
+    desc: "美国国会授权建成的第一条电报线，摩尔斯用它发出第一封电报；它把电码从实验变成基础设施。"
+    trans:
+      name_original: "Washington-Baltimore telegraph line"
+      name_zh: "华盛顿—巴尔的摩电报线"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的授权与用途。"
+      "年份": "1844 年"
+      "授权": "美国国会"
+      "用途": "传输摩尔斯的第一封电报"
+      "本章未载": "线路长度、造价、运营商"
+    tags: [ch13, event, america, telegraph, infrastructure]
+    rel:
+      - ["persons/samuel-morse.md", "associated_person", "为了传输他的第一封电报，他不得不等到了1844年，届时美国国会授权建成了从华盛顿到巴尔的摩的电报线", "第13章 L358"]
+      - ["terms/morse-code.md", "associated_work", "为了传输他的第一封电报，他不得不等到了1844年", "第13章 L358"]
+    note: 薄卡。它的意义是「授权」：技术只有进入基础设施，才成为产业。
+  - slug: alexander-graham-bell
+    type: "person"
+    title: "亚历山大·格拉汉姆·贝尔"
+    en: "Alexander Graham Bell"
+    sub_type: "inventor"
+    sec: "ch13.S08"
+    topic: "ch13-s08-telegraph-telephone"
+    role: "key_person"
+    loc: "第13章 L360"
+    desc: "苏格兰裔美国发明家，1876 年获电话专利；他的父亲教聋哑人语言，他在同一领域工作，与机械师合作做出靠隔膜振动改变磁场的话筒。"
+    trans:
+      name_original: "Alexander Graham Bell"
+      name_zh: "亚历山大·格拉汉姆·贝尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记电话的发明与后续发明清单。"
+      "生卒": "1847—1922 年"
+      "来历": "苏格兰人，后移民波士顿"
+      "家学": "父亲曾开发向聋哑人教授语言的设备"
+      "专利": "1876 年获美国发明专利"
+      "后续发明": "光电话（线偏振光束传输声音）、金属探测装置、真空套（人工呼吸）"
+      "本章未载": "电话专利争议、伏特实验室"
+    tags: [ch13, person, america, telephone, invention]
+    rel:
+      - ["institutions/bell-telephone-company.md", "creator_of", "贝尔电话公司（Bell Telephone Company）成立于1877年", "第13章 L360"]
+      - ["terms/product-service-system.md", "associated_work", "这就要求一个空前的营销和计费策略，这种策略在今天的服务设计的概念之下也是可以理解的", "第13章 L360"]
+      - ["events/centennial-exhibition-1876.md", "associated_event", "他在费城百年博览会上演示电话的使用，这极其有助于它获得接受", "第13章 L360"]
+    note: 他的四项后续发明（光电话、金属探测、真空套）说明「发明程序」已经成型：从一个原理快速派生多个应用。
+  - slug: bell-telephone-company
+    type: "institution"
+    title: "贝尔电话公司"
+    en: "Bell Telephone Company"
+    sub_type: "telecommunications_company"
+    sec: "ch13.S08"
+    topic: "ch13-s08-telegraph-telephone"
+    role: "key_institution"
+    loc: "第13章 L360"
+    desc: "1877 年成立，它的成长说明企业必须学会销售服务，而服务必须通过实存设施获取；用户要买或租电话机，还要为使用付费。"
+    trans:
+      name_original: "Bell Telephone Company"
+      name_zh: "贝尔电话公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的服务模式。"
+      "成立": "1877 年"
+      "业务模式": "用户购买或租用电话机，并为使用付费"
+      "制度创新": "空前的营销与计费策略"
+      "本章未载": "公司重组、专利到期后的竞争"
+    tags: [ch13, institution, america, telephone, service]
+    rel:
+      - ["persons/alexander-graham-bell.md", "created_by", "贝尔电话公司（Bell Telephone Company）成立于1877年", "第13章 L360"]
+      - ["terms/product-service-system.md", "associated_institution", "这就要求一个空前的营销和计费策略", "第13章 L360"]
+    note: 它是本章「服务即设计」的第一个机构案例：卖的不是话机，是通话。
+  - slug: thomas-edison
+    type: "person"
+    title: "托马斯·阿尔瓦·爱迪生"
+    en: "Thomas Alva Edison"
+    sub_type: "inventor"
+    sec: "ch13.S08"
+    topic: "ch13-s08-telegraph-telephone"
+    role: "key_person"
+    loc: "第13章 L362"
+    desc: "美国发明家与企业家，创立第一家产业研究实验室，一生获 1,093 项专利；1879 年展示碳丝灯泡，并以「综合性系统」的思路销售电力照明。"
+    trans:
+      name_original: "Thomas Alva Edison"
+      name_zh: "托马斯·阿尔瓦·爱迪生"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的实验室、专利数与电力系统观。"
+      "生卒": "1847—1931 年"
+      "制度": "创立第一家产业研究实验室"
+      "专利": "一生 1,093 项"
+      "发明": "留声机、白炽灯、电话与麦克风的碳精按钮、实验性电气铁路、电影设备的主要元件"
+      "系统观": "「各式各样的装置、方法和设备的生产，一个适用于另一个，它们共同形成一个综合性的系统」"
+      "缺失": "没有把产品形式纳入研发观念——「好设计就是好生意」迟了一个世纪"
+      "本章未载": "门洛帕克、直流电与交流电之争"
+    tags: [ch13, person, america, electricity, invention]
+    rel:
+      - ["institutions/edison-laboratory.md", "creator_of", "作为一位独立发明家兼企业家，爱迪生创立了第一家产业研究实验室", "第13章 L362"]
+      - ["works/incandescent-lamp.md", "creator_of", "1879年，爱迪生首次展示了一只碳丝玻璃灯泡，它在被电流激活后发出光亮", "第13章 L366"]
+      - ["persons/michael-faraday.md", "influenced_by", "爱迪生是迈克尔·法拉第的崇拜者，他专事靠电来发动的装置", "第13章 L364"]
+      - ["institutions/general-electric.md", "predecessor_of", "该公司由爱迪生通用电气公司与另一家公司合并而成", "第13章 L381"]
+    note: 作者对他的批评很具体：不是不懂技术，是没把「形式」放进研发清单。卡片要把这句写进字段，否则爱迪生会被读成纯粹的技术英雄。
+  - slug: edison-laboratory
+    type: "institution"
+    title: "爱迪生产业研究实验室"
+    en: "Edison's Industrial Research Laboratory"
+    sub_type: "research_laboratory"
+    sec: "ch13.S08"
+    topic: "ch13-s08-telegraph-telephone"
+    role: "key_institution"
+    loc: "第13章 L362"
+    desc: "世界第一家产业研究实验室；爱迪生在其中选择有市场的项目、生产发明、建立公司营销，职员包括机械师巴彻勒与建模师克罗西。"
+    trans:
+      name_original: "Edison's industrial research laboratory"
+      name_zh: "爱迪生产业研究实验室"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的组织方式与两名职员。"
+      "地位": "第一家产业研究实验室"
+      "运作": "爱迪生选择项目（一般是他觉得有市场的东西），生产发明，建立新公司营销"
+      "职员": "查尔斯·巴彻勒（1845—1910，顶级机械师与绘图员）、约翰·克罗西（1843—1899，建模师，在瑞士师从钟表匠）"
+      "本章未载": "门洛帕克的规模、经费"
+    tags: [ch13, institution, america, research, electricity]
+    rel:
+      - ["persons/thomas-edison.md", "created_by", "作为一位独立发明家兼企业家，爱迪生创立了第一家产业研究实验室", "第13章 L362"]
+      - ["institutions/general-electric.md", "successor_of", "该公司由爱迪生通用电气公司与另一家公司合并而成", "第13章 L381"]
+    note: 「产业研究实验室」这个制度比任何单件发明都重要：它把发明从个人手艺变成可管理的流程。
+  - slug: incandescent-lamp
+    type: "work"
+    title: "碳丝白炽灯"
+    en: "Carbon-filament Incandescent Lamp"
+    sub_type: "lighting_device"
+    sec: "ch13.S08"
+    topic: "ch13-s08-telegraph-telephone"
+    role: "representative_work"
+    loc: "第13章 L366"
+    desc: "1879 年爱迪生首次展示的碳丝玻璃灯泡；它不只是一件产品，而是一整套照明系统的入口——灯泡、发电机、线路、计费共同构成产品。"
+    trans:
+      name_original: "Carbon-filament incandescent lamp"
+      name_zh: "碳丝白炽灯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的展示年份与系统属性。"
+      "年份": "1879 年"
+      "材料": "碳丝玻璃灯泡，电流激活后发光"
+      "系统": "爱迪生电灯公司衍生出其他公司，生产整体照明系统的各种配件"
+      "本章未载": "寿命、瓦数、专利号"
+    tags: [ch13, work, america, electricity, lighting]
+    rel:
+      - ["persons/thomas-edison.md", "created_by", "1879年，爱迪生首次展示了一只碳丝玻璃灯泡，它在被电流激活后发出光亮", "第13章 L366"]
+      - ["terms/product-service-system.md", "instantiates", "爱迪生电灯公司衍生出其他一些公司，生产其整体照明系统各种配件", "第13章 L366"]
+    note: 作者说爱迪生「没有过多注意产品的视觉形态」（早期留声机是简易木盒），这张卡的字段也要写这一点，保持批判。
+  - slug: george-eastman
+    type: "person"
+    title: "乔治·伊士曼"
+    en: "George Eastman"
+    sub_type: "industrialist"
+    sec: "ch13.S08"
+    topic: "ch13-s08-kodak-and-electric"
+    role: "key_person"
+    loc: "第13章 L368"
+    desc: "伊士曼柯达公司创办人，用胶卷取代干片，1888 年推出柯达相机；「你按下快门，其他的交给我们」造就业余摄影的大众市场。"
+    trans:
+      name_original: "George Eastman"
+      name_zh: "乔治·伊士曼"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的产品与服务策略。"
+      "生卒": "1854—1932 年"
+      "技术": "胶卷取代干片；纸质胶卷最终比电影胶片还耐久"
+      "1888 年": "柯达相机上市；消费者买装 100 张底片的胶卷，拍完把相机寄回厂"
+      "口号": "「你按下快门，其他的交给我们」"
+      "策略": "「如果我们能年年生产出改进的产品，也就没有谁能够像我们一样生产出原创性产品了」"
+      "形式观": "不太注意相机形式，满足于各式黑色盒子"
+      "本章未载": "自杀、慈善捐赠"
+    tags: [ch13, person, america, photography, industrialist]
+    rel:
+      - ["institutions/eastman-kodak.md", "creator_of", "自1892起，伊士曼的公司就以伊士曼柯达公司（Eastman Kodak Company）来命名了", "第13章 L368"]
+      - ["works/brownie-camera.md", "creator_of", "在1900年，伊士曼柯达公司已开始上市一种特殊的儿童相机了", "第13章 L370"]
+      - ["persons/c-e-kenneth-mees.md", "associated_person", "伊士曼雇用了C.E.肯尼思·梅斯（C.E.Kenneth Mess, 1882—1960年）作为实验室的领导", "第13章 L377"]
+    note: 他与爱迪生一样「不重视形式」，但两人的补偿方式不同：爱迪生靠系统，伊士曼靠服务网络。
+  - slug: eastman-kodak
+    type: "institution"
+    title: "伊士曼柯达公司"
+    en: "Eastman Kodak Company"
+    sub_type: "manufacturer"
+    sec: "ch13.S08"
+    topic: "ch13-s08-kodak-and-electric"
+    role: "key_institution"
+    loc: "第13章 L368"
+    desc: "1892 年起以此名运营的公司；90 年代中期设实验部，1912 年转为研究实验室，产出细卷赛璐珞胶片、电影胶片、醋酸盐安全胶片与彩色胶片。"
+    trans:
+      name_original: "Eastman Kodak Company"
+      name_zh: "伊士曼柯达公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的研发制度与产品线。"
+      "命名": "1892 年起"
+      "实验部": "90 年代中期设立；1912 年转为更具系统性的产业研究实验室"
+      "产品": "细卷赛璐珞胶片、电影胶片、醋酸盐安全胶片、实验性彩色胶片、业余相机改进"
+      "服务": "地方暗室网络，顾客可当地洗照片"
+      "本章未载": "总部、员工数、后来的数码转型"
+    tags: [ch13, institution, america, photography, manufacturer]
+    rel:
+      - ["persons/george-eastman.md", "operated_by", "自1892起，伊士曼的公司就以伊士曼柯达公司（Eastman Kodak Company）来命名了", "第13章 L368"]
+      - ["persons/c-e-kenneth-mees.md", "member_of", "伊士曼雇用了C.E.肯尼思·梅斯（C.E.Kenneth Mess, 1882—1960年）作为实验室的领导", "第13章 L377"]
+      - ["institutions/general-electric.md", "associated_institution", "效法伊士曼柯达公司，其他公司都纷纷建立起这样的机构", "第13章 L379"]
+    note: 它是「企业实验室」这条线的模板：柯达先做，通用电气跟进。
+  - slug: brownie-camera
+    type: "work"
+    title: "布朗尼相机"
+    en: "Brownie Camera"
+    sub_type: "camera"
+    sec: "ch13.S08"
+    topic: "ch13-s08-kodak-and-electric"
+    role: "representative_work"
+    loc: "第13章 L370"
+    desc: "1900 年上市的儿童相机（图 13.12），取名自画家帕尔默·考克斯的报纸漫画人物；配地方暗室网络，是典型的服务设计。"
+    trans:
+      name_original: "Brownie"
+      name_zh: "布朗尼"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的命名与服务配套。"
+      "图版": "图 13.12，1900 年"
+      "命名": "取自画家帕尔默·考克斯的流行报纸漫画人物"
+      "配套": "地方暗室网络，顾客不必把相机寄回工厂"
+      "性质": "典型的服务设计"
+      "本章未载": "售价、镜头、产量"
+    tags: [ch13, work, america, photography, consumer]
+    rel:
+      - ["persons/george-eastman.md", "created_by", "在1900年，伊士曼柯达公司已开始上市一种特殊的儿童相机了", "第13章 L370"]
+      - ["institutions/eastman-kodak.md", "created_by", "在1900年，伊士曼柯达公司已开始上市一种特殊的儿童相机了", "第13章 L370"]
+      - ["terms/product-service-system.md", "instantiates", "这是典型的服务设计，以前讨论过，它使得顾客能够更为方便地使用柯达产品", "第13章 L370"]
+    note: 它是本章把「产品」与「服务网络」绑在一起卖的最好例子：相机便宜，靠胶片与冲洗赚钱。
+  - slug: c-e-kenneth-mees
+    type: "person"
+    title: "C.E. 肯尼思·梅斯"
+    en: "C. E. Kenneth Mees"
+    sub_type: "scientist"
+    sec: "ch13.S08"
+    topic: "ch13-s08-kodak-and-electric"
+    role: "key_person"
+    loc: "第13章 L377"
+    desc: "英国彩色摄影专家，被伊士曼聘为柯达实验室领导，承诺管理十年不求回报；他相信训练有素的科学家所掌管的有条有理的研究项目也能产生好效果。"
+    trans:
+      name_original: "C. E. Kenneth Mees"
+      name_zh: "C.E. 肯尼思·梅斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的实验室管理与成果。"
+      "生卒": "1882—1960 年"
+      "来历": "英国彩色摄影专家"
+      "条件": "承诺管理实验室十年，不求回报"
+      "信念": "训练有素的科学家所掌管的有条有理的研究项目也可以产生好的效果"
+      "成果": "使用安全胶片的家庭影院系统、首批彩色电影；改进胶片乳胶的范围与灵敏度"
+      "本章未载": "他的著作、柯达研究实验室的规模"
+    tags: [ch13, person, america, photography, research]
+    rel:
+      - ["institutions/eastman-kodak.md", "member_of", "伊士曼雇用了C.E.肯尼思·梅斯（C.E.Kenneth Mess, 1882—1960年）作为实验室的领导", "第13章 L377"]
+      - ["persons/george-eastman.md", "associated_person", "伊士曼雇用了C.E.肯尼思·梅斯（C.E.Kenneth Mess, 1882—1960年）作为实验室的领导", "第13章 L377"]
+    note: 原文写作 `C.E.Kenneth Mess`（Mess 应为 Mees）。`name_original` 照录原文并在字段里标出通行拼法，不改引证。
+  - slug: general-electric
+    type: "institution"
+    title: "通用电气公司"
+    en: "General Electric Company"
+    sub_type: "manufacturer"
+    sec: "ch13.S08"
+    topic: "ch13-s08-kodak-and-electric"
+    role: "key_institution"
+    loc: "第13章 L381"
+    desc: "1892 年由爱迪生通用电气公司与另一家公司合并而成，1900 年成立科研实验室，成为消费电子产品的领头羊。"
+    trans:
+      name_original: "General Electric Company"
+      name_zh: "通用电气公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的组建与实验室。"
+      "组建": "1892 年，爱迪生通用电气公司与另一家公司合并"
+      "实验室": "1900 年成立科研实验室"
+      "地位": "消费电子产品的领头羊；产品由公司内部的科学家、工程师和设计师发明"
+      "本章未载": "后来的多元化、杰克·韦尔奇"
+    tags: [ch13, institution, america, electricity, manufacturer]
+    rel:
+      - ["persons/thomas-edison.md", "derived_from", "该公司由爱迪生通用电气公司与另一家公司合并而成", "第13章 L381"]
+      - ["persons/charles-proteus-steinmetz.md", "member_of", "该公司的第一位科研主任是查尔斯·普罗托伊斯·施坦因梅茨（Charles Proteus Steinmetz, 1865—1923年）", "第13章 L381"]
+      - ["institutions/eastman-kodak.md", "influenced_by", "效法伊士曼柯达公司，其他公司都纷纷建立起这样的机构", "第13章 L379"]
+    note: 「产品由公司内部的科学家、工程师和设计师发明」这一句是本章对「企业设计」最直接的表述，要写进字段。
+  - slug: charles-proteus-steinmetz
+    type: "person"
+    title: "查尔斯·普罗托伊斯·施坦因梅茨"
+    en: "Charles Proteus Steinmetz"
+    sub_type: "engineer"
+    sec: "ch13.S08"
+    topic: "ch13-s08-kodak-and-electric"
+    role: "key_person"
+    loc: "第13章 L381"
+    desc: "通用电气第一位科研主任，拥有近 200 项专利，多与高压交流电的传输相关。"
+    trans:
+      name_original: "Charles Proteus Steinmetz"
+      name_zh: "查尔斯·普罗托伊斯·施坦因梅茨"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的职位与专利数。"
+      "生卒": "1865—1923 年"
+      "职务": "通用电气第一位科研主任"
+      "专利": "将近 200 个，多与高压交流电的传输相关"
+      "本章未载": "他的数学著作、移民经历"
+    tags: [ch13, person, america, electricity, engineering]
+    rel:
+      - ["institutions/general-electric.md", "member_of", "该公司的第一位科研主任是查尔斯·普罗托伊斯·施坦因梅茨（Charles Proteus Steinmetz, 1865—1923年）", "第13章 L381"]
+      - ["persons/nikola-tesla.md", "associated_person", "它的一个重要成就是克罗地亚工程师尼古拉·特斯拉（Nikolai Tesla, 1856—1943年）发明的交流发电机、变压器和发动机系统", "第13章 L381"]
+    note: 他与特斯拉分属两家公司，但都在交流电这条线上：一个做理论，一个做系统。
+  - slug: westinghouse-electric
+    type: "institution"
+    title: "威斯汀豪斯电气公司"
+    en: "Westinghouse Electric"
+    sub_type: "manufacturer"
+    sec: "ch13.S08"
+    topic: "ch13-s08-kodak-and-electric"
+    role: "key_institution"
+    loc: "第13章 L381"
+    desc: "1884 年由乔治·威斯汀豪斯建立，设类似实验室；主要生产发电、输电、配电的机器与产品，后来在国内电气产品市场与通用电气的竞争中败北。"
+    trans:
+      name_original: "Westinghouse Electric"
+      name_zh: "威斯汀豪斯电气公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的技术路线与竞争结果。"
+      "建立": "1884 年，乔治·威斯汀豪斯"
+      "业务": "发电、输电、配电的机器及相关产品"
+      "技术成就": "特斯拉的交流发电机、变压器和发动机系统"
+      "1893 年": "用该系统照亮芝加哥的世界美洲博览会"
+      "竞争": "进入国内电气产品市场后，在与通用电气的竞争中败北"
+      "本章未载": "公司后来的重组、西屋电气的核电业务"
+    tags: [ch13, institution, america, electricity, manufacturer]
+    rel:
+      - ["persons/nikola-tesla.md", "associated_person", "它的一个重要成就是克罗地亚工程师尼古拉·特斯拉（Nikolai Tesla, 1856—1943年）发明的交流发电机、变压器和发动机系统", "第13章 L381"]
+      - ["institutions/general-electric.md", "challenged_by", "但后来在与通用电气的竞争中败北", "第13章 L381"]
+      - ["events/worlds-columbian-exposition-1893.md", "associated_event", "1893年，威斯汀豪斯用该系统照亮了在芝加哥举办的世界美洲博览会", "第13章 L381"]
+    note: 「照亮 1893 年博览会」是本章两条线（电气技术与博览会）唯一的交点，卡片用关系把它接上。
+  - slug: nikola-tesla
+    type: "person"
+    title: "尼古拉·特斯拉"
+    en: "Nikola Tesla"
+    sub_type: "inventor"
+    sec: "ch13.S08"
+    topic: "ch13-s08-kodak-and-electric"
+    role: "key_person"
+    loc: "第13章 L381"
+    desc: "克罗地亚裔美国发明家，设计交流发电机、变压器与发动机系统；1893 年威斯汀豪斯用该系统照亮芝加哥的世界美洲博览会。"
+    trans:
+      name_original: "Nikola Tesla"
+      name_zh: "尼古拉·特斯拉"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记交流系统。"
+      "生卒": "1856—1943 年（原文）"
+      "国籍": "克罗地亚"
+      "系统": "交流发电机、变压器、发动机"
+      "应用": "1893 年芝加哥世界美洲博览会的照明"
+      "本章未载": "感应电动机专利、无线输电"
+    tags: [ch13, person, america, electricity, invention]
+    rel:
+      - ["institutions/westinghouse-electric.md", "associated_institution", "它的一个重要成就是克罗地亚工程师尼古拉·特斯拉（Nikolai Tesla, 1856—1943年）发明的交流发电机、变压器和发动机系统", "第13章 L381"]
+      - ["persons/charles-proteus-steinmetz.md", "associated_person", "该公司的第一位科研主任是查尔斯·普罗托伊斯·施坦因梅茨（Charles Proteus Steinmetz, 1865—1923年）", "第13章 L381"]
+    note: 原文写 `Nikolai Tesla`（通行 Nikola）。`name_original` 用通行写法并在字段注原文拼法差，引证照录。
+
+  - slug: linus-yale
+    type: "person"
+    title: "莱纳斯·耶鲁"
+    en: "Linus Yale"
+    sub_type: "inventor"
+    sec: "ch13.S07"
+    topic: "ch13-s07-vertical-integration"
+    role: "associated_person"
+    loc: "第13章 L352"
+    desc: "杠杆锁的发明者；H.R. 唐恩 1868 年左右把为生产他的锁而建的工厂转产升降机、测试机与起重机，本书把这看作生产工程的示范。"
+    trans:
+      name_original: "Linus Yale"
+      name_zh: "莱纳斯·耶鲁"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只在唐恩的转产叙述里提到他。"
+      "关联物": "杠杆锁"
+      "关联事件": "唐恩 1868 年左右把为生产他的锁而建立的工厂转产"
+      "本章未载": "生卒、专利号、公司"
+    tags: [ch13, person, america, inventor, lock]
+    rel:
+      - ["persons/h-r-towne.md", "associated_person", "唐恩在1868年左右将为生产莱纳斯·耶鲁（LinusYale）的杠杆锁而建立的工厂转型", "第13章 L352"]
+    note: 底本把名字连写作 LinusYale，卡片按规范拆开，英文名以空格分隔。

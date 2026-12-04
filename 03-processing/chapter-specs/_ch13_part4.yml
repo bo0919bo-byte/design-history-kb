@@ -1,0 +1,501 @@
+
+  - slug: cincinnati-university-school-of-design
+    type: "institution"
+    title: "辛辛那提大学设计学院"
+    en: "Cincinnati University School of Design"
+    sub_type: "design_school"
+    sec: "ch13.S04"
+    topic: "ch13-s04-womens-design-schools"
+    role: "key_institution"
+    loc: "第13章 L119"
+    desc: "1876 年百年博览会上以床架、幔帐与镶嵌盒参展的设计学院；它的概况把「美化是女性的领地」写成制度语言，并明说培养目标包括「那些将会去购买艺术品的人」。"
+    trans:
+      name_original: "Cincinnati University School of Design"
+      name_zh: "辛辛那提大学设计学院"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的展品与那句概况。"
+      "1876 年展品": "一个床架、一套幔帐、几只小型的镶嵌盒"
+      "制度语言": "建筑可能会被认为是男性的领地；而美化则自然是女性的领地"
+      "培养目标": "那些将会去生产和那些将会去购买艺术品的人"
+      "本章未载": "成立年份、课程表、教师名单"
+    tags: [ch13, institution, america, design_education, women]
+    rel:
+      - ["events/centennial-exhibition-1876.md", "associated_event", "其中一件来自辛辛那提大学设计学院，颇为引人注目", "第13章 L119"]
+      - ["terms/industrial-art-education.md", "associated_institution", "实用艺术系科意在培养将会成为工匠和艺术家的人", "第13章 L119"]
+    note: 这张卡的关键不是展品，是那句「培养消费者」：美国女子设计教育从第一天起就有双重任务。
+  - slug: philadelphia-school-of-design-for-women
+    type: "institution"
+    title: "费城女性艺术与设计学院"
+    en: "Philadelphia School of Design for Women"
+    sub_type: "design_school"
+    sec: "ch13.S04"
+    topic: "ch13-s04-womens-design-schools"
+    role: "key_institution"
+    loc: "第13章 L121–L125"
+    desc: "1844 年创建，为富家小姐提供装饰艺术教育，使她们能找到与社会地位和天性相符的工作；校长布雷德伍德把科尔的艺术与工业观念引入课程。"
+    trans:
+      name_original: "Philadelphia School of Design for Women"
+      name_zh: "费城女性艺术与设计学院"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的建校宗旨与课程。"
+      "创建": "1844 年，由萨拉·华盛顿·金·彼得推动"
+      "宗旨": "为富家小姐提供装饰艺术教育，使她们能找到与社会地位和天性相符的合适工作"
+      "课程": "强调绘画；承接素描与色彩、图案设计、石版与木刻版画的订单"
+      "学生收益": "可以实习，并保留所得的大部分钱款"
+      "本章未载": "后来的并校、院长更替"
+    tags: [ch13, institution, america, design_education, women]
+    rel:
+      - ["persons/sarah-worthington-king-peter.md", "created_by", "建立该校的美国版学校的冲动缘自驻费城英国领事的夫人，生于美国的萨拉·华盛顿·金·彼得（Sarah Worthington King Peter）", "第13章 L121"]
+      - ["persons/thomas-braidwood.md", "operated_by", "校长托马斯·布雷德伍德（Thomas Braidwood, 1818—1906 年）想要将亨利科尔的艺术与工业的观念引入费城", "第13章 L123"]
+      - ["persons/henry-cole.md", "influenced_by", "这位苏格兰人将科尔对于艺术能够改进工业品质量的论述作为学校教程的框架", "第13章 L123"]
+    note: 它是美国第一所女子设计学校，比伦敦女子设计学校晚几年，但把「为消费而教」这条写进了章程。
+  - slug: sarah-worthington-king-peter
+    type: "person"
+    title: "萨拉·华盛顿·金·彼得"
+    en: "Sarah Worthington King Peter"
+    sub_type: "education_advocate"
+    sec: "ch13.S04"
+    topic: "ch13-s04-womens-design-schools"
+    role: "key_person"
+    loc: "第13章 L121"
+    desc: "生于美国的驻费城英国领事夫人，受伦敦女子设计学校启发，推动创建费城女性艺术与设计学院（1844）。"
+    trans:
+      name_original: "Sarah Worthington King Peter"
+      name_zh: "萨拉·华盛顿·金·彼得"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她与费城这所学校的关系。"
+      "身份": "驻费城英国领事的夫人，生于美国"
+      "行动": "推动创建费城女性艺术与设计学院（1844）"
+      "本章未载": "生卒、她本人的作品"
+    tags: [ch13, person, america, design_education, women]
+    rel:
+      - ["institutions/philadelphia-school-of-design-for-women.md", "creator_of", "建立该校的美国版学校的冲动缘自驻费城英国领事的夫人，生于美国的萨拉·华盛顿·金·彼得（Sarah Worthington King Peter）", "第13章 L121"]
+      - ["institutions/female-school-of-design.md", "associated_institution", "世界上第一所专门为女性建立的设计学校可能就是伦敦女子设计学校了", "第13章 L121"]
+    note: 薄卡。她的作用是「制度移植的中介」：伦敦的模式经她之手变成费城的学校。
+  - slug: thomas-braidwood
+    type: "person"
+    title: "托马斯·布雷德伍德"
+    en: "Thomas Braidwood"
+    sub_type: "design_educator"
+    sec: "ch13.S04"
+    topic: "ch13-s04-womens-design-schools"
+    role: "key_person"
+    loc: "第13章 L123–L125"
+    desc: "苏格兰人，费城女性艺术与设计学院校长，把科尔关于艺术能改进工业品质量的论述作为课程框架，并以学校对抗「美国将是农业国」的说法。"
+    trans:
+      name_original: "Thomas Braidwood"
+      name_zh: "托马斯·布雷德伍德"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的课程主张。"
+      "生卒": "1818—1906 年"
+      "职务": "费城女性艺术与设计学院校长"
+      "主张": "把科尔的艺术与工业观念引入费城；以学校对抗「英国是制造业宗主国、美国将是农业国」的说法"
+      "本章未载": "他的其他任职"
+    tags: [ch13, person, america, scotland, design_education]
+    rel:
+      - ["institutions/philadelphia-school-of-design-for-women.md", "operated_by", "校长托马斯·布雷德伍德（Thomas Braidwood, 1818—1906 年）想要将亨利科尔的艺术与工业的观念引入费城", "第13章 L123"]
+      - ["persons/henry-cole.md", "influenced_by", "这位苏格兰人将科尔对于艺术能够改进工业品质量的论述作为学校教程的框架", "第13章 L123"]
+    note: 「以学校对抗一种说法」这条把设计教育与国家定位挂在一起，是本章反复出现的论证方式。
+  - slug: new-england-school-of-design
+    type: "institution"
+    title: "新英格兰女子设计学校"
+    en: "New England School of Design for Women"
+    sub_type: "design_school"
+    sec: "ch13.S04"
+    topic: "ch13-s04-womens-design-schools"
+    role: "key_institution"
+    loc: "第13章 L127"
+    desc: "1851 年创建于波士顿，双重宗旨：培养妇女进入高收入职业，并「通过为可以进行设计的面料提供新的有价值的设计」助力美国生产商。"
+    trans:
+      name_original: "New England School of Design for Women"
+      name_zh: "新英格兰女子设计学校"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的双重宗旨与瓦利斯的评价。"
+      "创建": "1851 年，波士顿"
+      "双重宗旨": "培养妇女进入高收入职业；为面料提供新的有价值的设计以助力生产商"
+      "范围": "纺织品，以及印刷用的石木上的镌刻"
+      "评价": "瓦利斯 1853 年认为两所学校都还没能教化出「对于设计艺术的最高形式的恒持」"
+      "本章未载": "学生人数、后来的合并"
+    tags: [ch13, institution, america, design_education, women]
+    rel:
+      - ["persons/w-j-whittaker.md", "operated_by", "另一位英国人W.J.惠特克（W.J.Whittaker，生卒年不详）担任学校的校长，他曾是伯明翰设计学校的学生", "第13章 L127"]
+      - ["persons/george-wallis.md", "associated_person", "在1853年对英国政府做的关于美国工业艺术的报告中，乔治·瓦利斯认为", "第13章 L127"]
+      - ["terms/industrial-art-education.md", "associated_institution", "培养妇女进入高收入职业以及“通过为可以进行设计的面料提供新的有价值的设计”来助力美国的生产商", "第13章 L127"]
+    note: 它与费城那所是同一模式的两个实例：都由英国人主持、都强调绘画、都把「为产业服务」写进宗旨。
+  - slug: w-j-whittaker
+    type: "person"
+    title: "W.J. 惠特克"
+    en: "W. J. Whittaker"
+    sub_type: "design_educator"
+    sec: "ch13.S04"
+    topic: "ch13-s04-womens-design-schools"
+    role: "supporting_person"
+    loc: "第13章 L127"
+    desc: "英国人，伯明翰设计学校的学生，新英格兰女子设计学校校长，把英国式的绘画训练带到波士顿。"
+    trans:
+      name_original: "W. J. Whittaker"
+      name_zh: "W.J. 惠特克"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的出身与职务。"
+      "生卒": "生卒年不详"
+      "出身": "伯明翰设计学校的学生"
+      "职务": "新英格兰女子设计学校校长"
+      "本章未载": "他的著作与后续任职"
+    tags: [ch13, person, america, britain, design_education]
+    rel:
+      - ["institutions/new-england-school-of-design.md", "operated_by", "另一位英国人W.J.惠特克（W.J.Whittaker，生卒年不详）担任学校的校长", "第13章 L127"]
+    note: 薄卡。他与布雷德伍德构成「英国校长输入」这条线：美国的设计教育在师资上是英国的延伸。
+  - slug: maryland-institute-college-of-art
+    type: "institution"
+    title: "巴尔的摩设计学校（马里兰学院）"
+    en: "Maryland Institute, Baltimore"
+    sub_type: "design_school"
+    sec: "ch13.S04"
+    topic: "ch13-s04-womens-design-schools"
+    role: "key_institution"
+    loc: "第13章 L131"
+    desc: "1851 年创建，把手绘与建筑、工程方面的教育结合起来，有早期机械学校的特征，但试图把培训规范化；瓦利斯称赞它对机械艺术的提升。"
+    trans:
+      name_original: "Maryland Institute"
+      name_zh: "马里兰学院"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的课程取向与瓦利斯的评价。"
+      "创建": "1851 年"
+      "课程": "手绘与建筑、工程教育结合；有早期机械学校的特征，但试图规范化"
+      "评价": "瓦利斯称赞其对于机械艺术的提升"
+      "本章未载": "后来的院系变化"
+    tags: [ch13, institution, america, design_education, engineering]
+    rel:
+      - ["persons/george-wallis.md", "associated_person", "瓦利斯在马里兰学院积极评价巴尔的摩设计学校，称赞其对于机械艺术的提升", "第13章 L131"]
+    note: 它与其他女子学校不同：面向机械艺术而非装饰艺术。这一支在本章是少数。
+  - slug: cooper-union
+    type: "institution"
+    title: "库伯联盟学院"
+    en: "Cooper Union"
+    sub_type: "design_school"
+    sec: "ch13.S04"
+    topic: "ch13-s04-womens-design-schools"
+    role: "key_institution"
+    loc: "第13章 L133"
+    desc: "由 1852 年创建的纽约设计学校发展而来；它把设计看作中产阶级妇女的事业，按阶级分层招生，培养妇女进入「更高雅的工业艺术形式」。"
+    trans:
+      name_original: "Cooper Union"
+      name_zh: "库伯联盟学院"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的阶级指向与对妇女的定位。"
+      "前身": "纽约设计学校，1852 年由苏珊·卡特等人创建"
+      "阶级指向": "「服务性工作、工厂里的工作、以及商店里的工作适合于某一个庞大的妇女阶层」"
+      "培养目标": "进入适合于其「对更高雅的工业艺术形式的感受性」的职业"
+      "本章未载": "库伯本人的办学理念、后来的工程与艺术院系"
+    tags: [ch13, institution, america, design_education, women]
+    rel:
+      - ["persons/susan-carter.md", "created_by", "纽约设计学校由苏珊·卡特（Susan Carter）等人创建于1852年，它后来成为库伯联盟学院的一部分", "第13章 L133"]
+      - ["persons/george-wallis.md", "associated_person", "库伯联盟学院培养妇女进入适合于其“对更高雅的工业艺术形式的感受性”的职业", "第13章 L133"]
+    note: 这张卡要写清「按阶级分层」：同一所学校里，不同阶层的妇女被导向不同的职业。作者引的那段校方原话是全章最直白的阶级表述。
+  - slug: susan-carter
+    type: "person"
+    title: "苏珊·卡特"
+    en: "Susan Carter"
+    sub_type: "design_educator"
+    sec: "ch13.S04"
+    topic: "ch13-s04-womens-design-schools"
+    role: "supporting_person"
+    loc: "第13章 L133"
+    desc: "纽约设计学校（1852）的创建者之一，该校后来成为库伯联盟学院的一部分。"
+    trans:
+      name_original: "Susan Carter"
+      name_zh: "苏珊·卡特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记她的创建者身份。"
+      "生卒": "生卒年不详"
+      "行动": "与其他人一起创建纽约设计学校（1852）"
+      "本章未载": "她的其他活动"
+    tags: [ch13, person, america, design_education, women]
+    rel:
+      - ["institutions/cooper-union.md", "creator_of", "纽约设计学校由苏珊·卡特（Susan Carter）等人创建于1852年，它后来成为库伯联盟学院的一部分", "第13章 L133"]
+    note: 薄卡。原文只给一句，卡片不扩写。
+  - slug: walter-smith
+    type: "person"
+    title: "沃尔特·史密斯"
+    en: "Walter Smith"
+    sub_type: "design_educator"
+    sec: "ch13.S04"
+    topic: "ch13-s04-walter-smith"
+    role: "key_person"
+    loc: "第13章 L137–L139"
+    desc: "英国人，科尔设计学校的毕业生、利兹艺术学校前任校长；1871 年到波士顿任国家艺术教育总监与波士顿公立学校绘画总监，把英国设计教育体制推行到马萨诸塞全州。"
+    trans:
+      name_original: "Walter Smith"
+      name_zh: "沃尔特·史密斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他在马萨诸塞的制度建设。"
+      "生卒": "1836—1886 年"
+      "出身": "亨利·科尔设计学校的毕业生；利兹艺术学校前任校长"
+      "1871 年": "到波士顿，任国家艺术教育总监与波士顿公立学校绘画总监；同年绘画成为全州公立小学必修课"
+      "1873 年": "任马萨诸塞州州立美术师范学校校长，培训工业制图教师"
+      "方法": "补充机械制图（学自法国）；强调透视、正射投影与手绘技巧"
+      "本章未载": "他在英国的教职细节"
+    tags: [ch13, person, america, britain, design_education]
+    rel:
+      - ["publications/popular-industrial-art-education.md", "author_of", "其中一本名为《通俗工业艺术教育》（Popular Industrial Art Education），该书出版于1882年", "第13章 L139"]
+      - ["publications/teachers-manual-of-free-hand-drawing.md", "author_of", "他的《手绘素描与设计教师手册》（Teacher's Manual of Free Hand Drawing and Designing）包含几百幅刻花模板", "第13章 L137"]
+      - ["institutions/massachusetts-state-normal-art-school.md", "operated_by", "史密斯在担任马萨诸塞州州立美术师范学校校长时发挥了最大的作用", "第13章 L139"]
+      - ["persons/henry-cole.md", "associated_person", "此人是亨利·科尔设计学校的毕业生以及利兹艺术学校的前任校长", "第13章 L137"]
+    note: 他是本章唯一一个「制度移植成功」的人物：从英国带来体制，加入法国式的机械制图，最后被美国本土的创造性教学法取代。
+  - slug: massachusetts-state-normal-art-school
+    type: "institution"
+    title: "马萨诸塞州州立美术师范学校"
+    en: "Massachusetts State Normal Art School"
+    sub_type: "teacher_training_school"
+    sec: "ch13.S04"
+    topic: "ch13-s04-walter-smith"
+    role: "key_institution"
+    loc: "第13章 L139"
+    desc: "1873 年创建，培训工业制图教师；史密斯在此发挥了最大作用，把英国体制与法国式机械制图结合。"
+    trans:
+      name_original: "Massachusetts State Normal Art School"
+      name_zh: "马萨诸塞州州立美术师范学校"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的功能与史密斯的关系。"
+      "创建": "1873 年"
+      "功能": "培训工业制图教师"
+      "课程特点": "写生练习与装饰品临摹之外补充机械制图"
+      "本章未载": "学生人数、后来的更名"
+    tags: [ch13, institution, america, design_education, teacher_training]
+    rel:
+      - ["persons/walter-smith.md", "associated_person", "史密斯在担任马萨诸塞州州立美术师范学校校长时发挥了最大的作用", "第13章 L139"]
+    note: 师范学校是这套体制的关键：先培养教师，才能让绘画进入全州公立小学。
+  - slug: teachers-manual-of-free-hand-drawing
+    type: "publication"
+    title: "《手绘素描与设计教师手册》"
+    en: "Teacher's Manual of Free Hand Drawing and Designing"
+    sub_type: "textbook"
+    sec: "ch13.S04"
+    topic: "ch13-s04-walter-smith"
+    role: "key_source"
+    loc: "第13章 L137"
+    desc: "史密斯的教学手册，包含几百幅刻花模板，用图解说明几何形体、装饰设计、植物形态分析与正视图等练习。"
+    trans:
+      name_original: "Teacher's Manual of Free Hand Drawing and Designing"
+      name_zh: "手绘素描与设计教师手册"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的内容构成。"
+      "作者": "沃尔特·史密斯"
+      "内容": "几百幅刻花模板；几何形体、装饰设计、植物形态分析、规划练习与正视图"
+      "本章未载": "出版年、版次、印量"
+    tags: [ch13, publication, america, design_education, textbook]
+    rel:
+      - ["persons/walter-smith.md", "authored_by", "他的《手绘素描与设计教师手册》（Teacher's Manual of Free Hand Drawing and Designing）包含几百幅刻花模板", "第13章 L137"]
+    note: 书名里的 `Free Hand` 与 `Designing` 都要照录，不能简写成「素描手册」。
+  - slug: popular-industrial-art-education
+    type: "publication"
+    title: "《通俗工业艺术教育》"
+    en: "Popular Industrial Art Education"
+    sub_type: "book"
+    sec: "ch13.S04"
+    topic: "ch13-s04-walter-smith"
+    role: "key_source"
+    loc: "第13章 L139"
+    desc: "史密斯 1882 年的著作，记录他的绘画教学方法，对后世影响深远。"
+    trans:
+      name_original: "Popular Industrial Art Education"
+      name_zh: "通俗工业艺术教育"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的年份与影响。"
+      "年份": "1882 年"
+      "作者": "沃尔特·史密斯"
+      "影响": "对后世意义深远；1884 年美国大多数城市已设绘画必修分级课程"
+      "本章未载": "篇幅、出版社"
+    tags: [ch13, publication, america, design_education, book]
+    rel:
+      - ["persons/walter-smith.md", "authored_by", "其中一本名为《通俗工业艺术教育》（Popular Industrial Art Education），该书出版于1882年", "第13章 L139"]
+    note: 薄卡。它与《教师手册》是一套：一本给教师，一本给公众。
+  - slug: industrial-art-education
+    type: "term"
+    title: "工业艺术教育"
+    en: "Industrial Art Education"
+    sub_type: "education_model"
+    sec: "ch13.S04"
+    topic: "ch13-s04-womens-design-schools"
+    role: "term_anchor"
+    loc: "第13章 L119–L139"
+    desc: "以绘画训练为核心、面向工业生产的设计教育模式；美国从英国移植，加入法国式机械制图，最终在公立学校体系里落地。"
+    trans:
+      name_original: "Industrial art education"
+      name_zh: "工业艺术教育"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记美国这一支的制度形态。"
+      "来源": "英国设计学校体制（科尔、史密斯）"
+      "方法": "绘画为核心，后期加入机械制图与写生"
+      "制度落点": "女子设计学校 → 师范学校 → 公立小学必修课"
+      "双重任务": "培养生产者，同时培养消费者"
+      "本章未载": "与德国、法国体系的比较"
+    tags: [ch13, term, america, design_education, industry]
+    rel:
+      - ["persons/walter-smith.md", "associated_person", "英式设计教育体制在美国由沃尔特·史密斯（Walter Smith, 1836—1886年）得以发扬光大", "第13章 L137"]
+      - ["institutions/philadelphia-school-of-design-for-women.md", "associated_institution", "它的宗旨是为富家小姐们提供装饰艺术方面的教育", "第13章 L121"]
+      - ["terms/arts-and-crafts.md", "associated_work", "早期学校的教学大纲受到英国设计学校的影响", "第13章 L135"]
+    note: 这是本章唯一一个「教育」层面的术语卡。它与 `terms/arts-and-crafts` 的关系是时间上的先后：工业艺术教育在前，工艺美术运动在后。
+  - slug: tuskegee-institute
+    type: "institution"
+    title: "塔斯基吉师范与工业学院"
+    en: "Tuskegee Normal and Industrial Institute"
+    sub_type: "industrial_school"
+    sec: "ch13.S04"
+    topic: "ch13-s04-black-industrial-education"
+    role: "key_institution"
+    loc: "第13章 L143"
+    desc: "1881 年由布克·T. 华盛顿在亚拉巴马州建立，依照汉普顿学院模式，教授农业技术与手工艺，树立自力更生的教学宗旨。"
+    trans:
+      name_original: "Tuskegee Normal and Industrial Institute"
+      name_zh: "塔斯基吉师范与工业学院"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的课程与性别分工。"
+      "创建": "1881 年，亚拉巴马州"
+      "模式": "依照汉普顿学院建立"
+      "课程（男生）": "木工、锻造、印刷、车轮制造、马车修理、工程与建筑、木材加工、白铁工、机械制图、建筑制图、电机工程"
+      "课程（女生）": "缝纫、制衣、烹饪、洗衣、编筐、制帽"
+      "宗旨": "授之以渔，自力更生"
+      "本章未载": "学生人数、校园建设、与华盛顿后任的关系"
+    tags: [ch13, institution, america, black_education, industrial]
+    rel:
+      - ["persons/booker-t-washington.md", "created_by", "1881年，他在亚拉巴马州的塔斯基吉建立了塔斯基吉师范与工业学院", "第13章 L143"]
+      - ["institutions/hampton-institute.md", "derived_from", "该校是依照汉普顿学院的模式建立起来的", "第13章 L143"]
+      - ["persons/w-e-b-dubois.md", "associated_person", "华盛顿强调专业技艺和自力更生，这使他与W.E.B.杜波依斯产生了矛盾", "第13章 L145"]
+    note: 课程表要完整照录：这份清单本身就是「黑人可进入哪些行业」的边界记录。
+  - slug: hampton-institute
+    type: "institution"
+    title: "汉普顿学院"
+    en: "Hampton Institute"
+    sub_type: "industrial_school"
+    sec: "ch13.S04"
+    topic: "ch13-s04-black-industrial-education"
+    role: "supporting_institution"
+    loc: "第13章 L143"
+    desc: "先于塔斯基吉建立的黑人教育机构，华盛顿本人毕业于此；塔斯基吉即依照它的模式建立。"
+    trans:
+      name_original: "Hampton Institute"
+      name_zh: "汉普顿学院"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它作为模板的地位。"
+      "关系": "华盛顿毕业于此；塔斯基吉依此模式建立"
+      "本章未载": "创建年份、创办人、课程"
+    tags: [ch13, institution, america, black_education, industrial]
+    rel:
+      - ["institutions/tuskegee-institute.md", "successor_of", "该校是依照汉普顿学院的模式建立起来的", "第13章 L143"]
+      - ["persons/booker-t-washington.md", "associated_institution", "他本人也正是毕业于这所先前建立的黑人教育机构", "第13章 L143"]
+    note: 薄卡。它在原文里只作为「模式来源」出现，卡片不扩写。
+  - slug: booker-t-washington
+    type: "person"
+    title: "布克·T. 华盛顿"
+    en: "Booker T. Washington"
+    sub_type: "educator"
+    sec: "ch13.S04"
+    topic: "ch13-s04-black-industrial-education"
+    role: "key_person"
+    loc: "第13章 L143–L145"
+    desc: "南方黑人教育需求的代言人，力主社会节制的道路，鼓励黑人学生不要远离农业和手工业的根脉；1881 年创建塔斯基吉学院。"
+    trans:
+      name_original: "Booker T. Washington"
+      name_zh: "布克·T. 华盛顿"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他的教育主张与与杜波依斯的对立。"
+      "主张": "社会节制；不远离农业与手工业的根脉；授之以渔，自力更生"
+      "行动": "1881 年创建塔斯基吉师范与工业学院"
+      "对立面": "杜波依斯主张更多文理科教育，并为公民权利而斗争"
+      "本章未载": "生卒、亚特兰大妥协演说、晚年的争议"
+    tags: [ch13, person, america, black_education, educator]
+    rel:
+      - ["institutions/tuskegee-institute.md", "creator_of", "1881年，他在亚拉巴马州的塔斯基吉建立了塔斯基吉师范与工业学院", "第13章 L143"]
+      - ["persons/w-e-b-dubois.md", "challenged_by", "华盛顿强调专业技艺和自力更生，这使他与W.E.B.杜波依斯产生了矛盾", "第13章 L145"]
+      - ["institutions/hampton-institute.md", "associated_institution", "他本人也正是毕业于这所先前建立的黑人教育机构", "第13章 L143"]
+    note: 卡片不评价两人的路线，只写「技艺自立」与「文理科加公民权利」的对立结构。
+  - slug: w-e-b-dubois
+    type: "person"
+    title: "W.E.B. 杜波依斯"
+    en: "W. E. B. Du Bois"
+    sub_type: "intellectual"
+    sec: "ch13.S04"
+    topic: "ch13-s04-black-industrial-education"
+    role: "key_person"
+    loc: "第13章 L141–L147"
+    desc: "黑人知识分子，1902 年为亚特兰大大学《黑人工匠》会议报告编写者；主张黑人应有更多文理科教育，并应为公民权利而斗争。"
+    trans:
+      name_original: "W. E. B. Du Bois"
+      name_zh: "W.E.B. 杜波依斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与《黑人工匠》及与华盛顿的分歧。"
+      "身份": "黑人知识分子"
+      "文本": "《黑人工匠》（1902），亚特兰大大学会议报告"
+      "主张": "更多文理科教育；为公民权利而斗争，而不是偏安于某个经济领域"
+      "数据": "1899—1900 年，98 所黑人学校开设某种产业培训"
+      "本章未载": "生卒、《黑人的灵魂》、NAACP"
+    tags: [ch13, person, america, black_education, intellectual]
+    rel:
+      - ["publications/the-negro-artisan.md", "author_of", "由黑人知识分子W.E.B.杜波依斯（W.E.B.DuBois）于1902年编写", "第13章 L141"]
+      - ["persons/booker-t-washington.md", "challenges_claim", "华盛顿强调专业技艺和自力更生，这使他与W.E.B.杜波依斯产生了矛盾", "第13章 L145"]
+      - ["institutions/tuskegee-institute.md", "associated_institution", "杜的信条是，黑人应该有更多的文理科教育", "第13章 L145"]
+    note: 原文说他也「不完全反对把技艺的培训当作社会进步的途径」（L147）——这一句要写进字段，否则会把两人的分歧写成对立。
+  - slug: the-negro-artisan
+    type: "publication"
+    title: "《黑人工匠》"
+    en: "The Negro Artisan"
+    sub_type: "report"
+    sec: "ch13.S04"
+    topic: "ch13-s04-black-industrial-education"
+    role: "key_source"
+    loc: "第13章 L141–L147"
+    desc: "亚特兰大大学会议报告，1902 年由杜波依斯编写；它记录了黑人工匠解放后的处境：「进入了一个残缺的族群」，以及 98 所黑人学校的产业培训。"
+    trans:
+      name_original: "The Negro Artisan"
+      name_zh: "黑人工匠"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记它的两句关键判断与那组数据。"
+      "年份": "1902 年"
+      "编者": "W.E.B. 杜波依斯"
+      "处境判断": "黑人工匠们进入了一个残缺的族群——成为一个被排斥的阶层的成员"
+      "数据": "1899—1900 年，98 所黑人学校开设某种产业培训"
+      "本章未载": "报告篇幅、调查方法"
+    tags: [ch13, publication, america, black_education, report]
+    rel:
+      - ["persons/w-e-b-dubois.md", "authored_by", "由黑人知识分子W.E.B.杜波依斯（W.E.B.DuBois）于1902年编写", "第13章 L141"]
+      - ["terms/industrial-art-education.md", "associated_work", "在1899年至1900年期间，有98所黑人学校开设了某种产业培训", "第13章 L147"]
+    note: 这份报告是本章黑人教育段唯一的原始数据来源，卡片要给足字段。
