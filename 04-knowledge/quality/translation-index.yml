@@ -1,6 +1,12 @@
 generated: '2026-12-04'
-total: 136
+total: 209
 index:
+- slug: persons/ahiram
+  type: persons
+  name_en: Ahiram
+  title: 阿希雷姆（Ahiram）
+  name_original: Ahiram
+  language_original: Phoenician（本章未标，据铭文语言推定，待核）
 - slug: persons/albrecht-durer
   type: persons
   name_en: Albrecht Dürer
@@ -85,6 +91,12 @@ index:
   title: 康拉德·斯温海姆（Conrad Sweynheym）
   name_original: Conrad Sweynheym
   language_original: German
+- slug: persons/croesus
+  type: persons
+  name_en: Croesus
+  title: 克罗伊斯（Croesus）
+  name_original: Croesus
+  language_original: Lydian（本章未标，据国别推定，待核）
 - slug: persons/daniel-bomberg
   type: persons
   name_en: Daniel Bomberg
@@ -157,6 +169,12 @@ index:
   title: 小汉斯·霍尔拜因（Hans Holbein the Younger）
   name_original: Hans Holbein the Younger
   language_original: German
+- slug: persons/hetepheres
+  type: persons
+  name_en: Hetepheres
+  title: 赫特弗瑞丝（Hetepheres）
+  name_original: Hetepheres
+  language_original: Egyptian（本章未标，据国别推定，待核）
 - slug: persons/ibrahim-muteferrika
   type: persons
   name_en: Ibrahim Muteferrika
@@ -301,12 +319,24 @@ index:
   title: 沙阿·库鲁（Sah Kulu）
   name_original: Sah Kulu
   language_original: Ottoman Turkish
+- slug: persons/sarah-allan
+  type: persons
+  name_en: Sarah Allan
+  title: 莎拉·艾兰（Sarah Allan）
+  name_original: Sarah Allan
+  language_original: English
 - slug: persons/suleiman-the-magnificent
   type: persons
   name_en: Suleiman the Magnificent
   title: 苏莱曼大帝（Suleiman the Magnificent）
   name_original: Suleiman
   language_original: Ottoman Turkish
+- slug: persons/tutankhamun
+  type: persons
+  name_en: Tutankhamen
+  title: 图坦卡蒙（Tutankhamen）
+  name_original: Tutankhamen
+  language_original: Egyptian（本章未标，据国别推定，待核）
 - slug: persons/wilhelm-pleydenwurff
   type: persons
   name_en: Wilhelm Pleydenwurff
@@ -337,11 +367,41 @@ index:
   title: 阿拉伯字体（Arabic Type）
   name_original: ''
   language_original: ''
+- slug: terms/bamboo-slip
+  type: terms
+  name_en: Bamboo Slips
+  title: 竹简与木条
+  name_original: bamboo slips
+  language_original: ''
+- slug: terms/bireme
+  type: terms
+  name_en: Bireme
+  title: 双排桨快艇
+  name_original: bireme
+  language_original: ''
 - slug: terms/boulle-style
   type: terms
   name_en: Boulle Style
   title: 布勒风格（Boulle Style）
   name_original: ''
+  language_original: ''
+- slug: terms/bronze-ding
+  type: terms
+  name_en: Ding (Bronze Cauldron)
+  title: 鼎
+  name_original: 鼎
+  language_original: ''
+- slug: terms/bronze-gui
+  type: terms
+  name_en: Gui (Bronze Vessel)
+  title: 簋
+  name_original: 簋
+  language_original: ''
+- slug: terms/bronze-inscription
+  type: terms
+  name_en: Bronze Inscription
+  title: 金文
+  name_original: 金文
   language_original: ''
 - slug: terms/caravel
   type: terms
@@ -361,11 +421,47 @@ index:
   title: 卡索奈长箱（Cassone）
   name_original: ''
   language_original: ''
+- slug: terms/city-state
+  type: terms
+  name_en: City-State
+  title: 城邦
+  name_original: city-state
+  language_original: ''
+- slug: terms/civilization
+  type: terms
+  name_en: Civilization
+  title: 文明（本章定义）
+  name_original: civilization
+  language_original: ''
+- slug: terms/coinage
+  type: terms
+  name_en: Coinage
+  title: 货币（硬币）
+  name_original: coinage
+  language_original: ''
 - slug: terms/composite-tool
   type: terms
   name_en: Composite Tool
   title: 复合工具
   name_original: ''
+  language_original: ''
+- slug: terms/cuneiform
+  type: terms
+  name_en: Cuneiform
+  title: 楔形文字
+  name_original: cuneiform
+  language_original: ''
+- slug: terms/cylinder-seal
+  type: terms
+  name_en: Seal
+  title: 印章（含圆柱印章）
+  name_original: seal / cylinder seal
+  language_original: ''
+- slug: terms/dawenkou-culture
+  type: terms
+  name_en: Dawenkou Culture
+  title: 大汶口文化
+  name_original: Dawenkou
   language_original: ''
 - slug: terms/disegno
   type: terms
@@ -385,6 +481,24 @@ index:
   title: 迪瓦尼体（Diwani Script）
   name_original: ''
   language_original: ''
+- slug: terms/egyptian-scripts
+  type: terms
+  name_en: Hieratic and Demotic
+  title: 祭祀体与世俗体
+  name_original: hieratic / demotic
+  language_original: ''
+- slug: terms/erligang-culture
+  type: terms
+  name_en: Erligang Culture
+  title: 二里岗文化
+  name_original: Erligang
+  language_original: ''
+- slug: terms/erlitou-culture
+  type: terms
+  name_en: Erlitou Culture
+  title: 二里头文化
+  name_original: Erlitou
+  language_original: ''
 - slug: terms/fell-types
   type: terms
   name_en: Fell Types
@@ -397,11 +511,29 @@ index:
   title: 快速平底船（Fluitschip）
   name_original: ''
   language_original: ''
+- slug: terms/folding-stool
+  type: terms
+  name_en: Folding Stool
+  title: 折叠椅
+  name_original: folding stool
+  language_original: ''
+- slug: terms/great-seal-script
+  type: terms
+  name_en: Great Seal Script
+  title: 大篆
+  name_original: 大篆
+  language_original: ''
 - slug: terms/hand-axe
   type: terms
   name_en: Hand Axe
   title: 手斧（两面器）
   name_original: ''
+  language_original: ''
+- slug: terms/harappan-culture
+  type: terms
+  name_en: Harappan Culture
+  title: 哈拉帕文化
+  name_original: Harappan
   language_original: ''
 - slug: terms/hebrew-typography
   type: terms
@@ -409,11 +541,23 @@ index:
   title: 希伯来排版与印刷（Hebrew Typography）
   name_original: ''
   language_original: ''
+- slug: terms/hieroglyph
+  type: terms
+  name_en: Hieroglyph
+  title: 埃及象形文字
+  name_original: hieroglyph
+  language_original: ''
 - slug: terms/humanism
   type: terms
   name_en: Humanism
   title: 人文主义（Humanism）
   name_original: ''
+  language_original: ''
+- slug: terms/indus-seal
+  type: terms
+  name_en: Indus Seal
+  title: 印度河印模
+  name_original: Indus seal
   language_original: ''
 - slug: terms/italic-type
   type: terms
@@ -421,11 +565,59 @@ index:
   title: 斜体字（Italic Type）
   name_original: ''
   language_original: ''
+- slug: terms/jomon-culture
+  type: terms
+  name_en: Jomon Culture
+  title: 绳文文化
+  name_original: Jomon
+  language_original: ''
+- slug: terms/kamares-ware
+  type: terms
+  name_en: Kamares Ware
+  title: 卡马瑞斯陶罐
+  name_original: Kamares Ware
+  language_original: ''
+- slug: terms/linear-a
+  type: terms
+  name_en: Linear A
+  title: 线形文字A
+  name_original: Linear A
+  language_original: ''
+- slug: terms/linear-b
+  type: terms
+  name_en: Linear B
+  title: 线形文字B
+  name_original: Linear B
+  language_original: ''
+- slug: terms/logographic-writing
+  type: terms
+  name_en: Logographic Writing
+  title: 语标文字
+  name_original: logographic writing
+  language_original: ''
+- slug: terms/long-count-calendar
+  type: terms
+  name_en: Long Count Calendar
+  title: 长历法
+  name_original: Long Count
+  language_original: ''
+- slug: terms/longshan-culture
+  type: terms
+  name_en: Longshan Culture
+  title: 龙山文化
+  name_original: Longshan
+  language_original: ''
 - slug: terms/microlith
   type: terms
   name_en: Microlith
   title: 细石器
   name_original: ''
+  language_original: ''
+- slug: terms/minoan-civilization
+  type: terms
+  name_en: Minoan Civilization
+  title: 米诺斯文明
+  name_original: Minoan civilization
   language_original: ''
 - slug: terms/multiregional-origin-hypothesis
   type: terms
@@ -463,6 +655,18 @@ index:
   title: 奥杜韦文化（Mode 1）
   name_original: ''
   language_original: ''
+- slug: terms/olmec-culture
+  type: terms
+  name_en: Olmec Culture
+  title: 奥尔梅克文化
+  name_original: Olmec
+  language_original: ''
+- slug: terms/oracle-bone-script
+  type: terms
+  name_en: Oracle Bone Script
+  title: 甲骨文
+  name_original: 甲骨文
+  language_original: ''
 - slug: terms/ottoman-printing
   type: terms
   name_en: Ottoman Printing
@@ -474,6 +678,54 @@ index:
   name_en: Out of Africa Theory
   title: 走出非洲理论
   name_original: ''
+  language_original: ''
+- slug: terms/painted-pottery
+  type: terms
+  name_en: Painted Pottery
+  title: 彩陶
+  name_original: painted pottery
+  language_original: ''
+- slug: terms/papyrus
+  type: terms
+  name_en: Papyrus
+  title: 纸莎草纸
+  name_original: papyrus
+  language_original: ''
+- slug: terms/pharaoh
+  type: terms
+  name_en: Pharaoh
+  title: 法老
+  name_original: pharaoh
+  language_original: ''
+- slug: terms/phoenician-alphabet
+  type: terms
+  name_en: Phoenician Alphabet
+  title: 腓尼基字母
+  name_original: Phoenician alphabet
+  language_original: ''
+- slug: terms/plough
+  type: terms
+  name_en: Plough
+  title: 犁
+  name_original: plough
+  language_original: ''
+- slug: terms/potters-wheel
+  type: terms
+  name_en: '"Potter''s Wheel"'
+  title: 陶轮与快轮
+  name_original: '"potter''s wheel"'
+  language_original: ''
+- slug: terms/proto-bantu
+  type: terms
+  name_en: Proto-Bantu
+  title: 原始班图语
+  name_original: proto-Bantu
+  language_original: ''
+- slug: terms/regular-script
+  type: terms
+  name_en: Regular Script
+  title: 楷书
+  name_original: 楷书
   language_original: ''
 - slug: terms/romain-du-roi
   type: terms
@@ -493,6 +745,18 @@ index:
   title: 萨兹风格（Saz Style）
   name_original: ''
   language_original: ''
+- slug: terms/shang-dynasty
+  type: terms
+  name_en: Shang Dynasty
+  title: 商朝
+  name_original: Shang
+  language_original: ''
+- slug: terms/small-seal-script
+  type: terms
+  name_en: Small Seal Script
+  title: 小篆
+  name_original: 小篆
+  language_original: ''
 - slug: terms/stone-age
   type: terms
   name_en: Stone Age
@@ -511,11 +775,35 @@ index:
   title: 三时代体系
   name_original: ''
   language_original: ''
+- slug: terms/trireme
+  type: terms
+  name_en: Trireme
+  title: 三排桨座战船
+  name_original: trireme
+  language_original: ''
 - slug: terms/tughra
   type: terms
   name_en: Tughra
   title: 图格拉（Tughra）
   name_original: ''
+  language_original: ''
+- slug: terms/ubaid-culture
+  type: terms
+  name_en: Ubaid Culture
+  title: 奥贝德文化
+  name_original: Ubaid
+  language_original: ''
+- slug: terms/urnfield-culture
+  type: terms
+  name_en: Urnfield Culture
+  title: 瓮棺文化
+  name_original: Urnfield
+  language_original: ''
+- slug: terms/uruk-culture
+  type: terms
+  name_en: Uruk Culture
+  title: 乌鲁克文化
+  name_original: Uruk
   language_original: ''
 - slug: terms/vargueno
   type: terms
@@ -523,11 +811,29 @@ index:
   title: 雕花立橱（Vargueño）
   name_original: ''
   language_original: ''
+- slug: terms/wheeled-vehicle
+  type: terms
+  name_en: Wheeled Vehicle
+  title: 轮车与战车
+  name_original: wheeled vehicle / chariot
+  language_original: ''
 - slug: terms/writing-system
   type: terms
   name_en: Writing System
   title: 书写系统
   name_original: ''
+  language_original: ''
+- slug: terms/yangshao-culture
+  type: terms
+  name_en: Yangshao Culture
+  title: 仰韶文化
+  name_original: Yangshao
+  language_original: ''
+- slug: terms/zhou-dynasty
+  type: terms
+  name_en: Zhou Dynasty
+  title: 周朝
+  name_original: Zhou
   language_original: ''
 - slug: publications/alberti-on-the-art-of-building
   type: publications
@@ -535,6 +841,18 @@ index:
   title: 《论建筑艺术》（1485年出版）
   name_original: ''
   language_original: ''
+- slug: publications/allan-2007-erlitou
+  type: publications
+  name_en: '"Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm"'
+  title: 《二里头和中国文明的形成：新的范例》
+  name_original: '"Erlitou and the Formation of Chinese Civilization: Toward a New Paradigm"'
+  language_original: English
+- slug: publications/alpern-2005-iron
+  type: publications
+  name_en: '"Did They or Didn''t They Invent It? Iron in Sub-Saharan Africa"'
+  title: 《他们是否发明了它？撒哈拉以南非洲地区的铁》
+  name_original: '"Did They or Didn''t They Invent It? Iron in Sub-Saharan Africa"'
+  language_original: English
 - slug: publications/alphabetum-arabicum-1591
   type: publications
   name_en: Alphabetum Arabicum
@@ -553,6 +871,12 @@ index:
   title: 《伟大的复兴》（The Great Instauration）
   name_original: ''
   language_original: ''
+- slug: publications/book-of-the-dead
+  type: publications
+  name_en: Book of the Dead
+  title: 《死亡之书》
+  name_original: Book of the Dead
+  language_original: English（通行译名）
 - slug: publications/caxton-game-and-play-of-the-chesse-1474
   type: publications
   name_en: The Game and Play of the Chesse
@@ -583,6 +907,12 @@ index:
   title: 《寻爱绮梦》（1499）
   name_original: ''
   language_original: ''
+- slug: publications/kaogong-ji
+  type: publications
+  name_en: '"Kaogong Ji (The Artificers'' Record)"'
+  title: 《考工记》
+  name_original: 考工记
+  language_original: 汉文
 - slug: publications/kitab-salat-al-sawai-1514
   type: publications
   name_en: Kitab salat al-sawai
@@ -643,12 +973,42 @@ index:
   title: 《机械博览》（1607）
   name_original: ''
   language_original: ''
+- slug: works/ahiram-sarcophagus-1000-bce
+  type: works
+  name_en: Sarcophagus of Ahiram
+  title: 阿希雷姆石棺（前10世纪）
+  name_original: Sarcophagus of Ahiram
+  language_original: English（图注用语）
+- slug: works/athenian-trireme-relief-400-bce
+  type: works
+  name_en: Athenian Trireme Relief
+  title: 雅典三排桨座战船浮雕（前400年）
+  name_original: Athenian trireme (relief)
+  language_original: English（图注用语）
+- slug: works/beveled-rim-bowl-3200-bce
+  type: works
+  name_en: Beveled Rim Bowl
+  title: 乌鲁克斜沿碗
+  name_original: beveled rim bowl
+  language_original: English
+- slug: works/bronze-square-ding-16th-c-bce
+  type: works
+  name_en: Bronze Square Ding
+  title: 青铜方鼎（前16世纪）
+  name_original: Bronze square ding
+  language_original: English（图注用语）
 - slug: works/cellini-salt-cellar-1540-1543
   type: works
   name_en: Cellini Salt Cellar
   title: 塞里尼黄金盐罐（1540—1543）
   name_original: ''
   language_original: ''
+- slug: works/clay-bullock-cart-2400-bce
+  type: works
+  name_en: Clay Bullock Cart Model
+  title: 黏土牛车模型（约前2400年）
+  name_original: Clay bullock cart model
+  language_original: English（图注用语）
 - slug: works/durer-nuremberg-coat-of-arms-1521
   type: works
   name_en: Nuremberg Coat of Arms
@@ -661,6 +1021,18 @@ index:
   title: 大土耳其射石炮（1453）
   name_original: ''
   language_original: ''
+- slug: works/harvester-vase-1500-bce
+  type: works
+  name_en: The Harvester Vase
+  title: 丰收者陶罐（约前1500年）
+  name_original: the Harvester Vase
+  language_original: English（本章括注）
+- slug: works/hetepheres-furniture-2686-2613-bce
+  type: works
+  name_en: Furniture of Hetepheres
+  title: 赫特弗瑞丝家具（前2686—前2613年）
+  name_original: Furniture of Hetepheres
+  language_original: English（本章未载原名）
 - slug: works/holbein-dance-of-death-1538
   type: works
   name_en: Dance of Death
@@ -673,6 +1045,18 @@ index:
   title: 候姆皋弓（约前9000年）
   name_original: ''
   language_original: ''
+- slug: works/indus-seal-2500-1700-bce
+  type: works
+  name_en: Indus Seal
+  title: 印度河印模（前2500—前1700年）
+  name_original: Indus seal
+  language_original: English（图注用语）
+- slug: works/isleham-hoard-1000-bce
+  type: works
+  name_en: Isleham Hoard
+  title: 埃斯勒姆青铜宝库（约前1000年）
+  name_original: Isleham hoard
+  language_original: English（本章未载原名）
 - slug: works/iznik-bowl-16th-century
   type: works
   name_en: Iznik Bowl
@@ -697,6 +1081,24 @@ index:
   title: 达·芬奇飞行器螺旋桨草图（1489）
   name_original: ''
   language_original: ''
+- slug: works/lydian-coin-560-546-bce
+  type: works
+  name_en: Lydian Coin
+  title: 吕底亚金币（前560—前546年）
+  name_original: Lydian coin
+  language_original: English
+- slug: works/mycenaean-dagger-1500-bce
+  type: works
+  name_en: Mycenaean Inlaid Dagger
+  title: 迈锡尼镶嵌匕首（约前1500年）
+  name_original: Mycenaean inlaid dagger
+  language_original: English（本章未载原名）
+- slug: works/oracle-bone-divination-16th-11th-c-bce
+  type: works
+  name_en: Oracle Bone Inscription
+  title: 甲骨卜辞（商朝）
+  name_original: Oracle bone inscription
+  language_original: English（图注用语）
 - slug: works/psalter-hymnal-1480
   type: works
   name_en: Psalter-Hymnal
@@ -709,6 +1111,30 @@ index:
   title: 苏莱曼大帝图格拉（16世纪）
   name_original: ''
   language_original: ''
+- slug: works/sumerian-cylinder-seal-2350-2150-bce
+  type: works
+  name_en: Sumerian Cylinder Seal
+  title: 苏美尔圆柱印章（前2350—前2150年）
+  name_original: Sumerian cylinder seal
+  language_original: English
+- slug: works/tutankhamun-folding-chair-1333-1323-bce
+  type: works
+  name_en: Folding Chair of Tutankhamun
+  title: 图坦卡蒙折叠椅（前1333—前1323年）
+  name_original: Folding chair from the tomb of Tutankhamun
+  language_original: English（图注用语）
+- slug: works/tutankhamun-throne-1333-1323-bce
+  type: works
+  name_en: Throne of Tutankhamun
+  title: 图坦卡蒙王座（前1333—前1323年）
+  name_original: Throne of Tutankhamun
+  language_original: English（本章未载原名）
+- slug: works/ubaid-bowl-4500-bce
+  type: works
+  name_en: Ubaid Bowl
+  title: 奥贝德彩陶碗（前4500年）
+  name_original: Ubaid bowl
+  language_original: English
 - slug: works/verrocchio-bronze-lamp-1468
   type: works
   name_en: Verrocchio Bronze Lamp
@@ -799,6 +1225,18 @@ index:
   title: 普拉丁印刷社（Plantin Press）
   name_original: Officina Plantiniana
   language_original: Latin
+- slug: institutions/royal-workshop-egypt
+  type: institutions
+  name_en: Egyptian Royal Workshop
+  title: 埃及皇家工坊
+  name_original: 本章未载
+  language_original: Egyptian（本章未标，待核）
+- slug: institutions/temple
+  type: institutions
+  name_en: Temple
+  title: 神庙（苏美尔城邦）
+  name_original: 本章未载（待核苏美尔语词）
+  language_original: Sumerian（本章未标，据地域推定，待核）
 - slug: institutions/tophane-foundry
   type: institutions
   name_en: Tophane Foundry

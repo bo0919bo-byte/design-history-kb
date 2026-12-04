@@ -1,0 +1,514 @@
+{
+  "timestamp": "2026-12-04T19:55:01",
+  "rule_authority": {
+    "agents_dir_exists": true,
+    "agents_settings_exists": true,
+    "codex_hooks_exists": true,
+    "claude_entry_exists": true,
+    "claude_settings_exists": true,
+    "claude_skill_adapters_exist": true,
+    "agent_guard_exists": true,
+    "adapter_issues": [],
+    "legacy_references": 0
+  },
+  "summary": {
+    "total_units": 273,
+    "type_coverage": "8/8",
+    "base_type_coverage": "8/8",
+    "structure_node_coverage": "6/6",
+    "deprecated_type_drift": 0,
+    "hierarchy_version": "v3.0"
+  },
+  "structure_node_counts": {
+    "domains": 1,
+    "chapters": 2,
+    "sections": 14,
+    "dimensions": 2,
+    "themes": 7,
+    "topics": 42
+  },
+  "structure_node_type_issues": [],
+  "hierarchy_structure_issues": [],
+  "hierarchy_assignment": {
+    "total_units": 273,
+    "complete_assignments": 263,
+    "units_missing_any_assignment": 10,
+    "field_coverage": {
+      "primary_domain": "263/273",
+      "primary_dimension": "263/273",
+      "primary_theme": "263/273",
+      "topic_memberships": "263/273"
+    }
+  },
+  "counts_by_type": {
+    "persons": 59,
+    "institutions": 18,
+    "places": 31,
+    "works": 29,
+    "publications": 23,
+    "terms": 80,
+    "procedures": 24,
+    "events": 9
+  },
+  "required_field_missing": {
+    "title": [],
+    "name_en": [],
+    "type": [],
+    "sources": [],
+    "created": [],
+    "updated": [],
+    "confidence": [],
+    "consensus": [],
+    "source_count": [],
+    "last_verified": [],
+    "review_due": [],
+    "version": []
+  },
+  "recommended_field_missing": {
+    "sub_type": [],
+    "tags": [],
+    "evidence_status": []
+  },
+  "recommended_field_missing_by_type": {
+    "persons": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "institutions": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "places": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "works": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "publications": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "terms": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "procedures": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    },
+    "events": {
+      "sub_type": 0,
+      "tags": 0,
+      "evidence_status": 0
+    }
+  },
+  "frontmatter_missing": [],
+  "frontmatter_malformed": [],
+  "body_only_field_issues": [],
+  "type_mismatches": [],
+  "invalid_enums": {
+    "invalid_confidence": [],
+    "invalid_consensus": []
+  },
+  "verification_semantic_issues": {
+    "l7_high_confidence": [],
+    "source_count_1_high_confidence": [],
+    "confirmed_without_external_or_multisource": [],
+    "body_status_frontmatter_conflict": [],
+    "identity_only_external_overreach": []
+  },
+  "verification_state_conflicts": [],
+  "unverified_by_type": {},
+  "migration_todo_sources": [],
+  "obsidian_syntax": [],
+  "local_file_issues": [],
+  "markdown_link_issues": [
+    {
+      "file": "04-knowledge/units/terms/wheeled-vehicle.md",
+      "link": "ironworking.md",
+      "issue": "missing"
+    }
+  ],
+  "duplicate_basenames": {},
+  "disambiguation": {
+    "duplicate_basenames": 0,
+    "duplicates_with_disambiguation": 0,
+    "duplicates_without_disambiguation": 0
+  },
+  "growth_candidate_signals": {
+    "unknown_type_dirs": [],
+    "duplicate_basename_groups": 0,
+    "type_candidate_rows": 0,
+    "dimension_candidate_rows": 0
+  },
+  "dataflow_issues": [
+    "world-design-history-ch01: missing processing directory",
+    "world-design-history-ch02: missing processing directory",
+    "world-design-history-ch06: missing processing directory"
+  ],
+  "snapshot_disclaimer_missing": [],
+  "current_health_exists": true,
+  "governance_backlog_exists": true,
+  "chunk_meta": {
+    "total_chunks": 0,
+    "chunk_meta_missing": 0
+  },
+  "evidence_ref": {
+    "sources_with_evidence_ref": 273,
+    "sources_without_evidence_ref": 0,
+    "evidence_ref_resolvable": 273,
+    "evidence_ref_broken": 0
+  },
+  "claim_traceability": {
+    "claim_registry_exists": true,
+    "total_claims": 0,
+    "claims_with_source": 0,
+    "claims_with_source_span": 0,
+    "claims_with_supports": 0,
+    "claims_with_supported_by": 0,
+    "claims_with_statement_en": 0
+  },
+  "relation_traceability": {
+    "relation_index_exists": true,
+    "explicit_relations": 237,
+    "explicit_relations_with_evidence": 237
+  },
+  "source_hash": {
+    "total_sources": 0,
+    "source_hash_missing": 0,
+    "source_hash_drift": 0,
+    "declared_source_assets": 0,
+    "metadata_files": 0,
+    "reopened_packages": [],
+    "missing_sample": [],
+    "drift_sample": []
+  },
+  "verification_schema": {
+    "missing_evidence_status": {
+      "count": 0,
+      "files": []
+    },
+    "missing_verification_level_when_not_tentative": {
+      "count": 0,
+      "files": []
+    }
+  },
+  "recall_quality": {
+    "total_chapters": 0,
+    "chapters_without_candidate": [],
+    "chapters_without_decision": [],
+    "chapters_without_recall": [],
+    "semantic_maps_with_unresolved": [],
+    "manifests_scaffolded": 0
+  },
+  "semantic_artifact_integrity": {
+    "metric_label": "语义工件完整性",
+    "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
+    "total_chapters": 0,
+    "chapters_without_reading_ledger": [],
+    "chapters_without_continuity_map": [],
+    "chapters_without_semantic_stitch_log": [],
+    "chapters_without_source_structure_map": [],
+    "chapters_without_extraction_coverage_matrix": []
+  },
+  "semantic_acceptance": {
+    "metric_kind": "unscored_agent_semantic_acceptance",
+    "total_packages": 0,
+    "legacy_packages_without_acceptance": 0,
+    "legacy_sample": [],
+    "accepted": 0,
+    "accepted_with_findings": 0,
+    "pending_or_invalid": 0,
+    "reopened_source_drift": 0,
+    "packages": []
+  },
+  "rule_drift": {
+    "findings": 24,
+    "details": [
+      {
+        "issue": "script_not_in_settings",
+        "script": "scripts/build_ch02_units.py"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": "01-domain/index.md",
+        "path": "04-knowledge/structure/dimension-candidates.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": "01-domain/index.md",
+        "path": "04-knowledge/structure/taxonomy/type-candidates.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/00-coordination/system-upgrade/references/index-layering-contract.md",
+        "path": "04-knowledge/structure/dimension-candidates.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/00-coordination/system-upgrade/references/index-layering-contract.md",
+        "path": "05-outputs/index/persons.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/00-coordination/system-upgrade/references/index-layering-contract.md",
+        "path": "05-outputs/index/places.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/00-coordination/system-upgrade/references/index-layering-contract.md",
+        "path": "05-outputs/index/publications.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/00-coordination/system-upgrade/references/index-layering-contract.md",
+        "path": "05-outputs/index/works.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
+        "path": "05-outputs/knowledge-graph-2d-manifest.json"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/exports/.gitkeep"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/.gitkeep"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/index.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/knowledge-graph-2d-data.js"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/knowledge-graph-2d-data.json"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/knowledge-graph-2d.html"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/knowledge-graph-data.js"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/knowledge-graph-data.json"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/knowledge-graph-v2.css"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/knowledge-graph.html"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/vendor/README.md"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/vendor/d3.LICENSE.txt"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/vendor/d3.v7.9.0.min.js"
+      },
+      {
+        "issue": "knowledge_graph_version_artifact_missing",
+        "path": "05-outputs/knowledge-graph-2d-manifest.json"
+      },
+      {
+        "issue": "entrypoint_version_declaration_missing",
+        "file": "AGENTS.md / README.md",
+        "missing": [
+          "readme_current"
+        ]
+      }
+    ]
+  },
+  "architecture_drift": {
+    "deprecated_type_drift": 0,
+    "deprecated_details": {},
+    "hierarchy_version": "v3.0",
+    "hierarchy_has_old_type_refs": false,
+    "hierarchy_has_old_statistics": false
+  },
+  "translation_health": {
+    "persons": {
+      "total": 59,
+      "coverage": {
+        "name_original": "59/59",
+        "language_original": "59/59",
+        "name_zh": "0/59",
+        "translation_status": "0/59"
+      }
+    },
+    "institutions": {
+      "total": 18,
+      "coverage": {
+        "name_original": "17/18",
+        "name_original_language": "17/18",
+        "name_zh": "0/18",
+        "translation_status": "0/18"
+      }
+    },
+    "works": {
+      "total": 29,
+      "coverage": {
+        "title_original": "16/29",
+        "title_original_language": "16/29",
+        "title_zh": "16/29"
+      }
+    },
+    "publications": {
+      "total": 23,
+      "coverage": {
+        "title_original": "4/23",
+        "title_original_language": "4/23",
+        "title_zh": "4/23"
+      }
+    },
+    "terms": {
+      "total": 80,
+      "coverage": {
+        "term_original": "46/80",
+        "term_zh": "46/80",
+        "academic_translation_status": "46/80"
+      }
+    }
+  },
+  "translation_index_integrity": {
+    "index_exists": true,
+    "expected": 209,
+    "indexed": 209,
+    "declared_total": 209,
+    "missing": [],
+    "stale": [],
+    "duplicate": [],
+    "declared_total_mismatch": false
+  },
+  "relation_health": {
+    "relation_index_exists": true,
+    "relation_index_total": 927,
+    "explicit_relation_count": 237,
+    "inferred_relation_count": 690,
+    "migrated_from_related_count": 0,
+    "weak_inference_count": 0,
+    "weak_evidence_count": 0,
+    "needs_evidence_count": 0,
+    "relation_type_coverage": "43/68"
+  },
+  "output_file_back": {
+    "total_outputs": 8,
+    "status_counts": {
+      "not_reviewed": 7,
+      "rejected": 1
+    },
+    "deferred": 0
+  },
+  "runtime_artifact_retention": {
+    "files": 47,
+    "r1_provenance": 47,
+    "r2_validated": 0,
+    "review_required": 0,
+    "ephemeral_residue": 0,
+    "duplicate_capacity_signal": 0,
+    "metric_boundary": "容量和重复仅是信号；review_required 与 R3 残留是治理问题，不自动授权删除。"
+  },
+  "structural_health": {
+    "score_kind": "structural_contract_health",
+    "max_score": 130,
+    "total": 95,
+    "rule_authority": 20,
+    "frontmatter": 0,
+    "verification_semantics": 20,
+    "traceability": 9,
+    "dataflow": 4,
+    "report_freshness": 10,
+    "engineering_safety": 2,
+    "recall_quality": 15,
+    "semantic_artifact_integrity": 15
+  },
+  "knowledge_structure_quality": {
+    "score_kind": "knowledge_schema_and_state_integrity",
+    "max_score": 65,
+    "total": 64,
+    "disambiguation": 15,
+    "type_correctness": 10,
+    "enum_validity": 10,
+    "verification_coverage": 10,
+    "recommended_fields": 10,
+    "hierarchy_assignment": 9
+  },
+  "evidence_quality": {
+    "score_kind": "evidence_chain_integrity",
+    "max_score": 55,
+    "total": 55,
+    "evidence_ref_coverage": 20,
+    "chunk_meta_completeness": 15,
+    "source_hash_completeness": 10,
+    "verification_schema_coverage": 10
+  },
+  "knowledge_maturity": {
+    "metric_kind": "unscored_semantic_maturity",
+    "total_units": 273,
+    "source_count_distribution": {
+      "single_source": 273
+    },
+    "confidence_distribution": {
+      "medium": 273
+    },
+    "consensus_distribution": {
+      "disputed": 2,
+      "tentative": 271
+    },
+    "evidence_status_distribution": {
+      "source_backed": 273
+    },
+    "isolated_units": {
+      "count": 3,
+      "sample": [
+        "persons/william-petty.md",
+        "publications/book-of-the-dead.md",
+        "terms/humanism.md"
+      ]
+    },
+    "candidate_debt": {
+      "total": 0,
+      "by_origin_type": {},
+      "by_candidate_type": {},
+      "by_state": {}
+    },
+    "candidate_inventory": {
+      "total": 0,
+      "by_origin_type": {},
+      "by_candidate_type": {},
+      "by_state": {},
+      "by_lifecycle_class": {}
+    },
+    "research_debt": {
+      "single_source_units": 273,
+      "tentative_units": 271,
+      "low_confidence_units": 0,
+      "candidates_needing_evidence": 0,
+      "units_missing_hierarchy_assignment": 10
+    }
+  }
+}
