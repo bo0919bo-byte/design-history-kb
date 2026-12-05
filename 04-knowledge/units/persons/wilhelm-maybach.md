@@ -50,6 +50,16 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: institutions/mercedes-benz.md
+    relation_type: associated_person
+    evidence: "戴姆勒工程师威廉·迈巴赫（Wilhelm Maybach, 1846—1929）的这项设计获得了巨大的成功"
+    evidence_ref:
+      doc_id: world-design-history-ch21
+      source_file: 02-sources/world-design-history-ch21/full.md
+      location: "第21章 L209"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

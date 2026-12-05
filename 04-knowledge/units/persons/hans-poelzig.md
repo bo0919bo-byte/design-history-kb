@@ -50,6 +50,36 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: institutions/deutscher-werkbund.md
+    relation_type: member_of
+    evidence: "时任联盟主席的建筑师汉斯·波尔兹格（Hans Polzig, 1869—1936）在一次主题演讲中明确指出了工业生产与手工艺术之间的区别"
+    evidence_ref:
+      doc_id: world-design-history-ch21
+      source_file: 02-sources/world-design-history-ch21/full.md
+      location: "第21章 L19"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: persons/robert-bosch.md
+    relation_type: challenged_by
+    evidence: "主张优质设计的机械制造生产商罗伯特·博世（Robert Bosch, 1861—1942）对于波尔兹格认为机械生产不具有艺术性，且其较之于艺术和建筑呈现出明显劣势的言论极为愤慨"
+    evidence_ref:
+      doc_id: world-design-history-ch21
+      source_file: 02-sources/world-design-history-ch21/full.md
+      location: "第21章 L19"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: terms/craft-vs-industry.md
+    relation_type: popularizer_of
+    evidence: "波尔兹格将工业生产视作无情的逐利者，而艺术与手工则被视为自身价值的坚守者"
+    evidence_ref:
+      doc_id: world-design-history-ch21
+      source_file: 02-sources/world-design-history-ch21/full.md
+      location: "第21章 L19"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

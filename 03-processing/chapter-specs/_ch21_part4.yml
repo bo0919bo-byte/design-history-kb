@@ -1,0 +1,991 @@
+  - slug: "modern-vs-tradition"
+    type: "term"
+    title: "现代与传统的争论"
+    en: "Modern versus Tradition"
+    sub_type: "debate"
+    sec: "ch21.S08"
+    topic: "ch21-s08-modern-vs-tradition"
+    role: "key_term"
+    loc: "第21章 L363"
+    desc: "原文称「在魏玛政权内产生的最大冲突」：现代主义几乎影响所有图像设计领域，而纳粹视之为敌，1933 年后以民族主义形式取代之。"
+    trans: {name_original: "Streit zwischen Moderne und Tradition", name_zh: "现代与传统的争论", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "魏玛最大冲突", "一方": "国际现代主义", "另一方": "民族主义形式（黑体）", "结局": "1933 年清算"}
+    tags: [ch21, term, germany, politics]
+    rel:
+      - ["events/blackletter-decree-1933.md", "successor_of", "他们在1933年上台后便专门举办了一个庆典活动，旨在以德国黑体字母这种民族主义形式取代国际现代主义的设计风格", "第21章 L363"]
+      - ["terms/image-modernity.md", "associated_work", "这些图像无论是在广告中，还是在政治宣传中，都超越党派之争成为现代性的表征", "第21章 L363"]
+    note: "全章的总纲式判断：设计争论在此变成政治清算。"
+
+  - slug: "image-modernity"
+    type: "term"
+    title: "图像现代性"
+    en: "Pictorial Modernity"
+    sub_type: "idea"
+    sec: "ch21.S08"
+    topic: "ch21-s08-modern-vs-tradition"
+    role: "supporting_term"
+    loc: "第21章 L363"
+    desc: "「图像是现代视觉的中心」——它在广告与政治宣传中「超越党派之争成为现代性的表征」，是魏玛设计最底层的共同语言。"
+    trans: {name_original: "Bildmoderne", name_zh: "图像现代性", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"中心": "图像", "领域": "广告、宣传、出版", "特征": "跨党派"}
+    tags: [ch21, term, germany, graphic_design]
+    rel:
+      - ["terms/photomontage.md", "derived_from", "图像是现代视觉的中心，它伴随着书籍装帧而成长", "第21章 L363"]
+    note: "薄卡：为 S08 的总纲提供术语落点。"
+
+  - slug: "blackletter-decree-1933"
+    type: "event"
+    title: "1933 年黑体庆典"
+    en: "The 1933 Blackletter Campaign"
+    sub_type: "cultural_policy"
+    sec: "ch21.S08"
+    topic: "ch21-s08-modern-vs-tradition"
+    role: "key_event"
+    loc: "第21章 L363"
+    desc: "纳粹 1933 年上台后举办的庆典，旨在「以德国黑体字母这种民族主义形式取代国际现代主义的设计风格」。"
+    trans: {name_original: "Fraktur-Kampagne 1933", name_zh: "1933 年黑体庆典", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1933", "主体": "纳粹党", "主张": "黑体＝民族形式", "对手": "国际现代主义"}
+    tags: [ch21, event, germany, typography]
+    rel:
+      - ["institutions/nsdap.md", "operated_by", "他们在1933年上台后便专门举办了一个庆典活动", "第21章 L363"]
+      - ["terms/blackletter-wartime.md", "associated_work", "旨在以德国黑体字母这种民族主义形式取代国际现代主义的设计风格", "第21章 L363"]
+    note: "与 ch19 的战时黑字母（terms/blackletter-wartime）跨章相接。"
+
+  - slug: "bdg"
+    type: "institution"
+    title: "德国广告艺术协会"
+    en: "Bund der Deutschen Gebrauchsgraphiker"
+    sub_type: "professional_body"
+    sec: "ch21.S09"
+    topic: "ch21-s09-commercial-artists"
+    role: "supporting_institution"
+    loc: "第21章 L367"
+    desc: "1919 年成立的商业艺术家行业协会，魏玛多数商业艺术家是其会员。"
+    trans: {name_original: "Bund der Deutschen Gebrauchsgraphiker", name_zh: "德国广告艺术协会", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"缩写": "BDG", "成立": "1919", "成员": "商业艺术家"}
+    tags: [ch21, institution, germany, graphic_design]
+    rel:
+      - ["publications/gebrauchsgraphik.md", "associated_work", "他们大多是成立于1919年的德国广告艺术协会会员（Bund der Deutschen Gebrauchsgraphiker）", "第21章 L367"]
+    note: "薄卡：行业组织是「职业」成立的标志。"
+
+  - slug: "gebrauchsgraphik"
+    type: "publication"
+    title: "《国际广告艺术》"
+    en: "Gebrauchsgraphik"
+    sub_type: "magazine"
+    sec: "ch21.S09"
+    topic: "ch21-s09-commercial-artists"
+    role: "key_work"
+    loc: "第21章 L390"
+    disambiguation: "指 1924 年创刊的商业艺术杂志《国际广告艺术》（Gebrauchsgraphik），区别于 ch17 作为职业领域术语的 Gebrauchsgraphik（应用图形）。"
+    desc: "1924 年出现的商业艺术杂志（1926 年起以此名发行），刊载德国与海外设计师作品，由弗伦策尔编辑；为德国商业艺术提供「国际身份」。"
+    trans: {name_original: "Gebrauchsgraphik", name_zh: "《国际广告艺术》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"起始": "1924", "编辑": "H. K. 弗伦策尔", "作用": "国际身份、造星"}
+    tags: [ch21, publication, germany, graphic_design]
+    rel:
+      - ["persons/hk-frenzel.md", "created_by", "编辑H.K.弗伦策尔（H.K.Frenzel）是活跃的德国商业艺术家", "第21章 L390"]
+      - ["persons/ludwig-hohlwein.md", "contributor_to", "他曾经力推过海报设计师路德维希·霍尔韦恩并通过树立霍尔韦恩在杂志中的地位以此提升他的声望", "第21章 L390"]
+    note: "本章把它写成「把设计师变成明星」的机器。"
+
+  - slug: "hk-frenzel"
+    type: "person"
+    title: "H. K. 弗伦策尔"
+    en: "H. K. Frenzel"
+    sub_type: "editor"
+    sec: "ch21.S09"
+    topic: "ch21-s09-commercial-artists"
+    role: "supporting_person"
+    loc: "第21章 L390"
+    desc: "《国际广告艺术》编辑、活跃的商业艺术家，邀请设计师做个人风格封面，力推霍尔韦恩；也是美国广告的拥护者。"
+    trans: {name_original: "H. K. Frenzel", name_zh: "H. K. 弗伦策尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "编辑、商业艺术家", "主张": "美国广告值得研究", "名言": "广告是美国人的文学作品"}
+    tags: [ch21, person, germany, graphic_design]
+    rel:
+      - ["publications/gebrauchsgraphik.md", "operated_by", "编辑H.K.弗伦策尔（H.K.Frenzel）是活跃的德国商业艺术家", "第21章 L390"]
+    note: "薄卡。"
+
+  - slug: "valentin-zietara"
+    type: "person"
+    title: "瓦伦汀·兹特拉"
+    en: "Valentin Zietara"
+    sub_type: "poster_artist"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "minor_person"
+    loc: "第21章 L375"
+    desc: "慕尼黑商业艺术家（1883—1935）。"
+    trans: {name_original: "Valentin Zietara", name_zh: "瓦伦汀·兹特拉", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1935", "地点": "慕尼黑"}
+    tags: [ch21, person, germany, poster]
+    rel:
+      - ["persons/ludwig-hohlwein.md", "associated_person", "慕尼黑的其他商业艺术家还包括瓦伦汀·兹特拉（Valentin Zietara, 1883—1935）", "第21章 L375"]
+    note: "薄卡。"
+
+  - slug: "otto-ottler"
+    type: "person"
+    title: "奥托·欧特勒"
+    en: "Otto Ottler"
+    sub_type: "poster_artist"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "minor_person"
+    loc: "第21章 L375"
+    desc: "慕尼黑商业艺术家（1891—1965），有个人风格，但「有时也会模仿霍尔韦恩对上层社会男女的描绘」。"
+    trans: {name_original: "Otto Ottler", name_zh: "奥托·欧特勒", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1965", "地点": "慕尼黑", "关系": "部分模仿霍尔韦恩"}
+    tags: [ch21, person, germany, poster]
+    rel:
+      - ["persons/ludwig-hohlwein.md", "influenced_by", "虽然欧特勒已有个人风格，但他有时也会模仿霍尔韦恩对上层社会男女的描绘", "第21章 L375"]
+    note: "引证原句以「虽然欧特勒已有个人风格」起，卡片照录。"
+
+  - slug: "jv-engehard"
+    type: "person"
+    title: "J. V. 恩格尔哈德"
+    en: "J. V. Engehard"
+    sub_type: "poster_artist"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "minor_person"
+    loc: "第21章 L375"
+    desc: "慕尼黑海报艺术家（生卒不详），原文只记其名与地点。"
+    trans: {name_original: "J. V. Engehard", name_zh: "J. V. 恩格尔哈德", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "地点": "慕尼黑"}
+    tags: [ch21, person, germany, poster]
+    rel:
+      - ["persons/ludwig-hohlwein.md", "associated_person", "如同慕尼黑的另一位海报艺术家J.V.恩格尔哈德（J.V.Engehard，生卒不详）", "第21章 L375"]
+    note: "薄卡。"
+
+  - slug: "walter-schnackenberg"
+    type: "person"
+    title: "沃尔特·施纳肯伯格"
+    en: "Walter Schnackenberg"
+    sub_type: "illustrator"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "minor_person"
+    loc: "第21章 L375"
+    desc: "艺术家与插画师（1880—1961），参考 1890 年代法国酒吧海报创造插画风格，多描绘挑逗性的性别场景。"
+    trans: {name_original: "Walter Schnackenberg", name_zh: "沃尔特·施纳肯伯格", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1880—1961", "身份": "插画师", "参照": "1890 年代法国酒吧海报"}
+    tags: [ch21, person, germany, illustration]
+    rel:
+      - ["persons/ludwig-hohlwein.md", "associated_person", "艺术家和插画师沃尔特·施纳肯伯格（Walter Schnackenberg,1880—1961）参考19世纪90年代法国酒吧的海报创造了一种插画风格", "第21章 L375"]
+    note: "薄卡。"
+
+  - slug: "fritz-rosen"
+    type: "person"
+    title: "弗里茨·罗森"
+    en: "Fritz Rosen"
+    sub_type: "graphic_designer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "minor_person"
+    loc: "第21章 L380"
+    desc: "柏林商业艺术家（1856—1935），1922 年伯恩哈特赴纽约后接手其工作室，仍与伯恩哈特合作并共同加入委员会。"
+    trans: {name_original: "Fritz Rosen", name_zh: "弗里茨·罗森", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1856—1935", "地点": "柏林", "事件": "接手伯恩哈特工作室（1922）"}
+    tags: [ch21, person, germany, poster]
+    rel:
+      - ["persons/lucian-bernhard.md", "associated_person", "在1922年鲁西安·伯恩哈特（Lucian Bernhard）前往纽约后接手了他的工作室", "第21章 L380"]
+    note: "薄卡。"
+
+  - slug: "julius-klinger"
+    type: "person"
+    title: "尤里乌斯·克林格"
+    en: "Julius Klinger"
+    sub_type: "poster_artist"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "minor_person"
+    loc: "第21章 L380"
+    desc: "维也纳海报艺术家（1876—1920），以「创作幽默扭曲图像」为特征。"
+    trans: {name_original: "Julius Klinger", name_zh: "尤里乌斯·克林格", name_original_language: "Austrian", translation_status: "confirmed"}
+    fields: {"生卒": "1876—1920", "地点": "维也纳", "特征": "幽默扭曲图像"}
+    tags: [ch21, person, austria, poster]
+    rel:
+      - ["persons/ludwig-hohlwein.md", "associated_person", "以创作幽默扭曲图像为特征的维也纳人尤里乌斯·克林格（Julius Klinger, 1876—1920）", "第21章 L380"]
+    note: "薄卡。"
+
+  - slug: "willy-willrab"
+    type: "person"
+    title: "威利·维尔伯"
+    en: "Willy Willrab"
+    sub_type: "poster_artist"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "minor_person"
+    loc: "第21章 L380"
+    desc: "克林格的学生（生卒不详），常在海报中绘制建筑结构并以巨大三维字母书写产品名。"
+    trans: {name_original: "Willy Willrab", name_zh: "威利·维尔伯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "师承": "克林格", "特征": "三维巨字"}
+    tags: [ch21, person, germany, poster]
+    rel:
+      - ["persons/julius-klinger.md", "associated_person", "以及他的学生威利·维尔伯（Willy Willrab，生卒不详）", "第21章 L380"]
+    note: "薄卡。"
+
+  - slug: "otto-arpke"
+    type: "person"
+    title: "奥托·阿尔佩克"
+    en: "Otto Arpke"
+    sub_type: "poster_artist"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "minor_person"
+    loc: "第21章 L380"
+    desc: "柏林商业艺术家（1886—1943），委托方包括北德意志劳埃德船运公司。"
+    trans: {name_original: "Otto Arpke", name_zh: "奥托·阿尔佩克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1943", "客户": "北德意志劳埃德"}
+    tags: [ch21, person, germany, poster]
+    rel:
+      - ["persons/ludwig-hohlwein.md", "associated_person", "奥托·阿尔佩克（Otto Arpke, 1886—1943），他的委托人包括北德意志劳埃德船运公司", "第21章 L380"]
+    note: "薄卡。"
+
+  - slug: "jupp-wiertz"
+    type: "person"
+    title: "贾博·维尔兹"
+    en: "Jupp Wiertz"
+    sub_type: "poster_artist"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "minor_person"
+    loc: "第21章 L380"
+    desc: "柏林商业艺术家（1888—1939），绘画风格「常常影响了法国时尚插画中那种被拉长了的人物形象」。"
+    trans: {name_original: "Jupp Wiertz", name_zh: "贾博·维尔兹", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1939", "特征": "拉长人物、法国时尚插画风"}
+    tags: [ch21, person, germany, poster]
+    rel:
+      - ["persons/ludwig-hohlwein.md", "associated_person", "贾博·维尔兹（Jupp Wiertz, 1888—1939）", "第21章 L380"]
+    note: "薄卡。"
+
+  - slug: "max-bittrof"
+    type: "person"
+    title: "马克斯·比特福"
+    en: "Max Bittrof"
+    sub_type: "graphic_designer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "minor_person"
+    loc: "第21章 L380"
+    desc: "柏林商业艺术家（1890—1972），风格受立体主义影响，「常常具有抽象的趋势」。"
+    trans: {name_original: "Max Bittrof", name_zh: "马克斯·比特福", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1972", "影响": "立体主义", "特征": "抽象倾向"}
+    tags: [ch21, person, germany, graphic_design]
+    rel:
+      - ["persons/ludwig-hohlwein.md", "associated_person", "还有马克斯·比特福（Max Bittrof, 1890—1972），其创作风格受立体主义影响", "第21章 L380"]
+    note: "薄卡。"
+
+  - slug: "dora-corty"
+    type: "person"
+    title: "朵拉·蒙克梅耶·科蒂"
+    en: "Dora Mönkmeyer Corty"
+    sub_type: "poster_artist"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "supporting_person"
+    loc: "第21章 L382"
+    desc: "德累斯顿海报艺术家（1890—1973），商业艺术界「仅有的几位女性」中最重要的一位，兼做商标，作品「常常传达出一种狡猾的机智」。"
+    trans: {name_original: "Dora Mönkmeyer Corty", name_zh: "朵拉·蒙克梅耶·科蒂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1973", "地点": "德累斯顿", "身份": "海报艺术家、商标设计", "特征": "狡猾的机智"}
+    tags: [ch21, person, germany, poster]
+    rel:
+      - ["persons/ludwig-hohlwein.md", "associated_person", "仅有的几位女性也十分活跃，其中最重要的当属居住于德累斯顿的朵拉·蒙克梅耶·科蒂（Dora Mönkmeyer Corty, 1890—1973）", "第21章 L382"]
+    note: "本章唯一被点名的女性商业艺术家。"
+
+  - slug: "fritz-ehmcke"
+    type: "person"
+    title: "弗里茨·海尔默特·埃姆克"
+    en: "Fritz Hellmut Ehmcke"
+    sub_type: "graphic_designer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "key_person"
+    loc: "第21章 L384"
+    desc: "版式与书籍设计教师、制造联盟成员（1914 年科隆展海报作者）；手工印刷 50 余册书、自创字体并重释哥特体与花体；安斯利称其为「现代保守主义者」；1928 年科隆出版社展的图像与公众设计监管者。"
+    trans: {name_original: "Fritz Hellmut Ehmcke", name_zh: "弗里茨·海尔默特·埃姆克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "版式与书籍设计师、教师", "判语": "现代保守主义者（安斯利）", "职务": "1928 科隆出版社展设计监管"}
+    tags: [ch21, person, germany, typography]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "member_of", "艾姆克曾是活跃的德意志制造联盟成员，并为1914年科隆的制造联盟展设计了海报", "第21章 L384"]
+      - ["events/cologne-publishers-exhibition-1928.md", "associated_event", "在1928年科隆举办的大型出版社展中他是图像和公众设计的监管者", "第21章 L384"]
+    note: "本章把他当作「传统与现代之间」的第三种立场。"
+
+  - slug: "cologne-publishers-exhibition-1928"
+    type: "event"
+    title: "1928 年科隆出版社展"
+    en: "Cologne Publishers Exhibition, 1928"
+    sub_type: "exhibition"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "supporting_event"
+    loc: "第21章 L384"
+    desc: "埃姆克任图像与公众设计监管的大型出版展览，其标志以巨大罗马字母 P 置于三顶小皇冠之上，黄红黑配色，延用于香烟包装到邮票。"
+    trans: {name_original: "Pressa 1928", name_zh: "1928 年科隆出版社展", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1928", "地点": "科隆", "设计监管": "埃姆克", "标志": "P＋三皇冠"}
+    tags: [ch21, event, germany, exhibition]
+    rel:
+      - ["persons/fritz-ehmcke.md", "associated_person", "在1928年科隆举办的大型出版社展中他是图像和公众设计的监管者", "第21章 L384"]
+    note: "薄卡：一套「展会识别系统」的完整案例。"
+
+  - slug: "karl-schulpig"
+    type: "person"
+    title: "卡尔·施匹克"
+    en: "Karl Schulpig"
+    sub_type: "graphic_designer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "minor_person"
+    loc: "第21章 L386"
+    desc: "以商标设计著称的商业艺术家（1884—1948），「还常常绘制小型的连环画」。"
+    trans: {name_original: "Karl Schulpig", name_zh: "卡尔·施匹克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1948", "专长": "商标、连环画"}
+    tags: [ch21, person, germany, trademark]
+    rel:
+      - ["terms/trademark-design.md", "popularizer_of", "以商标设计著称的卡尔·施匹克（Karl Schulpig, 1884—1948）还常常绘制小型的连环画", "第21章 L386"]
+    note: "薄卡。"
+
+  - slug: "wilhelm-defke"
+    type: "person"
+    title: "威廉·德夫克"
+    en: "Wilhelm Defke"
+    sub_type: "graphic_designer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "minor_person"
+    loc: "第21章 L386"
+    desc: "商标设计师，对商标设计做过深入分析，其设计多结合字母或创建抽象形式（图 21.23）。"
+    trans: {name_original: "Wilhelm Defke", name_zh: "威廉·德夫克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"专长": "商标、字母组合、抽象形式", "图版": "图 21.23"}
+    tags: [ch21, person, germany, trademark]
+    rel:
+      - ["terms/trademark-design.md", "popularizer_of", "另一位商标设计师威廉·德夫克（Wilhelm Defke）对商标设计进行了深入地分析", "第21章 L386"]
+      - ["works/defke-zucker-poster.md", "creator_of", "图21.23：威廉·德夫克，《朱克》，海报，1925年", "第21章 L393"]
+    note: "薄卡。"
+
+  - slug: "akzidenz-grotesk"
+    type: "work"
+    title: "商业异体"
+    en: "Akzidenz Grotesk"
+    sub_type: "typeface"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "supporting_work"
+    loc: "第21章 L400"
+    desc: "德国早期的无衬线字体样式，19 世纪晚期停用；被原文视作现代无衬线字体的前史。"
+    trans: {name_original: "Akzidenz-Grotesk", name_zh: "商业异体", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"类型": "无衬线", "时段": "19 世纪晚期", "地位": "现代无衬线前史"}
+    tags: [ch21, work, germany, typeface]
+    rel:
+      - ["works/erbar-typeface.md", "predecessor_of", "“商业异体”（Akzidenz Grotesk）是德国早期的无衬线字体样式，它于19世纪晚期被停止使用", "第21章 L400"]
+    note: "薄卡。"
+
+  - slug: "erbar-typeface"
+    type: "work"
+    title: "几何体"
+    en: "Erbar"
+    sub_type: "typeface"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "key_work"
+    loc: "第21章 L400"
+    desc: "德国最早的现代几何形式无衬线字体，艾尔巴尔 1926 年设计；仍保留书写的微妙痕迹。"
+    trans: {name_original: "Erbar", name_zh: "几何体", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "雅各布·艾尔巴尔", "年份": "1926", "类型": "几何无衬线", "特征": "保留书写痕迹"}
+    tags: [ch21, work, germany, typeface]
+    rel:
+      - ["persons/jacob-erbar.md", "created_by", "这种字体是雅各布·艾尔巴尔（Jacob Erbar, 1878—1935）在1926年设计的", "第21章 L400"]
+    note: "薄卡。"
+
+  - slug: "jacob-erbar"
+    type: "person"
+    title: "雅各布·艾尔巴尔"
+    en: "Jakob Erbar"
+    sub_type: "type_designer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "minor_person"
+    loc: "第21章 L400"
+    desc: "字体设计师（1878—1935），1926 年设计「几何体」，曾随安娜·西蒙斯学习。"
+    trans: {name_original: "Jakob Erbar", name_zh: "雅各布·艾尔巴尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1878—1935", "身份": "字体设计师", "师承": "安娜·西蒙斯"}
+    tags: [ch21, person, germany, typeface]
+    rel:
+      - ["persons/anna-simons.md", "associated_person", "这位设计师曾追随爱德华·约翰斯顿（Edward Johnston）曾经的学生安娜·西蒙斯（Anna Simons）学习", "第21章 L400"]
+    note: "薄卡。"
+
+  - slug: "anna-simons"
+    type: "person"
+    title: "安娜·西蒙斯"
+    en: "Anna Simons"
+    sub_type: "calligrapher"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "minor_person"
+    loc: "第21章 L400"
+    desc: "书法家，爱德华·约翰斯顿的学生，艾尔巴尔的老师——这条师承把英国书法复兴接到德国字体设计上。"
+    trans: {name_original: "Anna Simons", name_zh: "安娜·西蒙斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "书法家", "师承": "爱德华·约翰斯顿", "学生": "艾尔巴尔"}
+    tags: [ch21, person, germany, calligraphy]
+    rel:
+      - ["persons/edward-johnston.md", "associated_person", "这位设计师曾追随爱德华·约翰斯顿（Edward Johnston）曾经的学生安娜·西蒙斯（Anna Simons）学习", "第21章 L400"]
+    note: "薄卡：英德字体史的连接点。"
+
+  - slug: "futura"
+    type: "work"
+    title: "未来体"
+    en: "Futura"
+    sub_type: "typeface"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "key_work"
+    loc: "第21章 L402"
+    desc: "伦纳的几何无衬线字体，1927 年由鲍尔铸字厂使用，迅速成为广告与文学作品最常用的字体；与拜耳的「通用」字体有联系，但配置了大号标题字形与小号文本字形（图 21.24）。"
+    trans: {name_original: "Futura", name_zh: "未来体", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "保罗·伦纳", "年份": "1927", "铸字厂": "鲍尔", "特征": "几何、大小字号齐备", "图版": "图 21.24"}
+    tags: [ch21, work, germany, typeface]
+    rel:
+      - ["persons/paul-renner.md", "created_by", "在他的无衬线“未来体”（Futura）旁构成了有趣的平行线（图21.24）", "第21章 L402"]
+      - ["institutions/bauer-foundry.md", "published_by", "1927年，鲍尔铸字厂使用了“未来”字体", "第21章 L406"]
+    note: "本章最成功的商业字体。"
+
+  - slug: "graphische-berufsschule"
+    type: "institution"
+    title: "慕尼黑图形艺术职业学校"
+    en: "Graphische Berufsschule"
+    sub_type: "school"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "supporting_institution"
+    loc: "第21章 L404"
+    desc: "为印刷商业服务的职业学校，伦纳 1926 年任校长。"
+    trans: {name_original: "Graphische Berufsschule", name_zh: "慕尼黑图形艺术职业学校", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "慕尼黑", "校长": "保罗·伦纳（1926）"}
+    tags: [ch21, institution, germany, design_education]
+    rel:
+      - ["persons/paul-renner.md", "operated_by", "1926年，伦纳离开法兰克福前往慕尼黑，在那里他成为为印刷商业服务的图形艺术职业学校（Graphische Berufsschule）的校长", "第21章 L404"]
+    note: "薄卡。"
+
+  - slug: "master-school-book-printers"
+    type: "institution"
+    title: "德国图书印刷大师学校"
+    en: "Master School for German Book Printers"
+    sub_type: "school"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "supporting_institution"
+    loc: "第21章 L404"
+    desc: "1927 年开办于慕尼黑的印刷学校，伦纳任领头人，聘奇肖尔德教授书法与版式。"
+    trans: {name_original: "Meisterschule für Deutschlands Buchdrucker", name_zh: "德国图书印刷大师学校", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"开办": "1927", "地点": "慕尼黑", "领头人": "伦纳", "教师": "奇肖尔德"}
+    tags: [ch21, institution, germany, design_education]
+    rel:
+      - ["persons/paul-renner.md", "operated_by", "1927年，他又成为当年开办的“德国图书印刷大师学校”的领头人", "第21章 L404"]
+      - ["persons/jan-tschichold.md", "member_of", "1927年，保罗·伦纳邀请奇肖尔德前往慕尼黑的德国图书印刷大师学校（Master School for German Book Printers）教授书法和版式课程", "第21章 L420"]
+    note: "薄卡。"
+
+  - slug: "bauer-foundry"
+    type: "institution"
+    title: "鲍尔铸字厂"
+    en: "Bauer Type Foundry"
+    sub_type: "company"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "supporting_institution"
+    loc: "第21章 L406"
+    desc: "1927 年采用「未来体」的铸字厂；也曾把伯恩哈特设计的字体命名为「黑人」（Negro）。"
+    trans: {name_original: "Bauersche Gießerei", name_zh: "鲍尔铸字厂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"产品": "未来体", "争议": "「黑人」字体命名"}
+    tags: [ch21, institution, germany, typeface]
+    rel:
+      - ["works/futura.md", "associated_work", "1927年，鲍尔铸字厂使用了“未来”字体", "第21章 L406"]
+      - ["works/negro-typeface.md", "associated_work", "他们给鲁西安·伯恩哈特设计的字体取名“黑人”（Negro）", "第21章 L412"]
+    note: "薄卡。"
+
+  - slug: "kabel"
+    type: "work"
+    title: "卡贝尔"
+    en: "Kabel"
+    sub_type: "typeface"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "key_work"
+    loc: "第21章 L406"
+    desc: "柯赫为金世博设计的字体，用强烈传统书法感、加宽特殊字母与不成比例的字级联结，使它在标准化之外更具装饰性。"
+    trans: {name_original: "Kabel", name_zh: "卡贝尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "鲁道夫·柯赫", "铸字厂": "金世博", "年份": "1929", "特征": "书法感、装饰性"}
+    tags: [ch21, work, germany, typeface]
+    rel:
+      - ["persons/rudolf-koch.md", "created_by", "金世博铸字厂委托厂内造型设计师鲁道夫·柯赫（Rudolf Koch, 1876—1934）设计“卡贝尔”（Kabel）字体", "第21章 L406"]
+    note: "薄卡。"
+
+  - slug: "zeppelin-typeface"
+    type: "work"
+    title: "齐柏林"
+    en: "Zeppelin"
+    sub_type: "typeface"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "supporting_work"
+    loc: "第21章 L406"
+    desc: "柯赫的另一款字体，装饰性更强，与 1929 年「卡贝尔」及 1931 年斜纹版「普利斯玛」关系密切。"
+    trans: {name_original: "Zeppelin", name_zh: "齐柏林", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "鲁道夫·柯赫", "铸字厂": "金世博", "关系": "与卡贝尔、普利斯玛同族"}
+    tags: [ch21, work, germany, typeface]
+    rel:
+      - ["works/kabel.md", "variant_of", "这种富有装饰性的外观也在金世博发布柯赫的“齐柏林”（Zeppelin）字体时得到了强化", "第21章 L406"]
+    note: "薄卡。"
+
+  - slug: "prisma"
+    type: "work"
+    title: "普利斯玛"
+    en: "Prisma"
+    sub_type: "typeface"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "supporting_work"
+    loc: "第21章 L406"
+    desc: "1931 年的斜纹版本字体，与卡贝尔、齐柏林同族。"
+    trans: {name_original: "Prisma", name_zh: "普利斯玛", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1931", "特征": "斜纹版", "同族": "卡贝尔、齐柏林"}
+    tags: [ch21, work, germany, typeface]
+    rel:
+      - ["works/kabel.md", "variant_of", "以及1931年斜纹版本的“普利斯玛”（Prisma）有着极为密切的联系", "第21章 L406"]
+    note: "薄卡。"
+
+  - slug: "neuland"
+    type: "work"
+    title: "诺伊兰"
+    en: "Neuland"
+    sub_type: "typeface"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "supporting_work"
+    loc: "第21章 L412"
+    desc: "柯赫手工切削冲压机创造的薄型无衬线黑体字母表，粗糙外形令人想起中世纪版画的线条；出人意料地成为广告流行字体，广受英美欢迎。"
+    trans: {name_original: "Neuland", name_zh: "诺伊兰", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "鲁道夫·柯赫", "年份": "1923", "特征": "粗糙、中世纪感", "传播": "英美流行"}
+    tags: [ch21, work, germany, typeface]
+    rel:
+      - ["persons/rudolf-koch.md", "created_by", "柯赫曾亲自切削冲压机，创造了一款名为“诺伊兰”（Neuland）的薄型无衬线黑体字母表", "第21章 L412"]
+      - ["terms/blackletter-wartime.md", "associated_work", "这种有着粗糙外形的字体就会令人回想起中世纪版画上的无规律线条", "第21章 L412"]
+    note: "薄卡：与「黑体＝民族」的论述相接。"
+
+  - slug: "negro-typeface"
+    type: "work"
+    title: "「黑人」字体"
+    en: "Negro"
+    sub_type: "typeface"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "supporting_work"
+    loc: "第21章 L412"
+    desc: "鲍尔铸字厂给伯恩哈特设计的一款黑体所取的种族化名称；原文把它与蒙纳以「奥赛罗」命名黑体并置，视为「更为蓄意的种族歧视事件」。"
+    trans: {name_original: "Negro", name_zh: "「黑人」字体", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"铸字厂": "鲍尔", "设计": "鲁西安·伯恩哈特", "性质": "种族化命名"}
+    tags: [ch21, work, germany, typeface]
+    rel:
+      - ["persons/lucian-bernhard.md", "created_by", "他们给鲁西安·伯恩哈特设计的字体取名“黑人”（Negro）", "第21章 L412"]
+      - ["institutions/bauer-foundry.md", "published_by", "在德国，鲍尔铸字厂发生了一件更为蓄意的种族歧视事件", "第21章 L412"]
+    note: "原文判断照录：这是「蓄意的种族歧视事件」。"
+
+  - slug: "heinrich-jost"
+    type: "person"
+    title: "海因里希·约斯特"
+    en: "Heinrich Jost"
+    sub_type: "type_designer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "minor_person"
+    loc: "第21章 L412"
+    desc: "鲍尔铸字厂印刷主管（1889—1949），设计加粗「新埃及」字母表「Beton」。"
+    trans: {name_original: "Heinrich Jost", name_zh: "海因里希·约斯特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1949", "职位": "鲍尔铸字厂印刷主管", "作品": "Beton"}
+    tags: [ch21, person, germany, typeface]
+    rel:
+      - ["works/beton-typeface.md", "creator_of", "如鲍尔铸字厂的印刷主管海因里希·约斯特（Heinrich Jost, 1889—1949）设计的加粗“新埃及”（neo-Egyptian）字母表", "第21章 L412"]
+    note: "薄卡。"
+
+  - slug: "beton-typeface"
+    type: "work"
+    title: "Beton"
+    en: "Beton"
+    sub_type: "typeface"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "supporting_work"
+    loc: "第21章 L412"
+    desc: "约斯特设计的加粗「新埃及」字母表，是「常在广告设计中被映射的小说人物」之一（原文表述）。"
+    trans: {name_original: "Beton", name_zh: "Beton", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "海因里希·约斯特", "类型": "新埃及（slab serif）", "铸字厂": "鲍尔"}
+    tags: [ch21, work, germany, typeface]
+    rel:
+      - ["persons/heinrich-jost.md", "created_by", "如鲍尔铸字厂的印刷主管海因里希·约斯特（Heinrich Jost, 1889—1949）设计的加粗“新埃及”（neo-Egyptian）字母表", "第21章 L412"]
+    note: "薄卡。"
+
+  - slug: "georg-trump"
+    type: "person"
+    title: "乔治·特朗普"
+    en: "Georg Trump"
+    sub_type: "type_designer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "supporting_person"
+    loc: "第21章 L414"
+    desc: "字体设计师（1896—1985），施耐德勒最成功的学生，1935 年「德国人」黑体、1937—1945 年「阴影」立体埃及体、1955 年「符号」。"
+    trans: {name_original: "Georg Trump", name_zh: "乔治·特朗普", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1985", "师承": "施耐德勒", "作品": "Deutsch、Shadow、Signum"}
+    tags: [ch21, person, germany, typeface]
+    rel:
+      - ["persons/fh-ernst-schneider.md", "associated_person", "特朗普（Trump, 1896—1985）跟随斯图加特艺术学院的字体设计教师 F. H. 恩斯特·施耐德勒（F. H. Ernst Schneider, 1882—1956）学习", "第21章 L414"]
+      - ["terms/corvinus-typeface.md", "associated_work", "1935 年特普朗从“城市”字体中排列组合出的一款名为“德国人”（Deutsch）的黑体字", "第21章 L414"]
+    note: "引证原句人名首字被换行拆开（L412→L414），卡片照录。"
+
+  - slug: "fh-ernst-schneider"
+    type: "person"
+    title: "F. H. 恩斯特·施耐德勒"
+    en: "F. H. Ernst Schneider"
+    sub_type: "type_designer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "supporting_person"
+    loc: "第21章 L414"
+    desc: "斯图加特艺术学院字体设计教师（1882—1956），1921—1949 任教，试图创造「斯图加特学校」的版式：书法与图像准则相互影响。"
+    trans: {name_original: "F. H. Ernst Schneider", name_zh: "F. H. 恩斯特·施耐德勒", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1956", "身份": "字体设计教师", "主张": "书法与图像相互影响"}
+    tags: [ch21, person, germany, typeface]
+    rel:
+      - ["institutions/stuttgart-academy.md", "member_of", "他曾于 1921 年至 1949 年间任教于艺术学院", "第21章 L414"]
+    note: "薄卡。"
+
+  - slug: "imre-reiner"
+    type: "person"
+    title: "伊姆雷·赖纳"
+    en: "Imre Reiner"
+    sub_type: "type_designer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "minor_person"
+    loc: "第21章 L414"
+    desc: "版式与字体设计师（1900—1987），施耐德勒学生，1931 年移居瑞士，1929—1934 年设计「柯文纳斯」。"
+    trans: {name_original: "Imre Reiner", name_zh: "伊姆雷·赖纳", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1987", "作品": "柯文纳斯", "移居": "1931 瑞士"}
+    tags: [ch21, person, hungary, typeface]
+    rel:
+      - ["persons/fh-ernst-schneider.md", "associated_person", "在这其中还包括版式设计师伊姆雷·赖纳（Imre Reiner, 1900—1987）", "第21章 L414"]
+      - ["terms/corvinus-typeface.md", "creator_of", "在 1929 年到 1934 年间，已于 1931 年移居至瑞士的伊姆雷·赖纳设计出了“柯文纳斯”（Corvinus）", "第21章 L414"]
+    note: "薄卡。"
+
+  - slug: "walter-brudi"
+    type: "person"
+    title: "沃尔特·布鲁迪"
+    en: "Walter Brudi"
+    sub_type: "type_designer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "minor_person"
+    loc: "第21章 L414"
+    desc: "字体设计师（1907—1987），施耐德勒学生之一。"
+    trans: {name_original: "Walter Brudi", name_zh: "沃尔特·布鲁迪", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1907—1987", "师承": "施耐德勒"}
+    tags: [ch21, person, germany, typeface]
+    rel:
+      - ["persons/fh-ernst-schneider.md", "associated_person", "和沃尔特·布鲁迪（Walter Brudi, 1907—1987）", "第21章 L414"]
+    note: "薄卡。"
+
+  - slug: "corvinus-typeface"
+    type: "term"
+    title: "柯文纳斯"
+    en: "Corvinus"
+    sub_type: "typeface"
+    sec: "ch21.S09"
+    topic: "ch21-s09-type-design"
+    role: "supporting_term"
+    loc: "第21章 L414"
+    desc: "赖纳 1929—1934 年设计的字体，源自 19 世纪现代风，「以手写文字为基础」。"
+    trans: {name_original: "Corvinus", name_zh: "柯文纳斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "伊姆雷·赖纳", "时段": "1929—1934", "来源": "19 世纪现代风、手写"}
+    tags: [ch21, term, germany, typeface]
+    rel:
+      - ["persons/imre-reiner.md", "created_by", "伊姆雷·赖纳设计出了“柯文纳斯”（Corvinus），这是一种源自 19 世纪现代风的字体", "第21章 L414"]
+    note: "以 term 建卡（字体作为术语），与 works 类字体卡分工。"
+
+  - slug: "jan-tschichold"
+    type: "person"
+    title: "扬·奇肖尔德"
+    en: "Jan Tschichold"
+    sub_type: "typographer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-new-typography"
+    role: "key_person"
+    loc: "第21章 L437"
+    desc: "版式设计师（1902—1974），「新版式」的主要倡导者：1925 年《版式传播》特刊十项准则、1928 年《新版式》一书；1933 年被指「文化布尔什维克」流亡瑞士。"
+    trans: {name_original: "Jan Tschichold", name_zh: "扬·奇肖尔德", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1974（原文未给）", "身份": "版式设计师、教师", "主张": "禁装饰、全无衬线、非对称", "流亡": "1933 瑞士"}
+    tags: [ch21, person, germany, typography]
+    rel:
+      - ["terms/new-typography.md", "creator_of", "扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在", "第21章 L418"]
+      - ["publications/neue-typographie-1928.md", "creator_of", "1928年，奇肖尔德出版了他最为重要的著作《新版式》（Die Neue Typographie）", "第21章 L424"]
+      - ["publications/typographische-mitteilungen.md", "contributor_to", "这个结论第一次公开于1925年10月出版的德国印刷期刊《版式传播》（Typographic Communication）特刊上", "第21章 L418"]
+    note: "本章平面设计的理论核心人物。"
+
+  - slug: "new-typography"
+    type: "term"
+    title: "新版式"
+    en: "The New Typography"
+    sub_type: "design_doctrine"
+    sec: "ch21.S09"
+    topic: "ch21-s09-new-typography"
+    role: "key_term"
+    loc: "第21章 L418"
+    desc: "以功能传达为目标的版式准则：照片取代绘画、无衬线取代手写体、非对称排列、禁止装饰；1925 年由奇肖尔德在《版式传播》特刊公开发表，1928 年成书。"
+    trans: {name_original: "Neue Typographie", name_zh: "新版式", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"核心": "照片、无衬线、非对称、无装饰", "发表": "1925 年 10 月特刊", "成书": "1928", "结果": "被纳粹指为左翼国际主义"}
+    tags: [ch21, term, germany, typography]
+    rel:
+      - ["persons/jan-tschichold.md", "created_by", "扬·奇肖尔德是“新版式”的主要倡导者", "第21章 L418"]
+      - ["persons/moholy-nagy.md", "derived_from", "奇肖尔德的十项准则是对莫霍利·纳吉有关于“新版式当有目的”之说发出的回声", "第21章 L418"]
+      - ["persons/herbert-bayer.md", "associated_person", "奇肖尔德还以包括李西茨基、莫霍利·纳吉、库尔特·施维特斯、赫伯特·拜耳和马克斯·布肖茨（Max Burchartz）在内的先锋派艺术家和设计师为例", "第21章 L418"]
+    note: "本章把「新版式」当作文本可传的规则，而非个人风格。"
+
+  - slug: "typographische-mitteilungen"
+    type: "publication"
+    title: "《版式传播》"
+    en: "Typographische Mitteilungen"
+    sub_type: "journal_issue"
+    sec: "ch21.S09"
+    topic: "ch21-s09-new-typography"
+    role: "supporting_work"
+    loc: "第21章 L418"
+    desc: "德国印刷期刊，1925 年 10 月特刊首次公开发表奇肖尔德的十项准则。"
+    trans: {name_original: "Typographische Mitteilungen", name_zh: "《版式传播》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1925 年 10 月", "性质": "特刊", "内容": "十项准则"}
+    tags: [ch21, publication, germany, typography]
+    rel:
+      - ["persons/jan-tschichold.md", "published_by", "这个结论第一次公开于1925年10月出版的德国印刷期刊《版式传播》（Typographic Communication）特刊上", "第21章 L418"]
+    note: "「新版式」的出生证明。"
+
+  - slug: "neue-typographie-1928"
+    type: "publication"
+    title: "《新版式》"
+    en: "Die Neue Typographie"
+    sub_type: "book"
+    sec: "ch21.S09"
+    topic: "ch21-s09-new-typography"
+    role: "key_work"
+    loc: "第21章 L424"
+    desc: "奇肖尔德 1928 年的著作，把准则细化到信笺、海报、信封、支票、商务卡与标志等所有门类。"
+    trans: {name_original: "Die Neue Typographie", name_zh: "《新版式》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "扬·奇肖尔德", "年份": "1928", "内容": "各类印刷品的版式规则"}
+    tags: [ch21, publication, germany, typography]
+    rel:
+      - ["persons/jan-tschichold.md", "created_by", "1928年，奇肖尔德出版了他最为重要的著作《新版式》（Die Neue Typographie）", "第21章 L424"]
+    note: "薄卡。"
+
+  - slug: "die-frau-ohne-namen-poster"
+    type: "work"
+    title: "《无名女人》海报"
+    en: "Die Frau ohne Namen poster"
+    sub_type: "poster"
+    sec: "ch21.S09"
+    topic: "ch21-s09-new-typography"
+    role: "key_work"
+    loc: "第21章 L420"
+    desc: "奇肖尔德为乔格·雅各比电影所作海报，用折角线与电影截图、自消失点扩散的线条传达动感；色彩限黑红白，多用照片（彩图09）。"
+    trans: {name_original: "Die Frau ohne Namen, Plakat", name_zh: "《无名女人》海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "扬·奇肖尔德", "年份": "1927", "手法": "折角线、电影截图", "色彩": "黑红白", "图版": "彩图09"}
+    tags: [ch21, work, germany, poster]
+    rel:
+      - ["persons/jan-tschichold.md", "creator_of", "他在为乔格·雅各比（Georg Jacoby）的海报《无名女人》（Die Frau ohne Namen）中运用了折角线与电影中的截图", "第21章 L422"]
+      - ["institutions/phoebus-palast.md", "associated_institution", "1927年为福玻斯皇宫（Phoebus Palast）电影院设计的系列海报", "第21章 L420"]
+    note: "「新版式」在电影海报上的样板。"
+
+  - slug: "phoebus-palast"
+    type: "institution"
+    title: "福玻斯皇宫电影院"
+    en: "Phoebus Palast"
+    sub_type: "cinema"
+    sec: "ch21.S09"
+    topic: "ch21-s09-new-typography"
+    role: "supporting_institution"
+    loc: "第21章 L420"
+    desc: "慕尼黑电影院，1927 年委托奇肖尔德设计系列海报。"
+    trans: {name_original: "Phoebus Palast", name_zh: "福玻斯皇宫电影院", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "慕尼黑", "委托": "奇肖尔德系列海报"}
+    tags: [ch21, institution, germany, cinema]
+    rel:
+      - ["persons/jan-tschichold.md", "associated_person", "1927年为福玻斯皇宫（Phoebus Palast）电影院设计的系列海报", "第21章 L420"]
+    note: "薄卡。"
+
+  - slug: "max-burchartz"
+    type: "person"
+    title: "马克斯·布肖茨"
+    en: "Max Burchartz"
+    sub_type: "graphic_designer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-new-typography"
+    role: "key_person"
+    loc: "第21章 L430"
+    desc: "画家与图像设计师（1887—1961），受构成主义与风格派影响，1924 年与肯尼斯创办德国第一个现代图像设计工作室「广告构造」；1927 年赴福克旺学校任教，学生含斯坦科夫斯基。"
+    trans: {name_original: "Max Burchartz", name_zh: "马克斯·布肖茨", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1961", "身份": "画家、图像设计师", "机构": "广告构造（1924）", "教学": "福克旺学校"}
+    tags: [ch21, person, germany, graphic_design]
+    rel:
+      - ["institutions/werbebau.md", "created_by", "1924年，深受构成主义与风格派影响的画家布肖茨与肯尼斯一起，创办了德国第一个现代图像设计工作室“广告构造”（WERBEBAU）", "第21章 L430"]
+      - ["institutions/folkwangschule.md", "member_of", "1927年，布肖茨前往艾森的福克旺工艺美术学校（Folkwangschule）讲授图像设计、摄影集广告设计课程", "第21章 L430"]
+      - ["persons/anton-stankowski.md", "associated_person", "安东·斯坦科夫斯基是他的一名学生", "第21章 L430"]
+    note: "本章把他写成「第一个设计工作室」的创办者。"
+
+  - slug: "johannes-canis"
+    type: "person"
+    title: "约翰内斯·肯尼斯"
+    en: "Johannes Canis"
+    sub_type: "graphic_designer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-new-typography"
+    role: "minor_person"
+    loc: "第21章 L430"
+    desc: "图像设计师（1895—1977），1924 年与布肖茨共同创办「广告构造」工作室。"
+    trans: {name_original: "Johannes Canis", name_zh: "约翰内斯·肯尼斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1977", "机构": "广告构造"}
+    tags: [ch21, person, germany, graphic_design]
+    rel:
+      - ["institutions/werbebau.md", "created_by", "画家布肖茨与肯尼斯一起，创办了德国第一个现代图像设计工作室", "第21章 L430"]
+    note: "薄卡。"
+
+  - slug: "werbebau"
+    type: "institution"
+    title: "广告构造"
+    en: "WERBEBAU"
+    sub_type: "design_studio"
+    sec: "ch21.S09"
+    topic: "ch21-s09-new-typography"
+    role: "key_institution"
+    loc: "第21章 L430"
+    desc: "1924 年布肖茨与肯尼斯在波鸿创办的「德国第一个现代图像设计工作室」，服务对象为重工业，尤以波鸿矿业和铸铁制造协会为主；用摄影表现细节、用蒙太奇展示生产过程。"
+    trans: {name_original: "WERBEBAU", name_zh: "广告构造", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创办": "1924，波鸿", "创办人": "布肖茨、肯尼斯", "客户": "重工业", "手法": "摄影、蒙太奇"}
+    tags: [ch21, institution, germany, graphic_design]
+    rel:
+      - ["institutions/bochum-association.md", "associated_institution", "尤以生产各类金属零部件的波鸿矿业和铸铁制造协会（Bochum Association for Mining and Cast Iron Manufacture）为最", "第21章 L430"]
+      - ["terms/photomontage.md", "uses_procedure", "他们运用摄影来表现产品细节并使用蒙太奇技术来展示公司的生产过程", "第21章 L430"]
+    note: "「设计工作室」作为一种组织形式的德国第一例。"
+
+  - slug: "bochum-association"
+    type: "institution"
+    title: "波鸿矿业和铸铁制造协会"
+    en: "Bochum Association for Mining and Cast Iron Manufacture"
+    sub_type: "company"
+    sec: "ch21.S09"
+    topic: "ch21-s09-new-typography"
+    role: "supporting_institution"
+    loc: "第21章 L430"
+    desc: "「广告构造」最重要的委托人，生产各类金属零部件；布肖茨与肯尼斯为它设计了一本用摄影与蒙太奇的目录。"
+    trans: {name_original: "Bochumer Verein", name_zh: "波鸿矿业和铸铁制造协会", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"行业": "矿业与铸铁", "委托": "广告构造（目录）"}
+    tags: [ch21, institution, germany, industry]
+    rel:
+      - ["institutions/werbebau.md", "commissioner_of", "布肖茨和肯尼斯专门为这位委托人设计了一本目录", "第21章 L430"]
+    note: "薄卡。"
+
+  - slug: "anton-stankowski"
+    type: "person"
+    title: "安东·斯坦科夫斯基"
+    en: "Anton Stankowski"
+    sub_type: "graphic_designer"
+    sec: "ch21.S09"
+    topic: "ch21-s09-new-typography"
+    role: "supporting_person"
+    loc: "第21章 L430"
+    desc: "图像设计师（1906—1998），布肖茨的学生，1929 年移居瑞士，成为瑞士风格「构成派」平面设计的创始人。"
+    trans: {name_original: "Anton Stankowski", name_zh: "安东·斯坦科夫斯基", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1906—1998", "师承": "布肖茨", "移居": "1929 瑞士", "地位": "瑞士构成派平面设计创始人"}
+    tags: [ch21, person, germany, graphic_design]
+    rel:
+      - ["persons/max-burchartz.md", "associated_person", "安东·斯坦科夫斯基是他的一名学生", "第21章 L430"]
+      - ["institutions/folkwangschule.md", "member_of", "1927年，布肖茨前往艾森的福克旺工艺美术学校（Folkwangschule）讲授图像设计、摄影集广告设计课程", "第21章 L430"]
+    note: "薄卡：魏玛→瑞士的传承节点。"
+
+  - slug: "folkwangschule"
+    type: "institution"
+    title: "福克旺工艺美术学校"
+    en: "Folkwangschule"
+    sub_type: "school"
+    sec: "ch21.S09"
+    topic: "ch21-s09-new-typography"
+    role: "supporting_institution"
+    loc: "第21章 L430"
+    desc: "艾森的工艺美术学校，布肖茨 1927 年在此讲授图像设计、摄影与广告设计。"
+    trans: {name_original: "Folkwangschule", name_zh: "福克旺工艺美术学校", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "艾森", "教师": "布肖茨（1927）"}
+    tags: [ch21, institution, germany, design_education]
+    rel:
+      - ["persons/max-burchartz.md", "associated_person", "1927年，布肖茨前往艾森的福克旺工艺美术学校（Folkwangschule）讲授图像设计", "第21章 L430"]
+    note: "薄卡。"
+
+  - slug: "ring-neue-werbegestalter"
+    type: "institution"
+    title: "新广告设计师环"
+    en: "Ring 'neue werbegestalter'"
+    sub_type: "artist_group"
+    sec: "ch21.S09"
+    topic: "ch21-s09-new-typography"
+    role: "supporting_institution"
+    loc: "第21章 L435"
+    desc: "施维特斯 1928 年创立的设计师团体，推崇新版式、使用蒙太奇等新技术，通过国内外展览推动现代图形设计，1931 年止。"
+    trans: {name_original: "Ring 'neue werbegestalter'", name_zh: "新广告设计师环", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创立": "1928，施维特斯", "存续": "1928—1931", "手段": "展览、出版"}
+    tags: [ch21, institution, germany, graphic_design]
+    rel:
+      - ["persons/kurt-schwitters.md", "created_by", "1928年，库尔特·施维特斯创立了“新广告设计师环（circle of new advertising designers）”", "第21章 L435"]
+      - ["publications/gefesselter-blick.md", "associated_work", "成员们组织出版的《注视》（Gefesselter Blick）也成为魏玛时代最为重要的新广告设计研究平台（图21.25）", "第21章 L435"]
+    note: "薄卡：团体作为「准则传播」的载体。"
+
+  - slug: "gefesselter-blick"
+    type: "publication"
+    title: "《注视》"
+    en: "Gefesselter Blick"
+    sub_type: "book"
+    sec: "ch21.S09"
+    topic: "ch21-s09-new-typography"
+    role: "supporting_work"
+    loc: "第21章 L435"
+    desc: "「新广告设计师环」出版的著作，成为魏玛时代最重要的新广告设计研究平台（图 21.25）。"
+    trans: {name_original: "Gefesselter Blick", name_zh: "《注视》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"出版": "新广告设计师环", "年份": "1930", "图版": "图 21.25"}
+    tags: [ch21, publication, germany, graphic_design]
+    rel:
+      - ["institutions/ring-neue-werbegestalter.md", "published_by", "成员们组织出版的《注视》（Gefesselter Blick）", "第21章 L435"]
+    note: "薄卡。"
+
+  - slug: "defke-zucker-poster"
+    type: "work"
+    title: "《朱克》海报"
+    en: "Zucker poster"
+    sub_type: "poster"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "supporting_work"
+    loc: "第21章 L393"
+    desc: "德夫克 1925 年的海报（图 21.23），本章用它作商标与抽象形式分析的图例。"
+    trans: {name_original: "Zucker, Plakat", name_zh: "《朱克》海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "威廉·德夫克", "年份": "1925", "图版": "图 21.23"}
+    tags: [ch21, work, germany, poster]
+    rel:
+      - ["persons/wilhelm-defke.md", "created_by", "图21.23：威廉·德夫克，《朱克》，海报，1925年", "第21章 L393"]
+    note: "薄卡。"
+
+  - slug: "trademark-design"
+    type: "term"
+    title: "商标设计"
+    en: "Trademark design"
+    sub_type: "discipline"
+    sec: "ch21.S09"
+    topic: "ch21-s09-hohlwein-circle"
+    role: "supporting_term"
+    loc: "第21章 L386"
+    desc: "魏玛商业艺术中的一个专门门类：以字母组合或抽象形式构成企业标志，施匹克、德夫克、哈丹克为代表。"
+    trans: {name_original: "Markenzeichen-Gestaltung", name_zh: "商标设计", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"手法": "字母组合、抽象形式", "代表": "施匹克、德夫克、哈丹克"}
+    tags: [ch21, term, germany, trademark]
+    rel:
+      - ["persons/karl-schulpig.md", "popularized_by", "以商标设计著称的卡尔·施匹克（Karl Schulpig, 1884—1948）", "第21章 L386"]
+    note: "引证中姓氏拼写与卡片一致（Schulpig），原文如此。"

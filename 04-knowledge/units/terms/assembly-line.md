@@ -59,6 +59,26 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: works/tree-frog.md
+    relation_type: procedure_used_by
+    evidence: "是德国第一款如同福特那样使用流水线生产的汽车"
+    evidence_ref:
+      doc_id: world-design-history-ch21
+      source_file: 02-sources/world-design-history-ch21/full.md
+      location: "第21章 L207"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: persons/frederick-winslow-taylor.md
+    relation_type: associated_person
+    evidence: "弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）在他的科学生产观研究中对此表现出了极为明显的兴趣"
+    evidence_ref:
+      doc_id: world-design-history-ch21
+      source_file: 02-sources/world-design-history-ch21/full.md
+      location: "第21章 L176"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

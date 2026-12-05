@@ -56,7 +56,7 @@ updated: 2026-12-05
 | 18 | 先锋派的艺术与文学 | 1897—1918 | 631 | 50 | 7 | 主题 |
 | 19 | 第一次世界大战 | 1914—1918 | 125 | 11 | 6 | 主题 |
 | 20 | 苏联 | 1905—1928 | 430 | 41 | 12 | 主题 |
-| 21 | 魏玛德国 | 1918—1939 | 595 | 55 | 11 | 主题 |
+| 21 | 魏玛德国 | 1918—1933 | 594 | 56 | 11 | 主题 |
 | 22 | 法国 | 1918—1939 | 421 | 40 | 10 | 主题 |
 | 23 | 英国 | 1918—1939 | 529 | 51 | 8 | 主题 |
 | 24 | 西欧与南欧 | 1918—1939 | 956 | 93 | 7 | 地区 |
@@ -1188,3 +1188,67 @@ S14 的 L556–L731 共 176 行，是《世纪词典与百科全书》`hare-` �
 ### 已知欠账
 
 数据流 0/12：二十个章源（ch01—ch20）都没有 compact-v4 ingest 包，`dataflow_issues` 记 20 条（每加一章 +1）。Frontmatter 0/21：审计已归零；**证据引用 3269/3269**、Markdown 断链 0、UNVERIFIED 0、MIGRATION_TODO 0。同名跨类型组 4 组、无消歧说明 0，本章未新增同名组（两处撞车按「先建者拥有」删本章卡处理）。`taxonomy.md` 的 `work`／`institution` 枚举仍缺「生产组织」一支；本章新增子类型含 `school`／`school_unit`／`research_institute`／`workshop`／`state_enterprise`／`state_publisher`／`design_department`／`agency`／`government_body`／`political_party`／`uprising`／`revolution`／`policy`／`conference`／`exhibition`／`film_series`／`stage_set`／`exhibition_space`／`interior_model`／`trademark`／`packaging`／`kiosk`／`textile`／`clothing`／`furniture`／`ceramic` 及一批职业子类型（`poster_artist`／`theorist`／`cartoonist`／`educator`／`graphic_designer`／`filmmaker`／`theater_director` 等），待 `taxonomy.md` 统一收编。
+## 二十六、第 21 章（2026-12-05 已完成）
+
+**状态**：已完成（`world-design-history-ch21`，594 行，正文 L5–L487，参考文献 L489–L594）。
+
+**范围**：1918—1933 年的魏玛德国。本章是全书的结构枢纽：向前接第 17 章的「现代设计萌芽」，向后接第 28 章的「美国工业设计」，中间那条线叫「合理化」——**德国在赔款、通胀、道威斯贷款、合理化繁荣、大萧条五个段落里，把设计问题反复改写为效率问题、标准问题、宣传问题与民族形式问题**。包豪斯只是这条线上的一个机构；比它更能说明时代的是法兰克福厨房、DIN 纸型、钢管椅与《柏林画报》。
+
+### 结构（10 节 + 参考文献 / 56 专题）
+
+- S01 简介（L5–L13）——魏玛共和国的建立、宪法、社民党与斯巴达克同盟、自由军团、巴伐利亚苏维埃共和国、1923 年恶性通胀与道威斯计划、纳粹党与德共的街头海报战
+- S02 制造联盟、艺术委员会和十一月学社（L15–L27）——波尔兹格与博世的争论（「工业生产是无情的逐利者」对「机械生产也可以是优质的」）、艺术委员会（Arbeitsrat für Kunst）、十一月学社、法古斯工厂、阿尔卑斯建筑与《城市之冠》、玻璃乌托邦、1921 年制造联盟住宅展、1919 年包豪斯宣言、「工艺还是工业」
+- S03 前卫艺术：达达主义与构成派（L29–L105）——赫兹菲尔德与马利克出版社、《新青年》《人人足球》、豪斯曼与霍克、《达达》与《达达公司》、《超人》、塔特林在柏林、《达达胜利》、菜刀拼贴、第一届国际达达博览会、施利希特、德国构成派、爱伦堡与《物象》、凡·杜斯伯格与《机械》、施维特斯与《墨茨》、《版式形貌》、墨茨广告、墨茨剧场海报、先锋派页面设计
+- S04 魏玛时期的包豪斯（L107–L168）——形式导师与工匠导师、费宁格的教堂木刻、施莱默、包豪斯印章、伊顿与基础课、奥托的挂毯、马克斯与陶艺、穆赫、克利、莫霍利、布兰德、尤克尔与华根菲尔德的台灯、索默菲尔德住宅、施密特、亚伯斯、布劳耶与 1922 年椅、里特维尔德与施罗德住宅、迪克曼、布舍尔、模块家具系统、1923 年展览海报与图录、赫西与德绍
+- S05 合理化设计和更新生产力（L170–L221）——1924 年《无装饰的形式》展览、新客观主义、西门子、普罗托斯流水线、德国标准委员会与 DIN 纸型、辛特拉克咖啡壶、耶拿玻璃与肖特、弗里德兰德-维尔登海恩、佩特里、柏林皇家瓷厂、佩希曼、哈雷茶具、乌尔比诺餐具、格雷奇与阿茨贝格 1382、欧宝、诺伊曼-尼安德、仑普勒、「水滴车」「医生车」「树蛙」「士官生」、奔驰与迈巴赫、格罗斯-奔驰、霍希、哈丹克与奥迪、BMW、迈尔胡伯与阿德勒、装配线
+- S06 德绍及柏林时期的包豪斯（L223–L301）——德绍校舍、施特尔茨尔、舍佩尔、迈耶、瓦西里椅、标准家具、康登灯、克廷与马蒂森、金属车间灯具、拜耳与通用字母表、波斯特曼、组合书写、包豪斯丛书、莫霍利夫人、特尔滕住宅区、哈森普夫鲁格、布雷达蒂克、1929 年人民公寓、佩德汉斯、拉施与壁纸、包豪斯大队、米斯、莱许、阿恩特、柏林包豪斯、德尔、潘科克、吉比兴施泰因堡、蒂尔施、滕佩尔、伊顿学校、帕普、恩波、黎曼学校、斯图加特学院
+- S07 建筑与新室内（L303–L355）——布里茨住宅区、GEHAG、「新法兰克福」、恩斯特·迈、克拉默、舒斯特、《家居用品》、法兰克福登记册、法兰克福厨房、许特-利霍茨基、比彻、弗雷德里克、德克塞尔、勒尔、米歇尔、莱斯蒂科、1927 年魏森霍夫、施塔姆、奥德、沙龙、布尔乔亚、施内克、巴伐利亚家居援助、海勒劳工坊、标准化家具、MR10 椅、切斯卡椅、巴塞罗那椅、布尔诺椅、图根哈特住宅、吕尔萨、克拉默取暖器
+- S08 资本主义广告、大众传播媒体和共产主义宣传（L357–L363）——本节是全章总纲：现代与传统的争论、图像现代性、1933 年黑体庆典
+- S09 商业艺术（L365–L437）——BDG、《国际广告艺术》与弗伦策尔、兹特拉、欧特勒、恩格尔哈德、施纳肯伯格、罗森、克林格、维尔拉布、阿尔普克、维尔茨、比特罗夫、科尔蒂、埃姆克、1928 年科隆出版展、舒尔皮格、德夫克、Akzidenz-Grotesk、Erbar、西蒙斯、Futura、图形职业学校、书籍印刷大师学校、Bauer 铸字厂、Kabel、Zeppelin、Prisma、Neuland、Negro、约斯特、Beton、特朗普、施耐德、赖纳、布鲁迪、Corvinus、奇肖尔德与《新版式》、《版式传播》、《新排版》、1928 年《新版式》、《无名的女人》海报、Phoebus Palast、布尔夏茨、卡尼斯、广告建筑、波鸿协会、斯坦科夫斯基、Folkwang 学校、「新广告设计师环」、《被缚的目光》、德夫克-楚克海报、商标设计
+- S10 画报出版社（L439–L487）——画报产业与《柏林画报》（BIZ、160 万册、乌尔斯坦因、《友好》《女士》《竞技》）、《慕尼黑画报》与模仿者、摄影取代绘画、图片报道（科尔夫、洛伦特）、摄影记者（萨洛蒙、蒂姆、锡达尔、曼、恩波、韦伯）、巴纳克与莱卡、阿曼诺克斯、双页排版、1933 年后流亡；左翼出版：马利克与《失败》《反对者》、格罗兹反战公文包、辛克莱《油》封面、图霍夫斯基评语、古腾堡读书俱乐部与图书行会（德雷斯勒、奇肖尔德封面）、明岑贝格与国际工人救济组织、新德国出版社、《工人画报》（AIZ）与《苏联画报》、工人摄影学习班、《棍棒》《红旗》《新俄罗斯》、1928 年选举「手有五指」、《超人阿道夫》、1933 年迁布拉格与 1939 年停刊
+- 参考文献（L489–L594）——文献综述、著作、论文与网络资料。**不产卡**。
+
+**节切分的三个决定**：① S08 只有 7 行却单列——它给出的是全章的判语（「魏玛政权内产生的最大冲突」是现代与传统的争论），把它并进 S09 会让人误以为这只是平面设计的分支争论；② S03 一节 77 行，因为达达、德国构成派、国际构成派三者共用同一批人、同一批刊物、同一套蒙太奇技术，按流派拆成三节会重复登记同一个人三次；③ S10 把画报产业与左翼出版合成一节，因为二者是同一台印刷机的两面：**资产阶级画报发明了图片报道的语法，左翼画报把它反过来用于政治论证**。
+
+### 数量
+
+| 指标 | 之前 | 现在 |
+|---|---|---|
+| KU 总数 | 3269 | 3565（+296） |
+| 结构节点 | 751 | 818（2/21/196/600） |
+| 关系总数 | 13548 | 14491（explicit 6046、inferred 8445、双向补全 3954） |
+| 翻译索引 | 3013 | 3289 |
+
+卡片构成：人物 112、作品 66、机构 48、出版 28、术语 22、事件 17、工序 3（合计 296；初稿 305，删 7 张跨章共享卡、并 2 张与既有单元重复的卡）。正文 483 行，密度约 1.6 行一卡。`problems=0`、`warnings=0`；**466 条关系的 `loc` 全部按引证在底本中的实际行号回填**。
+
+### 五个判断
+
+1. **标准化不是设计师的发明，是军工标准的溢出**。德国标准委员会 1916 年为军备设定制作标准，战后扩展到零部件与全部制造业，形成「德国工业标准」（DIN），「它在图形设计中最大的影响就是引入了纸张的标准尺寸」（L176）。**A4 纸的祖先不是版式实验，是炮弹规格**。这一条把第 17 章制造联盟的「典型化」争论（德国人争论标准）落到了具体制度上，也解释了为什么魏玛的平面设计天然是网格的。
+2. **先锋派与大众市场可以同处一城而互不相往来**。柏林有达达与构成派（L29–L105），慕尼黑有霍尔韦恩一系的商业海报（L371–L396），法兰克福有「新法兰克福」的城市整体设计（L328），德绍有包豪斯——而包豪斯到 1930 年为止「始终只曾在极为有限的范围内服务于欧洲的工业生产」（L289）。**四条线同在一章，几乎不交叉**：这不是「运动」，是四个互不通信的圈子。
+3. **效率被写进了厨房**。法兰克福厨房依据比彻与弗雷德里克的家政效率研究设计，把船上厨房的形式搬进住宅，「要创造的是一个舒适健康且能被定义为『生产工作』的空间」（L321）。**这是全书第一次把家务当作生产工序来设计**：它比任何一把钢管椅都更能说明魏玛——钢管椅改的是坐姿，厨房改的是劳动。
+4. **新版式是一套可传授的规则，不是一种趣味**。奇肖尔德 1925 年 10 月在《版式传播》特刊提出十项准则（L418），1928 年出版《新版式》（L424）；莫霍利 1923 年已宣告「摄影是新海报艺术的核心」（L166）。**规则化是魏玛平面设计真正的产品**：规则可以被纳粹禁止、被瑞士继承、被美国改造——风格会死，规则会转手。
+5. **设计第一次被政治清算，而且清算方式是字体**。1933 年纳粹「专门举办了一个庆典活动，旨在以德国黑体字母这种民族主义形式取代国际现代主义的设计风格」（L363）；奇肖尔德被打成「文化布尔什维克」流亡瑞士（L437）；包豪斯 1932 年被德绍议会关闭、1933 年 8 月由米斯自己关掉（L285）。**把「无衬线」与「黑体」之争推到生死层面，是本章最冷的一段**：字体在这里不是品味，是国籍。
+
+### 本章特有的解析问题（18 条，全部登记在 `parsing_notes`）
+
+注记全文见 `structure/chapters/ch21-weimar-germany.md`「解析质量注记」，六组摘要：
+
+1. **伪标题 1 处**：L481 的 `# ADOLF-DER ÜBERMENSCH` 是《超人阿道夫》蒙太奇上的标语被 OCR 成一级标题，与 L483 的图 21.27 图注同属一个图版块；若按 `#` 计节会把第 10 节的尾巴切掉。
+2. **图注插进正文句中间 3 处**：L49「他将著名政治家和军队领导者的照片剪切」后直接接「图 2102：……」图注，句子在此断开；L191 图 2113 图注插进陶瓷段；L457 图霍夫斯基引语后紧接图 21.26 图版与版权行。
+3. **图号残缺 2 处**：L49 作「图 2102」（应为 21.02）、L191 作「图2113:」（应为 21.13），均缺小数点。
+4. **跨行断段与断名 5 处**：L143→L145（华根菲尔德括号）、L159→L161（图版切断）、L231→L233、L283→L285、L441→L443（《汉堡画报》括号跨段）。
+5. **行末截断 4 处**：L441、L459（「Georg Trump's」后接图版）、L483、L487，引用只取断点前完整分句。
+6. **译名、体例与史实差异 7 处（照录不改）**：L49 书名作 `Berliner Illustrirte Zeitung` 而 L441 作 `Berliner Illustrierte Zeitung`；L131 穆赫卒年 1986／1987（译者注）；L141 华根菲尔德生卒 1889—1949／1900—1990（译者注）；L193 阿茨贝格「欧瓷宝」（译者注）；L319 `Grete`／`Margarete` 拼写（译者注）；L390 `Gebrauchsgraphik` 英文名（译者注）；L447「蒂姆（Tim, 1900—1996）」与「乔格·锡达尔（George Gidal）」并列，疑为同一人 Tim N. Gidal 被拆成两人。
+   另：**两次闭校并置**——L168 记 1924 年图林根议会关闭、L285 记 1932 年德绍议会关闭与 1933 年 8 月米斯自关，措辞不同、主体不同，卡片分别记，不合并为「1924 年关闭」一解。
+
+### 跨章共享（本章只建关系、不建卡）
+
+引用既有实体 **30 个**：`institutions/bauhaus`・`persons/walter-gropius`（ch04）、`terms/assembly-line`（ch05）、`institutions/deutscher-werkbund`・`institutions/thonet`・`persons/anna-simons`（ch10）、`persons/edmund-rumpler`（ch11）、`persons/joseph-maria-olbrich`・`persons/paul-renner`（ch12）、`institutions/aeg`・`persons/bruno-taut`・`persons/catherine-beecher`・`persons/christine-frederick`・`persons/hans-rudi-erdt`・`persons/le-corbusier`・`persons/lucian-bernhard`・`persons/ludwig-hohlwein`・`persons/owh-hadank`・`persons/paul-scheerbart`・`persons/rudolf-koch`・`persons/wilhelm-maybach`（ch17）、`persons/wassily-kandinsky`（ch18）、`terms/blackletter-wartime`・`terms/poster-vs-avant-garde`（ch19）、`events/first-five-year-plan`・`persons/el-lissitzky`・`persons/vladimir-lenin`・`persons/vladimir-tatlin`・`terms/constructivism`・`terms/photomontage`（ch20）。
+
+其中 **7 张删卡 + 反向边**：`institutions/bauhaus` 补 4 条（`bauhaus-dessau` 的 `successor_of`、`vorkurs` 与 `form-master` 的 `includes_unit`、`bauhaus-manifesto-1919` 的 `associated_work`）；`persons/edmund-rumpler` 补 `tropfen-auto` 的 `creator_of`；`persons/wilhelm-maybach` 补 `mercedes-benz` 的 `associated_person`；`persons/owh-hadank` 补 `horch` 的 `associated_institution`；`persons/catherine-beecher`・`persons/christine-frederick` 各补 `frankfurt-kitchen` 的 `influenced`；`persons/anna-simons` 补 `edward-johnston` 的 `associated_person`。**2 张并卡**：`hans-polzig` 与 ch17 的 `hans-poelzig` 同一人（同一英文名、同一生卒 1869—1936），3 条关系（`deutscher-werkbund` 的 `member_of`、`robert-bosch` 的 `challenged_by`、`craft-vs-industry` 的 `popularizer_of`）并入 ch17 单元；`procedures/assembly-line` 与 ch05 的 `terms/assembly-line` 同一概念，2 条关系并入 ch05 词条。删卡后渲染 `warnings=0`。
+
+**本章新建的跨章接口**：`terms/new-typography`・`terms/photo-reportage`・`terms/montage-with-caption`（三条可传授的规则，直通 ch23 英国与 ch28 美国的平面设计）、`terms/neue-sachlichkeit`・`procedures/din-paper-sizes`（合理化美学与标准，直通 ch26 斯堪的纳维亚与 ch27 意大利）、`works/frankfurt-kitchen`・`procedures/frankfurt-register`（家务工业化，直通 ch37 战时的厨房与预制件）、`institutions/bauhaus-dessau`・`institutions/bauhaus-berlin`（学校制度，前接 ch20 的 Vkhutemas）、`works/adolf-the-superman`（政治蒙太奇，直通 ch27 的意大利与苏联宣传）。
+
+### 已知欠账
+
+数据流 0/13：二十一个章源（ch01—ch21）都没有 compact-v4 ingest 包，`dataflow_issues` 记 21 条（每加一章 +1）。Frontmatter 0/22：审计已归零；**证据引用 3565/3565**、Markdown 断链 0、UNVERIFIED 0、MIGRATION_TODO 0。同名跨类型组 5 组、无消歧说明 0（本章为 `gebrauchsgraphik` 的「杂志／术语」与 `der-dada` 的「柏林／苏黎世」两组补了消歧说明）。`taxonomy.md` 的 `work`／`institution` 枚举仍缺「生产组织」一支；本章新增子类型含 `typeface`／`camera`／`household`／`lighting`／`automobile`／`book_cover`／`cover_series`／`photomontage`／`newspaper_design`／`print_portfolio`／`magazine`／`newspaper`／`book_club`／`union_body`／`front_organization`／`propagandist`／`editor`／`photographer`／`engineer`／`architect`／`writer` 等，待 `taxonomy.md` 统一收编。

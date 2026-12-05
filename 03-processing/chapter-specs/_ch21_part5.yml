@@ -1,0 +1,873 @@
+  - slug: "illustrated-press-weekly"
+    type: "term"
+    title: "画报周刊"
+    en: "Illustrated Weekly Press"
+    sub_type: "publication_type"
+    sec: "ch21.S10"
+    topic: "ch21-s10-illustrated-press"
+    role: "key_term"
+    loc: "第21章 L441"
+    desc: "魏玛时期膨胀最快的印刷品类。德国的报纸与杂志「比世界上任何其他国家都多」，1928 年起以摄影代替绘画成为画报的主要表现手段。"
+    trans: {name_original: "Illustrierte Presse", name_zh: "画报周刊", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"高峰期": "1928 年起", "手段": "摄影取代绘画", "竞争格局": "柏林—慕尼黑双雄", "规模": "《柏林画报》单期 160 万册"}
+    tags: [ch21, term, germany, press, photography]
+    rel:
+      - ["terms/photo-reportage.md", "includes_unit", "1928年，以摄影代替绘画成为画报出版物主要的表现形式", "第21章 L441"]
+      - ["publications/berliner-illustrierte-zeitung.md", "includes_unit", "创立于1892年的《柏林画报》（Berliner Illustrierte Zeitung）是第一本画报杂志", "第21章 L441"]
+    note: "把「画报」当作一种媒介类型而非单本杂志，才能解释后面摄影记者、版式、印刷技术为何一起变。"
+
+  - slug: "berliner-illustrierte-zeitung"
+    type: "publication"
+    title: "《柏林画报》"
+    en: "Berliner Illustrierte Zeitung (BIZ)"
+    sub_type: "magazine"
+    sec: "ch21.S10"
+    topic: "ch21-s10-illustrated-press"
+    role: "key_publication"
+    loc: "第21章 L441"
+    desc: "1892 年创刊，被称为「第一本画报杂志」，隶属乌尔斯坦因出版公司；1928 年单期销售 160 万册，是魏玛发行量最大的画报。"
+    trans: {name_original: "Berliner Illustrierte Zeitung", name_zh: "柏林画报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创刊": "1892", "出版方": "乌尔斯坦因出版公司", "发行量": "1928 年 160 万册", "简称": "BIZ"}
+    tags: [ch21, publication, germany, press]
+    rel:
+      - ["institutions/ullstein-verlag.md", "published_by", "该杂志隶属于乌尔斯坦因出版公司", "第21章 L443"]
+      - ["persons/kurt-korf.md", "associated_person", "库尔特·科尔夫（Kurt Korf，生卒不详）曾担任《柏林画报》的编辑", "第21章 L445"]
+      - ["persons/umbo.md", "contributor_to", "恩波（Umbo，又名奥托·恩贝尔 Otto Umbehr, 1902—1980）", "第21章 L447"]
+      - ["publications/muenchener-illustrierte-presse.md", "predecessor_of", "其主要的竞争对手慕尼黑画报社（Münchner Illustrierte Presse），成立于1923年", "第21章 L441"]
+    note: "章内反复以 BIZ 为「中产阶级受众」基准，对照 AIZ 的「工人受众」。"
+
+  - slug: "ullstein-verlag"
+    type: "institution"
+    title: "乌尔斯坦因出版公司"
+    en: "Ullstein Verlag"
+    sub_type: "publisher"
+    sec: "ch21.S10"
+    topic: "ch21-s10-illustrated-press"
+    role: "key_institution"
+    loc: "第21章 L443"
+    desc: "《柏林画报》的出版方，同时出版《友好》《女士》等画报期刊，是魏玛时期最大众化的出版集团。"
+    trans: {name_original: "Ullstein Verlag", name_zh: "乌尔斯坦因出版公司", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "出版集团", "代表刊": "《柏林画报》《友好》《女士》"}
+    tags: [ch21, institution, germany, press]
+    rel:
+      - ["publications/uhu.md", "publisher_of", "这里也出版许多特殊的画报期刊，如思想先进的文化杂志《友好》（Uhu）", "第21章 L443"]
+      - ["publications/die-dame.md", "publisher_of", "以及女性时尚月刊《女士》（Die Dame）", "第21章 L443"]
+    note: "薄卡：出版方层面才有「刊群」概念，单本杂志看不出受众分层。"
+
+  - slug: "uhu"
+    type: "publication"
+    title: "《友好》"
+    en: "Uhu"
+    sub_type: "magazine"
+    sec: "ch21.S10"
+    topic: "ch21-s10-illustrated-press"
+    role: "supporting_publication"
+    loc: "第21章 L443"
+    desc: "乌尔斯坦因出版公司出版的文化杂志，原文称其「思想先进」。"
+    trans: {name_original: "Uhu", name_zh: "友好", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"出版方": "乌尔斯坦因", "性质": "文化画报"}
+    tags: [ch21, publication, germany, press]
+    rel:
+      - ["institutions/ullstein-verlag.md", "published_by", "这里也出版许多特殊的画报期刊，如思想先进的文化杂志《友好》（Uhu）", "第21章 L443"]
+    note: "薄卡：刊群分层的例证。"
+
+  - slug: "die-dame"
+    type: "publication"
+    title: "《女士》"
+    en: "Die Dame"
+    sub_type: "magazine"
+    sec: "ch21.S10"
+    topic: "ch21-s10-illustrated-press"
+    role: "supporting_publication"
+    loc: "第21章 L443"
+    desc: "乌尔斯坦因出版公司的女性时尚月刊，代表魏玛画报市场中的性别—消费分支。"
+    trans: {name_original: "Die Dame", name_zh: "女士", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"出版方": "乌尔斯坦因", "类型": "女性时尚月刊"}
+    tags: [ch21, publication, germany, fashion]
+    rel:
+      - ["institutions/ullstein-verlag.md", "published_by", "以及女性时尚月刊《女士》（Die Dame）", "第21章 L443"]
+    note: "薄卡。"
+
+  - slug: "arena"
+    type: "publication"
+    title: "《竞技》"
+    en: "Arena"
+    sub_type: "magazine"
+    sec: "ch21.S10"
+    topic: "ch21-s10-illustrated-press"
+    role: "supporting_publication"
+    loc: "第21章 L443"
+    desc: "短命的体育杂志，由约翰·哈特菲尔德任艺术总监，是画报体系里少见的专业垂类。"
+    trans: {name_original: "Arena", name_zh: "竞技", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"类型": "体育杂志", "艺术总监": "约翰·哈特菲尔德", "寿命": "短命"}
+    tags: [ch21, publication, germany, press, sport]
+    rel:
+      - ["persons/john-heartfield.md", "contributor_to", "由约翰·哈特菲尔德任艺术总监的短命的体育杂志《竞技》（Arena）", "第21章 L443"]
+    note: "薄卡：把哈特菲尔德的画报经验提前到左翼出版之前。"
+
+  - slug: "muenchener-illustrierte-presse"
+    type: "publication"
+    title: "《慕尼黑画报》"
+    en: "Münchner Illustrierte Presse"
+    sub_type: "magazine"
+    sec: "ch21.S10"
+    topic: "ch21-s10-illustrated-press"
+    role: "key_publication"
+    loc: "第21章 L449"
+    desc: "1923 年成立于慕尼黑的画报，是《柏林画报》的主要竞争对手；其驻柏林办公室由斯蒂凡·洛伦特主编。"
+    trans: {name_original: "Münchner Illustrierte Presse", name_zh: "慕尼黑画报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1923，慕尼黑", "对手": "《柏林画报》", "驻柏林主编": "斯蒂凡·洛伦特"}
+    tags: [ch21, publication, germany, press]
+    rel:
+      - ["persons/stefan-lorant.md", "associated_person", "《慕尼黑画报》驻柏林办公室的主编斯蒂凡·洛伦特（Stefan Lorant, 1901—1997）", "第21章 L449"]
+    note: "薄卡：柏林—慕尼黑两家画报的对峙构成本节叙事骨架。"
+
+  - slug: "photography-replaces-drawing"
+    type: "term"
+    title: "摄影取代绘画"
+    en: "Photography Replaces Drawing"
+    sub_type: "media_shift"
+    sec: "ch21.S10"
+    topic: "ch21-s10-illustrated-press"
+    role: "key_term"
+    loc: "第21章 L441"
+    desc: "1928 年画报出版的转折点：摄影成为画报的主要表现手段，手绘插图退居次要位置。"
+    trans: {name_original: "Foto statt Zeichnung", name_zh: "摄影取代绘画", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1928", "领域": "画报出版", "后果": "摄影记者成为核心作者"}
+    tags: [ch21, term, germany, photography, press]
+    rel:
+      - ["terms/photo-reportage.md", "predecessor_of", "1928年，以摄影代替绘画成为画报出版物主要的表现形式", "第21章 L441"]
+      - ["works/leica-camera.md", "supported_by", "他们之所以能够摆脱前辈们所使用的那种笨重的平板相机，完全得益于1913年奥斯卡·巴纳克（Oskar Barnack, 1879—1936）发明的轻便型莱卡相机", "第21章 L447"]
+    note: "这是全节的技术—媒介因果链的起点。"
+
+  - slug: "photo-reportage"
+    type: "term"
+    title: "图片报道（照片故事）"
+    en: "Photo-Reportage"
+    sub_type: "genre"
+    sec: "ch21.S10"
+    topic: "ch21-s10-illustrated-press"
+    role: "key_term"
+    loc: "第21章 L445"
+    desc: "以一组照片叙述一个事件的编辑文体。科尔夫「较早便已感知到图片报道的潜力」，洛伦特则「在组织照片叙述故事方面的熟练技巧令他成为杂志艺术总监的模范」。"
+    trans: {name_original: "Bildreportage", name_zh: "图片报道", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"核心": "照片序列叙事", "德国盛世": "1928—1933", "代表编者": "科尔夫、洛伦特", "外传": "Vu、Picture Post、Life"}
+    tags: [ch21, term, germany, photography, press]
+    rel:
+      - ["persons/kurt-korf.md", "introduced_by", "他较早便已感知到图片报道的潜力并开始培养一批优秀的主力摄影记者", "第21章 L445"]
+      - ["persons/stefan-lorant.md", "popularized_by", "洛伦特在组织照片叙述故事方面的熟练技巧令他成为杂志艺术总监的模范", "第21章 L449"]
+      - ["procedures/double-page-spread.md", "uses_procedure", "使用双页排版来让自己的照片比别人更大", "第21章 L449"]
+      - ["events/photo-reportage-era-1928-1933.md", "part_of", "在德国，图片报道的盛世自1928年开始，一直延续到1933年希特勒上台后", "第21章 L449"]
+    note: "「图片报道」是本节给设计史留下的可迁移概念：编辑成为作者。"
+
+  - slug: "photo-reportage-era-1928-1933"
+    type: "event"
+    title: "图片报道盛世（1928—1933）"
+    en: "The Golden Age of Photo-Reportage"
+    sub_type: "media_period"
+    sec: "ch21.S10"
+    topic: "ch21-s10-illustrated-press"
+    role: "key_event"
+    loc: "第21章 L449"
+    desc: "德国图片报道的黄金五年，1933 年纳粹上台后终止：绝大多数摄影记者离德，把德国模式带到法国、英国与美国。"
+    trans: {name_original: "Blütezeit der Bildreportage", name_zh: "图片报道盛世", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"起": "1928", "止": "1933", "终止原因": "希特勒上台", "后果": "摄影记者流亡、模式外传"}
+    tags: [ch21, event, germany, photography, press]
+    rel:
+      - ["events/photographer-emigration-1933.md", "successor_of", "当时，绝大多数摄影记者离开德国，并移居至其他国家", "第21章 L449"]
+    note: "与 S08 的政治清算同一时间轴：媒介史与政权史在此咬合。"
+
+  - slug: "photographer-emigration-1933"
+    type: "event"
+    title: "摄影记者流亡（1933 后）"
+    en: "Exodus of German Photo-Journalists"
+    sub_type: "migration"
+    sec: "ch21.S10"
+    topic: "ch21-s10-illustrated-press"
+    role: "supporting_event"
+    loc: "第21章 L449"
+    desc: "1933 年后德国摄影记者外流，帮助他国「按照德国的模式创办画报」，如法国 Vu、英国 Picture Post、美国 Life。"
+    trans: {name_original: "Exil der Bildjournalisten", name_zh: "摄影记者流亡", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"时间": "1933 后", "去向": "法国、英国、美国", "成果": "Vu / Picture Post / Life"}
+    tags: [ch21, event, germany, photography, exile]
+    rel:
+      - ["publications/picture-post.md", "contributor_to", "如法国的Vu、英国的《图片邮报》(Picture Post)以及美国的《生活》(Life)", "第21章 L449"]
+    note: "这条流亡线是「德国模式成为世界画报语法」的通道。"
+
+  - slug: "kurt-korf"
+    type: "person"
+    title: "库尔特·科尔夫"
+    en: "Kurt Korf"
+    sub_type: "editor"
+    sec: "ch21.S10"
+    topic: "ch21-s10-illustrated-press"
+    role: "key_person"
+    loc: "第21章 L445"
+    desc: "1920 年代《柏林画报》编辑，最早一批意识到图片报道潜力的人，主动培养摄影记者队伍，并主张「简洁明了的图片」在快速浏览中依然有效。"
+    trans: {name_original: "Kurt Korf", name_zh: "库尔特·科尔夫", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "职务": "《柏林画报》编辑", "主张": "图片在快速浏览中仍能产生影响"}
+    tags: [ch21, person, germany, press]
+    rel:
+      - ["terms/photo-reportage.md", "popularizer_of", "科尔夫积极地按照他的想法表现照片故事，以此推动周刊在现代生活中的必要性", "第21章 L445"]
+      - ["institutions/ullstein-verlag.md", "member_of", "库尔特·科尔夫（Kurt Korf，生卒不详）曾担任《柏林画报》的编辑", "第21章 L445"]
+    note: "与洛伦特构成「技术派 vs 版式派」两种编辑路径。"
+
+  - slug: "stefan-lorant"
+    type: "person"
+    title: "斯蒂凡·洛伦特"
+    en: "Stefan Lorant"
+    sub_type: "editor"
+    sec: "ch21.S10"
+    topic: "ch21-s10-photojournalism-cameras"
+    role: "key_person"
+    loc: "第21章 L449"
+    desc: "1901—1997。《慕尼黑画报》驻柏林办公室主编，曾任电影摄像师与导演；以双页版式、照片并置与叙事节奏见长，被称为「杂志艺术总监的模范」。"
+    trans: {name_original: "Stefan Lorant", name_zh: "斯蒂凡·洛伦特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1997", "职务": "《慕尼黑画报》柏林办公室主编", "手法": "双页排版、照片并置", "前职": "电影摄像师与导演"}
+    tags: [ch21, person, germany, press, photography]
+    rel:
+      - ["procedures/double-page-spread.md", "introducer_of", "也就是使用双页排版来让自己的照片比别人更大", "第21章 L449"]
+      - ["terms/photo-reportage.md", "contributor_to", "他加强了组织、规模和照片的并置", "第21章 L449"]
+    note: "电影出身的编辑把蒙太奇节奏带进纸面，这是本节最值得记的转译。"
+
+  - slug: "oskar-barnack"
+    type: "person"
+    title: "奥斯卡·巴纳克"
+    en: "Oskar Barnack"
+    sub_type: "engineer"
+    sec: "ch21.S10"
+    topic: "ch21-s10-photojournalism-cameras"
+    role: "key_person"
+    loc: "第21章 L447"
+    desc: "1879—1936，莱卡相机的发明者。1913 年造出轻便型 35 毫米相机，使摄影记者摆脱笨重的平板相机。"
+    trans: {name_original: "Oskar Barnack", name_zh: "奥斯卡·巴纳克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1879—1936", "贡献": "轻便型莱卡相机（1913）", "意义": "35 毫米胶卷、可多次曝光"}
+    tags: [ch21, person, germany, photography, technology]
+    rel:
+      - ["works/leica-camera.md", "creator_of", "得益于1913年奥斯卡·巴纳克（Oskar Barnack, 1879—1936）发明的轻便型莱卡相机", "第21章 L447"]
+    note: "技术条件的改变先于文体改变：没有小相机就没有图片报道。"
+
+  - slug: "leica-camera"
+    type: "work"
+    title: "莱卡相机"
+    en: "Leica Camera"
+    sub_type: "camera"
+    sec: "ch21.S10"
+    topic: "ch21-s10-photojournalism-cameras"
+    role: "key_work"
+    loc: "第21章 L447"
+    desc: "1913 年由巴纳克发明的轻便型相机，使用可多次曝光的 35 毫米电影胶卷，是摄影记者得以「漫游世界」的物质前提。"
+    trans: {name_original: "Leica", name_zh: "莱卡相机", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"发明": "1913", "胶卷": "35 毫米电影胶卷", "影响": "摄影记者摆脱平板相机"}
+    tags: [ch21, work, germany, photography, technology]
+    rel:
+      - ["terms/photography-replaces-drawing.md", "supports_claim", "这些相机都使用可多次曝光的35毫米电影胶卷", "第21章 L447"]
+    note: "薄卡：器物层面的「设计改变文体」例证。"
+
+  - slug: "ermanox-camera"
+    type: "work"
+    title: "阿曼诺克斯相机"
+    en: "Ermanox"
+    sub_type: "camera"
+    sec: "ch21.S10"
+    topic: "ch21-s10-photojournalism-cameras"
+    role: "supporting_work"
+    loc: "第21章 L447"
+    desc: "1925 年上市销售的小型相机，其感光镜头「令室内摄影可以不再依赖闪光灯」，使纪实摄影进入室内与夜色。"
+    trans: {name_original: "Ermanox", name_zh: "阿曼诺克斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"上市": "1925", "特点": "大光圈镜头", "后果": "室内摄影不依赖闪光灯"}
+    tags: [ch21, work, germany, photography, technology]
+    rel:
+      - ["terms/photo-reportage.md", "supports_claim", "特别是阿曼诺克斯携带的感光镜头也令室内摄影可以不再依赖闪光灯", "第21章 L447"]
+    note: "薄卡：与莱卡并列，二者合起来才构成「可移动 + 可暗光」的技术组合。"
+
+  - slug: "eric-salomon"
+    type: "person"
+    title: "艾瑞克·萨洛蒙"
+    en: "Erich Salomon"
+    sub_type: "photographer"
+    sec: "ch21.S10"
+    topic: "ch21-s10-photojournalism-cameras"
+    role: "supporting_person"
+    loc: "第21章 L447"
+    desc: "1886—1944，为科尔夫及各画报工作的摄影记者之一，以不干涉对象的纪实拍摄知名。"
+    trans: {name_original: "Erich Salomon", name_zh: "艾瑞克·萨洛蒙", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1944", "身份": "摄影记者"}
+    tags: [ch21, person, germany, photography]
+    rel:
+      - ["publications/berliner-illustrierte-zeitung.md", "contributor_to", "为科尔夫及其他杂志工作的摄影记者包括艾瑞克·萨洛蒙（Eric Salomon, 1886—1944）", "第21章 L447"]
+    note: "薄卡：原文只列名，不作评价；此处亦不添评价。"
+
+  - slug: "tim-gidal"
+    type: "person"
+    title: "蒂姆（摄影记者）"
+    en: "Tim"
+    sub_type: "photographer"
+    sec: "ch21.S10"
+    topic: "ch21-s10-photojournalism-cameras"
+    role: "supporting_person"
+    loc: "第21章 L447"
+    desc: "1900—1996。原文以「蒂姆（Tim, 1900—1996）」列出；同句中另列「乔格·锡达尔（George Gidal）」，两人的关系与署名方式在底本中未交代。"
+    trans: {name_original: "Tim", name_zh: "蒂姆", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1996", "身份": "摄影记者"}
+    tags: [ch21, person, germany, photography]
+    rel:
+      - ["publications/berliner-illustrierte-zeitung.md", "contributor_to", "、蒂姆（Tim, 1900—1996）、乔格·锡达尔（George Gidal，生卒不详）", "第21章 L447"]
+    note: "存疑：今通常作 Tim N. Gidal（1909—1996），底本拆分与生年均可疑，待核。"
+
+  - slug: "george-gidal"
+    type: "person"
+    title: "乔格·锡达尔"
+    en: "George Gidal"
+    sub_type: "photographer"
+    sec: "ch21.S10"
+    topic: "ch21-s10-photojournalism-cameras"
+    role: "supporting_person"
+    loc: "第21章 L447"
+    desc: "生卒不详，与「蒂姆」同句并列的摄影记者。底本未说明二者是否为同一人。"
+    trans: {name_original: "George Gidal", name_zh: "乔格·锡达尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "身份": "摄影记者"}
+    tags: [ch21, person, germany, photography]
+    rel:
+      - ["publications/berliner-illustrierte-zeitung.md", "contributor_to", "、蒂姆（Tim, 1900—1996）、乔格·锡达尔（George Gidal，生卒不详）", "第21章 L447"]
+    note: "存疑：疑与 tim-gidal 为同一人（Tim Gidal），底本误作两人，待核。"
+
+  - slug: "felix-man"
+    type: "person"
+    title: "菲利克斯·曼"
+    en: "Felix H. Man"
+    sub_type: "photographer"
+    sec: "ch21.S10"
+    topic: "ch21-s10-photojournalism-cameras"
+    role: "supporting_person"
+    loc: "第21章 L447"
+    desc: "1893—1985，为科尔夫及各画报工作的摄影记者之一。"
+    trans: {name_original: "Felix Man", name_zh: "菲利克斯·曼", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1985", "身份": "摄影记者"}
+    tags: [ch21, person, germany, photography]
+    rel:
+      - ["publications/berliner-illustrierte-zeitung.md", "contributor_to", "菲利克斯·曼（Felix Man, 1893—1985）、恩波", "第21章 L447"]
+    note: "薄卡。"
+
+  - slug: "wolfgang-weber"
+    type: "person"
+    title: "沃尔夫冈·韦伯"
+    en: "Wolfgang Weber"
+    sub_type: "photographer"
+    sec: "ch21.S10"
+    topic: "ch21-s10-photojournalism-cameras"
+    role: "supporting_person"
+    loc: "第21章 L447"
+    desc: "生卒不详，为科尔夫及各画报工作的摄影记者之一。"
+    trans: {name_original: "Wolfgang Weber", name_zh: "沃尔夫冈·韦伯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "身份": "摄影记者"}
+    tags: [ch21, person, germany, photography]
+    rel:
+      - ["publications/berliner-illustrierte-zeitung.md", "contributor_to", "以及沃尔夫冈·韦伯（Wolfgang Weber，生卒不详）", "第21章 L447"]
+    note: "薄卡。"
+
+  - slug: "double-page-spread"
+    type: "procedure"
+    title: "双页排版"
+    en: "Double-Page Spread"
+    sub_type: "layout_method"
+    sec: "ch21.S10"
+    topic: "ch21-s10-photojournalism-cameras"
+    role: "key_procedure"
+    loc: "第21章 L449"
+    desc: "洛伦特的方法：用跨两页的版面把单张照片放大到对手无法匹敌的尺度，从而在报摊上取得视觉优势。"
+    trans: {name_original: "Doppelseite", name_zh: "双页排版", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"提出者": "斯蒂凡·洛伦特", "目的": "照片更大、更具戏剧性", "代价": "脱离对手的排版规则"}
+    tags: [ch21, procedure, germany, layout, press]
+    rel:
+      - ["terms/photo-reportage.md", "operationalizes", "他的方法是脱离对手的排版规则，也就是那些基本的文字、标题和照片组合模式", "第21章 L449"]
+    note: "把「版式」写成可操作工序，而不是风格形容词。"
+
+  - slug: "picture-post"
+    type: "publication"
+    title: "《图片邮报》"
+    en: "Picture Post"
+    sub_type: "magazine"
+    sec: "ch21.S10"
+    topic: "ch21-s10-illustrated-press"
+    role: "supporting_publication"
+    loc: "第21章 L447"
+    desc: "英国画报，与法国 Vu、美国 Life 同为 1933 年后按德国模式创办的画报，创办者多与流亡的德国编辑记者有关。"
+    trans: {name_original: "Picture Post", name_zh: "图片邮报", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"国别": "英国", "同批": "Vu（法国）、Life（美国）", "模式来源": "德国画报"}
+    tags: [ch21, publication, britain, press]
+    rel:
+      - ["publications/berliner-illustrierte-zeitung.md", "contributor_to", "、蒂姆（Tim, 1900—1996）、乔格·锡达尔（George Gidal，生卒不详）", "第21章 L447"]
+    note: "薄卡：证明德国画报语法向外扩散。"
+
+  - slug: "die-pleite"
+    type: "publication"
+    title: "《失败》"
+    en: "Die Pleite"
+    sub_type: "magazine"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_publication"
+    loc: "第21章 L453"
+    desc: "马利克出版社短暂出版的文化政治期刊之一，与《反对者》并列，「作用如同乔治·格罗兹印刷的反战公文包」。"
+    trans: {name_original: "Die Pleite", name_zh: "失败", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"出版方": "马利克出版社", "性质": "文化政治期刊", "同伴": "《反对者》"}
+    tags: [ch21, publication, germany, left]
+    rel:
+      - ["institutions/malik-verlag.md", "published_by", "马利克出版社曾短暂地出版了一些文化政治期刊，如《失败》（Die Pleite）", "第21章 L453"]
+    note: "薄卡。"
+
+  - slug: "der-gegner"
+    type: "publication"
+    title: "《反对者》"
+    en: "Der Gegner"
+    sub_type: "magazine"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_publication"
+    loc: "第21章 L453"
+    desc: "马利克出版社的文化政治期刊，与《失败》同批，属柏林达达时期对政府的批判性出版物。"
+    trans: {name_original: "Der Gegner", name_zh: "反对者", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"出版方": "马利克出版社", "性质": "文化政治期刊"}
+    tags: [ch21, publication, germany, left]
+    rel:
+      - ["institutions/malik-verlag.md", "published_by", "如《失败》（Die Pleite）和《反对者》（Der Gegner）", "第21章 L453"]
+    note: "薄卡。"
+
+  - slug: "grosz-antiwar-portfolio"
+    type: "work"
+    title: "格罗兹反战公文包"
+    en: "Grosz's Anti-War Portfolio"
+    sub_type: "print_portfolio"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_work"
+    loc: "第21章 L453"
+    desc: "乔治·格罗兹印刷的反战版画集，被原文当作马利克期刊的同类物：都以图像直接介入政治。"
+    trans: {name_original: "Anti-Kriegs-Mappe", name_zh: "反战公文包", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "乔治·格罗兹", "形式": "版画集", "功能": "反战宣传"}
+    tags: [ch21, work, germany, print, politics]
+    rel:
+      - ["persons/george-grosz.md", "created_by", "它们的作用如同乔治·格罗兹印刷的反战公文包一样", "第21章 L453"]
+    note: "薄卡：把「版画集」列为政治媒介的一支。"
+
+  - slug: "upton-sinclair"
+    type: "person"
+    title: "厄普顿·辛克莱"
+    en: "Upton Sinclair"
+    sub_type: "writer"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_person"
+    loc: "第21章 L457"
+    desc: "美国左翼作家，马利克出版社「红色系列小说」中收录其 4 部作品，1927 年译出《油》。"
+    trans: {name_original: "Upton Sinclair", name_zh: "厄普顿·辛克莱", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"国别": "美国", "倾向": "左翼", "在马利克": "4 部小说"}
+    tags: [ch21, person, usa, literature, left]
+    rel:
+      - ["works/sinclair-oil-cover.md", "text_author_of", "在红色系列小说中，哈特菲尔德出版了4本美国左翼作家厄普顿·辛克莱（Upton Sinclair）的作品", "第21章 L457"]
+    note: "薄卡。"
+
+  - slug: "sinclair-oil-cover"
+    type: "work"
+    title: "《油》封面（哈特菲尔德）"
+    en: "Cover for Sinclair's Oil!"
+    sub_type: "book_cover"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "key_work"
+    loc: "第21章 L457"
+    desc: "1927 年德译本封面：并排摆放油田开发商与好莱坞明星的肖像照，在两张脸上叠加油塔与美元符号，让「纪实照片」直接承担论证。"
+    trans: {name_original: "Umschlag zu Oil!", name_zh: "《油》封面", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1927", "作者": "约翰·哈特菲尔德", "手法": "照片拼贴＋符号叠加", "图版": "图21.26"}
+    tags: [ch21, work, germany, graphic_design, photomontage]
+    rel:
+      - ["persons/john-heartfield.md", "created_by", "哈特菲尔德并排摆放了一位富有的油田开发商和一位好莱坞明星的肖像照", "第21章 L457"]
+      - ["terms/photomontage.md", "instantiates", "并在他们的脸上叠加了油塔和美元的形象", "第21章 L457"]
+    note: "本章把「蒙太奇封面」当作一种论证形式而非装饰手法。"
+
+  - slug: "kurt-tucholsky"
+    type: "person"
+    title: "库尔特·图霍夫斯基"
+    en: "Kurt Tucholsky"
+    sub_type: "writer"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_person"
+    loc: "第21章 L459"
+    desc: "魏玛时期左翼作家，留下对哈特菲尔德封面的著名评语：「如果我不是图霍夫斯基，那么我愿成为马利克出版社的书皮封套。」"
+    trans: {name_original: "Kurt Tucholsky", name_zh: "库尔特·图霍夫斯基", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "作家、评论者", "评语对象": "马利克出版社封面"}
+    tags: [ch21, person, germany, literature, left]
+    rel:
+      - ["institutions/malik-verlag.md", "commentator_on", "正如作家库尔特·图霍夫斯基（Kurt Tucholsky）宣称的", "第21章 L459"]
+    note: "薄卡：一句同行评语，是本章少见的「接受史」证据。"
+
+  - slug: "montage-cover"
+    type: "term"
+    title: "蒙太奇封面"
+    en: "Montage Book Cover"
+    sub_type: "design_genre"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "key_term"
+    loc: "第21章 L457"
+    desc: "哈特菲尔德为马利克出版社设计的封面类型：以照片碎片的纪实性支撑作者的论点，「直到 20 世纪 20 年代……都是德国出版界中独一无二的设计」。"
+    trans: {name_original: "Montage-Umschlag", name_zh: "蒙太奇封面", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "约翰·哈特菲尔德", "材料": "照片碎片", "功能": "纪实性支撑论点", "地位": "德国出版界独一无二"}
+    tags: [ch21, term, germany, graphic_design, photomontage]
+    rel:
+      - ["terms/photomontage.md", "derived_from", "蒙太奇照片特别适合马利克出版社的封面，因为照片碎片的纪实性强调了作者想要表达的真实世界中的社会现状", "第21章 L459"]
+      - ["procedures/montage-cover-design.md", "instantiates", "哈特菲尔德会使用封面与封底构成互补的图像，同时在书脊上标注醒目的字体", "第21章 L457"]
+    note: "与奇肖尔德的字体封面构成两种「封面论证」：一靠照片，一靠字。"
+
+  - slug: "montage-cover-design"
+    type: "procedure"
+    title: "蒙太奇封面设计法"
+    en: "Montage Cover Design"
+    sub_type: "design_method"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_procedure"
+    loc: "第21章 L457"
+    desc: "哈特菲尔德在马利克出版社的工作方法：封面与封底构成互补图像，书脊用醒目字体标注，全书封面由其一人统一设计。"
+    trans: {name_original: "Montage-Umschlagverfahren", name_zh: "蒙太奇封面设计法", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"环节": "封面—封底互补、书脊字体", "负责人": "哈特菲尔德", "覆盖": "马利克全部书籍封面"}
+    tags: [ch21, procedure, germany, graphic_design]
+    rel:
+      - ["institutions/malik-verlag.md", "operationalized_by", "哈特菲尔德是出版社的艺术总监，并设计了所有的书籍封面", "第21章 L457"]
+    note: "薄卡：把「艺术总监」的职责写成可核对的工序。"
+
+  - slug: "buechergilde-gutenberg"
+    type: "institution"
+    title: "古腾堡读书俱乐部"
+    en: "Büchergilde Gutenberg"
+    sub_type: "book_club"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_institution"
+    loc: "第21章 L461"
+    desc: "1924 年成立，与图书行会并列的左倾出版团体，目标是为大众提供廉价书籍。"
+    trans: {name_original: "Büchergilde Gutenberg", name_zh: "古腾堡读书俱乐部", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1924", "目标": "廉价书籍", "倾向": "左倾"}
+    tags: [ch21, institution, germany, publishing, left]
+    rel:
+      - ["institutions/buecherkreis.md", "associated_institution", "古腾堡读书俱乐部（Büchergilde Gutenberg）和图书行会（Bücherkreis）都成立于1924年", "第21章 L461"]
+    note: "薄卡。"
+
+  - slug: "buecherkreis"
+    type: "institution"
+    title: "图书行会"
+    en: "Bücherkreis"
+    sub_type: "book_club"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "key_institution"
+    loc: "第21章 L461"
+    desc: "1924 年成立的左倾读书会，与古腾堡读书俱乐部并列；扬·奇肖尔德为其设计系列封面，书脊统一使用「一位男性手持打开的书本」标志。"
+    trans: {name_original: "Bücherkreis", name_zh: "图书行会", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1924", "设计者": "扬·奇肖尔德", "标志": "男子手持打开的书", "策略": "以版式建立视觉身份"}
+    tags: [ch21, institution, germany, publishing, typography]
+    rel:
+      - ["persons/jan-tschichold.md", "contributor_to", "扬·奇肖尔德为这些团体设计了封面", "第21章 L461"]
+      - ["works/buecherkreis-covers.md", "commissioned_by", "在他为图书行会设计的一系列有着强烈版式效果的封面上", "第21章 L461"]
+    note: "读书会模式把「封面」变成系列识别系统，这是奇肖尔德版面实验的落地土壤。"
+
+  - slug: "bruno-dressler"
+    type: "person"
+    title: "布朗诺·德雷斯勒"
+    en: "Bruno Dressler"
+    sub_type: "publisher"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_person"
+    loc: "第21章 L461"
+    desc: "德国图书印刷协会成员，与社会民主党关系紧密，是读书会出版路线的组织者。"
+    trans: {name_original: "Bruno Dressler", name_zh: "布朗诺·德雷斯勒", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "出版组织者", "兼职": "德国图书印刷协会成员", "党派": "社会民主党"}
+    tags: [ch21, person, germany, publishing, left]
+    rel:
+      - ["institutions/bildungsverband-der-deutschen-buchdrucker.md", "member_of", "不仅是德国图书印刷协会（Bildungsverband der Deutschen Buchdrucker）的成员，还与社会民主党有着紧密的联系", "第21章 L461"]
+    note: "薄卡。"
+
+  - slug: "bildungsverband-der-deutschen-buchdrucker"
+    type: "institution"
+    title: "德国图书印刷协会"
+    en: "Bildungsverband der Deutschen Buchdrucker"
+    sub_type: "union_body"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_institution"
+    loc: "第21章 L461"
+    desc: "印刷工人工会系统的教育机构，德雷斯勒为其成员；读书会的廉价书路线与印刷工会的组织能力在此交汇。"
+    trans: {name_original: "Bildungsverband der Deutschen Buchdrucker", name_zh: "德国图书印刷协会", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "印刷工会教育机构", "关联": "读书会、社民党"}
+    tags: [ch21, institution, germany, printing, labour]
+    rel:
+      - ["persons/bruno-dressler.md", "associated_person", "不仅是德国图书印刷协会（Bildungsverband der Deutschen Buchdrucker）的成员", "第21章 L461"]
+    note: "薄卡。"
+
+  - slug: "buecherkreis-covers"
+    type: "work"
+    title: "图书行会封面系列"
+    en: "Bücherkreis Cover Series"
+    sub_type: "cover_series"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "key_work"
+    loc: "第21章 L461"
+    desc: "奇肖尔德为图书行会设计的一系列封面：以醒目字体与简短文字说明完成排版，引入 Georg Trump 的 City、Signum 等不常见字体，为读书会建立区别于传统风格图书的视觉身份。"
+    trans: {name_original: "Bücherkreis-Umschläge", name_zh: "图书行会封面系列", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计者": "扬·奇肖尔德", "手法": "字体主导＋短句说明", "字体": "City、Signum", "目的": "建立系列视觉身份"}
+    tags: [ch21, work, germany, typography, graphic_design]
+    rel:
+      - ["persons/jan-tschichold.md", "created_by", "奇肖尔德的图书行会设计方案也使用醒目的字体和简短的文字解释完成封面排版", "第21章 L461"]
+      - ["persons/georg-trump.md", "associated_person", "奇肖尔德拓宽了他的版式种类，以此引入那些不常见的字体", "第21章 L461"]
+    note: "与哈特菲尔德的照片封面并置，可看出「字体论证」与「照片论证」两条路线。"
+
+  - slug: "willi-muenzenberg"
+    type: "person"
+    title: "威利·明岑贝格"
+    en: "Willi Münzenberg"
+    sub_type: "propagandist"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "key_person"
+    loc: "第21章 L473"
+    desc: "1889—1940，德国共产党成员，苏联在德宣传的总组织者：1921 年受列宁之命组织援俄饥荒救济，随后建立国际工人救济组织与一整套出版社、电影公司、杂志的宣传部。"
+    trans: {name_original: "Willi Münzenberg", name_zh: "威利·明岑贝格", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1940", "党派": "德共", "角色": "苏联宣传组织者", "机构群": "IAH、新德国出版社、AIZ"}
+    tags: [ch21, person, germany, propaganda, left]
+    rel:
+      - ["institutions/internationale-arbeiterhilfe.md", "creator_of", "成立了国际工人救济组织（Internationale Arbeiterhilfe）", "第21章 L473"]
+      - ["institutions/neue-deutsche-verlag.md", "creator_of", "明岑贝格的出版冒险发生在新德国出版社（Neue Deutsche Verlag）", "第21章 L473"]
+      - ["persons/vladimir-lenin.md", "commissioned_by", "1921年，列宁（Lenin）要求明岑贝格组织一场国际支援以帮助俄罗斯的饥荒灾民", "第21章 L473"]
+    note: "他是本章里唯一把「宣传」当系统工程来组织的人：媒体矩阵先于单件作品。"
+
+  - slug: "internationale-arbeiterhilfe"
+    type: "institution"
+    title: "国际工人救济组织"
+    en: "Internationale Arbeiterhilfe (IAH)"
+    sub_type: "front_organization"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "key_institution"
+    loc: "第21章 L473"
+    desc: "明岑贝格为援俄饥荒而建的国际组织，在德国左翼团体中吸收成员，并衍生出出版社、电影公司与杂志期刊的宣传团队。"
+    trans: {name_original: "Internationale Arbeiterhilfe", name_zh: "国际工人救济组织", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1921", "缘起": "俄国饥荒救济", "性质": "前沿组织", "衍生": "出版社、电影、期刊"}
+    tags: [ch21, institution, germany, left, propaganda]
+    rel:
+      - ["terms/front-organization.md", "instantiates", "他随后在德国的左翼团体中寻求支持者", "第21章 L473"]
+    note: "「前沿组织」是本节给出的政治技术：以救济、文化之名建立同情者网络。"
+
+  - slug: "front-organization"
+    type: "term"
+    title: "前沿组织"
+    en: "Front Organization"
+    sub_type: "political_technique"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_term"
+    loc: "第21章 L475"
+    desc: "明岑贝格的宣传战略：建立一个广泛的左翼前沿阵线，同时在政治上传达对共产国际与德共的支持。"
+    trans: {name_original: "Frontorganisation", name_zh: "前沿组织", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"提出者": "明岑贝格", "手段": "以非党名义聚合同情者", "目的": "扩大传播面"}
+    tags: [ch21, term, germany, politics, propaganda]
+    rel:
+      - ["publications/aiz.md", "exemplified_by", "明岑贝格的宣传战略是建立一个广泛的左翼前沿阵线", "第21章 L475"]
+    note: "薄卡：解释为什么 AIZ 看起来像一本资产阶级画报。"
+
+  - slug: "neue-deutsche-verlag"
+    type: "institution"
+    title: "新德国出版社"
+    en: "Neue Deutsche Verlag"
+    sub_type: "publisher"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_institution"
+    loc: "第21章 L473"
+    desc: "明岑贝格的出版机构，以左翼图书俱乐部与《工人画报》周刊起家。"
+    trans: {name_original: "Neue Deutsche Verlag", name_zh: "新德国出版社", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创办人": "明岑贝格", "旗舰": "《工人画报》"}
+    tags: [ch21, institution, germany, publishing, left]
+    rel:
+      - ["publications/aiz.md", "publisher_of", "这个项目从一个左翼图书俱乐部画报周刊《工人画报》（Arbeiter Illustrierte Zeitung）起", "第21章 L473"]
+    note: "薄卡。"
+
+  - slug: "aiz"
+    type: "publication"
+    title: "《工人画报》"
+    en: "Arbeiter-Illustrierte-Zeitung (AIZ)"
+    sub_type: "magazine"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "key_publication"
+    loc: "第21章 L473"
+    desc: "1924 年起由新德国出版社出版，拥有广泛工人读者；前身为《苏联画报》。1930 年发行 45 万册，哈特菲尔德为其制作蒙太奇封面与封底图配文；1933 年迁布拉格，1939 年停刊。"
+    trans: {name_original: "Arbeiter-Illustrierte-Zeitung", name_zh: "工人画报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创刊": "1924", "前身": "《苏联画报》", "发行量": "1930 年 45 万册", "流亡": "1933 布拉格、1939 停刊"}
+    tags: [ch21, publication, germany, press, left]
+    rel:
+      - ["persons/john-heartfield.md", "contributor_to", "1930年，哈特菲尔德开始为发行量已达到45万册的AIZ杂志工作", "第21章 L477"]
+      - ["terms/montage-with-caption.md", "instantiates", "他创造的蒙太奇图配文方式不仅被用于封面设计，还可单独用于封底", "第21章 L477"]
+      - ["works/adolf-the-superman.md", "published_by", "他发表了一系列嘲讽希特勒和纳粹党的蒙太奇图片", "第21章 L477"]
+      - ["events/aiz-prague-exile.md", "part_of", "当希特勒掌握政权之后，AIZ转移至布拉格", "第21章 L479"]
+      - ["publications/soviet-illustrated.md", "successor_of", "《工人画报》的前身是《苏联画报》，明岑贝格在3年前创办了这份左翼画报", "第21章 L473"]
+    note: "本章的核心媒介案例：一份「照抄资产阶级画报格式」的左翼刊物如何反用这套格式。"
+
+  - slug: "soviet-illustrated"
+    type: "publication"
+    title: "《苏联画报》"
+    en: "Soviet Illustrated"
+    sub_type: "magazine"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_publication"
+    loc: "第21章 L473"
+    desc: "明岑贝格 1921 年前后创办的左翼画报，为《工人画报》前身；复制资产阶级画报周刊的格式，但内容以批判资本主义社会为主。"
+    trans: {name_original: "Sowjetische Illustrierte", name_zh: "苏联画报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创办": "约 1921", "创办人": "明岑贝格", "后继": "《工人画报》"}
+    tags: [ch21, publication, germany, press, left]
+    rel:
+      - ["persons/willi-muenzenberg.md", "created_by", "《工人画报》的前身是《苏联画报》，明岑贝格在3年前创办了这份左翼画报", "第21章 L473"]
+    note: "薄卡。"
+
+  - slug: "workers-photography-course"
+    type: "procedure"
+    title: "工人摄影学习班"
+    en: "Workers' Photography Course"
+    sub_type: "training_method"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_procedure"
+    loc: "第21章 L473"
+    desc: "明岑贝格为给杂志供图而组织的工人摄影师培训，同时成立「工人阶级联合会」，把读者变成供稿者。"
+    trans: {name_original: "Arbeiterfotografie", name_zh: "工人摄影", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"组织者": "明岑贝格", "目的": "为期刊供图", "副产品": "工人阶级摄影联合会"}
+    tags: [ch21, procedure, germany, photography, left]
+    rel:
+      - ["publications/aiz.md", "procedure_used_by", "为了提供照片，他组织了一个工人阶级摄影师学习班", "第21章 L473"]
+    note: "薄卡：这是「业余者供图」模式的早期形态，后来的工人摄影运动由此扩散。"
+
+  - slug: "der-knueppel"
+    type: "publication"
+    title: "《棍棒》"
+    en: "Der Knüppel"
+    sub_type: "magazine"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_publication"
+    loc: "第21章 L475"
+    desc: "德共旗下的嘲讽类杂志，1923 年起由哈特菲尔德任编辑与设计师。"
+    trans: {name_original: "Der Knüppel", name_zh: "棍棒", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"党派": "德共（KPD）", "性质": "嘲讽杂志", "设计": "哈特菲尔德"}
+    tags: [ch21, publication, germany, satire, left]
+    rel:
+      - ["persons/john-heartfield.md", "contributor_to", "1923年，他成为KPD政党旗下嘲讽类杂志《棍棒》（Der Knüppel）和党报《红旗》（Die Rote Fahne）的编辑及设计师", "第21章 L475"]
+    note: "薄卡。"
+
+  - slug: "die-rote-fahne"
+    type: "publication"
+    title: "《红旗》"
+    en: "Die Rote Fahne"
+    sub_type: "newspaper"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "key_publication"
+    loc: "第21章 L475"
+    desc: "德国共产党党报，1923 年起由哈特菲尔德参与编辑与设计；1928 年选举报道中，他以「手有五指，以指抗敌。投票名单5」把图片与文字合成一则竞选论证。"
+    trans: {name_original: "Die Rote Fahne", name_zh: "红旗", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"党派": "德共", "性质": "党报", "设计者": "哈特菲尔德", "代表案例": "1928 年选举「手有五指」"}
+    tags: [ch21, publication, germany, press, left]
+    rel:
+      - ["persons/john-heartfield.md", "contributor_to", "党报《红旗》（Die Rote Fahne）的编辑及设计师", "第21章 L475"]
+      - ["works/kpd-election-poster-1928.md", "published_by", "哈特菲尔德依然在《红旗》上使用并以在图片下附加文字的方法设计了关于1928年选举的报道主题", "第21章 L475"]
+    note: "此处可见「保守政党的视觉政策」如何反过来限制了达达式排版。"
+
+  - slug: "das-neue-russland"
+    type: "publication"
+    title: "《新俄罗斯》"
+    en: "Das Neue Russland"
+    sub_type: "magazine"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_publication"
+    loc: "第21章 L475"
+    desc: "哈特菲尔德为之设计封面图片的亲苏杂志，属明岑贝格宣传体系的外围刊物。"
+    trans: {name_original: "Das Neue Russland", name_zh: "新俄罗斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"倾向": "亲苏", "设计": "哈特菲尔德"}
+    tags: [ch21, publication, germany, left, propaganda]
+    rel:
+      - ["persons/john-heartfield.md", "contributor_to", "同时也为相关杂志设计封面图片，如《新俄罗斯》（Das Neue Russland）", "第21章 L475"]
+    note: "薄卡。"
+
+  - slug: "kpd-election-poster-1928"
+    type: "work"
+    title: "1928 年选举「手有五指」报道"
+    en: "The Five Fingers, 1928 Election"
+    sub_type: "newspaper_design"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_work"
+    loc: "第21章 L475"
+    desc: "哈特菲尔德在《红旗》上以「图片＋附加文字」的方式设计 1928 年选举报道：紧握的手配文「手有五指，以指抗敌。投票名单5」，指向德共候选人名单。"
+    trans: {name_original: "Fünf Finger, 1928", name_zh: "手有五指", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1928", "载体": "《红旗》", "文案": "手有五指，以指抗敌。投票名单5", "效果": "作为政治海报打动无数读者"}
+    tags: [ch21, work, germany, graphic_design, politics]
+    rel:
+      - ["persons/john-heartfield.md", "created_by", "图片上有一只紧握的手，所附文本“手有五指，以指抗敌。投票名单5”，展现了KPD候选人名单", "第21章 L475"]
+    note: "「图＋文」在此不是装饰搭配，而是把党派的名单编号变成可记忆的图像。"
+
+  - slug: "adolf-the-superman"
+    type: "work"
+    title: "《超人阿道夫，吞下金子并喷出锡》"
+    en: "Adolf the Superman: Swallows Gold and Spouts Tin"
+    sub_type: "photomontage"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "key_work"
+    loc: "第21章 L477"
+    desc: "1932 年发表于 AIZ 的蒙太奇：希特勒的躯干由金币构成、脊梁细弱，题名反用炼金术隐喻——把廉价金属变黄金的术士，在他这里把巨额政治献金变成了几乎毫无价值的项目。"
+    trans: {name_original: "Adolf der Übermensch: Schluckt Gold und redet Blech", name_zh: "超人阿道夫", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1932", "载体": "AIZ", "手法": "照片蒙太奇＋炼金术双关", "图版": "图21.27"}
+    tags: [ch21, work, germany, photomontage, politics]
+    rel:
+      - ["persons/john-heartfield.md", "created_by", "哈特菲尔德描绘了希特勒那由金币组成的细弱脊梁的病态形象", "第21章 L477"]
+      - ["persons/adolf-hitler.md", "visualized_in", "哈特菲尔德描绘了希特勒那由金币组成的细弱脊梁的病态形象", "第21章 L477"]
+      - ["terms/montage-with-caption.md", "instantiates", "他的文本借用中世纪炼金士的思想对现实进行反讽", "第21章 L479"]
+    note: "本章对「政治蒙太奇」最完整的分析个案：图像与文案共同完成论证。"
+
+  - slug: "montage-with-caption"
+    type: "term"
+    title: "蒙太奇图配文"
+    en: "Photomontage with Caption"
+    sub_type: "design_method"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "key_term"
+    loc: "第21章 L477"
+    desc: "哈特菲尔德在 AIZ 定型的方法：图像负责呈现，文字负责反转，两者合起来才是完整的论点；可用作封面，也可单独用于封底。"
+    trans: {name_original: "Bildtext-Montage", name_zh: "蒙太奇图配文", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "哈特菲尔德", "载体": "AIZ 封面与封底", "机制": "图像呈现＋文字反转"}
+    tags: [ch21, term, germany, photomontage, graphic_design]
+    rel:
+      - ["terms/photomontage.md", "variant_of", "他创造的蒙太奇图配文方式不仅被用于封面设计，还可单独用于封底", "第21章 L477"]
+    note: "把「配文」提升为方法的一环，是本章对蒙太奇理论的实际贡献。"
+
+  - slug: "aiz-prague-exile"
+    type: "event"
+    title: "《工人画报》迁布拉格与停刊"
+    en: "AIZ in Prague, 1933–1939"
+    sub_type: "exile"
+    sec: "ch21.S10"
+    topic: "ch21-s10-left-press"
+    role: "supporting_event"
+    loc: "第21章 L479"
+    desc: "1933 年纳粹掌权后 AIZ 迁往布拉格，杂志经走私渠道进入德国并捐赠给地下抵抗组织；1939 年纳粹入侵捷克斯洛伐克后被迫停刊。"
+    trans: {name_original: "AIZ im Exil", name_zh: "工人画报流亡", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"迁出": "1933", "地点": "布拉格", "渠道": "走私入境", "停刊": "1939"}
+    tags: [ch21, event, germany, exile, press]
+    rel:
+      - ["persons/john-heartfield.md", "associated_event", "哈特菲尔德也继续用更具讽刺意味的蒙太奇图片攻击纳粹政党", "第21章 L479"]
+    note: "薄卡：与包豪斯关闭、奇肖尔德流亡同属一条「1933 断点」上的事件。"

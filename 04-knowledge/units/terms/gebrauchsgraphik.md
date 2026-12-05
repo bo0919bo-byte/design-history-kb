@@ -60,6 +60,7 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+disambiguation: "德语专业术语 Gebrauchsgraphik（应用／商业图形）的通行译法，指职业领域而非某本杂志；与 ch21 的杂志《国际广告艺术》（同名刊名）区分。"
 ---
 
 ## 描述

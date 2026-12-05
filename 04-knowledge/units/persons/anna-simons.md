@@ -50,6 +50,16 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: persons/edward-johnston.md
+    relation_type: associated_person
+    evidence: "这位设计师曾追随爱德华·约翰斯顿（Edward Johnston）曾经的学生安娜·西蒙斯（Anna Simons）学习"
+    evidence_ref:
+      doc_id: world-design-history-ch21
+      source_file: 02-sources/world-design-history-ch21/full.md
+      location: "第21章 L400"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

@@ -1,0 +1,1231 @@
+  - slug: "bauhaus-building-dessau"
+    type: "work"
+    title: "德绍包豪斯校舍"
+    en: "Bauhaus Building, Dessau"
+    sub_type: "building"
+    sec: "ch21.S06"
+    topic: "ch21-s06-bauhaus-building"
+    role: "key_work"
+    loc: "第21章 L235"
+    desc: "格罗皮乌斯 1926 年完工的校舍，全部功能（宿舍、食堂、礼堂、体育馆、玻璃幕墙工作室）装进一栋楼，是理性主义建筑的示范；外墙有拜耳设计的巨型校名（图 21.16）。"
+    trans: {name_original: "Bauhausgebäude Dessau", name_zh: "德绍包豪斯校舍", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "沃尔特·格罗皮乌斯", "完工": "1926", "出资": "德绍市政府", "构成": "宿舍、食堂、礼堂、体育馆、工作室", "图版": "图 21.16"}
+    tags: [ch21, work, germany, architecture]
+    rel:
+      - ["persons/walter-gropius.md", "created_by", "格罗皮乌斯将所有的工作室都整合在了由德绍市政府出资兴建的包豪斯校舍中", "第21章 L235"]
+      - ["persons/marcel-breuer.md", "contributor_to", "布劳耶设计了一系列钢管桌椅，其中包括他为大礼堂设计的椅子", "第21章 L237"]
+      - ["persons/herbert-bayer.md", "contributor_to", "外墙上则装饰着由赫伯特·拜耳设计的巨型校名“包豪斯”（图21.16）", "第21章 L237"]
+    note: "「把所有功能装进一栋楼」是格罗皮乌斯融合理念的空间表达。"
+
+  - slug: "gunta-stoelzl"
+    type: "person"
+    title: "根塔·斯托尔兹"
+    en: "Gunta Stölzl"
+    sub_type: "textile_designer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-weaving-wallpainting"
+    role: "key_person"
+    loc: "第21章 L229"
+    desc: "纺织设计师（1897—1983），德绍时期协助穆赫管理纺织工作室，1927 年初取而代之，带学生用机器化生产的新材料做训练，厂商来买样式。"
+    trans: {name_original: "Gunta Stölzl", name_zh: "根塔·斯托尔兹", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1983", "身份": "纺织设计师", "1927": "接管纺织工作室", "影响": "沙发套、帷帐的样式输出"}
+    tags: [ch21, person, germany, textile]
+    rel:
+      - ["institutions/bauhaus-dessau.md", "member_of", "根塔·斯托尔兹（Gunta Stötzl, 1897—1983）协助乔格·穆赫管理纺织工作室", "第21章 L229"]
+      - ["institutions/bauhaus-dessau.md", "member_of", "由于与学生们存在观念上的差异，根塔·斯托尔兹于1927年年初取代穆赫成为纺织工作室的管理者", "第21章 L251"]
+    note: "她是包豪斯少数掌权工作室的女性。"
+
+  - slug: "hinnerk-scheper"
+    type: "person"
+    title: "汉尼克·舍佩尔"
+    en: "Hinnerk Scheper"
+    sub_type: "designer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-weaving-wallpainting"
+    role: "supporting_person"
+    loc: "第21章 L229"
+    desc: "壁画工作室负责人（1897—1957），德绍校舍墙面色彩体系的设计者；偏好扁平色块覆盖与纯色／精妙画面墙纸；迈耶时期主持的墙纸设计一年卖出 450 万卷。"
+    trans: {name_original: "Hinnerk Scheper", name_zh: "汉尼克·舍佩尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1957", "身份": "壁画工作室负责人", "手法": "扁平色块、墙纸", "业绩": "拉施墙纸 450 万卷"}
+    tags: [ch21, person, germany, interior]
+    rel:
+      - ["institutions/bauhaus-dessau.md", "member_of", "汉尼克·舍佩尔（Hinnerk Scheper, 1897—1957）则负责壁画工作室", "第21章 L229"]
+      - ["works/rasch-wallpaper.md", "creator_of", "由汉尼克·舍佩尔率领的壁画工作室完成的墙纸设计", "第21章 L277"]
+    note: "本章把他写成「色彩—墙纸」一体的负责人。"
+
+  - slug: "hannes-meyer"
+    type: "person"
+    title: "汉斯·迈耶"
+    en: "Hannes Meyer"
+    sub_type: "architect"
+    sec: "ch21.S06"
+    topic: "ch21-s06-meyer-period"
+    role: "key_person"
+    loc: "第21章 L229"
+    desc: "瑞士建筑师（1889—1954），1927 年主持德绍建筑学院、1928 年接任校长；重社会与经济合理性，引科学工程社会学讲师、把家具并入金属工作室做廉价家具；1930 年因政治压力去职，带学生赴苏。"
+    trans: {name_original: "Hannes Meyer", name_zh: "汉斯·迈耶", name_original_language: "Swiss", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1954", "身份": "建筑师、包豪斯第二任校长", "任期": "1928—1930", "主张": "社会与经济的合理性"}
+    tags: [ch21, person, switzerland, bauhaus]
+    rel:
+      - ["institutions/bauhaus-dessau.md", "operated_by", "1927年，格罗皮乌斯聘请了瑞士建筑师汉斯·迈耶（Hannes Meyer, 1889—1954）领导新建成的建筑学院", "第21章 L229"]
+      - ["works/toerten-housing.md", "associated_work", "建筑学院成为格罗皮乌斯在德绍完成托腾住宅（Törten housing）时最为重要的支撑者", "第21章 L273"]
+      - ["events/bauhaus-brigade.md", "associated_event", "他将一部分学生带去了苏联，这支被称作“包豪斯旅”（Bauhaus Brigade）的团队", "第21章 L279"]
+    note: "原文判语：他「更关注如何从社会和经济的角度上去建造合理合用的房屋」（L273）。"
+
+  - slug: "wassily-chair"
+    type: "work"
+    title: "瓦西里椅"
+    en: "Wassily Chair"
+    sub_type: "furniture"
+    sec: "ch21.S06"
+    topic: "ch21-s06-breuer-furniture"
+    role: "key_work"
+    loc: "第21章 L239"
+    desc: "布劳耶 1925 年设计的镀镍钢管椅，灵感可能来自自行车车把，为康定斯基而命名；并非在包豪斯家具工作室创作，由「标准家具」公司上市（图 21.17）。"
+    trans: {name_original: "Wassily-Stuhl", name_zh: "瓦西里椅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "马塞尔·布劳耶", "年份": "1925", "材料": "镀镍钢管、织物（后改皮革）", "渠道": "标准家具公司", "图版": "图 21.17"}
+    tags: [ch21, work, germany, furniture]
+    rel:
+      - ["persons/marcel-breuer.md", "created_by", "早期德绍时代影响最为深远的一件作品当属1925年由马塞尔·布劳耶设计的瓦西里椅", "第21章 L239"]
+      - ["persons/wassily-kandinsky.md", "associated_person", "由于这款椅子是他为同事——画家瓦西里·康定斯基设计的，故而取名为“瓦西里椅”", "第21章 L241"]
+      - ["institutions/standard-moebel.md", "published_by", "布劳耶后来是通过他与合作者在柏林开设的“标准家具”公司将其引入市场的", "第21章 L241"]
+    note: "「最重要的作品不在本校工作室完成」——本章最反直觉的一处记述。"
+
+  - slug: "standard-moebel"
+    type: "institution"
+    title: "标准家具公司"
+    en: "Standard-Möbel"
+    sub_type: "company"
+    sec: "ch21.S06"
+    topic: "ch21-s06-breuer-furniture"
+    role: "supporting_institution"
+    loc: "第21章 L241"
+    desc: "布劳耶与合伙人在柏林开设的公司，销售瓦西里椅等设计；后其目录中的设计被托尼特公司选中量产 19 件。"
+    trans: {name_original: "Standard-Möbel", name_zh: "标准家具公司", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创办": "布劳耶与合伙人", "地点": "柏林", "去向": "目录被托尼特选用"}
+    tags: [ch21, institution, germany, furniture]
+    rel:
+      - ["persons/marcel-breuer.md", "created_by", "布劳耶后来是通过他与合作者在柏林开设的“标准家具”公司将其引入市场的", "第21章 L241"]
+      - ["institutions/thonet.md", "associated_institution", "托尼特从“标准家具”的目录中选择了布劳耶所有的设计", "第21章 L351"]
+    note: "薄卡：设计师自办公司的一次尝试（未成功）。"
+
+  - slug: "kandem-lamp"
+    type: "work"
+    title: "康登台灯"
+    en: "Kandem lamp"
+    sub_type: "lighting"
+    sec: "ch21.S06"
+    topic: "ch21-s06-breuer-furniture"
+    role: "key_work"
+    loc: "第21章 L243"
+    desc: "布兰德的床头灯设计，由莱比锡康汀·马修公司生产；高度与同类产品相似，灯罩与底座间的可旋转支架可自由变换照射角度（图 21.18）。"
+    trans: {name_original: "Kandem-Leuchte", name_zh: "康登台灯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "玛瑞安·布兰德", "生产": "康汀·马修公司", "年份": "1928", "机构": "可旋转支架", "图版": "图 21.18"}
+    tags: [ch21, work, germany, lighting]
+    rel:
+      - ["persons/marianne-brandt.md", "created_by", "莱比锡城的康汀·马修（Körting & Matthiesen）公司生产了布兰德的知名设计——床头灯“康登”（Kandem）", "第21章 L243"]
+      - ["institutions/koerting-matthiesen.md", "published_by", "莱比锡城的康汀·马修（Körting & Matthiesen）公司生产了布兰德的知名设计", "第21章 L243"]
+    note: "包豪斯商业化最成功的一件灯具。"
+
+  - slug: "koerting-matthiesen"
+    type: "institution"
+    title: "康汀·马修公司"
+    en: "Körting & Matthiesen"
+    sub_type: "company"
+    sec: "ch21.S06"
+    topic: "ch21-s06-breuer-furniture"
+    role: "supporting_institution"
+    loc: "第21章 L243"
+    desc: "莱比锡的灯具制造商，生产布兰德的康登台灯。"
+    trans: {name_original: "Körting & Matthiesen", name_zh: "康汀·马修公司", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "莱比锡", "产品": "灯具", "代表": "康登台灯"}
+    tags: [ch21, institution, germany, lighting]
+    rel:
+      - ["works/kandem-lamp.md", "associated_work", "莱比锡城的康汀·马修（Körting & Matthiesen）公司生产了布兰德的知名设计", "第21章 L243"]
+    note: "薄卡。"
+
+  - slug: "metal-workshop-lamps"
+    type: "work"
+    title: "金属工作室灯具系列"
+    en: "Metal workshop lamp series"
+    sub_type: "lighting_series"
+    sec: "ch21.S06"
+    topic: "ch21-s06-breuer-furniture"
+    role: "supporting_work"
+    loc: "第21章 L249"
+    desc: "金属工作室的灯具家族：金属灯罩吊灯、磨砂玻璃球形吸顶灯、可调臂杆壁灯，以及用玻璃浅盘组成、更贴近天花板的灯具；「所有设计都被德国的各大厂商收购并投放市场」。"
+    trans: {name_original: "Leuchten der Metallwerkstatt", name_zh: "金属工作室灯具系列", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"构成": "吊灯、吸顶灯、壁灯、玻璃浅盘灯", "特征": "简洁无装饰", "去向": "各厂商收购"}
+    tags: [ch21, work, germany, lighting]
+    rel:
+      - ["persons/marianne-brandt.md", "contributor_to", "金属工作室生产的所有灯具都简洁明了且无装饰的形式", "第21章 L249"]
+      - ["institutions/bauhaus-dessau.md", "part_of", "所有这些设计都被德国的各大厂商收购并投放市场", "第21章 L249"]
+    note: "本章以「系列」而非单件的方式记述灯具生产。"
+
+  - slug: "herbert-bayer"
+    type: "person"
+    title: "赫伯特·拜耳"
+    en: "Herbert Bayer"
+    sub_type: "graphic_designer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-bayer-typography"
+    role: "key_person"
+    loc: "第21章 L229"
+    desc: "平面设计师（1900—1985），德绍时期把绘画工作室改为广告、展示与印刷工作室，负责全校图像设计；以全小写设计「通用」字母表，主张大写字母无效率。"
+    trans: {name_original: "Herbert Bayer", name_zh: "赫伯特·拜耳", name_original_language: "Austrian", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1985", "身份": "平面设计师", "作品": "通用字母表、展览图册封面、校名", "主张": "全小写、效率"}
+    tags: [ch21, person, austria, typography]
+    rel:
+      - ["institutions/bauhaus-dessau.md", "member_of", "赫伯特·拜耳（Herbert Bayer, 1900—1985）将绘画工作室的工作重心转变为广告、展示设计和印刷", "第21章 L229"]
+      - ["works/universal-alphabet.md", "creator_of", "拜耳对效率的兴趣奠定了他以纯粹的小写字母设计“通用”（universal）字母表的基础", "第21章 L263"]
+    note: "本章把他写成「效率」这一价值观在字体上的执行者。"
+
+  - slug: "universal-alphabet"
+    type: "work"
+    title: "通用字母表"
+    en: "Universal alphabet"
+    sub_type: "typeface"
+    sec: "ch21.S06"
+    topic: "ch21-s06-bayer-typography"
+    role: "key_work"
+    loc: "第21章 L263"
+    desc: "拜耳以纯粹小写字母设计的字母表，排斥传统罗马字母，用圆环与弧线等基本元素组合；原文评其「并未能完美地延续传统版式设计中的优良传统」（图 21.19）。"
+    trans: {name_original: "Universal-Schrift", name_zh: "通用字母表", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "赫伯特·拜耳", "年份": "1925", "特征": "全小写、几何构成", "图版": "图 21.19"}
+    tags: [ch21, work, germany, typeface]
+    rel:
+      - ["persons/herbert-bayer.md", "created_by", "拜耳对效率的兴趣奠定了他以纯粹的小写字母设计“通用”（universal）字母表的基础", "第21章 L263"]
+      - ["persons/walter-porstmann.md", "influenced_by", "他在1920年出版的专著《演讲与写作》（Sprach und Schrift）中认为大写字母是无效率的", "第21章 L261"]
+    note: "原文的批评与主张并列，卡片两存。"
+
+  - slug: "walter-porstmann"
+    type: "person"
+    title: "沃尔特·博斯曼"
+    en: "Walter Porstmann"
+    sub_type: "engineer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-bayer-typography"
+    role: "minor_person"
+    loc: "第21章 L261"
+    desc: "工程师，1920 年出版《演讲与写作》，主张大写字母无效率；拜耳据此采用全小写与「区分大小写」的做法。"
+    trans: {name_original: "Walter Porstmann", name_zh: "沃尔特·博斯曼", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "工程师", "著作": "《演讲与写作》（1920）", "主张": "大写字母无效率"}
+    tags: [ch21, person, germany, typography]
+    rel:
+      - ["works/universal-alphabet.md", "influenced", "他在1920年出版的专著《演讲与写作》（Sprach und Schrift）中认为大写字母是无效率的", "第21章 L261"]
+    note: "原文拼作 Portsmann，通行作 Porstmann，卡片从通行、引证照录。"
+
+  - slug: "combination-writing"
+    type: "term"
+    title: "作文体"
+    en: "Combination writing"
+    sub_type: "type_system"
+    sec: "ch21.S06"
+    topic: "ch21-s06-bayer-typography"
+    role: "supporting_term"
+    loc: "第21章 L265"
+    desc: "亚伯斯以 10 种造型模块为基础设计的字体系统；原文评其「有趣的设计实践」但「显然就成了毫无实际应用价值的设计」。"
+    trans: {name_original: "combination writing", name_zh: "作文体", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"作者": "约瑟夫·亚伯斯", "基础": "10 种造型模块", "评价": "有趣但无实用价值"}
+    tags: [ch21, term, germany, typeface]
+    rel:
+      - ["persons/josef-albers.md", "created_by", "约瑟夫·亚伯斯创造了他的“作文体”（combination writing）", "第21章 L265"]
+    note: "薄卡：与通用字母表构成「两种字体乌托邦」的对照。"
+
+  - slug: "bauhausbucher"
+    type: "publication"
+    title: "包豪斯丛书"
+    en: "Bauhausbücher"
+    sub_type: "book_series"
+    sec: "ch21.S06"
+    topic: "ch21-s06-bauhausbucher"
+    role: "key_work"
+    loc: "第21章 L267"
+    desc: "格罗皮乌斯与莫霍利合编的丛书，计划 50 本、1925—1929 年实出 14 本，含克利《写生教学》、康定斯基《点线面》、马列维奇《抽象世界》、莫霍利《绘画摄影》；封面多用新版式。"
+    trans: {name_original: "Bauhausbücher", name_zh: "包豪斯丛书", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"编者": "格罗皮乌斯、莫霍利", "计划": "50 本", "实出": "14 本（1925—1929）", "代表": "《写生教学》《点线面》《抽象世界》《绘画摄影》"}
+    tags: [ch21, publication, germany, bauhaus]
+    rel:
+      - ["persons/moholy-nagy.md", "compiler_of", "格罗皮乌斯曾要求莫霍利·纳吉与其合作编辑一套有关于包豪斯的系列丛书", "第21章 L267"]
+      - ["persons/lucia-moholy.md", "contributor_to", "其中许多照片都由莫霍利的第一任妻子路西娅（Lucia）拍摄", "第21章 L267"]
+    note: "「出版」是包豪斯把教学输出为公共知识的通道。"
+
+  - slug: "lucia-moholy"
+    type: "person"
+    title: "露西娅·莫霍利"
+    en: "Lucia Moholy"
+    sub_type: "photographer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-bauhausbucher"
+    role: "supporting_person"
+    loc: "第21章 L267"
+    desc: "莫霍利第一任妻子，包豪斯事件的持续记录者，丛书照片的主要拍摄者；后也在伊顿学校教授摄影。"
+    trans: {name_original: "Lucia Moholy", name_zh: "露西娅·莫霍利", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "摄影师", "角色": "包豪斯记录者", "后事": "伊顿学校摄影教师"}
+    tags: [ch21, person, germany, photography]
+    rel:
+      - ["publications/bauhausbucher.md", "contributor_to", "其中许多照片都由莫霍利的第一任妻子路西娅（Lucia）拍摄", "第21章 L267"]
+      - ["institutions/itten-school.md", "member_of", "莫霍利·纳吉的第一任妻子露西娅·莫霍利也在这里教授摄影", "第21章 L297"]
+    note: "薄卡。"
+
+  - slug: "toerten-housing"
+    type: "work"
+    title: "托腾住宅"
+    en: "Törten Housing Estate"
+    sub_type: "housing_estate"
+    sec: "ch21.S06"
+    topic: "ch21-s06-meyer-period"
+    role: "key_work"
+    loc: "第21章 L273"
+    desc: "格罗皮乌斯在德绍完成的标准化组件住宅，「虽然这座由标准化组件构成的建筑还存在结构问题」，其廉价高效模式却在德国建筑业普及。"
+    trans: {name_original: "Törten-Siedlung", name_zh: "托腾住宅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "格罗皮乌斯", "地点": "德绍", "方式": "标准化组件", "评价": "有结构问题但模式普及"}
+    tags: [ch21, work, germany, housing]
+    rel:
+      - ["persons/walter-gropius.md", "created_by", "建筑学院成为格罗皮乌斯在德绍完成托腾住宅（Törten housing）时最为重要的支撑者", "第21章 L273"]
+      - ["persons/hannes-meyer.md", "contributor_to", "建筑学院成为格罗皮乌斯在德绍完成托腾住宅（Törten housing）时最为重要的支撑者", "第21章 L273"]
+    note: "薄卡：与 S07 的新法兰克福形成两条住宅路线。"
+
+  - slug: "gustav-hassenpflug"
+    type: "person"
+    title: "古斯塔夫·哈森福鲁格"
+    en: "Gustav Hassenpflug"
+    sub_type: "furniture_designer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-meyer-period"
+    role: "minor_person"
+    loc: "第21章 L275"
+    desc: "家具设计师（1907—1997），用亚伯斯设计的模块单元制成木制折叠桌椅，是迈耶时期廉价家具的代表。"
+    trans: {name_original: "Gustav Hassenpflug", name_zh: "古斯塔夫·哈森福鲁格", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1907—1997", "身份": "家具设计师", "作品": "模块折叠桌椅"}
+    tags: [ch21, person, germany, furniture]
+    rel:
+      - ["terms/modular-furniture-system.md", "instantiates", "古斯塔夫·哈森福鲁格（Gustav Hassenpfug, 1907—1997）运用了约瑟夫·亚伯斯设计的模块单元制成的木制折叠桌椅", "第21章 L275"]
+    note: "薄卡。"
+
+  - slug: "hin-bredendieck"
+    type: "person"
+    title: "欣·布雷登迪克"
+    en: "Hin Bredendieck"
+    sub_type: "furniture_designer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-meyer-period"
+    role: "minor_person"
+    loc: "第21章 L275"
+    desc: "家具设计师（1904—1995），用钢管与胶合板设计折叠椅，1919 年后赴美任教（原文未记）。"
+    trans: {name_original: "Hin Bredendieck", name_zh: "欣·布雷登迪克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1995", "身份": "家具设计师", "作品": "钢管胶合板折叠椅"}
+    tags: [ch21, person, germany, furniture]
+    rel:
+      - ["persons/hannes-meyer.md", "associated_person", "欣·布雷登迪克（Hin Bredendieck, 1904—1995）运用钢管和胶合板设计的折叠椅", "第21章 L275"]
+    note: "薄卡：原文只一句。"
+
+  - slug: "people-apartment-1929"
+    type: "event"
+    title: "「人民公寓」展"
+    en: "People's Apartment"
+    sub_type: "exhibition"
+    sec: "ch21.S06"
+    topic: "ch21-s06-meyer-period"
+    role: "supporting_event"
+    loc: "第21章 L275"
+    desc: "1929 年莱比锡的包豪斯展览，把亲民家具陈列在起居室、卧室与厨房中；1930 年莫斯科展总结 1928—1930 年成果。"
+    trans: {name_original: "Volkswohnung", name_zh: "「人民公寓」展", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1929", "地点": "莱比锡", "内容": "起居室、卧室、厨房", "后续": "1930 莫斯科展"}
+    tags: [ch21, event, germany, exhibition]
+    rel:
+      - ["persons/hannes-meyer.md", "associated_person", "迈耶在一些展览中宣传了这些亲民的家具设计成果，第一次是在1929年的莱比锡城", "第21章 L275"]
+    note: "薄卡。"
+
+  - slug: "walter-pederhans"
+    type: "person"
+    title: "沃尔特·佩德汉斯"
+    en: "Walter Peterhans"
+    sub_type: "photographer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-meyer-period"
+    role: "minor_person"
+    loc: "第21章 L277"
+    desc: "工业与肖像摄影师（1897—1960），1929 年包豪斯摄影工作室的掌管者，擅长静物特写，主攻广告摄影。"
+    trans: {name_original: "Walter Peterhans", name_zh: "沃尔特·佩德汉斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1960", "身份": "摄影师", "专长": "静物特写、广告摄影"}
+    tags: [ch21, person, germany, photography]
+    rel:
+      - ["institutions/bauhaus-dessau.md", "member_of", "施密特的广告和印刷工作室得到了1929年成立的摄影工作室的支持", "第21章 L277"]
+    note: "原文拼作 Pederhans，通行作 Peterhans。"
+
+  - slug: "emil-rasch"
+    type: "person"
+    title: "埃米尔·拉施"
+    en: "Emil Rasch"
+    sub_type: "manufacturer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-meyer-period"
+    role: "minor_person"
+    loc: "第21章 L277"
+    desc: "墙纸生产商，委托舍佩尔的壁画工作室设计墙纸，第一年销售 450 万卷。"
+    trans: {name_original: "Emil Rasch", name_zh: "埃米尔·拉施", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "墙纸生产商", "委托": "舍佩尔壁画工作室", "业绩": "首年 450 万卷"}
+    tags: [ch21, person, germany, wallpaper]
+    rel:
+      - ["works/rasch-wallpaper.md", "commissioner_of", "受墙纸生产商埃米尔·拉施（Emil Rasch）委托而设计的这些墙纸有着精细的质地和与众不同的花纹", "第21章 L277"]
+    note: "薄卡。"
+
+  - slug: "rasch-wallpaper"
+    type: "work"
+    title: "拉施墙纸"
+    en: "Rasch wallpaper"
+    sub_type: "wallpaper"
+    sec: "ch21.S06"
+    topic: "ch21-s06-meyer-period"
+    role: "supporting_work"
+    loc: "第21章 L277"
+    desc: "舍佩尔壁画工作室为拉施设计的墙纸，质地精细、花纹独特，「仅在第一年就销售了450万卷」——迈耶时期最成功的商业运作。"
+    trans: {name_original: "Rasch-Tapeten", name_zh: "拉施墙纸", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "舍佩尔壁画工作室", "委托": "埃米尔·拉施", "销量": "首年 450 万卷"}
+    tags: [ch21, work, germany, wallpaper]
+    rel:
+      - ["persons/hinnerk-scheper.md", "created_by", "由汉尼克·舍佩尔率领的壁画工作室完成的墙纸设计", "第21章 L277"]
+      - ["persons/emil-rasch.md", "commissioned_by", "受墙纸生产商埃米尔·拉施（Emil Rasch）委托而设计的这些墙纸", "第21章 L277"]
+    note: "本章用「450 万卷」说明包豪斯进入大众市场的唯一一次成功。"
+
+  - slug: "bauhaus-brigade"
+    type: "event"
+    title: "包豪斯旅"
+    en: "Bauhaus Brigade"
+    sub_type: "delegation"
+    sec: "ch21.S06"
+    topic: "ch21-s06-meyer-period"
+    role: "supporting_event"
+    loc: "第21章 L279"
+    desc: "1930 年迈耶去职后带走的一部分学生，赴苏参加「斯大林第一个五年计划」中的建筑项目。"
+    trans: {name_original: "Bauhausbrigade", name_zh: "包豪斯旅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1930", "领队": "汉斯·迈耶", "去向": "苏联", "项目": "第一个五年计划"}
+    tags: [ch21, event, germany, soviet]
+    rel:
+      - ["persons/hannes-meyer.md", "associated_person", "他将一部分学生带去了苏联，这支被称作“包豪斯旅”（Bauhaus Brigade）的团队", "第21章 L279"]
+      - ["events/first-five-year-plan.md", "associated_event", "也以饱满的热情参加了“斯大林第一个五年计划”（Stalin's First Five-Year Plan）中一个充满野心的建筑项目", "第21章 L279"]
+    note: "与 ch20 的第一个五年计划构成跨章接口。"
+
+  - slug: "mies-van-der-rohe"
+    type: "person"
+    title: "米斯·凡·德·罗"
+    en: "Mies van der Rohe"
+    sub_type: "architect"
+    sec: "ch21.S06"
+    topic: "ch21-s06-mies-period"
+    role: "key_person"
+    loc: "第21章 L283"
+    desc: "建筑师（1886—1969），1930 年接任包豪斯第三任校长，把学校缩为「建筑＋室内设计」两域；主持魏森霍夫展、设计 MR10、巴塞罗那德国馆、布尔诺椅；1933 年 8 月关闭学校。"
+    trans: {name_original: "Mies van der Rohe", name_zh: "米斯·凡·德·罗", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1969", "身份": "建筑师、包豪斯第三任校长", "任期": "1930—1933", "作品": "MR10、巴塞罗那椅、布尔诺椅"}
+    tags: [ch21, person, germany, architecture]
+    rel:
+      - ["institutions/bauhaus-berlin.md", "operated_by", "建筑师米斯·凡·德·罗（Mies van der Rohe, 1886—1969）取代了迈耶的位置", "第21章 L283"]
+      - ["events/weissenhof-1927.md", "associated_event", "在建筑师米斯·凡·德·罗的主持下，魏森霍夫国际建筑展成为建筑设计中最先进思想的展示平台", "第21章 L330"]
+      - ["works/mr10-chair.md", "creator_of", "他提出了悬臂的构想并生产出了极为精美的镀铬钢管椅版本，这就是线条简单，且在椅面和靠背部分使用了黑色皮革或柳条的MR10型悬臂椅（图21.21）", "第21章 L345"]
+      - ["works/barcelona-chair.md", "creator_of", "还附加了两张以镀铬金属条为框架，并以皮革包覆坐垫及靠背的椅子", "第21章 L349"]
+    note: "本章对他的判语是「全然没有隐藏他对于廉价木质家具的反感」。"
+
+  - slug: "lilly-reich"
+    type: "person"
+    title: "丽丽·莱许"
+    en: "Lilly Reich"
+    sub_type: "interior_designer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-mies-period"
+    role: "supporting_person"
+    loc: "第21章 L285"
+    desc: "室内建筑师（1885—1947），1932 年起掌管包豪斯室内设计学院并兼纺织工作室主管；关注「如何为家庭提供价格合适的家具」。"
+    trans: {name_original: "Lilly Reich", name_zh: "丽丽·莱许", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1947", "身份": "室内建筑师", "职位": "室内设计学院与纺织工作室主管（1932 起）"}
+    tags: [ch21, person, germany, interior]
+    rel:
+      - ["institutions/bauhaus-berlin.md", "member_of", "自1932年起，室内建筑师丽丽·莱许（Lilly Reich, 1885—1947）掌管着这个部门", "第21章 L283"]
+    note: "本章把「价格合适的家具」这一议题归给她。"
+
+  - slug: "alfred-arndt"
+    type: "person"
+    title: "阿尔弗雷德·阿恩特"
+    en: "Alfred Arndt"
+    sub_type: "architect"
+    sec: "ch21.S06"
+    topic: "ch21-s06-mies-period"
+    role: "minor_person"
+    loc: "第21章 L285"
+    desc: "包豪斯学生（1896—1976），在室内设计研讨会中最早注意到独户住宅与家庭家具价格的问题。"
+    trans: {name_original: "Alfred Arndt", name_zh: "阿尔弗雷德·阿恩特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1976", "身份": "建筑师、包豪斯学生"}
+    tags: [ch21, person, germany, interior]
+    rel:
+      - ["institutions/bauhaus-berlin.md", "member_of", "最早注意到这个问题的是曾经的学生阿尔弗雷德·阿恩特（Alfred Arndt, 1896—1976）", "第21章 L285"]
+    note: "薄卡。"
+
+  - slug: "bauhaus-berlin"
+    type: "institution"
+    title: "柏林时期的包豪斯"
+    en: "The Bauhaus in Berlin"
+    sub_type: "school"
+    sec: "ch21.S06"
+    topic: "ch21-s06-mies-period"
+    role: "key_institution"
+    loc: "第21章 L285"
+    desc: "1932 年末德绍议会关闭包豪斯后，米斯把学校迁到柏林一间空置的电话工厂，1933 年 8 月关闭——第三次也是最后一次关闭。"
+    trans: {name_original: "Bauhaus Berlin", name_zh: "柏林时期的包豪斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"迁入": "1932 年末", "校址": "空置电话工厂", "关闭": "1933 年 8 月", "关闭者": "米斯"}
+    tags: [ch21, institution, germany, bauhaus]
+    rel:
+      - ["persons/mies-van-der-rohe.md", "operated_by", "米斯将学校搬到了柏林一间空置的电话工厂里，1933年8月，他不得不关闭了学校", "第21章 L285"]
+      - ["institutions/bauhaus-dessau.md", "successor_of", "在1932年年末，已经包含有众多纳粹党人的德绍议会关闭了包豪斯", "第21章 L285"]
+    note: "与 1924 年魏玛闭校、1932 年德绍闭校并列为三次终止。"
+
+  - slug: "christian-dell"
+    type: "person"
+    title: "克里斯汀·戴尔"
+    en: "Christian Dell"
+    sub_type: "designer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-other-schools"
+    role: "minor_person"
+    loc: "第21章 L289"
+    desc: "金属设计师（1893—1974），曾在包豪斯金属工作室任技术教员，后在法兰克福开展类似项目。"
+    trans: {name_original: "Christian Dell", name_zh: "克里斯汀·戴尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1974", "身份": "金属设计师、技术教员", "地点": "法兰克福"}
+    tags: [ch21, person, germany, metalwork]
+    rel:
+      - ["institutions/bauhaus-dessau.md", "member_of", "在法兰克福，曾在包豪斯金属工作室担任技术教员的克里斯汀·戴尔（Christian Dell, 1893—1974）开展了一个类似项目", "第21章 L289"]
+    note: "薄卡。"
+
+  - slug: "bernhard-pankok"
+    type: "person"
+    title: "伯恩哈德·潘科"
+    en: "Bernhard Pankok"
+    sub_type: "designer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-other-schools"
+    role: "minor_person"
+    loc: "第21章 L289"
+    desc: "前「青年风格」设计师（1872—1943），斯图加特艺术学院院长，在家居设计与版式设计中发展多个项目。"
+    trans: {name_original: "Bernhard Pankok", name_zh: "伯恩哈德·潘科", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1872—1943", "身份": "设计师、艺术学院院长", "地点": "斯图加特"}
+    tags: [ch21, person, germany, design_education]
+    rel:
+      - ["institutions/stuttgart-academy.md", "operated_by", "由前“青年风格（新艺术）”（Jugendstil）设计师伯恩哈德·潘科（Bernhard Pankok, 1872—1943）率领的艺术学院", "第21章 L289"]
+    note: "薄卡。"
+
+  - slug: "burg-giebichenstein"
+    type: "institution"
+    title: "哈雷艺术和设计学院"
+    en: "Burg Giebichenstein, Halle"
+    sub_type: "school"
+    sec: "ch21.S06"
+    topic: "ch21-s06-other-schools"
+    role: "key_institution"
+    loc: "第21章 L291"
+    desc: "1915 年创办于哈雷的设计学校，「与包豪斯关系最为紧密」；泰尔施创办，马克斯 1928 年任校长，奥特、迪克曼、弗里德兰德·维尔登海恩、廷佩尔在此任教。"
+    trans: {name_original: "Burg Giebichenstein", name_zh: "哈雷艺术和设计学院", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创办": "1915，哈雷", "创办人": "保罗·泰尔施", "校长": "马克斯（1928）", "关联": "耶钠玻璃、KPM 订单"}
+    tags: [ch21, institution, germany, design_education]
+    rel:
+      - ["persons/paul-tiersch.md", "created_by", "保罗·泰尔施（Paul Tiersch, 1879—1928）在创办这所学校时就试图通过大型的艺术项目和能够生产工业原型的工作室来实现制造联盟的理念", "第21章 L291"]
+      - ["persons/gerhard-marcks.md", "operated_by", "1928年，他成为该校的校长", "第21章 L291"]
+    note: "本章把它写成「包豪斯的姊妹校」。"
+
+  - slug: "paul-tiersch"
+    type: "person"
+    title: "保罗·泰尔施"
+    en: "Paul Thiersch"
+    sub_type: "architect"
+    sec: "ch21.S06"
+    topic: "ch21-s06-other-schools"
+    role: "minor_person"
+    loc: "第21章 L291"
+    desc: "建筑师（1879—1928），1915 年创办哈雷艺术和设计学院，以大型艺术项目与能生产工业原型的工作室实践制造联盟理念。"
+    trans: {name_original: "Paul Thiersch", name_zh: "保罗·泰尔施", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1879—1928", "身份": "建筑师、创办人"}
+    tags: [ch21, person, germany, design_education]
+    rel:
+      - ["institutions/burg-giebichenstein.md", "created_by", "保罗·泰尔施（Paul Tiersch, 1879—1928）在创办这所学校时", "第21章 L291"]
+    note: "原文拼作 Tiersch，通行作 Thiersch。"
+
+  - slug: "wolfgang-tuempel"
+    type: "person"
+    title: "沃尔夫冈·廷佩尔"
+    en: "Wolfgang Tümpel"
+    sub_type: "metal_designer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-other-schools"
+    role: "minor_person"
+    loc: "第21章 L295"
+    desc: "金属工作室出身的设计师（1903—1978），在灯具、碗、茶壶等金属产品上备受赞誉。"
+    trans: {name_original: "Wolfgang Tümpel", name_zh: "沃尔夫冈·廷佩尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1978", "身份": "金属设计师"}
+    tags: [ch21, person, germany, metalwork]
+    rel:
+      - ["institutions/burg-giebichenstein.md", "member_of", "另一位毕业于金属工作室的高才生沃尔夫冈·廷佩尔（Wolfgang Tümpel, 1903—1978）", "第21章 L295"]
+    note: "薄卡。"
+
+  - slug: "itten-school"
+    type: "institution"
+    title: "伊顿学校"
+    en: "Itten School"
+    sub_type: "school"
+    sec: "ch21.S06"
+    topic: "ch21-s06-other-schools"
+    role: "supporting_institution"
+    loc: "第21章 L297"
+    desc: "伊顿 1926 年在柏林开办的私立学校，为艺术、建筑、摄影、广告、时尚等提供基础艺术教育，课程根植于包豪斯基础课；教师含穆赫、帕普、恩波、露西娅。"
+    trans: {name_original: "Ittenschule", name_zh: "伊顿学校", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创办": "1926，柏林", "创办人": "约翰内斯·伊顿", "课程": "基础艺术教育", "教师": "穆赫、帕普、恩波、露西娅"}
+    tags: [ch21, institution, germany, design_education]
+    rel:
+      - ["persons/johannes-itten.md", "created_by", "1926年，他在柏林开办了自己的学校", "第21章 L297"]
+      - ["persons/georg-muche.md", "member_of", "教师团队包括在包豪斯就曾协助过伊顿讲授基础课程的乔格·穆赫", "第21章 L297"]
+    note: "私立学校把包豪斯基础课复制到校外的第一例。"
+
+  - slug: "gyula-pap"
+    type: "person"
+    title: "久洛·帕普"
+    en: "Gyula Pap"
+    sub_type: "designer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-other-schools"
+    role: "minor_person"
+    loc: "第21章 L297"
+    desc: "匈牙利设计师（1899—1983），曾在包豪斯随莫霍利学金属，后在伊顿学校任教。"
+    trans: {name_original: "Gyula Pap", name_zh: "久洛·帕普", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1983", "身份": "金属设计师、教师"}
+    tags: [ch21, person, hungary, metalwork]
+    rel:
+      - ["institutions/itten-school.md", "member_of", "其他的知名教师还包括曾在包豪斯跟随莫霍利·纳吉在金属工作室学习的久洛·帕普（Gyula Pap, 1899—1983）", "第21章 L297"]
+    note: "薄卡。"
+
+  - slug: "umbo"
+    type: "person"
+    title: "恩波（奥托·恩贝尔）"
+    en: "Umbo (Otto Umbehr)"
+    sub_type: "photographer"
+    sec: "ch21.S06"
+    topic: "ch21-s06-other-schools"
+    role: "minor_person"
+    loc: "第21章 L297"
+    desc: "摄影师（1902—1980），包豪斯出身，后为著名新闻摄影记者；在伊顿学校任教，也是《柏林画报》的摄影记者之一。"
+    trans: {name_original: "Umbo (Otto Umbehr)", name_zh: "恩波（奥托·恩贝尔）", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1980", "身份": "摄影师", "别名": "Umbo"}
+    tags: [ch21, person, germany, photography]
+    rel:
+      - ["institutions/itten-school.md", "member_of", "后来成为著名新闻摄影记者的恩波（又名奥托·恩贝尔，Otto Umbehr, 1902—1980）", "第21章 L297"]
+      - ["publications/berliner-illustrierte-zeitung.md", "contributor_to", "恩波（Umbo，又名奥托·恩贝尔 Otto Umbehr, 1902—1980）", "第21章 L447"]
+    note: "薄卡：一人横跨两节（教学与画报）。"
+
+  - slug: "riemann-schule"
+    type: "institution"
+    title: "黎曼学校"
+    en: "Riemann-Schule"
+    sub_type: "school"
+    sec: "ch21.S06"
+    topic: "ch21-s06-other-schools"
+    role: "supporting_institution"
+    loc: "第21章 L301"
+    desc: "黎曼夫妇 1902 年创办于柏林的实用美术学校，课程含时尚、海报、金属、舞台、纺织、动画与肖像摄影，最有特色的是橱窗展示；1920 年代晚期学生逾千人。"
+    trans: {name_original: "Riemann-Schule", name_zh: "黎曼学校", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创办": "1902，柏林", "创办人": "阿尔伯特与克拉拉·黎曼", "特色": "橱窗展示", "规模": "逾 1000 人"}
+    tags: [ch21, institution, germany, design_education]
+    rel:
+      - ["persons/albert-riemann.md", "created_by", "它由黎曼夫妇（Albert and Klara Riemann）创办于1902年", "第21章 L301"]
+      - ["institutions/deutscher-werkbund.md", "associated_institution", "学校与制造联盟保持了紧密的联系，学生们的许多设计成果也常常被联盟收录于年鉴中", "第21章 L301"]
+    note: "与包豪斯的「手工艺传统」形成差异：它靠非传统工艺领域发展。"
+
+  - slug: "albert-riemann"
+    type: "person"
+    title: "黎曼夫妇"
+    en: "Albert and Klara Riemann"
+    sub_type: "educator"
+    sec: "ch21.S06"
+    topic: "ch21-s06-other-schools"
+    role: "minor_person"
+    loc: "第21章 L301"
+    desc: "阿尔伯特与克拉拉·黎曼，1902 年在柏林创办黎曼学校，专做实用美术教育。"
+    trans: {name_original: "Albert and Klara Riemann", name_zh: "黎曼夫妇", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "教育者", "创办": "黎曼学校（1902）"}
+    tags: [ch21, person, germany, design_education]
+    rel:
+      - ["institutions/riemann-schule.md", "created_by", "它由黎曼夫妇（Albert and Klara Riemann）创办于1902年", "第21章 L301"]
+    note: "薄卡。"
+
+  - slug: "stuttgart-academy"
+    type: "institution"
+    title: "斯图加特艺术学院"
+    en: "Stuttgart Academy"
+    sub_type: "school"
+    sec: "ch21.S06"
+    topic: "ch21-s06-other-schools"
+    role: "supporting_institution"
+    loc: "第21章 L289"
+    desc: "潘科率领的斯图加特艺术学院，在家居设计与版式设计中发展起多个声势浩大的项目；施耐德勒后来在此教字体设计。"
+    trans: {name_original: "Kunstakademie Stuttgart", name_zh: "斯图加特艺术学院", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"院长": "伯恩哈德·潘科", "方向": "家居设计、版式设计", "字体教师": "施耐德勒"}
+    tags: [ch21, institution, germany, design_education]
+    rel:
+      - ["persons/bernhard-pankok.md", "operated_by", "由前“青年风格（新艺术）”（Jugendstil）设计师伯恩哈德·潘科（Bernhard Pankok, 1872—1943）率领的艺术学院", "第21章 L289"]
+    note: "薄卡。"
+
+  - slug: "britz-housing"
+    type: "work"
+    title: "布里茨住宅"
+    en: "Britz Housing Estate"
+    sub_type: "housing_estate"
+    sec: "ch21.S07"
+    topic: "ch21-s07-new-frankfurt"
+    role: "key_work"
+    loc: "第21章 L307"
+    desc: "陶特在柏林的马蹄形环状住宅群，被开放公共绿地围绕，由社会主义建筑组织（GEHAG）投资，为工薪阶层提供廉价都市住宅。"
+    trans: {name_original: "Hufeisensiedlung Britz", name_zh: "布里茨住宅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "布朗诺·陶特", "形态": "马蹄形环", "投资": "GEHAG", "对象": "工薪阶层"}
+    tags: [ch21, work, germany, housing]
+    rel:
+      - ["persons/bruno-taut.md", "created_by", "布朗诺·陶特将自己对大众表现主义的期望展现在了“布里茨住宅”这个大型项目中", "第21章 L307"]
+      - ["institutions/gehag.md", "commissioned_by", "社会主义建筑组织（GEHAG）在投资布里茨住宅时就希望能够为工薪阶层提供廉价的都市住宅", "第21章 L307"]
+    note: "柏林路线：表现主义的社会住宅。"
+
+  - slug: "gehag"
+    type: "institution"
+    title: "社会主义建筑组织"
+    en: "GEHAG"
+    sub_type: "housing_organization"
+    sec: "ch21.S07"
+    topic: "ch21-s07-new-frankfurt"
+    role: "supporting_institution"
+    loc: "第21章 L307"
+    desc: "投资布里茨住宅的建设组织，目标是为工薪阶层提供廉价都市住宅。"
+    trans: {name_original: "GEHAG", name_zh: "社会主义建筑组织", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "建设投资组织", "项目": "布里茨住宅"}
+    tags: [ch21, institution, germany, housing]
+    rel:
+      - ["works/britz-housing.md", "commissioner_of", "社会主义建筑组织（GEHAG）在投资布里茨住宅时", "第21章 L307"]
+    note: "薄卡。"
+
+  - slug: "neue-frankfurt"
+    type: "event"
+    title: "「新法兰克福」计划"
+    en: "The New Frankfurt"
+    sub_type: "urban_program"
+    sec: "ch21.S07"
+    topic: "ch21-s07-new-frankfurt"
+    role: "key_event"
+    loc: "第21章 L311"
+    desc: "恩斯特·梅在法兰克福组建的多学科设计团队（建筑师、规划师、家具设计师、图形设计师），以模块门窗、预制地板与混凝土墙板削减成本，并由广告、标识系统构成城市整体环境设计。"
+    trans: {name_original: "Das Neue Frankfurt", name_zh: "「新法兰克福」计划", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"主持": "恩斯特·梅", "手段": "模块化门窗、预制件、平顶", "延伸": "城市形象与标识系统"}
+    tags: [ch21, event, germany, urbanism]
+    rel:
+      - ["persons/ernst-may.md", "associated_person", "梅组建了一个名为“新法兰克福”（The New Frankfurt）的多学科设计团队", "第21章 L311"]
+      - ["works/frankfurt-kitchen.md", "includes_unit", "法兰克福厨房是这些公寓中的代表", "第21章 L319"]
+      - ["persons/walter-dexel.md", "associated_person", "图像设计师和画廊负责人沃尔特·德雷赛尔（Walter Dexel, 1890—1973）担任这一项目的设计顾问", "第21章 L328"]
+    note: "本章把它写成「市政作为总委托方」的完整案例。"
+
+  - slug: "ernst-may"
+    type: "person"
+    title: "恩斯特·梅"
+    en: "Ernst May"
+    sub_type: "architect"
+    sec: "ch21.S07"
+    topic: "ch21-s07-new-frankfurt"
+    role: "key_person"
+    loc: "第21章 L311"
+    desc: "建筑师、法兰克福市政建设负责人，「新法兰克福」计划的主持者；1925—1930 年率设计队伍赴苏参加马格尼托格尔斯克的新工业城市项目。"
+    trans: {name_original: "Ernst May", name_zh: "恩斯特·梅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "建筑师、市政建设负责人", "计划": "新法兰克福", "赴苏": "1925—1930 马格尼托格尔斯克"}
+    tags: [ch21, person, germany, urbanism]
+    rel:
+      - ["events/neue-frankfurt.md", "associated_event", "梅组建了一个名为“新法兰克福”（The New Frankfurt）的多学科设计团队", "第21章 L311"]
+      - ["persons/ferdinand-kramer.md", "associated_person", "他将建筑师费迪南·克莱默（Ferdinand Kramer, 1898—1985）带入了市政建设部门", "第21章 L313"]
+    note: "与包豪斯分属两条线：市政批量 vs 学校样板。"
+
+  - slug: "ferdinand-kramer"
+    type: "person"
+    title: "费迪南·克莱默"
+    en: "Ferdinand Kramer"
+    sub_type: "architect"
+    sec: "ch21.S07"
+    topic: "ch21-s07-new-frankfurt"
+    role: "supporting_person"
+    loc: "第21章 L313"
+    desc: "建筑师（1898—1985），被梅引入市政建设部门，与舒斯特一起设计标准化座椅、桌、壁橱；为城市幼儿园设计小尺寸儿童家具，1926 年设计「克莱默加热器」廉价铸铁熨斗。"
+    trans: {name_original: "Ferdinand Kramer", name_zh: "费迪南·克莱默", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1985", "身份": "建筑师、家具设计师", "作品": "标准家具、克莱默加热器"}
+    tags: [ch21, person, germany, furniture]
+    rel:
+      - ["events/neue-frankfurt.md", "contributor_to", "他将建筑师费迪南·克莱默（Ferdinand Kramer, 1898—1985）带入了市政建设部门", "第21章 L313"]
+      - ["works/kramer-heater.md", "creator_of", "1926年，他还设计了一款名为“克莱默加热器”（Kramer-Ofen）的廉价铸铁熨斗", "第21章 L313"]
+    note: "薄卡。"
+
+  - slug: "franz-schuster"
+    type: "person"
+    title: "弗兰兹·舒斯特"
+    en: "Franz Schuster"
+    sub_type: "architect"
+    sec: "ch21.S07"
+    topic: "ch21-s07-new-frankfurt"
+    role: "minor_person"
+    loc: "第21章 L313"
+    desc: "奥地利设计师（1892—1972），曾在法兰克福工艺美术学校短期学习建筑艺术，与克莱默共同创造廉价标准化家具。"
+    trans: {name_original: "Franz Schuster", name_zh: "弗兰兹·舒斯特", name_original_language: "Austrian", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1972", "身份": "设计师", "合作": "克莱默"}
+    tags: [ch21, person, austria, furniture]
+    rel:
+      - ["events/neue-frankfurt.md", "contributor_to", "他与克莱默一起创造了廉价的标准化座椅、桌子、壁橱和其他家具产品", "第21章 L313"]
+    note: "薄卡。"
+
+  - slug: "hausrat"
+    type: "institution"
+    title: "豪斯特"
+    en: "Hausrat"
+    sub_type: "municipal_company"
+    sec: "ch21.S07"
+    topic: "ch21-s07-new-frankfurt"
+    role: "supporting_institution"
+    loc: "第21章 L313"
+    desc: "法兰克福市政府设立的非营利性生产商，批量生产克莱默与舒斯特的标准化家具，以合理价格卖给新租户，并为失业木工与家具制造者提供工作。"
+    trans: {name_original: "Hausrat", name_zh: "豪斯特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "市政非营利生产商", "产品": "标准家具", "社会功能": "安置失业木工"}
+    tags: [ch21, institution, germany, furniture]
+    rel:
+      - ["persons/ferdinand-kramer.md", "associated_person", "这些以直线为主要形态的设计由市政府设立的非营利性生产商豪斯特（Hausrat）批量生产", "第21章 L313"]
+      - ["institutions/bayerische-hausrathilfe.md", "associated_institution", "巴伐利亚家居生活”（Bayerische Hausrathilfe）设计的一条批量化的家具生产流水线", "第21章 L332"]
+    note: "与「巴伐利亚家居生活」名称相近而实体不同。"
+
+  - slug: "frankfurt-register"
+    type: "publication"
+    title: "《法兰克福记录者》"
+    en: "Frankfurt Register"
+    sub_type: "catalogue"
+    sec: "ch21.S07"
+    topic: "ch21-s07-new-frankfurt"
+    role: "supporting_work"
+    loc: "第21章 L317"
+    desc: "市政府定期出版的家具目录，载录电灯、灯具配件、桌椅床等现代家具，鼓励居民用它装饰公寓。"
+    trans: {name_original: "Frankfurter Register", name_zh: "《法兰克福记录者》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"出版": "法兰克福市政府", "内容": "灯具、家具", "作用": "引导租户购置"}
+    tags: [ch21, publication, germany, furniture]
+    rel:
+      - ["institutions/hausrat.md", "published_by", "这本由市政府定期出版的目录载录着电灯、灯具配件以及桌椅、床和其他相关产品", "第21章 L317"]
+    note: "薄卡：目录作为「设计分发渠道」。"
+
+  - slug: "frankfurt-kitchen"
+    type: "work"
+    title: "法兰克福厨房"
+    en: "Frankfurt Kitchen"
+    sub_type: "interior"
+    sec: "ch21.S07"
+    topic: "ch21-s07-frankfurt-kitchen"
+    role: "key_work"
+    loc: "第21章 L319"
+    desc: "许特·利霍茨基 1926 年为「新法兰克福」住宅设计的厨房：以船上厨房为原型，砧板带垃圾桶、金属抽屉排、连续橱柜，把家务定义为「生产工作」；组件工厂预制、现场组装（图 21.20）。"
+    trans: {name_original: "Frankfurter Küche", name_zh: "法兰克福厨房", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "玛格丽特·许特·利霍茨基", "年份": "1926", "原型": "船上厨房", "面积": "约 6 平方米（原文未给）", "图版": "图 21.20"}
+    tags: [ch21, work, germany, kitchen]
+    rel:
+      - ["persons/grete-schutte-lihotzky.md", "created_by", "法兰克福厨房是这些公寓中的代表", "第21章 L319"]
+      - ["persons/christine-frederick.md", "influenced_by", "这一观点是受美国人凯瑟琳·比彻（Catherine Beecher）和克里斯汀·弗雷德里克（Christine Frederick）的激发", "第21章 L319"]
+      - ["persons/catherine-beecher.md", "influenced_by", "这一观点是受美国人凯瑟琳·比彻（Catherine Beecher）和克里斯汀·弗雷德里克（Christine Frederick）的激发", "第21章 L319"]
+    note: "本章最重要的单件作品：把家务当作工序来设计。"
+
+  - slug: "grete-schutte-lihotzky"
+    type: "person"
+    title: "玛格丽特·许特·利霍茨基"
+    en: "Grete Schütte-Lihotzky"
+    sub_type: "architect"
+    sec: "ch21.S07"
+    topic: "ch21-s07-frankfurt-kitchen"
+    role: "key_person"
+    loc: "第21章 L319"
+    desc: "奥地利建筑师（1897—2000，原文作 1897—2000，译者注指出通行名为 Margarete），受梅的社会愿景吸引到法兰克福，以效率研究为基础设计法兰克福厨房。"
+    trans: {name_original: "Grete Schütte-Lihotzky", name_zh: "玛格丽特·许特·利霍茨基", name_original_language: "Austrian", translation_status: "confirmed"}
+    fields: {"生卒": "1897—2000", "身份": "建筑师", "作品": "法兰克福厨房", "方法": "效率研究与工序动线"}
+    tags: [ch21, person, austria, kitchen]
+    rel:
+      - ["works/frankfurt-kitchen.md", "creator_of", "法兰克福厨房是这些公寓中的代表，其设计师玛格丽特·许特·利霍茨基", "第21章 L319"]
+    note: "原文译者注称通行名作 Margarete，本库从原文「玛格丽特」。"
+
+  - slug: "catherine-beecher"
+    type: "person"
+    title: "凯瑟琳·比彻"
+    en: "Catherine Beecher"
+    sub_type: "writer"
+    sec: "ch21.S07"
+    topic: "ch21-s07-frankfurt-kitchen"
+    role: "minor_person"
+    loc: "第21章 L319"
+    desc: "美国家政学作家，与弗雷德里克同为「效率化家居」观念的来源，影响了法兰克福厨房的设计。"
+    trans: {name_original: "Catherine Beecher", name_zh: "凯瑟琳·比彻", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "家政学作家", "影响": "法兰克福厨房"}
+    tags: [ch21, person, usa, domestic science]
+    rel:
+      - ["works/frankfurt-kitchen.md", "influenced", "这一观点是受美国人凯瑟琳·比彻（Catherine Beecher）和克里斯汀·弗雷德里克（Christine Frederick）的激发", "第21章 L319"]
+    note: "薄卡。"
+
+  - slug: "christine-frederick"
+    type: "person"
+    title: "克里斯汀·弗雷德里克"
+    en: "Christine Frederick"
+    sub_type: "writer"
+    sec: "ch21.S07"
+    topic: "ch21-s07-frankfurt-kitchen"
+    role: "minor_person"
+    loc: "第21章 L319"
+    desc: "美国效率化家居研究者，著《新家政：家庭管理中的效率研究》，1922 年德译后「收获了大批拥趸」；法兰克福厨房采用其船上厨房形式。"
+    trans: {name_original: "Christine Frederick", name_zh: "克里斯汀·弗雷德里克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "家政效率研究者", "著作": "《新家政》（1922 德译）", "影响": "法兰克福厨房的动线"}
+    tags: [ch21, person, usa, domestic science]
+    rel:
+      - ["works/frankfurt-kitchen.md", "influenced", "她的著作《新家政：家庭管理中的效率研究》（The New Housekeeping: Efficiency Studies in Home Management）在 1922 年被翻译成德语", "第21章 L319"]
+    note: "薄卡。"
+
+  - slug: "walter-dexel"
+    type: "person"
+    title: "沃尔特·德雷赛尔"
+    en: "Walter Dexel"
+    sub_type: "graphic_designer"
+    sec: "ch21.S07"
+    topic: "ch21-s07-city-image"
+    role: "supporting_person"
+    loc: "第21章 L328"
+    desc: "图像设计师与画廊负责人（1890—1973），「新法兰克福」的设计顾问，负责城市广告与户外灯光广告的位置规划。"
+    trans: {name_original: "Walter Dexel", name_zh: "沃尔特·德雷赛尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1973", "身份": "图像设计师、画廊负责人", "职责": "城市广告与灯光广告"}
+    tags: [ch21, person, germany, graphic_design]
+    rel:
+      - ["events/neue-frankfurt.md", "contributor_to", "图像设计师和画廊负责人沃尔特·德雷赛尔（Walter Dexel, 1890—1973）担任这一项目的设计顾问", "第21章 L328"]
+    note: "薄卡。"
+
+  - slug: "karl-peter-rohl"
+    type: "person"
+    title: "卡尔·彼得·罗尔"
+    en: "Karl Peter Röhl"
+    sub_type: "graphic_designer"
+    sec: "ch21.S07"
+    topic: "ch21-s07-city-image"
+    role: "minor_person"
+    loc: "第21章 L328"
+    desc: "艺术家（1890—1975），曾在包豪斯学习，为医疗行业不同专业设计了一套标准化公共识别系统。"
+    trans: {name_original: "Karl Peter Röhl", name_zh: "卡尔·彼得·罗尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1975", "身份": "艺术家、标识设计师", "作品": "医疗行业识别系统"}
+    tags: [ch21, person, germany, signage]
+    rel:
+      - ["events/neue-frankfurt.md", "contributor_to", "他为医疗行业的不同专业设计了一套标准化的公共识别系统", "第21章 L328"]
+    note: "薄卡：本章少见的「医院标识」案例。"
+
+  - slug: "robert-michel"
+    type: "person"
+    title: "罗伯特·米歇尔"
+    en: "Robert Michel"
+    sub_type: "artist"
+    sec: "ch21.S07"
+    topic: "ch21-s07-city-image"
+    role: "minor_person"
+    loc: "第21章 L328"
+    desc: "艺术家（1897—1983），在巨大的户外广告牌上绘制构成主义风格的画面。"
+    trans: {name_original: "Robert Michel", name_zh: "罗伯特·米歇尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1983", "身份": "艺术家", "作品": "构成主义户外广告牌"}
+    tags: [ch21, person, germany, advertising]
+    rel:
+      - ["events/neue-frankfurt.md", "contributor_to", "另一位艺术家罗伯特·米歇尔（Robert Michel, 1897—1983）则在巨大的户外广告牌上绘制了一幅构成主义风格的画面", "第21章 L328"]
+    note: "薄卡。"
+
+  - slug: "hans-leistikow"
+    type: "person"
+    title: "汉斯·莱斯蒂科"
+    en: "Hans Leistikow"
+    sub_type: "graphic_designer"
+    sec: "ch21.S07"
+    topic: "ch21-s07-city-image"
+    role: "minor_person"
+    loc: "第21章 L328"
+    desc: "法兰克福的城市图像设计师（1880—1962），监管从海报到书本封面的全部设计，并为「新法兰克福风格」的文化杂志做设计。"
+    trans: {name_original: "Hans Leistikow", name_zh: "汉斯·莱斯蒂科", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1880—1962", "身份": "城市图像设计师", "范围": "海报、书封、杂志"}
+    tags: [ch21, person, germany, graphic_design]
+    rel:
+      - ["events/neue-frankfurt.md", "contributor_to", "汉斯·莱斯蒂科（Hans Leistikow, 1880—1962）是城市的图像设计师，他负责了从海报到书本封面的设计监管工作", "第21章 L328"]
+    note: "薄卡。"
+
+  - slug: "weissenhof-1927"
+    type: "event"
+    title: "魏森霍夫国际建筑展"
+    en: "Weissenhof Estate exhibition"
+    sub_type: "exhibition"
+    sec: "ch21.S07"
+    topic: "ch21-s07-weissenhof"
+    role: "key_event"
+    loc: "第21章 L330"
+    desc: "1927 年斯图加特的住宅设计展，米斯主持；格罗皮乌斯、贝伦斯、柯布西耶、夏隆、布儒瓦等各建一栋，斯坦与乌德设计低收入联排——但原文判语是「这个展览并无任何社会议程」。"
+    trans: {name_original: "Weißenhofsiedlung", name_zh: "魏森霍夫国际建筑展", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1927", "地点": "斯图加特", "主持": "米斯·凡·德·罗", "参与者": "格罗皮乌斯、贝伦斯、柯布西耶、夏隆、布儒瓦、斯坦、乌德"}
+    tags: [ch21, event, germany, architecture]
+    rel:
+      - ["persons/mies-van-der-rohe.md", "associated_person", "在建筑师米斯·凡·德·罗的主持下，魏森霍夫国际建筑展成为建筑设计中最先进思想的展示平台", "第21章 L330"]
+      - ["persons/mart-stam.md", "contributor_to", "荷兰建筑师马特·斯坦（Mart Stam, 1899—1986）和J. J. P. 乌德琴（J. J. P. Oud, 1890—1963）为低收入群体设计的联排住宅", "第21章 L330"]
+      - ["persons/le-corbusier.md", "contributor_to", "如沃尔特·格罗皮乌斯、彼得·贝伦斯、勒·柯布西耶（Le Corbusier）", "第21章 L330"]
+    note: "与「新法兰克福」相对：一个无社会议程，一个有。"
+
+  - slug: "mart-stam"
+    type: "person"
+    title: "马特·斯坦"
+    en: "Mart Stam"
+    sub_type: "architect"
+    sec: "ch21.S07"
+    topic: "ch21-s07-steel-chairs"
+    role: "key_person"
+    loc: "第21章 L345"
+    desc: "荷兰建筑师（1899—1986），魏森霍夫的低收入联排设计者；第一把悬臂椅的设计者，其初版以带有弯头的煤气管构成，「初始迭代却是尴尬的」。"
+    trans: {name_original: "Mart Stam", name_zh: "马特·斯坦", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1986", "身份": "建筑师", "作品": "悬臂椅初版、低收入联排"}
+    tags: [ch21, person, netherlands, furniture]
+    rel:
+      - ["works/mr10-chair.md", "predecessor_of", "虽然马塞尔·布劳耶可以创造出第一把钢管椅，但荷兰建筑师马特·斯坦却是第一把悬臂椅的设计者", "第21章 L345"]
+      - ["events/weissenhof-1927.md", "contributor_to", "为低收入群体设计的联排住宅的存在", "第21章 L330"]
+    note: "本章不裁定发明权，只记归属链。"
+
+  - slug: "jjp-oud"
+    type: "person"
+    title: "J. J. P. 乌德"
+    en: "J. J. P. Oud"
+    sub_type: "architect"
+    sec: "ch21.S07"
+    topic: "ch21-s07-weissenhof"
+    role: "minor_person"
+    loc: "第21章 L330"
+    desc: "荷兰建筑师（1890—1963），魏森霍夫展中为低收入群体设计联排住宅。"
+    trans: {name_original: "J. J. P. Oud", name_zh: "J. J. P. 乌德", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1963", "身份": "建筑师", "参展": "低收入联排"}
+    tags: [ch21, person, netherlands, architecture]
+    rel:
+      - ["events/weissenhof-1927.md", "contributor_to", "荷兰建筑师马特·斯坦（Mart Stam, 1899—1986）和J. J. P. 乌德琴（J. J. P. Oud, 1890—1963）为低收入群体设计的联排住宅", "第21章 L330"]
+    note: "薄卡。"
+
+  - slug: "hans-scharoun"
+    type: "person"
+    title: "汉斯·夏隆"
+    en: "Hans Scharoun"
+    sub_type: "architect"
+    sec: "ch21.S07"
+    topic: "ch21-s07-weissenhof"
+    role: "minor_person"
+    loc: "第21章 L330"
+    desc: "德国建筑师（1893—1972），魏森霍夫展的参展建筑师之一。"
+    trans: {name_original: "Hans Scharoun", name_zh: "汉斯·夏隆", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1972", "身份": "建筑师", "参展": "魏森霍夫 1927"}
+    tags: [ch21, person, germany, architecture]
+    rel:
+      - ["events/weissenhof-1927.md", "contributor_to", "汉斯·夏隆（Hans Scharoun, 1893—1972）以及维克托·布儒瓦（Victor Bourgeois, 1897—1972）", "第21章 L330"]
+    note: "薄卡。"
+
+  - slug: "victor-bourgeois"
+    type: "person"
+    title: "维克托·布儒瓦"
+    en: "Victor Bourgeois"
+    sub_type: "architect"
+    sec: "ch21.S07"
+    topic: "ch21-s07-weissenhof"
+    role: "minor_person"
+    loc: "第21章 L330"
+    desc: "比利时建筑师（1897—1972），魏森霍夫展的参展建筑师之一。"
+    trans: {name_original: "Victor Bourgeois", name_zh: "维克托·布儒瓦", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1972", "身份": "建筑师", "参展": "魏森霍夫 1927"}
+    tags: [ch21, person, belgium, architecture]
+    rel:
+      - ["events/weissenhof-1927.md", "contributor_to", "以及维克托·布儒瓦（Victor Bourgeois, 1897—1972）", "第21章 L330"]
+    note: "薄卡。"
+
+  - slug: "adolf-schneck"
+    type: "person"
+    title: "阿道夫·施内克"
+    en: "Adolf Schneck"
+    sub_type: "designer"
+    sec: "ch21.S07"
+    topic: "ch21-s07-standard-furniture"
+    role: "supporting_person"
+    loc: "第21章 L334"
+    desc: "斯图加特工艺美术学校的家具设计师（1883—1971），主张只有主要配件才应标准化，为海勒劳工坊设计廉价家具流水线。"
+    trans: {name_original: "Adolf Schneck", name_zh: "阿道夫·施内克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1971", "身份": "家具设计师", "主张": "只标准化主要配件"}
+    tags: [ch21, person, germany, furniture]
+    rel:
+      - ["institutions/hellerau-workshops.md", "associated_institution", "他为之设计廉价家具流水线的海勒劳德国艺术与手工工坊", "第21章 L334"]
+      - ["terms/standardized-furniture.md", "popularizer_of", "施内克相信只有家具的主要配件才应当使用标准化的方式生产", "第21章 L334"]
+    note: "本章把他与「标准化＝媚俗」的判语绑在一起。"
+
+  - slug: "bayerische-hausrathilfe"
+    type: "institution"
+    title: "巴伐利亚家居生活"
+    en: "Bayerische Hausrathilfe"
+    sub_type: "organization"
+    sec: "ch21.S07"
+    topic: "ch21-s07-standard-furniture"
+    role: "supporting_institution"
+    loc: "第21章 L332"
+    desc: "德国南部的家居援助组织，施内克为其设计了一条批量化的家具生产流水线。"
+    trans: {name_original: "Bayerische Hausrathilfe", name_zh: "巴伐利亚家居生活", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地区": "德国南部", "委托": "施内克（家具流水线）"}
+    tags: [ch21, institution, germany, furniture]
+    rel:
+      - ["persons/adolf-schneck.md", "associated_person", "以及为德国南部的“巴伐利亚家居生活”（Bayerische Hausrathilfe）设计的一条批量化的家具生产流水线", "第21章 L332"]
+    note: "薄卡：与「豪斯特」（Hausrat）名称相近。"
+
+  - slug: "hellerau-workshops"
+    type: "institution"
+    title: "海勒劳德国艺术与手工工坊"
+    en: "Hellerau German Workshops"
+    sub_type: "workshop"
+    sec: "ch21.S07"
+    topic: "ch21-s07-standard-furniture"
+    role: "supporting_institution"
+    loc: "第21章 L341"
+    desc: "始自新艺术时期的工坊，1927 年采用机器生产并成为标准化家具生产的领军者；施内克为其设计廉价家具流水线。"
+    trans: {name_original: "Deutsche Werkstätten Hellerau", name_zh: "海勒劳德国艺术与手工工坊", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"起点": "新艺术时期", "转型": "1927 机器生产", "地位": "标准化家具领军者"}
+    tags: [ch21, institution, germany, furniture]
+    rel:
+      - ["persons/adolf-schneck.md", "associated_person", "1927年，这家采用了机器生产的工坊成为标准化家具生产中的领军者", "第21章 L341"]
+    note: "薄卡。"
+
+  - slug: "standardized-furniture"
+    type: "term"
+    title: "标准化家具"
+    en: "Standardized furniture"
+    sub_type: "production_principle"
+    sec: "ch21.S07"
+    topic: "ch21-s07-standard-furniture"
+    role: "supporting_term"
+    loc: "第21章 L334"
+    desc: "魏玛家具设计的两条路线之一：以标准框架、面板系统与配件标准化降低价格；施内克的名言是「并非所有的家具都是必要的……在此之下的标准化就是我们所说的媚俗」。"
+    trans: {name_original: "standardisierte Möbel", name_zh: "标准化家具", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"手段": "标准框架、面板系统、配件通用", "名言": "标准化就是我们所说的媚俗", "对手": "高端钢管家具"}
+    tags: [ch21, term, germany, furniture]
+    rel:
+      - ["persons/adolf-schneck.md", "popularized_by", "施内克相信只有家具的主要配件才应当使用标准化的方式生产", "第21章 L334"]
+      - ["terms/din-paper-sizes.md", "associated_work", "其成本缩减有赖于胶合板的使用，以及在一个标准化的框架和面板系统下合理地使用机器进行生产", "第21章 L343"]
+    note: "薄卡：与 DIN 的「倍数派生」逻辑同源。"
+
+  - slug: "mr10-chair"
+    type: "work"
+    title: "MR10 型悬臂椅"
+    en: "MR10 cantilever chair"
+    sub_type: "furniture"
+    sec: "ch21.S07"
+    topic: "ch21-s07-steel-chairs"
+    role: "key_work"
+    loc: "第21章 L345"
+    desc: "米斯据斯坦的悬臂构想做出的镀铬钢管椅，线条简单，椅面与靠背用黑色皮革或柳条（图 21.21）；1932 年起由托尼特生产。"
+    trans: {name_original: "MR10", name_zh: "MR10 型悬臂椅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "米斯·凡·德·罗", "年份": "1927", "材料": "镀铬钢管、皮革或柳条", "生产": "托尼特（1932 起）", "图版": "图 21.21"}
+    tags: [ch21, work, germany, furniture]
+    rel:
+      - ["persons/mies-van-der-rohe.md", "created_by", "他提出了悬臂的构想并生产出了极为精美的镀铬钢管椅版本，这就是线条简单，且在椅面和靠背部分使用了黑色皮革或柳条的MR10型悬臂椅（图21.21）", "第21章 L345"]
+      - ["persons/mart-stam.md", "derived_from", "不过这个模板却是米斯·凡·德·罗在魏森霍夫国际展的策划会议上由斯坦那里得到的灵感", "第21章 L345"]
+      - ["institutions/thonet.md", "published_by", "自1932年开始，托尼特继续生产米斯的部分设计，其中包括他的两件魏森霍夫椅", "第21章 L351"]
+    note: "本章把归属链写得极细：斯坦先做、米斯改良、托尼特量产。"
+
+  - slug: "cesca-chair"
+    type: "work"
+    title: "西斯卡椅"
+    en: "Cesca chair"
+    sub_type: "furniture"
+    sec: "ch21.S07"
+    topic: "ch21-s07-steel-chairs"
+    role: "supporting_work"
+    loc: "第21章 L347"
+    desc: "布劳耶 1928 年的悬臂结构椅：仅结构部分用钢管，靠背与椅面为黑色木材，藤条绷于框架上；与斯坦、米斯的设计都不同。"
+    trans: {name_original: "Cesca chair", name_zh: "西斯卡椅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "马塞尔·布劳耶", "年份": "1928", "材料": "钢管＋黑木＋藤", "区别": "结构部分用钢"}
+    tags: [ch21, work, germany, furniture]
+    rel:
+      - ["persons/marcel-breuer.md", "created_by", "1928年，马塞尔·布劳耶设计了具有个人视觉风格的悬臂结构，也就是“西斯卡椅”（the Cesca chair）", "第21章 L347"]
+    note: "薄卡：与 MR10 同类不同法。"
+
+  - slug: "barcelona-chair"
+    type: "work"
+    title: "巴塞罗那椅"
+    en: "Barcelona chair"
+    sub_type: "furniture"
+    sec: "ch21.S07"
+    topic: "ch21-s07-steel-chairs"
+    role: "supporting_work"
+    loc: "第21章 L349"
+    desc: "米斯 1929 年为巴塞罗那国际博览会德国馆设计的两张椅：镀铬金属条框架、皮革坐垫与靠背，配脚凳与十字金属支架玻璃咖啡桌。"
+    trans: {name_original: "Barcelona chair", name_zh: "巴塞罗那椅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "米斯·凡·德·罗", "年份": "1929", "场合": "巴塞罗那博览会德国馆", "材料": "镀铬金属条、皮革"}
+    tags: [ch21, work, germany, furniture]
+    rel:
+      - ["persons/mies-van-der-rohe.md", "creator_of", "当他在巴塞罗那国际博览会上设计德国馆时，还附加了两张以镀铬金属条为框架，并以皮革包覆坐垫及靠背的椅子", "第21章 L349"]
+    note: "薄卡。"
+
+  - slug: "brno-chair"
+    type: "work"
+    title: "布尔诺椅"
+    en: "Brno chair"
+    sub_type: "furniture"
+    sec: "ch21.S07"
+    topic: "ch21-s07-steel-chairs"
+    role: "supporting_work"
+    loc: "第21章 L349"
+    desc: "米斯为捷克斯洛伐克布尔诺图根德哈特住宅设计的椅：柔软皮革坐垫与靠背「巧妙地悬浮在半空中」，仅以一根镀铬金属扁条框架支撑。"
+    trans: {name_original: "Brno chair", name_zh: "布尔诺椅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "米斯·凡·德·罗", "场所": "图根德哈特住宅", "结构": "单根镀铬扁条悬臂"}
+    tags: [ch21, work, germany, furniture]
+    rel:
+      - ["persons/mies-van-der-rohe.md", "creator_of", "布尔诺椅（the Brno chair）巧妙地悬浮在半空中，仅以一根镀铬金属扁条制成的框架为支撑", "第21章 L349"]
+      - ["works/tugendhat-house.md", "located_at", "不久之后，米斯重新使用悬臂的概念为捷克斯洛伐克布尔诺市的图根德哈特住宅（the Tugendhat house in Brno）设计椅子", "第21章 L349"]
+    note: "薄卡。"
+
+  - slug: "tugendhat-house"
+    type: "work"
+    title: "图根德哈特住宅"
+    en: "Tugendhat House"
+    sub_type: "building"
+    sec: "ch21.S07"
+    topic: "ch21-s07-steel-chairs"
+    role: "supporting_work"
+    loc: "第21章 L349"
+    desc: "捷克斯洛伐克布尔诺的住宅，米斯为其设计布尔诺椅；本章只用它作「悬臂概念复用」的场所。"
+    trans: {name_original: "Haus Tugendhat", name_zh: "图根德哈特住宅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "布尔诺", "建筑师": "米斯·凡·德·罗", "关联": "布尔诺椅"}
+    tags: [ch21, work, czechoslovakia, architecture]
+    rel:
+      - ["persons/mies-van-der-rohe.md", "created_by", "为捷克斯洛伐克布尔诺市的图根德哈特住宅（the Tugendhat house in Brno）设计椅子", "第21章 L349"]
+    note: "薄卡。"
+
+  - slug: "andre-lurcat"
+    type: "person"
+    title: "安德烈·吕尔萨"
+    en: "André Lurçat"
+    sub_type: "architect"
+    sec: "ch21.S07"
+    topic: "ch21-s07-steel-chairs"
+    role: "minor_person"
+    loc: "第21章 L351"
+    desc: "法国建筑师（1894—1970），其钢管椅设计被托尼特采用。"
+    trans: {name_original: "André Lurçat", name_zh: "安德烈·吕尔萨", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1970", "身份": "建筑师", "关联": "托尼特钢管椅"}
+    tags: [ch21, person, france, architecture]
+    rel:
+      - ["institutions/thonet.md", "associated_person", "公司还采用了其他建筑师设计的钢管椅，如瑞士的勒·柯布西耶、法国的安德烈·吕尔萨（Andre Lurçat, 1894—1970）", "第21章 L351"]
+    note: "薄卡。"
+
+  - slug: "kramer-heater"
+    type: "work"
+    title: "克莱默加热器"
+    en: "Kramer-Ofen"
+    sub_type: "appliance"
+    sec: "ch21.S07"
+    topic: "ch21-s07-new-frankfurt"
+    role: "supporting_work"
+    loc: "第21章 L313"
+    desc: "克莱默 1926 年设计的廉价铸铁熨斗，由擅长加热产品的雨果·博世公司生产。"
+    trans: {name_original: "Kramer-Ofen", name_zh: "克莱默加热器", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "费迪南·克莱默", "年份": "1926", "生产": "雨果·博世公司", "材料": "铸铁"}
+    tags: [ch21, work, germany, appliance]
+    rel:
+      - ["persons/ferdinand-kramer.md", "creator_of", "1926年，他还设计了一款名为“克莱默加热器”（Kramer-Ofen）的廉价铸铁熨斗", "第21章 L313"]
+    note: "薄卡。"

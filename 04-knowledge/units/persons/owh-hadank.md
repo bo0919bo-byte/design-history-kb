@@ -50,6 +50,16 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: institutions/horch.md
+    relation_type: associated_institution
+    evidence: "1928 年，公司曾委托知名商业艺术家 O. W. H. 哈丹克（O. W. H. Hadank）设计汽车样式"
+    evidence_ref:
+      doc_id: world-design-history-ch21
+      source_file: 02-sources/world-design-history-ch21/full.md
+      location: "第21章 L211"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

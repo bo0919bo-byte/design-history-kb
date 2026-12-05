@@ -1,0 +1,1188 @@
+  - slug: "bauhaus"
+    type: "institution"
+    title: "包豪斯"
+    en: "The Bauhaus"
+    sub_type: "school"
+    sec: "ch21.S04"
+    topic: "ch21-s04-bauhaus-founding"
+    role: "key_institution"
+    loc: "第21章 L109"
+    desc: "1919 年由格罗皮乌斯在魏玛创立的设计学校，沿用凡·德·维尔德的校舍，以形式导师＋工作室导师双轨制与一年基础课为核心；1925 年迁德绍、1932 年被德绍议会关闭、1933 年 8 月在柏林关闭。"
+    trans: {name_original: "Staatliches Bauhaus", name_zh: "包豪斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创立": "1919 年 4 月，魏玛", "创始人": "沃尔特·格罗皮乌斯", "迁校": "1925 德绍、1932 柏林", "关闭": "1933 年 8 月", "制度": "形式导师＋工作室导师、一年基础课"}
+    tags: [ch21, institution, germany, bauhaus]
+    rel:
+      - ["persons/walter-gropius.md", "created_by", "1919年年初，当沃尔特·格罗皮乌斯仍然活跃于艺术工作者协会和德意志制造联盟时，他已是魏玛包豪斯的校长了", "第21章 L109"]
+      - ["terms/vorkurs.md", "includes_unit", "基础课是包豪斯教程中至关重要的一个环节", "第21章 L119"]
+      - ["terms/form-master.md", "includes_unit", "在每一个工作室中都配备了一位艺术家或“形式导师”", "第21章 L109"]
+      - ["publications/bauhaus-manifesto-1919.md", "associated_work", "在包豪斯成立宣言中，他展现了自己的乌托邦理想", "第21章 L111"]
+      - ["institutions/bauhaus-dessau.md", "successor_of", "仅仅一年之后，包豪斯在德绍复校", "第21章 L168"]
+    note: "本章两节（S04、S06）共用此卡，按时间线在两节写关系。"
+
+  - slug: "form-master"
+    type: "term"
+    title: "形式导师"
+    en: "Form Master"
+    sub_type: "teaching_role"
+    sec: "ch21.S04"
+    topic: "ch21-s04-bauhaus-founding"
+    role: "key_term"
+    loc: "第21章 L109"
+    desc: "包豪斯双轨制的半边：每个工作室配一位艺术家担任「形式导师」，与手工艺人式的「工作室导师」并列；其任务是「介绍新思想」，而非教技法。"
+    trans: {name_original: "Formmeister", name_zh: "形式导师", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"配对": "工作室导师（Werkstattmeister）", "职责": "介绍新思想", "后果": "两种背景造成的紧张氛围"}
+    tags: [ch21, term, germany, bauhaus]
+    rel:
+      - ["institutions/bauhaus.md", "part_of", "在每一个工作室中都配备了一位艺术家或“形式导师”", "第21章 L109"]
+      - ["terms/vorkurs.md", "associated_work", "形式导师的主要任务是介绍新思想", "第21章 L129"]
+    note: "与「工作室导师」成对；本章未给后者单独建卡。"
+
+  - slug: "lyonel-feininger"
+    type: "person"
+    title: "里奥奈尔·法宁格"
+    en: "Lyonel Feininger"
+    sub_type: "painter"
+    sec: "ch21.S04"
+    topic: "ch21-s04-bauhaus-founding"
+    role: "key_person"
+    loc: "第21章 L111"
+    desc: "画家（1871—1956），包豪斯教员，为《包豪斯宣言》封面创作木刻《社会主义大教堂》。"
+    trans: {name_original: "Lyonel Feininger", name_zh: "里奥奈尔·法宁格", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1871—1956", "身份": "画家、包豪斯教员", "作品": "宣言封面木刻"}
+    tags: [ch21, person, germany, bauhaus]
+    rel:
+      - ["works/feininger-cathedral-woodcut.md", "creator_of", "绘有社会主义大教堂的宣言封面是由包豪斯教员里奥奈尔·法宁格（Lyonel Feininger, 1871—1956）创作的木刻版画", "第21章 L111"]
+    note: "薄卡：本章只记这一件木刻。"
+
+  - slug: "feininger-cathedral-woodcut"
+    type: "work"
+    title: "《社会主义大教堂》木刻"
+    en: "Cathedral of Socialism (woodcut)"
+    sub_type: "print"
+    sec: "ch21.S04"
+    topic: "ch21-s04-bauhaus-founding"
+    role: "key_work"
+    loc: "第21章 L113"
+    desc: "法宁格 1919 年为《包豪斯宣言》封面所作木刻，画的是「由不同的手工业门类汇聚到一起后所呈现出来的伟大建筑奇迹」（图 21.07）。"
+    trans: {name_original: "Kathedrale des Sozialismus", name_zh: "《社会主义大教堂》木刻", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "里奥奈尔·法宁格", "年份": "1919", "用途": "宣言封面", "图版": "图 21.07"}
+    tags: [ch21, work, germany, bauhaus]
+    rel:
+      - ["persons/lyonel-feininger.md", "created_by", "绘有社会主义大教堂的宣言封面是由包豪斯教员里奥奈尔·法宁格（Lyonel Feininger, 1871—1956）创作的木刻版画（图21.07）", "第21章 L111"]
+      - ["publications/bauhaus-manifesto-1919.md", "part_of", "在包豪斯成立宣言中，他展现了自己的乌托邦理想", "第21章 L111"]
+    note: "包豪斯「大教堂」隐喻的视觉原型。"
+
+  - slug: "oskar-schlemmer"
+    type: "person"
+    title: "奥斯卡·施莱默"
+    en: "Oskar Schlemmer"
+    sub_type: "artist"
+    sec: "ch21.S04"
+    topic: "ch21-s04-masters"
+    role: "key_person"
+    loc: "第21章 L113"
+    desc: "艺术家（1888—1943），包豪斯教员，1922 年设计包豪斯校徽；1923 年接管剧场工作室，此前短期供职壁画及雕塑工作室；德绍时期继续主持戏剧工作室。"
+    trans: {name_original: "Oskar Schlemmer", name_zh: "奥斯卡·施莱默", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1943", "身份": "艺术家、剧场工作室主持", "作品": "包豪斯校徽"}
+    tags: [ch21, person, germany, bauhaus]
+    rel:
+      - ["works/bauhaus-signet.md", "creator_of", "1922年，由奥斯卡·施莱默（Oskar Schlemmer）创作的环绕着学校名称的人物侧面头像成为包豪斯的校徽", "第21章 L113"]
+      - ["institutions/bauhaus.md", "member_of", "在1923年接管学校的剧场工作室之前，施莱默短暂地供职于壁画及雕塑工作室", "第21章 L131"]
+    note: "校徽一直沿用至最终闭校。"
+
+  - slug: "bauhaus-signet"
+    type: "work"
+    title: "包豪斯校徽"
+    en: "Bauhaus signet"
+    sub_type: "logo"
+    sec: "ch21.S04"
+    topic: "ch21-s04-bauhaus-founding"
+    role: "supporting_work"
+    loc: "第21章 L113"
+    desc: "施莱默 1922 年创作的「环绕着学校名称的人物侧面头像」，成为包豪斯校徽并沿用至闭校（图 21.08）。"
+    trans: {name_original: "Bauhaus-Signet", name_zh: "包豪斯校徽", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "奥斯卡·施莱默", "年份": "1922", "图版": "图 21.08", "沿用": "至闭校"}
+    tags: [ch21, work, germany, bauhaus]
+    rel:
+      - ["persons/oskar-schlemmer.md", "created_by", "由奥斯卡·施莱默（Oskar Schlemmer）创作的环绕着学校名称的人物侧面头像成为包豪斯的校徽，并沿用至最终闭校（图21.08）", "第21章 L113"]
+    note: "薄卡：一件「机构识别」的最早样本。"
+
+  - slug: "johannes-itten"
+    type: "person"
+    title: "约翰内斯·伊顿"
+    en: "Johannes Itten"
+    sub_type: "educator"
+    sec: "ch21.S04"
+    topic: "ch21-s04-vorkurs-itten"
+    role: "key_person"
+    loc: "第21章 L119"
+    desc: "瑞士艺术家（1888—1967），包豪斯基础课的创立者，以对比理论、材质练习与自然写生训练「完人」；崇拜拜火教（Mazdaznan），影响食堂改素食；1923 年离开，1926 年在柏林开办自己的学校。"
+    trans: {name_original: "Johannes Itten", name_zh: "约翰内斯·伊顿", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1967", "身份": "艺术家、基础课教师", "理论": "对比理论", "后事": "1926 柏林伊顿学校"}
+    tags: [ch21, person, switzerland, bauhaus]
+    rel:
+      - ["terms/vorkurs.md", "creator_of", "瑞士艺术家约翰内斯·伊顿（Johannes Itten, 1888—1967）被格罗皮乌斯聘请来担任这门课程的教学工作", "第21章 L119"]
+      - ["institutions/bauhaus.md", "member_of", "莫霍利·纳吉取代了伊顿，后者并未在教学中展现出对格罗皮乌斯办学理念的支持", "第21章 L137"]
+      - ["institutions/itten-school.md", "created_by", "1926年，他在柏林开办了自己的学校", "第21章 L297"]
+    note: "原文对其评价是「更倾向于培养纯正的艺术家而非从手工艺或应用艺术的角度去训练学生」。"
+
+  - slug: "vorkurs"
+    type: "term"
+    title: "基础课"
+    en: "Vorkurs (preliminary course)"
+    sub_type: "curriculum"
+    sec: "ch21.S04"
+    topic: "ch21-s04-vorkurs-itten"
+    role: "key_term"
+    loc: "第21章 L119"
+    desc: "包豪斯的一年制预备课程，以对比理论、材质练习、自然写生与名画分析训练视觉词汇，是学生进入工作室前的共同基础；此后成为全世界设计教育的基本单位。"
+    trans: {name_original: "Vorkurs", name_zh: "基础课", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创立": "1919，伊顿", "内容": "对比理论、材质练习、自然写生", "目标": "「完人」", "后续": "莫霍利与亚伯斯共同承担（1925 后）"}
+    tags: [ch21, term, germany, bauhaus]
+    rel:
+      - ["persons/johannes-itten.md", "created_by", "贯穿有无数练习的基础课程是伊顿对比理论的中心", "第21章 L121"]
+      - ["institutions/bauhaus.md", "part_of", "基础课是包豪斯教程中至关重要的一个环节，它为学生们进入专业工作室打下了基础", "第21章 L119"]
+      - ["terms/form-master.md", "associated_work", "最终，带着丰富的视觉词汇进入工作室，并能够胜任多元材质的设计任务", "第21章 L127"]
+    note: "与 ch20 的 Vkhutemas 基础课为跨章对照：同一制度在两国的两种命运。"
+
+  - slug: "benita-otte"
+    type: "person"
+    title: "贝妮塔·奥特"
+    en: "Benita Otte"
+    sub_type: "textile_designer"
+    sec: "ch21.S04"
+    topic: "ch21-s04-vorkurs-itten"
+    role: "supporting_person"
+    loc: "第21章 L127"
+    desc: "编织工作室学生（1892—1976），其手工编织地毯展现纤维、色彩、形状与质感的对比互补；后随马克斯赴哈雷吉比兴施泰因掌管纺织工作室。"
+    trans: {name_original: "Benita Otte", name_zh: "贝妮塔·奥特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1976", "身份": "编织设计师", "作品": "儿童房小地毯（1923）", "后事": "哈雷纺织工作室"}
+    tags: [ch21, person, germany, textile]
+    rel:
+      - ["works/otte-carpet.md", "creator_of", "编织工作室中的学生贝妮塔·奥特（Benita Otte, 1892—1976）创作的样式复杂的手工编织地毯", "第21章 L127"]
+      - ["institutions/burg-giebichenstein.md", "member_of", "奥特掌管着纺织工作室，她在这里开设的课程更倾向于开放式的艺术实验", "第21章 L295"]
+    note: "她是基础课成效的证据型人物（地毯即练习成果）。"
+
+  - slug: "otte-carpet"
+    type: "work"
+    title: "儿童房小地毯"
+    en: "Child's room rug"
+    sub_type: "textile"
+    sec: "ch21.S04"
+    topic: "ch21-s04-vorkurs-itten"
+    role: "supporting_work"
+    loc: "第21章 L127"
+    desc: "奥特 1923 年的手工编织地毯，展现纤维、色彩、形状与质感的对比及互补关系（图 21.09）。"
+    trans: {name_original: "Kinderzimmer-Teppich", name_zh: "儿童房小地毯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "贝妮塔·奥特", "年份": "1923", "图版": "图 21.09", "要点": "对比与互补关系"}
+    tags: [ch21, work, germany, textile]
+    rel:
+      - ["persons/benita-otte.md", "created_by", "编织工作室中的学生贝妮塔·奥特（Benita Otte, 1892—1976）创作的样式复杂的手工编织地毯中充分地展现了纤维、色彩、形状和质感之间的对比及互补关系（图21.09）", "第21章 L127"]
+    note: "薄卡。"
+
+  - slug: "gerhard-marcks"
+    type: "person"
+    title: "格哈德·马克斯"
+    en: "Gerhard Marcks"
+    sub_type: "sculptor"
+    sec: "ch21.S04"
+    topic: "ch21-s04-masters"
+    role: "key_person"
+    loc: "第21章 L129"
+    desc: "表现主义雕塑家（1889—1981），包豪斯陶器工作室形式导师；1925 年赴哈雷吉比兴施泰因，1928 年任校长，与华根菲尔德合作设计辛特拉咖啡壶。"
+    trans: {name_original: "Gerhard Marcks", name_zh: "格哈德·马克斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1981", "身份": "雕塑家、陶器工作室形式导师", "后事": "哈雷校长（1928）"}
+    tags: [ch21, person, germany, ceramic]
+    rel:
+      - ["institutions/bauhaus.md", "member_of", "在表现主义雕塑家格哈德·马克斯（Gerhard Marcks, 1889—1981）麾下工作的学生们完成的陶器作品", "第21章 L129"]
+      - ["institutions/burg-giebichenstein.md", "member_of", "魏玛时期的陶器工作室主管格哈德·马克斯前往哈雷艺术和设计学院任教，1928年，他成为该校的校长", "第21章 L291"]
+      - ["works/sintrax-coffee-pot.md", "creator_of", "马克思在哈雷艺校与威廉·华根菲尔德一起为耶钠玻璃制品公司（Jena Glass Company）设计了那款著名的辛特拉咖啡渗滤壶", "第21章 L291"]
+    note: "本章把他写成「陶器—玻璃」两栖。"
+
+  - slug: "georg-muche"
+    type: "person"
+    title: "乔格·穆赫"
+    en: "Georg Muche"
+    sub_type: "painter"
+    sec: "ch21.S04"
+    topic: "ch21-s04-masters"
+    role: "supporting_person"
+    loc: "第21章 L131"
+    desc: "画家（1895—1986／1987，原文两处不一），编织工作室形式导师并协助伊顿基础课；霍恩街住宅的设计者。"
+    trans: {name_original: "Georg Muche", name_zh: "乔格·穆赫", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1986（L131）／1895—1987（L160）", "身份": "画家、编织工作室形式导师", "作品": "霍恩街住宅"}
+    tags: [ch21, person, germany, bauhaus]
+    rel:
+      - ["institutions/bauhaus.md", "member_of", "穆赫是编织工作室的形式导师，他也曾协助过伊顿教授基础课", "第21章 L131"]
+      - ["works/haus-am-horn.md", "creator_of", "乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍运用了德国当时最新的材料和厨房设备", "第21章 L160"]
+    note: "生卒年两说并存，见 parsing_notes 与译者注。"
+
+  - slug: "paul-klee"
+    type: "person"
+    title: "保罗·克利"
+    en: "Paul Klee"
+    sub_type: "painter"
+    sec: "ch21.S04"
+    topic: "ch21-s04-masters"
+    role: "key_person"
+    loc: "第21章 L131"
+    desc: "瑞士画家（1879—1940），包豪斯教员，其基础设计课程是伊顿基础课的补充；著有《写生教学》。"
+    trans: {name_original: "Paul Klee", name_zh: "保罗·克利", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1879—1940", "身份": "画家、包豪斯教员", "著作": "《写生教学》"}
+    tags: [ch21, person, switzerland, bauhaus]
+    rel:
+      - ["institutions/bauhaus.md", "member_of", "瑞士画家保罗·克利（Paul Klee, 1879—1940），他教授的基础设计课程是对伊顿基础课程的补充", "第21章 L131"]
+      - ["publications/bauhausbucher.md", "contributor_to", "其中包括保罗·克利的《写生教学》（Pedagogical Sketchbook）", "第21章 L267"]
+    note: "薄卡：本章未展开其教学法细节。"
+
+  - slug: "moholy-nagy"
+    type: "person"
+    title: "拉兹洛·莫霍利·纳吉"
+    en: "László Moholy-Nagy"
+    sub_type: "artist"
+    sec: "ch21.S04"
+    topic: "ch21-s04-moholy-metal"
+    role: "key_person"
+    loc: "第21章 L139"
+    desc: "匈牙利艺术家（1895—1946），1923 年接替伊顿主持基础课并成为金属工作室形式导师，「第一位对工业设计产生浓厚兴趣的教员」；倡导照明设计、新版式与丛书封面，与格罗皮乌斯合编包豪斯丛书。"
+    trans: {name_original: "László Moholy-Nagy", name_zh: "拉兹洛·莫霍利·纳吉", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1946（原文未给）", "身份": "艺术家、金属工作室形式导师", "到校": "1923", "主张": "摄影是新海报艺术的核心"}
+    tags: [ch21, person, hungary, bauhaus]
+    rel:
+      - ["institutions/bauhaus.md", "member_of", "莫霍利·纳吉接管了伊顿的基础课程，并成为金属工作室的形式导师", "第21章 L139"]
+      - ["terms/vorkurs.md", "contributor_to", "莫霍利·纳吉接管了伊顿的基础课程", "第21章 L139"]
+      - ["publications/bauhausbucher.md", "creator_of", "这套丛书将全面地介绍包豪斯，其中既包括包豪斯教师们的思想与理念", "第21章 L267"]
+      - ["terms/new-typography.md", "popularizer_of", "他还在图册中发表了一篇名为《新版式》（The New Typography）的随笔", "第21章 L166"]
+    note: "原文判语：「第一位对工业设计产生浓厚兴趣的教员」（L139）。"
+
+  - slug: "marianne-brandt"
+    type: "person"
+    title: "玛瑞安·布兰德"
+    en: "Marianne Brandt"
+    sub_type: "designer"
+    sec: "ch21.S04"
+    topic: "ch21-s04-moholy-metal"
+    role: "key_person"
+    loc: "第21章 L139"
+    desc: "金属工作室「唯一的女性」（1893—1983），与同学用圆环、半球等几何形体设计茶壶、水罐与果盘；其床头灯「康登」由莱比锡康汀·马修公司量产。"
+    trans: {name_original: "Marianne Brandt", name_zh: "玛瑞安·布兰德", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1983", "身份": "金属工作室设计师", "代表作": "康登台灯（1928）"}
+    tags: [ch21, person, germany, metalwork]
+    rel:
+      - ["institutions/bauhaus.md", "member_of", "工作室内唯一的女性，玛瑞安·布兰德（Marianne Brandt, 1893—1983）与其他学生一起", "第21章 L139"]
+      - ["works/kandem-lamp.md", "creator_of", "莱比锡城的康汀·马修（Körting & Matthiesen）公司生产了布兰德的知名设计——床头灯“康登”（Kandem）", "第21章 L243"]
+    note: "本章两次写到她：一次作为学生、一次作为量产设计者。"
+
+  - slug: "karl-jacob-jucker"
+    type: "person"
+    title: "卡尔·雅各布·尤克尔"
+    en: "Karl Jacob Jucker"
+    sub_type: "designer"
+    sec: "ch21.S04"
+    topic: "ch21-s04-moholy-metal"
+    role: "minor_person"
+    loc: "第21章 L141"
+    desc: "金属工作室学生（1902—1997），试图设计可移动式灯具，与华根菲尔德合作完成台灯（图 21.10）。"
+    trans: {name_original: "Karl Jacob Jucker", name_zh: "卡尔·雅各布·尤克尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1997", "身份": "金属工作室学生"}
+    tags: [ch21, person, germany, metalwork]
+    rel:
+      - ["works/wagenfeld-lamp.md", "creator_of", "卡尔·雅各布·尤克尔（Karl Jacob Jucker, 1902—1997）试图设计出一种可移动式的灯具", "第21章 L141"]
+    note: "薄卡。"
+
+  - slug: "wilhelm-wagenfeld"
+    type: "person"
+    title: "威廉·华根菲尔德"
+    en: "Wilhelm Wagenfeld"
+    sub_type: "designer"
+    sec: "ch21.S04"
+    topic: "ch21-s04-moholy-metal"
+    role: "key_person"
+    loc: "第21章 L141"
+    desc: "金属工作室学生（原文作 1889—1949，译者注更正为 1900—1990）；与尤克尔合作设计台灯（图 21.10），后为耶钠玻璃与肖特设计器皿，并在哈雷与马克斯合作辛特拉壶。"
+    trans: {name_original: "Wilhelm Wagenfeld", name_zh: "威廉·华根菲尔德", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1990（原文误作 1889—1949）", "身份": "金属／玻璃设计师", "作品": "台灯、辛特拉壶、肖特茶具"}
+    tags: [ch21, person, germany, metalwork]
+    rel:
+      - ["works/wagenfeld-lamp.md", "creator_of", "他与威廉·华根菲尔德（Wilhelm Wagenfeld, 1889—1949，译者注：后文标记他的生卒年为1900—1990应为正确的，此处原文可能是作者的笔误）合作设计出的台灯", "第21章 L141"]
+      - ["works/sintrax-coffee-pot.md", "creator_of", "格哈德·马克斯（Gerhard Marcks, 1889—1981）与莫霍利·纳吉金属工作室中的学生威廉·华根菲尔德（Wilhelm Wagenfeld, 1900—1990）为耶钠玻璃厂设计了一件玻璃咖啡壶", "第21章 L180"]
+    note: "原文生卒年自相矛盾，按译者注取 1900—1990。"
+
+  - slug: "wagenfeld-lamp"
+    type: "work"
+    title: "包豪斯台灯"
+    en: "Bauhaus table lamp"
+    sub_type: "lighting"
+    sec: "ch21.S04"
+    topic: "ch21-s04-moholy-metal"
+    role: "key_work"
+    loc: "第21章 L141"
+    desc: "尤克尔与华根菲尔德 1924 年设计的台灯：环形金属底座、管状灯柱、半球状灯罩，运用莫霍利的几何设计语言（图 21.10）。"
+    trans: {name_original: "Bauhaus-Tischleuchte", name_zh: "包豪斯台灯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "尤克尔、华根菲尔德", "年份": "1924", "构造": "环形底座＋管状灯柱＋半球灯罩", "图版": "图 21.10"}
+    tags: [ch21, work, germany, lighting]
+    rel:
+      - ["persons/wilhelm-wagenfeld.md", "created_by", "他与威廉·华根菲尔德（Wilhelm Wagenfeld, 1889—1949，译者注：后文标记他的生卒年为1900—1990应为正确的，此处原文可能是作者的笔误）合作设计出的台灯", "第21章 L141"]
+      - ["persons/karl-jacob-jucker.md", "created_by", "卡尔·雅各布·尤克尔（Karl Jacob Jucker, 1902—1997）试图设计出一种可移动式的灯具", "第21章 L141"]
+    note: "包豪斯灯具家族的起点。"
+
+  - slug: "sommerfeld-house"
+    type: "work"
+    title: "萨默菲尔德别墅"
+    en: "Sommerfeld House"
+    sub_type: "building"
+    sec: "ch21.S04"
+    topic: "ch21-s04-sommerfeld-house"
+    role: "key_work"
+    loc: "第21章 L143"
+    desc: "1921 年格罗皮乌斯为柏林木材商萨默菲尔德设计的别墅：回收柚木决定原始面貌，施密特做雕花外梁与门窗墙、亚伯斯做彩色玻璃、布劳耶做大厅家具。"
+    trans: {name_original: "Haus Sommerfeld", name_zh: "萨默菲尔德别墅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "格罗皮乌斯", "年份": "1921", "材料": "回收柚木", "参与者": "施密特、亚伯斯、布劳耶"}
+    tags: [ch21, work, germany, architecture]
+    rel:
+      - ["persons/walter-gropius.md", "created_by", "他在为柏林木材商阿道夫·萨默菲尔德（Adolf Sommerfield）设计的别墅中", "第21章 L143"]
+      - ["persons/joost-schmidt.md", "contributor_to", "约斯特·施密特（Joost Schmidt, 1893—1948）设计了雕花外梁及室内的门与墙", "第21章 L148"]
+      - ["persons/josef-albers.md", "contributor_to", "有着细密图案的彩色玻璃画则由约瑟夫·亚伯斯（Josef Albers, 1888—1976）设计", "第21章 L148"]
+    note: "包豪斯「整体委托」的第一次演练。"
+
+  - slug: "joost-schmidt"
+    type: "person"
+    title: "约斯特·施密特"
+    en: "Joost Schmidt"
+    sub_type: "graphic_designer"
+    sec: "ch21.S04"
+    topic: "ch21-s04-sommerfeld-house"
+    role: "key_person"
+    loc: "第21章 L164"
+    desc: "包豪斯学生后为教员（1893—1948），萨默菲尔德别墅的雕花外梁与门窗墙设计者、1923 年展览海报作者（彩图07）；迈耶时期负责雕塑工作室与广告印刷实验室，为容克斯与 I.G. 法尔本做设计。"
+    trans: {name_original: "Joost Schmidt", name_zh: "约斯特·施密特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1948", "身份": "平面设计师、教员", "作品": "1923 年展览海报、别墅木作"}
+    tags: [ch21, person, germany, bauhaus]
+    rel:
+      - ["works/schmidt-1923-poster.md", "creator_of", "伊顿的对比关系理论在约斯特·施密特为1923年展览所做的海报中得到了明确的展示", "第21章 L164"]
+      - ["institutions/bauhaus.md", "member_of", "在迈耶的管理下，包豪斯曾经的学生约斯特·施密特成为雕塑工作室的负责人", "第21章 L277"]
+    note: "原文称其海报风格为「施密特式结构」。"
+
+  - slug: "josef-albers"
+    type: "person"
+    title: "约瑟夫·亚伯斯"
+    en: "Josef Albers"
+    sub_type: "artist"
+    sec: "ch21.S04"
+    topic: "ch21-s04-sommerfeld-house"
+    role: "supporting_person"
+    loc: "第21章 L229"
+    desc: "艺术家（1888—1976），萨默菲尔德别墅彩色玻璃设计者；德绍时期与莫霍利共担基础课，创造以十个造型模块为基础的「作文体」。"
+    trans: {name_original: "Josef Albers", name_zh: "约瑟夫·亚伯斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1976", "身份": "艺术家、基础课教师", "实验": "作文体（combination writing）"}
+    tags: [ch21, person, germany, bauhaus]
+    rel:
+      - ["institutions/bauhaus.md", "member_of", "莫霍利·纳吉和之前的学生约瑟夫·亚伯斯（Joseph Albers, 1888—1976）共同承担基础课程", "第21章 L229"]
+      - ["terms/combination-writing.md", "creator_of", "约瑟夫·亚伯斯创造了他的“作文体”（combination writing）", "第21章 L265"]
+    note: "薄卡：本章只记其玻璃与字体两事。"
+
+  - slug: "marcel-breuer"
+    type: "person"
+    title: "马塞尔·布劳耶"
+    en: "Marcel Breuer"
+    sub_type: "designer"
+    sec: "ch21.S04"
+    topic: "ch21-s04-sommerfeld-house"
+    role: "key_person"
+    loc: "第21章 L150"
+    desc: "匈牙利籍家具工作室学生（1902—1981），早期受非洲与匈牙利民间艺术影响，后转里特维尔德式线形结构；1925 年瓦西里椅、1928 年西斯卡椅；德绍时期掌管家具工作室，「标准家具」公司合伙人。"
+    trans: {name_original: "Marcel Breuer", name_zh: "马塞尔·布劳耶", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1981", "身份": "家具设计师", "作品": "瓦西里椅（1925）、西斯卡椅（1928）", "公司": "标准家具"}
+    tags: [ch21, person, hungary, furniture]
+    rel:
+      - ["works/breuer-chair-1922.md", "creator_of", "这一点很明显地表现在了他1922年设计的一把樱桃木座椅上", "第21章 L150"]
+      - ["works/wassily-chair.md", "creator_of", "早期德绍时代影响最为深远的一件作品当属1925年由马塞尔·布劳耶设计的瓦西里椅", "第21章 L239"]
+      - ["works/cesca-chair.md", "creator_of", "1928年，马塞尔·布劳耶设计了具有个人视觉风格的悬臂结构，也就是“西斯卡椅”（the Cesca chair）", "第21章 L347"]
+    note: "本章把「学生—工作室导师—公司合伙人」三段写在一起。"
+
+  - slug: "breuer-chair-1922"
+    type: "work"
+    title: "布劳耶 1922 年樱桃木椅"
+    en: "Breuer cherrywood chair, 1922"
+    sub_type: "furniture"
+    sec: "ch21.S04"
+    topic: "ch21-s04-sommerfeld-house"
+    role: "supporting_work"
+    loc: "第21章 L150"
+    desc: "布劳耶 1922 年设计的樱桃木座椅，采用里特维尔德式线形结构，但以织物取代木板做椅面与靠背（图 21.11）。"
+    trans: {name_original: "Kirschbaumstuhl, 1922", name_zh: "布劳耶 1922 年樱桃木椅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "马塞尔·布劳耶", "年份": "1922", "材料": "樱桃木、织物", "图版": "图 21.11"}
+    tags: [ch21, work, germany, furniture]
+    rel:
+      - ["persons/marcel-breuer.md", "created_by", "这一点很明显地表现在了他1922年设计的一把樱桃木座椅上", "第21章 L150"]
+      - ["persons/gerrit-rietveld.md", "influenced_by", "他的兴趣点很快就转移到了荷兰家具设计师格里特·里特维尔德（Gerrit Rietveld）所倡导的简约型风格上", "第21章 L150"]
+    note: "薄卡：里特维尔德影响的第一个证据。"
+
+  - slug: "gerrit-rietveld"
+    type: "person"
+    title: "格里特·里特维尔德"
+    en: "Gerrit Rietveld"
+    sub_type: "designer"
+    sec: "ch21.S04"
+    topic: "ch21-s04-sommerfeld-house"
+    role: "supporting_person"
+    loc: "第21章 L150"
+    desc: "荷兰家具设计师，其「简约型风格」与线形结构影响了布劳耶 1922 年的樱桃木椅。"
+    trans: {name_original: "Gerrit Rietveld", name_zh: "格里特·里特维尔德", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"身份": "家具设计师", "国家": "荷兰", "影响": "布劳耶早期家具"}
+    tags: [ch21, person, netherlands, furniture]
+    rel:
+      - ["persons/marcel-breuer.md", "influenced", "他的兴趣点很快就转移到了荷兰家具设计师格里特·里特维尔德（Gerrit Rietveld）所倡导的简约型风格上", "第21章 L150"]
+    note: "薄卡：本章只记其影响关系。"
+
+  - slug: "haus-am-horn"
+    type: "work"
+    title: "霍恩街住宅"
+    en: "Haus am Horn"
+    sub_type: "building"
+    sec: "ch21.S04"
+    topic: "ch21-s04-haus-am-horn"
+    role: "key_work"
+    loc: "第21章 L158"
+    desc: "1923 年包豪斯展览的样板房：穆赫设计、迈耶协助，用当时最新的材料与厨房设备，家具几乎全部出自工作室，是「廉价型大批量产品设计范本」。"
+    trans: {name_original: "Haus am Horn", name_zh: "霍恩街住宅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "乔格·穆赫（迈耶协助）", "年份": "1923", "性质": "展览样板房", "设备": "荧光灯管、瓷砖、暖气、厨房容器"}
+    tags: [ch21, work, germany, architecture]
+    rel:
+      - ["persons/georg-muche.md", "created_by", "乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍运用了德国当时最新的材料和厨房设备", "第21章 L160"]
+      - ["persons/marcel-breuer.md", "contributor_to", "来自家具工作室的马塞尔·布劳耶和埃里希·迪克曼（Erich Dieckmann, 1896—1944）为住宅设计了现代风格的家具作品", "第21章 L160"]
+      - ["persons/alma-buscher.md", "contributor_to", "她为“霍恩街住宅”儿童房所做的设计并非简单地将成人家具缩小", "第21章 L162"]
+    note: "与 S07 的法兰克福厨房构成「样板房 vs 市政批量」的对照。"
+
+  - slug: "erich-dieckmann"
+    type: "person"
+    title: "埃里希·迪克曼"
+    en: "Erich Dieckmann"
+    sub_type: "furniture_designer"
+    sec: "ch21.S04"
+    topic: "ch21-s04-haus-am-horn"
+    role: "minor_person"
+    loc: "第21章 L160"
+    desc: "家具工作室设计师（1896—1944），霍恩街住宅现代家具作者之一；后随马克斯赴哈雷掌管家具工作室，专做木与悬臂钢家具。"
+    trans: {name_original: "Erich Dieckmann", name_zh: "埃里希·迪克曼", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1944", "身份": "家具设计师", "后事": "哈雷家具工作室"}
+    tags: [ch21, person, germany, furniture]
+    rel:
+      - ["works/haus-am-horn.md", "contributor_to", "来自家具工作室的马塞尔·布劳耶和埃里希·迪克曼（Erich Dieckmann, 1896—1944）为住宅设计了现代风格的家具作品", "第21章 L160"]
+      - ["institutions/burg-giebichenstein.md", "member_of", "迪克曼管理着家具工作室，他所有的设计都是用木材或悬臂钢制成的家具", "第21章 L295"]
+    note: "薄卡。"
+
+  - slug: "alma-buscher"
+    type: "person"
+    title: "阿尔玛·布赫"
+    en: "Alma Buscher"
+    sub_type: "furniture_designer"
+    sec: "ch21.S04"
+    topic: "ch21-s04-haus-am-horn"
+    role: "supporting_person"
+    loc: "第21章 L162"
+    desc: "家具工作室唯一的女学生（1899—1944），专注儿童实木家具与玩具，为霍恩街住宅儿童房设计模块化系统，后由包豪斯投放市场。"
+    trans: {name_original: "Alma Buscher", name_zh: "阿尔玛·布赫", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1944", "身份": "家具设计师", "方法": "模块化设计系统"}
+    tags: [ch21, person, germany, furniture]
+    rel:
+      - ["works/haus-am-horn.md", "contributor_to", "她为“霍恩街住宅”儿童房所做的设计并非简单地将成人家具缩小", "第21章 L162"]
+      - ["terms/modular-furniture-system.md", "creator_of", "而是使用模块化的设计系统来充分释放儿童自由玩耍和想象的天性", "第21章 L162"]
+    note: "本章唯一的女性家具设计者。"
+
+  - slug: "modular-furniture-system"
+    type: "term"
+    title: "模块化儿童家具系统"
+    en: "Modular children's furniture system"
+    sub_type: "system"
+    sec: "ch21.S04"
+    topic: "ch21-s04-haus-am-horn"
+    role: "supporting_term"
+    loc: "第21章 L162"
+    desc: "布赫为霍恩街住宅儿童房设计的模块化系统，以可组合的实木件释放儿童玩耍与想象，而非把成人家具缩小；该系统后来被包豪斯投放市场。"
+    trans: {name_original: "Modulares Kindermöbelsystem", name_zh: "模块化儿童家具系统", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "阿尔玛·布赫", "原理": "模块组合", "后续": "包豪斯投放市场"}
+    tags: [ch21, term, germany, furniture]
+    rel:
+      - ["persons/alma-buscher.md", "created_by", "而是使用模块化的设计系统来充分释放儿童自由玩耍和想象的天性，这一系统后来也被包豪斯投放到了市场上", "第21章 L162"]
+    note: "薄卡。"
+
+  - slug: "schmidt-1923-poster"
+    type: "work"
+    title: "1923 年包豪斯展览海报"
+    en: "Bauhaus exhibition poster, 1923"
+    sub_type: "poster"
+    sec: "ch21.S04"
+    topic: "ch21-s04-1923-exhibition"
+    role: "key_work"
+    loc: "第21章 L164"
+    desc: "施密特为 1923 年包豪斯展览所作海报，以伊顿的对比理论组织造型、质感、尺寸与色调，手绘折中主义字母紧密环绕，形成「施密特式结构」（彩图07）。"
+    trans: {name_original: "Bauhaus-Ausstellungsplakat 1923", name_zh: "1923 年包豪斯展览海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "约斯特·施密特", "年份": "1923", "图版": "彩图07", "风格": "手绘折中主义字母"}
+    tags: [ch21, work, germany, poster]
+    rel:
+      - ["persons/joost-schmidt.md", "created_by", "伊顿的对比关系理论在约斯特·施密特为1923年展览所做的海报中得到了明确的展示", "第21章 L164"]
+      - ["persons/johannes-itten.md", "influenced_by", "伊顿的对比关系理论在约斯特·施密特为1923年展览所做的海报中得到了明确的展示，这是一种在多种组合元素，如造型、质感、尺寸和色调中追求协调感的理念", "第21章 L164"]
+    note: "原文称其「展示了手工业者与图形设计之间碰撞出来的火花」。"
+
+  - slug: "bayer-1923-catalogue"
+    type: "work"
+    title: "1923 年展览图册封面"
+    en: "Bauhaus exhibition catalogue cover, 1923"
+    sub_type: "cover"
+    sec: "ch21.S04"
+    topic: "ch21-s04-1923-exhibition"
+    role: "key_work"
+    loc: "第21章 L166"
+    desc: "拜耳以巨大无衬线标题、蓝红交替字母设计的展览图册封面，呈现鲜明现代风格，与施密特的手绘海报形成校内两条路线（彩图08）。"
+    trans: {name_original: "Ausstellungskatalog, Titelblatt 1923", name_zh: "1923 年展览图册封面", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "赫伯特·拜耳", "年份": "1923", "手法": "无衬线巨标题、蓝红交替", "图版": "彩图08"}
+    tags: [ch21, work, germany, typography]
+    rel:
+      - ["persons/herbert-bayer.md", "creator_of", "较之而言，拜耳使用巨大的无衬线字体标题创造了一种具有鲜明现代风格的封面形式，这些字母都被交替地涂上了蓝色与红色（彩图08）", "第21章 L166"]
+      - ["persons/moholy-nagy.md", "contributor_to", "莫霍利·纳吉设计的内页再现了凡·杜斯伯格和李西茨基页面设计的理性范式", "第21章 L166"]
+    note: "与施密特海报同场对照：手绘 vs 无衬线。"
+
+  - slug: "fritz-hesse"
+    type: "person"
+    title: "弗里茨·赫西"
+    en: "Fritz Hesse"
+    sub_type: "politician"
+    sec: "ch21.S04"
+    topic: "ch21-s04-closure-weimar"
+    role: "supporting_person"
+    loc: "第21章 L168"
+    desc: "德绍市长，1925 年将包豪斯接到德绍，因其「创建现代化工业城市的梦想」需要这所学校。"
+    trans: {name_original: "Fritz Hesse", name_zh: "弗里茨·赫西", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "德绍市长", "动作": "1925 年接包豪斯复校"}
+    tags: [ch21, person, germany, politics]
+    rel:
+      - ["institutions/bauhaus-dessau.md", "associated_institution", "因为弗里茨·赫西（Fritz Hesse）市长清楚地意识到，包豪斯的出现能够为他实现创建现代化工业城市的梦想起到重要的辅助作用", "第21章 L168"]
+    note: "薄卡。"
+
+  - slug: "bauhaus-dessau"
+    type: "institution"
+    title: "德绍包豪斯"
+    en: "The Bauhaus in Dessau"
+    sub_type: "school"
+    sec: "ch21.S04"
+    topic: "ch21-s04-closure-weimar"
+    role: "key_institution"
+    loc: "第21章 L168"
+    desc: "1925 年在德绍复校的包豪斯，由市政府出资兴建校舍；格罗皮乌斯、迈耶、米斯三任校长时期均在此，1932 年末被德绍议会关闭。"
+    trans: {name_original: "Bauhaus Dessau", name_zh: "德绍包豪斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"复校": "1925", "出资": "德绍市政府", "校舍": "1926 年完工", "关闭": "1932 年末"}
+    tags: [ch21, institution, germany, bauhaus]
+    rel:
+      - ["persons/fritz-hesse.md", "associated_person", "因为弗里茨·赫西（Fritz Hesse）市长清楚地意识到", "第21章 L168"]
+      - ["works/bauhaus-building-dessau.md", "associated_work", "通过萨默菲尔德别墅和霍恩街住宅的设计经验，格罗皮乌斯将所有的工作室都整合在了由德绍市政府出资兴建的包豪斯校舍中", "第21章 L235"]
+      - ["institutions/bauhaus.md", "successor_of", "仅仅一年之后，包豪斯在德绍复校", "第21章 L168"]
+    note: "与 `institutions/bauhaus` 为同一学校的两段，本章分列以便挂节。"
+
+  - slug: "form-ohne-ornament-1924"
+    type: "event"
+    title: "「无装饰的形式」展"
+    en: "Form ohne Ornament"
+    sub_type: "exhibition"
+    sec: "ch21.S05"
+    topic: "ch21-s05-form-ohne-ornament"
+    role: "key_event"
+    loc: "第21章 L172"
+    desc: "1924 年德意志制造联盟组织的展览，展品无论机器生产或手工制作都没有装饰；它标志着联盟告别战后的表现主义理想，转向新写实主义。"
+    trans: {name_original: "Form ohne Ornament", name_zh: "「无装饰的形式」展", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"主办": "德意志制造联盟", "年份": "1924", "主张": "无装饰、简约形式", "后果": "新写实主义成为主流"}
+    tags: [ch21, event, germany, exhibition]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "associated_institution", "在这一年，德意志制造联盟组织了一场名为“无装饰的形式”（Form ohne Ornament）展", "第21章 L172"]
+      - ["terms/neue-sachlichkeit.md", "predecessor_of", "这次展览已经明确地显示出制造联盟正在逐渐摆脱战后的即时表现主义理想，转而支持被称作“新写实主义”（Neue Sachlichkeit）的理性审美观念", "第21章 L172"]
+    note: "本章把它当作 1924—1929 年设计基调的转折点。"
+
+  - slug: "neue-sachlichkeit"
+    type: "term"
+    title: "新写实主义"
+    en: "Neue Sachlichkeit (New Objectivity)"
+    sub_type: "movement"
+    sec: "ch21.S05"
+    topic: "ch21-s05-form-ohne-ornament"
+    role: "key_term"
+    loc: "第21章 L172"
+    desc: "1924 年道威斯计划至 1929 年崩盘之间「进步艺术、设计与建筑的标志性理念」：以简约形式与理性审美取代表现主义。"
+    trans: {name_original: "Neue Sachlichkeit", name_zh: "新写实主义", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"时段": "1924—1929", "特征": "理性审美、简约形式", "对照": "表现主义"}
+    tags: [ch21, term, germany, modernism]
+    rel:
+      - ["events/form-ohne-ornament-1924.md", "successor_of", "从1924年道威斯计划实施到1929年美国股市崩盘的几年间，这已成为进步艺术、设计与建筑的标志性理念", "第21章 L172"]
+      - ["institutions/deutscher-werkbund.md", "associated_institution", "这次展览已经明确地显示出制造联盟正在逐渐摆脱战后的即时表现主义理想", "第21章 L172"]
+    note: "与 ch17 的「机器美学」相连，但更强调「事务性」而非风格。"
+
+  - slug: "siemens"
+    type: "institution"
+    title: "西门子"
+    en: "Siemens & Halske"
+    sub_type: "company"
+    sec: "ch21.S05"
+    topic: "ch21-s05-rationalization"
+    role: "supporting_institution"
+    loc: "第21章 L174"
+    desc: "以电话商业起家、后扩展到小家电的德国公司，与 AEG 竞争；其「普罗多斯」流水线产品简洁实用却「并不具备良好的品质」，因为缺少贝伦斯式设计指导。"
+    trans: {name_original: "Siemens & Halske", name_zh: "西门子", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"起点": "电话", "扩展": "小家电", "流水线": "普罗多斯（Protos）", "缺失": "设计指导"}
+    tags: [ch21, institution, germany, industry]
+    rel:
+      - ["works/protos-line.md", "operated_by", "这家公司有一条名为“普罗多斯”（Protos）的流水线", "第21章 L174"]
+      - ["institutions/aeg.md", "associated_institution", "成为通用电气公司的竞争对手", "第21章 L174"]
+    note: "本章用它反证「设计指导」这一角色的价值。"
+
+  - slug: "protos-line"
+    type: "work"
+    title: "普罗多斯产品线"
+    en: "Protos line"
+    sub_type: "product_line"
+    sec: "ch21.S05"
+    topic: "ch21-s05-rationalization"
+    role: "supporting_work"
+    loc: "第21章 L174"
+    desc: "西门子旗下生产电炉、吸尘器、多士炉、热水器、洗衣机与熨斗的流水线；产品「简洁实用，却并不具备良好的品质」。"
+    trans: {name_original: "Protos", name_zh: "普罗多斯产品线", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"所属": "西门子", "品类": "电炉、吸尘器、多士炉、热水器、洗衣机、熨斗", "评价": "简洁实用但品质不佳"}
+    tags: [ch21, work, germany, appliance]
+    rel:
+      - ["institutions/siemens.md", "operated_by", "这家公司有一条名为“普罗多斯”（Protos）的流水线，生产包括电子炉灶、真空吸尘器、多士炉、电热水器、洗衣机和电熨斗在内的产品", "第21章 L174"]
+    note: "薄卡：与 AEG 的贝伦斯时代形成品质对照。"
+
+  - slug: "german-standards-committee"
+    type: "institution"
+    title: "德国标准委员会"
+    en: "German Standards Committee"
+    sub_type: "standards_body"
+    sec: "ch21.S05"
+    topic: "ch21-s05-din-standard"
+    role: "key_institution"
+    loc: "第21章 L176"
+    desc: "1916 年为军用设备设定制作标准而成立，战后把标准扩展到零部件与全部制造业，出版「德国工业标准」（DIN）。"
+    trans: {name_original: "Ausschuss für Einheiten und Formelgrößen", name_zh: "德国标准委员会", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1916", "起因": "军用设备标准", "产物": "DIN 标准"}
+    tags: [ch21, institution, germany, standard]
+    rel:
+      - ["terms/din-paper-sizes.md", "created_by", "该委员会成立于1916年，起初是为了在军用设备的生产中设定制作标准", "第21章 L176"]
+      - ["institutions/deutscher-werkbund.md", "associated_institution", "这项合理化运动由德国标准委员会所倡导，他们在全国范围内推行效率方案及标准化生产", "第21章 L176"]
+    note: "本章「制度决定形式」的关键机构。"
+
+  - slug: "din-paper-sizes"
+    type: "term"
+    title: "DIN 纸张标准尺寸"
+    en: "DIN paper sizes"
+    sub_type: "standard"
+    sec: "ch21.S05"
+    topic: "ch21-s05-din-standard"
+    role: "key_term"
+    loc: "第21章 L176"
+    desc: "「德国工业标准」（DIN）在图形设计中最大的影响：以基本单位为母本、按倍数派生不同纸张尺寸，使版面从「画家决定」变成「倍数决定」。"
+    trans: {name_original: "DIN-Formate", name_zh: "DIN 纸张标准尺寸", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"母本": "基本单位", "机制": "倍数派生", "影响": "版面比例标准化"}
+    tags: [ch21, term, germany, standard]
+    rel:
+      - ["institutions/german-standards-committee.md", "created_by", "为此所出版的一系列工业标准被称为“德国工业标准”或称“DIN”，它在图形设计中最大的影响就是引入了纸张的标准尺寸", "第21章 L176"]
+      - ["terms/new-typography.md", "influenced", "这样就可以以一个基本单位为母本，通过改变倍数来获得不同尺寸的产品", "第21章 L176"]
+    note: "本章未给具体尺寸（如 A4），不补外部数据。"
+
+  - slug: "sintrax-coffee-pot"
+    type: "work"
+    title: "辛特拉咖啡壶"
+    en: "Sintrax coffee pot"
+    sub_type: "glassware"
+    sec: "ch21.S05"
+    topic: "ch21-s05-glass-ceramics"
+    role: "key_work"
+    loc: "第21章 L180"
+    desc: "马克斯与华根菲尔德为耶钠玻璃厂设计的玻璃咖啡壶，塑性外形令人想起马克斯学生的陶瓷造型（图 21.12）；1925—1930 年间在哈雷完成。"
+    trans: {name_original: "Sintrax-Kaffeekanne", name_zh: "辛特拉咖啡壶", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "马克斯、华根菲尔德", "委托": "耶钠玻璃厂", "时段": "1925—1930", "图版": "图 21.12"}
+    tags: [ch21, work, germany, glassware]
+    rel:
+      - ["persons/gerhard-marcks.md", "created_by", "为耶钠玻璃厂设计了一件玻璃咖啡壶", "第21章 L180"]
+      - ["institutions/jena-glass.md", "associated_institution", "为耶钠玻璃厂设计了一件玻璃咖啡壶", "第21章 L180"]
+    note: "本章同一件作品在 S05 与 S06 各出现一次（魏玛与哈雷的叙述线索）。"
+
+  - slug: "jena-glass"
+    type: "institution"
+    title: "耶钠玻璃厂"
+    en: "Jena Glass Company"
+    sub_type: "company"
+    sec: "ch21.S05"
+    topic: "ch21-s05-glass-ceramics"
+    role: "supporting_institution"
+    loc: "第21章 L180"
+    desc: "生产辛特拉咖啡壶的玻璃厂，委托马克斯与华根菲尔德设计器皿。"
+    trans: {name_original: "Jenaer Glaswerk", name_zh: "耶钠玻璃厂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"产品": "耐热玻璃器皿", "委托": "辛特拉壶"}
+    tags: [ch21, institution, germany, glass]
+    rel:
+      - ["works/sintrax-coffee-pot.md", "associated_work", "为耶钠玻璃厂设计了一件玻璃咖啡壶", "第21章 L180"]
+    note: "薄卡。"
+
+  - slug: "schott"
+    type: "institution"
+    title: "肖特公司"
+    en: "Schott"
+    sub_type: "company"
+    sec: "ch21.S05"
+    topic: "ch21-s05-glass-ceramics"
+    role: "supporting_institution"
+    loc: "第21章 L186"
+    desc: "华根菲尔德继续为其设计玻璃器皿的公司，代表产品是一件茶具与一件可在其他物品中煮蛋的三杯线夹。"
+    trans: {name_original: "Schott", name_zh: "肖特公司", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"产品": "玻璃器皿", "设计": "华根菲尔德"}
+    tags: [ch21, institution, germany, glass]
+    rel:
+      - ["persons/wilhelm-wagenfeld.md", "associated_person", "华根菲尔德继续为肖特公司设计玻璃器皿", "第21章 L186"]
+    note: "薄卡。"
+
+  - slug: "marguerite-friedlaender-wildenhain"
+    type: "person"
+    title: "玛格丽特·弗里德兰德·维尔登海恩"
+    en: "Marguerite Friedlaender-Wildenhain"
+    sub_type: "ceramic_designer"
+    sec: "ch21.S05"
+    topic: "ch21-s05-glass-ceramics"
+    role: "key_person"
+    loc: "第21章 L188"
+    desc: "陶瓷设计师（1896—1985），包豪斯陶器工作室学生、后随马克斯赴哈雷；为柏林皇家瓷厂设计哈雷系列茶具（图 21.13）。"
+    trans: {name_original: "Marguerite Friedlaender-Wildenhain", name_zh: "玛格丽特·弗里德兰德·维尔登海恩", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1985", "身份": "陶瓷设计师", "作品": "哈雷茶具", "机构": "KPM、哈雷"}
+    tags: [ch21, person, germany, ceramic]
+    rel:
+      - ["works/halle-tea-set.md", "creator_of", "弗里德兰德·维尔登海恩设计了她的哈雷（Halle）系列产品", "第21章 L188"]
+      - ["institutions/berlin-royal-porcelain.md", "associated_institution", "为柏林皇家瓷厂（KPM）提供的设计使其成为现代陶瓷生产中的引领者", "第21章 L188"]
+    note: "原文引证以「弗里德兰德·维尔登海恩」简称。"
+
+  - slug: "trude-petri"
+    type: "person"
+    title: "特鲁多·佩特里"
+    en: "Trude Petri"
+    sub_type: "ceramic_designer"
+    sec: "ch21.S05"
+    topic: "ch21-s05-glass-ceramics"
+    role: "supporting_person"
+    loc: "第21章 L188"
+    desc: "陶瓷设计师（1906—1989），包豪斯学生，为 KPM 设计哈雷茶具的金色弦纹与 1930—1932 年的乌尔比诺釉瓷餐具。"
+    trans: {name_original: "Trude Petri", name_zh: "特鲁多·佩特里", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1906—1989", "身份": "陶瓷设计师", "作品": "哈雷茶具弦纹、乌尔比诺餐具"}
+    tags: [ch21, person, germany, ceramic]
+    rel:
+      - ["works/halle-tea-set.md", "contributor_to", "这套质朴的茶具上装饰着的金色弦纹由佩特里设计（图21.13）", "第21章 L188"]
+      - ["works/urbino-tableware.md", "creator_of", "佩特里在1930年至1932年间设计的乌尔比诺釉瓷餐具", "第21章 L193"]
+    note: "薄卡。"
+
+  - slug: "berlin-royal-porcelain"
+    type: "institution"
+    title: "柏林皇家瓷厂"
+    en: "Königliche Porzellan-Manufaktur (KPM)"
+    sub_type: "company"
+    sec: "ch21.S05"
+    topic: "ch21-s05-glass-ceramics"
+    role: "supporting_institution"
+    loc: "第21章 L188"
+    desc: "普鲁士王家瓷厂（KPM），因弗里德兰德·维尔登海恩与佩特里的设计「成为现代陶瓷生产中的引领者」；1929 年起佩奇曼任设计指导。"
+    trans: {name_original: "Königliche Porzellan-Manufaktur", name_zh: "柏林皇家瓷厂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"缩写": "KPM", "设计指导": "佩奇曼（1929 起）", "代表": "哈雷茶具、乌尔比诺餐具"}
+    tags: [ch21, institution, germany, ceramic]
+    rel:
+      - ["persons/guenther-von-pechmann.md", "operated_by", "巩特尔·旺·佩奇曼（Günther von Pechmann, 1882—卒年不详）自1929年担任瓷厂的设计指导", "第21章 L188"]
+    note: "薄卡。"
+
+  - slug: "guenther-von-pechmann"
+    type: "person"
+    title: "巩特尔·旺·佩奇曼"
+    en: "Günther von Pechmann"
+    sub_type: "design_director"
+    sec: "ch21.S05"
+    topic: "ch21-s05-glass-ceramics"
+    role: "supporting_person"
+    loc: "第21章 L188"
+    desc: "KPM 设计指导（1882—卒年不详），战前德意志制造联盟的领军人物，1924 年撰写过介绍优质产品的专著。"
+    trans: {name_original: "Günther von Pechmann", name_zh: "巩特尔·旺·佩奇曼", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1882—卒年不详", "身份": "KPM 设计指导", "著作": "1924 年优质产品专著"}
+    tags: [ch21, person, germany, ceramic]
+    rel:
+      - ["institutions/berlin-royal-porcelain.md", "member_of", "自1929年担任瓷厂的设计指导", "第21章 L188"]
+    note: "薄卡：原文只记其职位与一本专著。"
+
+  - slug: "halle-tea-set"
+    type: "work"
+    title: "哈雷茶具"
+    en: "Halle tea service"
+    sub_type: "ceramic"
+    sec: "ch21.S05"
+    topic: "ch21-s05-glass-ceramics"
+    role: "supporting_work"
+    loc: "第21章 L188"
+    desc: "弗里德兰德·维尔登海恩设计、佩特里加金色弦纹的 KPM 茶具（1930），质朴造型代表现代陶瓷生产（图 21.13）。"
+    trans: {name_original: "Halle-Service", name_zh: "哈雷茶具", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "弗里德兰德·维尔登海恩", "装饰": "佩特里（金色弦纹）", "年份": "1930", "图版": "图 21.13"}
+    tags: [ch21, work, germany, ceramic]
+    rel:
+      - ["persons/marguerite-friedlaender-wildenhain.md", "created_by", "弗里德兰德·维尔登海恩设计了她的哈雷（Halle）系列产品，这套质朴的茶具上装饰着的金色弦纹由佩特里设计", "第21章 L188"]
+    note: "图号原文作「图2113」，缺小数点。"
+
+  - slug: "urbino-tableware"
+    type: "work"
+    title: "乌尔比诺釉瓷餐具"
+    en: "Urbino tableware"
+    sub_type: "ceramic"
+    sec: "ch21.S05"
+    topic: "ch21-s05-glass-ceramics"
+    role: "supporting_work"
+    loc: "第21章 L193"
+    desc: "佩特里 1930—1932 年为 KPM 设计，「应当是柏林皇家瓷厂最具代表性的新式陶瓷产品」：茶壶糖缸加附属造型弱化接缝，杯碟削得又矮又宽。"
+    trans: {name_original: "Urbino-Service", name_zh: "乌尔比诺釉瓷餐具", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "特鲁多·佩特里", "年份": "1930—1932", "委托": "KPM", "特征": "矮宽杯碟、弱化接缝"}
+    tags: [ch21, work, germany, ceramic]
+    rel:
+      - ["persons/trude-petri.md", "created_by", "佩特里在1930年至1932年间设计的乌尔比诺釉瓷餐具应当是柏林皇家瓷厂最具代表性的新式陶瓷产品", "第21章 L193"]
+    note: "薄卡。"
+
+  - slug: "herman-gretsch"
+    type: "person"
+    title: "赫尔曼·格雷奇"
+    en: "Herman Gretsch"
+    sub_type: "ceramic_designer"
+    sec: "ch21.S05"
+    topic: "ch21-s05-glass-ceramics"
+    role: "minor_person"
+    loc: "第21章 L193"
+    desc: "陶瓷设计师（1895—1950），1931 年为阿茨贝格设计型号 1382 的简约功能主义餐具。"
+    trans: {name_original: "Herman Gretsch", name_zh: "赫尔曼·格雷奇", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1950", "身份": "陶瓷设计师", "作品": "阿茨贝格 1382"}
+    tags: [ch21, person, germany, ceramic]
+    rel:
+      - ["works/arzberg-1382.md", "creator_of", "赫尔曼·格雷奇（Herman Gretsch, 1895—1950）在1931年为陶瓷生产商阿茨贝格", "第21章 L193"]
+    note: "薄卡。"
+
+  - slug: "arzberg-1382"
+    type: "work"
+    title: "阿茨贝格 1382 餐具"
+    en: "Arzberg 1382 tableware"
+    sub_type: "ceramic"
+    sec: "ch21.S05"
+    topic: "ch21-s05-glass-ceramics"
+    role: "supporting_work"
+    loc: "第21章 L193"
+    desc: "格雷奇 1931 年为阿茨贝格设计的简约功能主义餐具，「同时期的其他重要陶瓷器具」之一。"
+    trans: {name_original: "Arzberg 1382", name_zh: "阿茨贝格 1382 餐具", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "赫尔曼·格雷奇", "年份": "1931", "委托": "阿茨贝格", "型号": "1382"}
+    tags: [ch21, work, germany, ceramic]
+    rel:
+      - ["persons/herman-gretsch.md", "created_by", "赫尔曼·格雷奇（Herman Gretsch, 1895—1950）在1931年为陶瓷生产商阿茨贝格（Arzberg，译者注：亦可称“欧瓷宝”）设计的型号为1382的简约功能主义餐具", "第21章 L193"]
+    note: "薄卡。"
+
+  - slug: "opel"
+    type: "institution"
+    title: "欧宝"
+    en: "Opel"
+    sub_type: "company"
+    sec: "ch21.S05"
+    topic: "ch21-s05-automobile"
+    role: "key_institution"
+    loc: "第21章 L195"
+    desc: "德国汽车公司，「可能是其中第一个正式引入设计的汽车公司」：1907 年请奥布里奇绘车身、委托埃尔特设计海报；1909 年「医生汽车」、1924 年「树蛙」、1932 年「士官」；1929 年被通用汽车收购。"
+    trans: {name_original: "Opel", name_zh: "欧宝", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计尝试": "1907 年奥布里奇车身", "量产代表": "树蛙（1924）", "被收购": "1929 通用汽车"}
+    tags: [ch21, institution, germany, automobile]
+    rel:
+      - ["persons/joseph-maria-olbrich.md", "associated_person", "还在1907年邀请奥地利分离派建筑家约瑟夫·奥布里奇（Joseph Olbrich）绘制新式的车身", "第21章 L195"]
+      - ["persons/hans-rudi-erdt.md", "associated_person", "他们不仅曾委托柏林的“海报风”艺术家汉斯·鲁迪·埃尔特（Hans Rudi Erdt）设计海报", "第21章 L195"]
+      - ["works/tree-frog.md", "creator_of", "1924 年，公司开始生产一款广为流行的绿色双人座汽车 “树蛙”（Tree Frog）", "第21章 L205"]
+    note: "本章把欧宝写成「德国汽车设计的第一个委托方」。"
+
+  - slug: "ernst-neumann-neander"
+    type: "person"
+    title: "恩斯特·诺伊曼-尼安德"
+    en: "Ernst Neumann-Neander"
+    sub_type: "designer"
+    sec: "ch21.S05"
+    topic: "ch21-s05-automobile"
+    role: "supporting_person"
+    loc: "第21章 L197"
+    desc: "「德国汽车工业中最早的设计引导者」，柏林工作室承接汽车海报、广告与车身造型，1910—1911 年做出首个车身原型，1912 年设计欧宝 13/30。"
+    trans: {name_original: "Ernst Neumann-Neander", name_zh: "恩斯特·诺伊曼-尼安德", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "汽车设计先驱", "工作室": "柏林", "原型": "1910—1911", "作品": "欧宝 13/30（1912）"}
+    tags: [ch21, person, germany, automobile]
+    rel:
+      - ["institutions/opel.md", "associated_institution", "1912年，他设计的欧宝13/30最终成为可比肩于“欧宝蛋”（Opel Egg）的流线型汽车", "第21章 L197"]
+    note: "薄卡：原文只记其工作室与两次原型。"
+
+  - slug: "edmund-rumpler"
+    type: "person"
+    title: "爱德蒙·仑普勒"
+    en: "Edmund Rumpler"
+    sub_type: "engineer"
+    sec: "ch21.S05"
+    topic: "ch21-s05-automobile"
+    role: "supporting_person"
+    loc: "第21章 L197"
+    desc: "维也纳航空工程师（1872—1940），提出流线型汽车概念，1921 年柏林车展展出「泪滴车」，把飞机设计惯例用于车身。"
+    trans: {name_original: "Edmund Rumpler", name_zh: "爱德蒙·仑普勒", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1872—1940", "身份": "航空工程师", "作品": "泪滴车（1921）"}
+    tags: [ch21, person, austria, automobile]
+    rel:
+      - ["works/tropfen-auto.md", "creator_of", "流线型的设计概念是由维也纳航空工程师爱德蒙·仑普勒（Edmund Rumpler, 1872—1940）提出的", "第21章 L197"]
+    note: "薄卡。"
+
+  - slug: "tropfen-auto"
+    type: "work"
+    title: "泪滴车"
+    en: "Tropfen Auto"
+    sub_type: "automobile"
+    sec: "ch21.S05"
+    topic: "ch21-s05-automobile"
+    role: "supporting_work"
+    loc: "第21章 L197"
+    desc: "仑普勒 1921 年柏林车展展出的空气动力学汽车，结合飞机设计惯例与子弹造型；奔驰未能把它推广到轿车市场。"
+    trans: {name_original: "Tropfen-Auto", name_zh: "泪滴车", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "爱德蒙·仑普勒", "年份": "1921", "场所": "柏林汽车展", "原理": "空气动力学"}
+    tags: [ch21, work, germany, automobile]
+    rel:
+      - ["persons/edmund-rumpler.md", "created_by", "1921年柏林汽车展上所展出的“泪滴车”（Tropfen Auto）就是他的研究成果", "第21章 L197"]
+    note: "薄卡。"
+
+  - slug: "doctor-car"
+    type: "work"
+    title: "「医生汽车」"
+    en: "Doctor's Car"
+    sub_type: "automobile"
+    sec: "ch21.S05"
+    topic: "ch21-s05-automobile"
+    role: "supporting_work"
+    loc: "第21章 L205"
+    desc: "欧宝 1909 年设计的车型，「标志着其在廉价汽车领域中所做的第一步探索」。"
+    trans: {name_original: "Doktorwagen", name_zh: "「医生汽车」", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"厂牌": "欧宝", "年份": "1909", "定位": "廉价汽车"}
+    tags: [ch21, work, germany, automobile]
+    rel:
+      - ["institutions/opel.md", "created_by", "欧宝在 1909 年设计的 “医生汽车”（Doctor's Car）标志着其在廉价汽车领域中所做的第一步探索", "第21章 L205"]
+    note: "薄卡。"
+
+  - slug: "tree-frog"
+    type: "work"
+    title: "「树蛙」"
+    en: "Tree Frog (Laubfrosch)"
+    sub_type: "automobile"
+    sec: "ch21.S05"
+    topic: "ch21-s05-automobile"
+    role: "key_work"
+    loc: "第21章 L205"
+    desc: "欧宝 1924 年投产的绿色双人座敞篷车，德国第一款如福特那样流水线生产的汽车，也是第一款面向普通大众的汽车；生产十万辆后售价不到六年前的一半（图 21.14）。"
+    trans: {name_original: "Laubfrosch", name_zh: "「树蛙」", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"厂牌": "欧宝", "年份": "1924", "特征": "绿色双人座敞篷、流水线生产", "价格": "十万辆后不到六年前一半", "图版": "图 21.14"}
+    tags: [ch21, work, germany, automobile]
+    rel:
+      - ["institutions/opel.md", "created_by", "1924 年，公司开始生产一款广为流行的绿色双人座汽车 “树蛙”（Tree Frog）", "第21章 L205"]
+      - ["terms/assembly-line.md", "uses_procedure", "是德国第一款如同福特那样使用流水线生产的汽车", "第21章 L207"]
+    note: "本章用「十万辆」与「一半价格」两个数字说明流水线的效应。"
+
+  - slug: "kadett"
+    type: "work"
+    title: "「士官」型汽车"
+    en: "Opel Kadett"
+    sub_type: "automobile"
+    sec: "ch21.S05"
+    topic: "ch21-s05-automobile"
+    role: "supporting_work"
+    loc: "第21章 L207"
+    desc: "欧宝 1932 年的大众市场新车，圆角驾驶室与拱形梁架沿用通用「普利茅斯」的形式。"
+    trans: {name_original: "Opel Kadett", name_zh: "「士官」型汽车", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"厂牌": "欧宝", "年份": "1932", "参照": "通用普利茅斯"}
+    tags: [ch21, work, germany, automobile]
+    rel:
+      - ["institutions/opel.md", "created_by", "1932年的“士官”（Kadett）型汽车就是此类新产品", "第21章 L207"]
+    note: "薄卡：通用收购后的形式移植证据。"
+
+  - slug: "mercedes-benz"
+    type: "institution"
+    title: "梅赛德斯-奔驰"
+    en: "Mercedes-Benz"
+    sub_type: "company"
+    sec: "ch21.S05"
+    topic: "ch21-s05-luxury-cars"
+    role: "key_institution"
+    loc: "第21章 L209"
+    desc: "1926 年戴姆勒与奔驰合并后的公司，品牌标志改为象征「引擎遍及海陆空」的三棱星；专注昂贵产品，1930 年代「格鲁斯」型为其极致。"
+    trans: {name_original: "Mercedes-Benz", name_zh: "梅赛德斯-奔驰", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"合并": "1926", "标志": "三棱星", "定位": "昂贵豪华车", "代表": "格鲁斯（1930 年代）"}
+    tags: [ch21, institution, germany, automobile]
+    rel:
+      - ["persons/wilhelm-maybach.md", "associated_person", "戴姆勒工程师威廉·迈巴赫（Wilhelm Maybach, 1846—1929）的这项设计获得了巨大的成功", "第21章 L209"]
+      - ["works/grosser-mercedes.md", "creator_of", "公司所产的“格鲁斯”（Grosser）型轿车更是将这一点发挥到了极致", "第21章 L209"]
+    note: "与欧宝的「廉价」形成德国汽车的两极。"
+
+  - slug: "wilhelm-maybach"
+    type: "person"
+    title: "威廉·迈巴赫"
+    en: "Wilhelm Maybach"
+    sub_type: "engineer"
+    sec: "ch21.S05"
+    topic: "ch21-s05-luxury-cars"
+    role: "supporting_person"
+    loc: "第21章 L209"
+    desc: "戴姆勒工程师（1846—1929），设计轻量化「梅赛德斯」赛车：降低重心的底盘、压制钢框架与蜂巢式冷却器。"
+    trans: {name_original: "Wilhelm Maybach", name_zh: "威廉·迈巴赫", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1846—1929", "身份": "戴姆勒工程师", "革新": "低重心底盘、压制钢框架、蜂巢冷却器"}
+    tags: [ch21, person, germany, automobile]
+    rel:
+      - ["institutions/mercedes-benz.md", "associated_person", "戴姆勒工程师威廉·迈巴赫（Wilhelm Maybach, 1846—1929）的这项设计获得了巨大的成功", "第21章 L209"]
+    note: "薄卡。"
+
+  - slug: "grosser-mercedes"
+    type: "work"
+    title: "「格鲁斯」型轿车"
+    en: "Mercedes-Benz Grosser"
+    sub_type: "automobile"
+    sec: "ch21.S05"
+    topic: "ch21-s05-luxury-cars"
+    role: "supporting_work"
+    loc: "第21章 L209"
+    desc: "1930 年代梅赛德斯-奔驰的顶级车型：宽敞车身、巨大弧线型挡泥板与圆润线条，把「昂贵」发挥到极致（图 21.15）。"
+    trans: {name_original: "Grosser Mercedes", name_zh: "「格鲁斯」型轿车", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"厂牌": "梅赛德斯-奔驰", "年代": "1930 年代", "特征": "宽敞车身、弧线挡泥板", "图版": "图 21.15"}
+    tags: [ch21, work, germany, automobile]
+    rel:
+      - ["institutions/mercedes-benz.md", "created_by", "公司所产的“格鲁斯”（Grosser）型轿车更是将这一点发挥到了极致", "第21章 L209"]
+    note: "薄卡。"
+
+  - slug: "horch"
+    type: "institution"
+    title: "霍希公司"
+    en: "Horch"
+    sub_type: "company"
+    sec: "ch21.S05"
+    topic: "ch21-s05-luxury-cars"
+    role: "supporting_institution"
+    loc: "第21章 L211"
+    desc: "1899 年创办的豪华车厂，车身来自格拉泽与诺伊斯；1928 年委托哈丹克设计汽车样式，随后建立自己的设计师团队。"
+    trans: {name_original: "Horch", name_zh: "霍希公司", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创办": "1899", "定位": "豪华车", "车身商": "格拉泽、诺伊斯", "1928": "委托哈丹克"}
+    tags: [ch21, institution, germany, automobile]
+    rel:
+      - ["persons/owh-hadank.md", "associated_person", "1928 年，公司曾委托知名商业艺术家 O. W. H. 哈丹克（O. W. H. Hadank）设计汽车样式", "第21章 L211"]
+    note: "「建立自己的设计师团队」是本章少见的组织史细节。"
+
+  - slug: "owh-hadank"
+    type: "person"
+    title: "O. W. H. 哈丹克"
+    en: "O. W. H. Hadank"
+    sub_type: "graphic_designer"
+    sec: "ch21.S05"
+    topic: "ch21-s05-luxury-cars"
+    role: "minor_person"
+    loc: "第21章 L211"
+    desc: "商业艺术家，以商标与包装设计著称、字体随委托而变；1928 年为霍希设计汽车样式，长期客户含香烟厂豪斯诺伊尔堡与卡洛德玛。"
+    trans: {name_original: "O. W. H. Hadank", name_zh: "O. W. H. 哈丹克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "商业艺术家", "专长": "商标、包装、字体", "客户": "霍希、豪斯诺伊尔堡、卡洛德玛"}
+    tags: [ch21, person, germany, graphic_design]
+    rel:
+      - ["institutions/horch.md", "associated_institution", "1928 年，公司曾委托知名商业艺术家 O. W. H. 哈丹克（O. W. H. Hadank）设计汽车样式", "第21章 L211"]
+    note: "与 ch17 的商标设计段落相连（原文「见第17章」）。"
+
+  - slug: "audi"
+    type: "institution"
+    title: "奥迪"
+    en: "Audi"
+    sub_type: "company"
+    sec: "ch21.S05"
+    topic: "ch21-s05-luxury-cars"
+    role: "supporting_institution"
+    loc: "第21章 L211"
+    desc: "霍希创建者奥古斯特·霍希的另一家公司，1932 年与霍希及另外两家车厂合并组成新的「奥迪」公司。"
+    trans: {name_original: "Audi", name_zh: "奥迪", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创建者": "奥古斯特·霍希", "合并": "1932（与霍希等四厂）"}
+    tags: [ch21, institution, germany, automobile]
+    rel:
+      - ["institutions/horch.md", "merged_into", "直到 1932 年，它与霍希和另外两家汽车厂商合并组成新的“奥迪”公司", "第21章 L211"]
+    note: "薄卡。"
+
+  - slug: "bmw"
+    type: "institution"
+    title: "宝马"
+    en: "BMW"
+    sub_type: "company"
+    sec: "ch21.S05"
+    topic: "ch21-s05-luxury-cars"
+    role: "supporting_institution"
+    loc: "第21章 L213"
+    desc: "巴伐利亚汽车制造厂的简称，1928 年成立，1930 年代后期由梅耶胡佛率新设设计部门创造独特样式。"
+    trans: {name_original: "Bayerische Motoren Werke", name_zh: "宝马", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"全称": "巴伐利亚汽车制造厂", "成立": "1928", "设计部门": "梅耶胡佛主持"}
+    tags: [ch21, institution, germany, automobile]
+    rel:
+      - ["persons/wilhelm-meyerhuber.md", "associated_person", "首席设计师威廉·梅耶胡佛（Wilhelm Meyerhuber, 1888—1978）带领新成立的设计部门创造了独具特色的宝马汽车样式", "第21章 L213"]
+    note: "薄卡。"
+
+  - slug: "wilhelm-meyerhuber"
+    type: "person"
+    title: "威廉·梅耶胡佛"
+    en: "Wilhelm Meyerhuber"
+    sub_type: "automobile_designer"
+    sec: "ch21.S05"
+    topic: "ch21-s05-luxury-cars"
+    role: "minor_person"
+    loc: "第21章 L213"
+    desc: "宝马首席设计师（1888—1978），1930 年代后期带领新成立的设计部门确立宝马样式。"
+    trans: {name_original: "Wilhelm Meyerhuber", name_zh: "威廉·梅耶胡佛", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1978", "身份": "宝马首席设计师"}
+    tags: [ch21, person, germany, automobile]
+    rel:
+      - ["institutions/bmw.md", "member_of", "首席设计师威廉·梅耶胡佛（Wilhelm Meyerhuber, 1888—1978）带领新成立的设计部门", "第21章 L213"]
+    note: "薄卡。"
+
+  - slug: "adler"
+    type: "institution"
+    title: "阿德勒公司"
+    en: "Adler"
+    sub_type: "company"
+    sec: "ch21.S05"
+    topic: "ch21-s05-luxury-cars"
+    role: "supporting_institution"
+    loc: "第21章 L219"
+    desc: "同时涉及自行车、打字机与摩托车的德国车厂；1930 年代委托格罗皮乌斯设计 6 型与 8 型车身，销量有限。"
+    trans: {name_original: "Adlerwerke", name_zh: "阿德勒公司", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"产品": "汽车、自行车、打字机、摩托车", "委托": "格罗皮乌斯（6 型与 8 型）"}
+    tags: [ch21, institution, germany, automobile]
+    rel:
+      - ["works/adler-body-1930s.md", "associated_work", "公司委托前包豪斯校长沃尔特·格罗皮乌斯设计了一款线条平直且整体平滑无装饰的车身", "第21章 L219"]
+    note: "薄卡。"
+
+  - slug: "adler-body-1930s"
+    type: "work"
+    title: "阿德勒 6 型与 8 型车身"
+    en: "Adler bodies, types 6 and 8"
+    sub_type: "automobile_body"
+    sec: "ch21.S05"
+    topic: "ch21-s05-luxury-cars"
+    role: "supporting_work"
+    loc: "第21章 L219"
+    desc: "格罗皮乌斯为阿德勒设计的平直无装饰车身，共两种样式（6 型与 8 型）；原文评其「对汽车行业发展所做的贡献可谓微乎其微」且销量有限。"
+    trans: {name_original: "Adler Typ 6 und 8", name_zh: "阿德勒 6 型与 8 型车身", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "沃尔特·格罗皮乌斯", "年代": "1930 年代", "样式": "6 型、8 型", "评价": "销量有限"}
+    tags: [ch21, work, germany, automobile]
+    rel:
+      - ["persons/walter-gropius.md", "created_by", "公司委托前包豪斯校长沃尔特·格罗皮乌斯设计了一款线条平直且整体平滑无装饰的车身，这件产品共有两种不同的样式，分别被称为6型与8型", "第21章 L219"]
+    note: "薄卡：建筑师介入汽车工业的一次失败案例。"
+
+  - slug: "assembly-line"
+    type: "procedure"
+    title: "流水线生产"
+    en: "Assembly line"
+    sub_type: "production_method"
+    sec: "ch21.S05"
+    topic: "ch21-s05-automobile"
+    role: "supporting_term"
+    loc: "第21章 L176"
+    desc: "福特所开创的廉价汽车生产方式，被欧宝引入德国：同一车型在流水线上批量装配，产量越大单价越低——「树蛙」即其德国首例。"
+    trans: {name_original: "Fließbandfertigung", name_zh: "流水线生产", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"首创": "亨利·福特", "德国首例": "欧宝「树蛙」", "效应": "十万辆后售价减半"}
+    tags: [ch21, procedure, germany, production]
+    rel:
+      - ["works/tree-frog.md", "procedure_used_by", "是德国第一款如同福特那样使用流水线生产的汽车", "第21章 L207"]
+      - ["persons/frederick-winslow-taylor.md", "associated_person", "弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）在他的科学生产观研究中对此表现出了极为明显的兴趣", "第21章 L176"]
+    note: "与 ch13 的美国流水线叙述相连，本章只记其在德国的落地。"

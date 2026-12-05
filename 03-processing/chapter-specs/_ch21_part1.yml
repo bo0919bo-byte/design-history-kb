@@ -1,0 +1,1076 @@
+  - slug: "weimar-republic"
+    type: "event"
+    title: "魏玛共和国"
+    en: "The Weimar Republic"
+    sub_type: "regime"
+    sec: "ch21.S01"
+    topic: "ch21-s01-weimar-republic"
+    role: "key_event"
+    loc: "第21章 L7"
+    desc: "1918 年 11 月 9 日社会民主党宣布成立的共和国，1919 年在魏玛制宪，1933 年 1 月 30 日随希特勒出任首脑而终结；十四年间经历通胀、贷款、繁荣与崩盘四段经济。"
+    trans: {name_original: "Weimarer Republik", name_zh: "魏玛共和国", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"起止": "1918—1933", "宣告日": "1918 年 11 月 9 日", "制宪地": "魏玛", "终结": "1933 年 1 月 30 日希特勒成为共和国首脑"}
+    tags: [ch21, event, germany, politics]
+    rel:
+      - ["institutions/social-democratic-party.md", "created_by", "1918年11月9日，迅速接手权力的社会民主党宣布德国为共和国", "第21章 L7"]
+      - ["events/weimar-constitution.md", "includes_unit", "在这里，代表们撰写了新宪法，这部赋予女性选举权的宪法在当时的欧洲堪称自由之最", "第21章 L9"]
+      - ["events/hyperinflation-1923.md", "includes_unit", "直到1923年，德国民众不得不面对食物与能源短缺的困境", "第21章 L13"]
+      - ["events/dawes-plan.md", "includes_unit", "1924年制定的赔款支付计划（道威斯计划）稳定了德国的金融状况", "第21章 L13"]
+      - ["institutions/nsdap.md", "associated_institution", "国家社会党，或是被称为纳粹党的派别在充满痛苦、失望与愤懑的大环境中获得了更多的权力", "第21章 L13"]
+    note: "本章全部叙事的容器：四个经济段落是四种设计委托条件。"
+
+  - slug: "weimar-constitution"
+    type: "event"
+    title: "魏玛宪法"
+    en: "The Weimar Constitution"
+    sub_type: "constitution"
+    sec: "ch21.S01"
+    topic: "ch21-s01-weimar-republic"
+    role: "key_event"
+    loc: "第21章 L9"
+    desc: "国会在魏玛撰写的共和国宪法，赋予女性选举权，原文称其「在当时的欧洲堪称自由之最」。"
+    trans: {name_original: "Weimarer Verfassung", name_zh: "魏玛宪法", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"制定地": "魏玛", "要点": "女性选举权", "原文判语": "在当时的欧洲堪称自由之最"}
+    tags: [ch21, event, germany, politics]
+    rel:
+      - ["institutions/social-democratic-party.md", "created_by", "代表们撰写了新宪法", "第21章 L9"]
+    note: "设计史引用此条只为说明「委托方是立宪国会」这一背景。"
+
+  - slug: "social-democratic-party"
+    type: "institution"
+    title: "德国社会民主党"
+    en: "Social Democratic Party of Germany"
+    sub_type: "political_party"
+    sec: "ch21.S01"
+    topic: "ch21-s01-weimar-republic"
+    role: "key_institution"
+    loc: "第21章 L7"
+    desc: "1918 年 11 月接手政权并宣布共和国的政党；最初招募正规军镇压斯巴达克斯起义，后依靠自由军团；逐渐成为国会最大政党。"
+    trans: {name_original: "Sozialdemokratische Partei Deutschlands", name_zh: "德国社会民主党", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"缩写": "SPD", "1918 年动作": "宣布共和国", "手段": "正规军与自由军团", "结果": "国会最大政党"}
+    tags: [ch21, institution, germany, politics]
+    rel:
+      - ["institutions/freikorps.md", "associated_institution", "求助于自由军团一类的自发性治安团体来镇压这些革命运动", "第21章 L7"]
+    note: "委托表现主义画家绘制议会海报的正是这一方。"
+
+  - slug: "spartacus-league"
+    type: "institution"
+    title: "斯巴达克斯联盟"
+    en: "Spartacus League"
+    sub_type: "political_party"
+    sec: "ch21.S01"
+    topic: "ch21-s01-weimar-republic"
+    role: "supporting_institution"
+    loc: "第21章 L7"
+    desc: "在柏林发动暴动的极端左翼组织，被社会民主党以正规军与自由军团镇压。"
+    trans: {name_original: "Spartakusbund", name_zh: "斯巴达克斯联盟", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"立场": "极端左翼", "事件": "柏林暴动", "结局": "被镇压"}
+    tags: [ch21, institution, germany, politics]
+    rel:
+      - ["institutions/social-democratic-party.md", "challenged_by", "社会民主党人最初尝试通过招募正规军队来镇压由极端左翼组织斯巴达克斯联盟（Spartacus League）在柏林兴起的暴动", "第21章 L7"]
+    note: "薄卡：本章只记其作为镇压对象。"
+
+  - slug: "freikorps"
+    type: "institution"
+    title: "自由军团"
+    en: "Freikorps"
+    sub_type: "paramilitary"
+    sec: "ch21.S01"
+    topic: "ch21-s01-weimar-republic"
+    role: "supporting_institution"
+    loc: "第21章 L7"
+    desc: "战后由退伍军人组成的自发性治安团体，被社会民主党政府用来镇压革命运动。"
+    trans: {name_original: "Freikorps", name_zh: "自由军团", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "自发性治安团体", "使用者": "社会民主党政府"}
+    tags: [ch21, institution, germany, politics]
+    rel:
+      - ["events/weimar-republic.md", "associated_event", "很快他们就不得不求助于自由军团一类的自发性治安团体来镇压这些革命运动", "第21章 L7"]
+    note: "薄卡：本章只记其被雇佣的一面。"
+
+  - slug: "bavarian-soviet-republic"
+    type: "event"
+    title: "巴伐利亚苏维埃共和国"
+    en: "Bavarian Soviet Republic"
+    sub_type: "uprising"
+    sec: "ch21.S01"
+    topic: "ch21-s01-weimar-republic"
+    role: "supporting_event"
+    loc: "第21章 L7"
+    desc: "1919 年在巴伐利亚出现的「新生苏维埃共和团体」，与柏林起义同时被镇压。"
+    trans: {name_original: "Bayerische Räterepublik", name_zh: "巴伐利亚苏维埃共和国", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1919", "地点": "巴伐利亚", "结局": "被镇压"}
+    tags: [ch21, event, germany, politics]
+    rel:
+      - ["institutions/social-democratic-party.md", "challenged_by", "同时压制巴伐利亚的新生苏维埃共和团体", "第21章 L7"]
+    note: "薄卡：原文只一句带过。"
+
+  - slug: "cesar-klein"
+    type: "person"
+    title: "西泽·克莱因"
+    en: "Cesar Klein"
+    sub_type: "painter"
+    sec: "ch21.S01"
+    topic: "ch21-s01-election-posters"
+    role: "minor_person"
+    loc: "第21章 L7"
+    desc: "德国表现主义画家（1881—1955），1919 年受国会委托绘制拥护议会的海报。"
+    trans: {name_original: "Cesar Klein", name_zh: "西泽·克莱因", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1881—1955", "身份": "表现主义画家", "委托": "拥护议会海报"}
+    tags: [ch21, person, germany, poster]
+    rel:
+      - ["works/parliament-poster-campaign.md", "contributor_to", "他们委托表现主义艺术的领军者绘制海报，如西泽·克莱因（Cesar Klein, 1881—1955）", "第21章 L7"]
+    note: "三人中原文未单独评述其作品。"
+
+  - slug: "heinz-fuchs"
+    type: "person"
+    title: "海因茨·富克斯"
+    en: "Heinz Fuchs"
+    sub_type: "painter"
+    sec: "ch21.S01"
+    topic: "ch21-s01-election-posters"
+    role: "minor_person"
+    loc: "第21章 L7"
+    desc: "德国表现主义画家（1886—1961），1919 年受国会委托绘制拥护议会的海报。"
+    trans: {name_original: "Heinz Fuchs", name_zh: "海因茨·富克斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1961", "身份": "表现主义画家", "委托": "拥护议会海报"}
+    tags: [ch21, person, germany, poster]
+    rel:
+      - ["works/parliament-poster-campaign.md", "contributor_to", "海因茨·富克斯（Heinz Fuchs, 1886—1961）", "第21章 L7"]
+    note: "薄卡。"
+
+  - slug: "max-pechstein"
+    type: "person"
+    title: "马克思·佩克斯坦"
+    en: "Max Pechstein"
+    sub_type: "painter"
+    sec: "ch21.S01"
+    topic: "ch21-s01-election-posters"
+    role: "key_person"
+    loc: "第21章 L7"
+    desc: "德国表现主义画家（1881—1955），1919 年受国会委托绘制海报，其《别在混乱中扼死新生的自由……》是三人中「较具积极影响」的一件。"
+    trans: {name_original: "Max Pechstein", name_zh: "马克思·佩克斯坦", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1881—1955", "身份": "表现主义画家", "代表作": "《别在混乱中扼死新生的自由和你的兄弟，你的孩子会挨饿》"}
+    tags: [ch21, person, germany, poster]
+    rel:
+      - ["works/pechstein-newborn-freedom-poster.md", "creator_of", "其中较具积极影响的当属马克思·佩克斯坦绘制的《别在混乱中扼死新生的自由和你的兄弟，你的孩子会挨饿》", "第21章 L7"]
+    note: "原文对其海报的评价是「较具积极影响」，其余两人未获此评。"
+
+  - slug: "pechstein-newborn-freedom-poster"
+    type: "work"
+    title: "《别在混乱中扼死新生的自由》"
+    en: "Do not strangle the newborn freedom"
+    sub_type: "poster"
+    sec: "ch21.S01"
+    topic: "ch21-s01-election-posters"
+    role: "key_work"
+    loc: "第21章 L7"
+    desc: "佩克斯坦 1919 年为国会选举绘制的海报，题名全作《别在混乱中扼死新生的自由和你的兄弟，你的孩子会挨饿》，是那批表现主义议会海报中较具积极影响的一件。"
+    trans: {name_original: "Do not strangle the newborn freedom", name_zh: "《别在混乱中扼死新生的自由和你的兄弟，你的孩子会挨饿》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"作者": "马克思·佩克斯坦", "年份": "1919", "委托": "国会", "评价": "较具积极影响"}
+    tags: [ch21, work, germany, poster]
+    rel:
+      - ["persons/max-pechstein.md", "created_by", "马克思·佩克斯坦绘制的《别在混乱中扼死新生的自由和你的兄弟，你的孩子会挨饿》", "第21章 L7"]
+    note: "原文题名在 L7 行末被截断，全称据同段前半补全，引证只取断点前。"
+
+  - slug: "hyperinflation-1923"
+    type: "event"
+    title: "1923 年恶性通胀"
+    en: "The Hyperinflation of 1923"
+    sub_type: "economic_crisis"
+    sec: "ch21.S01"
+    topic: "ch21-s01-inflation-and-dawes"
+    role: "key_event"
+    loc: "第21章 L13"
+    desc: "1923 年德国的食物与能源短缺、赔款压力与恶性通胀，「一块面包的价格在短短数小时内上涨40至50倍」。"
+    trans: {name_original: "Inflation 1923", name_zh: "1923 年恶性通胀", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1923", "表现": "面包价格数小时涨 40—50 倍", "背景": "赔款要求与生产崩溃"}
+    tags: [ch21, event, germany, economy]
+    rel:
+      - ["events/dawes-plan.md", "predecessor_of", "1924年制定的赔款支付计划（道威斯计划）稳定了德国的金融状况", "第21章 L13"]
+    note: "此条是本章「设计委托条件」的第一个极端值。"
+
+  - slug: "dawes-plan"
+    type: "event"
+    title: "道威斯计划"
+    en: "The Dawes Plan"
+    sub_type: "policy"
+    sec: "ch21.S01"
+    topic: "ch21-s01-inflation-and-dawes"
+    role: "key_event"
+    loc: "第21章 L13"
+    desc: "1924 年制定的赔款支付计划，稳定德国金融，并带来美国投资者的大量短期借款；1929 年崩盘后借款被召回。"
+    trans: {name_original: "Dawes Plan", name_zh: "道威斯计划", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1924", "效果": "稳定金融、引入美国短期借款", "终止": "1929 年召回借款"}
+    tags: [ch21, event, germany, economy]
+    rel:
+      - ["events/hyperinflation-1923.md", "successor_of", "1924年制定的赔款支付计划（道威斯计划）稳定了德国的金融状况", "第21章 L13"]
+      - ["events/form-ohne-ornament-1924.md", "associated_event", "1924年，德国经济再一次得到了发展，在道威斯计划的实施过程中，它获得了来自美国的一笔巨额贷款", "第21章 L172"]
+    note: "1924—1929 年的「合理化繁荣」以此为前提。"
+
+  - slug: "nsdap"
+    type: "institution"
+    title: "德国国家社会主义工人党"
+    en: "National Socialist German Workers' Party"
+    sub_type: "political_party"
+    sec: "ch21.S01"
+    topic: "ch21-s01-political-factions"
+    role: "key_institution"
+    loc: "第21章 L11"
+    desc: "即纳粹党，由希特勒领导的极端右翼政党；在 1929 年崩盘后的困境中获得更多权力，1933 年 1 月 30 日其领袖出任共和国首脑。"
+    trans: {name_original: "Nationalsozialistische Deutsche Arbeiterpartei", name_zh: "德国国家社会主义工人党", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"缩写": "NSDAP", "领袖": "阿道夫·希特勒", "上台": "1933 年 1 月 30 日"}
+    tags: [ch21, institution, germany, politics]
+    rel:
+      - ["persons/adolf-hitler.md", "operated_by", "由阿道夫·希特勒（Adolf Hitler）领导的德国国家社会主义工人党", "第21章 L11"]
+      - ["events/blackletter-decree-1933.md", "associated_work", "他们在1933年上台后便专门举办了一个庆典活动，旨在以德国黑体字母这种民族主义形式取代国际现代主义的设计风格", "第21章 L363"]
+    note: "本章后半的清算方：字体、版式、学校都因它而终止。"
+
+  - slug: "communist-party-of-germany"
+    type: "institution"
+    title: "德国共产党"
+    en: "Communist Party of Germany"
+    sub_type: "political_party"
+    sec: "ch21.S01"
+    topic: "ch21-s01-political-factions"
+    role: "key_institution"
+    loc: "第21章 L11"
+    desc: "1919 年成立的德国共产党，原文称其内部「显现出了明显的左倾主义」；哈特菲尔德与格罗兹是其早期成员。"
+    trans: {name_original: "Kommunistische Partei Deutschlands", name_zh: "德国共产党", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"缩写": "KPD", "成立": "1919", "原文判语": "明显的左倾主义"}
+    tags: [ch21, institution, germany, politics]
+    rel:
+      - ["persons/john-heartfield.md", "member_of", "其中第一批加入德国共产党的哈特菲尔德和格罗兹聚焦于党派政治", "第21章 L70"]
+      - ["publications/die-rote-fahne.md", "operated_by", "他成为KPD政党旗下嘲讽类杂志《棍棒》（Der Knüppel）和党报《红旗》（Die Rote Fahne）的编辑及设计师", "第21章 L475"]
+    note: "左翼平面设计的主要委托方。"
+
+  - slug: "adolf-hitler"
+    type: "person"
+    title: "阿道夫·希特勒"
+    en: "Adolf Hitler"
+    sub_type: "politician"
+    sec: "ch21.S01"
+    topic: "ch21-s01-political-factions"
+    role: "key_person"
+    loc: "第21章 L477"
+    desc: "纳粹党领袖，1933 年 1 月 30 日出任共和国首脑；1932 年哈特菲尔德的蒙太奇《超人阿道夫》以其为讽刺对象。"
+    trans: {name_original: "Adolf Hitler", name_zh: "阿道夫·希特勒", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "纳粹党领袖", "出任首脑": "1933 年 1 月 30 日", "被讽刺作品": "《超人阿道夫》"}
+    tags: [ch21, person, germany, politics]
+    rel:
+      - ["works/adolf-the-superman.md", "visualized_in", "在一幅名为《超人阿道夫，吞下金子并喷出锡》（Adolf the Superman. Swallows Gold and Spouts Tin）的蒙太奇照片中，哈特菲尔德描绘了希特勒那由金币组成的细弱脊梁的病态形象", "第21章 L477"]
+    note: "本章对其只作政治时间与图像清算两点记述。"
+
+  - slug: "hans-polzig"
+    type: "person"
+    title: "汉斯·波尔兹格"
+    en: "Hans Poelzig"
+    sub_type: "architect"
+    sec: "ch21.S02"
+    topic: "ch21-s02-polzig-debate"
+    role: "key_person"
+    loc: "第21章 L19"
+    desc: "建筑师（1869—1936），1919 年任德意志制造联盟主席，在联盟会议上把工业生产称作「无情的逐利者」，主张只有艺术家与手工业者能造出真正有价值的物品。"
+    trans: {name_original: "Hans Poelzig", name_zh: "汉斯·波尔兹格", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1869—1936", "身份": "建筑师、联盟主席", "立场": "工业＝逐利者，手工＝价值坚守"}
+    tags: [ch21, person, germany, craft]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "member_of", "时任联盟主席的建筑师汉斯·波尔兹格（Hans Polzig, 1869—1936）在一次主题演讲中明确指出了工业生产与手工艺术之间的区别", "第21章 L19"]
+      - ["persons/robert-bosch.md", "challenged_by", "主张优质设计的机械制造生产商罗伯特·博世（Robert Bosch, 1861—1942）对于波尔兹格认为机械生产不具有艺术性，且其较之于艺术和建筑呈现出明显劣势的言论极为愤慨", "第21章 L19"]
+      - ["terms/craft-vs-industry.md", "popularizer_of", "波尔兹格将工业生产视作无情的逐利者，而艺术与手工则被视为自身价值的坚守者", "第21章 L19"]
+    note: "原文姓名拼作 Polzig，通作 Poelzig；卡片英文名从通行拼法，引证照录。"
+
+  - slug: "robert-bosch"
+    type: "person"
+    title: "罗伯特·博世"
+    en: "Robert Bosch"
+    sub_type: "industrialist"
+    sec: "ch21.S02"
+    topic: "ch21-s02-polzig-debate"
+    role: "supporting_person"
+    loc: "第21章 L19"
+    desc: "德国机械制造商（1861—1942），主张优质设计的机械生产，对波尔兹格贬低机械生产的言论「极为愤慨」。"
+    trans: {name_original: "Robert Bosch", name_zh: "罗伯特·博世", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1861—1942", "身份": "机械制造生产商", "立场": "支持机器生产优质设计"}
+    tags: [ch21, person, germany, industry]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "member_of", "在这些反对者中，主张优质设计的机械制造生产商罗伯特·博世（Robert Bosch, 1861—1942）", "第21章 L19"]
+    note: "薄卡：原文只记其一次发言反应。"
+
+  - slug: "arbeitsrat-fur-kunst"
+    type: "institution"
+    title: "艺术委员会"
+    en: "Working Council for Art"
+    sub_type: "artist_group"
+    sec: "ch21.S02"
+    topic: "ch21-s02-left-groups"
+    role: "key_institution"
+    loc: "第21章 L21"
+    desc: "战后出现的左翼艺术与建筑家团体，对工业设计无比反感，试图营造具有前工业社会特征的理想世界；格罗皮乌斯是其理念的拥护者。"
+    trans: {name_original: "Arbeitsrat für Kunst", name_zh: "艺术委员会（艺术工作者协会）", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "左翼艺术与建筑家团体", "立场": "反工业、前工业社会理想", "关联": "包豪斯宣言的理念来源"}
+    tags: [ch21, institution, germany, craft]
+    rel:
+      - ["institutions/novembergruppe.md", "associated_institution", "如左翼艺术与建筑家团体艺术委员会和激进艺术组织十一月学社（十一月组织）", "第21章 L21"]
+      - ["publications/bauhaus-manifesto-1919.md", "influenced", "格罗皮乌斯将艺术工作者协会的重要理念融合成为了包豪斯宣言", "第21章 L23"]
+    note: "它是包豪斯早期「手工业转向」的组织来源。"
+
+  - slug: "novembergruppe"
+    type: "institution"
+    title: "十一月学社"
+    en: "November Group"
+    sub_type: "artist_group"
+    sec: "ch21.S02"
+    topic: "ch21-s02-left-groups"
+    role: "supporting_institution"
+    loc: "第21章 L21"
+    desc: "激进艺术组织（十一月组织），与艺术委员会同为战后反工业的左翼团体。"
+    trans: {name_original: "Novembergruppe", name_zh: "十一月学社", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "激进艺术组织", "立场": "反工业设计"}
+    tags: [ch21, institution, germany, craft]
+    rel:
+      - ["institutions/arbeitsrat-fur-kunst.md", "associated_institution", "激进艺术组织十一月学社（十一月组织）", "第21章 L21"]
+    note: "薄卡：原文与艺术委员会并列一句。"
+
+  - slug: "adolf-meyer"
+    type: "person"
+    title: "阿道夫·迈耶"
+    en: "Adolf Meyer"
+    sub_type: "architect"
+    sec: "ch21.S02"
+    topic: "ch21-s02-gropius-declaration"
+    role: "supporting_person"
+    loc: "第21章 L23"
+    desc: "建筑师，格罗皮乌斯的建筑设计搭档；与格罗皮乌斯共同设计法格斯鞋楦厂，1923 年协助穆赫建造霍恩街住宅。"
+    trans: {name_original: "Adolf Meyer", name_zh: "阿道夫·迈耶", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "建筑师", "合作": "法格斯鞋楦厂、霍恩街住宅"}
+    tags: [ch21, person, germany, architecture]
+    rel:
+      - ["works/fagus-factory.md", "creator_of", "他还与阿道夫·迈耶（Adolf Meyer）一起设计了德国最早的玻璃幕墙建筑——法格斯鞋楦厂", "第21章 L23"]
+      - ["works/haus-am-horn.md", "creator_of", "在格罗皮乌斯的建筑设计搭档阿道夫·迈耶的帮助下，乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍", "第21章 L160"]
+    note: "薄卡：本章只记其两次合作。"
+
+  - slug: "fagus-factory"
+    type: "work"
+    title: "法格斯鞋楦厂"
+    en: "Fagus Factory"
+    sub_type: "building"
+    sec: "ch21.S02"
+    topic: "ch21-s02-gropius-declaration"
+    role: "supporting_work"
+    loc: "第21章 L23"
+    desc: "格罗皮乌斯与迈耶设计的「德国最早的玻璃幕墙建筑」，是格罗皮乌斯战前工业经验的代表。"
+    trans: {name_original: "Fagus-Werk", name_zh: "法格斯鞋楦厂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "格罗皮乌斯与阿道夫·迈耶", "地位": "德国最早的玻璃幕墙建筑"}
+    tags: [ch21, work, germany, architecture]
+    rel:
+      - ["persons/walter-gropius.md", "created_by", "他还与阿道夫·迈耶（Adolf Meyer）一起设计了德国最早的玻璃幕墙建筑——法格斯鞋楦厂", "第21章 L23"]
+    note: "原文用它反衬格罗皮乌斯后来的手工业转向。"
+
+  - slug: "alpine-architecture"
+    type: "work"
+    title: "《阿尔卑斯山的建筑》"
+    en: "Alpine Architecture"
+    sub_type: "book"
+    sec: "ch21.S02"
+    topic: "ch21-s02-glass-utopia"
+    role: "key_work"
+    loc: "第21章 L25"
+    desc: "陶特的著作（彩图05），与《城市的解散》一起主张回到手工业与农业生产基础上的小型社会。"
+    trans: {name_original: "Alpine Architektur", name_zh: "《阿尔卑斯山的建筑》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "布朗诺·陶特", "主张": "小型社会、手工业与农业", "图版": "彩图05"}
+    tags: [ch21, work, germany, utopia]
+    rel:
+      - ["persons/bruno-taut.md", "created_by", "他在《阿尔卑斯山的建筑》（Alpine Architecture）（彩图05）与《城市的解散》（The Dissolution of Cities）这两本著作中宣称", "第21章 L25"]
+      - ["terms/glass-utopia.md", "instantiates", "陶特为这个社会构想了一座以保罗·史克尔巴特（Paul Scheerbart）诗歌小说为原型的神秘主义玻璃圣殿", "第21章 L25"]
+    note: "陶特另有 works/glass-pavilion-1914（ch17），两件不同。"
+
+  - slug: "dissolution-of-cities"
+    type: "work"
+    title: "《城市的解散》"
+    en: "The Dissolution of Cities"
+    sub_type: "book"
+    sec: "ch21.S02"
+    topic: "ch21-s02-glass-utopia"
+    role: "supporting_work"
+    loc: "第21章 L25"
+    desc: "陶特的著作，与《阿尔卑斯山的建筑》同为战后「回到小社会」的纲领文本。"
+    trans: {name_original: "Die Auflösung der Städte", name_zh: "《城市的解散》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "布朗诺·陶特", "主张": "解散大城市、回到小社会"}
+    tags: [ch21, work, germany, utopia]
+    rel:
+      - ["persons/bruno-taut.md", "created_by", "《城市的解散》（The Dissolution of Cities）这两本著作中宣称，人们应当重回建立在手工业与农业生产基础之上的小型社会", "第21章 L25"]
+    note: "薄卡：原文与前一书并列一句。"
+
+  - slug: "glass-utopia"
+    type: "term"
+    title: "玻璃乌托邦"
+    en: "Glass Utopia"
+    sub_type: "idea"
+    sec: "ch21.S02"
+    topic: "ch21-s02-glass-utopia"
+    role: "key_term"
+    loc: "第21章 L25"
+    desc: "以舍尔巴特诗歌小说为原型的神秘主义玻璃圣殿构想，代表战后表现主义对前工业社会的向往。"
+    trans: {name_original: "Glasutopie", name_zh: "玻璃乌托邦", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"原型": "保罗·史克尔巴特诗歌小说", "形态": "神秘主义玻璃圣殿", "作者": "布朗诺·陶特"}
+    tags: [ch21, term, germany, utopia]
+    rel:
+      - ["persons/paul-scheerbart.md", "influenced_by", "以保罗·史克尔巴特（Paul Scheerbart）诗歌小说为原型的神秘主义玻璃圣殿", "第21章 L25"]
+      - ["institutions/arbeitsrat-fur-kunst.md", "associated_institution", "陶特和格罗皮乌斯是不断对组织内传统思想发出挑战的激进派代表", "第21章 L27"]
+    note: "与 ch17 的玻璃馆（works/glass-pavilion-1914）构成同一脉络的两个作品。"
+
+  - slug: "werkbund-house-fair-1921"
+    type: "event"
+    title: "1921 年新法兰克福博览会"
+    en: "The 1921 New Frankfurt Fair"
+    sub_type: "exhibition"
+    sec: "ch21.S02"
+    topic: "ch21-s02-werkbund-1921"
+    role: "supporting_event"
+    loc: "第21章 L27"
+    desc: "联盟之家主办的博览会，仿效战前同类展会推动优质产品设计，但重心落在昂贵的出口商品上，几乎不顾通胀中的德国消费者。"
+    trans: {name_original: "Neue Frankfurter Messe 1921", name_zh: "1921 年新法兰克福博览会", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"主办": "联盟之家", "年份": "1921", "批评": "只关注出口商品"}
+    tags: [ch21, event, germany, exhibition]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "operated_by", "同年，由联盟之家主办的新法兰克福博览会旨在仿效战前的同类博览会", "第21章 L27"]
+    note: "与 1925 年起的「新法兰克福」市政项目同名而性质不同。"
+
+  - slug: "bauhaus-manifesto-1919"
+    type: "publication"
+    title: "《包豪斯宣言》"
+    en: "Bauhaus Manifesto"
+    sub_type: "manifesto"
+    sec: "ch21.S02"
+    topic: "ch21-s02-gropius-declaration"
+    role: "key_work"
+    loc: "第21章 L23"
+    desc: "格罗皮乌斯把艺术工作者协会理念写成的宣言，要求所有手工业置于大建筑体系之下；封面为法宁格的社会主义大教堂木刻。"
+    trans: {name_original: "Bauhaus-Manifest", name_zh: "《包豪斯宣言》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "沃尔特·格罗皮乌斯", "年份": "1919", "封面": "法宁格木刻《社会主义大教堂》", "核心句": "所有的手工业都应当被置于大建筑的体系下"}
+    tags: [ch21, publication, germany, bauhaus]
+    rel:
+      - ["persons/walter-gropius.md", "created_by", "格罗皮乌斯将艺术工作者协会的重要理念融合成为了包豪斯宣言", "第21章 L23"]
+      - ["works/feininger-cathedral-woodcut.md", "includes_unit", "绘有社会主义大教堂的宣言封面是由包豪斯教员里奥奈尔·法宁格（Lyonel Feininger, 1871—1956）创作的木刻版画", "第21章 L111"]
+    note: "本章两处引及（S02 的思想来源、S04 的封面），按宣言建一张卡。"
+
+  - slug: "wieland-herzfelde"
+    type: "person"
+    title: "维兰特·赫兹菲尔德"
+    en: "Wieland Herzfelde"
+    sub_type: "publisher"
+    sec: "ch21.S03"
+    topic: "ch21-s03-berlin-dada"
+    role: "key_person"
+    loc: "第21章 L35"
+    desc: "出版人（1896—1988），1917 年前后在马利克出版社发行左翼出版物，出版《新青年》；哈特菲尔德之兄。"
+    trans: {name_original: "Wieland Herzfelde", name_zh: "维兰特·赫兹菲尔德", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1988", "身份": "出版人", "机构": "马利克出版社"}
+    tags: [ch21, person, germany, publishing]
+    rel:
+      - ["institutions/malik-verlag.md", "operated_by", "维兰特·赫兹菲尔德（Wieland Herzfelde, 1896—1988）在马利克出版社开始了一项与胡尔森贝克无甚关联的商业冒险行为——发行左翼出版物", "第21章 L35"]
+      - ["persons/john-heartfield.md", "associated_person", "维兰特的哥哥赫尔穆特·赫兹菲尔德（Helmut Herzfelde, 1891—1968）担任了该报的设计工作", "第21章 L35"]
+    note: "原文把「维兰特的哥哥」写作赫尔穆特，实为哈特菲尔德本名。"
+
+  - slug: "john-heartfield"
+    type: "person"
+    title: "约翰·哈特菲尔德"
+    en: "John Heartfield"
+    sub_type: "graphic_designer"
+    sec: "ch21.S03"
+    topic: "ch21-s03-berlin-dada"
+    role: "key_person"
+    loc: "第21章 L49"
+    desc: "本名赫尔穆特·赫兹菲尔德（1891—1968），为反抗民族主义改英式姓名；在慕尼黑工艺美术学院学商业艺术，柏林达达成员，把蒙太奇发展为政治鼓动手段，自称「技术员」；马利克出版社艺术总监、AIZ 与《红旗》的设计者。"
+    trans: {name_original: "John Heartfield", name_zh: "约翰·哈特菲尔德", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"本名": "Helmut Herzfelde", "生卒": "1891—1968", "身份": "平面设计师、蒙太奇作者", "自述": "技术员或机械师", "机构": "马利克出版社、AIZ"}
+    tags: [ch21, person, germany, photomontage]
+    rel:
+      - ["institutions/malik-verlag.md", "member_of", "哈特菲尔德是出版社的艺术总监，并设计了所有的书籍封面", "第21章 L457"]
+      - ["works/jedermann-cover.md", "creator_of", "在由马利克出版社公开发行于1919年的政治主题报纸《人人足球》（Jedermann sein eigner Fussball）上，哈特菲尔德初试牛刀", "第21章 L49"]
+      - ["works/adolf-the-superman.md", "creator_of", "在一幅名为《超人阿道夫，吞下金子并喷出锡》（Adolf the Superman. Swallows Gold and Spouts Tin）的蒙太奇照片中", "第21章 L477"]
+      - ["terms/photomontage.md", "popularizer_of", "哈特菲尔德将蒙太奇发展成为了一种具有政治鼓动性的手段", "第21章 L49"]
+      - ["publications/aiz.md", "contributor_to", "1930年，哈特菲尔德开始为发行量已达到45万册的AIZ杂志工作", "第21章 L477"]
+    note: "本章出现三种拼写（Heartfield／Heartfeld／赫特菲尔德），统一作 Heartfield，异写照录于引证。"
+
+  - slug: "malik-verlag"
+    type: "institution"
+    title: "马利克出版社"
+    en: "Malik-Verlag"
+    sub_type: "publisher"
+    sec: "ch21.S03"
+    topic: "ch21-s03-berlin-dada"
+    role: "key_institution"
+    loc: "第21章 L35"
+    desc: "赫兹菲尔德兄弟的左翼出版社，1917 年起出版《新青年》，1922—1933 年出版虚构与非虚构书籍，哈特菲尔德任艺术总监并以蒙太奇封面著称。"
+    trans: {name_original: "Malik-Verlag", name_zh: "马利克出版社", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创办": "维兰特·赫兹菲尔德", "艺术总监": "约翰·哈特菲尔德", "存续": "1917—1933", "代表封面": "辛克莱《油》"}
+    tags: [ch21, institution, germany, publishing]
+    rel:
+      - ["publications/neue-jugend.md", "publisher_of", "这家出版社公开出版的第一份政治性报纸名为《新青年》（Neue Jugend）", "第21章 L35"]
+      - ["works/sinclair-oil-cover.md", "publisher_of", "在1927年翻译出版的辛克莱小说《油》（Oil）上，哈特菲尔德并排摆放了一位富有的油田开发商和一位好莱坞明星的肖像照", "第21章 L457"]
+    note: "本章左翼出版的起点与终点都在此。"
+
+  - slug: "neue-jugend"
+    type: "publication"
+    title: "《新青年》"
+    en: "Neue Jugend"
+    sub_type: "newspaper"
+    sec: "ch21.S03"
+    topic: "ch21-s03-berlin-dada"
+    role: "supporting_work"
+    loc: "第21章 L35"
+    desc: "马利克出版社公开出版的第一份政治性报纸，被审查停刊前共出两期，由哈特菲尔德设计。"
+    trans: {name_original: "Neue Jugend", name_zh: "《新青年》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"出版": "马利克出版社", "期数": "两期（被审查停刊）", "设计": "哈特菲尔德"}
+    tags: [ch21, publication, germany, left_press]
+    rel:
+      - ["institutions/malik-verlag.md", "published_by", "这家出版社公开出版的第一份政治性报纸名为《新青年》（Neue Jugend）", "第21章 L35"]
+    note: "与 ch18 的达达刊物并列，是柏林达达最早的出版物。"
+
+  - slug: "raoul-hausmann"
+    type: "person"
+    title: "劳尔·豪斯曼"
+    en: "Raoul Hausmann"
+    sub_type: "artist"
+    sec: "ch21.S03"
+    topic: "ch21-s03-hausmann-typography"
+    role: "key_person"
+    loc: "第21章 L37"
+    desc: "奥地利裔柏林达达核心（1886—1971），以锯齿状文字设计达达俱乐部标志，做无意义音节诗与混合字体排印；蒙太奇多从艺术角度出发，《塔特林在家中》为「机械大脑」肖像。"
+    trans: {name_original: "Raoul Hausmann", name_zh: "劳尔·豪斯曼", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1971", "身份": "艺术家、达达成员", "手法": "锯齿字、字母碎片、音节诗", "作品": "《达达俱乐部计划书》《塔特林在家中》"}
+    tags: [ch21, person, germany, dada]
+    rel:
+      - ["institutions/dada-club-berlin.md", "member_of", "劳尔·豪斯曼（Raoul Hausmann, 1886—1971）", "第21章 L37"]
+      - ["works/dada-club-prospectus.md", "creator_of", "他用散乱排列的锯齿状文字设计了俱乐部的标志", "第21章 L37"]
+      - ["works/tatlin-at-home.md", "creator_of", "他创作的《塔特林在家中》（Tatlin at Home）描绘了一个有着机械大脑的男子", "第21章 L60"]
+    note: "原文对豪斯曼的判语是「从艺术的角度去创作」。"
+
+  - slug: "hannah-hoch"
+    type: "person"
+    title: "汉娜·霍克"
+    en: "Hannah Höch"
+    sub_type: "artist"
+    sec: "ch21.S03"
+    topic: "ch21-s03-hausmann-hoch"
+    role: "key_person"
+    loc: "第21章 L37"
+    desc: "柏林达达女性艺术家（1889—1978），字体与书籍装帧设计师，以政治人物图像与性别身份的蒙太奇表达对魏玛文化的不满。"
+    trans: {name_original: "Hannah Höch", name_zh: "汉娜·霍克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1978", "身份": "艺术家、装帧设计师", "关注": "文化道德与性别身份"}
+    tags: [ch21, person, germany, dada]
+    rel:
+      - ["institutions/dada-club-berlin.md", "member_of", "汉娜·霍克（Hannah Hoch, 1889—1978）", "第21章 L37"]
+      - ["works/kitchen-knife-montage.md", "creator_of", "在她的那件恢宏的蒙太奇作品《用达达牌厨刀割掉德国最后的魏玛冗余文化时代》", "第21章 L62"]
+    note: "原文把她与豪斯曼并提为「模棱两可的设计意象」的两位作者。"
+
+  - slug: "johannes-baader"
+    type: "person"
+    title: "约翰内斯·巴德"
+    en: "Johannes Baader"
+    sub_type: "artist"
+    sec: "ch21.S03"
+    topic: "ch21-s03-berlin-dada"
+    role: "minor_person"
+    loc: "第21章 L37"
+    desc: "柏林达达成员（1875—1955），亦出现在霍克的厨刀蒙太奇图像清单中。"
+    trans: {name_original: "Johannes Baader", name_zh: "约翰内斯·巴德", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1875—1955", "身份": "达达成员"}
+    tags: [ch21, person, germany, dada]
+    rel:
+      - ["institutions/dada-club-berlin.md", "member_of", "约翰内斯·巴德（Johannes Baader, 1875—1955）", "第21章 L37"]
+    note: "薄卡。"
+
+  - slug: "franz-jung"
+    type: "person"
+    title: "弗兰兹·荣格"
+    en: "Franz Jung"
+    sub_type: "writer"
+    sec: "ch21.S03"
+    topic: "ch21-s03-berlin-dada"
+    role: "minor_person"
+    loc: "第21章 L37"
+    desc: "作家（1888—1961），柏林达达俱乐部成员。"
+    trans: {name_original: "Franz Jung", name_zh: "弗兰兹·荣格", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1961", "身份": "作家、达达成员"}
+    tags: [ch21, person, germany, dada]
+    rel:
+      - ["institutions/dada-club-berlin.md", "member_of", "弗兰兹·荣格（Franz Jung, 1888—1961）", "第21章 L37"]
+    note: "薄卡。"
+
+  - slug: "george-grosz"
+    type: "person"
+    title: "乔治·格罗兹"
+    en: "George Grosz"
+    sub_type: "painter"
+    sec: "ch21.S03"
+    topic: "ch21-s03-berlin-dada"
+    role: "key_person"
+    loc: "第21章 L37"
+    desc: "画家（1893—1959），柏林达达成员、德共早期成员，聚焦党派政治；参与《达达派》设计，展后继续以嘲讽语言绘画。"
+    trans: {name_original: "George Grosz", name_zh: "乔治·格罗兹", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1959", "身份": "画家、达达成员", "政治": "德国共产党早期成员"}
+    tags: [ch21, person, germany, dada]
+    rel:
+      - ["institutions/dada-club-berlin.md", "member_of", "乔治·格罗兹（George Grosz, 1893—1959）", "第21章 L37"]
+      - ["publications/dadaco.md", "contributor_to", "约翰·哈特菲尔德和乔治·格罗兹设计的《达达派》（Dadaco）", "第21章 L45"]
+      - ["institutions/communist-party-of-germany.md", "member_of", "其中第一批加入德国共产党的哈特菲尔德和格罗兹聚焦于党派政治", "第21章 L70"]
+    note: "本章对他的记述止于「继续使用那些充满嘲讽性的艺术语言」。"
+
+  - slug: "dada-club-berlin"
+    type: "institution"
+    title: "柏林达达俱乐部"
+    en: "Club Dada, Berlin"
+    sub_type: "artist_group"
+    sec: "ch21.S03"
+    topic: "ch21-s03-berlin-dada"
+    role: "key_institution"
+    loc: "第21章 L37"
+    desc: "1918 年成立的柏林达达团体，在画廊与剧场开展表演与阅读活动；成员含豪斯曼、霍克、巴德、荣格、格罗兹，胡尔森贝克加入。"
+    trans: {name_original: "Club Dada", name_zh: "柏林达达俱乐部", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1918", "活动": "画廊与剧场表演、朗读", "标志": "豪斯曼的锯齿字设计"}
+    tags: [ch21, institution, germany, dada]
+    rel:
+      - ["works/dada-club-prospectus.md", "associated_work", "在豪斯曼为一本新期刊所作的计划书中，为了展现出达达派推崇的表现主义具有粗粝的艺术特征", "第21章 L37"]
+    note: "与 ch18 的苏黎世达达、纽约达达构成三地对照。"
+
+  - slug: "dada-club-prospectus"
+    type: "work"
+    title: "《达达俱乐部计划书》"
+    en: "Dada Club Prospectus"
+    sub_type: "print"
+    sec: "ch21.S03"
+    topic: "ch21-s03-hausmann-typography"
+    role: "supporting_work"
+    loc: "第21章 L37"
+    desc: "豪斯曼 1918 年为达达俱乐部新期刊所作的计划书，标志以散乱排列的锯齿状文字构成（图 21.01）。"
+    trans: {name_original: "Dada-Club Prospekt", name_zh: "《达达俱乐部计划书》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "劳尔·豪斯曼", "年份": "1918", "图版": "图 21.01", "收藏": "Merrill C. Berman"}
+    tags: [ch21, work, germany, typography]
+    rel:
+      - ["persons/raoul-hausmann.md", "created_by", "他用散乱排列的锯齿状文字设计了俱乐部的标志（图21.01）", "第21章 L37"]
+    note: "本章「版式即宣言」的第一件物证。"
+
+  - slug: "der-dada"
+    type: "publication"
+    title: "《达达》"
+    en: "Der Dada"
+    sub_type: "journal"
+    sec: "ch21.S03"
+    topic: "ch21-s03-hausmann-typography"
+    role: "supporting_work"
+    loc: "第21章 L45"
+    disambiguation: "柏林《达达》（Der Dada，1919—1920，豪斯曼、格罗兹、哈特菲尔德参与编辑），区别于 ch18 苏黎世《达达》杂志（Dada，Tzara 主编）。"
+    desc: "1919 年由豪斯曼设计的达达刊物，与《达达派》并列为「试图创造全新艺术范式」的三项刊物设计之一。"
+    trans: {name_original: "Der Dada", name_zh: "《达达》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "劳尔·豪斯曼", "年份": "1919"}
+    tags: [ch21, publication, germany, dada]
+    rel:
+      - ["persons/raoul-hausmann.md", "created_by", "1919年由豪斯曼设计的《达达》（Der Dada）", "第21章 L45"]
+    note: "与 ch18 的 publications/dada-journal 为不同刊物（苏黎世 vs 柏林）。"
+
+  - slug: "dadaco"
+    type: "publication"
+    title: "《达达派》"
+    en: "Dadaco"
+    sub_type: "journal"
+    sec: "ch21.S03"
+    topic: "ch21-s03-hausmann-typography"
+    role: "supporting_work"
+    loc: "第21章 L45"
+    desc: "哈特菲尔德与格罗兹设计的达达刊物，被豪斯曼的《达达》视作设计参考对象。"
+    trans: {name_original: "Dadaco", name_zh: "《达达派》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "哈特菲尔德、格罗兹", "关系": "《达达》的设计参考对象"}
+    tags: [ch21, publication, germany, dada]
+    rel:
+      - ["persons/john-heartfield.md", "creator_of", "约翰·哈特菲尔德和乔治·格罗兹设计的《达达派》（Dadaco）", "第21章 L45"]
+    note: "薄卡。"
+
+  - slug: "jedermann-sein-eigner-fussball"
+    type: "publication"
+    title: "《人人足球》"
+    en: "Jedermann sein eigner Fussball"
+    sub_type: "newspaper"
+    sec: "ch21.S03"
+    topic: "ch21-s03-jedermann-fussball"
+    role: "key_work"
+    loc: "第21章 L49"
+    desc: "马利克出版社 1919 年发行的政治主题报纸，哈特菲尔德在此初试图像排版新技术：把政治家与军队领袖照片贴于女式折扇，配哥特体标题「谁更美？」。"
+    trans: {name_original: "Jedermann sein eigner Fussball", name_zh: "《人人足球》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"出版": "马利克出版社", "年份": "1919", "设计": "哈特菲尔德", "手法": "照片剪贴＋哥特体标题"}
+    tags: [ch21, publication, germany, photomontage]
+    rel:
+      - ["persons/john-heartfield.md", "created_by", "在由马利克出版社公开发行于1919年的政治主题报纸《人人足球》（Jedermann sein eigner Fussball）上，哈特菲尔德初试牛刀，运用了全新的图像排版技术", "第21章 L49"]
+      - ["works/jedermann-cover.md", "includes_unit", "通过搭配哥特式字体的标题“谁更美？”讽刺这些政权领导者们正在参加一场选美比赛（图21.02）", "第21章 L54"]
+    note: "原文自承「并非严格意义上的蒙太奇」，卡片照录这一限定。"
+
+  - slug: "jedermann-cover"
+    type: "work"
+    title: "《人人足球》封面"
+    en: "Jedermann sein eigner Fussball, cover"
+    sub_type: "cover"
+    sec: "ch21.S03"
+    topic: "ch21-s03-jedermann-fussball"
+    role: "supporting_work"
+    loc: "第21章 L49"
+    desc: "1919 年《人人足球》封面：把政治家与军队领导者的照片剪贴在一把女式折扇扇面上，配哥特式标题「谁更美？」（图 21.02）。"
+    trans: {name_original: "Jedermann sein eigner Fussball, Titelblatt", name_zh: "《人人足球》封面", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "约翰·哈特菲尔德", "年份": "1919", "图版": "图 21.02", "手法": "照片剪贴、哥特体"}
+    tags: [ch21, work, germany, photomontage]
+    rel:
+      - ["persons/john-heartfield.md", "created_by", "他将著名政治家和军队领导者的照片剪切", "第21章 L49"]
+    note: "图注编号原文作「图 2102」，缺小数点，见 parsing_notes。"
+
+  - slug: "tatlin-at-home"
+    type: "work"
+    title: "《塔特林在家中》"
+    en: "Tatlin at Home"
+    sub_type: "photomontage"
+    sec: "ch21.S03"
+    topic: "ch21-s03-hausmann-hoch"
+    role: "key_work"
+    loc: "第21章 L60"
+    desc: "豪斯曼 1920 年的蒙太奇，描绘一个机械大脑的男子，题名指向设计第三国际纪念塔的塔特林；原文强调它「并未暗示任何的革命意识」（图 21.03）。"
+    trans: {name_original: "Tatlin at Home", name_zh: "《塔特林在家中》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"作者": "劳尔·豪斯曼", "年份": "1920", "图版": "图 21.03", "判语": "并未暗示任何的革命意识"}
+    tags: [ch21, work, germany, photomontage]
+    rel:
+      - ["persons/raoul-hausmann.md", "created_by", "他创作的《塔特林在家中》（Tatlin at Home）描绘了一个有着机械大脑的男子", "第21章 L60"]
+      - ["persons/vladimir-tatlin.md", "has_subject", "这幅作品的名称指向那位设计了第三国际纪念塔的苏俄艺术家塔特林", "第21章 L60"]
+    note: "与 ch20 的塔特林纪念塔构成跨章指涉。"
+
+  - slug: "dada-siegt"
+    type: "work"
+    title: "《达达征服者》"
+    en: "Dada siegt"
+    sub_type: "photomontage"
+    sec: "ch21.S03"
+    topic: "ch21-s03-hausmann-hoch"
+    role: "supporting_work"
+    loc: "第21章 L62"
+    desc: "豪斯曼的蒙太奇作品，与《达达影院》同为「具有相似的神秘色彩」的非政治性蒙太奇。"
+    trans: {name_original: "Dada siegt", name_zh: "《达达征服者》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "劳尔·豪斯曼", "性质": "非政治性蒙太奇"}
+    tags: [ch21, work, germany, photomontage]
+    rel:
+      - ["persons/raoul-hausmann.md", "created_by", "他在《达达征服者》（Dada siegt）与《达达影院》（Dada Cino）上的其他蒙太奇作品也具有相似的神秘色彩", "第21章 L62"]
+    note: "薄卡。"
+
+  - slug: "kitchen-knife-montage"
+    type: "work"
+    title: "《用达达牌厨刀割掉德国最后的魏玛冗余文化时代》"
+    en: "Schnitt mit dem Küchenmesser Dada"
+    sub_type: "photomontage"
+    sec: "ch21.S03"
+    topic: "ch21-s03-hausmann-hoch"
+    role: "key_work"
+    loc: "第21章 L62"
+    desc: "霍克的巨幅蒙太奇，图像含威廉二世政权、军队统领、德共、舞蹈家、运动员与达达成员；以滚珠轴承与齿轮象征工业城市，并探索性别身份。"
+    trans: {name_original: "Schnitt mit dem Küchenmesser Dada durch die letzte Weimarer Bierbauchkulturepoche", name_zh: "《用达达牌厨刀割掉德国最后的魏玛冗余文化时代》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "汉娜·霍克", "图像": "政要、军队、舞者、运动员、达达成员", "象征": "滚珠轴承与齿轮＝城市生活", "母题": "性别身份"}
+    tags: [ch21, work, germany, photomontage]
+    rel:
+      - ["persons/hannah-hoch.md", "created_by", "在她的那件恢宏的蒙太奇作品《用达达牌厨刀割掉德国最后的魏玛冗余文化时代》", "第21章 L62"]
+      - ["terms/photomontage.md", "instantiates", "而那些交杂着男女人体的蒙太奇影像则展现了她对于性别身份的兴趣与初期探索", "第21章 L62"]
+    note: "本章唯一一件由女性作者完成的大型蒙太奇。"
+
+  - slug: "first-international-dada-fair"
+    type: "event"
+    title: "第一国际达达展"
+    en: "First International Dada Fair"
+    sub_type: "exhibition"
+    sec: "ch21.S03"
+    topic: "ch21-s03-dada-fair"
+    role: "key_event"
+    loc: "第21章 L68"
+    desc: "1920 年夏天柏林的达达群展，柏林达达运动的顶点；展厅天花板下悬挂施力希特的猪头与军服作品。"
+    trans: {name_original: "Erste Internationale Dada-Messe", name_zh: "第一国际达达展", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1920", "地点": "柏林", "标志作品": "施力希特的猪头与军服"}
+    tags: [ch21, event, germany, dada]
+    rel:
+      - ["institutions/dada-club-berlin.md", "associated_institution", "一场名为“第一国际达达展”（the First International Dada Fair）的展览成为他们运动的高潮", "第21章 L68"]
+      - ["works/schlichter-pig-head.md", "includes_unit", "悬挂在天花板上的是鲁道夫·施力希特（Rudolf Schlichter）创作的作品", "第21章 L68"]
+    note: "展后达达转入党派政治与文化批判的分流。"
+
+  - slug: "rudolf-schlichter"
+    type: "person"
+    title: "鲁道夫·施力希特"
+    en: "Rudolf Schlichter"
+    sub_type: "artist"
+    sec: "ch21.S03"
+    topic: "ch21-s03-dada-fair"
+    role: "minor_person"
+    loc: "第21章 L68"
+    desc: "柏林达达艺术家，在第一国际达达展上以猪头与军服的并列元素嘲讽军队。"
+    trans: {name_original: "Rudolf Schlichter", name_zh: "鲁道夫·施力希特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "艺术家、达达成员", "参展作品": "猪头与军服"}
+    tags: [ch21, person, germany, dada]
+    rel:
+      - ["works/schlichter-pig-head.md", "creator_of", "悬挂在天花板上的是鲁道夫·施力希特（Rudolf Schlichter）创作的作品，如同蒙太奇艺术一样，他用猪头和军服这两种并列的元素嘲讽军队", "第21章 L68"]
+    note: "薄卡。"
+
+  - slug: "schlichter-pig-head"
+    type: "work"
+    title: "施力希特的猪头与军服"
+    en: "Schlichter's pig-head and uniform"
+    sub_type: "assemblage"
+    sec: "ch21.S03"
+    topic: "ch21-s03-dada-fair"
+    role: "supporting_work"
+    loc: "第21章 L68"
+    desc: "悬挂在第一国际达达展天花板下的拼装作品，用猪头与军服两种并列元素嘲讽军队。"
+    trans: {name_original: "Schweinskopf und Uniform", name_zh: "猪头与军服", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "鲁道夫·施力希特", "手法": "现成物并列", "场所": "第一国际达达展"}
+    tags: [ch21, work, germany, dada]
+    rel:
+      - ["persons/rudolf-schlichter.md", "created_by", "他用猪头和军服这两种并列的元素嘲讽军队", "第21章 L68"]
+    note: "原文未给作品名，卡片以描述代名。"
+
+  - slug: "german-constructivism"
+    type: "term"
+    title: "德国构成派"
+    en: "German Constructivism"
+    sub_type: "movement"
+    sec: "ch21.S03"
+    topic: "ch21-s03-german-constructivism"
+    role: "key_term"
+    loc: "第21章 L72"
+    desc: "1922—1923 年在柏林活跃的构成主义群体，核心成员凡·杜斯伯格、李西茨基、莫霍利·纳吉均非德国人；「既非苏俄构成派的分部，也不像它们那样具有政治身份」。"
+    trans: {name_original: "Konstruktivismus in Deutschland", name_zh: "德国构成派", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"活跃期": "1922—1923", "核心": "凡·杜斯伯格、李西茨基、莫霍利·纳吉", "特征": "无政治身份、国际化"}
+    tags: [ch21, term, germany, constructivism]
+    rel:
+      - ["persons/theo-van-doesburg.md", "includes_unit", "《风格》（De Stijl）杂志的创办者凡·杜斯伯格（Teovan Doesburg, 1883—1931）是荷兰人", "第21章 L72"]
+      - ["persons/el-lissitzky.md", "includes_unit", "埃尔·李西茨基（El Lissitzky）是俄罗斯人", "第21章 L72"]
+      - ["terms/constructivism.md", "variant_of", "它既非苏俄构成派的分部，也不像它们那样具有政治身份", "第21章 L72"]
+    note: "与 ch20 的苏俄构成主义互为对照：同形式，异政治。"
+
+  - slug: "ilya-ehrenburg"
+    type: "person"
+    title: "伊利亚·爱伦堡"
+    en: "Ilya Ehrenburg"
+    sub_type: "writer"
+    sec: "ch21.S03"
+    topic: "ch21-s03-german-constructivism"
+    role: "supporting_person"
+    loc: "第21章 L74"
+    desc: "俄罗斯作家，与李西茨基合作编辑两期文化杂志《物象》，试图成为欧洲与苏俄艺术家的桥梁。"
+    trans: {name_original: "Ilya Ehrenburg", name_zh: "伊利亚·爱伦堡", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"身份": "作家", "合作": "《物象》两期"}
+    tags: [ch21, person, russia, publishing]
+    rel:
+      - ["publications/veshch.md", "creator_of", "李西茨基还与俄罗斯作家伊利亚·爱伦堡（Ilya Ehrenburg）合作编辑了两期文化杂志《物象》（Veshch）", "第21章 L74"]
+    note: "薄卡。"
+
+  - slug: "veshch"
+    type: "publication"
+    title: "《物象》"
+    en: "Veshch / Gegenstand"
+    sub_type: "journal"
+    sec: "ch21.S03"
+    topic: "ch21-s03-german-constructivism"
+    role: "key_work"
+    loc: "第21章 L74"
+    desc: "李西茨基与爱伦堡合编的两期文化杂志，编者语称「我们并非生活的修饰者，而是其组织者」；封面以黑色斜线配水平标题（图 21.04）。"
+    trans: {name_original: "Veshch / Gegenstand", name_zh: "《物象》", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"编者": "李西茨基、爱伦堡", "期数": "两期", "核心句": "并非生活的修饰者，而是其组织者", "图版": "图 21.04"}
+    tags: [ch21, publication, russia, typography]
+    rel:
+      - ["persons/el-lissitzky.md", "created_by", "李西茨基为《物象》所做的封面与版式设计也正是他们有关于组织意识的完美范例", "第21章 L74"]
+      - ["works/veshch-cover.md", "includes_unit", "在这两期《物象》封面上，他用醒目的黑色斜线搭配水平向的标题与期刊数", "第21章 L76"]
+    note: "本章「构成主义版面」的核心文本。"
+
+  - slug: "veshch-cover"
+    type: "work"
+    title: "《物象》封面"
+    en: "Veshch cover"
+    sub_type: "cover"
+    sec: "ch21.S03"
+    topic: "ch21-s03-german-constructivism"
+    role: "supporting_work"
+    loc: "第21章 L82"
+    desc: "李西茨基为《物象》所作封面：黑色斜线配水平标题与期数，构成动感画面；同一手法用于 1922 年柏林范迪门画廊「第一届俄罗斯博览会」封面（图 21.04）。"
+    trans: {name_original: "Veshch, Titelblatt", name_zh: "《物象》封面", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"作者": "埃尔·李西茨基", "年份": "1922", "手法": "黑色斜线、混合字级", "图版": "图 21.04"}
+    tags: [ch21, work, russia, typography]
+    rel:
+      - ["persons/el-lissitzky.md", "created_by", "他用醒目的黑色斜线搭配水平向的标题与期刊数，建构了一幅充满动感的画面（图21.04）", "第21章 L76"]
+    note: "与 ch20 的《关于两个正方形》《对于声音》同属李西茨基版式实验。"
+
+  - slug: "theo-van-doesburg"
+    type: "person"
+    title: "特奥·凡·杜斯伯格"
+    en: "Theo van Doesburg"
+    sub_type: "artist"
+    sec: "ch21.S03"
+    topic: "ch21-s03-doesburg-schwitters"
+    role: "key_person"
+    loc: "第21章 L84"
+    desc: "荷兰艺术家（1883—1931），《风格》创办者、德国构成派核心；以《机械》杂志表明达达身份，版式「明显地表现出秩序与童趣的混合性」。"
+    trans: {name_original: "Theo van Doesburg", name_zh: "特奥·凡·杜斯伯格", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1931", "身份": "艺术家、《风格》创办者", "杂志": "《机械》", "笔名": "I.K. Bonset"}
+    tags: [ch21, person, netherlands, de_stijl]
+    rel:
+      - ["publications/mecano.md", "creator_of", "他同时还在《机械》（Mécano）杂志中表明了自己达达主义者的身份", "第21章 L84"]
+      - ["persons/kurt-schwitters.md", "associated_person", "库尔特·施维特斯（Kurt Schwitters, 1887—1949）是一位在出版《机械》时与凡·杜斯伯格通力合作的艺术家", "第21章 L86"]
+    note: "原文姓名粘连作「Teovan Doesburg」，本库作 Theo van Doesburg。"
+
+  - slug: "mecano"
+    type: "publication"
+    title: "《机械》"
+    en: "Mécano"
+    sub_type: "journal"
+    sec: "ch21.S03"
+    topic: "ch21-s03-doesburg-schwitters"
+    role: "supporting_work"
+    loc: "第21章 L84"
+    desc: "凡·杜斯伯格 1922—1923 年出版的杂志，共四期；版面巨大、折叠后 16 页，每页边缘连续印风格派三色（蓝、黄、红）。"
+    trans: {name_original: "Mécano", name_zh: "《机械》", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"编者": "凡·杜斯伯格", "年份": "1922—1923", "期数": "四期", "特征": "折后 16 页、页边三色"}
+    tags: [ch21, publication, netherlands, de_stijl]
+    rel:
+      - ["persons/theo-van-doesburg.md", "created_by", "这本杂志在1922年至1923年间出版了四期", "第21章 L84"]
+    note: "薄卡。"
+
+  - slug: "kurt-schwitters"
+    type: "person"
+    title: "库尔特·施维特斯"
+    en: "Kurt Schwitters"
+    sub_type: "artist"
+    sec: "ch21.S03"
+    topic: "ch21-s03-doesburg-schwitters"
+    role: "key_person"
+    loc: "第21章 L435"
+    desc: "艺术家（1887—1949），在汉诺威发起「墨茨」单人运动（Merz＝Kommerz 末四字母），出版《墨茨》杂志，经营墨茨广告中心，为百利金、汉诺威市与丹默斯托克住宅展做设计；1928 年创立「新广告设计师环」。"
+    trans: {name_original: "Kurt Schwitters", name_zh: "库尔特·施维特斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1949", "运动": "墨茨（Merz）", "机构": "墨茨广告中心", "后事": "新广告设计师环（1928）"}
+    tags: [ch21, person, germany, typography]
+    rel:
+      - ["publications/merz.md", "creator_of", "他于1923年开始不定期出版一本同名的在小范围内流传的杂志", "第21章 L88"]
+      - ["institutions/merz-werbung.md", "operated_by", "施维特斯在自己经营的墨茨广告中心里还是一位图形设计师", "第21章 L99"]
+      - ["terms/new-typography.md", "contributor_to", "1928年，库尔特·施维特斯创立了“新广告设计师环（circle of new advertising designers）”", "第21章 L435"]
+    note: "本章把施维特斯写成「艺术家—广告商—编辑」三合一。"
+
+  - slug: "merz"
+    type: "publication"
+    title: "《墨茨》"
+    en: "Merz"
+    sub_type: "journal"
+    sec: "ch21.S03"
+    topic: "ch21-s03-doesburg-schwitters"
+    role: "supporting_work"
+    loc: "第21章 L88"
+    desc: "施维特斯 1923 年起不定期出版的小型杂志，排版与内容极富新意，第四期刊出李西茨基《版式形貌》宣言（图 21.05）。"
+    trans: {name_original: "Merz", name_zh: "《墨茨》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"编者": "库尔特·施维特斯", "起始": "1923", "第四期": "李西茨基《版式形貌》", "图版": "图 21.05"}
+    tags: [ch21, publication, germany, typography]
+    rel:
+      - ["persons/kurt-schwitters.md", "created_by", "他于1923年开始不定期出版一本同名的在小范围内流传的杂志", "第21章 L88"]
+      - ["publications/topographie-der-typographie.md", "published_by", "在第四期刊物上，他刊出了埃尔·李西茨基名为《版式形貌》（Topography of Typography）的短篇宣言", "第21章 L88"]
+    note: "「Merz」词源见 L86：「德语『商业』中的最后四个字母」。"
+
+  - slug: "topographie-der-typographie"
+    type: "publication"
+    title: "《版式形貌》"
+    en: "Topography of Typography"
+    sub_type: "manifesto"
+    sec: "ch21.S03"
+    topic: "ch21-s03-doesburg-schwitters"
+    role: "supporting_work"
+    loc: "第21章 L88"
+    desc: "李西茨基的短篇宣言，刊于《墨茨》第四期，讨论印刷经济与版式、内容表达之间的关系。"
+    trans: {name_original: "Topographie der Typographie", name_zh: "《版式形貌》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "埃尔·李西茨基", "载体": "《墨茨》第四期", "议题": "印刷经济、版式与内容"}
+    tags: [ch21, publication, germany, typography]
+    rel:
+      - ["persons/el-lissitzky.md", "created_by", "他刊出了埃尔·李西茨基名为《版式形貌》（Topography of Typography）的短篇宣言", "第21章 L88"]
+    note: "薄卡。"
+
+  - slug: "merz-werbung"
+    type: "institution"
+    title: "墨茨广告中心"
+    en: "Merz-Werbung"
+    sub_type: "agency"
+    sec: "ch21.S03"
+    topic: "ch21-s03-doesburg-schwitters"
+    role: "supporting_institution"
+    loc: "第21章 L99"
+    desc: "施维特斯经营的广告事务所，客户含百利金（古勒万纳家族）、汉诺威市与卡尔斯鲁厄丹默斯托克住宅展览会；目标是在广告设计界引入新思想。"
+    trans: {name_original: "Merz-Werbung", name_zh: "墨茨广告中心", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"经营者": "库尔特·施维特斯", "客户": "百利金、汉诺威市、丹默斯托克住宅展"}
+    tags: [ch21, institution, germany, advertising]
+    rel:
+      - ["persons/kurt-schwitters.md", "operated_by", "施维特斯在自己经营的墨茨广告中心里还是一位图形设计师", "第21章 L99"]
+    note: "1930 年代「广告代理」作为一种设计组织的前身之一。"
+
+  - slug: "merz-theater-poster"
+    type: "work"
+    title: "《墨茨剧场》海报"
+    en: "Merz-Theater poster"
+    sub_type: "poster"
+    sec: "ch21.S03"
+    topic: "ch21-s03-doesburg-schwitters"
+    role: "supporting_work"
+    loc: "第21章 L101"
+    desc: "李西茨基为施维特斯演出所作的海报，用图形、文本与箭头引导读者从多个方向通读公告（图 21.06）。"
+    trans: {name_original: "Merz-Theater, Plakat", name_zh: "《墨茨剧场》海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "埃尔·李西茨基", "年份": "1923", "手法": "多向箭头、图文混排", "图版": "图 21.06"}
+    tags: [ch21, work, germany, poster]
+    rel:
+      - ["persons/el-lissitzky.md", "created_by", "李西茨基的海报运用了极为复杂的版式形态，其中包括了各种图形、文本以及箭头来引导读者从几个不同的方向去通读整个公告（图21.06）", "第21章 L101"]
+    note: "薄卡。"
+
+  - slug: "avant-garde-page-design"
+    type: "term"
+    title: "先锋派版面"
+    en: "Avant-Garde Page Design"
+    sub_type: "design_approach"
+    sec: "ch21.S03"
+    topic: "ch21-s03-avant-garde-legacy"
+    role: "supporting_term"
+    loc: "第21章 L103"
+    desc: "达达与构成主义以艺术家身份进入出版所形成的一种版面态度：把图像与版式视作交流手段，模糊艺术与设计的界线。"
+    trans: {name_original: "Avantgardistisches Layout", name_zh: "先锋派版面", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"来源": "达达与构成主义的出版物", "特征": "跨媒介、开放式", "影响": "大批量发行中的图像实验"}
+    tags: [ch21, term, germany, typography]
+    rel:
+      - ["terms/photomontage.md", "derived_from", "这使得他们能够以一种更为开放的态度将图像及版式视作交流的手段", "第21章 L103"]
+      - ["terms/new-typography.md", "predecessor_of", "他们在大批量发行中运用了更多先锋艺术中有关图像设计的全新探索", "第21章 L103"]
+    note: "薄卡：本章用它收束达达与构成派一节。"
+
+  - slug: "parliament-poster-campaign"
+    type: "work"
+    title: "1919 年议会海报运动"
+    en: "The 1919 Parliamentary Poster Campaign"
+    sub_type: "poster_campaign"
+    sec: "ch21.S01"
+    topic: "ch21-s01-election-posters"
+    role: "supporting_work"
+    loc: "第21章 L7"
+    desc: "国会委托克莱因、富克斯、佩克斯坦等表现主义画家绘制的一批拥护议会海报，目的是把德国各组织联合起来支持议会工作；反响不一。"
+    trans: {name_original: "Plakatkampagne 1919", name_zh: "1919 年议会海报运动", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"委托方": "国会", "参与者": "克莱因、富克斯、佩克斯坦", "目的": "联合各组织支持议会", "评价": "反响不一"}
+    tags: [ch21, work, germany, poster]
+    rel:
+      - ["events/weimar-republic.md", "associated_event", "这场海报运动的主要目的就在于将德国的各个组织联合起来以支持议会的工作", "第21章 L7"]
+      - ["terms/poster-vs-avant-garde.md", "instantiates", "他们发现这些表现主义绘画作品或是缺乏真实性，或是在描绘工人阶级时充满了颓废感", "第21章 L7"]
+    note: "这是魏玛第一次「国家委托先锋派」的实验，也是第一次失败。"
+
+  - slug: "craft-vs-industry"
+    type: "term"
+    title: "手工与工业之争"
+    en: "Craft versus Industry"
+    sub_type: "debate"
+    sec: "ch21.S02"
+    topic: "ch21-s02-polzig-debate"
+    role: "supporting_term"
+    loc: "第21章 L19"
+    desc: "战后德国设计界的核心对立：一方视工业为「无情的逐利者」，一方主张只有机器才能做出优质设计；这一对立在制造联盟内部公开化。"
+    trans: {name_original: "Handwerk gegen Industrie", name_zh: "手工与工业之争", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"场域": "德意志制造联盟", "一极": "波尔兹格（手工）", "另一极": "博世（工业）", "结果": "联盟内部分裂"}
+    tags: [ch21, term, germany, craft]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "associated_institution", "更多的联盟成员却依然对他讨论工业生产与手工业的目的质疑", "第21章 L19"]
+      - ["institutions/arbeitsrat-fur-kunst.md", "influenced", "波尔兹格将工业设计认定为无情的资本主义产物，也解释了战后大量左翼文化团体出现的原因", "第21章 L21"]
+    note: "与 ch17 的制造联盟争论、ch20 的生产艺术之争构成三角。"

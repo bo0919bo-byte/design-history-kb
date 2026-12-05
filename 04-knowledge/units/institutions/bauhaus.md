@@ -58,6 +58,46 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: institutions/bauhaus-dessau.md
+    relation_type: successor_of
+    evidence: "仅仅一年之后，包豪斯在德绍复校"
+    evidence_ref:
+      doc_id: world-design-history-ch21
+      source_file: 02-sources/world-design-history-ch21/full.md
+      location: "第21章 L168"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: terms/vorkurs.md
+    relation_type: includes_unit
+    evidence: "基础课是包豪斯教程中至关重要的一个环节"
+    evidence_ref:
+      doc_id: world-design-history-ch21
+      source_file: 02-sources/world-design-history-ch21/full.md
+      location: "第21章 L119"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: terms/form-master.md
+    relation_type: includes_unit
+    evidence: "在每一个工作室中都配备了一位艺术家或“形式导师”"
+    evidence_ref:
+      doc_id: world-design-history-ch21
+      source_file: 02-sources/world-design-history-ch21/full.md
+      location: "第21章 L109"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: publications/bauhaus-manifesto-1919.md
+    relation_type: associated_work
+    evidence: "在包豪斯成立宣言中，他展现了自己的乌托邦理想"
+    evidence_ref:
+      doc_id: world-design-history-ch21
+      source_file: 02-sources/world-design-history-ch21/full.md
+      location: "第21章 L111"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

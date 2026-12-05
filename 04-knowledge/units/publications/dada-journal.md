@@ -60,6 +60,7 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+disambiguation: "苏黎世《达达》杂志（Tzara 主编，1917—1921），区别于柏林《达达》（Der Dada）。"
 ---
 
 ## 描述
