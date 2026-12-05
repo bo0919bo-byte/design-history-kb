@@ -18,6 +18,7 @@ topic_memberships:
     role: key_institution
     primary: true
     scope_note: "本章只记其成员、手法、年限与影响。"
+disambiguation: "指威廉·尼科尔森与詹姆斯·普瑞德 1894—1899 年合作经营的设计事务所别名；与 ch23.S01 把「贝格斯塔夫」当作一种平涂剪影招贴风格的术语（terms/beggarstaff-brothers）区分。"
 hierarchy_scope_note: "ch09.S12 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
 sub_type: design_partnership
 tags: [ch09, institution, poster, design, britain]

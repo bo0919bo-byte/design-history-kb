@@ -1,0 +1,739 @@
+  - slug: "empire-marketing-board"
+    type: "institution"
+    title: "帝国营销管理局"
+    en: "Empire Marketing Board"
+    sub_type: "government_agency"
+    sec: "ch23.S01"
+    topic: "ch23-s01-emo"
+    role: "key_institution"
+    loc: "第23章 L5"
+    desc: "1926—1933 年存在的英国政府机构，任务是推广来自殖民地的食品、原材料与商品。它把报纸广告、橱窗、广播、展览、电影、论坛与户外海报并成一场运动，\"广告活动最后结果统计有多于600幅海报\"。"
+    trans: {name_original: "Empire Marketing Board", name_zh: "帝国营销管理局", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"存续": "1926—1933", "任务": "推广殖民地食品与原材料", "手段": "报纸、橱窗、广播、展览、电影、论坛、户外海报", "规模": "多于 600 幅海报"}
+    tags: [ch23, institution, britain, propaganda]
+    rel:
+      - ["persons/stephen-tallents.md", "operated_by", "所有的媒介活动由营销管理局的局长史蒂芬·塔伦茨（Stephen Tallents, 1884—1958）来领导", "第23章 L5"]
+      - ["institutions/post-office.md", "associated_institution", "1933年，史蒂芬·塔伦茨在邮政总局担任公关经理，而1933年帝国营销管理局（Empire Marketing Board）停止了运营", "第23章 L354"]
+      - ["terms/complementary-economy.md", "popularizer_of", "营销管理局海报营销的潜在战略是“互补经济”的表现形式", "第23章 L11"]
+    note: "本章的第一台宣传机器；1933 年停运后，塔伦茨把这套方法带到邮政总局。"
+
+  - slug: "stephen-tallents"
+    type: "person"
+    title: "史蒂芬·塔伦茨"
+    en: "Stephen Tallents"
+    sub_type: "civil_servant"
+    sec: "ch23.S01"
+    topic: "ch23-s01-emo"
+    role: "key_person"
+    loc: "第23章 L5"
+    desc: "帝国营销管理局局长，\"在很大程度上被看成英国公共关系的创始人\"。他不仅监管海报运动，还成立影视部交给约翰·格里尔逊，1933 年转任邮政总局公关经理后继续把招贴与拍摄委托给专业人士。"
+    trans: {name_original: "Stephen Tallents", name_zh: "史蒂芬·塔伦茨", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1958", "职务": "帝国营销管理局局长", "称号": "英国公共关系创始人", "后续": "1933 年任邮政总局公关经理"}
+    tags: [ch23, person, britain, public-relations]
+    rel:
+      - ["institutions/empire-marketing-board.md", "operates", "所有的媒介活动由营销管理局的局长史蒂芬·塔伦茨（Stephen Tallents, 1884—1958）来领导", "第23章 L5"]
+      - ["persons/john-grierson.md", "commissioner_of", "塔伦茨还成立了行销管理局的影视部，影视部由约翰·格里尔逊（John Grierson）负责", "第23章 L5"]
+      - ["institutions/post-office.md", "member_of", "1933年，史蒂芬·塔伦茨在邮政总局担任公关经理", "第23章 L354"]
+    note: "「公共关系创始人」这一定位是原文给的，不是后世追封；本章用它解释英国设计为何由宣传部门推动。"
+
+  - slug: "john-grierson"
+    type: "person"
+    title: "约翰·格里尔逊"
+    en: "John Grierson"
+    sub_type: "filmmaker"
+    sec: "ch23.S01"
+    topic: "ch23-s01-emo"
+    role: "key_person"
+    loc: "第23章 L5"
+    desc: "帝国营销管理局影视部负责人，原文称他\"曾发明过记录电影的某种新形式\"——纪录片（documentary）一词即由他推广。"
+    trans: {name_original: "John Grierson", name_zh: "约翰·格里尔逊", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"职务": "营销管理局影视部负责人", "贡献": "纪录电影的新形式", "所属": "帝国营销管理局"}
+    tags: [ch23, person, britain, film]
+    rel:
+      - ["institutions/empire-marketing-board.md", "member_of", "影视部由约翰·格里尔逊（John Grierson）负责", "第23章 L5"]
+      - ["terms/documentary-film.md", "creator_of", "约翰·格里尔逊曾发明过记录电影的某种新形式", "第23章 L5"]
+    note: "原文作「记录电影」，即纪录片；卡片按术语规范写作「纪录片」，引证照录。"
+
+  - slug: "documentary-film"
+    type: "term"
+    title: "纪录电影"
+    en: "Documentary Film"
+    sub_type: "media_form"
+    sec: "ch23.S01"
+    topic: "ch23-s01-emo"
+    role: "term_anchor"
+    loc: "第23章 L5"
+    desc: "格里尔逊在帝国营销管理局影视部发展出的非虚构影片形式，用于把殖民地的生产与运输变成可观看的国家叙事。"
+    trans: {name_original: "documentary film", name_zh: "纪录电影", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"开创者": "约翰·格里尔逊", "机构": "帝国营销管理局影视部", "功能": "国家宣传"}
+    tags: [ch23, term, britain, film]
+    rel:
+      - ["persons/john-grierson.md", "created_by", "约翰·格里尔逊曾发明过记录电影的某种新形式", "第23章 L5"]
+    note: "本章只记它在宣传体系中的位置，不追纪录片史。"
+
+  - slug: "william-crawford"
+    type: "person"
+    title: "威廉·克洛福德"
+    en: "William Crawford"
+    sub_type: "advertising_executive"
+    sec: "ch23.S01"
+    topic: "ch23-s01-emo"
+    role: "key_person"
+    loc: "第23章 L7"
+    desc: "英国广告代理商行业的领导者之一，帝国营销管理局顾问团成员并主持公众委员会；后主持 1931 年「英国大采购」活动。原文生卒作 1840—1922，与其在 1930 年代的活动矛盾，照录。"
+    trans: {name_original: "William Crawford", name_zh: "威廉·克洛福德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "广告代理商", "机构": "W.S. 克洛福德公司", "职务": "公众委员会主席", "活动": "1931 年「英国大采购」"}
+    tags: [ch23, person, britain, advertising]
+    rel:
+      - ["institutions/empire-marketing-board.md", "member_of", "营销管理局的顾问团成员中就有威廉·克洛福德（William Crawford, 1840—1922）爵士", "第23章 L7"]
+      - ["persons/ashley-havinden.md", "commissioner_of", "1922年，他聘用了艾希莉·哈文登作为年轻的实习生", "第23章 L322"]
+      - ["events/buy-british-1931.md", "operated_by", "还主持了1931年的英国大采购（Buy British）活动", "第23章 L320"]
+    note: "原文生年 1840 与「1931 年主持英国大采购」不可能同时成立；卡片保留原文生卒并在 fields 记「原文作 1840—1922」。"
+
+  - slug: "buy-british-1931"
+    type: "event"
+    title: "1931 年「英国大采购」"
+    en: "Buy British Campaign, 1931"
+    sub_type: "campaign"
+    sec: "ch23.S01"
+    topic: "ch23-s01-emo"
+    role: "evidence_event"
+    loc: "第23章 L320"
+    desc: "威廉·克洛福德主持的全国性购买国货活动，是英国把广告代理能力用于国家经济宣传的早期案例。"
+    trans: {name_original: "Buy British", name_zh: "英国大采购", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1931", "主持": "威廉·克洛福德", "性质": "购买国货运动"}
+    tags: [ch23, event, britain, advertising]
+    rel:
+      - ["persons/william-crawford.md", "operated_by", "还主持了1931年的英国大采购（Buy British）活动", "第23章 L320"]
+    note: "事件类只用 evidence_event 一个角色值。"
+
+  - slug: "beggarstaff-brothers"
+    type: "term"
+    title: "巴格斯大夫·布拉泽斯"
+    en: "Beggarstaff Brothers"
+    sub_type: "collective_pseudonym"
+    sec: "ch23.S01"
+    topic: "ch23-s01-poster-artists"
+    role: "term_anchor"
+    loc: "第23章 L9"
+    desc: "威廉·尼科尔森与詹姆斯·普瑞德 1894—1899 年合作平面与招贴设计时所用笔名。他们的\"平淡色谱\"影响了 1920—1930 年代英国海报艺术家，包括汤姆·珀维斯。"
+    trans: {name_original: "Beggarstaff Brothers", name_zh: "巴格斯大夫·布拉泽斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成员": "威廉·尼科尔森、詹姆斯·普瑞德", "活跃期": "1894—1899", "特征": "平淡色谱、倚靠想象力而非文本"}
+    tags: [ch23, term, britain, poster]
+    rel:
+      - ["persons/william-nicholson.md", "associated_person", "巴格斯大夫·布拉泽斯就是招贴艺术家、插画家和平面设计大师威廉·尼科尔森（William Nicholson）与詹姆斯·普瑞德（James Pryde）一起所用的笔名", "第23章 L9"]
+      - ["persons/james-pryde.md", "associated_person", "1894年到1899年期间，英国艺术家威廉·尼科尔森与詹姆斯·普瑞德在做平面与招贴设计合作时所用的笔名就是巴格斯大夫·布拉泽斯", "第23章 L9"]
+      - ["persons/tom-purvis.md", "influenced", "珀维斯继承了30年前巴格斯大夫·布拉泽斯所创造的一些设计技法", "第23章 L221"]
+    note: "本章两次提到它：一次作为营销管理局艺术家的影响源，一次作为珀维斯的技法来源。"
+
+  - slug: "fred-taylor"
+    type: "person"
+    title: "弗雷德·泰勒"
+    en: "Fred Taylor"
+    sub_type: "poster_artist"
+    sec: "ch23.S01"
+    topic: "ch23-s01-poster-artists"
+    role: "historical_context"
+    loc: "第23章 L9"
+    desc: "英国招贴艺术家，营销管理局海报艺术家之一，后为 LNER 绘制浪漫化的风景海报，是英国铁路广告最常用的画家型设计师。"
+    trans: {name_original: "Fred Taylor", name_zh: "弗雷德·泰勒", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1875—1963", "身份": "招贴艺术家", "客户": "帝国营销管理局、LNER"}
+    tags: [ch23, person, britain, poster]
+    rel:
+      - ["institutions/empire-marketing-board.md", "contributor_to", "这些海报艺术家，主要有杰拉尔德·普赖斯（Gerald Spencer Pryse）、胡瑞德·泰勒（Fred Taylor, 1875—1963）", "第23章 L9"]
+      - ["institutions/london-and-north-eastern-railway.md", "contributor_to", "有胡瑞德·泰勒（Fred Taylor）、弗兰克·纽伯德（Frank Newbould）和弗兰克·勃朗琼（Frank Brangwyn, 1867—1956）", "第23章 L221"]
+    note: "原文译名「胡瑞德·泰勒」为音译之误，卡片按通译作弗雷德·泰勒，引证照录。"
+
+  - slug: "frank-newbould"
+    type: "person"
+    title: "弗兰克·纽伯德"
+    en: "Frank Newbould"
+    sub_type: "poster_artist"
+    sec: "ch23.S01"
+    topic: "ch23-s01-poster-artists"
+    role: "historical_context"
+    loc: "第23章 L9"
+    desc: "英国招贴艺术家，同时为帝国营销管理局与 LNER 工作，以写实的风景与人物见长。"
+    trans: {name_original: "Frank Newbould", name_zh: "弗兰克·纽伯德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1951", "身份": "招贴艺术家", "客户": "帝国营销管理局、LNER"}
+    tags: [ch23, person, britain, poster]
+    rel:
+      - ["institutions/empire-marketing-board.md", "contributor_to", "弗兰克·纽伯德（Frank Newbould, 1887—1951）", "第23章 L9"]
+      - ["institutions/london-and-north-eastern-railway.md", "contributor_to", "弗兰克·纽伯德（Frank Newbould）和弗兰克·勃朗琼", "第23章 L221"]
+    note: "与泰勒同型：画家出身，被两家国家级客户共用。"
+
+  - slug: "charles-pears"
+    type: "person"
+    title: "查尔斯·皮尔斯"
+    en: "Charles Pears"
+    sub_type: "poster_artist"
+    sec: "ch23.S01"
+    topic: "ch23-s01-poster-artists"
+    role: "historical_context"
+    loc: "第23章 L9"
+    desc: "英国招贴艺术家，营销管理局与伦敦地铁目的地海报的作者之一，原文在 L37 处把姓名粘连作「CharlesPears」。"
+    trans: {name_original: "Charles Pears", name_zh: "查尔斯·皮尔斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1873—1958", "身份": "招贴艺术家", "客户": "帝国营销管理局、伦敦地铁"}
+    tags: [ch23, person, britain, poster]
+    rel:
+      - ["institutions/empire-marketing-board.md", "contributor_to", "查尔斯·皮尔斯（Charles Pears, 1873—1958）", "第23章 L9"]
+      - ["institutions/london-passenger-transport-board.md", "contributor_to", "查尔斯·皮尔斯（CharlesPears,1873—1958）", "第23章 L9"]
+    note: "原文 L37 姓名粘连，引证照录。"
+
+  - slug: "edgar-ainsworth"
+    type: "person"
+    title: "埃德加·安斯沃思"
+    en: "Edgar Ainsworth"
+    sub_type: "poster_artist"
+    sec: "ch23.S01"
+    topic: "ch23-s01-poster-artists"
+    role: "historical_context"
+    loc: "第23章 L9"
+    desc: "画家与商业艺术家，先为营销管理局画海报，后为壳牌与帝国航空工作；他用纽拉特式图解把航空服务画成可读的说明书（图 23.10）。"
+    trans: {name_original: "Edgar Ainsworth", name_zh: "埃德加·安斯沃思", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1906—1975", "身份": "画家、商业艺术家", "客户": "帝国营销管理局、壳牌、帝国航空"}
+    tags: [ch23, person, britain, poster]
+    rel:
+      - ["institutions/empire-marketing-board.md", "contributor_to", "埃德加·安斯沃思（Edgar Ainsworth, 1906—1975）", "第23章 L9"]
+      - ["institutions/imperial-airways.md", "contributor_to", "埃德加·安斯沃思（Edgar Ainsworth）是一名画家和商业艺术家，他也曾在壳牌公司工作过", "第23章 L263"]
+    note: "一人跨三章的客户链：营销管理局—壳牌—帝国航空，是英国宣传体系的典型履历。"
+
+  - slug: "macdonald-gill"
+    type: "person"
+    title: "麦克唐纳·吉尔"
+    en: "MacDonald Gill"
+    sub_type: "designer"
+    sec: "ch23.S01"
+    topic: "ch23-s01-poster-artists"
+    role: "historical_context"
+    loc: "第23章 L9"
+    desc: "英国设计师与地图绘制者，原文作「唐纳德·吉尔（MacDonald Gill, 1884—1957）」，称他\"已在早期伦敦地铁地图设计中获得了一定的声誉\"。"
+    trans: {name_original: "MacDonald Gill", name_zh: "麦克唐纳·吉尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1957", "身份": "设计师、地图绘制者", "领域": "伦敦地铁地图"}
+    tags: [ch23, person, britain, map]
+    rel:
+      - ["institutions/empire-marketing-board.md", "contributor_to", "唐纳德·吉尔（MacDonald Gill, 1884—1957）", "第23章 L9"]
+      - ["works/london-underground-map.md", "contributor_to", "唐纳德·吉尔已在早期伦敦地铁地图设计中获得了一定的声誉", "第23章 L9"]
+    note: "与亨利·贝克的地图并列：吉尔画的是地理地图，贝克画的是示意图——两者在 1930 年代并存。"
+
+  - slug: "complementary-economy"
+    type: "term"
+    title: "「互补经济」"
+    en: "Complementary Economy"
+    sub_type: "colonial_economic_doctrine"
+    sec: "ch23.S01"
+    topic: "ch23-s01-complementary-economy"
+    role: "term_anchor"
+    loc: "第23章 L11"
+    desc: "帝国营销管理局海报的潜在战略：\"殖民地在原材料方面的供给\"，插图中\"殖民地领土将自身的原材料送到英国以换取工业产品和食物\"。"
+    trans: {name_original: "complementary economy", name_zh: "互补经济", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"内容": "殖民地供原料、英国换工业品", "载体": "营销管理局海报", "历史前提": "19 世纪向印度输出纺织品"}
+    tags: [ch23, term, britain, empire]
+    rel:
+      - ["institutions/empire-marketing-board.md", "popularized_by", "营销管理局海报营销的潜在战略是“互补经济”的表现形式", "第23章 L11"]
+      - ["terms/colonial-imagery.md", "predecessor_of", "于是在插图中表现的是殖民地领土将自身的原材料送到英国以换取工业产品和食物", "第23章 L11"]
+    note: "它是本章的意识形态公式：贸易关系被画成自然秩序。"
+
+  - slug: "colonial-imagery"
+    type: "term"
+    title: "殖民地意象"
+    en: "Colonial Imagery"
+    sub_type: "representation"
+    sec: "ch23.S01"
+    topic: "ch23-s01-complementary-economy"
+    role: "term_anchor"
+    loc: "第23章 L11"
+    desc: "营销管理局海报对殖民地的视觉定型：\"印度水稻女工、锡兰的采茶女工\"，以及东非的\"棉花采摘黑人劳工\"；原文说它\"强化了老一套民族与种族的区分\"。"
+    trans: {name_original: "colonial imagery", name_zh: "殖民地意象", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生产者": "帝国营销管理局海报艺术家", "内容": "原料产地与劳工", "效果": "强化民族与种族区分"}
+    tags: [ch23, term, britain, empire, representation]
+    rel:
+      - ["terms/complementary-economy.md", "derived_from", "于是在插图中表现的是殖民地领土将自身的原材料送到英国以换取工业产品和食物", "第23章 L11"]
+    note: "与 ch22 的殖民展（S06）同型：异域风格是被生产出来的。"
+
+  - slug: "colonial-stereotype"
+    type: "term"
+    title: "殖民刻板形象"
+    en: "Colonial Stereotype"
+    sub_type: "representation"
+    sec: "ch23.S01"
+    topic: "ch23-s01-complementary-economy"
+    role: "term_anchor"
+    loc: "第23章 L11"
+    desc: "海报把殖民地居民固定为采摘与耕作的劳动力形象，原文列举\"乌干达、坦噶尼喀（Tanganyika）、罗得西亚（Rhodesia）和尼亚萨兰（Nyasaland）等地的棉花采摘黑人劳工\"。"
+    trans: {name_original: "colonial stereotype", name_zh: "殖民刻板形象", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"地域": "乌干达、坦噶尼喀、罗得西亚、尼亚萨兰", "形象": "棉花采摘劳工", "机制": "广告重复"}
+    tags: [ch23, term, britain, empire]
+    rel:
+      - ["terms/colonial-imagery.md", "derived_from", "还包括乌干达、坦噶尼喀（Tanganyika）、罗得西亚（Rhodesia）和尼亚萨兰（Nyasaland）等地的棉花采摘黑人劳工", "第23章 L11"]
+    note: "与「殖民地意象」互为表里：前者是画面，后者是人的定型。"
+
+  - slug: "english-industrial-design-inquiry"
+    type: "publication"
+    title: "《英格兰工业设计探索》"
+    en: "An Enquiry into Industrial Art in England"
+    sub_type: "survey_report"
+    sec: "ch23.S02"
+    topic: "ch23-s02-pevsner-inquiry"
+    role: "source_publication"
+    loc: "第23章 L15"
+    desc: "佩夫斯纳 1937 年出版的英国设计调查报告，总结两年研究成果，结论是\"90%的英国工业产业在艺术品位上是有异议的\"。"
+    trans: {name_original: "An Enquiry into Industrial Art in England", name_zh: "《英格兰工业设计探索》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"作者": "尼古拉斯·佩夫斯纳", "年份": "1937", "结论": "90% 的英国工业艺术品位有问题", "方法": "两年实地调研，聚焦中部"}
+    tags: [ch23, publication, britain, design-reform]
+    rel:
+      - ["persons/nikolaus-pevsner.md", "authored_by", "尼古拉·佩夫斯纳（1902—1983）总结了他关于英国设计与制造业两年的研究成果", "第23章 L15"]
+      - ["terms/design-absence.md", "supports_claim", "即认为“90%的英国工业产业在艺术品位上是有异议的”", "第23章 L15"]
+    note: "本章所有批评话语的起点；书名在 L163 又作《英格兰工业艺术调查》，同书异译。"
+
+  - slug: "design-absence"
+    type: "term"
+    title: "「设计缺席」"
+    en: "Absence of Design"
+    sub_type: "diagnosis"
+    sec: "ch23.S02"
+    topic: "ch23-s02-pevsner-inquiry"
+    role: "term_anchor"
+    loc: "第23章 L15"
+    desc: "佩夫斯纳对英国制造业的诊断：\"大多数工厂中的设计通常情况下都是缺席的\"，产品形式由销售商、管理者、店员或未受设计训练的人决定。"
+    trans: {name_original: "absence of design", name_zh: "设计缺席", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"提出者": "佩夫斯纳", "表现": "销售部门干涉、设计师底薪、地方城镇缺艺术修养", "范围": "聚焦中部，结论适用全国"}
+    tags: [ch23, term, britain, design-reform]
+    rel:
+      - ["persons/nikolaus-pevsner.md", "commentator_on", "英国大多数工厂中的设计通常情况下都是缺席的", "第23章 L15"]
+      - ["publications/english-industrial-design-inquiry.md", "derived_from", "他还指出设计师的底薪问题，以及在地方城镇上这种常常缺乏艺术修养的设计工作", "第23章 L15"]
+    note: "它是本章的问题设定：后面 S03–S06 的所有答案都是对这一条的回应。"
+
+  - slug: "society-of-industrial-artists"
+    type: "institution"
+    title: "工业艺术协会（SIA）"
+    en: "Society of Industrial Artists"
+    sub_type: "professional_body"
+    sec: "ch23.S02"
+    topic: "ch23-s02-sia"
+    role: "key_institution"
+    loc: "第23章 L17"
+    desc: "1930 年由八位设计师组建，目标是\"通过设计理念与设计的职业化来反对制造商对设计的漠不关心\"。"
+    trans: {name_original: "Society of Industrial Artists", name_zh: "工业艺术协会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1930", "发起人": "八位设计师", "目标": "设计职业化", "发起人之一": "米尔纳·格雷"}
+    tags: [ch23, institution, britain, professionalization]
+    rel:
+      - ["persons/milner-gray.md", "created_by", "协会发起人之一是米尔纳·格雷（Milner Gray, 1899—1997）", "第23章 L17"]
+      - ["terms/design-professionalization.md", "operationalizes", "他们的目标是通过设计理念与设计的职业化来反对制造商对设计的漠不关心", "第23章 L17"]
+    note: "与 DIA 的分工：DIA 面向公众宣传，SIA 面向职业自身。"
+
+  - slug: "design-professionalization"
+    type: "term"
+    title: "设计职业化"
+    en: "Professionalization of Design"
+    sub_type: "professional_doctrine"
+    sec: "ch23.S02"
+    topic: "ch23-s02-sia"
+    role: "term_anchor"
+    loc: "第23章 L17"
+    desc: "SIA 的核心主张：把设计确立为一种有理念、有职业身份的工作，以此对抗制造商对设计的漠视。"
+    trans: {name_original: "professionalization of design", name_zh: "设计职业化", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"倡导者": "SIA", "对手": "制造商的漠不关心", "手段": "理念与职业身份"}
+    tags: [ch23, term, britain, professionalization]
+    rel:
+      - ["institutions/society-of-industrial-artists.md", "operationalized_by", "他们的目标是通过设计理念与设计的职业化来反对制造商对设计的漠不关心", "第23章 L17"]
+    note: "英国版的「设计师职业化」，与美国顾问设计、德国制造联盟三线并立。"
+
+  - slug: "milner-gray"
+    type: "person"
+    title: "米尔纳·格雷"
+    en: "Milner Gray"
+    sub_type: "designer"
+    sec: "ch23.S02"
+    topic: "ch23-s02-sia"
+    role: "key_person"
+    loc: "第23章 L17"
+    desc: "SIA 发起人之一，「巴西特-格雷」合伙创立人；他强调\"调查研究是设计师必备的资源装备\"，并把工作室从书籍装帧扩展到包装与陶瓷。"
+    trans: {name_original: "Milner Gray", name_zh: "米尔纳·格雷", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1997", "身份": "设计师", "机构": "巴西特-格雷、工业设计公司", "主张": "调查研究是设计资源"}
+    tags: [ch23, person, britain, industrial-design]
+    rel:
+      - ["institutions/society-of-industrial-artists.md", "creator_of", "协会发起人之一是米尔纳·格雷（Milner Gray, 1899—1997）", "第23章 L17"]
+      - ["institutions/industrial-design-partnership.md", "creator_of", "米尔纳·格雷也是伦敦第一个多功能设计工作室“巴西特-格雷”（Bassett-Gray）的合伙创立人", "第23章 L17"]
+      - ["terms/design-research.md", "popularizer_of", "在新公司的早期宣传资料中，格雷强调调查研究是设计师必备的资源装备", "第23章 L19"]
+    note: "「设计研究」在英国的最早提倡者之一，比美国的设计咨询方法论更早成文。"
+
+  - slug: "design-research"
+    type: "term"
+    title: "设计调查研究"
+    en: "Design Research"
+    sub_type: "method"
+    sec: "ch23.S02"
+    topic: "ch23-s02-sia"
+    role: "term_anchor"
+    loc: "第23章 L19"
+    desc: "格雷提出的方法：设计师先要\"找到消费者所需求的东西\"，再进入形式；他把这当作工作室的核心资源而非附加服务。"
+    trans: {name_original: "design research", name_zh: "设计调查研究", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"提出者": "米尔纳·格雷", "内容": "先找消费者需求", "地位": "设计师必备资源"}
+    tags: [ch23, term, britain, method]
+    rel:
+      - ["persons/milner-gray.md", "introduced_by", "格雷强调调查研究是设计师必备的资源装备", "第23章 L19"]
+    note: "本章唯一一处方法论表述，与 S07 壳牌的「品牌忠诚」研究对照。"
+
+  - slug: "industrial-design-partnership"
+    type: "institution"
+    title: "工业设计公司（IDP）"
+    en: "Industrial Design Partnership"
+    sub_type: "design_consultancy"
+    sec: "ch23.S02"
+    topic: "ch23-s02-sia"
+    role: "key_institution"
+    loc: "第23章 L17"
+    desc: "「巴西特-格雷」1935 年改组后的名称，是英国第一个多功能设计工作室：书籍装帧、广告、包装、陶瓷、纤维、地毯、收音机盒、取暖器与商业室内都在业务内。"
+    trans: {name_original: "Industrial Design Partnership", name_zh: "工业设计公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"前身": "巴西特-格雷（1921）", "改组": "1935", "业务": "包装、陶瓷、纤维、地毯、电器、室内", "对照": "美国顾问设计工作室"}
+    tags: [ch23, institution, britain, industrial-design]
+    rel:
+      - ["persons/milner-gray.md", "created_by", "1935年，“巴西特-格雷”在“工业设计公司”的名义下进行改革", "第23章 L17"]
+      - ["persons/misha-black.md", "member_of", "一位名叫米沙·布莱克（Misha Black, 1910—1977）的工业设计师加盟了该公司", "第23章 L17"]
+      - ["institutions/brains-and-mayfair.md", "commissioned_by", "格雷曾为布雷恩 & 梅菲尔公司（E. Brain & Co.'s Mayfair）的茶具做过设计", "第23章 L19"]
+    note: "原文说它「或许唯一可以与其媲美的是美国顾问设计师的多功能设计工作室」，这是本章少见的跨大西洋对照。"
+
+  - slug: "misha-black"
+    type: "person"
+    title: "米沙·布莱克"
+    en: "Misha Black"
+    sub_type: "industrial_designer"
+    sec: "ch23.S02"
+    topic: "ch23-s02-sia"
+    role: "historical_context"
+    loc: "第23章 L17"
+    desc: "1935 年前后加盟工业设计公司的工业设计师，战后成为英国设计教育与设计咨询的关键人物。"
+    trans: {name_original: "Misha Black", name_zh: "米沙·布莱克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1910—1977", "身份": "工业设计师", "机构": "工业设计公司"}
+    tags: [ch23, person, britain, industrial-design]
+    rel:
+      - ["institutions/industrial-design-partnership.md", "member_of", "一位名叫米沙·布莱克（Misha Black, 1910—1977）的工业设计师加盟了该公司", "第23章 L17"]
+    note: "原文只一笔带过；本章只记其加盟事实，不展开战后经历。"
+
+  - slug: "brains-and-mayfair"
+    type: "institution"
+    title: "布雷恩 & 梅菲尔公司"
+    en: "E. Brain & Co.'s Mayfair"
+    sub_type: "manufacturer"
+    sec: "ch23.S02"
+    topic: "ch23-s02-sia"
+    role: "historical_context"
+    loc: "第23章 L19"
+    desc: "格雷为其设计茶具的陶瓷厂，产品\"包含着英国传统的人物和场景\"，是「传统题材 + 现代渠道」的典型客户。"
+    trans: {name_original: "E. Brain & Co.'s Mayfair", name_zh: "布雷恩 & 梅菲尔公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"行业": "陶瓷", "产品": "茶具", "设计": "米尔纳·格雷", "特征": "英国传统人物与场景"}
+    tags: [ch23, institution, britain, ceramics]
+    rel:
+      - ["persons/milner-gray.md", "commissioned_by", "格雷曾为布雷恩 & 梅菲尔公司（E. Brain & Co.'s Mayfair）的茶具做过设计", "第23章 L19"]
+    note: "客户名保留原文 & 符号；这是本章少数「传统纹样 + 现代设计室」的组合。"
+
+  - slug: "gordon-russell"
+    type: "person"
+    title: "戈登·拉塞尔"
+    en: "Gordon Russell"
+    sub_type: "furniture_designer"
+    sec: "ch23.S02"
+    topic: "ch23-s02-gordon-russell"
+    role: "key_person"
+    loc: "第23章 L21"
+    desc: "1923 年左右开始设计家具、1929 年成立公司；灵感来自科兹沃尔德乡村工艺与吉姆森，但\"渐渐简化产品形式以适应机器产品的有限设计形式\"。"
+    trans: {name_original: "Gordon Russell", name_zh: "戈登·拉塞尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1980", "起点": "1923 年设计家具", "公司": "戈登拉塞尔有限责任公司（1929）", "师承": "科兹沃尔德工艺、吉姆森"}
+    tags: [ch23, person, britain, furniture]
+    rel:
+      - ["institutions/gordon-russell-ltd.md", "creator_of", "并在1929年成立了戈登拉塞尔有限责任公司（Gordon Russell Ltd.）", "第23章 L21"]
+      - ["persons/ernest-gimson.md", "influenced_by", "比如他一直崇拜科兹沃尔德（Cotswold）和设计师恩斯特·吉姆森（Ernst Gimson, 1864—1919）的作品", "第23章 L21"]
+      - ["institutions/design-and-industries-association.md", "member_of", "戈登·拉塞尔（1892—1980），1923年左右，他开始设计家具", "第23章 L21"]
+    note: "英国本土设计师中少数完成「工艺—机器」过渡的人。"
+
+  - slug: "gordon-russell-ltd"
+    type: "institution"
+    title: "戈登拉塞尔有限责任公司"
+    en: "Gordon Russell Ltd."
+    sub_type: "furniture_manufacturer"
+    sec: "ch23.S02"
+    topic: "ch23-s02-gordon-russell"
+    role: "key_institution"
+    loc: "第23章 L21"
+    desc: "1929 年成立，做法与莫里斯商号相似——与需要定制家具的客户签合同再设计与生产；但合作对象是\"更加倾向于与那些有着更加现代面貌的设计师\"，如建筑师与室内设计师。"
+    trans: {name_original: "Gordon Russell Ltd.", name_zh: "戈登拉塞尔有限责任公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1929", "模式": "定制合同 + 设计生产", "对照": "莫里斯商号", "产品": "书柜、书架、室内家具、收音机盒"}
+    tags: [ch23, institution, britain, furniture]
+    rel:
+      - ["persons/gordon-russell.md", "created_by", "并在1929年成立了戈登拉塞尔有限责任公司（Gordon Russell Ltd.）", "第23章 L21"]
+      - ["persons/marianne-straub.md", "commissioned_by", "斯特劳布在成为纺织制造商赫利俄斯（Helios）的首席设计师之前，一直在为戈登拉塞尔有限责任公司设计纤维制品", "第23章 L137"]
+    note: "与莫里斯商号的差别不在工艺，在合作对象：一个找建筑师，一个找传统装饰。"
+
+  - slug: "murphy-radio-cabinet"
+    type: "work"
+    title: "墨菲收音机木盒"
+    en: "Murphy Radio Cabinet"
+    sub_type: "product"
+    sec: "ch23.S02"
+    topic: "ch23-s02-gordon-russell"
+    role: "representative_work"
+    loc: "第23章 L29"
+    desc: "1930 年 R.D. 拉塞尔为墨菲收音机公司设计，\"表面基本上是朴素的外表和几何形状\"，形式来自\"一系列桌子模型到支柱\"（图 23.02）。"
+    trans: {name_original: "Murphy Radio Cabinet", name_zh: "墨菲收音机木盒", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "R.D. 拉塞尔", "客户": "墨菲收音机公司", "年份": "1930", "特征": "朴素表面、几何形状、桌子到支柱的形式"}
+    tags: [ch23, work, britain, radio]
+    rel:
+      - ["persons/rd-russell.md", "created_by", "这是1930年戈登的哥哥R.D.拉塞尔（1903—1981）为墨菲收音机公司（Murphy Radio Ltd）所做的设计", "第23章 L29"]
+      - ["institutions/gordon-russell-ltd.md", "created_by", "戈登拉塞尔公司中最有名的设计是木质收音机盒", "第23章 L29"]
+      - ["works/red-rhino-ad65.md", "predecessor_of", "和公司一直所设计的简单朴素的家具一样，收音机盒的表面基本上是朴素的外表和几何形状", "第23章 L29"]
+    note: "英国收音机设计的两种路线：木盒（家具传统）与胶木圆壳（塑料传统），本卡是前者。"
+
+  - slug: "rd-russell"
+    type: "person"
+    title: "R. D. 拉塞尔"
+    en: "R. D. Russell"
+    sub_type: "furniture_designer"
+    sec: "ch23.S02"
+    topic: "ch23-s02-gordon-russell"
+    role: "key_person"
+    loc: "第23章 L29"
+    desc: "戈登·拉塞尔的哥哥，戈登拉塞尔公司设计师；1930 年墨菲收音机木盒是他的代表作，把「适用性」哲学推到收音机这一新品类。"
+    trans: {name_original: "R. D. Russell", name_zh: "R. D. 拉塞尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1981", "身份": "家具与产品设计师", "机构": "戈登拉塞尔公司", "代表作": "墨菲收音机木盒"}
+    tags: [ch23, person, britain, furniture]
+    rel:
+      - ["works/murphy-radio-cabinet.md", "creator_of", "这是1930年戈登的哥哥R.D.拉塞尔（1903—1981）为墨菲收音机公司（Murphy Radio Ltd）所做的设计", "第23章 L29"]
+      - ["persons/gordon-russell.md", "associated_person", "戈登拉塞尔公司中最有名的设计是木质收音机盒，这是1930年戈登的哥哥R.D.拉塞尔", "第23章 L29"]
+    note: "兄弟二人分工：戈登管公司与家具线，R.D. 管收音机等新产品。"
+
+  - slug: "london-passenger-transport-board"
+    type: "institution"
+    title: "伦敦客运委员会"
+    en: "London Passenger Transport Board"
+    sub_type: "public_transport_authority"
+    sec: "ch23.S02"
+    topic: "ch23-s02-pick-london"
+    role: "key_institution"
+    loc: "第23章 L31"
+    desc: "1933 年成立，负责联结铁路、电轨与公交集团；皮克在此继续执行他为地铁建立的设计标准。原文 L31 作「伦敦旅客委员会」，L51 作「伦敦客运委员会」，同指一机构。"
+    trans: {name_original: "London Passenger Transport Board", name_zh: "伦敦客运委员会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1933", "职能": "统合铁路、电轨、公交", "关键人物": "弗兰克·皮克", "前身": "伦敦旅客委员会"}
+    tags: [ch23, institution, britain, transport]
+    rel:
+      - ["persons/frank-pick.md", "member_of", "在20世纪20年代，皮克仍然是地铁系统的公职人员，并成为伦敦旅客委员会的常务总经理", "第23章 L31"]
+      - ["works/london-underground-map.md", "commissioned_by", "1933年，这份新设计的地铁示意图被成功地引荐给公众", "第23章 L55"]
+    note: "两个译名并存，卡片取 1933 年后的正式名「伦敦客运委员会」，并在 fields 记异译。"
+
+  - slug: "charles-holden"
+    type: "person"
+    title: "查尔斯·霍顿"
+    en: "Charles Holden"
+    sub_type: "architect"
+    sec: "ch23.S02"
+    topic: "ch23-s02-holden-stations"
+    role: "key_person"
+    loc: "第23章 L49"
+    desc: "皮克雇用的建筑设计师，1931 年萨德伯里镇站的设计者；他与皮克同游北欧，把\"明洁的砖瓦界面和不时点缀的玻璃片\"带回伦敦地铁。"
+    trans: {name_original: "Charles Holden", name_zh: "查尔斯·霍顿", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1875—1960", "身份": "建筑师", "客户": "伦敦地铁／伦敦客运委员会", "代表作": "萨德伯里镇站（1931）"}
+    tags: [ch23, person, britain, architecture]
+    rel:
+      - ["persons/frank-pick.md", "commissioned_by", "皮克雇用了建筑设计师查尔斯·霍顿（Charles Holden, 1875—1960）", "第23章 L49"]
+      - ["works/sudbury-town-station.md", "creator_of", "在1931年，地铁站中的萨德伯里镇（Sudbury Town）这一站对公众开放", "第23章 L49"]
+    note: "霍顿的车站是英国现代建筑最早进入公共领域的一批作品。"
+
+  - slug: "sudbury-town-station"
+    type: "work"
+    title: "萨德伯里镇地铁站"
+    en: "Sudbury Town Station"
+    sub_type: "building"
+    sec: "ch23.S02"
+    topic: "ch23-s02-holden-stations"
+    role: "representative_work"
+    loc: "第23章 L49"
+    desc: "1931 年向公众开放的地铁站，其\"设计形式就是学习北欧风格这一新形式的例证，明洁的砖瓦界面和不时点缀的玻璃片\"，与 18 世纪建筑复兴风格针锋相对。"
+    trans: {name_original: "Sudbury Town Station", name_zh: "萨德伯里镇站", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "查尔斯·霍顿", "年份": "1931", "风格": "北欧几何、暴露砖瓦与玻璃", "对照": "18 世纪复兴风格"}
+    tags: [ch23, work, britain, architecture]
+    rel:
+      - ["persons/charles-holden.md", "created_by", "在1931年，地铁站中的萨德伯里镇（Sudbury Town）这一站对公众开放", "第23章 L49"]
+      - ["institutions/london-passenger-transport-board.md", "commissioned_by", "为了提升这些站台的层次，皮克雇用了建筑设计师查尔斯·霍顿", "第23章 L49"]
+    note: "本卡与 S02 的「车站元素统一设计」（售票处、钟表、垃圾桶）是同一体系的两个层面。"
+
+  - slug: "henry-beck"
+    type: "person"
+    title: "亨利·贝克"
+    en: "Henry Beck"
+    sub_type: "draughtsman"
+    sec: "ch23.S02"
+    topic: "ch23-s02-beck-map"
+    role: "key_person"
+    loc: "第23章 L55"
+    desc: "地铁系统的工程测绘人员，1931 年开始设计新版地铁示意图，1933 年面世；他用水平、垂直、对角线三种方位替代真实路线走向。"
+    trans: {name_original: "Henry Beck", name_zh: "亨利·贝克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1974", "身份": "工程测绘员", "成果": "伦敦地铁示意图（1931 设计／1933 面世）"}
+    tags: [ch23, person, britain, information-design]
+    rel:
+      - ["works/london-underground-map.md", "creator_of", "1931年，贝克开始了地铁示意图新版本的设计工作", "第23章 L55"]
+      - ["institutions/london-passenger-transport-board.md", "member_of", "他当时是受雇于地铁系统，不过只是一名工程测绘人员", "第23章 L55"]
+    note: "信息设计史上最重要的单件作品之一；注意他当时只是测绘员，不是设计师。"
+
+  - slug: "london-underground-map"
+    type: "work"
+    title: "伦敦地铁示意图"
+    en: "London Underground Diagram"
+    sub_type: "information_graphic"
+    sec: "ch23.S02"
+    topic: "ch23-s02-beck-map"
+    role: "representative_work"
+    loc: "第23章 L9"
+    desc: "1933 年面世的示意图（彩图 17）：\"实现地图站点之间的距离淡化\"，用水平线、垂直线和对角线的方位系统表达路线\"而不是具体绘制路线本身\"。"
+    trans: {name_original: "London Underground Diagram", name_zh: "伦敦地铁示意图", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "亨利·贝克", "年份": "1931 设计／1933 面世", "创新": "距离淡化、三向方位系统", "后续": "1938 年综合图表未发布"}
+    tags: [ch23, work, britain, information-design]
+    rel:
+      - ["persons/henry-beck.md", "created_by", "1931年，贝克开始了地铁示意图新版本的设计工作", "第23章 L55"]
+      - ["works/london-underground-roundel.md", "associated_work", "他利用水平线、垂直线和对角线的方位系统来表达路线", "第23章 L55"]
+      - ["persons/macdonald-gill.md", "predecessor_of", "唐纳德·吉尔已在早期伦敦地铁地图设计中获得了一定的声誉", "第23章 L9"]
+    note: "1938 年的综合图表被交通委员会认为「包含了过于庞杂的信息」而未发布——这是信息设计最早的「信息过载」判例。"
+
+  - slug: "marion-dorn"
+    type: "person"
+    title: "马里恩·多恩"
+    en: "Marion Dorn"
+    sub_type: "textile_designer"
+    sec: "ch23.S02"
+    topic: "ch23-s02-pick-london"
+    role: "historical_context"
+    loc: "第23章 L51"
+    desc: "美国纺织设计师，考福尔之妻；先为伦敦地铁车辆设计内饰织物，后为玛丽女王号与俄里翁号做地毯与织物。"
+    trans: {name_original: "Marion Dorn", name_zh: "马里恩·多恩", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1964", "身份": "纺织设计师", "客户": "伦敦地铁、丘纳德、爱丁堡纺织厂"}
+    tags: [ch23, person, britain, textile]
+    rel:
+      - ["terms/fitness-for-purpose.md", "contributor_to", "比如马里恩·多恩（Marion Dorn, 1896—1964）、伊妮德·马克思（Enid Marx, 1902—1998）", "第23章 L51"]
+      - ["works/queen-mary.md", "contributor_to", "爱丁堡纺织厂为他们提供了地毯设计，麦克莱特·考福尔、马里恩·多恩曾是这家地毯设计的雇员", "第23章 L243"]
+      - ["terms/abstract-carpet.md", "contributor_to", "马里恩·多恩（Marion Dorn）和她的平面设计师丈夫麦克莱特·考福尔都是美国人", "第23章 L131"]
+    note: "她与考福尔是本章唯一一对设计师夫妻，两条线（交通内饰／豪华地毯）都由她串起。"
+
+  - slug: "enid-marx"
+    type: "person"
+    title: "伊妮德·马克思"
+    en: "Enid Marx"
+    sub_type: "textile_designer"
+    sec: "ch23.S02"
+    topic: "ch23-s02-pick-london"
+    role: "historical_context"
+    loc: "第23章 L51"
+    desc: "英国纺织设计师，作品包括织物、插图与商标；皮克委托她为\"伦敦交通全部车辆\"设计抽象织物。"
+    trans: {name_original: "Enid Marx", name_zh: "伊妮德·马克思", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1998", "身份": "纺织设计师", "客户": "伦敦交通", "范围": "全部车辆"}
+    tags: [ch23, person, britain, textile]
+    rel:
+      - ["terms/fitness-for-purpose.md", "contributor_to", "伊妮德·马克思（Enid Marx, 1902—1998）", "第23章 L51"]
+      - ["persons/frank-pick.md", "commissioned_by", "是弗兰克·皮克委托她为伦敦交通全部车辆所做的设计", "第23章 L137"]
+    note: "公共采购把抽象织物带进日常通勤空间，这是英国独有的路径。"
+
+  - slug: "paul-nash"
+    type: "person"
+    title: "保罗·纳什"
+    en: "Paul Nash"
+    sub_type: "painter"
+    sec: "ch23.S02"
+    topic: "ch23-s02-pick-london"
+    role: "historical_context"
+    loc: "第23章 L51"
+    desc: "英国画家，第一单元成员；同时做地铁内饰织物、现代地毯、陶瓷纹饰与壳牌海报，是英国「画家进入设计」的典型。"
+    trans: {name_original: "Paul Nash", name_zh: "保罗·纳什", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1946", "身份": "画家", "组织": "第一单元", "跨界": "织物、地毯、陶瓷、海报"}
+    tags: [ch23, person, britain, painting]
+    rel:
+      - ["terms/fitness-for-purpose.md", "contributor_to", "保罗·纳什（Paul Nash, 1889—1946）和玛丽安·斯特劳布", "第23章 L51"]
+      - ["institutions/unit-one.md", "member_of", "以及艺术家与设计师保罗·纳什（Paul Nash）", "第23章 L97"]
+      - ["persons/clarice-cliff.md", "contributor_to", "这些艺术家包括保罗·纳什（Paul Nash）、邓肯·格朗特（Duncan Grant, 1885—1978）和凡奈莎·贝尔", "第23章 L129"]
+    note: "一人串四行：地铁织物、地毯、克利夫陶瓷、壳牌海报——英国画家与工业的黏合度高于德国。"
+
+  - slug: "marianne-straub"
+    type: "person"
+    title: "玛丽安·斯特劳布"
+    en: "Marianne Straub"
+    sub_type: "textile_designer"
+    sec: "ch23.S02"
+    topic: "ch23-s02-pick-london"
+    role: "historical_context"
+    loc: "第23章 L51"
+    desc: "瑞士裔英国纺织设计师，先为戈登拉塞尔设计纤维制品，后任赫利俄斯首席设计师，\"在动力织机方面为现代纤维设计做出了巨大的贡献\"。"
+    trans: {name_original: "Marianne Straub", name_zh: "玛丽安·斯特劳布", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1909—1992", "身份": "纺织设计师", "机构": "戈登拉塞尔、赫利俄斯", "贡献": "动力织机上的现代织物"}
+    tags: [ch23, person, britain, textile]
+    rel:
+      - ["terms/fitness-for-purpose.md", "contributor_to", "玛丽安·斯特劳布（Marianne Straub,", "第23章 L51"]
+      - ["institutions/gordon-russell-ltd.md", "contributor_to", "斯特劳布在成为纺织制造商赫利俄斯（Helios）的首席设计师之前，一直在为戈登拉塞尔有限责任公司设计纤维制品", "第23章 L137"]
+    note: "原文生卒跨行断开（L51→L53），引证只取 L51 的完整片段。"
+
+  - slug: "rex-whistler"
+    type: "person"
+    title: "雷克斯·惠斯勒"
+    en: "Rex Whistler"
+    sub_type: "illustrator"
+    sec: "ch23.S02"
+    topic: "ch23-s02-pick-london"
+    role: "historical_context"
+    loc: "第23章 L37"
+    desc: "英国插画家与壁画家，为伦敦地铁画目的地海报，也为特纳姆 & 梅森百货画诙谐广告；1944 年战死。"
+    trans: {name_original: "Rex Whistler", name_zh: "雷克斯·惠斯勒", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1905—1944", "身份": "插画家、壁画家", "客户": "伦敦地铁、特纳姆 & 梅森"}
+    tags: [ch23, person, britain, illustration]
+    rel:
+      - ["institutions/london-passenger-transport-board.md", "contributor_to", "雷克斯·惠斯勒（RexWhistler,1905—1944）", "第23章 L37"]
+      - ["institutions/fortnum-and-mason.md", "commissioned_by", "雷克斯·惠斯勒（Rex Whistler, 1905—1944）就曾为了给伦敦的特纳姆 & 梅森", "第23章 L356"]
+    note: "与 ch10 的「惠斯勒」（James McNeill Whistler）不是同一人，注意同名不同 slug。"
+
+  - slug: "hans-schleger"
+    type: "person"
+    title: "汉斯·施莱格"
+    en: "Hans Schleger"
+    sub_type: "graphic_designer"
+    sec: "ch23.S02"
+    topic: "ch23-s02-pick-london"
+    role: "historical_context"
+    loc: "第23章 L43"
+    desc: "德国平面设计师，1930 年代为伦敦地铁设计海报，后移民英国；曾在纽约、芝加哥与克洛福德的德国办公部工作。"
+    trans: {name_original: "Hans Schleger", name_zh: "汉斯·施莱格", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1976", "身份": "平面设计师", "经历": "柏林—纽约—芝加哥—伦敦", "客户": "伦敦地铁、伦德·汉弗莱斯"}
+    tags: [ch23, person, britain, graphic-design]
+    rel:
+      - ["institutions/london-passenger-transport-board.md", "contributor_to", "德国设计师汉斯·施莱格（Hans Schleger, 1898—1976）", "第23章 L43"]
+      - ["institutions/lund-humphries.md", "associated_institution", "有名的还有德国设计师汉斯·施莱格（Hans Schleger），他在展览之后不久就移民到英国", "第23章 L344"]
+    note: "他同时出现在 S02 与 S12：一条线是地铁海报，一条线是画廊与出版。"
+
+  - slug: "power-london-underground-poster"
+    type: "work"
+    title: "《动力，伦敦地铁的神经中枢》"
+    en: "Power: The Nerve Centre of London's Underground"
+    sub_type: "poster"
+    sec: "ch23.S02"
+    topic: "ch23-s02-pick-london"
+    role: "representative_work"
+    loc: "第23章 L37"
+    desc: "考福尔 1931 年为伦敦地铁设计的海报，\"表明他所使用的是隐喻，而不是约定俗成的叙事方法\"：前臂与拳头从高速旋转的磁盘中伸出，抓住一道闪电（图 23.03）。"
+    trans: {name_original: "Power: The Nerve Centre of London's Underground", name_zh: "《动力，伦敦地铁的神经中枢》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "麦克莱特·考福尔", "年份": "1931", "手法": "隐喻而非叙事", "图像": "前臂、拳头、旋转磁盘、闪电"}
+    tags: [ch23, work, britain, poster]
+    rel:
+      - ["persons/mcknight-kauffer.md", "created_by", "1931年，麦克莱特·考福尔设计的海报《动力，伦敦地铁的神经中枢》表明他所使用的是隐喻", "第23章 L37"]
+      - ["institutions/london-passenger-transport-board.md", "commissioned_by", "早在1921年，皮克开始起用美国现代平面设计师麦克莱特·考福尔的作品", "第23章 L37"]
+    note: "英国现代主义海报的原型：不用风景、不用叙事，用一个机械隐喻。"
+
+  - slug: "fortnum-and-mason"
+    type: "institution"
+    title: "特纳姆 & 梅森百货"
+    en: "Fortnum & Mason"
+    sub_type: "retailer"
+    sec: "ch23.S02"
+    topic: "ch23-s02-pick-london"
+    role: "historical_context"
+    loc: "第23章 L356"
+    desc: "伦敦老牌百货，惠斯勒为其画过\"一些诙谐的图纸\"做广告——英国商业插画传统的代表客户。"
+    trans: {name_original: "Fortnum & Mason", name_zh: "特纳姆 & 梅森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"行业": "百货零售", "设计": "雷克斯·惠斯勒", "风格": "诙谐插画"}
+    tags: [ch23, institution, britain, retail]
+    rel:
+      - ["persons/rex-whistler.md", "commissioned_by", "就曾为了给伦敦的特纳姆 & 梅森（Fortnum & Mason）公寓商厦做广告而画过一些诙谐的图纸", "第23章 L356"]
+    note: "与 S12 的幽默海报线相连，是「商业插图」与「公共宣传」的分界点。"

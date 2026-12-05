@@ -1,0 +1,1034 @@
+  - slug: "isokon"
+    type: "institution"
+    title: "Isokon 股份有限公司"
+    en: "Isokon Ltd."
+    sub_type: "furniture_company"
+    sec: "ch23.S05"
+    topic: "ch23-s05-isokon"
+    role: "key_institution"
+    loc: "第23章 L95"
+    desc: "1933 年普里查德与科茨成立、原名建筑公司后改名 Isokon；目标是\"设计标准化房间的原型\"，第一个项目是朗街公寓。格罗皮乌斯后来成为其设计上的实际控制者，推荐布鲁尔为首席设计师。"
+    trans: {name_original: "Isokon Ltd.", name_zh: "Isokon 股份有限公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1933", "创办人": "杰克·普里查德、威尔斯·科茨", "目标": "标准化房间原型", "设计控制": "格罗皮乌斯、布鲁尔"}
+    tags: [ch23, institution, britain, furniture]
+    rel:
+      - ["persons/jack-pritchard.md", "created_by", "1933年，普里查德和威尔斯·科茨成立了一个建筑公司，很快这个公司改名为“Isokon股份有限公司”", "第23章 L95"]
+      - ["persons/wells-coates.md", "created_by", "普里查德和威尔斯·科茨成立了一个建筑公司", "第23章 L95"]
+      - ["works/lawn-road-flats.md", "commissioned_by", "很快被纳入公司的第一个大项目朗街公寓（Lawn Road Flats）中", "第23章 L95"]
+      - ["persons/marcel-breuer.md", "member_of", "他推荐布鲁尔为首席设计师", "第23章 L101"]
+    note: "英国现代家具最短的一条链：1933 成立、1934 朗街公寓、1936 布鲁尔躺椅、1939 战争中断。"
+
+  - slug: "jack-pritchard"
+    type: "person"
+    title: "杰克·普里查德"
+    en: "Jack Pritchard"
+    sub_type: "entrepreneur"
+    sec: "ch23.S05"
+    topic: "ch23-s05-isokon"
+    role: "key_person"
+    loc: "第23章 L93"
+    desc: "Venesta 胶合板厂市场经理，1933 年与科茨创办 Isokon；他\"对夹板设计师是非常熟悉的\"，因此能请布鲁尔用胶合板做悬臂躺椅。"
+    trans: {name_original: "Jack Pritchard", name_zh: "杰克·普里查德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1992", "身份": "企业家、市场经理", "机构": "Venesta、Isokon", "贡献": "把胶合板带进现代家具"}
+    tags: [ch23, person, britain, furniture]
+    rel:
+      - ["institutions/isokon.md", "creator_of", "1933年，普里查德和威尔斯·科茨成立了一个建筑公司", "第23章 L95"]
+      - ["institutions/venesta.md", "member_of", "他在“Venesta”胶合板工厂担任市场经理的时候就开始着手提升相关方面的现代设计水平", "第23章 L93"]
+      - ["works/breuer-long-chair.md", "commissioned_by", "通过在“Venesta”的多年工作，普里查德对夹板设计师是非常熟悉的，他让布鲁尔设计悬臂式躺椅", "第23章 L103"]
+    note: "他是本章唯一「材料商出身的设计推动者」：先把胶合板卖进设计圈，再把人请进公司。"
+
+  - slug: "venesta"
+    type: "institution"
+    title: "Venesta 胶合板公司"
+    en: "Venesta"
+    sub_type: "manufacturer"
+    sec: "ch23.S05"
+    topic: "ch23-s05-isokon"
+    role: "historical_context"
+    loc: "第23章 L93"
+    desc: "胶合板制造与销售公司，普里查德在此任市场经理；他在厂内办过勒·柯布西耶、让纳雷与贝里安参与的展览。"
+    trans: {name_original: "Venesta", name_zh: "Venesta 胶合板公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"行业": "胶合板", "关键人物": "杰克·普里查德", "活动": "柯布西耶／让纳雷／贝里安展览"}
+    tags: [ch23, institution, britain, materials]
+    rel:
+      - ["persons/jack-pritchard.md", "commissioned_by", "他在“Venesta”胶合板工厂担任市场经理的时候", "第23章 L93"]
+      - ["persons/le-corbusier.md", "associated_person", "他还举办过一个主要由勒·柯布西耶（Le Corbusier）、皮埃尔·让纳雷（Pierre Jeanneret）和夏洛特·贝里安（Charlotte Perriand）共同参与的展览", "第23章 L93"]
+    note: "材料商办展览是 1930 年代英国设计推广的常见方式（与皮尔金顿赞助希尔同型）。"
+
+  - slug: "lawn-road-flats"
+    type: "work"
+    title: "朗街公寓"
+    en: "Lawn Road Flats"
+    sub_type: "building"
+    sec: "ch23.S05"
+    topic: "ch23-s05-isokon"
+    role: "representative_work"
+    loc: "第23章 L95"
+    desc: "1934 年完成的四层钢筋混凝土标准化公寓；科茨为每个单元设计内嵌家具、独立储存空间、厨房与浴室，是英国对「最小生存空间」最完整的一次实践。"
+    trans: {name_original: "Lawn Road Flats", name_zh: "朗街公寓", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "威尔斯·科茨", "完成": "1934", "结构": "钢筋混凝土四层", "特征": "内嵌家具、独立储存、标准设备"}
+    tags: [ch23, work, britain, housing]
+    rel:
+      - ["persons/wells-coates.md", "created_by", "这个项目是由钢筋混凝土建成的四层标准化公寓", "第23章 L95"]
+      - ["institutions/isokon.md", "commissioned_by", "公司的目标是设计标准化房间的原型，这一雄心壮志很快被纳入公司的第一个大项目朗街公寓", "第23章 L95"]
+      - ["terms/minimum-plan.md", "instantiates", "建筑单元中布置了内嵌式家具，储存空间就像现代样式一样，是独立式不需要依赖支撑物的", "第23章 L95"]
+    note: "与 S04 的「最低限度平面」同源：德国的居住最小化在英国变成中产公寓。"
+
+  - slug: "mars-group"
+    type: "institution"
+    title: "「火星」（MARS）"
+    en: "MARS Group"
+    sub_type: "architecture_group"
+    sec: "ch23.S05"
+    topic: "ch23-s05-mars-unit-one"
+    role: "key_institution"
+    loc: "第23章 L97"
+    desc: "现代建筑研究协会下的组织，\"已经成为现代建筑国际会议 CIAM 的英国分部\"；科茨与其他设计师参加其会议。"
+    trans: {name_original: "MARS Group", name_zh: "火星", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"全称": "Modern Architectural Research Group", "身份": "CIAM 英国分部", "成员": "科茨等"}
+    tags: [ch23, institution, britain, architecture]
+    rel:
+      - ["persons/wells-coates.md", "member_of", "科茨活跃在两个组织之间，即“火星”（MARS）与“第一单元”（Unit One）", "第23章 L97"]
+      - ["institutions/ciam.md", "member_of", "已经成为现代建筑国际会议CIAM（International Congress of Modern Architecture）的英国分部", "第23章 L97"]
+    note: "CIAM 的英国支部：说明英国现代主义在组织上并不孤立，只是规模小。"
+
+  - slug: "unit-one"
+    type: "institution"
+    title: "第一单元"
+    en: "Unit One"
+    sub_type: "artist_group"
+    sec: "ch23.S05"
+    topic: "ch23-s05-mars-unit-one"
+    role: "key_institution"
+    loc: "第23章 L97"
+    desc: "\"一个关于画家、雕刻家和建筑师的共同组织\"，成员通过出版物与展览推广现代主义；成员含尼科尔森、摩尔、赫普沃斯、里德、纳什与科茨。"
+    trans: {name_original: "Unit One", name_zh: "第一单元", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"性质": "画家、雕刻家、建筑师联合", "成员": "尼科尔森、摩尔、赫普沃斯、里德、纳什、科茨", "手段": "出版物与展览"}
+    tags: [ch23, institution, britain, modernism]
+    rel:
+      - ["persons/ben-nicholson.md", "member_of", "成员中还有画家本·尼克尔森（Ben Nicholson, 1894—1982）", "第23章 L97"]
+      - ["persons/henry-moore.md", "member_of", "雕刻家亨利·摩尔（Henry Moore, 1898—1986）与芭芭拉·赫普沃斯", "第23章 L97"]
+      - ["persons/herbert-read.md", "member_of", "批评家赫伯特·里德（1893—1968）", "第23章 L97"]
+      - ["persons/paul-nash.md", "member_of", "以及艺术家与设计师保罗·纳什（Paul Nash）", "第23章 L97"]
+    note: "英国现代主义的组织形态是「艺术家 + 建筑师 + 批评家」的混合体，不是纯建筑团体。"
+
+  - slug: "ben-nicholson"
+    type: "person"
+    title: "本·尼克尔森"
+    en: "Ben Nicholson"
+    sub_type: "painter"
+    sec: "ch23.S05"
+    topic: "ch23-s05-mars-unit-one"
+    role: "historical_context"
+    loc: "第23章 L97"
+    desc: "英国抽象画家，第一单元成员；其抽象形式也被帝国航空招贴采用，是「先锋艺术进入商业」的通道之一。"
+    trans: {name_original: "Ben Nicholson", name_zh: "本·尼克尔森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1982", "身份": "抽象画家", "组织": "第一单元", "关联": "帝国航空招贴"}
+    tags: [ch23, person, britain, painting]
+    rel:
+      - ["institutions/unit-one.md", "member_of", "成员中还有画家本·尼克尔森（Ben Nicholson, 1894—1982）", "第23章 L97"]
+      - ["institutions/imperial-airways.md", "associated_person", "从英国结构主义画家本·尼克尔森的抽象形式，到商业艺术家的图解形式都有", "第23章 L275"]
+    note: "与威廉·尼科尔森（其父）不同人，注意同姓不同 slug。"
+
+  - slug: "henry-moore"
+    type: "person"
+    title: "亨利·摩尔"
+    en: "Henry Moore"
+    sub_type: "sculptor"
+    sec: "ch23.S05"
+    topic: "ch23-s05-mars-unit-one"
+    role: "historical_context"
+    loc: "第23章 L97"
+    desc: "英国雕刻家，第一单元成员；1930 年代以抽象与有机形体确立英国现代雕塑的国际地位。"
+    trans: {name_original: "Henry Moore", name_zh: "亨利·摩尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1986", "身份": "雕刻家", "组织": "第一单元"}
+    tags: [ch23, person, britain, sculpture]
+    rel:
+      - ["institutions/unit-one.md", "member_of", "雕刻家亨利·摩尔（Henry Moore, 1898—1986）与芭芭拉·赫普沃斯", "第23章 L97"]
+    note: "本章只记其组织身份，不展开雕塑成就。"
+
+  - slug: "barbara-hepworth"
+    type: "person"
+    title: "芭芭拉·赫普沃斯"
+    en: "Barbara Hepworth"
+    sub_type: "sculptor"
+    sec: "ch23.S05"
+    topic: "ch23-s05-mars-unit-one"
+    role: "historical_context"
+    loc: "第23章 L97"
+    desc: "英国雕刻家，第一单元成员；同时设计现代地毯，是英国「雕刻家进入装饰艺术」的少数案例。"
+    trans: {name_original: "Barbara Hepworth", name_zh: "芭芭拉·赫普沃斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1975", "身份": "雕刻家", "组织": "第一单元", "跨界": "地毯"}
+    tags: [ch23, person, britain, sculpture]
+    rel:
+      - ["institutions/unit-one.md", "member_of", "与芭芭拉·赫普沃斯（Barbara Hepworth, 1903—1975）", "第23章 L97"]
+      - ["terms/abstract-carpet.md", "contributor_to", "雕刻家芭芭拉·赫普沃斯（Barbara Hepworth, 1903—1975）", "第23章 L135"]
+    note: "与摩尔并列出现，二人 1930 年代同属英国抽象雕塑的核心。"
+
+  - slug: "herbert-read"
+    type: "person"
+    title: "赫伯特·里德"
+    en: "Herbert Read"
+    sub_type: "critic"
+    sec: "ch23.S05"
+    topic: "ch23-s05-mars-unit-one"
+    role: "key_person"
+    loc: "第23章 L97"
+    desc: "诗人与艺术评论家，第一单元成员，\"机器美学最热情的支持者\"；1934 年《艺术与工业》主张抽象艺术家是机器产品最好的设计灵感之源。"
+    trans: {name_original: "Herbert Read", name_zh: "赫伯特·里德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1968", "身份": "诗人、评论家", "组织": "第一单元", "著作": "《艺术与工业》1934"}
+    tags: [ch23, person, britain, criticism]
+    rel:
+      - ["institutions/unit-one.md", "member_of", "批评家赫伯特·里德（1893—1968）", "第23章 L97"]
+      - ["publications/art-and-industry.md", "author_of", "1934年，他在《艺术与工业》这本书中说，抽象艺术家是机器产品最好的设计灵感之源", "第23章 L161"]
+      - ["persons/walter-gropius.md", "associated_person", "他积极促进沃尔特·格罗皮乌斯与其他几个包豪斯成员移民到英国来", "第23章 L161"]
+    note: "他是把包豪斯人请进英国的关键中介，也是本章「机器美学」的理论代言。"
+
+  - slug: "art-and-industry"
+    type: "publication"
+    title: "《艺术与工业》"
+    en: "Art and Industry"
+    sub_type: "treatise"
+    sec: "ch23.S05"
+    topic: "ch23-s05-mars-unit-one"
+    role: "source_publication"
+    loc: "第23章 L161"
+    desc: "里德 1934 年的著作，主张抽象艺术与设计之间有\"同一联系\"——纯粹数学成为科学；工厂应调适自身以与抽象艺术家保持一致。装帧由赫伯特·拜尔设计。"
+    trans: {name_original: "Art and Industry", name_zh: "《艺术与工业》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"作者": "赫伯特·里德", "年份": "1934", "主张": "抽象艺术是机器产品的灵感源", "装帧": "赫伯特·拜尔"}
+    tags: [ch23, publication, britain, design-theory]
+    rel:
+      - ["persons/herbert-read.md", "authored_by", "1934年，他在《艺术与工业》这本书中说", "第23章 L161"]
+      - ["persons/herbert-bayer.md", "illustrated_by", "他还请了之前在包豪斯担任过教师的赫伯特·拜尔（Herbert Bayer）来为他的《艺术与工业》进行装帧设计", "第23章 L161"]
+      - ["terms/machine-aesthetics.md", "supports_claim", "抽象艺术与设计之间有着同一联系，即纯粹数学成为科学", "第23章 L161"]
+    note: "英国唯一一本把「机器美学」写成体系的著作，且由包豪斯人装帧——形式与论点一致。"
+
+  - slug: "machine-aesthetics"
+    type: "term"
+    title: "机器美学"
+    en: "Machine Aesthetics"
+    sub_type: "design_doctrine"
+    sec: "ch23.S05"
+    topic: "ch23-s05-mars-unit-one"
+    role: "term_anchor"
+    loc: "第23章 L161"
+    desc: "以抽象艺术的纯粹几何为机器产品形式来源的主张；里德认为\"工厂必须调适自身以与抽象艺术家保持理念上的一致，反之亦然\"。"
+    trans: {name_original: "machine aesthetics", name_zh: "机器美学", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"代表": "赫伯特·里德", "来源": "抽象艺术与纯粹数学", "主张": "工厂与艺术家互相调适"}
+    tags: [ch23, term, britain, design-theory]
+    rel:
+      - ["publications/art-and-industry.md", "popularized_by", "他坚定地认为工厂必须调适自身以与抽象艺术家保持理念上的一致，反之亦然", "第23章 L161"]
+      - ["persons/herbert-read.md", "popularizer_of", "赫伯特·里德（1893—1968）是机器美学最热情的支持者", "第23章 L161"]
+    note: "与 ch21 的「新版式」并列：一个管版面，一个管产品形式。"
+
+  - slug: "plan-ltd"
+    type: "institution"
+    title: "普兰有限责任公司"
+    en: "Plan Ltd."
+    sub_type: "retailer"
+    sec: "ch23.S05"
+    topic: "ch23-s05-plan"
+    role: "key_institution"
+    loc: "第23章 L105"
+    desc: "1932 年希玛耶夫成立，\"后来成为英国一家现代家具的最大零售商\"；它不制造，只把 P.E.L. 的钢管、Best 的灯具、Donald Brothers 的织物聚成一套可售的现代室内。"
+    trans: {name_original: "Plan Ltd.", name_zh: "普兰有限责任公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1932", "创办人": "塞吉·希玛耶夫", "模式": "零售聚合", "供应商": "P.E.L.、Best、Donald Brothers"}
+    tags: [ch23, institution, britain, furniture]
+    rel:
+      - ["persons/serge-chermayeff.md", "created_by", "1932年，塞吉·希玛耶夫成立了普兰有限责任公司", "第23章 L105"]
+      - ["institutions/practical-equipment.md", "commissioned_by", "如P.E.L.供应钢管，贝斯特（Best）生产灯具，唐纳德（Donald Brothers）生产内饰织品", "第23章 L105"]
+      - ["terms/design-retail.md", "instantiates", "这家公司主要的创新是它的销售方案", "第23章 L105"]
+    note: "1938 年卖给德国商人，同年因各种问题关闭——英国现代家具的商业脆弱性。"
+
+  - slug: "design-retail"
+    type: "term"
+    title: "设计零售"
+    en: "Design Retailing"
+    sub_type: "business_model"
+    sec: "ch23.S05"
+    topic: "ch23-s05-plan"
+    role: "term_anchor"
+    loc: "第23章 L105"
+    desc: "普兰的商业模式：不设工厂，把不同厂家的部件组合成一套完整的现代室内方案出售；\"普兰有限责任公司的贡献是将这些厂家聚集在一起\"。"
+    trans: {name_original: "design retailing", name_zh: "设计零售", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"代表": "普兰公司", "做法": "聚合厂家、成套销售", "对照": "制造型企业"}
+    tags: [ch23, term, britain, business]
+    rel:
+      - ["institutions/plan-ltd.md", "operationalized_by", "这家公司主要的创新是它的销售方案", "第23章 L105"]
+    note: "这是英国对现代家具唯一的组织创新：卖组合，不卖单件。"
+
+  - slug: "makers-of-simple-furniture"
+    type: "institution"
+    title: "迈克简易家具股份有限公司"
+    en: "Makers of Simple Furniture Ltd."
+    sub_type: "furniture_manufacturer"
+    sec: "ch23.S05"
+    topic: "ch23-s05-simple-furniture"
+    role: "historical_context"
+    loc: "第23章 L111"
+    desc: "1929 年萨莫斯成立的小型家具厂，\"生产限量版的现代家具\"：胶合板椅、桌、床与儿童家具。"
+    trans: {name_original: "Makers of Simple Furniture Ltd.", name_zh: "迈克简易家具股份有限公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1929", "创办人": "杰拉尔德·萨莫斯", "产品": "胶合板椅、桌、床、儿童家具", "规模": "限量版"}
+    tags: [ch23, institution, britain, furniture]
+    rel:
+      - ["persons/gerald-summers.md", "created_by", "1929年，杰拉尔德·萨莫斯（Gerald Summers, 1899—1967）成立了这家公司", "第23章 L111"]
+      - ["works/summers-plywood-chair.md", "creator_of", "1934年，萨莫斯设计的沙发椅是一件由弯曲胶合板单个部件做成的有着曲线线条美感的杰作", "第23章 L111"]
+    note: "与 Isokon 同代、同材料，但走「单件雕刻」而非「标准化」路线。"
+
+  - slug: "gerald-summers"
+    type: "person"
+    title: "杰拉尔德·萨莫斯"
+    en: "Gerald Summers"
+    sub_type: "furniture_designer"
+    sec: "ch23.S05"
+    topic: "ch23-s05-simple-furniture"
+    role: "key_person"
+    loc: "第23章 L111"
+    desc: "英国家具设计师，探索曲木与胶合板；1934 年的沙发椅由\"弯曲胶合板单个部件\"做成，赢得批评家盛赞，但\"家具雕刻特征胜于实用特征\"，市场未起。"
+    trans: {name_original: "Gerald Summers", name_zh: "杰拉尔德·萨莫斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1967", "材料": "胶合板、曲木", "代表作": "1934 年沙发椅", "命运": "批评成功、市场失败"}
+    tags: [ch23, person, britain, furniture]
+    rel:
+      - ["institutions/makers-of-simple-furniture.md", "creator_of", "1929年，杰拉尔德·萨莫斯（Gerald Summers, 1899—1967）成立了这家公司", "第23章 L111"]
+      - ["works/summers-plywood-chair.md", "creator_of", "1934年，萨莫斯设计的沙发椅是一件由弯曲胶合板单个部件做成的有着曲线线条美感的杰作", "第23章 L111"]
+      - ["persons/alvar-aalto.md", "influenced_by", "像芬兰的阿尔瓦·阿尔托一样，萨莫斯探索了曲木的设计潜能", "第23章 L111"]
+    note: "他与阿尔托的差别在材料来源：阿尔托用桦木，他用胶合板。"
+
+  - slug: "summers-plywood-chair"
+    type: "work"
+    title: "萨莫斯曲木沙发椅"
+    en: "Plywood Armchair"
+    sub_type: "furniture"
+    sec: "ch23.S05"
+    topic: "ch23-s05-simple-furniture"
+    role: "representative_work"
+    loc: "第23章 L111"
+    desc: "1934 年设计，由\"弯曲胶合板单个部件\"做成，有\"曲线线条美感\"；\"尽管赢得了批评家的盛赞\"，却未获更广市场。"
+    trans: {name_original: "Plywood Armchair", name_zh: "曲木沙发椅", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "杰拉尔德·萨莫斯", "年份": "1934", "材料": "单件弯曲胶合板", "评价": "雕刻胜于实用"}
+    tags: [ch23, work, britain, furniture]
+    rel:
+      - ["persons/gerald-summers.md", "created_by", "1934年，萨莫斯设计的沙发椅是一件由弯曲胶合板单个部件做成的有着曲线线条美感的杰作", "第23章 L111"]
+      - ["institutions/makers-of-simple-furniture.md", "created_by", "这家公司生产限量版的现代家具", "第23章 L111"]
+    note: "与布鲁尔躺椅并列：同一年代、同一材料，一条走批量，一条走单件。"
+
+  - slug: "betty-joel"
+    type: "person"
+    title: "贝蒂·乔尔"
+    en: "Betty Joel"
+    sub_type: "interior_designer"
+    sec: "ch23.S05"
+    topic: "ch23-s05-simple-furniture"
+    role: "historical_context"
+    loc: "第23章 L113"
+    desc: "英国室内与家具设计师，\"按照法国室内装饰的路子\"做奢侈家具：殖民地异国木材、铬合金与玻璃并用，也设计几何地毯与收音机。"
+    trans: {name_original: "Betty Joel", name_zh: "贝蒂·乔尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1985", "路线": "法国装饰风格", "材料": "异国木材、铬合金、玻璃", "产品": "家具、地毯、收音机"}
+    tags: [ch23, person, britain, furniture]
+    rel:
+      - ["terms/art-deco.md", "instantiates", "按照法国室内装饰的路子，贝蒂·乔尔（Betty Joel, 1894—1985）设计了更多的奢侈家具", "第23章 L113"]
+    note: "英国「装饰派」的一极，与 Isokon 的「大陆现代主义」同城并置。"
+
+  - slug: "finmar"
+    type: "institution"
+    title: "芬玛有限责任公司"
+    en: "Finmar Ltd."
+    sub_type: "importer"
+    sec: "ch23.S05"
+    topic: "ch23-s05-finmar"
+    role: "key_institution"
+    loc: "第23章 L115"
+    desc: "1934 年由尚德与邦弗瑞成立，专门在英国销售阿尔托的芬兰家具；\"英国是阿尔瓦所设计家具的最大国外市场\"。"
+    trans: {name_original: "Finmar Ltd.", name_zh: "芬玛有限责任公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1934", "创办人": "菲利普·莫顿·尚德、杰弗里·邦弗瑞", "业务": "进口销售阿尔托家具", "优势": "芬兰人工费低"}
+    tags: [ch23, institution, britain, furniture]
+    rel:
+      - ["persons/philip-morton-shand.md", "created_by", "1934年，建筑师菲利普·莫顿·尚德（Philip Morton", "第23章 L115"]
+      - ["persons/alvar-aalto.md", "commissioned_by", "来销售芬兰建筑师阿尔瓦·阿尔托所设计的家具", "第23章 L117"]
+      - ["institutions/design-and-industries-association.md", "associated_institution", "他们两人都是工业设计协会的活跃分子", "第23章 L117"]
+    note: "进口替代本土制造：这是英国现代家具「销量不大」的直接原因（L115）。"
+
+  - slug: "philip-morton-shand"
+    type: "person"
+    title: "菲利普·莫顿·尚德"
+    en: "Philip Morton Shand"
+    sub_type: "architect"
+    sec: "ch23.S05"
+    topic: "ch23-s05-finmar"
+    role: "historical_context"
+    loc: "第23章 L115"
+    desc: "英国建筑师、DIA 活跃分子，1934 年与邦弗瑞创办芬玛，把阿尔托的弯曲桦木家具引入英国。"
+    trans: {name_original: "Philip Morton Shand", name_zh: "菲利普·莫顿·尚德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1960", "身份": "建筑师", "机构": "芬玛", "组织": "工业设计协会"}
+    tags: [ch23, person, britain, architecture]
+    rel:
+      - ["institutions/finmar.md", "creator_of", "1934年，建筑师菲利普·莫顿·尚德（Philip Morton", "第23章 L115"]
+      - ["institutions/design-and-industries-association.md", "member_of", "他们两人都是工业设计协会的活跃分子", "第23章 L117"]
+    note: "原文姓名跨行断开（L115→L117），引证只取 L115 的完整片段。"
+
+  - slug: "geoffrey-boumphy"
+    type: "person"
+    title: "杰弗里·邦弗瑞"
+    en: "Geoffrey Boumphrey"
+    sub_type: "critic"
+    sec: "ch23.S05"
+    topic: "ch23-s05-finmar"
+    role: "historical_context"
+    loc: "第23章 L117"
+    desc: "英国批评家、DIA 活跃分子，1934 年与尚德共同创办芬玛。"
+    trans: {name_original: "Geoffrey Boumphrey", name_zh: "杰弗里·邦弗瑞", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1969", "身份": "批评家", "机构": "芬玛", "组织": "工业设计协会"}
+    tags: [ch23, person, britain, criticism]
+    rel:
+      - ["institutions/finmar.md", "creator_of", "和批评家杰弗里·邦弗瑞（Geoffrey Boumphrey, 1894—1969）成立了“芬玛（Finmar）有限责任公司”", "第23章 L117"]
+    note: "批评家办进口公司，说明英国现代主义的推动者多为「评论 + 商业」的复合角色。"
+
+  - slug: "breuer-long-chair"
+    type: "work"
+    title: "布鲁尔 Isokon 悬臂躺椅"
+    en: "Isokon Long Chair"
+    sub_type: "furniture"
+    sec: "ch23.S05"
+    topic: "ch23-s05-isokon"
+    role: "representative_work"
+    loc: "第23章 L101"
+    desc: "1936 年布鲁尔为 Isokon 设计，胶合板框架加软垫，\"形式上看起来很优雅\"；原文称它\"一直是英国两次大战之间现代家具设计中最好的一件\"（图 23.05）。"
+    trans: {name_original: "Isokon Long Chair", name_zh: "Isokon 悬臂躺椅", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "马塞尔·布鲁尔", "年份": "1936", "材料": "胶合板、软垫、铝制模型", "评价": "两战之间英国最好的现代家具"}
+    tags: [ch23, work, britain, furniture]
+    rel:
+      - ["persons/marcel-breuer.md", "created_by", "他让布鲁尔设计悬臂式躺椅", "第23章 L103"]
+      - ["institutions/isokon.md", "commissioned_by", "普里查德也雇用了拉兹洛·莫霍利-纳吉来为公司设计传单", "第23章 L101"]
+      - ["persons/alvar-aalto.md", "influenced_by", "并希望带有阿尔瓦·阿尔托（Alvar Aalto's）的特色，即阿尔瓦·阿尔托的实验家具中使用悬臂式木条的特色", "第23章 L103"]
+    note: "产量有限、价钱不高，但被原文判定为英国战间期最好的现代家具。"
+
+  - slug: "keith-murray"
+    type: "person"
+    title: "基思·莫里"
+    en: "Keith Murray"
+    sub_type: "designer"
+    sec: "ch23.S06"
+    topic: "ch23-s06-keith-murray"
+    role: "key_person"
+    loc: "第23章 L121"
+    desc: "建筑师转行的自由设计师，\"流畅设计形式\"最有力的支持者；为玻璃、金属与陶瓷三类行业设计，是德雷瑟之后英国第一代跨行业设计师。"
+    trans: {name_original: "Keith Murray", name_zh: "基思·莫里", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1981", "出身": "建筑师", "风格": "流畅设计形式", "行业": "玻璃、金属、陶瓷"}
+    tags: [ch23, person, britain, industrial-design]
+    rel:
+      - ["terms/streamlined-form.md", "popularizer_of", "基思·莫里（Keith Murray, 1892—1981）是“流畅设计形式”的最有力的支持者", "第23章 L121"]
+      - ["persons/christopher-dresser.md", "successor_of", "自19世纪晚期克里斯多佛·德雷瑟（Christopher Dresser）以来，他是一个继其之后的第一代自由设计师", "第23章 L121"]
+      - ["works/wedgwood-beer-mug.md", "creator_of", "为威治伍德陶器（商标名称）设计咖啡器具和陶瓷啤酒杯以及水壶等产品", "第23章 L127"]
+    note: "「自由设计师」这个身份在英国由德雷瑟开创、莫里接续，中间隔了一代人。"
+
+  - slug: "streamlined-form"
+    type: "term"
+    title: "「流畅设计形式」"
+    en: "Streamlined Form"
+    sub_type: "design_style"
+    sec: "ch23.S06"
+    topic: "ch23-s06-keith-murray"
+    role: "term_anchor"
+    loc: "第23章 L121"
+    desc: "1930 年代英国工业艺术的主流形式语言：以连续曲面与干净轮廓取代装饰，但\"还保持着英国传统的痕迹\"。"
+    trans: {name_original: "streamlined form", name_zh: "流畅设计形式", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"代表": "基思·莫里", "特征": "连续曲面、干净轮廓", "保留": "英国传统痕迹"}
+    tags: [ch23, term, britain, style]
+    rel:
+      - ["persons/keith-murray.md", "popularized_by", "基思·莫里（Keith Murray, 1892—1981）是“流畅设计形式”的最有力的支持者", "第23章 L121"]
+      - ["terms/streamline-style.md", "derived_from", "尽管他的设计中还保持着英国传统的痕迹", "第23章 L121"]
+    note: "与美国的 streamline 同源不同调：英国版更克制，也更保守。"
+
+  - slug: "wedgwood-beer-mug"
+    type: "work"
+    title: "威治伍德啤酒陶杯"
+    en: "Wedgwood Beer Mug"
+    sub_type: "ceramic"
+    sec: "ch23.S06"
+    topic: "ch23-s06-keith-murray"
+    role: "representative_work"
+    loc: "第23章 L127"
+    desc: "1934 年莫里为威治伍德设计；格林哈尔希认为它\"利用了现代主义的明快简洁线条\"，但\"还是有些都铎王朝风格的强烈怀旧感觉\"（图 23.06）。"
+    trans: {name_original: "Wedgwood Beer Mug", name_zh: "威治伍德啤酒陶杯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "基思·莫里", "年份": "1934", "厂商": "威治伍德", "评价": "现代线条 + 都铎怀旧"}
+    tags: [ch23, work, britain, ceramics]
+    rel:
+      - ["persons/keith-murray.md", "created_by", "为威治伍德陶器（商标名称）设计咖啡器具和陶瓷啤酒杯以及水壶等产品", "第23章 L127"]
+      - ["institutions/wedgwood.md", "commissioned_by", "威治伍德陶器是英国最老的陶瓷制造商", "第23章 L127"]
+      - ["terms/streamlined-form.md", "exemplified_by", "尽管莫里所设计的威治伍德陶器杯子利用了现代主义的明快简洁线条", "第23章 L127"]
+    note: "英国现代陶瓷的典型配方：几何轮廓 + 历史联想。"
+
+  - slug: "wedgwood"
+    type: "institution"
+    title: "威治伍德陶器"
+    en: "Wedgwood"
+    sub_type: "ceramics_manufacturer"
+    sec: "ch23.S06"
+    topic: "ch23-s06-keith-murray"
+    role: "historical_context"
+    loc: "第23章 L127"
+    desc: "\"英国最老的陶瓷制造商\"，1930 年代聘莫里设计咖啡器具、啤酒杯与水壶，是传统厂商吸收现代形式的代表。"
+    trans: {name_original: "Wedgwood", name_zh: "威治伍德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"行业": "陶瓷", "地位": "英国最老陶瓷制造商", "设计师": "基思·莫里"}
+    tags: [ch23, institution, britain, ceramics]
+    rel:
+      - ["persons/keith-murray.md", "commissioned_by", "还有为威治伍德陶器（商标名称）设计咖啡器具和陶瓷啤酒杯以及水壶等产品", "第23章 L127"]
+      - ["persons/josiah-wedgwood.md", "associated_person", "威治伍德陶器是英国最老的陶瓷制造商", "第23章 L127"]
+    note: "与创始人乔赛亚·威治伍德分开建卡：一个是 18 世纪企业家，一个是 20 世纪品牌。"
+
+  - slug: "stevens-and-williams"
+    type: "institution"
+    title: "史蒂文森 & 威廉姆斯工厂"
+    en: "Stevens & Williams"
+    sub_type: "glassworks"
+    sec: "ch23.S06"
+    topic: "ch23-s06-keith-murray"
+    role: "historical_context"
+    loc: "第23章 L127"
+    desc: "英国玻璃厂，莫里为其设计玻璃水瓶与葡萄酒杯；产品线取名\"爵士时代鸡尾酒系列\"。"
+    trans: {name_original: "Stevens & Williams", name_zh: "史蒂文森 & 威廉姆斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"行业": "玻璃", "设计师": "基思·莫里", "产品线": "爵士时代鸡尾酒系列"}
+    tags: [ch23, institution, britain, glass]
+    rel:
+      - ["persons/keith-murray.md", "commissioned_by", "莫里还为史蒂文森 & 威廉姆斯（Stevens & Williams）工厂设计过玻璃水瓶和葡萄酒杯", "第23章 L127"]
+    note: "「爵士时代」这个命名说明英国玻璃业用美国流行文化做市场定位。"
+
+  - slug: "susie-cooper"
+    type: "person"
+    title: "苏西·库珀"
+    en: "Susie Cooper"
+    sub_type: "ceramic_designer"
+    sec: "ch23.S06"
+    topic: "ch23-s06-cooper-cliff"
+    role: "key_person"
+    loc: "第23章 L129"
+    desc: "英国陶瓷设计师，1929 年自建陶瓷厂，\"设计了有着平版印刷过度纹饰的彩色表面\"；后为帝国航空设计碗碟。"
+    trans: {name_original: "Susie Cooper", name_zh: "苏西·库珀", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1995", "身份": "陶瓷设计师", "自建厂": "1929", "特征": "平版印刷纹饰、彩色表面"}
+    tags: [ch23, person, britain, ceramics]
+    rel:
+      - ["institutions/susie-cooper-pottery.md", "creator_of", "1929年，库珀成立了她自己的陶瓷厂", "第23章 L129"]
+      - ["institutions/imperial-airways.md", "commissioned_by", "航空公司委托苏西·库珀（Susie Cooper, 1902—1995）设计了一套独特的碗碟", "第23章 L255"]
+    note: "女性设计师中少见的「自有生产」案例；她的碗碟进入帝国航空头等舱。"
+
+  - slug: "susie-cooper-pottery"
+    type: "institution"
+    title: "苏西·库珀陶瓷厂"
+    en: "Susie Cooper Pottery"
+    sub_type: "ceramics_manufacturer"
+    sec: "ch23.S06"
+    topic: "ch23-s06-cooper-cliff"
+    role: "historical_context"
+    loc: "第23章 L129"
+    desc: "库珀 1929 年自建的陶瓷厂，以平版印刷纹饰做彩色表面，是英国少数由设计师本人拥有的工厂。"
+    trans: {name_original: "Susie Cooper Pottery", name_zh: "苏西·库珀陶瓷厂", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1929", "创办人": "苏西·库珀", "工艺": "平版印刷纹饰"}
+    tags: [ch23, institution, britain, ceramics]
+    rel:
+      - ["persons/susie-cooper.md", "created_by", "1929年，库珀成立了她自己的陶瓷厂", "第23章 L129"]
+    note: "与克利夫依附于他人厂房形成对照：一个自主，一个寄生。"
+
+  - slug: "clarice-cliff"
+    type: "person"
+    title: "克拉里斯·克利夫"
+    en: "Clarice Cliff"
+    sub_type: "ceramic_designer"
+    sec: "ch23.S06"
+    topic: "ch23-s06-cooper-cliff"
+    role: "key_person"
+    loc: "第23章 L129"
+    desc: "英国陶瓷设计师，1928 年在纽波特陶器厂推出\"传奇器具\"生产线；\"她的趣味在于角度形状和生动色彩\"，来自巴黎装饰艺术展。1930 年代任威尔金森公司艺术总监。"
+    trans: {name_original: "Clarice Cliff", name_zh: "克拉里斯·克利夫", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1972", "机构": "纽波特陶器厂、威尔金森公司", "代表作": "传奇器具（1928）", "趣味": "角度形状、生动色彩"}
+    tags: [ch23, person, britain, ceramics]
+    rel:
+      - ["institutions/newport-pottery.md", "member_of", "克拉里斯·克利夫则开始在一个旧仓库中进行法国装饰风格的设计彩绘", "第23章 L129"]
+      - ["works/bizarre-ware.md", "creator_of", "1928年，克利夫开始她在纽波特的生产线设计，并称这条生产线为“传奇器具”", "第23章 L129"]
+      - ["persons/aj-wilkinson.md", "associated_person", "这是她老板A.J.威尔金森（A.J. Wilkinson）的一个子公司", "第23章 L129"]
+    note: "「传奇女孩」是一支女性销售队伍，负责在英国各地展会提升陶瓷品质——设计、生产、销售三层都由女性构成。"
+
+  - slug: "newport-pottery"
+    type: "institution"
+    title: "纽波特陶器厂"
+    en: "Newport Pottery"
+    sub_type: "ceramics_manufacturer"
+    sec: "ch23.S06"
+    topic: "ch23-s06-cooper-cliff"
+    role: "historical_context"
+    loc: "第23章 L129"
+    desc: "A.J. 威尔金森旗下的陶器厂，克利夫在此开始装饰彩绘并推出「传奇器具」生产线。"
+    trans: {name_original: "Newport Pottery", name_zh: "纽波特陶器厂", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"母公司": "A.J. 威尔金森", "设计师": "克拉里斯·克利夫", "产品线": "传奇器具"}
+    tags: [ch23, institution, britain, ceramics]
+    rel:
+      - ["persons/clarice-cliff.md", "commissioned_by", "这家仓库属于纽波特陶器厂", "第23章 L129"]
+      - ["persons/aj-wilkinson.md", "member_of", "这是她老板A.J.威尔金森（A.J. Wilkinson）的一个子公司", "第23章 L129"]
+    note: "厂名与母公司名在原文中混用，卡片分建以免混淆。"
+
+  - slug: "aj-wilkinson"
+    type: "person"
+    title: "A. J. 威尔金森"
+    en: "A. J. Wilkinson"
+    sub_type: "industrialist"
+    sec: "ch23.S06"
+    topic: "ch23-s06-cooper-cliff"
+    role: "historical_context"
+    loc: "第23章 L129"
+    desc: "纽波特陶器厂的所有者，克利夫的老板；1930 年代克利夫升任其公司艺术总监。"
+    trans: {name_original: "A. J. Wilkinson", name_zh: "A. J. 威尔金森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "陶瓷业者", "企业": "纽波特陶器厂", "下属": "克拉里斯·克利夫"}
+    tags: [ch23, person, britain, ceramics]
+    rel:
+      - ["institutions/newport-pottery.md", "operates", "这是她老板A.J.威尔金森（A.J. Wilkinson）的一个子公司", "第23章 L129"]
+      - ["persons/clarice-cliff.md", "commissioner_of", "20世纪30年代早期，克利夫（Cliff）成为威尔金森公司的艺术总监", "第23章 L129"]
+    note: "原文未给生卒；只作为企业主与雇主出现。"
+
+  - slug: "bizarre-ware"
+    type: "work"
+    title: "「传奇器具」系列"
+    en: "Bizarre Ware"
+    sub_type: "ceramic_series"
+    sec: "ch23.S06"
+    topic: "ch23-s06-cooper-cliff"
+    role: "representative_work"
+    loc: "第23章 L129"
+    desc: "1928 年克利夫在纽波特陶器厂推出的生产线，以角度形状与生动色彩著称；后续还有\"善变\"、\"比亚里茨\"、\"番红花\"三条线。"
+    trans: {name_original: "Bizarre Ware", name_zh: "传奇器具", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "克拉里斯·克利夫", "年份": "1928", "特征": "角度形状、生动色彩", "后续": "善变、比亚里茨、番红花"}
+    tags: [ch23, work, britain, ceramics]
+    rel:
+      - ["persons/clarice-cliff.md", "created_by", "1928年，克利夫开始她在纽波特的生产线设计，并称这条生产线为“传奇器具”", "第23章 L129"]
+      - ["institutions/newport-pottery.md", "created_by", "克拉里斯·克利夫则开始在一个旧仓库中进行法国装饰风格的设计彩绘", "第23章 L129"]
+    note: "「传奇」是原文对 Bizarre 的意译，不是「传奇故事」之意；卡片保留原译并注原名。"
+
+  - slug: "abstract-carpet"
+    type: "term"
+    title: "抽象地毯"
+    en: "Abstract Carpet"
+    sub_type: "design_type"
+    sec: "ch23.S06"
+    topic: "ch23-s06-carpets"
+    role: "term_anchor"
+    loc: "第23章 L131"
+    desc: "1930 年代英国地毯业接受的现代形式：几何或抽象图案，设计者包括专业设计师、建筑师、艺术家与平面设计师；\"第一手灵感之源都是几年前的先锋艺术运动\"。"
+    trans: {name_original: "abstract carpet", name_zh: "抽象地毯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"来源": "立体派、纯粹派、未来派", "设计者": "多恩、考福尔、哈文登、培根、赫普沃斯、佩普拉", "工厂": "威尔顿、爱丁堡纺织厂"}
+    tags: [ch23, term, britain, textile]
+    rel:
+      - ["persons/marion-dorn.md", "contributor_to", "马里恩·多恩（Marion Dorn）和她的平面设计师丈夫麦克莱特·考福尔都是美国人", "第23章 L131"]
+      - ["institutions/wilton-royal-carpet.md", "created_by", "当时，威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂", "第23章 L137"]
+      - ["terms/analytic-cubism.md", "derived_from", "第一手灵感之源都是几年前的先锋艺术运动——立体派、纯粹派和未来派", "第23章 L137"]
+    note: "地毯是英国最保守的行业，却最早接受抽象——因为它不承担「现代生活」的功能承诺。"
+
+  - slug: "marianne-peplar"
+    type: "person"
+    title: "玛丽安·佩普拉"
+    en: "Marianne Peplar"
+    sub_type: "designer"
+    sec: "ch23.S06"
+    topic: "ch23-s06-carpets"
+    role: "historical_context"
+    loc: "第23章 L135"
+    desc: "建筑师出身的设计师，与戈登拉塞尔公司有联系；设计垫毯、地毯、窗帘与装饰织物。"
+    trans: {name_original: "Marianne Peplar", name_zh: "玛丽安·佩普拉", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1997", "出身": "建筑", "机构": "戈登拉塞尔", "产品": "垫毯、地毯、窗帘、装饰织物"}
+    tags: [ch23, person, britain, textile]
+    rel:
+      - ["institutions/gordon-russell-ltd.md", "associated_institution", "玛丽安·佩普拉与戈登拉塞尔有限责任公司有联系", "第23章 L135"]
+      - ["terms/abstract-carpet.md", "contributor_to", "她设计过垫毯、地毯和窗帘，还有装饰织品", "第23章 L135"]
+    note: "原文姓名作「玛丽安·佩普拉（Marian Peplar）」，名与姓各缺一字，照录。"
+
+  - slug: "wilton-royal-carpet"
+    type: "institution"
+    title: "威尔顿皇家地毯厂"
+    en: "Wilton Royal Carpet Factory"
+    sub_type: "carpet_manufacturer"
+    sec: "ch23.S06"
+    topic: "ch23-s06-carpets"
+    role: "historical_context"
+    loc: "第23章 L137"
+    desc: "英国最有名的地毯厂之一，\"可以生产有着抽象设计的多节地毯\"。"
+    trans: {name_original: "Wilton Royal Carpet", name_zh: "威尔顿皇家地毯厂", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"行业": "地毯", "能力": "抽象多节地毯", "地位": "英国最有名工厂之一"}
+    tags: [ch23, institution, britain, textile]
+    rel:
+      - ["terms/abstract-carpet.md", "creator_of", "当时，威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂", "第23章 L137"]
+    note: "「多节地毯」指多帧提花，工艺门槛高于手织。"
+
+  - slug: "edinburgh-weaving-company"
+    type: "institution"
+    title: "爱丁堡纺织厂"
+    en: "Edinburgh Weaving Company"
+    sub_type: "textile_manufacturer"
+    sec: "ch23.S06"
+    topic: "ch23-s06-carpets"
+    role: "historical_context"
+    loc: "第23章 L137"
+    desc: "英国最有名的纺织厂之一，能生产抽象多节地毯；考福尔与多恩都曾是其雇员，并为俄里翁号供货。"
+    trans: {name_original: "Edinburgh Weaving Company", name_zh: "爱丁堡纺织厂", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"行业": "纺织与地毯", "雇员": "考福尔、多恩", "客户": "俄里翁号、奥卡德斯号"}
+    tags: [ch23, institution, britain, textile]
+    rel:
+      - ["persons/mcknight-kauffer.md", "associated_person", "爱丁堡纺织厂为他们提供了地毯设计，麦克莱特·考福尔、马里恩·多恩曾是这家地毯设计的雇员", "第23章 L243"]
+      - ["terms/abstract-carpet.md", "creator_of", "威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂", "第23章 L137"]
+    note: "工厂同时服务豪华客轮与民用市场，是英国纺织业少数跨两条线的企业。"
+
+  - slug: "ecko-radio"
+    type: "institution"
+    title: "红犀牛收音机厂（Ecko）"
+    en: "Ecko Radio Company"
+    sub_type: "electronics_manufacturer"
+    sec: "ch23.S06"
+    topic: "ch23-s06-radio"
+    role: "key_institution"
+    loc: "第23章 L139"
+    desc: "1921 年由埃里克·柯卡姆·科尔成立，\"在形式、材料和产品方法上开辟了一条大胆的路径\"；在英国建塑料模型工厂，委托希玛耶夫、科茨等设计胶木外壳。"
+    trans: {name_original: "Ecko Radio Company", name_zh: "红犀牛收音机厂", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1921", "创办人": "埃里克·柯卡姆·科尔", "技术": "胶木（人造树胶）注塑", "设计师": "希玛耶夫、科茨"}
+    tags: [ch23, institution, britain, radio]
+    rel:
+      - ["persons/eric-kirkham-cole.md", "created_by", "而1921年埃里克·柯卡姆·科尔（Eric Kirkham Cole）成立的红犀牛收音机厂", "第23章 L139"]
+      - ["works/red-rhino-ad65.md", "creator_of", "1934年，第一版AD65问世，最开始是采用胡桃木或者黑色人造树胶", "第23章 L147"]
+      - ["persons/wells-coates.md", "commissioned_by", "也曾委托希玛耶夫和威尔斯·科茨以及其他的现代设计师来设计收音机外盒", "第23章 L147"]
+    note: "胶木注塑是英国电器设计真正的技术转折：外壳不再模仿木器。"
+
+  - slug: "eric-kirkham-cole"
+    type: "person"
+    title: "埃里克·柯卡姆·科尔"
+    en: "Eric Kirkham Cole"
+    sub_type: "industrialist"
+    sec: "ch23.S06"
+    topic: "ch23-s06-radio"
+    role: "historical_context"
+    loc: "第23章 L139"
+    desc: "红犀牛收音机厂创办人，1921 年建厂并在英国建立塑料模型工厂，把人造树胶引入收音机外壳生产。"
+    trans: {name_original: "Eric Kirkham Cole", name_zh: "埃里克·柯卡姆·科尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "企业家", "企业": "红犀牛收音机厂", "贡献": "塑料模型工厂"}
+    tags: [ch23, person, britain, radio]
+    rel:
+      - ["institutions/ecko-radio.md", "creator_of", "而1921年埃里克·柯卡姆·科尔（Eric Kirkham Cole）成立的红犀牛收音机厂", "第23章 L139"]
+    note: "原文姓名被图注切断（「（Ecko」/「Radio Company）」），厂名跨行拼合见 S06 解析注记。"
+
+  - slug: "red-rhino-ad65"
+    type: "work"
+    title: "红犀牛 AD65 收音机"
+    en: "Ecko AD65 Radio"
+    sub_type: "product"
+    sec: "ch23.S06"
+    topic: "ch23-s06-radio"
+    role: "representative_work"
+    loc: "第23章 L29"
+    desc: "1934 年问世的圆形收音机，外壳由科茨设计、胶木注塑；\"被设计成一个圆形的扬声器造型，由于简化了一些小的部件造型，所以制造成本较低\"（图 23.07）。"
+    trans: {name_original: "Ecko AD65", name_zh: "红犀牛 AD65", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "威尔斯·科茨", "年份": "1934", "材料": "胡桃木或黑色人造树胶", "特征": "圆形扬声器、低成本"}
+    tags: [ch23, work, britain, radio]
+    rel:
+      - ["persons/wells-coates.md", "created_by", "20世纪30年代，有着“红犀牛”商标的收音机模型，来自威尔斯·科茨所设计的圆形外壳", "第23章 L147"]
+      - ["institutions/ecko-radio.md", "created_by", "1934年，第一版AD65问世", "第23章 L147"]
+      - ["works/murphy-radio-cabinet.md", "successor_of", "和公司一直所设计的简单朴素的家具一样", "第23章 L29"]
+    note: "图 23.07 的图注被错置到 L139–L143，与图 23.08（安格泡灯）的图注混在一起。"
+
+  - slug: "christian-barman"
+    type: "person"
+    title: "克里斯汀·巴曼"
+    en: "Christian Barman"
+    sub_type: "industrial_designer"
+    sec: "ch23.S06"
+    topic: "ch23-s06-radio"
+    role: "historical_context"
+    loc: "第23章 L149"
+    desc: "英国工业设计师，流线型 HMV 电熨斗的设计者；熨斗\"加热线圈包在一个固体的瓷制主体中，主体与把手是一体的\"，符合人体工学。"
+    trans: {name_original: "Christian Barman", name_zh: "克里斯汀·巴曼", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1980", "身份": "工业设计师", "代表作": "HMV 流线型电熨斗", "任职": "伦敦客运委员会（后）"}
+    tags: [ch23, person, britain, industrial-design]
+    rel:
+      - ["works/hmv-electric-iron.md", "creator_of", "包括由克里斯汀·巴曼（Christian Barman, 1898—1980）所设计的流线型HMV电熨斗", "第23章 L149"]
+      - ["terms/streamline-style.md", "contributor_to", "20世纪30年代，英国有些产品设计成流线型，这在当时是在美国很受欢迎的形式", "第23章 L149"]
+    note: "原文把上市年份写成 1955，与本节 1930 年代语境矛盾，卡片取 1930 年代并注原文。"
+
+  - slug: "hmv-electric-iron"
+    type: "work"
+    title: "HMV 流线型电熨斗"
+    en: "HMV Streamlined Electric Iron"
+    sub_type: "appliance"
+    sec: "ch23.S06"
+    topic: "ch23-s06-radio"
+    role: "representative_work"
+    loc: "第23章 L149"
+    desc: "巴曼设计，铁制而非传统平面形式；瓷制主体与把手一体，\"很符合人体工学，在形式上也比较优雅\"，后被莫菲·理查德等厂仿制。"
+    trans: {name_original: "HMV Electric Iron", name_zh: "HMV 电熨斗", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "克里斯汀·巴曼", "材料": "铁、瓷", "特征": "一体把手、流线型", "影响": "被多家仿制"}
+    tags: [ch23, work, britain, appliance]
+    rel:
+      - ["persons/christian-barman.md", "created_by", "包括由克里斯汀·巴曼（Christian Barman, 1898—1980）所设计的流线型HMV电熨斗", "第23章 L149"]
+      - ["terms/streamline-style.md", "exemplified_by", "HMV熨斗为英国国内引进了一种新的设计形式", "第23章 L149"]
+    note: "原文年份作 1955，与上下文（1930 年代）不符；卡片按 1930 年代处理，引证照录。"
+
+  - slug: "george-carwardine"
+    type: "person"
+    title: "乔治·卡沃丹"
+    en: "George Carwardine"
+    sub_type: "engineer"
+    sec: "ch23.S06"
+    topic: "ch23-s06-anglepoise"
+    role: "key_person"
+    loc: "第23章 L151"
+    desc: "汽车工程师，1932 年发明安格泡灯；他把汽车悬挂的弹簧结构转成可以停在任意位置的灯臂。"
+    trans: {name_original: "George Carwardine", name_zh: "乔治·卡沃丹", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1947", "身份": "汽车工程师", "发明": "安格泡灯（1932）", "原理": "弹簧平衡"}
+    tags: [ch23, person, britain, lighting]
+    rel:
+      - ["works/anglepoise-lamp.md", "creator_of", "1932年，他发明了“安格泡灯”", "第23章 L151"]
+      - ["terms/spring-balance.md", "introduced_by", "它的主要特征是弹簧设计，这可以让部件能够自由移动", "第23章 L151"]
+    note: "英国设计出口最广的单品之一；它的来源不是美学，是悬挂工程。"
+
+  - slug: "anglepoise-lamp"
+    type: "work"
+    title: "安格泡灯"
+    en: "Anglepoise Lamp"
+    sub_type: "lighting"
+    sec: "ch23.S06"
+    topic: "ch23-s06-anglepoise"
+    role: "representative_work"
+    loc: "第23章 L151"
+    desc: "1932 年卡沃丹发明的弹簧臂工作灯，由弹簧制造商而非灯具厂生产；\"由于这件产品也可以被固定位置\"，在办公室、工厂、医院与家庭广泛使用（图 23.08）。"
+    trans: {name_original: "Anglepoise", name_zh: "安格泡灯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"发明": "乔治·卡沃丹", "年份": "1932", "生产": "弹簧制造商", "原理": "弹簧平衡、可固定位置"}
+    tags: [ch23, work, britain, lighting]
+    rel:
+      - ["persons/george-carwardine.md", "created_by", "1932年，他发明了“安格泡灯”", "第23章 L151"]
+      - ["works/bestlite.md", "associated_work", "1930年，他所设计的贝斯特莱特（Bestlite）桌灯是德国Typ K灯具的一种改良形式", "第23章 L151"]
+    note: "「由弹簧制造商生产」这一点是关键：技术能力不在灯具行业内部。"
+
+  - slug: "spring-balance"
+    type: "term"
+    title: "弹簧平衡结构"
+    en: "Spring Balance Mechanism"
+    sub_type: "mechanism"
+    sec: "ch23.S06"
+    topic: "ch23-s06-anglepoise"
+    role: "term_anchor"
+    loc: "第23章 L151"
+    desc: "安格泡灯的核心：用弹簧张力平衡灯臂自重，使灯头可在任意位置停住；\"因其结构形式新颖，它对于后几代工作灯的设计也产生了很重要的影响\"。"
+    trans: {name_original: "spring balance", name_zh: "弹簧平衡结构", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"应用": "安格泡灯", "来源": "汽车悬挂", "效果": "任意位置固定"}
+    tags: [ch23, term, britain, mechanism]
+    rel:
+      - ["works/anglepoise-lamp.md", "operationalized_by", "它的主要特征是弹簧设计，这可以让部件能够自由移动", "第23章 L151"]
+      - ["persons/george-carwardine.md", "introduced_by", "1932年，他发明了“安格泡灯”", "第23章 L151"]
+    note: "与 ch08 的机械专利线可接续：结构发明先于产品品类。"
+
+  - slug: "robert-dudley-best"
+    type: "person"
+    title: "罗伯特·杜德利·贝斯特"
+    en: "Robert Dudley Best"
+    sub_type: "designer"
+    sec: "ch23.S06"
+    topic: "ch23-s06-anglepoise"
+    role: "historical_context"
+    loc: "第23章 L151"
+    desc: "灯具设计师与制造商，1930 年设计贝斯特莱特桌灯——\"德国 Typ K 灯具的一种改良形式\"。"
+    trans: {name_original: "Robert Dudley Best", name_zh: "罗伯特·杜德利·贝斯特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1984", "身份": "灯具设计师、制造商", "代表作": "贝斯特莱特（1930）"}
+    tags: [ch23, person, britain, lighting]
+    rel:
+      - ["works/bestlite.md", "creator_of", "1930年，他所设计的贝斯特莱特（Bestlite）桌灯是德国Typ K灯具的一种改良形式", "第23章 L151"]
+      - ["persons/christian-dell.md", "influenced_by", "Typ K则是由包豪斯的前教学老师克里斯汀·戴尔（Christian Dell）早他一年所设计的款式", "第23章 L151"]
+    note: "英国灯具的德国源头：Typ K 由包豪斯的戴尔设计，贝斯特莱特是它的英国改良版。"
+
+  - slug: "bestlite"
+    type: "work"
+    title: "贝斯特莱特桌灯"
+    en: "Bestlite"
+    sub_type: "lighting"
+    sec: "ch23.S06"
+    topic: "ch23-s06-anglepoise"
+    role: "representative_work"
+    loc: "第23章 L151"
+    desc: "1930 年贝斯特设计，改良自德国 Typ K 灯具；是英国把包豪斯灯具语言本地化的最早产品之一。"
+    trans: {name_original: "Bestlite", name_zh: "贝斯特莱特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "罗伯特·杜德利·贝斯特", "年份": "1930", "原型": "Typ K（戴尔）"}
+    tags: [ch23, work, britain, lighting]
+    rel:
+      - ["persons/robert-dudley-best.md", "created_by", "1930年，他所设计的贝斯特莱特（Bestlite）桌灯", "第23章 L151"]
+      - ["persons/christian-dell.md", "derived_from", "Typ K则是由包豪斯的前教学老师克里斯汀·戴尔（Christian Dell）早他一年所设计的款式", "第23章 L151"]
+    note: "「早他一年」指 Typ K 比贝斯特莱特早一年，即 1929。"
+
+  - slug: "john-gloag"
+    type: "person"
+    title: "约翰·格劳克"
+    en: "John Gloag"
+    sub_type: "critic"
+    sec: "ch23.S06"
+    topic: "ch23-s06-critics"
+    role: "key_person"
+    loc: "第23章 L157"
+    desc: "英国设计评论家与多产作家，\"寻求一种英国风格与大众生产和现代性新理念感觉相糅合的风格\"——即「英国风格」这条中间路线。"
+    trans: {name_original: "John Gloag", name_zh: "约翰·格劳克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1981", "身份": "评论家、作家", "主张": "英国风格与批量生产糅合"}
+    tags: [ch23, person, britain, criticism]
+    rel:
+      - ["institutions/design-and-industries-association.md", "associated_person", "一个对工业设计协会有影响的是批评家约翰·格劳克（John Gloag, 1896—1981）", "第23章 L157"]
+      - ["terms/british-style.md", "popularizer_of", "他寻求一种英国风格与大众生产和现代性新理念感觉相糅合的风格", "第23章 L157"]
+    note: "他代表英国现代主义内部的「民族风格」一派，与里德的国际主义相对。"
+
+  - slug: "british-style"
+    type: "term"
+    title: "「英国风格」"
+    en: "British Style"
+    sub_type: "design_doctrine"
+    sec: "ch23.S06"
+    topic: "ch23-s06-critics"
+    role: "term_anchor"
+    loc: "第23章 L157"
+    desc: "1930 年代英国设计争论的第二项：如何在采用机器生产的同时保持可辨识的民族形式；格劳克是其主要代言人。"
+    trans: {name_original: "British style", name_zh: "英国风格", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"代表": "约翰·格劳克", "对立项": "国际风格", "目标": "批量生产 + 民族形式"}
+    tags: [ch23, term, britain, design-theory]
+    rel:
+      - ["persons/john-gloag.md", "popularized_by", "他寻求一种英国风格与大众生产和现代性新理念感觉相糅合的风格", "第23章 L157"]
+    note: "与「国际风格」构成 S06 三个争论中的第二组。"
+
+  - slug: "noel-carrington"
+    type: "person"
+    title: "诺埃尔·卡林顿"
+    en: "Noel Carrington"
+    sub_type: "critic"
+    sec: "ch23.S06"
+    topic: "ch23-s06-critics"
+    role: "key_person"
+    loc: "第23章 L159"
+    desc: "评论家、装帧设计师与出版商，\"尝试着将手工艺传统与现代设计需求联合起来\"；1934 年出版《文明中的设计》，从艺术家角度保护大众利益。"
+    trans: {name_original: "Noel Carrington", name_zh: "诺埃尔·卡林顿", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1989", "身份": "评论家、出版人", "著作": "《文明中的设计》1934", "主张": "手工艺 + 现代需求"}
+    tags: [ch23, person, britain, criticism]
+    rel:
+      - ["publications/design-in-civilisation.md", "author_of", "在他1934年出版的《文明中的设计》中，卡林顿站在艺术家的角度", "第23章 L159"]
+      - ["terms/arts-and-crafts-legacy.md", "associated_person", "他曾经尝试着将手工艺传统与现代设计需求联合起来", "第23章 L159"]
+    note: "与 ch14 的托马斯·卡林顿（插画家）不是同一人，注意同名不同 slug。"
+
+  - slug: "design-in-civilisation"
+    type: "publication"
+    title: "《文明中的设计》"
+    en: "Design in Civilisation"
+    sub_type: "treatise"
+    sec: "ch23.S06"
+    topic: "ch23-s06-critics"
+    role: "source_publication"
+    loc: "第23章 L159"
+    desc: "卡林顿 1934 年的著作，\"站在艺术家的角度，试图从现代机器文明的尺度中来保护大众利益\"。"
+    trans: {name_original: "Design in Civilisation", name_zh: "《文明中的设计》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"作者": "诺埃尔·卡林顿", "年份": "1934", "立场": "艺术家视角、大众利益"}
+    tags: [ch23, publication, britain, design-theory]
+    rel:
+      - ["persons/noel-carrington.md", "authored_by", "在他1934年出版的《文明中的设计》中", "第23章 L159"]
+    note: "书名中的 civilisation 用英式拼写，卡片照录。"
+
+  - slug: "anthony-bertram"
+    type: "person"
+    title: "安东尼·伯特伦"
+    en: "Anthony Bertram"
+    sub_type: "critic"
+    sec: "ch23.S06"
+    topic: "ch23-s06-critics"
+    role: "historical_context"
+    loc: "第23章 L159"
+    desc: "小说家与艺术评论家，1937 年出版《日常生活的设计》，随后又出《设计》小册子，主张设计\"从都市规划到包装设计到处可见\"。"
+    trans: {name_original: "Anthony Bertram", name_zh: "安东尼·伯特伦", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1978", "身份": "小说家、评论家", "著作": "《日常生活的设计》1937、《设计》"}
+    tags: [ch23, person, britain, criticism]
+    rel:
+      - ["publications/design-for-everyday-life.md", "author_of", "当时他曾出版了一本关于设计的小册子，名为《日常生活的设计》", "第23章 L159"]
+      - ["persons/herbert-read.md", "associated_person", "像当时其他设计评论家一样，他关注好的设计与差的设计之间的区分", "第23章 L159"]
+    note: "他把「好设计 / 差设计」的区分接到 19 世纪改革者（如 Eastlake）的原则上。"
+
+  - slug: "design-for-everyday-life"
+    type: "publication"
+    title: "《日常生活的设计》"
+    en: "Design for Everyday Life"
+    sub_type: "pamphlet"
+    sec: "ch23.S06"
+    topic: "ch23-s06-critics"
+    role: "source_publication"
+    loc: "第23章 L159"
+    desc: "伯特伦 1937 年的设计小册子（同年他在 BBC 系列访谈中谈设计）；随后又出以《设计》为名的册子。"
+    trans: {name_original: "Design for Everyday Life", name_zh: "《日常生活的设计》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"作者": "安东尼·伯特伦", "年份": "1937", "形式": "小册子", "后续": "《设计》"}
+    tags: [ch23, publication, britain, design-theory]
+    rel:
+      - ["persons/anthony-bertram.md", "authored_by", "名为《日常生活的设计》", "第23章 L159"]
+    note: "原文未给英文原名，卡片按通行译名回译，status 记 confirmed 以便后续核。"
+
+  - slug: "arts-and-crafts-legacy"
+    type: "term"
+    title: "手工艺传统的现代转化"
+    en: "Arts and Crafts Legacy"
+    sub_type: "design_doctrine"
+    sec: "ch23.S06"
+    topic: "ch23-s06-critics"
+    role: "term_anchor"
+    loc: "第23章 L159"
+    desc: "英国设计争论的第三项（手工艺与机器）：卡林顿试图联合两者，吉尔则在印刷中把「人工印刷」与「工业印刷」并置。"
+    trans: {name_original: "Arts and Crafts legacy", name_zh: "手工艺传统的现代转化", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"代表": "卡林顿、吉尔", "张力": "手工艺 vs 机器", "英国特征": "不否定机器，但不放弃手工"}
+    tags: [ch23, term, britain, design-theory]
+    rel:
+      - ["persons/noel-carrington.md", "popularizer_of", "他曾经尝试着将手工艺传统与现代设计需求联合起来", "第23章 L159"]
+      - ["persons/eric-gill.md", "associated_person", "根据吉尔的描述，“人工印刷”永远也达不到机器制作的完美", "第23章 L302"]
+    note: "与 ch10 的工艺美术运动接续：本章的英国争论仍是莫里斯问题的延续。"
+
+  - slug: "alvar-aalto"
+    type: "person"
+    title: "阿尔瓦·阿尔托"
+    en: "Alvar Aalto"
+    sub_type: "architect"
+    sec: "ch23.S05"
+    topic: "ch23-s05-finmar"
+    role: "key_person"
+    loc: "第23章 L103"
+    desc: "芬兰建筑师，弯曲桦木悬臂家具的设计者；1934 年起由芬玛在英国销售，\"英国是阿尔瓦所设计家具的最大国外市场\"，其家具也进入商店、卫生院、图书馆与机场。"
+    trans: {name_original: "Alvar Aalto", name_zh: "阿尔瓦·阿尔托", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"国别": "芬兰", "身份": "建筑师、家具设计师", "材料": "弯曲桦木", "英国代理": "芬玛（1934）"}
+    tags: [ch23, person, britain, furniture]
+    rel:
+      - ["institutions/finmar.md", "associated_person", "来销售芬兰建筑师阿尔瓦·阿尔托所设计的家具", "第23章 L117"]
+      - ["works/breuer-long-chair.md", "influenced", "并希望带有阿尔瓦·阿尔托（Alvar Aalto's）的特色", "第23章 L103"]
+      - ["persons/gerald-summers.md", "influenced", "像芬兰的阿尔瓦·阿尔托一样，萨莫斯探索了曲木的设计潜能", "第23章 L111"]
+    note: "他在本章不是作为建筑师出现，而是作为「进口家具的技术来源」——英国现代家具的参照系。"
+
+  - slug: "streamline-style"
+    type: "term"
+    title: "流线型"
+    en: "Streamline Style"
+    sub_type: "design_style"
+    sec: "ch23.S06"
+    topic: "ch23-s06-radio"
+    role: "term_anchor"
+    loc: "第23章 L149"
+    desc: "1930 年代从美国传入英国的形式语言：以连续曲面模拟运动感；本章的 HMV 熨斗与 A4 机车是两个代表。"
+    trans: {name_original: "streamline style", name_zh: "流线型", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"来源": "美国 1930 年代", "特征": "连续曲面、运动感", "英国案例": "HMV 熨斗、A4 机车"}
+    tags: [ch23, term, britain, style]
+    rel:
+      - ["works/hmv-electric-iron.md", "exemplified_by", "20世纪30年代，英国有些产品设计成流线型，这在当时是在美国很受欢迎的形式", "第23章 L149"]
+      - ["works/a4-locomotive.md", "exemplified_by", "雷斯利在A4设计中使用流线型设计", "第23章 L208"]
+      - ["terms/streamlined-form.md", "influenced", "HMV熨斗为英国国内引进了一种新的设计形式", "第23章 L149"]
+    note: "「流线型」与「流畅设计形式」不同：前者来自美国交通工业，后者是英国工业艺术的曲面语言。"
+
+  - slug: "bakelite-moulding"
+    type: "procedure"
+    title: "胶木模压成型"
+    en: "Bakelite Moulding"
+    sub_type: "manufacturing_process"
+    sec: "ch23.S06"
+    topic: "ch23-s06-radio"
+    role: "procedure"
+    loc: "第23章 L147"
+    desc: "把人造树胶（胶木）注入模具一次成型外壳的工艺；它让收音机外壳摆脱木器造型，也使「简化部件造型」成为降低成本的手段。"
+    trans: {name_original: "bakelite moulding", name_zh: "胶木模压成型", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"材料": "人造树胶（胶木）", "优点": "一体成型、成本低", "应用": "收音机外壳、灯具零件"}
+    tags: [ch23, procedure, britain, plastics]
+    rel:
+      - ["institutions/ecko-radio.md", "procedure_used_by", "这些外盒都可以利用人造树胶投入生产，人造树胶是一种新的塑造材料", "第23章 L147"]
+      - ["works/red-rhino-ad65.md", "operationalizes", "最开始是采用胡桃木或者黑色人造树胶", "第23章 L147"]
+    note: "本章唯一以材料工艺为单位的知识元：它解释了为什么英国电器在 1930 年代突然换了形状。"

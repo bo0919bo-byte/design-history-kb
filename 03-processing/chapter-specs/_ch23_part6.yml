@@ -1,0 +1,886 @@
+  - slug: "monotype-corporation"
+    type: "institution"
+    title: "蒙纳公司"
+    en: "The Monotype Corporation"
+    sub_type: "type_foundry"
+    sec: "ch23.S11"
+    topic: "ch23-s11-morison"
+    role: "key_institution"
+    loc: "第23章 L281"
+    desc: "英国机器活字的主要供应商；莫里森 1922 年起任版式顾问四十年，使它从铸字厂变成英国排版标准的中枢，并陆续发布 Gill Sans、Times New Roman 等字体。"
+    trans: {name_original: "The Monotype Corporation", name_zh: "蒙纳公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"行业": "机器活字与字体", "顾问": "斯坦利·莫里森（1922—）", "字体": "Gill Sans、Times New Roman、佩尔佩图阿、艾伯塔斯", "刊物": "《蒙纳纪事》"}
+    tags: [ch23, institution, britain, typography]
+    rel:
+      - ["persons/stanley-morison.md", "member_of", "1922年，斯坦利·莫里森（Stanley Morison, 1889—1967）被任命为蒙纳公司的版式设计顾问", "第23章 L281"]
+      - ["works/gill-sans.md", "creator_of", "他聘用了雕刻师和书法家埃里克·吉尔来设计这样一种字体", "第23章 L287"]
+      - ["works/times-new-roman.md", "creator_of", "1932年《泰晤士报》使用了这种字体", "第23章 L304"]
+      - ["publications/monotype-recorder.md", "publisher_of", "《蒙纳纪事》这本杂志是由美国印刷学者比阿特莉斯·沃德", "第23章 L316"]
+    note: "注意与 works/monotype.md（自动铸字机，ch13）区分：那是机器，这是公司。"
+
+  - slug: "stanley-morison"
+    type: "person"
+    title: "斯坦利·莫里森"
+    en: "Stanley Morison"
+    sub_type: "typographer"
+    sec: "ch23.S11"
+    topic: "ch23-s11-morison"
+    role: "key_person"
+    loc: "第23章 L281"
+    desc: "英国排版家与印刷史家，1922 年任蒙纳版式顾问，\"在接下来的40年里对英国排版印刷业发展方面产生了极大影响\"；主持复兴巴斯克维尔、本博等古典字体，并设计新罗马字体。"
+    trans: {name_original: "Stanley Morison", name_zh: "斯坦利·莫里森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1967", "职务": "蒙纳版式顾问", "著作": "《艺术印刷四百年》《印刷术基本原理》《打字的类型》", "字体": "Times New Roman"}
+    tags: [ch23, person, britain, typography]
+    rel:
+      - ["institutions/monotype-corporation.md", "member_of", "被任命为蒙纳公司的版式设计顾问", "第23章 L281"]
+      - ["institutions/fleuron-society.md", "creator_of", "1922年，莫里森成为装饰协会（Fleuron Society）的创立者成员之一", "第23章 L283"]
+      - ["publications/fleuron.md", "creator_of", "他和奥利弗·西蒙开始了一项在印刷方面的奢侈工作，即发行杂志《装饰》", "第23章 L285"]
+      - ["works/times-new-roman.md", "creator_of", "在这个过程中他设计了一种新的字体，即新罗马字体", "第23章 L304"]
+    note: "他与奇肖尔德是本章与 ch21 的对偶：一个从传统内部改良机器印刷，一个从外部推行新版式。"
+
+  - slug: "fleuron-society"
+    type: "institution"
+    title: "装饰协会（Fleuron Society）"
+    en: "The Fleuron Society"
+    sub_type: "printing_society"
+    sec: "ch23.S11"
+    topic: "ch23-s11-morison"
+    role: "key_institution"
+    loc: "第23章 L283"
+    desc: "1922 年成立的印刷社团，\"旨在发行印本，并使其手印本具有同样的品质\"；创始成员包括莫里森、西蒙、梅内尔与纽迪吉特。"
+    trans: {name_original: "The Fleuron Society", name_zh: "装饰协会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1922", "目标": "印本与手印本同质", "成员": "莫里森、西蒙、梅内尔、纽迪吉特"}
+    tags: [ch23, institution, britain, printing]
+    rel:
+      - ["persons/stanley-morison.md", "created_by", "1922年，莫里森成为装饰协会（Fleuron Society）的创立者成员之一", "第23章 L283"]
+      - ["persons/oliver-simon.md", "member_of", "当时的加盟创始人有奥利弗·西蒙（Oliver Simon, 1895—1956）", "第23章 L283"]
+      - ["persons/francis-meynell.md", "member_of", "弗朗西斯·梅内尔（Francis Meynell, 1891—1975）", "第23章 L283"]
+      - ["publications/fleuron.md", "publisher_of", "该协会旨在发行印本，并使其手印本具有同样的品质", "第23章 L283"]
+    note: "协会与同名杂志（The Fleuron）是两件事，卡片分建。"
+
+  - slug: "fleuron"
+    type: "publication"
+    title: "《装饰》杂志"
+    en: "The Fleuron"
+    sub_type: "journal"
+    sec: "ch23.S11"
+    topic: "ch23-s11-morison"
+    role: "source_publication"
+    loc: "第23章 L283"
+    desc: "1923 年莫里森与西蒙创办的印刷杂志，\"发表了相当多学者的文章\"，1930 年停刊；是英国印刷复兴的理论阵地。"
+    trans: {name_original: "The Fleuron", name_zh: "《装饰》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"创办": "1923", "创办人": "莫里森、西蒙", "停刊": "1930", "性质": "印刷学术杂志"}
+    tags: [ch23, publication, britain, typography]
+    rel:
+      - ["persons/stanley-morison.md", "compiled_by", "1923年，他和奥利弗·西蒙开始了一项在印刷方面的奢侈工作，即发行杂志《装饰》", "第23章 L285"]
+      - ["persons/oliver-simon.md", "compiled_by", "他和奥利弗·西蒙开始了一项在印刷方面的奢侈工作", "第23章 L285"]
+      - ["institutions/fleuron-society.md", "published_by", "该协会旨在发行印本", "第23章 L283"]
+    note: "fleurons 指花饰铅字；刊名译作《装饰》容易与装饰艺术混淆，卡片保留原译并注原名。"
+
+  - slug: "oliver-simon"
+    type: "person"
+    title: "奥利弗·西蒙"
+    en: "Oliver Simon"
+    sub_type: "printer"
+    sec: "ch23.S11"
+    topic: "ch23-s11-morison"
+    role: "historical_context"
+    loc: "第23章 L283"
+    desc: "英国印刷师，装饰协会创始成员，《装饰》杂志共同创办人；与柯温出版社有长期往来。"
+    trans: {name_original: "Oliver Simon", name_zh: "奥利弗·西蒙", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1956", "身份": "印刷师", "机构": "柯温出版社", "刊物": "《装饰》"}
+    tags: [ch23, person, britain, printing]
+    rel:
+      - ["institutions/curwen-press.md", "member_of", "西蒙与柯温出版社（Curwen Press）有较长时间的来往", "第23章 L283"]
+      - ["publications/fleuron.md", "compiler_of", "即发行杂志《装饰》（The Fleuron）", "第23章 L285"]
+    note: "他与莫里森的分工：莫里森管字体与理论，西蒙管印刷厂与刊物。"
+
+  - slug: "francis-meynell"
+    type: "person"
+    title: "弗朗西斯·梅内尔"
+    en: "Francis Meynell"
+    sub_type: "publisher"
+    sec: "ch23.S11"
+    topic: "ch23-s11-morison"
+    role: "historical_context"
+    loc: "第23章 L283"
+    desc: "英国出版人，装饰协会创始成员，成立农萨奇出版社（Nonesuch Press）——以机器印刷做限量精装书的代表。"
+    trans: {name_original: "Francis Meynell", name_zh: "弗朗西斯·梅内尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1975", "身份": "出版人", "机构": "农萨奇出版社", "路线": "机器印刷 + 精装"}
+    tags: [ch23, person, britain, publishing]
+    rel:
+      - ["institutions/nonesuch-press.md", "creator_of", "梅内尔成立了农萨奇出版社（Nonesuch Press）", "第23章 L283"]
+    note: "农萨奇的做法正好回答吉尔的问题：机器印刷能不能做出「人工印刷」的品质。"
+
+  - slug: "bernard-newdigate"
+    type: "person"
+    title: "伯纳德·纽迪吉特"
+    en: "Bernard Newdigate"
+    sub_type: "typographer"
+    sec: "ch23.S11"
+    topic: "ch23-s11-morison"
+    role: "historical_context"
+    loc: "第23章 L283"
+    desc: "英国印刷师，装饰协会创始成员；为巴兹尔·布莱克维尔管理莎士比亚头像出版社。"
+    trans: {name_original: "Bernard Newdigate", name_zh: "伯纳德·纽迪吉特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1869—1944", "身份": "印刷师", "机构": "莎士比亚头像出版社"}
+    tags: [ch23, person, britain, printing]
+    rel:
+      - ["institutions/shakespeare-head-press.md", "member_of", "纽迪吉特为出版商巴兹尔·布莱克维尔（Basil Blackwell）管理过其下属的莎士比亚头像出版社", "第23章 L283"]
+    note: "他只出现一次，但代表「大学出版社印刷」这一支。"
+
+  - slug: "curwen-press"
+    type: "institution"
+    title: "柯温出版社"
+    en: "Curwen Press"
+    sub_type: "printing_press"
+    sec: "ch23.S11"
+    topic: "ch23-s11-morison"
+    role: "historical_context"
+    loc: "第23章 L283"
+    desc: "英国私人出版社，与奥利弗·西蒙长期合作；是 1920 年代英国印刷复兴的商业印刷基地之一。"
+    trans: {name_original: "Curwen Press", name_zh: "柯温出版社", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"类型": "私人／商业印刷", "关联": "奥利弗·西蒙", "时期": "1920—1930 年代"}
+    tags: [ch23, institution, britain, printing]
+    rel:
+      - ["persons/oliver-simon.md", "associated_institution", "西蒙与柯温出版社（Curwen Press）有较长时间的来往", "第23章 L283"]
+    note: "它与农萨奇、莎士比亚头像并列为英国三家「现代私人印刷」代表。"
+
+  - slug: "nonesuch-press"
+    type: "institution"
+    title: "农萨奇出版社"
+    en: "Nonesuch Press"
+    sub_type: "publisher"
+    sec: "ch23.S11"
+    topic: "ch23-s11-morison"
+    role: "historical_context"
+    loc: "第23章 L283"
+    desc: "梅内尔创办的出版社，以机器印刷生产高品质书籍，是英国「私人出版社运动向现代商业印刷过渡」的关键一环。"
+    trans: {name_original: "Nonesuch Press", name_zh: "农萨奇出版社", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"创办人": "弗朗西斯·梅内尔", "方法": "机器印刷 + 限量", "意义": "私人印刷商业化"}
+    tags: [ch23, institution, britain, publishing]
+    rel:
+      - ["persons/francis-meynell.md", "created_by", "梅内尔成立了农萨奇出版社（Nonesuch Press）", "第23章 L283"]
+    note: "原文用一句话把三家出版社并列，说明英国印刷复兴的三种制度：商业印刷厂、机器精装社、大学社。"
+
+  - slug: "shakespeare-head-press"
+    type: "institution"
+    title: "莎士比亚头像出版社"
+    en: "Shakespeare Head Press"
+    sub_type: "printing_press"
+    sec: "ch23.S11"
+    topic: "ch23-s11-morison"
+    role: "historical_context"
+    loc: "第23章 L283"
+    desc: "出版商巴兹尔·布莱克维尔旗下的出版社，由纽迪吉特管理；属于英国印刷复兴中的出版—印刷联合体。"
+    trans: {name_original: "Shakespeare Head Press", name_zh: "莎士比亚头像出版社", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"所属": "巴兹尔·布莱克维尔", "管理者": "纽迪吉特"}
+    tags: [ch23, institution, britain, printing]
+    rel:
+      - ["persons/bernard-newdigate.md", "operated_by", "纽迪吉特为出版商巴兹尔·布莱克维尔（Basil Blackwell）管理过其下属的莎士比亚头像出版社", "第23章 L283"]
+    note: "名字来自莎士比亚头像标记，不是「莎士比亚研究」机构。"
+
+  - slug: "cloister-press"
+    type: "institution"
+    title: "Cloister 出版社"
+    en: "Cloister Press"
+    sub_type: "printing_press"
+    sec: "ch23.S11"
+    topic: "ch23-s11-morison"
+    role: "historical_context"
+    loc: "第23章 L283"
+    desc: "曼彻斯特的出版社，由广告巨头查尔斯·W. 霍尔森建立；莫里森在加入蒙纳前是它的设计主任。"
+    trans: {name_original: "Cloister Press", name_zh: "Cloister 出版社", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"地点": "曼彻斯特", "创办人": "查尔斯·W. 霍尔森", "设计主任": "莫里森"}
+    tags: [ch23, institution, britain, printing]
+    rel:
+      - ["persons/stanley-morison.md", "member_of", "在加入蒙纳公司之前，他是曼彻斯特“Cloister”出版社的设计主任", "第23章 L283"]
+      - ["persons/charles-w-hobson.md", "created_by", "“Cloister”出版社是由广告巨头查尔斯·W.霍尔森（Charles W. Hobson，生卒不详）建立的", "第23章 L283"]
+    note: "广告商办印刷厂，说明英国印刷复兴的资金来自广告业。"
+
+  - slug: "charles-w-hobson"
+    type: "person"
+    title: "查尔斯·W. 霍尔森"
+    en: "Charles W. Hobson"
+    sub_type: "advertising_executive"
+    sec: "ch23.S11"
+    topic: "ch23-s11-morison"
+    role: "historical_context"
+    loc: "第23章 L283"
+    desc: "曼彻斯特广告巨头，Cloister 出版社的创办人；其代理公司是本章三大广告代理之一，主营广告设计兼小字印刷。"
+    trans: {name_original: "Charles W. Hobson", name_zh: "查尔斯·W. 霍尔森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "广告代理商", "地点": "曼彻斯特", "企业": "Cloister 出版社、霍布森经销处", "专长": "广告 + 小字印刷"}
+    tags: [ch23, person, britain, advertising]
+    rel:
+      - ["institutions/cloister-press.md", "creator_of", "“Cloister”出版社是由广告巨头查尔斯·W.霍尔森（Charles W. Hobson，生卒不详）建立的", "第23章 L283"]
+      - ["publications/fleuron.md", "associated_person", "霍布森和W.S.克洛福德主营的是广告领域", "第23章 L320"]
+    note: "原文在 L283 与 L320 两处提到他，一处是出版社创办人，一处是广告代理老板。"
+
+  - slug: "gill-sans"
+    type: "work"
+    title: "Gill Sans 字体"
+    en: "Gill Sans"
+    sub_type: "typeface"
+    sec: "ch23.S11"
+    topic: "ch23-s11-gill-sans"
+    role: "representative_work"
+    loc: "第23章 L223"
+    desc: "吉尔 1928 年为蒙纳设计的无衬线字体，与约翰斯顿的地铁字体同源但\"更有一些动势的感觉\"；\"在商业上获得广泛的运用\"，至少有七种字重（图 23.16）。"
+    trans: {name_original: "Gill Sans", name_zh: "Gill Sans", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "埃里克·吉尔", "发布": "1928，蒙纳", "字重": "至少 7 种", "来源": "约翰斯顿地铁字体"}
+    tags: [ch23, work, britain, typeface]
+    rel:
+      - ["persons/eric-gill.md", "created_by", "他聘用了雕刻师和书法家埃里克·吉尔来设计这样一种字体", "第23章 L287"]
+      - ["institutions/monotype-corporation.md", "published_by", "埃里克·吉尔（Eric Gill）的文字形式是蒙纳公司（Monotype Corporation）1928年所发布的新形式", "第23章 L223"]
+      - ["persons/edward-johnston.md", "derived_from", "后来约翰斯顿为伦敦地铁系统设计过无衬线字体", "第23章 L287"]
+      - ["institutions/london-and-north-eastern-railway.md", "associated_work", "赛西尔·丹德里奇接受了这种文字形式并用在伦敦与东北地区铁路公司的字符设计、图标和公共宣传中", "第23章 L223"]
+    note: "英国最成功的字体出口；它在 LNER 的整套应用是「字体作为企业识别」的早期范本。"
+
+  - slug: "perpetua"
+    type: "work"
+    title: "佩尔佩图阿字体"
+    en: "Perpetua"
+    sub_type: "typeface"
+    sec: "ch23.S11"
+    topic: "ch23-s11-perpetua"
+    role: "representative_work"
+    loc: "第23章 L300"
+    desc: "吉尔 1929—1930 年设计的字体，\"更加倾向于与罗马字母的直接联系\"；是莫里森为蒙纳机型设计的第一批新字体之一。"
+    trans: {name_original: "Perpetua", name_zh: "佩尔佩图阿", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "埃里克·吉尔", "年份": "1929—1930", "特征": "罗马字母的直接联系", "地位": "蒙纳首批新字体"}
+    tags: [ch23, work, britain, typeface]
+    rel:
+      - ["persons/eric-gill.md", "created_by", "吉尔设计的其他字体如“佩尔佩图阿”（Perpetua）（1929—1930）", "第23章 L300"]
+      - ["institutions/monotype-corporation.md", "published_by", "佩尔佩图阿是莫里森为蒙纳机型设计的第一类新字体的其中一种", "第23章 L300"]
+    note: "与 Gill Sans 分工：一个做无衬线商业字，一个做书籍正文的罗马体。"
+
+  - slug: "golden-cockerel-type"
+    type: "work"
+    title: "戈尔登可克瑞字体"
+    en: "Golden Cockerel Type"
+    sub_type: "typeface"
+    sec: "ch23.S11"
+    topic: "ch23-s11-perpetua"
+    role: "representative_work"
+    loc: "第23章 L300"
+    desc: "1929 年为哥尔登可克瑞出版社设计的字体；该社所有书都是木刻的，\"这些书常常由吉尔亲自来弄\"。"
+    trans: {name_original: "Golden Cockerel Type", name_zh: "戈尔登可克瑞字体", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "埃里克·吉尔", "年份": "1929", "客户": "哥尔登可克瑞出版社", "工艺": "木刻"}
+    tags: [ch23, work, britain, typeface]
+    rel:
+      - ["persons/eric-gill.md", "created_by", "而戈尔登可克瑞是专为哥尔登可克瑞出版社设计的", "第23章 L300"]
+      - ["institutions/golden-cockerel-press.md", "commissioned_by", "这是一家由罗伯特·吉宾斯（Robert Gibbings, 1889—1958）建立的专门采用传统工艺印刷的出版社", "第23章 L300"]
+    note: "专为客户定制的字体，是「私人出版社」模式的技术标志。"
+
+  - slug: "golden-cockerel-press"
+    type: "institution"
+    title: "哥尔登可克瑞出版社"
+    en: "Golden Cockerel Press"
+    sub_type: "private_press"
+    sec: "ch23.S11"
+    topic: "ch23-s11-perpetua"
+    role: "historical_context"
+    loc: "第23章 L300"
+    desc: "罗伯特·吉宾斯建立、专门以传统工艺印刷的私人出版社；委托吉尔设计字体与木刻。"
+    trans: {name_original: "Golden Cockerel Press", name_zh: "哥尔登可克瑞出版社", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"创办人": "罗伯特·吉宾斯", "工艺": "传统印刷、木刻", "设计": "吉尔"}
+    tags: [ch23, institution, britain, publishing]
+    rel:
+      - ["persons/robert-gibbings.md", "created_by", "这是一家由罗伯特·吉宾斯（Robert Gibbings, 1889—1958）建立的专门采用传统工艺印刷的出版社", "第23章 L300"]
+      - ["works/golden-cockerel-type.md", "commissioned_by", "戈尔登可克瑞是专为哥尔登可克瑞出版社设计的", "第23章 L300"]
+    note: "它是「人工印刷」理想的落地处，与蒙纳的机器路线相对。"
+
+  - slug: "robert-gibbings"
+    type: "person"
+    title: "罗伯特·吉宾斯"
+    en: "Robert Gibbings"
+    sub_type: "printer"
+    sec: "ch23.S11"
+    topic: "ch23-s11-perpetua"
+    role: "historical_context"
+    loc: "第23章 L300"
+    desc: "爱尔兰裔英国木刻家与出版人，哥尔登可克瑞出版社创办者；以木刻插图与手工印刷闻名。"
+    trans: {name_original: "Robert Gibbings", name_zh: "罗伯特·吉宾斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1958", "身份": "木刻家、出版人", "机构": "哥尔登可克瑞出版社"}
+    tags: [ch23, person, britain, printing]
+    rel:
+      - ["institutions/golden-cockerel-press.md", "creator_of", "这是一家由罗伯特·吉宾斯（Robert Gibbings, 1889—1958）建立的专门采用传统工艺印刷的出版社", "第23章 L300"]
+      - ["publications/four-gospels.md", "publisher_of", "1931年出版的《四福音》（Four Gospels）", "第23章 L300"]
+    note: "他是本章「手工印刷」一派的代表，与莫里森的机器路线并列。"
+
+  - slug: "four-gospels"
+    type: "publication"
+    title: "《四福音》"
+    en: "Four Gospels"
+    sub_type: "book"
+    sec: "ch23.S11"
+    topic: "ch23-s11-perpetua"
+    role: "representative_work"
+    loc: "第23章 L300"
+    desc: "1931 年哥尔登可克瑞出版社出版的豪华本，吉尔\"雕刻了很多样品，上面有瘦长的人物和叶片装饰、手绘的字母和精美的字体\"。"
+    trans: {name_original: "Four Gospels", name_zh: "《四福音》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"出版": "1931", "出版社": "哥尔登可克瑞", "插图": "吉尔木刻", "特征": "瘦长人物、叶片装饰、手绘字母"}
+    tags: [ch23, publication, britain, printing]
+    rel:
+      - ["persons/eric-gill.md", "illustrated_by", "1931年出版的《四福音》（Four Gospels），吉尔为了这本书以庄重豪华版本问世", "第23章 L300"]
+      - ["institutions/golden-cockerel-press.md", "published_by", "1931年出版的《四福音》", "第23章 L300"]
+    note: "它是本章「书作为整体设计物」的最高样本：字体、木刻、版面、装帧由一人完成。"
+
+  - slug: "times-new-roman"
+    type: "work"
+    title: "新罗马字体（Times New Roman）"
+    en: "Times New Roman"
+    sub_type: "typeface"
+    sec: "ch23.S11"
+    topic: "ch23-s11-times-new-roman"
+    role: "representative_work"
+    loc: "第23章 L304"
+    desc: "莫里森 1929 年为《泰晤士报》设计、1932 年启用；\"很大程度上受到一种早期『Plantin』印刷体的影响\"，在市场\"很受欢迎\"（图 23.17）。"
+    trans: {name_original: "Times New Roman", name_zh: "新罗马字体", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "斯坦利·莫里森", "设计年": "1929", "启用": "1932", "原型": "Plantin"}
+    tags: [ch23, work, britain, typeface]
+    rel:
+      - ["persons/stanley-morison.md", "created_by", "在这个过程中他设计了一种新的字体，即新罗马字体", "第23章 L304"]
+      - ["institutions/monotype-corporation.md", "published_by", "这种字体在市场上很受欢迎，很是满足了现代字体的需求", "第23章 L312"]
+      - ["institutions/times-of-london.md", "commissioned_by", "当1929年他开始在《泰晤士报》当顾问的时候", "第23章 L304"]
+    note: "全世界使用最广的字体之一；原文把设计年份（1929）与启用年份（1932）分写，卡片双记。"
+
+  - slug: "times-of-london"
+    type: "institution"
+    title: "《泰晤士报》"
+    en: "The Times"
+    sub_type: "newspaper"
+    sec: "ch23.S11"
+    topic: "ch23-s11-times-new-roman"
+    role: "historical_context"
+    loc: "第23章 L304"
+    desc: "伦敦报纸，1929 年聘莫里森为顾问；1932 年启用新罗马字体，成为字体史上最著名的委托案之一。"
+    trans: {name_original: "The Times", name_zh: "《泰晤士报》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"类型": "日报", "顾问": "莫里森（1929）", "1932": "启用新罗马字体"}
+    tags: [ch23, institution, britain, newspaper]
+    rel:
+      - ["persons/stanley-morison.md", "commissioned_by", "他还给伦敦的《泰晤士报》与剑桥大学出版社提过许多字母印刷方面的建议", "第23章 L304"]
+      - ["works/times-new-roman.md", "commissioned_by", "1932年《泰晤士报》使用了这种字体", "第23章 L304"]
+    note: "注意与《泰晤士报文学增刊》等区分；本章只记其字体委托。"
+
+  - slug: "berthold-wolpe"
+    type: "person"
+    title: "伯特霍尔德·沃尔普"
+    en: "Berthold Wolpe"
+    sub_type: "type_designer"
+    sec: "ch23.S11"
+    topic: "ch23-s11-monotype-recorder"
+    role: "historical_context"
+    loc: "第23章 L314"
+    desc: "德国印刷工人出身的字体设计师，1932—1940 年为蒙纳设计艾伯塔斯字体；\"为了唤起人们关于鲁道夫·科赫的厚黑体的感觉和记忆\"。"
+    trans: {name_original: "Berthold Wolpe", name_zh: "伯特霍尔德·沃尔普", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1905—1989", "国籍": "德国", "身份": "字体设计师", "作品": "艾伯塔斯（1932—1940）"}
+    tags: [ch23, person, britain, typeface]
+    rel:
+      - ["works/albertus-typeface.md", "creator_of", "另外一种字体是“艾伯塔斯（Albertus）”（1932—1940），是由伯特霍尔德·沃尔普（Berthold Wolpe, 1905—1989）设计的", "第23章 L314"]
+      - ["persons/rudolf-koch.md", "influenced_by", "为了唤起人们关于鲁道夫·科赫的厚黑体的感觉和记忆", "第23章 L314"]
+    note: "移民字体设计师：与施莱格、亨利翁一起构成 1930 年代英国平面设计的「德国输入」。"
+
+  - slug: "albertus-typeface"
+    type: "work"
+    title: "艾伯塔斯字体"
+    en: "Albertus"
+    sub_type: "typeface"
+    sec: "ch23.S11"
+    topic: "ch23-s11-monotype-recorder"
+    role: "representative_work"
+    loc: "第23章 L314"
+    desc: "沃尔普 1932—1940 年为蒙纳设计的字体，笔画厚重、带雕刻感，是对鲁道夫·科赫厚黑体的回应。"
+    trans: {name_original: "Albertus", name_zh: "艾伯塔斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "伯特霍尔德·沃尔普", "年份": "1932—1940", "厂商": "蒙纳", "风格": "厚重、雕刻感"}
+    tags: [ch23, work, britain, typeface]
+    rel:
+      - ["persons/berthold-wolpe.md", "created_by", "是由伯特霍尔德·沃尔普（Berthold Wolpe, 1905—1989）设计的", "第23章 L314"]
+      - ["institutions/monotype-corporation.md", "published_by", "公司也会委托一些现代设计师去补充“Gill Sans”字体的使用", "第23章 L314"]
+    note: "它是蒙纳「补 Gill Sans 之不足」策略的产物：一套更有纪念碑感的展示字体。"
+
+  - slug: "beatrice-warde"
+    type: "person"
+    title: "比阿特莉斯·沃德"
+    en: "Beatrice Warde"
+    sub_type: "typographer"
+    sec: "ch23.S11"
+    topic: "ch23-s11-monotype-recorder"
+    role: "key_person"
+    loc: "第23章 L316"
+    desc: "美国印刷学者，1927 年起编辑《蒙纳纪事》，两年后任蒙纳外宣经理；1932 年《印刷是无形的》以水晶杯比喻好印刷——\"内容透过它而不被它挡住\"。"
+    trans: {name_original: "Beatrice Warde", name_zh: "比阿特莉斯·沃德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1969", "身份": "印刷学者", "职务": "《蒙纳纪事》编辑、蒙纳外宣经理", "文章": "《水晶高脚杯》1932"}
+    tags: [ch23, person, britain, typography]
+    rel:
+      - ["publications/monotype-recorder.md", "compiler_of", "《蒙纳纪事》这本杂志是由美国印刷学者比阿特莉斯·沃德（Beatrice Warde, 1900—1969）从1927年开始编辑的", "第23章 L316"]
+      - ["institutions/monotype-corporation.md", "member_of", "两年之后，沃德成为蒙纳公司的外宣经理", "第23章 L316"]
+      - ["terms/transparent-typography.md", "popularizer_of", "1932年，他在《印刷是无形的》这篇文章中把好的印刷比作水晶玻璃的透明性", "第23章 L316"]
+    note: "本章最著名的一句印刷理论，且出自一位女性学者；原文误用「他」，卡片用「她」并在 note 记。"
+
+  - slug: "monotype-recorder"
+    type: "publication"
+    title: "《蒙纳纪事》"
+    en: "Monotype Recorder"
+    sub_type: "journal"
+    sec: "ch23.S11"
+    topic: "ch23-s11-monotype-recorder"
+    role: "source_publication"
+    loc: "第23章 L316"
+    desc: "蒙纳公司的对外刊物，1927 年起由沃德编辑；\"通过杂志《蒙纳纪事》的影响提升了自身的声誉，蒙纳公司的活动传递到大众之中\"。"
+    trans: {name_original: "Monotype Recorder", name_zh: "《蒙纳纪事》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"出版方": "蒙纳公司", "编辑": "比阿特莉斯·沃德（1927—）", "功能": "企业刊物 + 印刷理论"}
+    tags: [ch23, publication, britain, typography]
+    rel:
+      - ["institutions/monotype-corporation.md", "published_by", "通过杂志《蒙纳纪事》（Monotype Recorder）的影响提升了自身的声誉", "第23章 L316"]
+      - ["persons/beatrice-warde.md", "compiled_by", "从1927年开始编辑的", "第23章 L316"]
+    note: "企业刊物做成理论阵地，是英国印刷业特有的传播方式。"
+
+  - slug: "transparent-typography"
+    type: "term"
+    title: "「印刷是无形的」"
+    en: "The Crystal Goblet"
+    sub_type: "typographic_principle"
+    sec: "ch23.S11"
+    topic: "ch23-s11-monotype-recorder"
+    role: "term_anchor"
+    loc: "第23章 L316"
+    desc: "沃德 1932 年的命题：好印刷像水晶玻璃杯，内容透过它可见而不被它干扰；后以《水晶高脚杯》为题流传。"
+    trans: {name_original: "The Crystal Goblet", name_zh: "《水晶高脚杯》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"提出者": "比阿特莉斯·沃德", "年份": "1932", "比喻": "水晶玻璃的透明性", "原则": "版面服务于内容"}
+    tags: [ch23, term, britain, typography]
+    rel:
+      - ["persons/beatrice-warde.md", "introduced_by", "把好的印刷比作水晶玻璃的透明性", "第23章 L316"]
+      - ["terms/new-typography.md", "challenges_claim", "过了一段时间，这篇文章就以其著名的题目《水晶高脚杯》（The Crystal Goblet）而刊发", "第23章 L316"]
+    note: "它与 ch21 的新版式构成一组张力：一个要求版面隐形，一个要求版面显形。"
+
+  - slug: "ws-crawford"
+    type: "institution"
+    title: "W. S. 克洛福德公司"
+    en: "W. S. Crawford Ltd."
+    sub_type: "advertising_agency"
+    sec: "ch23.S12"
+    topic: "ch23-s12-crawford"
+    role: "key_institution"
+    loc: "第23章 L320"
+    desc: "英国主要广告代理之一，在柏林设办公室；克洛福德主持政府宣传与帝国营销管理局项目；1922 年招入哈文登，建立艺术主任制度。"
+    trans: {name_original: "W. S. Crawford Ltd.", name_zh: "W. S. 克洛福德公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"性质": "广告代理", "创办人": "威廉·克洛福德", "艺术主任": "艾希莉·哈文登", "客户": "克莱斯勒、Eno、辛普森、恺撒丝袜"}
+    tags: [ch23, institution, britain, advertising]
+    rel:
+      - ["persons/william-crawford.md", "created_by", "主要的广告代理有W.S.克洛福德有限责任公司", "第23章 L320"]
+      - ["persons/ashley-havinden.md", "member_of", "1922年，他聘用了艾希莉·哈文登作为年轻的实习生", "第23章 L322"]
+      - ["persons/mcknight-kauffer.md", "member_of", "在1927年与1929年之间，考福尔为W.S.克劳福特做设计", "第23章 L334"]
+    note: "原文对同一公司有三种译写（克洛福德／克劳福特／克莱福德），卡片统一，引证照录。"
+
+  - slug: "ashley-havinden"
+    type: "person"
+    title: "艾希莉·哈文登"
+    en: "Ashley Havinden"
+    sub_type: "art_director"
+    sec: "ch23.S12"
+    topic: "ch23-s12-crawford"
+    role: "key_person"
+    loc: "第23章 L133"
+    desc: "W.S. 克洛福德公司的艺术主任，1922 年以实习生入职并终身任职；做克莱斯勒、Eno、辛普森的企业形象，也设计现代地毯与字体（Ashley Script）。"
+    trans: {name_original: "Ashley Havinden", name_zh: "艾希莉·哈文登", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1973", "职务": "艺术主任", "公司": "W.S. 克洛福德", "作品": "辛普森企业形象、克莱斯勒海报、Ashley Script"}
+    tags: [ch23, person, britain, graphic-design]
+    rel:
+      - ["institutions/ws-crawford.md", "member_of", "1922年，他聘用了艾希莉·哈文登作为年轻的实习生", "第23章 L322"]
+      - ["works/chrysler-65-poster.md", "creator_of", "这幅设计中使用的是插图和抽象手法（图23.18）", "第23章 L334"]
+      - ["works/simpson-piccadilly-identity.md", "creator_of", "哈文登建议他在所有可能的形式上做零售的企业形象设计", "第23章 L334"]
+      - ["terms/abstract-carpet.md", "contributor_to", "艾希莉·哈文登（Ashley Havinden, 1903—1973）曾是克劳福德（Crawford）广告公司的艺术总监，他也设计现代地毯", "第23章 L133"]
+    note: "原文 L314 把他误作「艾希莉·克劳福德（Ashley Crawford）」，同一人；卡片按哈文登建，note 记原文之误。"
+
+  - slug: "chrysler-65-poster"
+    type: "work"
+    title: "《脱帽向新克莱斯勒 65 致敬》"
+    en: "Chrysler 65 Poster"
+    sub_type: "poster"
+    sec: "ch23.S12"
+    topic: "ch23-s12-crawford"
+    role: "representative_work"
+    loc: "第23章 L334"
+    desc: "哈文登 1929 年为克莱斯勒设计的德国版海报（图 23.18）；\"这幅设计中使用的是插图和抽象手法\"，是英国广告吸收现代主义的早期样本。"
+    trans: {name_original: "Chrysler 65", name_zh: "《脱帽向新克莱斯勒 65 致敬》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "艾希莉·哈文登", "年份": "1929", "客户": "克莱斯勒", "手法": "插图 + 抽象"}
+    tags: [ch23, work, britain, poster]
+    rel:
+      - ["persons/ashley-havinden.md", "created_by", "哈文登画了一幅现代艺术、设计和摄影的意象图，他抽象地描绘了克莱斯勒汽车", "第23章 L334"]
+      - ["institutions/ws-crawford.md", "commissioned_by", "而克莱斯勒汽车公司让克劳福德公司策划其整个欧洲市场", "第23章 L334"]
+    note: "图 23.18 的标题字被 OCR 识别成一级标题 `# CHRYSLER65`（L326），属伪标题。"
+
+  - slug: "simpson-piccadilly-identity"
+    type: "work"
+    title: "辛普森·皮卡迪利企业形象"
+    en: "Simpson Piccadilly Identity"
+    sub_type: "corporate_identity"
+    sec: "ch23.S12"
+    topic: "ch23-s12-crawford"
+    role: "representative_work"
+    loc: "第23章 L334"
+    desc: "哈文登为男装呢绒商辛普森设计的零售形象：广告、包装、服装标签、邀请卡统一；标志\"让店名两个字的字母糅合在一起，形成层级秩序，并让『P』字母把其他字母统领起来\"。"
+    trans: {name_original: "Simpson Piccadilly", name_zh: "辛普森·皮卡迪利", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "艾希莉·哈文登", "客户": "辛普森", "范围": "广告、包装、标签、邀请卡", "标志": "字母糅合、P 统领"}
+    tags: [ch23, work, britain, corporate-identity]
+    rel:
+      - ["persons/ashley-havinden.md", "created_by", "哈文登建议他在所有可能的形式上做零售的企业形象设计", "第23章 L334"]
+      - ["terms/corporate-image.md", "exemplified_by", "为辛普森标志所做的设计中，有让店名两个字的字母糅合在一起", "第23章 L334"]
+      - ["persons/moholy-nagy.md", "contributor_to", "1935年，当莫霍利-纳吉来到英国的时候，艾希莉已经可以为他寻找到“辛普森·皮卡迪利”项目", "第23章 L334"]
+    note: "英国最早的完整零售 CI 案例之一；1935 年莫霍利-纳吉参与其橱窗与展示。"
+
+  - slug: "lund-humphries"
+    type: "institution"
+    title: "伦德·汉弗莱斯"
+    en: "Lund Humphries"
+    sub_type: "publisher"
+    sec: "ch23.S12"
+    topic: "ch23-s12-kauffer"
+    role: "key_institution"
+    loc: "第23章 L344"
+    desc: "出版社兼画廊，1932 年起与考福尔合作；1935 年办奇肖尔德首次英国展览，并借此接到企鹅图书的封面设计任务。"
+    trans: {name_original: "Lund Humphries", name_zh: "伦德·汉弗莱斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"类型": "出版社 + 画廊", "关联": "考福尔（1932）", "1935": "奇肖尔德首展", "后续": "企鹅封面设计"}
+    tags: [ch23, institution, britain, publishing]
+    rel:
+      - ["persons/mcknight-kauffer.md", "associated_institution", "1932年，考福尔开始与画家伦德·汉弗莱斯（Lund Humphries）建立了联系", "第23章 L344"]
+      - ["persons/jan-tschichold.md", "host_of", "1935年扬·奇肖尔德在这家画廊进行了首次展览", "第23章 L344"]
+      - ["institutions/penguin-books.md", "associated_institution", "让他随后接到伦德·汉弗莱斯与企鹅图书出版社出版商艾伦·莱恩（Allen Lane）的设计任务", "第23章 L344"]
+    note: "原文把公司名当成人名（「画家伦德·汉弗莱斯」），实为出版社；卡片按机构建并在 note 说明。"
+
+  - slug: "penguin-books"
+    type: "institution"
+    title: "企鹅图书"
+    en: "Penguin Books"
+    sub_type: "publisher"
+    sec: "ch23.S12"
+    topic: "ch23-s12-kauffer"
+    role: "historical_context"
+    loc: "第23章 L344"
+    desc: "艾伦·莱恩创办的平装书出版社；1935 年奇肖尔德在伦德·汉弗莱斯画廊的展览使其获得封面设计委托，封面在 1940 年代晚期重新设计。"
+    trans: {name_original: "Penguin Books", name_zh: "企鹅图书", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"创办人": "艾伦·莱恩", "设计": "奇肖尔德（1935 起）", "封面改版": "1940 年代晚期"}
+    tags: [ch23, institution, britain, publishing]
+    rel:
+      - ["persons/allen-lane.md", "created_by", "企鹅图书出版社出版商艾伦·莱恩（Allen Lane）", "第23章 L344"]
+      - ["persons/jan-tschichold.md", "commissioned_by", "让他随后接到伦德·汉弗莱斯与企鹅图书出版社出版商艾伦·莱恩", "第23章 L344"]
+    note: "企鹅的封面体系是英国平面设计影响世界的最广一条线，但本章只记其起点。"
+
+  - slug: "allen-lane"
+    type: "person"
+    title: "艾伦·莱恩"
+    en: "Allen Lane"
+    sub_type: "publisher"
+    sec: "ch23.S12"
+    topic: "ch23-s12-kauffer"
+    role: "historical_context"
+    loc: "第23章 L344"
+    desc: "企鹅图书创办人，1935 年后委托奇肖尔德设计封面，把平装书变成有统一视觉体系的出版物。"
+    trans: {name_original: "Allen Lane", name_zh: "艾伦·莱恩", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "出版人", "企业": "企鹅图书", "委托": "奇肖尔德"}
+    tags: [ch23, person, britain, publishing]
+    rel:
+      - ["institutions/penguin-books.md", "creator_of", "企鹅图书出版社出版商艾伦·莱恩（Allen Lane）", "第23章 L344"]
+    note: "原文未给生卒；只记其委托行为。"
+
+  - slug: "lewitt-him"
+    type: "institution"
+    title: "莱维特-黑姆"
+    en: "Lewitt-Him"
+    sub_type: "design_partnership"
+    sec: "ch23.S12"
+    topic: "ch23-s12-immigrants"
+    role: "key_institution"
+    loc: "第23章 L348"
+    desc: "波兰设计师简·乐·维特与乔治·黑姆组成的工作伙伴，因纳粹占领流亡英国；以几何化插图与海报著称。"
+    trans: {name_original: "Lewitt-Him", name_zh: "莱维特-黑姆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成员": "简·乐·维特、乔治·黑姆", "国籍": "波兰", "流亡": "纳粹占领后赴英"}
+    tags: [ch23, institution, britain, graphic-design]
+    rel:
+      - ["persons/jan-le-witt.md", "member_of", "以及上面提到的波兰设计师简·乐·维特和乔治·黑姆，后面这两位组成了工作伙伴关系", "第23章 L348"]
+      - ["persons/george-him.md", "member_of", "后面这两位组成了工作伙伴关系", "第23章 L348"]
+    note: "双人组在英国平面设计史中常见（另如埃克斯利-隆贝尔），卡片按组合建。"
+
+  - slug: "jan-le-witt"
+    type: "person"
+    title: "简·乐·维特"
+    en: "Jan Le Witt"
+    sub_type: "graphic_designer"
+    sec: "ch23.S12"
+    topic: "ch23-s12-immigrants"
+    role: "historical_context"
+    loc: "第23章 L348"
+    desc: "波兰平面设计师，与乔治·黑姆组成莱维特-黑姆；因纳粹占领流亡英国，把大陆的几何插图带进英国广告。"
+    trans: {name_original: "Jan Le Witt", name_zh: "简·乐·维特", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1907—1991", "国籍": "波兰", "组合": "莱维特-黑姆"}
+    tags: [ch23, person, britain, graphic-design]
+    rel:
+      - ["institutions/lewitt-him.md", "creator_of", "后面这两位组成了工作伙伴关系", "第23章 L348"]
+    note: "原文译名「简·乐·维特」保留，通译作扬·莱维特。"
+
+  - slug: "george-him"
+    type: "person"
+    title: "乔治·黑姆"
+    en: "George Him"
+    sub_type: "graphic_designer"
+    sec: "ch23.S12"
+    topic: "ch23-s12-immigrants"
+    role: "historical_context"
+    loc: "第23章 L348"
+    desc: "波兰平面设计师，莱维特-黑姆的另一半；战后与维特继续在英国做展览与广告设计。"
+    trans: {name_original: "George Him", name_zh: "乔治·黑姆", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1982", "国籍": "波兰", "组合": "莱维特-黑姆"}
+    tags: [ch23, person, britain, graphic-design]
+    rel:
+      - ["institutions/lewitt-him.md", "creator_of", "后面这两位组成了工作伙伴关系", "第23章 L348"]
+    note: "他与维特的组合是英国战时宣传海报的主力之一。"
+
+  - slug: "fhk-henrion"
+    type: "person"
+    title: "F. H. K. 亨利翁"
+    en: "F. H. K. Henrion"
+    sub_type: "graphic_designer"
+    sec: "ch23.S12"
+    topic: "ch23-s12-immigrants"
+    role: "historical_context"
+    loc: "第23章 L348"
+    desc: "德国出生的平面设计师，1939 年赴英；此前在巴黎与保罗·科林学习，战后成为英国企业识别设计的核心人物。"
+    trans: {name_original: "F. H. K. Henrion", name_zh: "F. H. K. 亨利翁", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1914—1990", "国籍": "德国", "赴英": "1939", "师承": "保罗·科林"}
+    tags: [ch23, person, britain, graphic-design]
+    rel:
+      - ["institutions/ws-crawford.md", "associated_institution", "而这期间正好亨利翁与保罗·科林（Paul Colin）在巴黎学习", "第23章 L348"]
+    note: "原文把他的赴英年份写在括号中（1939），与「1939 年从德国来到英国」一句对应。"
+
+  - slug: "tom-eckersley"
+    type: "person"
+    title: "汤姆·埃克斯利"
+    en: "Tom Eckersley"
+    sub_type: "graphic_designer"
+    sec: "ch23.S12"
+    topic: "ch23-s12-immigrants"
+    role: "key_person"
+    loc: "第23章 L348"
+    desc: "英国设计师，与埃里克·隆贝尔组成搭档；为壳牌、伦敦交通与邮政总局工作期间\"开始采用现代设计风格\"，战后成为英国平面设计教育的关键人物。"
+    trans: {name_original: "Tom Eckersley", name_zh: "汤姆·埃克斯利", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1914—1997", "身份": "平面设计师", "搭档": "埃里克·隆贝尔", "客户": "壳牌、伦敦交通、GPO"}
+    tags: [ch23, person, britain, graphic-design]
+    rel:
+      - ["persons/eric-lombers.md", "associated_person", "他在英国与埃里克·隆贝尔（Eric Lombers, 1914—1978）建立起合作伙伴关系", "第23章 L348"]
+      - ["institutions/imperial-airways.md", "associated_institution", "两人在为壳牌公司、伦敦交通和邮政总局（GPO）工作期间开始采用现代设计风格", "第23章 L348"]
+    note: "他是少数「本土出身」的现代主义者，与移民设计师形成互补。"
+
+  - slug: "eric-lombers"
+    type: "person"
+    title: "埃里克·隆贝尔"
+    en: "Eric Lombers"
+    sub_type: "graphic_designer"
+    sec: "ch23.S12"
+    topic: "ch23-s12-immigrants"
+    role: "historical_context"
+    loc: "第23章 L348"
+    desc: "英国平面设计师，埃克斯利的长期搭档；二人以简化的几何图形做公共海报。"
+    trans: {name_original: "Eric Lombers", name_zh: "埃里克·隆贝尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1914—1978", "身份": "平面设计师", "搭档": "汤姆·埃克斯利"}
+    tags: [ch23, person, britain, graphic-design]
+    rel:
+      - ["persons/tom-eckersley.md", "associated_person", "建立起合作伙伴关系", "第23章 L348"]
+    note: "原文只给一句合作关系的描述，卡片不越出。"
+
+  - slug: "abram-games"
+    type: "person"
+    title: "艾布拉姆·盖姆斯"
+    en: "Abram Games"
+    sub_type: "graphic_designer"
+    sec: "ch23.S12"
+    topic: "ch23-s12-games"
+    role: "key_person"
+    loc: "第23章 L354"
+    desc: "英国平面设计师，\"年轻时开始用喷枪进行创作实验\"，1930 年代在招贴中\"尝试着发展一种概念式的途径去表现意象\"；战时成为英国宣传海报的主力。"
+    trans: {name_original: "Abram Games", name_zh: "艾布拉姆·盖姆斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1914—1996", "技术": "喷枪", "方法": "概念式招贴", "时期": "1930 年代起"}
+    tags: [ch23, person, britain, graphic-design]
+    rel:
+      - ["terms/conceptual-poster.md", "popularizer_of", "20世纪30年代他在招贴中尝试着发展一种概念式的途径去表现意象", "第23章 L354"]
+    note: "他与基利一起代表英国「概念海报」路线，区别于珀维斯的图像路线。"
+
+  - slug: "conceptual-poster"
+    type: "term"
+    title: "概念式招贴"
+    en: "Conceptual Poster"
+    sub_type: "poster_approach"
+    sec: "ch23.S12"
+    topic: "ch23-s12-games"
+    role: "term_anchor"
+    loc: "第23章 L354"
+    desc: "不用风景或人物叙事，而用一个视觉概念直接表达论点；盖姆斯与基利的「深夜邮件」是英国代表。"
+    trans: {name_original: "conceptual poster", name_zh: "概念式招贴", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"代表": "盖姆斯、基利", "方法": "视觉概念替代叙事", "案例": "「深夜邮件」"}
+    tags: [ch23, term, britain, poster]
+    rel:
+      - ["persons/abram-games.md", "operationalized_by", "尝试着发展一种概念式的途径去表现意象", "第23章 L354"]
+      - ["works/night-mail-poster.md", "exemplified_by", "还为邮政总局设计了招贴“深夜邮件”", "第23章 L354"]
+    note: "它与 S08 珀维斯的图像招贴构成英国海报的两条路线。"
+
+  - slug: "pat-keely"
+    type: "person"
+    title: "帕·基利"
+    en: "Pat Keely"
+    sub_type: "graphic_designer"
+    sec: "ch23.S12"
+    topic: "ch23-s12-games"
+    role: "key_person"
+    loc: "第23章 L354"
+    desc: "英国平面设计师，为伦敦交通、南部铁路与邮政总局设计招贴；「深夜邮件」\"是关于邮件传递的一种抽象描述，其实图面上根本就没有表现具体的火车本身\"（彩图 19）。"
+    trans: {name_original: "Pat Keely", name_zh: "帕·基利", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "？—1970", "身份": "平面设计师", "客户": "伦敦交通、SR、GPO", "代表作": "深夜邮件"}
+    tags: [ch23, person, britain, graphic-design]
+    rel:
+      - ["works/night-mail-poster.md", "creator_of", "他曾经为伦敦交通、南方铁路公司和邮政总局设计过招贴广告", "第23章 L354"]
+      - ["institutions/post-office.md", "commissioned_by", "还为邮政总局设计了招贴“深夜邮件”", "第23章 L354"]
+    note: "原文生年作「出生不详」，卡片记「？—1970」。"
+
+  - slug: "night-mail-poster"
+    type: "work"
+    title: "「深夜邮件」海报"
+    en: "Night Mail"
+    sub_type: "poster"
+    sec: "ch23.S12"
+    topic: "ch23-s12-games"
+    role: "representative_work"
+    loc: "第23章 L354"
+    desc: "基利为邮政总局设计的招贴（彩图 19）：\"只有一系列的火车轨道信号而已\"，用抽象信号表达邮件传递，画面里没有火车。"
+    trans: {name_original: "Night Mail", name_zh: "深夜邮件", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "帕·基利", "客户": "邮政总局", "图像": "轨道信号", "手法": "抽象替代实物"}
+    tags: [ch23, work, britain, poster]
+    rel:
+      - ["persons/pat-keely.md", "created_by", "还为邮政总局设计了招贴“深夜邮件”", "第23章 L354"]
+      - ["terms/conceptual-poster.md", "instantiates", "其实图面上根本就没有表现具体的火车本身，只有一系列的火车轨道信号而已", "第23章 L354"]
+    note: "英国概念海报的极致：用信号代替对象，用系统代替机器。"
+
+  - slug: "john-gilroy"
+    type: "person"
+    title: "约翰·吉尔罗伊"
+    en: "John Gilroy"
+    sub_type: "illustrator"
+    sec: "ch23.S12"
+    topic: "ch23-s12-humour"
+    role: "key_person"
+    loc: "第23章 L358"
+    desc: "英国插画家，S. H. 班森广告公司聘用，为吉尼斯设计一系列幽默招贴：\"吉尼斯黑啤酒的美好一天\"\"我的天使\"\"带给你力量\"（图 23.21）。"
+    trans: {name_original: "John Gilroy", name_zh: "约翰·吉尔罗伊", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1985", "身份": "插画家", "代理": "S. H. 班森", "客户": "吉尼斯"}
+    tags: [ch23, person, britain, advertising]
+    rel:
+      - ["works/guinness-poster.md", "creator_of", "最有名的是约翰·罗伊（John Gilroy, 1898—1985）为吉尼斯啤酒设计的一系列招贴广告", "第23章 L358"]
+    note: "原文把 Gilroy 译作「约翰·罗伊」，姓被省略，同一人；卡片按通译作吉尔罗伊，引证照录。"
+
+  - slug: "guinness-poster"
+    type: "work"
+    title: "《喝吉尼斯啤酒有力量》"
+    en: "Guinness Is Good for You"
+    sub_type: "poster"
+    sec: "ch23.S12"
+    topic: "ch23-s12-humour"
+    role: "representative_work"
+    loc: "第23章 L358"
+    desc: "吉尔罗伊 1934 年的吉尼斯海报（图 23.21）：\"利用自身朴素的智慧来表达工人在喝下一杯啤酒之后可以轻松地搬运厚重钢梁\"。"
+    trans: {name_original: "Guinness Is Good for You", name_zh: "《喝吉尼斯啤酒有力量》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "约翰·吉尔罗伊", "年份": "1934", "手法": "幽默、搬运钢梁", "系列": "吉尼斯招贴"}
+    tags: [ch23, work, britain, poster]
+    rel:
+      - ["persons/john-gilroy.md", "created_by", "罗伊利用自身朴素的智慧来表达工人在喝下一杯啤酒之后可以轻松地搬运厚重钢梁", "第23章 L365"]
+      - ["terms/british-humour-advertising.md", "exemplified_by", "这种自由幽默式的表达方式", "第23章 L358"]
+    note: "图 23.21 的标题字 `# GUINNESS` 被 OCR 识别成一级标题（L360）。"
+
+  - slug: "british-humour-advertising"
+    type: "term"
+    title: "英国幽默广告"
+    en: "British Humour Advertising"
+    sub_type: "advertising_tradition"
+    sec: "ch23.S12"
+    topic: "ch23-s12-humour"
+    role: "term_anchor"
+    loc: "第23章 L356"
+    desc: "本章的收束判断：\"幽默是英国20世纪二三十年代广告设计中所保持的一个特别方面\"，但在伦敦地铁、壳牌、帝国航空等公共宣传中并不明显。"
+    trans: {name_original: "British humour advertising", name_zh: "英国幽默广告", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"代表": "哈索尔、惠斯勒、哈里斯、吉尔罗伊", "对照": "公共宣传的现代主义", "原因": "宣传经理把广告当公共艺术"}
+    tags: [ch23, term, britain, advertising]
+    rel:
+      - ["works/guinness-poster.md", "exemplified_by", "这种自由幽默式的表达方式，最有名的是约翰·罗伊", "第23章 L358"]
+      - ["works/bovril-poster.md", "exemplified_by", "曾为浓缩保卫尔牛肉汁（Bovril）设计过作品", "第23章 L356"]
+      - ["persons/john-hassall.md", "associated_person", "他就将插画风格引入他的招贴设计和书籍装帧设计中", "第23章 L356"]
+      - ["terms/corporate-image.md", "associated_person", "不过，这种特征在伦敦地铁、壳牌公司、帝国航空、铁路公司和邮政总局的大部分广告活动中却并不明显", "第23章 L367"]
+    note: "本章的最后一个判断：英国设计有两条互不干涉的传统——公共宣传的现代主义与商业广告的幽默。"
+
+  - slug: "hh-harris"
+    type: "person"
+    title: "H. H. 哈里斯"
+    en: "H. H. Harris"
+    sub_type: "illustrator"
+    sec: "ch23.S12"
+    topic: "ch23-s12-humour"
+    role: "historical_context"
+    loc: "第23章 L356"
+    desc: "商业插画家，为浓缩保卫尔牛肉汁（Bovril）设计海报：\"一位穿着睡衣的笑嘻嘻的小伙子靠在果汁罐上\"（图 23.20）。"
+    trans: {name_original: "H. H. Harris", name_zh: "H. H. 哈里斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "商业插画家", "客户": "保卫尔", "作品": "图 23.20", "生卒": "原文作「生卒不详」"}
+    tags: [ch23, person, britain, advertising]
+    rel:
+      - ["works/bovril-poster.md", "creator_of", "而 H. H. 哈里斯（生卒不详）曾为浓缩保卫尔牛肉汁（Bovril）设计过作品", "第23章 L356"]
+    note: "与 ch10 的 Benjamin Harris 无关，注意同姓不同 slug。"
+
+  - slug: "bovril-poster"
+    type: "work"
+    title: "保卫尔牛肉汁海报"
+    en: "Bovril Poster"
+    sub_type: "poster"
+    sec: "ch23.S12"
+    topic: "ch23-s12-humour"
+    role: "representative_work"
+    loc: "第23章 L356"
+    desc: "1925 年哈里斯为保卫尔设计的海报（图 23.20）：穿睡衣的小伙子靠在果汁罐上，\"果汁正从海洋里滚滚流来\"。"
+    trans: {name_original: "Bovril Poster", name_zh: "保卫尔海报", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "H. H. 哈里斯", "年份": "1925", "客户": "保卫尔", "图像": "睡衣小伙与果汁罐"}
+    tags: [ch23, work, britain, poster]
+    rel:
+      - ["persons/hh-harris.md", "created_by", "曾为浓缩保卫尔牛肉汁（Bovril）设计过作品", "第23章 L356"]
+      - ["terms/british-humour-advertising.md", "instantiates", "作品中描画了一位穿着睡衣的笑嘻嘻的小伙子靠在果汁罐上", "第23章 L356"]
+    note: "图 23.20 的图注年份为 1925，是本章少数明确标年的广告作品。"
+
+  - slug: "john-hassall"
+    type: "person"
+    title: "约翰·哈索尔"
+    en: "John Hassall"
+    sub_type: "illustrator"
+    sec: "ch23.S12"
+    topic: "ch23-s12-humour"
+    role: "historical_context"
+    loc: "第23章 L356"
+    desc: "英国插画家，\"将插画风格引入他的招贴设计和书籍装帧设计中\"；是英国商业插画传统在 20 世纪初的代表。"
+    trans: {name_original: "John Hassall", name_zh: "约翰·哈索尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "插画家", "领域": "招贴、书籍装帧", "时期": "19 世纪末—20 世纪初"}
+    tags: [ch23, person, britain, illustration]
+    rel:
+      - ["terms/british-humour-advertising.md", "contributor_to", "比如约翰·哈索尔（John Hassall），他就将插画风格引入他的招贴设计和书籍装帧设计中", "第23章 L356"]
+    note: "他的卡片已由 ch17 建立，本章只补与「幽默广告」传统的关系。"
+
+  - slug: "post-office"
+    type: "institution"
+    title: "邮政总局（GPO）"
+    en: "General Post Office"
+    sub_type: "public_agency"
+    sec: "ch23.S12"
+    topic: "ch23-s12-games"
+    role: "key_institution"
+    loc: "第23章 L348"
+    desc: "英国邮政与电信的国营机构；1933 年塔伦茨任公关经理后，把帝国营销管理局的做法搬来——委托最好的艺术家与设计师做招贴、拍摄与展览。"
+    trans: {name_original: "General Post Office", name_zh: "邮政总局", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"性质": "国营邮政与电信", "公关经理": "史蒂芬·塔伦茨（1933）", "设计": "基利、埃克斯利-隆贝尔等"}
+    tags: [ch23, institution, britain, public-agency]
+    rel:
+      - ["persons/stephen-tallents.md", "operated_by", "1933年，史蒂芬·塔伦茨在邮政总局担任公关经理", "第23章 L354"]
+      - ["works/night-mail-poster.md", "commissioned_by", "还为邮政总局设计了招贴“深夜邮件”", "第23章 L354"]
+      - ["persons/tom-eckersley.md", "commissioned_by", "两人在为壳牌公司、伦敦交通和邮政总局（GPO）工作期间开始采用现代设计风格", "第23章 L348"]
+    note: "英国「公共宣传 + 现代设计」模式的第三个机构（前两个是伦敦地铁与帝国营销管理局）。"

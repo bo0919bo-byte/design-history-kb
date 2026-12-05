@@ -1,0 +1,540 @@
+  - slug: "w-o-bentley"
+    type: "person"
+    title: "W. O. 宾利"
+    en: "W. O. Bentley"
+    sub_type: "engineer"
+    sec: "ch23.S07"
+    topic: "ch23-s07-luxury-cars"
+    role: "key_person"
+    loc: "第23章 L173"
+    desc: "宾利汽车的创办人，20 世纪 20 年代早期建厂；他推出的第一辆车\"可以作为观光游览车也可以作为赛车使用\"，后来车厂逐渐转向封闭驾驶室的轿车。"
+    trans: {name_original: "W. O. Bentley", name_zh: "W. O. 宾利", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1971", "身份": "工程师、企业家", "企业": "宾利汽车", "定位": "游览车 + 赛车"}
+    tags: [ch23, person, britain, automobile]
+    rel:
+      - ["institutions/bentley-motors.md", "creator_of", "这是在由W.O.宾利（1888—1971）20世纪20年代早期建立的工厂所制造的", "第23章 L173"]
+      - ["works/rolls-royce-silver-ghost.md", "associated_work", "“银魅”最主要的竞争对手是“宾利”", "第23章 L173"]
+    note: "1931 年宾利被劳斯莱斯买下产权，品牌从此成为劳斯莱斯的子线。"
+
+  - slug: "bentley-motors"
+    type: "institution"
+    title: "宾利汽车"
+    en: "Bentley Motors"
+    sub_type: "automaker"
+    sec: "ch23.S07"
+    topic: "ch23-s07-luxury-cars"
+    role: "key_institution"
+    loc: "第23章 L173"
+    desc: "W.O. 宾利 1920 年代早期建立的英国豪华车厂；第一辆车兼作游览车与赛车，后转轿车生产，车身由马利纳、格尼·尼坦、范登·普拉斯等独立厂供货。"
+    trans: {name_original: "Bentley Motors", name_zh: "宾利汽车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"创办": "1920 年代早期", "创办人": "W.O. 宾利", "车身厂": "马利纳、格尼·尼坦、范登·普拉斯", "1931": "被劳斯莱斯收购"}
+    tags: [ch23, institution, britain, automobile]
+    rel:
+      - ["persons/w-o-bentley.md", "created_by", "这是在由W.O.宾利（1888—1971）20世纪20年代早期建立的工厂所制造的", "第23章 L173"]
+      - ["institutions/rolls-royce.md", "merged_into", "由于这些公司的财政困难问题，1931年劳斯莱斯买下这些公司的全部产权", "第23章 L173"]
+    note: "英国豪华车的「车身厂分工」制度：底盘厂与车身厂分离，设计权一半在车身厂手里。"
+
+  - slug: "aston-martin"
+    type: "institution"
+    title: "阿斯顿·马丁"
+    en: "Aston Martin"
+    sub_type: "automaker"
+    sec: "ch23.S07"
+    topic: "ch23-s07-luxury-cars"
+    role: "historical_context"
+    loc: "第23章 L175"
+    desc: "英国跑车厂，1920 年代由贝尔泰利兄弟管理；1927 年的跑车类型\"建立在 T 类型汽车基础之上\"，把赛车仪表盘与圆形挡泥板结合。"
+    trans: {name_original: "Aston Martin", name_zh: "阿斯顿·马丁", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"类型": "跑车", "管理者": "奥古斯托、恩里科·贝尔泰利", "1927": "T 型基础上的跑车"}
+    tags: [ch23, institution, britain, automobile]
+    rel:
+      - ["persons/augusto-bertelli.md", "operated_by", "该公司聘请奥古斯托（Augusto）和恩里科·贝尔泰利（Enrico Bertelli，生卒不详）来管理公司和设计汽车", "第23章 L175"]
+      - ["works/aston-martin-t-type.md", "creator_of", "1927年，后来的跑车类型设计建立在T类型汽车基础之上", "第23章 L175"]
+    note: "原文先说「二战以后，阿斯顿·马丁开始设计赛车」，再回溯 1920—1930 年代，时序跳跃照录。"
+
+  - slug: "augusto-bertelli"
+    type: "person"
+    title: "奥古斯托·贝尔泰利"
+    en: "Augusto Bertelli"
+    sub_type: "engineer"
+    sec: "ch23.S07"
+    topic: "ch23-s07-luxury-cars"
+    role: "historical_context"
+    loc: "第23章 L175"
+    desc: "与弟弟恩里科共同管理阿斯顿·马丁并设计汽车；兄弟二人是 1920—1930 年代英国跑车工程的核心。"
+    trans: {name_original: "Augusto Bertelli", name_zh: "奥古斯托·贝尔泰利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"国籍": "意大利", "身份": "工程师", "企业": "阿斯顿·马丁", "合作者": "恩里科·贝尔泰利"}
+    tags: [ch23, person, britain, automobile]
+    rel:
+      - ["institutions/aston-martin.md", "operates", "该公司聘请奥古斯托（Augusto）和恩里科·贝尔泰利（Enrico Bertelli，生卒不详）来管理公司和设计汽车", "第23章 L175"]
+    note: "原文只给兄弟二人的名，未给姓的生卒；卡片以兄为代表，note 记弟弟。"
+
+  - slug: "aston-martin-t-type"
+    type: "work"
+    title: "阿斯顿·马丁 T 型跑车"
+    en: "Aston Martin T-Type"
+    sub_type: "vehicle"
+    sec: "ch23.S07"
+    topic: "ch23-s07-luxury-cars"
+    role: "representative_work"
+    loc: "第23章 L175"
+    desc: "1927 年的跑车设计，\"将有着汽车仪表盘的赛车与更高层次汽车的圆形挡泥板的特点结合起来\"——赛车与豪华车的第一次正式混合。"
+    trans: {name_original: "Aston Martin T-Type", name_zh: "阿斯顿·马丁 T 型", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1927", "特征": "赛车仪表盘 + 圆形挡泥板", "类型": "跑车"}
+    tags: [ch23, work, britain, automobile]
+    rel:
+      - ["institutions/aston-martin.md", "created_by", "1927年，后来的跑车类型设计建立在T类型汽车基础之上", "第23章 L175"]
+      - ["persons/augusto-bertelli.md", "created_by", "来管理公司和设计汽车", "第23章 L175"]
+    note: "「T 类型」原文未给全称，可能指 Aston Martin Type T；卡片按原文作 T 型。"
+
+  - slug: "swallow-sidecar"
+    type: "institution"
+    title: "燕子边车公司"
+    en: "Swallow Sidecar Company"
+    sub_type: "manufacturer"
+    sec: "ch23.S07"
+    topic: "ch23-s07-jaguar"
+    role: "key_institution"
+    loc: "第23章 L177"
+    desc: "1922 年里昂斯与沃姆斯利创立，生产摩托车与双轮马车；最初产品是铝制边车\"齐柏林\"，\"有着鱼雷一样的流线型\"。九年后发布第一辆跑车 SS1。"
+    trans: {name_original: "Swallow Sidecar Company", name_zh: "燕子边车公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1922", "创办人": "里昂斯、沃姆斯利", "产品": "摩托车、双轮马车、铝制边车", "后身": "SS 汽车 → 捷豹"}
+    tags: [ch23, institution, britain, automobile]
+    rel:
+      - ["persons/william-lyons.md", "created_by", "这是1922年由威廉·里昂斯（William Lyons, 1901—1985）和威廉·沃姆斯利（William Walmsley, 1892—1961）所创立的公司", "第23章 L177"]
+      - ["works/ss1-jaguar.md", "creator_of", "九年后，这家公司发布第一辆跑车，即SS1", "第23章 L177"]
+      - ["institutions/jaguar-cars.md", "predecessor_of", "1933年，公司将其名字更改为SS汽车有限公司", "第23章 L177"]
+    note: "从边车到跑车的转型，是英国汽车设计里最完整的一次品牌演化。"
+
+  - slug: "william-lyons"
+    type: "person"
+    title: "威廉·里昂斯"
+    en: "William Lyons"
+    sub_type: "industrialist"
+    sec: "ch23.S07"
+    topic: "ch23-s07-jaguar"
+    role: "key_person"
+    loc: "第23章 L177"
+    desc: "捷豹（前身燕子边车）创办人，1922 年与沃姆斯利创业；主导从边车到 SS1 再到捷豹的品牌与形式转变。"
+    trans: {name_original: "William Lyons", name_zh: "威廉·里昂斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1985", "身份": "企业家", "企业": "燕子边车、SS 汽车、捷豹"}
+    tags: [ch23, person, britain, automobile]
+    rel:
+      - ["institutions/swallow-sidecar.md", "creator_of", "1922年由威廉·里昂斯（William Lyons, 1901—1985）和威廉·沃姆斯利", "第23章 L177"]
+      - ["institutions/jaguar-cars.md", "creator_of", "就再次改为捷豹汽车公司", "第23章 L177"]
+    note: "他与沃姆斯利的分工原文未写，只记二人共同创立。"
+
+  - slug: "ss1-jaguar"
+    type: "work"
+    title: "SS1 跑车"
+    en: "SS1"
+    sub_type: "vehicle"
+    sec: "ch23.S07"
+    topic: "ch23-s07-jaguar"
+    role: "representative_work"
+    loc: "第23章 L177"
+    desc: "1936 年投产的第一辆捷豹系跑车：\"瘦长的车身，开很低的挡风玻璃，以及圆形的背面\"；四座布局后来出现在美国流线型汽车中，但仍保留游览车的尺寸与配件特征。"
+    trans: {name_original: "SS1", name_zh: "SS1", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"投产": "1936", "特征": "瘦长车身、低挡风、圆形背面", "影响": "美国 1930 年代流线型"}
+    tags: [ch23, work, britain, automobile]
+    rel:
+      - ["institutions/swallow-sidecar.md", "created_by", "九年后，这家公司发布第一辆跑车，即SS1", "第23章 L177"]
+      - ["terms/streamline-style.md", "instantiates", "四座SS1汽车的特征后来也出现20世纪30年代美国流线型汽车中", "第23章 L177"]
+    note: "原文说「九年后发布」但从 1922 起算应是 1931，又说「直到 1936 年才生产出来」；卡片取 1936 投产。"
+
+  - slug: "jaguar-cars"
+    type: "institution"
+    title: "捷豹汽车公司"
+    en: "Jaguar Cars"
+    sub_type: "automaker"
+    sec: "ch23.S07"
+    topic: "ch23-s07-jaguar"
+    role: "key_institution"
+    loc: "第23章 L177"
+    desc: "由燕子边车改名而来：1933 年先改 SS 汽车有限公司，\"为了避免有与德国 SS 痕迹的任何相似\"再改捷豹，20 世纪 30 年代中期首次使用「捷豹」这个名字。"
+    trans: {name_original: "Jaguar Cars", name_zh: "捷豹汽车公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"前身": "燕子边车（1922）", "改名": "1933 SS 汽车 → 捷豹", "命名": "1930 年代中期"}
+    tags: [ch23, institution, britain, automobile]
+    rel:
+      - ["institutions/swallow-sidecar.md", "renamed_from", "1933年，公司将其名字更改为SS汽车有限公司", "第23章 L177"]
+      - ["persons/william-lyons.md", "created_by", "就再次改为捷豹汽车公司", "第23章 L177"]
+      - ["works/ss1-jaguar.md", "creator_of", "不过该公司在20世纪30年代中期才首次使用了捷豹这个名字", "第23章 L177"]
+    note: "改名动机是避开纳粹「SS」联想——这是英国汽车史上少见的政治性命名决策。"
+
+  - slug: "william-morris-motors"
+    type: "person"
+    title: "威廉·莫里斯（汽车制造商）"
+    en: "William Morris, Lord Nuffield"
+    sub_type: "industrialist"
+    sec: "ch23.S07"
+    topic: "ch23-s07-morris-austin"
+    role: "key_person"
+    loc: "第23章 L179"
+    disambiguation: "与工艺美术运动创始人威廉·莫里斯（1834—1896）同名不同人；本条为汽车制造商，封号纳菲尔德勋爵。"
+    desc: "英国汽车制造商，先生产自行车再转汽车；1913 年推出「牛津」，1924 年超过福特成为英国最大汽车制造商。原文特意提醒\"这里的莫里斯与工艺美术运动的创始人莫里斯要区分开来\"。"
+    trans: {name_original: "William Morris", name_zh: "威廉·莫里斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1877—1963", "身份": "汽车制造商", "企业": "莫里斯汽车", "代表作": "牛津（1913）、考利（1915）、米诺尔（1928）"}
+    tags: [ch23, person, britain, automobile]
+    rel:
+      - ["institutions/morris-motors.md", "creator_of", "威廉·莫里斯（William Morris, 1877—1963）在开始向汽车生产转行前生产自行车", "第23章 L179"]
+      - ["works/morris-oxford.md", "creator_of", "莫里斯努力了三年的汽车“牛津”（Oxford）在1913年开始进入市场", "第23章 L179"]
+      - ["persons/henry-ford.md", "influenced_by", "英国第一个汽车制造厂效仿亨利·福特（Henry Ford）", "第23章 L179"]
+    note: "同名消歧必须写进卡片：底本自己就提醒读者区分他与工艺美术运动的莫里斯。"
+
+  - slug: "morris-motors"
+    type: "institution"
+    title: "莫里斯汽车"
+    en: "Morris Motors"
+    sub_type: "automaker"
+    sec: "ch23.S07"
+    topic: "ch23-s07-morris-austin"
+    role: "key_institution"
+    loc: "第23章 L179"
+    desc: "威廉·莫里斯的汽车公司，学福特做低价大体量；1924 年成为英国最大汽车制造商；与奥斯丁构成英国大众车的两极。"
+    trans: {name_original: "Morris Motors", name_zh: "莫里斯汽车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"创办人": "威廉·莫里斯", "模式": "低价大体量、外购部件", "1924": "英国最大汽车制造商"}
+    tags: [ch23, institution, britain, automobile]
+    rel:
+      - ["persons/william-morris-motors.md", "created_by", "威廉·莫里斯（William Morris, 1877—1963）在开始向汽车生产转行前生产自行车", "第23章 L179"]
+      - ["institutions/austin-motor-company.md", "associated_institution", "莫里斯的主要对手是赫伯特·奥斯丁", "第23章 L183"]
+    note: "「从供应商购买部件、在底特律配备部件」——原文这句把莫里斯的生产模式说得很清楚。"
+
+  - slug: "morris-oxford"
+    type: "work"
+    title: "莫里斯「牛津」"
+    en: "Morris Oxford"
+    sub_type: "vehicle"
+    sec: "ch23.S07"
+    topic: "ch23-s07-morris-austin"
+    role: "representative_work"
+    loc: "第23章 L179"
+    desc: "1913 年上市的莫里斯第一款车，\"因其圆形牛板鼻设计而出名\"，以安全舒适获得声誉；但只有两个座位，不能当家庭用车。"
+    trans: {name_original: "Morris Oxford", name_zh: "莫里斯「牛津」", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1913", "特征": "圆形牛鼻、两座", "评价": "安全舒适但非家庭车"}
+    tags: [ch23, work, britain, automobile]
+    rel:
+      - ["persons/william-morris-motors.md", "created_by", "莫里斯努力了三年的汽车“牛津”（Oxford）在1913年开始进入市场", "第23章 L179"]
+      - ["institutions/morris-motors.md", "created_by", "英国第一个汽车制造厂效仿亨利·福特", "第23章 L179"]
+    note: "「牛板鼻」原文如此，通作「牛鼻式散热器护罩」。"
+
+  - slug: "morris-cowley"
+    type: "work"
+    title: "莫里斯「考利」"
+    en: "Morris Cowley"
+    sub_type: "vehicle"
+    sec: "ch23.S07"
+    topic: "ch23-s07-morris-austin"
+    role: "representative_work"
+    loc: "第23章 L181"
+    desc: "1915 年起设计的更大版本，有双座与四座两种；莫里斯\"从其供应商那里购买部件，在底特律配备部件以生产考利\"。"
+    trans: {name_original: "Morris Cowley", name_zh: "莫里斯「考利」", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1915", "座位": "两座／四座", "生产": "外购部件 + 底特律配备"}
+    tags: [ch23, work, britain, automobile]
+    rel:
+      - ["persons/william-morris-motors.md", "created_by", "1915年起，莫里斯开始设计更大版本的车型考利（Cowley）", "第23章 L181"]
+      - ["works/morris-oxford.md", "successor_of", "1915年起，莫里斯开始设计更大版本的车型考利", "第23章 L181"]
+    note: "考利的四座布局是莫里斯进入家庭车市场的关键一步。"
+
+  - slug: "morris-minor"
+    type: "work"
+    title: "莫里斯「米诺尔」"
+    en: "Morris Minor"
+    sub_type: "vehicle"
+    sec: "ch23.S07"
+    topic: "ch23-s07-morris-austin"
+    role: "representative_work"
+    loc: "第23章 L181"
+    desc: "1928 年推出的新车型，与奥斯丁 7 竞争；\"卖得并不好，因为它出现的时机不对\"，价格上也无法胜过奥斯丁 7。"
+    trans: {name_original: "Morris Minor", name_zh: "莫里斯「米诺尔」", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1928", "对手": "奥斯丁 7", "结果": "时机不对、价格劣势"}
+    tags: [ch23, work, britain, automobile]
+    rel:
+      - ["institutions/morris-motors.md", "created_by", "1928年，公司引进了一种形式更加新颖的小汽车米诺尔（Minor）", "第23章 L181"]
+      - ["works/austin-seven.md", "associated_work", "与当时流行的奥斯丁7（Austin7）形成竞争", "第23章 L181"]
+    note: "原文说战后重新引进才成功——同一名字跨两代产品，卡片只记 1928 年这一版。"
+
+  - slug: "austin-motor-company"
+    type: "institution"
+    title: "奥斯丁汽车公司"
+    en: "Austin Motor Company"
+    sub_type: "automaker"
+    sec: "ch23.S07"
+    topic: "ch23-s07-morris-austin"
+    role: "key_institution"
+    loc: "第23章 L183"
+    desc: "赫伯特·奥斯丁 1905 年建立；一战期间靠军备获得市场优势，战后先做「奥斯丁 20」失败，1922 年以奥斯丁 7 赢回大众市场。"
+    trans: {name_original: "Austin Motor Company", name_zh: "奥斯丁汽车公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"建立": "1905", "创办人": "赫伯特·奥斯丁", "一战": "军备生产", "转折": "奥斯丁 7（1922）"}
+    tags: [ch23, institution, britain, automobile]
+    rel:
+      - ["persons/herbert-austin.md", "created_by", "赫伯特·奥斯丁在1905年建立了自己的汽车工厂", "第23章 L183"]
+      - ["works/austin-seven.md", "creator_of", "1922年，该公司引进了“奥斯丁7”", "第23章 L183"]
+      - ["works/austin-20.md", "creator_of", "奥斯丁采纳了一体模型政策并设计了“奥斯丁20”", "第23章 L183"]
+    note: "奥斯丁 7 的卡片已由 ch17 建立，本章只补关系；本卡承担公司史。"
+
+  - slug: "austin-20"
+    type: "work"
+    title: "奥斯丁 20"
+    en: "Austin Twenty"
+    sub_type: "vehicle"
+    sec: "ch23.S07"
+    topic: "ch23-s07-morris-austin"
+    role: "counterexample"
+    loc: "第23章 L183"
+    desc: "战后的中等体量车型，\"市场反应并不好，因为忽视了大众越来越旺盛的对小体量汽车的需求，以及对汽车价格便宜的需求\"。"
+    trans: {name_original: "Austin Twenty", name_zh: "奥斯丁 20", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"时期": "一战之后", "体量": "中等", "结果": "市场失败", "原因": "忽视小型与低价需求"}
+    tags: [ch23, work, britain, automobile]
+    rel:
+      - ["institutions/austin-motor-company.md", "created_by", "奥斯丁采纳了一体模型政策并设计了“奥斯丁20”", "第23章 L183"]
+      - ["works/austin-seven.md", "successor_of", "1922年，该公司引进了“奥斯丁7”", "第23章 L183"]
+    note: "失败案例的价值：它证明英国大众车市场在 1920 年代初已经定型为「小 + 便宜」。"
+
+  - slug: "stanley-edge"
+    type: "person"
+    title: "斯坦利·埃奇"
+    en: "Stanley Edge"
+    sub_type: "automotive_designer"
+    sec: "ch23.S07"
+    topic: "ch23-s07-morris-austin"
+    role: "key_person"
+    loc: "第23章 L183"
+    desc: "奥斯丁 7 的年轻设计师，与赫伯特·奥斯丁共同完成这款\"第一辆迎合了较低收入家庭的小汽车\"（图 23.09）。"
+    trans: {name_original: "Stanley Edge", name_zh: "斯坦利·埃奇", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1990", "身份": "汽车设计师", "代表作": "奥斯丁 7（1922）"}
+    tags: [ch23, person, britain, automobile]
+    rel:
+      - ["works/austin-seven.md", "creator_of", "这款汽车是由赫伯特·奥斯丁和一位年轻的设计师斯坦利·埃奇（Stanley Edge, 1903—1990）设计的", "第23章 L183"]
+      - ["persons/herbert-austin.md", "associated_person", "这款汽车是由赫伯特·奥斯丁和一位年轻的设计师斯坦利·埃奇", "第23章 L183"]
+    note: "「年轻的设计师」——1922 年他 19 岁，是本章最年轻的具名设计者。"
+
+  - slug: "petrol-pump"
+    type: "term"
+    title: "汽油泵"
+    en: "Petrol Pump"
+    sub_type: "infrastructure_object"
+    sec: "ch23.S07"
+    topic: "ch23-s07-petrol-pumps"
+    role: "term_anchor"
+    loc: "第23章 L185"
+    desc: "汽车文化的基础设施：1914 年英国引进第一个路边汽油泵，1929 年\"大多数汽车加油泵装有计数加油数额的显示器\"，以减少消费者对油费的怀疑。"
+    trans: {name_original: "petrol pump", name_zh: "汽油泵", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"进入英国": "1914 年第一个路边泵", "关键改进": "1929 年计数器", "客户": "壳牌等汽油公司"}
+    tags: [ch23, term, britain, infrastructure]
+    rel:
+      - ["institutions/w-t-avery.md", "created_by", "其中有伯明翰的W.T.艾弗里，这个公司原本生产精密线纹尺", "第23章 L185"]
+      - ["institutions/shell-mex.md", "commissioned_by", "汽油泵最主要的客户是壳牌汽油公司，那时壳牌公司会委派相关的设计任务", "第23章 L190"]
+    note: "计量显示器的出现是「信任设计」的早期案例：技术装置解决社会怀疑。"
+
+  - slug: "w-t-avery"
+    type: "institution"
+    title: "W. T. 艾弗里公司"
+    en: "W. T. Avery"
+    sub_type: "manufacturer"
+    sec: "ch23.S07"
+    topic: "ch23-s07-petrol-pumps"
+    role: "historical_context"
+    loc: "第23章 L185"
+    desc: "伯明翰的精密线纹尺制造商，一战前后进入汽油泵市场；\"原本生产精密线纹尺\"说明计量工业是加油泵的技术来源。"
+    trans: {name_original: "W. T. Avery", name_zh: "W. T. 艾弗里", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"所在地": "伯明翰", "原业": "精密线纹尺", "新业": "汽油泵"}
+    tags: [ch23, institution, britain, manufacturing]
+    rel:
+      - ["terms/petrol-pump.md", "creator_of", "很快，英国的好几个公司进入这一市场，其中有伯明翰的W.T.艾弗里", "第23章 L185"]
+    note: "计量器具厂转做加油泵，是英国「精密工程转民用」的一条暗线。"
+
+  - slug: "shell-mex"
+    type: "institution"
+    title: "壳牌公司（Shell Mex）"
+    en: "Shell Mex"
+    sub_type: "petroleum_company"
+    sec: "ch23.S07"
+    topic: "ch23-s07-shell"
+    role: "key_institution"
+    loc: "第23章 L190"
+    desc: "英国壳牌集团在国际上使用的名称；1938 年加入「英国石油」并在其领导下销售汽油，随后\"开始着手提升品牌知名度\"。"
+    trans: {name_original: "Shell Mex", name_zh: "壳牌公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"性质": "石油公司", "1938": "加入英国石油", "战略": "从卖汽油到建品牌"}
+    tags: [ch23, institution, britain, advertising]
+    rel:
+      - ["persons/jack-beddington.md", "operated_by", "他在1929年成为该公司的公关经理", "第23章 L196"]
+      - ["terms/brand-loyalty.md", "popularized_by", "从之前的兜售汽油到后来开始建立品牌忠诚度", "第23章 L194"]
+      - ["terms/petrol-pump.md", "commissioned_by", "汽油泵最主要的客户是壳牌汽油公司", "第23章 L190"]
+    note: "原文把 Shell Mex 说成「英国壳牌集团在国际上使用的名称」，与史实（Shell-Mex 为英荷合资销售公司）有出入，照录。"
+
+  - slug: "jack-beddington"
+    type: "person"
+    title: "杰克·贝丁顿"
+    en: "Jack Beddington"
+    sub_type: "advertising_manager"
+    sec: "ch23.S07"
+    topic: "ch23-s07-shell"
+    role: "key_person"
+    loc: "第23章 L196"
+    desc: "壳牌 1929 年起的公关经理，\"像弗兰克·皮克一样\"请最好的艺术家、插图画家与平面设计师，建立起一套从写实乡村到考福尔现代主义的广告美学。"
+    trans: {name_original: "Jack Beddington", name_zh: "杰克·贝丁顿", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1959", "职务": "壳牌公关经理（1929）", "方法": "委托艺术家与设计师", "主题": "英国乡村与旅游"}
+    tags: [ch23, person, britain, advertising]
+    rel:
+      - ["institutions/shell-mex.md", "member_of", "壳牌公司聘用了杰克·贝丁顿（Jack Beddington, 1893—1959）", "第23章 L196"]
+      - ["persons/frank-pick.md", "influenced_by", "像弗兰克·皮克一样，他请来了英国最好的艺术家、插图画家和平面设计师", "第23章 L196"]
+      - ["works/shell-everywhere-poster.md", "commissioned_by", "比如“你觉得壳牌可靠”（图23.10）", "第23章 L202"]
+    note: "他与皮克是本章「企业委托设计」的两位模板人物，一个在公共交通，一个在石油。"
+
+  - slug: "george-denholm-armour"
+    type: "person"
+    title: "乔治·德诺姆·阿默"
+    en: "George Denholm Armour"
+    sub_type: "painter"
+    sec: "ch23.S07"
+    topic: "ch23-s07-shell"
+    role: "historical_context"
+    loc: "第23章 L192"
+    desc: "英国画家，\"在画英国运动员方面很有名\"，壳牌早期广告的主要作者之一，把产品与上层中产阶级的生活方式联系起来。"
+    trans: {name_original: "George Denholm Armour", name_zh: "乔治·德诺姆·阿默", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1864—1949", "身份": "画家", "题材": "英国运动员", "客户": "壳牌"}
+    tags: [ch23, person, britain, advertising]
+    rel:
+      - ["institutions/shell-mex.md", "contributor_to", "壳牌公司主要雇用了艺术家乔治·德诺姆·阿默（George Denholm Armour, 1864—1949）", "第23章 L192"]
+    note: "他与贝特曼一起代表壳牌广告的「传统插画」一极，与考福尔的现代主义并列。"
+
+  - slug: "hm-bateman"
+    type: "person"
+    title: "H. M. 贝特曼"
+    en: "H. M. Bateman"
+    sub_type: "cartoonist"
+    sec: "ch23.S07"
+    topic: "ch23-s07-shell"
+    role: "historical_context"
+    loc: "第23章 L192"
+    desc: "英国漫画家，\"是将壳牌产品与上层中产阶级联接在一起的人\"；他的漫画把汽油消费画成一种阶级身份。"
+    trans: {name_original: "H. M. Bateman", name_zh: "H. M. 贝特曼", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1970", "身份": "漫画家", "客户": "壳牌", "作用": "连接产品与中产身份"}
+    tags: [ch23, person, britain, advertising]
+    rel:
+      - ["institutions/shell-mex.md", "contributor_to", "还有漫画师H. M. 贝特曼（1887—1970）", "第23章 L192"]
+    note: "原文未给全名（Henry Mayo Bateman），卡片保留缩写。"
+
+  - slug: "john-hewitt"
+    type: "person"
+    title: "约翰·休伊特"
+    en: "John Hewitt"
+    sub_type: "design_historian"
+    sec: "ch23.S07"
+    topic: "ch23-s07-shell"
+    role: "supporting_source"
+    loc: "第23章 L194"
+    desc: "设计史学家，提出 1930 年代壳牌广告战略从\"兜售汽油\"转向\"建立品牌忠诚度\"的判断——本章引用其观点解释壳牌的企业形象转向。"
+    trans: {name_original: "John Hewitt", name_zh: "约翰·休伊特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "设计史学家", "观点": "从卖汽油到建品牌", "被引位置": "L194"}
+    tags: [ch23, person, britain, historiography]
+    rel:
+      - ["terms/brand-loyalty.md", "commentator_on", "设计史学家约翰·休伊特（John Hewitt）曾经认为，20世纪30年代壳牌开始转换自身的广告战略", "第23章 L194"]
+    note: "本章唯一直接引用的当代设计史学者（另一处是格林哈尔希）。"
+
+  - slug: "brand-loyalty"
+    type: "term"
+    title: "品牌忠诚度"
+    en: "Brand Loyalty"
+    sub_type: "marketing_concept"
+    sec: "ch23.S07"
+    topic: "ch23-s07-shell"
+    role: "term_anchor"
+    loc: "第23章 L194"
+    desc: "壳牌 1930 年代广告战略的核心：不再只卖汽油，而是\"让其以自身的品牌价值来吸引消费者\"；配套的话术是旅游不会破坏环境、只要提升责任意识。"
+    trans: {name_original: "brand loyalty", name_zh: "品牌忠诚度", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"代表": "壳牌", "手段": "品牌价值而非产品功能", "话术": "负责任的旅游"}
+    tags: [ch23, term, britain, marketing]
+    rel:
+      - ["institutions/shell-mex.md", "operationalized_by", "从之前的兜售汽油到后来开始建立品牌忠诚度", "第23章 L194"]
+      - ["terms/corporate-image.md", "predecessor_of", "这一战略在于让其以自身的品牌价值来吸引消费者，而不是仅仅销售汽油", "第23章 L194"]
+    note: "它与 S10 帝国航空、S12 辛普森企业形象共同构成英国「企业形象」的早期谱系。"
+
+  - slug: "corporate-image"
+    type: "term"
+    title: "企业形象"
+    en: "Corporate Image"
+    sub_type: "design_concept"
+    sec: "ch23.S07"
+    topic: "ch23-s07-shell"
+    role: "term_anchor"
+    loc: "第23章 L194"
+    desc: "统一标志、字体、海报与展览，使机构在一切接触点上可辨识；本章的帝国航空（鸟形标志）与辛普森（P 字母统领）是两个完整案例。"
+    trans: {name_original: "corporate image", name_zh: "企业形象", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"案例": "帝国航空、辛普森·皮卡迪利、壳牌", "手段": "标志 + 字体 + 海报 + 展览", "英国特征": "多由公共机构先做"}
+    tags: [ch23, term, britain, design-concept]
+    rel:
+      - ["terms/brand-loyalty.md", "successor_of", "这一战略在于让其以自身的品牌价值来吸引消费者", "第23章 L194"]
+      - ["institutions/imperial-airways.md", "instantiates", "帝国航空所做的设计有些企业形象的味道", "第23章 L265"]
+      - ["works/simpson-piccadilly-identity.md", "instantiates", "哈文登建议他在所有可能的形式上做零售的企业形象设计", "第23章 L334"]
+    note: "与 ch20 的「企业识别形象」术语并行，注意两卡的分工：本卡记英国实践，ch20 卡记概念史。"
+
+  - slug: "graham-sutherland"
+    type: "person"
+    title: "格雷厄姆·萨瑟兰"
+    en: "Graham Sutherland"
+    sub_type: "painter"
+    sec: "ch23.S07"
+    topic: "ch23-s07-shell"
+    role: "historical_context"
+    loc: "第23章 L202"
+    desc: "英国画家，为壳牌绘制旅游海报，把巨石阵、拉文纳姆等地点画成\"没有经过工业化痕迹的永恒风景\"。"
+    trans: {name_original: "Graham Sutherland", name_zh: "格雷厄姆·萨瑟兰", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1980", "身份": "画家", "客户": "壳牌", "题材": "英国地标"}
+    tags: [ch23, person, britain, painting]
+    rel:
+      - ["institutions/shell-mex.md", "contributor_to", "这些艺术家包括格雷厄姆·萨瑟兰（Graham Sutherland, 1903—1980）、保罗·纳什和麦克莱特·考福尔", "第23章 L202"]
+    note: "原文把他与纳什、考福尔并列，三人分别代表写实、风景现代主义与几何现代主义。"
+
+  - slug: "shell-everywhere-poster"
+    type: "work"
+    title: "《无论你去哪儿，你觉得壳牌可靠》"
+    en: "Everywhere You Go You Can Be Sure of Shell"
+    sub_type: "poster"
+    sec: "ch23.S07"
+    topic: "ch23-s07-shell"
+    role: "representative_work"
+    loc: "第23章 L200"
+    desc: "1934 年安斯沃思为壳牌设计的招贴（图 23.10）；属于「你觉得壳牌可靠」系列，用绘图说明而非叙事来说服司机出游。"
+    trans: {name_original: "Everywhere You Go You Can Be Sure of Shell", name_zh: "《无论你去哪儿，你觉得壳牌可靠》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "埃德加·安斯沃思", "年份": "1934", "系列": "你觉得壳牌可靠", "手法": "绘图说明"}
+    tags: [ch23, work, britain, poster]
+    rel:
+      - ["persons/edgar-ainsworth.md", "created_by", "图 23.10：埃德加·安斯沃思，“无论你去哪儿，你觉得壳牌可靠”，招贴广告，1934 年", "第23章 L200"]
+      - ["institutions/shell-mex.md", "commissioned_by", "贝丁顿让现代主义者艺术家们去描绘诸如巨石阵、沧海桑田和拉文纳姆的城市广场之类的旅游地标", "第23章 L202"]
+    note: "图注行是 L200，海报标题在 L198 单独一行（EVERYWHERE YOU GO），两处拼合。"
+
+  - slug: "john-constable"
+    type: "person"
+    title: "约翰·康斯特布尔"
+    en: "John Constable"
+    sub_type: "painter"
+    sec: "ch23.S07"
+    topic: "ch23-s07-shell"
+    role: "historical_context"
+    loc: "第23章 L202"
+    desc: "19 世纪英国风景画家；本章用他\"对英格兰乡村的描绘\"作对照，说明壳牌海报复制的是同一种\"没有工业化痕迹的永恒风景\"。"
+    trans: {name_original: "John Constable", name_zh: "约翰·康斯特布尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1776—1837", "身份": "风景画家", "被引作用": "英国乡村图像的原型"}
+    tags: [ch23, person, britain, painting]
+    rel:
+      - ["institutions/shell-mex.md", "influenced", "像19世纪约翰·康斯特布尔（John Constable）对英格兰乡村的描绘一样", "第23章 L202"]
+    note: "他不是本章的设计者，是「图像传统」的坐标；建卡是为了让这条引用可检索。"
+
+  - slug: "rolls-royce"
+    type: "institution"
+    title: "劳斯莱斯"
+    en: "Rolls-Royce"
+    sub_type: "automaker"
+    sec: "ch23.S07"
+    topic: "ch23-s07-luxury-cars"
+    role: "key_institution"
+    loc: "第23章 L173"
+    desc: "英国豪华车厂，1907 年发布「银魅」，以低噪音与工程技术立标准；1931 年因车身厂财政困难买下其全部产权，也把宾利纳入旗下。"
+    trans: {name_original: "Rolls-Royce", name_zh: "劳斯莱斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"1907": "银魅发布", "标准": "低噪音、工程技术", "1931": "收购宾利与车身厂"}
+    tags: [ch23, institution, britain, automobile]
+    rel:
+      - ["works/rolls-royce-silver-ghost.md", "creator_of", "1907年，劳斯莱斯发布了其有名的“银魅”（Silver Ghost）", "第23章 L173"]
+      - ["institutions/bentley-motors.md", "merged_into", "1931年劳斯莱斯买下这些公司的全部产权", "第23章 L173"]
+    note: "原文只说「劳斯莱斯买下这些公司」，未点明是宾利；上下文指宾利及其车身供应商，卡片按此理解并在 note 说明。"

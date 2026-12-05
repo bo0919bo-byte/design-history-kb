@@ -1,0 +1,599 @@
+  - slug: "london-and-north-eastern-railway"
+    type: "institution"
+    title: "伦敦与东北地区铁路公司（LNER）"
+    en: "London and North Eastern Railway"
+    sub_type: "railway_company"
+    sec: "ch23.S08"
+    topic: "ch23-s08-big-four"
+    role: "key_institution"
+    loc: "第23章 L206"
+    desc: "1921 年铁路法后的四大公司之一，线路从伦敦到英格兰东北部与苏格兰；格雷斯利任首席机械工程师，蒂斯代尔管广告，72000 块广告牌是它的宣传部。"
+    trans: {name_original: "London and North Eastern Railway", name_zh: "伦敦与东北地区铁路公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1921 年铁路法后", "范围": "伦敦—东北英格兰—苏格兰", "总工程师": "格雷斯利", "广告经理": "蒂斯代尔"}
+    tags: [ch23, institution, britain, railway]
+    rel:
+      - ["persons/nigel-gresley.md", "member_of", "奈吉尔格·雷斯利（Nigel Gresley, 1876—1941）是伦敦与东北地区铁路公司的首席机械工程师", "第23章 L206"]
+      - ["persons/william-teasdale.md", "member_of", "伦敦与东北地区铁路公司得到了72000块广告牌", "第23章 L219"]
+      - ["works/a4-locomotive.md", "creator_of", "作为一辆完整流线型火车的部分，A4机车头发布于1935年", "第23章 L217"]
+    note: "四大公司中广告最成体系的一家；它把皮克的地铁模式整套搬进铁路。"
+
+  - slug: "london-midland-and-scottish-railway"
+    type: "institution"
+    title: "伦敦、英格兰中部和苏格兰铁路公司（LMS）"
+    en: "London, Midland and Scottish Railway"
+    sub_type: "railway_company"
+    sec: "ch23.S08"
+    topic: "ch23-s08-lms-gwr"
+    role: "key_institution"
+    loc: "第23章 L217"
+    desc: "四大公司之一；广告路线与 LNER 相反，\"从与皇家艺术院相关联的艺术家中聘用了其自身的招贴设计师\"，用学院派绘画建立形象。"
+    trans: {name_original: "London, Midland and Scottish Railway", name_zh: "伦敦、英格兰中部和苏格兰铁路公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1921 年铁路法后", "1937": "加冕礼号", "广告路线": "皇家艺术院画家"}
+    tags: [ch23, institution, britain, railway]
+    rel:
+      - ["works/coronation-scot.md", "creator_of", "两年之后，伦敦、英格兰中部、苏格兰铁路公司也发布了它们自己的流线型机车头", "第23章 L217"]
+      - ["institutions/royal-academy.md", "associated_institution", "伦敦、英格兰中部和苏格兰铁路公司从与皇家艺术院相关联的艺术家中聘用了其自身的招贴设计师", "第23章 L229"]
+    note: "它与 LNER 的差别不是设计水平，是「向谁借权威」：一个借商业美术，一个借学院。"
+
+  - slug: "great-western-railway"
+    type: "institution"
+    title: "大西部铁路公司（GWR）"
+    en: "Great Western Railway"
+    sub_type: "railway_company"
+    sec: "ch23.S08"
+    topic: "ch23-s08-lms-gwr"
+    role: "historical_context"
+    loc: "第23章 L231"
+    desc: "四大公司之一，\"时不时地委托现代招贴设计师\"；考福尔为其做过德文郡系列，康沃尔也为其设计过。"
+    trans: {name_original: "Great Western Railway", name_zh: "大西部铁路公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1921 年铁路法后", "设计": "考福尔（德文郡）、康沃尔", "路线": "英格兰西南"}
+    tags: [ch23, institution, britain, railway]
+    rel:
+      - ["persons/mcknight-kauffer.md", "commissioned_by", "麦克莱特·考福尔为德文郡（Devon）做过一系列设计", "第23章 L231"]
+    note: "GWR 是四大公司里最愿意用现代设计师的一家。"
+
+  - slug: "southern-railway"
+    type: "institution"
+    title: "南部铁路公司（SR）"
+    en: "Southern Railway"
+    sub_type: "railway_company"
+    sec: "ch23.S08"
+    topic: "ch23-s08-lms-gwr"
+    role: "historical_context"
+    loc: "第23章 L231"
+    desc: "四大公司之一；奥斯丁·库珀\"为南方铁路公司（Southern Railways）做过一些奇特的海报\"。"
+    trans: {name_original: "Southern Railway", name_zh: "南部铁路公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1921 年铁路法后", "设计": "奥斯丁·库珀", "特征": "奇特海报"}
+    tags: [ch23, institution, britain, railway]
+    rel:
+      - ["persons/austin-cooper.md", "commissioned_by", "奥斯丁·库珀（Austin Cooper, 1890—1964）也为南方铁路公司（Southern Railways）做过一些奇特的海报", "第23章 L231"]
+    note: "原文此处又作「南方铁路公司」，与开头「南部铁路公司（SR）」同指一家。"
+
+  - slug: "nigel-gresley"
+    type: "person"
+    title: "奈杰尔·格雷斯利"
+    en: "Nigel Gresley"
+    sub_type: "engineer"
+    sec: "ch23.S08"
+    topic: "ch23-s08-big-four"
+    role: "key_person"
+    loc: "第23章 L206"
+    desc: "LNER 首席机械工程师，\"主要设计主体引擎\"；1922 年推出太平洋号，1935 年推出 A4——蒸汽机车最后两次形式飞跃都由他完成。"
+    trans: {name_original: "Nigel Gresley", name_zh: "奈杰尔·格雷斯利", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1876—1941", "职务": "LNER 首席机械工程师", "作品": "太平洋号（1922）、A4（1935）"}
+    tags: [ch23, person, britain, railway]
+    rel:
+      - ["institutions/london-and-north-eastern-railway.md", "member_of", "奈吉尔格·雷斯利（Nigel Gresley, 1876—1941）是伦敦与东北地区铁路公司的首席机械工程师", "第23章 L206"]
+      - ["works/a4-locomotive.md", "creator_of", "雷斯利在A4设计中使用流线型设计", "第23章 L208"]
+      - ["works/pacific-locomotive.md", "creator_of", "1922年，新的机车系列发布了，即我们熟知的“太平洋号”", "第23章 L208"]
+    note: "原文译名「奈吉尔格·雷斯利」把名字与父名连写，卡片按通译作奈杰尔·格雷斯利，引证照录。"
+
+  - slug: "pacific-locomotive"
+    type: "work"
+    title: "「太平洋号」机车（A1／A2／A3）"
+    en: "Pacific Locomotive"
+    sub_type: "locomotive"
+    sec: "ch23.S08"
+    topic: "ch23-s08-big-four"
+    role: "representative_work"
+    loc: "第23章 L208"
+    desc: "1922 年发布的旅客机车系列，最初三台 A1、A2、A3\"主要根据机械动力而提升创新\"，\"瘦长圆柱形的锅炉和较低的烟雾排管\"让轮廓有显著的现代面貌。"
+    trans: {name_original: "Pacific", name_zh: "太平洋号", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1922", "型号": "A1、A2、A3", "特征": "瘦长圆柱锅炉、低烟雾排管"}
+    tags: [ch23, work, britain, railway]
+    rel:
+      - ["persons/nigel-gresley.md", "created_by", "1922年，新的机车系列发布了，即我们熟知的“太平洋号”", "第23章 L208"]
+      - ["institutions/london-and-north-eastern-railway.md", "created_by", "这个系列的最初三个机车，也就是A1、A2、A3", "第23章 L208"]
+      - ["works/a4-locomotive.md", "successor_of", "不过，A4与早期的三个设计也有些背离", "第23章 L208"]
+    note: "「太平洋」是轴式名称（4-6-2），不是车型名；卡片保留原译。"
+
+  - slug: "a4-locomotive"
+    type: "work"
+    title: "A4 流线型机车"
+    en: "LNER Class A4"
+    sub_type: "locomotive"
+    sec: "ch23.S08"
+    topic: "ch23-s08-a4"
+    role: "representative_work"
+    loc: "第23章 L208"
+    desc: "1935 年为乔治五世登基发布，流线型外壳受德国空气动力学与伯灵顿 Zephyr 启发；\"A4可以让大多数汽车的速度变得更快\"（图 23.11）。"
+    trans: {name_original: "LNER Class A4", name_zh: "A4 流线型机车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"发布": "1935", "场合": "乔治五世登基", "造型": "流线型", "速度": "超过大多数汽车"}
+    tags: [ch23, work, britain, railway]
+    rel:
+      - ["persons/nigel-gresley.md", "created_by", "雷斯利在A4设计中使用流线型设计", "第23章 L208"]
+      - ["institutions/london-and-north-eastern-railway.md", "created_by", "作为一辆完整流线型火车的部分，A4机车头发布于1935年", "第23章 L217"]
+      - ["terms/streamline-style.md", "instantiates", "雷斯利在A4设计中使用流线型设计", "第23章 L208"]
+    note: "它是英国流线型设计在交通领域的最高成就，也是蒸汽机车的终点。"
+
+  - slug: "coronation-scot"
+    type: "work"
+    title: "「加冕礼号」"
+    en: "Coronation Scot"
+    sub_type: "locomotive"
+    sec: "ch23.S08"
+    topic: "ch23-s08-a4"
+    role: "representative_work"
+    loc: "第23章 L217"
+    desc: "1937 年 LMS 发布的流线型机车，由威廉·斯坦菲尔德设计；\"这项设计证明伦敦、英格兰中部、苏格兰铁路公司也是一个现代的铁路公司\"。"
+    trans: {name_original: "Coronation Scot", name_zh: "加冕礼号", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1937", "公司": "LMS", "设计": "威廉·斯坦菲尔德", "意义": "证明 LMS 也是现代铁路"}
+    tags: [ch23, work, britain, railway]
+    rel:
+      - ["persons/william-stanfield.md", "created_by", "威廉·斯坦菲尔德（William Stanfield, 1876—1965）设计了当时的加冕礼（Coronation Scot）", "第23章 L217"]
+      - ["institutions/london-midland-and-scottish-railway.md", "created_by", "伦敦、英格兰中部、苏格兰铁路公司也发布了它们自己的流线型机车头", "第23章 L217"]
+      - ["works/a4-locomotive.md", "successor_of", "两年之后，伦敦、英格兰中部、苏格兰铁路公司也发布了它们自己的流线型机车头", "第23章 L217"]
+    note: "与 A4 的竞争关系是本节主线：两家公司用同一种形式语言争夺「现代」称号。"
+
+  - slug: "william-stanfield"
+    type: "person"
+    title: "威廉·斯坦菲尔德"
+    en: "William Stanfield"
+    sub_type: "engineer"
+    sec: "ch23.S08"
+    topic: "ch23-s08-a4"
+    role: "historical_context"
+    loc: "第23章 L217"
+    desc: "LMS 首席机械工程师，1937 年设计「加冕礼号」流线型机车。"
+    trans: {name_original: "William Stanfield", name_zh: "威廉·斯坦菲尔德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1876—1965", "职务": "LMS 首席机械工程师", "作品": "加冕礼号"}
+    tags: [ch23, person, britain, railway]
+    rel:
+      - ["works/coronation-scot.md", "creator_of", "威廉·斯坦菲尔德（William Stanfield, 1876—1965）设计了当时的加冕礼", "第23章 L217"]
+      - ["institutions/london-midland-and-scottish-railway.md", "member_of", "伦敦、英格兰中部、苏格兰铁路公司的首席机械工程师威廉·斯坦菲尔德", "第23章 L217"]
+    note: "与格雷斯利同年生（1876），两人分别代表 LNER 与 LMS 的机车路线。"
+
+  - slug: "william-teasdale"
+    type: "person"
+    title: "威廉·蒂斯代尔"
+    en: "William Teasdale"
+    sub_type: "advertising_manager"
+    sec: "ch23.S08"
+    topic: "ch23-s08-lner-posters"
+    role: "key_person"
+    loc: "第23章 L219"
+    desc: "LNER 广告经理，\"试图整合所有的广告\"，在 72000 块广告牌上开展旅游宣传；他\"想通过起用商业艺术家去尽力展示一个新的\" LNER。"
+    trans: {name_original: "William Teasdale", name_zh: "威廉·蒂斯代尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"职务": "LNER 广告经理", "资源": "72000 块广告牌", "目标": "整合广告、塑造新形象"}
+    tags: [ch23, person, britain, railway]
+    rel:
+      - ["institutions/london-and-north-eastern-railway.md", "member_of", "这个经理名为威廉·蒂斯代尔（William Teasdale，生卒不详），他试图整合所有的广告", "第23章 L219"]
+      - ["persons/cecil-dandridge.md", "associated_person", "蒂斯代尔和赛西尔·丹德里奇（Cecil Dandridge，生卒不详）都想通过起用商业艺术家", "第23章 L219"]
+    note: "原文未给生卒；他与丹德里奇的分工是「买广告位」与「做设计」。"
+
+  - slug: "cecil-dandridge"
+    type: "person"
+    title: "赛西尔·丹德里奇"
+    en: "Cecil Dandridge"
+    sub_type: "art_director"
+    sec: "ch23.S08"
+    topic: "ch23-s08-lner-posters"
+    role: "key_person"
+    loc: "第23章 L219"
+    desc: "LNER 的艺术指导，1928 年起统管招贴、字符、图标与公共宣传；他\"接受了\" Gill Sans 并把它用于 LNER 的整套视觉系统。"
+    trans: {name_original: "Cecil Dandridge", name_zh: "赛西尔·丹德里奇", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"职务": "LNER 艺术指导", "年份": "1928 起", "贡献": "Gill Sans 全套应用"}
+    tags: [ch23, person, britain, railway]
+    rel:
+      - ["institutions/london-and-north-eastern-railway.md", "member_of", "赛西尔·丹德里奇在1928年也成功了", "第23章 L219"]
+      - ["persons/eric-gill.md", "associated_person", "赛西尔·丹德里奇接受了这种文字形式并用在伦敦与东北地区铁路公司的字符设计、图标和公共宣传中", "第23章 L223"]
+    note: "他是英国最早把一套字体系统化用于企业视觉的人之一，比 CI 概念正式提出早三十年。"
+
+  - slug: "tom-purvis"
+    type: "person"
+    title: "汤姆·珀维斯"
+    en: "Tom Purvis"
+    sub_type: "poster_artist"
+    sec: "ch23.S08"
+    topic: "ch23-s08-purvis"
+    role: "key_person"
+    loc: "第23章 L221"
+    desc: "LNER 最有名的招贴作者；\"色彩单调，且缺乏具有表现力的线条\"，倚靠想象力而非文本，继承巴格斯大夫的技法，也受霍尔维恩影响。"
+    trans: {name_original: "Tom Purvis", name_zh: "汤姆·珀维斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1959", "身份": "招贴艺术家", "客户": "LNER、奥斯丁·雷德", "特征": "单色平涂、无表现性线条"}
+    tags: [ch23, person, britain, poster]
+    rel:
+      - ["institutions/london-and-north-eastern-railway.md", "contributor_to", "这家公司最有名的图像是汤姆·珀维斯（Tom Purvis, 1888—1959）所设计的", "第23章 L221"]
+      - ["terms/beggarstaff-brothers.md", "influenced_by", "珀维斯继承了30年前巴格斯大夫·布拉泽斯所创造的一些设计技法", "第23章 L221"]
+      - ["persons/ludwig-hohlwein.md", "influenced_by", "珀维斯设计的人物与德国路德维希·霍尔维恩（Ludwig Hohlwein）的海报有密切关系", "第23章 L223"]
+    note: "英国招贴最接近大陆「平涂海报」传统的一位，也是本章唯一以单人手法定调的艺术家。"
+
+  - slug: "east-coast-joys-poster"
+    type: "work"
+    title: "「东岸愉悦」系列海报"
+    en: "East Coast Joys"
+    sub_type: "poster_series"
+    sec: "ch23.S08"
+    topic: "ch23-s08-purvis"
+    role: "representative_work"
+    loc: "第23章 L221"
+    desc: "珀维斯为 LNER 设计的三张一组海报（图 23.12）：海滩、沙地、划船三个场景；三联形式来自 19 世纪日本浮世绘，文字用 Gill Sans 排。"
+    trans: {name_original: "East Coast Joys", name_zh: "东岸愉悦", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "汤姆·珀维斯", "形式": "三联一组", "来源": "浮世绘", "字体": "Gill Sans"}
+    tags: [ch23, work, britain, poster]
+    rel:
+      - ["persons/tom-purvis.md", "created_by", "对于这些“东海愉悦”系列，珀维斯设计了三张系列", "第23章 L223"]
+      - ["institutions/london-and-north-eastern-railway.md", "commissioned_by", "这家公司最有名的图像是汤姆·珀维斯（Tom Purvis, 1888—1959）所设计的", "第23章 L221"]
+      - ["persons/eric-gill.md", "associated_work", "图上文本“东岸愉悦”被设置为吉尔·桑斯（Gill Sans）文字形式", "第23章 L223"]
+    note: "原文标题在 L223 作「东岸愉悦」，在 L221 又写「东海愉悦」，同组海报两种译法。"
+
+  - slug: "alexander-alexeieff"
+    type: "person"
+    title: "亚历山大·阿雷克塞耶夫"
+    en: "Alexander Alexeieff"
+    sub_type: "illustrator"
+    sec: "ch23.S08"
+    topic: "ch23-s08-lner-posters"
+    role: "historical_context"
+    loc: "第23章 L221"
+    desc: "商业艺术家、电影制作人与插图画家，为 LNER 设计招贴；以针幕动画（pinscreen）闻名，是本章少数跨媒介的设计者。"
+    trans: {name_original: "Alexander Alexeieff", name_zh: "亚历山大·阿雷克塞耶夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1982", "身份": "插图画家、电影人", "客户": "LNER", "技术": "针幕动画"}
+    tags: [ch23, person, britain, illustration]
+    rel:
+      - ["institutions/london-and-north-eastern-railway.md", "contributor_to", "聘商业艺术家、电影制作人和插图画家亚历山大·阿雷克塞耶夫（Alexander Alexeieff, 1901—1982）", "第23章 L221"]
+    note: "原文只给身份与客户，未提其动画成就；卡片按史实补一句，不越出本章范围。"
+
+  - slug: "leo-marfurt"
+    type: "person"
+    title: "利奥·马弗特"
+    en: "Leo Marfurt"
+    sub_type: "poster_artist"
+    sec: "ch23.S08"
+    topic: "ch23-s08-lner-posters"
+    role: "historical_context"
+    loc: "第23章 L221"
+    desc: "瑞士海报画家，为 LNER 设计招贴；与卡桑尔德一起代表 LNER 雇用的欧陆设计师。"
+    trans: {name_original: "Leo Marfurt", name_zh: "利奥·马弗特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1977", "国籍": "瑞士", "身份": "海报画家", "客户": "LNER"}
+    tags: [ch23, person, britain, poster]
+    rel:
+      - ["institutions/london-and-north-eastern-railway.md", "contributor_to", "还有来自法国的A. M.卡桑尔德和瑞士海报画家利奥·马弗特（Leo Marfurt, 1894—1977）", "第23章 L221"]
+    note: "LNER 同时雇英国商业美术与欧陆海报画家，是四大公司里国际化程度最高的一家。"
+
+  - slug: "austin-cooper"
+    type: "person"
+    title: "奥斯丁·库珀"
+    en: "Austin Cooper"
+    sub_type: "poster_artist"
+    sec: "ch23.S08"
+    topic: "ch23-s08-lms-gwr"
+    role: "historical_context"
+    loc: "第23章 L231"
+    desc: "英国招贴艺术家，\"发展了一种强烈的图片招贴形式\"；为南部铁路公司、伦敦地铁与 GPO 都做过设计。"
+    trans: {name_original: "Austin Cooper", name_zh: "奥斯丁·库珀", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1964", "身份": "招贴艺术家", "客户": "SR、伦敦地铁、GPO"}
+    tags: [ch23, person, britain, poster]
+    rel:
+      - ["institutions/southern-railway.md", "contributor_to", "奥斯丁·库珀（Austin Cooper, 1890—1964）也为南方铁路公司（Southern Railways）做过一些奇特的海报", "第23章 L231"]
+      - ["terms/poster-typography.md", "contributor_to", "奥斯丁·库珀（Austin Cooper, 1890—1964）还发展了一种强烈的图片招贴形式", "第23章 L346"]
+    note: "他与汤姆·珀维斯是本节两个「纯招贴」型设计师，其余多为画家兼职。"
+
+  - slug: "railway-advertising"
+    type: "term"
+    title: "铁路广告体系"
+    en: "Railway Advertising"
+    sub_type: "advertising_system"
+    sec: "ch23.S08"
+    topic: "ch23-s08-lner-posters"
+    role: "term_anchor"
+    loc: "第23章 L219"
+    desc: "四大公司各自建立的宣传部：广告经理 + 艺术指导 + 广告牌资源 + 招贴系列，目标是\"鼓励人们到其线路所延伸的各个地方旅游景点去游玩\"。"
+    trans: {name_original: "railway advertising", name_zh: "铁路广告体系", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"结构": "经理 + 艺术指导 + 广告牌", "规模": "LNER 72000 块", "模板": "皮克的地铁"}
+    tags: [ch23, term, britain, railway]
+    rel:
+      - ["institutions/london-and-north-eastern-railway.md", "operationalized_by", "蒂斯代尔在这些广告牌上开展了别有声色的广告活动", "第23章 L219"]
+      - ["persons/frank-pick.md", "derived_from", "对于蒂斯代尔与丹德里奇来说，弗兰克·皮克在伦敦地铁系统的旅行招贴设计的设计经验也是学习楷模", "第23章 L219"]
+    note: "英国设计管理的扩散路径：地铁 → 铁路 → 石油 → 航空，一条完整的复制链。"
+
+  - slug: "queen-mary"
+    type: "work"
+    title: "「玛丽女王」号"
+    en: "RMS Queen Mary"
+    sub_type: "ocean_liner"
+    sec: "ch23.S09"
+    topic: "ch23-s09-queen-mary"
+    role: "representative_work"
+    loc: "第23章 L235"
+    desc: "1936 年首航的丘纳德旗舰，目标是\"当时世界上最大最快的游轮\"；室内用三十多种木材，头等舱手工雕刻，浴室用福米卡贴面（图 23.13）。"
+    trans: {name_original: "RMS Queen Mary", name_zh: "玛丽女王号", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"首航": "1936", "公司": "丘纳德", "木材": "三十多种（含殖民地木材）", "材料": "福米卡贴面、手工雕刻"}
+    tags: [ch23, work, britain, ocean-liner]
+    rel:
+      - ["institutions/cunard.md", "created_by", "于是就建立了一艘新船“玛丽女王”（Queen Mary）", "第23章 L235"]
+      - ["terms/british-eclecticism.md", "instantiates", "这种风格反映了保罗·格林哈尔希所说的“英国式的折中主义”", "第23章 L235"]
+      - ["persons/marion-dorn.md", "contributor_to", "爱丁堡纺织厂为他们提供了地毯设计", "第23章 L243"]
+    note: "原文 L241 与 L245 又作「玛丽王后」，同船异译；卡片统一作「玛丽女王号」。"
+
+  - slug: "british-eclecticism"
+    type: "term"
+    title: "「英国式的折中主义」"
+    en: "English Eclecticism"
+    sub_type: "design_doctrine"
+    sec: "ch23.S09"
+    topic: "ch23-s09-queen-mary"
+    role: "term_anchor"
+    loc: "第23章 L235"
+    desc: "格林哈尔希对英国 20 世纪设计的判断：把\"现代风格的某些元素与更多的传统英国风格联合起来\"；玛丽女王号是最贵的样本。"
+    trans: {name_original: "English eclecticism", name_zh: "英国式的折中主义", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"提出者": "保罗·格林哈尔希", "内容": "现代元素 + 传统英国风格", "样本": "玛丽女王号"}
+    tags: [ch23, term, britain, design-theory]
+    rel:
+      - ["persons/paul-greenhalgh.md", "introduced_by", "这种风格反映了保罗·格林哈尔希所说的“英国式的折中主义”", "第23章 L235"]
+      - ["works/queen-mary.md", "exemplified_by", "设计师将现代风格的某些元素与更多的传统英国风格联合起来进行设计", "第23章 L235"]
+    note: "这是本章的总结性术语：英国现代设计的基本公式就是「折中」。参考文献 L375 格林哈尔希论文即此说来源。"
+
+  - slug: "paul-greenhalgh"
+    type: "person"
+    title: "保罗·格林哈尔希"
+    en: "Paul Greenhalgh"
+    sub_type: "design_historian"
+    sec: "ch23.S09"
+    topic: "ch23-s09-queen-mary"
+    role: "supporting_source"
+    loc: "第23章 L375"
+    desc: "设计史学家，提出「英国式折中主义」概念（论文《英国式折中主义：现代设计与民族意识（1870—1940）》）；本章两次引用他的判断。"
+    trans: {name_original: "Paul Greenhalgh", name_zh: "保罗·格林哈尔希", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "设计史学家", "概念": "英国式折中主义", "论文": "1870—1940 现代设计与民族意识"}
+    tags: [ch23, person, britain, historiography]
+    rel:
+      - ["terms/british-eclecticism.md", "introduced_by", "这种风格反映了保罗·格林哈尔希所说的“英国式的折中主义”", "第23章 L235"]
+      - ["works/wedgwood-beer-mug.md", "commentator_on", "设计史学家保罗·格林哈尔希（Paul Greenhalgh）认为", "第23章 L127"]
+    note: "他与休伊特是本章引用的两位当代学者，观点都被用来解释「英国为什么不像德国」。"
+
+  - slug: "orion-liner"
+    type: "work"
+    title: "「俄里翁」号"
+    en: "RMS Orion"
+    sub_type: "ocean_liner"
+    sec: "ch23.S09"
+    topic: "ch23-s09-orion"
+    role: "representative_work"
+    loc: "第23章 L243"
+    desc: "1935 年建成的东方航线客轮，由新西兰建筑师布莱恩·罗克设计室内；\"世界上第一艘装有空调设备的轮船\"，但空调只限餐厅。"
+    trans: {name_original: "RMS Orion", name_zh: "俄里翁号", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"建成": "1935", "公司": "安德森家族／东方航线", "设计": "布莱恩·罗克", "技术": "首艘装空调（限餐厅）"}
+    tags: [ch23, work, britain, ocean-liner]
+    rel:
+      - ["persons/brian-ororke.md", "created_by", "这两艘船的室内设计者是新西兰现代主义建筑师布莱恩·罗克（Brian O'Rorke, 1901—1974）", "第23章 L243"]
+      - ["institutions/edinburgh-weaving-company.md", "commissioned_by", "爱丁堡纺织厂为他们提供了地毯设计", "第23章 L243"]
+      - ["persons/mcknight-kauffer.md", "commissioned_by", "考福尔还设计了轮船的一些相关小件——招贴、邀请函和手册", "第23章 L243"]
+    note: "与玛丽女王号对照：一条是帝国展示，一条是移民运输，室内标准因此不同。"
+
+  - slug: "orcades-liner"
+    type: "work"
+    title: "「奥卡德斯」号"
+    en: "RMS Orcades"
+    sub_type: "ocean_liner"
+    sec: "ch23.S09"
+    topic: "ch23-s09-orion"
+    role: "representative_work"
+    loc: "第23章 L243"
+    desc: "1937 年建成的姊妹船，同样由罗克设计室内；与俄里翁号一起服务东方航线。"
+    trans: {name_original: "RMS Orcades", name_zh: "奥卡德斯号", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"建成": "1937", "航线": "东方航线", "设计": "布莱恩·罗克"}
+    tags: [ch23, work, britain, ocean-liner]
+    rel:
+      - ["persons/brian-ororke.md", "created_by", "前者完成于1935年，比“玛丽女王”早一年，而后者是在1937年建成", "第23章 L243"]
+      - ["works/orion-liner.md", "successor_of", "另外，有着现代室内设计风格的两艘轮船是“俄里翁（Orion）”和“奥卡德斯（Orcades）”", "第23章 L243"]
+    note: "两船同设计者、同航线，卡片分建以保留各自年份。"
+
+  - slug: "brian-ororke"
+    type: "person"
+    title: "布莱恩·罗克"
+    en: "Brian O'Rorke"
+    sub_type: "architect"
+    sec: "ch23.S09"
+    topic: "ch23-s09-orion"
+    role: "key_person"
+    loc: "第23章 L243"
+    desc: "新西兰现代主义建筑师，在伦敦建筑协会受训；为俄里翁号与奥卡德斯号设计室内，\"系统地使用了铬合金和人造树胶\"，并亲自设计家具。"
+    trans: {name_original: "Brian O'Rorke", name_zh: "布莱恩·罗克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1974", "国籍": "新西兰", "身份": "建筑师", "材料": "铬合金、胶木"}
+    tags: [ch23, person, britain, ocean-liner]
+    rel:
+      - ["works/orion-liner.md", "creator_of", "这两艘船的室内设计者是新西兰现代主义建筑师布莱恩·罗克（Brian O'Rorke, 1901—1974）", "第23章 L243"]
+      - ["works/orcades-liner.md", "creator_of", "而后者是在1937年建成", "第23章 L243"]
+    note: "他是本章继希玛耶夫、科茨之后第三位「移民现代主义者」，来自英联邦内部。"
+
+  - slug: "imperial-airways"
+    type: "institution"
+    title: "帝国航空"
+    en: "Imperial Airways"
+    sub_type: "airline"
+    sec: "ch23.S10"
+    topic: "ch23-s10-imperial-airways"
+    role: "key_institution"
+    loc: "第23章 L251"
+    desc: "1924 年由多家小航空公司合并而成，使命是\"在世界各个地方展现英国作为帝国的风范\"；1929 年开伦敦—卡拉奇航线，1937 年运邮 100 吨。"
+    trans: {name_original: "Imperial Airways", name_zh: "帝国航空", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1924", "使命": "展现帝国风范、发展贸易", "航线": "欧洲、中东、印度、非洲、澳洲", "1939": "并入 BOAC"}
+    tags: [ch23, institution, britain, aviation]
+    rel:
+      - ["works/short-s8-flying-boat.md", "commissioned_by", "其机型是由肖特兄弟公司（Short Brothers）生产的三个引擎的双翼飞机", "第23章 L251"]
+      - ["works/short-s23-flying-boat.md", "commissioned_by", "帝国航空公司发展了一种四引擎高双翼的飞机", "第23章 L253"]
+      - ["persons/theyre-lee-elliott.md", "commissioned_by", "这是由李-艾略特（Theyre Lee-Elliott, 1903—1988）进行设计的", "第23章 L265"]
+    note: "本章「国家工程」的第二组：航线本身就是帝国地图。"
+
+  - slug: "short-s8-flying-boat"
+    type: "work"
+    title: "肖特 S8 三引擎双翼机"
+    en: "Short S.8 Calcutta"
+    sub_type: "aircraft"
+    sec: "ch23.S10"
+    topic: "ch23-s10-imperial-airways"
+    role: "representative_work"
+    loc: "第23章 L251"
+    desc: "1929 年伦敦—卡拉奇航线使用的三引擎双翼飞船，由肖特兄弟公司生产；\"这就是航空公司首次航班『飞船』\"。"
+    trans: {name_original: "Short S.8", name_zh: "肖特 S8", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1929", "厂商": "肖特兄弟", "构型": "三引擎双翼飞船", "航线": "伦敦—卡拉奇"}
+    tags: [ch23, work, britain, aviation]
+    rel:
+      - ["institutions/short-brothers.md", "created_by", "其机型是由肖特兄弟公司（Short Brothers）生产的三个引擎的双翼飞机", "第23章 L251"]
+      - ["institutions/imperial-airways.md", "created_by", "航空公司在从伦敦到卡拉奇的航线上首次引进了这种服务", "第23章 L251"]
+      - ["works/short-s23-flying-boat.md", "successor_of", "肖特兄弟公司继续改进“飞船”系列航班", "第23章 L253"]
+    note: "原文只写「S8」，据型号史为 S.8 Calcutta；卡片注原名，正文按原文称 S8。"
+
+  - slug: "short-s23-flying-boat"
+    type: "work"
+    title: "肖特 S23 帝国飞船"
+    en: "Short S.23 Empire Flying Boat"
+    sub_type: "aircraft"
+    sec: "ch23.S10"
+    topic: "ch23-s10-flying-boats"
+    role: "representative_work"
+    loc: "第23章 L253"
+    desc: "1936 年的四引擎高双翼飞船，\"在当时被称为『世界上最为奢华的航班』\"；有舞会大厅、抽烟室、可躺座椅与软垫扶手（图 23.14）。"
+    trans: {name_original: "Short S.23 Empire", name_zh: "肖特 S23 帝国飞船", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1936", "构型": "四引擎高双翼", "设施": "舞会大厅、抽烟室、可躺座椅", "评价": "世界最奢华航班"}
+    tags: [ch23, work, britain, aviation]
+    rel:
+      - ["institutions/short-brothers.md", "created_by", "装备方面有众多周知的S23号帝国飞行体", "第23章 L253"]
+      - ["institutions/imperial-airways.md", "created_by", "到1936年，帝国航空公司发展了一种四引擎高双翼的飞机", "第23章 L253"]
+      - ["persons/susie-cooper.md", "associated_work", "航空公司委托苏西·库珀（Susie Cooper, 1902—1995）设计了一套独特的碗碟", "第23章 L255"]
+    note: "「飞船」既是机型也是空间类型：机舱按邮轮头等舱布置，是帝国想象的直接产物。"
+
+  - slug: "short-brothers"
+    type: "institution"
+    title: "肖特兄弟公司"
+    en: "Short Brothers"
+    sub_type: "aircraft_manufacturer"
+    sec: "ch23.S10"
+    topic: "ch23-s10-flying-boats"
+    role: "historical_context"
+    loc: "第23章 L251"
+    desc: "英国飞机制造商，帝国航空 S8 与 S23 飞船的制造者；\"继续改进『飞船』系列航班\"直到四引擎的 S23。"
+    trans: {name_original: "Short Brothers", name_zh: "肖特兄弟公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"行业": "飞机制造", "产品": "S8、S23 飞船", "客户": "帝国航空"}
+    tags: [ch23, institution, britain, aviation]
+    rel:
+      - ["works/short-s8-flying-boat.md", "creator_of", "其机型是由肖特兄弟公司（Short Brothers）生产的三个引擎的双翼飞机", "第23章 L251"]
+      - ["works/short-s23-flying-boat.md", "creator_of", "肖特兄弟公司继续改进“飞船”系列航班", "第23章 L253"]
+    note: "世界上最早的飞机制造公司之一，本章只记其与帝国航空的合作。"
+
+  - slug: "theyre-lee-elliott"
+    type: "person"
+    title: "李-艾略特"
+    en: "Theyre Lee-Elliott"
+    sub_type: "graphic_designer"
+    sec: "ch23.S10"
+    topic: "ch23-s10-air-posters"
+    role: "key_person"
+    loc: "第23章 L265"
+    desc: "英国平面设计师，帝国航空鸟形标志的作者；\"很受麦克莱特·考福尔作品的影响\"，把考福尔 1917 年海报《每日前锋报》中有棱角的鸟改造成企业标志（图 23.15）。"
+    trans: {name_original: "Theyre Lee-Elliott", name_zh: "李-艾略特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1988", "身份": "平面设计师", "作品": "帝国航空鸟形标志", "来源": "考福尔 1917 年海报"}
+    tags: [ch23, person, britain, graphic-design]
+    rel:
+      - ["institutions/imperial-airways.md", "contributor_to", "用一只快速飞行的鸟作为象征，这是由李-艾略特（Theyre Lee-Elliott, 1903—1988）进行设计的", "第23章 L265"]
+      - ["persons/mcknight-kauffer.md", "influenced_by", "这位艺术家很受麦克莱特·考福尔作品的影响", "第23章 L265"]
+    note: "标志不是原创图形，是一次「改编」：把先锋海报里的鸟抽出来做商标。"
+
+  - slug: "imperial-airways-bird-mark"
+    type: "work"
+    title: "帝国航空鸟形标志"
+    en: "Imperial Airways Bird Mark"
+    sub_type: "trademark"
+    sec: "ch23.S10"
+    topic: "ch23-s10-air-posters"
+    role: "representative_work"
+    loc: "第23章 L265"
+    desc: "李-艾略特设计的飞鸟符号，\"并且用在各种场合中\"（图 23.15）；它是英国航空业第一个成体系的企业标志。"
+    trans: {name_original: "Imperial Airways Bird Mark", name_zh: "帝国航空鸟形标志", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "李-艾略特", "年份": "1935 前后", "形态": "快速飞行的鸟", "应用": "各种场合"}
+    tags: [ch23, work, britain, trademark]
+    rel:
+      - ["persons/theyre-lee-elliott.md", "created_by", "它接受了符号设计，用一只快速飞行的鸟作为象征", "第23章 L265"]
+      - ["terms/corporate-image.md", "exemplified_by", "帝国航空所做的设计有些企业形象的味道", "第23章 L265"]
+    note: "与 ch17 的伦敦地铁圆标并列：英国两个最早的企业符号。"
+
+  - slug: "stuart-advertising"
+    type: "institution"
+    title: "斯图尔特广告公司"
+    en: "Stuart Advertising Agency Ltd."
+    sub_type: "advertising_agency"
+    sec: "ch23.S10"
+    topic: "ch23-s10-air-posters"
+    role: "historical_context"
+    loc: "第23章 L263"
+    desc: "伦敦最大的广告代理之一，\"至少负责了航空公司的一部分广告业务\"；帝国航空的海报多经其手。"
+    trans: {name_original: "Stuart Advertising Agency Ltd.", name_zh: "斯图尔特广告公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"性质": "广告代理", "规模": "伦敦最大之一", "客户": "帝国航空"}
+    tags: [ch23, institution, britain, advertising]
+    rel:
+      - ["institutions/imperial-airways.md", "commissioned_by", "斯图尔特广告公司（Stuart Advertising Agency Ltd）是伦敦最大的代理公司之一", "第23章 L263"]
+    note: "与 W.S. 克洛福德并列，是本章两大广告代理之一。"
+
+  - slug: "hal-woolf"
+    type: "person"
+    title: "哈尔·伍尔夫"
+    en: "Hal Woolf"
+    sub_type: "illustrator"
+    sec: "ch23.S10"
+    topic: "ch23-s10-air-posters"
+    role: "historical_context"
+    loc: "第23章 L275"
+    desc: "插图画家，其帝国航空招贴描绘\"一群面带微笑的非洲人身穿本国服饰，正在欢迎他们身后停落飞机上下来的游客\"——帝国主义愿景的典型图像。"
+    trans: {name_original: "Hal Woolf", name_zh: "哈尔·伍尔夫", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1962", "身份": "插图画家", "客户": "帝国航空", "图像": "微笑的非洲人迎接游客"}
+    tags: [ch23, person, britain, illustration]
+    rel:
+      - ["institutions/imperial-airways.md", "contributor_to", "正如插画家哈尔·伍尔夫（Hal Woolf, 1902—1962）在其招贴作品中描绘的", "第23章 L275"]
+      - ["terms/colonial-imagery.md", "instantiates", "但这也强化了一种帝国主义愿景", "第23章 L275"]
+    note: "这张海报是本章「帝国作为设计内容」的最后一处证据，与 S01 的互补经济首尾呼应。"
+
+  - slug: "imperial-airways-exhibition-1935"
+    type: "event"
+    title: "「帝国航空」巡回展（1935）"
+    en: "Imperial Airways Exhibition, 1935"
+    sub_type: "exhibition"
+    sec: "ch23.S10"
+    topic: "ch23-s10-air-posters"
+    role: "evidence_event"
+    loc: "第23章 L263"
+    desc: "莫霍利-纳吉 1935 年为帝国航空设计的大型展览，\"在各个场地几乎展示了两年，最后一场展览地点是在一辆行驶的铁轨车上\"。"
+    trans: {name_original: "Imperial Airways Exhibition", name_zh: "帝国航空展", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "莫霍利-纳吉", "年份": "1935", "时长": "近两年", "末场": "行驶的铁轨车"}
+    tags: [ch23, event, britain, exhibition]
+    rel:
+      - ["persons/moholy-nagy.md", "operated_by", "航空公司聘用了先锋艺术家和包豪斯前教师拉兹洛·莫霍利-纳吉", "第23章 L263"]
+      - ["institutions/imperial-airways.md", "hosted_by", "他设计了一场大型展览，名称为“帝国航空”", "第23章 L263"]
+    note: "包豪斯人把展览设计带进英国企业宣传，这是本章「移民」主题的最后一例。"
+
+  - slug: "british-overseas-airways-corporation"
+    type: "institution"
+    title: "英国海外航空公司（BOAC）"
+    en: "British Overseas Airways Corporation"
+    sub_type: "airline"
+    sec: "ch23.S10"
+    topic: "ch23-s10-imperial-airways"
+    role: "historical_context"
+    loc: "第23章 L255"
+    desc: "1939 年由帝国航空与英国航空有限责任公司合并、在政府管理下成立；\"这使英国成为支持自身国度民族航空的第一大力量\"。"
+    trans: {name_original: "British Overseas Airways Corporation", name_zh: "英国海外航空公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1939", "组成": "帝国航空 + 英国航空", "性质": "政府管理", "后身": "British Airways"}
+    tags: [ch23, institution, britain, aviation]
+    rel:
+      - ["institutions/imperial-airways.md", "merged_into", "1939年它和帝国航空合并，并一起成立了由政府管理下的英国海外航空公司", "第23章 L255"]
+    note: "英国航空业从「帝国」到「海外」的改名，本身就是帝国解体的预告。"

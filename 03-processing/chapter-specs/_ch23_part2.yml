@@ -1,0 +1,553 @@
+  - slug: "waring-and-gillow"
+    type: "institution"
+    title: "华林 & 吉洛公司"
+    en: "Waring & Gillow"
+    sub_type: "furniture_manufacturer"
+    sec: "ch23.S03"
+    topic: "ch23-s03-waring-gillow"
+    role: "key_institution"
+    loc: "第23章 L65"
+    desc: "伦敦家具制造商，专为轮船、酒店、使馆与私人供应昂贵家具；1928 年设现代艺术工作室，由塞吉·希玛耶夫主持，并在伦敦展厅办了一场 68 间展位的「现代艺术展」。"
+    trans: {name_original: "Waring & Gillow", name_zh: "华林 & 吉洛公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"行业": "高档家具", "客户": "轮船、酒店、使馆、私人", "1928": "设现代艺术工作室", "展览": "68 间展位的「现代艺术展」"}
+    tags: [ch23, institution, britain, furniture]
+    rel:
+      - ["persons/serge-chermayeff.md", "commissioned_by", "一位名叫塞吉·希玛耶夫（Serge Chermayeff, 1900—1996）的俄国人加入这家公司，成为其新成立的现代艺术工作室的负责人", "第23章 L65"]
+      - ["persons/paul-follot.md", "associated_person", "与保罗·福洛（Paul Follot, 1877—1941）一起，希玛耶夫于在华林&吉洛公司的伦敦展厅里组织了一场大型的“现代艺术展”", "第23章 L65"]
+      - ["events/waring-gillow-modern-art-exhibition-1928.md", "host_of", "华林&吉洛公司在伦敦展厅有68间展位，这次展览拓展了英国公众的视野", "第23章 L65"]
+    note: "法国装饰艺术进入英国的主要商业通道；它卖的不是现代主义，是「赶上法国工作室的奢侈品风格」。"
+
+  - slug: "waring-gillow-modern-art-exhibition-1928"
+    type: "event"
+    title: "华林 & 吉洛「现代艺术展」（1928）"
+    en: "Waring & Gillow Modern Art Exhibition, 1928"
+    sub_type: "exhibition"
+    sec: "ch23.S03"
+    topic: "ch23-s03-waring-gillow"
+    role: "evidence_event"
+    loc: "第23章 L63"
+    desc: "伦敦展厅内 68 间展位的法国现代室内展，含福洛组合的十间房与希玛耶夫工作室的十间房；它\"拓展了英国公众的视野，广泛地介绍了法国现代风格\"。"
+    trans: {name_original: "Modern Art Exhibition", name_zh: "现代艺术展", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1928", "地点": "华林 & 吉洛伦敦展厅", "规模": "68 间展位", "内容": "两组十间房系列"}
+    tags: [ch23, event, britain, exhibition]
+    rel:
+      - ["institutions/waring-and-gillow.md", "hosted_by", "华林&吉洛公司在伦敦展厅有68间展位", "第23章 L65"]
+      - ["persons/serge-chermayeff.md", "operated_by", "希玛耶夫于在华林&吉洛公司的伦敦展厅里组织了一场大型的“现代艺术展”", "第23章 L65"]
+      - ["events/exposition-1925.md", "successor_of", "恰好就在法国博览会展会的一年之后", "第23章 L63"]
+    note: "它与工艺美术协会的展览不同：明确不取悦平民，直接对准奢侈品客户。"
+
+  - slug: "heal-ebony-furniture"
+    type: "work"
+    title: "希尔家黑檀乌木家具系列"
+    en: "Heal & Sons Ebony Furniture"
+    sub_type: "furniture_series"
+    sec: "ch23.S03"
+    topic: "ch23-s03-heal"
+    role: "representative_work"
+    loc: "第23章 L63"
+    desc: "1926 年安布罗斯·希尔为中层阶级引进的黑檀乌木家具系列；受尔曼奢侈风格影响，但由 J.F. 约翰逊\"变换成较为沉重块面的风格，这样更加迎合英国人的品位\"。"
+    trans: {name_original: "Ebony Furniture", name_zh: "黑檀乌木家具", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "安布罗斯·希尔、J.F. 约翰逊", "年份": "1926", "影响源": "雅克·埃米尔·尔曼", "改造": "轻奢变为沉重块面"}
+    tags: [ch23, work, britain, furniture]
+    rel:
+      - ["institutions/heal-and-sons.md", "created_by", "安布罗斯·希尔（Ambrose Heal, 1872—1959）为当时的中产阶级引进了一系列黑檀乌木家具", "第23章 L63"]
+      - ["persons/ambrose-heal.md", "creator_of", "安布罗斯·希尔（Ambrose Heal, 1872—1959）为当时的中产阶级引进了一系列黑檀乌木家具", "第23章 L63"]
+      - ["terms/art-deco.md", "derived_from", "这些设计受法国家具设计师雅克·埃米尔·尔曼（Jacques Émile Ruhlmann）奢侈风格的影响", "第23章 L63"]
+    note: "英国对法国装饰艺术的第一层过滤：把轻奢压成块面，好让中产接受。"
+
+  - slug: "serge-chermayeff"
+    type: "person"
+    title: "塞吉·希玛耶夫"
+    en: "Serge Chermayeff"
+    sub_type: "designer"
+    sec: "ch23.S03"
+    topic: "ch23-s03-waring-gillow"
+    role: "key_person"
+    loc: "第23章 L65"
+    desc: "俄裔英国设计师，童年到英国；1928 年主持华林 & 吉洛现代艺术工作室，是\"英国的第一位设计不锈钢家具给室内使用的设计师\"；1932 年创办普兰公司，1940 年移民美国。"
+    trans: {name_original: "Serge Chermayeff", name_zh: "塞吉·希玛耶夫", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1996", "出身": "俄国，童年赴英", "机构": "华林&吉洛、普兰、BBC 广播大厦", "移民": "1940 年赴美"}
+    tags: [ch23, person, britain, furniture]
+    rel:
+      - ["institutions/waring-and-gillow.md", "member_of", "成为其新成立的现代艺术工作室的负责人", "第23章 L65"]
+      - ["works/steel-tub-chair.md", "creator_of", "同一年，希玛耶夫与保罗·福洛设计了一对钢管椅和桌子", "第23章 L69"]
+      - ["institutions/plan-ltd.md", "creator_of", "1932年，塞吉·希玛耶夫成立了普兰有限责任公司", "第23章 L105"]
+      - ["institutions/british-broadcasting-corporation.md", "contributor_to", "并介绍塞吉·希玛耶夫和建筑师威尔斯·科茨（Wells Coates, 1895—1958）来到公司", "第23章 L73"]
+    note: "本章的「进口现代主义」第一人：先带来不锈钢，再带来销售模型，最后把位置让给德国移民。"
+
+  - slug: "steel-tub-chair"
+    type: "work"
+    title: "希玛耶夫与福洛的钢管椅"
+    en: "Tubular Steel Chair and Table"
+    sub_type: "furniture"
+    sec: "ch23.S03"
+    topic: "ch23-s03-steel-furniture"
+    role: "representative_work"
+    loc: "第23章 L69"
+    desc: "1930 年希玛耶夫与保罗·福洛设计的一对钢管椅和桌子，由华林 & 吉洛生产；\"直接为高层次客户服务\"，不像索耐特那样面向大众市场。"
+    trans: {name_original: "Tubular Steel Chair", name_zh: "钢管椅", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "希玛耶夫、保罗·福洛", "年份": "1930", "生产": "华林 & 吉洛", "客户": "高层次客户"}
+    tags: [ch23, work, britain, furniture]
+    rel:
+      - ["persons/serge-chermayeff.md", "created_by", "同一年，希玛耶夫与保罗·福洛设计了一对钢管椅和桌子", "第23章 L69"]
+      - ["persons/paul-follot.md", "created_by", "希玛耶夫与保罗·福洛设计了一对钢管椅和桌子", "第23章 L69"]
+      - ["institutions/thonet.md", "influenced_by", "不像索耐特公司（Thonet）那样在德国主要生产钢制家具", "第23章 L69"]
+    note: "与索耐特的对照是本节的关键：同样的材料，一个做奢侈品，一个做大众品。"
+
+  - slug: "practical-equipment"
+    type: "institution"
+    title: "实用家具有限责任公司（P.E.L.）"
+    en: "Practical Equipment Ltd."
+    sub_type: "furniture_manufacturer"
+    sec: "ch23.S03"
+    topic: "ch23-s03-steel-furniture"
+    role: "key_institution"
+    loc: "第23章 L71"
+    desc: "英国最成功的钢管家具厂，\"远胜过其作为『P.E.L』的名声\"；1931—1933 年聘用伯纳德设计椅子，最重要的订单来自 BBC 广播大厦。"
+    trans: {name_original: "Practical Equipment Ltd.", name_zh: "实用家具有限责任公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"行业": "钢管家具", "设计师": "奥利弗·伯纳德", "关键订单": "BBC 广播大厦", "产品": "SP4B 扶手椅、RP6 标准椅"}
+    tags: [ch23, institution, britain, furniture]
+    rel:
+      - ["persons/oliver-bernard.md", "commissioned_by", "最初，这个公司雇用剧场影院设计师奥利弗·柏西·伯纳德（Oliver Percy Bernard, 1881—1939）来设计椅子", "第23章 L71"]
+      - ["works/sp4b-armchair.md", "creator_of", "在SP4B扶手椅中，伯纳德采用绿色人造皮", "第23章 L71"]
+      - ["works/rp6-chair.md", "creator_of", "广播大厦购买了大量的来自 P.E.L. 的 RP6 标准形式的椅子", "第23章 L75"]
+    note: "英国钢管家具的国产化主体；BBC 的「只采购英国产品」政策给了它垄断机会。"
+
+  - slug: "oliver-bernard"
+    type: "person"
+    title: "奥利弗·柏西·伯纳德"
+    en: "Oliver Percy Bernard"
+    sub_type: "designer"
+    sec: "ch23.S03"
+    topic: "ch23-s03-steel-furniture"
+    role: "key_person"
+    loc: "第23章 L71"
+    desc: "剧场与影院设计师，1931—1933 年为 P.E.L. 设计椅子；SP4B 扶手椅用绿色人造皮与钢管结构，是他把舞台经验转成家具的产物。"
+    trans: {name_original: "Oliver Percy Bernard", name_zh: "奥利弗·柏西·伯纳德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1881—1939", "身份": "剧场影院设计师", "机构": "P.E.L.", "代表作": "SP4B 扶手椅"}
+    tags: [ch23, person, britain, furniture]
+    rel:
+      - ["institutions/practical-equipment.md", "contributor_to", "1931年至1933年，在这位设计师加盟P.E.L.期间，这种椅子很多也被投入生产", "第23章 L71"]
+      - ["works/sp4b-armchair.md", "creator_of", "在SP4B扶手椅中，伯纳德采用绿色人造皮——一种人造塑料——设计了一套软椅", "第23章 L71"]
+    note: "剧场设计师进入工业家具，是英国 1930 年代常见的转行路径（与莫里从建筑转设计同型）。"
+
+  - slug: "sp4b-armchair"
+    type: "work"
+    title: "SP4B 扶手椅"
+    en: "SP4B Armchair"
+    sub_type: "furniture"
+    sec: "ch23.S03"
+    topic: "ch23-s03-steel-furniture"
+    role: "representative_work"
+    loc: "第23章 L71"
+    desc: "伯纳德为 P.E.L. 设计的钢管软椅：绿色人造皮包覆、钢管结构支撑，框架模型由德国勒克哈特兄弟公司供应。"
+    trans: {name_original: "SP4B Armchair", name_zh: "SP4B 扶手椅", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "奥利弗·伯纳德", "生产": "P.E.L.", "材料": "钢管、绿色人造皮", "框架": "勒克哈特兄弟公司"}
+    tags: [ch23, work, britain, furniture]
+    rel:
+      - ["persons/oliver-bernard.md", "created_by", "在SP4B扶手椅中，伯纳德采用绿色人造皮", "第23章 L71"]
+      - ["institutions/practical-equipment.md", "created_by", "P.E.L.原本是想让传统的扶手椅使用钢制结构之后变得更加舒适", "第23章 L71"]
+    note: "「传统扶手椅 + 钢管结构」——英国式妥协的物证：形式没变，骨架换了。"
+
+  - slug: "rp6-chair"
+    type: "work"
+    title: "RP6 标准椅"
+    en: "RP6 Chair"
+    sub_type: "furniture"
+    sec: "ch23.S03"
+    topic: "ch23-s03-bbc"
+    role: "representative_work"
+    loc: "第23章 L75"
+    desc: "P.E.L. 为广播大厦供应的标准钢管椅；BBC 从奥地利设计师布鲁诺·波洛克处购买版权，以便\"独自有权使用这款椅子\"。"
+    trans: {name_original: "RP6 Chair", name_zh: "RP6 标准椅", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生产": "P.E.L.", "版权": "布鲁诺·波洛克", "客户": "BBC 广播大厦", "性质": "标准件"}
+    tags: [ch23, work, britain, furniture]
+    rel:
+      - ["institutions/practical-equipment.md", "created_by", "广播大厦购买了大量的来自 P.E.L. 的 RP6 标准形式的椅子", "第23章 L75"]
+      - ["persons/bruno-pollock.md", "creator_of", "也从奥地利设计师布鲁诺·波洛克（Bruno Pollock，生卒不详）那里购买了这款椅子的版权", "第23章 L75"]
+      - ["works/broadcasting-house.md", "location_of", "在 BBC，他们的任务是为办公室布置家具", "第23章 L75"]
+    note: "版权买断使 BBC 获得独占权，这是「标准件 + 排他授权」的早期案例。"
+
+  - slug: "bruno-pollock"
+    type: "person"
+    title: "布鲁诺·波洛克"
+    en: "Bruno Pollock"
+    sub_type: "designer"
+    sec: "ch23.S03"
+    topic: "ch23-s03-bbc"
+    role: "historical_context"
+    loc: "第23章 L75"
+    desc: "奥地利设计师，RP6 椅的设计者；BBC 向 P.E.L. 采购时一并买下版权。原文未给生卒。"
+    trans: {name_original: "Bruno Pollock", name_zh: "布鲁诺·波洛克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"国籍": "奥地利", "身份": "设计师", "作品": "RP6 椅", "生卒": "原文作「生卒不详」"}
+    tags: [ch23, person, britain, furniture]
+    rel:
+      - ["works/rp6-chair.md", "creator_of", "也从奥地利设计师布鲁诺·波洛克（Bruno Pollock，生卒不详）那里购买了这款椅子的版权", "第23章 L75"]
+    note: "只在版权交易中出现一次，但正是这种「买版权」让英国工厂拿到可复制的标准件。"
+
+  - slug: "george-val-myer"
+    type: "person"
+    title: "乔治·瓦尔·迈尔"
+    en: "George Val Myer"
+    sub_type: "architect"
+    sec: "ch23.S03"
+    topic: "ch23-s03-bbc"
+    role: "key_person"
+    loc: "第23章 L73"
+    desc: "澳大利亚裔英国建筑师，广播大厦的设计者（1932 完工）；BBC 聘他为「装饰顾问」，负责包括广播工作室装备在内的全部室内设计。"
+    trans: {name_original: "George Val Myer", name_zh: "乔治·瓦尔·迈尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1959", "出身": "澳大利亚移民", "身份": "建筑师", "职务": "BBC 装饰顾问", "作品": "广播大厦（1932）"}
+    tags: [ch23, person, britain, architecture]
+    rel:
+      - ["works/broadcasting-house.md", "creator_of", "这是由乔治·瓦尔·迈尔（George Val Myer, 1883—1959）来进行设计的，完工于1932年", "第23章 L73"]
+      - ["institutions/british-broadcasting-corporation.md", "member_of", "BBC雇用了一位澳大利亚的名叫乔治·瓦尔·迈尔的年轻建筑设计师作为公司的“装饰顾问”", "第23章 L73"]
+      - ["institutions/twentieth-century-group.md", "creator_of", "1930年，为了促进英国现代建筑与设计，他们三个成立“二十世纪团体”", "第23章 L73"]
+    note: "注意原文说他是「年轻建筑设计师」，但其生年 1883 已近五十——原文如此。"
+
+  - slug: "broadcasting-house"
+    type: "work"
+    title: "广播大厦"
+    en: "Broadcasting House"
+    sub_type: "building"
+    sec: "ch23.S03"
+    topic: "ch23-s03-bbc"
+    role: "representative_work"
+    loc: "第23章 L73"
+    desc: "BBC 新总部，1932 年完工；室内设计由迈尔、希玛耶夫、科茨与麦格拉斯完成，\"比其室外设计更具有冒险性\"，把形式与技术创新融为一体。"
+    trans: {name_original: "Broadcasting House", name_zh: "广播大厦", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "乔治·瓦尔·迈尔", "完工": "1932", "室内": "希玛耶夫、科茨、麦格拉斯", "评价": "室内比室外更具冒险性"}
+    tags: [ch23, work, britain, architecture]
+    rel:
+      - ["persons/george-val-myer.md", "created_by", "这是由乔治·瓦尔·迈尔（George Val Myer, 1883—1959）来进行设计的，完工于1932年", "第23章 L73"]
+      - ["institutions/british-broadcasting-corporation.md", "commissioned_by", "P.E.L. 早期最重要的订单来自英国广播公司的新总部大楼即广播大厦的设计", "第23章 L73"]
+      - ["persons/wells-coates.md", "contributor_to", "麦格拉斯、希玛耶夫和科茨也为工作室和办公室设计家具、住宅电话、信号灯、麦克风架和指引标志", "第23章 L77"]
+    note: "原文的判断值得记：这是「政府行为项目」，对国内家具市场「并没有多大作为」（L91）。"
+
+  - slug: "british-broadcasting-corporation"
+    type: "institution"
+    title: "英国广播公司（BBC）"
+    en: "British Broadcasting Corporation"
+    sub_type: "broadcaster"
+    sec: "ch23.S03"
+    topic: "ch23-s03-bbc"
+    role: "key_institution"
+    loc: "第23章 L81"
+    desc: "英国公共广播机构；1930 年代它既是现代室内设计的最大委托方之一，也是「优秀设计」话语最重要的传播渠道（1933 年「设计与现代生活」系列谈话）。"
+    trans: {name_original: "British Broadcasting Corporation", name_zh: "英国广播公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"性质": "公共广播", "委托": "广播大厦室内", "传播": "「设计与现代生活」谈话 1933", "采购政策": "只用英国产品"}
+    tags: [ch23, institution, britain, broadcasting]
+    rel:
+      - ["works/broadcasting-house.md", "commissioned_by", "P.E.L. 早期最重要的订单来自英国广播公司的新总部大楼即广播大厦的设计", "第23章 L73"]
+      - ["events/design-and-modern-life-talks.md", "host_of", "BBC还在其广播节目中开办了“设计与现代生活”的系列收音机谈话节目", "第23章 L81"]
+      - ["institutions/practical-equipment.md", "commissioned_by", "由于 BBC 只采购使用英国人自己的产品", "第23章 L75"]
+    note: "BBC 的双重身份是本章的枢纽：它同时是买主与喉舌。"
+
+  - slug: "twentieth-century-group"
+    type: "institution"
+    title: "二十世纪团体"
+    en: "Twentieth Century Group"
+    sub_type: "design_group"
+    sec: "ch23.S03"
+    topic: "ch23-s03-bbc"
+    role: "key_institution"
+    loc: "第23章 L73"
+    desc: "1930 年由迈尔、希玛耶夫、科茨三人成立，目的是\"促进英国现代建筑与设计\"。"
+    trans: {name_original: "Twentieth Century Group", name_zh: "二十世纪团体", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1930", "成员": "迈尔、希玛耶夫、科茨", "目标": "促进现代建筑与设计"}
+    tags: [ch23, institution, britain, modernism]
+    rel:
+      - ["persons/george-val-myer.md", "created_by", "1930年，为了促进英国现代建筑与设计，他们三个成立“二十世纪团体”（Twentieth Century Group）", "第23章 L73"]
+      - ["persons/serge-chermayeff.md", "member_of", "他们三个成立“二十世纪团体”（Twentieth Century Group）", "第23章 L73"]
+      - ["persons/wells-coates.md", "member_of", "他们三个成立“二十世纪团体”（Twentieth Century Group）", "第23章 L73"]
+    note: "英国现代主义组织化的第一步；1933 年之后它的功能被 MARS 与第一单元分担。"
+
+  - slug: "wells-coates"
+    type: "person"
+    title: "威尔斯·科茨"
+    en: "Wells Coates"
+    sub_type: "architect"
+    sec: "ch23.S03"
+    topic: "ch23-s03-bbc"
+    role: "key_person"
+    loc: "第23章 L73"
+    desc: "加拿大裔英国建筑师与工业设计师，广播大厦室内设计的主将；有工程学背景，设计悬浮麦克风、控制系统与钢管家具；1933 年与普里查德创办 Isokon，设计朗街公寓。"
+    trans: {name_original: "Wells Coates", name_zh: "威尔斯·科茨", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1958", "出身": "加拿大", "身份": "建筑师、工业设计师", "机构": "二十世纪团体、Isokon、MARS、第一单元"}
+    tags: [ch23, person, britain, modernism]
+    rel:
+      - ["works/broadcasting-house.md", "contributor_to", "并介绍塞吉·希玛耶夫和建筑师威尔斯·科茨（Wells Coates, 1895—1958）来到公司", "第23章 L73"]
+      - ["works/suspended-microphone.md", "creator_of", "他所设计的麦克风，后来成为BBC使用的标准麦克风", "第23章 L77"]
+      - ["institutions/isokon.md", "creator_of", "1933年，普里查德和威尔斯·科茨成立了一个建筑公司", "第23章 L95"]
+      - ["works/lawn-road-flats.md", "creator_of", "很快被纳入公司的第一个大项目朗街公寓（Lawn Road Flats）中", "第23章 L95"]
+      - ["institutions/unit-one.md", "member_of", "成员中还有画家本·尼克尔森（Ben Nicholson, 1894—1982）", "第23章 L97"]
+    note: "本章出现频率最高的设计师：广播大厦、Isokon、朗街公寓、MARS、第一单元都由他串起。"
+
+  - slug: "suspended-microphone"
+    type: "work"
+    title: "BBC 悬浮麦克风"
+    en: "Suspended Microphone"
+    sub_type: "equipment"
+    sec: "ch23.S03"
+    topic: "ch23-s03-bbc"
+    role: "representative_work"
+    loc: "第23章 L77"
+    desc: "科茨设计的铝合金悬挂装置：麦克风悬在平衡仪上，\"可以在工作室中的任何部分自由移动\"，后来成为 BBC 的标准麦克风。"
+    trans: {name_original: "Suspended Microphone", name_zh: "悬浮麦克风", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "威尔斯·科茨", "材料": "铝合金", "原理": "平衡仪悬挂", "地位": "BBC 标准设备"}
+    tags: [ch23, work, britain, equipment]
+    rel:
+      - ["persons/wells-coates.md", "created_by", "他所设计的麦克风，后来成为BBC使用的标准麦克风", "第23章 L77"]
+      - ["institutions/british-broadcasting-corporation.md", "commissioned_by", "他也可以设计悬浮的麦克风，一个能够放置在墙上旋转的铝合金装置", "第23章 L77"]
+    note: "广播设备被当成设计对象，这是「机构内部标准」的典型产物。"
+
+  - slug: "raymond-mcgrath"
+    type: "person"
+    title: "雷蒙德·麦格拉斯"
+    en: "Raymond McGrath"
+    sub_type: "architect"
+    sec: "ch23.S03"
+    topic: "ch23-s03-bbc"
+    role: "historical_context"
+    loc: "第23章 L77"
+    desc: "广播大厦室内设计三人组之一，后主要转向建筑设计，是三人中最早离开产品设计的一位。"
+    trans: {name_original: "Raymond McGrath", name_zh: "雷蒙德·麦格拉斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "建筑师", "机构": "广播大厦项目", "后向": "转向建筑设计"}
+    tags: [ch23, person, britain, architecture]
+    rel:
+      - ["works/broadcasting-house.md", "contributor_to", "麦格拉斯、希玛耶夫和科茨也为工作室和办公室设计家具", "第23章 L77"]
+      - ["persons/wells-coates.md", "associated_person", "即成功完成BBC室内设计的三位设计师麦格拉斯、科茨和希玛耶夫", "第23章 L93"]
+    note: "原文未给生卒；只记他与另外两人的分工差异。"
+
+  - slug: "steel-tubular-furniture"
+    type: "term"
+    title: "钢管家具"
+    en: "Tubular Steel Furniture"
+    sub_type: "furniture_type"
+    sec: "ch23.S03"
+    topic: "ch23-s03-steel-furniture"
+    role: "term_anchor"
+    loc: "第23章 L69"
+    desc: "1920 年代末进入英国的家具类型；公众最初\"认为钢制家具只是适用于医院或办公室\"，1930 年还被讥为\"煤气管道之类才用的材料\"。"
+    trans: {name_original: "tubular steel furniture", name_zh: "钢管家具", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"进入英国": "1927 年斯图加特展之后", "公众印象": "医院、办公室、煤气管道", "转折": "1929 年索耐特伦敦展厅"}
+    tags: [ch23, term, britain, furniture]
+    rel:
+      - ["institutions/thonet.md", "popularized_by", "当索耐特公司在英国伦敦开了一家展厅之后，钢制家具在英国获得更加广泛的注意力", "第23章 L69"]
+      - ["works/steel-tub-chair.md", "exemplified_by", "同一年，希玛耶夫与保罗·福洛设计了一对钢管椅和桌子", "第23章 L69"]
+      - ["works/sp4b-armchair.md", "exemplified_by", "P.E.L.原本是想让传统的扶手椅使用钢制结构之后变得更加舒适", "第23章 L71"]
+    note: "材料先于趣味被接受：讥讽与采用发生在同一年（1930）。"
+
+  - slug: "gorrell-report"
+    type: "publication"
+    title: "《优秀设计与日常用品的生产与展览》（戈雷尔报告）"
+    en: "The Gorrell Report"
+    sub_type: "government_report"
+    sec: "ch23.S04"
+    topic: "ch23-s04-gorrell"
+    role: "source_publication"
+    loc: "第23章 L83"
+    desc: "1932 年英国商业部发布的报告，由洛德·戈雷尔主持；它\"特别力推和鼓励优秀设计\"，建议通过更多展览、重视艺术教育与激励制造商使用工业设计师来提升设计水平。"
+    trans: {name_original: "Report on the Production and Exhibition of Good Design", name_zh: "《优秀设计与日常用品的生产与展览》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"发布": "1932，商业部", "主持": "洛德·戈雷尔", "建议": "展览、艺术教育、雇佣工业设计师", "结果": "1933 年艺术与工业委员会"}
+    tags: [ch23, publication, britain, design-policy]
+    rel:
+      - ["persons/lord-gorrell.md", "authored_by", "这项报告是洛德·戈雷尔（Lord Gorrell）主持的，因而后来被称为“戈雷尔报告”", "第23章 L83"]
+      - ["institutions/council-for-art-and-industry.md", "predecessor_of", "这项报告的一个结果，就是促成商业部 1933 年成立了艺术与工业委员会", "第23章 L83"]
+    note: "英国设计政策的起点；注意它由商业部而非教育部发布——设计被当作贸易问题。"
+
+  - slug: "lord-gorrell"
+    type: "person"
+    title: "洛德·戈雷尔"
+    en: "Lord Gorrell"
+    sub_type: "civil_servant"
+    sec: "ch23.S04"
+    topic: "ch23-s04-gorrell"
+    role: "historical_context"
+    loc: "第23章 L83"
+    desc: "主持 1932 年商业部设计报告，报告因此得名「戈雷尔报告」。原文未给生卒与全名。"
+    trans: {name_original: "Lord Gorrell", name_zh: "洛德·戈雷尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "英国官员", "成果": "戈雷尔报告（1932）", "部门": "商业部"}
+    tags: [ch23, person, britain, design-policy]
+    rel:
+      - ["publications/gorrell-report.md", "author_of", "这项报告是洛德·戈雷尔（Lord Gorrell）主持的", "第23章 L83"]
+    note: "只作为报告署名者出现，不展开生平。"
+
+  - slug: "council-for-art-and-industry"
+    type: "institution"
+    title: "艺术与工业委员会"
+    en: "Council for Art and Industry"
+    sub_type: "government_body"
+    sec: "ch23.S04"
+    topic: "ch23-s04-gorrell"
+    role: "key_institution"
+    loc: "第23章 L83"
+    desc: "1933 年由商业部成立、皮克任主席的设计促进机构；成员含实业家、设计师与批评家，\"其中只有一个是女性\"；无年度资助，只能按项目向政府申请经费。"
+    trans: {name_original: "Council for Art and Industry", name_zh: "艺术与工业委员会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1933", "主席": "弗兰克·皮克", "资助": "无年度拨款，按项目申请", "地位": "最早由政府任命的设计促进组织之一"}
+    tags: [ch23, institution, britain, design-policy]
+    rel:
+      - ["persons/frank-pick.md", "operated_by", "艺术与工业委员会是由弗兰克·皮克作为主席领导的", "第23章 L83"]
+      - ["publications/gorrell-report.md", "derived_from", "这项报告的一个结果，就是促成商业部 1933 年成立了艺术与工业委员会", "第23章 L83"]
+      - ["institutions/deutscher-werkbund.md", "associated_institution", "跟不依赖于德国政府的德意志工艺联盟（Deutscher Werkbund）不一样", "第23章 L83"]
+    note: "「政府设立、不给钱」是它最英国的地方：权威有，资源没有。"
+
+  - slug: "dorland-hall-exhibition-1933"
+    type: "event"
+    title: "多兰大厅英国工业艺术展（1933）"
+    en: "Dorland Hall Exhibition, 1933"
+    sub_type: "exhibition"
+    sec: "ch23.S04"
+    topic: "ch23-s04-dorland"
+    role: "evidence_event"
+    loc: "第23章 L85"
+    desc: "戈雷尔报告推动下举办的大型展览，焦点是室内艺术；从奥利弗·希尔的玻璃家具到科茨的「最低限度平面」，现代设计的支持者在这里集体亮相。"
+    trans: {name_original: "Dorland Hall Exhibition", name_zh: "多兰大厅展", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1933", "地点": "伦敦多兰大厅", "焦点": "室内艺术", "参与者": "希尔、希玛耶夫、科茨"}
+    tags: [ch23, event, britain, exhibition]
+    rel:
+      - ["institutions/council-for-art-and-industry.md", "associated_institution", "1933年，通过戈雷尔报告的努力，一些致力于设计推广的群体在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览", "第23章 L85"]
+      - ["persons/oliver-hill.md", "contributor_to", "奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司（Pilkington Brothers）设计了一件法国现代风格的玻璃家具", "第23章 L85"]
+      - ["terms/minimum-plan.md", "exemplified_by", "科茨的“最低限度平面”设计原则是为了迎合高层次消费者的一个版本", "第23章 L85"]
+    note: "它与柏林顿宫展共同构成本章「展览失败」的两次证据。"
+
+  - slug: "burlington-house-exhibition-1935"
+    type: "event"
+    title: "「工业中的英国艺术」展（1935）"
+    en: "British Art in Industry, 1935"
+    sub_type: "exhibition"
+    sec: "ch23.S04"
+    topic: "ch23-s04-dorland"
+    role: "evidence_event"
+    loc: "第23章 L85"
+    desc: "在柏林顿宫举行、由皇家艺术研究院与皇家艺术学会赞助的展览；\"批评家认为该展览展出的作品很独特，只是有的作品构思比较差\"。"
+    trans: {name_original: "British Art in Industry", name_zh: "工业中的英国艺术", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1935", "地点": "柏林顿宫", "赞助": "皇家艺术研究院、皇家艺术学会", "评价": "独特但构思较差"}
+    tags: [ch23, event, britain, exhibition]
+    rel:
+      - ["institutions/royal-academy.md", "hosted_by", "这是由皇家艺术研究院和柏林顿议会的英国皇家艺术学会（Royal Academy and the Royal Society of Arts）赞助的", "第23章 L85"]
+      - ["institutions/royal-society-of-arts.md", "hosted_by", "皇家艺术研究院和柏林顿议会的英国皇家艺术学会", "第23章 L85"]
+      - ["events/dorland-hall-exhibition-1933.md", "successor_of", "1933 年的多兰大厅展（Dorland Hall Exhibition）和两年之后的柏林顿宫展（Burlington House）", "第23章 L87"]
+    note: "「两年之后」指 1935；原文把 Burlington House 译作「柏林顿宫」，照录。"
+
+  - slug: "oliver-hill"
+    type: "person"
+    title: "奥利弗·希尔"
+    en: "Oliver Hill"
+    sub_type: "architect"
+    sec: "ch23.S04"
+    topic: "ch23-s04-dorland"
+    role: "historical_context"
+    loc: "第23章 L85"
+    desc: "英国建筑师，为皮尔金顿兄弟公司设计了一件\"法国现代风格的玻璃家具\"，参展 1933 年多兰大厅展；代表英国本土的装饰派现代性。"
+    trans: {name_original: "Oliver Hill", name_zh: "奥利弗·希尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1968", "身份": "建筑师", "客户": "皮尔金顿兄弟公司", "风格": "法国现代风格"}
+    tags: [ch23, person, britain, architecture]
+    rel:
+      - ["events/dorland-hall-exhibition-1933.md", "contributor_to", "包括从奥利弗·希尔（Oliver Hill, 1887—1968）到诸如塞吉·希玛耶夫（Serge Chermayeff）和威尔斯·科茨（Wells Coates）之类坚定的大陆现代主义者", "第23章 L85"]
+      - ["institutions/pilkington-brothers.md", "commissioned_by", "奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司（Pilkington Brothers）设计了一件法国现代风格的玻璃家具", "第23章 L85"]
+    note: "他与希玛耶夫、科茨并列出现在同一句里，代表「法国装饰派」与「大陆现代主义」两种参展立场。"
+
+  - slug: "minimum-plan"
+    type: "term"
+    title: "「最低限度平面」"
+    en: "Minimum Plan"
+    sub_type: "design_principle"
+    sec: "ch23.S04"
+    topic: "ch23-s04-dorland"
+    role: "term_anchor"
+    loc: "第23章 L85"
+    desc: "科茨的设计原则：把他在新法兰克福等德国住宅项目中提倡的简单平面形式，压缩成适合英国高消费客户的一个版本。"
+    trans: {name_original: "minimum plan", name_zh: "最低限度平面", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"提出者": "威尔斯·科茨", "来源": "新法兰克福与德国住宅项目", "应用": "多兰大厅展房间"}
+    tags: [ch23, term, britain, housing]
+    rel:
+      - ["persons/wells-coates.md", "introduced_by", "科茨的“最低限度平面”设计原则是为了迎合高层次消费者的一个版本", "第23章 L85"]
+    note: "德国「生存最小限度」的英国变体：平面逻辑保留，社会目标被换成高消费客户。"
+
+  - slug: "pilkington-brothers"
+    type: "institution"
+    title: "皮尔金顿兄弟公司"
+    en: "Pilkington Brothers"
+    sub_type: "manufacturer"
+    sec: "ch23.S04"
+    topic: "ch23-s04-dorland"
+    role: "historical_context"
+    loc: "第23章 L85"
+    desc: "英国玻璃制造商，委托奥利弗·希尔设计参展玻璃家具；是「材料商赞助设计」的早期案例。"
+    trans: {name_original: "Pilkington Brothers", name_zh: "皮尔金顿兄弟公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"行业": "玻璃制造", "设计": "奥利弗·希尔", "场合": "1933 多兰大厅展"}
+    tags: [ch23, institution, britain, glass]
+    rel:
+      - ["persons/oliver-hill.md", "commissioned_by", "奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司（Pilkington Brothers）设计了一件法国现代风格的玻璃家具", "第23章 L85"]
+    note: "材料商通过设计展示产品性能，这一模式在 S06 的陶瓷与玻璃行业反复出现。"
+
+  - slug: "royal-academy"
+    type: "institution"
+    title: "皇家艺术研究院"
+    en: "Royal Academy"
+    sub_type: "arts_institution"
+    sec: "ch23.S04"
+    topic: "ch23-s04-dorland"
+    role: "historical_context"
+    loc: "第23章 L85"
+    desc: "英国最高的学院派艺术机构，1935 年与皇家艺术学会共同赞助「工业中的英国艺术」展；LMS 铁路的招贴设计也从这里找画家。"
+    trans: {name_original: "Royal Academy", name_zh: "皇家艺术研究院", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"性质": "学院派艺术机构", "1935": "赞助「工业中的英国艺术」", "关联": "LMS 铁路招贴"}
+    tags: [ch23, institution, britain, art]
+    rel:
+      - ["events/burlington-house-exhibition-1935.md", "host_of", "这是由皇家艺术研究院和柏林顿议会的英国皇家艺术学会", "第23章 L85"]
+      - ["institutions/london-midland-and-scottish-railway.md", "associated_institution", "伦敦、英格兰中部和苏格兰铁路公司从与皇家艺术院相关联的艺术家中聘用了其自身的招贴设计师", "第23章 L229"]
+    note: "学院派与工业的结合是英国特色：德国靠制造联盟，英国靠皇家艺术院。"
+
+  - slug: "royal-society-of-arts"
+    type: "institution"
+    title: "皇家艺术学会"
+    en: "Royal Society of Arts"
+    sub_type: "learned_society"
+    sec: "ch23.S04"
+    topic: "ch23-s04-dorland"
+    role: "historical_context"
+    loc: "第23章 L85"
+    desc: "英国老牌艺术与工艺促进机构，1935 年与皇家艺术研究院共同赞助「工业中的英国艺术」展。"
+    trans: {name_original: "Royal Society of Arts", name_zh: "皇家艺术学会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"性质": "学会", "1935": "共同赞助「工业中的英国艺术」", "历史": "18 世纪成立"}
+    tags: [ch23, institution, britain, art]
+    rel:
+      - ["events/burlington-house-exhibition-1935.md", "host_of", "英国皇家艺术学会（Royal Academy and the Royal Society of Arts）赞助的", "第23章 L85"]
+    note: "原文把两个机构并列成一句，译名与缩写混排，照录。"
+
+  - slug: "design-and-modern-life-talks"
+    type: "event"
+    title: "BBC「设计与现代生活」系列谈话"
+    en: "Design and Modern Life radio talks"
+    sub_type: "radio_series"
+    sec: "ch23.S04"
+    topic: "ch23-s04-bbc-talks"
+    role: "evidence_event"
+    loc: "第23章 L81"
+    desc: "1933 年 BBC 播出的系列广播谈话，主题从家具、时尚到厨房设计、建筑与城市规划；工业设计协会在其中\"占有绝对的传播优势\"。"
+    trans: {name_original: "Design and Modern Life", name_zh: "设计与现代生活", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1933", "平台": "BBC 广播", "主题": "家具、时尚、厨房、建筑、城市规划", "主导": "工业设计协会"}
+    tags: [ch23, event, britain, broadcasting]
+    rel:
+      - ["institutions/british-broadcasting-corporation.md", "hosted_by", "BBC还在其广播节目中开办了“设计与现代生活”的系列收音机谈话节目", "第23章 L81"]
+      - ["institutions/design-and-industries-association.md", "associated_institution", "工业设计协会主张提升设计品质而不仅仅在于某种特别的形式，因而在这个系列节目中占有绝对的传播优势", "第23章 L81"]
+      - ["terms/fitness-for-purpose.md", "popularized_by", "他在谈话的总结中反复地提到工业设计协会的“功能适用性”这一主题", "第23章 L81"]
+    note: "广播是英国独有的设计宣传媒介：比展览便宜，比刊物快。"
+
+  - slug: "ideal-home-exhibition"
+    type: "event"
+    title: "「理想家居展」"
+    en: "Ideal Home Exhibition"
+    sub_type: "exhibition"
+    sec: "ch23.S04"
+    topic: "ch23-s04-dorland"
+    role: "counterexample"
+    loc: "第23章 L87"
+    desc: "1908 年由《每日邮报》发起的年度消费展，与 1915 年起的英国工业展会一起，成为「优秀设计」展在吸引大众上的对照组。"
+    trans: {name_original: "Ideal Home Exhibition", name_zh: "理想家居展", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"发起": "1908，《每日邮报》", "性质": "商业消费展", "对照": "多兰大厅／柏林顿宫展"}
+    tags: [ch23, event, britain, exhibition]
+    rel:
+      - ["events/dorland-hall-exhibition-1933.md", "associated_event", "比如相比 1915 年开始的年度英国工业展会，以及 1908 年由《每日邮报》发起的“理想家居展”", "第23章 L87"]
+    note: "商业展成功、设计展失败——这一对照是本节的核心证据。"

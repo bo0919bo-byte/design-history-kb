@@ -58,7 +58,7 @@ updated: 2026-12-05
 | 20 | 苏联 | 1905—1928 | 430 | 41 | 12 | 主题 |
 | 21 | 魏玛德国 | 1918—1933 | 594 | 56 | 11 | 主题 |
 | 22 | 法国 | 1918—1939 | 420 | 42 | 10 | 主题 |
-| 23 | 英国 | 1918—1939 | 529 | 51 | 8 | 主题 |
+| 23 | 英国 | 1918—1939 | 528 | 49 | 13 | 主题 |
 | 24 | 西欧与南欧 | 1918—1939 | 956 | 93 | 7 | 地区 |
 | 25 | 中欧和东欧 | 1918—1939 | 911 | 92 | 10 | 地区 |
 | 26 | 斯堪的纳维亚 | 1918—1939 | 415 | 40 | 6 | 地区 |
@@ -1315,3 +1315,69 @@ S14 的 L556–L731 共 176 行，是《世纪词典与百科全书》`hare-` �
 ### 已知欠账
 
 数据流 0/14：二十二个章源（ch01—ch22）都没有 compact-v4 ingest 包，`dataflow_issues` 记 22 条（每加一章 +1）。Frontmatter 0/23：审计已归零；**证据引用 3852/3852**、Markdown 断链 0、UNVERIFIED 0、MIGRATION_TODO 0。同名跨类型组 6 组、无消歧 0。`taxonomy.md` 的 `work`／`institution` 枚举仍缺「生产组织」一支；本章新增子类型含 `automaker`／`coachbuilder`／`locomotive`／`aircraft`／`ocean_liner`／`typeface`／`trademark`／`poster_series`／`catalogue`／`design_studio`／`type_foundry`／`state_railway`／`shipping_company`／`exhibition_building`／`exposition`／`art_director`／`printer`／`typographer` 等，待 `taxonomy.md` 统一收编。另发现两处历史遗留同名重复（`publications/ephemeris` 与 `vedomosti` 均题《新闻》、`la-nacion` 与 `the-nation` 均题《民族报》），属同类型同名，未在本章处理，记入待办。
+
+## 二十八、第 23 章（2026-12-05 已完成）
+
+**状态**：已完成（`world-design-history-ch23`，528 行，正文 L5–L367，参考文献 L369–L528）。
+
+**范围**：1918—1939 年的英国。与第 21、22 章构成一组三题：**德国把设计变成标准与效率，法国把设计变成奢侈品的国家身份，英国把设计变成一套行政制度**。英国没有包豪斯，没有制造联盟，也没有装饰艺术家协会；它有的是伦敦地铁的公共关系部、邮政总局的宣传部、四家铁路公司各自的广告经理、BBC 的装饰顾问与帝国航空——这些机构先有采购权，再有宣传部，最后才把标准写进日常（L31–L55、L219、L265）。弗兰克·皮克不是理论家，他是一个能决定「垃圾桶、钟表、售票处、指引标志」全部重新设计的人（L49）。
+
+### 结构（13 节 / 54 专题）
+
+- S01 帝国营销管理局与「互补经济」（L5–L11）——章首残缺补标：1926—1933 的帝国营销管理局与塔伦茨、六百余幅海报与五百多个小城镇、「殖民地送原料、英国换工业品」、印度水稻女工／锡兰采茶女工／东非棉花劳工的刻板形象
+- S02 室内设计的状况（L13–L57）——佩夫斯纳「90% 的英国工业产业在艺术品位上有异议」、SIA 1930 年由八人成立、戈登·拉塞尔的家具与 R.D. 拉塞尔的墨菲收音机盒、皮克／霍顿／贝克把地铁做成设计标准
+- S03 英国现代主义设计的开端（L59–L77）——华林&吉洛 1928 年「现代艺术展」68 间展位、钢制家具被讥为「煤气管道之类才用的材料」、P.E.L. 的 SP4B 与伯纳德、广播大厦 1932 与二十世纪团体
+- S04 戈雷尔报告及其影响（L79–L87）——1932 年戈雷尔报告、1933 年艺术与工业委员会（皮克任主席）、多兰大厅 1933 与柏林顿宫 1935、展览「在吸引大众方面并不成功」
+- S05 现代主义运动继续（L89–L117）——朗街公寓 1934、MARS 与第一单元、布鲁尔 1936 年悬臂躺椅、芬玛进口阿尔托
+- S06 现代主义和工业艺术传统（L119–L165）——基思·莫里与威治伍德、库珀与克利夫的陶瓷、AD65 收音机／HMV 电熨斗／安格泡灯、传统与现代之争
+- S07 交通·汽车（L169–L203）——银魅 1907 与奥斯丁 7 1922 的两条路、捷豹从边车到 SS1、1914 年第一个路边汽油泵、贝丁顿与壳牌的乡村目的地
+- S08 交通·铁路（L204–L232）——1921 年铁路法与四大公司、格雷斯利的 A1／A4、蒂斯代尔与 72000 块广告牌、Gill Sans 进入 LNER 的字符与图标
+- S09 交通·英国大型客轮（L233–L246）——丘纳德与白星 1934 年合并、玛丽女王号与三十多种殖民地木材、「英国式的折中主义」、俄里翁号的移民航线与空调
+- S10 交通·帝国航空（L247–L275）——1924 年成立、1929 年伦敦—卡拉奇与 S8、S23 与「世界上最为奢华的航班」、李-艾略特的飞鸟标志
+- S11 平面设计·排版印刷（L279–L317）——莫里森 1922 年入蒙纳、Gill Sans 1928 与七种字重、Times New Roman 1932、《装饰》1923—1930 与《蒙纳纪事》
+- S12 平面设计·广告与平面设计（L318–L367）——W.S. 克洛福德与哈文登、考福尔从海报到摄影蒙太奇、施莱格／莱维特-黑姆／亨利翁／埃克斯利、吉尔罗伊与吉尼斯
+- 参考文献（L369–L528）——文献综述、参考书目、章节中的参考书目、参考论文四层。**不产卡**。
+
+**节切分的三个决定**：① 章首 L5 以「的持续年份是1926年至1933年。」起句，主语与所在小节标题一并被解析吞掉，据内容补标为 S01，引证只取 L5 之后的完整句、**不替原文补主语**；② `## · 交通`（L167）与 `## · 平面设计`（L277）本身无正文、只作分组，其下 4＋2 个不带「·」的 `##` 按「上层名 + 主题名」建节——全章 `##` 共 18 个（8 带「·」、10 不带），若按总数切，会得到三个只有标题的空总节、并把参考文献拆成四节；③ S06 一节 47 行、S12 一节 50 行不拆，因为莫里／库珀／克利夫共用威治伍德与史蒂文森&威廉姆斯的同一条产线，克洛福德／考福尔／莱维特-黑姆共用同一批客户与同一间画廊。
+
+### 数量
+
+| 指标 | 之前 | 现在 |
+|---|---|---|
+| KU 总数 | 3852 | 4089（+237） |
+| 结构节点 | 872 | 885（2/23/219/641） |
+| 关系总数 | 15437 | 16747（explicit 7026、inferred 9721、双向补全 4658） |
+| 翻译索引 | 3564 | 3793 |
+
+卡片构成：人物 91、机构 59、作品 46、术语 25、出版 8、事件 7、工序 1（合计 237；初稿 240，删 3 张跨章共享卡）。正文 363 行，密度约 1.5 行一卡。`problems=0`、`warnings=0`；关系的 `loc` 全部按引证在底本中的实际行号回填。
+
+### 五个判断
+
+1. **英国的现代设计是一套行政体系，不是一场运动**。皮克在伦敦地铁（L31–L55）、霍顿的车站（L49）、贝克的地铁示意图（L55）、BBC 广播大厦（L73–L77）、帝国航空的企业形象（L265）——每一处都是「机构委托＋内部标准＋长期执行」，没有一处靠流派推动。**英国不把现代主义当信仰，把它当管理制度**；这也解释了为什么英国的设计史读起来像采购档案，而不像宣言集。
+2. **「优秀设计」是一场失败的公共说服，失败原因不在宣传**。1932 年戈雷尔报告（L83）促成艺术与工业委员会，1933 年多兰大厅展、1935 年柏林顿宫展接连举办，但展览「在吸引大众方面并不成功」（L87），公众仍以「传统与价格」投票。**不是海报做得不好，是海报要说服的东西与市场价格无关**——这是本章与德国「制造联盟」路线最深的分野。
+3. **现代家具是移民与进口的产物，本土只提供渠道**。希玛耶夫（俄）带来钢管与华林&吉洛的现代艺术工作室（L65），布鲁尔、格罗皮乌斯、莫霍利-纳吉（德）接手 Isokon（L99–L103），阿尔托（芬）的弯曲桦木经芬玛进口（L117），普兰公司只做「把厂家聚在一起」的销售方案（L105）。**形式是外来的，分销是本地的**；英国现代家具的稀薄，正是这两端没有接上。
+4. **英国真正的出口是字体与版面，不是风格**。莫里森在蒙纳四十年（L281），Gill Sans（L287–L298）、Times New Roman（L304）、佩尔佩图阿（L300）、《装饰》（L285）、《蒙纳纪事》（L316）、贝克的地铁示意图（L55）、哈文登的辛普森企业形象（L334）——**这是一套可以卖到全世界的技术标准**。工业上英国输给德美，排印上英国定义了 20 世纪的默认字形。
+5. **帝国是设计的内容，不是背景**。帝国营销管理局用六百多张海报推销「互补经济」（L5、L11），帝国航空的航线海报把殖民地画成目的地（L275），玛丽女王号用三十多种殖民地木材装头等舱（L235）。**现代形式包裹的是帝国叙事**——这是本章最不能被「现代主义」这个词收编的部分，也是它必须与第 27 章意大利、第 35 章后殖民对读的理由。
+
+### 本章特有的解析问题（21 条，全部登记在 `parsing_notes`）
+
+注记全文见 `structure/chapters/ch23-britain.md`「解析质量注记」，六组摘要：
+
+1. **章首无标题且首句残缺**：L5 以「的持续年份是1926年至1933年。」开头，主语「帝国营销管理局」与所在小节标题一起丢失；S01 为据内容补标，引证不补主语。
+2. **两层 `##` 结构**：`## · 交通`（L167）统汽车 L169／铁路 L204／客轮 L233／帝国航空 L247，`## · 平面设计`（L277）统排版印刷 L279／广告 L318；两个总题无正文。全章 `##` 共 18 个（8 带「·」、10 不带），真节 13 个；按 `##` 计会误切 18 节。
+3. **整页 OCR 冒充正文 3 处**：L289–L306 两张蒙纳字体样张（Gill Sans 与 Times New Roman 字母表被识别为 `#` 一级标题）、L287 行内广告语把 SERIFS 误作 SERIPS、THIN 误作 THING、L326 `# CHRYSLER65` 与 L360 `# GUINNESS` 是海报商标字。
+4. **图版切断正文 6 处**：L51→L53 斯特劳布生卒年、L99→L101 格罗皮乌斯在 Isokon 的职务、L115→L117 尚德生卒年、L133→L135 培根生卒年、L139–L147 两条图注插进「红犀牛收音机厂（Ecko」与「Radio Company）」之间、L322→L324「克莱斯勒汽车」；另有 **L210 句首截断**（「……所采用的空」→ 图 23.11 →「气动力学的启发」）。
+5. **图号、彩图与年代**：图 23.01–23.21 共 21 幅，无缺号（23.06 图注内联在 L124、23.07 内联在 L139）；彩图 3 幅（彩图 17–19）；年代疑点 4 处——L149 HMV 电熨斗「1955 年上市」与上下文 1932／1934 矛盾、L177 捷豹 SS1「九年后」与「1936 年」并置、L235 把丘纳德旧船写成「罗马的」、L15 与 L163 佩夫斯纳同书两译名。
+6. **译名混乱 6 组**：伦敦旅客／客运委员会、W.S. 克洛福德／克劳福特／克莱福德、艾希莉·克劳福德＝哈文登、约翰·罗伊＝Gilroy、奈吉尔格·雷斯利＝格雷斯利、玛丽女王／玛丽王后；另 L336 把出版机构 Lund Humphries 当作「画家」。
+
+### 跨章共享（本章只建关系、不建卡）
+
+引用既有实体 **40 余个**：`persons/eric-gill`・`persons/w-r-lethaby`・`persons/ernest-gimson`・`institutions/thonet`・`persons/ambrose-heal`・`institutions/heal-and-sons`（ch10）、`persons/paul-greenhalgh`（ch11）、`publications/printing-types`（ch13）、`persons/thomas-carrington`（ch14，同名辨析）、`persons/frank-pick`・`persons/mcknight-kauffer`・`persons/ludwig-hohlwein`・`persons/herbert-austin`・`persons/henry-ford`・`persons/christine-frederick`・`persons/william-lethaby`・`institutions/design-and-industries-association`・`terms/fitness-for-purpose`・`works/austin-seven`・`works/rolls-royce-silver-ghost`・`persons/john-hassall`（ch17）、`persons/man-ray`（ch18）、`persons/christian-dell`・`terms/new-typography`・`persons/herbert-bayer`・`persons/walter-gropius`・`persons/marcel-breuer`・`persons/moholy-nagy`・`persons/jan-tschichold`（ch21）、`terms/machine-aesthetics`・`persons/jean-dupas`・`persons/paul-follot`・`persons/le-corbusier`（ch22）。
+
+其中 **3 张删卡 + 反向边**：`terms/machine-aesthetics`（ch22 已建，本章「机器美学」段落只建 `influenced`）、`persons/paul-greenhalgh`（ch11 已建，本章「英国式折中主义」引其论文处只建 `commentator_on`）、`persons/john-hassall`（ch17 已建，`terms/british-humour-advertising` 补 `associated_person`）。删卡后渲染 `warnings=0`，说明三张确实已由前章建卡。
+
+**本章新建的跨章接口**：`institutions/empire-marketing-board`・`terms/complementary-economy`（帝国经济的设计化，直通 ch27 意大利与 ch35 后殖民）、`institutions/design-and-industries-association` 的英国路线（对照 ch10 德国制造联盟）、`terms/british-eclecticism`（折中主义，直通 ch24 西欧与 ch28 美国）、`institutions/monotype-corporation`・`works/gill-sans`・`works/times-new-roman`（排印标准，直通 ch31 瑞士）、`works/london-underground-map`（信息设计原型，直通 ch28 美国与 ch33 信息设计）、`institutions/imperial-airways`・`works/short-s23-flying-boat`（帝国航线，直通 ch28 泛美与 ch35 后殖民）、`institutions/isokon`・`works/breuer-long-chair`（移民家具，接 ch21 包豪斯与 ch28 美国）。
+
+### 已知欠账
+
+数据流 0/23：二十三个章源（ch01—ch23）都没有 compact-v4 ingest 包，`dataflow_issues` 记 23 条（每加一章 +1）。Frontmatter 0/24 已归零；**证据引用 4089/4089**、Markdown 断链 0、UNVERIFIED 0、MIGRATION_TODO 0。同名跨类型组 7 组（比上章多一组：本章 `terms/beggarstaff-brothers` 与 ch09 `institutions/beggarstaff-brothers` 同 slug——前者是招贴风格代称、后者是设计事务所，两卡已互补 `disambiguation`）、无消歧 0。`taxonomy.md` 的 `work`／`institution` 枚举仍缺「生产组织」一支；本章新增子类型含 `state_agency`／`marketing_board`／`design_consultancy`／`advertising_agency`／`railway_company`／`locomotive`／`ocean_liner`／`airline`／`aircraft`／`typeface`／`type_foundry`／`printer`／`publisher`／`furniture_maker`／`pottery`／`textile_mill`／`carpet_manufacturer`／`radio_manufacturer`／`lighting_manufacturer`／`automaker`／`coachbuilder`／`petrol_brand`／`poster_campaign`／`trade_mark` 等，待 `taxonomy.md` 统一收编。两处历史同名重复（`publications/ephemeris` 与 `vedomosti`、`la-nacion` 与 `the-nation`）仍待处理。
