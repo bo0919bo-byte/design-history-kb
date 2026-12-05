@@ -1,0 +1,998 @@
+
+  - slug: british-embassy-1793
+    type: "event"
+    title: "英国贸易代表团访华（1793）"
+    en: "Macartney Embassy"
+    sub_type: "diplomatic_event"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "historical_event"
+    loc: "第15章 L348"
+    desc: "1793 年英国贸易代表团访问中国，清朝皇帝告诉代表团成员：中国人什么都不缺，当然也不缺英国产品；本书用它标记中国对国外产品与市场的长期拒绝。"
+    trans:
+      name_original: "Macartney Embassy"
+      name_zh: "马戛尔尼使团"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记这次交涉的结果，底本未具使团之名。"
+      "年份": "1793"
+      "底本原话": "「中国人什么都不缺，当然也不缺英国产品」"
+      "后续": "19 世纪上半叶中国一直这样拒绝国外产品与市场"
+      "例外": "大清户部仍监管丝绸与瓷器的出口"
+      "本章未载": "使团人名与行程"
+    tags: [ch15, event, china, diplomacy, trade]
+    rel:
+      - ["terms/qing-economic-stasis.md", "exemplified_by", "19世纪上半叶，中国一直就是这样拒绝国外产品和国外市场的", "第15章 L348"]
+    note: 底本不具使团名，卡片也不补名，只在 en 字段给出通称。
+
+  - slug: qing-economic-stasis
+    type: "term"
+    title: "清廷的经济稳定取向"
+    en: "Qing Preference for Stability"
+    sub_type: "policy_stance"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "term_anchor"
+    loc: "第15章 L356"
+    desc: "清政府的政策取向：目的在于维护经济稳定而非变革，因此排斥铁路、银行、大规模生产及其他工业基础设施。"
+    trans:
+      name_original: "Qing preference for stability"
+      name_zh: "清廷的经济稳定取向"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记取向与排斥清单。"
+      "原句": "「他们目的在于维护经济稳定而非变革」"
+      "排斥": "铁路、银行、大规模生产以及其他工业基础设施"
+      "理由": "不愿动摇儒学地位，因为这是其教育体制与政令的核心"
+      "对照": "日本官员一致追求工业化"
+      "本章未载": "财政与税收结构"
+    tags: [ch15, term, china, policy, qing]
+    rel:
+      - ["events/british-embassy-1793.md", "associated_event", "19世纪上半叶，中国一直就是这样拒绝国外产品和国外市场的", "第15章 L348"]
+    note: 这是本章对中国问题的核心解释：不是不能，是不愿。
+
+  - slug: household-production
+    type: "term"
+    title: "家庭作坊生产"
+    en: "Household Production"
+    sub_type: "production_unit"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "term_anchor"
+    loc: "第15章 L350"
+    desc: "19 世纪中国大多数生产在小作坊里进行，城市中的也多属居家生产，劳动力就是家庭成员；较大的手工工坊才雇用家庭之外的工人。"
+    trans:
+      name_original: "Household production"
+      name_zh: "家庭作坊生产"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记单位与产品。"
+      "单位": "小作坊、居家生产，劳动力为家庭成员"
+      "较大单位": "手工工坊，雇家庭之外的工人"
+      "机器": "最初往往不需要机器，后来有些采用"
+      "主要产品": "棉布（主要服饰面料），部分出口英美"
+      "其他": "陶瓷、米面加工"
+      "本章未载": "产量与分工"
+    tags: [ch15, term, china, production, textile]
+    rel:
+      - ["terms/qing-economic-stasis.md", "associated_work", "大多数生产是在小作坊里进行的", "第15章 L350"]
+    note: 家庭劳动是中国工业化起点，也是它难以被机器替代的原因：成本已经很低。
+
+  - slug: shanghai-mechanical-weaving-bureau
+    type: "institution"
+    title: "上海机械织造局"
+    en: "Shanghai Mechanical Weaving Bureau"
+    sub_type: "state_enterprise"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "key_institution"
+    loc: "第15章 L350"
+    desc: "1890 年开工的官办企业，用于抗衡外国进口；本书说它是 19 世纪后期中国大型企业「很少」的雏形之一，可惜三年后毁于火灾。"
+    trans:
+      name_original: "Shanghai Mechanical Weaving Bureau"
+      name_zh: "上海机械织造局"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记开工、目的与结局。"
+      "开工": "1890"
+      "目的": "「用于抗衡外国进口」"
+      "结局": "「它三年之后就毁于火灾」"
+      "地位": "19 世纪后期中国大型企业的雏形之一"
+      "本章未载": "设备与产能"
+    tags: [ch15, institution, china, textile, state_enterprise]
+    rel:
+      - ["terms/household-production.md", "successor_of", "在19世纪后期，中国大型企业的雏形很少，其中有1890年开工的上海市机械织造局", "第15章 L350"]
+    note: 三年即毁，说明当时中国连一家机器织造厂都难以维持。
+
+  - slug: opium-war-1840-42
+    type: "event"
+    title: "鸦片战争（1840—1842）"
+    en: "First Opium War"
+    sub_type: "war"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "historical_event"
+    loc: "第15章 L352"
+    desc: "英国商人在广州进口鸦片并销往各地，引发 1840—1842 年的鸦片战争，并导致《南京条约》签订。"
+    trans:
+      name_original: "First Opium War"
+      name_zh: "鸦片战争"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记起因与后果。"
+      "年代": "1840—1842"
+      "起因": "英商在广州进口鸦片销往中国各地"
+      "后果": "《南京条约》"
+      "本章未载": "战事过程"
+    tags: [ch15, event, china, britain, war]
+    rel:
+      - ["events/treaty-of-nanking-1842.md", "predecessor_of", "这一行为引发了1840年至1842年之间的鸦片战争", "第15章 L352"]
+    note: 本章只用两句话交代这场战争，重点是它带来的口岸体系。
+
+  - slug: treaty-of-nanking-1842
+    type: "event"
+    title: "《南京条约》（1842）"
+    en: "Treaty of Nanking"
+    sub_type: "treaty"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "historical_event"
+    loc: "第15章 L352"
+    desc: "1842 年签订，两个主要条款是香港成为英国殖民地、中国设立五个「通商口岸」——上海、宁波、福州、厦门与广州，开放对外贸易。"
+    trans:
+      name_original: "Treaty of Nanking"
+      name_zh: "《南京条约》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记两个条款。"
+      "年份": "1842"
+      "条款一": "香港成为英国殖民地"
+      "条款二": "五个通商口岸：上海、宁波、福州、厦门、广州"
+      "本章未载": "赔款与关税条款"
+    tags: [ch15, event, china, treaty, treaty_ports]
+    rel:
+      - ["terms/treaty-ports.md", "created_by", "中国设立五个“通商口岸”", "第15章 L352"]
+      - ["events/opium-war-1840-42.md", "successor_of", "并导致《南京条约》（1842年）的签订", "第15章 L352"]
+    note: 香港的工业史因此从这份条约开始，见 S05。
+
+  - slug: treaty-ports
+    type: "term"
+    title: "通商口岸"
+    en: "Treaty Ports"
+    sub_type: "urban_system"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "term_anchor"
+    loc: "第15章 L354"
+    desc: "沿中国海岸连成一线、并连接主要河流的开放口岸；1900 年已达 50 个，1930 年 100 多个，逐渐成为西方产品的展演场。"
+    trans:
+      name_original: "Treaty ports"
+      name_zh: "通商口岸"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记数量与功能。"
+      "1900 年": "50 个"
+      "1930 年": "100 多个"
+      "空间": "沿中国海岸连成一线，连接主要河流"
+      "功能": "「已成为西方产品的展演场」，1911 年后向中国人介绍西方时尚与设计"
+      "引用者": "历史学家卡尔·格特"
+      "本章未载": "各口岸的租界制度"
+    tags: [ch15, term, china, urban, trade]
+    rel:
+      - ["persons/karl-gerth.md", "commentator_on", "历史学家卡尔·格特（Carl Gerth）指出", "第15章 L354"]
+    note: 口岸是本章中国部分的舞台：设计的变化都发生在这些点上，不在内陆。
+
+  - slug: karl-gerth
+    type: "person"
+    title: "卡尔·格特"
+    en: "Karl Gerth"
+    sub_type: "historian"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "cited_authority"
+    loc: "第15章 L354"
+    desc: "历史学家，本书引用其观点：通商口岸随时间推移成为西方产品的展演场，并在 1911 年后起到介绍西方时尚与设计的作用。"
+    trans:
+      name_original: "Karl Gerth"
+      name_zh: "卡尔·格特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其被引观点。"
+      "身份": "历史学家"
+      "底本译名": "卡尔·格特（Carl Gerth）——拼写与通名 Karl Gerth 不同"
+      "观点": "口岸成为西方产品展演场，并介绍西方时尚与设计"
+      "本章未载": "著作"
+    tags: [ch15, person, historian, china]
+    rel:
+      - ["terms/treaty-ports.md", "commentator_on", "历史学家卡尔·格特（Carl Gerth）指出", "第15章 L354"]
+    note: 底本拼作 Carl Gerth，参考文献作 Karl Gerth，照录并在 fields 标注。
+
+  - slug: self-strengthening-movement
+    type: "term"
+    title: "洋务运动"
+    en: "Self-Strengthening Movement"
+    sub_type: "reform_movement"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "term_anchor"
+    loc: "第15章 L358"
+    desc: "1861—1895 年，领袖盛赞西方技术，试图转变中国的财政、教育与社会政策；但科举体制不承认西方技术的价值。"
+    trans:
+      name_original: "Self-Strengthening Movement"
+      name_zh: "洋务运动"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年代、领袖与阻力。"
+      "年代": "1861—1895"
+      "首位领袖": "冯桂芬"
+      "主张": "师夷长技以制夷"
+      "阻力": "教育体制受制于科举，不承认西方技术的价值"
+      "阶段": "第一阶段 1861—1872 以军备与造船为主"
+      "本章未载": "各地局厂的完整名单"
+    tags: [ch15, term, china, reform, industrialization]
+    rel:
+      - ["persons/feng-guifen.md", "creator_of", "洋务运动的首位领袖是冯桂芬（1809—1874年）", "第15章 L358"]
+      - ["terms/keju.md", "challenged_by", "当时的教育体制是受制于科举考试的，并且不承认西方技术的价值", "第15章 L358"]
+    note: 改革的对象是教育与财政，不是产品——这一点决定了洋务运动的成果集中在军备。
+
+  - slug: feng-guifen
+    type: "person"
+    title: "冯桂芬"
+    en: "Feng Guifen"
+    sub_type: "official"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "key_person"
+    loc: "第15章 L358"
+    desc: "1809—1874，官僚，洋务运动首位领袖，极力主张师夷长技以制夷，并警示国人儒家世界有别于新的西方技术世界。"
+    trans:
+      name_original: "馮桂芬"
+      name_zh: "冯桂芬"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其主张。"
+      "生卒": "1809—1874"
+      "身份": "官僚"
+      "主张": "师夷长技以制夷"
+      "警示": "儒家世界有别于新的西方技术世界"
+      "本章未载": "著作"
+    tags: [ch15, person, china, reform]
+    rel:
+      - ["terms/self-strengthening-movement.md", "creator_of", "洋务运动的首位领袖是冯桂芬（1809—1874年）", "第15章 L358"]
+    note: 「两个世界」的判断，比「中体西用」早了一步。
+
+  - slug: zeng-guofan
+    type: "person"
+    title: "曾国藩"
+    en: "Zeng Guofan"
+    sub_type: "official"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "key_person"
+    loc: "第15章 L360"
+    desc: "1811—1872，洋务派大员，试图调和儒家价值观与中国现代化的需求；1864—1865 年间在李鸿章协助下建立印刷儒家经典的政府机构，并在上海建江南制造局。"
+    trans:
+      name_original: "曾國藩"
+      name_zh: "曾国藩"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其两项举措。"
+      "生卒": "1811—1872"
+      "举措一": "1864—1865 年建印刷儒家经典的政府机构"
+      "举措二": "在上海建江南制造局"
+      "矛盾": "「试图调和儒家价值观与中国现代化的需求」，是 60 年代清政府的主要矛盾"
+      "本章未载": "军事与政治生涯"
+    tags: [ch15, person, china, reform, official]
+    rel:
+      - ["institutions/jiangnan-manufacturing-bureau.md", "creator_of", "同时还在上海建立起江南制造局", "第15章 L360"]
+      - ["persons/li-hongzhang.md", "associated_person", "在另一位大员李鸿章（1823—1901年）的协助下", "第15章 L360"]
+    note: 既印儒经又办兵工厂，是同一个人身上的两个方向——本章不把它当矛盾，当条件。
+
+  - slug: li-hongzhang
+    type: "person"
+    title: "李鸿章"
+    en: "Li Hongzhang"
+    sub_type: "official"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "key_person"
+    loc: "第15章 L360"
+    desc: "1823—1901，洋务派大员，协助曾国藩建江南制造局；70 年代提携招商局轮船股份有限公司。"
+    trans:
+      name_original: "李鴻章"
+      name_zh: "李鸿章"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其两处作用。"
+      "生卒": "1823—1901"
+      "1864—1865": "协助曾国藩建江南制造局"
+      "70 年代": "提携招商局轮船股份有限公司"
+      "本章未载": "外交与军事活动"
+    tags: [ch15, person, china, reform, official]
+    rel:
+      - ["institutions/china-merchants-steam-navigation.md", "creator_of", "后者受到了李鸿章的提携", "第15章 L362"]
+    note: 本章给他的篇幅只有两句，但两句都是「办实业」。
+
+  - slug: jiangnan-manufacturing-bureau
+    type: "institution"
+    title: "江南制造局"
+    en: "Jiangnan Manufacturing Bureau"
+    sub_type: "arsenal"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "key_institution"
+    loc: "第15章 L360"
+    desc: "1860 年代在上海建立的官办制造局，是现代武器制造中心、研究西方技术文本与语言的中心；1868 年完成第一艘现代国产蒸汽船，后期因领导不善产量下降。"
+    trans:
+      name_original: "江南製造局"
+      name_zh: "江南制造局"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记职能与结局。"
+      "建立": "1864—1865 年间，曾国藩与李鸿章"
+      "地点": "上海"
+      "职能": "武器制造、翻译与编纂西方科技工程文本、研究西方语言"
+      "1868": "完成第一艘现代国产蒸汽船"
+      "结局": "19 世纪后期产量下降，多因领导不善"
+      "本章未载": "译书局的具体书目"
+    tags: [ch15, institution, china, arsenal, translation]
+    rel:
+      - ["persons/zeng-guofan.md", "created_by", "同时还在上海建立起江南制造局", "第15章 L360"]
+      - ["terms/self-strengthening-movement.md", "part_of", "在60年代和70年代，制造局一直是现代武器的制造中心", "第15章 L360"]
+    note: 制造局同时是翻译机构——技术引进在中国先以「译书」的形态出现。
+
+  - slug: fuzhou-naval-school
+    type: "institution"
+    title: "福州船政学堂"
+    en: "Fuzhou Naval School"
+    sub_type: "technical_school"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "key_institution"
+    loc: "第15章 L362"
+    desc: "洋务运动第一阶段的项目之一，成为学习西方科技与语言的中心，与上海制造局、宁波制造局、天津机械厂并列。"
+    trans:
+      name_original: "福州船政學堂"
+      name_zh: "福州船政学堂"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其教育职能。"
+      "阶段": "1861—1872，以军备与造船为重点"
+      "职能": "学习西方科技与语言的中心"
+      "并列": "上海制造局、宁波制造局、天津机械厂"
+      "本章未载": "学制与毕业生"
+    tags: [ch15, institution, china, naval, education]
+    rel:
+      - ["terms/self-strengthening-movement.md", "part_of", "包括上海制造局、宁波制造局、天津机械厂以及福州船政学堂", "第15章 L362"]
+    note: 它是中国第一所近代技术学校，也是「造船先于造消费品」的证据。
+
+  - slug: shanghai-cotton-mill
+    type: "institution"
+    title: "上海棉纺厂"
+    en: "Shanghai Cotton Mill"
+    sub_type: "state_enterprise"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "minor_institution"
+    loc: "第15章 L362"
+    desc: "70 年代早期工业化政策转向「官方涉足较少」时期的重要企业之一。"
+    trans:
+      name_original: "Shanghai Cotton Mill"
+      name_zh: "上海棉纺厂"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其时段与性质。"
+      "时段": "70 年代早期"
+      "性质": "官方涉足较少的民用生产"
+      "并列": "招商局轮船股份有限公司"
+      "本章未载": "资本与产能"
+    tags: [ch15, institution, china, textile]
+    rel:
+      - ["terms/self-strengthening-movement.md", "part_of", "这一时期的重要企业包括上海棉纺厂和招商局轮船股份有限公司", "第15章 L362"]
+    note: 从军备转向民用，是洋务运动唯一一次「面向消费市场」的调整。
+
+  - slug: china-merchants-steam-navigation
+    type: "institution"
+    title: "招商局轮船股份有限公司"
+    en: "China Merchants Steam Navigation Company"
+    sub_type: "shipping_company"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "key_institution"
+    loc: "第15章 L362"
+    desc: "70 年代由李鸿章提携的轮船公司，与上海棉纺厂并列为工业化政策转向后的重要企业。"
+    trans:
+      name_original: "輪船招商局"
+      name_zh: "招商局轮船股份有限公司"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其提携关系。"
+      "时段": "70 年代"
+      "提携者": "李鸿章"
+      "本章未载": "船队与航线"
+    tags: [ch15, institution, china, shipping]
+    rel:
+      - ["persons/li-hongzhang.md", "created_by", "后者受到了李鸿章的提携", "第15章 L362"]
+    note: 航运是「官督商办」的第一次试验，也是本章唯一提到中国资本组织的企业。
+
+  - slug: five-causes-of-backwardness
+    type: "term"
+    title: "中国工业落后的五条原因"
+    en: "Five Causes of China's Industrial Backwardness"
+    sub_type: "analytical_category"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "term_anchor"
+    loc: "第15章 L364"
+    desc: "本书对「不到二十家制造局与船厂仍属例外」的解释：清廷态度矛盾、人口农村化且贫困、口岸对外贸易受限、生产规模小、官府督导民办企业。"
+    trans:
+      name_original: "Five causes of industrial backwardness"
+      name_zh: "中国工业落后的五条原因"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "五条按底本顺序照录，不合并、不排序。"
+      "一": "清廷对工业化态度矛盾，不愿动摇儒学地位"
+      "二": "大多数中国人是农村人口并且相对贫困，对消费品不感兴趣也没钱购买"
+      "三": "清朝统治者限制通商口岸的对外贸易，国外产品难以进入内地"
+      "四": "工业生产主要都是小规模的"
+      "五": "官府控制新工厂，民办企业须在督导下进行并给官员好处"
+      "本章未载": "各条的量化证据"
+    tags: [ch15, term, china, analysis, industrialization]
+    rel:
+      - ["terms/qing-economic-stasis.md", "includes_unit", "首先，清廷对于工业化态度矛盾", "第15章 L364"]
+      - ["terms/household-production.md", "includes_unit", "再次，中国的工业生产主要都是小规模的", "第15章 L364"]
+    note: 五条里没有一条是「技术不足」——这是本章对中国的判断最要紧的地方。
+
+  - slug: treaty-of-shimonoseki-1895
+    type: "event"
+    title: "《马关条约》（1895）"
+    en: "Treaty of Shimonoseki"
+    sub_type: "treaty"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "historical_event"
+    loc: "第15章 L370"
+    desc: "甲午战争后签订，使外国工厂在各通商口岸的建设合法化；限制取消后，生产化妆品、肥皂、食品与家具的工厂增多。"
+    trans:
+      name_original: "Treaty of Shimonoseki"
+      name_zh: "《马关条约》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其工业后果。"
+      "年份": "1895"
+      "条款后果": "外国工厂在通商口岸建设合法化"
+      "新增工厂": "化妆品、肥皂、食品、家具"
+      "销售路径": "先卖给口岸城市的外国人，后向新兴中国市场供货"
+      "本章未载": "割地与赔款"
+    tags: [ch15, event, china, japan, treaty]
+    rel:
+      - ["events/sino-japanese-war-1894-95.md", "successor_of", "中日战争的后果之一是签订于1895年的《马关条约》", "第15章 L370"]
+      - ["terms/treaty-ports.md", "associated_event", "它使得外国工厂在各通商口岸的建设合法化了", "第15章 L370"]
+    note: 外资工厂是本章中国部分唯一明确的「设计输入」通道：肥皂、化妆品、家具都从这里进来。
+
+  - slug: kang-youwei
+    type: "person"
+    title: "康有为"
+    en: "Kang Youwei"
+    sub_type: "reformer"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "key_person"
+    loc: "第15章 L368"
+    desc: "1858—1927，革新运动领导者，呼吁中国效法明治日本：组织商品交易会、创办商务学校、鼓励民办企业；创立民族自强研究会。"
+    trans:
+      name_original: "康有為"
+      name_zh: "康有为"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其主张。"
+      "生卒": "1858—1927"
+      "主张": "效法明治日本：商品交易会、商务学校、民办企业"
+      "组织": "民族自强研究会"
+      "结局": "「朝臣们暗中破坏了他所提倡的改革」"
+      "本章未载": "戊戌变法的政治过程"
+    tags: [ch15, person, china, reform]
+    rel:
+      - ["terms/self-strengthening-movement.md", "successor_of", "这一革新运动的领导者康有为（1858—1927年）呼吁中国效法明治时代的日本", "第15章 L368"]
+    note: 他提的三件事——交易会、商学校、民企——正好是日本做成的三件。
+
+  - slug: nanyang-industrial-exposition-1910
+    type: "event"
+    title: "南京南洋劝业会（1910）"
+    en: "Nanyang Industrial Exposition"
+    sub_type: "exposition"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "historical_event"
+    loc: "第15章 L372"
+    desc: "清廷在南京发起的中国首届世博会，1910 年举办，吸引 14 个国家展品；组织者有心向国外参展者学习以提高产品质量，是清廷昭告其现代化能力的最后一次努力。"
+    trans:
+      name_original: "南洋勸業會"
+      name_zh: "南洋劝业会"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记规模、目的与结局。"
+      "年份": "1910"
+      "地点": "南京"
+      "规模": "14 个国家参展"
+      "展品": "传统艺术与工艺、现代军事装备与机械、中国飞艇（「航空周」）"
+      "结局": "翌年清朝覆灭"
+      "本章未载": "场馆设计与参观人数"
+    tags: [ch15, event, china, exposition, modernization]
+    rel:
+      - ["terms/qing-economic-stasis.md", "challenged_by", "由于对清政府的不满普遍存在，于是清廷在南京发起了中国首届世博会，以粉饰太平", "第15章 L372"]
+    note: 「以粉饰太平」是本书的定性；卡片保留原词，不改成中性表述。
+
+  - slug: ministry-of-agriculture-industry-commerce
+    type: "institution"
+    title: "农工商部"
+    en: "Ministry of Agriculture, Industry and Commerce"
+    sub_type: "government_ministry"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "minor_institution"
+    loc: "第15章 L372"
+    desc: "1903 年清廷创立贸易局，三年后更名为农工商部。"
+    trans:
+      name_original: "農工商部"
+      name_zh: "农工商部"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记沿革。"
+      "1903": "创立贸易局"
+      "三年后": "更名农工商部"
+      "本章未载": "职能与编制"
+    tags: [ch15, institution, china, state]
+    rel:
+      - ["terms/qing-economic-stasis.md", "successor_of", "1903年，清朝创立了贸易局，三年后又更名为“农工商部”", "第15章 L372"]
+    note: 一个部的成立距清亡只有八年，说明制度调整来得太晚。
+
+  - slug: sun-yat-sen
+    type: "person"
+    title: "孙逸仙"
+    en: "Sun Yat-sen"
+    sub_type: "politician"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "minor_person"
+    loc: "第15章 L372"
+    desc: "清朝覆灭后就任新生的「中华民国」「总统」。"
+    trans:
+      name_original: "孫逸仙"
+      name_zh: "孙逸仙"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一句。"
+      "时间": "1911 年清朝覆灭后"
+      "本章未载": "生平与政纲"
+    tags: [ch15, person, china, politics]
+    rel:
+      - ["events/nanyang-industrial-exposition-1910.md", "successor_of", "翌年，清朝覆灭，孙逸仙博士就任新生的“中华民国”的“总统”", "第15章 L372"]
+    note: 底本给「总统」加引号，卡片照录，表示当时政权尚未被普遍承认。
+
+  - slug: keju
+    type: "term"
+    title: "科举"
+    en: "Imperial Examination"
+    sub_type: "institution_term"
+    sec: "ch15.S04"
+    topic: "ch15-s04-early-industry"
+    role: "term_anchor"
+    loc: "第15章 L358"
+    desc: "清代的教育与选官考试制度，不承认西方技术的价值；本书说它是洋务运动的主要阻力，也是清廷不愿动摇儒学的制度原因。"
+    trans:
+      name_original: "科舉"
+      name_zh: "科举"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其与技术教育的关系。"
+      "作用": "教育体制受制于科举"
+      "判断": "「不承认西方技术的价值」"
+      "后果": "「禀赋最高的学生仍旧研习传统儒学」"
+      "本章未载": "考试内容与沿革"
+    tags: [ch15, term, china, education, examination]
+    rel:
+      - ["terms/self-strengthening-movement.md", "challenges_claim", "当时的教育体制是受制于科举考试的", "第15章 L358"]
+    note: 科举是本章唯一被点名的「制度敌人」：它把最聪明的人留在旧知识里。
+
+  - slug: shenbao
+    type: "publication"
+    title: "《申报》"
+    en: "Shen Bao"
+    sub_type: "newspaper"
+    sec: "ch15.S04"
+    topic: "ch15-s04-print-pictorial"
+    role: "key_work"
+    loc: "第15章 L378"
+    desc: "1872 年由英国梅杰兄弟与中国员工创办，成为中国首屈一指的报纸；1873 年刊载第一个带插图的上海报纸广告，1888 年刊印以灶君月份牌为前身的海报。"
+    trans:
+      name_original: "申報"
+      name_zh: "《申报》"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记创办与两个「第一」。"
+      "创办": "1872"
+      "创办人": "弗雷德里克·梅杰、欧内斯特·梅杰与中国员工"
+      "第一个插图广告": "1873 年，上海报纸中最早"
+      "1888 年": "刊印灶君月份牌前身的海报，酬谢读者"
+      "本章未载": "发行量与编辑方针"
+    tags: [ch15, publication, china, newspaper, advertising]
+    rel:
+      - ["persons/ernest-major.md", "created_by", "兄弟与中国员工一同创立了《申报》（《上海新闻》）", "第15章 L378"]
+      - ["terms/yuefenpai.md", "predecessor_of", "1888年，《申报》刊印了一幅海报，其前身为灶君月份牌", "第15章 L397"]
+    note: 一家报纸同时是画报、广告与月份牌的起点——中国的印刷设计史可以按这一家写。
+
+  - slug: ernest-major
+    type: "person"
+    title: "欧内斯特·梅杰"
+    en: "Ernest Major"
+    sub_type: "publisher"
+    sec: "ch15.S04"
+    topic: "ch15-s04-print-pictorial"
+    role: "key_person"
+    loc: "第15章 L378"
+    desc: "1841—1908，英国人，与兄弗雷德里克及中国员工于 1872 年创办《申报》；后收购几家中国书籍公司，以照相平版技术印中文书。"
+    trans:
+      name_original: "Ernest Major"
+      name_zh: "欧内斯特·梅杰"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其报业与出版。"
+      "生卒": "1841—1908"
+      "1872": "创办《申报》"
+      "收购": "几家中国书籍公司，以照相平版印中文书"
+      "本章未载": "其他商业活动"
+    tags: [ch15, person, china, britain, publishing]
+    rel:
+      - ["publications/shenbao.md", "creator_of", "兄弟与中国员工一同创立了《申报》（《上海新闻》）", "第15章 L378"]
+    note: 外国人办中文报、雇中国员工——这条合作结构决定了《申报》的本地化程度。
+
+  - slug: frederick-major
+    type: "person"
+    title: "弗雷德里克·梅杰"
+    en: "Frederick Major"
+    sub_type: "publisher"
+    sec: "ch15.S04"
+    topic: "ch15-s04-print-pictorial"
+    role: "key_person"
+    loc: "第15章 L378"
+    desc: "生卒年不详，英国人，《申报》创办人之一；通过收购所得的点石斋推行《点石斋画报》，并以照相平版技术印中文书籍。"
+    trans:
+      name_original: "Frederick Major"
+      name_zh: "弗雷德里克·梅杰"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其画报与印刷举措。"
+      "生卒": "不详"
+      "举措一": "通过点石斋推行《点石斋画报》"
+      "举措二": "以照相平版技术印刷中文书籍"
+      "本章未载": "其他事业"
+    tags: [ch15, person, china, britain, publishing]
+    rel:
+      - ["publications/dianshizhai-huabao.md", "creator_of", "弗雷德里克·梅杰通过点石斋（收购公司之一）推行《点石斋画报》", "第15章 L385"]
+    note: 兄弟分工：一人管报纸，一人管画报与书籍。
+
+  - slug: huanying-huabao
+    type: "publication"
+    title: "《寰瀛画报》"
+    en: "Huanying Huabao"
+    sub_type: "pictorial"
+    sec: "ch15.S04"
+    topic: "ch15-s04-print-pictorial"
+    role: "key_work"
+    loc: "第15章 L378"
+    desc: "1878 年由中国第一份画刊，不定期发行，很可能受《伦敦新闻画报》启示；每期含八到十张平版印刷图像，并有从国外期刊搜罗的珍闻。"
+    trans:
+      name_original: "寰瀛畫報"
+      name_zh: "《寰瀛画报》"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份、形制与母本。"
+      "年份": "1878（《申报》创办五年后）"
+      "形制": "不定期，每期 8—10 张平版图像"
+      "母本": "很可能受《伦敦新闻画报》启示"
+      "本章未载": "期数与内容目录"
+    tags: [ch15, publication, china, pictorial, lithography]
+    rel:
+      - ["publications/illustrated-london-news.md", "derived_from", "这很可能是受到了《伦敦新闻画报》的启示", "第15章 L378"]
+    note: 它是中国画报的起点，比《点石斋》早六年，但只出了很少几期。
+
+  - slug: dianshizhai-huabao
+    type: "publication"
+    title: "《点石斋画报》"
+    en: "Dianshizhai Pictorial"
+    sub_type: "pictorial"
+    sec: "ch15.S04"
+    topic: "ch15-s04-print-pictorial"
+    role: "key_work"
+    loc: "第15章 L385"
+    desc: "中国第一家旬刊画报，1884—1898 年每月出三期；每期八幅白描，以石版平版与照相平版印在特制毛边纸上；首席画家吴友如。"
+    trans:
+      name_original: "點石齋畫報"
+      name_zh: "《点石斋画报》"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记刊期、形制与画家。"
+      "年代": "1884—1898"
+      "刊期": "每月三期（旬刊）"
+      "篇幅": "每期八幅白描"
+      "印刷": "石版平版与照相平版，特制毛边纸"
+      "首席画家": "吴友如"
+      "本章未载": "全部画师名单"
+    tags: [ch15, publication, china, pictorial, lithography]
+    rel:
+      - ["persons/wu-youru.md", "illustrated_by", "首席画家是吴友如（生年不详—1893年）", "第15章 L385"]
+      - ["institutions/dianshizhai.md", "published_by", "弗雷德里克·梅杰通过点石斋（收购公司之一）推行《点石斋画报》", "第15章 L385"]
+    note: 图 15.07 的图注被排进了正文行（L380），引用时避开该行。
+
+  - slug: dianshizhai
+    type: "institution"
+    title: "点石斋"
+    en: "Dianshizhai"
+    sub_type: "publishing_house"
+    sec: "ch15.S04"
+    topic: "ch15-s04-print-pictorial"
+    role: "key_institution"
+    loc: "第15章 L385"
+    desc: "梅杰兄弟收购的中国书籍公司之一，成为《点石斋画报》的出版机构。"
+    trans:
+      name_original: "點石齋"
+      name_zh: "点石斋"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记收购与出版关系。"
+      "性质": "中国书籍公司，被梅杰兄弟收购"
+      "作用": "《点石斋画报》的出版机构"
+      "本章未载": "创办人与年代"
+    tags: [ch15, institution, china, publishing]
+    rel:
+      - ["persons/frederick-major.md", "operated_by", "弗雷德里克·梅杰通过点石斋（收购公司之一）推行《点石斋画报》", "第15章 L385"]
+    note: 外资收购本地书坊，是上海出版业的基本结构。
+
+  - slug: wu-youru
+    type: "person"
+    title: "吴友如"
+    en: "Wu Youru"
+    sub_type: "illustrator"
+    sec: "ch15.S04"
+    topic: "ch15-s04-print-pictorial"
+    role: "key_person"
+    loc: "第15章 L385"
+    desc: "生年不详—1893，兼作商业插图的画家，《点石斋画报》首席画家；1890 年离开并创立《飞影阁画报》。"
+    trans:
+      name_original: "吳友如"
+      name_zh: "吴友如"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其职位、技法与转向。"
+      "生卒": "生年不详—1893"
+      "职位": "《点石斋画报》首席画家"
+      "技法": "「既工于西洋绘画，也擅长中国传统绘画技艺」"
+      "题材": "当前事件与日常生活场景"
+      "1890": "离开《点石斋画报》，创立《飞影阁画报》"
+      "本章未载": "作品总数"
+    tags: [ch15, person, china, illustration, pictorial]
+    rel:
+      - ["publications/dianshizhai-huabao.md", "illustrator_of", "首席画家是吴友如（生年不详—1893年）", "第15章 L385"]
+      - ["publications/feiyingge-huabao.md", "creator_of", "1890年，吴友如离开《点石斋画报》，创立《飞影阁画报》", "第15章 L389"]
+    note: 他的双重训练（西洋画＋传统画）正是月份牌技法的前身。
+
+  - slug: feiyingge-huabao
+    type: "publication"
+    title: "《飞影阁画报》"
+    en: "Feiyingge Huabao"
+    sub_type: "pictorial"
+    sec: "ch15.S04"
+    topic: "ch15-s04-print-pictorial"
+    role: "minor_work"
+    loc: "第15章 L389"
+    desc: "1890 年吴友如离开《点石斋画报》后创立，与前者形成竞争；周幕桥协助，此人后来成为上海月份牌画家的佼佼者。"
+    trans:
+      name_original: "飛影閣畫報"
+      name_zh: "《飞影阁画报》"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记创立与人员。"
+      "年份": "1890"
+      "创立者": "吴友如"
+      "协助者": "周幕桥（1868—1922）"
+      "本章未载": "期数与内容"
+    tags: [ch15, publication, china, pictorial]
+    rel:
+      - ["persons/wu-youru.md", "created_by", "1890年，吴友如离开《点石斋画报》，创立《飞影阁画报》", "第15章 L389"]
+      - ["persons/zhou-muqiao.md", "associated_person", "他得到周幕桥（1868—1922年）的帮助", "第15章 L389"]
+    note: 竞争刊物的出现，说明画报在上海已是可持续的市场。
+
+  - slug: zhou-muqiao
+    type: "person"
+    title: "周幕桥"
+    en: "Zhou Muqiao"
+    sub_type: "painter"
+    sec: "ch15.S04"
+    topic: "ch15-s04-print-pictorial"
+    role: "key_person"
+    loc: "第15章 L389"
+    desc: "1868—1922，协助吴友如办《飞影阁画报》，后来成为上海月份牌画家的佼佼者之一。"
+    trans:
+      name_original: "周幕橋"
+      name_zh: "周幕桥"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其两段身份。"
+      "生卒": "1868—1922"
+      "早期": "协助吴友如办《飞影阁画报》"
+      "后期": "上海月份牌画家的佼佼者之一"
+      "本章未载": "作品"
+    tags: [ch15, person, china, calendar_poster, illustration]
+    rel:
+      - ["terms/yuefenpai.md", "contributor_to", "此人后来成为上海月份牌画家的佼佼者之一", "第15章 L389"]
+    note: 从画报插图到月份牌，是上海商业画家最典型的一条职业路径。
+
+  - slug: yuefenpai
+    type: "term"
+    title: "月份牌"
+    en: "Yuefenpai Calendar Poster"
+    sub_type: "advertising_medium"
+    sec: "ch15.S04"
+    topic: "ch15-s04-advertising"
+    role: "term_anchor"
+    loc: "第15章 L397"
+    desc: "除黑白报纸广告之外的流行广告媒介，尤其盛行于两次世界大战之间；由灶君月份牌演变，画家转而表现本地风光与传统文学情节。"
+    trans:
+      name_original: "月份牌"
+      name_zh: "月份牌"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记源流与题材转变。"
+      "前身": "刻本灶君月份牌（描绘四季景色的中国新年版画）"
+      "1888 年": "《申报》刊印灶君月份牌前身的海报，作酬谢读者的礼物"
+      "转变": "「不再以灶君为主题，并开始表现更为广义的本地风光和传统文学情节」"
+      "盛行": "两次世界大战之间"
+      "本章未载": "具体画家与作品"
+    tags: [ch15, term, china, calendar_poster, advertising]
+    rel:
+      - ["publications/shenbao.md", "published_by", "1888年，《申报》刊印了一幅海报，其前身为灶君月份牌", "第15章 L397"]
+      - ["persons/zhou-muqiao.md", "associated_person", "此人后来成为上海月份牌画家的佼佼者之一", "第15章 L389"]
+    note: 图 15.08 的图注作「灶君，招贴，1920 年左右」，与正文的 1888 年不是同一件，卡片分开记。
+
+  - slug: kitchen-god-calendar-print
+    type: "work"
+    title: "灶君月份牌"
+    en: "Kitchen God Calendar Print"
+    sub_type: "new_year_print"
+    sec: "ch15.S04"
+    topic: "ch15-s04-advertising"
+    role: "key_work"
+    loc: "第15章 L397"
+    desc: "19 世纪最早的招贴之一，一种描绘四季景色、以灶君为主题的中国新年版画；后被商业企业借用为客户印制同类海报。"
+    trans:
+      name_original: "灶君月份牌"
+      name_zh: "灶君月份牌"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其作为招贴前身的地位。"
+      "性质": "刻本周历版画，中国新年版画"
+      "图像": "灶君，配四季景色"
+      "转变": "商业企业开始为客户印制同样的海报，艺术家改画本地风光与文学情节"
+      "图版": "图 15.08，1920 年左右（与正文 1888 年非同一件）"
+      "本章未载": "木版产地与作坊"
+    tags: [ch15, work, china, new_year_print, poster]
+    rel:
+      - ["terms/yuefenpai.md", "predecessor_of", "19世纪最早的招贴或许是刻本灶君月份牌", "第15章 L397"]
+    note: 年画、历书与广告在同一个版面上重合，这是中国商业印刷的独特起点。
+
+  - slug: localized-advertising
+    type: "term"
+    title: "本地图像的洋广告"
+    en: "Localized Foreign Advertising"
+    sub_type: "advertising_strategy"
+    sec: "ch15.S04"
+    topic: "ch15-s04-advertising"
+    role: "term_anchor"
+    loc: "第15章 L393"
+    desc: "《南京条约》后口岸居民不愿买洋货，依赖外国主题的广告失败，各大公司转而「依赖本地艺术家创制的本地图像」。"
+    trans:
+      name_original: "Localized advertising"
+      name_zh: "本地图像的洋广告"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记失败与转向。"
+      "背景": "口岸中国居民不太愿意购买洋货"
+      "失败原因": "广告依赖外国主题，做得不成功"
+      "转向": "「依赖本地艺术家创制的本地图像」"
+      "制度条件": "清代还没有设立艺术学校，无法培训设计师"
+      "本章未载": "各公司的具体广告"
+    tags: [ch15, term, china, advertising, localization]
+    rel:
+      - ["terms/treaty-ports.md", "associated_work", "于是为中国市场量身定做的洋广告便应运而生了", "第15章 L393"]
+      - ["terms/yuefenpai.md", "includes_unit", "各大公司费了九牛二虎之力，创造出一种新的面向中国公众广告类型", "第15章 L393"]
+    note: 这一条给出了月份牌存在的理由：它不是为了审美，是为了让洋货看起来像本地货。
+
+  - slug: missionary-printing-in-china
+    type: "term"
+    title: "传教士与石印入华"
+    en: "Missionary Printing in China"
+    sub_type: "technology_transfer"
+    sec: "ch15.S04"
+    topic: "ch15-s04-print-pictorial"
+    role: "term_anchor"
+    loc: "第15章 L376"
+    desc: "1814 年来自英格兰的新教传教士启动第一台使用汉语铸字的印刷机；19 世纪中叶把平版印刷术引入中国的也是传教士，石印立即取代木版成为首选工具。"
+    trans:
+      name_original: "Missionary printing in China"
+      name_zh: "传教士印刷"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记技术与限制。"
+      "1814": "第一台汉语铸字印刷机，由英格兰新教传教士启动"
+      "限制": "清廷直到 40 年代才允许传教士在中国大陆散布印刷品"
+      "19 世纪中叶": "传教士引入平版印刷术，取代木版"
+      "结果": "印刷机逐渐汇聚上海，上海成为印刷业中心"
+      "本章未载": "传教士姓名"
+    tags: [ch15, term, china, printing, missionary]
+    rel:
+      - ["procedures/lithography.md", "introduced_by", "在19世纪中叶，将平版印刷术引入中国的也是传教士", "第15章 L376"]
+    note: 底本不给传教士姓名，卡片也不补——这一点与第 13 章美国印刷史的处理一致。
+
+  - slug: chinese-print-culture
+    type: "term"
+    title: "晚清印刷文化"
+    en: "Late Qing Print Culture"
+    sub_type: "cultural_condition"
+    sec: "ch15.S04"
+    topic: "ch15-s04-print-pictorial"
+    role: "term_anchor"
+    loc: "第15章 L376"
+    desc: "识字人口增加与大规模印刷扩展，使城市文化向乡村蔓延；早期读物包括报纸画报、商旅路线簿、小说故事集、笑话集、年历与宗教文本。"
+    trans:
+      name_original: "Late Qing print culture"
+      name_zh: "晚清印刷文化"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记条件与品类。"
+      "条件": "识字人口增加、大规模印刷扩展"
+      "效果": "「城市文化能够向乡村地区蔓延」"
+      "品类": "报纸与画报、商旅路线簿、小说故事集、笑话集、年历、宗教文本"
+      "技术前提": "11 世纪中国活字；1230 年左右朝鲜金属字块"
+      "本章未载": "发行网络"
+    tags: [ch15, term, china, print, literacy]
+    rel:
+      - ["terms/missionary-printing-in-china.md", "associated_work", "19世纪，识字人口的增加和大规模印刷的扩展使得城市文化能够向乡村地区蔓延", "第15章 L376"]
+    note: 「向乡村蔓延」是本章对中国印刷最重要的一句：市场在下沉，不在口岸。

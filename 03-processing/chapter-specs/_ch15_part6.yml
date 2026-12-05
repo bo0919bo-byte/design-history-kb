@@ -1,0 +1,961 @@
+
+  - slug: cession-of-hong-kong-1842
+    type: "event"
+    title: "香港割让（1842）"
+    en: "Cession of Hong Kong"
+    sub_type: "colonial_event"
+    sec: "ch15.S05"
+    topic: "ch15-s05-hong-kong"
+    role: "historical_event"
+    loc: "第15章 L405"
+    desc: "第一次鸦片战争后，香港依《南京条约》成为英国殖民地；移交时珠江三角洲已是外销陶瓷设计中心。"
+    trans:
+      name_original: "Cession of Hong Kong"
+      name_zh: "香港割让"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记割让与当时的产业条件。"
+      "年份": "1842"
+      "依据": "《南京条约》"
+      "移交时的条件": "珠江三角洲是外销陶瓷设计中心，工匠擅长满足异域口味"
+      "本章未载": "殖民政府建制过程"
+    tags: [ch15, event, hong-kong, britain, colony]
+    rel:
+      - ["events/treaty-of-nanking-1842.md", "part_of", "在1842年第一次鸦片战争之后，香港依照《南京条约》成为英国殖民地", "第15章 L405"]
+    note: 香港的工业史从一份条约开始，与上海、广州同一根线。
+
+  - slug: hong-kong
+    type: "place"
+    title: "香港"
+    en: "Hong Kong"
+    sub_type: "colony_city"
+    sec: "ch15.S05"
+    topic: "ch15-s05-hong-kong"
+    role: "key_place"
+    loc: "第15章 L405"
+    desc: "1842 年起的英国殖民地；小工厂逐渐发展为大企业，生产火柴、肥皂、家具与纺织品，并孕育出繁荣的商业文化。"
+    trans:
+      name_original: "Hong Kong"
+      name_zh: "香港"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记产业与商业文化。"
+      "1846 年": "三分之一的中国产业注册为工厂（船具、造船、制绳）"
+      "之后": "扩至银器加工、制锁、藤制家具"
+      "消费品": "火柴、肥皂、家具、纺织品"
+      "判断": "「小工厂逐渐发展为大企业，这一过程假如没有清廷政策的阻碍，本可以在中国大陆开花结果」"
+      "本章未载": "人口与港口数据"
+    tags: [ch15, place, hong-kong, colony, industry]
+    rel:
+      - ["events/cession-of-hong-kong-1842.md", "occurred_at", "香港依照《南京条约》成为英国殖民地", "第15章 L405"]
+    note: 这一句「本可以在中国大陆开花结果」是全章的对照实验：同样的工厂，不同的政令。
+
+  - slug: export-porcelain-delta
+    type: "term"
+    title: "珠江三角洲外销瓷"
+    en: "Export Porcelain of the Pearl River Delta"
+    sub_type: "craft_production"
+    sec: "ch15.S05"
+    topic: "ch15-s05-hong-kong"
+    role: "term_anchor"
+    loc: "第15章 L405"
+    desc: "香港移交英国时，珠江三角洲已是外销陶瓷设计中心；中国工匠已能生产满足各种异域口味的瓷器，甚至复制西方陶瓷、对中国风格作商业调整以供给欧洲市场。"
+    trans:
+      name_original: "Export porcelain of the Pearl River Delta"
+      name_zh: "珠江三角洲外销瓷"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记能力与市场。"
+      "地位": "外销陶瓷设计中心"
+      "能力": "满足各种异域口味；复制西方陶瓷；对中国风格作商业调整"
+      "市场": "欧洲"
+      "本章未载": "具体窑口与订单"
+    tags: [ch15, term, china, porcelain, export]
+    rel:
+      - ["places/hong-kong.md", "associated_work", "在香港移交英国时，珠江三角洲是外销陶瓷设计中心", "第15章 L405"]
+    note: 外销瓷是「按客户口味改设计」的最早成熟形态，比月份牌早一百年。
+
+  - slug: hong-kong-factories-1846
+    type: "institution"
+    title: "香港早期工厂群（1846）"
+    en: "Hong Kong Factories of 1846"
+    sub_type: "industrial_cluster"
+    sec: "ch15.S05"
+    topic: "ch15-s05-hong-kong"
+    role: "key_institution"
+    loc: "第15章 L405"
+    desc: "1846 年香港三分之一的中国产业注册为工厂，主要是船具厂、造船厂与制绳厂；随后业务扩至银器加工、制锁与藤制家具。"
+    trans:
+      name_original: "Hong Kong factories of 1846"
+      name_zh: "香港早期工厂群"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记构成与扩张。"
+      "1846": "三分之一的中国产业注册为工厂"
+      "构成": "船具厂、造船厂、制绳厂"
+      "扩张": "银器加工、制锁、藤制家具"
+      "本章未载": "厂数与企业名"
+    tags: [ch15, institution, hong-kong, shipbuilding, manufacture]
+    rel:
+      - ["places/hong-kong.md", "located_at", "1846年，香港三分之一的中国产业注册为工厂", "第15章 L405"]
+    note: 船具、造船、制绳都是港口服务业——香港的工业从修船开始，不从纺织开始。
+
+  - slug: matthew-nathan
+    type: "person"
+    title: "马修·弥敦"
+    en: "Matthew Nathan"
+    sub_type: "colonial_governor"
+    sec: "ch15.S05"
+    topic: "ch15-s05-hong-kong"
+    role: "key_person"
+    loc: "第15章 L407"
+    desc: "英国殖民总督，1906 年组织香港第一届工业艺术展，以展示殖民地生产的各种产品。"
+    trans:
+      name_original: "Matthew Nathan"
+      name_zh: "马修·弥敦"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一举措。"
+      "身份": "英国殖民总督"
+      "1906 年": "组织香港第一届工业艺术展"
+      "本章未载": "任期与其他政策"
+    tags: [ch15, person, hong-kong, britain, exhibition]
+    rel:
+      - ["events/hong-kong-industrial-art-exhibition-1906.md", "creator_of", "1906年，英国殖民总督马修·弥敦（Matthew Nathan）爵士组织了香港第一届工业艺术展", "第15章 L407"]
+    note: 殖民政府办工业展，是把「展示」当作治理工具——与日本的内国劝业博览会同构。
+
+  - slug: hong-kong-industrial-art-exhibition-1906
+    type: "event"
+    title: "香港第一届工业艺术展（1906）"
+    en: "Hong Kong Industrial Art Exhibition"
+    sub_type: "exhibition"
+    sec: "ch15.S05"
+    topic: "ch15-s05-hong-kong"
+    role: "historical_event"
+    loc: "第15章 L407"
+    desc: "1906 年由总督弥敦组织，展示殖民地生产的各种产品，成为中华厂商联合会 1934 年成立后所办工业产品年展的前身。"
+    trans:
+      name_original: "Hong Kong Industrial Art Exhibition"
+      name_zh: "香港工业艺术展"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记组织者与后续。"
+      "年份": "1906"
+      "组织者": "马修·弥敦"
+      "后续": "中华厂商联合会 1934 年工业产品年展的前身"
+      "本章未载": "展品目录"
+    tags: [ch15, event, hong-kong, exhibition, industry]
+    rel:
+      - ["persons/matthew-nathan.md", "created_by", "组织了香港第一届工业艺术展，以展示殖民地生产的各种产品", "第15章 L407"]
+      - ["institutions/chinese-manufacturers-union.md", "predecessor_of", "这成为中华厂商联合会在1934年成立后组织的工业产品年展的前身", "第15章 L407"]
+    note: 「工业艺术」这个名称把工业与美术并列，是殖民地版的设计展览。
+
+  - slug: chinese-manufacturers-union
+    type: "institution"
+    title: "中华厂商联合会"
+    en: "Chinese Manufacturers' Union"
+    sub_type: "industry_association"
+    sec: "ch15.S05"
+    topic: "ch15-s05-hong-kong"
+    role: "minor_institution"
+    loc: "第15章 L407"
+    desc: "1934 年成立于香港，组织工业产品年展，其前身为 1906 年的香港第一届工业艺术展。"
+    trans:
+      name_original: "中華廠商聯合會"
+      name_zh: "中华厂商联合会"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记成立与活动。"
+      "成立": "1934"
+      "活动": "工业产品年展"
+      "本章未载": "会员与章程"
+    tags: [ch15, institution, hong-kong, industry, association]
+    rel:
+      - ["events/hong-kong-industrial-art-exhibition-1906.md", "successor_of", "这成为中华厂商联合会在1934年成立后组织的工业产品年展的前身", "第15章 L407"]
+    note: 从殖民政府的展览到华商自己的年展，主办权在二十八年后转手。
+
+  - slug: guan-weinong
+    type: "person"
+    title: "关伟农"
+    en: "Guan Weinong"
+    sub_type: "commercial_artist"
+    sec: "ch15.S05"
+    topic: "ch15-s05-hong-kong"
+    role: "key_person"
+    loc: "第15章 L409"
+    desc: "1880—卒年不详，被称为「月份牌之王」的香港画家；出身艺术世家，中西绘画兼修，制作香港第一幅五色石版画，1911 年任《南华早报》美术指导至 1915 年。"
+    trans:
+      name_original: "關偉農"
+      name_zh: "关伟农"
+      name_original_language: "Chinese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其技法与职位。"
+      "生卒": "1880—卒年不详"
+      "称号": "「月份牌之王」"
+      "技法": "中西绘画兼修；香港第一幅五色石版画"
+      "职位": "《南华早报》美术指导，1911—1915"
+      "影响": "传统木版构图、批量生产的旅行图版、日历、明治与大正日本招贴、外销画技法"
+      "本章未载": "作品目录"
+    tags: [ch15, person, hong-kong, calendar_poster, commercial_art]
+    rel:
+      - ["publications/south-china-morning-post.md", "associated_institution", "在1911年又成为香港英文报纸《南华早报》的美术指导，直至1915年卸任", "第15章 L409"]
+      - ["procedures/five-colour-lithography.md", "creator_of", "制作出香港第一幅五色石版画", "第15章 L409"]
+    note: 他的影响清单本身就是香港的位置：中国木版、日本招贴、西方外销画，三源合一。
+
+  - slug: south-china-morning-post
+    type: "publication"
+    title: "《南华早报》"
+    en: "South China Morning Post"
+    sub_type: "newspaper"
+    sec: "ch15.S05"
+    topic: "ch15-s05-hong-kong"
+    role: "minor_work"
+    loc: "第15章 L409"
+    desc: "香港英文报纸，1911—1915 年由关伟农任美术指导。"
+    trans:
+      name_original: "South China Morning Post"
+      name_zh: "《南华早报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其美术指导。"
+      "性质": "英文报纸"
+      "美术指导": "关伟农（1911—1915）"
+      "本章未载": "创办年份与发行量"
+    tags: [ch15, publication, hong-kong, newspaper]
+    rel:
+      - ["persons/guan-weinong.md", "associated_person", "在1911年又成为香港英文报纸《南华早报》的美术指导", "第15章 L409"]
+    note: 殖民地英文报请中国画家做美术指导，是香港商业艺术的制度位置。
+
+  - slug: five-colour-lithography
+    type: "procedure"
+    title: "五色石版画"
+    en: "Five-Colour Lithography"
+    sub_type: "printing_technique"
+    sec: "ch15.S05"
+    topic: "ch15-s05-hong-kong"
+    role: "term_anchor"
+    loc: "第15章 L409"
+    desc: "香港第一幅五色石版画由关伟农制作；多色石版是殖民地商业印刷的技术上限，与古巴雪茄商标的十一色同属手工套色体系。"
+    trans:
+      name_original: "Five-colour lithography"
+      name_zh: "五色石版"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记首创者与技术类别。"
+      "首创": "关伟农，香港第一幅"
+      "技术类别": "多色石版，手工套色"
+      "对照": "古巴雪茄商标用 11 色，每色一块石灰石"
+      "本章未载": "具体印品"
+    tags: [ch15, procedure, hong-kong, lithography, colour]
+    rel:
+      - ["procedures/chromolithography.md", "variant_of", "制作出香港第一幅五色石版画", "第15章 L409"]
+    note: 五色与十一色之间的差距，就是香港与哈瓦那在商业印刷上的差距。
+
+  - slug: china-trade-painting
+    type: "term"
+    title: "外销画"
+    en: "China Trade Painting"
+    sub_type: "export_art"
+    sec: "ch15.S05"
+    topic: "ch15-s05-hong-kong"
+    role: "term_anchor"
+    loc: "第15章 L409"
+    desc: "为西方市场制作、以西方绘画技巧描绘中国风物的画种；本书把它列为影响关伟农与香港商业艺术的四类来源之一。"
+    trans:
+      name_original: "China trade painting"
+      name_zh: "外销画"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其作为影响源。"
+      "定义": "「造就了‘中国外销’绘画这一类型的西方绘画技巧」"
+      "影响对象": "关伟农与其他香港艺术家"
+      "成果": "产品招贴、标签、商标与包装，以药品居多"
+      "本章未载": "画坊与画家"
+    tags: [ch15, term, china, export_art, painting]
+    rel:
+      - ["persons/guan-weinong.md", "influenced", "造就了“中国外销”绘画这一类型的西方绘画技巧", "第15章 L409"]
+    note: 外销画是「为外国人画中国」；月份牌是「为中国人画西方生活」——方向相反，技法同一套。
+
+  - slug: ottoman-industrial-decline
+    type: "term"
+    title: "奥斯曼工业的衰退与恢复"
+    en: "Ottoman Industrial Decline"
+    sub_type: "economic_condition"
+    sec: "ch15.S06"
+    topic: "ch15-s06-military-modernization"
+    role: "term_anchor"
+    loc: "第15章 L415"
+    desc: "18 世纪后期奥斯曼工业举步维艰，失去许多国际市场；原因包括国际消费者口味改变与西欧竞争产业兴起。1750—1820 年跌至低点，之后本地厂商重回国际市场。"
+    trans:
+      name_original: "Ottoman industrial decline"
+      name_zh: "奥斯曼工业衰退"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记时段与原因。"
+      "低点": "1750—1820"
+      "原因": "国际消费者口味改变；西欧竞争产业兴起"
+      "恢复": "之后本地厂商重新进入国际市场，「更有效地赢得了国内消费者的关注」"
+      "本章未载": "各行业的产量数据"
+    tags: [ch15, term, ottoman, industry, decline]
+    rel:
+      - ["terms/ottoman-military-industrialization.md", "predecessor_of", "到了18世纪后期，奥斯曼工业已举步维艰，并失去了许多国际市场", "第15章 L415"]
+    note: 奥斯曼不是没有工业，是工业先衰再部分恢复——这条曲线解释了它为何从军工补起。
+
+  - slug: mahmud-ii
+    type: "person"
+    title: "马哈茂德二世"
+    en: "Mahmud II"
+    sub_type: "sultan"
+    sec: "ch15.S06"
+    topic: "ch15-s06-military-modernization"
+    role: "key_person"
+    loc: "第15章 L417"
+    desc: "1808—1839 年在位，本书译作「穆罕默德二世」；试图建立强有力的中央集权，以欧洲式机构与风俗取代奥斯曼传统制度，并在英国建议下以蒸汽船取代帆船。"
+    trans:
+      name_original: "Mahmud II"
+      name_zh: "马哈茂德二世"
+      name_original_language: "Turkish"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其改革与军工举措，并标注底本译名问题。"
+      "在位": "1808—1839"
+      "底本写法": "「穆罕默德二世」——史为马哈茂德二世（Mahmud II）"
+      "内政": "建立中央集权，以欧洲式机构风俗取代传统制度"
+      "军工": "在英国人建议与技术支持之下，以现代蒸汽船取代海军老旧帆船"
+      "本章未载": "坦志麦特改革"
+    tags: [ch15, person, ottoman, sultan, reform]
+    rel:
+      - ["terms/ottoman-military-industrialization.md", "creator_of", "他试图建立强有力的中央集权", "第15章 L417"]
+    note: 底本两处都写「穆罕默德二世」，与穆罕默德二世（1453 年攻陷君士坦丁堡者）混淆，卡片如实标注。
+
+  - slug: muhammad-ali-pasha
+    type: "person"
+    title: "穆罕默德·阿里帕夏"
+    en: "Muhammad Ali Pasha"
+    sub_type: "ruler"
+    sec: "ch15.S06"
+    topic: "ch15-s06-military-modernization"
+    role: "key_person"
+    loc: "第15章 L417"
+    desc: "1769—1849，1805 年夺取埃及权力，宣布脱离奥斯曼帝国正式独立，领导大规模改革；认为教育是现代化关键，提倡造船、工程、数学与医学等实用科目。"
+    trans:
+      name_original: "Muhammad Ali Pasha"
+      name_zh: "穆罕默德·阿里帕夏"
+      name_original_language: "Arabic"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其改革与结局。"
+      "生卒": "1769—1849"
+      "1805": "夺取埃及权力，宣布脱离奥斯曼帝国"
+      "教育": "提倡造船、工程、数学、医学等实用科目"
+      "结局": "「早在19世纪30年代，英国人瓦解了埃及穆罕默德·阿里帕夏举世瞩目的工业成就」"
+      "本章未载": "军事与农业改革"
+    tags: [ch15, person, egypt, ottoman, reform]
+    rel:
+      - ["institutions/bulaq-press.md", "creator_of", "穆罕默德·阿里帕夏于1820年创立了布拉奇印刷所", "第15章 L453"]
+    note: 他是本章唯一一个「工业化被外部主动瓦解」的案例，与清廷的「自我抑制」相对。
+
+  - slug: ottoman-military-industrialization
+    type: "term"
+    title: "奥斯曼的军事工业化"
+    en: "Ottoman Military Industrialization"
+    sub_type: "industrial_strategy"
+    sec: "ch15.S06"
+    topic: "ch15-s06-military-modernization"
+    role: "term_anchor"
+    loc: "第15章 L419"
+    desc: "奥斯曼唯一不遗余力吸取欧洲技术与生产实践的行业：蒸汽军舰、被服厂、毡帽厂、铸炮厂、枪炮厂，设备进口、顾问外籍。"
+    trans:
+      name_original: "Ottoman military industrialization"
+      name_zh: "奥斯曼军事工业化"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记行业清单与条件。"
+      "行业": "军事「在不遗余力地吸取欧洲技术和生产实践经验」"
+      "项目": "蒸汽军舰、被服厂 1827、毡帽厂 1835、铸炮厂、多玛巴切枪炮厂"
+      "条件": "「都是在外国顾问的帮助下进行的，而设备也是从海外购买的」"
+      "后果": "本土制造业发展缓慢，手工业者仍负责多数制造"
+      "本章未载": "各厂产量"
+    tags: [ch15, term, ottoman, military, industrialization]
+    rel:
+      - ["institutions/ottoman-clothing-factory-1827.md", "includes_unit", "一家被服厂在1827年开张了", "第15章 L419"]
+      - ["institutions/dolmabahce-arms-factory.md", "includes_unit", "在多玛巴切（现在是伊斯坦布尔的一部分），土耳其人建立了一家现代枪炮工厂", "第15章 L419"]
+    note: 军工独强、民用空白——这就是 L8 所说「没有用以建立广义消费文明的基础构架」。
+
+  - slug: ottoman-clothing-factory-1827
+    type: "institution"
+    title: "奥斯曼被服厂（1827）"
+    en: "Ottoman Clothing Factory"
+    sub_type: "military_factory"
+    sec: "ch15.S06"
+    topic: "ch15-s06-military-modernization"
+    role: "minor_institution"
+    loc: "第15章 L419"
+    desc: "1827 年开张，用从欧洲进口的机器生产制服、鞋类、餐具盒及其他装置，满足军事需求。"
+    trans:
+      name_original: "Ottoman clothing factory"
+      name_zh: "奥斯曼被服厂"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记年份、设备来源与产品。"
+      "年份": "1827"
+      "设备": "从欧洲进口的机器"
+      "产品": "制服、鞋类、餐具盒及其他装置"
+      "本章未载": "厂址与产能"
+    tags: [ch15, institution, ottoman, military, textile]
+    rel:
+      - ["terms/ottoman-military-industrialization.md", "part_of", "一家被服厂在1827年开张了，专门生产制服、鞋类、餐具盒以及其他装置", "第15章 L419"]
+    note: 军服是奥斯曼第一种「标准化批量服装」，也是唯一一种。
+
+  - slug: fez-factory-izmir-1835
+    type: "institution"
+    title: "伊兹密尔毡帽厂（1835）"
+    en: "Fez Factory in Izmir"
+    sub_type: "military_factory"
+    sec: "ch15.S06"
+    topic: "ch15-s06-military-modernization"
+    role: "minor_institution"
+    loc: "第15章 L419"
+    desc: "1835 年在伊兹密尔建立，使传统的帽类生产得以机械化。"
+    trans:
+      name_original: "Fez factory in Izmir"
+      name_zh: "伊兹密尔毡帽厂"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记地点、年份与效果。"
+      "年份": "1835"
+      "地点": "伊兹密尔"
+      "效果": "「使传统的帽类生产得以机械化」"
+      "本章未载": "产量与出口"
+    tags: [ch15, institution, ottoman, textile, headwear]
+    rel:
+      - ["terms/ottoman-military-industrialization.md", "part_of", "1835年，一家土耳其毡帽厂在伊兹密尔建立起来", "第15章 L419"]
+    note: 毡帽（fez）既是服饰又是身份标志，机械化生产它等于机械化一种身份。
+
+  - slug: dolmabahce-arms-factory
+    type: "institution"
+    title: "多玛巴切枪炮厂"
+    en: "Dolmabahçe Arms Factory"
+    sub_type: "military_factory"
+    sec: "ch15.S06"
+    topic: "ch15-s06-military-modernization"
+    role: "minor_institution"
+    loc: "第15章 L419"
+    desc: "在多玛巴切（今伊斯坦布尔一部分）建立的现代枪炮工厂，生产步枪、卡宾枪、手枪、刺刀以及斧子等武器器械。"
+    trans:
+      name_original: "Dolmabahçe arms factory"
+      name_zh: "多玛巴切枪炮厂"
+      name_original_language: "Turkish"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记地点与产品。"
+      "地点": "多玛巴切，今伊斯坦布尔一部分"
+      "产品": "步枪、卡宾枪、手枪、刺刀、斧子等"
+      "条件": "外国顾问帮助，设备海外购买"
+      "本章未载": "建厂年份"
+    tags: [ch15, institution, ottoman, armament]
+    rel:
+      - ["terms/ottoman-military-industrialization.md", "part_of", "土耳其人建立了一家现代枪炮工厂", "第15章 L419"]
+    note: 斧子与步枪同厂，说明「军事工业」在奥斯曼还包含工具与器材。
+
+  - slug: crimean-war-1856
+    type: "event"
+    title: "克里米亚战争（止于 1856）"
+    en: "Crimean War"
+    sub_type: "war"
+    sec: "ch15.S06"
+    topic: "ch15-s06-military-modernization"
+    role: "historical_event"
+    loc: "第15章 L421"
+    desc: "1856 年结束；战后奥斯曼政府开始野心勃勃的铁路建设，但仍依赖外国生产商与金融家。战争中英法把莫尔斯电报带入帝国。"
+    trans:
+      name_original: "Crimean War"
+      name_zh: "克里米亚战争"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记两项后果。"
+      "结束": "1856"
+      "后果一": "铁路建设启动，依赖外国生产商与金融家"
+      "后果二": "英法把莫尔斯电报带入奥斯曼，战争结束时设备与电报员成为电报业核心"
+      "本章未载": "战事过程"
+    tags: [ch15, event, ottoman, war, telegraph]
+    rel:
+      - ["terms/ottoman-telegraph.md", "predecessor_of", "在克里米亚战争中，英国人和法国人将塞缪尔·莫尔斯（Samuel Morse）发明的电报带入奥斯曼帝国", "第15章 L423"]
+      - ["terms/ottoman-railway.md", "predecessor_of", "1856年，克里米亚战争结束，奥斯曼帝国政府开始了野心勃勃的铁路建设", "第15章 L421"]
+    note: 一场战争带来两条基础设施——铁路与电报，都是外国公司做的。
+
+  - slug: abdulhamid-ii
+    type: "person"
+    title: "阿卜杜拉哈米德二世"
+    en: "Abdulhamid II"
+    sub_type: "sultan"
+    sec: "ch15.S06"
+    topic: "ch15-s06-military-modernization"
+    role: "key_person"
+    loc: "第15章 L421"
+    desc: "奥斯曼苏丹，1880 年代后期提速铁路建设，到 1907 年将铁道长度增加了三倍；因怕电而禁止私人企业使用电报，直至其统治终结。"
+    trans:
+      name_original: "Abdulhamid II"
+      name_zh: "阿卜杜拉哈米德二世"
+      name_original_language: "Turkish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其两项相反的政策。"
+      "铁路": "1880 年代后期提速，1907 年长度三倍"
+      "电报": "因怕电禁止私人企业使用电报"
+      "评价": "「这样，奥斯曼帝国的现代化就被欧美落得更远了」"
+      "本章未载": "在位年代与政治"
+    tags: [ch15, person, ottoman, sultan, infrastructure]
+    rel:
+      - ["terms/ottoman-railway.md", "creator_of", "项目启动很慢，但在80年代后期被苏丹阿卜杜拉哈米德二世提速", "第15章 L421"]
+      - ["terms/ottoman-telegraph.md", "challenged_by", "但由于阿卜杜拉哈米德二世（Abdulhamid II）怕电，私人企业被禁止使用电报", "第15章 L423"]
+    note: 同一个人修铁路、禁电报：现代化被拆成「可用的」与「可怕的」两半。
+
+  - slug: ottoman-railway
+    type: "term"
+    title: "奥斯曼铁路"
+    en: "Ottoman Railways"
+    sub_type: "infrastructure"
+    sec: "ch15.S06"
+    topic: "ch15-s06-military-modernization"
+    role: "term_anchor"
+    loc: "第15章 L421"
+    desc: "1856 年后启动、1880 年代后期提速的铁路网，1907 年长度增至三倍；依赖外国生产商与金融家，刺激了农业发展，农用设备代理商随之进入。"
+    trans:
+      name_original: "Ottoman railways"
+      name_zh: "奥斯曼铁路"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记投资结构与农业后果。"
+      "启动": "1856 年后，进展慢"
+      "提速": "1880 年代后期，阿卜杜拉哈米德二世"
+      "1907": "长度增加三倍"
+      "条件": "「仍然依赖外国生产商和金融家」"
+      "后果": "刺激农业；英美农机代理商先占市场，德国公司随后进入"
+      "本章未载": "线路与里程"
+    tags: [ch15, term, ottoman, railway, agriculture]
+    rel:
+      - ["events/crimean-war-1856.md", "derived_from", "1856年，克里米亚战争结束，奥斯曼帝国政府开始了野心勃勃的铁路建设", "第15章 L421"]
+    note: 铁路带来的第一种「设计输入」是农机：德国机械因适合多岩不平的土地而胜出。
+
+  - slug: ottoman-telegraph
+    type: "term"
+    title: "奥斯曼电报"
+    en: "Ottoman Telegraph"
+    sub_type: "infrastructure"
+    sec: "ch15.S06"
+    topic: "ch15-s06-military-modernization"
+    role: "term_anchor"
+    loc: "第15章 L423"
+    desc: "克里米亚战争期间由英法带入，战后设备与训练有素的电报员成为行业核心；以法语与土耳其语发送，后设计出土耳其文字电报机；1881 年伊斯坦布尔设实验电报机构。"
+    trans:
+      name_original: "Ottoman telegraph"
+      name_zh: "奥斯曼电报"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记技术与制度节点。"
+      "引入": "克里米亚战争期间，英法为传递战时新闻"
+      "语言": "法语与土耳其语"
+      "技术改造": "设计出土耳其文字的电报机，用以发送非拉丁文字"
+      "1881": "伊斯坦布尔设实验电报机构，用作邮政服务"
+      "限制": "阿卜杜拉哈米德二世禁私企使用"
+      "本章未载": "线路长度"
+    tags: [ch15, term, ottoman, telegraph, script]
+    rel:
+      - ["persons/samuel-morse.md", "created_by", "英国人和法国人将塞缪尔·莫尔斯（Samuel Morse）发明的电报带入奥斯曼帝国", "第15章 L423"]
+    note: 「为非拉丁文字改造电报机」是本章唯一一处针对书写系统的技术本地化。
+
+
+  - slug: absence-of-design-profession
+    type: "term"
+    title: "设计行业的缺席"
+    en: "Absence of a Design Profession"
+    sub_type: "analytical_category"
+    sec: "ch15.S06"
+    topic: "ch15-s06-military-modernization"
+    role: "term_anchor"
+    loc: "第15章 L425"
+    desc: "本书对奥斯曼的解释：欧洲设备与技术人员的泛滥使本土制造业发展缓慢，手工业者仍负责多数制造，本地设计师的需求非常小，「设计行业的骨干也就没有出现」。"
+    trans:
+      name_original: "Absence of a design profession"
+      name_zh: "设计行业的缺席"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记因果链与适用范围。"
+      "因果": "外籍人员泛滥 → 本土制造缓慢 → 本地设计师需求极小 → 设计骨干未出现"
+      "证据": "伊斯坦布尔大多数产品仍是手工劳动成果，无论工艺品还是工业产品"
+      "对照": "日本以学校培养设计者，中国以口岸输入洋广告"
+      "本章未载": "奥斯曼的设计教育"
+    tags: [ch15, term, ottoman, design_profession, analysis]
+    rel:
+      - ["terms/ottoman-military-industrialization.md", "associated_work", "由于欧洲设备和技术人员的泛滥，本土的制造业发展缓慢", "第15章 L425"]
+    note: 这是全章对「设计职业为何不在」最直接的一句，可与第 13 章美国的设计事务所对照。
+
+  - slug: nargile
+    type: "term"
+    title: "纳尔吉尔（水烟管）"
+    en: "Nargile"
+    sub_type: "object_type"
+    sec: "ch15.S06"
+    topic: "ch15-s06-nargile-carpet"
+    role: "term_anchor"
+    loc: "第15章 L427"
+    desc: "19 世纪土耳其咖啡馆里的水烟管：上部烧烟草（黏土或金属），下部装水（玻璃、金属或土耳其水晶），活动软管与金属部件连接上下；由专业工匠制成，在当地市场销售。"
+    trans:
+      name_original: "Nargile"
+      name_zh: "纳尔吉尔"
+      name_original_language: "Turkish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记结构与制作。"
+      "结构": "上部件（烟草）＋下部件（水）＋活动软管＋金属连接件"
+      "材料": "黏土或金属；玻璃、金属或土耳其水晶"
+      "制作": "专业工匠，「会做出各式各样的纳尔吉尔」"
+      "销售": "当地市场"
+      "地位": "「本地工艺制造的一个成功范例」"
+      "本章未载": "尺寸与装饰纹样"
+    tags: [ch15, term, ottoman, craft, object]
+    rel:
+      - ["terms/ottoman-handicraft-survival.md", "exemplified_by", "本地工艺制造的一个成功范例是纳尔吉尔或水烟管", "第15章 L427"]
+    note: 它活下来是因为它无法被进口替代：一套玻璃—金属—软管的组合，靠的是本地工匠的手。
+
+  - slug: ottoman-handicraft-survival
+    type: "term"
+    title: "奥斯曼手工业的存活"
+    en: "Survival of Ottoman Handicraft"
+    sub_type: "economic_condition"
+    sec: "ch15.S06"
+    topic: "ch15-s06-nargile-carpet"
+    role: "term_anchor"
+    loc: "第15章 L425"
+    desc: "到 19 世纪后期，手工业者仍负责土耳其制造的许多部分；伊斯坦布尔大多数产品仍是手工劳动成果，无论工艺品还是工业产品。"
+    trans:
+      name_original: "Survival of Ottoman handicraft"
+      name_zh: "奥斯曼手工业的存活"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记范围与原因。"
+      "范围": "「手工业者仍然负责土耳其制造业的许多部分」"
+      "原因": "欧洲设备与技术人员泛滥，本土制造发展缓慢"
+      "案例": "纳尔吉尔（存活）／织毯（去技术化）"
+      "本章未载": "行业统计"
+    tags: [ch15, term, ottoman, craft, industry]
+    rel:
+      - ["terms/nargile.md", "includes_unit", "本地工艺制造的一个成功范例是纳尔吉尔或水烟管", "第15章 L427"]
+    note: 「存活」不等于「繁荣」：它与织毯的去技术化是同一条件的两面。
+
+  - slug: singer-sewing-machine
+    type: "institution"
+    title: "辛格公司"
+    en: "Singer"
+    sub_type: "manufacturing_company"
+    sec: "ch15.S06"
+    topic: "ch15-s06-nargile-carpet"
+    role: "minor_institution"
+    loc: "第15章 L429"
+    desc: "美国缝纫机公司，其廉价缝纫机出口到奥斯曼并以分期付款方式销售，促成了雨伞装配业与本地商场督办的成衣产业。"
+    trans:
+      name_original: "Singer"
+      name_zh: "辛格公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其销售方式与产业后果。"
+      "国别": "美国"
+      "产品": "廉价缝纫机"
+      "销售": "分期付款"
+      "后果": "雨伞装配业（部件来自欧洲）、本地商场督办的成衣产业"
+      "本章未载": "公司史"
+    tags: [ch15, institution, ottoman, sewing_machine, consumption]
+    rel:
+      - ["terms/sewing-machine.md", "associated_institution", "美国辛格公司生产的廉价缝纫机出口到这里", "第15章 L429"]
+      - ["terms/installment-purchase.md", "exemplified_by", "并以分期付款方式销售", "第15章 L429"]
+    note: 缝纫机是本章唯一进入家庭的机器，它的入口是分期付款而不是工厂。
+
+  - slug: installment-purchase
+    type: "term"
+    title: "分期付款"
+    en: "Installment Purchase"
+    sub_type: "consumption_mechanism"
+    sec: "ch15.S06"
+    topic: "ch15-s06-nargile-carpet"
+    role: "term_anchor"
+    loc: "第15章 L429"
+    desc: "辛格公司在奥斯曼销售缝纫机的方式；本书把它写成一种「让小生产者买得起机器」的金融设计。"
+    trans:
+      name_original: "Installment purchase"
+      name_zh: "分期付款"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其对象与后果。"
+      "对象": "廉价缝纫机"
+      "后果": "促成雨伞装配与成衣产业"
+      "判断": "本书把它与「部件来自欧洲」并列，说明本地只承担组装"
+      "本章未载": "利率与违约率"
+    tags: [ch15, term, ottoman, consumption, finance]
+    rel:
+      - ["institutions/singer-sewing-machine.md", "associated_work", "并以分期付款方式销售", "第15章 L429"]
+    note: 金融安排也是设计条件：分期付款让机器进入了不属于工厂的房间。
+
+  - slug: anatolian-carpet
+    type: "term"
+    title: "安那托利亚织毯"
+    en: "Anatolian Carpet"
+    sub_type: "craft_production"
+    sec: "ch15.S06"
+    topic: "ch15-s06-nargile-carpet"
+    role: "term_anchor"
+    loc: "第15章 L436"
+    desc: "奥斯曼唯一在与欧洲竞争中占上风的产业；在西方被当作工艺精良的手工制品销售，实际上大多数毯子是批量生产，图案由欧美毯商提供，毛纱机器制造，合成染料取代天然染料。"
+    trans:
+      name_original: "Anatolian carpet"
+      name_zh: "安那托利亚织毯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记「手工外观／工业实质」的落差。"
+      "地位": "唯一在与欧洲竞争中占据上风的产业"
+      "图案": "欧美毯商提供，或抄袭杂志图画与欧洲油画（华托最流行）"
+      "材料": "毛纱机器制造；合成染料取代自然染料"
+      "工艺": "小毯仍在织机上手工织成"
+      "评价": "「织毯业已了无痕迹地失去了手工艺的灵光」"
+      "本章未载": "产量与出口额"
+    tags: [ch15, term, ottoman, carpet, craft]
+    rel:
+      - ["institutions/oriental-carpet-company.md", "associated_institution", "在土耳其伊兹密尔地区，几个商人在1897年联手创立了东方织毯公司", "第15章 L436"]
+      - ["terms/deskilling.md", "exemplified_by", "劳动分工也成为安那托利亚地区织工去技术化的主要因素", "第15章 L436"]
+    note: 「手工」在这里是营销标签，不是生产方式——本章最尖锐的一处揭穿。
+
+  - slug: oriental-carpet-company
+    type: "institution"
+    title: "东方织毯公司（1897）"
+    en: "Oriental Carpet Company"
+    sub_type: "manufacturing_company"
+    sec: "ch15.S06"
+    topic: "ch15-s06-nargile-carpet"
+    role: "key_institution"
+    loc: "第15章 L436"
+    desc: "1897 年几个商人在伊兹密尔创立，专事纺纱、印染与结边，再把编织包给作坊——妇女和女童在公司的织机上织毯，工资低于欧洲厂家。"
+    trans:
+      name_original: "Oriental Carpet Company"
+      name_zh: "东方织毯公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记分工与劳动条件。"
+      "创立": "1897 年，伊兹密尔"
+      "自有工序": "纺纱、印染、结边"
+      "外包工序": "编织，交给作坊"
+      "劳工": "妇女与女童，工资较低"
+      "本章未载": "资本与出口量"
+    tags: [ch15, institution, ottoman, carpet, division_of_labour]
+    rel:
+      - ["terms/anatolian-carpet.md", "operates", "公司专事纺纱、印染和结边等工序，而后将编织报给一些作坊", "第15章 L436"]
+    note: 把「结边」留在公司、把「编织」外包，是去技术化的组织手段。
+
+  - slug: deskilling
+    type: "term"
+    title: "去技术化"
+    en: "Deskilling"
+    sub_type: "labour_process"
+    sec: "ch15.S06"
+    topic: "ch15-s06-nargile-carpet"
+    role: "term_anchor"
+    loc: "第15章 L436"
+    desc: "本书用以描述安那托利亚织工处境的词：劳动分工使织工只承担一道工序，图案与材料由公司决定，技艺的整体性被拆散。"
+    trans:
+      name_original: "Deskilling"
+      name_zh: "去技术化"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记机制与后果。"
+      "机制": "劳动分工＋图案外包＋机器毛纱＋合成染料"
+      "后果": "「织毯业已了无痕迹地失去了手工艺的灵光」"
+      "对照": "第 13 章美国的分工与标准化"
+      "本章未载": "该概念的理论来源"
+    tags: [ch15, term, ottoman, labour, craft]
+    rel:
+      - ["terms/anatolian-carpet.md", "associated_work", "劳动分工也成为安那托利亚地区织工去技术化的主要因素", "第15章 L436"]
+    note: 去技术化不是失业，是「还在织，但已经不知道怎么设计了」。
+
+  - slug: orientalist-exhibition
+    type: "term"
+    title: "东方主义展区"
+    en: "Orientalist Exhibition Zone"
+    sub_type: "exhibition_practice"
+    sec: "ch15.S06"
+    topic: "ch15-s06-orientalism"
+    role: "term_anchor"
+    loc: "第15章 L438"
+    desc: "西方博览会中把阿拉伯世界做成「机械文明未曾染指」的专区的做法：1889 年巴黎建原尺寸开罗街，1893 年芝加哥与 1900 年巴黎重复同一套路。"
+    trans:
+      name_original: "Orientalist exhibition zone"
+      name_zh: "东方主义展区"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记手法与目的。"
+      "手法": "别致的景观、东方韵味的建筑与古迹复制"
+      "案例": "1889 巴黎开罗街（原物尺寸）；1893 芝加哥；1900 巴黎"
+      "目的": "「意在呈现一个机械文明未曾染指的阿拉伯专区」"
+      "效果": "「把这些欠发达的国家罗曼蒂克一番总比把它们当成潜在的竞争对手惬意得多」"
+      "本章未载": "各届展区的设计者"
+    tags: [ch15, term, exhibition, orientalism, arab]
+    rel:
+      - ["terms/self-modernizing-exhibition.md", "associated_work", "相反，在奥斯曼帝国境内组织的展览却在强调现代化", "第15章 L442"]
+    note: 与奥斯曼自办的展览正好相反：一个展示「没有机器」，一个展示「有机器」。
+
+  - slug: self-modernizing-exhibition
+    type: "term"
+    title: "帝国的自我现代化展览"
+    en: "Self-Modernizing Exhibition"
+    sub_type: "exhibition_practice"
+    sec: "ch15.S06"
+    topic: "ch15-s06-orientalism"
+    role: "term_anchor"
+    loc: "第15章 L438"
+    desc: "奥斯曼在 1867 年巴黎世博会的自我表述：出版三种学术刊物，「呈现出堂堂现代化国家之风」，展馆由清真寺、住宅、浴室三型组成，分别代表宗教、家庭与社会。"
+    trans:
+      name_original: "Self-modernizing exhibition"
+      name_zh: "自我现代化展览"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记表述策略。"
+      "场合": "1867 年巴黎世界博览会"
+      "刊物": "三种学术性刊物"
+      "展馆": "清真寺（宗教）、住宅（家庭）、浴室（社会）"
+      "效果": "「全然没有所谓‘后宫女眷’和‘落后行业’」"
+      "外部反应": "法国评论家戈蒂埃盛赞工业展品的缺位"
+      "本章未载": "展馆图纸"
+    tags: [ch15, term, ottoman, exhibition, representation]
+    rel:
+      - ["terms/orientalist-exhibition.md", "associated_work", "呈现出堂堂现代化国家之风，全然没有所谓“后宫女眷”和“落后行业”", "第15章 L438"]
+    note: 最刺人的一点：奥斯曼努力展示现代，评论家却称赞它「没有机器」。
+
+  - slug: hippolyte-gautier
+    type: "person"
+    title: "希波吕忒·戈蒂埃"
+    en: "Hippolyte Gautier"
+    sub_type: "critic"
+    sec: "ch15.S06"
+    topic: "ch15-s06-orientalism"
+    role: "cited_authority"
+    loc: "第15章 L438"
+    desc: "法国评论家，参观 1867 年巴黎世博会东方区后，盛赞奥斯曼展品中工业展品的缺位：「不要在这儿寻找机器……禅悦优先于实用，诗性融于存在之微。」"
+    trans:
+      name_original: "Hippolyte Gautier"
+      name_zh: "希波吕忒·戈蒂埃"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一评语。"
+      "身份": "法国评论家"
+      "场合": "1867 年巴黎世博会"
+      "评语": "「不要在这儿寻找机器，也不要寻找人类思维的实践性发明」"
+      "本章未载": "著作"
+    tags: [ch15, person, france, critic, orientalism]
+    rel:
+      - ["terms/self-modernizing-exhibition.md", "commentator_on", "一位名叫希波吕忒·戈蒂埃（Hippolyte Gautier）的法国评论家", "第15章 L438"]
+    note: 他的赞美是本章最有效的一次反讽引用：称赞的正是对方想摆脱的形象。
+
+  - slug: ottoman-exhibition-1863
+    type: "event"
+    title: "奥斯曼博览会（1863，伊斯坦布尔）"
+    en: "Ottoman Exhibition of 1863"
+    sub_type: "exhibition"
+    sec: "ch15.S06"
+    topic: "ch15-s06-orientalism"
+    role: "historical_event"
+    loc: "第15章 L442"
+    desc: "1863 年在伊斯坦布尔举办，意在展现土耳其经济实力并探索发展战略；主展馆分手工艺、染织、工业产品、家具、皮革、织毯等部，外国机器另置附加展馆。"
+    trans:
+      name_original: "Ottoman Exhibition of 1863"
+      name_zh: "奥斯曼博览会"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记分区与效果。"
+      "年份": "1863"
+      "地点": "伊斯坦布尔"
+      "主展馆分区": "手工、染织、工业产品、家具、皮革制品、织毯"
+      "外国机器": "放在为国家展览预留的附加展馆"
+      "效果": "催生商业活动，吸引外国企业家与实业家"
+      "本章未载": "参观人数"
+    tags: [ch15, event, ottoman, exhibition, industry]
+    rel:
+      - ["terms/self-modernizing-exhibition.md", "exemplified_by", "1863年，奥斯曼博览会在伊斯坦布尔举办，意在展现土耳其的经济实力", "第15章 L442"]
+    note: 「机器另置别馆」是刻意的版面安排：本国产品在前，外国机器在后。
+
+  - slug: istanbul-exhibition-1893
+    type: "event"
+    title: "伊斯坦布尔农工展（1893 筹办）"
+    en: "Istanbul Agricultural and Industrial Exhibition"
+    sub_type: "exhibition"
+    sec: "ch15.S06"
+    topic: "ch15-s06-orientalism"
+    role: "historical_event"
+    loc: "第15章 L442"
+    desc: "1893 年更雄心勃勃地筹办的第二次展览，展品将置于永久会址、每年八个月开放，但因 1894 年地震无限期取消。"
+    trans:
+      name_original: "Istanbul Agricultural and Industrial Exhibition"
+      name_zh: "伊斯坦布尔农工展"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记设想与取消。"
+      "筹办": "1893"
+      "设想": "永久会址，每年八个月向公众开放"
+      "取消": "1894 年地震，无限期"
+      "本章未载": "筹办机构"
+    tags: [ch15, event, ottoman, exhibition]
+    rel:
+      - ["events/ottoman-exhibition-1863.md", "successor_of", "1893年，人们更加雄心勃勃地开始筹划第二次展览", "第15章 L442"]
+    note: 从临时展到永久会址，是博览会制度化的关键一步；地震把它停在了图纸上。
+
+  - slug: ahmad-zaki
+    type: "person"
+    title: "艾哈迈德·扎基"
+    en: "Ahmad Zaki"
+    sub_type: "intellectual"
+    sec: "ch15.S06"
+    topic: "ch15-s06-orientalism"
+    role: "minor_person"
+    loc: "第15章 L440"
+    desc: "埃及知识分子，曾哀叹西方博览会中缺少向世人昭告埃及工业和商业的展览。"
+    trans:
+      name_original: "Ahmad Zaki"
+      name_zh: "艾哈迈德·扎基"
+      name_original_language: "Arabic"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一句批评。"
+      "身份": "埃及知识分子"
+      "批评": "博览会缺少昭告埃及工业和商业的展览"
+      "本章未载": "生平"
+    tags: [ch15, person, egypt, intellectual, exhibition]
+    rel:
+      - ["terms/orientalist-exhibition.md", "commentator_on", "一位名为艾哈迈德·扎基（Ahmad Zaki）的埃及知识分子曾哀叹那里缺少向世人昭告埃及工业和商业的展览", "第15章 L440"]
+    note: 被展示者自己的声音，本章只给了这一句，但它足以翻转整个展区的意义。

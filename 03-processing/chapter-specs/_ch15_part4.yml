@@ -1,0 +1,1257 @@
+
+  - slug: meiji-industrialization
+    type: "term"
+    title: "明治工业化"
+    en: "Meiji Industrialization"
+    sub_type: "historical_process"
+    sec: "ch15.S03"
+    topic: "ch15-s03-meiji-industry"
+    role: "term_anchor"
+    loc: "第15章 L266"
+    desc: "1853 年佩里叩关后日本在不到二十年内的密集工业化；本书把它归因于官员一致的目标、无邻国纠纷、与西方的既有接触，以及「复制产品以掌握技术」的基本战略。"
+    trans:
+      name_original: "Meiji industrialization"
+      name_zh: "明治工业化"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记条件、战略与结果。"
+      "起点": "1853 年佩里率舰队驶入江户湾"
+      "转折": "1867 年明治复位"
+      "四条原因": "官员一致追求工业化；未因争权与邻国疏远；明治前已与西方充分接触；以复制掌握技术"
+      "选择": "政府最终偏重重工业，因重工业可建立强大军事力量"
+      "结果": "1903 年兵工厂与造船厂雇 50,000 名工人"
+      "本章未载": "各项产业的具体产量"
+    tags: [ch15, term, japan, industrialization]
+    rel:
+      - ["events/perry-expedition-1853.md", "predecessor_of", "美国海军司令准将马修·佩里（Matthew Perry）率领一支美国舰队驶入江户湾", "第15章 L266"]
+      - ["terms/copying-as-strategy.md", "includes_unit", "通过复制西方产品来掌握其技术成为日本工业化的基本战略", "第15章 L276"]
+    note: 本章把它与英国、美国并列，称日本是「唯一一个实现快速工业化的国家」——这个唯一性是全章的支点。
+
+  - slug: copying-as-strategy
+    type: "term"
+    title: "以复制为战略"
+    en: "Copying as Strategy"
+    sub_type: "industrial_strategy"
+    sec: "ch15.S03"
+    topic: "ch15-s03-meiji-industry"
+    role: "term_anchor"
+    loc: "第15章 L276"
+    desc: "日本工业化的基本战略：先复制西方产品，再通过复制掌握其技术；前提是江户时代已通过荷兰人接触过大炮、汽船、火枪、地球仪与印刷机。"
+    trans:
+      name_original: "Copying as strategy"
+      name_zh: "以复制为战略"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记战略与前提。"
+      "原句": "「通过复制西方产品来掌握其技术成为日本工业化的基本战略」"
+      "前提": "江户时代与荷兰人的接触，对铸造大炮和建造汽船有帮助"
+      "已进口": "火枪、地球仪、印刷机，且日本人已学会复制"
+      "结果": "明治时代的发明「与西方产品形态不是一回事」"
+      "本章未载": "具体技术转移案例"
+    tags: [ch15, term, japan, technology_transfer]
+    rel:
+      - ["terms/meiji-industrialization.md", "part_of", "事实上，通过复制西方产品来掌握其技术成为日本工业化的基本战略", "第15章 L276"]
+    note: 与第 14 章「买专利—仿制」的加拿大路径并读：同一个动作，日本做成了国策。
+
+  - slug: fukuzawa-yukichi
+    type: "person"
+    title: "福泽谕吉"
+    en: "Fukuzawa Yukichi"
+    sub_type: "writer"
+    sec: "ch15.S03"
+    topic: "ch15-s03-meiji-industry"
+    role: "key_person"
+    loc: "第15章 L270"
+    desc: "1835—1901，明治时代西化派知识分子，成为西方文化权威，出版大量相关书籍与文章；《西洋事情》1866 年销量巨大，《西洋衣食住》次年出版。"
+    trans:
+      name_original: "Fukuzawa Yukichi"
+      name_zh: "福泽谕吉"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其著作与影响力。"
+      "生卒": "1835—1901"
+      "身份": "西化派知识分子"
+      "著作": "《西洋事情》1866、《西洋衣食住》1867"
+      "作用": "为明治政府提供西化的舆论支持"
+      "1884 年": "在报纸上撰文区分传统看板广告与现代印刷传单"
+      "本章未载": "庆应义塾等教育活动"
+    tags: [ch15, person, japan, westernization, publishing]
+    rel:
+      - ["publications/seiyojijo.md", "creator_of", "福泽的第一本书《西洋事情》（Seiyojijo）在1866年销售量巨大", "第15章 L316"]
+      - ["terms/hikifuda.md", "commentator_on", "在文中他将传统的看板广告与现代的印刷传单区别开来", "第15章 L330"]
+    note: 他一个人同时是政治顾问、畅销书作者与广告评论者——明治西化的传播枢纽。
+
+  - slug: seiyojijo
+    type: "publication"
+    title: "《西洋事情》"
+    en: "Seiyō Jijō"
+    sub_type: "illustrated_book"
+    sec: "ch15.S03"
+    topic: "ch15-s03-meiji-industry"
+    role: "key_work"
+    loc: "第15章 L316"
+    desc: "福泽谕吉 1866 年出版的书，销量巨大，使他成为西方文化权威；书中木版插图描绘西方服饰与器物的各个方面。"
+    trans:
+      name_original: "Seiyō Jijō"
+      name_zh: "《西洋事情》"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记出版与插图。"
+      "年份": "1866"
+      "作者": "福泽谕吉"
+      "插图": "木版画，描绘西方服饰的各个方面，还有桌布、盘子、叉子、刀子、勺子"
+      "本章未载": "卷数与内容结构"
+    tags: [ch15, publication, japan, westernization, woodblock]
+    rel:
+      - ["persons/fukuzawa-yukichi.md", "created_by", "福泽的第一本书《西洋事情》（Seiyojijo）在1866年销售量巨大", "第15章 L316"]
+    note: 畅销书比学校更快：它是明治西化最有效的传播工具。
+
+  - slug: seiyoshokuju
+    type: "publication"
+    title: "《西洋衣食住》"
+    en: "Seiyō Shokujū"
+    sub_type: "illustrated_book"
+    sec: "ch15.S03"
+    topic: "ch15-s03-meiji-industry"
+    role: "key_work"
+    loc: "第15章 L316"
+    desc: "福泽谕吉 1867 年出版的书，恰逢明治复辟开始；展示西方人如何吃饭、穿衣甚至上厕所，并给出梳妆台、椅子、床的木版图样。"
+    trans:
+      name_original: "Seiyō Shokujū"
+      name_zh: "《西洋衣食住》"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记内容与影响。"
+      "年份": "1867"
+      "作者": "福泽谕吉"
+      "内容": "西方衣食住习俗、内衣、长裤、长袜、外罩、高顶礼帽、餐具与牙刷"
+      "家具图样": "梳妆台、椅子（此前日本人在家一直用不惯椅子）、床"
+      "影响": "精英据此到裁缝处做西式服装，并形成有限的西式家具进口市场"
+      "本章未载": "卷数"
+    tags: [ch15, publication, japan, westernization, furniture]
+    rel:
+      - ["persons/fukuzawa-yukichi.md", "created_by", "他的第二本书《西洋衣食住》（Seiyoshokuju）于次年出版", "第15章 L316"]
+    note: 「椅子」是这本书最具体的设计后果：一种家具改变了坐的姿态。
+
+  - slug: richard-francis-trevithick
+    type: "person"
+    title: "理查德·弗朗西斯·特里维西克"
+    en: "Richard Francis Trevithick"
+    sub_type: "engineer"
+    sec: "ch15.S03"
+    topic: "ch15-s03-meiji-industry"
+    role: "key_person"
+    loc: "第15章 L272"
+    desc: "1845—1913，英国工程师，1893 年指导日本建造自己的火车机车；其祖父以第一辆蒸汽机车开启了英国铁路。"
+    trans:
+      name_original: "Richard Francis Trevithick"
+      name_zh: "理查德·弗朗西斯·特里维西克"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其指导关系与家世。"
+      "生卒": "1845—1913"
+      "国别": "英国"
+      "在日工作": "1893 年指导建造日本国产机车"
+      "家世": "祖父发明第一辆蒸汽机车"
+      "本章未载": "在日聘期与职务"
+    tags: [ch15, person, japan, britain, railway]
+    rel:
+      - ["events/tokyo-yokohama-railway-1872.md", "associated_person", "直到1893年，他们在理查德·弗朗西斯·特里维西克（Richard Francis Trevithick, 1845—1913年）的指导下建造了自己的火车机车", "第15章 L272"]
+    note: 「雇外国人—学—自己造」用了一代人时间：1872 到 1893，二十一年。
+
+  - slug: tokyo-yokohama-railway-1872
+    type: "event"
+    title: "东京—横滨铁路通车（1872）"
+    en: "Tokyo–Yokohama Railway"
+    sub_type: "infrastructure_event"
+    sec: "ch15.S03"
+    topic: "ch15-s03-meiji-industry"
+    role: "historical_event"
+    loc: "第15章 L272"
+    desc: "日本第一条铁路线，1872 年开通，往来东京与横滨；车辆先后使用英国、德国与美国的。"
+    trans:
+      name_original: "Tokyo–Yokohama railway"
+      name_zh: "东京—横滨铁路"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记通车与车辆来源。"
+      "年份": "1872"
+      "区间": "东京—横滨"
+      "车辆": "英国、德国、美国"
+      "后续": "1893 年国产机车"
+      "本章未载": "线路长度与运量"
+    tags: [ch15, event, japan, railway]
+    rel:
+      - ["terms/meiji-industrialization.md", "part_of", "第一条铁路线在1872年开通，它往来于东京与横滨之间", "第15章 L272"]
+    note: 第一条铁路比第一条国产机车早二十一年——这个时间差就是技术转移的长度。
+
+  - slug: jinrikisha
+    type: "term"
+    title: "人力车"
+    en: "Jinrikisha"
+    sub_type: "vehicle"
+    sec: "ch15.S03"
+    topic: "ch15-s03-rikisha"
+    role: "term_anchor"
+    loc: "第15章 L284"
+    desc: "1869 年发明于日本、随后风靡全国的两人座人力车；三面围闭的座位装在车轮上，可搭载一两名乘客，取代了需要两名轿夫扛的轿子。"
+    trans:
+      name_original: "Jinrikisha"
+      name_zh: "人力车"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记形制、年代与传播。"
+      "年代": "1869 年发明"
+      "形制": "三面围闭的座位，安装在车轮之上，可载一至二人"
+      "装饰": "许多车装饰繁杂，有彩色漆艺图样"
+      "取代": "笨重的轿子或日式轿子"
+      "传播": "「被广泛使用于整个亚洲，因为在那里有众多可以拉车的廉价劳动力」"
+      "本章未载": "制造工艺与产量"
+    tags: [ch15, term, japan, vehicle, labour]
+    rel:
+      - ["terms/labour-abundance-design.md", "exemplified_by", "它最终被广泛使用于整个亚洲，因为在那里有众多可以拉车的廉价劳动力", "第15章 L284"]
+    note: 与第 14 章的「省力机器」正好相反：劳动力过剩的地方，设计指向「多用人力」。这是全章最重要的一处反向对照。
+
+  - slug: labour-abundance-design
+    type: "term"
+    title: "劳动力充裕型设计"
+    en: "Labour-Abundant Design"
+    sub_type: "analytical_category"
+    sec: "ch15.S03"
+    topic: "ch15-s03-rikisha"
+    role: "term_anchor"
+    loc: "第15章 L284"
+    desc: "本书未命名、但可由人力车反推的一类设计：劳动力充裕而资本稀缺的地方，器物倾向于用人力替代机械动力，并以「可被廉价操作」为形态前提。"
+    trans:
+      name_original: "Labour-abundant design"
+      name_zh: "劳动力充裕型设计"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记这一反向推论，术语为本图谱归纳。"
+      "依据": "人力车因「有众多可以拉车的廉价劳动力」而通行亚洲"
+      "对照": "第 14 章 terms/labour-scarcity-design：劳动力稀缺处，发明都指向少用人"
+      "共同点": "两者都以「劳动力价格」为设计的首要参数"
+      "本章未载": "该类型的其他案例"
+    tags: [ch15, term, japan, labour, comparative]
+    rel:
+      - ["terms/jinrikisha.md", "includes_unit", "它最终被广泛使用于整个亚洲，因为在那里有众多可以拉车的廉价劳动力", "第15章 L284"]
+    note: 这是本图谱归纳的术语，底本没有这个词；它与第 14 章的 labour-scarcity-design 构成一对，必须在骨架里标明是归纳而非原文。
+
+  - slug: jonathan-goble
+    type: "person"
+    title: "乔纳森·戈布尔"
+    en: "Jonathan Goble"
+    sub_type: "missionary"
+    sec: "ch15.S03"
+    topic: "ch15-s03-rikisha"
+    role: "minor_person"
+    loc: "第15章 L284"
+    desc: "美国浸礼会传教士，生卒年不详；有学者认为人力车是他为拉多病的妻子走过横滨街道而设计。"
+    trans:
+      name_original: "Jonathan Goble"
+      name_zh: "乔纳森·戈布尔"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一说与它的性质。"
+      "生卒": "不详"
+      "身份": "美国浸礼会传教士"
+      "说法": "为拉多病的妻子走过横滨大街小巷而设计"
+      "性质": "「有些学者认为」——本书并列两说，不作判定"
+      "本章未载": "生平"
+    tags: [ch15, person, japan, missionary, invention]
+    rel:
+      - ["terms/jinrikisha.md", "associated_person", "有些学者认为这要归功于美国浸礼会传教士乔纳森·戈布尔", "第15章 L284"]
+    note: 发明权两说并存，卡片按「说法」记录，不裁断。
+
+  - slug: izumi-yosuke
+    type: "person"
+    title: "和泉要助"
+    en: "Izumi Yōsuke"
+    sub_type: "inventor"
+    sec: "ch15.S03"
+    topic: "ch15-s03-rikisha"
+    role: "minor_person"
+    loc: "第15章 L284"
+    desc: "1829—1900，东京人，与铃木笃次郎、高山幸助并称为人力车的三位日本发明者之一。"
+    trans:
+      name_original: "Izumi Yōsuke"
+      name_zh: "和泉要助"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其并称身份。"
+      "生卒": "1829—1900"
+      "并称": "与铃木笃次郎、高山幸助并列"
+      "本章未载": "各自贡献"
+    tags: [ch15, person, japan, invention]
+    rel:
+      - ["terms/jinrikisha.md", "creator_of", "还有人认为它是由三个日本人发明的", "第15章 L284"]
+    note: 三人并称而无分工，说明这条发明史本身是地方传说而非档案。
+
+  - slug: suzuki-tokujiro
+    type: "person"
+    title: "铃木笃次郎"
+    en: "Suzuki Tokujirō"
+    sub_type: "inventor"
+    sec: "ch15.S03"
+    topic: "ch15-s03-rikisha"
+    role: "minor_person"
+    loc: "第15章 L284"
+    desc: "1827—1881，人力车三位日本发明者之一。"
+    trans:
+      name_original: "Suzuki Tokujirō"
+      name_zh: "铃木笃次郎"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其并称身份。"
+      "生卒": "1827—1881"
+      "本章未载": "各自贡献"
+    tags: [ch15, person, japan, invention]
+    rel:
+      - ["terms/jinrikisha.md", "creator_of", "他们是东京的和泉要助", "第15章 L284"]
+    note: 三人生卒齐全，唯贡献不分，底本如此。
+
+  - slug: takayama-kosuke
+    type: "person"
+    title: "高山幸助"
+    en: "Takayama Kōsuke"
+    sub_type: "inventor"
+    sec: "ch15.S03"
+    topic: "ch15-s03-rikisha"
+    role: "minor_person"
+    loc: "第15章 L284"
+    desc: "生卒年不详，人力车三位日本发明者之一。"
+    trans:
+      name_original: "Takayama Kōsuke"
+      name_zh: "高山幸助"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其并称身份。"
+      "生卒": "不详"
+      "本章未载": "各自贡献"
+    tags: [ch15, person, japan, invention]
+    rel:
+      - ["terms/jinrikisha.md", "creator_of", "和高山幸助（Takayama Kosuke，生卒年不详）", "第15章 L284"]
+    note: 三人中唯他生卒不详，底本照录。
+
+  - slug: vienna-exposition-report-1873
+    type: "work"
+    title: "维也纳世博会 96 卷报告"
+    en: "Report on the Vienna Exposition"
+    sub_type: "official_report"
+    sec: "ch15.S03"
+    topic: "ch15-s03-expositions-education"
+    role: "key_work"
+    loc: "第15章 L288"
+    desc: "日本代表团参加 1873 年维也纳世博会回国后撰写的 96 卷报告，后来成为政府工业化战略的一份蓝图。"
+    trans:
+      name_original: "Report on the Vienna Exposition"
+      name_zh: "维也纳世博会报告"
+      name_original_language: "Japanese"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记规模与用途。"
+      "年份": "1873"
+      "卷数": "96 卷"
+      "撰写者": "日本代表团"
+      "用途": "「成为政府工业化战略的一份蓝图」"
+      "本章未载": "内容分类"
+    tags: [ch15, work, japan, exposition, report]
+    rel:
+      - ["events/wien-weltausstellung-1873.md", "derived_from", "日本派了一个大型的代表团去维也纳，而代表们回来以后，撰写了一篇长达96卷的报告", "第15章 L288"]
+    note: 96 卷报告是「博览会作为课堂」的最硬的证据：参观被写成了政策文件。
+
+  - slug: kobe-art-school
+    type: "institution"
+    title: "神户美术学校"
+    en: "Kōbe Art School"
+    sub_type: "art_school"
+    sec: "ch15.S03"
+    topic: "ch15-s03-expositions-education"
+    role: "key_institution"
+    loc: "第15章 L290"
+    desc: "1876 年由公共工程部建立，是帝国工程学院的一部分；建校目的是让学生设计出他们在其他国家看到的那种复杂产品。"
+    trans:
+      name_original: "Kōbe Bijutsu Gakkō"
+      name_zh: "神户美术学校"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记建立与目的。"
+      "建立": "1876 年，公共工程部"
+      "隶属": "帝国工程学院"
+      "目的": "「让学生设计出他们在其他国家看到的那种复杂的产品」"
+      "转折": "「在第一所艺术学校建立仅数年之后，它就不再以实用艺术教育学生」"
+      "本章未载": "课程与师资"
+    tags: [ch15, institution, japan, design_education]
+    rel:
+      - ["institutions/kobu-daigakko.md", "part_of", "这所学校是帝国工程学院的一部分", "第15章 L290"]
+    note: 它是日本第一所官办美术学校，也是「实用艺术转纯艺术」的第一例。
+
+  - slug: kobu-daigakko
+    type: "institution"
+    title: "帝国工程学院（工部大学校）"
+    en: "Kōbu Daigakkō"
+    sub_type: "engineering_school"
+    sec: "ch15.S03"
+    topic: "ch15-s03-expositions-education"
+    role: "key_institution"
+    loc: "第15章 L290"
+    desc: "日本工部省设立的工程学校，建校目的是把西方技术引入日本原有生产体系以促进工业；附设官办工厂，1877 年内国劝业博览会曾展出其木制、以水车为动力的机器。"
+    trans:
+      name_original: "Kōbu Daigakkō"
+      name_zh: "工部大学校"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其职能与展品。"
+      "设立者": "公共工程部（工部省）"
+      "目的": "「将西方的技术引入日本原有生产体系，以促进工业」"
+      "附设": "官办工厂、美术学校"
+      "1877 年展品": "木制、以水车为动力的机器"
+      "本章未载": "学制与毕业生"
+    tags: [ch15, institution, japan, engineering, design_education]
+    rel:
+      - ["institutions/kobe-art-school.md", "includes_unit", "这所学校是帝国工程学院的一部分", "第15章 L290"]
+    note: 学校带工厂，是明治「教育—生产」一体的组织形态。
+
+  - slug: japanese-national-industrial-exhibition-1877
+    type: "event"
+    title: "内国劝业博览会（1877）"
+    en: "National Industrial Exhibition"
+    sub_type: "exhibition"
+    sec: "ch15.S03"
+    topic: "ch15-s03-expositions-education"
+    role: "historical_event"
+    loc: "第15章 L290"
+    desc: "日本 1877 年自办的国家博览会，目的是鼓励本国制造业；展出国内外工农业产品以作比较、发现相对优势，一位德国观察家认为其中「可称之为现代设计的东西极少」。"
+    trans:
+      name_original: "Naikoku Kangyō Hakurankai"
+      name_zh: "内国劝业博览会"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记目的与评价。"
+      "年份": "1877"
+      "目的": "「展示各类国内工农业产品，与国外同类产品做比较，从而发现相对优势」"
+      "展品": "官办工厂机器、设计、绘画、雕塑、制图"
+      "评价": "德国观察家：可称之为现代设计的东西极少"
+      "本章未载": "参观人数与场馆"
+    tags: [ch15, event, japan, exhibition, industry]
+    rel:
+      - ["institutions/kobu-daigakko.md", "host_of", "这次展览包括与帝国工程学院一体的官办工厂里生产的机器", "第15章 L290"]
+    note: 「现代设计极少」这句批评，是日本后来办设计教育的直接动因。
+
+  - slug: notomi-kaijiro
+    type: "person"
+    title: "纳富介次郎"
+    en: "Notomi Kaijirō"
+    sub_type: "design_educator"
+    sec: "ch15.S03"
+    topic: "ch15-s03-expositions-education"
+    role: "key_person"
+    loc: "第15章 L294"
+    desc: "1844—1918，日本第一代设计教育家之一；1887 年建立先驱性技术学校（金沢工业学校），1898 年建立香川县工艺学校。"
+    trans:
+      name_original: "Notomi Kaijirō"
+      name_zh: "纳富介次郎"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其两所学校与课程分工。"
+      "生卒": "1844—1918"
+      "1887 年": "金沢工业学校，含绘画、艺术工艺、普通工艺三部分"
+      "1898 年": "香川县工艺学校，木工课用机器教授"
+      "地位": "「被认为是日本第一代设计教育家之一」"
+      "本章未载": "留学经历"
+    tags: [ch15, person, japan, design_education]
+    rel:
+      - ["institutions/kanazawa-industrial-school.md", "creator_of", "纳富介次郎（Notomi Kaijiro, 1844—1918年）建立的金沢工业学校", "第15章 L294"]
+      - ["institutions/kagawa-craft-school.md", "creator_of", "这就是创建于1898年的香川县工艺学校", "第15章 L296"]
+    note: 他是全章唯一被称为「设计教育家」的人，也是「工艺与设计分家」的实践者。
+
+  - slug: kanazawa-industrial-school
+    type: "institution"
+    title: "金沢工业学校"
+    en: "Kanazawa Industrial School"
+    sub_type: "design_school"
+    sec: "ch15.S03"
+    topic: "ch15-s03-expositions-education"
+    role: "key_institution"
+    loc: "第15章 L294"
+    desc: "1887 年由纳富介次郎建立的技术学校，含绘画、艺术工艺与普通工艺三部分；绘画部专事绘画在产品表面的运用，普通工艺从事日常用品设计。"
+    trans:
+      name_original: "Kanazawa Kōgyō Gakkō"
+      name_zh: "金沢工业学校"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记三部分与课程内容。"
+      "建立": "1887 年"
+      "建立者": "纳富介次郎"
+      "绘画部": "植物画、风景画在产品表面的运用"
+      "美术工艺部": "蜡雕、陶绘、木雕、石雕、牙雕、刺绣"
+      "普通工艺": "印染、铸铜、缝纫、漆艺、制陶"
+      "本章未载": "学制与规模"
+    tags: [ch15, institution, japan, design_education]
+    rel:
+      - ["persons/notomi-kaijiro.md", "created_by", "纳富介次郎（Notomi Kaijiro, 1844—1918年）建立的金沢工业学校", "第15章 L294"]
+      - ["persons/haruhiko-fujita.md", "associated_person", "按照设计史家藤田晴彦(Haruhiko Fujita)的观点", "第15章 L296"]
+    note: 三部分的分法，就是「装饰—工艺—日用品」的雏形课程表。
+
+  - slug: kagawa-craft-school
+    type: "institution"
+    title: "香川县工艺学校"
+    en: "Kagawa Craft School"
+    sub_type: "design_school"
+    sec: "ch15.S03"
+    topic: "ch15-s03-expositions-education"
+    role: "key_institution"
+    loc: "第15章 L296"
+    desc: "1898 年纳富介次郎建立的工艺学校，四个分部之一把木工课改用机器教授，比生产中的机器使用更超前。"
+    trans:
+      name_original: "Kagawa-ken Kōgei Gakkō"
+      name_zh: "香川县工艺学校"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其课程特征。"
+      "建立": "1898 年"
+      "建立者": "纳富介次郎"
+      "特征": "木工课用机器教授，「尽管机器在生产中还不太常用」"
+      "地位": "「更接近于将工艺和设计区分开来的状态」"
+      "本章未载": "四分部全貌"
+    tags: [ch15, institution, japan, design_education, machine]
+    rel:
+      - ["persons/notomi-kaijiro.md", "created_by", "这就是创建于1898年的香川县工艺学校", "第15章 L296"]
+    note: 学校先用机器、工厂后用机器——设计教育在这里领先于产业，这是明治的一个特例。
+
+  - slug: bijutsu
+    type: "term"
+    title: "美术（bijutsu）"
+    en: "Bijutsu"
+    sub_type: "category_term"
+    sec: "ch15.S03"
+    topic: "ch15-s03-expositions-education"
+    role: "term_anchor"
+    loc: "第15章 L292"
+    desc: "明治时代创制的术语，意指西方的「视觉艺术」概念，与固有的「工艺」（kogei）相对立；两者的区别被第一所艺术学校数年后转向纯艺术所强化。"
+    trans:
+      name_original: "美術（bijutsu）"
+      name_zh: "美术"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记创制背景与对立关系。"
+      "创制": "明治时代"
+      "所指": "西方的视觉艺术概念"
+      "对立项": "工艺（kogei，技能学习），意思接近实用艺术"
+      "强化因素": "第一所艺术学校建立仅数年后即回归纯艺术"
+      "本章未载": "该词在日语中的更早用例"
+    tags: [ch15, term, japan, category, art]
+    rel:
+      - ["terms/kogei.md", "associated_work", "与固有的工艺（kogei，技能学习）相对立", "第15章 L292"]
+    note: 一个翻译词造出了一个学科分界——这是本章最锋利的概念史判断。
+
+  - slug: kogei
+    type: "term"
+    title: "工艺（kogei）"
+    en: "Kōgei"
+    sub_type: "category_term"
+    sec: "ch15.S03"
+    topic: "ch15-s03-expositions-education"
+    role: "term_anchor"
+    loc: "第15章 L292"
+    desc: "日本固有词，意为「技能学习」，意思接近于实用艺术；明治时代与输入词「美术」相对立，成为被降格的一侧。"
+    trans:
+      name_original: "工芸（kōgei）"
+      name_zh: "工艺"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记词义与地位变化。"
+      "原义": "技能学习"
+      "近义": "实用艺术"
+      "地位": "在明治的分类中被「美术」置于对立面"
+      "后果": "工艺教育在艺术学校中被压缩，转向日用品与出口工艺品"
+      "本章未载": "该词在江户时代的用法"
+    tags: [ch15, term, japan, category, craft]
+    rel:
+      - ["terms/bijutsu.md", "associated_work", "与固有的工艺（kogei，技能学习）相对立", "第15章 L292"]
+    note: 与第 2、10 章的「美术／工艺」之争同构，但日本是在翻译的瞬间完成的。
+
+  - slug: haruhiko-fujita
+    type: "person"
+    title: "藤田晴彦"
+    en: "Haruhiko Fujita"
+    sub_type: "design_historian"
+    sec: "ch15.S03"
+    topic: "ch15-s03-expositions-education"
+    role: "cited_authority"
+    loc: "第15章 L296"
+    desc: "设计史家，本书引用他对金沢工业学校课程结构的分析：绘画部、美术工艺部、普通工艺三部各有所司。"
+    trans:
+      name_original: "Haruhiko Fujita"
+      name_zh: "藤田晴彦"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其被引观点。"
+      "身份": "设计史家"
+      "被引内容": "金沢工业学校三部分的课程分工"
+      "本章未载": "著作与任职"
+    tags: [ch15, person, historian, japan]
+    rel:
+      - ["institutions/kanazawa-industrial-school.md", "commentator_on", "按照设计史家藤田晴彦(Haruhiko Fujita)的观点", "第15章 L296"]
+    note: 全章唯一引用日本本国设计史家之处，也是「设计教育史」成为独立对象的标志。
+
+  - slug: vickers
+    type: "institution"
+    title: "威克士公司"
+    en: "Vickers"
+    sub_type: "armaments_company"
+    sec: "ch15.S03"
+    topic: "ch15-s03-meiji-industry"
+    role: "minor_institution"
+    loc: "第15章 L300"
+    desc: "英国军火商，日本政府把一流技术员派去学习；同类还有德国的克虏伯。"
+    trans:
+      name_original: "Vickers"
+      name_zh: "威克士"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其作为技术学习对象。"
+      "国别": "英国"
+      "行业": "军火"
+      "关系": "日本派技术员前往学习"
+      "并列": "德国克虏伯"
+      "本章未载": "公司史"
+    tags: [ch15, institution, britain, armament]
+    rel:
+      - ["institutions/krupp.md", "associated_institution", "包括英国的威克士和德国的克虏伯", "第15章 L300"]
+    note: 与克虏伯并列，说明明治的技术来源是分国采购、不押一家。
+
+  - slug: sino-japanese-war-1894-95
+    type: "event"
+    title: "中日甲午战争（1894—1895）"
+    en: "First Sino-Japanese War"
+    sub_type: "war"
+    sec: "ch15.S03"
+    topic: "ch15-s03-meiji-industry"
+    role: "historical_event"
+    loc: "第15章 L300"
+    desc: "装备精良的日本陆海军打败中国军队，让西方人大跌眼镜；本书用它证明不到二十年的密集工业化已使日本在军力上与西方比肩。"
+    trans:
+      name_original: "First Sino-Japanese War"
+      name_zh: "甲午战争"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其作为工业化检验。"
+      "年代": "1894—1895"
+      "结果": "日本战胜中国"
+      "意义": "「在不到20年的密集工业化后，日本人已经开始在军力方面与西方比肩了」"
+      "后果": "《马关条约》使外资工厂在通商口岸合法化（见 S04）"
+      "本章未载": "战事过程"
+    tags: [ch15, event, japan, china, war]
+    rel:
+      - ["terms/meiji-industrialization.md", "associated_event", "在1894年至1895年中日战争中，装备精良的日本陆海军打败中国军队", "第15章 L300"]
+    note: 这一战同时是日本的成绩单与中国的转折点，本章把它放在两节之间。
+
+  - slug: russo-japanese-war-1904-05
+    type: "event"
+    title: "日俄战争（1904—1905）"
+    en: "Russo-Japanese War"
+    sub_type: "war"
+    sec: "ch15.S03"
+    topic: "ch15-s03-meiji-industry"
+    role: "historical_event"
+    loc: "第15章 L300"
+    desc: "日本获得决定性胜利，本书称「第一个亚洲军事强国浮出水面」，是密集工业化与技术引进的最终回报。"
+    trans:
+      name_original: "Russo-Japanese War"
+      name_zh: "日俄战争"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其结论性评价。"
+      "年代": "1904—1905"
+      "结果": "日本决定性胜利"
+      "评价": "「第一个亚洲军事强国浮出水面」"
+      "本章未载": "战事过程"
+    tags: [ch15, event, japan, russia, war]
+    rel:
+      - ["terms/meiji-industrialization.md", "associated_event", "这在1904年至1905年之间的日俄战争中终于得到回报", "第15章 L300"]
+    note: 本章用一场战争给「初步工业化」划线：能不能打，是当时的唯一评分标准。
+
+  - slug: kawaraban
+    type: "term"
+    title: "瓦版"
+    en: "Kawaraban"
+    sub_type: "print_genre"
+    sec: "ch15.S03"
+    topic: "ch15-s03-ukiyoe"
+    role: "term_anchor"
+    loc: "第15章 L306"
+    desc: "佩里访问之后出现的宽幅印刷品，以喜剧性方式描绘有新闻价值的事件；明治初期现代报刊出现，读卖瓦版为其前身。"
+    trans:
+      name_original: "瓦版（kawaraban）"
+      name_zh: "瓦版"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记出现背景与后续。"
+      "背景": "佩里准将访问之后"
+      "形制": "宽幅印刷品"
+      "内容": "以喜剧性方式描绘有新闻价值的事件"
+      "后续": "读卖瓦版是现代报刊的前身"
+      "本章未载": "印制与销售方式"
+    tags: [ch15, term, japan, print, news]
+    rel:
+      - ["events/perry-expedition-1853.md", "derived_from", "在佩里准将的访问之后，画家们做出了名为瓦版画（kawaraban）的宽幅印刷品", "第15章 L306"]
+    note: 新闻印刷在日本从「有趣的画」开始，不是从「准确的报道」开始。
+
+  - slug: yokohama-e
+    type: "term"
+    title: "横滨绘"
+    en: "Yokohama-e"
+    sub_type: "print_genre"
+    sec: "ch15.S03"
+    topic: "ch15-s03-ukiyoe"
+    role: "term_anchor"
+    loc: "第15章 L310"
+    desc: "1860—1861 年间在横滨发行、描绘西方人的木版画，约 800 幅；同时画家还制作横滨与其他城市的木版地图。"
+    trans:
+      name_original: "横浜絵"
+      name_zh: "横滨绘"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记数量与题材。"
+      "年代": "1860—1861"
+      "数量": "约 800 幅"
+      "地点": "横滨（外国人必到的港口城市）"
+      "题材": "西方人、港口风物、城市鸟瞰地图"
+      "本章未载": "作者名录"
+    tags: [ch15, term, japan, woodblock, foreigners]
+    rel:
+      - ["terms/ukiyo-e.md", "variant_of", "1860年和1861年期间大约发行了800幅描绘西方人的版画", "第15章 L310"]
+    note: 八百幅「外国人图」是一个市场规模的证据：好奇本身可以养活一个画种。
+
+  - slug: hashimoto-sadahide
+    type: "person"
+    title: "桥本桢彦"
+    en: "Hashimoto Sadahide"
+    sub_type: "woodblock_artist"
+    sec: "ch15.S03"
+    topic: "ch15-s03-ukiyoe"
+    role: "key_person"
+    loc: "第15章 L310"
+    desc: "1807—1878，浮世绘画家，用详细的鸟瞰全景记录横滨的发展，画幅有时长达 6 英尺。"
+    trans:
+      name_original: "Hashimoto Sadahide"
+      name_zh: "桥本桢彦"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其题材与尺幅。"
+      "生卒": "1807—1878"
+      "题材": "横滨的鸟瞰全景"
+      "尺幅": "有时长达 6 英尺"
+      "本章未载": "作品目录"
+    tags: [ch15, person, japan, woodblock, city]
+    rel:
+      - ["terms/yokohama-e.md", "contributor_to", "画家桥本桢彦（Hashimoto Sadahide, 1807—1878年）用详细的鸟瞰全景记录了横滨的发展", "第15章 L310"]
+    note: 6 英尺的横滨全景，是「城市肖像」在木版上的最大尺度。
+
+  - slug: utagawa-yoshikazu
+    type: "person"
+    title: "歌川芳虎"
+    en: "Utagawa Yoshikazu"
+    sub_type: "woodblock_artist"
+    sec: "ch15.S03"
+    topic: "ch15-s03-ukiyoe"
+    role: "key_person"
+    loc: "第15章 L312"
+    desc: "活跃于横滨地区的木版画家，生卒年不详；专画向日本人介绍西方风俗的题材，代表作《西人制衣图》。"
+    trans:
+      name_original: "Utagawa Yoshikazu"
+      name_zh: "歌川芳虎"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其题材专长。"
+      "生卒": "不详"
+      "活动地": "横滨"
+      "专长": "向日本人介绍西方风俗"
+      "本章未载": "作品总数"
+    tags: [ch15, person, japan, woodblock, westernization]
+    rel:
+      - ["works/foreigner-making-clothes.md", "creator_of", "他的《西人制衣图》（Foreigner Making Clothes）呈现了这样一幅画面", "第15章 L312"]
+    note: 他的读者是日本人，不是外国人——这是「看西方」方向的翻转。
+
+  - slug: foreigner-making-clothes
+    type: "work"
+    title: "《西人制衣图》"
+    en: "Foreigner Making Clothes"
+    sub_type: "woodblock_print"
+    sec: "ch15.S03"
+    topic: "ch15-s03-ukiyoe"
+    role: "key_work"
+    loc: "第15章 L312"
+    desc: "歌川芳虎的横滨绘，画一位西方妇女坐在缝纫机旁、男子带两个孩子坐在后面、另一女子熨衣；据佩卡里克考证，是把《弗兰克·莱斯利新闻画报》两幅插图拼合而成。"
+    trans:
+      name_original: "Foreigner Making Clothes"
+      name_zh: "《西人制衣图》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记画面与图源。"
+      "作者": "歌川芳虎"
+      "画面": "西方妇女坐缝纫机旁，男子带两个孩子在后，背景另一女子熨衣"
+      "图源": "《弗兰克·莱斯利新闻画报》两幅插图的拼合（佩卡里克考证）"
+      "教学内容": "西式服装、缝纫机与蒸汽熨斗、古典柱式与山墙的住宅"
+      "本章未载": "原版画尺寸与刊行数"
+    tags: [ch15, work, japan, woodblock, westernization]
+    rel:
+      - ["persons/utagawa-yoshikazu.md", "created_by", "他的《西人制衣图》（Foreigner Making Clothes）呈现了这样一幅画面", "第15章 L312"]
+      - ["persons/frank-leslie.md", "derived_from", "上面两幅插图的拼合", "第15章 L312"]
+    note: 「西方图像被日本画家拼合后再输入日本」——这条逆向挪用是全章最精彩的一处细节。
+
+  - slug: julia-meech-pekarik
+    type: "person"
+    title: "朱莉娅·米奇·佩卡里克"
+    en: "Julia Meech-Pekarik"
+    sub_type: "art_historian"
+    sec: "ch15.S03"
+    topic: "ch15-s03-ukiyoe"
+    role: "cited_authority"
+    loc: "第15章 L312"
+    desc: "艺术史家，考证《西人制衣图》系两幅美国插图拼合，并指出大众性木版画对日本现代化起了重要作用。"
+    trans:
+      name_original: "Julia Meech-Pekarik"
+      name_zh: "朱莉娅·米奇·佩卡里克"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其两条论断。"
+      "身份": "艺术史家"
+      "论断一": "《西人制衣图》是《弗兰克·莱斯利新闻画报》两幅插图的拼合"
+      "论断二": "大众性木版画「对于日本的现代化起到了重要的作用」"
+      "本章未载": "著作"
+    tags: [ch15, person, historian, japan, print]
+    rel:
+      - ["terms/ukiyo-e.md", "commentator_on", "艺术史家朱莉娅·米奇·佩卡里克（Julia Meech-Pekarik）指出", "第15章 L318"]
+    note: 她的两条论断构成本节的骨架：图源考据 + 现代化功能。
+
+  - slug: transverse-woodblock
+    type: "term"
+    title: "横断面木版印刷"
+    en: "Transverse Woodblock Printing"
+    sub_type: "printing_technique"
+    sec: "ch15.S03"
+    topic: "ch15-s03-kanban"
+    role: "term_anchor"
+    loc: "第15章 L340"
+    desc: "日本 1880 年代后期至 1910 年仍用于大批量书籍插图与大众流通杂志的木版技术；《太阳》杂志插图全用此法，最终被照相平版取代。"
+    trans:
+      name_original: "Transverse woodblock printing"
+      name_zh: "横断面木版印刷"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记使用期与替代关系。"
+      "使用期": "1880 年代后期至 1910 年"
+      "用途": "大批量书籍插图、大众流通杂志"
+      "案例": "《太阳》1895 年创刊，插图全用此法"
+      "结局": "被照相平版印刷取代"
+      "本章未载": "技术细节"
+    tags: [ch15, term, japan, printing, woodblock]
+    rel:
+      - ["procedures/woodcut-printing.md", "variant_of", "从80年代后期至1910年明治时代后期，横断面木版印刷还是被用于大批量书籍插图和大众流通杂志之中", "第15章 L340"]
+    note: 木版在日本的寿命比在欧洲长，因为它是「大批量」而非「少量精印」的技术。
+
+  - slug: taiyo
+    type: "publication"
+    title: "《太阳》"
+    en: "Taiyō"
+    sub_type: "general_magazine"
+    sec: "ch15.S03"
+    topic: "ch15-s03-kanban"
+    role: "key_work"
+    loc: "第15章 L342"
+    desc: "1895 年创刊的日本杂志典范，插图完全采用横断面木版印刷，最终被照相平版印刷取代。"
+    trans:
+      name_original: "太陽（Taiyō）"
+      name_zh: "《太阳》"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记创刊与印刷方式。"
+      "创刊": "1895"
+      "插图": "横断面木版印刷"
+      "结局": "被照相平版印刷取代"
+      "本章未载": "发行量与编辑"
+    tags: [ch15, publication, japan, magazine, printing]
+    rel:
+      - ["terms/transverse-woodblock.md", "uses_procedure", "其插图完全采用横断面木版印刷", "第15章 L342"]
+    note: 它是「杂志」这一新阅读形态与「木版」这一旧技术的最后一处结合。
+
+  - slug: john-clark
+    type: "person"
+    title: "约翰·克拉克"
+    en: "John Clark"
+    sub_type: "historian"
+    sec: "ch15.S03"
+    topic: "ch15-s03-kanban"
+    role: "cited_authority"
+    loc: "第15章 L342"
+    desc: "历史学家，本书引用其论断：杂志在日本的现代转型中起了重要作用，因为它们涉及新的阅读方式，把视觉材料与文字结合、印出大体量信息。"
+    trans:
+      name_original: "John Clark"
+      name_zh: "约翰·克拉克"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其被引论断。"
+      "身份": "历史学家"
+      "论断": "杂志带来新的阅读方式：不印少量书面材料，而把视觉与文字结合、印出大体量信息"
+      "本章未载": "著作"
+    tags: [ch15, person, historian, japan, magazine]
+    rel:
+      - ["publications/taiyo.md", "commentator_on", "历史学家约翰·克拉克（John Clark）指出，杂志在日本的现代转型中起了重要的作用", "第15章 L342"]
+    note: 「大体量信息」是杂志与书的分别，也是设计史该看杂志的理由。
+
+  - slug: chiossone
+    type: "person"
+    title: "基奥索内"
+    en: "Chiossone"
+    sub_type: "printer"
+    sec: "ch15.S03"
+    topic: "ch15-s03-kanban"
+    role: "minor_person"
+    loc: "第15章 L340"
+    desc: "意大利印刷商，1877 年在日本用蚀刻铜版印出一张 1 日元钞票，成为铜版书籍插图的先声。"
+    trans:
+      name_original: "Chiossone"
+      name_zh: "基奥索内"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一件印品。"
+      "国别": "意大利"
+      "年份": "1877"
+      "作品": "1 日元钞票，蚀刻铜版"
+      "意义": "「成为铜版书籍插图的先声」"
+      "本章未载": "在日职务"
+    tags: [ch15, person, japan, italy, intaglio]
+    rel:
+      - ["procedures/intaglio-engraving.md", "uses_procedure", "用蚀刻铜版印出一张1日元钞票", "第15章 L340"]
+    note: 钞票是最早要求「防伪精度」的印刷品，铜版因此先进了国家印钞厂。
+
+  - slug: kamon
+    type: "term"
+    title: "家纹"
+    en: "Kamon"
+    sub_type: "identity_mark"
+    sec: "ch15.S03"
+    topic: "ch15-s03-kanban"
+    role: "term_anchor"
+    loc: "第15章 L322"
+    desc: "约 1100 年形成的身份标志，江户至明治出现在庆典旗幡上代表家族谱系；18、19 世纪商贾阶层崛起后被用作商标，转而代表企业与产品。"
+    trans:
+      name_original: "家紋（kamon）"
+      name_zh: "家纹"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其功能转变。"
+      "形成": "约 1100 年"
+      "原功能": "代表家族谱系，出现在庆典旗幡"
+      "扩展题材": "清酒与钥匙、鸟兽、云彩与星星、稻米豆子葡萄"
+      "转变": "「先前代表家庭和个人的标志转而成为代表企业和产品的标志」"
+      "本章未载": "纹样的分类谱系"
+    tags: [ch15, term, japan, identity, trademark]
+    rel:
+      - ["terms/trademark.md", "predecessor_of", "18世纪和19世纪商贾阶层的崛起使得家纹被用作商标", "第15章 L324"]
+    note: 日本的商标不是从行会记号长出来的，是从家族纹章改用途来的。
+
+  - slug: kanban
+    type: "term"
+    title: "看板"
+    en: "Kanban"
+    sub_type: "shop_sign"
+    sec: "ch15.S03"
+    topic: "ch15-s03-kanban"
+    role: "term_anchor"
+    loc: "第15章 L326"
+    desc: "店铺上方挂着的木质招牌，主功能是在鳞次栉比的同业店铺中建立与众不同的形象；图样有精雅书法，也有鞋子、梳子、假发等与商品一致的图形。"
+    trans:
+      name_original: "看板（kanban）"
+      name_zh: "看板"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记功能与图形。"
+      "位置": "店铺上方"
+      "材料": "木质"
+      "功能": "「为商家在鳞次栉比的售卖同种货品的店铺中建立一种与众不同的形象」"
+      "图样": "书法，或与商品一致的鞋子、梳子、假发等图形"
+      "类比": "「正如羽饰之于日本武士」"
+      "本章未载": "制作工艺"
+    tags: [ch15, term, japan, signage, identity]
+    rel:
+      - ["terms/kamon.md", "derived_from", "用来装饰店面时，它们会被印在暖帘或看板之上", "第15章 L324"]
+    note: 「身份的表达」是本书对看板的定性：招牌先证明你是谁，再说明你卖什么。
+
+  - slug: noren
+    type: "term"
+    title: "暖帘"
+    en: "Noren"
+    sub_type: "shop_furnishing"
+    sec: "ch15.S03"
+    topic: "ch15-s03-kanban"
+    role: "term_anchor"
+    loc: "第15章 L324"
+    desc: "店铺用的彩色棉布帘，家纹印成白色；与木质看板并列为家纹装饰店面的两种载体。"
+    trans:
+      name_original: "暖簾（noren）"
+      name_zh: "暖帘"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记材料与用法。"
+      "材料": "大块的彩色棉布"
+      "纹样": "家纹印成白色"
+      "并列": "木质看板"
+      "本章未载": "形制尺寸"
+    tags: [ch15, term, japan, textile, signage]
+    rel:
+      - ["terms/kamon.md", "associated_work", "家纹会印成白色", "第15章 L324"]
+    note: 布与木两种载体，说明日本店铺标识是「软硬两套」。
+
+  - slug: hikifuda
+    type: "term"
+    title: "引札"
+    en: "Hikifuda"
+    sub_type: "printed_advertisement"
+    sec: "ch15.S03"
+    topic: "ch15-s03-kanban"
+    role: "term_anchor"
+    loc: "第15章 L330"
+    desc: "江户之末明治之初出现的商业木刻版画广告，可定制成印有店名的日历、小型传单，图像有和服女郎、日常场景或七位财神；也用作早期招贴。"
+    trans:
+      name_original: "引札（hikifuda）"
+      name_zh: "引札"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记形态与销售方式。"
+      "出现": "江户之末明治之初"
+      "形态": "日历、小型传单、招贴"
+      "图像": "和服女郎、日常生活的场景、七位财神"
+      "销售": "版画家拿着新年引札样本往来各处，上面留空白可印店名或个人信息"
+      "本章未载": "印量与价格"
+    tags: [ch15, term, japan, advertisement, woodblock]
+    rel:
+      - ["terms/advertisement.md", "variant_of", "这就是引札，一种商业木刻版画", "第15章 L330"]
+      - ["persons/fukuzawa-yukichi.md", "associated_person", "在文中他将传统的看板广告与现代的印刷传单区别开来", "第15章 L330"]
+    note: 「留空白、后印店名」是模板化广告的雏形：版画被拆成底版与变量。
+
+  - slug: banzuke
+    type: "term"
+    title: "番付"
+    en: "Banzuke"
+    sub_type: "theatrical_poster"
+    sec: "ch15.S03"
+    topic: "ch15-s03-kanban"
+    role: "term_anchor"
+    loc: "第15章 L330"
+    desc: "挂在茶肆与澡堂、用以告示歌舞伎表演或相扑比赛的招贴；与其他商业广告不同，因为信息量很大。"
+    trans:
+      name_original: "番付（banzuke）"
+      name_zh: "番付"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记用途与特征。"
+      "张贴处": "茶肆与澡堂"
+      "内容": "歌舞伎表演、相扑比赛"
+      "特征": "「与其他商业广告不同，因为它们的信息量很大」"
+      "图版": "图 15.06，1815 年"
+      "本章未载": "版式规则"
+    tags: [ch15, term, japan, poster, theatre]
+    rel:
+      - ["terms/hikifuda.md", "associated_work", "这些招贴被称作番付，与其他商业广告不同", "第15章 L330"]
+    note: 「信息量大」在 1815 年是优点，在 1900 年成了缺点——招贴的功能随阅读习惯变了。
+
+  - slug: prussian-lithography-press-1860
+    type: "event"
+    title: "普鲁士代表团携石印机抵日（1860）"
+    en: "Prussian Lithographic Press"
+    sub_type: "technology_transfer"
+    sec: "ch15.S03"
+    topic: "ch15-s03-kanban"
+    role: "historical_event"
+    loc: "第15章 L332"
+    desc: "1860 年普鲁士代表团把平版印刷机带到日本，直到 1874 年才启用，用它印出第一本带平版插图的书籍——一本绘画手册。"
+    trans:
+      name_original: "Prussian lithographic press"
+      name_zh: "普鲁士石印机"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记到达、启用与首件印品。"
+      "到达": "1860 年"
+      "启用": "1874 年"
+      "首件": "第一本带平版插图的书籍，一本绘画手册"
+      "后续": "1890 年代后使用锌版与铝版"
+      "本章未载": "机器的现存与型号"
+    tags: [ch15, event, japan, lithography, technology_transfer]
+    rel:
+      - ["procedures/lithography.md", "introduced_by", "1860年，一个普鲁士代表团将平版印刷机带到日本", "第15章 L332"]
+    note: 机器到了十四年才开机：技术转移的瓶颈是会用的人，不是设备。
+
+  - slug: japanese-lithographic-poster
+    type: "term"
+    title: "日本平版招贴"
+    en: "Japanese Lithographic Poster"
+    sub_type: "poster_genre"
+    sec: "ch15.S03"
+    topic: "ch15-s03-kanban"
+    role: "term_anchor"
+    loc: "第15章 L332"
+    desc: "1890 年代后出现的平版招贴，叙述结构因循西方；1900 年左右一幅香烟招贴把带商标的包装置于扩军备战叙事中，前景军官叼烟、背景新兵操演。"
+    trans:
+      name_original: "Japanese lithographic poster"
+      name_zh: "日本平版招贴"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记两种流行主题。"
+      "年代": "1890 年代后"
+      "主题一": "商品包装＋扩军备战叙事（香烟招贴，1900 年左右）"
+      "主题二": "美人画，受浮世绘艺伎画像影响"
+      "主要推动者": "三菱百货商场（底本作「三菱」，应为三越）"
+      "本章未载": "具体作者"
+    tags: [ch15, term, japan, poster, advertising]
+    rel:
+      - ["terms/art-nouveau.md", "associated_work", "那个时代出现的平版招贴在叙述结构上因循西方", "第15章 L332"]
+    note: 香烟＋军队的组合，是日本广告把「消费」与「国家」绑在一起的第一份样本。
+
+  - slug: mitsukoshi
+    type: "institution"
+    title: "三菱（三越）百货商场"
+    en: "Mitsukoshi"
+    sub_type: "department_store"
+    sec: "ch15.S03"
+    topic: "ch15-s03-kanban"
+    role: "minor_institution"
+    loc: "第15章 L332"
+    desc: "底本作「三菱百货商场」，说它早在江户时代已是大型干货商场，是早期平版招贴（美人画）的主要推动者；据史实应为三越。"
+    trans:
+      name_original: "Mitsukoshi"
+      name_zh: "三越百货"
+      name_original_language: "Japanese"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其广告角色，并标注底本的名称问题。"
+      "底本写法": "「三菱这样的大百货商场」"
+      "史实": "三越（Mitsukoshi）由吴服店发展而来"
+      "角色": "「早期平版招贴广告的另一种流行主题是美人画……这种招贴的一个主要推动者是三菱百货商场」"
+      "本章未载": "创业年代"
+    tags: [ch15, institution, japan, retail, advertising]
+    rel:
+      - ["terms/japanese-lithographic-poster.md", "associated_institution", "这种招贴的一个主要推动者是三菱百货商场", "第15章 L332"]
+    note: 底本把「三越」写作「三菱」，本卡如实标注，不在正文改字。
+
+  - slug: suzuki-harunobu
+    type: "person"
+    title: "铃木春信"
+    en: "Suzuki Harunobu"
+    sub_type: "woodblock_artist"
+    sec: "ch15.S03"
+    topic: "ch15-s03-ukiyoe"
+    role: "minor_person"
+    loc: "第15章 L304"
+    desc: "约 1725—1770，江户时代浮世绘画家，描绘艺伎、演员与山川风貌，是本书列举的四位浮世绘代表之一。"
+    trans:
+      name_original: "Suzuki Harunobu"
+      name_zh: "铃木春信"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其题材与并称位置。"
+      "生卒": "约 1725—1770"
+      "题材": "艺伎、演员、山川风貌"
+      "本章未载": "代表作与技法贡献"
+    tags: [ch15, person, japan, ukiyo_e]
+    rel:
+      - ["terms/ukiyo-e.md", "contributor_to", "这些人包括：铃木春信（Suzuki Harunobu，约1725—1770年）", "第15章 L304"]
+    note: 四人并称，本书不给他们排序，卡片也不排。
+
+  - slug: kitagawa-utamaro
+    type: "person"
+    title: "喜多川歌麿"
+    en: "Kitagawa Utamaro"
+    sub_type: "woodblock_artist"
+    sec: "ch15.S03"
+    topic: "ch15-s03-ukiyoe"
+    role: "minor_person"
+    loc: "第15章 L304"
+    desc: "约 1753—1806，江户时代浮世绘画家，以艺伎与演员题材著称，是本书列举的四位代表之一。"
+    trans:
+      name_original: "Kitagawa Utamaro"
+      name_zh: "喜多川歌麿"
+      name_original_language: "Japanese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其生卒与题材。"
+      "生卒": "约 1753—1806"
+      "题材": "艺伎、演员"
+      "本章未载": "代表作"
+    tags: [ch15, person, japan, ukiyo_e]
+    rel:
+      - ["terms/ukiyo-e.md", "contributor_to", "喜多川歌麿（Kitagawa Utamaro，约1753—1806年）", "第15章 L304"]
+    note: 与北斋、广重并列，构成「浮世绘四人」的名单。
+
+  - slug: craft-export-paradox
+    type: "term"
+    title: "工艺品出口悖论"
+    en: "The Craft Export Paradox"
+    sub_type: "economic_condition"
+    sec: "ch15.S03"
+    topic: "ch15-s03-meiji-industry"
+    role: "term_anchor"
+    loc: "第15章 L298"
+    desc: "明治日本以工艺品出口资助工业化：国外对日本工艺品一直有兴趣，日本人极力推销，而工业产品除丝织品外少有需求；本书称这一格局「显得十分怪异」。"
+    trans:
+      name_original: "Craft export paradox"
+      name_zh: "工艺品出口悖论"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记这一格局与它的外部条件。"
+      "例外": "丝织品是明治时代主要出口物之一"
+      "主力": "工艺品，「对于资助国内工业化起着重要的作用」"
+      "外部条件": "英美工艺美术运动对日本工艺的崇尚；法国的日本风"
+      "关键人物": "齐格弗里德·平（新艺术运动主要倡导者、日本装饰艺术经销者）"
+      "本章未载": "出口额数据"
+    tags: [ch15, term, japan, craft, export]
+    rel:
+      - ["terms/japonisme.md", "associated_work", "在法国则被称为日本风，那里有齐格弗里德·平（Siegfried Bing）", "第15章 L298"]
+      - ["persons/christopher-dresser.md", "associated_person", "英国设计师克里斯托弗·德莱赛（Christopher Dresser）便是这样", "第15章 L298"]
+    note: 这条悖论是全章最反直觉的一句：日本的工业化，是靠卖前工业时代的手艺启动的。

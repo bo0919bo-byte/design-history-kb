@@ -1,0 +1,979 @@
+
+  - slug: john-vi
+    type: "person"
+    title: "若昂六世"
+    en: "John VI of Portugal"
+    sub_type: "monarch"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "key_person"
+    loc: "第15章 L214"
+    desc: "葡萄牙国王，1807 年为躲避拿破仑的侵略逃到里约热内卢，随身带去几台印刷机，并下令在巴西正式发展印刷业。"
+    trans:
+      name_original: "João VI"
+      name_zh: "若昂六世"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他与印刷业的关系。"
+      "时间": "1807 年"
+      "原因": "躲避拿破仑·波拿巴对葡萄牙的侵略"
+      "举措": "到里约后建立皇家印刷所"
+      "后果": "1808 年出版巴西第一份报纸"
+      "本章未载": "在位年代与政治史"
+    tags: [ch15, person, portugal, brazil, printing]
+    rel:
+      - ["institutions/imprensa-regia.md", "creator_of", "若昂一到里约，就建立起一座皇家印刷所", "第15章 L214"]
+    note: 巴西的印刷史从一次逃亡开始——这一句解释了它为何比西属拉美晚。
+
+  - slug: imprensa-regia
+    type: "institution"
+    title: "皇家印刷所"
+    en: "Imprensa Régia"
+    sub_type: "printing_firm"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "key_institution"
+    loc: "第15章 L214"
+    desc: "1808 年若昂六世在里约建立的官方印刷所，出版巴西第一份报纸《里约热内卢公报》。"
+    trans:
+      name_original: "Imprensa Régia"
+      name_zh: "皇家印刷所"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记建立与首份出版物。"
+      "建立": "1808 年，里约热内卢"
+      "建立者": "若昂六世"
+      "首份出版物": "《里约热内卢公报》"
+      "稿源": "「汲取了以前在葡萄牙和英国新闻界出现过的文章」"
+      "本章未载": "设备与规模"
+    tags: [ch15, institution, brazil, printing, state]
+    rel:
+      - ["publications/gazeta-de-rio-de-janeiro.md", "publisher_of", "印刷所在1808年出版了第一份巴西报纸", "第15章 L214"]
+    note: 官方印刷所先于民间印坊，这与墨西哥、阿根廷的顺序相反。
+
+  - slug: gazeta-de-rio-de-janeiro
+    type: "publication"
+    title: "《里约热内卢公报》"
+    en: "Gazeta do Rio de Janeiro"
+    sub_type: "official_newspaper"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "key_work"
+    loc: "第15章 L214"
+    desc: "1808 年由皇家印刷所出版的巴西第一份报纸；文章多取自葡萄牙与英国报刊，代表已成立的观点而非独立视角。"
+    trans:
+      name_original: "Gazeta do Rio de Janeiro"
+      name_zh: "《里约热内卢公报》"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其首创地位与稿源性质。"
+      "年份": "1808"
+      "性质": "官方报纸"
+      "稿源": "葡萄牙与英国新闻界的旧文"
+      "评价": "「代表的是已经成立的观点，而不是一种独立的视角」"
+      "本章未载": "刊期与发行量"
+    tags: [ch15, publication, brazil, newspaper]
+    rel:
+      - ["institutions/imprensa-regia.md", "published_by", "印刷所在1808年出版了第一份巴西报纸", "第15章 L214"]
+    note: 「第一份报纸」与「独立报纸」在巴西相差十二年，这个间隔就是本书要说的差距。
+
+  - slug: francisco-de-paula-brito
+    type: "person"
+    title: "弗朗西斯科·德·保拉·布里托"
+    en: "Francisco de Paula Brito"
+    sub_type: "printer"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "key_person"
+    loc: "第15章 L228"
+    desc: "1809—1861，巴西最早的出版商与设计师之一；1831—1861 年在里约经营印刷工坊，成为知识分子与音乐家聚集之地。"
+    trans:
+      name_original: "Francisco de Paula Brito"
+      name_zh: "弗朗西斯科·德·保拉·布里托"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其印坊与设计分工。"
+      "生卒": "1809—1861"
+      "出身": "国家铸造厂（Impressão／Tipografia Nacional）学徒"
+      "经营": "1831—1861，里约的印刷工坊"
+      "设计": "书籍、杂志与评论「都是在工坊内进行设计的」，设计者是他或助手"
+      "本章未载": "具体书目"
+    tags: [ch15, person, brazil, printing, publishing]
+    rel:
+      - ["procedures/lithography.md", "uses_procedure", "他在里约经营一家印刷工坊", "第15章 L228"]
+    note: 「在工坊内设计」是本章对设计位置最具体的一句：设计发生在印坊，不在画室。
+
+  - slug: henrique-fleuiss
+    type: "person"
+    title: "恩里克·弗洛伊斯"
+    en: "Henrique Fleuiss"
+    sub_type: "illustrator"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "key_person"
+    loc: "第15章 L230"
+    desc: "1824—1882，生于德国的艺术家，巴西 19 世纪后期重要的出版商、平面艺术家与美术指导；1858 年到巴西，与兄长及卡洛斯·林德建立平版印刷所。"
+    trans:
+      name_original: "Henrique Fleiuss"
+      name_zh: "恩里克·弗洛伊斯"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其刊物与画报地位。"
+      "生卒": "1824—1882"
+      "到达巴西": "1858 年"
+      "机构": "与兄长及卡洛斯·林德合建平版印刷所"
+      "刊物": "《图画周刊》1860、《巴西画刊》1876—1878、《新图画周刊》1881"
+      "评价": "「里约日常生活的博物馆」"
+      "本章未载": "生平细节"
+    tags: [ch15, person, brazil, lithography, illustrated_press]
+    rel:
+      - ["publications/semana-ilustrada.md", "creator_of", "这家刊物是巴西首批重要的画报之一，创刊于1860年", "第15章 L230"]
+    note: 移民艺术家办画报，是巴西平面艺术的主要路径：技术随人进来。
+
+  - slug: semana-ilustrada
+    type: "publication"
+    title: "《图画周刊》"
+    en: "Semana Ilustrada"
+    sub_type: "illustrated_magazine"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "key_work"
+    loc: "第15章 L230"
+    desc: "1860 年创刊，巴西首批重要画报之一；步《伦敦新闻画报》后尘，被评论者称为「里约日常生活的博物馆」。"
+    trans:
+      name_original: "Semana Ilustrada"
+      name_zh: "《图画周刊》"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记创刊、母本与评价。"
+      "创刊": "1860"
+      "创办人": "恩里克·弗洛伊斯"
+      "母本": "《伦敦新闻画报》"
+      "评价": "「记述着这座城市的发展及其居民的风俗习惯」"
+      "图版": "图 15.03，封面，1869 年"
+      "本章未载": "期数与停刊"
+    tags: [ch15, publication, brazil, illustrated_press]
+    rel:
+      - ["persons/henrique-fleuiss.md", "created_by", "这家刊物是巴西首批重要的画报之一，创刊于1860年", "第15章 L230"]
+      - ["publications/illustrated-london-news.md", "derived_from", "它在很大程度上也是在步《伦敦新闻画报》的后尘", "第15章 L230"]
+    note: 「博物馆」这个评语说明了画报的功能：它替城市保存自己的样子。
+
+  - slug: a-laterna-magica
+    type: "publication"
+    title: "《走马灯》"
+    en: "A Laterna Mágica"
+    sub_type: "illustrated_magazine"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "key_work"
+    loc: "第15章 L230"
+    desc: "1844 年出现的巴西带插图杂志早期典范，编辑为诗人与画家波尔图-阿莱格里，插图作者为擅长石版画的卡瓦略。"
+    trans:
+      name_original: "A Laterna Mágica"
+      name_zh: "《走马灯》"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份、编者与插图作者。"
+      "年份": "1844"
+      "编者": "曼努埃尔·阿罗约·波尔图-阿莱格里"
+      "插图": "拉斐尔·曼德斯·德·卡瓦略"
+      "题材": "漫画，讽刺王室的陈规陋习"
+      "本章未载": "期数"
+    tags: [ch15, publication, brazil, illustrated_press, satire]
+    rel:
+      - ["persons/manuel-araujo-porto-alegre.md", "created_by", "编辑者为诗人和画家曼努埃尔·阿罗约·波尔图-阿莱格里", "第15章 L230"]
+    note: 它比《图画周刊》早十六年，说明巴西画报的起点在帝国宫廷而非商业市场。
+
+  - slug: manuel-araujo-porto-alegre
+    type: "person"
+    title: "曼努埃尔·阿罗约·波尔图-阿莱格里"
+    en: "Manuel Araújo Porto-Alegre"
+    sub_type: "poet"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "minor_person"
+    loc: "第15章 L230"
+    desc: "1806—1879，巴西诗人与画家，《走马灯》的编辑者。"
+    trans:
+      name_original: "Manuel Araújo Porto-Alegre"
+      name_zh: "曼努埃尔·阿罗约·波尔图-阿莱格里"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其编者身份。"
+      "生卒": "1806—1879"
+      "身份": "诗人、画家"
+      "本章未载": "其他作品"
+    tags: [ch15, person, brazil, poetry, illustration]
+    rel:
+      - ["publications/a-laterna-magica.md", "creator_of", "编辑者为诗人和画家曼努埃尔·阿罗约·波尔图-阿莱格里", "第15章 L230"]
+    note: 诗人编画报，与墨西哥「印刷商即知识分子」是同一种角色错位。
+
+  - slug: rafael-mendes-de-carvalho
+    type: "person"
+    title: "拉斐尔·曼德斯·德·卡瓦略"
+    en: "Rafael Mendes de Carvalho"
+    sub_type: "lithographer"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "minor_person"
+    loc: "第15章 L230"
+    desc: "1817—1870，巴西石版画家，精通石版，以漫画著称，作品讽刺王室陈规陋习；《走马灯》的插图作者。"
+    trans:
+      name_original: "Rafael Mendes de Carvalho"
+      name_zh: "拉斐尔·曼德斯·德·卡瓦略"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其技法与题材。"
+      "生卒": "1817—1870"
+      "技法": "石版画"
+      "题材": "漫画，讽刺王室"
+      "本章未载": "具体作品"
+    tags: [ch15, person, brazil, lithography, caricature]
+    rel:
+      - ["publications/a-laterna-magica.md", "illustrator_of", "插图作者是拉斐尔·曼德斯·德·卡瓦略", "第15章 L230"]
+    note: 石版让漫画家第一次可以直接在版上画，不必经刻工转手。
+
+  - slug: angelo-agostini
+    type: "person"
+    title: "安吉洛·阿格斯蒂尼"
+    en: "Ângelo Agostini"
+    sub_type: "cartoonist"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "key_person"
+    loc: "第15章 L232"
+    desc: "1843—1910，生于意大利、幼年到巴西的漫画家、记者与编辑；1876 年创办《图画评论》并任编辑二十年，创作系列形象 Nhô Quim 与 Zê Caipora。"
+    trans:
+      name_original: "Ângelo Agostini"
+      name_zh: "安吉洛·阿格斯蒂尼"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其刊物与系列形象。"
+      "生卒": "1843—1910"
+      "刊物": "《图画评论》1876，发行 20 年"
+      "系列": "As Aventuras de Nhô Quim、As Aventuras de Zê Caipora"
+      "早期合作": "Diabo Coxo、Cabrião、《丑角》、O Figaro、O Mosquito、《里约生活》"
+      "本章未载": "政治立场"
+    tags: [ch15, person, brazil, caricature, periodical]
+    rel:
+      - ["publications/revista-ilustrada.md", "creator_of", "创办于1876年的《图画评论》", "第15章 L232"]
+      - ["works/as-aventuras-de-nho-quim.md", "creator_of", "这是同名连环画的早期版本", "第15章 L232"]
+    note: 他的连环画用图说形式，让不识字的人也能读懂政治评论——这是巴西版的「大众印刷」。
+
+  - slug: revista-ilustrada
+    type: "publication"
+    title: "《图画评论》"
+    en: "Revista Illustrada"
+    sub_type: "satirical_magazine"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "key_work"
+    loc: "第15章 L232"
+    desc: "1876 年由阿格斯蒂尼创办的巴西讽刺画报，发行二十年，是《图画周刊》一系刊物的主要竞争者。"
+    trans:
+      name_original: "Revista Illustrada"
+      name_zh: "《图画评论》"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记创办、刊期与内容。"
+      "创办": "1876"
+      "创办人": "安吉洛·阿格斯蒂尼"
+      "刊期": "20 年"
+      "内容": "讽刺画与成系列绘画作品"
+      "本章未载": "发行量"
+    tags: [ch15, publication, brazil, satire, illustrated_press]
+    rel:
+      - ["persons/angelo-agostini.md", "created_by", "创办于1876年的《图画评论》", "第15章 L232"]
+    note: 竞争关系写在《巴西画刊》《新图画周刊》之后，说明巴西画报在 1870 年代已形成市场。
+
+  - slug: as-aventuras-de-nho-quim
+    type: "work"
+    title: "《Nhô Quim 历险记》"
+    en: "As Aventuras de Nhô Quim"
+    sub_type: "comic_series"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "key_work"
+    loc: "第15章 L232"
+    desc: "阿格斯蒂尼在《里约生活》上发表的系列形象故事，同名连环画的早期版本；表现城乡文化差别，带政治评论，采取图说形式。"
+    trans:
+      name_original: "As Aventuras de Nhô Quim"
+      name_zh: "《Nhô Quim 历险记》"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记形式与主题。"
+      "作者": "阿格斯蒂尼"
+      "首发": "《里约生活》（Vida Fluminense）"
+      "主题": "城乡文化差别，带政治评论"
+      "形式": "图说，「许多不识字的人也能看得懂」"
+      "本章未载": "连载回数"
+    tags: [ch15, work, brazil, comic, caricature]
+    rel:
+      - ["persons/angelo-agostini.md", "created_by", "这是同名连环画的早期版本", "第15章 L232"]
+    note: 巴西连环画的起点与政治讽刺同体，这一点与美国报纸连环画不同。
+
+  - slug: ilustracao-brasileira
+    type: "publication"
+    title: "《巴西画刊》"
+    en: "Ilustração Brasileira"
+    sub_type: "illustrated_magazine"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "minor_work"
+    loc: "第15章 L232"
+    desc: "1876—1878 年由弗洛伊斯发行的画报，是《图画周刊》之后的续作之一。"
+    trans:
+      name_original: "Ilustração Brasileira"
+      name_zh: "《巴西画刊》"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年代与发行人。"
+      "年代": "1876—1878"
+      "发行人": "弗洛伊斯"
+      "本章未载": "内容"
+    tags: [ch15, publication, brazil, illustrated_press]
+    rel:
+      - ["persons/henrique-fleuiss.md", "creator_of", "包括1876年至1878年之间发行的《巴西画刊》", "第15章 L232"]
+    note: 弗洛伊斯用同一套班底连办三份画报，说明画报在巴西是可复制的产品。
+
+  - slug: nova-semana-ilustrada
+    type: "publication"
+    title: "《新图画周刊》"
+    en: "Nova Semana Ilustrada"
+    sub_type: "illustrated_magazine"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "minor_work"
+    loc: "第15章 L232"
+    desc: "1881 年弗洛伊斯创办的画报，与《图画评论》构成竞争。"
+    trans:
+      name_original: "Nova Semana Ilustrada"
+      name_zh: "《新图画周刊》"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份与创办人。"
+      "年份": "1881"
+      "创办人": "弗洛伊斯"
+      "本章未载": "内容"
+    tags: [ch15, publication, brazil, illustrated_press]
+    rel:
+      - ["persons/henrique-fleuiss.md", "creator_of", "以及他在1881年创办的《新图画周刊》", "第15章 L232"]
+    note: 刊名直接沿用旧刊，是品牌策略而非新刊。
+
+  - slug: friedrich-heinrich-carls
+    type: "person"
+    title: "弗里德里希·海因里希·卡尔"
+    en: "Friedrich Heinrich Carls"
+    sub_type: "lithographer"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "key_person"
+    loc: "第15章 L234"
+    desc: "1808—1894，德国人，累西腓平版印刷业的佼佼者；公司承担公文、地图、乐谱、肖像与画报，最重要的是为北部雪茄等产品创作与印刷商标。"
+    trans:
+      name_original: "Friedrich Heinrich Carls"
+      name_zh: "弗里德里希·海因里希·卡尔"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记业务范围与商标专长。"
+      "生卒": "1808—1894"
+      "国别": "德国"
+      "地点": "累西腓"
+      "业务": "往来信件、公文、地图、乐谱、肖像、画报"
+      "专长": "雪茄与其他产品的商标：「将取自学院派绘画的图像拼合在一起，字体富于装饰感」"
+      "本章未载": "公司规模"
+    tags: [ch15, person, brazil, lithography, trademark]
+    rel:
+      - ["institutions/litografia-carls.md", "operates", "他的平版印刷公司承担了各种印刷工作", "第15章 L234"]
+    note: 从累西腓的商标到古巴的雪茄盒，拉美的平面设计沿着同一条「学院图像＋装饰字体」的路。
+
+  - slug: litografia-carls
+    type: "institution"
+    title: "卡尔平版印刷公司"
+    en: "Litografia Carls"
+    sub_type: "printing_firm"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "key_institution"
+    loc: "第15章 L234"
+    desc: "累西腓的平版印刷公司，由卡尔经营，兼做公文、地图、乐谱、肖像、画报与产品商标。"
+    trans:
+      name_original: "Litografia Carls"
+      name_zh: "卡尔平版印刷公司"
+      name_original_language: "Portuguese"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记地点与业务。"
+      "地点": "累西腓（巴西北部）"
+      "经营者": "弗里德里希·海因里希·卡尔"
+      "前身条件": "累西腓 1834 年建立第一个平版印刷所"
+      "本章未载": "创立年份"
+    tags: [ch15, institution, brazil, lithography]
+    rel:
+      - ["persons/friedrich-heinrich-carls.md", "operated_by", "他的平版印刷公司承担了各种印刷工作", "第15章 L234"]
+      - ["places/recife.md", "located_at", "还有一个印刷和商业艺术中心，这就是巴西北部的累西腓", "第15章 L234"]
+    note: 累西腓证明平面艺术不必依赖首都：港口与出口商品就够养活一家石印厂。
+
+  - slug: recife
+    type: "place"
+    title: "累西腓"
+    en: "Recife"
+    sub_type: "city"
+    sec: "ch15.S02"
+    topic: "ch15-s02-brazil-printing"
+    role: "key_place"
+    loc: "第15章 L234"
+    desc: "巴西北部的印刷与商业艺术中心，1834 年建立第一个平版印刷所，创建者主要是外国人。"
+    trans:
+      name_original: "Recife"
+      name_zh: "累西腓"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其印刷业起点。"
+      "位置": "巴西北部"
+      "1834 年": "第一个平版印刷所建立"
+      "之后": "其他印刷所接踵而至，创建者主要是外国人"
+      "本章未载": "城市人口与经济"
+    tags: [ch15, place, brazil, printing]
+    rel:
+      - ["procedures/lithography.md", "location_of", "1834年，这里建立了第一个平版印刷所", "第15章 L234"]
+    note: 与里约并列为两个中心，说明巴西的平面艺术是双核的。
+
+  - slug: paris-cigarette-poster-competition-1900
+    type: "event"
+    title: "「巴黎」香烟招贴设计大赛（1900）"
+    en: "Paris Cigarette Poster Competition"
+    sub_type: "design_competition"
+    sec: "ch15.S02"
+    topic: "ch15-s02-argentina-poster"
+    role: "historical_event"
+    loc: "第15章 L242"
+    desc: "1900 年为宣传阿根廷「巴黎」牌香烟举办的全国海报设计大赛，随后由马格瑞特组织国际大赛，共产生 500 种招贴设计。"
+    trans:
+      name_original: "Concurso de afiches de cigarrillos Paris"
+      name_zh: "「巴黎」香烟招贴设计大赛"
+      name_original_language: "Spanish"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记赛制与结果。"
+      "年份": "1900"
+      "首届": "全国海报设计大赛，成功举办"
+      "续办": "马格瑞特组织国际大赛，共 500 种招贴"
+      "名次": "一二三等奖归欧洲设计师，第四名科利瓦迪诺"
+      "本章未载": "参赛总人数与评委"
+    tags: [ch15, event, argentina, poster, competition]
+    rel:
+      - ["persons/manuel-malagrida.md", "created_by", "一位名叫曼努埃尔·马格瑞特（Manuel Malagrida, 1864—1946年）的西班牙移民组织了国际大赛", "第15章 L242"]
+      - ["persons/ramon-casas.md", "associated_person", "和西班牙的雷蒙德·卡萨斯", "第15章 L242"]
+    note: 这是本章唯一一场有评委、有名次的设计竞赛，也是拉美平面设计职业化的标志。
+
+  - slug: manuel-malagrida
+    type: "person"
+    title: "曼努埃尔·马格瑞特"
+    en: "Manuel Malagrida"
+    sub_type: "entrepreneur"
+    sec: "ch15.S02"
+    topic: "ch15-s02-argentina-poster"
+    role: "key_person"
+    loc: "第15章 L242"
+    desc: "1864—1946，西班牙移民商人，组织 1900 年「巴黎」牌香烟的国际招贴大赛，产生 500 种设计。"
+    trans:
+      name_original: "Manuel Malagrida"
+      name_zh: "曼努埃尔·马格瑞特"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其组织者身份。"
+      "生卒": "1864—1946"
+      "身份": "西班牙移民"
+      "举措": "组织香烟招贴国际大赛"
+      "本章未载": "企业与商业背景"
+    tags: [ch15, person, argentina, poster, business]
+    rel:
+      - ["events/paris-cigarette-poster-competition-1900.md", "creator_of", "组织了国际大赛，该比赛一共产生了500种招贴设计", "第15章 L242"]
+    note: 商人办赛、欧洲人得奖、本地人第四——这一名次表就是拉美平面设计的位置图。
+
+  - slug: leopoldo-metlicovitz
+    type: "person"
+    title: "莱奥波尔多·麦提尔科维奇"
+    en: "Leopoldo Metlicovitz"
+    sub_type: "poster_artist"
+    sec: "ch15.S02"
+    topic: "ch15-s02-argentina-poster"
+    role: "minor_person"
+    loc: "第15章 L242"
+    desc: "意大利招贴设计师，1900 年「巴黎」香烟国际大赛一、二、三等奖获得者之一。"
+    trans:
+      name_original: "Leopoldo Metlicovitz"
+      name_zh: "莱奥波尔多·麦提尔科维奇"
+      name_original_language: "Italian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其获奖。"
+      "国别": "意大利"
+      "奖项": "一二三等奖之一"
+      "本章未载": "生平与代表作"
+    tags: [ch15, person, italy, poster]
+    rel:
+      - ["events/paris-cigarette-poster-competition-1900.md", "associated_person", "包括意大利的莱奥波尔多·麦提尔科维奇", "第15章 L242"]
+    note: 底本只给国籍与奖项，卡片不补外部生平。
+
+
+  - slug: pio-collivadino
+    type: "person"
+    title: "佩奥·科利瓦迪诺"
+    en: "Pío Collivadino"
+    sub_type: "painter"
+    sec: "ch15.S02"
+    topic: "ch15-s02-argentina-poster"
+    role: "key_person"
+    loc: "第15章 L242"
+    desc: "1869—1945，阿根廷现代主义画家，拒绝学院派写实；1900 年招贴大赛第四名，招贴画中产阶级吸烟场面，叠加以吉玛德字体为启示的新艺术字体。"
+    trans:
+      name_original: "Pío Collivadino"
+      name_zh: "佩奥·科利瓦迪诺"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一件招贴。"
+      "生卒": "1869—1945"
+      "名次": "第四名"
+      "画面": "一群中产阶级人士津津有味地吸着香烟"
+      "字体": "受吉玛德为巴黎地铁站设计的字体启示，新艺术风格"
+      "装饰": "图像与文字周边的曲线样式"
+      "本章未载": "绘画作品"
+    tags: [ch15, person, argentina, poster, art_nouveau]
+    rel:
+      - ["events/paris-cigarette-poster-competition-1900.md", "associated_person", "但第四名却是阿根廷人佩奥·科利瓦迪诺", "第15章 L242"]
+      - ["terms/art-nouveau.md", "associated_work", "图像和文字周边的装饰图案是新艺术运动风格那种常见的曲线样式", "第15章 L242"]
+    note: 他是全章唯一一个「本地设计师用欧洲新风格画本地消费者」的例子。
+
+  - slug: caras-y-caretas
+    type: "publication"
+    title: "《面孔和面具》"
+    en: "Caras y Caretas"
+    sub_type: "illustrated_magazine"
+    sec: "ch15.S02"
+    topic: "ch15-s02-argentina-poster"
+    role: "key_work"
+    loc: "第15章 L256"
+    desc: "1898 年创刊的阿根廷插图周刊，内容含新闻、政治讽刺、文学与科学文化文章；编辑为阿尔瓦雷茨，马约尔与曹为其画封面与政治讽刺画。"
+    trans:
+      name_original: "Caras y Caretas"
+      name_zh: "《面孔和面具》"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记创刊、内容与班底。"
+      "创刊": "1898"
+      "编辑": "何塞·S. 阿尔瓦雷茨（Fray Mocho）"
+      "内容": "新闻、政治讽刺、文学、科学和文化类文章"
+      "视觉": "绘画、照片、漫画"
+      "图版": "图 15.04，封面，1905 年"
+      "本章未载": "期数与发行量"
+    tags: [ch15, publication, argentina, illustrated_press, satire]
+    rel:
+      - ["persons/jose-s-alvarez.md", "created_by", "这本杂志的编辑是何塞·S.阿尔瓦雷茨", "第15章 L256"]
+      - ["persons/manuel-mayol.md", "illustrated_by", "杂志社职员包括著名画家曼努埃尔·马约尔", "第15章 L256"]
+    note: 底本 L254–L256 把刊名拆成「Carasy／Caretas」，引用取 L256 的完整句。
+
+  - slug: jose-s-alvarez
+    type: "person"
+    title: "何塞·S. 阿尔瓦雷茨"
+    en: "José S. Alvarez"
+    sub_type: "editor"
+    sec: "ch15.S02"
+    topic: "ch15-s02-argentina-poster"
+    role: "key_person"
+    loc: "第15章 L256"
+    desc: "1858—1903，别名 Fray Mocho，《面孔和面具》的编辑。"
+    trans:
+      name_original: "José S. Alvarez"
+      name_zh: "何塞·S. 阿尔瓦雷茨"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其编辑身份与笔名。"
+      "生卒": "1858—1903"
+      "笔名": "Fray Mocho"
+      "本章未载": "文学著作"
+    tags: [ch15, person, argentina, editor]
+    rel:
+      - ["publications/caras-y-caretas.md", "creator_of", "这本杂志的编辑是何塞·S.阿尔瓦雷茨（José S. Alvarez, 1858—1903年），别名Fray Mocho", "第15章 L256"]
+    note: 笔名比本名更常用于刊物署名，这是 19 世纪新闻界的通例。
+
+  - slug: manuel-mayol
+    type: "person"
+    title: "曼努埃尔·马约尔"
+    en: "Manuel Mayol"
+    sub_type: "painter"
+    sec: "ch15.S02"
+    topic: "ch15-s02-argentina-poster"
+    role: "minor_person"
+    loc: "第15章 L256"
+    desc: "1865—1929，阿根廷画家，《面孔和面具》社职员，为刊物画封面、素描与政治讽刺画。"
+    trans:
+      name_original: "Manuel Mayol"
+      name_zh: "曼努埃尔·马约尔"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其刊物工作。"
+      "生卒": "1865—1929"
+      "本章未载": "绘画作品"
+    tags: [ch15, person, argentina, illustration]
+    rel:
+      - ["publications/caras-y-caretas.md", "contributor_to", "他们为杂志画了许多封面画以及许多素描和政治讽刺画", "第15章 L256"]
+    note: 画家进刊物，是阿根廷比墨西哥更彻底的职业化。
+
+  - slug: jose-maria-cao
+    type: "person"
+    title: "何塞·玛丽亚·曹"
+    en: "José María Cao"
+    sub_type: "cartoonist"
+    sec: "ch15.S02"
+    topic: "ch15-s02-argentina-poster"
+    role: "key_person"
+    loc: "第15章 L256"
+    desc: "1862—1918，西班牙出生的阿根廷漫画家；早先任《国家》日报美术指导，后指导政治讽刺杂志《炸弹》，刊载针对美国干涉古巴的「血腥漫画」。"
+    trans:
+      name_original: "José María Cao"
+      name_zh: "何塞·玛丽亚·曹"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其职位与系列。"
+      "生卒": "1862—1918"
+      "职位": "《国家》日报美术指导；《炸弹》指导"
+      "系列": "「血腥漫画」，矛头指向美国对古巴独立战争的干涉"
+      "本章未载": "生平"
+    tags: [ch15, person, argentina, cartoon, politics]
+    rel:
+      - ["publications/la-bomba.md", "contributor_to", "后来又指导过一份名为《炸弹》（La Bomba）的观点犀利的政治讽刺杂志", "第15章 L256"]
+    note: 「美术指导」这一职位出现在 1890 年代的布宜诺斯艾利斯，比墨西哥早一步制度化。
+
+  - slug: la-bomba
+    type: "publication"
+    title: "《炸弹》"
+    en: "La Bomba"
+    sub_type: "satirical_magazine"
+    sec: "ch15.S02"
+    topic: "ch15-s02-argentina-poster"
+    role: "minor_work"
+    loc: "第15章 L256"
+    desc: "阿根廷观点犀利的政治讽刺杂志，由曹指导，刊载针对美国干涉古巴独立战争的「血腥漫画」。"
+    trans:
+      name_original: "La Bomba"
+      name_zh: "《炸弹》"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其立场与系列。"
+      "指导": "何塞·玛丽亚·曹"
+      "系列": "「血腥漫画」"
+      "对象": "美国对古巴独立战争的干涉"
+      "本章未载": "年代与期数"
+    tags: [ch15, publication, argentina, satire, cuba]
+    rel:
+      - ["persons/jose-maria-cao.md", "illustrated_by", "后来又指导过一份名为《炸弹》（La Bomba）的观点犀利的政治讽刺杂志", "第15章 L256"]
+    note: 布宜诺斯艾利斯的刊物替古巴说话，说明拉美的舆论场是跨国的。
+
+  - slug: la-nacion
+    type: "publication"
+    title: "《民族报》"
+    en: "La Nación"
+    sub_type: "newspaper"
+    sec: "ch15.S02"
+    topic: "ch15-s02-argentina-poster"
+    role: "minor_work"
+    loc: "第15章 L252"
+    desc: "布宜诺斯艾利斯最主要报纸之一，与《新闻报》同始于 19 世纪。"
+    trans:
+      name_original: "La Nación"
+      name_zh: "《民族报》"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其地位与起点。"
+      "地点": "布宜诺斯艾利斯"
+      "地位": "最主要报纸之一"
+      "本章未载": "创办年份与发行量"
+    tags: [ch15, publication, argentina, newspaper]
+    rel:
+      - ["places/buenos-aires.md", "located_at", "《民族报》（La Nación）和《新闻报》（La Prensa）是布宜诺斯艾利斯最主要报纸", "第15章 L252"]
+    note: 底本只给「始于这个时期」，不给具体年份；卡片不补。
+
+  - slug: la-prensa
+    type: "publication"
+    title: "《新闻报》"
+    en: "La Prensa"
+    sub_type: "newspaper"
+    sec: "ch15.S02"
+    topic: "ch15-s02-argentina-poster"
+    role: "minor_work"
+    loc: "第15章 L252"
+    desc: "布宜诺斯艾利斯最主要报纸之一，与《民族报》并列。"
+    trans:
+      name_original: "La Prensa"
+      name_zh: "《新闻报》"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其地位。"
+      "地点": "布宜诺斯艾利斯"
+      "本章未载": "创办年份与发行量"
+    tags: [ch15, publication, argentina, newspaper]
+    rel:
+      - ["places/buenos-aires.md", "located_at", "《民族报》（La Nación）和《新闻报》（La Prensa）是布宜诺斯艾利斯最主要报纸", "第15章 L252"]
+    note: 与《民族报》成对，构成阿根廷舆论的两极。
+
+  - slug: el-diario-de-anuncios
+    type: "publication"
+    title: "《每周公告》"
+    en: "El Diario de Anuncios"
+    sub_type: "illustrated_periodical"
+    sec: "ch15.S02"
+    topic: "ch15-s02-argentina-poster"
+    role: "minor_work"
+    loc: "第15章 L252"
+    desc: "布宜诺斯艾利斯第一份带插图的期刊。"
+    trans:
+      name_original: "El Diario de Anuncios"
+      name_zh: "《每周公告》"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其首创地位。"
+      "地位": "「该城第一份带插图的期刊」"
+      "本章未载": "年份"
+    tags: [ch15, publication, argentina, illustrated_press]
+    rel:
+      - ["places/buenos-aires.md", "located_at", "该城第一份带插图的期刊是《每周公告》", "第15章 L252"]
+    note: 刊名含「公告」（anuncios），说明插图一开始就是为广告服务的。
+
+  - slug: la-moda
+    type: "publication"
+    title: "《时尚》"
+    en: "La Moda"
+    sub_type: "fashion_magazine"
+    sec: "ch15.S02"
+    topic: "ch15-s02-argentina-poster"
+    role: "minor_work"
+    loc: "第15章 L252"
+    desc: "1837 年出现的布宜诺斯艾利斯时尚杂志。"
+    trans:
+      name_original: "La Moda"
+      name_zh: "《时尚》"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份与类型。"
+      "年份": "1837"
+      "类型": "时尚杂志"
+      "本章未载": "内容"
+    tags: [ch15, publication, argentina, fashion]
+    rel:
+      - ["places/buenos-aires.md", "located_at", "1837年，又有了时尚杂志——《时尚》（La Moda）", "第15章 L252"]
+    note: 时尚刊物是拉美最早把「生活方式」当商品卖的印刷品。
+
+  - slug: cigar-label
+    type: "term"
+    title: "雪茄商标"
+    en: "Cigar Label"
+    sub_type: "printed_ephemera"
+    sec: "ch15.S02"
+    topic: "ch15-s02-cuban-cigar"
+    role: "term_anchor"
+    loc: "第15章 L260"
+    desc: "古巴雪茄盒上的平版印刷标志，使用 11 种色彩，每一色需单独一块巴伐利亚石灰石；贴在雪松木盒上，成为古巴雪茄的标准包装。"
+    trans:
+      name_original: "Cigar label"
+      name_zh: "雪茄商标"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记工艺参数与包装关系。"
+      "色彩": "11 种，每种一块巴伐利亚石灰石"
+      "载体": "雪松木盒"
+      "转变": "1830 年之前按捆出售，之后封存木盒"
+      "图像来源": "西方美术史（哈尔斯、华托、提埃坡罗等）"
+      "本章未载": "具体品牌谱系"
+    tags: [ch15, term, cuba, lithography, packaging]
+    rel:
+      - ["procedures/chromolithography.md", "uses_procedure", "这些平版印刷商标使用了11种色彩，而每一种都需要准备单独的一块巴伐利亚石灰石", "第15章 L260"]
+    note: 十一色石印是手工套色的极限，它把包装变成了收藏品。
+
+  - slug: h-upmann
+    type: "institution"
+    title: "H. 阿普曼公司"
+    en: "H. Upmann"
+    sub_type: "cigar_company"
+    sec: "ch15.S02"
+    topic: "ch15-s02-cuban-cigar"
+    role: "key_institution"
+    loc: "第15章 L260"
+    desc: "1830 年开始把雪茄封存在雪松木盒里运往伦敦的总监们，全面投入雪茄生意后继续使用这种包装，并把公司徽标印在盒上。"
+    trans:
+      name_original: "H. Upmann"
+      name_zh: "H. 阿普曼"
+      name_original_language: "German"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记包装创新。"
+      "年份": "1830"
+      "创新": "以雪松木盒封存雪茄运往伦敦"
+      "延续": "全面投入雪茄生意后继续使用该包装"
+      "本章未载": "公司创立与家族史"
+    tags: [ch15, institution, cuba, cigar, packaging]
+    rel:
+      - ["terms/cigar-label.md", "associated_institution", "H.阿普曼的金融公司开始将雪茄封存在雪松木盒子里运到伦敦的总监们那里", "第15章 L260"]
+    note: 包装先于商标：先有盒子，才有印在盒子上的徽标。
+
+  - slug: ramon-allones
+    type: "person"
+    title: "雷蒙·阿隆尼"
+    en: "Ramon Allones"
+    sub_type: "cigar_maker"
+    sec: "ch15.S02"
+    topic: "ch15-s02-cuban-cigar"
+    role: "minor_person"
+    loc: "第15章 L260"
+    desc: "西班牙移民，1837 年始创雪茄品牌，并开始在其品牌上使用多彩的平版印刷标志；生卒年不详。"
+    trans:
+      name_original: "Ramon Allones"
+      name_zh: "雷蒙·阿隆尼"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其品牌与标志。"
+      "生卒": "不详"
+      "身份": "西班牙移民"
+      "年份": "1837 年始创品牌"
+      "举措": "开始使用多彩平版印刷标志"
+      "本章未载": "品牌后续"
+    tags: [ch15, person, cuba, cigar, trademark]
+    rel:
+      - ["terms/cigar-label.md", "associated_person", "则开始在他始创于1837年的雪茄品牌上使用多彩的平版印刷标志", "第15章 L260"]
+    note: 他是「商标作为品牌资产」的第一个具名案例。
+
+  - slug: cigar-band
+    type: "term"
+    title: "雪茄条带"
+    en: "Cigar Band"
+    sub_type: "packaging_element"
+    sec: "ch15.S02"
+    topic: "ch15-s02-cuban-cigar"
+    role: "term_anchor"
+    loc: "第15章 L262"
+    desc: "每支雪茄上包着的细条带，设计衍生自雪茄盒上的商标；由一位荷兰人开始使用，早期用金叶制成，因成本过高未持续。"
+    trans:
+      name_original: "Cigar band"
+      name_zh: "雪茄条带"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记来源与材料。"
+      "来源": "雪茄盒商标的缩小版"
+      "引入者": "一位荷兰人（本书未具名）"
+      "早期材料": "金叶"
+      "失败原因": "金子成本过高"
+      "本章未载": "后来的纸质条带工艺"
+    tags: [ch15, term, cuba, packaging, branding]
+    rel:
+      - ["terms/cigar-label.md", "derived_from", "每一支雪茄上都包着细小的条带，它的设计衍生于雪茄盒上的商标", "第15章 L262"]
+    note: 条带是「品牌缩小到单件商品」的第一次尝试，也是包装设计的最小单位。
+
+  - slug: havana
+    type: "place"
+    title: "哈瓦那"
+    en: "Havana"
+    sub_type: "city"
+    sec: "ch15.S02"
+    topic: "ch15-s02-cuban-cigar"
+    role: "key_place"
+    loc: "第15章 L260"
+    desc: "古巴首都与雪茄制造中心，部分雪茄标志在哈瓦那由平版印刷公司印制，另一些在国外印制。"
+    trans:
+      name_original: "La Habana"
+      name_zh: "哈瓦那"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其印刷地位。"
+      "产业": "雪茄"
+      "印刷": "哈瓦那平版印刷公司等承印商标，部分在国外印制"
+      "本章未载": "城市史"
+    tags: [ch15, place, cuba, cigar]
+    rel:
+      - ["terms/cigar-label.md", "location_of", "有些标志是在古巴由哈瓦那平版印刷公司及其他公司印制的", "第15章 L260"]
+    note: 「部分在国外印制」说明古巴的商标业已进入跨国分工。
+
+  - slug: art-historical-image-pool
+    type: "term"
+    title: "西方美术史图像库"
+    en: "The Art-Historical Image Pool"
+    sub_type: "iconographic_source"
+    sec: "ch15.S02"
+    topic: "ch15-s02-cuban-cigar"
+    role: "term_anchor"
+    loc: "第15章 L262"
+    desc: "19 世纪商业图像对西方绘画的批量挪用：哈尔斯、华托、提埃坡罗的画被拆成元件，用于雪茄、啤酒、成药商标，与装饰字体和阿拉伯纹样合并。"
+    trans:
+      name_original: "Art-historical image pool"
+      name_zh: "西方美术史图像库"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记挪用方式与范围。"
+      "来源画家": "弗兰斯·哈尔斯、华托、提埃坡罗等"
+      "用法": "「用以创作可转化为平版印刷商标的图画」"
+      "品牌命名": "宾虚、罗密欧与朱丽叶等"
+      "范围": "「无论是啤酒生产商，还是成药生产商，所有人都这么做」"
+      "本章未载": "具体图源的对应关系"
+    tags: [ch15, term, cuba, iconography, appropriation]
+    rel:
+      - ["terms/cigar-label.md", "associated_work", "画家们搜尽西方美术史，只为获得一些图像，用以创作可转化为平版印刷商标的图画", "第15章 L262"]
+    note: 这与第 14 章「原住民形象被印在商标上」是同一种操作：图像被去语境化后当零件用。
+
+  - slug: buenos-aires
+    type: "place"
+    title: "布宜诺斯艾利斯"
+    en: "Buenos Aires"
+    sub_type: "city"
+    sec: "ch15.S02"
+    topic: "ch15-s02-argentina-poster"
+    role: "key_place"
+    loc: "第15章 L240"
+    desc: "阿根廷首都，19 世纪末拉美最强的经济中心；世纪末的欧洲移民带来创业精神与最新欧洲艺术潮流，新艺术运动在此对商业图像产生特殊影响。"
+    trans:
+      name_original: "Buenos Aires"
+      name_zh: "布宜诺斯艾利斯"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其作为平面艺术中心的条件。"
+      "地位": "阿根廷首都，拉美最强经济实力所在"
+      "人口条件": "世纪末众多欧洲移民"
+      "艺术条件": "移民带来最新欧洲艺术潮流"
+      "判断": "拉美商业艺术家多取欧洲传统趣味，唯布宜诺斯艾利斯受新艺术运动特殊影响"
+      "本章未载": "城市人口数据"
+    tags: [ch15, place, argentina, city]
+    rel:
+      - ["terms/art-nouveau.md", "location_of", "但在阿根廷首都布宜诺斯艾利斯，却是新艺术运动产生了一种特殊的影响", "第15章 L240"]
+    note: 本章唯一一个把「移民」直接写成设计条件的城市。

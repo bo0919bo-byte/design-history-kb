@@ -1,0 +1,803 @@
+
+  - slug: center-periphery
+    type: "term"
+    title: "中心与边缘"
+    en: "Center and Periphery"
+    sub_type: "analytical_category"
+    sec: "ch15.S01"
+    topic: "ch15-s01-center-periphery"
+    role: "term_anchor"
+    loc: "第15章 L8"
+    desc: "19 世纪后期工业文明制造出的分层：中心是快速工业化并出现中产阶级消费文化的国家，边缘是出口原材料过活的前工业化国家与殖民地。"
+    trans:
+      name_original: "Center and periphery"
+      name_zh: "中心与边缘"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记这一分层与它在本章的操作方式。"
+      "中心": "快速工业化的国家，出现了中产阶级消费文化"
+      "最近一圈": "「与那些工业化民族较为接近」的国家、地区或帝国，从事松散工业活动"
+      "最远一圈": "殖民地与前工业化国家，全靠出口原材料过活"
+      "本章用法": "按距离给地区排序，再逐个说明「缺什么」"
+      "本章未载": "该框架的理论来源"
+    tags: [ch15, term, framework, industrialization]
+    rel:
+      - ["terms/consumption-enclave.md", "includes_unit", "或是历史学家丹尼尔·布尔斯廷（Daniel Boorstin）所说的“消费群落”", "第15章 L8"]
+    note: 这条分层是本章的组织原则：地区顺序不按地理，按「离中心多远」。
+
+  - slug: consumption-enclave
+    type: "term"
+    title: "消费群落"
+    en: "Consumption Enclave"
+    sub_type: "analytical_category"
+    sec: "ch15.S01"
+    topic: "ch15-s01-center-periphery"
+    role: "term_anchor"
+    loc: "第15章 L8"
+    desc: "布尔斯廷的用语，指初步工业化地区开始生成的初始消费群体；本书用它标记「离中心较近」的那一圈国家与帝国。"
+    trans:
+      name_original: "Consumption communities"
+      name_zh: "消费群落"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记定义与所指。"
+      "提出者": "丹尼尔·布尔斯廷"
+      "所指": "从事松散工业活动、开始生成初始消费阶级的国家与帝国"
+      "反面": "中心国家的中产阶级消费文化"
+      "本章未载": "该概念在美国史中的原始语境"
+    tags: [ch15, term, consumption, framework]
+    rel:
+      - ["persons/daniel-boorstin.md", "created_by", "或是历史学家丹尼尔·布尔斯廷（Daniel Boorstin）所说的“消费群落”", "第15章 L8"]
+    note: 用「群落」而非「阶级」，是因为这些消费者还没有形成稳定的社会层。
+
+  - slug: daniel-boorstin
+    type: "person"
+    title: "丹尼尔·布尔斯廷"
+    en: "Daniel Boorstin"
+    sub_type: "historian"
+    sec: "ch15.S01"
+    topic: "ch15-s01-center-periphery"
+    role: "cited_authority"
+    loc: "第15章 L8"
+    desc: "历史学家，提出「消费群落」一词，本书借以描述初步工业化地区的初始消费群体。"
+    trans:
+      name_original: "Daniel Boorstin"
+      name_zh: "丹尼尔·布尔斯廷"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他被引用的概念。"
+      "身份": "历史学家"
+      "被引术语": "消费群落"
+      "本章未载": "生卒、著作"
+    tags: [ch15, person, historian, united-states]
+    rel:
+      - ["terms/consumption-enclave.md", "creator_of", "或是历史学家丹尼尔·布尔斯廷（Daniel Boorstin）所说的“消费群落”", "第15章 L8"]
+    note: 全书唯一一次引用他，作用是把「初步工业化地区」的消费者命名。
+
+  - slug: latin-american-independence-1810
+    type: "event"
+    title: "拉丁美洲独立运动（1810 年起）"
+    en: "Latin American Wars of Independence"
+    sub_type: "political_event"
+    sec: "ch15.S01"
+    topic: "ch15-s01-center-periphery"
+    role: "historical_event"
+    loc: "第15章 L10"
+    desc: "1810 年统治拉美三百年的西班牙与葡萄牙已日薄西山，除古巴与波多黎各外各国走向建立自己的政权，南美大陆分成十几个国家。"
+    trans:
+      name_original: "Guerras de independencia hispanoamericanas"
+      name_zh: "拉丁美洲独立运动"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记时间、范围与后果。"
+      "起点": "1810 年"
+      "除外": "古巴与波多黎各"
+      "后果": "南美分成十几个国家，多沿旧殖民划分"
+      "政体": "宪法建国，但多为高度集权，由元首或政治强人主导"
+      "本章未载": "各国独立的具体年代与领袖"
+    tags: [ch15, event, latin-america, independence]
+    rel:
+      - ["terms/creole-elite.md", "associated_event", "这使得这些殖民地的精英受到鼓舞", "第15章 L10"]
+    note: 独立没有带来工业：本书紧接着说「独立运动与其脆弱的经济状况形成鲜明的对照」。
+
+  - slug: creole-elite
+    type: "term"
+    title: "土生白人精英"
+    en: "Creole Elite"
+    sub_type: "social_group"
+    sec: "ch15.S01"
+    topic: "ch15-s01-center-periphery"
+    role: "term_anchor"
+    loc: "第15章 L14"
+    desc: "拉美独立后掌权的欧裔精英，崇尚欧洲一切，购买外国家具、服装与异国食品；因缺资金建不起自己的经济体系，把经济发展的控制权让给欧美工业国。"
+    trans:
+      name_original: "Criollo elite"
+      name_zh: "土生白人精英"
+      name_original_language: "Spanish"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其消费取向与政治后果。"
+      "取向": "「他们崇尚欧洲的一切」"
+      "购买": "外国家具、服装、异国口味的食品"
+      "后果": "「将经济发展的控制权拱手让给那些欧美的工业大国」"
+      "对照": "土著印第安人与混血人口，多数自给自足"
+      "本章未载": "各国精英的构成差异"
+    tags: [ch15, term, latin-america, elite, consumption]
+    rel:
+      - ["events/latin-american-independence-1810.md", "associated_event", "这使得这些殖民地的精英受到鼓舞", "第15章 L10"]
+    note: 这一条解释了拉美为什么「有消费、无生产」：需求是进口的，供给也是进口的。
+
+  - slug: latin-american-infrastructure
+    type: "term"
+    title: "外国资本与基础设施"
+    en: "Foreign Capital and Infrastructure"
+    sub_type: "economic_condition"
+    sec: "ch15.S01"
+    topic: "ch15-s01-center-periphery"
+    role: "term_anchor"
+    loc: "第15章 L12"
+    desc: "铁路、蒸汽船、有轨电车、煤气路灯与电力网络构成拉美现代化的物质条件，几乎全部由外国政府与公司投资，以换取资源与优惠条件。"
+    trans:
+      name_original: "Foreign capital and infrastructure"
+      name_zh: "外国资本与基础设施"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记投资结构与交换条件。"
+      "投资方": "欧洲各国政府与公司，1870 年左右开始大规模投资"
+      "项目": "铁路、蒸汽船航线、有轨电车、煤气路灯、电力网络"
+      "交换": "「常常从当地政府获得利益保证和其他优惠条件」"
+      "动机": "「急于摄取南美丰富的资源」"
+      "结果": "到 1910 年，美国成为该地区最主要的外部势力"
+    tags: [ch15, term, latin-america, infrastructure, capital]
+    rel:
+      - ["institutions/schneider-et-cie.md", "includes_unit", "法国的施耐德公司在1890年与智利政府签订合同，欲建造长约2,000英里的铁路", "第15章 L12"]
+      - ["institutions/schneider-et-cie.md", "associated_institution", "法国的施耐德公司在1890年与智利政府签订合同", "第15章 L12"]
+    note: 基础设施是外国的、产品是进口的，本地只提供原料与市场——这条判断贯穿全章。
+
+
+  - slug: obraje
+    type: "term"
+    title: "奥夫拉赫"
+    en: "Obraje"
+    sub_type: "production_unit"
+    sec: "ch15.S01"
+    topic: "ch15-s01-obraje"
+    role: "term_anchor"
+    loc: "第15章 L20"
+    desc: "殖民地工业企业的典型，可雇几百名工人；源于 17 世纪，最早使用奴隶与偏远地区买来的劳工，殖民时代后改雇付薪工人，核心产品是毛织品与棉织品。"
+    trans:
+      name_original: "Obraje"
+      name_zh: "奥夫拉赫"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其组织与产品。"
+      "规模": "可雇佣几百名工人"
+      "起源": "可上溯至 17 世纪的殖民机构，一种血汗工厂"
+      "劳工": "早期用奴隶与偏远地区购买的劳工，后期雇付薪工人（多为新移民）"
+      "产品": "毛织品为主，棉织品有比重；皮革制鞋、围裙、长裤、缰绳、皮带、包、桶"
+      "地位": "「纺织品是首批全国分销的产品之一」"
+      "本章未载": "各国奥夫拉赫的数量与分布"
+    tags: [ch15, term, latin-america, textile, colonial]
+    rel:
+      - ["terms/import-substitution-workshop.md", "predecessor_of", "这些工厂开始雇佣付薪工人，其中许多都是新移民", "第15章 L20"]
+    note: 它是「殖民地工业」的唯一成规模形态，也是后来本地工厂的组织前身。
+
+  - slug: import-substitution-workshop
+    type: "term"
+    title: "进口替代的中小作坊"
+    en: "Import-Substituting Workshops"
+    sub_type: "production_unit"
+    sec: "ch15.S01"
+    topic: "ch15-s01-obraje"
+    role: "term_anchor"
+    loc: "第15章 L22"
+    desc: "1870 年后在进口竞争下仍能生存并扩大产品范围的中小作坊与工厂；它们服务的是买不起昂贵进口货的新兴城市中产阶级。"
+    trans:
+      name_original: "Import-substituting workshops"
+      name_zh: "进口替代的中小作坊"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其市场位置。"
+      "时间": "1870 年后"
+      "压力": "国外投资增多，一些工厂无法与不断增长的进口竞争"
+      "缝隙": "「新兴城市中产阶级买不起昂贵的进口家具及其他产品」"
+      "结果": "许多中小作坊生存下来，甚至拓展了产品范围"
+      "案例": "巴西的啤酒厂、面粉厂与家具厂"
+      "本章未载": "具体产量与价格"
+    tags: [ch15, term, latin-america, manufacturing, consumption]
+    rel:
+      - ["institutions/fabrica-progresso-a-vapor.md", "includes_unit", "新兴城市中产阶级买不起昂贵的进口家具及其他产品", "第15章 L22"]
+    note: 「设计在这里是进口货的廉价替身」——这一句的依据就是这条缝隙。
+
+  - slug: fabrica-progresso-a-vapor
+    type: "institution"
+    title: "Fabrica Progresso a Vapor"
+    en: "Fabrica Progresso a Vapor"
+    sub_type: "furniture_firm"
+    sec: "ch15.S01"
+    topic: "ch15-s01-obraje"
+    role: "key_institution"
+    loc: "第15章 L22"
+    desc: "里约热内卢的家具生产商，本书举为巴西本地厂商供货的例子。"
+    trans:
+      name_original: "Fabrica Progresso a Vapor"
+      name_zh: "进步蒸汽工厂"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记厂名与地点。"
+      "地点": "里约热内卢"
+      "行业": "家具"
+      "意义": "「在巴西，家具都是由本地生产商供货的」"
+      "本章未载": "创办年代、规模、产品样式"
+    tags: [ch15, institution, brazil, furniture]
+    rel:
+      - ["places/rio-de-janeiro.md", "located_at", "如里约热内卢的Fabrica Progresso a Vapor", "第15章 L22"]
+    note: 厂名里的「a Vapor」（蒸汽）本身就是卖点：机械化是本地厂商对进口货的唯一优势。
+
+  - slug: moreiro-carvalho-e-cia
+    type: "institution"
+    title: "Moreiro Carvalho e Cia"
+    en: "Moreiro Carvalho e Cia"
+    sub_type: "furniture_firm"
+    sec: "ch15.S01"
+    topic: "ch15-s01-obraje"
+    role: "key_institution"
+    loc: "第15章 L22"
+    desc: "与 Fabrica Progresso a Vapor 并列的里约家具商，同属巴西本地供货体系。"
+    trans:
+      name_original: "Moreiro Carvalho e Cia"
+      name_zh: "莫雷罗·卡瓦略公司"
+      name_original_language: "Portuguese"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记商号与地点。"
+      "地点": "里约热内卢（承前句）"
+      "行业": "家具"
+      "本章未载": "创办年代、规模"
+    tags: [ch15, institution, brazil, furniture]
+    rel:
+      - ["places/rio-de-janeiro.md", "located_at", "如里约热内卢的Fabrica Progresso a Vapor和Moreiro Carvalho e Cia", "第15章 L22"]
+    note: 两个商号并列出现，说明本地家具已形成一个行业而非孤例。
+
+  - slug: imported-consumer-goods
+    type: "term"
+    title: "进口成品与精英消费"
+    en: "Imported Manufactures"
+    sub_type: "consumption_pattern"
+    sec: "ch15.S01"
+    topic: "ch15-s01-center-periphery"
+    role: "term_anchor"
+    loc: "第15章 L14"
+    desc: "外国公司把炉灶、冰箱等成品带入拉美，精英购买外国家具、服装与异国食品；本书用它说明「需求侧先被进口占领」。"
+    trans:
+      name_original: "Imported manufactures"
+      name_zh: "进口成品"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记品类与消费者。"
+      "品类": "炉灶、冰箱、家具、服装、异国口味食品"
+      "消费者": "拉美本地精英"
+      "后果": "本地制造只能在低端与低价段生长"
+      "本章未载": "进口关税与数额"
+    tags: [ch15, term, latin-america, consumption, import]
+    rel:
+      - ["terms/center-periphery.md", "exemplified_by", "外国公司也会将一些成品带到拉美，例如炉灶和冰箱", "第15章 L14"]
+    note: 「崇尚欧洲的一切」是这一条的心理机制，也是本地设计长期缺席的原因。
+
+  - slug: ignacio-cumplido
+    type: "person"
+    title: "伊格纳西奥·甘布里多"
+    en: "Ignacio Cumplido"
+    sub_type: "printer"
+    sec: "ch15.S02"
+    topic: "ch15-s02-mexican-printing"
+    role: "key_person"
+    loc: "第15章 L36"
+    desc: "1811—1887，墨西哥印刷商，1832 年在墨西哥城开业；做宗教日历、报纸、杂志，多次赴英法购买字体与装饰图案。"
+    trans:
+      name_original: "Ignacio Cumplido"
+      name_zh: "伊格纳西奥·甘布里多"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其印刷事业与字体采购。"
+      "生卒": "1811—1887"
+      "籍贯": "瓜达拉哈拉"
+      "开业": "1832 年，墨西哥城"
+      "业务": "宗教日历、报纸、杂志"
+      "采购": "多次去欧洲，尤其是法国与英国，购买字体与装饰图案"
+      "本章未载": "印坊规模与雇员"
+    tags: [ch15, person, mexico, printing, typography]
+    rel:
+      - ["publications/el-album-mexicano.md", "creator_of", "在甘氏编辑出版的1849年《墨西哥专辑》", "第15章 L38"]
+    note: 他同时是印刷商、编辑与出版者——这一身三职是拉美印刷业的常态。
+
+  - slug: el-album-mexicano
+    type: "publication"
+    title: "《墨西哥专辑》"
+    en: "El Album Mexicano"
+    sub_type: "illustrated_album"
+    sec: "ch15.S02"
+    topic: "ch15-s02-mexican-printing"
+    role: "key_work"
+    loc: "第15章 L38"
+    desc: "1849 年由甘布里多编辑出版的图册，把多种装饰字体呈现在页面上，两边饰以站在基座上的纪念碑式人像，托着花丛形成边框的拱顶。"
+    trans:
+      name_original: "El Album Mexicano"
+      name_zh: "《墨西哥专辑》"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记扉页设计与用途。"
+      "年份": "1849"
+      "编者": "甘布里多"
+      "版面": "多种装饰字体并列，两侧纪念碑式人像托花丛成拱顶边框"
+      "用途": "向客户展示可用的字体与装饰"
+      "图版": "图 15.01，扉页，波士顿公共图书馆藏"
+      "本章未载": "全书内容"
+    tags: [ch15, publication, mexico, typography, ornament]
+    rel:
+      - ["persons/ignacio-cumplido.md", "created_by", "在甘氏编辑出版的1849年《墨西哥专辑》", "第15章 L38"]
+    note: 它本质是一本字体样本：把「能印什么」直接做成商品目录。
+
+  - slug: didot-typeface
+    type: "term"
+    title: "迪渡字体"
+    en: "Didot"
+    sub_type: "typeface"
+    sec: "ch15.S02"
+    topic: "ch15-s02-mexican-printing"
+    role: "term_anchor"
+    loc: "第15章 L34"
+    desc: "法国迪渡家族字体，19 世纪拉美印刷中使用最广泛的字体；本书以它为例说明拉美印刷商以法国巴洛克与洛可可书籍为模板。"
+    trans:
+      name_original: "Didot"
+      name_zh: "迪渡字体"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其通行程度。"
+      "来源": "法国"
+      "地位": "「是使用最为广泛的字体」"
+      "并用": "菲金斯、索罗古德、威廉·卡斯隆等英文装饰字体"
+      "用途": "宽幅报纸以及书籍与期刊的扉页"
+      "本章未载": "字体的设计者与年代"
+    tags: [ch15, term, typeface, latin-america]
+    rel:
+      - ["terms/display-type.md", "member_of", "这些字体被用于宽幅报纸以及书籍和期刊的扉页上", "第15章 L34"]
+    note: 与第 9、13 章的字体卡并读：迪渡体在拉美是「现代」的标志，在欧洲已是旧体。
+
+  - slug: diaz-de-leon-y-white
+    type: "person"
+    title: "迪亚斯·德·莱昂内·怀特"
+    en: "Díaz de León y White"
+    sub_type: "printer"
+    sec: "ch15.S02"
+    topic: "ch15-s02-mexican-printing"
+    role: "key_person"
+    loc: "第15章 L38"
+    desc: "墨西哥印刷商，1869 年评论《文艺复兴》的扉页设计者，同时是该刊的编辑者与出版者。"
+    trans:
+      name_original: "Díaz de León y White"
+      name_zh: "迪亚斯·德·莱昂内·怀特"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一件扉页。"
+      "年份": "1869"
+      "作品": "《文艺复兴》扉页"
+      "身份": "该刊编辑者与出版者"
+      "风格": "受文艺复兴或巴洛克启示的装饰手法，与甘布里多同类"
+      "底本写法": "「迪亚斯·德·莱昂内·怀特」——底本断字"
+      "本章未载": "生卒"
+    tags: [ch15, person, mexico, printing]
+    rel:
+      - ["publications/el-renacimiento.md", "creator_of", "作于1869年的评论《文艺复兴》（El Renacimiento）的扉页上", "第15章 L38"]
+    note: 底本把复姓拆成「莱昂内·怀特」，照录不改。
+
+  - slug: el-renacimiento
+    type: "publication"
+    title: "《文艺复兴》"
+    en: "El Renacimiento"
+    sub_type: "literary_review"
+    sec: "ch15.S02"
+    topic: "ch15-s02-mexican-printing"
+    role: "key_work"
+    loc: "第15章 L38"
+    desc: "1869 年墨西哥评论，扉页由迪亚斯·德·莱昂内·怀特设计，他也是该刊的编辑者与出版者。"
+    trans:
+      name_original: "El Renacimiento"
+      name_zh: "《文艺复兴》"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记扉页与编者。"
+      "年份": "1869"
+      "性质": "评论"
+      "扉页": "文艺复兴或巴洛克风格的装饰手法"
+      "编者": "迪亚斯·德·莱昂内·怀特"
+      "本章未载": "刊物内容与期数"
+    tags: [ch15, publication, mexico, review]
+    rel:
+      - ["persons/diaz-de-leon-y-white.md", "created_by", "作于1869年的评论《文艺复兴》（El Renacimiento）的扉页上", "第15章 L38"]
+    note: 与《墨西哥专辑》成对：一本是商业样本，一本是文学评论，封面语言相同。
+
+  - slug: vicente-garcia-torres
+    type: "person"
+    title: "维森特·加西亚·托里斯"
+    en: "Vicente García Torres"
+    sub_type: "printer"
+    sec: "ch15.S02"
+    topic: "ch15-s02-mexican-printing"
+    role: "key_person"
+    loc: "第15章 L40"
+    desc: "1811—1894，墨西哥印刷商，激进刊物《共和监督者》的创立者，本书举为当时出版高品质书籍与期刊的印刷商之一。"
+    trans:
+      name_original: "Vicente García Torres"
+      name_zh: "维森特·加西亚·托里斯"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其刊物的政治位置。"
+      "生卒": "1811—1894"
+      "刊物": "《共和监督者》（El Monitor Republicano）"
+      "定性": "激进刊物"
+      "本章未载": "其他出版物"
+    tags: [ch15, person, mexico, printing, politics]
+    rel:
+      - ["publications/el-monitor-republicano.md", "creator_of", "激进刊物《共和监督者》（El Monitor Republicano）的创立者", "第15章 L40"]
+    note: 印刷商办政论刊物，是拉美「印刷商即知识分子」的最直接证据。
+
+  - slug: el-monitor-republicano
+    type: "publication"
+    title: "《共和监督者》"
+    en: "El Monitor Republicano"
+    sub_type: "political_newspaper"
+    sec: "ch15.S02"
+    topic: "ch15-s02-mexican-printing"
+    role: "key_work"
+    loc: "第15章 L40"
+    desc: "墨西哥激进刊物，由印刷商维森特·加西亚·托里斯创立。"
+    trans:
+      name_original: "El Monitor Republicano"
+      name_zh: "《共和监督者》"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记刊名、性质与创办人。"
+      "性质": "激进刊物"
+      "创办人": "维森特·加西亚·托里斯"
+      "本章未载": "创办年份、发行量"
+    tags: [ch15, publication, mexico, politics]
+    rel:
+      - ["persons/vicente-garcia-torres.md", "created_by", "激进刊物《共和监督者》（El Monitor Republicano）的创立者", "第15章 L40"]
+    note: 与《文艺复兴》并列，说明墨西哥的印刷政治与文学是同一条产线。
+
+  - slug: jose-mariano-lara
+    type: "person"
+    title: "何塞·马里亚诺·劳拉"
+    en: "José Mariano Lara"
+    sub_type: "printer"
+    sec: "ch15.S02"
+    topic: "ch15-s02-mexican-printing"
+    role: "minor_person"
+    loc: "第15章 L40"
+    desc: "墨西哥印刷商，生卒年不详；其出版物在文本、首字母、装饰图案与插图之间取得平衡，被本书称为「堪称典范」。"
+    trans:
+      name_original: "José Mariano Lara"
+      name_zh: "何塞·马里亚诺·劳拉"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一评语。"
+      "生卒": "不详"
+      "评语": "「文本、首字母、装饰图案和插图之间的平衡，堪称典范」"
+      "本章未载": "具体出版物"
+    tags: [ch15, person, mexico, printing, typography]
+    rel:
+      - ["terms/display-type.md", "contributor_to", "她编辑的东西展示了一种文本、首字母、装饰图案和插图之间的平衡", "第15章 L40"]
+    note: 底本用「她」称劳拉，与西班牙语人名习惯不符，照录不改。
+
+  - slug: jose-guadalupe-posada
+    type: "person"
+    title: "何塞·瓜达卢普·波萨达"
+    en: "José Guadalupe Posada"
+    sub_type: "illustrator"
+    sec: "ch15.S02"
+    topic: "ch15-s02-posada"
+    role: "key_person"
+    loc: "第15章 L42"
+    desc: "1852—1913，墨西哥版画家，媒介是图画而非文字；从石版转到木刻与锌版，最后用锌版蚀刻，能以耐酸蜡笔在锌版上飞快作画。"
+    trans:
+      name_original: "José Guadalupe Posada"
+      name_zh: "何塞·瓜达卢普·波萨达"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记技法、雇主与题材。"
+      "生卒": "1852—1913"
+      "技法": "石版 → 木刻与锌版 → 锌版蚀刻"
+      "雇主": "安东尼奥·贝内加斯·阿罗约的印刷企业"
+      "作品": "廉价读物封面、《丢失的分币》《街公报》《新闻快报》插图"
+      "题材": "犯罪、灾难、政治事件、民间英雄；1910 年后常画萨帕塔"
+      "本章未载": "作品总数与具体版数"
+    tags: [ch15, person, mexico, illustration, print]
+    rel:
+      - ["institutions/imprenta-vanegas-arroyo.md", "associated_institution", "这家企业为大众发行文学和政治方面的宽幅报纸", "第15章 L44"]
+      - ["persons/manuel-manilla.md", "influenced_by", "那里学到了锌版雕刻技术", "第15章 L44"]
+    note: 他是全章唯一一个「为不识字的人设计」的艺术家，这一点决定了他的媒介与尺寸。
+
+  - slug: antonio-vanegas-arroyo
+    type: "person"
+    title: "安东尼奥·贝内加斯·阿罗约"
+    en: "Antonio Vanegas Arroyo"
+    sub_type: "publisher"
+    sec: "ch15.S02"
+    topic: "ch15-s02-posada"
+    role: "key_person"
+    loc: "第15章 L44"
+    desc: "1850—1917，墨西哥出版商，为大众发行文学与政治宽幅报纸，印在廉价有色纸上，大街上一份卖两分钱。"
+    trans:
+      name_original: "Antonio Vanegas Arroyo"
+      name_zh: "安东尼奥·贝内加斯·阿罗约"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记出版模式。"
+      "生卒": "1850—1917"
+      "产品": "廉价书籍（奇幻故事、菜谱、歌谱、情书指南）与时事宽幅报纸"
+      "定价": "两分钱一份"
+      "纸": "廉价有色纸"
+      "合作者": "波萨达、马尼拉、诗人苏亚雷斯"
+      "本章未载": "印坊规模"
+    tags: [ch15, person, mexico, publisher, popular_print]
+    rel:
+      - ["institutions/imprenta-vanegas-arroyo.md", "operates", "安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo, 1850—1917年）的印刷企业", "第15章 L44"]
+    note: 两分钱的定价决定了全部设计参数：粗线、大图、少字。
+
+  - slug: imprenta-vanegas-arroyo
+    type: "institution"
+    title: "贝内加斯·阿罗约印坊"
+    en: "Imprenta de Antonio Vanegas Arroyo"
+    sub_type: "printing_firm"
+    sec: "ch15.S02"
+    topic: "ch15-s02-posada"
+    role: "key_institution"
+    loc: "第15章 L44"
+    desc: "墨西哥城的大众印刷企业，出版廉价读物与时事宽幅报纸，波萨达在此度过主要创作生涯。"
+    trans:
+      name_original: "Imprenta de Antonio Vanegas Arroyo"
+      name_zh: "贝内加斯·阿罗约印坊"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其产品线与合作者。"
+      "产品线": "廉价书籍、时事宽幅报纸、大众报纸"
+      "报刊": "《丢失的分币》《街公报》《新闻快报》"
+      "地址": "墨西哥城（图 15.02 版权行作「2a Calle de Santa Teresa, Número 43」）"
+      "本章未载": "创立与停业年代"
+    tags: [ch15, institution, mexico, printing, popular_print]
+    rel:
+      - ["persons/antonio-vanegas-arroyo.md", "operated_by", "安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo, 1850—1917年）的印刷企业", "第15章 L44"]
+    note: 它是「大众印刷」这一支的唯一机构，与甘布里多的精英印坊构成两极。
+
+  - slug: manuel-manilla
+    type: "person"
+    title: "曼努埃尔·马尼拉"
+    en: "Manuel Manilla"
+    sub_type: "engraver"
+    sec: "ch15.S02"
+    topic: "ch15-s02-posada"
+    role: "key_person"
+    loc: "第15章 L44"
+    desc: "约 1830—1895，墨西哥刻工，阿罗约手下的著名刻工，波萨达从他那里学到锌版雕刻技术，他也为出版商创作大量通俗插图。"
+    trans:
+      name_original: "Manuel Manilla"
+      name_zh: "曼努埃尔·马尼拉"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其刻工身份与传授关系。"
+      "生卒": "约 1830—1895"
+      "身份": "刻工"
+      "关系": "波萨达的老师"
+      "本章未载": "代表作品"
+    tags: [ch15, person, mexico, engraving]
+    rel:
+      - ["persons/jose-guadalupe-posada.md", "influenced", "那里学到了锌版雕刻技术", "第15章 L44"]
+    note: 刻工在这条产线上是技术的实际持有者，画家只是画稿的人。
+
+  - slug: corrido
+    type: "term"
+    title: "科里多"
+    en: "Corrido"
+    sub_type: "narrative_form"
+    sec: "ch15.S02"
+    topic: "ch15-s02-posada"
+    role: "term_anchor"
+    loc: "第15章 L44"
+    desc: "阿罗约宽幅报纸上的一种文体，含韵文，可由巡回表演者演唱；与散文体并列为时事宽幅报纸的两种体裁。"
+    trans:
+      name_original: "Corrido"
+      name_zh: "科里多"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其载体与表演方式。"
+      "载体": "宽幅报纸"
+      "形式": "韵文，巡回表演者演唱"
+      "主题": "犯罪、灾难、政治事件、民间英雄"
+      "本章未载": "曲调与流传"
+    tags: [ch15, term, mexico, popular_print, song]
+    rel:
+      - ["institutions/imprenta-vanegas-arroyo.md", "published_by", "有的是散文，有的被称为科里多（corridos），里面包含韵文", "第15章 L44"]
+    note: 图与歌同纸：宽幅报纸是「看＋唱」的复合媒介，这一点常被忽略。
+
+  - slug: calavera
+    type: "term"
+    title: "骷髅形象（calavera）"
+    en: "Calavera"
+    sub_type: "iconographic_motif"
+    sec: "ch15.S02"
+    topic: "ch15-s02-posada"
+    role: "term_anchor"
+    loc: "第15章 L44"
+    desc: "亡灵节庆典使用的传统骷髅形象，波萨达最先把它用在报纸上，作为描绘当代事件的一种隐喻。"
+    trans:
+      name_original: "Calavera"
+      name_zh: "骷髅形象"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其来源与用法转变。"
+      "来源": "一年一度的亡灵节庆典"
+      "转变": "「最先使用了骷髅的形象」，在报纸上被当作隐喻描绘当代事件"
+      "案例": "图 15.02《骷髅集》第 1 号，1910 年左右"
+      "本章未载": "该形象的殖民时期前史"
+    tags: [ch15, term, mexico, iconography, popular_print]
+    rel:
+      - ["works/calaveras-del-monton.md", "visualized_in", "在报纸上，它被当作一种隐喻，用以描绘当代事件", "第15章 L44"]
+    note: 一个宗教图像被改造成政治讽刺工具，是本章「图像挪用」的第一个案例。
+
+  - slug: calaveras-del-monton
+    type: "work"
+    title: "《骷髅集》第 1 号"
+    en: "Calaveras del Montón, Número 1"
+    sub_type: "broadsheet"
+    sec: "ch15.S02"
+    topic: "ch15-s02-posada"
+    role: "key_work"
+    loc: "第15章 L206"
+    desc: "约 1910 年，波萨达作封面，阿罗约印坊出版；整版为骷髅题材的韵文，逐一点名总统、将军、官员与市井职业。"
+    trans:
+      name_original: "Calaveras del Montón"
+      name_zh: "《骷髅集》"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记形制与图版信息。"
+      "年代": "1910 年左右"
+      "作者": "波萨达（封面）"
+      "出版": "Antonio Vanegas Arroyo 印坊，1910 年"
+      "形制": "单页宽幅，图在上、韵文在下"
+      "图版": "图 15.02，美国国会图书馆藏（LC-DIG-ppmsc-03450）"
+      "本章未载": "完整释读"
+    tags: [ch15, work, mexico, broadsheet, satire]
+    rel:
+      - ["persons/jose-guadalupe-posada.md", "created_by", "图 15.02: 何塞·瓜达卢普·波萨达，1 号，封面，1910 年左右", "第15章 L206"]
+    note: 底本 L48–L204 是这张图的西班牙文歌词 OCR 残片，不可读，不作引证。
+
+  - slug: porfirio-diaz
+    type: "person"
+    title: "波费里奥·迪亚斯"
+    en: "Porfirio Díaz"
+    sub_type: "politician"
+    sec: "ch15.S02"
+    topic: "ch15-s02-posada"
+    role: "minor_person"
+    loc: "第15章 L44"
+    desc: "墨西哥总统，本书说有些宽幅报纸会记述「他所做的不义之事」，是波萨达一系政治讽刺的对象。"
+    trans:
+      name_original: "Porfirio Díaz"
+      name_zh: "波费里奥·迪亚斯"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记他被讽刺这一事实。"
+      "身份": "墨西哥总统"
+      "在底本中": "宽幅报纸记述「他所做的不义之事」"
+      "本章未载": "任期与政策"
+    tags: [ch15, person, mexico, politics]
+    rel:
+      - ["institutions/imprenta-vanegas-arroyo.md", "associated_person", "有些也会记述墨西哥总统波费里奥·迪亚斯（Porfirio Diaz）所做的不义之事", "第15章 L44"]
+    note: 他的名字出现在「被画的对象」一栏，不是「作画的人」一栏。
+
+  - slug: emiliano-zapata
+    type: "person"
+    title: "艾米里亚诺·萨帕塔"
+    en: "Emiliano Zapata"
+    sub_type: "revolutionary"
+    sec: "ch15.S02"
+    topic: "ch15-s02-posada"
+    role: "minor_person"
+    loc: "第15章 L44"
+    desc: "墨西哥革命者，1910 年起波萨达常描绘他。"
+    trans:
+      name_original: "Emiliano Zapata"
+      name_zh: "艾米里亚诺·萨帕塔"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其与波萨达的时间关系。"
+      "身份": "墨西哥革命者"
+      "时间": "1910 年起"
+      "本章未载": "革命活动"
+    tags: [ch15, person, mexico, revolution]
+    rel:
+      - ["persons/jose-guadalupe-posada.md", "associated_person", "这位艺术家常常描绘墨西哥革命者艾米里亚诺·萨帕塔", "第15章 L44"]
+    note: 波萨达 1913 年去世，画萨帕塔只有三年，但这一形象后来成为墨西哥革命的视觉定式。
+
+  - slug: julio-ruelas
+    type: "person"
+    title: "胡里奥·鲁拉斯"
+    en: "Julio Ruelas"
+    sub_type: "illustrator"
+    sec: "ch15.S02"
+    topic: "ch15-s02-posada"
+    role: "key_person"
+    loc: "第15章 L46"
+    desc: "1870—1907，墨西哥画家与插画家，《现代评论》1898—1911 年的首席插画家；在卡尔斯鲁厄求学，受克林格尔、施图克与博科林影响。"
+    trans:
+      name_original: "Julio Ruelas"
+      name_zh: "胡里奥·鲁拉斯"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其职位与师承。"
+      "生卒": "1870—1907"
+      "职位": "《现代评论》首席插画家（1898—1911）"
+      "求学": "德国卡尔斯鲁厄"
+      "影响": "马克斯·克林格尔、法兰兹·冯·斯托克、阿诺德·博科林"
+      "工作": "为诗歌插图，为杂志设计刊头、装饰性边框、首字母与装饰图案"
+      "本章未载": "具体作品"
+    tags: [ch15, person, mexico, illustration, symbolism]
+    rel:
+      - ["publications/revista-moderna.md", "contributor_to", "他是自1898年至1911年在墨西哥城发行的《现代评论》（Revista Moderna）的首席插画家", "第15章 L46"]
+      - ["terms/symbolism.md", "influenced_by", "在那里，他受到象征主义画家马克斯·克林格尔", "第15章 L46"]
+    note: 与波萨达并列：一个面向街头，一个面向沙龙；本章把两条插图路线放在同一节里。
+
+  - slug: revista-moderna
+    type: "publication"
+    title: "《现代评论》"
+    en: "Revista Moderna"
+    sub_type: "literary_magazine"
+    sec: "ch15.S02"
+    topic: "ch15-s02-posada"
+    role: "key_work"
+    loc: "第15章 L46"
+    desc: "1898—1911 年在墨西哥城发行，呈现当时最先进的现代思想，包括文学与诗歌；鲁拉斯为首席插画家。"
+    trans:
+      name_original: "Revista Moderna"
+      name_zh: "《现代评论》"
+      name_original_language: "Spanish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记刊期与视觉分工。"
+      "年代": "1898—1911"
+      "地点": "墨西哥城"
+      "内容": "文学、诗歌与最先进的现代思想"
+      "视觉": "鲁拉斯负责插图、刊头、边框与首字母"
+      "本章未载": "期数与发行量"
+    tags: [ch15, publication, mexico, magazine, modernism]
+    rel:
+      - ["persons/julio-ruelas.md", "illustrated_by", "他是自1898年至1911年在墨西哥城发行的《现代评论》（Revista Moderna）的首席插画家", "第15章 L46"]
+    note: 它是拉美现代主义刊物的样本：文字是新的，装饰仍是手工的。

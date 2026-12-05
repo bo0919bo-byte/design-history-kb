@@ -1,0 +1,863 @@
+
+  - slug: napoleon-egypt-campaign-1798
+    type: "event"
+    title: "拿破仑远征埃及（1798）"
+    en: "French Campaign in Egypt"
+    sub_type: "military_event"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "historical_event"
+    loc: "第15章 L446"
+    desc: "1798 年拿破仑入侵埃及，随军带去几台印刷机（连同阿拉伯文、希腊文与法文字体）与一群学者，包括历史学家、地理学家、工程师、语言学家与植物学家。"
+    trans:
+      name_original: "Campagne d'Égypte"
+      name_zh: "拿破仑远征埃及"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记随军的印刷设备与学者。"
+      "年份": "1798"
+      "印刷机来源": "刚刚征服的意大利的 Congregatio de Propaganda Fide"
+      "字体": "阿拉伯文、希腊文、法文"
+      "随军学者": "历史学家、地理学家、工程师、语言学家、植物学家等"
+      "本章未载": "战事过程"
+    tags: [ch15, event, egypt, france, printing]
+    rel:
+      - ["institutions/institut-degypte.md", "created_by", "他们在新建的埃及学院工作", "第15章 L446"]
+    note: 印刷机与学者同船到达：这是本章唯一一次「知识随军队入境」的完整配置。
+
+  - slug: napoleon-bonaparte
+    type: "person"
+    title: "拿破仑·波拿巴"
+    en: "Napoleon Bonaparte"
+    sub_type: "emperor"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "minor_person"
+    loc: "第15章 L446"
+    desc: "法国统治者，1798 年入侵埃及，随军带去印刷机与学者团，并在离开前建立国家印刷局；1807 年其侵略迫使葡萄牙国王若昂六世逃往巴西。"
+    trans:
+      name_original: "Napoléon Bonaparte"
+      name_zh: "拿破仑·波拿巴"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记与印刷、流亡相关的两处。"
+      "1798": "入侵埃及，随军带印刷机"
+      "1801 年前": "建立国家印刷局"
+      "1807": "侵略葡萄牙，若昂六世逃往里约"
+      "本章未载": "生平与帝国史"
+    tags: [ch15, person, france, egypt, printing]
+    rel:
+      - ["events/napoleon-egypt-campaign-1798.md", "creator_of", "1798年，拿破仑入侵埃及", "第15章 L446"]
+      - ["persons/john-vi.md", "associated_person", "为躲避拿破仑·波拿巴对葡萄牙的侵略", "第15章 L214"]
+    note: 他一个人串起了本章两处印刷史：埃及的随军印刷机与巴西的皇家印刷所。
+
+  - slug: institut-degypte
+    type: "institution"
+    title: "埃及学院"
+    en: "Institut d'Égypte"
+    sub_type: "research_institute"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "key_institution"
+    loc: "第15章 L446"
+    desc: "拿破仑在埃及新建的研究机构，随军学者在此工作，做出关于埃及自然与文化现象的详细记述，成果即《描述埃及》。"
+    trans:
+      name_original: "Institut d'Égypte"
+      name_zh: "埃及学院"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其产出。"
+      "建立": "1798 年，随远征设立"
+      "人员": "随军学者群"
+      "产出": "《描述埃及》20 卷；两份法文刊物"
+      "本章未载": "院士名单"
+    tags: [ch15, institution, egypt, research, printing]
+    rel:
+      - ["works/description-de-egypte.md", "creator_of", "他们在新建的埃及学院工作，做出了一份关于埃及的自然和文化现象的详细记述", "第15章 L446"]
+    note: 学院与印刷局同体，是殖民知识生产的标准配置。
+
+  - slug: description-de-egypte
+    type: "work"
+    title: "《描述埃及》"
+    en: "Description de l'Égypte"
+    sub_type: "scholarly_publication"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "key_work"
+    loc: "第15章 L446"
+    desc: "20 卷，1809 年起陆续出版，历时二十年；150 多位学者与科学家、包括 400 名版画家在内的 2,000 位画家参与，含 3,000 多幅黑白及彩色插图。"
+    trans:
+      name_original: "Description de l'Égypte"
+      name_zh: "《描述埃及》"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记规模与图版。"
+      "卷数": "20 卷"
+      "出版": "1809 年起，历时二十年"
+      "参与者": "150 多位学者与科学家，2,000 位画家（含 400 名版画家）"
+      "插图": "3,000 多幅黑白及彩色插图"
+      "图版": "图 15.10，第 5 卷，狮身人面像与孟菲斯金字塔"
+      "本章未载": "分卷内容"
+    tags: [ch15, work, egypt, france, illustration]
+    rel:
+      - ["institutions/institut-degypte.md", "created_by", "他们的研究总共出版了20卷，名为《描述埃及》", "第15章 L446"]
+    note: 它是「以印刷品占有异地」的极致：把一整块土地拆成 3,000 张图版。
+
+  - slug: la-decade-egyptienne
+    type: "publication"
+    title: "《埃及十年》"
+    en: "La Décade Égyptienne"
+    sub_type: "literary_journal"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "minor_work"
+    loc: "第15章 L451"
+    desc: "埃及学院出版的法文文学期刊，与《埃及邮报》并列，均由国家印刷局刊印。"
+    trans:
+      name_original: "La Décade Égyptienne"
+      name_zh: "《埃及十年》"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记性质与刊印机构。"
+      "性质": "文学期刊"
+      "刊印": "国家印刷局"
+      "出版对象": "占领军，每十天一期"
+      "本章未载": "期数"
+    tags: [ch15, publication, egypt, france, journal]
+    rel:
+      - ["institutions/institut-degypte.md", "published_by", "出版了两种法文刊物：《埃及十年》", "第15章 L451"]
+    note: 十天一期的节奏，是军队的时间单位，不是读者的。
+
+  - slug: courrier-de-egypte
+    type: "publication"
+    title: "《埃及邮报》"
+    en: "Courrier de l'Égypte"
+    sub_type: "political_journal"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "minor_work"
+    loc: "第15章 L451"
+    desc: "埃及学院出版的法文政治期刊，每十天为占领军出版一次，由国家印刷局刊印。"
+    trans:
+      name_original: "Courrier de l'Égypte"
+      name_zh: "《埃及邮报》"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记性质与刊期。"
+      "性质": "政治期刊"
+      "刊期": "每十天，为占领军出版"
+      "本章未载": "期数"
+    tags: [ch15, publication, egypt, france, politics]
+    rel:
+      - ["institutions/institut-degypte.md", "published_by", "出版了两种法文刊物", "第15章 L451"]
+    note: 同一机构同时出文学与政治两份刊物，是远征政府的宣传双轨。
+
+  - slug: marc-aurel
+    type: "person"
+    title: "马克·奥里尔"
+    en: "Marc Aurel"
+    sub_type: "printer"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "minor_person"
+    loc: "第15章 L451"
+    desc: "拿破仑的御用印刷商，生卒年不详，掌管《埃及十年》与《埃及邮报》的出版，两刊均在国家印刷局刊印。"
+    trans:
+      name_original: "Marc Aurel"
+      name_zh: "马克·奥里尔"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其职位。"
+      "生卒": "不详"
+      "职位": "拿破仑的御用印刷商"
+      "掌管": "两份法文刊物"
+      "本章未载": "其他印品"
+    tags: [ch15, person, egypt, france, printing]
+    rel:
+      - ["institutions/institut-degypte.md", "associated_institution", "他掌管着这两份刊物的出版", "第15章 L451"]
+    note: 「御用印刷商」是旧制度职位，却出现在殖民地的现代机构里。
+
+  - slug: bulaq-press
+    type: "institution"
+    title: "布拉奇印刷所"
+    en: "Bulaq Press"
+    sub_type: "state_printing_house"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "key_institution"
+    loc: "第15章 L453"
+    desc: "1820 年由穆罕默德·阿里帕夏创立，是其现代化计划的一部分；1822—1842 年以阿拉伯语出版 243 种图书，多为军事，也有诗歌、语法、科学与医学。"
+    trans:
+      name_original: "Bulaq Press"
+      name_zh: "布拉奇印刷所"
+      name_original_language: "Arabic"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记建立与书目。"
+      "建立": "1820 年"
+      "建立者": "穆罕默德·阿里帕夏"
+      "经理": "尼古拉斯·穆萨卡比"
+      "首任总监": "奥斯曼·诺罗·丁"
+      "1822—1842": "以阿拉伯语出版 243 种图书"
+      "本章未载": "设备来源"
+    tags: [ch15, institution, egypt, printing, state]
+    rel:
+      - ["persons/muhammad-ali-pasha.md", "created_by", "穆罕默德·阿里帕夏于1820年创立了布拉奇印刷所", "第15章 L453"]
+      - ["publications/al-waqai-al-misriyyah.md", "publisher_of", "第一份阿拉伯语报纸名为《政府公报》（al'Waqai al-Misriyyah）", "第15章 L455"]
+    note: 243 种书里军事占多数，与奥斯曼「军工优先」的判断完全一致。
+
+  - slug: nicolas-musabiki
+    type: "person"
+    title: "尼古拉斯·穆萨卡比"
+    en: "Nicolas Musabiki"
+    sub_type: "printer"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "minor_person"
+    loc: "第15章 L453"
+    desc: "生卒年不详，率代表团到意大利学习印刷，回国后被任命为布拉奇印刷所经理。"
+    trans:
+      name_original: "Nicolas Musabiki"
+      name_zh: "尼古拉斯·穆萨卡比"
+      name_original_language: "Arabic"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其学习与任职。"
+      "生卒": "不详"
+      "经历": "率团赴意大利学印刷"
+      "任职": "布拉奇印刷所经理"
+      "本章未载": "其他职务"
+    tags: [ch15, person, egypt, printing, training]
+    rel:
+      - ["institutions/bulaq-press.md", "associated_institution", "穆氏回国以后，穆罕默德·阿里就任命他为印刷所的经理", "第15章 L453"]
+    note: 「派人出去学—回来当经理」是埃及版的复制战略，比日本早半个世纪。
+
+  - slug: uthman-noral-din
+    type: "person"
+    title: "奥斯曼·诺罗·丁"
+    en: "Uthman Noral-Din"
+    sub_type: "printer"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "minor_person"
+    loc: "第15章 L453"
+    desc: "生卒年不详，布拉奇印刷所第一任总监。"
+    trans:
+      name_original: "Uthman Noral-Din"
+      name_zh: "奥斯曼·诺罗·丁"
+      name_original_language: "Arabic"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其职位。"
+      "生卒": "不详"
+      "职位": "布拉奇印刷所第一任总监"
+      "本章未载": "生平"
+    tags: [ch15, person, egypt, printing]
+    rel:
+      - ["institutions/bulaq-press.md", "associated_institution", "而它的第一任总监是奥斯曼·诺罗·丁", "第15章 L453"]
+    note: 底本只给职位不给事迹，卡片也不补。
+
+  - slug: al-waqai-al-misriyyah
+    type: "publication"
+    title: "《政府公报》"
+    en: "Al-Waqa'i al-Misriyyah"
+    sub_type: "official_newspaper"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "key_work"
+    loc: "第15章 L455"
+    desc: "第一份阿拉伯语报纸，1828 年在埃及开始发行，由布拉奇印刷所出版。"
+    trans:
+      name_original: "الوقائع المصرية"
+      name_zh: "《政府公报》"
+      name_original_language: "Arabic"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记首创地位。"
+      "年份": "1828"
+      "语言": "阿拉伯语"
+      "地位": "第一份阿拉伯语报纸"
+      "本章未载": "刊期与内容"
+    tags: [ch15, publication, egypt, newspaper, arabic]
+    rel:
+      - ["institutions/bulaq-press.md", "published_by", "第一份阿拉伯语报纸名为《政府公报》（al'Waqai al-Misriyyah）", "第15章 L455"]
+    note: 阿拉伯语报纸的出现，与阿拉伯文字的铸字、排版技术是同一件事。
+
+  - slug: rifaa-al-tahtawi
+    type: "person"
+    title: "里法阿·塔哈塔维"
+    en: "Rifa'a al-Tahtawi"
+    sub_type: "reformer"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "key_person"
+    loc: "第15章 L455"
+    desc: "1801—1873，1836 年创立翻译学校并任校长，督导 2,000 多本书的阿拉伯语翻译，为埃及了解西方思想做出重大贡献。"
+    trans:
+      name_original: "Rifa'a al-Tahtawi"
+      name_zh: "里法阿·塔哈塔维"
+      name_original_language: "Arabic"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其翻译组织工作。"
+      "生卒": "1801—1873"
+      "1836": "创立翻译学校，任校长"
+      "规模": "督导 2,000 多本书的阿拉伯语翻译"
+      "本章未载": "译著与思想"
+    tags: [ch15, person, egypt, translation, reform]
+    rel:
+      - ["institutions/translation-school-cairo.md", "creator_of", "于1836创立了一所翻译学校", "第15章 L455"]
+    note: 2,000 本书的翻译量，是本章最大的一个「知识输入」数字。
+
+  - slug: translation-school-cairo
+    type: "institution"
+    title: "开罗翻译学校"
+    en: "Cairo School of Translation"
+    sub_type: "school"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "minor_institution"
+    loc: "第15章 L455"
+    desc: "1836 年由塔哈塔维创立并任校长，督导 2,000 多本书的阿拉伯语翻译。"
+    trans:
+      name_original: "Cairo School of Translation"
+      name_zh: "开罗翻译学校"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记创立与产出。"
+      "创立": "1836"
+      "校长": "塔哈塔维"
+      "产出": "2,000 多本书的阿拉伯语翻译"
+      "本章未载": "课程与学制"
+    tags: [ch15, institution, egypt, translation, education]
+    rel:
+      - ["persons/rifaa-al-tahtawi.md", "created_by", "于1836创立了一所翻译学校，他担任校长", "第15章 L455"]
+    note: 与江南制造局的译书局同构：技术引进先做成翻译工程。
+
+  - slug: abou-naddara
+    type: "publication"
+    title: "《阿布·纳达拉》"
+    en: "Abou Naddara"
+    sub_type: "satirical_magazine"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "key_work"
+    loc: "第15章 L455"
+    desc: "第一本带漫画的阿拉伯语杂志，1877 年在埃及出版；因受打压，编辑在国外以同名与其他名称继续刊发。"
+    trans:
+      name_original: "Abou Naddara: Organe de la Jeunesse d'Égypte"
+      name_zh: "《阿布·纳达拉》"
+      name_original_language: "Arabic"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记首创与流亡出版。"
+      "年份": "1877"
+      "地位": "第一本带漫画的阿拉伯语杂志"
+      "结局": "受打压，编辑离开埃及，在国外以同名与其他名称刊发"
+      "图版": "图 15.11"
+      "本章未载": "期数与发行地"
+    tags: [ch15, publication, egypt, satire, arabic]
+    rel:
+      - ["persons/yaqub-sanu.md", "created_by", "它的编辑是Yaqub Sanu（1839—1912年）", "第15章 L455"]
+    note: 图 15.11 的阿拉伯文正文是 OCR 残片（L463–L488），不可读，不作引证。
+
+  - slug: yaqub-sanu
+    type: "person"
+    title: "雅库布·萨努"
+    en: "Yaqub Sanu"
+    sub_type: "journalist"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "key_person"
+    loc: "第15章 L455"
+    desc: "1839—1912，生于埃及的犹太人，别名 Abou Naddara 或 James Sanua；剧作家与民族主义记者，既惹怒奥斯曼统治者也得罪英国人，杂志受压后流亡国外续刊。"
+    trans:
+      name_original: "Yaqub Sanu"
+      name_zh: "雅库布·萨努"
+      name_original_language: "Arabic"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其身份与处境。"
+      "生卒": "1839—1912"
+      "别名": "Abou Naddara／James Sanua"
+      "身份": "剧作家、民族主义新闻记者"
+      "处境": "「既惹怒了奥斯曼统治者，也得罪了英国人」"
+      "本章未载": "剧作与政论"
+    tags: [ch15, person, egypt, journalism, nationalism]
+    rel:
+      - ["publications/abou-naddara.md", "creator_of", "它的编辑是Yaqub Sanu（1839—1912年）", "第15章 L455"]
+    note: 他被两方同时压制，说明埃及的舆论空间在英奥之间被夹住。
+
+  - slug: turkish-language-simplification
+    type: "term"
+    title: "土耳其书面语的简化"
+    en: "Simplification of Ottoman Turkish"
+    sub_type: "language_reform"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "term_anchor"
+    loc: "第15章 L460"
+    desc: "19 世纪末与读物发行量增加相伴而生的运动：用土耳其语词汇取代阿拉伯语与波斯语词汇，并修正拼写系统，增加变音符、以特定元音指示发音、形成标准拼写。"
+    trans:
+      name_original: "Simplification of Ottoman Turkish"
+      name_zh: "土耳其书面语简化"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记动力与技术手段。"
+      "动力": "读物发行量增加"
+      "词汇": "以土耳其语词汇取代阿拉伯语与波斯语词汇"
+      "拼写": "增加变音符、特定元音指示发音、形成标准拼写"
+      "背景": "1850 年后印刷所与出版社大量建立，世纪末出版近 3,000 种书目"
+      "本章未载": "改革者姓名"
+    tags: [ch15, term, ottoman, language, printing]
+    rel:
+      - ["terms/ottoman-calligraphy.md", "associated_work", "读物发行量的增加与简化土耳其书面语的运动相伴相生", "第15章 L460"]
+    note: 这条句子的中间夹着 26 行阿拉伯文 OCR 残片（L463–L488），引用只能取 L460 前半。
+
+  - slug: hanimlara-mahsus-gazette
+    type: "publication"
+    title: "《女子公报》"
+    en: "Hanimlara Mahsus Gazette"
+    sub_type: "womens_magazine"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "key_work"
+    loc: "第15章 L491"
+    desc: "廉价妇女画报，在所有批量刊发的出版物中非常流行；本书引用弗赖尔森的观点，说这类杂志促销土耳其工厂产品与本地零售商服务。"
+    trans:
+      name_original: "Hanimlara Mahsus Gazette"
+      name_zh: "《女子公报》"
+      name_original_language: "Turkish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其广告功能与图像限制。"
+      "性质": "廉价妇女画报"
+      "广告": "制药与化妆品用华美书法；手套、扇子、服装用插图"
+      "图像限制": "妇女「穿得很严实，她们也很少会是全身」"
+      "本章未载": "期数与编辑"
+    tags: [ch15, publication, ottoman, womens_magazine, advertising]
+    rel:
+      - ["persons/elizabeth-frierson.md", "commentator_on", "历史学家伊丽莎白·弗赖尔森（Elizabeth Frierson）把这些杂志看作对于无处不在的欧洲制造商的一种抵触", "第15章 L491"]
+    note: 广告的排版按品类分配：药品用字、服饰用图——这是书法传统对广告的约束。
+
+  - slug: elizabeth-frierson
+    type: "person"
+    title: "伊丽莎白·弗赖尔森"
+    en: "Elizabeth Frierson"
+    sub_type: "historian"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "cited_authority"
+    loc: "第15章 L491"
+    desc: "历史学家，本书引用其观点：廉价妇女画报是对无处不在的欧洲制造商的一种抵触，因为它们促销土耳其工厂产品与本地零售商的服务。"
+    trans:
+      name_original: "Elizabeth Frierson"
+      name_zh: "伊丽莎白·弗赖尔森"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其被引观点。"
+      "身份": "历史学家"
+      "观点": "妇女画报是对欧洲制造商的抵触，促销本国产品与服务"
+      "本章未载": "著作"
+    tags: [ch15, person, historian, ottoman, consumption]
+    rel:
+      - ["publications/hanimlara-mahsus-gazette.md", "commentator_on", "历史学家伊丽莎白·弗赖尔森（Elizabeth Frierson）把这些杂志看作对于无处不在的欧洲制造商的一种抵触", "第15章 L491"]
+    note: 把「广告」读成「抵制」，是本章对消费民族主义最早的一次提示。
+
+  - slug: levha
+    type: "term"
+    title: "书法铭文板（levha）"
+    en: "Levha"
+    sub_type: "calligraphic_object"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "term_anchor"
+    loc: "第15章 L493"
+    desc: "书法家在纸上书写、悬挂于清真寺、家里与商业场所的铭文板；印刷扩张减少了对誊写手稿的需求后，书法转向这一类对象与石刻。"
+    trans:
+      name_original: "Levha"
+      name_zh: "书法铭文板"
+      name_original_language: "Turkish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记载体与转向。"
+      "载体": "纸张，悬挂于清真寺、家庭与商业场所"
+      "石刻": "装饰学校、僧舍、图书馆、公共浴室、喷泉与墓碑的外墙"
+      "内容": "多用于宗教文本；大幅世俗文本则用印刷字体"
+      "本章未载": "尺寸与装裱"
+    tags: [ch15, term, ottoman, calligraphy, inscription]
+    rel:
+      - ["terms/ottoman-calligraphy.md", "exemplified_by", "他们还会在称为levhas的纸张上书写悬挂在清真寺、家里和商业场所的铭文", "第15章 L493"]
+    note: 印刷取代抄写，书法没有消失，它换到了建筑表面。
+
+  - slug: ottoman-calligraphy
+    type: "term"
+    title: "奥斯曼书法传统"
+    en: "Ottoman Calligraphy"
+    sub_type: "art_tradition"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "term_anchor"
+    loc: "第15章 L493"
+    desc: "19 世纪印刷业扩张减少了对誊写手稿书法家的需求，但书法仍在铭文板与石刻上延续，并形成新的风格；「富于表情的文字形态一直是奥斯曼视觉图景的重要组成部分」。"
+    trans:
+      name_original: "Ottoman calligraphy"
+      name_zh: "奥斯曼书法"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记冲击与延续。"
+      "冲击": "印刷业扩张，「大大减少了对于誊写手稿的书法家的需求」"
+      "延续": "levhas 与建筑石刻"
+      "新风格": "「新的风格还是形成了」"
+      "大师": "Mustafa Izzet Effendi、Mehmed Şefik Bey、Sami Efendi"
+      "本章未载": "书体谱系"
+    tags: [ch15, term, ottoman, calligraphy, tradition]
+    rel:
+      - ["terms/levha.md", "includes_unit", "他们还会在称为levhas的纸张上书写悬挂在清真寺、家里和商业场所的铭文", "第15章 L493"]
+    note: 书法是本章唯一一个「被印刷逼退但没有退场」的传统，与埃及陶瓷的衰退正好相反。
+
+  - slug: mustafa-izzet-effendi
+    type: "person"
+    title: "穆斯塔法·伊泽特·埃芬迪"
+    en: "Kadiaskar Mustafa Izzet Effendi"
+    sub_type: "calligrapher"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "minor_person"
+    loc: "第15章 L493"
+    desc: "1801—1876，19 世纪土耳其书法大师之一，本书列举的三位大师中的第一位。"
+    trans:
+      name_original: "Kadiaskar Mustafa Izzet Effendi"
+      name_zh: "穆斯塔法·伊泽特·埃芬迪"
+      name_original_language: "Turkish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其生卒与并称。"
+      "生卒": "1801—1876"
+      "身份": "书法大师"
+      "本章未载": "作品"
+    tags: [ch15, person, ottoman, calligraphy]
+    rel:
+      - ["terms/ottoman-calligraphy.md", "contributor_to", "19世纪土耳其书法大师包括Kadiaskar Mustafa Izzet Effendi（1801—1876年）", "第15章 L493"]
+    note: 三人并称，底本不评高下，卡片照录。
+
+  - slug: mehmed-sefik-bey
+    type: "person"
+    title: "穆罕默德·谢菲克·贝伊"
+    en: "Mehmed Şefik Bey"
+    sub_type: "calligrapher"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "minor_person"
+    loc: "第15章 L493"
+    desc: "1819—1880，19 世纪土耳其书法大师之一。"
+    trans:
+      name_original: "Mehmed Şefik Bey"
+      name_zh: "穆罕默德·谢菲克·贝伊"
+      name_original_language: "Turkish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其生卒。"
+      "生卒": "1819—1880"
+      "本章未载": "作品"
+    tags: [ch15, person, ottoman, calligraphy]
+    rel:
+      - ["terms/ottoman-calligraphy.md", "contributor_to", "Mehmed Şefik Bey（1819—1880年）", "第15章 L493"]
+    note: 底本只给生卒，卡片不加外部资料。
+
+  - slug: sami-efendi
+    type: "person"
+    title: "萨米·埃芬迪"
+    en: "Sami Efendi"
+    sub_type: "calligrapher"
+    sec: "ch15.S06"
+    topic: "ch15-s06-press-calligraphy"
+    role: "minor_person"
+    loc: "第15章 L493"
+    desc: "1837—1914，19 世纪土耳其书法大师之一。"
+    trans:
+      name_original: "Sami Efendi"
+      name_zh: "萨米·埃芬迪"
+      name_original_language: "Turkish"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其生卒。"
+      "生卒": "1837—1914"
+      "本章未载": "作品"
+    tags: [ch15, person, ottoman, calligraphy]
+    rel:
+      - ["terms/ottoman-calligraphy.md", "contributor_to", "以及Sami Efendi（1837—1914年）", "第15章 L493"]
+    note: 他活到 1914 年，正好跨过印刷普及与帝国终结。
+
+  - slug: qajar-dynasty
+    type: "term"
+    title: "恺加王朝"
+    en: "Qajar Dynasty"
+    sub_type: "dynasty"
+    sec: "ch15.S07"
+    topic: "ch15-s07-persia"
+    role: "term_anchor"
+    loc: "第15章 L497"
+    desc: "1794 年开始统治波斯，至 1924 年结束；波斯的现代化始于 19 世纪中叶该王朝的纳歇尔－丁国王统治时期。"
+    trans:
+      name_original: "Qajar dynasty"
+      name_zh: "恺加王朝"
+      name_original_language: "Persian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记起止与现代化起点。"
+      "起止": "1794—1924"
+      "现代化": "始于 19 世纪中叶纳歇尔－丁国王统治时期"
+      "本章未载": "王朝政治史"
+    tags: [ch15, term, persia, dynasty]
+    rel:
+      - ["persons/naser-al-din-shah.md", "associated_person", "波斯的现代化始于19世纪中叶恺加王朝的纳歇尔－丁国王统治时期", "第15章 L497"]
+    note: 一百三十年的王朝，本章只用一句话交代。
+
+  - slug: naser-al-din-shah
+    type: "person"
+    title: "纳歇尔－丁国王"
+    en: "Naser al-Din Shah"
+    sub_type: "monarch"
+    sec: "ch15.S07"
+    topic: "ch15-s07-persia"
+    role: "key_person"
+    loc: "第15章 L497"
+    desc: "恺加王朝国王，认同西方的科学、技术以及教育方法；任用阿米尔·卡比尔推行现代化，并任命 Sani-al-Molk 为政府印刷局负责人。"
+    trans:
+      name_original: "Nāṣer al-Dīn Shāh"
+      name_zh: "纳歇尔－丁国王"
+      name_original_language: "Persian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其态度与任命。"
+      "认同": "西方科学、技术与教育方法"
+      "任命": "首相阿米尔·卡比尔；Sani-al-Molk 为政府印刷局负责人"
+      "本章未载": "在位年代与遇刺"
+    tags: [ch15, person, persia, monarch, modernization]
+    rel:
+      - ["persons/amir-kabir.md", "associated_person", "他的首相阿米尔·卡比尔（Amir Kabir）建立了Dar-al Fonoun", "第15章 L497"]
+    note: 波斯的现代化是「国王点头、首相办事」的两级结构。
+
+  - slug: amir-kabir
+    type: "person"
+    title: "阿米尔·卡比尔"
+    en: "Amir Kabir"
+    sub_type: "statesman"
+    sec: "ch15.S07"
+    topic: "ch15-s07-persia"
+    role: "key_person"
+    loc: "第15章 L497"
+    desc: "纳歇尔－丁国王的首相，建立 Dar-al Fonoun（波斯第一所现代化大学）与工艺技术学校，实施改革、鼓励国外贸易、建立德黑兰商贸市场。"
+    trans:
+      name_original: "Amir Kabir"
+      name_zh: "阿米尔·卡比尔"
+      name_original_language: "Persian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其四项举措。"
+      "学校一": "Dar-al Fonoun，波斯第一所现代化大学"
+      "学校二": "工艺技术学校（Majma'-e Dar-al-Sanayeh）"
+      "改革": "鼓励国外贸易，建立德黑兰商贸市场"
+      "本章未载": "生卒与政治结局"
+    tags: [ch15, person, persia, reform, education]
+    rel:
+      - ["institutions/dar-al-fonun.md", "creator_of", "他的首相阿米尔·卡比尔（Amir Kabir）建立了Dar-al Fonoun", "第15章 L497"]
+      - ["institutions/majma-e-dar-al-sanayeh.md", "creator_of", "卡比尔接着又开设了第二所学校——工艺技术学校", "第15章 L497"]
+    note: 一所大学＋一所工艺学校，是波斯全部的设计教育机构。
+
+  - slug: dar-al-fonun
+    type: "institution"
+    title: "Dar-al Fonoun"
+    en: "Dar al-Fonun"
+    sub_type: "polytechnic"
+    sec: "ch15.S07"
+    topic: "ch15-s07-persia"
+    role: "key_institution"
+    loc: "第15章 L497"
+    desc: "波斯第一所现代化大学，由首相阿米尔·卡比尔建立。"
+    trans:
+      name_original: "دارالفنون"
+      name_zh: "Dar-al Fonoun"
+      name_original_language: "Persian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其首创地位。"
+      "地位": "波斯第一所现代化大学"
+      "建立者": "阿米尔·卡比尔"
+      "本章未载": "课程与师资"
+    tags: [ch15, institution, persia, education]
+    rel:
+      - ["persons/amir-kabir.md", "created_by", "建立了Dar-al Fonoun,即波斯第一所现代化大学", "第15章 L497"]
+    note: 与奥斯曼的 Dar-al Fonoun 同名机构不同，此处是波斯本土的现代化起点。
+
+  - slug: majma-e-dar-al-sanayeh
+    type: "institution"
+    title: "工艺技术学校"
+    en: "Majma'-e Dar-al-Sanayeh"
+    sub_type: "craft_school"
+    sec: "ch15.S07"
+    topic: "ch15-s07-persia"
+    role: "minor_institution"
+    loc: "第15章 L497"
+    desc: "阿米尔·卡比尔开设的第二所学校，卓有成就的艺术家在此教授各种工艺技术技巧，有传统的也有现代的。"
+    trans:
+      name_original: "مجمع دارالصنایع"
+      name_zh: "工艺技术学校"
+      name_original_language: "Persian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记师资与课程性质。"
+      "开设者": "阿米尔·卡比尔"
+      "师资": "卓有成就的艺术家"
+      "课程": "各种工艺技术技巧，传统的与现代的"
+      "本章未载": "学制"
+    tags: [ch15, institution, persia, craft, education]
+    rel:
+      - ["persons/amir-kabir.md", "created_by", "卡比尔接着又开设了第二所学校——工艺技术学校", "第15章 L497"]
+    note: 「传统的与现代的」并列授课，是波斯对「工艺／技术」分家的回避。
+
+  - slug: persian-ceramic-decline
+    type: "term"
+    title: "波斯陶瓷的衰退"
+    en: "Decline of Persian Ceramics"
+    sub_type: "craft_decline"
+    sec: "ch15.S07"
+    topic: "ch15-s07-persia"
+    role: "term_anchor"
+    loc: "第15章 L497"
+    desc: "传统陶瓷质量下降，原因是来自欧洲与亚洲的廉价工业陶瓷泛滥；本书把它写成「被选择」的一侧，与清廷、奥斯曼的主动选择相对。"
+    trans:
+      name_original: "Decline of Persian ceramics"
+      name_zh: "波斯陶瓷衰退"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记原因与性质。"
+      "原因": "欧洲与亚洲的廉价工业陶瓷泛滥"
+      "性质": "被进口替代，非政策选择"
+      "对照": "埃及工业被英国瓦解；安那托利亚织工去技术化"
+      "本章未载": "产量数据"
+    tags: [ch15, term, persia, ceramic, decline]
+    rel:
+      - ["terms/qajar-dynasty.md", "associated_work", "当然，传统陶瓷的质量有所下降", "第15章 L497"]
+    note: 「质量下降」是本书的措辞，不是「消失」——工艺还在，只是卖不过工业陶瓷。
+
+  - slug: sani-al-molk
+    type: "person"
+    title: "萨尼·奥尔·莫尔克"
+    en: "Sani-al-Molk"
+    sub_type: "painter"
+    sec: "ch15.S07"
+    topic: "ch15-s07-persia"
+    role: "key_person"
+    loc: "第15章 L505"
+    desc: "1814—1866，纳歇尔－丁国王的宫廷画家；1847 年游学欧洲研习大师技巧，学习平版印刷术并把设备带回波斯，后任政府印刷局负责人，出版周报《伊朗伟大运动》。"
+    trans:
+      name_original: "Sani-al-Molk"
+      name_zh: "萨尼·奥尔·莫尔克"
+      name_original_language: "Persian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其游学、技术与刊物。"
+      "生卒": "1814—1866"
+      "身份": "宫廷画家"
+      "1847": "游学欧洲，研习欧洲绘画大师技巧"
+      "技术": "学习平版印刷术，将设备带回波斯"
+      "职位": "政府印刷局负责人"
+      "本章未载": "绘画作品"
+    tags: [ch15, person, persia, lithography, court]
+    rel:
+      - ["publications/doulat-e-elliyeh-e-iran.md", "creator_of", "他出版了一种周报，名为《伊朗伟大运动》", "第15章 L505"]
+      - ["procedures/lithography.md", "introduced_by", "他还学习了平版印刷术，并将平版印刷设备带回到波斯", "第15章 L505"]
+    note: 他的段落被 OCR 并进了文献综述那一行（L505），卡片按内容归入波斯节。
+
+  - slug: doulat-e-elliyeh-e-iran
+    type: "publication"
+    title: "《伊朗伟大运动》"
+    en: "Doulat-e Elliyeh-e Iran"
+    sub_type: "weekly_newspaper"
+    sec: "ch15.S07"
+    topic: "ch15-s07-persia"
+    role: "key_work"
+    loc: "第15章 L505"
+    desc: "Sani-al-Molk 出版的周报，每期至少一幅平版图像，多为政府要员或名人的肖像，而非记录式场景。"
+    trans:
+      name_original: "دولت علیه ایران"
+      name_zh: "《伊朗伟大运动》"
+      name_original_language: "Persian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图像政策。"
+      "出版者": "Sani-al-Molk"
+      "刊期": "周报"
+      "图像": "每期至少一幅平版图，多为要员与名人肖像"
+      "评价": "「这些图像往往不是什么记录式场景」"
+      "本章未载": "期数与发行量"
+    tags: [ch15, publication, persia, newspaper, lithography]
+    rel:
+      - ["persons/sani-al-molk.md", "created_by", "他出版了一种周报，名为《伊朗伟大运动》", "第15章 L505"]
+    note: 官方周报的图像是肖像而非新闻现场——这是「宣传」而非「报道」的选择。
+
+  - slug: mirza-mehdi-khan
+    type: "person"
+    title: "米尔扎·迈赫迪·汗"
+    en: "Mirza Mehdi Khan"
+    sub_type: "painter"
+    sec: "ch15.S07"
+    topic: "ch15-s07-persia"
+    role: "minor_person"
+    loc: "第15章 L505"
+    desc: "生卒年不详，又称 Mosaver-al-Molk；掌握平版印刷技术的报纸画家，创作许多国王与政府要员的平版印刷肖像。"
+    trans:
+      name_original: "Mirza Mehdi Khan"
+      name_zh: "米尔扎·迈赫迪·汗"
+      name_original_language: "Persian"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其别名与题材。"
+      "生卒": "不详"
+      "别名": "Mosaver-al-Molk"
+      "题材": "国王与政府要员的平版肖像"
+      "本章未载": "作品"
+    tags: [ch15, person, persia, lithography, portrait]
+    rel:
+      - ["terms/persian-lithography.md", "contributor_to", "其他掌握平版印刷技术的画家包括Mirza MehdiKhan", "第15章 L505"]
+    note: 底本把姓名连写为 MehdiKhan，照录不改。
+
+  - slug: persian-lithography
+    type: "term"
+    title: "波斯平版印刷"
+    en: "Persian Lithography"
+    sub_type: "printing_technique"
+    sec: "ch15.S07"
+    topic: "ch15-s07-persia"
+    role: "term_anchor"
+    loc: "第15章 L505"
+    desc: "1847 年由 Sani-al-Molk 带回波斯的技术，用于周报插图、要员肖像与书籍批量生产，成为手绘插图册页的替代品。"
+    trans:
+      name_original: "Persian lithography"
+      name_zh: "波斯平版印刷"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记引入者与用途。"
+      "引入": "1847 年，Sani-al-Molk 游学欧洲后带回设备"
+      "用途一": "周报插图（肖像）"
+      "用途二": "书籍批量生产，替代手绘插图册页"
+      "本章未载": "印坊与产量"
+    tags: [ch15, term, persia, lithography, printing]
+    rel:
+      - ["persons/sani-al-molk.md", "introduced_by", "他还学习了平版印刷术，并将平版印刷设备带回到波斯", "第15章 L505"]
+    note: 与日本的普鲁士石印机、中国的传教士石印并读：石印在亚洲三条路径，三种引入者。
