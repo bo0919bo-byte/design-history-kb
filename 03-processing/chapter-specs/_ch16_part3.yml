@@ -1,0 +1,1194 @@
+
+  - slug: scramble-for-africa
+    type: "term"
+    title: "瓜分非洲"
+    en: "Scramble for Africa"
+    sub_type: "colonial_process"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-conquest"
+    role: "term_anchor"
+    loc: "第16章 L158"
+    desc: "1870—1900 年英、法、比、德等国把非洲次大陆瓜分成 20 多个殖民地；埃塞俄比亚与利比亚是例外，仍保持独立。"
+    trans:
+      name_original: "Scramble for Africa"
+      name_zh: "瓜分非洲"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记时段与结果。"
+      "时段": "1870—1900"
+      "结果": "20 多个殖民地"
+      "例外": "埃塞俄比亚、利比亚保持独立"
+      "动机转移": "1870 年奴隶交易大体消失后，转向木材、橡胶、棕榈油等原料"
+      "本章未载": "柏林会议等外交过程"
+    tags: [ch16, term, africa, colonialism]
+    rel:
+      - ["terms/colonial-railway-africa.md", "associated_work", "在1870至1900年间，这些国家将非洲次大陆瓜分成20多个殖民地", "第16章 L158"]
+      - ["places/africa.md", "located_at", "这些国家将非洲次大陆瓜分成20多个殖民地", "第16章 L158"]
+    note: 底本不提柏林会议，卡片也不补——只记它给出的时段与结果。
+
+  - slug: richard-jordan-gatling
+    type: "person"
+    title: "理查德·乔丹·加特林"
+    en: "Richard Jordan Gatling"
+    sub_type: "inventor"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-conquest"
+    role: "minor_person"
+    loc: "第16章 L160"
+    desc: "1818—1903，美国人，1862 年获得加特林机枪专利；最初 6 支枪管，后期 10 支，每分钟可发射 320 发。"
+    trans:
+      name_original: "Richard Jordan Gatling"
+      name_zh: "理查德·乔丹·加特林"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其专利与射速。"
+      "生卒": "1818—1903"
+      "1862": "获得专利"
+      "射速": "每分钟 320 发"
+      "本章未载": "其他发明"
+    tags: [ch16, person, united-states, armament]
+    rel:
+      - ["works/gatling-gun.md", "creator_of", "美国人理查德·乔丹·加特林（Richard Jordan Gatling, 1818—1903年）在1862年获得其专利权", "第16章 L160"]
+    note: 机枪是瓜分非洲的技术前提，本章把它写在「武器推动控制」的第一句。
+
+  - slug: gatling-gun
+    type: "work"
+    title: "加特林机枪"
+    en: "Gatling Gun"
+    sub_type: "firearm"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-conquest"
+    role: "key_work"
+    loc: "第16章 L160"
+    desc: "1862 年专利，转动支架上装 6 支枪管，后期 10 支，可使枪手一分钟发射 320 发子弹；马克沁机枪出现后销量下滑。"
+    trans:
+      name_original: "Gatling gun"
+      name_zh: "加特林机枪"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记结构与结局。"
+      "结构": "转动支架，6 管／10 管"
+      "射速": "每分钟 320 发"
+      "结局": "马克沁示范后销量下滑"
+      "本章未载": "服役史"
+    tags: [ch16, work, armament, united-states]
+    rel:
+      - ["persons/richard-jordan-gatling.md", "created_by", "在1862年获得其专利权", "第16章 L160"]
+    note: 一件产品的寿命由下一代产品决定——机枪的迭代比任何日用品都快。
+
+  - slug: hiram-maxim
+    type: "person"
+    title: "海勒姆·马克沁"
+    en: "Hiram Maxim"
+    sub_type: "inventor"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-conquest"
+    role: "key_person"
+    loc: "第16章 L160"
+    desc: "1840—1916，美国发明家，1885 年向英国军队示范自动便携式机枪；该枪靠每发子弹的反冲力退壳并上膛，每分钟 500 发，相当于 100 支来复枪。"
+    trans:
+      name_original: "Hiram Maxim"
+      name_zh: "海勒姆·马克沁"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其技术与影响。"
+      "生卒": "1840—1916"
+      "1885": "向英国军队示范"
+      "原理": "每发子弹反冲力退壳并填充下一发"
+      "射速": "每分钟 500 发，相当于 100 支来复枪"
+      "本章未载": "公司经营"
+    tags: [ch16, person, armament, britain]
+    rel:
+      - ["works/maxim-gun.md", "creator_of", "美国发明家海勒姆·马克沁（Hiram Maxim, 1840—1916年）向英国军队示范了其发明的自动便携式机枪", "第16章 L160"]
+    note: 反冲力被用来装弹——一个机械原理改写了整个殖民地的力量对比。
+
+  - slug: maxim-gun
+    type: "work"
+    title: "马克沁机枪"
+    en: "Maxim Gun"
+    sub_type: "firearm"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-conquest"
+    role: "key_work"
+    loc: "第16章 L162"
+    desc: "1885 年问世的自动机枪，每分钟 500 发；不仅英军使用，其他欧洲国家军队也使用；在 1898 年英军占领苏丹的战役中起决定作用。"
+    trans:
+      name_original: "Maxim gun"
+      name_zh: "马克沁机枪"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记性能与战例。"
+      "射速": "每分钟 500 发"
+      "使用国": "英国及其他欧洲国家"
+      "战例": "1898 年苏丹，44 门炮＋20 挺机枪对 5 万人"
+      "图版": "图 16.09，斯坦利与马克沁机枪，1887"
+      "本章未载": "产量"
+    tags: [ch16, work, armament, colonialism]
+    rel:
+      - ["persons/hiram-maxim.md", "created_by", "美国发明家海勒姆·马克沁（Hiram Maxim, 1840—1916年）向英国军队示范", "第16章 L160"]
+      - ["events/battle-of-omdurman-1898.md", "associated_event", "马克沁机枪在1898年英国军队占领苏丹的战役中扮演了重要的角色", "第16章 L162"]
+    note: 「used_in」不在词表内，改用 associated_event —— 见下一条修正。
+
+  - slug: battle-of-omdurman-1898
+    type: "event"
+    title: "英军占领苏丹（1898）"
+    en: "Battle of Omdurman"
+    sub_type: "battle"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-conquest"
+    role: "historical_event"
+    loc: "第16章 L162"
+    desc: "英军只有 44 门大炮与 20 支马克沁机枪，却打败人数远多的 50,000 人托钵僧军，几千名托钵僧士兵丧生。"
+    trans:
+      name_original: "Battle of Omdurman"
+      name_zh: "恩图曼战役"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记兵力对比与结果。"
+      "年份": "1898"
+      "英军": "44 门大炮、20 支马克沁机枪"
+      "对方": "50,000 人托钵僧军"
+      "结果": "英胜，几千人丧生"
+      "本章未载": "战役过程"
+    tags: [ch16, event, sudan, battle, colonialism]
+    rel:
+      - ["works/maxim-gun.md", "associated_work", "马克沁机枪在1898年英国军队占领苏丹的战役中扮演了重要的角色", "第16章 L162"]
+      - ["places/africa.md", "located_at", "马克沁机枪在1898年英国军队占领苏丹的战役中扮演了重要的角色", "第16章 L162"]
+    note: 44 门炮和 20 挺机枪对 5 万人——这一组数字是本章对「武器推动控制」的唯一量化。
+
+  - slug: colonial-railway-africa
+    type: "term"
+    title: "非洲殖民铁路"
+    en: "Colonial Railways in Africa"
+    sub_type: "infrastructure"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-conquest"
+    role: "term_anchor"
+    loc: "第16章 L167"
+    desc: "为出口原料而修、同时为英德法比企业家打开新市场的铁路；客户多为殖民政府，因多家公司参与而以零敲碎打的方式建成，缺少整体规划。"
+    trans:
+      name_original: "Colonial railways in Africa"
+      name_zh: "非洲殖民铁路"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记动机与形态。"
+      "功能": "象征先进科技、巩固统治、加强资源收集与出口"
+      "客户": "多数是殖民政府"
+      "形态": "「零敲碎打的模式创建起来，缺少整体的规划」"
+      "推销对象": "殖民地管理者、冒险家、企业家；非洲人可能也消费，但「所知甚少」"
+      "本章未载": "里程数据"
+    tags: [ch16, term, africa, railway, colonialism]
+    rel:
+      - ["terms/scramble-for-africa.md", "associated_work", "这个问题通过引入铁路得以缓解", "第16章 L167"]
+      - ["places/africa.md", "located_at", "铁路作为先进科技的象征巩固了欧洲的统治", "第16章 L167"]
+    note: 与印度铁路的对比：那里有统一规划与本土车间，这里只有拼凑的线路。
+
+  - slug: african-household-craft
+    type: "term"
+    title: "非洲家庭用品与手艺"
+    en: "African Household Craft"
+    sub_type: "craft_production"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-conquest"
+    role: "term_anchor"
+    loc: "第16章 L171"
+    desc: "非洲人对家庭用品的设计「并未因为殖民而出现显著变化」，传统形式、材料与技术仍被使用；手艺通过学徒在家庭内传授，并有明确的性别分工。"
+    trans:
+      name_original: "African household craft"
+      name_zh: "非洲家庭用品与手艺"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记延续性与分工。"
+      "延续": "形式、材料、技术照旧"
+      "传授": "学徒制，父传子、叔传侄"
+      "分工": "打铁与雕木为男，制陶与编织为女，编篮男女皆可"
+      "产品": "锄头斧子、烹饪贮藏陶器、渔具、高脚凳、椅子、头枕、床架"
+      "例外": "殖民政权有时引入制作训练，担心廉价进口品威胁本地市场"
+      "本章未载": "各部落的纹样差异"
+    tags: [ch16, term, africa, craft, household]
+    rel:
+      - ["terms/preindustrial-design.md", "exemplified_by", "非洲人对家庭用品的设计并未因为殖民而出现显著变化", "第16章 L171"]
+      - ["places/africa.md", "located_at", "非洲人对家庭用品的设计并未因为殖民而出现显著变化", "第16章 L171"]
+    note: 器物没变、图像被改写——这是本章对非洲最重要的一组对照。
+
+  - slug: trekboers
+    type: "term"
+    title: "跋涉的波尔人"
+    en: "Trekboers"
+    sub_type: "settler_group"
+    sec: "ch16.S03"
+    topic: "ch16-s03-south-africa"
+    role: "term_anchor"
+    loc: "第16章 L179"
+    desc: "1657 年起定居南非的荷兰殖民者，向内陆迁移，用烟草等便宜商品与当地部落交换牲畜，掠夺土地、屠杀当地人并强迫部分人成为农场苦力。"
+    trans:
+      name_original: "Trekboers"
+      name_zh: "跋涉的波尔人"
+      name_original_language: "Afrikaans"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其迁移与手段。"
+      "起点": "1657 年荷兰殖民者定居"
+      "方式": "烟草等便宜商品换牲畜；掠夺土地"
+      "1834": "为避英国法律再次迁移"
+      "本章未载": "人数与路线"
+    tags: [ch16, term, south-africa, settler, colonialism]
+    rel:
+      - ["events/british-occupation-of-cape-1806.md", "associated_event", "这刺激了荷兰人在1834年左右的新一轮移民浪潮", "第16章 L179"]
+      - ["places/cape-colony.md", "located_at", "他们被称作“跋涉的波尔人”", "第16章 L179"]
+    note: 「用便宜商品换牲畜」是殖民贸易的最小单位，也是设计物被当货币用的例子。
+
+  - slug: british-occupation-of-cape-1806
+    type: "event"
+    title: "英国占领开普殖民地（1806）"
+    en: "British Occupation of the Cape"
+    sub_type: "colonial_event"
+    sec: "ch16.S03"
+    topic: "ch16-s03-south-africa"
+    role: "historical_event"
+    loc: "第16章 L179"
+    desc: "1806 年英国占领南非最南端的开普敦殖民地，开始英国在南非的殖民统治，并刺激荷兰人 1834 年左右的新一轮移民。"
+    trans:
+      name_original: "British occupation of the Cape"
+      name_zh: "英国占领开普"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份与后果。"
+      "年份": "1806"
+      "后果": "英国在南非的殖民统治开始；波尔人 1834 年大迁徙"
+      "本章未载": "战争过程"
+    tags: [ch16, event, south-africa, britain, colony]
+    rel:
+      - ["terms/trekboers.md", "associated_event", "1806年，英国占领了南非最南端的开普敦殖民地", "第16章 L179"]
+      - ["places/cape-colony.md", "located_at", "1806年，英国占领了南非最南端的开普敦殖民地", "第16章 L179"]
+    note: 一次占领把南非分成两个殖民传统：英国的行政与波尔的农业。
+
+  - slug: cecil-rhodes
+    type: "person"
+    title: "塞西尔·罗兹"
+    en: "Cecil Rhodes"
+    sub_type: "entrepreneur"
+    sec: "ch16.S03"
+    topic: "ch16-s03-south-africa"
+    role: "key_person"
+    loc: "第16章 L183"
+    desc: "1853—1902，英国人，戴比尔斯联合矿业有限公司联合创始人；靠钻石与黄金特许经营权致富，但这种财富「对建立拥有受过良好教育并极具生产力的中产阶级的创新性经济并没有帮助」。"
+    trans:
+      name_original: "Cecil Rhodes"
+      name_zh: "塞西尔·罗兹"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其企业与后果。"
+      "生卒": "1853—1902"
+      "公司": "戴比尔斯联合矿业有限公司"
+      "1891": "公司钻石产量占世界 90%"
+      "后果": "少数企业家致富，多数人仍在农业、银行或矿场底层"
+      "本章未载": "政治生涯"
+    tags: [ch16, person, south-africa, mining, capital]
+    rel:
+      - ["institutions/de-beers.md", "creator_of", "他是戴比尔斯联合矿业有限公司（De Beers Consolidated Mines Ltd.）的联合创始人", "第16章 L183"]
+    note: 矿业资本没有长成工业资本——这是南非与美国殖民地的分岔。
+
+  - slug: de-beers
+    type: "institution"
+    title: "戴比尔斯联合矿业有限公司"
+    en: "De Beers Consolidated Mines Ltd."
+    sub_type: "mining_company"
+    sec: "ch16.S03"
+    topic: "ch16-s03-south-africa"
+    role: "key_institution"
+    loc: "第16章 L183"
+    desc: "罗兹参与联合创办的钻石公司，1891 年钻石产量占世界总产量的 90%。"
+    trans:
+      name_original: "De Beers Consolidated Mines Ltd."
+      name_zh: "戴比尔斯联合矿业有限公司"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记份额。"
+      "1891": "占世界钻石产量 90%"
+      "本章未载": "公司史"
+    tags: [ch16, institution, south-africa, mining, diamond]
+    rel:
+      - ["persons/cecil-rhodes.md", "created_by", "他是戴比尔斯联合矿业有限公司（De Beers Consolidated Mines Ltd.）的联合创始人", "第16章 L183"]
+      - ["places/cape-colony.md", "located_at", "戴比尔斯联合矿业有限公司（De Beers Consolidated Mines Ltd.）", "第16章 L183"]
+    note: 90% 的份额说明垄断在殖民地比在母国更容易形成。
+
+  - slug: south-african-union-1910
+    type: "event"
+    title: "南非联邦成立（1910）"
+    en: "Union of South Africa"
+    sub_type: "political_event"
+    sec: "ch16.S03"
+    topic: "ch16-s03-south-africa"
+    role: "historical_event"
+    loc: "第16章 L181"
+    desc: "1870 年后钻石与黄金开采推动铁路建设与金融机构诞生，加速英国建立联邦制自治政权；直到 1910 年英国国会建立作为独立州的南非联邦才真正达成。"
+    trans:
+      name_original: "Union of South Africa"
+      name_zh: "南非联邦"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份与条件。"
+      "年份": "1910"
+      "条件": "矿业资本、铁路、金融机构"
+      "本章未载": "联邦制结构"
+    tags: [ch16, event, south-africa, politics]
+    rel:
+      - ["institutions/de-beers.md", "associated_event", "新资源的发现同时加速了英国政府建立联邦制的自治的南非政权", "第16章 L181"]
+      - ["places/cape-colony.md", "located_at", "直到1910年英国国会建立作为独立州的南非联邦", "第16章 L181"]
+    note: 矿业先造金融机构，再造国家——南非的顺序与欧洲相反。
+
+  - slug: colonial-graphics
+    type: "term"
+    title: "殖民地图形"
+    en: "Colonial Graphics"
+    sub_type: "advertising_practice"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-graphics"
+    role: "term_anchor"
+    loc: "第16章 L187"
+    desc: "广告商把「非洲」及当地居民视为缺乏文明素质，于是把产品植入帝国扩张的叙事，以加强对帝国统治正当性的辩护；英国产品在非洲背景下被当作「英国化的文明和美德的彰显」。"
+    trans:
+      name_original: "Colonial graphics"
+      name_zh: "殖民地图形"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记手法与功能。"
+      "共同观念": "非洲及当地居民「缺乏文明的素质」"
+      "手法": "把产品植入帝国扩张的描述"
+      "效果": "为统治正当性辩护；商品成为「国家价值的散播者」"
+      "本章未载": "广告业规模"
+    tags: [ch16, term, africa, advertising, colonialism]
+    rel:
+      - ["works/pears-soap-ad-1887.md", "exemplified_by", "1887年，皮尔斯肥皂在《伦敦新闻画报》上刊登了一则广告", "第16章 L187"]
+    note: 与第 15 章月份牌对照：那里是「让洋货像本地货」，这里是「让本地人像背景」。
+
+  - slug: pears-soap-ad-1887
+    type: "work"
+    title: "皮尔斯肥皂广告（1887）"
+    en: "Pears' Soap Advertisement"
+    sub_type: "advertisement"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-graphics"
+    role: "key_work"
+    loc: "第16章 L187"
+    desc: "1887 年刊于《伦敦新闻画报》：一群苏丹居民拜倒在岩石前，岩石上漆着「皮尔斯肥皂是最好的」；当地居民读不懂英文，却能感受到它的「光环」。"
+    trans:
+      name_original: "Pears' Soap advertisement"
+      name_zh: "皮尔斯肥皂广告"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记画面与效果。"
+      "年份": "1887"
+      "载体": "《伦敦新闻画报》"
+      "画面": "苏丹居民拜倒在漆有广告语的岩石前"
+      "效果": "「尽管当地居民不能读懂英文，但他们能够感受到它的光环」"
+      "图版": "图 16.10"
+      "本章未载": "广告代理"
+    tags: [ch16, work, advertisement, africa, colonialism]
+    rel:
+      - ["publications/illustrated-london-news.md", "published_by", "皮尔斯肥皂在《伦敦新闻画报》上刊登了一则广告", "第16章 L187"]
+      - ["terms/colonial-graphics.md", "exemplified_by", "广告内容展现了一群苏丹居民拜倒在岩石前", "第16章 L187"]
+    note: 文字读不懂、光环看得懂——广告第一次把「不理解」也算进传播效果。
+
+  - slug: thomas-richards
+    type: "person"
+    title: "托马斯·理查德斯"
+    en: "Thomas Richards"
+    sub_type: "historian"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-graphics"
+    role: "cited_authority"
+    loc: "第16章 L197"
+    desc: "历史学家，指出 19 世纪末英国的商品成为「可靠的国家价值的散播者」，将其散播到被认为是疏远的、使人困惑的和原始的殖民地。"
+    trans:
+      name_original: "Thomas Richards"
+      name_zh: "托马斯·理查德斯"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其判断。"
+      "身份": "历史学家"
+      "判断": "商品是国家价值的散播者"
+      "本章未载": "著作"
+    tags: [ch16, person, historian, advertising, colonialism]
+    rel:
+      - ["terms/colonial-graphics.md", "commentator_on", "正如历史学家托马斯·理查德斯（Thomas Richards）所指出的那样", "第16章 L197"]
+    note: 这条判断把广告从「营销」提升为「治理技术」。
+
+  - slug: pears-soap-civilization-ad
+    type: "work"
+    title: "皮尔斯肥皂「文明的诞生」广告"
+    en: "Pears' Soap 'Civilization' Advertisement"
+    sub_type: "advertisement"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-graphics"
+    role: "key_work"
+    loc: "第16章 L197"
+    desc: "一个健壮的深色皮肤本地人拿着一块皮尔斯肥皂，边框刻着「文明的诞生，来自海洋的一条讯息」；肥皂装在盒子里被海水冲上岸，仿佛神助，下方引述把购买肥皂等同于人类的财富、文明、健康与纯洁。"
+    trans:
+      name_original: "Pears' Soap 'Civilization' advertisement"
+      name_zh: "皮尔斯肥皂「文明的诞生」广告"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记画面与文案。"
+      "画面": "深色皮肤本地人手持肥皂；肥皂盒被海水冲上岸"
+      "文案": "「文明的诞生，来自海洋的一条讯息」"
+      "等式": "购买肥皂＝财富、文明、健康、纯洁"
+      "本章未载": "刊行年代与媒介"
+    tags: [ch16, work, advertisement, africa, civilization]
+    rel:
+      - ["terms/civilizing-mission.md", "visualized_in", "商品的教化作用还可以在另一则皮尔斯肥皂的广告上得到体现", "第16章 L197"]
+      - ["persons/john-everett-millais.md", "associated_person", "皮尔斯肥皂公司购买了约翰·埃弗里特·米莱斯", "第16章 L144"]
+    note: 把肥皂写成文明的礼物，就把殖民写成了慈善。
+
+  - slug: bonbra-shoe-polish-poster
+    type: "work"
+    title: "邦布拉鞋油海报"
+    en: "Bonbra Shoe Polish Poster"
+    sub_type: "advertisement"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-graphics"
+    role: "minor_work"
+    loc: "第16章 L199"
+    desc: "法国广告海报，展现一个黑人仆人正在为靴子上油；产品与「欧洲优越性」的描述性文字相连，文字描述一个当地人为欧洲人服务。"
+    trans:
+      name_original: "Bonbra shoe polish poster"
+      name_zh: "邦布拉鞋油海报"
+      name_original_language: "French"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记画面与功能。"
+      "国别": "法国"
+      "画面": "黑人仆人为靴子上油"
+      "功能": "把产品与「当地人为欧洲人服务」的叙述绑定"
+      "本章未载": "年代与设计者"
+    tags: [ch16, work, advertisement, france, colonialism]
+    rel:
+      - ["terms/colonial-graphics.md", "exemplified_by", "邦布拉鞋油海报展现了一个黑人仆人正在为靴子上油", "第16章 L199"]
+    note: 英法两种手法：英国让本地人「跪拜」，法国让本地人「服侍」。
+
+  - slug: didion-motoring-poster
+    type: "work"
+    title: "迪地昂汽车画报"
+    en: "De Dion Motoring Poster"
+    sub_type: "advertisement"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-graphics"
+    role: "minor_work"
+    loc: "第16章 L199"
+    desc: "法国汽车广告画报：驾驶汽车的法国女人旁边坐着一个穿整齐制服的仆人，以本地人的服侍衬托欧洲的现代生活。"
+    trans:
+      name_original: "De Dion motoring poster"
+      name_zh: "迪地昂汽车画报"
+      name_original_language: "French"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记画面。"
+      "国别": "法国"
+      "画面": "法国女人驾车，穿制服的仆人坐在旁边"
+      "本章未载": "年代与设计者"
+    tags: [ch16, work, advertisement, france, automobile]
+    rel:
+      - ["terms/colonial-graphics.md", "exemplified_by", "另一则迪地昂汽车画报则描绘了驾驶汽车的法国女人", "第16章 L199"]
+    note: 汽车广告把仆人画进驾驶座旁——现代化与殖民在同一条画框里。
+
+  - slug: folies-bergere-zulu-1878
+    type: "event"
+    title: "女神游乐厅祖鲁剧团演出（1878）"
+    en: "Zulu Troupe at the Folies Bergère"
+    sub_type: "performance"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-graphics"
+    role: "minor_event"
+    loc: "第16章 L199"
+    desc: "谢雷特 1878 年为女神游乐厅设计的海报描绘祖鲁战士剧团：身着缠腰布与羽毛头巾，向观众挥舞长矛与盾牌；歌舞厅的场景强调其表演性，「向观众担保他们不会受到伤害」。"
+    trans:
+      name_original: "Zulu troupe at the Folies Bergère"
+      name_zh: "祖鲁剧团演出"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记海报与效果。"
+      "年份": "1878"
+      "海报作者": "朱尔斯·谢雷特"
+      "效果": "表演性强调「他们不会受到伤害」"
+      "图版": "彩图 56"
+      "本章未载": "演出内容"
+    tags: [ch16, event, france, poster, performance]
+    rel:
+      - ["persons/jules-cheret.md", "creator_of", "正如朱尔斯·谢雷特（Jules Chéret）在1878年为女神游乐厅设计的海报上所呈现的那样", "第16章 L199"]
+    note: 把战士变成演员，是殖民展览在娱乐业里的缩影。
+
+  - slug: french-conquest-of-vietnam-1883
+    type: "event"
+    title: "法国征服越南（1883）"
+    en: "French Conquest of Vietnam"
+    sub_type: "colonial_event"
+    sec: "ch16.S04"
+    topic: "ch16-s04-vietnam"
+    role: "historical_event"
+    loc: "第16章 L205"
+    desc: "1847 年法国海军炮击岘港，十年后拿破仑三世大举入侵；1883 年越南被迫签署一系列让渡国家控制权的条约，四年后法国吞并柬埔寨与老挝，纳入印度支那联邦。"
+    trans:
+      name_original: "French conquest of Vietnam"
+      name_zh: "法国征服越南"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记时间线与条约。"
+      "1847": "炮击岘港"
+      "1857 前后": "拿破仑三世大举入侵"
+      "1883": "条约让渡控制权"
+      "1887": "吞并柬埔寨与老挝，组成印度支那联邦"
+      "本章未载": "战事过程"
+    tags: [ch16, event, vietnam, france, colonialism]
+    rel:
+      - ["persons/paul-doumer.md", "associated_event", "保罗·杜梅（Paul Doumer, 1837—1932年）于1897至1902年间任印度支那总督", "第16章 L207"]
+      - ["places/vietnam.md", "located_at", "越南不敌法国并于1883年被迫签署了一系列将国家控制权让渡法国的条约", "第16章 L205"]
+    note: 传教士受害是开战理由，原料与市场是真实动机——底本两句并列，不裁断。
+
+  - slug: paul-doumer
+    type: "person"
+    title: "保罗·杜梅"
+    en: "Paul Doumer"
+    sub_type: "colonial_governor"
+    sec: "ch16.S04"
+    topic: "ch16-s04-vietnam"
+    role: "key_person"
+    loc: "第16章 L207"
+    desc: "1837—1932，1897—1902 年任印度支那总督；征重税、把越南人驱除出自己创建的企业，引入法国工程师修铁路、公路、运河、桥梁与公共设施。"
+    trans:
+      name_original: "Paul Doumer"
+      name_zh: "保罗·杜梅"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其殖民政策。"
+      "生卒": "1837—1932"
+      "任期": "1897—1902"
+      "手段": "重税；驱除越南人出企业；法国工程师修公共工程"
+      "目的": "「对当地自然资源的掠夺，如大米、煤矿和橡胶」"
+      "本章未载": "法国总统任期"
+    tags: [ch16, person, vietnam, france, colonial]
+    rel:
+      - ["events/hanoi-exposition-1902.md", "associated_person", "此消息被即将返法的杜梅获悉", "第16章 L209"]
+      - ["places/vietnam.md", "located_at", "于1897至1902年间任印度支那总督", "第16章 L207"]
+    note: 「没有兴趣发展当地制造业」是本节的核心句，公共工程只是运原料的路。
+
+  - slug: hanoi-exposition-1902
+    type: "event"
+    title: "河内博览会（1902）"
+    en: "Hanoi Exposition of 1902"
+    sub_type: "exposition"
+    sec: "ch16.S04"
+    topic: "ch16-s04-vietnam"
+    role: "historical_event"
+    loc: "第16章 L209"
+    desc: "1902 年 11 月法国举办，「可能是首次在非工业化国家举办的博览会」；庆贺法国在印度支那的工业成就，与阿尔及利亚、马达加斯加、突尼斯展品比较，也与中国、日本展品比较。"
+    trans:
+      name_original: "Exposition de Hanoi"
+      name_zh: "河内博览会"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记性质与比较对象。"
+      "时间": "1902 年 11 月"
+      "性质": "「可能首次在非工业化国家举办的博览会」；殖民计划"
+      "比较": "阿尔及利亚、马达加斯加、突尼斯；中国与日本"
+      "海报": "杜芙设计"
+      "本章未载": "场馆与参观人数"
+    tags: [ch16, event, vietnam, exposition, colonialism]
+    rel:
+      - ["persons/clementine-helene-dufau.md", "associated_person", "博览会的海报是由画家及海报艺术家克莱芒蒂娜·埃莱娜·杜芙", "第16章 L209"]
+      - ["places/hanoi.md", "located_at", "1902年11月，法国人举办了一场世界博览会", "第16章 L209"]
+    note: 在殖民地办世博，等于把「谁在进步」的比较搬到被比较者的家门口。
+
+  - slug: clementine-helene-dufau
+    type: "person"
+    title: "克莱芒蒂娜·埃莱娜·杜芙"
+    en: "Clémentine-Hélène Dufau"
+    sub_type: "poster_artist"
+    sec: "ch16.S04"
+    topic: "ch16-s04-vietnam"
+    role: "key_person"
+    loc: "第16章 L209"
+    desc: "1869—1937，法国画家与海报艺术家，为 1902 年河内博览会制作海报：以新艺术风格塑造一个平静安详的女神，把当地视觉艺术简化整合成「东方幻想艺术」。"
+    trans:
+      name_original: "Clémentine-Hélène Dufau"
+      name_zh: "克莱芒蒂娜·埃莱娜·杜芙"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一张海报。"
+      "生卒": "1869—1937"
+      "作品": "河内博览会海报"
+      "手法": "新艺术风格女神＋「东方幻想艺术」"
+      "图版": "彩图 57"
+      "本章未载": "其他作品"
+    tags: [ch16, person, france, poster, art_nouveau]
+    rel:
+      - ["works/hanoi-exposition-poster.md", "creator_of", "博览会的海报是由画家及海报艺术家克莱芒蒂娜·埃莱娜·杜芙", "第16章 L209"]
+    note: 新艺术运动的曲线在这里成为「东方」的替身——风格也是一种翻译错误。
+
+  - slug: hanoi-exposition-poster
+    type: "work"
+    title: "河内博览会海报"
+    en: "Hanoi Exposition Poster"
+    sub_type: "poster"
+    sec: "ch16.S04"
+    topic: "ch16-s04-vietnam"
+    role: "key_work"
+    loc: "第16章 L209"
+    desc: "杜芙作，浪漫地描绘一个以新艺术风格塑造的平静安详的女神，把当地视觉艺术简化整合成东方幻想艺术。"
+    trans:
+      name_original: "Affiche de l'Exposition de Hanoi"
+      name_zh: "河内博览会海报"
+      name_original_language: "French"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记图像与评价。"
+      "作者": "杜芙"
+      "图像": "新艺术风格的女神，安详平静"
+      "评价": "「将当地的视觉艺术简化整合成东方幻想艺术」"
+      "图版": "彩图 57"
+      "本章未载": "尺寸与印量"
+    tags: [ch16, work, poster, vietnam, art_nouveau]
+    rel:
+      - ["persons/clementine-helene-dufau.md", "created_by", "博览会的海报是由画家及海报艺术家克莱芒蒂娜·埃莱娜·杜芙", "第16章 L209"]
+      - ["places/hanoi.md", "located_at", "博览会的海报是由画家及海报艺术家克莱芒蒂娜·埃莱娜·杜芙", "第16章 L209"]
+    note: 「简化整合」四个字，把「东方」的制造过程说清楚了。
+
+  - slug: cultivation-system
+    type: "term"
+    title: "耕作制度"
+    en: "Cultivation System"
+    sub_type: "colonial_policy"
+    sec: "ch16.S04"
+    topic: "ch16-s04-dutch-east-indies"
+    role: "term_anchor"
+    loc: "第16章 L215"
+    desc: "荷兰在爪哇的机制：要求村庄专门划分一部分土地种植出口作物，交付荷兰当局以抵税；基于农业生产，没有引入技术，也没有刺激当地经济发展。"
+    trans:
+      name_original: "Cultivation System (Cultuurstelsel)"
+      name_zh: "耕作制度"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记机制与经济后果。"
+      "内容": "村庄划地种出口作物，交付当局抵税"
+      "性质": "基于农业生产，不引入技术"
+      "后果": "「没有刺激当地的经济发展」"
+      "挑战": "1860 年代私营经济要求自建工厂，最终成功"
+      "本章未载": "制度存续年代"
+    tags: [ch16, term, indonesia, colonialism, agriculture]
+    rel:
+      - ["terms/dutch-non-modernization.md", "predecessor_of", "它要求村庄专门划分出一部分土地来种植出口作物", "第16章 L215"]
+      - ["places/java.md", "located_at", "尤其在爪哇岛，是一种被称作“耕作制度”", "第16章 L215"]
+    note: 用税收逼出单一作物，是「不引入技术」的制度化做法。
+
+  - slug: dutch-non-modernization
+    type: "term"
+    title: "荷属东印度的非现代化"
+    en: "Non-modernization of the Dutch East Indies"
+    sub_type: "economic_condition"
+    sec: "ch16.S04"
+    topic: "ch16-s04-dutch-east-indies"
+    role: "term_anchor"
+    loc: "第16章 L217"
+    desc: "由于荷兰殖民政策，「东印度群岛并没有参与任何意义上的现代化进程」，因此制造业、广告业或出版业的发展很少或几近于无。"
+    trans:
+      name_original: "Non-modernization of the Dutch East Indies"
+      name_zh: "荷属东印度的非现代化"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记缺失清单与例外。"
+      "缺失": "制造业、广告业、出版业「很少或几近于无」"
+      "例外一": "苏门答腊米南加保人设计的公共住宅"
+      "例外二": "婆罗浮屠的建筑与雕刻"
+      "例外三": "爪哇宫廷工艺（蜡染、克里斯、甘美兰、哇扬）"
+      "本章未载": "统计数据"
+    tags: [ch16, term, indonesia, colonialism, design]
+    rel:
+      - ["terms/cultivation-system.md", "associated_work", "由于荷兰殖民政策，东印度群岛并没有参与任何意义上的现代化进程", "第16章 L217"]
+      - ["places/java.md", "located_at", "由于荷兰殖民政策，东印度群岛并没有参与任何意义上的现代化进程", "第16章 L217"]
+    note: 这一节是全章「设计存在于工业之外」的最强证据，与 S01 的定义批判首尾呼应。
+
+  - slug: javanese-court-craft
+    type: "term"
+    title: "爪哇宫廷工艺"
+    en: "Javanese Court Crafts"
+    sub_type: "craft_production"
+    sec: "ch16.S04"
+    topic: "ch16-s04-dutch-east-indies"
+    role: "term_anchor"
+    loc: "第16章 L217"
+    desc: "与爪哇宫廷相联系的手工艺：蜡染棉布、克里斯匕首、木制或黄铜甘美兰、哇扬皮影；产品不为市场销售，而为文化社区服务，并受苏丹补贴。"
+    trans:
+      name_original: "Javanese court crafts"
+      name_zh: "爪哇宫廷工艺"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记品类与资助方式。"
+      "品类": "蜡染棉布、克里斯匕首、甘美兰（木制或黄铜）、哇扬皮影"
+      "匠人": "制皮、冶金、纺织，附于宫廷"
+      "资助": "苏丹补贴；不为市场生产"
+      "技术": "蜡染为多次浸染；甘美兰的黄铜件装在雕刻上漆的木框里"
+      "本章未载": "纹样的象征体系"
+    tags: [ch16, term, indonesia, craft, court]
+    rel:
+      - ["terms/dutch-non-modernization.md", "exemplified_by", "很多手工艺人，包括制皮、冶金和纺织的手艺人，是与爪哇宫廷相联系的", "第16章 L217"]
+      - ["places/java.md", "located_at", "爪哇的文化充满着精神传统", "第16章 L217"]
+      - ["procedures/batik.md", "uses_procedure", "这项传统可从那些精美的手工艺品中，如蜡染棉布", "第16章 L217"]
+    note: 受补贴的工艺没有市场压力，也没有设计职业——但它有极高的技术密度。
+
+  - slug: joost-cote
+    type: "person"
+    title: "乔斯特·科特"
+    en: "Joost Coté"
+    sub_type: "historian"
+    sec: "ch16.S04"
+    topic: "ch16-s04-dutch-east-indies"
+    role: "cited_authority"
+    loc: "第16章 L219"
+    desc: "历史学家，称 1914 年三宝垄殖民地博览会为「殖民地主题公园」：展馆、景观设计与展品都在庆贺荷兰对印度群岛的占领。"
+    trans:
+      name_original: "Joost Coté"
+      name_zh: "乔斯特·科特"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其定性。"
+      "身份": "历史学家"
+      "定性": "「殖民地主题公园」"
+      "本章未载": "著作"
+    tags: [ch16, person, historian, indonesia, exhibition]
+    rel:
+      - ["events/semarang-colonial-exhibition-1914.md", "commentator_on", "历史学家乔斯特·科特（Joost Coté）称该博览会为“殖民地主题公园”", "第16章 L219"]
+    note: 「主题公园」一词把展览的娱乐性与统治的正当性合成一个词。
+
+  - slug: semarang-colonial-exhibition-1914
+    type: "event"
+    title: "三宝垄殖民地博览会（1914）"
+    en: "Colonial Exhibition, Semarang"
+    sub_type: "exhibition"
+    sec: "ch16.S04"
+    topic: "ch16-s04-dutch-east-indies"
+    role: "historical_event"
+    loc: "第16章 L219"
+    desc: "1914 年在爪哇三宝垄举办，重要目的之一是「教授殖民地人民美好的品德」；展馆、景观与展品都在庆贺荷兰对群岛的占领。"
+    trans:
+      name_original: "Colonial Exhibition, Semarang"
+      name_zh: "三宝垄殖民地博览会"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记目的与海报。"
+      "年份": "1914"
+      "地点": "爪哇三宝垄"
+      "目的": "教授「美好的品德」；庆贺占领"
+      "海报": "哈恩设计"
+      "本章未载": "展区构成"
+    tags: [ch16, event, indonesia, exhibition, colonialism]
+    rel:
+      - ["persons/albert-pieter-hahn.md", "associated_person", "展览会的海报由艾伯特·彼特·哈恩（Albert Pieter HahnSr.，1877—1918年）公爵设计", "第16章 L219"]
+      - ["places/semarang.md", "located_at", "这是1914年于爪哇岛三宝垄市举办的殖民地博览会的重要目的之一", "第16章 L219"]
+    note: 与河内博览会同一年代、同一逻辑：在殖民地展示「我们带给你文明」。
+
+  - slug: albert-pieter-hahn
+    type: "person"
+    title: "艾伯特·彼特·哈恩"
+    en: "Albert Pieter Hahn"
+    sub_type: "poster_artist"
+    sec: "ch16.S04"
+    topic: "ch16-s04-dutch-east-indies"
+    role: "key_person"
+    loc: "第16章 L219"
+    desc: "1877—1918，荷兰海报设计师，为三宝垄殖民地博览会作海报：一个赤裸肩膀的当地女人处于装饰蜡染印花的拱门下，被描绘成「永生的孩童」。"
+    trans:
+      name_original: "Albert Pieter Hahn"
+      name_zh: "艾伯特·彼特·哈恩"
+      name_original_language: "Dutch"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这张海报。"
+      "生卒": "1877—1918"
+      "作品": "三宝垄殖民地博览会海报"
+      "图像": "赤裸肩膀的当地女人，蜡染印花拱门下"
+      "定性": "「永生的孩童」，象征群岛「永恒的生命之灵气」"
+      "本章未载": "其他作品"
+    tags: [ch16, person, netherlands, poster, indonesia]
+    rel:
+      - ["works/semarang-exhibition-poster.md", "creator_of", "展览会的海报由艾伯特·彼特·哈恩", "第16章 L219"]
+    note: 「既非漫画亦非浪漫」——本书承认这张画的技术水平，再指出它的政治功能。
+
+  - slug: semarang-exhibition-poster
+    type: "work"
+    title: "三宝垄殖民地博览会海报"
+    en: "Semarang Colonial Exhibition Poster"
+    sub_type: "poster"
+    sec: "ch16.S04"
+    topic: "ch16-s04-dutch-east-indies"
+    role: "key_work"
+    loc: "第16章 L219"
+    desc: "哈恩设计：赤裸肩膀的当地女人在蜡染印花拱门下，被描绘成永生的孩童，象征荷属东印度群岛永恒的生命之灵气；这使当地传统与殖民现代化项目「毫不相关」，并为剥削开脱。"
+    trans:
+      name_original: "Semarang colonial exhibition poster"
+      name_zh: "三宝垄殖民地博览会海报"
+      name_original_language: "Dutch"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记图像与政治功能。"
+      "作者": "哈恩"
+      "图像": "当地女人＋蜡染拱门"
+      "定性": "「永生的孩童」，非漫画亦非浪漫"
+      "功能": "「为荷兰对当地廉价劳动力和丰富自然资源的持续剥削开脱」"
+      "图版": "图 16.11"
+      "本章未载": "尺寸与印量"
+    tags: [ch16, work, poster, indonesia, colonialism]
+    rel:
+      - ["persons/albert-pieter-hahn.md", "created_by", "展览会的海报由艾伯特·彼特·哈恩", "第16章 L219"]
+      - ["terms/javanese-court-craft.md", "associated_work", "她处于装饰有蜡染印花的拱门下", "第16章 L219"]
+      - ["places/semarang.md", "located_at", "展览会的海报由艾伯特·彼特·哈恩", "第16章 L219"]
+      - ["procedures/batik.md", "uses_procedure", "她处于装饰有蜡染印花的拱门下", "第16章 L219"]
+    note: 蜡染被用作边框，人被写成孩童——工艺被赞美，人被降龄。
+
+  - slug: james-low
+    type: "person"
+    title: "詹姆士·娄"
+    en: "James Low"
+    sub_type: "official"
+    sec: "ch16.S05"
+    topic: "ch16-s05-siam"
+    role: "minor_person"
+    loc: "第16章 L230"
+    desc: "英国人，1828 年发行第一本以暹罗字母表出版的书《泰式语法》；书实际在印度加尔各答的浸会出版社印制，使用 1816 年在缅甸用过的字体。"
+    trans:
+      name_original: "James Low"
+      name_zh: "詹姆士·娄"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记这一本书。"
+      "年份": "1828"
+      "作品": "《泰式语法》"
+      "印制地": "加尔各答浸会出版社"
+      "字体": "1816 年在缅甸使用过的字体"
+      "本章未载": "生平"
+    tags: [ch16, person, siam, typography, printing]
+    rel:
+      - ["publications/grammar-of-the-thai.md", "creator_of", "第一本以暹罗字母表出版的书《泰式语法》（A Grammar of the Thai）是1828年由英国人詹姆士·娄（James Low）发行的", "第16章 L230"]
+    note: 第一本暹罗字母书不在暹罗印——文字的主权与印刷的地点是分开的。
+
+  - slug: grammar-of-the-thai
+    type: "publication"
+    title: "《泰式语法》"
+    en: "A Grammar of the Thai"
+    sub_type: "grammar_book"
+    sec: "ch16.S05"
+    topic: "ch16-s05-siam"
+    role: "key_work"
+    loc: "第16章 L230"
+    desc: "1828 年发行，第一本以暹罗字母表出版的书；在加尔各答浸会出版社印制，使用 1816 年在缅甸用过的字体；该字体与出版社后被卖给美国公理会差会。"
+    trans:
+      name_original: "A Grammar of the Thai"
+      name_zh: "《泰式语法》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记印制与流转。"
+      "年份": "1828"
+      "作者": "詹姆士·娄"
+      "印制": "加尔各答浸会出版社"
+      "流转": "字体与出版社卖给 ABCFM，1835 年由布莱德利带回暹罗"
+      "本章未载": "语法内容"
+    tags: [ch16, publication, siam, grammar, typography]
+    rel:
+      - ["persons/james-low.md", "created_by", "是1828年由英国人詹姆士·娄（James Low）发行的", "第16章 L230"]
+      - ["institutions/abcfm.md", "associated_institution", "加尔各答出版社和暹罗字体随后被卖给美国公理会差会（ABCFM）", "第16章 L230"]
+    note: 一套铅字转手两次才进入暹罗——技术转移的路径常常是间接的。
+
+  - slug: abcfm
+    type: "institution"
+    title: "美国公理会差会"
+    en: "American Board of Commissioners for Foreign Missions"
+    sub_type: "missionary_society"
+    sec: "ch16.S05"
+    topic: "ch16-s05-siam"
+    role: "minor_institution"
+    loc: "第16章 L230"
+    desc: "买下加尔各答出版社与暹罗字体，1835 年派布莱德利将其带回暹罗。"
+    trans:
+      name_original: "American Board of Commissioners for Foreign Missions"
+      name_zh: "美国公理会差会"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其购买与派遣。"
+      "购买": "加尔各答出版社与暹罗字体"
+      "1835": "派布莱德利带回暹罗"
+      "本章未载": "差会史"
+    tags: [ch16, institution, united-states, mission, siam]
+    rel:
+      - ["persons/dan-beach-bradley.md", "associated_institution", "由名为丹·比奇·布莱德利（Dr. Dan Beach Bradley, 1804—1873年）的传教士代表公理会于1835年带回暹罗", "第16章 L230"]
+    note: 一家差会买下整条印刷产线，把它搬到另一个国家——这是本章最彻底的一次技术移植。
+
+  - slug: dan-beach-bradley
+    type: "person"
+    title: "丹·比奇·布莱德利"
+    en: "Dan Beach Bradley"
+    sub_type: "missionary"
+    sec: "ch16.S05"
+    topic: "ch16-s05-siam"
+    role: "key_person"
+    loc: "第16章 L230"
+    desc: "1804—1873，美国传教士，1835 年把暹罗字母印刷技术带回暹罗的第一人；建立出版企业，出版日历、王室公告与暹罗第一份周报，后办《曼谷记录者》1844，1845 年起登广告。"
+    trans:
+      name_original: "Dan Beach Bradley"
+      name_zh: "丹·比奇·布莱德利"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其出版事业。"
+      "生卒": "1804—1873"
+      "1835": "带回暹罗字母印刷技术"
+      "出版物": "日历、王室公告、第一份周报、《曼谷记录者》1844"
+      "广告": "1845 年开始刊登广告"
+      "本章未载": "医学传教"
+    tags: [ch16, person, siam, printing, missionary]
+    rel:
+      - ["publications/bangkok-recorder.md", "creator_of", "后来被双周刊《曼谷记录者》（Bangkok Recorder）替代，该刊物创办于1844年", "第16章 L230"]
+    note: 暹罗的印刷史、报刊史与广告史，可以只用这一个人名串起来。
+
+  - slug: bangkok-recorder
+    type: "publication"
+    title: "《曼谷记录者》"
+    en: "Bangkok Recorder"
+    sub_type: "newspaper"
+    sec: "ch16.S05"
+    topic: "ch16-s05-siam"
+    role: "key_work"
+    loc: "第16章 L230"
+    desc: "1844 年创办的双周刊，取代布莱德利此前的周报，1845 年开始刊登广告。"
+    trans:
+      name_original: "Bangkok Recorder"
+      name_zh: "《曼谷记录者》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记创办与广告起点。"
+      "创办": "1844"
+      "前身": "布莱德利的周报（发行一年）"
+      "1845": "开始刊登广告"
+      "本章未载": "期数"
+    tags: [ch16, publication, siam, newspaper, advertising]
+    rel:
+      - ["persons/dan-beach-bradley.md", "created_by", "后来被双周刊《曼谷记录者》（Bangkok Recorder）替代", "第16章 L230"]
+      - ["places/bangkok.md", "located_at", "该刊物创办于1844年", "第16章 L230"]
+    note: 暹罗广告的起点是传教士报纸——与中国的《申报》路径相似。
+
+  - slug: king-mongkut
+    type: "person"
+    title: "蒙固王（拉玛四世）"
+    en: "King Mongkut (Rama IV)"
+    sub_type: "monarch"
+    sec: "ch16.S05"
+    topic: "ch16-s05-siam"
+    role: "key_person"
+    loc: "第16章 L232"
+    desc: "1851—1868 年统治暹罗，对西方观念与现代化有特有兴趣；登基前曾为僧侣，为修道院组织平版印刷出版社；即位后在大皇宫建皇室出版社，1858 年出版《皇家公报》，并下令印刷暹罗第一版纸币。"
+    trans:
+      name_original: "Mongkut (Rama IV)"
+      name_zh: "蒙固王"
+      name_original_language: "Thai"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其印刷举措。"
+      "在位": "1851—1868"
+      "僧侣时期": "为修道院组织平版印刷出版社"
+      "1858": "《皇家公报》，向大众发布官方新闻"
+      "纸币": "下令印刷暹罗第一版纸币"
+      "本章未载": "外交与改革"
+    tags: [ch16, person, siam, monarch, printing]
+    rel:
+      - ["publications/royal-gazette-siam.md", "creator_of", "于1858年开始出版《皇家公报》（Royal Gazette）", "第16章 L232"]
+      - ["terms/thai-typography.md", "associated_person", "他在大皇宫建立了一个皇室出版社", "第16章 L232"]
+      - ["places/siam.md", "located_at", "自1851年至1868年间统治暹罗", "第16章 L232"]
+    note: 国王自己办印刷——暹罗的现代化是自上而下、由宫廷直接操作的。
+
+  - slug: royal-gazette-siam
+    type: "publication"
+    title: "《皇家公报》"
+    en: "Royal Gazette"
+    sub_type: "official_newspaper"
+    sec: "ch16.S05"
+    topic: "ch16-s05-siam"
+    role: "minor_work"
+    loc: "第16章 L232"
+    desc: "1858 年由蒙固王的皇室出版社开始出版，向大众发布官方新闻。"
+    trans:
+      name_original: "Royal Gazette"
+      name_zh: "《皇家公报》"
+      name_original_language: "English"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记年份与功能。"
+      "年份": "1858"
+      "功能": "发布官方新闻"
+      "本章未载": "刊期"
+    tags: [ch16, publication, siam, official, newspaper]
+    rel:
+      - ["persons/king-mongkut.md", "created_by", "于1858年开始出版《皇家公报》（Royal Gazette）", "第16章 L232"]
+      - ["places/siam.md", "located_at", "他在大皇宫建立了一个皇室出版社并且于1858年开始出版《皇家公报》", "第16章 L232"]
+    note: 官方公报是「国家」第一次以印刷品的形式出现。
+
+  - slug: thai-typography
+    type: "term"
+    title: "暹罗书籍排版"
+    en: "Siamese Book Typography"
+    sub_type: "typographic_practice"
+    sec: "ch16.S05"
+    topic: "ch16-s05-siam"
+    role: "term_anchor"
+    loc: "第16章 L232"
+    desc: "19 世纪晚期暹罗书籍的版式特征：扉页简单、文本沿中心纵轴对齐、左右均衡；官方文件盖国玺或纹章，木刻或金属雕刻印刷，封面字母与图像用金箔印上。"
+    trans:
+      name_original: "Siamese book typography"
+      name_zh: "暹罗书籍排版"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记版式与工艺。"
+      "判断": "「在排版上并未有所创新」"
+      "版式": "扉页简单；文本以中心纵轴对齐，左右均衡"
+      "官方文件": "盖国玺或纹章，木刻或金属雕刻"
+      "封面": "字母与图像用金箔印上；手绘字母出现在封面与扉页"
+      "本章未载": "字体设计者"
+    tags: [ch16, term, siam, typography, printing]
+    rel:
+      - ["persons/dan-beach-bradley.md", "associated_person", "他在设计中还应用了精心挑选的木雕画", "第16章 L232"]
+      - ["places/siam.md", "located_at", "通过回顾19世纪晚期不同暹罗书籍的设计", "第16章 L232"]
+    note: 「没有创新」是本书的判断，但对称版式与金箔封面本身是一套成熟的视觉语言。
+
+  - slug: chulalongkorn
+    type: "person"
+    title: "朱拉隆功国王"
+    en: "Chulalongkorn (Rama V)"
+    sub_type: "monarch"
+    sec: "ch16.S05"
+    topic: "ch16-s05-siam"
+    role: "key_person"
+    loc: "第16章 L232"
+    desc: "蒙固之子与继承者，在位期间教育系统扩张推动教材大量印刷；封面设计朴实无华，插画多为黑白木版；1907 年出现早期漫画。"
+    trans:
+      name_original: "Chulalongkorn (Rama V)"
+      name_zh: "朱拉隆功"
+      name_original_language: "Thai"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其出版与图像。"
+      "教育": "教育系统扩张，教材大量印刷"
+      "封面": "朴实无华；插画黑白，木版印刷"
+      "1907": "早期漫画出现，木版印制"
+      "本章未载": "改革与在位年代"
+    tags: [ch16, person, siam, monarch, publishing]
+    rel:
+      - ["terms/thai-typography.md", "associated_person", "在朱拉隆功国王（Chulalongkom）统治期间，封面通常设计得朴实无华", "第16章 L232"]
+      - ["places/siam.md", "located_at", "在朱拉隆功国王", "第16章 L232"]
+    note: 教材取代经典，成为印刷业的主要活源——读者从僧侣变成学生。
+
+  - slug: thai-buddhist-lithographs
+    type: "term"
+    title: "暹罗佛像平版画"
+    en: "Thai Buddhist Lithographs"
+    sub_type: "religious_print"
+    sec: "ch16.S05"
+    topic: "ch16-s05-siam"
+    role: "term_anchor"
+    loc: "第16章 L234"
+    desc: "佛教是暹罗官方宗教，描绘佛像的彩色平版印刷画在 1890 年代广泛流通；一些早期佛像由暹罗艺术家绘出后在海外印刷，风格从复杂图示到现实主义肖像不一。"
+    trans:
+      name_original: "Thai Buddhist lithographs"
+      name_zh: "暹罗佛像平版画"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记流通与技术分工。"
+      "年代": "1890 年代"
+      "技术": "彩色平版；部分在海外印刷"
+      "风格": "复杂图示（佛、菩萨、开示追随者）与现实主义肖像并存"
+      "本章未载": "印坊与画师"
+    tags: [ch16, term, siam, lithography, buddhism]
+    rel:
+      - ["procedures/chromolithography.md", "exemplified_by", "描绘佛像的彩色平版印刷画在19世纪90年代广泛流通", "第16章 L234"]
+    note: 绘在暹罗、印在海外——宗教图像的版权与工艺是分离的。
+
+  - slug: chocolat-poulain
+    type: "institution"
+    title: "普兰巧克力公司"
+    en: "Chocolat Poulain"
+    sub_type: "manufacturing_company"
+    sec: "ch16.S05"
+    topic: "ch16-s05-siam"
+    role: "minor_institution"
+    loc: "第16章 L234"
+    desc: "法国巧克力公司，生产彩色平版交易卡在暹罗推销产品；与多数把暹罗人画成异域刻板形象的公司不同，它采用更尊重暹罗文化的方式，把产品与朱拉隆功国王及家人联系在一起。"
+    trans:
+      name_original: "Chocolat Poulain"
+      name_zh: "普兰巧克力公司"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记其图像策略。"
+      "国别": "法国"
+      "手段": "彩色平版交易卡"
+      "特点": "「至少有一个公司」采用尊重暹罗文化的方式"
+      "本章未载": "公司史"
+    tags: [ch16, institution, france, chocolate, trade_card]
+    rel:
+      - ["works/poulain-trade-card.md", "associated_institution", "即法国的普兰巧克力公司（Chocolat Poulain）", "第16章 L234"]
+    note: 本章唯一一个「没有把当地人画成刻板形象」的商业案例，值得单独立卡。
+
+  - slug: poulain-trade-card
+    type: "work"
+    title: "普兰巧克力交易卡（暹罗王室）"
+    en: "Poulain Trade Card"
+    sub_type: "trade_card"
+    sec: "ch16.S05"
+    topic: "ch16-s05-siam"
+    role: "key_work"
+    loc: "第16章 L243"
+    desc: "约 1868 年，以朱拉隆功国王及家人为主题，图注作「ROYAUME DE SIAM／CHULALONG-KORN 1853.1868／La famille royale de Siam」；与其他交易卡的异域刻板描绘形成对照。"
+    trans:
+      name_original: "Poulain trade card"
+      name_zh: "普兰巧克力交易卡"
+      name_original_language: "French"
+      translation_status: "confirmed"
+    fields:
+      "scope_note": "本章只记图像与年代。"
+      "年代": "约 1868"
+      "主题": "朱拉隆功国王与王室家族"
+      "图注": "ROYAUME DE SIAM／La famille royale de Siam"
+      "图版": "图 16.12"
+      "本章未载": "印制数量"
+    tags: [ch16, work, trade_card, siam, advertising]
+    rel:
+      - ["institutions/chocolat-poulain.md", "published_by", "采用了一种更尊重暹罗文化的方式，它将公司产品与朱拉隆功国王及他的家人联系在一起", "第16章 L234"]
+    note: 用王室做广告，等于借主权为商品背书——这是「尊重」的另一面。

@@ -1,0 +1,560 @@
+  - slug: "india"
+    type: "place"
+    title: "印度（英属印度）"
+    en: "India"
+    sub_type: "empire"
+    sec: "ch16.S02"
+    topic: "ch16-s02-indian-railway"
+    role: "place_anchor"
+    loc: "第16章 L25"
+    desc: "1750—1900 年间从东印度公司的商业领地变为英属印度帝国；本章的铁路、去工业化、设计教育、博览会与民族工业诉求都在这块次大陆上展开，是全章的轴心地区。"
+    trans:
+      name_original: "India"
+      name_zh: "印度（英属印度）"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记与设计相关的政治经济条件。"
+      "政治状态": "1765 年东印度公司侵占孟加拉；1857 年兵变后于 1859 年建立完全统治"
+      "经济角色": "原材料产地＋英国工业制成品的倾销市场"
+      "本章覆盖": "铁路与车厢、设计教育、斋浦尔与伦敦博览会、印刷广告、斯瓦黛西"
+      "本章未载": "土邦数目、行政建制与人口数据"
+    tags: [ch16, place, india, colonialism]
+    rel:
+      - ["works/double-decker-third-class-carriage.md", "location_of", "孟买、巴罗达、印度中央铁路公司在1863年生产建成", "第16章 L37"]
+      - ["events/indian-rebellion-1857.md", "location_of", "印度在1857年发生的兵变", "第16章 L25"]
+      - ["terms/deindustrialization-india.md", "location_of", "这一现象带来了印度的“去工业化”", "第16章 L41"]
+      - ["terms/indian-railway-expansion.md", "location_of", "到19世纪末，这一数据已经超过了25,000英里", "第16章 L35"]
+      - ["institutions/indian-national-congress.md", "location_of", "1885年成立的印度国民大会党（INC）", "第16章 L105"]
+      - ["institutions/empire-mills.md", "location_of", "在那格浦尔经营的帝国磨坊", "第16章 L76"]
+      - ["institutions/deshi-tirjat.md", "location_of", "如创建于1881年的德希提拉（Deshi Tirjat）", "第16章 L101"]
+    note: "全章的轴心：其余地区都在与印度的对照中被定位。"
+
+  - slug: "calcutta"
+    type: "place"
+    title: "加尔各答"
+    en: "Calcutta"
+    sub_type: "colonial_city"
+    sec: "ch16.S02"
+    topic: "ch16-s02-print-advertising"
+    role: "place_anchor"
+    loc: "第16章 L111"
+    desc: "孟加拉首府，19 世纪印度的出版与视觉艺术中心：金属活字、报刊、插图、漫画与石版画都从这里出发。"
+    trans:
+      name_original: "Calcutta"
+      name_zh: "加尔各答"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其在印刷与图像生产上的位置。"
+      "角色": "出版书籍与杂志的主要中心，也是视觉艺术中心"
+      "机构": "力学研究所与艺术学校、加尔各答艺术学校、加尔各答艺术工作室"
+      "媒介": "孟加拉语铅字、铜版与木刻插图、平版印刷"
+      "本章未载": "城市人口与行政地位"
+    tags: [ch16, place, india, print]
+    rel:
+      - ["institutions/calcutta-mechanics-institution.md", "location_of", "成立了加尔各答力学研究所和艺术学校", "第16章 L61"]
+      - ["institutions/calcutta-art-studio.md", "location_of", "同他的几名学生一起成立了加尔各答艺术工作室", "第16章 L142"]
+      - ["publications/bengal-gazette.md", "location_of", "就被一些人认为是印度的第一份报刊", "第16章 L111"]
+    note: "印度本地印刷商与英国印刷商共用一座城市，才有「回应性漫画」这种产物。"
+
+  - slug: "bombay"
+    type: "place"
+    title: "孟买"
+    en: "Bombay"
+    sub_type: "colonial_city"
+    sec: "ch16.S02"
+    topic: "ch16-s02-design-education"
+    role: "place_anchor"
+    loc: "第16章 L63"
+    desc: "印度西岸港口城市：殖民时期最著名的艺术与工业学校、印度工业制造博物馆、拉维·瓦尔玛的印刷工坊都在此，双层车厢亦由孟买的铁路公司建成。"
+    trans:
+      name_original: "Bombay"
+      name_zh: "孟买"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记机构与产业位置。"
+      "机构": "吉吉先生艺术与工业学校（1857）、印度工业制造博物馆（1857）、Ravi Varma 出版社（1894）"
+      "产业": "棉纺与丝织工业；与兰开夏直接竞争"
+      "本章未载": "市政与港口设施"
+    tags: [ch16, place, india, industry]
+    rel:
+      - ["institutions/jj-school-of-art.md", "location_of", "资助创办于1857年", "第16章 L63"]
+      - ["institutions/bombay-industrial-museum.md", "location_of", "伯德伍德也是1857年建于孟买的印度工业制造博物馆的馆长", "第16章 L74"]
+      - ["institutions/ravi-varma-press.md", "location_of", "1894年，他在孟买成立了打印工作室即 Ravi Varma 出版社", "第16章 L144"]
+      - ["works/double-decker-third-class-carriage.md", "location_of", "孟买、巴罗达、印度中央铁路公司在1863年生产建成", "第16章 L37"]
+    note: "同一座城市里，学院教的是西方制图，博物馆收的是本土工艺，两者从未合成一种设计教育。"
+
+  - slug: "jaipur"
+    type: "place"
+    title: "斋浦尔"
+    en: "Jaipur"
+    sub_type: "princely_state"
+    sec: "ch16.S02"
+    topic: "ch16-s02-exhibitions"
+    role: "place_anchor"
+    loc: "第16章 L80"
+    desc: "未被英国直接统治的拉吉普特土邦。工艺政策由王公自己制定：公共事业部、艺术学校、1883 年展览与 1887 年博物馆都由本地发起。"
+    trans:
+      name_original: "Jaipur"
+      name_zh: "斋浦尔"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其与英国直辖区的差别。"
+      "政治地位": "相对独立的国家，政策不由英国行政人员强制"
+      "本地举措": "公共事业部（1860）、斋浦尔艺术学校（1866）、1883 年展览、1887 年博物馆"
+      "课程": "木工、装饰木雕、金工（含柯夫塔加莉）、库尔加蓝陶、刺绣、钟表制造"
+      "本章未载": "土邦财政与王公世系"
+    tags: [ch16, place, india, craft]
+    rel:
+      - ["institutions/jaipur-school-of-arts.md", "location_of", "并且在六年后创办了斋浦尔艺术学校", "第16章 L80"]
+      - ["events/jaipur-exhibition-1883.md", "location_of", "斋浦尔的王公出资筹划了斋浦尔展览，展览于1883年举办", "第16章 L84"]
+      - ["institutions/jaipur-museum.md", "location_of", "亨得利和斋浦尔王公在1887年合办了一个向公众开放的博物馆", "第16章 L84"]
+      - ["persons/sawai-madho-singh-ii.md", "location_of", "而是由当地统治者沙哇依·玛德侯·辛格王公二世", "第16章 L80"]
+    note: "提洛森用它证明：本地主动发起的展会和博物馆，与听命于英国政策的机构不是一回事。"
+
+  - slug: "lahore"
+    type: "place"
+    title: "拉合尔"
+    en: "Lahore"
+    sub_type: "colonial_city"
+    sec: "ch16.S02"
+    topic: "ch16-s02-design-education"
+    role: "place_anchor"
+    loc: "第16章 L65"
+    desc: "旁遮普重镇，梅奥艺术学院所在地。吉卜林在此让学生临摹拉合尔博物馆的亚洲藏品，把工艺学校路线付诸实践。"
+    trans:
+      name_original: "Lahore"
+      name_zh: "拉合尔"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记梅奥艺术学院一支。"
+      "机构": "拉合尔梅奥艺术学院（吉卜林 1880 年加入）"
+      "方法": "临摹本地博物馆藏亚洲展品，而非石膏与哥特式模型"
+      "本章未载": "城市规模与殖民行政层级"
+    tags: [ch16, place, india, design_education]
+    rel:
+      - ["institutions/mayo-school-of-arts.md", "location_of", "加入拉合尔梅奥艺术学院", "第16章 L65"]
+    note: "南肯辛顿教学法在这里第一次被本地藏品顶替。"
+
+  - slug: "africa"
+    type: "place"
+    title: "非洲（被瓜分的大陆）"
+    en: "Africa"
+    sub_type: "continent"
+    sec: "ch16.S03"
+    topic: "ch16-s03-colonial-conquest"
+    role: "place_anchor"
+    loc: "第16章 L9"
+    desc: "1870—1900 年间被欧洲列强瓜分为 20 多个殖民地的大陆。武器与铁路是征服与榨取的两件工具，而家庭用品的设计几乎未被殖民改变。"
+    trans:
+      name_original: "Africa"
+      name_zh: "非洲（被瓜分的大陆）"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记与殖民经济、图形生产相关的部分。"
+      "瓜分": "英、法、比、德等国分割，埃塞俄比亚与利比亚保持独立"
+      "两件工具": "加特林与马克沁机枪、零敲碎打的殖民铁路"
+      "设计状况": "传统形式、材料与技术继续使用，手艺父子相传且按性别分工"
+      "本章未载": "各族群语言、政治组织与具体殖民地边界"
+    tags: [ch16, place, africa, colonialism]
+    rel:
+      - ["terms/scramble-for-africa.md", "location_of", "这些国家将非洲次大陆瓜分成20多个殖民地", "第16章 L158"]
+      - ["terms/colonial-railway-africa.md", "location_of", "铁路作为先进科技的象征巩固了欧洲的统治", "第16章 L167"]
+      - ["terms/african-household-craft.md", "location_of", "非洲人对家庭用品的设计并未因为殖民而出现显著变化", "第16章 L171"]
+      - ["events/battle-of-omdurman-1898.md", "location_of", "马克沁机枪在1898年英国军队占领苏丹的战役中扮演了重要的角色", "第16章 L162"]
+      - ["places/cape-colony.md", "location_of", "南非最南端的开普敦殖民地", "第16章 L179"]
+    note: "与印度相反：这里的「没有被改造」不是抵抗的成果，而是殖民经济不需要它被改造。"
+
+  - slug: "cape-colony"
+    type: "place"
+    title: "开普殖民地"
+    en: "Cape Colony"
+    sub_type: "colony"
+    sec: "ch16.S03"
+    topic: "ch16-s03-south-africa"
+    role: "place_anchor"
+    loc: "第16章 L179"
+    desc: "南非最南端的英国殖民地，1806 年被英国占领。经济以农牧与矿业为主，未发展制造工业；1910 年并入南非联邦。"
+    trans:
+      name_original: "Cape Colony"
+      name_zh: "开普殖民地"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其经济结构与政治归属。"
+      "占领": "1657 年荷兰殖民者定居，1806 年英国占领"
+      "经济": "羊毛与葡萄酒出口；1860 年后钻石与黄金"
+      "工业": "仅有造工具与木制马车的工艺技术，未发展制造工业"
+      "本章未载": "布尔战争与联邦内部结构"
+    tags: [ch16, place, africa, south_africa]
+    rel:
+      - ["events/british-occupation-of-cape-1806.md", "location_of", "1806年，英国占领了南非最南端的开普敦殖民地", "第16章 L179"]
+      - ["terms/trekboers.md", "location_of", "他们被称作“跋涉的波尔人”", "第16章 L179"]
+      - ["events/south-african-union-1910.md", "location_of", "直到1910年英国国会建立作为独立州的南非联邦", "第16章 L181"]
+      - ["institutions/de-beers.md", "location_of", "戴比尔斯联合矿业有限公司（De Beers Consolidated Mines Ltd.）", "第16章 L183"]
+      - ["places/africa.md", "located_at", "南非最南端的开普敦殖民地", "第16章 L179"]
+    note: "有资本、有矿业、有殖民地市场，却仍不办工业——这是「不工业化是选择」的最干净例证。"
+
+  - slug: "vietnam"
+    type: "place"
+    title: "越南（法属印度支那）"
+    en: "Vietnam"
+    sub_type: "colony"
+    sec: "ch16.S04"
+    topic: "ch16-s04-vietnam"
+    role: "place_anchor"
+    loc: "第16章 L205"
+    desc: "1883 年被迫签约让渡主权，四年后与柬埔寨、老挝同入印度支那联邦。法国只建公共工程与原料加工厂，不发展本地制造业。"
+    trans:
+      name_original: "Vietnam"
+      name_zh: "越南（法属印度支那）"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记殖民经济与博览会。"
+      "征服": "1847 年岘港开火、拿破仑三世大举入侵、1883 年条约"
+      "殖民工程": "杜梅引入法国工程师修铁路、公路、运河、桥梁与公共设施"
+      "工厂": "制糖、橡胶、酿造、造纸、玻璃、水泥；最大者为南定纺织厂，雇 5,000 名越南工人"
+      "本章未载": "阮朝政制与乡村社会"
+    tags: [ch16, place, vietnam, france]
+    rel:
+      - ["events/french-conquest-of-vietnam-1883.md", "location_of", "越南不敌法国并于1883年被迫签署了一系列将国家控制权让渡法国的条约", "第16章 L205"]
+      - ["persons/paul-doumer.md", "location_of", "于1897至1902年间任印度支那总督", "第16章 L207"]
+      - ["places/hanoi.md", "location_of", "1902年11月，法国人举办了一场世界博览会", "第16章 L209"]
+    note: "公共工程做得越漂亮，本地制造业越是不能出现——两者是同一笔预算的两面。"
+
+  - slug: "hanoi"
+    type: "place"
+    title: "河内"
+    en: "Hanoi"
+    sub_type: "colonial_capital"
+    sec: "ch16.S04"
+    topic: "ch16-s04-vietnam"
+    role: "place_anchor"
+    loc: "第16章 L209"
+    desc: "印度支那联邦首府，1902 年 11 月举办世界博览会——可能是首次在非工业化国家举办的博览会。"
+    trans:
+      name_original: "Hanoi"
+      name_zh: "河内"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记博览会及其海报。"
+      "事件": "1902 年 11 月世界博览会"
+      "性质": "殖民计划：把法国工业与文化成就同殖民地落后文化对比"
+      "海报": "杜芙作，新艺术风格的女神，把当地视觉艺术简化为东方幻想"
+      "本章未载": "会场建筑与展馆名录"
+    tags: [ch16, place, vietnam, exhibition]
+    rel:
+      - ["events/hanoi-exposition-1902.md", "location_of", "1902年11月，法国人举办了一场世界博览会", "第16章 L209"]
+      - ["works/hanoi-exposition-poster.md", "location_of", "博览会的海报是由画家及海报艺术家克莱芒蒂娜·埃莱娜·杜芙", "第16章 L209"]
+      - ["places/vietnam.md", "located_at", "河内博览会在各种意义上来说是一个殖民计划", "第16章 L209"]
+    note: "博览会把「非工业化」本身做成了展品。"
+
+  - slug: "java"
+    type: "place"
+    title: "爪哇"
+    en: "Java"
+    sub_type: "colony"
+    sec: "ch16.S04"
+    topic: "ch16-s04-dutch-east-indies"
+    role: "place_anchor"
+    loc: "第16章 L215"
+    desc: "荷属东印度群岛的核心岛。耕作制度在此实施，制造业、广告业与出版业几近于无；宫廷工艺仍在苏丹王补贴下为文化社区服务。"
+    trans:
+      name_original: "Java"
+      name_zh: "爪哇"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记殖民制度与宫廷工艺。"
+      "制度": "耕作制度：划出村社土地种出口作物抵税，不引入技术"
+      "产业": "制造业、广告业、出版业很少或几近于无"
+      "工艺": "蜡染棉布、克里斯匕首、甘美兰、哇扬皮影；工匠依附宫廷"
+      "本章未载": "岛内诸王国与宗教结构"
+    tags: [ch16, place, indonesia, netherlands]
+    rel:
+      - ["terms/cultivation-system.md", "location_of", "尤其在爪哇岛，是一种被称作“耕作制度”", "第16章 L215"]
+      - ["terms/javanese-court-craft.md", "location_of", "爪哇的文化充满着精神传统", "第16章 L217"]
+      - ["terms/dutch-non-modernization.md", "location_of", "由于荷兰殖民政策，东印度群岛并没有参与任何意义上的现代化进程", "第16章 L217"]
+      - ["places/semarang.md", "location_of", "这是1914年于爪哇岛三宝垄市举办的殖民地博览会的重要目的之一", "第16章 L219"]
+    note: "工艺活着的代价是它不被允许变成产业。"
+
+  - slug: "semarang"
+    type: "place"
+    title: "三宝垄"
+    en: "Semarang"
+    sub_type: "colonial_city"
+    sec: "ch16.S04"
+    topic: "ch16-s04-dutch-east-indies"
+    role: "place_anchor"
+    loc: "第16章 L219"
+    desc: "爪哇北岸城市，1914 年在此举办殖民地博览会。科特称之为「殖民地主题公园」，会场的展馆、景观与展品都在庆贺荷兰的占领。"
+    trans:
+      name_original: "Semarang"
+      name_zh: "三宝垄"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记博览会及其海报。"
+      "事件": "1914 年殖民地博览会"
+      "定性": "「殖民地主题公园」（科特语）"
+      "海报": "哈恩作，蜡染印花拱门下的当地女人，被写成「永生的孩童」"
+      "本章未载": "会场面积与参观人数"
+    tags: [ch16, place, indonesia, exhibition]
+    rel:
+      - ["events/semarang-colonial-exhibition-1914.md", "location_of", "这是1914年于爪哇岛三宝垄市举办的殖民地博览会的重要目的之一", "第16章 L219"]
+      - ["works/semarang-exhibition-poster.md", "location_of", "展览会的海报由艾伯特·彼特·哈恩", "第16章 L219"]
+      - ["places/java.md", "located_at", "这是1914年于爪哇岛三宝垄市举办的殖民地博览会的重要目的之一", "第16章 L219"]
+    note: "把当地人画成孩子，是为「不能自治」提供图像证据。"
+
+  - slug: "siam"
+    type: "place"
+    title: "暹罗"
+    en: "Siam"
+    sub_type: "kingdom"
+    sec: "ch16.S05"
+    topic: "ch16-s05-siam"
+    role: "place_anchor"
+    loc: "第16章 L226"
+    desc: "东南亚唯一未被欧洲殖民的国家（至 1939 年改称泰国）。印刷技术先于工业进入，王室、传教士与商业印刷共同构成 19 世纪的图形景观。"
+    trans:
+      name_original: "Siam"
+      name_zh: "暹罗"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记印刷与图形。"
+      "政治": "以贸易关系与外交协定换取独立，部分主权因此让渡"
+      "经济": "出口大米等经济作物，运河与贸易网络随之建成"
+      "印刷": "1662 年罗马字母祷告书、1828 年《泰式语法》、1835 年布莱德利引进暹罗字母印刷"
+      "本章未载": "宫廷政治与佛教僧团制度"
+    tags: [ch16, place, siam, print]
+    rel:
+      - ["terms/thai-typography.md", "location_of", "通过回顾19世纪晚期不同暹罗书籍的设计", "第16章 L232"]
+      - ["persons/king-mongkut.md", "location_of", "自1851年至1868年间统治暹罗", "第16章 L232"]
+      - ["persons/chulalongkorn.md", "location_of", "在朱拉隆功国王", "第16章 L232"]
+      - ["publications/royal-gazette-siam.md", "location_of", "他在大皇宫建立了一个皇室出版社并且于1858年开始出版《皇家公报》", "第16章 L232"]
+      - ["places/bangkok.md", "location_of", "暹罗首都曼谷", "第16章 L228"]
+    note: "印刷在这里是传教与王权的工具，而不是工业的附属品。"
+
+  - slug: "bangkok"
+    type: "place"
+    title: "曼谷"
+    en: "Bangkok"
+    sub_type: "capital"
+    sec: "ch16.S05"
+    topic: "ch16-s05-siam"
+    role: "place_anchor"
+    loc: "第16章 L228"
+    desc: "19 世纪中叶由小村庄发展为 40 多万人口的繁荣都市；定居的中国商人推动其成为商业贸易中心，也是暹罗印刷与出版业的所在地。"
+    trans:
+      name_original: "Bangkok"
+      name_zh: "曼谷"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其出版业。"
+      "人口": "19 世纪中叶逾 40 万"
+      "移民": "大量中国商人及手工艺人定居"
+      "出版": "布莱德利的出版企业、《曼谷记录者》、《皇家公报》"
+      "本章未载": "城市建设与运河系统细节"
+    tags: [ch16, place, siam, print]
+    rel:
+      - ["publications/bangkok-recorder.md", "location_of", "该刊物创办于1844年", "第16章 L230"]
+      - ["places/siam.md", "located_at", "暹罗首都曼谷", "第16章 L228"]
+    note: "没有工业的城市也可以是印刷中心——只要它有港口、移民和王室的需求。"
+
+  - slug: "jamshedji-tata"
+    type: "person"
+    title: "贾师德·N. 塔塔"
+    en: "Jamshedji N. Tata"
+    sub_type: "industrialist"
+    sec: "ch16.S02"
+    topic: "ch16-s02-industrialization"
+    role: "key_person"
+    loc: "第16章 L76"
+    desc: "印度实业家（1839—1904），在那格浦尔经营帝国磨坊，直接与英国兰开夏郡争夺印度纺织品市场。伯德伍德无法回应这类企业，其工艺论因此显出局限。"
+    trans:
+      name_original: "Jamshedji N. Tata"
+      name_zh: "贾师德·N. 塔塔"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其与伯德伍德论争的一面。"
+      "生卒": "1839—1904"
+      "企业": "那格浦尔的帝国磨坊"
+      "意义": "证明印度资本可以自办大工业，与英国正面竞争"
+      "本章未载": "塔塔集团后来的钢铁与教育投入"
+    tags: [ch16, person, india, industry]
+    rel:
+      - ["institutions/empire-mills.md", "associated_institution", "在那格浦尔经营的帝国磨坊", "第16章 L76"]
+    note: "他是伯德伍德的反例：本土工业不需要被保护成工艺。"
+
+  - slug: "empire-mills"
+    type: "institution"
+    title: "帝国磨坊（那格浦尔）"
+    en: "Empire Mills, Nagpur"
+    sub_type: "manufactory"
+    sec: "ch16.S02"
+    topic: "ch16-s02-industrialization"
+    role: "key_institution"
+    loc: "第16章 L76"
+    desc: "塔塔在那格浦尔经营的纺织厂，与英国兰开夏郡直接竞争印度巨大的纺织品市场；本章以它反证伯德伍德「印度只合工艺」的判断。"
+    trans:
+      name_original: "Empire Mills, Nagpur"
+      name_zh: "帝国磨坊（那格浦尔）"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其竞争关系。"
+      "所属": "贾师德·N. 塔塔"
+      "产品": "纺织品"
+      "对手": "英国兰开夏郡"
+      "本章未载": "建厂年代、纱锭数与工人数"
+    tags: [ch16, institution, india, industry]
+    rel:
+      - ["persons/jamshedji-tata.md", "associated_person", "在那格浦尔经营的帝国磨坊", "第16章 L76"]
+      - ["places/india.md", "located_at", "在那格浦尔经营的帝国磨坊", "第16章 L76"]
+      - ["terms/preindustrial-design.md", "challenges_claim", "更是与英国兰开夏郡直接竞争印度巨大的纺织品市场", "第16章 L76"]
+    note: "一个工厂的存在，比一百篇工艺赞歌更能驳倒「工艺即民族精髓」。"
+
+  - slug: "bombay-industrial-museum"
+    type: "institution"
+    title: "印度工业制造博物馆（孟买）"
+    en: "Indian Industrial Manufactures Museum, Bombay"
+    sub_type: "museum"
+    sec: "ch16.S02"
+    topic: "ch16-s02-design-education"
+    role: "minor_institution"
+    loc: "第16章 L74"
+    desc: "1857 年建于孟买，伯德伍德任馆长。他在这里把「工业艺术」界定为印度手工艺品，从而把机械制造排除在印度的教育之外。"
+    trans:
+      name_original: "Indian Industrial Manufactures Museum, Bombay"
+      name_zh: "印度工业制造博物馆（孟买）"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其与伯德伍德的关系。"
+      "建立": "1857 年，孟买"
+      "馆长": "乔治·伯德伍德"
+      "作用": "把「工业艺术」的内容限定为手工艺品"
+      "本章未载": "藏品构成与藏品来源"
+    tags: [ch16, institution, india, museum]
+    rel:
+      - ["persons/george-birdwood.md", "associated_person", "伯德伍德也是1857年建于孟买的印度工业制造博物馆的馆长", "第16章 L74"]
+      - ["places/bombay.md", "located_at", "1857年建于孟买的印度工业制造博物馆", "第16章 L74"]
+    note: "博物馆可以收藏工艺，也可以顺手规定什么不算工艺。"
+
+  - slug: "deshi-tirjat"
+    type: "institution"
+    title: "德希提拉"
+    en: "Deshi Tirjat"
+    sub_type: "association"
+    sec: "ch16.S02"
+    topic: "ch16-s02-industrialization"
+    role: "minor_institution"
+    loc: "第16章 L101"
+    desc: "1881 年成立的本土产品协会，是 19 世纪 90 年代报纸鼓吹快速工业化、抵制外国货所催生的组织之一。"
+    trans:
+      name_original: "Deshi Tirjat"
+      name_zh: "德希提拉"
+      name_original_language: "Bengali"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其宗旨与年代。"
+      "成立": "1881 年"
+      "宗旨": "推动本土产品销售、协助实现抵制外国货的目标"
+      "语境": "各地报纸鼓吹快速工业化"
+      "本章未载": "成员、规模与活动记录"
+    tags: [ch16, institution, india, nationalism]
+    rel:
+      - ["terms/swadeshi.md", "associated_work", "呼吁成立协会以帮助实现这些目标", "第16章 L101"]
+      - ["places/india.md", "located_at", "全国各地的报纸都在鼓吹快速的工业化", "第16章 L101"]
+    note: "斯瓦黛西从观念变成组织，只用了九年。"
+
+  - slug: "nagpore-exhibition-1865"
+    type: "event"
+    title: "那格浦尔艺术、制造和生产作品展（1865）"
+    en: "Nagpore Exhibition of Arts, Manufactures, and Produce"
+    sub_type: "exhibition"
+    sec: "ch16.S02"
+    topic: "ch16-s02-design-education"
+    role: "minor_event"
+    loc: "第16章 L61"
+    desc: "1865 年举办的地方工艺与制造品展览。亨特在展后力劝印度政府购入参展机器，将其纳入马德拉斯工业艺术教学。"
+    trans:
+      name_original: "Nagpore Exhibition of Arts, Manufactures, and Produce"
+      name_zh: "那格浦尔艺术、制造和生产作品展（1865）"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记其对教学的影响。"
+      "年代": "1865 年"
+      "后果": "亨特劝政府购入参展机器，并入工业艺术教学"
+      "意义": "印度极少数把机器纳入工艺教育的契机"
+      "本章未载": "展品清单与主办方"
+    tags: [ch16, event, india, exhibition]
+    rel:
+      - ["institutions/madras-school-of-art.md", "influenced", "之后，亨特博士力劝印度政府购入一些参展机器", "第16章 L61"]
+      - ["persons/alexander-hunter.md", "associated_person", "亨特博士力劝印度政府购入一些参展机器", "第16章 L61"]
+    note: "机器进了课堂，却没有进入培养目标。"
+
+  - slug: "the-raw-products-of-india"
+    type: "publication"
+    title: "《适合英国制造业需要的印度原材料》"
+    en: "The Raw Products of India Suited to the Manufacturing Wants of Great Britain"
+    sub_type: "treatise"
+    sec: "ch16.S02"
+    topic: "ch16-s02-design-education"
+    role: "minor_publication"
+    loc: "第16章 L61"
+    desc: "亨特 1859 年出版的著作。书名本身就把印度的位置写定：原材料供给地，而非制造地。"
+    trans:
+      name_original: "The Raw Products of India Suited to the Manufacturing Wants of Great Britain"
+      name_zh: "《适合英国制造业需要的印度原材料》"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记书名与作者。"
+      "作者": "亚历山大·亨特"
+      "出版": "1859 年"
+      "论点": "印度原材料应适合英国制造业的需要"
+      "本章未载": "全书内容与影响"
+    tags: [ch16, publication, india, colonialism]
+    rel:
+      - ["persons/alexander-hunter.md", "created_by", "1859年，亨特博士公开出版了书籍《适合英国制造业需要的印度原材料》", "第16章 L61"]
+      - ["terms/deindustrialization-india.md", "associated_work", "亨特博士公开出版了书籍《适合英国制造业需要的印度原材料》", "第16章 L61"]
+    note: "书名即政策：印度的价值在于它不制造。"
+
+  - slug: "mongrel-forms"
+    type: "term"
+    title: "混合形式"
+    en: "Mongrel Forms"
+    sub_type: "colonial_aesthetic"
+    sec: "ch16.S02"
+    topic: "ch16-s02-design-education"
+    role: "term_anchor"
+    loc: "第16章 L74"
+    desc: "伯德伍德贬斥「吸收了伯明翰和曼彻斯特生产工艺」的印度产品的说法。以此为据，他坚决反对向印度引进大型器械。"
+    trans:
+      name_original: "Mongrel Forms"
+      name_zh: "混合形式"
+      name_original_language: "English"
+      translation_status: "inferred"
+    fields:
+      "scope_note": "本章只记这一说法的功能。"
+      "提出者": "乔治·伯德伍德"
+      "所指": "印度产品吸收英国工厂工艺后形成的样式"
+      "推论": "因此不应向印度引进大型器械"
+      "本章未载": "该词在英国设计论争中的更广用法"
+    tags: [ch16, term, india, colonialism]
+    rel:
+      - ["persons/george-birdwood.md", "introduced_by", "他强烈谴责一种吸收了伯明翰和曼彻斯特生产工艺的“混合形式”", "第16章 L74"]
+      - ["terms/preindustrial-design.md", "associated_work", "从而坚决反对向印度引进大型器械", "第16章 L74"]
+    note: "「混合」被当成污染，纯正被当成保护——两句话合起来正好锁死工业化。"
