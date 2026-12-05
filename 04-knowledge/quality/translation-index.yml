@@ -1,6 +1,12 @@
 generated: '2026-12-05'
-total: 3289
+total: 3564
 index:
+- slug: persons/a-m-cassandre
+  type: persons
+  name_en: '"A. M. Cassandre"'
+  title: '"A. M. 卡桑德拉"'
+  name_original: '"A. M. Cassandre"'
+  language_original: '"French"'
 - slug: persons/a-p-mccormick
   type: persons
   name_en: '"A.P. McCormick"'
@@ -169,6 +175,12 @@ index:
   title: '"黎曼夫妇"'
   name_original: '"Albert and Klara Riemann"'
   language_original: '"German"'
+- slug: persons/albert-speer
+  type: persons
+  name_en: '"Albert Speer"'
+  title: '"阿尔伯特·斯佩尔"'
+  name_original: '"Albert Speer"'
+  language_original: '"German"'
 - slug: persons/alberto-martini
   type: persons
   name_en: '"Alberto Martini"'
@@ -289,6 +301,12 @@ index:
   title: '"亚历山大·德·瑞克"'
   name_original: '"Alexandre de Riquer i Inglada"'
   language_original: '"Catalan"'
+- slug: persons/alexandre-tolmer
+  type: persons
+  name_en: '"Alexandre Tolmer"'
+  title: '"亚历山大·托尔梅"'
+  name_original: '"Alexandre Tolmer"'
+  language_original: '"French"'
 - slug: persons/alexei-filippov
   type: persons
   name_en: '"Alexei Filippov"'
@@ -306,6 +324,12 @@ index:
   name_en: '"Alexei Kruchenykh"'
   title: '"阿列克谢·克鲁乔内赫"'
   name_original: '"Alexei Kruchenykh"'
+  language_original: '"Russian"'
+- slug: persons/alexey-brodovitch
+  type: persons
+  name_en: '"Alexey Brodovitch"'
+  title: '"阿列克谢·布罗多维奇"'
+  name_original: '"Alexey Brodovitch"'
   language_original: '"Russian"'
 - slug: persons/alfred-arndt
   type: persons
@@ -385,6 +409,12 @@ index:
   title: '"安布罗斯·希尔"'
   name_original: '"Ambrose Heal"'
   language_original: '"English"'
+- slug: persons/amedee-ozenfant
+  type: persons
+  name_en: '"Amédée Ozenfant"'
+  title: '"阿米蒂·奥泽方"'
+  name_original: '"Amédée Ozenfant"'
+  language_original: '"French"'
 - slug: persons/amir-kabir
   type: persons
   name_en: '"Amir Kabir"'
@@ -397,12 +427,42 @@ index:
   title: '"阿纳托利·贝尔斯基"'
   name_original: '"Anatoly Belsky"'
   language_original: '"Russian"'
+- slug: persons/andre-breton
+  type: persons
+  name_en: '"André Breton"'
+  title: '"安德烈·布莱顿"'
+  name_original: '"André Breton"'
+  language_original: '"French"'
 - slug: persons/andre-charles-boulle
   type: persons
   name_en: André-Charles Boulle
   title: 安德烈-查尔斯·布勒（André-Charles Boulle）
   name_original: André-Charles Boulle
   language_original: French
+- slug: persons/andre-citroen
+  type: persons
+  name_en: '"André Citroën"'
+  title: '"安德烈·雪铁龙"'
+  name_original: '"André Citroën"'
+  language_original: '"French"'
+- slug: persons/andre-domin
+  type: persons
+  name_en: '"André Domin"'
+  title: '"安德雷·多明"'
+  name_original: '"André Domin"'
+  language_original: '"French"'
+- slug: persons/andre-groult
+  type: persons
+  name_en: '"André Groult"'
+  title: '"安德烈·格鲁特"'
+  name_original: '"André Groult"'
+  language_original: '"French"'
+- slug: persons/andre-lefebvre
+  type: persons
+  name_en: '"André Lefebvre"'
+  title: '"安德烈·勒费布尔"'
+  name_original: '"André Lefebvre"'
+  language_original: '"French"'
 - slug: persons/andre-lurcat
   type: persons
   name_en: '"André Lurçat"'
@@ -414,6 +474,18 @@ index:
   name_en: '"André Mare"'
   title: '"安德烈·马尔"'
   name_original: '"André Mare"'
+  language_original: '"French"'
+- slug: persons/andre-marty
+  type: persons
+  name_en: '"André Marty"'
+  title: '"安德烈·马蒂"'
+  name_original: '"André Marty"'
+  language_original: '"French"'
+- slug: persons/andre-vigneau
+  type: persons
+  name_en: '"André Vigneau"'
+  title: '"安德烈·维哥诺"'
+  name_original: '"André Vigneau"'
   language_original: '"French"'
 - slug: persons/andrea-del-verrocchio
   type: persons
@@ -541,6 +613,12 @@ index:
   title: '"阿尔登格·索菲奇"'
   name_original: '"Ardengo Soffici"'
   language_original: '"Italian"'
+- slug: persons/armand-albert-rateau
+  type: persons
+  name_en: '"Armand-Albert Rateau"'
+  title: '"阿曼德-阿尔伯特·拉托"'
+  name_original: '"Armand-Albert Rateau"'
+  language_original: '"French"'
 - slug: persons/armand-peugeot
   type: persons
   name_en: '"Armand Peugeot"'
@@ -733,6 +811,12 @@ index:
   title: '"本杰明·哈里斯"'
   name_original: '"Benjamin Harris"'
   language_original: '"English"'
+- slug: persons/benjamin-rabier
+  type: persons
+  name_en: '"Benjamin Rabier"'
+  title: '"本杰明·拉比耶"'
+  name_original: '"Benjamin Rabier"'
+  language_original: '"French"'
 - slug: persons/benjamin-singleton
   type: persons
   name_en: '"Benjamin Singleton"'
@@ -751,6 +835,12 @@ index:
   title: '"伯纳德·霍尔"'
   name_original: '"Bernard Hall"'
   language_original: '"English"'
+- slug: persons/bernard-villemot
+  type: persons
+  name_en: '"Bernard Villemot"'
+  title: '"伯纳德·威勒摩特"'
+  name_original: '"Bernard Villemot"'
+  language_original: '"French"'
 - slug: persons/bernardino-de-sahagun
   type: persons
   name_en: '"Bernardino de Sahagún"'
@@ -822,6 +912,12 @@ index:
   name_en: '"Boris Arvatov"'
   title: '"鲍里斯·阿尔瓦托夫"'
   name_original: '"Boris Arvatov"'
+  language_original: '"Russian"'
+- slug: persons/boris-iofan
+  type: persons
+  name_en: '"Boris Iofan"'
+  title: '"鲍里斯·艾芬"'
+  name_original: '"Boris Iofan"'
   language_original: '"Russian"'
 - slug: persons/boris-kushner
   type: persons
@@ -1027,6 +1123,12 @@ index:
   title: '"查尔斯·F. G. 马斯特曼"'
   name_original: '"Charles F. G. Masterman"'
   language_original: '"English"'
+- slug: persons/charles-gesmar
+  type: persons
+  name_en: '"Charles Gesmar"'
+  title: '"查尔斯·盖斯曼"'
+  name_original: '"Charles Gesmar"'
+  language_original: '"French"'
 - slug: persons/charles-holme
   type: persons
   name_en: '"Charles Holme"'
@@ -1051,12 +1153,30 @@ index:
   title: 查尔斯·勒·布朗（Charles Le Brun）
   name_original: Charles Le Brun
   language_original: French
+- slug: persons/charles-loupot
+  type: persons
+  name_en: '"Charles Loupot"'
+  title: '"查尔斯·卢波"'
+  name_original: '"Charles Loupot"'
+  language_original: '"French"'
+- slug: persons/charles-martin
+  type: persons
+  name_en: '"Charles Martin"'
+  title: '"查尔斯·马丁"'
+  name_original: '"Charles Martin"'
+  language_original: '"French"'
 - slug: persons/charles-parsons
   type: persons
   name_en: '"Charles Parsons"'
   title: '"查尔斯·帕森斯"'
   name_original: '"Charles Parsons"'
   language_original: '"English"'
+- slug: persons/charles-peignot
+  type: persons
+  name_en: '"Charles Peignot"'
+  title: '"查尔斯·佩尼奥"'
+  name_original: '"Charles Peignot"'
+  language_original: '"French"'
 - slug: persons/charles-plumet
   type: persons
   name_en: '"Charles Plumet"'
@@ -1099,6 +1219,18 @@ index:
   title: '"查理斯·威尔肯"'
   name_original: '"Charles Wilkins"'
   language_original: '"English"'
+- slug: persons/charlotte-chaucet-guillere
+  type: persons
+  name_en: '"Charlotte Chaucet-Guillere"'
+  title: '"夏洛特·乔森特-吉列尔"'
+  name_original: '"Charlotte Chaucet-Guillere"'
+  language_original: '"French"'
+- slug: persons/charlotte-perriand
+  type: persons
+  name_en: '"Charlotte Perriand"'
+  title: '"夏洛特·贝里安"'
+  name_original: '"Charlotte Perriand"'
+  language_original: '"French"'
 - slug: persons/chiossone
   type: persons
   name_en: '"Chiossone"'
@@ -1117,6 +1249,12 @@ index:
   title: '"科里斯·勒博"'
   name_original: '"Chris Lebeau"'
   language_original: '"Dutch"'
+- slug: persons/christian-berard
+  type: persons
+  name_en: '"Christian Bérard"'
+  title: '"克里斯蒂安·贝拉尔"'
+  name_original: '"Christian Bérard"'
+  language_original: '"French"'
 - slug: persons/christian-dell
   type: persons
   name_en: '"Christian Dell"'
@@ -1201,6 +1339,12 @@ index:
   title: '"克莱芒蒂娜·埃莱娜·杜芙"'
   name_original: '"Clémentine-Hélène Dufau"'
   language_original: '"French"'
+- slug: persons/coco-chanel
+  type: persons
+  name_en: '"Coco Chanel"'
+  title: '"可可·香奈儿"'
+  name_original: '"Coco Chanel"'
+  language_original: '"French"'
 - slug: persons/colard-mansion
   type: persons
   name_en: Colard Mansion
@@ -1219,6 +1363,12 @@ index:
   title: '"康斯坦丁大帝"'
   name_original: '"Constantinus"'
   language_original: '"拉丁语"'
+- slug: persons/cor-van-eesteren
+  type: persons
+  name_en: '"Cor van Eesteren"'
+  title: '"考·范·伊斯特伦"'
+  name_original: '"Cor van Eesteren"'
+  language_original: '"Dutch"'
 - slug: persons/croesus
   type: persons
   name_en: Croesus
@@ -1381,6 +1531,12 @@ index:
   title: '"道格拉斯·劳埃德·詹金斯"'
   name_original: '"Douglas Lloyd Jenkins"'
   language_original: '"English"'
+- slug: persons/drian
+  type: persons
+  name_en: '"Drian"'
+  title: '"德里昂"'
+  name_original: '"Drian"'
+  language_original: '"French"'
 - slug: persons/dudley-hardy
   type: persons
   name_en: '"Dudley Hardy"'
@@ -1417,6 +1573,12 @@ index:
   title: '"艾德·塔罗兹凯-魏干德"'
   name_original: '"Ede Toroczkai-Wigand"'
   language_original: '"Hungarian"'
+- slug: persons/edmond-moyet
+  type: persons
+  name_en: '"Edmond Moyet"'
+  title: '"爱德蒙·莫雅哥"'
+  name_original: '"Edmond Moyet"'
+  language_original: '"French"'
 - slug: persons/edmund-evans
   type: persons
   name_en: '"Edmund Evans"'
@@ -1446,6 +1608,12 @@ index:
   name_en: '"Edouard Colonna"'
   title: '"爱多尔德·卡拉那"'
   name_original: '"Edouard Colonna"'
+  language_original: '"French"'
+- slug: persons/edouard-halouze
+  type: persons
+  name_en: '"Edouard Halouze"'
+  title: '"爱德华·赫卢兹"'
+  name_original: '"Edouard Halouze"'
   language_original: '"French"'
 - slug: persons/edouard-manet
   type: persons
@@ -1531,6 +1699,12 @@ index:
   title: '"埃琳·鲍里斯"'
   name_original: '"Eileen Boris"'
   language_original: '"English"'
+- slug: persons/eileen-gray
+  type: persons
+  name_en: '"Eileen Gray"'
+  title: '"艾琳·格雷"'
+  name_original: '"Eileen Gray"'
+  language_original: '"English"'
 - slug: persons/el-lissitzky
   type: persons
   name_en: '"El Lissitzky"'
@@ -1579,6 +1753,12 @@ index:
   title: '"埃利尔·沙里宁"'
   name_original: '"Eliel Saarinen"'
   language_original: '"Finnish"'
+- slug: persons/elise-djo-bourgeois
+  type: persons
+  name_en: '"Élise Djo-Bourgeois"'
+  title: '"埃莉斯·波切-布尔乔亚"'
+  name_original: '"Élise Djo-Bourgeois"'
+  language_original: '"French"'
 - slug: persons/elizabeth-colwell
   type: persons
   name_en: '"Elizabeth Colwell"'
@@ -1723,6 +1903,12 @@ index:
   title: '"埃里希·玛丽亚·雷马克"'
   name_original: '"Erich Maria Remarque"'
   language_original: '"German"'
+- slug: persons/erik-satie
+  type: persons
+  name_en: '"Erik Satie"'
+  title: '"埃里克·萨蒂"'
+  name_original: '"Erik Satie"'
+  language_original: '"French"'
 - slug: persons/ernest-gimson
   type: persons
   name_en: '"Ernest Gimson"'
@@ -1777,6 +1963,12 @@ index:
   title: '"埃希基"'
   name_original: '"Esigie"'
   language_original: '"Edo"'
+- slug: persons/etienne-kohlmann
+  type: persons
+  name_en: '"Étienne Kohlmann"'
+  title: '"艾蒂尔·科尔曼"'
+  name_original: '"Étienne Kohlmann"'
+  language_original: '"French"'
 - slug: persons/etienne-maurice-falconet
   type: persons
   name_en: '"Étienne-Maurice Falconet"'
@@ -1915,6 +2107,12 @@ index:
   title: '"斐迪南·冯·齐柏林"'
   name_original: '"Ferdinand von Zeppelin"'
   language_original: '"German"'
+- slug: persons/fernand-david
+  type: persons
+  name_en: '"Fernand David"'
+  title: '"费尔南达·戴维"'
+  name_original: '"Fernand David"'
+  language_original: '"French"'
 - slug: persons/fernand-leger
   type: persons
   name_en: '"Fernand Léger"'
@@ -1927,6 +2125,12 @@ index:
   title: '"F. H. 恩斯特·施耐德勒"'
   name_original: '"F. H. Ernst Schneider"'
   language_original: '"German"'
+- slug: persons/figoni
+  type: persons
+  name_en: '"Joseph Figoni"'
+  title: '"约瑟夫·菲戈尼"'
+  name_original: '"Joseph Figoni"'
+  language_original: '"French"'
 - slug: persons/filippo-tommaso-marinetti
   type: persons
   name_en: '"Filippo Tommaso Marinetti"'
@@ -1938,6 +2142,18 @@ index:
   name_en: '"Firmin Didot"'
   title: '"费明·迪多"'
   name_original: '"Firmin Didot"'
+  language_original: '"French"'
+- slug: persons/flaminio-bertoni
+  type: persons
+  name_en: '"Flaminio Bertoni"'
+  title: '"弗拉米尼奥·贝托尼"'
+  name_original: '"Flaminio Bertoni"'
+  language_original: '"Italian"'
+- slug: persons/florence-henri
+  type: persons
+  name_en: '"Florence Henri"'
+  title: '"弗洛伦斯·亨利"'
+  name_original: '"Florence Henri"'
   language_original: '"French"'
 - slug: persons/ford-maddox-brown
   type: persons
@@ -1975,6 +2191,12 @@ index:
   title: '"法兰西斯·巴罗"'
   name_original: '"Francis Barraud"'
   language_original: '"English"'
+- slug: persons/francis-bernard
+  type: persons
+  name_en: '"Francis Bernard"'
+  title: '"弗朗西斯·伯纳德"'
+  name_original: '"Francis Bernard"'
+  language_original: '"French"'
 - slug: persons/francis-i
   type: persons
   name_en: Francis I
@@ -1985,6 +2207,12 @@ index:
   type: persons
   name_en: '"Francis Jourdain"'
   title: '"弗朗西斯·乔代恩"'
+  name_original: '"Francis Jourdain"'
+  language_original: '"French"'
+- slug: persons/francis-jourdan
+  type: persons
+  name_en: '"Francis Jourdain"'
+  title: '"弗朗西斯·茹尔丹"'
   name_original: '"Francis Jourdain"'
   language_original: '"French"'
 - slug: persons/francis-newbery
@@ -2028,6 +2256,12 @@ index:
   name_en: '"François Didot"'
   title: '"弗朗西斯·迪多"'
   name_original: '"François Didot"'
+  language_original: '"French"'
+- slug: persons/francois-kollar
+  type: persons
+  name_en: '"François Kollar"'
+  title: '"弗朗索瓦·科勒"'
+  name_original: '"François Kollar"'
   language_original: '"French"'
 - slug: persons/frank-brangwyn
   type: persons
@@ -2257,6 +2491,12 @@ index:
   title: '"加布里埃尔·德西雷·拉夫丹"'
   name_original: '"Gabriel Désiré Laverdant"'
   language_original: '"French"'
+- slug: persons/gabriel-voisin
+  type: persons
+  name_en: '"Gabriel Voisin"'
+  title: '"夏布里埃·伏瓦辛"'
+  name_original: '"Gabriel Voisin"'
+  language_original: '"French"'
 - slug: persons/galena-and-olga-sisters
   type: persons
   name_en: '"Galena and Olga"'
@@ -2275,6 +2515,12 @@ index:
   title: '"莫罕达斯·甘地"'
   name_original: '"Mohandas Gandhi"'
   language_original: '"English"'
+- slug: persons/garcia-benito
+  type: persons
+  name_en: '"Edouard Garcia Benito"'
+  title: '"爱德华·加西亚·贝尼托"'
+  name_original: '"Edouard Garcia Benito"'
+  language_original: '"Spanish"'
 - slug: persons/geoffrey-de-havilland
   type: persons
   name_en: '"Geoffrey De Havilland"'
@@ -2305,6 +2551,12 @@ index:
   title: '"乔治·特朗普"'
   name_original: '"Georg Trump"'
   language_original: '"German"'
+- slug: persons/george-barbier
+  type: persons
+  name_en: '"George Barbier"'
+  title: '"乔治·巴比尔"'
+  name_original: '"George Barbier"'
+  language_original: '"French"'
 - slug: persons/george-birdwood
   type: persons
   name_en: '"George Birdwood"'
@@ -2359,6 +2611,12 @@ index:
   title: '"乔治·汉姆"'
   name_original: '"George Ham"'
   language_original: '"English"'
+- slug: persons/george-hamel
+  type: persons
+  name_en: '"George Hamel (Geo Ham)"'
+  title: '"乔治·哈默尔（乔·哈默）"'
+  name_original: '"George Hamel"'
+  language_original: '"French"'
 - slug: persons/george-hepplewhite
   type: persons
   name_en: '"George Hepplewhite"'
@@ -2383,6 +2641,12 @@ index:
   title: '"乔治·兰伯特"'
   name_original: '"George Lambert"'
   language_original: '"English"'
+- slug: persons/george-lepape
+  type: persons
+  name_en: '"George Lepape"'
+  title: '"乔治·勒帕普"'
+  name_original: '"George Lepape"'
+  language_original: '"French"'
 - slug: persons/george-niedecken
   type: persons
   name_en: '"George Niedecken"'
@@ -2437,6 +2701,12 @@ index:
   title: '"乔治·德·弗赫"'
   name_original: '"Georges de Feure"'
   language_original: '"Dutch"'
+- slug: persons/georges-djo-bourgeois
+  type: persons
+  name_en: '"Georges Djo-Bourgeois"'
+  title: '"乔治·波切-布尔乔亚"'
+  name_original: '"Georges Djo-Bourgeois"'
+  language_original: '"French"'
 - slug: persons/georges-edouard-desbarats
   type: persons
   name_en: '"Georges-Édouard Desbarats"'
@@ -2454,6 +2724,12 @@ index:
   name_en: '"Georges Lepape"'
   title: '"乔治斯·莱帕普"'
   name_original: '"Georges Lepape"'
+  language_original: '"French"'
+- slug: persons/georges-paulin
+  type: persons
+  name_en: '"Georges Paulin"'
+  title: '"乔治·波林"'
+  name_original: '"Georges Paulin"'
   language_original: '"French"'
 - slug: persons/georges-peignot
   type: persons
@@ -2719,6 +2995,12 @@ index:
   title: '"古斯塔夫·赫特"'
   name_original: '"Gustave Herter"'
   language_original: '"English"'
+- slug: persons/gustave-louis-jaulmes
+  type: persons
+  name_en: '"Gustave-Louis Jaulmes"'
+  title: '"古斯塔夫-路易斯·乔米斯"'
+  name_original: '"Gustave-Louis Jaulmes"'
+  language_original: '"French"'
 - slug: persons/gustave-serrurier-bovy
   type: persons
   name_en: '"Gustave Serrurier-Bovy"'
@@ -2731,6 +3013,12 @@ index:
   title: '"古斯塔夫·斯迪克里"'
   name_original: '"Gustave Stickley"'
   language_original: '"English"'
+- slug: persons/guy-arnoux
+  type: persons
+  name_en: '"Guy Arnoux"'
+  title: '"盖伊·阿诺克斯"'
+  name_original: '"Guy Arnoux"'
+  language_original: '"French"'
 - slug: persons/guyon-purchas
   type: persons
   name_en: '"Guyon Purchas"'
@@ -2875,11 +3163,29 @@ index:
   title: '"海因茨·富克斯"'
   name_original: '"Heinz Fuchs"'
   language_original: '"German"'
+- slug: persons/helene-henry
+  type: persons
+  name_en: '"Hélène Henry"'
+  title: '"海伦·亨利"'
+  name_original: '"Hélène Henry"'
+  language_original: '"French"'
+- slug: persons/henri-le-monnier
+  type: persons
+  name_en: '"Henri Le Monnier"'
+  title: '"亨利·勒·莫尼耶"'
+  name_original: '"Henri Le Monnier"'
+  language_original: '"French"'
 - slug: persons/henri-meunier
   type: persons
   name_en: '"Henri Meunier"'
   title: '"亨利·穆涅"'
   name_original: '"Henri Meunier"'
+  language_original: '"French"'
+- slug: persons/henri-pacon
+  type: persons
+  name_en: '"Henri Pacon"'
+  title: '"亨利·帕孔"'
+  name_original: '"Henri Pacon"'
   language_original: '"French"'
 - slug: persons/henri-pirenne
   type: persons
@@ -2887,6 +3193,18 @@ index:
   title: '"亨利·皮雷纳"'
   name_original: '"Henri Pirenne"'
   language_original: '"法语"'
+- slug: persons/henri-potez
+  type: persons
+  name_en: '"Henri Potez"'
+  title: '"亨利·波泰"'
+  name_original: '"Henri Potez"'
+  language_original: '"French"'
+- slug: persons/henri-thomas
+  type: persons
+  name_en: '"Henri Thomas"'
+  title: '"亨利·托马斯"'
+  name_original: '"Henri Thomas"'
+  language_original: '"French"'
 - slug: persons/henrique-fleuiss
   type: persons
   name_en: '"Henrique Fleuiss"'
@@ -2965,6 +3283,12 @@ index:
   title: '"赫伯特·霍恩"'
   name_original: '"Herbert Horne"'
   language_original: '"English"'
+- slug: persons/herbert-leupin
+  type: persons
+  name_en: '"Herbert Leupin"'
+  title: '"赫伯特·勒平"'
+  name_original: '"Herbert Leupin"'
+  language_original: '"Swiss"'
 - slug: persons/herbert-macnair
   type: persons
   name_en: '"Herbert MacNair"'
@@ -3097,6 +3421,12 @@ index:
   title: '"霍拉肖·格里诺"'
   name_original: '"Horatio Greenough"'
   language_original: '"English"'
+- slug: persons/horst-p-horst
+  type: persons
+  name_en: '"Horst P. Horst"'
+  title: '"霍斯特·P. 霍斯特"'
+  name_original: '"Horst P. Horst"'
+  language_original: '"German"'
 - slug: persons/howard-chandler-christy
   type: persons
   name_en: '"Howard Chandler Christy"'
@@ -3109,6 +3439,12 @@ index:
   title: '"霍华德·派尔"'
   name_original: '"Howard Pyle"'
   language_original: '"English"'
+- slug: persons/hoyningen-huene
+  type: persons
+  name_en: '"George Hoyningen-Huene"'
+  title: '"乔治·霍宁根-霍恩"'
+  name_original: '"George Hoyningen-Huene"'
+  language_original: '"Russian"'
 - slug: persons/hr-hopps
   type: persons
   name_en: '"H. R. Hopps"'
@@ -3180,6 +3516,12 @@ index:
   name_en: '"Igor Sikorsky"'
   title: '"伊戈尔·西科斯基"'
   name_original: '"Igor Sikorsky"'
+  language_original: '"Russian"'
+- slug: persons/ilia-zdanevich
+  type: persons
+  name_en: '"Ilia Zdanevich"'
+  title: '"伊利亚·扎达尼维奇"'
+  name_original: '"Ilia Zdanevich"'
   language_original: '"Russian"'
 - slug: persons/ilya-chashnik
   type: persons
@@ -3319,11 +3661,29 @@ index:
   title: '"雅各布·艾尔巴尔"'
   name_original: '"Jakob Erbar"'
   language_original: '"German"'
+- slug: persons/jacques-doucet
+  type: persons
+  name_en: '"Jacques Doucet"'
+  title: '"雅克·杜塞"'
+  name_original: '"Jacques Doucet"'
+  language_original: '"French"'
+- slug: persons/jacques-emile-ruhlmann
+  type: persons
+  name_en: '"Jacques-Émile Ruhlmann"'
+  title: '"雅克-埃米尔·鲁尔曼"'
+  name_original: '"Jacques-Émile Ruhlmann"'
+  language_original: '"French"'
 - slug: persons/jacques-gruber
   type: persons
   name_en: '"Jacques Gruber"'
   title: '"贾奎斯·古柏"'
   name_original: '"Jacques Gruber"'
+  language_original: '"French"'
+- slug: persons/jacques-nathan-garamond
+  type: persons
+  name_en: '"Jacques Nathan-Garamond"'
+  title: '"雅克·内森-加拉蒙"'
+  name_original: '"Jacques Nathan-Garamond"'
   language_original: '"French"'
 - slug: persons/jahangir
   type: persons
@@ -3463,12 +3823,42 @@ index:
   title: '"J. C. 雷恩德克"'
   name_original: '"J. C. Leyendecker"'
   language_original: '"English"'
+- slug: persons/jean-andreau
+  type: persons
+  name_en: '"Jean Andreau"'
+  title: '"让·安捷尔"'
+  name_original: '"Jean Andreau"'
+  language_original: '"French"'
 - slug: persons/jean-baptiste-colbert
   type: persons
   name_en: Jean-Baptiste Colbert
   title: 让-巴普蒂斯特·科博特（Jean-Baptiste Colbert）
   name_original: Jean-Baptiste Colbert
   language_original: French
+- slug: persons/jean-carlu
+  type: persons
+  name_en: '"Jean Carlu"'
+  title: '"让·卡吕"'
+  name_original: '"Jean Carlu"'
+  language_original: '"French"'
+- slug: persons/jean-dunand
+  type: persons
+  name_en: '"Jean Dunand"'
+  title: '"让·杜南"'
+  name_original: '"Jean Dunand"'
+  language_original: '"French"'
+- slug: persons/jean-dupas
+  type: persons
+  name_en: '"Jean Dupas"'
+  title: '"让·迪帕"'
+  name_original: '"Jean Dupas"'
+  language_original: '"French"'
+- slug: persons/jean-dylen
+  type: persons
+  name_en: '"Jean d''Ylen"'
+  title: '"让·迪兰"'
+  name_original: '"Jean d''Ylen"'
+  language_original: '"French"'
 - slug: persons/jean-gimpel
   type: persons
   name_en: '"Jean Gimpel"'
@@ -3481,17 +3871,47 @@ index:
   title: '"让－莱恩·杰罗姆"'
   name_original: '"Jean-Léon Gérôme"'
   language_original: '"French"'
+- slug: persons/jean-m-rothschild
+  type: persons
+  name_en: '"Jean-M. Rothschild"'
+  title: '"让·M. 罗思柴尔德"'
+  name_original: '"Jean-M. Rothschild"'
+  language_original: '"French"'
 - slug: persons/jean-metzinger
   type: persons
   name_en: '"Jean Metzinger"'
   title: '"让·梅青格尔"'
   name_original: '"Jean Metzinger"'
   language_original: '"French"'
+- slug: persons/jean-prouve
+  type: persons
+  name_en: '"Jean Prouvé"'
+  title: '"让·普鲁夫"'
+  name_original: '"Jean Prouvé"'
+  language_original: '"French"'
+- slug: persons/jean-puiforcat
+  type: persons
+  name_en: '"Jean Puiforcat"'
+  title: '"让·皮福尔卡"'
+  name_original: '"Jean Puiforcat"'
+  language_original: '"French"'
 - slug: persons/jean-talon
   type: persons
   name_en: '"Jean Talon"'
   title: '"让·泰龙"'
   name_original: '"Jean Talon"'
+  language_original: '"French"'
+- slug: persons/jean-victor-demay
+  type: persons
+  name_en: '"Jean-Victor Demay"'
+  title: '"让-维克多·德默尔"'
+  name_original: '"Jean-Victor Demay"'
+  language_original: '"French"'
+- slug: persons/jeanne-lanvin
+  type: persons
+  name_en: '"Jeanne Lanvin"'
+  title: '"让娜·朗文"'
+  name_original: '"Jeanne Lanvin"'
   language_original: '"French"'
 - slug: persons/jeffrey-spear
   type: persons
@@ -3661,6 +4081,12 @@ index:
   title: '"约翰·科顿·达纳"'
   name_original: '"John Cotton Dana"'
   language_original: '"English"'
+- slug: persons/john-dal-pias
+  type: persons
+  name_en: '"John Dal Piaz"'
+  title: '"约翰·达尔·皮亚斯"'
+  name_original: '"John Dal Piaz"'
+  language_original: '"French"'
 - slug: persons/john-dunlap
   type: persons
   name_en: '"John Dunlap"'
@@ -3997,6 +4423,12 @@ index:
   title: '"约瑟夫·惠特沃斯"'
   name_original: '"Joseph Whitworth"'
   language_original: '"English"'
+- slug: persons/josephine-beck
+  type: persons
+  name_en: '"Josephine Baker"'
+  title: '"约瑟芬·贝克"'
+  name_original: '"Josephine Baker"'
+  language_original: '"American"'
 - slug: persons/josiah-wedgwood
   type: persons
   name_en: '"Josiah Wedgwood"'
@@ -4015,6 +4447,12 @@ index:
   title: '"约瑟夫·里坡-罗奈"'
   name_original: '"József Rippl-Rónai"'
   language_original: '"Hungarian"'
+- slug: persons/jp-junot
+  type: persons
+  name_en: '"J. P. Junot"'
+  title: '"J. P. 朱诺"'
+  name_original: '"J. P. Junot"'
+  language_original: '"French"'
 - slug: persons/juan-cromberger
   type: persons
   name_en: '"Juan Cromberger"'
@@ -4044,6 +4482,18 @@ index:
   name_en: '"Jules Jean-Louis Forain"'
   title: '"朱尔斯·让·路易·福兰"'
   name_original: '"Jules Jean-Louis Forain"'
+  language_original: '"French"'
+- slug: persons/jules-louis-breton
+  type: persons
+  name_en: '"Jules-Louis Breton"'
+  title: '"朱勒斯-路易斯·布莱顿"'
+  name_original: '"Jules-Louis Breton"'
+  language_original: '"French"'
+- slug: persons/jules-salomon
+  type: persons
+  name_en: '"Jules Salomon"'
+  title: '"朱尔斯·萨洛蒙"'
+  name_original: '"Jules Salomon"'
   language_original: '"French"'
 - slug: persons/julia-meech-pekarik
   type: persons
@@ -4085,6 +4535,12 @@ index:
   type: persons
   name_en: '"Julius Meier-Graefe"'
   title: '"朱尔斯·麦耶-格拉非"'
+  name_original: '"Julius Meier-Graefe"'
+  language_original: '"German"'
+- slug: persons/julius-meyer-grave
+  type: persons
+  name_en: '"Julius Meier-Graefe"'
+  title: '"朱利叶斯·迈耶-格雷夫"'
   name_original: '"Julius Meier-Graefe"'
   language_original: '"German"'
 - slug: persons/jupp-wiertz
@@ -4333,11 +4789,23 @@ index:
   title: 莱昂·巴蒂斯塔·阿尔贝蒂（Leon Battista Alberti）
   name_original: Leon Battista Alberti
   language_original: Italian
+- slug: persons/leon-benigni
+  type: persons
+  name_en: '"Leon Benigni"'
+  title: '"列昂·贝尼尼"'
+  name_original: '"Leon Benigni"'
+  language_original: '"French"'
 - slug: persons/leon-de-laborde
   type: persons
   name_en: '"Léon de Laborde"'
   title: '"里奥·德·拉贝德"'
   name_original: '"Léon de Laborde"'
+  language_original: '"French"'
+- slug: persons/leon-serpollet
+  type: persons
+  name_en: '"Léon Serpollet"'
+  title: '"里昂·塞波莱"'
+  name_original: '"Léon Serpollet"'
   language_original: '"French"'
 - slug: persons/leonard-peskett
   type: persons
@@ -4357,6 +4825,18 @@ index:
   title: 李奥纳多·达·芬奇（Leonardo da Vinci）
   name_original: Leonardo da Vinci
   language_original: Italian
+- slug: persons/leonce-rosenberg
+  type: persons
+  name_en: '"Léonce Rosenberg"'
+  title: '"莱昂斯·罗斯伯格"'
+  name_original: '"Léonce Rosenberg"'
+  language_original: '"French"'
+- slug: persons/leonetto-cappiello
+  type: persons
+  name_en: '"Leonetto Cappiello"'
+  title: '"莱奥内托·卡皮耶罗"'
+  name_original: '"Leonetto Cappiello"'
+  language_original: '"Italian"'
 - slug: persons/leopoldo-metlicovitz
   type: persons
   name_en: '"Leopoldo Metlicovitz"'
@@ -4477,6 +4957,12 @@ index:
   title: '"诺斯克利夫勋爵"'
   name_original: '"Lord Northcliffe"'
   language_original: '"English"'
+- slug: persons/louis-aragon
+  type: persons
+  name_en: '"Louis Aragon"'
+  title: '"路易斯·阿拉贡"'
+  name_original: '"Louis Aragon"'
+  language_original: '"French"'
 - slug: persons/louis-bleriot
   type: persons
   name_en: '"Louis Blériot"'
@@ -4507,6 +4993,12 @@ index:
   title: '"路易斯·康福特·蒂芙尼"'
   name_original: '"Louis Comfort Tiffany"'
   language_original: '"English"'
+- slug: persons/louis-coroller
+  type: persons
+  name_en: '"Louis Coroller"'
+  title: '"路易斯·科罗莱"'
+  name_original: '"Louis Coroller"'
+  language_original: '"French"'
 - slug: persons/louis-leakey
   type: persons
   name_en: Louis Leakey
@@ -4537,6 +5029,12 @@ index:
   title: '"路易斯·雷马克斯"'
   name_original: '"Louis Raemaekers"'
   language_original: '"Dutch"'
+- slug: persons/louis-renault
+  type: persons
+  name_en: '"Louis Renault"'
+  title: '"路易斯·雷诺"'
+  name_original: '"Louis Renault"'
+  language_original: '"French"'
 - slug: persons/louis-rene-luce
   type: persons
   name_en: '"Louis René Luce"'
@@ -4549,12 +5047,24 @@ index:
   title: '"刘易斯·里德"'
   name_original: '"Louis Rhead"'
   language_original: '"English"'
+- slug: persons/louis-rigal
+  type: persons
+  name_en: '"Louis Rigal"'
+  title: '"路易斯·里加尔"'
+  name_original: '"Louis Rigal"'
+  language_original: '"French"'
 - slug: persons/louis-sparre
   type: persons
   name_en: '"Louis Sparre"'
   title: '"肯特·路易斯·斯派尔"'
   name_original: '"Louis Sparre"'
   language_original: '"Swedish"'
+- slug: persons/louis-sue
+  type: persons
+  name_en: '"Louis Süe"'
+  title: '"路易斯·苏"'
+  name_original: '"Louis Süe"'
+  language_original: '"French"'
 - slug: persons/louis-vauxcelles
   type: persons
   name_en: '"Louis Vauxcelles"'
@@ -4651,6 +5161,18 @@ index:
   title: '"巴里·司各特"'
   name_original: '"M. H. Baillie Scott"'
   language_original: '"English"'
+- slug: persons/madame-agnes
+  type: persons
+  name_en: '"Madame Agnès"'
+  title: '"艾格尼丝夫人"'
+  name_original: '"Madame Agnès"'
+  language_original: '"French"'
+- slug: persons/madeleine-vionnet
+  type: persons
+  name_en: '"Madeleine Vionnet"'
+  title: '"马德琳·维奥"'
+  name_original: '"Madeleine Vionnet"'
+  language_original: '"French"'
 - slug: persons/mahadev-govind-ranade
   type: persons
   name_en: '"Mahadev Govind Ranade"'
@@ -4729,6 +5251,12 @@ index:
   title: '"马克·赛甘"'
   name_original: '"Marc Seguin"'
   language_original: '"French"'
+- slug: persons/marcel-bloch
+  type: persons
+  name_en: '"Marcel Bloch"'
+  title: '"马塞尔·布洛克"'
+  name_original: '"Marcel Bloch"'
+  language_original: '"French"'
 - slug: persons/marcel-breuer
   type: persons
   name_en: '"Marcel Breuer"'
@@ -4741,12 +5269,36 @@ index:
   title: '"马塞尔·杜尚"'
   name_original: '"Marcel Duchamp"'
   language_original: '"French"'
+- slug: persons/marcel-genevriere
+  type: persons
+  name_en: '"Marcel Genévrière"'
+  title: '"马塞尔·桧林"'
+  name_original: '"Marcel Genévrière"'
+  language_original: '"French"'
+- slug: persons/marcel-jacno
+  type: persons
+  name_en: '"Marcel Jacno"'
+  title: '"马塞尔·贾诺"'
+  name_original: '"Marcel Jacno"'
+  language_original: '"French"'
 - slug: persons/marcel-janco
   type: persons
   name_en: '"Marcel Janco"'
   title: '"马塞尔·简科"'
   name_original: '"Marcel Janco"'
   language_original: '"Romanian"'
+- slug: persons/marcel-l-herbier
+  type: persons
+  name_en: '"Marcel L''Herbier"'
+  title: '"马切尔·赫比尔"'
+  name_original: '"Marcel L''Herbier"'
+  language_original: '"French"'
+- slug: persons/marcel-pourtout
+  type: persons
+  name_en: '"Marcel Pourtout"'
+  title: '"马塞尔·普尔图"'
+  name_original: '"Marcel Pourtout"'
+  language_original: '"French"'
 - slug: persons/marcello-dudovich
   type: persons
   name_en: '"Marcello Dudovich"'
@@ -4921,6 +5473,30 @@ index:
   title: '"莫德·豪·埃利奥特"'
   name_original: '"Maud Howe Elliott"'
   language_original: '"English"'
+- slug: persons/maurice-boutet-de-monvel
+  type: persons
+  name_en: '"Maurice Boutet de Monvel"'
+  title: '"毛里斯·布泰·德·蒙韦尔"'
+  name_original: '"Maurice Boutet de Monvel"'
+  language_original: '"French"'
+- slug: persons/maurice-dufrene
+  type: persons
+  name_en: '"Maurice Dufrène"'
+  title: '"毛里斯·杜弗莱纳"'
+  name_original: '"Maurice Dufrène"'
+  language_original: '"French"'
+- slug: persons/maurice-marinot
+  type: persons
+  name_en: '"Maurice Marinot"'
+  title: '"毛里斯·马力诺"'
+  name_original: '"Maurice Marinot"'
+  language_original: '"French"'
+- slug: persons/maurice-matet
+  type: persons
+  name_en: '"Maurice Matet"'
+  title: '"毛里斯·玛泰特"'
+  name_original: '"Maurice Matet"'
+  language_original: '"French"'
 - slug: persons/max-bittrof
   type: persons
   name_en: '"Max Bittrof"'
@@ -4951,6 +5527,12 @@ index:
   title: '"马克斯菲尔德·帕里什"'
   name_original: '"Maxfield Parrish"'
   language_original: '"English"'
+- slug: persons/maximilian-vox
+  type: persons
+  name_en: '"Maximilian Vox"'
+  title: '"马西米兰·沃克斯"'
+  name_original: '"Maximilian Vox"'
+  language_original: '"German"'
 - slug: persons/may-morris
   type: persons
   name_en: '"May Morris"'
@@ -4963,6 +5545,12 @@ index:
   title: '"E. 麦克奈特·考夫"'
   name_original: '"E. McKnight Kauffer"'
   language_original: '"English"'
+- slug: persons/mehemed-fehmy-agha
+  type: persons
+  name_en: '"Mehemed Fehmy Agha"'
+  title: '"穆罕默德·费迈·阿迦"'
+  name_original: '"Mehemed Fehmy Agha"'
+  language_original: '"Turkish"'
 - slug: persons/mehmed-ii
   type: persons
   name_en: Mehmed II
@@ -5059,6 +5647,12 @@ index:
   title: '"米尔扎·迈赫迪·汗"'
   name_original: '"Mirza Mehdi Khan"'
   language_original: '"Persian"'
+- slug: persons/mistinguett
+  type: persons
+  name_en: '"Mistinguett"'
+  title: '"蜜丝婷瑰"'
+  name_original: '"Mistinguett"'
+  language_original: '"French"'
 - slug: persons/mitchell-schwarzer
   type: persons
   name_en: '"Mitchell Schwarzer"'
@@ -5449,11 +6043,35 @@ index:
   title: '"保罗·塞尚"'
   name_original: '"Paul Cézanne"'
   language_original: '"French"'
+- slug: persons/paul-colin
+  type: persons
+  name_en: '"Paul Colin"'
+  title: '"保罗·柯林"'
+  name_original: '"Paul Colin"'
+  language_original: '"French"'
+- slug: persons/paul-dermee
+  type: persons
+  name_en: '"Paul Dermée"'
+  title: '"保罗·德尔梅"'
+  name_original: '"Paul Dermée"'
+  language_original: '"French"'
 - slug: persons/paul-doumer
   type: persons
   name_en: '"Paul Doumer"'
   title: '"保罗·杜梅"'
   name_original: '"Paul Doumer"'
+  language_original: '"French"'
+- slug: persons/paul-eluard
+  type: persons
+  name_en: '"Paul Éluard"'
+  title: '"波勒·艾吕雅"'
+  name_original: '"Paul Éluard"'
+  language_original: '"French"'
+- slug: persons/paul-follot
+  type: persons
+  name_en: '"Paul Follot"'
+  title: '"保罗·福洛"'
+  name_original: '"Paul Follot"'
   language_original: '"French"'
 - slug: persons/paul-gauguin
   type: persons
@@ -5521,11 +6139,23 @@ index:
   title: '"保罗·泰尔施"'
   name_original: '"Paul Thiersch"'
   language_original: '"German"'
+- slug: persons/paul-vera
+  type: persons
+  name_en: '"Paul Véra"'
+  title: '"保罗·维拉"'
+  name_original: '"Paul Véra"'
+  language_original: '"French"'
 - slug: persons/paul-verlaine
   type: persons
   name_en: '"Paul Verlaine"'
   title: '"保罗·魏尔伦"'
   name_original: '"Paul Verlaine"'
+  language_original: '"French"'
+- slug: persons/paulette-bernege
+  type: persons
+  name_en: '"Paulette Bernège"'
+  title: '"波莱特·博尼格"'
+  name_original: '"Paulette Bernège"'
   language_original: '"French"'
 - slug: persons/pavel-janak
   type: persons
@@ -5605,6 +6235,18 @@ index:
   title: 菲利普·格朗让（Philippe Grandjean）
   name_original: Philippe Grandjean
   language_original: French
+- slug: persons/philippe-petit
+  type: persons
+  name_en: '"Philippe Petit"'
+  title: '"菲利普·佩蒂特"'
+  name_original: '"Philippe Petit"'
+  language_original: '"French"'
+- slug: persons/philippe-soupault
+  type: persons
+  name_en: '"Philippe Soupault"'
+  title: '"菲利普·苏波特"'
+  name_original: '"Philippe Soupault"'
+  language_original: '"French"'
 - slug: persons/philon
   type: persons
   name_en: '"Philon of Byzantium"'
@@ -5617,11 +6259,53 @@ index:
   title: '"皮埃尔·阿尔伯特－比罗特"'
   name_original: '"Pierre Albert-Birot"'
   language_original: '"French"'
+- slug: persons/pierre-boucher
+  type: persons
+  name_en: '"Pierre Boucher"'
+  title: '"皮埃尔·布歇"'
+  name_original: '"Pierre Boucher"'
+  language_original: '"French"'
+- slug: persons/pierre-chareau
+  type: persons
+  name_en: '"Pierre Chareau"'
+  title: '"皮埃尔·夏罗"'
+  name_original: '"Pierre Chareau"'
+  language_original: '"French"'
 - slug: persons/pierre-didot
   type: persons
   name_en: '"Pierre Didot"'
   title: '"皮埃尔·莱内·迪多"'
   name_original: '"Pierre Didot"'
+  language_original: '"French"'
+- slug: persons/pierre-fix-masseau
+  type: persons
+  name_en: '"Pierre Fix-Masseau"'
+  title: '"皮埃尔·菲克斯-马尔索"'
+  name_original: '"Pierre Fix-Masseau"'
+  language_original: '"French"'
+- slug: persons/pierre-jeanneret
+  type: persons
+  name_en: '"Pierre Jeanneret"'
+  title: '"皮埃尔·纳雷"'
+  name_original: '"Pierre Jeanneret"'
+  language_original: '"French"'
+- slug: persons/pierre-jules-boulanger
+  type: persons
+  name_en: '"Pierre-Jules Boulanger"'
+  title: '"皮埃尔·朱尔斯·博兰格尔"'
+  name_original: '"Pierre-Jules Boulanger"'
+  language_original: '"French"'
+- slug: persons/pierre-legrain
+  type: persons
+  name_en: '"Pierre Legrain"'
+  title: '"皮埃尔·勒格林"'
+  name_original: '"Pierre Legrain"'
+  language_original: '"French"'
+- slug: persons/pierre-patout
+  type: persons
+  name_en: '"Pierre Patout"'
+  title: '"皮埃尔·帕图"'
+  name_original: '"Pierre Patout"'
   language_original: '"French"'
 - slug: persons/pierre-simon-fournier
   type: persons
@@ -5749,6 +6433,12 @@ index:
   title: '"兰塞姆·奥茨"'
   name_original: '"Ransom Olds"'
   language_original: '"English"'
+- slug: persons/raoul-dautry
+  type: persons
+  name_en: '"Raoul Dautry"'
+  title: '"拉乌尔·多特里"'
+  name_original: '"Raoul Dautry"'
+  language_original: '"French"'
 - slug: persons/raoul-hausmann
   type: persons
   name_en: '"Raoul Hausmann"'
@@ -5767,12 +6457,60 @@ index:
   title: '"雷蒙德·索尼耶"'
   name_original: '"Raymond Saulnier"'
   language_original: '"French"'
+- slug: persons/raymond-savignac
+  type: persons
+  name_en: '"Raymond Savignac"'
+  title: '"雷蒙德·萨维那"'
+  name_original: '"Raymond Savignac"'
+  language_original: '"French"'
 - slug: persons/rebecca-stone-miller
   type: persons
   name_en: '"Rebecca Stone Miller"'
   title: '"瑞贝卡·斯通·米勒"'
   name_original: '"Rebecca Stone Miller"'
   language_original: '"English"'
+- slug: persons/rene-bouche
+  type: persons
+  name_en: '"René Bouché"'
+  title: '"雷内·鲍奇"'
+  name_original: '"René Bouché"'
+  language_original: '"French"'
+- slug: persons/rene-bouet-willaumez
+  type: persons
+  name_en: '"René Bouét-Willaumez"'
+  title: '"雷内·布埃-维劳米斯"'
+  name_original: '"René Bouét-Willaumez"'
+  language_original: '"French"'
+- slug: persons/rene-dorand
+  type: persons
+  name_en: '"René Dorand"'
+  title: '"雷内·多朗"'
+  name_original: '"René Dorand"'
+  language_original: '"French"'
+- slug: persons/rene-guillere
+  type: persons
+  name_en: '"René Guillere"'
+  title: '"雷内·吉列尔"'
+  name_original: '"René Guillere"'
+  language_original: '"French"'
+- slug: persons/rene-herbst
+  type: persons
+  name_en: '"René Herbst"'
+  title: '"雷内·赫比斯特"'
+  name_original: '"René Herbst"'
+  language_original: '"French"'
+- slug: persons/rene-joubert
+  type: persons
+  name_en: '"René Joubert"'
+  title: '"雷内·朱伯特"'
+  name_original: '"René Joubert"'
+  language_original: '"French"'
+- slug: persons/rene-zuber
+  type: persons
+  name_en: '"René Zuber"'
+  title: '"雷内·朱伯"'
+  name_original: '"René Zuber"'
+  language_original: '"French"'
 - slug: persons/richard-arkwright
   type: persons
   name_en: '"Richard Arkwright"'
@@ -5881,6 +6619,12 @@ index:
   title: '"罗伯特·格罗斯泰斯特"'
   name_original: '"Robert Grosseteste"'
   language_original: '"英语"'
+- slug: persons/robert-mallet-stevens
+  type: persons
+  name_en: '"Robert Mallet-Stevens"'
+  title: '"罗伯特·马莱特-史提文斯"'
+  name_original: '"Robert Mallet-Stevens"'
+  language_original: '"French"'
 - slug: persons/robert-michel
   type: persons
   name_en: '"Robert Michel"'
@@ -5911,11 +6655,23 @@ index:
   title: '"罗杰·弗莱"'
   name_original: '"Roger Fry"'
   language_original: '"English"'
+- slug: persons/roger-henri-expert
+  type: persons
+  name_en: '"Roger-Henri Expert"'
+  title: '"罗杰-亨利·艾斯珀特"'
+  name_original: '"Roger-Henri Expert"'
+  language_original: '"French"'
 - slug: persons/roger-marx
   type: persons
   name_en: '"Roger Marx"'
   title: '"罗杰·马克思"'
   name_original: '"Roger Marx"'
+  language_original: '"French"'
+- slug: persons/roger-parry
+  type: persons
+  name_en: '"Roger Parry"'
+  title: '"罗杰·帕瑞"'
+  name_original: '"Roger Parry"'
   language_original: '"French"'
 - slug: persons/ross-winans
   type: persons
@@ -6211,6 +6967,12 @@ index:
   title: '"索尼娅·德劳内"'
   name_original: '"Sonia Delaunay-Terk"'
   language_original: '"French"'
+- slug: persons/sophie-taeuber-arp
+  type: persons
+  name_en: '"Sophie Taeuber-Arp"'
+  title: '"索菲·陶伯-阿尔普"'
+  name_original: '"Sophie Taeuber-Arp"'
+  language_original: '"German"'
 - slug: persons/st-john-hornsby
   type: persons
   name_en: '"C. H. St. John Hornby"'
@@ -6265,6 +7027,12 @@ index:
   title: '"史蒂芬·戴"'
   name_original: '"Stephen Day"'
   language_original: '"English"'
+- slug: persons/sugawara-seizo
+  type: persons
+  name_en: '"Sugawara Seizo"'
+  title: '"菅原精造"'
+  name_original: '"Sugawara Seizo"'
+  language_original: '"Japanese"'
 - slug: persons/suleiman-the-magnificent
   type: persons
   name_en: Suleiman the Magnificent
@@ -6295,6 +7063,12 @@ index:
   title: '"苏珊·康普顿"'
   name_original: '"Susan Compton"'
   language_original: '"English"'
+- slug: persons/suzanne-talbot
+  type: persons
+  name_en: '"Madame Suzanne Talbot"'
+  title: '"苏珊娜·塔尔博特夫人"'
+  name_original: '"Madame Suzanne Talbot"'
+  language_original: '"French"'
 - slug: persons/suzuki-harunobu
   type: persons
   name_en: '"Suzuki Harunobu"'
@@ -6619,6 +7393,12 @@ index:
   title: '"韦利米尔·赫列勃尼科夫"'
   name_original: '"Velimir Khlebnikov"'
   language_original: '"Russian"'
+- slug: persons/vera-mukhina
+  type: persons
+  name_en: '"Vera Mukhina"'
+  title: '"薇拉·穆欣娜"'
+  name_original: '"Vera Mukhina"'
+  language_original: '"Russian"'
 - slug: persons/vicente-garcia-torres
   type: persons
   name_en: '"Vicente García Torres"'
@@ -6727,6 +7507,12 @@ index:
   title: '"弗拉基米尔·塔特林"'
   name_original: '"Vladimir Tatlin"'
   language_original: '"Russian"'
+- slug: persons/vladimir-yourkevitch
+  type: persons
+  name_en: '"Vladimir Yourkevitch"'
+  title: '"弗拉迪米尔·亚克维奇"'
+  name_original: '"Vladimir Yourkevitch"'
+  language_original: '"Russian"'
 - slug: persons/vlastislav-hofman
   type: persons
   name_en: '"Vlastislav Hofman"'
@@ -6799,6 +7585,12 @@ index:
   title: '"威廉·理查德·莱斯比"'
   name_original: '"William Richard Lethaby"'
   language_original: '"English"'
+- slug: persons/waldemar-george
+  type: persons
+  name_en: '"Waldemar George"'
+  title: '"瓦德玛·乔治"'
+  name_original: '"Waldemar George"'
+  language_original: '"French"'
 - slug: persons/walter-brudi
   type: persons
   name_en: '"Walter Brudi"'
@@ -7297,6 +8089,12 @@ index:
   title: '"广告的建造者"'
   name_original: '"Constructors of Advertising"'
   language_original: '"Russian"'
+- slug: terms/african-form-reception
+  type: terms
+  name_en: '"Appropriation of African Forms"'
+  title: '"非洲形式的挪用"'
+  name_original: '"réception des formes africaines"'
+  language_original: '"French"'
 - slug: terms/african-household-craft
   type: terms
   name_en: '"African Household Craft"'
@@ -7453,6 +8251,18 @@ index:
   title: '"艺术界的植物学家"'
   name_original: '"art-botanist"'
   language_original: ''
+- slug: terms/art-deco-naming
+  type: terms
+  name_en: '"The Later Naming of Art Deco"'
+  title: '"「装饰艺术」的后置命名"'
+  name_original: '"nomination tardive"'
+  language_original: '"French"'
+- slug: terms/art-deco
+  type: terms
+  name_en: '"Art Deco"'
+  title: '"装饰艺术（Art Deco）"'
+  name_original: '"Art déco"'
+  language_original: '"French"'
 - slug: terms/art-director
   type: terms
   name_en: '"art director"'
@@ -7566,6 +8376,12 @@ index:
   name_en: '"Avant-garde"'
   title: '"先锋派"'
   name_original: '"avant-garde"'
+  language_original: '"French"'
+- slug: terms/axonometric-view
+  type: terms
+  name_en: '"Axonometric View"'
+  title: '"轴测视图"'
+  name_original: '"axonométrie"'
   language_original: '"French"'
 - slug: terms/bacchus
   type: terms
@@ -8293,6 +9109,18 @@ index:
   title: 大汶口文化
   name_original: Dawenkou
   language_original: ''
+- slug: terms/de-stijl-movement
+  type: terms
+  name_en: '"De Stijl"'
+  title: '"风格派"'
+  name_original: '"De Stijl"'
+  language_original: '"Dutch"'
+- slug: terms/de-stijl-objective-laws
+  type: terms
+  name_en: '"The De Stijl Call for Objective Laws"'
+  title: '"风格派的「客观法则」宣言"'
+  name_original: '"lois objectives"'
+  language_original: '"Dutch"'
 - slug: terms/decorative-arts-legitimacy
   type: terms
   name_en: '"Legitimation of the Decorative Arts"'
@@ -8491,6 +9319,12 @@ index:
   title: '"珠江三角洲外销瓷"'
   name_original: '"Export porcelain of the Pearl River Delta"'
   language_original: '"English"'
+- slug: terms/exposition-1925-verdict
+  type: terms
+  name_en: '"The Modernity Rule and Its Failure"'
+  title: '"1925 年博览会的「现代性」约定与失效"'
+  name_original: '"règle de modernité"'
+  language_original: '"French"'
 - slug: terms/expressionism
   type: terms
   name_en: '"Expressionism"'
@@ -8515,6 +9349,12 @@ index:
   title: '"故障保险系统"'
   name_original: '"fail-safe"'
   language_original: ''
+- slug: terms/fashion-illustration
+  type: terms
+  name_en: '"Fashion Illustration"'
+  title: '"时装插画"'
+  name_original: '"Illustration de mode"'
+  language_original: '"French"'
 - slug: terms/fat-face
   type: terms
   name_en: '"Fat Face"'
@@ -8563,6 +9403,12 @@ index:
   title: '"五种设计者类型"'
   name_original: '"five types of designer"'
   language_original: ''
+- slug: terms/flexible-furniture
+  type: terms
+  name_en: '"Flexible Furniture"'
+  title: '"灵活家具"'
+  name_original: '"mobilier flexible"'
+  language_original: '"French"'
 - slug: terms/fluitschip
   type: terms
   name_en: Fluitschip
@@ -8599,11 +9445,29 @@ index:
   title: '"德文尖角体"'
   name_original: '"Fraktur"'
   language_original: ''
+- slug: terms/french-colonial-empire
+  type: terms
+  name_en: '"French Colonial Empire"'
+  title: '"法兰西殖民帝国"'
+  name_original: '"Empire colonial français"'
+  language_original: '"French"'
+- slug: terms/french-luxury-policy
+  type: terms
+  name_en: '"The Luxury Policy"'
+  title: '"奢侈品国策"'
+  name_original: '"politique du luxe"'
+  language_original: '"French"'
 - slug: terms/french-road-signage
   type: terms
   name_en: '"French Road Signage"'
   title: '"法国的道路标识系统"'
   name_original: '"French road signage"'
+  language_original: '"French"'
+- slug: terms/french-trademark-tradition
+  type: terms
+  name_en: '"French Figurative Trademark"'
+  title: '"法国的人物／动物商标传统"'
+  name_original: '"Marque figurative française"'
   language_original: '"French"'
 - slug: terms/front-organization
   type: terms
@@ -9337,6 +10201,18 @@ index:
   title: '"光瓷"'
   name_original: '"lustreware"'
   language_original: ''
+- slug: terms/luxury-liner-interior
+  type: terms
+  name_en: '"Total Modern Liner Interior"'
+  title: '"豪华邮轮的「整体现代室内」"'
+  name_original: '"Intérieur moderniste intégral"'
+  language_original: '"French"'
+- slug: terms/machine-aesthetics
+  type: terms
+  name_en: '"Machine Aesthetics"'
+  title: '"机器美学"'
+  name_original: '"esthétique de la machine"'
+  language_original: '"French"'
 - slug: terms/makers-of-things
   type: terms
   name_en: '"makers of things"'
@@ -9841,6 +10717,12 @@ index:
   title: 甲骨文
   name_original: 甲骨文
   language_original: ''
+- slug: terms/ordinary-frenchman
+  type: terms
+  name_en: '"The Ordinary Frenchman"'
+  title: '"「普通法国人」"'
+  name_original: '"Français moyen"'
+  language_original: '"French"'
 - slug: terms/ordinator
   type: terms
   name_en: '"ordinator"'
@@ -10015,6 +10897,12 @@ index:
   title: '"1790 年专利法"'
   name_original: '"Patent Act of 1790"'
   language_original: ''
+- slug: terms/pavilion-confrontation
+  type: terms
+  name_en: '"Pavilion Confrontation"'
+  title: '"展厅对峙"'
+  name_original: '"Confrontation des pavillons"'
+  language_original: '"French"'
 - slug: terms/penny-farthing
   type: terms
   name_en: '"penny farthing"'
@@ -10057,6 +10945,12 @@ index:
   title: '"语音诗"'
   name_original: '"phonetisches Gedicht"'
   language_original: '"German"'
+- slug: terms/photo-reportage-france
+  type: terms
+  name_en: '"Photo-Reportage in France"'
+  title: '"法国的图片报道"'
+  name_original: '"Grand reportage photographique"'
+  language_original: '"French"'
 - slug: terms/photo-reportage
   type: terms
   name_en: '"Photo-Reportage"'
@@ -10069,6 +10963,12 @@ index:
   title: '"摄影取代绘画"'
   name_original: '"Foto statt Zeichnung"'
   language_original: '"German"'
+- slug: terms/photography-replaces-illustration
+  type: terms
+  name_en: '"Photography Replaces Illustration"'
+  title: '"摄影取代插图"'
+  name_original: '"Passage à la photographie"'
+  language_original: '"French"'
 - slug: terms/photomontage
   type: terms
   name_en: '"Photomontage"'
@@ -10141,6 +11041,12 @@ index:
   title: '"瓷器"'
   name_original: '"porcelain"'
   language_original: ''
+- slug: terms/poster-language
+  type: terms
+  name_en: '"Fragmentary Poster Language"'
+  title: '"片段拼合的海报语言"'
+  name_original: '"Langage fragmentaire de l''affiche"'
+  language_original: '"French"'
 - slug: terms/poster-typography
   type: terms
   name_en: '"poster typography"'
@@ -10231,6 +11137,12 @@ index:
   title: '"铂尔曼式车厢"'
   name_original: '"Pullman car"'
   language_original: '"English"'
+- slug: terms/purism
+  type: terms
+  name_en: '"Purism"'
+  title: '"纯粹主义"'
+  name_original: '"Purisme"'
+  language_original: '"French"'
 - slug: terms/puritanism
   type: terms
   name_en: '"Puritans"'
@@ -10339,6 +11251,12 @@ index:
   title: 楷书
   name_original: 楷书
   language_original: ''
+- slug: terms/return-to-order
+  type: terms
+  name_en: '"Return to Order"'
+  title: '"回归秩序"'
+  name_original: '"retour à l''ordre"'
+  language_original: '"French"'
 - slug: terms/risorgimento
   type: terms
   name_en: '"Risorgimento"'
@@ -10675,6 +11593,12 @@ index:
   title: 小篆
   name_original: 小篆
   language_original: ''
+- slug: terms/sochaux-rockets
+  type: terms
+  name_en: '"Sochaux Rockets"'
+  title: '"「索肖火箭」系列"'
+  name_original: '"Fuseaux Sochaux"'
+  language_original: '"French"'
 - slug: terms/song-iron-industry
   type: terms
   name_en: '"Song iron industry"'
@@ -10711,6 +11635,12 @@ index:
   title: '"家电的标准化问题"'
   name_original: '"Standardization of appliances"'
   language_original: '"English"'
+- slug: terms/standardized-beauty
+  type: terms
+  name_en: '"Standardized Production of Beauty"'
+  title: '"「美的造型的标准化制造方式」"'
+  name_original: '"standardisierte Schönheit"'
+  language_original: '"German"'
 - slug: terms/standardized-furniture
   type: terms
   name_en: '"Standardized furniture"'
@@ -10747,6 +11677,12 @@ index:
   title: '"蒸汽机车"'
   name_original: '"steam locomotive"'
   language_original: ''
+- slug: terms/steel-tube-furniture
+  type: terms
+  name_en: '"Steel-Tube Furniture"'
+  title: '"钢管家具"'
+  name_original: '"mobilier en tubulaire"'
+  language_original: '"French"'
 - slug: terms/stereotype-plate
   type: terms
   name_en: '"stereotype plate"'
@@ -11011,6 +11947,12 @@ index:
   title: '"托斯卡纳体"'
   name_original: '"Tuscan"'
   language_original: ''
+- slug: terms/type-furniture
+  type: terms
+  name_en: '"Type Furniture"'
+  title: '"「目标-型」家具"'
+  name_original: '"meuble-type"'
+  language_original: '"French"'
 - slug: terms/types-poetiques
   type: terms
   name_en: '"Types Poétiques"'
@@ -11419,12 +12361,24 @@ index:
   title: '"《妇女馆的艺术与工艺》"'
   name_original: '"Art and Handicraft in the Women''s Building"'
   language_original: '"English"'
+- slug: publications/art-gout-beaute
+  type: publications
+  name_en: '"Art, Goût, Beauté"'
+  title: '"《艺术、品味、美》"'
+  name_original: '"Art, Goût, Beauté"'
+  language_original: '"French"'
 - slug: publications/arts-and-crafts-magazine
   type: publications
   name_en: '"Arts and Crafts"'
   title: '"《工艺美术》"'
   name_original: '"Arts and Crafts"'
   language_original: '"English"'
+- slug: publications/arts-et-metiers-graphiques
+  type: publications
+  name_en: '"Arts et Métiers Graphiques"'
+  title: '"《工艺美术图形》"'
+  name_original: '"Arts et Métiers Graphiques"'
+  language_original: '"French"'
 - slug: publications/australian-journal
   type: publications
   name_en: '"Australian Journal"'
@@ -11695,6 +12649,12 @@ index:
   title: '"《隐藏的力量》"'
   name_original: '"De Stille Kracht"'
   language_original: '"Dutch"'
+- slug: publications/decorative-art-of-today
+  type: publications
+  name_en: '"L''Art décoratif d''aujourd''hui"'
+  title: '"《今日装饰艺术》"'
+  name_original: '"L''Art décoratif d''aujourd''hui"'
+  language_original: '"French"'
 - slug: publications/dekorative-kunst
   type: publications
   name_en: '"Dekorative Kunst"'
@@ -11851,6 +12811,12 @@ index:
   title: '"《论艺术和自然界的秘密以及论魔法荒诞的信》"'
   name_original: '"Epistola de Secretis Operibus Artis et Naturae, et de Nullitate Magiae"'
   language_original: '"拉丁语"'
+- slug: publications/esprit-nouveau-paper
+  type: publications
+  name_en: '"L''Esprit Nouveau"'
+  title: '"《新精神》"'
+  name_original: '"L''Esprit Nouveau"'
+  language_original: '"French"'
 - slug: publications/essai-dune-nouvelle-typographie
   type: publications
   name_en: '"Essai d''une Nouvelle Typographie"'
@@ -11869,6 +12835,12 @@ index:
   title: '"《飞影阁画报》"'
   name_original: '"飛影閣畫報"'
   language_original: '"Chinese"'
+- slug: publications/femme-chic
+  type: publications
+  name_en: '"Femme Chic"'
+  title: '"《时尚女人》"'
+  name_original: '"Femme Chic"'
+  language_original: '"French"'
 - slug: publications/fors-clavigera
   type: publications
   name_en: '"Fors Clavigera"'
@@ -12193,6 +13165,12 @@ index:
   title: '"《尹兰德印刷》"'
   name_original: '"The Inland Printer"'
   language_original: '"English"'
+- slug: publications/jardin-des-modes
+  type: publications
+  name_en: '"Jardin des Modes"'
+  title: '"《时尚花园》"'
+  name_original: '"Jardin des Modes"'
+  language_original: '"French"'
 - slug: publications/jedermann-sein-eigner-fussball
   type: publications
   name_en: '"Jedermann sein eigner Fussball"'
@@ -12361,6 +13339,12 @@ index:
   title: '"《现代艺术》"'
   name_original: '"L''Arte Moderne"'
   language_original: '"French"'
+- slug: publications/le-coeur-a-barbe
+  type: publications
+  name_en: '"Le Cœur à barbe"'
+  title: '"《带刺的心灵》"'
+  name_original: '"Le Cœur à barbe"'
+  language_original: '"French"'
 - slug: publications/le-deblaiement-dart
   type: publications
   name_en: '"Le Déblaiement d''Art"'
@@ -12409,6 +13393,12 @@ index:
   title: '"《利平科特》"'
   name_original: '"Lippincott''s"'
   language_original: '"English"'
+- slug: publications/litterature
+  type: publications
+  name_en: '"Littérature"'
+  title: '"《文学》"'
+  name_original: '"Littérature"'
+  language_original: '"French"'
 - slug: publications/london-gazette-1666
   type: publications
   name_en: London Gazette
@@ -12721,6 +13711,12 @@ index:
   title: '"《关于它》"'
   name_original: '"Pro Eto"'
   language_original: '"Russian"'
+- slug: publications/profit-and-loss
+  type: publications
+  name_en: '"Profit and Loss"'
+  title: '"《利润与损失》"'
+  name_original: '"Profit and Loss"'
+  language_original: '"French"'
 - slug: publications/psychology-of-advertising
   type: publications
   name_en: '"The Psychology of Advertising"'
@@ -13111,6 +14107,12 @@ index:
   title: '"《黄书》"'
   name_original: '"The Yellow Book"'
   language_original: '"English"'
+- slug: publications/tolmer-layout-book
+  type: publications
+  name_en: '"Theory and Practice of Layout"'
+  title: '"《布局的理论与实践》"'
+  name_original: '"Theory and Practice of Layout"'
+  language_original: '"English"'
 - slug: publications/topographie-der-typographie
   type: publications
   name_en: '"Topography of Typography"'
@@ -13122,6 +14124,12 @@ index:
   name_en: '"Tour du Monde"'
   title: '"《世界旅行》"'
   name_original: '"Tour du Monde"'
+  language_original: '"French"'
+- slug: publications/towards-a-new-architecture
+  type: publications
+  name_en: '"Vers une architecture"'
+  title: '"《走向新建筑》"'
+  name_original: '"Vers une architecture"'
   language_original: '"French"'
 - slug: publications/true-principles-of-pointed-or-christian-architecture
   type: publications
@@ -13189,12 +14197,24 @@ index:
   title: '"维吉尔三部作品（巴斯克维尔版）"'
   name_original: '"Bucolica, Georgica, et Aeneis"'
   language_original: '"Latin"'
+- slug: publications/vogue
+  type: publications
+  name_en: '"Vogue"'
+  title: '"《时尚》（Vogue）"'
+  name_original: '"Vogue"'
+  language_original: '"French"'
 - slug: publications/volne-smeri
   type: publications
   name_en: '"Volné Směry"'
   title: '"《自由趋势》"'
   name_original: '"Volné Směry"'
   language_original: '"Czech"'
+- slug: publications/vu
+  type: publications
+  name_en: '"Vu"'
+  title: '"《Vu》"'
+  name_original: '"Vu"'
+  language_original: '"French"'
 - slug: publications/way-marks
   type: publications
   name_en: '"Way-Marks"'
@@ -13207,6 +14227,12 @@ index:
   title: '"《国富论》"'
   name_original: '"The Wealth of Nations"'
   language_original: '"English"'
+- slug: publications/wendingen
+  type: publications
+  name_en: '"Wendingen"'
+  title: '"《曲折》"'
+  name_original: '"Wendingen"'
+  language_original: '"Dutch"'
 - slug: publications/wissenschaft-industrie-und-kunst
   type: publications
   name_en: '"Wissenschaft, Industrie und Kunst"'
@@ -13279,6 +14305,12 @@ index:
   title: '"「莨苕」壁纸"'
   name_original: '"Acanthus"'
   language_original: '"English"'
+- slug: works/acier
+  type: works
+  name_en: '"Acier"'
+  title: '"「钢铁」体"'
+  name_original: '"Acier"'
+  language_original: '"French"'
 - slug: works/acts-and-epistles-1564
   type: works
   name_en: '"Acts and Epistles of the Apostles"'
@@ -13393,6 +14425,12 @@ index:
   title: '"安德鲁课桌"'
   name_original: '"Andrews school desk"'
   language_original: '"English"'
+- slug: works/angkor-replica
+  type: works
+  name_en: '"Angkor Wat Replica"'
+  title: '"吴哥窟复制品"'
+  name_original: '"Reconstitution d''Angkor Vat"'
+  language_original: '"French"'
 - slug: works/anis-del-mono-poster
   type: works
   name_en: '"Anis del Mono Poster"'
@@ -13441,6 +14479,12 @@ index:
   title: '"阿基塔尼亚号"'
   name_original: '"RMS Aquitania"'
   language_original: '"English"'
+- slug: works/architecture-plates-1922
+  type: works
+  name_en: '"Architecture Plates, 1922"'
+  title: '"1922 年建筑版画集"'
+  name_original: '"recueil de gravures"'
+  language_original: '"French"'
 - slug: works/armstrong-breech-loading-field-gun
   type: works
   name_en: '"Armstrong breech-loading field gun"'
@@ -13453,6 +14497,12 @@ index:
   title: '"箭领男士"'
   name_original: '"Arrow Collar Man"'
   language_original: '"English"'
+- slug: works/artist-house-de-stijl
+  type: works
+  name_en: '"Maison d''Artiste"'
+  title: '"「艺术家之家」模型"'
+  name_original: '"Maison d''artiste"'
+  language_original: '"French"'
 - slug: works/arzberg-1382
   type: works
   name_en: '"Arzberg 1382 tableware"'
@@ -13495,6 +14545,18 @@ index:
   title: 雅典三排桨座战船浮雕（前400年）
   name_original: Athenian trireme (relief)
   language_original: English（图注用语）
+- slug: works/aubette-great-hall
+  type: works
+  name_en: '"The Aubette Grande Salle"'
+  title: '"黎明宫大会议室壁画"'
+  name_original: '"Grande salle de l''Aubette"'
+  language_original: '"French"'
+- slug: works/aubette
+  type: works
+  name_en: '"Aubette"'
+  title: '"黎明宫咖啡厅"'
+  name_original: '"Aubette"'
+  language_original: '"French"'
 - slug: works/austin-seven
   type: works
   name_en: '"Austin Seven"'
@@ -13519,6 +14581,12 @@ index:
   title: '"《雷丁监狱之歌》（黑克尔插图本）"'
   name_original: '"The Ballad of Reading Gaol"'
   language_original: '"English"'
+- slug: works/banjo
+  type: works
+  name_en: '"Banjo"'
+  title: '"「班卓琴」体"'
+  name_original: '"Banjo"'
+  language_original: '"French"'
 - slug: works/barcelona-chair
   type: works
   name_en: '"Barcelona chair"'
@@ -13639,6 +14707,12 @@ index:
   title: '"《BIF & ZF + 18：同时性和抒情化学》"'
   name_original: '"BIF & ZF + 18: Simultaneità e Chimismi Lirici"'
   language_original: '"Italian"'
+- slug: works/bifur
+  type: works
+  name_en: '"Bifur"'
+  title: '"「毕弗」体"'
+  name_original: '"Bifur"'
+  language_original: '"French"'
 - slug: works/big-bertha
   type: works
   name_en: '"Big Bertha"'
@@ -13831,6 +14905,12 @@ index:
   title: '"艾尔·加扎利的城堡水钟"'
   name_original: '"castle clock of al-Jazari"'
   language_original: '"阿拉伯语"'
+- slug: works/caudron-g3
+  type: works
+  name_en: '"Caudron G3"'
+  title: '"科德龙 G3"'
+  name_original: '"Caudron G3"'
+  language_original: '"French"'
 - slug: works/cellini-salt-cellar-1540-1543
   type: works
   name_en: Cellini Salt Cellar
@@ -13891,6 +14971,24 @@ index:
   title: '"《马戏团》"'
   name_original: '"The Circus"'
   language_original: '"Russian"'
+- slug: works/citroen-2cv
+  type: works
+  name_en: '"Citroën 2CV"'
+  title: '"雪铁龙 2CV（「两匹马力」）"'
+  name_original: '"Citroën 2CV"'
+  language_original: '"French"'
+- slug: works/citroen-type-a
+  type: works
+  name_en: '"Citroën Type A"'
+  title: '"雪铁龙 A 型车"'
+  name_original: '"Citroën Type A"'
+  language_original: '"French"'
+- slug: works/citroen-type-c
+  type: works
+  name_en: '"Citroën Type C (5CV)"'
+  title: '"雪铁龙 C 型车（5CV）"'
+  name_original: '"Citroën Type C"'
+  language_original: '"French"'
 - slug: works/cizhou-pillow-northern-song
   type: works
   name_en: '"Cizhou ware pillow"'
@@ -13945,6 +15043,12 @@ index:
   title: '"《构成主义》宣言"'
   name_original: '"Constructivism"'
   language_original: '"Russian"'
+- slug: works/contemporary-city
+  type: works
+  name_en: '"La Ville Contemporaine"'
+  title: '"「当代城市」规划"'
+  name_original: '"La Ville Contemporaine"'
+  language_original: '"French"'
 - slug: works/corliss-steam-engine
   type: works
   name_en: '"Corliss steam engine"'
@@ -14083,6 +15187,12 @@ index:
   title: '"奥利维蒂 MI 海报（但丁）"'
   name_original: '"Dante Olivetti poster"'
   language_original: '"Italian"'
+- slug: works/darl-mat
+  type: works
+  name_en: '"Darl''Mat"'
+  title: '"「达尔马特」运动轿车"'
+  name_original: '"Darl''Mat"'
+  language_original: '"French"'
 - slug: works/darmstadt-palace
   type: works
   name_en: '"Darmstadt Palace Interior"'
@@ -14101,6 +15211,12 @@ index:
   title: '"德·迪翁的蒸汽马车（1881）"'
   name_original: '"De Dion steam carriage"'
   language_original: '"French"'
+- slug: works/de-stijl-alphabet
+  type: works
+  name_en: '"The De Stijl Alphabet"'
+  title: '"风格派直线字体与「黎明宫」标识"'
+  name_original: '"De Stijl-letter"'
+  language_original: '"Dutch"'
 - slug: works/death-of-tarelkin-set
   type: works
   name_en: '"The Death of Tarelkin Set"'
@@ -14113,12 +15229,24 @@ index:
   title: '"《朱克》海报"'
   name_original: '"Zucker, Plakat"'
   language_original: '"German"'
+- slug: works/delaunay-car-advert
+  type: works
+  name_en: '"Delaunay''s Car Advertisement"'
+  title: '"德劳内的汽车广告（1925）"'
+  name_original: '"publicité automobile Delaunay"'
+  language_original: '"French"'
 - slug: works/delftsche-slaolie-poster
   type: works
   name_en: '"Delftsche Slaolie Poster"'
   title: '"代尔夫特色拉油海报"'
   name_original: '"Delftsche Slaolie"'
   language_original: '"Dutch"'
+- slug: works/demay-colonial-poster
+  type: works
+  name_en: '"Colonial Exposition Poster, 1931"'
+  title: '"1931 年国际殖民地展海报"'
+  name_original: '"Affiche de l''Exposition coloniale"'
+  language_original: '"French"'
 - slug: works/deni-league-poster
   type: works
   name_en: '"Deni League of Nations Poster"'
@@ -14167,6 +15295,12 @@ index:
   title: '"《睡梦中的男孩》"'
   name_original: '"Die Träumenden Knaben"'
   language_original: '"German"'
+- slug: works/disarmament-poster
+  type: works
+  name_en: '"Pour le Désarmement"'
+  title: '"《为了国家裁军》"'
+  name_original: '"Pour le désarmement"'
+  language_original: '"French"'
 - slug: works/dissolution-of-cities
   type: works
   name_en: '"The Dissolution of Cities"'
@@ -14227,6 +15361,24 @@ index:
   title: '"德雷瑟电镀茶具"'
   name_original: '"electroplated tea service"'
   language_original: '"English"'
+- slug: works/dubonnet-logo
+  type: works
+  name_en: '"Dubonnet Man"'
+  title: '"杜本内开胃酒的小胡子男人"'
+  name_original: '"Dubonnet"'
+  language_original: '"French"'
+- slug: works/dunand-eggshell-vase
+  type: works
+  name_en: '"Eggshell Lacquer Vase"'
+  title: '"蛋壳漆艺花瓶"'
+  name_original: '"vase en coquilles d''œuf"'
+  language_original: '"French"'
+- slug: works/dunand-smoking-room
+  type: works
+  name_en: '"The Black Lacquer Smoking Room"'
+  title: '"黑色漆艺吸烟室"'
+  name_original: '"fumoir en laque noire"'
+  language_original: '"French"'
 - slug: works/dunedin-ship
   type: works
   name_en: '"Dunedin (ship)"'
@@ -14251,6 +15403,12 @@ index:
   title: '"杜里埃机动车（1893）"'
   name_original: '"Duryea motor wagon"'
   language_original: '"English"'
+- slug: works/e-1027
+  type: works
+  name_en: '"E-1027, Roquebrune"'
+  title: '"洛克布鲁娜海边别墅（E-1027）"'
+  name_original: '"E-1027"'
+  language_original: '"French"'
 - slug: works/earth-in-turmoil-set
   type: works
   name_en: '"The Earth in Turmoil Set"'
@@ -14293,6 +15451,18 @@ index:
   title: '"阿曼诺克斯相机"'
   name_original: '"Ermanox"'
   language_original: '"German"'
+- slug: works/etat-241-101
+  type: works
+  name_en: '"241-101 Etat Locomotive"'
+  title: '"241-101 Etat 蒸汽机车"'
+  name_original: '"241-101 Etat"'
+  language_original: '"French"'
+- slug: works/etoile-du-nord-poster
+  type: works
+  name_en: '"Étoile du Nord Poster"'
+  title: '"《北部之星》海报"'
+  name_original: '"Étoile du Nord"'
+  language_original: '"French"'
 - slug: works/evenlode-chintz
   type: works
   name_en: '"Evenlode"'
@@ -14407,6 +15577,12 @@ index:
   title: '"富兰克林哥特风"'
   name_original: '"Franklin Gothic"'
   language_original: '"English"'
+- slug: works/french-embassy-1925
+  type: works
+  name_en: '"The French Embassy Pavilion, 1925"'
+  title: '"「法国大使馆」展厅"'
+  name_original: '"Pavillon de l''Ambassade Française"'
+  language_original: '"French"'
 - slug: works/fruit-dish-and-glass
   type: works
   name_en: '"Fruit Dish and Glass"'
@@ -14467,6 +15643,12 @@ index:
   title: '"《源氏物语》"'
   name_original: '"源氏物语"'
   language_original: '"Chinese"'
+- slug: works/german-pavilion-1937
+  type: works
+  name_en: '"German Pavilion, 1937"'
+  title: '"1937 年德国展厅"'
+  name_original: '"Deutscher Pavillon"'
+  language_original: '"German"'
 - slug: works/gibson-girl
   type: works
   name_en: '"Gibson Girl"'
@@ -14521,6 +15703,18 @@ index:
   title: '"《小道消息》海报"'
   name_original: '"Gossip"'
   language_original: '"Russian"'
+- slug: works/gray-bed-boat
+  type: works
+  name_en: '"The Bed-Boat Sofa"'
+  title: '"「床船」沙发"'
+  name_original: '"canapé pirogue"'
+  language_original: '"French"'
+- slug: works/gray-lacquer-screen
+  type: works
+  name_en: '"Gray''s Lacquer Screen, 1914"'
+  title: '"漆艺屏风（格雷，1914）"'
+  name_original: '"paravent en laque"'
+  language_original: '"French"'
 - slug: works/graziers-meat-export-trademark
   type: works
   name_en: '"Graziers Meat Export Co. Trademark"'
@@ -14575,6 +15769,12 @@ index:
   title: '"格罗兹反战公文包"'
   name_original: '"Anti-Kriegs-Mappe"'
   language_original: '"German"'
+- slug: works/groult-sharkskin-commode
+  type: works
+  name_en: '"Sharkskin Commode"'
+  title: '"鲨鱼皮五斗橱"'
+  name_original: '"commode en peau de requin"'
+  language_original: '"French"'
 - slug: works/gundestrup-cauldron
   type: works
   name_en: '"Gundestrup Cauldron"'
@@ -14599,6 +15799,12 @@ index:
   title: '"瓜廖尔大门"'
   name_original: '"Gwalior Gateway"'
   language_original: '"English"'
+- slug: works/gyroplane
+  type: works
+  name_en: '"Gyroplane"'
+  title: '"旋翼机"'
+  name_original: '"Gyroplane"'
+  language_original: '"French"'
 - slug: works/had-gadya
   type: works
   name_en: '"Had Gadya"'
@@ -14719,6 +15925,18 @@ index:
   title: '"圣杯挂毯组"'
   name_original: '"Holy Grail tapestries"'
   language_original: '"English"'
+- slug: works/horizon-book
+  type: works
+  name_en: '"Horizons"'
+  title: '"《地平线》"'
+  name_original: '"Horizons"'
+  language_original: '"English"'
+- slug: works/hotel-du-collectionneur
+  type: works
+  name_en: '"Hôtel du Collectionneur"'
+  title: '"收藏家之家"'
+  name_original: '"Hôtel du Collectionneur"'
+  language_original: '"French"'
 - slug: works/houses-of-parliament
   type: works
   name_en: '"Houses of Parliament"'
@@ -14767,6 +15985,12 @@ index:
   title: '"《雨》"'
   name_original: '"Il Pleut"'
   language_original: '"French"'
+- slug: works/ile-de-france
+  type: works
+  name_en: '"SS Île de France"'
+  title: '"「法兰西」号"'
+  name_original: '"Île de France"'
+  language_original: '"French"'
 - slug: works/in-the-evening-lying-on-her-bed
   type: works
   name_en: '"In the Evening, Lying on Her Bed, She Reread the Letter from Her Artilleryman at the Front"'
@@ -14791,12 +16015,24 @@ index:
   title: '"《印度的工业艺术》"'
   name_original: '"The Industrial Arts of India"'
   language_original: '"English"'
+- slug: works/inhumaine-set
+  type: works
+  name_en: '"L''Inhumaine Set Design"'
+  title: '"《无情的女人》电影布景"'
+  name_original: '"L''Inhumaine"'
+  language_original: '"French"'
 - slug: works/inkunabula-font
   type: works
   name_en: '"Inkunabula"'
   title: '"威尼斯字体"'
   name_original: '"Inkunabula"'
   language_original: '"Italian"'
+- slug: works/intransigeant-poster
+  type: works
+  name_en: '"L''Intransigeant Poster"'
+  title: '"《不妥协者》海报"'
+  name_original: '"L''Intransigeant"'
+  language_original: '"French"'
 - slug: works/ise-monogatari-1608
   type: works
   name_en: '"Ise monogatari (Saga-bon edition)"'
@@ -14869,6 +16105,12 @@ index:
   title: '"查士丁尼门楣铭文"'
   name_original: '"Inscription on the Lintel of Justinian"'
   language_original: '"英语"'
+- slug: works/juvaquatre
+  type: works
+  name_en: '"Renault Juvaquatre"'
+  title: '"雷诺 Juvaquatre"'
+  name_original: '"Renault Juvaquatre"'
+  language_original: '"French"'
 - slug: works/kabel-font
   type: works
   name_en: '"Kabel"'
@@ -14910,6 +16152,12 @@ index:
   name_en: '"Karl Arnold Cartoon"'
   title: '"卡尔·阿诺德的椅子漫画"'
   name_original: '"Karl Arnold cartoon"'
+  language_original: '"German"'
+- slug: works/kdf-wagen
+  type: works
+  name_en: '"KdF-Wagen"'
+  title: '"大众 KdF 轿车（「国民车」）"'
+  name_original: '"KdF-Wagen"'
   language_original: '"German"'
 - slug: works/keep-these-off-the-usa
   type: works
@@ -15205,12 +16453,24 @@ index:
   title: '"马克穆多雕花椅"'
   name_original: '"carved chair"'
   language_original: '"English"'
+- slug: works/madelios-catalogue
+  type: works
+  name_en: '"Madelios Catalogue Cover"'
+  title: '"「马迪里奥斯」目录封面"'
+  name_original: '"Madelios"'
+  language_original: '"French"'
 - slug: works/magnanimous-cuckold-set
   type: works
   name_en: '"The Magnanimous Cuckold Set"'
   title: '"《慷慨的乌龟》舞台装置"'
   name_original: '"The Magnanimous Cuckold"'
   language_original: '"Russian"'
+- slug: works/maison-citrohan
+  type: works
+  name_en: '"Maison Citrohan"'
+  title: '"雪铁龙住宅"'
+  name_original: '"Maison Citrohan"'
+  language_original: '"French"'
 - slug: works/maison-cubiste-ch18
   type: works
   name_en: '"Maison Cubiste"'
@@ -15307,6 +16567,12 @@ index:
   title: '"机械鹰"'
   name_original: '"mechanical eagle"'
   language_original: '"法语"'
+- slug: works/mechanical-marie
+  type: works
+  name_en: '"La Marie Mécanique"'
+  title: '"「机械玛丽」标志"'
+  name_original: '"La Marie Mécanique"'
+  language_original: '"French"'
 - slug: works/mechanical-shears
   type: works
   name_en: '"Mechanical Sheep Shears"'
@@ -15337,6 +16603,18 @@ index:
   title: '"金属工作室灯具系列"'
   name_original: '"Leuchten der Metallwerkstatt"'
   language_original: '"German"'
+- slug: works/michelin-baby-chair
+  type: works
+  name_en: '"The Bibendum Chair"'
+  title: '"「米其林宝宝」座椅"'
+  name_original: '"fauteuil Bibendum"'
+  language_original: '"French"'
+- slug: works/michelin-man
+  type: works
+  name_en: '"Michelin Man (Bibendum)"'
+  title: '"米其林人"'
+  name_original: '"Bibendum"'
+  language_original: '"French"'
 - slug: works/ming-armchair-1550-1600
   type: works
   name_en: '"Ming armchair"'
@@ -15355,6 +16633,12 @@ index:
   title: '"T 型车"'
   name_original: '"Model T"'
   language_original: '"English"'
+- slug: works/monasix
+  type: works
+  name_en: '"Renault Monasix"'
+  title: '"雷诺 Monasix"'
+  name_original: '"Renault Monasix"'
+  language_original: '"French"'
 - slug: works/monotype
   type: works
   name_en: '"Monotype"'
@@ -15403,6 +16687,12 @@ index:
   title: '"《红磨坊》海报"'
   name_original: '"Moulin Rouge"'
   language_original: '"French"'
+- slug: works/mouvement-et-divertissement
+  type: works
+  name_en: '"Sports et Divertissements"'
+  title: '"《运动和娱乐》珍藏本插图"'
+  name_original: '"Sports et Divertissements"'
+  language_original: '"French"'
 - slug: works/mr10-chair
   type: works
   name_en: '"MR10 cantilever chair"'
@@ -15439,6 +16729,12 @@ index:
   title: '"「黑人」字体"'
   name_original: '"Negro"'
   language_original: '"German"'
+- slug: works/nervastella
+  type: works
+  name_en: '"Renault Nervastella"'
+  title: '"雷诺 Nervastella"'
+  name_original: '"Renault Nervastella"'
+  language_original: '"French"'
 - slug: works/neuland
   type: works
   name_en: '"Neuland"'
@@ -15469,6 +16765,24 @@ index:
   title: '"《香味》（Noa Noa）"'
   name_original: '"Noa Noa"'
   language_original: '"Tahitian"'
+- slug: works/nord-express-poster
+  type: works
+  name_en: '"Nord Express Poster"'
+  title: '"《北线快车》海报"'
+  name_original: '"Nord Express"'
+  language_original: '"French"'
+- slug: works/normandie-main-salon
+  type: works
+  name_en: '"Normandie Main Salon and Dining Room"'
+  title: '"「诺曼底」号主沙龙与晚宴厅"'
+  name_original: '"Grand Salon du Normandie"'
+  language_original: '"French"'
+- slug: works/normandie
+  type: works
+  name_en: '"SS Normandie"'
+  title: '"「诺曼底」号"'
+  name_original: '"SS Normandie"'
+  language_original: '"French"'
 - slug: works/nude-descending-a-staircase
   type: works
   name_en: '"Nude Descending a Staircase"'
@@ -15481,6 +16795,18 @@ index:
   title: '"悉尼市政厅「澳洲」彩窗"'
   name_original: '"Oceania Window, Sydney Town Hall"'
   language_original: '"English"'
+- slug: works/odeon-poster
+  type: works
+  name_en: '"Odéon Poster"'
+  title: '"奥迪恩唱片海报"'
+  name_original: '"Odéon"'
+  language_original: '"French"'
+- slug: works/oiseau-bleu-poster
+  type: works
+  name_en: '"L''Oiseau Bleu Poster"'
+  title: '"《蓝鸟》海报"'
+  name_original: '"L''Oiseau Bleu"'
+  language_original: '"French"'
 - slug: works/old-fashioned-love
   type: works
   name_en: '"Old-Fashioned Love"'
@@ -15547,6 +16873,12 @@ index:
   title: '"儿童房小地毯"'
   name_original: '"Kinderzimmer-Teppich"'
   language_original: '"German"'
+- slug: works/pacon-stations
+  type: works
+  name_en: '"Pacon Stations and Railway Workers'' Housing"'
+  title: '"帕孔的火车站与铁路工人住宅"'
+  name_original: '"Gares et logements de cheminots"'
+  language_original: '"French"'
 - slug: works/palais-garnier
   type: works
   name_en: '"Palais Garnier"'
@@ -15583,6 +16915,12 @@ index:
   title: '"巴黎地铁入口"'
   name_original: '"Entrées du Métro parisien"'
   language_original: '"French"'
+- slug: works/paris-voisin-plan
+  type: works
+  name_en: '"Plan Voisin"'
+  title: '"巴黎伏瓦辛规划"'
+  name_original: '"Plan Voisin"'
+  language_original: '"French"'
 - slug: works/parliament-poster-campaign
   type: works
   name_en: '"The 1919 Parliamentary Poster Campaign"'
@@ -15595,6 +16933,12 @@ index:
   title: '"帕特农神庙"'
   name_original: '"Parthenon"'
   language_original: '"古希腊语"'
+- slug: works/pavillon-esprit-nouveau
+  type: works
+  name_en: '"Pavillon de l''Esprit Nouveau"'
+  title: '"新精神馆"'
+  name_original: '"Pavillon de l''Esprit Nouveau"'
+  language_original: '"French"'
 - slug: works/peacock-feather-chintz
   type: works
   name_en: '"peacock feather chintz"'
@@ -15625,12 +16969,48 @@ index:
   title: '"《别在混乱中扼死新生的自由》"'
   name_original: '"Do not strangle the newborn freedom"'
   language_original: '"English"'
+- slug: works/peignot-typeface
+  type: works
+  name_en: '"Peignot"'
+  title: '"「佩尼奥」体"'
+  name_original: '"Peignot"'
+  language_original: '"French"'
+- slug: works/perriand-chaise-longue
+  type: works
+  name_en: '"Chaise Longue 1928"'
+  title: '"1928 年躺椅"'
+  name_original: '"chaise longue"'
+  language_original: '"French"'
 - slug: works/perrycroft-house
   type: works
   name_en: '"Perrycroft House"'
   title: '"佩里克罗夫特屋"'
   name_original: '"Perrycroft House"'
   language_original: '"English"'
+- slug: works/pessac-workers-housing
+  type: works
+  name_en: '"Cité Frugès, Pessac"'
+  title: '"佩萨克工人住宅"'
+  name_original: '"Cité Frugès"'
+  language_original: '"French"'
+- slug: works/peugeot-402
+  type: works
+  name_en: '"Peugeot 402"'
+  title: '"标致 402"'
+  name_original: '"Peugeot 402"'
+  language_original: '"French"'
+- slug: works/peugeot-bebe
+  type: works
+  name_en: '"Peugeot Bébé"'
+  title: '"标致「宝贝」"'
+  name_original: '"Bébé Peugeot"'
+  language_original: '"French"'
+- slug: works/peugeot-eclipse-401
+  type: works
+  name_en: '"Peugeot Eclipse 401"'
+  title: '"标致「日食 401」"'
+  name_original: '"Peugeot 401 Éclipse"'
+  language_original: '"French"'
 - slug: works/piglets
   type: works
   name_en: '"Piglets"'
@@ -15661,6 +17041,12 @@ index:
   title: '"波特兰花瓶"'
   name_original: '"Portland Vase"'
   language_original: '"英语"'
+- slug: works/potez-661
+  type: works
+  name_en: '"Potez 661"'
+  title: '"波泰 661"'
+  name_original: '"Potez 661"'
+  language_original: '"French"'
 - slug: works/poulain-trade-card
   type: works
   name_en: '"Poulain Trade Card"'
@@ -15679,6 +17065,12 @@ index:
   title: '"普里斯特火柴海报"'
   name_original: '"Priester match poster"'
   language_original: '"German"'
+- slug: works/printing-games
+  type: works
+  name_en: '"Les Jeux de l''Imprimerie"'
+  title: '"「印刷娱乐」样本书系列"'
+  name_original: '"Les Jeux de l''imprimerie"'
+  language_original: '"French"'
 - slug: works/prisma
   type: works
   name_en: '"Prisma"'
@@ -15715,6 +17107,12 @@ index:
   title: 《韵文圣诗》（约1480）
   name_original: ''
   language_original: ''
+- slug: works/puiforcat-tea-set
+  type: works
+  name_en: '"Puiforcat Silver Tea Service"'
+  title: '"皮福尔卡银质茶具"'
+  name_original: '"service à thé en argent"'
+  language_original: '"French"'
 - slug: works/pullman-dining-car
   type: works
   name_en: '"Pullman Dining Car Delmonico"'
@@ -15799,6 +17197,18 @@ index:
   title: '"雷明顿 2 号"'
   name_original: '"Remington No. 2"'
   language_original: '"English"'
+- slug: works/renault-4cv
+  type: works
+  name_en: '"Renault 4CV"'
+  title: '"雷诺 4CV"'
+  name_original: '"Renault 4CV"'
+  language_original: '"French"'
+- slug: works/renault-nn
+  type: works
+  name_en: '"Renault NN"'
+  title: '"雷诺 NN"'
+  name_original: '"Renault NN"'
+  language_original: '"French"'
 - slug: works/riemerschmid-chair-1899
   type: works
   name_en: '"Riemerschmid Chair, 1899"'
@@ -15883,6 +17293,12 @@ index:
   title: '"朗特里可可海报"'
   name_original: '"Rowntree Cocoa poster"'
   language_original: '"English"'
+- slug: works/ruhlmann-chariot-cabinet
+  type: works
+  name_en: '"Chariot Cabinet"'
+  title: '"战车橱柜"'
+  name_original: '"meuble à hauteur d''appui au char"'
+  language_original: '"French"'
 - slug: works/ruttan-car-ventilation
   type: works
   name_en: '"Ruttan Car Ventilation"'
@@ -15907,12 +17323,24 @@ index:
   title: '"S-5 型飞机"'
   name_original: '"S-5"'
   language_original: '"Russian"'
+- slug: works/sae4
+  type: works
+  name_en: '"SAE4"'
+  title: '"SAE4 两座飞机"'
+  name_original: '"SAE4"'
+  language_original: '"French"'
 - slug: works/sagrada-familia
   type: works
   name_en: '"Sagrada Família"'
   title: '"圣家族大教堂"'
   name_original: '"Catedral de la Sagrada Família"'
   language_original: '"Catalan"'
+- slug: works/saint-raphael-posters
+  type: works
+  name_en: '"Saint-Raphaël Posters"'
+  title: '"圣·拉斐尔奎宁水系列海报"'
+  name_original: '"Saint-Raphaël"'
+  language_original: '"French"'
 - slug: works/sam-uncles-ranch-poster
   type: works
   name_en: '"Uncle Sam''s Ranch"'
@@ -16021,6 +17449,12 @@ index:
   title: '"写作球"'
   name_original: '"Skrivekugle"'
   language_original: '"Danish"'
+- slug: works/smiling-cow
+  type: works
+  name_en: '"La Vache qui Rit"'
+  title: '"「微笑奶牛」商标"'
+  name_original: '"La Vache qui rit"'
+  language_original: '"French"'
 - slug: works/smolensk-recruit-poster
   type: works
   name_en: '"What Have You Done for the Front?"'
@@ -16045,6 +17479,12 @@ index:
   title: '"索普维斯骆驼"'
   name_original: '"Sopwith Camel"'
   language_original: '"English"'
+- slug: works/soviet-pavilion-1937
+  type: works
+  name_en: '"Soviet Pavilion, 1937"'
+  title: '"1937 年苏联展厅"'
+  name_original: '"Pavillon soviétique"'
+  language_original: '"Russian"'
 - slug: works/speakers-tribunes-cover
   type: works
   name_en: '"Speakers'' Tribunes"'
@@ -16063,6 +17503,12 @@ index:
   title: '"木刻字体样本"'
   name_original: '"Specimens of Wood Type"'
   language_original: '"English"'
+- slug: works/sphinx
+  type: works
+  name_en: '"Sphinx"'
+  title: '"「斯芬克斯」体"'
+  name_original: '"Sphinx"'
+  language_original: '"French"'
 - slug: works/spindle-back-chair
   type: works
   name_en: '"spindle-back chair"'
@@ -16141,6 +17587,12 @@ index:
   title: '"苏比亚科体"'
   name_original: '"Subiaco"'
   language_original: '"English"'
+- slug: works/sue-mare-screen
+  type: works
+  name_en: '"Süe & Mare Folding Screen"'
+  title: '"苏与米尔的屏风"'
+  name_original: '"paravent Süe et Mare"'
+  language_original: '"French"'
 - slug: works/suleiman-tughra-16th-century
   type: works
   name_en: Tughra of Suleiman
@@ -16183,6 +17635,12 @@ index:
   title: '"泰姬陵"'
   name_original: '"Taj Mahal"'
   language_original: '"Persian"'
+- slug: works/talbot-apartment
+  type: works
+  name_en: '"The Talbot Apartment"'
+  title: '"塔尔博特公寓室内"'
+  name_original: '"appartement Talbot"'
+  language_original: '"French"'
 - slug: works/tango-with-cows
   type: works
   name_en: '"Tango with Cows"'
@@ -16327,6 +17785,12 @@ index:
   title: '"托腾住宅"'
   name_original: '"Törten-Siedlung"'
   language_original: '"German"'
+- slug: works/traction-avant
+  type: works
+  name_en: '"Citroën 7 (Traction Avant)"'
+  title: '"雪铁龙 7 型车（「开路先锋」）"'
+  name_original: '"Traction Avant"'
+  language_original: '"French"'
 - slug: works/tree-frog
   type: works
   name_en: '"Tree Frog (Laubfrosch)"'
@@ -16489,6 +17953,12 @@ index:
   title: '"维也纳城市铁路车站"'
   name_original: '"Wiener Stadtbahn"'
   language_original: '"German"'
+- slug: works/villa-savoye
+  type: works
+  name_en: '"Villa Savoye"'
+  title: '"萨伏耶别墅"'
+  name_original: '"Villa Savoye"'
+  language_original: '"French"'
 - slug: works/villard-portfolio
   type: works
   name_en: '"Portfolio of Villard de Honnecourt"'
@@ -16555,12 +18025,30 @@ index:
   title: '"维斯哥特字体"'
   name_original: '"Weiss-Fraktur"'
   language_original: '"German"'
+- slug: works/werkbund-apartment-house
+  type: works
+  name_en: '"The Ten-Storey Apartment Hotel"'
+  title: '"十层酒店公寓展馆"'
+  name_original: '"Wohnhotel"'
+  language_original: '"German"'
 - slug: works/werkbund-poster-1911
   type: works
   name_en: '"Werkbund Exhibition Poster 1911"'
   title: '"制造联盟展览海报（1911）"'
   name_original: '"Werkbund exhibition poster 1911"'
   language_original: '"German"'
+- slug: works/west-african-pavilion
+  type: works
+  name_en: '"West African Pavilion"'
+  title: '"西非展厅"'
+  name_original: '"Pavillon de l''Afrique-Occidentale française"'
+  language_original: '"French"'
+- slug: works/whale-salt
+  type: works
+  name_en: '"Whale Salt Trademark"'
+  title: '"「鲸鱼盐」商标"'
+  name_original: '"Sel de la baleine"'
+  language_original: '"French"'
 - slug: works/whippet-tank
   type: works
   name_en: '"Whippet tank"'
@@ -16603,6 +18091,12 @@ index:
   title: '"伍顿秘书办公桌"'
   name_original: '"Wooton secretary desk"'
   language_original: '"English"'
+- slug: works/worker-and-kolkhoz-woman
+  type: works
+  name_en: '"Worker and Kolkhoz Woman"'
+  title: '"《工人和集体农场的女孩》"'
+  name_original: '"Рабочий и колхозница"'
+  language_original: '"Russian"'
 - slug: works/worker-club-model
   type: works
   name_en: '"Worker''s Club Model"'
@@ -16789,6 +18283,12 @@ index:
   title: '"艺术与手工艺展览协会"'
   name_original: '"The Arts and Crafts Exhibition Society"'
   language_original: '"English"'
+- slug: institutions/arts-francais-company
+  type: institutions
+  name_en: '"Compagnie des Arts Français"'
+  title: '"法国艺术品公司"'
+  name_original: '"Compagnie des Arts Français"'
+  language_original: '"French"'
 - slug: institutions/asante-kingdom
   type: institutions
   name_en: '"Asante kingdom"'
@@ -16837,6 +18337,12 @@ index:
   title: '"美国文字创建公司（ATF）"'
   name_original: '"American Type Founders"'
   language_original: '"English"'
+- slug: institutions/athelia
+  type: institutions
+  name_en: '"Athélia"'
+  title: '"「阿瑟利亚」工作室"'
+  name_original: '"Athélia"'
+  language_original: '"French"'
 - slug: institutions/athens-school-of-arts
   type: institutions
   name_en: '"School of Arts, Athens"'
@@ -16867,6 +18373,12 @@ index:
   title: '"奥地利艺术与工业博物馆"'
   name_original: '"Österreichisches Museum für Kunst und Industrie"'
   language_original: '"German"'
+- slug: institutions/aux-trois-quartiers
+  type: institutions
+  name_en: '"Aux Trois Quartiers"'
+  title: '"奥克斯第三区百货公司"'
+  name_original: '"Aux Trois Quartiers"'
+  language_original: '"French"'
 - slug: institutions/aztec-empire
   type: institutions
   name_en: '"Aztec Empire"'
@@ -16999,6 +18511,12 @@ index:
   title: '"宾恩会斯"'
   name_original: '"Binnenhuis"'
   language_original: '"Dutch"'
+- slug: institutions/blanch-french-construction
+  type: institutions
+  name_en: '"French Construction Company (Blanch)"'
+  title: '"布兰奇的「法国建筑公司」"'
+  name_original: '"Compagnie française de construction"'
+  language_original: '"French"'
 - slug: institutions/blue-rider
   type: institutions
   name_en: '"Der Blaue Reiter"'
@@ -17028,6 +18546,12 @@ index:
   name_en: '"Bon Marché"'
   title: '"蓬马歇百货"'
   name_original: '"Bon Marché"'
+  language_original: '"French"'
+- slug: institutions/borrel-savary
+  type: institutions
+  name_en: '"Borrel et Savary"'
+  title: '"「博雷尔与萨瓦里」公司"'
+  name_original: '"Borrel et Savary"'
   language_original: '"French"'
 - slug: institutions/boston-locomotive-works
   type: institutions
@@ -17209,6 +18733,12 @@ index:
   title: '"英国圣公会"'
   name_original: '"the Anglican Church"'
   language_original: '"English"'
+- slug: institutions/ciam
+  type: institutions
+  name_en: '"CIAM"'
+  title: '"国际现代建筑协会（CIAM）"'
+  name_original: '"CIAM"'
+  language_original: '"French"'
 - slug: institutions/cincinnati-university-school-of-design
   type: institutions
   name_en: '"Cincinnati University School of Design"'
@@ -17221,6 +18751,12 @@ index:
   title: '"西多会"'
   name_original: '"Cistercian order"'
   language_original: '"拉丁语"'
+- slug: institutions/citroen
+  type: institutions
+  name_en: '"Citroën"'
+  title: '"雪铁龙公司"'
+  name_original: '"Citroën"'
+  language_original: '"French"'
 - slug: institutions/clarion-guild-of-handicraft
   type: institutions
   name_en: '"Clarion Guild of Handicraft"'
@@ -17275,6 +18811,12 @@ index:
   title: '"德国共产党"'
   name_original: '"Kommunistische Partei Deutschlands"'
   language_original: '"German"'
+- slug: institutions/conde-nast
+  type: institutions
+  name_en: '"Condé Nast"'
+  title: '"康泰纳仕"'
+  name_original: '"Condé Nast"'
+  language_original: '"English"'
 - slug: institutions/congregatio-de-propaganda-fide
   type: institutions
   name_en: '"Congregatio de Propaganda Fide"'
@@ -17347,6 +18889,12 @@ index:
   title: '"戴比尔斯联合矿业有限公司"'
   name_original: '"De Beers Consolidated Mines Ltd."'
   language_original: '"English"'
+- slug: institutions/deberny-et-peignot
+  type: institutions
+  name_en: '"Deberny et Peignot"'
+  title: '"德贝尔尼和佩尼奥公司"'
+  name_original: '"Deberny et Peignot"'
+  language_original: '"French"'
 - slug: institutions/debschitz-school
   type: institutions
   name_en: '"Debschitz School"'
@@ -17425,6 +18973,12 @@ index:
   title: '"桥社"'
   name_original: '"Die Brücke"'
   language_original: '"German"'
+- slug: institutions/dim-workshop
+  type: institutions
+  name_en: '"D.I.M. (Décoration Intérieure Moderne)"'
+  title: '"D.I.M. 工作室"'
+  name_original: '"D.I.M."'
+  language_original: '"French"'
 - slug: institutions/division-of-pictorial-publicity
   type: institutions
   name_en: '"Division of Pictorial Publicity"'
@@ -17443,6 +18997,12 @@ index:
   title: '"多玛巴切枪炮厂"'
   name_original: '"Dolmabahçe arms factory"'
   language_original: '"Turkish"'
+- slug: institutions/dominique-workshop
+  type: institutions
+  name_en: '"Dominique"'
+  title: '"多米尼克工作室"'
+  name_original: '"Dominique"'
+  language_original: '"French"'
 - slug: institutions/doves-press
   type: institutions
   name_en: '"Doves Press"'
@@ -17665,6 +19225,18 @@ index:
   title: '"自由军团"'
   name_original: '"Freikorps"'
   language_original: '"German"'
+- slug: institutions/french-aviation
+  type: institutions
+  name_en: '"Air France"'
+  title: '"法国航空"'
+  name_original: '"Air France"'
+  language_original: '"French"'
+- slug: institutions/french-national-railways
+  type: institutions
+  name_en: '"French National Railways"'
+  title: '"法国国家铁路"'
+  name_original: '"Réseau national des chemins de fer"'
+  language_original: '"French"'
 - slug: institutions/fritz-hansen
   type: institutions
   name_en: '"Fritz Hansen & Co."'
@@ -18325,12 +19897,24 @@ index:
   title: '"现代之家"'
   name_original: '"La Maison Moderne"'
   language_original: '"French"'
+- slug: institutions/la-maitrise
+  type: institutions
+  name_en: '"La Maîtrise"'
+  title: '"拉·迈特瑞斯（拉斐德工作室）"'
+  name_original: '"La Maîtrise"'
+  language_original: '"French"'
 - slug: institutions/lakeside-press
   type: institutions
   name_en: '"Lakeside Press"'
   title: '"湖畔印刷所"'
   name_original: '"Lakeside Press"'
   language_original: '"English"'
+- slug: institutions/lanvin-decoration
+  type: institutions
+  name_en: '"Lanvin Décoration"'
+  title: '"朗文装饰工作室"'
+  name_original: '"Lanvin Décoration"'
+  language_original: '"French"'
 - slug: institutions/leiden-university
   type: institutions
   name_en: Leiden University
@@ -18787,6 +20371,12 @@ index:
   title: '"德国国家社会主义工人党"'
   name_original: '"Nationalsozialistische Deutsche Arbeiterpartei"'
   language_original: '"German"'
+- slug: institutions/office-des-inventions
+  type: institutions
+  name_en: '"Office National des Recherches Scientifiques et Industrielles"'
+  title: '"国家科学与工业研究和发明办公室"'
+  name_original: '"Office des inventions"'
+  language_original: '"French"'
 - slug: institutions/officina-salmoiraghi
   type: institutions
   name_en: '"Officina Salmoiraghi"'
@@ -18823,6 +20413,12 @@ index:
   title: '"欧宝"'
   name_original: '"Opel"'
   language_original: '"German"'
+- slug: institutions/organisation-menagere
+  type: institutions
+  name_en: '"L''Organisation Ménagère"'
+  title: '"家庭组织协会"'
+  name_original: '"L''Organisation Ménagère"'
+  language_original: '"French"'
 - slug: institutions/oriental-carpet-company
   type: institutions
   name_en: '"Oriental Carpet Company"'
@@ -18907,6 +20503,12 @@ index:
   title: '"巡回画派"'
   name_original: '"Передвижники"'
   language_original: '"Russian"'
+- slug: institutions/peugeot
+  type: institutions
+  name_en: '"Peugeot"'
+  title: '"标致公司"'
+  name_original: '"Peugeot"'
+  language_original: '"French"'
 - slug: institutions/philadelphia-school-of-design-for-women
   type: institutions
   name_en: '"Philadelphia School of Design for Women"'
@@ -18973,6 +20575,12 @@ index:
   title: '"米兰理工大学"'
   name_original: '"Politecnico di Milano"'
   language_original: '"Italian"'
+- slug: institutions/pomone
+  type: institutions
+  name_en: '"Pomone"'
+  title: '"波莫纳（乐蓬马歇工作室）"'
+  name_original: '"Pomone"'
+  language_original: '"French"'
 - slug: institutions/pope-manufacturing
   type: institutions
   name_en: '"Pope Manufacturing Company"'
@@ -18991,6 +20599,12 @@ index:
   title: '"拉斐尔前派兄弟会"'
   name_original: '"Pre-Raphaelite Brotherhood"'
   language_original: '"English"'
+- slug: institutions/primavera
+  type: institutions
+  name_en: '"Primavera"'
+  title: '"普里马韦拉（巴黎春天工作室）"'
+  name_original: '"Primavera"'
+  language_original: '"French"'
 - slug: institutions/printemps
   type: institutions
   name_en: '"Printemps"'
@@ -19039,6 +20653,12 @@ index:
   title: '"雷克拉姆电影"'
   name_original: '"Reklam"'
   language_original: '"Russian"'
+- slug: institutions/renault
+  type: institutions
+  name_en: '"Renault"'
+  title: '"雷诺公司"'
+  name_original: '"Renault"'
+  language_original: '"French"'
 - slug: institutions/rezinotrest
   type: institutions
   name_en: '"Rezinotrest"'
@@ -19123,6 +20743,12 @@ index:
   title: '"罗伊克罗夫特（东奥罗拉社群）"'
   name_original: '"Roycroft"'
   language_original: '"English"'
+- slug: institutions/ruhlmann-et-laurent
+  type: institutions
+  name_en: '"Ruhlmann et Laurent"'
+  title: '"鲁尔曼和罗兰机构"'
+  name_original: '"Ruhlmann et Laurent"'
+  language_original: '"French"'
 - slug: institutions/russian-baltic-railroad-car-factory
   type: institutions
   name_en: '"Russian Baltic Railroad Car Factory"'
@@ -19135,6 +20761,12 @@ index:
   title: '"S.S. 怀特牙科设备制造公司"'
   name_original: '"S.S. White Dental Manufacturing Company"'
   language_original: '"English"'
+- slug: institutions/salon-des-arts-menagers
+  type: institutions
+  name_en: '"Salon des Arts Ménagers"'
+  title: '"家居艺术沙龙"'
+  name_original: '"Salon des Arts Ménagers"'
+  language_original: '"French"'
 - slug: institutions/sassanid-empire
   type: institutions
   name_en: '"Sassanid Empire"'
@@ -19345,6 +20977,12 @@ index:
   title: '"斯特罗加诺夫应用艺术学院"'
   name_original: '"Stroganov School of Applied Art"'
   language_original: '"English"'
+- slug: institutions/studium
+  type: institutions
+  name_en: '"Studium"'
+  title: '"斯塔迪（卢浮尔工作室）"'
+  name_original: '"Studium"'
+  language_original: '"French"'
 - slug: institutions/stuttgart-academy
   type: institutions
   name_en: '"Stuttgart Academy"'
@@ -19471,6 +21109,12 @@ index:
   title: '"汤恩比大厦"'
   name_original: '"Toynbee Hall"'
   language_original: '"English"'
+- slug: institutions/transat
+  type: institutions
+  name_en: '"Compagnie Générale Transatlantique"'
+  title: '"跨大西洋总公司"'
+  name_original: '"Compagnie Générale Transatlantique"'
+  language_original: '"French"'
 - slug: institutions/translation-school-cairo
   type: institutions
   name_en: '"Cairo School of Translation"'
@@ -19495,6 +21139,12 @@ index:
   title: '"塔斯基吉师范与工业学院"'
   name_original: '"Tuskegee Normal and Industrial Institute"'
   language_original: '"English"'
+- slug: institutions/uam
+  type: institutions
+  name_en: '"Union des Artistes Modernes"'
+  title: '"现代艺术家联盟（UAM）"'
+  name_original: '"Union des Artistes Modernes"'
+  language_original: '"French"'
 - slug: institutions/ullstein-verlag
   type: institutions
   name_en: '"Ullstein Verlag"'

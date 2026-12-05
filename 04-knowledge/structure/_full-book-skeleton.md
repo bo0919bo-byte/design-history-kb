@@ -57,7 +57,7 @@ updated: 2026-12-05
 | 19 | 第一次世界大战 | 1914—1918 | 125 | 11 | 6 | 主题 |
 | 20 | 苏联 | 1905—1928 | 430 | 41 | 12 | 主题 |
 | 21 | 魏玛德国 | 1918—1933 | 594 | 56 | 11 | 主题 |
-| 22 | 法国 | 1918—1939 | 421 | 40 | 10 | 主题 |
+| 22 | 法国 | 1918—1939 | 420 | 42 | 10 | 主题 |
 | 23 | 英国 | 1918—1939 | 529 | 51 | 8 | 主题 |
 | 24 | 西欧与南欧 | 1918—1939 | 956 | 93 | 7 | 地区 |
 | 25 | 中欧和东欧 | 1918—1939 | 911 | 92 | 10 | 地区 |
@@ -1252,3 +1252,66 @@ S14 的 L556–L731 共 176 行，是《世纪词典与百科全书》`hare-` �
 ### 已知欠账
 
 数据流 0/13：二十一个章源（ch01—ch21）都没有 compact-v4 ingest 包，`dataflow_issues` 记 21 条（每加一章 +1）。Frontmatter 0/22：审计已归零；**证据引用 3565/3565**、Markdown 断链 0、UNVERIFIED 0、MIGRATION_TODO 0。同名跨类型组 5 组、无消歧说明 0（本章为 `gebrauchsgraphik` 的「杂志／术语」与 `der-dada` 的「柏林／苏黎世」两组补了消歧说明）。`taxonomy.md` 的 `work`／`institution` 枚举仍缺「生产组织」一支；本章新增子类型含 `typeface`／`camera`／`household`／`lighting`／`automobile`／`book_cover`／`cover_series`／`photomontage`／`newspaper_design`／`print_portfolio`／`magazine`／`newspaper`／`book_club`／`union_body`／`front_organization`／`propagandist`／`editor`／`photographer`／`engineer`／`architect`／`writer` 等，待 `taxonomy.md` 统一收编。
+## 二十七、第 22 章（2026-12-05 已完成）
+
+**状态**：已完成（`world-design-history-ch22`，420 行，正文 L5–L321，参考文献 L323–L420）。
+
+**范围**：1918—1939 年的法国。与第 21 章的德国正好互为反题：**德国把设计变成标准与效率，法国把设计变成奢侈品的国家身份**。1925 年装饰艺术博览会与 1937 年巴黎国际展是同一个国家的两次自我陈述——第一次靠私人资金讲奢侈品，第二次靠政府经费讲国力，而两次都「缺少一个展厅确认法国工业的设计成就」（L218）。
+
+### 结构（10 节 + 参考文献 / 42 专题）
+
+- S01 简介（L5–L53）——奢侈品国策与批量生产的错位、SAD 与 1925 年博览会、Art Deco 之名的来源、「法国大使馆」25 个房间与瓦德玛·乔治的判语、帕图与鲁尔曼的「收藏家之家」、时装界委托（杜塞／格雷／勒格林／拉托）、百货公司工作室（Primavera／La Maîtrise／Pomone／Studium）
+- S02 法国风格派先锋艺术（L55–L92）——1923 年罗森伯格画廊展、凡·伊斯特伦的「艺术家之家」、《曲折》派的反向、《新精神》与纯粹主义、《走向新建筑》与新精神馆、黎明宫咖啡厅、巴黎达达与《带刺的心灵》
+- S03 艺术家-装饰家协会和现代艺术联盟（L94–L121）——1925 年后的辩护与「普通法国人」、马莱特-史提文斯与《无情的女人》、波切-布尔乔亚与海伦·亨利、皮福尔卡与黄金分割、艾琳·格雷从漆艺到钢管、UAM 的成立、1930 年制造联盟巴黎展
+- S04 家居艺术沙龙（L123–L136）——布莱顿与「家庭组织协会」、竞赛与论坛、「机械玛丽」标志、厨房的技术化
+- S05 火车、汽车和飞机（L138–L182）——多特里与帕孔的铁路设计总管、标致「宝贝」→「日食 401」→402、雷诺的耐久与保守、雪铁龙流水线与全钢车身、7 型车的破产、4CV 与 2CV、布洛克／波泰／宝玑
+- S06 国际殖民地展览（L184–L196）——1931 年展与「教化使命」、西非展厅与「不许穿欧洲服装」、德默尔海报的四个人物、吴哥窟复制品、统计图表与立体模型
+- S07 海洋大客轮（L198–L216）——艾里布《利润与损失》、跨大西洋总公司、「法兰西」号、「诺曼底」号的船体与室内、1946 年报废
+- S08 1937 年巴黎展（L218–L222）——政府出资与 40 多个外国展厅、苏联展厅（艾芬＋穆欣娜）与德国展厅（斯佩尔＋鹰与卍）的对峙
+- S09 平面设计（L224–L321）——时装插画与《时尚》、摄影替代插图、Vu 与图片报道、布歇与科勒、从卡皮耶罗到卡桑德拉／卡吕／卢波／柯林、米其林人与微笑奶牛、佩尼奥的 Sphinx／Bifur／Acier／Peignot、《工艺美术图形》、托尔梅《布局的理论与实践》、阿迦与布罗多维奇
+- 参考文献（L323–L420）——文献综述、著作与论文。**不产卡**。
+
+**节切分的三个决定**：① S02 一节 38 行却含五条线（风格派／纯粹主义／新精神／达达／黎明宫）——它们共用同一批移民与同一间画廊，按流派拆会重复登记凡·杜斯伯格三次；② S05 把铁路与三大车厂合成一节，因为它们的共同点是「设计总管」这种组织方式，而不是车；③ S09 一节 98 行，因为杂志、海报、商标、字体四条线在巴黎是同一批人（卡桑德拉既做海报又做 Bifur，佩尼奥既做字体又办杂志）。
+
+### 数量
+
+| 指标 | 之前 | 现在 |
+|---|---|---|
+| KU 总数 | 3565 | 3852（+287） |
+| 结构节点 | 818 | 872（2/22/206/642） |
+| 关系总数 | 14491 | 15437（explicit 6515、inferred 8922、双向补全 4333） |
+| 翻译索引 | 3289 | 3564 |
+
+卡片构成：人物 132、作品 78、机构 26、术语 25、出版 14、事件 9、工序 3（合计 287；初稿 292，删 5 张跨章共享卡）。正文 317 行，密度约 1.1 行一卡。`problems=0`、`warnings=0`；**460 条关系的 `loc` 全部按引证在底本中的实际行号回填**。
+
+### 五个判断
+
+1. **装饰艺术不是一种风格，是一项产业政策的副产品**。法国政府「一直在奢侈品制造方面支持国家至上，不鼓励为国内和海外市场大批量制造不那么昂贵的产品」（L9），理由是「与德国和英国在大批量制造的廉价产品上开展竞争并不容易」（L13）。**Art Deco 的鲨鱼皮与乌木，是关税与就业结构的产物**；艾里布 1931 年的《利润与损失》把这套政策写成美学纲领，并被报纸广泛转载、影响政策多年（L200）。
+2. **法国的现代主义是移民带来的**。风格派来自荷兰（凡·杜斯伯格 1923 年迁巴黎，L57）、纯粹主义主将勒·柯布西耶是瑞士人、达达由查拉与毕卡比亚带入、钢管家具的技术来自德国与荷兰、1930 年制造联盟展干脆由德国人来做（L121）、连「法国版面去了纽约」的两个人——阿迦与布罗多维奇——也都是移民（L318–L320）。**先锋是进口的，装饰才是本国的**。
+3. **法国给「设计服务大众」的答案是沙龙与竞赛，而不是学校**。家居艺术沙龙 1923 年成立（L123），把家庭主妇当观众，用竞赛把发明家、工程师、制造商与消费者拉到一起，产出「机械玛丽」这样把家务替换成机器的标志（L134）。**这是一条没有包豪斯的包豪斯路线**：它不培养设计师，它组织公众。
+4. **法国的现代设计在国家工程里，不在百货公司里**。铁路由多特里委托帕孔统管（L140）、三大车厂在 1934—1935 年同时转向空气动力学（L144–L172）、「诺曼底」号由上百名设计师完成（L212）、1931 年殖民展把吴哥窟复制到巴黎（L196）。**这些项目的共同点是国家或垄断资本出钱，而不是市场订货**；反过来说，面向普通消费者的批量产品始终没有成为法国设计的主题。
+5. **平面设计是本章唯一真正国际化的门类**。卡桑德拉把立体主义变成海报语法（L254）、佩尼奥用 Bifur（1929）／Acier（1930）／Peignot（1937）造出一套「现代铅字」（L306–L312）、Vu（1928）把照片变成新闻（L234）、阿迦与布罗多维奇把法国版面带到纽约（L318–L320）。**法国输掉了工业，却赢下了图像**——这条判断也是本章与第 21 章的分野：德国输出规则，法国输出趣味。
+
+### 本章特有的解析问题（13 条，全部登记在 `parsing_notes`）
+
+注记全文见 `structure/chapters/ch22-france.md`「解析质量注记」，六组摘要：
+
+1. **伪标题 1 处**：L242 的 `# IL A GAGNÉ!` 是 1933 年 Vu 封面头条，被 OCR 成一级标题；与 L251 的图 22.15 图注同属一个图版块。
+2. **节内二级标题 3 处**：L57／L65／L82 的 `##` 是 S02 内部小标题（荷兰风格派／新精神和纯粹主义／达达主义）；若按 `##` 计节，本章会变成 14 节。
+3. **图版切断正文 4 处**：L84 达达段末「一只男人的鞋底和」；L238「André Vigneau, 1892—」跨到 L255 的「1968）」；L160 雷诺车型列表；L319「汇集了立体主义」跨到 L321「常用的片段」。
+4. **段首被截 1 处**：L259 以「们的力量相对薄弱」起句，主语丢失（应指海报设计师群体）。
+5. **句末截断 1 处**：L23 末「一种可见的外观风格联系」缺「起来」。
+6. **图版块 OCR 垃圾 5 行**：L244「4. 45610」、L246「Director: LUCIEL VOGEL」、L247「PhotoCAD: Mo 184-07-2023」、L249 一行 LaTeX 公式残片；均为 Vu 封面印刷字，非正文。
+   另：**图号完整**（22.01–22.19，共 19 幅，无缺号），但 L128／L276 用半角冒号、数字前空格不统一；**彩图 6 幅**（彩图 10–15）；**译者注 0 处**。
+
+### 跨章共享（本章只建关系、不建卡）
+
+引用既有实体 **42 个**：`terms/standardisation`・`persons/walter-gropius`（ch04）、`terms/assembly-line`（ch05）、`institutions/deutscher-werkbund`・`institutions/thonet`・`persons/hermann-muthesius`（ch10）、`institutions/la-maison-moderne`・`institutions/peignot-et-cie`・`persons/adolf-loos`（ch12）、`terms/civilizing-mission`（ch16）、`events/exposition-1925`・`institutions/michelin`・`institutions/societe-des-artistes-decorateurs`・`persons/christine-frederick`・`persons/ettore-bugatti`・`persons/le-corbusier`・`persons/lucien-vogel`・`persons/paul-iribe`・`publications/gazette-du-bon-ton`・`terms/scientific-management`（ch17）、`persons/francis-picabia`・`persons/guillaume-apollinaire`・`persons/hans-arp`・`persons/sonia-delaunay`・`persons/tristan-tzara`・`terms/analytic-cubism`・`terms/dada`・`terms/orphism`（ch18）、`persons/louis-charles-breguet`（ch19）、`persons/alexander-rodchenko`（ch20）、`events/weissenhof-1927`・`persons/herbert-bayer`・`persons/marcel-breuer`・`persons/moholy-nagy`・`persons/theo-van-doesburg`・`persons/wilhelm-defke`・`publications/bauhaus-manifesto-1919`・`publications/berliner-illustrierte-zeitung`・`publications/gebrauchsgraphik`・`terms/new-typography`・`terms/photo-reportage`・`works/tree-frog`（ch21）。
+
+其中 **5 张删卡 + 反向边**：`institutions/la-maison-moderne` 补 `julius-meyer-grave` 的 `creator_of`；`persons/louis-charles-breguet` 补 `gyroplane` 的 `creator_of` 与 `rene-dorand` 的 `associated_person`；`terms/civilizing-mission` 补 `colonial-exposition-1931` 的 `instantiates`；`persons/paul-iribe` 补 `profit-and-loss` 的 `text_author_of`、`standardisation` 的 `challenges_claim`、`deutscher-werkbund` 的 `commentator_on`；`persons/lucien-vogel` 补 `vu` 的 `creator_of` 与 `gazette-du-bon-ton` 的 `publisher_of`。删卡后渲染 `warnings=0`，审计「同名跨类型组 6 组、无消歧 0」（`peugeot` 与 `peugeot-402` 因数字后缀归组，本章为两者补了消歧说明）。
+
+**本章新建的跨章接口**：`events/colonial-exposition-1931`・`terms/civilizing-mission` 的法国版本（直通 ch27 意大利与 ch35 后殖民）、`works/traction-avant`・`works/citroen-2cv`・`works/renault-4cv`・`works/kdf-wagen`（国民车竞赛，直通 ch28 美国与 ch30 战后欧洲）、`works/normandie`・`terms/luxury-liner-interior`（装饰艺术的最后国家级订单，直通 ch28 的流线型）、`publications/vu`・`terms/photo-reportage-france`（图片报道，直通 ch23 英国与 ch28 美国）、`institutions/deberny-et-peignot`・`works/bifur`・`works/peignot-typeface`（版式规则，直通 ch23 与 ch31 瑞士）、`works/intransigeant-poster`・`terms/poster-language`（海报语法，直通 ch27 与 ch29 波兰）。
+
+### 已知欠账
+
+数据流 0/14：二十二个章源（ch01—ch22）都没有 compact-v4 ingest 包，`dataflow_issues` 记 22 条（每加一章 +1）。Frontmatter 0/23：审计已归零；**证据引用 3852/3852**、Markdown 断链 0、UNVERIFIED 0、MIGRATION_TODO 0。同名跨类型组 6 组、无消歧 0。`taxonomy.md` 的 `work`／`institution` 枚举仍缺「生产组织」一支；本章新增子类型含 `automaker`／`coachbuilder`／`locomotive`／`aircraft`／`ocean_liner`／`typeface`／`trademark`／`poster_series`／`catalogue`／`design_studio`／`type_foundry`／`state_railway`／`shipping_company`／`exhibition_building`／`exposition`／`art_director`／`printer`／`typographer` 等，待 `taxonomy.md` 统一收编。另发现两处历史遗留同名重复（`publications/ephemeris` 与 `vedomosti` 均题《新闻》、`la-nacion` 与 `the-nation` 均题《民族报》），属同类型同名，未在本章处理，记入待办。

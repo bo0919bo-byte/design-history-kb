@@ -60,6 +60,16 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: events/colonial-exposition-1931.md
+    relation_type: instantiates
+    evidence: "它试图展现法国的文化教化正在发挥作用，应该继续得到法国公众的支持"
+    evidence_ref:
+      doc_id: world-design-history-ch22
+      source_file: 02-sources/world-design-history-ch22/full.md
+      location: "第22章 L196"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

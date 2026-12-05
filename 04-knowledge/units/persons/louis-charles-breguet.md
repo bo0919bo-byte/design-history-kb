@@ -60,6 +60,26 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: works/gyroplane.md
+    relation_type: creator_of
+    evidence: "在那之前的1907年，他设计了一款直升机的原型机——旋翼机"
+    evidence_ref:
+      doc_id: world-design-history-ch22
+      source_file: 02-sources/world-design-history-ch22/full.md
+      location: "第22章 L204"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: persons/rene-dorand.md
+    relation_type: associated_person
+    evidence: "1934年左右，宝玑与工程师雷内·多朗（René Dorand，生卒不详）合作重新设计旋翼机"
+    evidence_ref:
+      doc_id: world-design-history-ch22
+      source_file: 02-sources/world-design-history-ch22/full.md
+      location: "第22章 L206"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

@@ -1,0 +1,493 @@
+  - slug: "fernand-david"
+    type: "person"
+    title: "费尔南达·戴维"
+    en: "Fernand David"
+    sub_type: "administrator"
+    sec: "ch22.S03"
+    topic: "ch22-s03-sad-after-1925"
+    role: "supporting_person"
+    loc: "第22章 L96"
+    desc: "SAD 的「主要管理者」，为 1925 年博览会的奢侈品路线辩护：「没有这些非同寻常的物品……这场展览不可能吸引这么多观众」，并敦促成员关注「普通法国人」。"
+    trans: {name_original: "Fernand David", name_zh: "费尔南达·戴维", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"职务": "SAD 主要管理者", "辩护": "奢侈品是观众来源", "呼吁": "转向普通法国人"}
+    tags: [ch22, person, france, institution]
+    rel:
+      - ["institutions/societe-des-artistes-decorateurs.md", "member_of", "主要管理者费尔南达·戴维进行了辩护", "第22章 L96"]
+    note: "薄卡：他的呼吁「并没发生」，这句话本身就是本章的判断。"
+
+  - slug: "ordinary-frenchman"
+    type: "term"
+    title: "「普通法国人」"
+    en: "The Ordinary Frenchman"
+    sub_type: "rhetoric"
+    sec: "ch22.S03"
+    topic: "ch22-s03-sad-after-1925"
+    role: "supporting_term"
+    loc: "第22章 L96"
+    desc: "戴维 1925 年后提出的转向目标；「然而，这并没发生。像保罗·福洛和毛里斯·杜弗莱纳这样的设计师继续强调以手工艺和传统创造奢华的家居设计」。"
+    trans: {name_original: "Français moyen", name_zh: "普通法国人", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"提出者": "戴维", "时间": "1925 后", "结果": "未发生"}
+    tags: [ch22, term, france, rhetoric]
+    rel:
+      - ["persons/fernand-david.md", "introduced_by", "他敦促SAD的成员在未来的展览中将注意力转向“普通法国人”", "第22章 L96"]
+    note: "薄卡：把一句官方修辞当作史料，才能看出「转向」只是话语。"
+
+  - slug: "robert-mallet-stevens"
+    type: "person"
+    title: "罗伯特·马莱特-史提文斯"
+    en: "Robert Mallet-Stevens"
+    sub_type: "architect"
+    sec: "ch22.S03"
+    topic: "ch22-s03-mallet-stevens"
+    role: "key_person"
+    loc: "第22章 L98"
+    desc: "1886—1945，建筑师；1922 年出版建筑版画集引用纯粹几何，提出「一种可接受的现代主义，它的基本形态通过加入适度的装饰手法而更显优雅」，是装饰艺术外观的定义者之一。"
+    trans: {name_original: "Robert Mallet-Stevens", name_zh: "罗伯特·马莱特-史提文斯", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1945", "灵感": "麦金托什、霍夫曼", "主张": "可接受的现代主义", "电影": "《无情的女人》道具"}
+    tags: [ch22, person, france, architecture]
+    rel:
+      - ["works/architecture-plates-1922.md", "creator_of", "1922年，建筑师罗伯特·马莱特-史提文斯（Robert Mallet-Stevens, 1886—1945）出版了一本建筑版画集", "第22章 L98"]
+      - ["works/inhumaine-set.md", "creator_of", "为马切尔·赫比尔的电影《无情的女人》设计现代主义的道具", "第22章 L98"]
+      - ["institutions/uam.md", "member_of", "创始成员几乎都是建筑师或家具设计师，包括罗伯特·马莱特-史提文斯", "第22章 L119"]
+    note: "他是「法国式折中」的人格化：几何 + 适度装饰。"
+
+  - slug: "architecture-plates-1922"
+    type: "work"
+    title: "1922 年建筑版画集"
+    en: "Architecture Plates, 1922"
+    sub_type: "print_portfolio"
+    sec: "ch22.S03"
+    topic: "ch22-s03-mallet-stevens"
+    role: "supporting_work"
+    loc: "第22章 L98"
+    desc: "马莱特-史提文斯 1922 年出版的版画集，「引用了《新精神》的编辑所歌颂的纯粹的几何形态」，灵感来自麦金托什与霍夫曼。"
+    trans: {name_original: "recueil de gravures", name_zh: "建筑版画集", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "马莱特-史提文斯", "年份": "1922", "来源": "《新精神》的纯粹几何、麦金托什、霍夫曼"}
+    tags: [ch22, work, france, architecture]
+    rel:
+      - ["persons/robert-mallet-stevens.md", "created_by", "1922年，建筑师罗伯特·马莱特-史提文斯（Robert Mallet-Stevens, 1886—1945）出版了一本建筑版画集", "第22章 L98"]
+      - ["terms/purism.md", "instantiates", "引用了《新精神》的编辑所歌颂的纯粹的几何形态", "第22章 L98"]
+    note: "薄卡。"
+
+  - slug: "inhumaine-set"
+    type: "work"
+    title: "《无情的女人》电影布景"
+    en: "L'Inhumaine Set Design"
+    sub_type: "film_set"
+    sec: "ch22.S03"
+    topic: "ch22-s03-mallet-stevens"
+    role: "supporting_work"
+    loc: "第22章 L98"
+    desc: "1923 年为赫比尔电影设计的现代主义道具与布景，合作者含雷格尔等设计师；「将几何形态与装饰结合起来，为大众设计」。"
+    trans: {name_original: "L'Inhumaine", name_zh: "无情的女人", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1923", "导演": "马切尔·赫比尔", "设计": "马莱特-史提文斯、雷格尔等"}
+    tags: [ch22, work, france, film]
+    rel:
+      - ["persons/marcel-l-herbier.md", "commissioned_by", "为马切尔·赫比尔的电影《无情的女人》设计现代主义的道具", "第22章 L98"]
+    note: "薄卡：法国先锋电影是装饰艺术的另一个展台。"
+
+  - slug: "marcel-l-herbier"
+    type: "person"
+    title: "马切尔·赫比尔"
+    en: "Marcel L'Herbier"
+    sub_type: "filmmaker"
+    sec: "ch22.S03"
+    topic: "ch22-s03-mallet-stevens"
+    role: "supporting_person"
+    loc: "第22章 L98"
+    desc: "电影导演，《无情的女人》的执导者，该片的布景由马莱特-史提文斯等人设计。"
+    trans: {name_original: "Marcel L'Herbier", name_zh: "马切尔·赫比尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "电影导演", "作品": "《无情的女人》"}
+    tags: [ch22, person, france, film]
+    rel:
+      - ["works/inhumaine-set.md", "associated_work", "为马切尔·赫比尔的电影《无情的女人》设计现代主义的道具", "第22章 L98"]
+    note: "薄卡。"
+
+  - slug: "georges-djo-bourgeois"
+    type: "person"
+    title: "乔治·波切-布尔乔亚"
+    en: "Georges Djo-Bourgeois"
+    sub_type: "designer"
+    sec: "ch22.S03"
+    topic: "ch22-s03-djo-bourgeois"
+    role: "key_person"
+    loc: "第22章 L98"
+    desc: "1898—1937，在马莱特-史提文斯手下学习，长期在卢浮尔 Studium 工作室设计家具与室内；家具「朴素而几何化」，先加橡胶，1926 年后用铝或钢管。"
+    trans: {name_original: "Georges Djo-Bourgeois", name_zh: "乔治·波切-布尔乔亚", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1937", "师承": "马莱特-史提文斯", "任职": "Studium 工作室", "材料": "橡胶、铝、钢管"}
+    tags: [ch22, person, france, furniture]
+    rel:
+      - ["institutions/studium.md", "member_of", "波切-布尔乔亚曾在卢浮尔大型百货商场的“斯塔迪”装饰工作室长期工作", "第22章 L98"]
+      - ["persons/elise-djo-bourgeois.md", "associated_person", "被他的妻子埃莉斯·波切-布尔乔亚（不详—1986）设计的彩色窗帘和地毯", "第22章 L98"]
+      - ["terms/steel-tube-furniture.md", "contributor_to", "1926年后，他有时也使用铝或钢管", "第22章 L98"]
+    note: "薄卡。"
+
+  - slug: "elise-djo-bourgeois"
+    type: "person"
+    title: "埃莉斯·波切-布尔乔亚"
+    en: "Élise Djo-Bourgeois"
+    sub_type: "textile_designer"
+    sec: "ch22.S03"
+    topic: "ch22-s03-djo-bourgeois"
+    role: "supporting_person"
+    loc: "第22章 L98"
+    desc: "卒于 1986 年（底本未记生年），设计彩色窗帘与地毯，为丈夫的几何家具提供色彩与柔软度。"
+    trans: {name_original: "Élise Djo-Bourgeois", name_zh: "埃莉斯·波切-布尔乔亚", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "不详—1986", "领域": "窗帘、地毯"}
+    tags: [ch22, person, france, textile]
+    rel:
+      - ["persons/georges-djo-bourgeois.md", "associated_person", "当他的家具被放置在室内时，被他的妻子埃莉斯·波切-布尔乔亚（不详—1986）设计的彩色窗帘和地毯以及现代主义风格的纺织品", "第22章 L98"]
+    note: "薄卡。"
+
+  - slug: "helene-henry"
+    type: "person"
+    title: "海伦·亨利"
+    en: "Hélène Henry"
+    sub_type: "textile_designer"
+    sec: "ch22.S03"
+    topic: "ch22-s03-djo-bourgeois"
+    role: "key_person"
+    loc: "第22章 L98"
+    desc: "1891—1965，纺织品设计师，色彩强烈、图案抽象；「最早将人造纤维和羊毛、棉布组合使用的设计师之一」，也是 UAM 创始成员。"
+    trans: {name_original: "Hélène Henry", name_zh: "海伦·亨利", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1965", "特征": "抽象图案、强色彩", "创新": "人造纤维混纺"}
+    tags: [ch22, person, france, textile]
+    rel:
+      - ["institutions/uam.md", "member_of", "包括罗伯特·马莱特-史提文斯、弗朗西斯·茹尔丹、雷内·赫比斯特和皮埃尔·夏罗（Pierre Chareau, 1883—1950）、海伦·亨利", "第22章 L119"]
+    note: "薄卡。"
+
+  - slug: "delaunay-car-advert"
+    type: "work"
+    title: "德劳内的汽车广告（1925）"
+    en: "Delaunay's Car Advertisement"
+    sub_type: "promotion"
+    sec: "ch22.S03"
+    topic: "ch22-s03-djo-bourgeois"
+    role: "supporting_work"
+    loc: "第22章 L98"
+    desc: "索妮娅·德劳内 1925 年「在一辆汽车上用同样的色彩图案宣传她的服装设计」（图 22.07）——把奥弗斯主义的色块变成移动广告。"
+    trans: {name_original: "publicité automobile Delaunay", name_zh: "德劳内汽车广告", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "索妮娅·德劳内", "年份": "1925", "手法": "车身彩绘", "图版": "图 22.07"}
+    tags: [ch22, work, france, graphic_design]
+    rel:
+      - ["persons/sonia-delaunay.md", "creator_of", "1925年，她甚至在一辆汽车上用同样的色彩图案宣传她的服装设计", "第22章 L98"]
+      - ["terms/orphism.md", "instantiates", "以被称为“奥弗斯主义”或“同存主义”的几何形式创作彩色抽象画", "第22章 L98"]
+    note: "薄卡。"
+
+  - slug: "jean-puiforcat"
+    type: "person"
+    title: "让·皮福尔卡"
+    en: "Jean Puiforcat"
+    sub_type: "silversmith"
+    sec: "ch22.S03"
+    topic: "ch22-s03-puiforcat"
+    role: "key_person"
+    loc: "第22章 L103"
+    desc: "1897—1945，银匠兼雕塑家，把几何形态用于水罐、茶与咖啡具，常把银与水晶、象牙或宝石结合；1930 年代开始把黄金分割等数学比例用在设计中。"
+    trans: {name_original: "Jean Puiforcat", name_zh: "让·皮福尔卡", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1945", "材料": "银、水晶、象牙", "转向": "1930 年代黄金分割"}
+    tags: [ch22, person, france, silver]
+    rel:
+      - ["works/puiforcat-tea-set.md", "creator_of", "他在20世纪20年代初期设计的器皿有灵感源自立体主义、带角度造型的餐桌中心摆饰和茶具", "第22章 L103"]
+      - ["terms/art-deco.md", "contributor_to", "将新的几何形态用于水罐、茶和咖啡具以及其他家居器皿中", "第22章 L103"]
+    note: "薄卡。"
+
+  - slug: "puiforcat-tea-set"
+    type: "work"
+    title: "皮福尔卡银质茶具"
+    en: "Puiforcat Silver Tea Service"
+    sub_type: "tableware"
+    sec: "ch22.S03"
+    topic: "ch22-s03-puiforcat"
+    role: "supporting_work"
+    loc: "第22章 L103"
+    desc: "1925 年的银质茶具（图 22.08）：立体主义式的带角度造型，把银与水晶、象牙等材料结合。"
+    trans: {name_original: "service à thé en argent", name_zh: "银质茶具", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "让·皮福尔卡", "年份": "1925", "材料": "银、水晶、象牙", "图版": "图 22.08"}
+    tags: [ch22, work, france, silver]
+    rel:
+      - ["persons/jean-puiforcat.md", "creator_of", "他在20世纪20年代初期设计的器皿有灵感源自立体主义、带角度造型的餐桌中心摆饰和茶具", "第22章 L103"]
+      - ["terms/art-deco.md", "instantiates", "带角度造型的餐桌中心摆饰和茶具", "第22章 L103"]
+    note: "薄卡。"
+
+  - slug: "decorative-art-of-today"
+    type: "publication"
+    title: "《今日装饰艺术》"
+    en: "L'Art décoratif d'aujourd'hui"
+    sub_type: "book"
+    sec: "ch22.S03"
+    topic: "ch22-s03-eileen-gray-steel"
+    role: "key_publication"
+    loc: "第22章 L108"
+    desc: "勒·柯布西耶 1925 年出版的文集，收录《新精神》旧文，把建筑论战延伸到家具与产品：呼吁家具更多考虑人的需要，赞扬文件柜与卷盖书桌这类「有效率的工具」。"
+    trans: {name_original: "L'Art décoratif d'aujourd'hui", name_zh: "今日装饰艺术", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "勒·柯布西耶", "年份": "1925", "主张": "家具服从需要", "类比": "卢斯、爱马仕皮革"}
+    tags: [ch22, publication, france, design_theory]
+    rel:
+      - ["persons/le-corbusier.md", "text_author_of", "1925年装饰艺术博览会时，勒·柯布西耶出版了《今日装饰艺术》", "第22章 L108"]
+      - ["persons/adolf-loos.md", "influenced_by", "这些听起来很像阿道夫·卢斯", "第22章 L108"]
+    note: "薄卡。"
+
+  - slug: "e-1027"
+    type: "work"
+    title: "洛克布鲁娜海边别墅（E-1027）"
+    en: "E-1027, Roquebrune"
+    sub_type: "house"
+    sec: "ch22.S03"
+    topic: "ch22-s03-eileen-gray-steel"
+    role: "key_work"
+    loc: "第22章 L108"
+    desc: "1926—1929 年格雷为自己设计的海边别墅；家具「基本点是方便和舒适」，灵活与可折叠成为主要特征：柜中写字台、圆旋转抽屉茶几、悬臂床头阅读桌、可升降玻璃床头桌、折叠软木桌面茶几。"
+    trans: {name_original: "E-1027", name_zh: "洛克布鲁娜别墅", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"设计者": "艾琳·格雷", "年份": "1926—1929", "地点": "洛克布鲁娜马丁角", "特征": "固定与可移动家具并存"}
+    tags: [ch22, work, france, architecture]
+    rel:
+      - ["persons/eileen-gray.md", "creator_of", "1926到1929年间，格雷为她自己位于洛克布鲁娜马丁角的海边别墅设计了一系列家具", "第22章 L108"]
+      - ["terms/flexible-furniture.md", "instantiates", "无论这些家具是固定的还是可以移动的，灵活和可折叠都成为主要特征", "第22章 L108"]
+    note: "本章把「灵活」当成一种设计标准来讨论，只有这一处。"
+
+  - slug: "flexible-furniture"
+    type: "term"
+    title: "灵活家具"
+    en: "Flexible Furniture"
+    sub_type: "design_concept"
+    sec: "ch22.S03"
+    topic: "ch22-s03-eileen-gray-steel"
+    role: "key_term"
+    loc: "第22章 L108"
+    desc: "格雷的家具标准：「无论这些家具是固定的还是可以移动的，灵活和可折叠都成为主要特征」；「格雷是最早设计钢管家具的设计师之一，也是少数探索灵活家具而非固定的雕塑般造型的设计师之一」。"
+    trans: {name_original: "mobilier flexible", name_zh: "灵活家具", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"提出者": "艾琳·格雷", "特征": "可折叠、可升降、可收纳", "对照": "固定的雕塑般造型"}
+    tags: [ch22, term, france, furniture]
+    rel:
+      - ["terms/steel-tube-furniture.md", "associated_work", "格雷是最早设计钢管家具的设计师之一", "第22章 L110"]
+    note: "薄卡：这是本章对现代家具最有前瞻性的一条判断。"
+
+  - slug: "michelin-baby-chair"
+    type: "work"
+    title: "「米其林宝宝」座椅"
+    en: "The Bibendum Chair"
+    sub_type: "furniture"
+    sec: "ch22.S03"
+    topic: "ch22-s03-eileen-gray-steel"
+    role: "supporting_work"
+    loc: "第22章 L110"
+    desc: "格雷设计：带软垫的座位与两个覆盖纺织品的填充靠枕，「模仿了『米其林轮胎人』圆形的多层身体」。"
+    trans: {name_original: "fauteuil Bibendum", name_zh: "米其林宝宝椅", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "艾琳·格雷", "造型": "轮胎人分层", "材料": "软垫、纺织品"}
+    tags: [ch22, work, france, furniture]
+    rel:
+      - ["persons/eileen-gray.md", "creator_of", "她设计的“米其林宝宝”座椅", "第22章 L110"]
+    note: "薄卡。"
+
+  - slug: "steel-tube-furniture"
+    type: "term"
+    title: "钢管家具"
+    en: "Steel-Tube Furniture"
+    sub_type: "furniture_type"
+    sec: "ch22.S03"
+    topic: "ch22-s03-uam"
+    role: "key_term"
+    loc: "第22章 L112"
+    desc: "1928 年 SAD 沙龙上大量出现，「无疑受到一年前斯图加特举办的魏森霍夫展上的样板公寓和别墅中陈列的家具的影响」；连百货公司工作室也迅速加入。"
+    trans: {name_original: "mobilier en tubulaire", name_zh: "钢管家具", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"转折点": "1928 年 SAD 沙龙", "来源": "魏森霍夫 1927", "代表": "波切-布尔乔亚、赫比斯特、贝里安"}
+    tags: [ch22, term, france, furniture]
+    rel:
+      - ["events/weissenhof-1927.md", "influenced_by", "无疑受到一年前斯图加特举办的魏森霍夫展上的样板公寓和别墅中陈列的家具的影响", "第22章 L112"]
+      - ["institutions/thonet.md", "associated_institution", "索耐特公司（Thonet）要求为他们的钢管家具目录添加一些产品", "第22章 L114"]
+    note: "薄卡：这是法国接受德国/荷兰技术的时间点。"
+
+  - slug: "uam"
+    type: "institution"
+    title: "现代艺术家联盟（UAM）"
+    en: "Union des Artistes Modernes"
+    sub_type: "association"
+    sec: "ch22.S03"
+    topic: "ch22-s03-uam"
+    role: "key_institution"
+    loc: "第22章 L119"
+    desc: "1929 年 SAD 评委拒办现代家具展后成立；创始成员几乎都是建筑师或家具设计师，也吸收平面设计师（卡桑德拉、卡吕、柯林）与奢侈品工艺师，因此「无法像 CIAM 那样对大众住宅或大批量生产提出统一的立场」。"
+    trans: {name_original: "Union des Artistes Modernes", name_zh: "现代艺术家联盟", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1929", "起因": "评委拒办现代家具展", "构成": "建筑师、设计师、工艺师、平面设计师", "局限": "难以走向集体项目"}
+    tags: [ch22, institution, france, association]
+    rel:
+      - ["institutions/societe-des-artistes-decorateurs.md", "successor_of", "许多成员离开这个组织，组建了“现代艺术家联盟”（Union of Modern Artists）", "第22章 L119"]
+      - ["institutions/ciam.md", "challenged_by", "因此他们无法像“国际现代建筑协会”（CIAM）在年会上所做的那样，对大众住宅或大批量生产方面提出统一的立场", "第22章 L119"]
+    note: "薄卡：法国现代主义的组织形态，始终停在「联盟」而不是「学派」。"
+
+  - slug: "ciam"
+    type: "institution"
+    title: "国际现代建筑协会（CIAM）"
+    en: "CIAM"
+    sub_type: "association"
+    sec: "ch22.S03"
+    topic: "ch22-s03-uam"
+    role: "supporting_institution"
+    loc: "第22章 L119"
+    desc: "以年会形成统一立场的现代建筑组织，被用作 UAM 的反面参照：UAM 无法像它那样对大众住宅与批量生产表态。"
+    trans: {name_original: "CIAM", name_zh: "国际现代建筑协会", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"性质": "国际建筑组织", "机制": "年会与统一立场"}
+    tags: [ch22, institution, international, architecture]
+    rel:
+      - ["institutions/uam.md", "associated_institution", "因此他们无法像“国际现代建筑协会”（CIAM）在年会上所做的那样，对大众住宅或大批量生产方面提出统一的立场", "第22章 L119"]
+    note: "薄卡：本章只作为对照出现。"
+
+  - slug: "charlotte-perriand"
+    type: "person"
+    title: "夏洛特·贝里安"
+    en: "Charlotte Perriand"
+    sub_type: "designer"
+    sec: "ch22.S03"
+    topic: "ch22-s03-uam"
+    role: "key_person"
+    loc: "第22章 L114"
+    desc: "1903—1999，先在杜弗莱纳的拉·迈特瑞斯工作室学习，后加入勒·柯布西耶与纳雷的工作室开发家具；1928 年为索耐特目录设计带镀铬钢框的扶手椅与躺椅（图 22.09），是 UAM 创始成员。"
+    trans: {name_original: "Charlotte Perriand", name_zh: "夏洛特·贝里安", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1999", "师承": "杜弗莱纳", "合作": "勒·柯布西耶、纳雷", "代表作": "1928 躺椅"}
+    tags: [ch22, person, france, furniture]
+    rel:
+      - ["persons/maurice-dufrene.md", "influenced_by", "曾在她负责的“拉·迈特瑞斯”工作室和毛里斯·杜弗莱纳一起学习", "第22章 L114"]
+      - ["works/perriand-chaise-longue.md", "creator_of", "这款躺椅很可能是最优雅的一件家具", "第22章 L114"]
+      - ["institutions/uam.md", "member_of", "海伦·亨利、夏洛特·贝里安、艾琳·格雷", "第22章 L119"]
+    note: "薄卡。"
+
+  - slug: "perriand-chaise-longue"
+    type: "work"
+    title: "1928 年躺椅"
+    en: "Chaise Longue 1928"
+    sub_type: "furniture"
+    sec: "ch22.S03"
+    topic: "ch22-s03-uam"
+    role: "supporting_work"
+    loc: "第22章 L114"
+    desc: "贝里安、勒·柯布西耶与纳雷为索耐特目录设计：「包括一个木质的支撑和弧线形的钢框框架，托起支撑身体的平面倾斜的椅背」，被称为「最优雅的一件家具」（图 22.09）。"
+    trans: {name_original: "chaise longue", name_zh: "躺椅", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "贝里安、勒·柯布西耶、纳雷", "年份": "1928", "客户": "索耐特", "图版": "图 22.09"}
+    tags: [ch22, work, france, furniture]
+    rel:
+      - ["institutions/thonet.md", "commissioned_by", "索耐特公司（Thonet）要求为他们的钢管家具目录添加一些产品", "第22章 L114"]
+    note: "薄卡。"
+
+  - slug: "pierre-jeanneret"
+    type: "person"
+    title: "皮埃尔·纳雷"
+    en: "Pierre Jeanneret"
+    sub_type: "architect"
+    sec: "ch22.S03"
+    topic: "ch22-s03-uam"
+    role: "supporting_person"
+    loc: "第22章 L114"
+    desc: "勒·柯布西耶工作室的合作者，与贝里安共同开发钢管家具；底本译作「皮埃尔·纳雷」，即 Pierre Jeanneret。"
+    trans: {name_original: "Pierre Jeanneret", name_zh: "皮埃尔·纳雷", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "建筑师", "合作": "勒·柯布西耶、贝里安"}
+    tags: [ch22, person, france, architecture]
+    rel:
+      - ["persons/le-corbusier.md", "associated_person", "贝里安加入勒·柯布西埃和皮埃尔·纳雷的工作室之前", "第22章 L114"]
+    note: "薄卡：与勒·柯布西耶本名 Jeanneret 同姓，注意区分（一为堂弟）。"
+
+  - slug: "rene-herbst"
+    type: "person"
+    title: "雷内·赫比斯特"
+    en: "René Herbst"
+    sub_type: "designer"
+    sec: "ch22.S03"
+    topic: "ch22-s03-uam"
+    role: "supporting_person"
+    loc: "第22章 L114"
+    desc: "1891—1982，建筑师，1928 年 SAD 沙龙的钢管家具作者之一；「他的镀镍钢管椅用灵活的绳索制成座位和靠背」；UAM 创始成员。"
+    trans: {name_original: "René Herbst", name_zh: "雷内·赫比斯特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1982", "手法": "镀镍钢管 + 绳索座面", "组织": "UAM"}
+    tags: [ch22, person, france, furniture]
+    rel:
+      - ["institutions/uam.md", "member_of", "包括罗伯特·马莱特-史提文斯、弗朗西斯·茹尔丹、雷内·赫比斯特", "第22章 L119"]
+    note: "薄卡。"
+
+  - slug: "jean-prouve"
+    type: "person"
+    title: "让·普鲁夫"
+    en: "Jean Prouvé"
+    sub_type: "designer"
+    sec: "ch22.S03"
+    topic: "ch22-s03-uam"
+    role: "supporting_person"
+    loc: "第22章 L114"
+    desc: "1901—1984，「在同一时期，其他设计金属家具的设计师还有让·普鲁夫」。"
+    trans: {name_original: "Jean Prouvé", name_zh: "让·普鲁夫", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1984", "领域": "金属家具"}
+    tags: [ch22, person, france, furniture]
+    rel:
+      - ["persons/eileen-gray.md", "associated_person", "在同一时期，其他设计金属家具的设计师还有让·普鲁夫", "第22章 L114"]
+    note: "薄卡。"
+
+  - slug: "pierre-chareau"
+    type: "person"
+    title: "皮埃尔·夏罗"
+    en: "Pierre Chareau"
+    sub_type: "architect"
+    sec: "ch22.S03"
+    topic: "ch22-s03-uam"
+    role: "supporting_person"
+    loc: "第22章 L119"
+    desc: "1883—1950，建筑师，UAM 创始成员之一。"
+    trans: {name_original: "Pierre Chareau", name_zh: "皮埃尔·夏罗", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1950", "组织": "UAM"}
+    tags: [ch22, person, france, architecture]
+    rel:
+      - ["institutions/uam.md", "member_of", "包括罗伯特·马莱特-史提文斯、弗朗西斯·茹尔丹、雷内·赫比斯特和皮埃尔·夏罗（Pierre Chareau, 1883—1950）", "第22章 L119"]
+    note: "薄卡。"
+
+  - slug: "werkbund-paris-1930"
+    type: "event"
+    title: "1930 年德意志制造联盟巴黎展"
+    en: "The Werkbund Exhibition in Paris, 1930"
+    sub_type: "exhibition"
+    sec: "ch22.S03"
+    topic: "ch22-s03-werkbund-1930"
+    role: "key_event"
+    loc: "第22章 L121"
+    desc: "1928 年法德关系改善后，SAD 邀请制造联盟参加 1930 年沙龙展；格罗皮乌斯任总监，主题是十层酒店公寓的设计与装修，几乎全部展示钢管家具，「与五年前 SAD 的『法国大使馆』展厅截然不同」。"
+    trans: {name_original: "Werkbund-Ausstellung Paris 1930", name_zh: "制造联盟巴黎展", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1930", "总监": "格罗皮乌斯", "主题": "十层酒店公寓", "对比": "1925 年法国大使馆"}
+    tags: [ch22, event, germany, exhibition]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "hosted_by", "艺术家-装饰家协会邀请德意志制造联盟参加1930年沙龙展", "第22章 L121"]
+      - ["works/werkbund-apartment-house.md", "includes_unit", "这次展览的主题是十层酒店公寓的设计和装修", "第22章 L121"]
+      - ["persons/walter-gropius.md", "operated_by", "包豪斯的第一位校长沃尔特·格罗皮乌斯，也是德意志制造联盟创办以来的活跃分子，被选为德意志制造联盟展览的总监", "第22章 L121"]
+    note: "这是法国在 1925 年之后第一次正面看到德国的那一半。"
+
+  - slug: "werkbund-apartment-house"
+    type: "work"
+    title: "十层酒店公寓展馆"
+    en: "The Ten-Storey Apartment Hotel"
+    sub_type: "exhibition_pavilion"
+    sec: "ch22.S03"
+    topic: "ch22-s03-werkbund-1930"
+    role: "supporting_work"
+    loc: "第22章 L121"
+    desc: "格罗皮乌斯规划的五间房钢架建筑：一套现代公寓加展示空间，公共区有咖啡吧与图书馆，用钢桥分隔公寓，参观者自上而下参观。"
+    trans: {name_original: "Wohnhotel", name_zh: "酒店公寓展馆", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"主持": "格罗皮乌斯", "结构": "钢架、五间房", "公共区": "咖啡吧、图书馆、钢桥"}
+    tags: [ch22, work, germany, exhibition]
+    rel:
+      - ["persons/marcel-breuer.md", "contributor_to", "他从前包豪斯教员中挑选了一支包括马塞尔·布劳耶、赫伯特·拜耶、拉兹洛·莫霍利-纳吉在内的团队", "第22章 L121"]
+      - ["persons/herbert-bayer.md", "contributor_to", "包括马塞尔·布劳耶、赫伯特·拜耶、拉兹洛·莫霍利-纳吉在内的团队一起工作", "第22章 L121"]
+    note: "薄卡。"
+
+  - slug: "standardized-beauty"
+    type: "term"
+    title: "「美的造型的标准化制造方式」"
+    en: "Standardized Production of Beauty"
+    sub_type: "idea"
+    sec: "ch22.S03"
+    topic: "ch22-s03-werkbund-1930"
+    role: "supporting_term"
+    loc: "第22章 L121"
+    desc: "格罗皮乌斯 1930 年展前对法国记者强调的重点：把美的造型纳入标准化制造，并把最新技术用到家居建筑中，「展现了在共享空间内建立社区的可能性」。"
+    trans: {name_original: "standardisierte Schönheit", name_zh: "标准化的美", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"提出者": "格罗皮乌斯", "场合": "1930 年巴黎展", "要点": "标准化 + 共享空间"}
+    tags: [ch22, term, germany, theory]
+    rel:
+      - ["terms/standardisation.md", "instantiates", "要关注“美的造型的标准化制造方式”", "第22章 L121"]
+      - ["persons/walter-gropius.md", "popularized_by", "格罗皮乌斯告诉法国记者，要关注“美的造型的标准化制造方式”", "第22章 L121"]
+    note: "薄卡：这是法国听到的「德国主张」的最简版本。"

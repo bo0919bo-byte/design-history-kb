@@ -1,0 +1,746 @@
+  - slug: "de-stijl-movement"
+    type: "term"
+    title: "风格派"
+    en: "De Stijl"
+    sub_type: "movement"
+    sec: "ch22.S02"
+    topic: "ch22-s02-de-stijl-paris"
+    role: "key_term"
+    loc: "第22章 L59"
+    desc: "凡·杜斯伯格在荷兰发起的运动，主张「客观法则」与本质关系，反对「动物的自发性（抒情）」；1923 年随他迁入巴黎，被法国批评界视为「过于直线」的外来物。"
+    trans: {name_original: "De Stijl", name_zh: "风格派", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"发起人": "提奥·凡·杜斯伯格", "主张": "客观法则、本质关系", "反对": "抒情、天性、装饰", "在法国": "1923 年进入，1925 年被排除在荷兰展厅之外"}
+    tags: [ch22, term, netherlands, modernism]
+    rel:
+      - ["persons/theo-van-doesburg.md", "created_by", "提奥·凡·杜斯伯格在荷兰发起了风格派运动后", "第22章 L59"]
+      - ["events/de-stijl-paris-exhibition-1923.md", "associated_event", "那一年，他参加了一场在法国艺术商人莱昂斯·罗斯伯格的巴黎画廊举办的风格派建筑", "第22章 L59"]
+    note: "本库此前没有风格派的独立词条，本章补建：法国这一段是风格派唯一一次进入拉丁语国家的尝试。"
+
+  - slug: "de-stijl-objective-laws"
+    type: "term"
+    title: "风格派的「客观法则」宣言"
+    en: "The De Stijl Call for Objective Laws"
+    sub_type: "doctrine"
+    sec: "ch22.S02"
+    topic: "ch22-s02-de-stijl-paris"
+    role: "supporting_term"
+    loc: "第22章 L59"
+    desc: "凡·杜斯伯格与范·伊斯特伦在期刊声明中呼吁「基于固有的原则，建立建筑的客观法则」，宣称重要的「不是事物自身之间的关系」，而是「它们本质之间的关系」。"
+    trans: {name_original: "lois objectives", name_zh: "客观法则", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"作者": "凡·杜斯伯格、范·伊斯特伦", "主张": "本质关系高于事物关系", "反面": "艺术家-装饰家协会崇尚的个人创造力"}
+    tags: [ch22, term, netherlands, theory]
+    rel:
+      - ["institutions/societe-des-artistes-decorateurs.md", "challenges_claim", "没有比崇尚个人的创造力更能激活艺术家-装饰家协会的这次展览", "第22章 L59"]
+    note: "薄卡：这段话是本章对 SAD 最直接的理论攻击。"
+
+  - slug: "de-stijl-paris-exhibition-1923"
+    type: "event"
+    title: "1923 年风格派巴黎展"
+    en: "The 1923 De Stijl Exhibition in Paris"
+    sub_type: "exhibition"
+    sec: "ch22.S02"
+    topic: "ch22-s02-de-stijl-paris"
+    role: "key_event"
+    loc: "第22章 L59"
+    desc: "在罗斯伯格画廊举办的风格派建筑（尤其私人住宅）展，展出凡·杜斯伯格与范·伊斯特伦的「艺术家之家」模型；法国批评家多忽视，少数文章则批评其「过于单调、过于直线」。"
+    trans: {name_original: "exposition De Stijl 1923", name_zh: "风格派巴黎展", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1923", "地点": "罗斯伯格画廊", "内容": "风格派建筑与住宅模型", "反响": "被忽视、被批过于直线"}
+    tags: [ch22, event, france, exhibition]
+    rel:
+      - ["persons/leonce-rosenberg.md", "hosted_by", "在法国艺术商人莱昂斯·罗斯伯格的巴黎画廊举办的风格派建筑", "第22章 L59"]
+      - ["works/artist-house-de-stijl.md", "includes_unit", "在展览的模型中就有凡·杜斯伯格与丹麦建筑师考·范·伊斯特伦（Cor van Eesteren, 1897—1988）合作设计的“艺术家之家”", "第22章 L59"]
+    note: "这次展览是「法国第一次看到风格派」，也是第一次把它当成外来风格拒绝。"
+
+  - slug: "leonce-rosenberg"
+    type: "person"
+    title: "莱昂斯·罗斯伯格"
+    en: "Léonce Rosenberg"
+    sub_type: "dealer"
+    sec: "ch22.S02"
+    topic: "ch22-s02-de-stijl-paris"
+    role: "supporting_person"
+    loc: "第22章 L59"
+    desc: "巴黎艺术商人，其画廊在 1923 年举办风格派建筑展；勒·柯布西耶正是在这里注意到风格派并吸收其轴测视图。"
+    trans: {name_original: "Léonce Rosenberg", name_zh: "莱昂斯·罗斯伯格", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "艺术商人", "地点": "巴黎", "事件": "1923 年风格派展"}
+    tags: [ch22, person, france, art_market]
+    rel:
+      - ["events/de-stijl-paris-exhibition-1923.md", "hosted_by", "在法国艺术商人莱昂斯·罗斯伯格的巴黎画廊举办的风格派建筑", "第22章 L59"]
+    note: "薄卡。"
+
+  - slug: "artist-house-de-stijl"
+    type: "work"
+    title: "「艺术家之家」模型"
+    en: "Maison d'Artiste"
+    sub_type: "architectural_model"
+    sec: "ch22.S02"
+    topic: "ch22-s02-de-stijl-paris"
+    role: "key_work"
+    loc: "第22章 L59"
+    desc: "凡·杜斯伯格与丹麦建筑师范·伊斯特伦合作的住宅模型：交错的立方体，暴露的表面漆成黑、白与其他原色。"
+    trans: {name_original: "Maison d'artiste", name_zh: "艺术家之家", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "凡·杜斯伯格、范·伊斯特伦", "形式": "交错立方体", "色彩": "黑白与原色", "年份": "1923"}
+    tags: [ch22, work, france, architecture]
+    rel:
+      - ["persons/cor-van-eesteren.md", "created_by", "凡·杜斯伯格与丹麦建筑师考·范·伊斯特伦（Cor van Eesteren, 1897—1988）合作设计", "第22章 L59"]
+    note: "薄卡。"
+
+  - slug: "cor-van-eesteren"
+    type: "person"
+    title: "考·范·伊斯特伦"
+    en: "Cor van Eesteren"
+    sub_type: "architect"
+    sec: "ch22.S02"
+    topic: "ch22-s02-de-stijl-paris"
+    role: "supporting_person"
+    loc: "第22章 L59"
+    desc: "1897—1988，丹麦建筑师，与凡·杜斯伯格合作「艺术家之家」并共同发表客观法则宣言。"
+    trans: {name_original: "Cor van Eesteren", name_zh: "考·范·伊斯特伦", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1988", "国籍": "丹麦", "合作": "艺术家之家、客观法则宣言"}
+    tags: [ch22, person, netherlands, architecture]
+    rel:
+      - ["works/artist-house-de-stijl.md", "associated_work", "与丹麦建筑师考·范·伊斯特伦（Cor van Eesteren, 1897—1988）合作设计的“艺术家之家”", "第22章 L59"]
+    note: "薄卡：底本作「丹麦建筑师」。"
+
+  - slug: "axonometric-view"
+    type: "term"
+    title: "轴测视图"
+    en: "Axonometric View"
+    sub_type: "representation"
+    sec: "ch22.S02"
+    topic: "ch22-s02-de-stijl-paris"
+    role: "supporting_term"
+    loc: "第22章 L59"
+    desc: "凡·杜斯伯格与范·伊斯特伦使用的表现方法，「强调了建筑物的体量而不是立面」；勒·柯布西耶很快吸收了这一手法。"
+    trans: {name_original: "axonométrie", name_zh: "轴测视图", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"来源": "风格派", "效果": "强调体量而非立面", "接受者": "勒·柯布西耶"}
+    tags: [ch22, term, france, representation]
+    rel:
+      - ["persons/le-corbusier.md", "popularized_by", "并且开始使用凡·杜斯伯格和范·伊斯特伦的轴测视图", "第22章 L59"]
+    note: "薄卡：一种制图法改变了建筑的读法。"
+
+  - slug: "wendingen"
+    type: "publication"
+    title: "《曲折》"
+    en: "Wendingen"
+    sub_type: "magazine"
+    sec: "ch22.S02"
+    topic: "ch22-s02-de-stijl-paris"
+    role: "supporting_publication"
+    loc: "第22章 L59"
+    desc: "荷兰杂志，围绕它的建筑师与设计师「更偏向表现主义」；1925 年博览会荷兰展厅由他们主导，风格派反被排除在外。"
+    trans: {name_original: "Wendingen", name_zh: "曲折", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"国别": "荷兰", "倾向": "表现主义", "事件": "1925 年荷兰展厅主导者"}
+    tags: [ch22, publication, netherlands, architecture]
+    rel:
+      - ["terms/de-stijl-movement.md", "challenged_by", "荷兰展厅主导的是一些围绕在《曲折》（Wendingen）杂志周围的更偏向表现主义的建筑师和设计师", "第22章 L59"]
+    note: "薄卡：说明「荷兰」在 1925 年并不等于「风格派」。"
+
+  - slug: "aubette"
+    type: "work"
+    title: "黎明宫咖啡厅"
+    en: "Aubette"
+    sub_type: "interior"
+    sec: "ch22.S02"
+    topic: "ch22-s02-dawn-palace"
+    role: "key_work"
+    loc: "第22章 L61"
+    desc: "斯特拉斯堡的咖啡舞蹈厅室内，由阿尔普接下项目、凡·杜斯伯格与陶伯-阿尔普合作；凡·杜斯伯格设计所有设施与小物品（从电熔断器面板、烟灰缸到盘子）与标志字体。"
+    trans: {name_original: "Aubette", name_zh: "黎明宫", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"地点": "斯特拉斯堡", "主持": "凡·杜斯伯格", "合作": "阿尔普、陶伯-阿尔普", "命运": "业主随即改造，十周年时设计几乎消失"}
+    tags: [ch22, work, france, interior]
+    rel:
+      - ["persons/theo-van-doesburg.md", "created_by", "凡·杜斯伯格负责了这个项目，并设计了所有设施和小物品", "第22章 L61"]
+      - ["persons/hans-arp.md", "associated_person", "这个项目交给了达达派艺术家汉斯·阿尔普设计", "第22章 L61"]
+      - ["persons/sophie-taeuber-arp.md", "contributor_to", "索菲·陶伯-阿尔普设计了点心店和茶室", "第22章 L63"]
+    note: "它是本章最完整的一次「先锋派整体室内」，也是最彻底的一次失败。"
+
+  - slug: "sophie-taeuber-arp"
+    type: "person"
+    title: "索菲·陶伯-阿尔普"
+    en: "Sophie Taeuber-Arp"
+    sub_type: "designer"
+    sec: "ch22.S02"
+    topic: "ch22-s02-dawn-palace"
+    role: "supporting_person"
+    loc: "第22章 L63"
+    desc: "阿尔普之妻，在黎明宫设计点心店与茶室，以及私密的「黎明宫酒吧」。"
+    trans: {name_original: "Sophie Taeuber-Arp", name_zh: "索菲·陶伯-阿尔普", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "艺术家、设计师", "部分": "点心店、茶室、黎明宫酒吧"}
+    tags: [ch22, person, france, interior]
+    rel:
+      - ["works/aubette.md", "contributor_to", "索菲·陶伯-阿尔普设计了点心店和茶室", "第22章 L63"]
+    note: "薄卡。"
+
+  - slug: "de-stijl-alphabet"
+    type: "work"
+    title: "风格派直线字体与「黎明宫」标识"
+    en: "The De Stijl Alphabet"
+    sub_type: "typeface"
+    sec: "ch22.S02"
+    topic: "ch22-s02-dawn-palace"
+    role: "supporting_work"
+    loc: "第22章 L61"
+    desc: "凡·杜斯伯格 1918—1919 年设计的直线型风格派字体，用于黎明宫的标志与陶瓷器皿上的「黎明宫」标识。"
+    trans: {name_original: "De Stijl-letter", name_zh: "风格派字体", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"作者": "凡·杜斯伯格", "年份": "1918—1919", "用途": "标志、陶瓷标识"}
+    tags: [ch22, work, netherlands, typography]
+    rel:
+      - ["persons/theo-van-doesburg.md", "creator_of", "字体采用了他1918年到1919年设计的直线型的风格派字体", "第22章 L61"]
+    note: "薄卡：风格派把字母也当作构件。"
+
+  - slug: "aubette-great-hall"
+    type: "work"
+    title: "黎明宫大会议室壁画"
+    en: "The Aubette Grande Salle"
+    sub_type: "mural"
+    sec: "ch22.S02"
+    topic: "ch22-s02-dawn-palace"
+    role: "supporting_work"
+    loc: "第22章 L63"
+    desc: "凡·杜斯伯格在用于放映电影与跳舞的大会议室里「完成了他最精彩的设计」：巨大壁画含大量被对角线分隔的彩色平面，与银幕后的长方形构成图案、天花板矩形面板形成对比（彩图 11）。"
+    trans: {name_original: "Grande salle de l'Aubette", name_zh: "大会议室", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "凡·杜斯伯格", "手法": "对角线分隔的彩色平面", "照明": "多排射灯反射到舞台", "图版": "彩图 11"}
+    tags: [ch22, work, france, interior]
+    rel:
+      - ["works/aubette.md", "part_of", "他在那里创作了一幅巨大的壁画", "第22章 L63"]
+    note: "薄卡。"
+
+  - slug: "esprit-nouveau-paper"
+    type: "publication"
+    title: "《新精神》"
+    en: "L'Esprit Nouveau"
+    sub_type: "magazine"
+    sec: "ch22.S02"
+    topic: "ch22-s02-esprit-nouveau"
+    role: "key_publication"
+    loc: "第22章 L69"
+    desc: "1920 年由勒·柯布西耶、奥泽方与诗人德尔梅创办；第一期赞颂立方体、圆锥、球、圆柱、棱锥等纯粹形式，认为飞机与汽车代表时代风格；第四期刊出《纯粹主义》。"
+    trans: {name_original: "L'Esprit Nouveau", name_zh: "新精神", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"创刊": "1920", "创办人": "勒·柯布西耶、奥泽方、德尔梅", "主张": "纯粹形式、机器美学", "关键期号": "第四期《纯粹主义》"}
+    tags: [ch22, publication, france, modernism]
+    rel:
+      - ["persons/amedee-ozenfant.md", "created_by", "画家阿米蒂·奥泽方（Amédée Ozenfant, 1886—1966）和一位诗人保罗·德尔梅（Paul Dermée, 1886—1951）创办了一本《新精神》杂志", "第22章 L69"]
+      - ["terms/purism.md", "published_by", "在第四期杂志上，勒·柯布西耶和奥泽方刊出了一篇名为《纯粹主义》的文章", "第22章 L69"]
+      - ["persons/guillaume-apollinaire.md", "influenced_by", "三年后", "第22章 L69"]
+    note: "薄卡：它是「机器美学」的文本源头。"
+
+  - slug: "amedee-ozenfant"
+    type: "person"
+    title: "阿米蒂·奥泽方"
+    en: "Amédée Ozenfant"
+    sub_type: "painter"
+    sec: "ch22.S02"
+    topic: "ch22-s02-esprit-nouveau"
+    role: "key_person"
+    loc: "第22章 L69"
+    desc: "1886—1966，画家，《新精神》创办人之一，《纯粹主义》合著者；他的纯粹主义构成是法国海报设计师的重要灵感来源。"
+    trans: {name_original: "Amédée Ozenfant", name_zh: "阿米蒂·奥泽方", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1966", "身份": "画家", "角色": "纯粹主义合著者"}
+    tags: [ch22, person, france, painting]
+    rel:
+      - ["terms/purism.md", "created_by", "勒·柯布西耶和奥泽方刊出了一篇名为《纯粹主义》的文章", "第22章 L69"]
+    note: "薄卡。"
+
+  - slug: "paul-dermee"
+    type: "person"
+    title: "保罗·德尔梅"
+    en: "Paul Dermée"
+    sub_type: "poet"
+    sec: "ch22.S02"
+    topic: "ch22-s02-esprit-nouveau"
+    role: "supporting_person"
+    loc: "第22章 L69"
+    desc: "1886—1951，诗人，《新精神》创办人之一。"
+    trans: {name_original: "Paul Dermée", name_zh: "保罗·德尔梅", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1951", "身份": "诗人"}
+    tags: [ch22, person, france, literature]
+    rel:
+      - ["publications/esprit-nouveau-paper.md", "created_by", "一位诗人保罗·德尔梅（Paul Dermée, 1886—1951）创办了一本《新精神》杂志", "第22章 L69"]
+    note: "薄卡。"
+
+  - slug: "purism"
+    type: "term"
+    title: "纯粹主义"
+    en: "Purism"
+    sub_type: "movement"
+    sec: "ch22.S02"
+    topic: "ch22-s02-esprit-nouveau"
+    role: "key_term"
+    loc: "第22章 L69"
+    desc: "勒·柯布西耶与奥泽方在《新精神》第四期提出的主张：宣传一种「代表感觉和思想的普遍属性」的艺术；最初以绘画为例，主题仍是日常生活，但「呈现为体量的构成而不是碎片」。"
+    trans: {name_original: "Purisme", name_zh: "纯粹主义", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"提出": "1920", "载体": "《新精神》第四期", "对象": "艺术、建筑、设计", "与立体主义关系": "体量构成取代碎片"}
+    tags: [ch22, term, france, modernism]
+    rel:
+      - ["terms/machine-aesthetics.md", "instantiates", "他们也认为飞机和汽车代表了时代的风格", "第22章 L69"]
+    note: "薄卡：与立体主义的差别只在「体量 vs 碎片」，但后果是整个法国海报的语法。"
+
+  - slug: "machine-aesthetics"
+    type: "term"
+    title: "机器美学"
+    en: "Machine Aesthetics"
+    sub_type: "idea"
+    sec: "ch22.S02"
+    topic: "ch22-s02-esprit-nouveau"
+    role: "supporting_term"
+    loc: "第22章 L71"
+    desc: "以机器为美学的正当性来源：「打字机、电话、安全剃刀、办公桌、轮船、汽车和飞机」都是代表当代生活的物品；「机器是设计的理想模板」。"
+    trans: {name_original: "esthétique de la machine", name_zh: "机器美学", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"文本": "《走向新建筑》", "代表物": "打字机、电话、剃刀、轮船、飞机", "对立面": "装饰艺术"}
+    tags: [ch22, term, france, theory]
+    rel:
+      - ["publications/towards-a-new-architecture.md", "derived_from", "他最突出的观点是“机器是设计的理想模板”", "第22章 L71"]
+    note: "薄卡。"
+
+  - slug: "towards-a-new-architecture"
+    type: "publication"
+    title: "《走向新建筑》"
+    en: "Vers une architecture"
+    sub_type: "book"
+    sec: "ch22.S02"
+    topic: "ch22-s02-esprit-nouveau"
+    role: "key_publication"
+    loc: "第22章 L71"
+    desc: "勒·柯布西耶 1923 年的著作，来自他与奥泽方在《新精神》发表的文章；提出「机器是设计的理想模板」「住宅是居住的机器」「扶手椅是坐的机器」。"
+    trans: {name_original: "Vers une architecture", name_zh: "走向新建筑", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "勒·柯布西耶", "年份": "1923", "名言": "住宅是居住的机器", "前身": "《新精神》文章"}
+    tags: [ch22, publication, france, architecture]
+    rel:
+      - ["persons/le-corbusier.md", "text_author_of", "他在1923年出版的著作《走向新建筑》一书中坚持自己对机器美学的论战", "第22章 L71"]
+      - ["terms/art-deco.md", "challenges_claim", "一种死去的精神的不可饶恕的见证者", "第22章 L71"]
+    note: "薄卡。"
+
+  - slug: "maison-citrohan"
+    type: "work"
+    title: "雪铁龙住宅"
+    en: "Maison Citrohan"
+    sub_type: "housing_prototype"
+    sec: "ch22.S02"
+    topic: "ch22-s02-esprit-nouveau"
+    role: "supporting_work"
+    loc: "第22章 L69"
+    desc: "勒·柯布西耶 1922 年秋季沙龙展出的标准住宅单元，是他「标准住宅」开发的起点。"
+    trans: {name_original: "Maison Citrohan", name_zh: "雪铁龙住宅", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1922", "场合": "秋季沙龙", "性质": "标准住宅单元"}
+    tags: [ch22, work, france, housing]
+    rel:
+      - ["persons/le-corbusier.md", "creator_of", "他在1922年秋季沙龙上展出了雪铁龙住宅", "第22章 L69"]
+    note: "薄卡。"
+
+  - slug: "contemporary-city"
+    type: "work"
+    title: "「当代城市」规划"
+    en: "La Ville Contemporaine"
+    sub_type: "urban_plan"
+    sec: "ch22.S02"
+    topic: "ch22-s02-esprit-nouveau"
+    role: "supporting_work"
+    loc: "第22章 L69"
+    desc: "1922 年提出的城市规划方案：「以绿地和汽车行驶的高速公路分隔的成排住宅区，能容纳300万居民」。"
+    trans: {name_original: "La Ville Contemporaine", name_zh: "当代城市", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1922", "容量": "300 万居民", "结构": "绿地与高速路分隔的成排住宅"}
+    tags: [ch22, work, france, urbanism]
+    rel:
+      - ["persons/le-corbusier.md", "creator_of", "以及他的“当代城市”", "第22章 L69"]
+      - ["works/paris-voisin-plan.md", "successor_of", "1922年柯布西埃的“当代城市”规划的发展版“巴黎伏瓦辛规划”", "第22章 L73"]
+    note: "薄卡。"
+
+  - slug: "pavillon-esprit-nouveau"
+    type: "work"
+    title: "新精神馆"
+    en: "Pavillon de l'Esprit Nouveau"
+    sub_type: "exhibition_pavilion"
+    sec: "ch22.S02"
+    topic: "ch22-s02-esprit-nouveau"
+    role: "key_work"
+    loc: "第22章 L73"
+    desc: "勒·柯布西耶 1925 年为博览会设计的「每个人的住宅」，组织者不喜欢，把它「安排在展位的边缘区域」；馆内陈列「目标-型」家具与纯粹主义绘画。"
+    trans: {name_original: "Pavillon de l'Esprit Nouveau", name_zh: "新精神馆", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1925", "定位": "民粹主义的「每个人的住宅」", "位置": "展场边缘", "资助": "伏瓦辛"}
+    tags: [ch22, work, france, exhibition]
+    rel:
+      - ["persons/le-corbusier.md", "creator_of", "勒·柯布西耶设计了一座民粹主义的“每个人的住宅”", "第22章 L73"]
+      - ["persons/gabriel-voisin.md", "commissioned_by", "这座别墅得到了夏布里埃·伏瓦辛的资助", "第22章 L73"]
+      - ["terms/type-furniture.md", "includes_unit", "他在展厅中陈列“目标-型”的家具", "第22章 L78"]
+    note: "它是本章的「反题空间」：同一场博览会，两个法国。"
+
+  - slug: "type-furniture"
+    type: "term"
+    title: "「目标-型」家具"
+    en: "Type Furniture"
+    sub_type: "design_concept"
+    sec: "ch22.S02"
+    topic: "ch22-s02-esprit-nouveau"
+    role: "supporting_term"
+    loc: "第22章 L78"
+    desc: "勒·柯布西耶认为「代表了理想的家具形式」的类型家具：包括维也纳弯木家具与英式俱乐部座椅；其理念「很接近赫尔曼·穆特修斯在1914年德意志制造联盟的争论中提出的理论」。"
+    trans: {name_original: "meuble-type", name_zh: "目标-型家具", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"提出者": "勒·柯布西耶", "含": "维也纳弯木、英式俱乐部椅", "来源": "穆特修斯 1914 年典型化争论"}
+    tags: [ch22, term, france, furniture]
+    rel:
+      - ["persons/hermann-muthesius.md", "derived_from", "勒·柯布西耶的家具设计理念很接近赫尔曼·穆特修斯在1914年德意志制造联盟的争论中提出的理论", "第22章 L78"]
+    note: "薄卡：法国现代主义在理论上其实接着德国。"
+
+  - slug: "gabriel-voisin"
+    type: "person"
+    title: "夏布里埃·伏瓦辛"
+    en: "Gabriel Voisin"
+    sub_type: "industrialist"
+    sec: "ch22.S02"
+    topic: "ch22-s02-esprit-nouveau"
+    role: "supporting_person"
+    loc: "第22章 L73"
+    desc: "前卫飞机设计师与制造商，战后转做汽车设计；资助新精神馆，对以批量制造的住宅进入法国家居市场很感兴趣。"
+    trans: {name_original: "Gabriel Voisin", name_zh: "夏布里埃·伏瓦辛", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"前身": "飞机设计师与制造商", "转产": "汽车", "资助": "新精神馆、巴黎伏瓦辛规划"}
+    tags: [ch22, person, france, industry]
+    rel:
+      - ["works/paris-voisin-plan.md", "commissioner_of", "“巴黎伏瓦辛规划”同样如此，它也展出在这个展厅中", "第22章 L73"]
+    note: "薄卡：又一个「军工转产」的法国样本。"
+
+  - slug: "paris-voisin-plan"
+    type: "work"
+    title: "巴黎伏瓦辛规划"
+    en: "Plan Voisin"
+    sub_type: "urban_plan"
+    sec: "ch22.S02"
+    topic: "ch22-s02-esprit-nouveau"
+    role: "supporting_work"
+    loc: "第22章 L73"
+    desc: "「当代城市」的发展版，1925 年与新精神馆一同展出，代表伏瓦辛对批量住宅市场的兴趣。"
+    trans: {name_original: "Plan Voisin", name_zh: "巴黎伏瓦辛规划", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1925", "来源": "当代城市", "资助": "伏瓦辛"}
+    tags: [ch22, work, france, urbanism]
+    rel:
+      - ["persons/gabriel-voisin.md", "commissioned_by", "“巴黎伏瓦辛规划”同样如此", "第22章 L73"]
+    note: "薄卡。"
+
+  - slug: "pessac-workers-housing"
+    type: "work"
+    title: "佩萨克工人住宅"
+    en: "Cité Frugès, Pessac"
+    sub_type: "housing"
+    sec: "ch22.S02"
+    topic: "ch22-s02-esprit-nouveau"
+    role: "supporting_work"
+    loc: "第22章 L80"
+    desc: "新精神馆之后，勒·柯布西耶获得的委托之一，位于波尔多市附近；同批还有嘉尔西的斯坦别墅与巴黎外的萨伏耶别墅。"
+    trans: {name_original: "Cité Frugès", name_zh: "佩萨克工人住宅", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"地点": "波尔多附近", "类型": "工人住宅", "同批": "斯坦别墅、萨伏耶别墅"}
+    tags: [ch22, work, france, housing]
+    rel:
+      - ["persons/le-corbusier.md", "creator_of", "包括波尔多市附近的佩萨克工人住宅", "第22章 L80"]
+    note: "薄卡。"
+
+  - slug: "villa-savoye"
+    type: "work"
+    title: "萨伏耶别墅"
+    en: "Villa Savoye"
+    sub_type: "house"
+    sec: "ch22.S02"
+    topic: "ch22-s02-esprit-nouveau"
+    role: "supporting_work"
+    loc: "第22章 L80"
+    desc: "新精神馆之后勒·柯布西耶获得的重要委托之一，「然而，那时他的住宅并没有帕图和鲁尔曼的『收藏家之家』那么引人注目」。"
+    trans: {name_original: "Villa Savoye", name_zh: "萨伏耶别墅", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"地点": "巴黎外", "类型": "独立住宅"}
+    tags: [ch22, work, france, architecture]
+    rel:
+      - ["persons/le-corbusier.md", "creator_of", "和巴黎外的萨伏耶别墅", "第22章 L80"]
+    note: "薄卡。"
+
+  - slug: "dada-paris-1920"
+    type: "event"
+    title: "巴黎达达（1920—1923）"
+    en: "Dada in Paris"
+    sub_type: "movement_period"
+    sec: "ch22.S02"
+    topic: "ch22-s02-dada-paris"
+    role: "key_event"
+    loc: "第22章 L92"
+    desc: "1920 年杜尚、曼·雷、毕卡比亚与查拉齐聚巴黎；「但是巴黎的达达主义成员没有政治行为，他们所做的最多只是试图用大胆的语言和刺激性的搞怪使观众感到惊诧」。"
+    trans: {name_original: "Dada à Paris", name_zh: "巴黎达达", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"起": "1920", "止": "1923", "核心": "布莱顿、艾吕雅、苏波特、阿拉贡", "特征": "无政治行为、以惊诧为手段"}
+    tags: [ch22, event, france, dada]
+    rel:
+      - ["terms/dada.md", "instantiates", "他们追随纽约的马塞尔·杜尚、曼·雷和弗朗西斯·毕卡比亚和苏黎世的特里斯坦·查拉发起的达达主义运动", "第22章 L84"]
+      - ["persons/tristan-tzara.md", "associated_person", "查拉试图通过创建一本新期刊《带刺的心灵》拯救这场运动", "第22章 L92"]
+      - ["publications/litterature.md", "associated_work", "毕卡比亚为阿拉贡、布莱顿和苏波特编辑的杂志《文学》设计了一些有趣的封面", "第22章 L84"]
+    note: "本章对达达的判断很硬：它没有政治，只有惊诧——与柏林达达正好相反。"
+
+  - slug: "litterature"
+    type: "publication"
+    title: "《文学》"
+    en: "Littérature"
+    sub_type: "magazine"
+    sec: "ch22.S02"
+    topic: "ch22-s02-dada-paris"
+    role: "supporting_publication"
+    loc: "第22章 L84"
+    desc: "由阿拉贡、布莱顿与苏波特编辑的杂志；毕卡比亚为第七期封面做双关：把「Littérature」拆成「Lit」与「Ratures」（床与失败），并用一只男鞋底与一只女鞋底凑成一对来支持这个笑话。"
+    trans: {name_original: "Littérature", name_zh: "文学", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"编辑": "阿拉贡、布莱顿、苏波特", "封面设计": "毕卡比亚", "第七期": "Lit + Ratures 双关"}
+    tags: [ch22, publication, france, dada]
+    rel:
+      - ["persons/francis-picabia.md", "illustrator_of", "毕卡比亚为阿拉贡、布莱顿和苏波特编辑的杂志《文学》设计了一些有趣的封面", "第22章 L84"]
+    note: "薄卡。"
+
+  - slug: "le-coeur-a-barbe"
+    type: "publication"
+    title: "《带刺的心灵》"
+    en: "Le Cœur à barbe"
+    sub_type: "magazine"
+    sec: "ch22.S02"
+    topic: "ch22-s02-dada-paris"
+    role: "supporting_publication"
+    loc: "第22章 L92"
+    desc: "查拉 1922 年 4 月出版的唯一一期期刊，封面用 19 世纪埃及字母与「并无特殊意义的印刷图案」组合，是达达排版的一次样本（图 22.06）。"
+    trans: {name_original: "Le Cœur à barbe", name_zh: "带刺的心灵", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"主编": "特里斯坦·查拉", "期数": "仅一期（1922.4）", "封面": "19 世纪埃及字母", "图版": "图 22.06"}
+    tags: [ch22, publication, france, dada]
+    rel:
+      - ["persons/tristan-tzara.md", "text_author_of", "查拉试图通过创建一本新期刊《带刺的心灵》拯救这场运动", "第22章 L92"]
+    note: "薄卡。"
+
+  - slug: "soiree-coeur-a-barbe"
+    type: "event"
+    title: "「带刺的心灵之夜」"
+    en: "La Soirée du Cœur à barbe"
+    sub_type: "performance"
+    sec: "ch22.S02"
+    topic: "ch22-s02-dada-paris"
+    role: "supporting_event"
+    loc: "第22章 L92"
+    desc: "1923 年查拉组织的活动，扎达尼维奇设计海报（混合文字尺寸与字体、小插图、不和谐的词语序列）；活动被斗殴与艾吕雅对查拉的身体攻击打乱，「因而更快速地结束了法国人对达达主义的更多兴趣」。"
+    trans: {name_original: "Soirée du Cœur à barbe", name_zh: "带刺的心灵之夜", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1923", "组织": "查拉", "海报": "扎达尼维奇", "结局": "斗殴、达达在法国退潮"}
+    tags: [ch22, event, france, dada]
+    rel:
+      - ["persons/ilia-zdanevich.md", "contributor_to", "俄国人伊利亚·扎达尼维奇（Ilia Zdanevich, 1894—1975）设计海报时采用了所有达达主义的伎俩", "第22章 L92"]
+      - ["persons/paul-eluard.md", "associated_person", "被斗殴和波勒·艾吕雅对查拉的身体攻击所打乱", "第22章 L92"]
+    note: "薄卡。"
+
+  - slug: "ilia-zdanevich"
+    type: "person"
+    title: "伊利亚·扎达尼维奇"
+    en: "Ilia Zdanevich"
+    sub_type: "artist"
+    sec: "ch22.S02"
+    topic: "ch22-s02-dada-paris"
+    role: "supporting_person"
+    loc: "第22章 L92"
+    desc: "1894—1975，俄国艺术家，为「带刺的心灵之夜」设计海报：混合文字尺寸与字体、巧妙运用小插图、采用不和谐的词语序列。"
+    trans: {name_original: "Ilia Zdanevich", name_zh: "伊利亚·扎达尼维奇", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1975", "国籍": "俄国", "作品": "带刺的心灵之夜海报"}
+    tags: [ch22, person, russia, dada]
+    rel:
+      - ["events/soiree-coeur-a-barbe.md", "contributor_to", "伊利亚·扎达尼维奇（Ilia Zdanevich, 1894—1975）设计海报时采用了所有达达主义的伎俩", "第22章 L92"]
+    note: "薄卡。"
+
+  - slug: "andre-breton"
+    type: "person"
+    title: "安德烈·布莱顿"
+    en: "André Breton"
+    sub_type: "writer"
+    sec: "ch22.S02"
+    topic: "ch22-s02-dada-paris"
+    role: "key_person"
+    loc: "第22章 L92"
+    desc: "巴黎达达文学团体的主力，1922 年「已经开始讨论达达主义的末日」；活动被斗殴打乱后，他写下「这场第一次超现实主义的表演」，由此开创超现实主义。"
+    trans: {name_original: "André Breton", name_zh: "安德烈·布莱顿", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "作家", "转折": "1922 年讨论达达的末日", "出路": "超现实主义"}
+    tags: [ch22, person, france, literature]
+    rel:
+      - ["terms/dada.md", "successor_of", "布莱顿写到“这场第一次超现实主义的表演”", "第22章 L92"]
+    note: "本章把超现实主义写成达达的「退出方式」。"
+
+  - slug: "paul-eluard"
+    type: "person"
+    title: "波勒·艾吕雅"
+    en: "Paul Éluard"
+    sub_type: "poet"
+    sec: "ch22.S02"
+    topic: "ch22-s02-dada-paris"
+    role: "supporting_person"
+    loc: "第22章 L92"
+    desc: "诗人，达达文学团体成员；在「带刺的心灵之夜」上对查拉发动身体攻击。"
+    trans: {name_original: "Paul Éluard", name_zh: "波勒·艾吕雅", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "诗人", "事件": "带刺的心灵之夜的斗殴"}
+    tags: [ch22, person, france, literature]
+    rel:
+      - ["events/soiree-coeur-a-barbe.md", "associated_event", "波勒·艾吕雅对查拉的身体攻击所打乱", "第22章 L92"]
+    note: "薄卡。"
+
+  - slug: "louis-aragon"
+    type: "person"
+    title: "路易斯·阿拉贡"
+    en: "Louis Aragon"
+    sub_type: "writer"
+    sec: "ch22.S02"
+    topic: "ch22-s02-dada-paris"
+    role: "supporting_person"
+    loc: "第22章 L84"
+    desc: "作家，达达文学团体成员，《文学》编辑之一。"
+    trans: {name_original: "Louis Aragon", name_zh: "路易斯·阿拉贡", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "作家", "角色": "《文学》编辑"}
+    tags: [ch22, person, france, literature]
+    rel:
+      - ["publications/litterature.md", "contributor_to", "为阿拉贡、布莱顿和苏波特编辑的杂志《文学》", "第22章 L84"]
+    note: "薄卡。"
+
+  - slug: "philippe-soupault"
+    type: "person"
+    title: "菲利普·苏波特"
+    en: "Philippe Soupault"
+    sub_type: "writer"
+    sec: "ch22.S02"
+    topic: "ch22-s02-dada-paris"
+    role: "supporting_person"
+    loc: "第22章 L84"
+    desc: "作家，达达文学团体成员，《文学》编辑之一。"
+    trans: {name_original: "Philippe Soupault", name_zh: "菲利普·苏波特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "作家", "角色": "《文学》编辑"}
+    tags: [ch22, person, france, literature]
+    rel:
+      - ["publications/litterature.md", "contributor_to", "为阿拉贡、布莱顿和苏波特编辑的杂志《文学》", "第22章 L84"]
+    note: "薄卡。"
+
+  - slug: "salon-des-arts-menagers"
+    type: "institution"
+    title: "家居艺术沙龙"
+    en: "Salon des Arts Ménagers"
+    sub_type: "exhibition_organization"
+    sec: "ch22.S04"
+    topic: "ch22-s04-salon-des-arts-menagers"
+    role: "key_institution"
+    loc: "第22章 L125"
+    desc: "1923 年成立的年度沙龙，「完全独立于艺术家-装饰家协会」，展示各种大批量制造的家居用品；首要对象是家庭主妇，向她介绍省力设备、高效率方法与品位标准。"
+    trans: {name_original: "Salon des Arts Ménagers", name_zh: "家居艺术沙龙", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1923", "创办人": "朱勒斯-路易斯·布莱顿", "对象": "家庭主妇", "性质": "制造商与消费者的媒介"}
+    tags: [ch22, institution, france, domestic]
+    rel:
+      - ["persons/jules-louis-breton.md", "created_by", "沙龙的创建者是朱勒斯-路易斯·布莱顿（Jules-Louis Breton, 1872—1940）", "第22章 L125"]
+      - ["institutions/societe-des-artistes-decorateurs.md", "challenged_by", "成为一个完全独立于艺术家-装饰家协会的组织", "第22章 L125"]
+    note: "本章的「大众设计制度」：与 SAD 平行的另一条线。"
+
+  - slug: "jules-louis-breton"
+    type: "person"
+    title: "朱勒斯-路易斯·布莱顿"
+    en: "Jules-Louis Breton"
+    sub_type: "organizer"
+    sec: "ch22.S04"
+    topic: "ch22-s04-salon-des-arts-menagers"
+    role: "key_person"
+    loc: "第22章 L130"
+    desc: "1872—1940，法国国家科学与工业研究和发明办公室的创建者与第一任总监，家居艺术沙龙创建者；「强烈支持发明家应该在创造新的家居用品中承担应有的职责」。"
+    trans: {name_original: "Jules-Louis Breton", name_zh: "朱勒斯-路易斯·布莱顿", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1872—1940", "职务": "发明办公室主任、沙龙创建者", "主张": "发明家参与家居设计"}
+    tags: [ch22, person, france, domestic]
+    rel:
+      - ["institutions/office-des-inventions.md", "created_by", "他是法国国家科学与工业研究和发明办公室的创建者和第一任总监", "第22章 L125"]
+    note: "薄卡。"
+
+  - slug: "office-des-inventions"
+    type: "institution"
+    title: "国家科学与工业研究和发明办公室"
+    en: "Office National des Recherches Scientifiques et Industrielles"
+    sub_type: "government_body"
+    sec: "ch22.S04"
+    topic: "ch22-s04-salon-des-arts-menagers"
+    role: "supporting_institution"
+    loc: "第22章 L125"
+    desc: "布莱顿创建并主管的政府机构，是家居艺术沙龙的组织依托。"
+    trans: {name_original: "Office des inventions", name_zh: "发明办公室", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"性质": "政府机构", "负责人": "布莱顿"}
+    tags: [ch22, institution, france, government]
+    rel:
+      - ["persons/jules-louis-breton.md", "operated_by", "他是法国国家科学与工业研究和发明办公室的创建者和第一任总监", "第22章 L125"]
+    note: "薄卡。"
+
+  - slug: "organisation-menagere"
+    type: "institution"
+    title: "家庭组织协会"
+    en: "L'Organisation Ménagère"
+    sub_type: "association"
+    sec: "ch22.S04"
+    topic: "ch22-s04-salon-des-arts-menagers"
+    role: "supporting_institution"
+    loc: "第22章 L125"
+    desc: "1926 年由波莱特·博尼格创办，以提高家务劳动效率为目标，「与美国的克里斯汀·弗雷德里克斯和其他地方的相似组织所起的作用类似」。"
+    trans: {name_original: "L'Organisation Ménagère", name_zh: "家庭组织协会", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1926", "创办人": "波莱特·博尼格", "目标": "家务效率", "对照": "克里斯汀·弗雷德里克"}
+    tags: [ch22, institution, france, domestic]
+    rel:
+      - ["persons/christine-frederick.md", "associated_person", "这个协会在提高家务劳动效率方面，与美国的克里斯汀·弗雷德里克斯和其他地方的相似组织所起的作用类似", "第22章 L125"]
+      - ["terms/scientific-management.md", "instantiates", "布莱顿试图提高家务劳动的效率和质量的目标与波莱特·博尼格（生卒不详）1926年创办的“家庭组织协会”的目的相似", "第22章 L125"]
+    note: "薄卡。"
+
+  - slug: "paulette-bernege"
+    type: "person"
+    title: "波莱特·博尼格"
+    en: "Paulette Bernège"
+    sub_type: "organizer"
+    sec: "ch22.S04"
+    topic: "ch22-s04-salon-des-arts-menagers"
+    role: "supporting_person"
+    loc: "第22章 L125"
+    desc: "生卒不详（底本作「波莱特·博尼格（生卒不详）」），1926 年创办家庭组织协会；其姓名疑即法国家政合理化运动者 Paulette Bernège。"
+    trans: {name_original: "Paulette Bernège", name_zh: "波莱特·博尼格", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "创办": "家庭组织协会（1926）"}
+    tags: [ch22, person, france, domestic]
+    rel:
+      - ["institutions/organisation-menagere.md", "created_by", "波莱特·博尼格（生卒不详）1926年创办的“家庭组织协会”", "第22章 L125"]
+    note: "存疑：中文译名与英文名很可能对应 Paulette Bernège，未在底本中找到确证，故只作提示。"
+
+  - slug: "mechanical-marie"
+    type: "work"
+    title: "「机械玛丽」标志"
+    en: "La Marie Mécanique"
+    sub_type: "logo"
+    sec: "ch22.S04"
+    topic: "ch22-s04-mechanical-marie"
+    role: "key_work"
+    loc: "第22章 L134"
+    desc: "弗朗西斯·伯纳德为 1930 年家居艺术沙龙创作的海报与标志：一个内含齿轮的女性形象，代表「以机械化的家居设备替代薄弱的家务工作」（图 22.10）。"
+    trans: {name_original: "La Marie Mécanique", name_zh: "机械玛丽", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "弗朗西斯·伯纳德", "年份": "1930", "形象": "内含齿轮的女性", "含义": "机器替代家务", "图版": "图 22.10"}
+    tags: [ch22, work, france, graphic_design]
+    rel:
+      - ["persons/francis-bernard.md", "creator_of", "伯纳德为1930年展览的海报创作了沙龙标志", "第22章 L134"]
+      - ["institutions/salon-des-arts-menagers.md", "visualizes", "这个标志被称为“机械玛丽”，代表了以机械化的家居设备替代薄弱的家务工作", "第22章 L134"]
+    note: "本章最有分析价值的一张图：性别、机器、效率三者在同一个标志里。"
+
+  - slug: "francis-bernard"
+    type: "person"
+    title: "弗朗西斯·伯纳德"
+    en: "Francis Bernard"
+    sub_type: "graphic_designer"
+    sec: "ch22.S04"
+    topic: "ch22-s04-mechanical-marie"
+    role: "supporting_person"
+    loc: "第22章 L134"
+    desc: "1900—1979，家居艺术沙龙的「创始平面设计师」之一，1930 年创作沙龙标志「机械玛丽」。"
+    trans: {name_original: "Francis Bernard", name_zh: "弗朗西斯·伯纳德", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1979", "身份": "平面设计师", "作品": "机械玛丽"}
+    tags: [ch22, person, france, graphic_design]
+    rel:
+      - ["works/mechanical-marie.md", "creator_of", "伯纳德为1930年展览的海报创作了沙龙标志", "第22章 L134"]
+    note: "薄卡。"
+
+  - slug: "jacques-nathan-garamond"
+    type: "person"
+    title: "雅克·内森-加拉蒙"
+    en: "Jacques Nathan-Garamond"
+    sub_type: "graphic_designer"
+    sec: "ch22.S04"
+    topic: "ch22-s04-mechanical-marie"
+    role: "supporting_person"
+    loc: "第22章 L134"
+    desc: "1910—2001，家居艺术沙龙的年度海报设计者之一。"
+    trans: {name_original: "Jacques Nathan-Garamond", name_zh: "雅克·内森-加拉蒙", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1910—2001", "身份": "平面设计师"}
+    tags: [ch22, person, france, graphic_design]
+    rel:
+      - ["institutions/salon-des-arts-menagers.md", "contributor_to", "如弗朗西斯·伯纳德（Francis Bernard, 1900—1979）、雅克·内森-加拉蒙（Jacques Nathan-Garamond, 1910—2001）", "第22章 L134"]
+    note: "薄卡。"

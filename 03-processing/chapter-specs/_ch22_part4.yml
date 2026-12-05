@@ -1,0 +1,1492 @@
+  - slug: "raoul-dautry"
+    type: "person"
+    title: "拉乌尔·多特里"
+    en: "Raoul Dautry"
+    sub_type: "engineer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-railway"
+    role: "key_person"
+    loc: "第22章 L140"
+    desc: "1880—1951，火车工程师；1920 年代后期主持法国国家铁路的设计项目，1926 年委托帕孔统管机车、客车车厢与车站，并聘请卡桑德拉、菲克斯-马尔索、朱诺做宣传。法国铁路的设计总管制度因此常与英国弗兰克·皮克之于伦敦地铁并提。"
+    trans: {name_original: "Raoul Dautry", name_zh: "拉乌尔·多特里", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1880—1951", "身份": "火车工程师", "职务": "法国国家铁路设计主持", "对应": "英国的弗兰克·皮克"}
+    tags: [ch22, person, france, railway]
+    rel:
+      - ["institutions/french-national-railways.md", "associated_institution", "拉乌尔·多特里（Raoul Dautry, 1880—1951）在20世纪20年代后期为法国国家铁路所做的火车设计", "第22章 L140"]
+      - ["persons/henri-pacon.md", "commissioned_by", "他1926年委托建筑师和设计师亨利·帕孔（Henri Pacon, 1882—1946）监督铁路机车和客车车厢", "第22章 L140"]
+      - ["procedures/railway-design-policy.md", "operationalized_by", "他们努力的成果的一部分是一套复杂的铁路设计策略", "第22章 L140"]
+    note: "本章把「设计总管」写成一种制度而非个人才华：多特里出钱、帕孔统管、卡桑德拉们做海报。"
+
+  - slug: "henri-pacon"
+    type: "person"
+    title: "亨利·帕孔"
+    en: "Henri Pacon"
+    sub_type: "architect"
+    sec: "ch22.S05"
+    topic: "ch22-s05-railway"
+    role: "key_person"
+    loc: "第22章 L140"
+    desc: "1882—1946，建筑师；受多特里委托监督法国铁路的机车、客车车厢与车站设计，1931—1932 年重新设计 241-101 Etat 火车，成为法国火车的模板；并为铁路工人设计低成本住宅与巴黎、勒阿弗尔、沙特尔的车站，用钢筋混凝土剥去古典外衣。"
+    trans: {name_original: "Henri Pacon", name_zh: "亨利·帕孔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1946", "职务": "铁路设计总监", "代表作": "241-101 Etat", "另作": "铁路工人住宅、三城车站"}
+    tags: [ch22, person, france, railway, architecture]
+    rel:
+      - ["works/etat-241-101.md", "creator_of", "帕孔重新设计了1931年到1932年的241-101 Etat火车", "第22章 L140"]
+      - ["works/pacon-stations.md", "creator_of", "帕孔还为铁路工人设计了低成本住宅以及巴黎、勒阿弗尔和沙特尔的一些火车站", "第22章 L142"]
+      - ["persons/raoul-dautry.md", "commissioner_of", "他1926年委托建筑师和设计师亨利·帕孔（Henri Pacon, 1882—1946）监督铁路机车和客车车厢", "第22章 L140"]
+    note: "他的火车站与住宅用的是同一手法：钢筋混凝土 + 去掉古典装饰。"
+
+  - slug: "french-national-railways"
+    type: "institution"
+    title: "法国国家铁路"
+    en: "French National Railways"
+    sub_type: "state_railway"
+    sec: "ch22.S05"
+    topic: "ch22-s05-railway"
+    role: "context_institution"
+    loc: "第22章 L140"
+    desc: "两次大战之间法国少有的复杂设计项目的主办方；项目由多特里主持、帕孔统管、卡桑德拉等做海报，持续到二战爆发才中断，战后未获同等关注。"
+    trans: {name_original: "Réseau national des chemins de fer", name_zh: "法国国家铁路", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"时期": "1920s—1939", "模式": "设计总管制", "评价": "许多人认为是欧洲最好的"}
+    tags: [ch22, institution, france, railway]
+    rel:
+      - ["procedures/railway-design-policy.md", "operationalizes", "他们努力的成果的一部分是一套复杂的铁路设计策略", "第22章 L140"]
+      - ["works/etat-241-101.md", "associated_work", "它成为法国火车的模板", "第22章 L140"]
+    note: "薄卡：机构本身不是叙述重点，重点是它承载的「设计总管」制度。"
+
+  - slug: "railway-design-policy"
+    type: "procedure"
+    title: "铁路设计总管制度"
+    en: "Railway Design Directorship"
+    sub_type: "design_management"
+    sec: "ch22.S05"
+    topic: "ch22-s05-railway"
+    role: "key_procedure"
+    loc: "第22章 L140"
+    desc: "由一名建筑师统管机车、车厢、车站、工人住宅与宣传海报的整套设计，多特里—帕孔组合是法国版本，作用类似弗兰克·皮克之于伦敦地铁。"
+    trans: {name_original: "Politique de design ferroviaire", name_zh: "铁路设计总管制度", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"主持": "多特里", "总监": "帕孔", "范围": "机车／车厢／车站／住宅／海报", "对应": "伦敦地铁"}
+    tags: [ch22, procedure, france, railway, design_management]
+    rel:
+      - ["persons/raoul-dautry.md", "operationalized_by", "他们努力的成果的一部分是一套复杂的铁路设计策略", "第22章 L140"]
+      - ["persons/a-m-cassandre.md", "uses_procedure", "多特里和帕孔聘请了知名海报设计师A.M.卡桑德拉", "第22章 L140"]
+    note: "这条制度比任何一件作品都重要：它把「风格」变成可管理的项目。"
+
+  - slug: "pierre-fix-masseau"
+    type: "person"
+    title: "皮埃尔·菲克斯-马尔索"
+    en: "Pierre Fix-Masseau"
+    sub_type: "poster_designer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-railway"
+    role: "supporting_person"
+    loc: "第22章 L140"
+    desc: "1869—1967，海报设计师；与卡桑德拉、朱诺一同为法国铁路做宣传。"
+    trans: {name_original: "Pierre Fix-Masseau", name_zh: "皮埃尔·菲克斯-马尔索", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1869—1967", "身份": "海报设计师", "客户": "法国国家铁路"}
+    tags: [ch22, person, france, poster]
+    rel:
+      - ["institutions/french-national-railways.md", "contributor_to", "多特里和帕孔聘请了知名海报设计师A.M.卡桑德拉、皮埃尔·菲克斯-马尔索（Pierre Fix-Masseau, 1869—1967）", "第22章 L140"]
+    note: "薄卡：原文只列名，不作评价。"
+
+  - slug: "jp-junot"
+    type: "person"
+    title: "J. P. 朱诺"
+    en: "J. P. Junot"
+    sub_type: "poster_designer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-railway"
+    role: "supporting_person"
+    loc: "第22章 L140"
+    desc: "生卒不详，海报设计师；与卡桑德拉、菲克斯-马尔索一同为法国铁路做宣传。"
+    trans: {name_original: "J. P. Junot", name_zh: "J. P. 朱诺", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "身份": "海报设计师", "客户": "法国国家铁路"}
+    tags: [ch22, person, france, poster]
+    rel:
+      - ["institutions/french-national-railways.md", "contributor_to", "和J.P.朱诺（生卒不详）宣传铁路", "第22章 L140"]
+    note: "薄卡：底本仅存缩写与姓，生卒不详，照录。"
+
+  - slug: "nord-express-poster"
+    type: "work"
+    title: "《北线快车》海报"
+    en: "Nord Express Poster"
+    sub_type: "poster"
+    sec: "ch22.S05"
+    topic: "ch22-s05-railway"
+    role: "key_work"
+    loc: "第22章 L140"
+    desc: "卡桑德拉为法国铁路设计的经典海报之一，以斜角表现运动中的火车；与《北部之星》《蓝鸟》共同构成铁路宣传的核心。1927 年作。"
+    trans: {name_original: "Nord Express", name_zh: "北线快车", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "卡桑德拉", "年份": "1927", "手法": "斜角／运动", "客户": "法国铁路"}
+    tags: [ch22, work, france, poster]
+    rel:
+      - ["persons/a-m-cassandre.md", "created_by", "卡桑德拉为某些火车和铁路设计的经典海报，如《北线快车》《北部之星》和《蓝鸟》", "第22章 L140"]
+      - ["institutions/french-national-railways.md", "associated_institution", "卡桑德拉为某些火车和铁路设计的经典海报", "第22章 L140"]
+    note: "与《北部之星》的「收敛到消失点」相比，这张靠斜角与车头制造速度。"
+
+  - slug: "etoile-du-nord-poster"
+    type: "work"
+    title: "《北部之星》海报"
+    en: "Étoile du Nord Poster"
+    sub_type: "poster"
+    sec: "ch22.S05"
+    topic: "ch22-s05-railway"
+    role: "key_work"
+    loc: "第22章 L269"
+    desc: "1927 年作（图 22.17）：描绘轨迹的动态线条与角度收敛到消失点，象征已经消失到地平线外的火车的速度。"
+    trans: {name_original: "Étoile du Nord", name_zh: "北部之星", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "卡桑德拉", "年份": "1927", "手法": "消失点／轨迹线", "图版": "图 22.17"}
+    tags: [ch22, work, france, poster]
+    rel:
+      - ["persons/a-m-cassandre.md", "created_by", "《北部之星》描绘了轨迹的动态线条和角度，它们收敛到消失点处", "第22章 L269"]
+      - ["terms/poster-language.md", "instantiates", "象征已经消失到地平线外的火车的速度", "第22章 L269"]
+    note: "卡桑德拉把「看不见的火车」画成消失点——这是本章对海报语法最精确的一次说明。"
+
+  - slug: "oiseau-bleu-poster"
+    type: "work"
+    title: "《蓝鸟》海报"
+    en: "L'Oiseau Bleu Poster"
+    sub_type: "poster"
+    sec: "ch22.S05"
+    topic: "ch22-s05-railway"
+    role: "supporting_work"
+    loc: "第22章 L140"
+    desc: "卡桑德拉为法国铁路设计的经典海报之一，与《北线快车》《北部之星》并列。"
+    trans: {name_original: "L'Oiseau Bleu", name_zh: "蓝鸟", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "卡桑德拉", "客户": "法国铁路"}
+    tags: [ch22, work, france, poster]
+    rel:
+      - ["persons/a-m-cassandre.md", "created_by", "如《北线快车》《北部之星》和《蓝鸟》都起到了核心作用", "第22章 L140"]
+    note: "薄卡：底本只列名。"
+
+  - slug: "etat-241-101"
+    type: "work"
+    title: "241-101 Etat 蒸汽机车"
+    en: "241-101 Etat Locomotive"
+    sub_type: "locomotive"
+    sec: "ch22.S05"
+    topic: "ch22-s05-railway"
+    role: "key_work"
+    loc: "第22章 L140"
+    desc: "帕孔 1931—1932 年重新设计的机车，成为法国火车的模板；但与美国诺曼·贝尔·盖迪斯一年后在《地平线》中提出的火车相比，「大大缺乏火车应有的流线型」。"
+    trans: {name_original: "241-101 Etat", name_zh: "241-101 Etat", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"设计": "帕孔", "年份": "1931—1932", "地位": "法国火车模板", "短板": "不如盖迪斯流线"}
+    tags: [ch22, work, france, railway]
+    rel:
+      - ["persons/henri-pacon.md", "created_by", "帕孔重新设计了1931年到1932年的241-101 Etat火车", "第22章 L140"]
+      - ["works/horizon-book.md", "associated_work", "尽管和美国设计师诺曼·贝尔·盖迪斯仅仅一年后在经典著作《地平线》中提出的火车相比，它大大缺乏火车应有的流线型", "第22章 L140"]
+    note: "这条对比说明法国铁路的强项是系统而非造型。"
+
+  - slug: "horizon-book"
+    type: "work"
+    title: "《地平线》"
+    en: "Horizons"
+    sub_type: "book"
+    sec: "ch22.S05"
+    topic: "ch22-s05-railway"
+    role: "supporting_work"
+    loc: "第22章 L140"
+    desc: "美国设计师诺曼·贝尔·盖迪斯 1932 年的著作，其中的流线型火车成为法国 241-101 Etat 的比较对象。"
+    trans: {name_original: "Horizons", name_zh: "地平线", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"作者": "诺曼·贝尔·盖迪斯", "年份": "1932", "国别": "美国", "主题": "流线型"}
+    tags: [ch22, work, usa, book]
+    rel:
+      - ["works/etat-241-101.md", "associated_work", "和美国设计师诺曼·贝尔·盖迪斯仅仅一年后在经典著作《地平线》中提出的火车相比", "第22章 L140"]
+    note: "薄卡：本章只把它当作标尺，不展开。"
+
+  - slug: "pacon-stations"
+    type: "work"
+    title: "帕孔的火车站与铁路工人住宅"
+    en: "Pacon Stations and Railway Workers' Housing"
+    sub_type: "building_group"
+    sec: "ch22.S05"
+    topic: "ch22-s05-railway"
+    role: "supporting_work"
+    loc: "第22章 L142"
+    desc: "巴黎、勒阿弗尔、沙特尔等地的车站与铁路工人低成本住宅；用钢筋混凝土并剥去古典外衣，赋予现代外观。"
+    trans: {name_original: "Gares et logements de cheminots", name_zh: "帕孔的火车站与铁路工人住宅", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"设计": "帕孔", "地点": "巴黎／勒阿弗尔／沙特尔", "手法": "钢筋混凝土、去古典装饰"}
+    tags: [ch22, work, france, architecture]
+    rel:
+      - ["persons/henri-pacon.md", "created_by", "帕孔还为铁路工人设计了低成本住宅以及巴黎、勒阿弗尔和沙特尔的一些火车站", "第22章 L142"]
+      - ["institutions/french-national-railways.md", "associated_institution", "他通过使用钢筋混凝土材料和剥去古典风格的外衣，赋予了它们现代的外观", "第22章 L142"]
+    note: "薄卡：这条把「铁路设计」从车延伸到房子。"
+
+  - slug: "peugeot"
+    type: "institution"
+    title: "标致公司"
+    en: "Peugeot"
+    sub_type: "automaker"
+    sec: "ch22.S05"
+    topic: "ch22-s05-peugeot"
+    role: "key_institution"
+    loc: "第22章 L146"
+    disambiguation: "指标致公司（1889 年起造车，1930 年代做空气动力学车身）；与其 1935 年的车型「标致 402」区分。"
+    desc: "法国早期汽车设计领袖之一；前身做咖啡研磨机、伞架与自行车，1889 年展出塞波莱的蒸汽三轮车，此后转向戴姆勒内燃机，1900 年成为法国最大汽车制造商。1930 年代以「日食 401」「402」引导空气动力学车身。"
+    trans: {name_original: "Peugeot", name_zh: "标致", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"前身": "五金／咖啡研磨机／自行车", "转折": "1889 世博会", "巅峰": "1900 年法国第一", "1930s": "日食 401／402"}
+    tags: [ch22, institution, france, automobile]
+    rel:
+      - ["works/peugeot-bebe.md", "creator_of", "布加蒂的设计的“宝贝”汽车的第一版在1905年完成", "第22章 L144"]
+      - ["works/peugeot-eclipse-401.md", "creator_of", "这家公司的一项突破在于1934年推出的“日食401”汽车", "第22章 L146"]
+      - ["works/peugeot-402.md", "creator_of", "1935年，标致公司在“标致402”上推出了它的第一款空气动力学车身设计", "第22章 L152"]
+    note: "标致的路线是「请外部设计师」：布加蒂、普尔图、菲戈尼都做过它的车身。"
+
+  - slug: "leon-serpollet"
+    type: "person"
+    title: "里昂·塞波莱"
+    en: "Léon Serpollet"
+    sub_type: "engineer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-peugeot"
+    role: "supporting_person"
+    loc: "第22章 L144"
+    desc: "1858—1907，早期法国汽车设计师；1889 年世博会上与标致相关的蒸汽三轮交通工具出自其手。"
+    trans: {name_original: "Léon Serpollet", name_zh: "里昂·塞波莱", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1858—1907", "身份": "蒸汽汽车设计师", "事件": "1889 年世博会"}
+    tags: [ch22, person, france, automobile]
+    rel:
+      - ["institutions/peugeot.md", "associated_person", "早在标致公司在1889年世博会上推出了与早期法国汽车设计师里昂·塞波莱（Léon Serpollet, 1858—1907）相关的蒸汽三轮交通工具之前", "第22章 L144"]
+    note: "薄卡：标致「五金厂转汽车」的关键中间人。"
+
+  - slug: "peugeot-bebe"
+    type: "work"
+    title: "标致「宝贝」"
+    en: "Peugeot Bébé"
+    sub_type: "automobile"
+    sec: "ch22.S05"
+    topic: "ch22-s05-peugeot"
+    role: "supporting_work"
+    loc: "第22章 L144"
+    desc: "布加蒂 1905 年完成第一版的小型两座车，帆布顶棚、优雅弧线车身；战后下一代生产了 10 万辆，意义「更在于它的前轮刹车和六缸发动机，而不是它稳重的车身设计」。"
+    trans: {name_original: "Bébé Peugeot", name_zh: "宝贝", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"设计": "布加蒂", "年份": "1905／战后", "产量": "10 万辆", "技术点": "前轮刹车、六缸"}
+    tags: [ch22, work, france, automobile]
+    rel:
+      - ["persons/ettore-bugatti.md", "created_by", "布加蒂的设计的“宝贝”汽车的第一版在1905年完成", "第22章 L144"]
+      - ["institutions/peugeot.md", "associated_institution", "第一次世界大战后，标致公司推出“宝贝”的下一代", "第22章 L144"]
+    note: "本章对它的评价是「工程意义大于造型意义」，照录。"
+
+  - slug: "peugeot-eclipse-401"
+    type: "work"
+    title: "标致「日食 401」"
+    en: "Peugeot Eclipse 401"
+    sub_type: "automobile"
+    sec: "ch22.S05"
+    topic: "ch22-s05-peugeot"
+    role: "key_work"
+    loc: "第22章 L146"
+    desc: "1934 年推出（图 22.11），车身由普尔图设计，具有世界第一款可伸缩硬质顶棚，可收入车厢，从轿车变跑车；顶棚由牙科技师乔治·波林发明，1932 年获专利。"
+    trans: {name_original: "Peugeot 401 Éclipse", name_zh: "日食 401", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1934", "车身": "马塞尔·普尔图", "顶棚": "乔治·波林专利（1932）", "意义": "世界首款可伸缩硬顶"}
+    tags: [ch22, work, france, automobile]
+    rel:
+      - ["institutions/peugeot.md", "associated_institution", "这家公司的一项突破在于1934年推出的“日食401”汽车", "第22章 L146"]
+      - ["persons/marcel-pourtout.md", "created_by", "车身由法国定制车厂普尔图公司的首席设计师马塞尔·普尔图（Marcel Pourtout, 1894—1979）设计", "第22章 L146"]
+      - ["persons/georges-paulin.md", "created_by", "这个顶棚由一位牙科技师乔治·波林（Georges Paulin, 1902—1942）发明，1932年获得专利", "第22章 L146"]
+    note: "本章唯一一件把「车身」当产品创新来写的作品。"
+
+  - slug: "marcel-pourtout"
+    type: "person"
+    title: "马塞尔·普尔图"
+    en: "Marcel Pourtout"
+    sub_type: "coachbuilder"
+    sec: "ch22.S05"
+    topic: "ch22-s05-peugeot"
+    role: "key_person"
+    loc: "第22章 L146"
+    desc: "1894—1979，法国定制车厂普尔图公司首席设计师；设计「日食 401」的可伸缩硬顶车身，1934—1938 年与波林为多家车厂做定制车身。"
+    trans: {name_original: "Marcel Pourtout", name_zh: "马塞尔·普尔图", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1979", "身份": "车身设计师", "公司": "普尔图", "代表作": "日食 401"}
+    tags: [ch22, person, france, automobile]
+    rel:
+      - ["works/peugeot-eclipse-401.md", "creator_of", "车身由法国定制车厂普尔图公司的首席设计师马塞尔·普尔图（Marcel Pourtout, 1894—1979）设计", "第22章 L146"]
+      - ["persons/georges-paulin.md", "associated_person", "1934年到1938年期间他们为不同的汽车公司创造了一系列意义深远的交通工具", "第22章 L146"]
+    note: "定制车身（carrosserie）是法国汽车设计的独立工种。"
+
+  - slug: "georges-paulin"
+    type: "person"
+    title: "乔治·波林"
+    en: "Georges Paulin"
+    sub_type: "inventor"
+    sec: "ch22.S05"
+    topic: "ch22-s05-peugeot"
+    role: "supporting_person"
+    loc: "第22章 L146"
+    desc: "1902—1942，牙科技师出身；1932 年为可伸缩硬质顶棚取得专利，「日食」成功后与普尔图一起参军并为多家车厂做定制车身。"
+    trans: {name_original: "Georges Paulin", name_zh: "乔治·波林", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1942", "本职": "牙科技师", "专利": "可伸缩硬顶（1932）"}
+    tags: [ch22, person, france, automobile]
+    rel:
+      - ["works/peugeot-eclipse-401.md", "creator_of", "这个顶棚由一位牙科技师乔治·波林（Georges Paulin, 1902—1942）发明，1932年获得专利", "第22章 L146"]
+      - ["persons/marcel-pourtout.md", "associated_person", "波林和普尔图参军，1934年到1938年期间他们为不同的汽车公司创造了一系列意义深远的交通工具", "第22章 L146"]
+    note: "本章特意标出他的牙科技师身份——技术迁移的例证。"
+
+  - slug: "figoni"
+    type: "person"
+    title: "约瑟夫·菲戈尼"
+    en: "Joseph Figoni"
+    sub_type: "coachbuilder"
+    sec: "ch22.S05"
+    topic: "ch22-s05-peugeot"
+    role: "supporting_person"
+    loc: "第22章 L146"
+    desc: "1894—卒年不详，生于意大利、童年移居法国；以极富美感的造型闻名，特征包括弧形背部尾翼、装饰性镀铬格栅、低挡风玻璃与优雅仪表盘，被誉为「最伟大的汽车造型师」。"
+    trans: {name_original: "Joseph Figoni", name_zh: "约瑟夫·菲戈尼", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1894—不详", "称号": "最伟大的汽车造型师", "特征": "弧形尾翼、镀铬格栅、低风挡"}
+    tags: [ch22, person, france, automobile]
+    rel:
+      - ["institutions/peugeot.md", "contributor_to", "曾为法国所有主要汽车公司的底盘设计过定制车身", "第22章 L146"]
+    note: "薄卡：他的作品本章不单独立卡，只留人物。"
+
+  - slug: "peugeot-402"
+    type: "work"
+    title: "标致 402"
+    en: "Peugeot 402"
+    sub_type: "automobile"
+    sec: "ch22.S05"
+    topic: "ch22-s05-peugeot"
+    role: "key_work"
+    loc: "第22章 L152"
+    disambiguation: "指标致 1935 年的空气动力学车型 402；与标致公司本身区分。"
+    desc: "1935 年推出，标致第一款空气动力学车身；托马斯与安捷尔设计，盾形护罩保护大灯，「索肖火箭」系列第一款。"
+    trans: {name_original: "Peugeot 402", name_zh: "标致 402", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1935", "设计": "亨利·托马斯、让·安捷尔", "系列": "索肖火箭", "特征": "盾形护罩"}
+    tags: [ch22, work, france, automobile]
+    rel:
+      - ["institutions/peugeot.md", "associated_institution", "1935年，标致公司在“标致402”上推出了它的第一款空气动力学车身设计", "第22章 L152"]
+      - ["persons/henri-thomas.md", "created_by", "设计师之一是亨利·托马斯（生卒不详）", "第22章 L152"]
+      - ["persons/jean-andreau.md", "created_by", "另一位设计师是精通空气动力学造型，20世纪30年代曾和许多汽车公司合作过的法国工程师让·安捷尔（Jean Andreau, 1890—1953）", "第22章 L152"]
+    note: "它的造型来源被明确记为克莱斯勒「气流」与哈默尔的画。"
+
+  - slug: "henri-thomas"
+    type: "person"
+    title: "亨利·托马斯"
+    en: "Henri Thomas"
+    sub_type: "automobile_designer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-peugeot"
+    role: "supporting_person"
+    loc: "第22章 L152"
+    desc: "生卒不详，加入标致新建设计部前曾在多家定制车身厂工作；标致 402 的设计者之一，「更大可能深受 1934 年克莱斯勒『气流』轿车的影响」。"
+    trans: {name_original: "Henri Thomas", name_zh: "亨利·托马斯", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "经历": "定制车身厂", "代表作": "标致 402"}
+    tags: [ch22, person, france, automobile]
+    rel:
+      - ["works/peugeot-402.md", "creator_of", "设计师之一是亨利·托马斯（生卒不详），他在加入标致公司新成立的设计部之前，曾为许多定制车身制造厂工作", "第22章 L152"]
+    note: "薄卡：本章只给「履历」，评价给的是作品。"
+
+  - slug: "jean-andreau"
+    type: "person"
+    title: "让·安捷尔"
+    en: "Jean Andreau"
+    sub_type: "engineer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-peugeot"
+    role: "supporting_person"
+    loc: "第22章 L152"
+    desc: "1890—1953，法国工程师，精通空气动力学造型；他的理念带动了整个空气动力学交通工具运动，影响标致、雪铁龙与德拉海、德拉赫、塔尔博特·拉戈等小厂。"
+    trans: {name_original: "Jean Andreau", name_zh: "让·安捷尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1953", "专长": "空气动力学", "影响": "跨国车厂"}
+    tags: [ch22, person, france, automobile, aerodynamics]
+    rel:
+      - ["works/peugeot-402.md", "creator_of", "另一位设计师是精通空气动力学造型，20世纪30年代曾和许多汽车公司合作过的法国工程师让·安捷尔", "第22章 L152"]
+      - ["works/peugeot-402.md", "popularizer_of", "虽然安捷尔更擅长理论，但他的理念带动了整个空气动力学交通工具运动", "第22章 L152"]
+    note: "理论家型设计师：他的产出是「运动」而不是某一辆车。"
+
+  - slug: "george-hamel"
+    type: "person"
+    title: "乔治·哈默尔（乔·哈默）"
+    en: "George Hamel (Geo Ham)"
+    sub_type: "illustrator"
+    sec: "ch22.S05"
+    topic: "ch22-s05-peugeot"
+    role: "supporting_person"
+    loc: "第22章 L156"
+    desc: "1900—1972，以「乔·哈默」之名画动感十足的运动交通工具，长期用于欧洲汽车与摩托车竞赛海报；被认为是托马斯设计标致 402 的灵感来源之一。"
+    trans: {name_original: "George Hamel", name_zh: "乔治·哈默尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1972", "别名": "乔·哈默", "题材": "赛车与摩托"}
+    tags: [ch22, person, france, illustration]
+    rel:
+      - ["works/peugeot-402.md", "influenced", "托马斯灵感的另一个来源可能是乔治·哈默尔（George Hamel, 1900—1972）的画", "第22章 L156"]
+    note: "薄卡：插画与车身造型之间的通道。"
+
+  - slug: "sochaux-rockets"
+    type: "term"
+    title: "「索肖火箭」系列"
+    en: "Sochaux Rockets"
+    sub_type: "product_series"
+    sec: "ch22.S05"
+    topic: "ch22-s05-peugeot"
+    role: "supporting_term"
+    loc: "第22章 L156"
+    desc: "标致空气动力学车身汽车的系列名，取自组装生产线所在的索肖工厂；标致 402 是该系列第一款。"
+    trans: {name_original: "Fuseaux Sochaux", name_zh: "索肖火箭", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"厂址": "索肖", "首款": "402", "特征": "空气动力学"}
+    tags: [ch22, term, france, automobile]
+    rel:
+      - ["works/peugeot-402.md", "includes_unit", "标致402是标致公司的“索肖火箭”系列的第一款汽车", "第22章 L156"]
+      - ["institutions/peugeot.md", "associated_institution", "这一系列空气动力学车身汽车的名字来自它们的组装生产线所在的索肖工厂", "第22章 L156"]
+    note: "薄卡：命名来自厂址，不是造型。"
+
+  - slug: "darl-mat"
+    type: "work"
+    title: "「达尔马特」运动轿车"
+    en: "Darl'Mat"
+    sub_type: "automobile"
+    sec: "ch22.S05"
+    topic: "ch22-s05-peugeot"
+    role: "supporting_work"
+    loc: "第22章 L156"
+    desc: "1937 年标致巴黎展会后制造的轻巧运动轿车，有跑车、敞篷车、轿车与赛车四版；波林设计铝质车身，普尔图负责制造。"
+    trans: {name_original: "Darl'Mat", name_zh: "达尔马特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1937", "版本": "4", "车身": "波林", "制造": "普尔图"}
+    tags: [ch22, work, france, automobile]
+    rel:
+      - ["institutions/peugeot.md", "associated_institution", "1937年，标致公司在巴黎标致展会后制造了一款车型轻巧的运动轿车“达尔马特”", "第22章 L156"]
+      - ["persons/georges-paulin.md", "created_by", "乔治·波林设计了铝质车身", "第22章 L156"]
+      - ["persons/marcel-pourtout.md", "creator_of", "马塞尔·普尔图负责了汽车的制造", "第22章 L156"]
+    note: "薄卡：同一对搭档（波林＋普尔图）的第二个作品。"
+
+  - slug: "renault"
+    type: "institution"
+    title: "雷诺公司"
+    en: "Renault"
+    sub_type: "automaker"
+    sec: "ch22.S05"
+    topic: "ch22-s05-renault"
+    role: "key_institution"
+    loc: "第22章 L162"
+    desc: "1899 年路易斯·雷诺在巴黎车展推出两款新车；一战以「马恩」出租车运兵并生产军用飞机坦克；1925 年因耐久性赢得声誉，1930 年代「更愿意保持较为实用、不那么奢华的造型」。"
+    trans: {name_original: "Renault", name_zh: "雷诺", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"创立": "1899 年前后", "口碑": "耐久性", "战时": "马恩出租车", "1930s": "保守的流线"}
+    tags: [ch22, institution, france, automobile]
+    rel:
+      - ["persons/louis-renault.md", "operated_by", "路易斯·雷诺在巴黎车展上推出了他的两款新车", "第22章 L158"]
+      - ["works/renault-nn.md", "creator_of", "带有弧形的引擎盖的雷诺NN作为一款从不出故障的车而闻名", "第22章 L158"]
+      - ["works/juvaquatre.md", "creator_of", "Juvaquatre在20世纪30年代推出，采用了一些适度的镀铬金属条", "第22章 L162"]
+    note: "本章把三大厂写成三种性格：标致造型、雷诺耐用、雪铁龙量产。"
+
+  - slug: "louis-renault"
+    type: "person"
+    title: "路易斯·雷诺"
+    en: "Louis Renault"
+    sub_type: "industrialist"
+    sec: "ch22.S05"
+    topic: "ch22-s05-renault"
+    role: "key_person"
+    loc: "第22章 L158"
+    desc: "雷诺公司创办人；1899 年在巴黎车展推出两款新车，一战以出租车与军品支援，1938 年参观柏林看到大众 KdF 轿车后回国设计小型经济车，1942 年完成「4CV」原型，1946 年才投产。"
+    trans: {name_original: "Louis Renault", name_zh: "路易斯·雷诺", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"公司": "雷诺", "1938": "参观 KdF", "1942": "4CV 原型", "投产": "1946"}
+    tags: [ch22, person, france, automobile]
+    rel:
+      - ["institutions/renault.md", "associated_institution", "路易斯·雷诺在巴黎车展上推出了他的两款新车", "第22章 L158"]
+      - ["works/renault-4cv.md", "commissioned_by", "1942年他负责完成了原型设计，称之为“4CV”", "第22章 L162"]
+      - ["works/kdf-wagen.md", "influenced_by", "1938年路易斯·雷诺参观柏林，看到了大众KdF轿车", "第22章 L162"]
+    note: "4CV 的起点是一次「看敌人的车」，这条细节本章写得很直。"
+
+  - slug: "renault-nn"
+    type: "work"
+    title: "雷诺 NN"
+    en: "Renault NN"
+    sub_type: "automobile"
+    sec: "ch22.S05"
+    topic: "ch22-s05-renault"
+    role: "key_work"
+    loc: "第22章 L158"
+    desc: "带弧形引擎盖，作为「一款从不出故障的车」而闻名，是雷诺耐久声誉的核心车型。"
+    trans: {name_original: "Renault NN", name_zh: "雷诺 NN", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"特征": "弧形引擎盖", "口碑": "从不故障"}
+    tags: [ch22, work, france, automobile]
+    rel:
+      - ["institutions/renault.md", "associated_institution", "带有弧形的引擎盖的雷诺NN作为一款从不出故障的车而闻名", "第22章 L158"]
+    note: "薄卡：可靠性作为设计卖点。"
+
+  - slug: "monasix"
+    type: "work"
+    title: "雷诺 Monasix"
+    en: "Renault Monasix"
+    sub_type: "automobile"
+    sec: "ch22.S05"
+    topic: "ch22-s05-renault"
+    role: "supporting_work"
+    loc: "第22章 L158"
+    desc: "1920 年推出，雷诺第一款采用六缸发动机的中型车；略微倾斜的后罩与线条简洁的车身，耐用省油，1920 年代后期有 5000 多辆充当出租车。"
+    trans: {name_original: "Renault Monasix", name_zh: "Monasix", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1920", "特点": "首款六缸中型车", "用途": "出租车 5000+"}
+    tags: [ch22, work, france, automobile]
+    rel:
+      - ["institutions/renault.md", "associated_institution", "1920年的另一款汽车是“Monasix”，这是雷诺的第一款采用六缸发动机的中型汽车", "第22章 L158"]
+    note: "薄卡。"
+
+  - slug: "nervastella"
+    type: "work"
+    title: "雷诺 Nervastella"
+    en: "Renault Nervastella"
+    sub_type: "automobile"
+    sec: "ch22.S05"
+    topic: "ch22-s05-renault"
+    role: "supporting_work"
+    loc: "第22章 L162"
+    desc: "1930 年推出，优雅的弧形挡泥板由一个平踏板连接，但驾驶室较方；与标致的空气动力学造型相比仍属保守。"
+    trans: {name_original: "Renault Nervastella", name_zh: "Nervastella", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1930", "特征": "弧形挡泥板＋平踏板", "短板": "驾驶室较方"}
+    tags: [ch22, work, france, automobile]
+    rel:
+      - ["institutions/renault.md", "associated_institution", "1930年推出的Nervastella具有优雅的弧形挡泥板", "第22章 L162"]
+    note: "薄卡：雷诺式折中的样本。"
+
+  - slug: "juvaquatre"
+    type: "work"
+    title: "雷诺 Juvaquatre"
+    en: "Renault Juvaquatre"
+    sub_type: "automobile"
+    sec: "ch22.S05"
+    topic: "ch22-s05-renault"
+    role: "supporting_work"
+    loc: "第22章 L162"
+    desc: "1930 年代推出，适度镀铬条、更圆润的引擎盖与驾驶室，「有点像早期的克莱斯勒『气流』」。"
+    trans: {name_original: "Renault Juvaquatre", name_zh: "Juvaquatre", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年代": "1930s", "特征": "镀铬条、圆润引擎盖", "参照": "克莱斯勒气流"}
+    tags: [ch22, work, france, automobile]
+    rel:
+      - ["institutions/renault.md", "associated_institution", "Juvaquatre在20世纪30年代推出", "第22章 L162"]
+      - ["works/peugeot-402.md", "influenced_by", "更圆润的引擎盖和驾驶室，有点像早期的克莱斯勒“气流”", "第22章 L162"]
+    note: "薄卡。"
+
+  - slug: "renault-4cv"
+    type: "work"
+    title: "雷诺 4CV"
+    en: "Renault 4CV"
+    sub_type: "automobile"
+    sec: "ch22.S05"
+    topic: "ch22-s05-renault"
+    role: "supporting_work"
+    loc: "第22章 L162"
+    desc: "路易斯·雷诺 1942 年完成原型、1946 年投产的小型经济车，直接对标纳粹「国民车」KdF。"
+    trans: {name_original: "Renault 4CV", name_zh: "4CV", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"原型": "1942", "投产": "1946", "对手": "KdF"}
+    tags: [ch22, work, france, automobile]
+    rel:
+      - ["persons/louis-renault.md", "creator_of", "1942年他负责完成了原型设计，称之为“4CV”", "第22章 L162"]
+      - ["works/kdf-wagen.md", "influenced_by", "他期望将这款汽车作为德国委托费迪南·保时捷开发的小型大众车的竞争对手", "第22章 L174"]
+    note: "薄卡：战争把「国民车」变成各国共同题目。"
+
+  - slug: "kdf-wagen"
+    type: "work"
+    title: "大众 KdF 轿车（「国民车」）"
+    en: "KdF-Wagen"
+    sub_type: "automobile"
+    sec: "ch22.S05"
+    topic: "ch22-s05-renault"
+    role: "supporting_work"
+    loc: "第22章 L174"
+    desc: "纳粹德国委托费迪南·保时捷开发的小型大众车；1938 年路易斯·雷诺在柏林看到它，回国后启动 4CV，米歇兰接管的雪铁龙也以它为目标开发 2CV。"
+    trans: {name_original: "KdF-Wagen", name_zh: "国民车", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"委托": "纳粹德国", "设计": "费迪南·保时捷", "影响": "4CV、2CV"}
+    tags: [ch22, work, germany, automobile]
+    rel:
+      - ["works/renault-4cv.md", "influenced", "他期望将这款汽车作为德国委托费迪南·保时捷开发的小型大众车的竞争对手", "第22章 L174"]
+      - ["works/citroen-2cv.md", "influenced", "他期望将这款汽车作为德国委托费迪南·保时捷开发的小型大众车的竞争对手", "第22章 L174"]
+    note: "薄卡：本章只用它做「反面参照」——法国两种国民车的共同假想敌。"
+
+  - slug: "citroen"
+    type: "institution"
+    title: "雪铁龙公司"
+    en: "Citroën"
+    sub_type: "automaker"
+    sec: "ch22.S05"
+    topic: "ch22-s05-citroen"
+    role: "key_institution"
+    loc: "第22章 L164"
+    desc: "三大厂中最接近福特大批量制造模式的一家；1919 年 A 型车可能是欧洲第一辆流水线汽车，1925 年成为欧洲第一家推出全钢车身的公司；1934 年因 7 型车开发破产，被米其林收购。"
+    trans: {name_original: "Citroën", name_zh: "雪铁龙", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"模式": "福特式量产", "1919": "A 型车", "1925": "全钢车身", "1934": "被米其林收购"}
+    tags: [ch22, institution, france, automobile]
+    rel:
+      - ["persons/andre-citroen.md", "operated_by", "机械工程师安德烈·雪铁龙（André Citroën, 1878—1935）1912年参观了福特的美国工厂", "第22章 L164"]
+      - ["works/citroen-type-a.md", "creator_of", "1919年他推出了自己的A型车", "第22章 L164"]
+      - ["works/traction-avant.md", "creator_of", "雪铁龙任命安德烈·勒费布尔（André Lefebvre, 1894—1964）担任项目工程师开发一款新的更具流线型的7型车", "第22章 L172"]
+      - ["works/citroen-2cv.md", "creator_of", "雪铁龙这款车被称为2CV或“两匹马力”", "第22章 L174"]
+    note: "雪铁龙是本章「设计—资本」关系最紧的一条：7 型车好到让公司破产。"
+
+  - slug: "andre-citroen"
+    type: "person"
+    title: "安德烈·雪铁龙"
+    en: "André Citroën"
+    sub_type: "industrialist"
+    sec: "ch22.S05"
+    topic: "ch22-s05-citroen"
+    role: "key_person"
+    loc: "第22章 L164"
+    desc: "1878—1935，机械工程师；1912 年参观福特工厂，1919 年推出模仿福特命名的 A 型车，把流水线引入欧洲；1934 年 7 型车的开发使他破产，几个月后公司被米其林收购。"
+    trans: {name_original: "André Citroën", name_zh: "安德烈·雪铁龙", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1878—1935", "1912": "参观福特", "1919": "A 型车", "结局": "破产后被收购"}
+    tags: [ch22, person, france, automobile]
+    rel:
+      - ["institutions/citroen.md", "associated_institution", "机械工程师安德烈·雪铁龙（André Citroën, 1878—1935）1912年参观了福特的美国工厂", "第22章 L164"]
+      - ["terms/assembly-line.md", "popularizer_of", "雪铁龙A型车可能是欧洲第一辆流水线制造的汽车，追随了亨利·福特开创的生产方式", "第22章 L164"]
+    note: "本章把他写成「把福特搬到欧洲的人」，不是造型家。"
+
+  - slug: "citroen-type-a"
+    type: "work"
+    title: "雪铁龙 A 型车"
+    en: "Citroën Type A"
+    sub_type: "automobile"
+    sec: "ch22.S05"
+    topic: "ch22-s05-citroen"
+    role: "key_work"
+    loc: "第22章 L164"
+    desc: "1919 年推出，名字模仿福特 A 型车；「可能是欧洲第一辆流水线制造的汽车」。"
+    trans: {name_original: "Citroën Type A", name_zh: "A 型车", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1919", "命名": "模仿福特", "地位": "欧洲首辆流水线车"}
+    tags: [ch22, work, france, automobile]
+    rel:
+      - ["institutions/citroen.md", "associated_institution", "1919年他推出了自己的A型车，这个名字模仿了福特A型车", "第22章 L164"]
+      - ["terms/assembly-line.md", "instantiates", "雪铁龙A型车可能是欧洲第一辆流水线制造的汽车", "第22章 L164"]
+    note: "薄卡：命名本身就是技术转移的证据。"
+
+  - slug: "edmond-moyet"
+    type: "person"
+    title: "爱德蒙·莫雅哥"
+    en: "Edmond Moyet"
+    sub_type: "automobile_designer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-citroen"
+    role: "supporting_person"
+    loc: "第22章 L164"
+    desc: "1884—1961，雪铁龙驻厂设计中心设计师；C 型车（5CV）的造型设计者。"
+    trans: {name_original: "Edmond Moyet", name_zh: "爱德蒙·莫雅哥", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1961", "机构": "雪铁龙驻厂设计中心", "代表作": "C 型车"}
+    tags: [ch22, person, france, automobile]
+    rel:
+      - ["works/citroen-type-c.md", "creator_of", "由爱德蒙·莫雅哥（Edmond Moyet, 1884—1961）设计", "第22章 L164"]
+      - ["institutions/citroen.md", "associated_institution", "两人都在雪铁龙驻厂设计中心工作", "第22章 L164"]
+    note: "薄卡：驻厂设计中心是本章少见的「内部设计部」例证。"
+
+  - slug: "jules-salomon"
+    type: "person"
+    title: "朱尔斯·萨洛蒙"
+    en: "Jules Salomon"
+    sub_type: "engineer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-citroen"
+    role: "supporting_person"
+    loc: "第22章 L164"
+    desc: "1873—1963，工程师；在雪铁龙驻厂设计中心负责 C 型车的制造，1930 年代离开后由勒费布尔接手 7 型车项目。"
+    trans: {name_original: "Jules Salomon", name_zh: "朱尔斯·萨洛蒙", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1873—1963", "机构": "雪铁龙驻厂设计中心", "负责": "C 型车制造"}
+    tags: [ch22, person, france, automobile]
+    rel:
+      - ["works/citroen-type-c.md", "contributor_to", "工程师朱尔斯·萨洛蒙（Jules Salomon, 1873—1963）负责制造", "第22章 L164"]
+      - ["institutions/citroen.md", "associated_institution", "两人都在雪铁龙驻厂设计中心工作", "第22章 L164"]
+    note: "薄卡。"
+
+  - slug: "citroen-type-c"
+    type: "work"
+    title: "雪铁龙 C 型车（5CV）"
+    en: "Citroën Type C (5CV)"
+    sub_type: "automobile"
+    sec: "ch22.S05"
+    topic: "ch22-s05-citroen"
+    role: "key_work"
+    loc: "第22章 L164"
+    desc: "1921 年末推出的小型两座车（图 22.12），市场首先面向妇女，卖点是「特别容易驾驶」；明黄色使它得名「小柠檬」（Le Petit Citron），因尖尾也称「母鸡的后背」。后续 C2 加第三座、C3 成「三叶草」。"
+    trans: {name_original: "Citroën Type C", name_zh: "C 型车", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1921", "受众": "妇女", "昵称": "小柠檬／母鸡的后背", "演变": "C2／C3 三叶草"}
+    tags: [ch22, work, france, automobile]
+    rel:
+      - ["institutions/citroen.md", "associated_institution", "1921年年末，雪铁龙推出了C型车", "第22章 L164"]
+      - ["persons/edmond-moyet.md", "created_by", "由爱德蒙·莫雅哥（Edmond Moyet, 1884—1961）设计", "第22章 L164"]
+      - ["works/tree-frog.md", "influenced", "C2型车成为小型欧宝车的模板", "第22章 L170"]
+    note: "本章唯一一款把「女性市场」写进设计目标的车型。"
+
+  - slug: "all-steel-body"
+    type: "procedure"
+    title: "全钢车身"
+    en: "All-Steel Body"
+    sub_type: "manufacturing_process"
+    sec: "ch22.S05"
+    topic: "ch22-s05-citroen"
+    role: "supporting_procedure"
+    loc: "第22章 L170"
+    desc: "1925 年雪铁龙成为欧洲第一家推出全钢车身的公司，以整块钢板替换木框架上钉金属板的做法；全金属车身更轻、重量分布均匀，减少风阻、提高速度。"
+    trans: {name_original: "Carrosserie tout acier", name_zh: "全钢车身", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"首用": "雪铁龙 1925", "替代": "木框架＋钉板", "效果": "更轻、配重均匀、减阻"}
+    tags: [ch22, procedure, france, automobile]
+    rel:
+      - ["institutions/citroen.md", "operationalized_by", "1925年，雪铁龙成为欧洲第一家推出全钢车身的汽车公司", "第22章 L170"]
+      - ["works/traction-avant.md", "procedure_used_by", "全金属车身使它比大多数制造商制造的部分木质的汽车更轻", "第22章 L172"]
+    note: "把「车身工艺」单列，是因为它是本章解释法国车「轻」的唯一技术理由。"
+
+  - slug: "andre-lefebvre"
+    type: "person"
+    title: "安德烈·勒费布尔"
+    en: "André Lefebvre"
+    sub_type: "engineer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-citroen"
+    role: "supporting_person"
+    loc: "第22章 L172"
+    desc: "1894—1964，项目工程师；7 型车的开发者，后从飞机吸取理念设计 2CV。"
+    trans: {name_original: "André Lefebvre", name_zh: "安德烈·勒费布尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1964", "项目": "7 型车／2CV"}
+    tags: [ch22, person, france, automobile]
+    rel:
+      - ["works/traction-avant.md", "creator_of", "雪铁龙任命安德烈·勒费布尔（André Lefebvre, 1894—1964）担任项目工程师开发一款新的更具流线型的7型车", "第22章 L172"]
+      - ["works/citroen-2cv.md", "creator_of", "它的工程师安德烈·勒菲弗（André Lefebvre, 1894—1964）从飞机上吸取了许多理念", "第22章 L174"]
+    note: "薄卡：同一工程师连着两款「国民车」。"
+
+  - slug: "flaminio-bertoni"
+    type: "person"
+    title: "弗拉米尼奥·贝托尼"
+    en: "Flaminio Bertoni"
+    sub_type: "automobile_designer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-citroen"
+    role: "key_person"
+    loc: "第22章 L172"
+    desc: "1903—1964，意大利人，1931 年加入雪铁龙；7 型车的造型设计者，据说最终据一夜所做的油泥模型定稿；后设计 2CV，线条与 7 型车截然不同。"
+    trans: {name_original: "Flaminio Bertoni", name_zh: "弗拉米尼奥·贝托尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1964", "入雪铁龙": "1931", "代表作": "7 型车、2CV"}
+    tags: [ch22, person, italy, france, automobile]
+    rel:
+      - ["works/traction-avant.md", "creator_of", "这款车的设计师是意大利人弗拉米尼奥·贝托尼（Flaminio Bertoni, 1903—1964）", "第22章 L172"]
+      - ["works/citroen-2cv.md", "creator_of", "贝托尼设计的倾斜的线条风格与他的“开路先锋”车（Traction Avant）更丰富的曲线截然不同", "第22章 L174"]
+    note: "本章给了一个细节：最终造型据说是「一夜的油泥模型」。"
+
+  - slug: "traction-avant"
+    type: "work"
+    title: "雪铁龙 7 型车（「开路先锋」）"
+    en: "Citroën 7 (Traction Avant)"
+    sub_type: "automobile"
+    sec: "ch22.S05"
+    topic: "ch22-s05-citroen"
+    role: "key_work"
+    loc: "第22章 L172"
+    desc: "1934 年推出的流线型轿车：液压制动器、橡胶发动机座、无仪表盘、全金属车身；比多数半木质车更轻、配重均匀、减少风阻。虽革命性且产量可观，开发费用却使雪铁龙破产。"
+    trans: {name_original: "Traction Avant", name_zh: "开路先锋", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1934", "技术": "液压制动、橡胶机座、无仪表盘", "后果": "公司破产"}
+    tags: [ch22, work, france, automobile]
+    rel:
+      - ["institutions/citroen.md", "associated_institution", "雪铁龙任命安德烈·勒费布尔（André Lefebvre, 1894—1964）担任项目工程师开发一款新的更具流线型的7型车", "第22章 L172"]
+      - ["persons/flaminio-bertoni.md", "created_by", "这款车的设计师是意大利人弗拉米尼奥·贝托尼", "第22章 L172"]
+      - ["persons/andre-lefebvre.md", "creator_of", "雪铁龙任命安德烈·勒费布尔（André Lefebvre, 1894—1964）担任项目工程师", "第22章 L172"]
+    note: "本章的判断藏在这一句：好设计把公司做破产了。"
+
+  - slug: "pierre-jules-boulanger"
+    type: "person"
+    title: "皮埃尔·朱尔斯·博兰格尔"
+    en: "Pierre-Jules Boulanger"
+    sub_type: "industrialist"
+    sec: "ch22.S05"
+    topic: "ch22-s05-citroen"
+    role: "supporting_person"
+    loc: "第22章 L174"
+    desc: "米其林公司总监，雪铁龙被收购后接管公司直到 1935 年安德烈·雪铁龙去世；第一个项目是开发对标 KdF 的「微型车」，即 2CV。"
+    trans: {name_original: "Pierre-Jules Boulanger", name_zh: "皮埃尔·朱尔斯·博兰格尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"机构": "米其林", "接管": "1934 年后", "项目": "2CV"}
+    tags: [ch22, person, france, automobile]
+    rel:
+      - ["institutions/michelin.md", "associated_institution", "米其林公司总监皮埃尔·朱尔斯·博兰格尔接管了这家公司", "第22章 L174"]
+      - ["works/citroen-2cv.md", "commissioned_by", "他选择开发一款“微型车”作为他的第一个项目", "第22章 L174"]
+    note: "薄卡：轮胎厂接管车厂，产品方向随之改变。"
+
+  - slug: "citroen-2cv"
+    type: "work"
+    title: "雪铁龙 2CV（「两匹马力」）"
+    en: "Citroën 2CV"
+    sub_type: "automobile"
+    sec: "ch22.S05"
+    topic: "ch22-s05-citroen"
+    role: "supporting_work"
+    loc: "第22章 L174"
+    desc: "博兰格尔主导的「微型车」，贝托尼设计，倾斜线条与 7 型车截然不同，造型灵感部分来自飞机；因战争只到 1948 年才上市。"
+    trans: {name_original: "Citroën 2CV", name_zh: "两匹马力", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"主导": "博兰格尔", "设计": "贝托尼", "投产": "1948"}
+    tags: [ch22, work, france, automobile]
+    rel:
+      - ["institutions/citroen.md", "associated_institution", "雪铁龙这款车被称为2CV或“两匹马力”", "第22章 L174"]
+      - ["persons/flaminio-bertoni.md", "created_by", "贝托尼设计的倾斜的线条风格与他的“开路先锋”车（Traction Avant）更丰富的曲线截然不同", "第22章 L174"]
+      - ["works/kdf-wagen.md", "influenced_by", "他期望将这款汽车作为德国委托费迪南·保时捷开发的小型大众车的竞争对手", "第22章 L174"]
+    note: "薄卡：与 4CV 同题同解，都是「战争拖到战后」。"
+
+  - slug: "french-aviation"
+    type: "institution"
+    title: "法国航空"
+    en: "Air France"
+    sub_type: "airline"
+    sec: "ch22.S05"
+    topic: "ch22-s05-aviation"
+    role: "context_institution"
+    loc: "第22章 L176"
+    desc: "1933 年 8 月由五家法国航空公司合并而成，几年后成为法国国家乘用飞机公司；航线覆盖欧洲与法属非洲，但商用飞机的设计与销售仍由道格拉斯、波音等美国公司领先。"
+    trans: {name_original: "Air France", name_zh: "法国航空", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1933 年 8 月", "来源": "五家公司合并", "短板": "商用机不如美国"}
+    tags: [ch22, institution, france, aviation]
+    rel:
+      - ["works/potez-661.md", "associated_institution", "1933年8月，五家法国航空公司联合起来组成法国航空", "第22章 L176"]
+    note: "薄卡：本章对法国航空只作背景，重心在三位飞机设计师。"
+
+  - slug: "marcel-bloch"
+    type: "person"
+    title: "马塞尔·布洛克"
+    en: "Marcel Bloch"
+    sub_type: "engineer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-aviation"
+    role: "key_person"
+    loc: "第22章 L178"
+    desc: "1892—1986，航空工程师；受政府委托监督「科德龙 G3」，自制「伊莱尔」螺旋桨，与波泰合办公司；1928 年航空部成立后回归，建「马塞尔·布洛克航空公司」，生产 MB80、MB120 等。"
+    trans: {name_original: "Marcel Bloch", name_zh: "马塞尔·布洛克", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1986", "成果": "伊莱尔螺旋桨", "公司": "马塞尔·布洛克航空公司", "机型": "MB80／MB120"}
+    tags: [ch22, person, france, aviation]
+    rel:
+      - ["works/caudron-g3.md", "contributor_to", "法国政府要求航空工程师马塞尔·布洛克（Marcel Bloch, 1892—1986）监督制造“科德龙G3”飞机", "第22章 L178"]
+      - ["persons/henri-potez.md", "associated_person", "后来又加入了一个合作者，同样有航空工程师背景的亨利·波泰（Henri Potez, 1891—1981）", "第22章 L178"]
+    note: "他后来改名达索，本章未提，照录原名。"
+
+  - slug: "henri-potez"
+    type: "person"
+    title: "亨利·波泰"
+    en: "Henri Potez"
+    sub_type: "engineer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-aviation"
+    role: "supporting_person"
+    loc: "第22章 L178"
+    desc: "1891—1981，航空工程师；与布洛克合办螺旋桨公司，1919 年自建公司，生产「波泰 25」「波泰 36／60」与当时最快的四引擎民用机「波泰 661」。"
+    trans: {name_original: "Henri Potez", name_zh: "亨利·波泰", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1981", "公司": "1919 年自建", "机型": "25／36／60／661"}
+    tags: [ch22, person, france, aviation]
+    rel:
+      - ["persons/marcel-bloch.md", "associated_person", "后来又加入了一个合作者，同样有航空工程师背景的亨利·波泰（Henri Potez, 1891—1981）", "第22章 L178"]
+      - ["works/potez-661.md", "creator_of", "以及当时最快的民用飞机，拥有四个引擎的“波泰661”", "第22章 L178"]
+    note: "薄卡。"
+
+  - slug: "louis-coroller"
+    type: "person"
+    title: "路易斯·科罗莱"
+    en: "Louis Coroller"
+    sub_type: "engineer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-aviation"
+    role: "supporting_person"
+    loc: "第22章 L178"
+    desc: "1893—1988，与布洛克、波泰合作创造革新的两座飞机 SAE4。"
+    trans: {name_original: "Louis Coroller", name_zh: "路易斯·科罗莱", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1988", "合作": "SAE4"}
+    tags: [ch22, person, france, aviation]
+    rel:
+      - ["works/sae4.md", "creator_of", "他们和路易斯·科罗莱（Louis Coroller, 1893—1988）一起，创造了一款革新的两座飞机SAE4", "第22章 L178"]
+    note: "薄卡。"
+
+  - slug: "sae4"
+    type: "work"
+    title: "SAE4 两座飞机"
+    en: "SAE4"
+    sub_type: "aircraft"
+    sec: "ch22.S05"
+    topic: "ch22-s05-aviation"
+    role: "supporting_work"
+    loc: "第22章 L178"
+    desc: "布洛克、波泰与科罗莱合作的革新性两座飞机；一战末期法国军队取消巨额订单后，布洛克暂时退出飞机设计。"
+    trans: {name_original: "SAE4", name_zh: "SAE4", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"合作": "布洛克／波泰／科罗莱", "座位": "两座"}
+    tags: [ch22, work, france, aviation]
+    rel:
+      - ["persons/marcel-bloch.md", "created_by", "他们和路易斯·科罗莱（Louis Coroller, 1893—1988）一起，创造了一款革新的两座飞机SAE4", "第22章 L178"]
+      - ["persons/henri-potez.md", "created_by", "他们两人一起建立了一家公司销售“伊莱尔”螺旋桨", "第22章 L178"]
+    note: "薄卡。"
+
+  - slug: "caudron-g3"
+    type: "work"
+    title: "科德龙 G3"
+    en: "Caudron G3"
+    sub_type: "aircraft"
+    sec: "ch22.S05"
+    topic: "ch22-s05-aviation"
+    role: "supporting_work"
+    loc: "第22章 L178"
+    desc: "法国政府要求布洛克监督制造的飞机；正是在为它设计新方向舵时，布洛克做出了「伊莱尔」螺旋桨。"
+    trans: {name_original: "Caudron G3", name_zh: "科德龙 G3", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"监督": "布洛克", "后果": "伊莱尔螺旋桨"}
+    tags: [ch22, work, france, aviation]
+    rel:
+      - ["persons/marcel-bloch.md", "contributor_to", "法国政府要求航空工程师马塞尔·布洛克（Marcel Bloch, 1892—1986）监督制造“科德龙G3”飞机", "第22章 L178"]
+    note: "薄卡：「改良方向舵→改良螺旋桨」是本章唯一的技术转向细节。"
+
+  - slug: "potez-661"
+    type: "work"
+    title: "波泰 661"
+    en: "Potez 661"
+    sub_type: "aircraft"
+    sec: "ch22.S05"
+    topic: "ch22-s05-aviation"
+    role: "supporting_work"
+    loc: "第22章 L178"
+    desc: "当时最快的民用飞机，四引擎，1937 年首飞，但只生产了一架。"
+    trans: {name_original: "Potez 661", name_zh: "波泰 661", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"首飞": "1937", "引擎": "四", "产量": "1 架"}
+    tags: [ch22, work, france, aviation]
+    rel:
+      - ["persons/henri-potez.md", "created_by", "以及当时最快的民用飞机，拥有四个引擎的“波泰661”", "第22章 L178"]
+      - ["institutions/french-aviation.md", "associated_institution", "它在1937年完成了首飞，但只生产了一架", "第22章 L178"]
+    note: "薄卡：「最快但只造一架」，本章用它说明法国航空的技术—市场落差。"
+
+  - slug: "louis-charles-breguet"
+    type: "person"
+    title: "路易斯-查尔斯·宝玑"
+    en: "Louis-Charles Breguet"
+    sub_type: "engineer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-aviation"
+    role: "supporting_person"
+    loc: "第22章 L182"
+    desc: "1880—1955，电气工程师；1907 年做直升机原型「旋翼机」，1909 年造飞机，1919 年办「航空快运公司」（后并入法国航空），1933 年完成跨大西洋 4500 英里无停顿飞行。"
+    trans: {name_original: "Louis-Charles Breguet", name_zh: "路易斯-查尔斯·宝玑", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1880—1955", "1907": "旋翼机", "1919": "航空快运", "1933": "4500 英里"}
+    tags: [ch22, person, france, aviation]
+    rel:
+      - ["works/gyroplane.md", "creator_of", "在那之前的1907年，他设计了一款直升机的原型机——旋翼机", "第22章 L182"]
+      - ["persons/rene-dorand.md", "associated_person", "1934年左右，宝玑与工程师雷内·多朗（René Dorand，生卒不详）合作重新设计旋翼机", "第22章 L182"]
+    note: "薄卡：他是「旋翼机」这条支线的唯一人物。"
+
+  - slug: "gyroplane"
+    type: "work"
+    title: "旋翼机"
+    en: "Gyroplane"
+    sub_type: "aircraft"
+    sec: "ch22.S05"
+    topic: "ch22-s05-aviation"
+    role: "supporting_work"
+    loc: "第22章 L182"
+    desc: "宝玑 1907 年的直升机原型；1934 年与多朗合作重做，两人把第一次合作称为「旋翼机实验室」，以标示其试验状态。"
+    trans: {name_original: "Gyroplane", name_zh: "旋翼机", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"首版": "1907", "重做": "1934", "合作": "多朗"}
+    tags: [ch22, work, france, aviation]
+    rel:
+      - ["persons/louis-charles-breguet.md", "creator_of", "他设计了一款直升机的原型机——旋翼机", "第22章 L182"]
+      - ["persons/rene-dorand.md", "created_by", "1934年左右，宝玑与工程师雷内·多朗（René Dorand，生卒不详）合作重新设计旋翼机", "第22章 L182"]
+    note: "薄卡。"
+
+  - slug: "rene-dorand"
+    type: "person"
+    title: "雷内·多朗"
+    en: "René Dorand"
+    sub_type: "engineer"
+    sec: "ch22.S05"
+    topic: "ch22-s05-aviation"
+    role: "supporting_person"
+    loc: "第22章 L182"
+    desc: "生卒不详，工程师；1934 年左右与宝玑合作重新设计旋翼机。"
+    trans: {name_original: "René Dorand", name_zh: "雷内·多朗", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "合作": "宝玑"}
+    tags: [ch22, person, france, aviation]
+    rel:
+      - ["works/gyroplane.md", "contributor_to", "1934年左右，宝玑与工程师雷内·多朗（René Dorand，生卒不详）合作重新设计旋翼机", "第22章 L182"]
+    note: "薄卡：生卒不详，照录。"
+
+  - slug: "colonial-exposition-1931"
+    type: "event"
+    title: "1931 年国际殖民地展"
+    en: "Exposition Coloniale Internationale, 1931"
+    sub_type: "exposition"
+    sec: "ch22.S06"
+    topic: "ch22-s06-colonial-exhibition"
+    role: "key_event"
+    loc: "第22章 L186"
+    desc: "1931 年在巴黎举办，把整个帝国的代表物品带到巴黎向法国人展示殖民地的重要性（彩图 12）；潜在目的是「政府的教化使命」，即把帝国的外来人转变为良好的法国人。1906—1922 年马赛已有数次同类展览。"
+    trans: {name_original: "Exposition coloniale internationale", name_zh: "国际殖民地展", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1931", "地点": "巴黎", "主题": "教化使命", "前身": "马赛数次展览"}
+    tags: [ch22, event, france, colonialism]
+    rel:
+      - ["terms/civilizing-mission.md", "instantiates", "这次展览的潜在目的以及法国对待殖民地的态度是，政府的教化使命", "第22章 L186"]
+      - ["works/demay-colonial-poster.md", "associated_work", "展览海报由艺术家让-维克多·德默尔（生卒不详）设计", "第22章 L194"]
+      - ["works/angkor-replica.md", "includes_unit", "在所有法国殖民地展厅中，最令人印象深刻的是柬埔寨吴哥窑的复制品", "第22章 L196"]
+    note: "本章把它写成一次「设计执行的政治」：建筑、海报、统计图表、服装禁令同时工作。"
+
+  - slug: "french-colonial-empire"
+    type: "term"
+    title: "法兰西殖民帝国"
+    en: "French Colonial Empire"
+    sub_type: "political_entity"
+    sec: "ch22.S06"
+    topic: "ch22-s06-colonial-exhibition"
+    role: "context_term"
+    loc: "第22章 L186"
+    desc: "法国在非洲、近东、远东与太平洋的殖民地体系；法国公司控制当地许多农业与原材料提取，当地人职业主要是劳工、工匠与贸易商。"
+    trans: {name_original: "Empire colonial français", name_zh: "法兰西殖民帝国", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"范围": "非洲／近东／远东／太平洋", "经济": "农业与原材料", "职业": "劳工／工匠／贸易商"}
+    tags: [ch22, term, france, colonialism]
+    rel:
+      - ["events/colonial-exposition-1931.md", "subject_of", "20世纪20年代SAD展览并没有如何表现法国巨大的殖民帝国的状况", "第22章 L186"]
+    note: "薄卡：本章把「帝国」当作展览的委托方而非背景。"
+
+  - slug: "civilizing-mission"
+    type: "term"
+    title: "教化使命"
+    en: "Mission Civilisatrice"
+    sub_type: "ideology"
+    sec: "ch22.S06"
+    topic: "ch22-s06-colonial-exhibition"
+    role: "key_term"
+    loc: "第22章 L186"
+    desc: "法国对殖民地的官方态度：把帝国的外来人「转变为良好的法国人，教会他们应该怎么做」；展览用乐观的图表、立体模型与本地人展示来证明「法国的文化教化正在发挥作用」。"
+    trans: {name_original: "Mission civilisatrice", name_zh: "教化使命", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"主体": "法国政府", "手段": "图表／立体模型／本地人展示", "结论": "应继续得到公众支持"}
+    tags: [ch22, term, france, colonialism]
+    rel:
+      - ["events/colonial-exposition-1931.md", "instantiates", "它试图展现法国的文化教化正在发挥作用，应该继续得到法国公众的支持", "第22章 L196"]
+    note: "这条是本章对殖民展最直接的判语，卡片照录不修饰。"
+
+  - slug: "jean-victor-demay"
+    type: "person"
+    title: "让-维克多·德默尔"
+    en: "Jean-Victor Demay"
+    sub_type: "poster_designer"
+    sec: "ch22.S06"
+    topic: "ch22-s06-colonial-exhibition"
+    role: "supporting_person"
+    loc: "第22章 L194"
+    desc: "生卒不详，艺术家；1931 年国际殖民地展海报的设计者，画面把有异国情调的殖民地表现为「团结起来效忠法国」。"
+    trans: {name_original: "Jean-Victor Demay", name_zh: "让-维克多·德默尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "作品": "殖民地展海报"}
+    tags: [ch22, person, france, poster]
+    rel:
+      - ["works/demay-colonial-poster.md", "creator_of", "展览海报由艺术家让-维克多·德默尔（生卒不详）设计", "第22章 L194"]
+    note: "薄卡：生卒不详，照录。"
+
+  - slug: "demay-colonial-poster"
+    type: "work"
+    title: "1931 年国际殖民地展海报"
+    en: "Colonial Exposition Poster, 1931"
+    sub_type: "poster"
+    sec: "ch22.S06"
+    topic: "ch22-s06-colonial-exhibition"
+    role: "supporting_work"
+    loc: "第22章 L194"
+    desc: "德默尔作（图 22.13）：一个戴头巾的阿拉伯柏柏尔人、一个裸露身体的非洲人、一个戴苦力帽的亚洲人，第四个人物是美国印第安人，「也许暗示了法国殖民者在北美的探险之旅」。"
+    trans: {name_original: "Affiche de l'Exposition coloniale", name_zh: "殖民地展海报", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "德默尔", "年份": "1931", "人物": "4 个", "图版": "图 22.13"}
+    tags: [ch22, work, france, poster, colonialism]
+    rel:
+      - ["persons/jean-victor-demay.md", "created_by", "展览海报由艺术家让-维克多·德默尔（生卒不详）设计", "第22章 L194"]
+      - ["events/colonial-exposition-1931.md", "associated_event", "展现了一派殖民地的东方景象，这些有异国情调的殖民地团结起来效忠法国", "第22章 L194"]
+    note: "四个人的组合是「帝国人口分类表」的图形版。"
+
+  - slug: "west-african-pavilion"
+    type: "work"
+    title: "西非展厅"
+    en: "West African Pavilion"
+    sub_type: "exhibition_building"
+    sec: "ch22.S06"
+    topic: "ch22-s06-colonial-vernacular"
+    role: "key_work"
+    loc: "第22章 L194"
+    desc: "由法国建筑师设计，巨大木质结构、挂笨重茅草，内部摆民族手工器物与说明法国文化影响的立体模型；为了「真实性」，没有非洲人或其他殖民地居民在展会场地穿欧洲服装。"
+    trans: {name_original: "Pavillon de l'Afrique-Occidentale française", name_zh: "西非展厅", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"设计": "法国建筑师", "材料": "木构＋茅草", "内容": "器物＋立体模型", "规定": "不许穿欧洲服装"}
+    tags: [ch22, work, france, colonialism, exhibition]
+    rel:
+      - ["events/colonial-exposition-1931.md", "associated_event", "西非展厅强化了原始风格的刻板形象", "第22章 L194"]
+      - ["terms/civilizing-mission.md", "instantiates", "在里面，公众可以看到民族手工器物和说明法国文化影响的立体模型", "第22章 L194"]
+    note: "本章的要点：真实性是被设计出来的（连服装都管）。"
+
+  - slug: "angkor-replica"
+    type: "work"
+    title: "吴哥窟复制品"
+    en: "Angkor Wat Replica"
+    sub_type: "exhibition_building"
+    sec: "ch22.S06"
+    topic: "ch22-s06-angkor"
+    role: "key_work"
+    loc: "第22章 L196"
+    desc: "由查尔斯与加布里埃尔·布兰奇的「法国建筑公司」为 1931 年展建造的柬埔寨吴哥窟复制品，是所有法国殖民地展厅中最令人印象深刻的一座。"
+    trans: {name_original: "Reconstitution d'Angkor Vat", name_zh: "吴哥窟复制品", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"建造": "布兰奇兄弟的法国建筑公司", "原型": "吴哥窟", "定位": "最令人印象深刻"}
+    tags: [ch22, work, france, colonialism, exhibition]
+    rel:
+      - ["institutions/blanch-french-construction.md", "created_by", "这是由查尔斯和加布里埃尔·布兰奇的“法国建筑公司”建造的", "第22章 L196"]
+      - ["events/colonial-exposition-1931.md", "associated_event", "在所有法国殖民地展厅中，最令人印象深刻的是柬埔寨吴哥窑的复制品", "第22章 L196"]
+    note: "批评家的判断被本章原样引用：它代表的是「因本地武装斗争消失而法国人现在试图恢复的文化」。"
+
+  - slug: "blanch-french-construction"
+    type: "institution"
+    title: "布兰奇的「法国建筑公司」"
+    en: "French Construction Company (Blanch)"
+    sub_type: "construction_firm"
+    sec: "ch22.S06"
+    topic: "ch22-s06-angkor"
+    role: "supporting_institution"
+    loc: "第22章 L196"
+    desc: "由查尔斯与加布里埃尔·布兰奇经营，建造了 1931 年殖民地展的吴哥窟复制品。"
+    trans: {name_original: "Compagnie française de construction", name_zh: "法国建筑公司", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"经营者": "查尔斯／加布里埃尔·布兰奇", "作品": "吴哥窟复制品"}
+    tags: [ch22, institution, france, construction]
+    rel:
+      - ["works/angkor-replica.md", "creator_of", "这是由查尔斯和加布里埃尔·布兰奇的“法国建筑公司”建造的", "第22章 L196"]
+    note: "薄卡。"
+
+  - slug: "colonial-statistics-display"
+    type: "procedure"
+    title: "统计图表与立体模型的展示法"
+    en: "Colonial Statistics Display"
+    sub_type: "exhibition_display"
+    sec: "ch22.S06"
+    topic: "ch22-s06-angkor"
+    role: "supporting_procedure"
+    loc: "第22章 L196"
+    desc: "用乐观的图表、立体模型与本地人展示，把「健康与福利的改进情况」变成可看的证据，以证明殖民地是「法国作为一个帝国和一个国家的基础」。"
+    trans: {name_original: "Mise en scène statistique", name_zh: "统计展示法", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"手段": "图表／立体模型／真人展示", "目的": "证明教化有效", "效果": "设计任务＝重现舒适本地生活"}
+    tags: [ch22, procedure, france, colonialism, exhibition]
+    rel:
+      - ["events/colonial-exposition-1931.md", "procedure_used_by", "通过乐观的图表和立体模型，以及本地人的展示", "第22章 L196"]
+      - ["terms/civilizing-mission.md", "operationalizes", "它试图展现法国的文化教化正在发挥作用", "第22章 L196"]
+    note: "这条是本章少见的「展陈即论证」的明写。"
+
+  - slug: "paul-iribe"
+    type: "person"
+    title: "保罗·艾里布"
+    en: "Paul Iribe"
+    sub_type: "illustrator"
+    sec: "ch22.S07"
+    topic: "ch22-s07-print-loss"
+    role: "key_person"
+    loc: "第22章 L200"
+    desc: "1883—1935，艺术家与设计师，20 年前曾为保罗·波切利绘制时装；1931 年发表《利润与损失》，主张机器摧毁了法国装饰艺术与西方文化，呼吁回归手工艺，并把选择表述为「标准化和个性化」。"
+    trans: {name_original: "Paul Iribe", name_zh: "保罗·艾里布", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1935", "文章": "《利润与损失》1931", "主张": "反机器、回到手工艺"}
+    tags: [ch22, person, france, criticism]
+    rel:
+      - ["publications/profit-and-loss.md", "text_author_of", "发表了一篇文章《利润与损失》", "第22章 L200"]
+      - ["terms/standardisation.md", "challenges_claim", "对他而言，选择在于“标准化和个性化”", "第22章 L200"]
+      - ["institutions/deutscher-werkbund.md", "commentator_on", "他批评德国和瑞士对法国装饰艺术的毒害，尤其是德意志制造联盟和勒·柯布西耶", "第22章 L200"]
+    note: "本章把他当作「法国版的反标准化宣言」，且直言其观点被报纸广泛转载、影响了政策。"
+
+  - slug: "profit-and-loss"
+    type: "publication"
+    title: "《利润与损失》"
+    en: "Profit and Loss"
+    sub_type: "essay"
+    sec: "ch22.S07"
+    topic: "ch22-s07-print-loss"
+    role: "key_publication"
+    loc: "第22章 L200"
+    desc: "艾里布 1931 年的文章，提出机器摧毁了法国装饰艺术以及西方文化，是对 1919 年包豪斯宣言的「一种奇怪的回应」，呼吁回归手工艺与手工技能。"
+    trans: {name_original: "Profit and Loss", name_zh: "利润与损失", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "艾里布", "年份": "1931", "对立面": "包豪斯宣言 1919"}
+    tags: [ch22, publication, france, criticism]
+    rel:
+      - ["persons/paul-iribe.md", "authored_by", "发表了一篇文章《利润与损失》", "第22章 L200"]
+      - ["publications/bauhaus-manifesto-1919.md", "challenged_by", "艾里布对1919年的包豪斯宣言做出了一种奇怪的回应", "第22章 L200"]
+    note: "薄卡：一篇被政策沿用多年的文章。"
+
+  - slug: "transat"
+    type: "institution"
+    title: "跨大西洋总公司"
+    en: "Compagnie Générale Transatlantique"
+    sub_type: "shipping_company"
+    sec: "ch22.S07"
+    topic: "ch22-s07-liners"
+    role: "key_institution"
+    loc: "第22章 L202"
+    desc: "20 世纪二三十年代装饰艺术的主要赞助者，运营法国客轮船队；1855 年以另一名字创建，总裁达尔·皮亚斯受 1925 年博览会影响决定造「法兰西」号，此后建「诺曼底」号。"
+    trans: {name_original: "Compagnie Générale Transatlantique", name_zh: "跨大西洋总公司", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"创立": "1855", "总裁": "达尔·皮亚斯", "船队": "法兰西号／诺曼底号"}
+    tags: [ch22, institution, france, shipping]
+    rel:
+      - ["works/ile-de-france.md", "creator_of", "决定造一艘新船——“法兰西”号", "第22章 L202"]
+      - ["works/normandie.md", "creator_of", "“法兰西”号后，跨大西洋总公司建造了“诺曼底”号", "第22章 L206"]
+      - ["persons/john-dal-pias.md", "operated_by", "跨大西洋总公司的总裁约翰·达尔·皮亚斯", "第22章 L202"]
+    note: "本章把邮轮写成「装饰艺术最后的国家级订单」。"
+
+  - slug: "john-dal-pias"
+    type: "person"
+    title: "约翰·达尔·皮亚斯"
+    en: "John Dal Piaz"
+    sub_type: "executive"
+    sec: "ch22.S07"
+    topic: "ch22-s07-liners"
+    role: "supporting_person"
+    loc: "第22章 L202"
+    desc: "跨大西洋总公司总裁；受 1925 年装饰艺术博览会影响，决定建造室内彻底现代化的「法兰西」号。"
+    trans: {name_original: "John Dal Piaz", name_zh: "约翰·达尔·皮亚斯", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"职务": "跨大西洋总公司总裁", "决策": "法兰西号"}
+    tags: [ch22, person, france, shipping]
+    rel:
+      - ["institutions/transat.md", "associated_institution", "跨大西洋总公司的总裁约翰·达尔·皮亚斯受1925年装饰艺术博览会的影响", "第22章 L202"]
+      - ["works/ile-de-france.md", "commissioned_by", "决定造一艘新船——“法兰西”号", "第22章 L202"]
+    note: "薄卡：一个人一次决定，换来一艘船的现代室内。"
+
+  - slug: "ile-de-france"
+    type: "work"
+    title: "「法兰西」号"
+    en: "SS Île de France"
+    sub_type: "ocean_liner"
+    sec: "ch22.S07"
+    topic: "ch22-s07-liners"
+    role: "key_work"
+    loc: "第22章 L202"
+    desc: "1927 年启用的客轮，装饰「彻底打破以前海轮占主导地位的历史风格的室内设计」；大量模制玻璃、漆艺家具与木板，铜床与镶嵌双层床，27 英尺长的酒吧是大西洋航线最长。"
+    trans: {name_original: "Île de France", name_zh: "法兰西号", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"启用": "1927", "酒吧": "27 英尺（大西洋最长）", "参与": "马丁／苏和米尔／鲁尔曼工作室"}
+    tags: [ch22, work, france, shipping, interior]
+    rel:
+      - ["institutions/transat.md", "associated_institution", "决定造一艘新船——“法兰西”号", "第22章 L202"]
+      - ["persons/jacques-emile-ruhlmann.md", "contributor_to", "马丁工作室、苏和米尔工作室以及雅克-埃米尔·鲁尔曼的工作室都参与了这条航线轮船的装饰设计项目", "第22章 L204"]
+    note: "它是「诺曼底」号的直接参照：12 面玻璃幕墙的间接光就是从这条船来的。"
+
+  - slug: "normandie"
+    type: "work"
+    title: "「诺曼底」号"
+    en: "SS Normandie"
+    sub_type: "ocean_liner"
+    sec: "ch22.S07"
+    topic: "ch22-s07-liners"
+    role: "key_work"
+    loc: "第22章 L206"
+    desc: "跨大西洋总公司的最大骄傲；1931 年开始工作、1935 年初首航。亚克维奇设计两端狭窄的船体与水下球首，甲板机械全部遮蔽以获得无遮挡远景。1940 年在纽约被美军截获改装为运兵舰，改造中失火翻船，1946 年报废。"
+    trans: {name_original: "SS Normandie", name_zh: "诺曼底号", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"首航": "1935", "船体": "亚克维奇", "长度纪录": "晚宴厅比镜厅长", "结局": "1946 报废"}
+    tags: [ch22, work, france, shipping, interior]
+    rel:
+      - ["institutions/transat.md", "associated_institution", "“法兰西”号后，跨大西洋总公司建造了“诺曼底”号", "第22章 L206"]
+      - ["persons/vladimir-yourkevitch.md", "created_by", "特别是俄国移民船舶建筑师弗拉迪米尔·亚克维奇（Vladimir Yourkevitch, 1885—1964）设计的两端狭窄的船体和水下的球首", "第22章 L206"]
+      - ["works/normandie-main-salon.md", "includes_unit", "建筑师罗杰-亨利·艾斯珀特（Roger-Henri Expert, 1882—1955）设计了主沙龙", "第22章 L210"]
+    note: "本章用它的结局收尾：设计史上最豪华的船，死于一场没人会开灭火系统的火。"
+
+  - slug: "vladimir-yourkevitch"
+    type: "person"
+    title: "弗拉迪米尔·亚克维奇"
+    en: "Vladimir Yourkevitch"
+    sub_type: "naval_architect"
+    sec: "ch22.S07"
+    topic: "ch22-s07-liners"
+    role: "supporting_person"
+    loc: "第22章 L206"
+    desc: "1885—1964，俄国移民船舶建筑师，曾设计俄国战舰；为「诺曼底」号设计两端狭窄的船体与水下球首，并遮蔽所有甲板机械以获得无遮挡的远景。"
+    trans: {name_original: "Vladimir Yourkevitch", name_zh: "弗拉迪米尔·亚克维奇", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1964", "出身": "俄国战舰设计", "贡献": "船体与球首"}
+    tags: [ch22, person, russia, france, shipping]
+    rel:
+      - ["works/normandie.md", "contributor_to", "特别是俄国移民船舶建筑师弗拉迪米尔·亚克维奇（Vladimir Yourkevitch, 1885—1964）设计的两端狭窄的船体和水下的球首", "第22章 L206"]
+    note: "薄卡：军舰技术转民用的又一例。"
+
+  - slug: "roger-henri-expert"
+    type: "person"
+    title: "罗杰-亨利·艾斯珀特"
+    en: "Roger-Henri Expert"
+    sub_type: "architect"
+    sec: "ch22.S07"
+    topic: "ch22-s07-normandie-interior"
+    role: "key_person"
+    loc: "第22章 L210"
+    desc: "1882—1955，建筑师；设计「诺曼底」号主沙龙，黑色与金色挂毯、尚·杜帕的镀银玻璃板，并陈列杜南「游戏和男士娱乐」的镀金漆艺面板（图 22.14）。"
+    trans: {name_original: "Roger-Henri Expert", name_zh: "罗杰-亨利·艾斯珀特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1955", "作品": "诺曼底号主沙龙", "手法": "黑金挂毯／镀银玻璃"}
+    tags: [ch22, person, france, interior]
+    rel:
+      - ["works/normandie-main-salon.md", "creator_of", "建筑师罗杰-亨利·艾斯珀特（Roger-Henri Expert, 1882—1955）设计了主沙龙", "第22章 L210"]
+      - ["persons/jean-dupas.md", "associated_person", "里面装饰着黑色和金色挂毯和尚·杜帕制作的镀银玻璃板", "第22章 L210"]
+    note: "薄卡。"
+
+  - slug: "normandie-main-salon"
+    type: "work"
+    title: "「诺曼底」号主沙龙与晚宴厅"
+    en: "Normandie Main Salon and Dining Room"
+    sub_type: "interior"
+    sec: "ch22.S07"
+    topic: "ch22-s07-normandie-interior"
+    role: "key_work"
+    loc: "第22章 L210"
+    desc: "艾斯珀特设计的主沙龙（图 22.14）：黑金挂毯、杜帕的镀银玻璃板、杜南的漆艺面板；晚宴厅高等于三层甲板、中间无阳台，「比凡尔赛镜厅还要长」，由 12 面从内部点亮的玻璃幕墙提供非直射光。"
+    trans: {name_original: "Grand Salon du Normandie", name_zh: "诺曼底号主沙龙", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"设计": "艾斯珀特", "面板": "杜南", "晚宴厅": "三层甲板高", "采光": "12 面玻璃幕墙"}
+    tags: [ch22, work, france, interior]
+    rel:
+      - ["persons/roger-henri-expert.md", "created_by", "建筑师罗杰-亨利·艾斯珀特（Roger-Henri Expert, 1882—1955）设计了主沙龙", "第22章 L210"]
+      - ["works/normandie.md", "part_of", "“诺曼底”号的室内都采用了装饰艺术风格或现代主义风格", "第22章 L210"]
+      - ["persons/jean-dunand.md", "contributor_to", "沙龙里还展示了让·杜南的主题为“游戏和男士娱乐”的镀金和漆艺面板", "第22章 L210"]
+    note: "本章对它的最高评价是「为轮船室内设计制定了一个未来设计都不得不参照的高标准」。"
+
+  - slug: "jean-m-rothschild"
+    type: "person"
+    title: "让·M. 罗思柴尔德"
+    en: "Jean-M. Rothschild"
+    sub_type: "furniture_designer"
+    sec: "ch22.S07"
+    topic: "ch22-s07-normandie-interior"
+    role: "supporting_person"
+    loc: "第22章 L216"
+    desc: "「诺曼底」号主沙龙家具的设计者（图 22.14 图注）；同图注中锡质花瓶出自毛里斯·多拉。"
+    trans: {name_original: "Jean-M. Rothschild", name_zh: "让·M. 罗思柴尔德", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作品": "诺曼底号主沙龙家具", "同组": "毛里斯·多拉的锡瓶"}
+    tags: [ch22, person, france, furniture]
+    rel:
+      - ["works/normandie-main-salon.md", "contributor_to", "家具由让·M. 罗思柴尔德设计制作", "第22章 L216"]
+    note: "薄卡：只出现在图注里，照录。"
+
+  - slug: "luxury-liner-interior"
+    type: "term"
+    title: "豪华邮轮的「整体现代室内」"
+    en: "Total Modern Liner Interior"
+    sub_type: "design_concept"
+    sec: "ch22.S07"
+    topic: "ch22-s07-liners"
+    role: "supporting_term"
+    loc: "第22章 L202"
+    desc: "此前布鲁诺·保罗等德国设计师在北德劳埃德与汉堡-美国航线的轮船上做过类似尝试，但「还没有轮船如此彻底地实现整体现代风格内饰」；「法兰西」号是第一个完成者。"
+    trans: {name_original: "Intérieur moderniste intégral", name_zh: "整体现代室内", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"先例": "德国邮轮", "完成": "法兰西号 1927", "极致": "诺曼底号 1935"}
+    tags: [ch22, term, france, interior]
+    rel:
+      - ["works/ile-de-france.md", "instantiates", "但是还没有轮船如此彻底地实现整体现代风格内饰", "第22章 L202"]
+      - ["works/normandie.md", "instantiates", "“诺曼底”号为轮船室内设计制定了一个未来设计都不得不参照的高标准", "第22章 L212"]
+    note: "薄卡：本章用「整体」这个词区分「房间好看」与「整条船是一套设计」。"
+
+  - slug: "paris-1937-exposition"
+    type: "event"
+    title: "1937 年巴黎国际展"
+    en: "Exposition Internationale, 1937"
+    sub_type: "exposition"
+    sec: "ch22.S08"
+    topic: "ch22-s08-paris-1937"
+    role: "key_event"
+    loc: "第22章 L220"
+    desc: "1929 年开始计划，开幕时欧洲已到另一场大战边缘；政府出资（与 1925 年主要靠私人资金不同），展厅从现代主义排到纪念式古典主义，超过 40 个外国展厅，苏联与德国面对面。"
+    trans: {name_original: "Exposition internationale de 1937", name_zh: "1937 年巴黎展", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"计划": "1929", "资金": "政府", "外国展厅": "40+", "对峙": "苏联／德国"}
+    tags: [ch22, event, france, exposition]
+    rel:
+      - ["works/soviet-pavilion-1937.md", "includes_unit", "俄罗斯展厅由建筑师鲍里斯·艾芬（Boris Iofan, 1891—1976）设计", "第22章 L222"]
+      - ["works/german-pavilion-1937.md", "includes_unit", "德国展厅由希特勒的首席建筑师阿尔伯特·斯佩尔设计", "第22章 L222"]
+      - ["institutions/uam.md", "associated_institution", "现代艺术联盟（UAM）则是第一次有自己的展厅", "第22章 L220"]
+    note: "本章的判断：这次展览「尤其缺少一个展厅确认法国工业的设计成就」。"
+
+  - slug: "boris-iofan"
+    type: "person"
+    title: "鲍里斯·艾芬"
+    en: "Boris Iofan"
+    sub_type: "architect"
+    sec: "ch22.S08"
+    topic: "ch22-s08-pavilions"
+    role: "supporting_person"
+    loc: "第22章 L222"
+    desc: "1891—1976，苏联建筑师；设计 1937 年巴黎展苏联展厅，顶部为穆欣娜的《工人和集体农场的女孩》。"
+    trans: {name_original: "Boris Iofan", name_zh: "鲍里斯·艾芬", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1976", "国别": "苏联", "作品": "1937 苏联展厅"}
+    tags: [ch22, person, ussr, architecture]
+    rel:
+      - ["works/soviet-pavilion-1937.md", "creator_of", "俄罗斯展厅由建筑师鲍里斯·艾芬（Boris Iofan, 1891—1976）设计", "第22章 L222"]
+      - ["persons/vera-mukhina.md", "associated_person", "顶部是拉·穆欣娜（Vera Mukhina）的巨型雕塑", "第22章 L222"]
+    note: "薄卡。"
+
+  - slug: "vera-mukhina"
+    type: "person"
+    title: "薇拉·穆欣娜"
+    en: "Vera Mukhina"
+    sub_type: "sculptor"
+    sec: "ch22.S08"
+    topic: "ch22-s08-pavilions"
+    role: "supporting_person"
+    loc: "第22章 L222"
+    desc: "苏联雕塑家；《工人和集体农场的女孩》的创作者，该雕塑立于 1937 年巴黎展苏联展厅顶部。"
+    trans: {name_original: "Vera Mukhina", name_zh: "薇拉·穆欣娜", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"国别": "苏联", "身份": "雕塑家", "作品": "工人和集体农场的女孩"}
+    tags: [ch22, person, ussr, sculpture]
+    rel:
+      - ["works/worker-and-kolkhoz-woman.md", "creator_of", "顶部是拉·穆欣娜（Vera Mukhina）的巨型雕塑《工人和集体农场的女孩》", "第22章 L222"]
+    note: "薄卡。"
+
+  - slug: "soviet-pavilion-1937"
+    type: "work"
+    title: "1937 年苏联展厅"
+    en: "Soviet Pavilion, 1937"
+    sub_type: "exhibition_building"
+    sec: "ch22.S08"
+    topic: "ch22-s08-pavilions"
+    role: "key_work"
+    loc: "第22章 L222"
+    desc: "艾芬设计，顶部是穆欣娜的《工人和集体农场的女孩》；与德国展厅正面相对。"
+    trans: {name_original: "Pavillon soviétique", name_zh: "苏联展厅", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"设计": "艾芬", "雕塑": "穆欣娜", "位置": "与德国展厅面对面"}
+    tags: [ch22, work, ussr, exhibition]
+    rel:
+      - ["persons/boris-iofan.md", "created_by", "俄罗斯展厅由建筑师鲍里斯·艾芬（Boris Iofan, 1891—1976）设计", "第22章 L222"]
+      - ["works/worker-and-kolkhoz-woman.md", "includes_unit", "顶部是拉·穆欣娜（Vera Mukhina）的巨型雕塑", "第22章 L222"]
+      - ["works/german-pavilion-1937.md", "associated_work", "其中，俄国和德国是最引人注意的，它们不吉利地面对面", "第22章 L222"]
+    note: "薄卡：展厅本身是雕塑的基座。"
+
+  - slug: "worker-and-kolkhoz-woman"
+    type: "work"
+    title: "《工人和集体农场的女孩》"
+    en: "Worker and Kolkhoz Woman"
+    sub_type: "sculpture"
+    sec: "ch22.S08"
+    topic: "ch22-s08-pavilions"
+    role: "supporting_work"
+    loc: "第22章 L222"
+    desc: "穆欣娜的巨型雕塑，立于 1937 年巴黎展苏联展厅顶部，与德国展厅顶上的鹰构成象征对峙。"
+    trans: {name_original: "Рабочий и колхозница", name_zh: "工人和集体农场的女孩", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"作者": "穆欣娜", "位置": "苏联展厅顶部", "对手": "德国展厅的鹰"}
+    tags: [ch22, work, ussr, sculpture]
+    rel:
+      - ["persons/vera-mukhina.md", "created_by", "顶部是拉·穆欣娜（Vera Mukhina）的巨型雕塑《工人和集体农场的女孩》", "第22章 L222"]
+      - ["works/soviet-pavilion-1937.md", "part_of", "顶部是拉·穆欣娜（Vera Mukhina）的巨型雕塑", "第22章 L222"]
+    note: "薄卡。"
+
+  - slug: "albert-speer"
+    type: "person"
+    title: "阿尔伯特·斯佩尔"
+    en: "Albert Speer"
+    sub_type: "architect"
+    sec: "ch22.S08"
+    topic: "ch22-s08-pavilions"
+    role: "supporting_person"
+    loc: "第22章 L222"
+    desc: "希特勒的首席建筑师；设计 1937 年巴黎展德国展厅，高耸的新古典立面，顶部有一只鹰栖在纳粹「卍」字标志上。"
+    trans: {name_original: "Albert Speer", name_zh: "阿尔伯特·斯佩尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"国别": "德国", "职务": "希特勒首席建筑师", "作品": "1937 德国展厅"}
+    tags: [ch22, person, germany, architecture]
+    rel:
+      - ["works/german-pavilion-1937.md", "creator_of", "德国展厅由希特勒的首席建筑师阿尔伯特·斯佩尔设计", "第22章 L222"]
+    note: "薄卡。"
+
+  - slug: "german-pavilion-1937"
+    type: "work"
+    title: "1937 年德国展厅"
+    en: "German Pavilion, 1937"
+    sub_type: "exhibition_building"
+    sec: "ch22.S08"
+    topic: "ch22-s08-pavilions"
+    role: "key_work"
+    loc: "第22章 L222"
+    desc: "斯佩尔设计，高耸的新古典主义立面，顶部一只鹰栖息在纳粹「卍」字标志上，「传达了纳粹的理念」；与苏联展厅面对面。"
+    trans: {name_original: "Deutscher Pavillon", name_zh: "德国展厅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "斯佩尔", "风格": "新古典", "符号": "鹰与卍"}
+    tags: [ch22, work, germany, exhibition]
+    rel:
+      - ["persons/albert-speer.md", "created_by", "德国展厅由希特勒的首席建筑师阿尔伯特·斯佩尔设计", "第22章 L222"]
+      - ["works/soviet-pavilion-1937.md", "associated_work", "它们不吉利地面对面", "第22章 L222"]
+    note: "薄卡。"
+
+  - slug: "pavilion-confrontation"
+    type: "term"
+    title: "展厅对峙"
+    en: "Pavilion Confrontation"
+    sub_type: "historical_judgment"
+    sec: "ch22.S08"
+    topic: "ch22-s08-pavilions"
+    role: "key_term"
+    loc: "第22章 L222"
+    desc: "本章对 1937 年苏德两馆的判断：「这种权力观念的象征性的对峙很大程度上预示了欧洲不久的未来」——1939 年 3 月德国入侵捷克斯洛伐克，9 月二战爆发。"
+    trans: {name_original: "Confrontation des pavillons", name_zh: "展厅对峙", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"双方": "苏联／德国", "判断": "预示欧洲未来", "后续": "1939 年 3 月／9 月"}
+    tags: [ch22, term, france, exhibition, politics]
+    rel:
+      - ["works/soviet-pavilion-1937.md", "exemplified_by", "这种权力观念的象征性的对峙很大程度上预示了欧洲不久的未来", "第22章 L222"]
+      - ["works/german-pavilion-1937.md", "exemplified_by", "顶部有一只鹰栖息在纳粹“卍”字标志上，传达了纳粹的理念", "第22章 L222"]
+    note: "本章以这段对峙收束全章——1937 年的展览是战争的前台。"

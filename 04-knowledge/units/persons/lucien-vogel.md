@@ -50,6 +50,26 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: publications/vu.md
+    relation_type: creator_of
+    evidence: "1928年，吕西安·沃格尔创办了一本新的新闻周刊 $Vu$ 杂志"
+    evidence_ref:
+      doc_id: world-design-history-ch22
+      source_file: 02-sources/world-design-history-ch22/full.md
+      location: "第22章 L234"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: publications/gazette-du-bon-ton.md
+    relation_type: publisher_of
+    evidence: "1925年吕西安·沃格尔的Gazette du Bon Ton杂志停刊"
+    evidence_ref:
+      doc_id: world-design-history-ch22
+      source_file: 02-sources/world-design-history-ch22/full.md
+      location: "第22章 L228"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

@@ -1,0 +1,1111 @@
+  - slug: "french-luxury-policy"
+    type: "term"
+    title: "奢侈品国策"
+    en: "The Luxury Policy"
+    sub_type: "economic_policy"
+    sec: "ch22.S01"
+    topic: "ch22-s01-luxury-policy"
+    role: "key_term"
+    loc: "第22章 L9"
+    desc: "法国政府「一直在奢侈品制造方面支持国家至上，不鼓励为国内和海外市场大批量制造不那么昂贵的产品」，因为「法国与德国和英国在大批量制造的廉价产品上开展竞争并不容易」。"
+    trans: {name_original: "politique du luxe", name_zh: "奢侈品国策", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"对象": "奢侈品制造", "手段": "国家扶持、抑制廉价批量品", "理由": "与德英竞争不利", "后果": "批量制造发展缓慢"}
+    tags: [ch22, term, france, economy]
+    rel:
+      - ["terms/return-to-order.md", "associated_work", "法国政府无疑仍相信，世界大战前全球奢侈品市场霸主的地位能确保法国在全球竞争中不落后于其他工业国家", "第22章 L9"]
+      - ["institutions/societe-des-artistes-decorateurs.md", "supported_by", "因此，艺术家-装饰家协会在展览中并不过多关注大批量制造的产品", "第22章 L13"]
+    note: "本章的第一判断：Art Deco 的形式问题，先是一个产业政策问题。"
+
+  - slug: "return-to-order"
+    type: "term"
+    title: "回归秩序"
+    en: "Return to Order"
+    sub_type: "movement"
+    sec: "ch22.S01"
+    topic: "ch22-s01-luxury-policy"
+    role: "key_term"
+    loc: "第22章 L13"
+    desc: "战后法国的美学运动：反对新艺术运动的精心装饰，「提倡源自古典主义和理性主义的更有节制的品质」，许多人认为古典主义与理性主义「构成了法国特质的核心」。"
+    trans: {name_original: "retour à l'ordre", name_zh: "回归秩序", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"反对": "新艺术运动的精心装饰", "提倡": "古典主义与理性主义的节制", "性质": "把风格问题变成民族特质问题"}
+    tags: [ch22, term, france, aesthetics]
+    rel:
+      - ["terms/art-deco.md", "predecessor_of", "一般的法国装饰艺术家还是谋求将这种风格与坚守国家传统相结合", "第22章 L13"]
+      - ["institutions/societe-des-artistes-decorateurs.md", "associated_institution", "这也表现为“回归秩序”运动", "第22章 L13"]
+    note: "它把「节制」写成民族性，这是法国现代主义与德国现代主义最深的差别。"
+
+  - slug: "art-deco"
+    type: "term"
+    title: "装饰艺术（Art Deco）"
+    en: "Art Deco"
+    sub_type: "style"
+    sec: "ch22.S01"
+    topic: "ch22-s01-art-deco"
+    role: "key_term"
+    loc: "第22章 L21"
+    desc: "「这个词语直到20世纪60年代才出现」。风格本身一边来自历史主义与新艺术运动的华丽装饰，一边来自风格派与构成主义的几何化；取材含野兽派色彩、立体主义线条、非洲形式、东方富丽、俄罗斯芭蕾服饰与前哥伦布建筑。"
+    trans: {name_original: "Art déco", name_zh: "装饰艺术", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"命名": "1960 年代后置", "来源一": "历史主义与新艺术运动", "来源二": "风格派与构成主义", "转向": "1930 年代认同钢铁、混凝土与玻璃"}
+    tags: [ch22, term, france, style]
+    rel:
+      - ["terms/return-to-order.md", "derived_from", "装饰艺术风格早期的形式受到法国现代艺术形式的影响", "第22章 L23"]
+      - ["terms/art-deco-naming.md", "same_as", "这次展览与一种今天被称为“装饰艺术”风格的风格相关", "第22章 L21"]
+    note: "定义卡：本章通篇使用这个词，但只在 L21–L23 定义过。"
+
+  - slug: "art-deco-naming"
+    type: "term"
+    title: "「装饰艺术」的后置命名"
+    en: "The Later Naming of Art Deco"
+    sub_type: "historiography"
+    sec: "ch22.S01"
+    topic: "ch22-s01-art-deco"
+    role: "supporting_term"
+    loc: "第22章 L21"
+    desc: "1925 年的展览并未自称「装饰艺术」；这个名称是 1960 年代之后才被追认的，因此当时人看到的是「现代装饰」，后人看到的是「一种风格」。"
+    trans: {name_original: "nomination tardive", name_zh: "后置命名", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"命名时间": "1960 年代", "原展名": "国际装饰艺术与现代工业展览会", "后果": "风格被回溯性统一"}
+    tags: [ch22, term, france, historiography]
+    rel:
+      - ["events/exposition-1925.md", "associated_event", "这次展览与一种今天被称为“装饰艺术”风格的风格相关", "第22章 L21"]
+    note: "薄卡：为 art-deco 的风格判断留一个史学注脚。"
+
+  - slug: "versailles-treaty"
+    type: "event"
+    title: "凡尔赛条约与赔款"
+    en: "The Treaty of Versailles"
+    sub_type: "treaty"
+    sec: "ch22.S01"
+    topic: "ch22-s01-luxury-policy"
+    role: "supporting_event"
+    loc: "第22章 L7"
+    desc: "法国试图「从德国索取巨额赔款补偿损失，并使德国未来无力再次侵略」；条约「不仅沉重地打击了德国，而且抗议德国在履行对法国经济赔偿时的延迟」。"
+    trans: {name_original: "Traité de Versailles", name_zh: "凡尔赛条约", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1919", "主张者": "法国", "反对者": "英国（转向殖民地经济）", "后果": "赔款延迟与鲁尔危机"}
+    tags: [ch22, event, france, politics]
+    rel:
+      - ["terms/french-luxury-policy.md", "associated_event", "英国不打算支持法国提出的反德国的严苛条例，而是放眼欧洲之外的殖民地", "第22章 L7"]
+    note: "薄卡：本章开篇的国际政治前提。"
+
+  - slug: "sad-1925-project"
+    type: "event"
+    title: "SAD 的 1925 年博览会计划"
+    en: "The SAD's 1925 Exhibition Project"
+    sub_type: "exhibition_plan"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "key_event"
+    loc: "第22章 L11"
+    desc: "SAD 1911 年就计划在巴黎办国际装饰艺术展，原定 1915 年，因一战延后，战后重拾，最终定在 1925 年；「展览最初提出所有展品都应该是现代的」，最终「这个约定很大程度上被忽略了」。"
+    trans: {name_original: "projet d'exposition de la SAD", name_zh: "SAD 博览会计划", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"立项": "1911", "原定": "1915", "实际": "1925", "约定": "展品须为现代风格（后被忽略）"}
+    tags: [ch22, event, france, exhibition]
+    rel:
+      - ["institutions/societe-des-artistes-decorateurs.md", "hosted_by", "早在1911年，艺术家-装饰家协会就制定了计划，要在巴黎举办国际装饰艺术展", "第22章 L11"]
+      - ["events/exposition-1925.md", "predecessor_of", "一战后，该组织重拾展览项目，最终定在1925年举办展览", "第22章 L11"]
+      - ["events/munich-werkstaetten-1910.md", "influenced_by", "1910年“慕尼黑工坊”在秋季沙龙举办了家具展览，法国人视之为第一次成系列的而不是单件家具的展览", "第22章 L11"]
+    note: "把 1925 年博览会的前史写成「二十四年筹备」，才看得出它是国家项目。"
+
+  - slug: "munich-werkstaetten-1910"
+    type: "event"
+    title: "1910 年慕尼黑工坊家具展"
+    en: "The Munich Workshops Furniture Exhibition, 1910"
+    sub_type: "exhibition"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "supporting_event"
+    loc: "第22章 L11"
+    desc: "在秋季沙龙举办的家具展，被法国人视为「第一次成系列的而不是单件家具的展览」，直接刺激了 SAD 的办展计划。"
+    trans: {name_original: "Münchner Werkstätten", name_zh: "慕尼黑工坊", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年份": "1910", "地点": "巴黎秋季沙龙", "意义": "成套家具展的开端", "后果": "促成 SAD 办展"}
+    tags: [ch22, event, germany, exhibition]
+    rel:
+      - ["events/exposition-1925.md", "influenced", "1910年“慕尼黑工坊”在秋季沙龙举办了家具展览", "第22章 L11"]
+    note: "薄卡：法德竞争在本章的第一个具体触点。"
+
+  - slug: "arts-francais-company"
+    type: "institution"
+    title: "法国艺术品公司"
+    en: "Compagnie des Arts Français"
+    sub_type: "design_firm"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "key_institution"
+    loc: "第22章 L15"
+    desc: "苏与米尔成立的装饰艺术公司，产品目录上的家具由「博雷尔与萨瓦里」航空公司大批量制造；成员学习萨穆尔·宾的新艺术运动工作室与波切利的马丁工作室的做法。"
+    trans: {name_original: "Compagnie des Arts Français", name_zh: "法国艺术品公司", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"创办人": "路易斯·苏、安德烈·米尔", "制造方": "博雷尔与萨瓦里（战时航空供应商）", "产品": "家具、纺织品、小物品", "参照": "萨穆尔·宾工作室、马丁工作室"}
+    tags: [ch22, institution, france, furniture]
+    rel:
+      - ["persons/louis-sue.md", "created_by", "其中就有路易斯·苏（Louis Süe, 1875—1968）的团队和安德烈·米尔（André Mare, 1885—1932）的团队", "第22章 L15"]
+      - ["institutions/borrel-savary.md", "operated_by", "他们大批量制造了苏和米尔新成立的“法国艺术品公司”产品目录上可供订购的家具", "第22章 L15"]
+    note: "这是法国少见的「装饰公司 + 航空工厂」组合：批量能力来自军工转产。"
+
+  - slug: "borrel-savary"
+    type: "institution"
+    title: "「博雷尔与萨瓦里」公司"
+    en: "Borrel et Savary"
+    sub_type: "manufacturer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "supporting_institution"
+    loc: "第22章 L15"
+    desc: "「一家曾经是战时物资供应商的航空公司」，战后转产，按目录大批量制造苏与米尔的家具。"
+    trans: {name_original: "Borrel et Savary", name_zh: "博雷尔与萨瓦里", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"前身": "战时物资供应商（航空）", "转产": "家具批量制造", "客户": "法国艺术品公司"}
+    tags: [ch22, institution, france, industry]
+    rel:
+      - ["institutions/arts-francais-company.md", "associated_institution", "他们大批量制造了苏和米尔新成立的“法国艺术品公司”产品目录上可供订购的家具", "第22章 L15"]
+    note: "薄卡：军工转民用在法国的具体例子。"
+
+  - slug: "louis-sue"
+    type: "person"
+    title: "路易斯·苏"
+    en: "Louis Süe"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "key_person"
+    loc: "第22章 L15"
+    desc: "1875—1968，法国装饰设计师，与画家米尔合作创办「法国艺术品公司」，先做喷漆灰杨木的廉价家具系列，后转向昂贵家具与殖民地材料镶嵌。"
+    trans: {name_original: "Louis Süe", name_zh: "路易斯·苏", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1875—1968", "合作者": "安德烈·米尔", "公司": "法国艺术品公司", "手法": "彩色木镶嵌、异国情调材料"}
+    tags: [ch22, person, france, furniture]
+    rel:
+      - ["works/sue-mare-screen.md", "creator_of", "这件明显源自野兽派绘画的屏风就是一个例子", "第22章 L17"]
+      - ["institutions/arts-francais-company.md", "associated_institution", "建筑师苏和画家米尔在创作了他们的低成本家具系列后，转向昂贵家具设计", "第22章 L17"]
+    note: "他与米尔的路线（廉价→昂贵）就是本章「奢侈品国策」的微观版。"
+
+  - slug: "sue-mare-screen"
+    type: "work"
+    title: "苏与米尔的屏风"
+    en: "Süe & Mare Folding Screen"
+    sub_type: "furniture"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "supporting_work"
+    loc: "第22章 L17"
+    desc: "明显源自野兽派绘画的屏风（彩图 10），是两人从低成本家具转向昂贵家具的标志；他们擅长把彩色木头粘在屏风框架上做镶嵌。"
+    trans: {name_original: "paravent Süe et Mare", name_zh: "苏与米尔屏风", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "路易斯·苏、安德烈·米尔", "手法": "彩色木镶嵌", "图版": "彩图 10"}
+    tags: [ch22, work, france, furniture]
+    rel:
+      - ["terms/art-deco.md", "instantiates", "他们在许多家具上使用了来自法国殖民地的具有异国情调的材料", "第22章 L17"]
+    note: "薄卡。"
+
+  - slug: "maurice-boutet-de-monvel"
+    type: "person"
+    title: "毛里斯·布泰·德·蒙韦尔"
+    en: "Maurice Boutet de Monvel"
+    sub_type: "illustrator"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "supporting_person"
+    loc: "第22章 L17"
+    desc: "1851—1913，画家与插画家，法国艺术品公司成员。"
+    trans: {name_original: "Maurice Boutet de Monvel", name_zh: "毛里斯·布泰·德·蒙韦尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1851—1913", "身份": "画家、插画家"}
+    tags: [ch22, person, france, illustration]
+    rel:
+      - ["institutions/arts-francais-company.md", "member_of", "公司成员包括画家和插画家毛里斯·布泰·德·蒙韦尔（Maurice Boutet de Monvel, 1851—1913）", "第22章 L17"]
+    note: "薄卡：原文只列名。"
+
+  - slug: "gustave-louis-jaulmes"
+    type: "person"
+    title: "古斯塔夫-路易斯·乔米斯"
+    en: "Gustave-Louis Jaulmes"
+    sub_type: "architect"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "supporting_person"
+    loc: "第22章 L17"
+    desc: "1873—1959，建筑师，擅长壁画、挂毯与装饰纺织品，法国艺术品公司成员。"
+    trans: {name_original: "Gustave-Louis Jaulmes", name_zh: "古斯塔夫-路易斯·乔米斯", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1873—1959", "专长": "壁画、挂毯、装饰纺织品"}
+    tags: [ch22, person, france, textile]
+    rel:
+      - ["institutions/arts-francais-company.md", "member_of", "擅长壁画、挂毯和装饰纺织品的建筑师古斯塔夫-路易斯·乔米斯（Gustave-Louis Jaulmes, 1873—1959）", "第22章 L17"]
+    note: "薄卡。"
+
+  - slug: "paul-vera"
+    type: "person"
+    title: "保罗·维拉"
+    en: "Paul Véra"
+    sub_type: "sculptor"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "supporting_person"
+    loc: "第22章 L17"
+    desc: "画家、雕塑家与木雕工艺师，法国艺术品公司成员。"
+    trans: {name_original: "Paul Véra", name_zh: "保罗·维拉", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "画家、雕塑家、木雕工艺师"}
+    tags: [ch22, person, france, sculpture]
+    rel:
+      - ["institutions/arts-francais-company.md", "member_of", "画家、雕塑家和木雕工艺师保罗·维拉", "第22章 L17"]
+    note: "薄卡：底本只给中文名。"
+
+  - slug: "maurice-marinot"
+    type: "person"
+    title: "毛里斯·马力诺"
+    en: "Maurice Marinot"
+    sub_type: "glassmaker"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "supporting_person"
+    loc: "第22章 L17"
+    desc: "1882—1960，前野兽派画家、玻璃工艺师，法国艺术品公司成员。"
+    trans: {name_original: "Maurice Marinot", name_zh: "毛里斯·马力诺", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1960", "前身": "野兽派画家", "专长": "玻璃"}
+    tags: [ch22, person, france, glass]
+    rel:
+      - ["institutions/arts-francais-company.md", "member_of", "前野兽派画家和玻璃工艺师毛里斯·马力诺（Maurice Marinot, 1882—1960）", "第22章 L17"]
+    note: "薄卡。"
+
+  - slug: "andre-marty"
+    type: "person"
+    title: "安德烈·马蒂"
+    en: "André Marty"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "supporting_person"
+    loc: "第22章 L17"
+    desc: "法国装饰设计师，画作曾用于巴黎顶级时尚杂志，本人设计花瓶、碗碟与珠宝；底本在同章另处（L228）把他的生卒记作 1886—1956，与前文 1882—1974 冲突。"
+    trans: {name_original: "André Marty", name_zh: "安德烈·马蒂", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1974（L228 作 1886—1956）", "产品": "花瓶、碗碟、珠宝", "副业": "时尚杂志插画"}
+    tags: [ch22, person, france, decorative_arts]
+    rel:
+      - ["institutions/arts-francais-company.md", "member_of", "画家、雕塑家和木雕工艺师保罗·维拉；前野兽派画家和玻璃工艺师毛里斯·马力诺（Maurice Marinot, 1882—1960）和安德烈·马蒂（André Marty, 1882—1974）", "第22章 L17"]
+      - ["publications/gazette-du-bon-ton.md", "contributor_to", "安德烈·马蒂（André Marty, 1886—1956）", "第22章 L228"]
+    note: "存疑：同一人在 L17 与 L228 的生卒年不同，照录两说，未作裁定。"
+
+  - slug: "dim-workshop"
+    type: "institution"
+    title: "D.I.M. 工作室"
+    en: "D.I.M. (Décoration Intérieure Moderne)"
+    sub_type: "design_firm"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "supporting_institution"
+    loc: "第22章 L17"
+    desc: "「现代室内装饰」工作室，总监为雷内·朱伯特与菲利普·佩蒂特；承接家具、灯具、纺织品与地毯，是「第一批设计飞机内饰的公司之一」，还设计了 1931 年「大西洋航线」上的金属与木质家具。"
+    trans: {name_original: "D.I.M.", name_zh: "现代室内装饰工作室", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"总监": "雷内·朱伯特、菲利普·佩蒂特", "业务": "家具、灯具、纺织、地毯", "首例": "飞机内饰", "项目": "1931 年大西洋航线"}
+    tags: [ch22, institution, france, interior]
+    rel:
+      - ["persons/rene-joubert.md", "operated_by", "他们的总监是雷内·朱伯特（？—1931）和菲利普·佩蒂特（Phillipe Petit, 1900—1945）", "第22章 L17"]
+      - ["persons/philippe-petit.md", "operated_by", "D.I.M.承接许多类型的设计委托，从家具、灯具到纺织品和地毯", "第22章 L17"]
+    note: "飞机内饰是装饰艺术最早进入交通工具的地方。"
+
+  - slug: "rene-joubert"
+    type: "person"
+    title: "雷内·朱伯特"
+    en: "René Joubert"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "supporting_person"
+    loc: "第22章 L17"
+    desc: "卒于 1931 年，D.I.M. 工作室总监之一（底本未记生年）。"
+    trans: {name_original: "René Joubert", name_zh: "雷内·朱伯特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "？—1931", "职务": "D.I.M. 总监"}
+    tags: [ch22, person, france, interior]
+    rel:
+      - ["institutions/dim-workshop.md", "associated_institution", "他们的总监是雷内·朱伯特（？—1931）", "第22章 L17"]
+    note: "薄卡。"
+
+  - slug: "philippe-petit"
+    type: "person"
+    title: "菲利普·佩蒂特"
+    en: "Philippe Petit"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "supporting_person"
+    loc: "第22章 L17"
+    desc: "1900—1945，D.I.M. 工作室总监之一。"
+    trans: {name_original: "Philippe Petit", name_zh: "菲利普·佩蒂特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1945", "职务": "D.I.M. 总监"}
+    tags: [ch22, person, france, interior]
+    rel:
+      - ["institutions/dim-workshop.md", "associated_institution", "和菲利普·佩蒂特（Phillipe Petit, 1900—1945）", "第22章 L17"]
+    note: "薄卡。"
+
+  - slug: "dominique-workshop"
+    type: "institution"
+    title: "多米尼克工作室"
+    en: "Dominique"
+    sub_type: "design_firm"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "supporting_institution"
+    loc: "第22章 L17"
+    desc: "1922 年由安德雷·多明与马塞尔·桧林创办，承接多种设计业务，与 D.I.M.、法国艺术品公司并列为三大私人工作室。"
+    trans: {name_original: "Dominique", name_zh: "多米尼克工作室", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"创办": "1922", "创办人": "安德雷·多明、马塞尔·桧林", "性质": "综合设计工作室"}
+    tags: [ch22, institution, france, interior]
+    rel:
+      - ["persons/andre-domin.md", "created_by", "第三家同样承接多种设计业务的工作室是1922年安德雷·多明（André Domin, 1883—1962）", "第22章 L17"]
+      - ["persons/marcel-genevriere.md", "created_by", "和马塞尔·桧林（Marcel Genévrière, 1885—1967）创办的多米尼克工作室（Dominique）", "第22章 L17"]
+    note: "薄卡。"
+
+  - slug: "andre-domin"
+    type: "person"
+    title: "安德雷·多明"
+    en: "André Domin"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "supporting_person"
+    loc: "第22章 L17"
+    desc: "1883—1962，多米尼克工作室创办人之一。"
+    trans: {name_original: "André Domin", name_zh: "安德雷·多明", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1962", "职务": "多米尼克工作室创办人"}
+    tags: [ch22, person, france, interior]
+    rel:
+      - ["institutions/dominique-workshop.md", "associated_institution", "安德雷·多明（André Domin, 1883—1962）", "第22章 L17"]
+    note: "薄卡。"
+
+  - slug: "marcel-genevriere"
+    type: "person"
+    title: "马塞尔·桧林"
+    en: "Marcel Genévrière"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-sad"
+    role: "supporting_person"
+    loc: "第22章 L17"
+    desc: "1885—1967，多米尼克工作室创办人之一；底本译名作「桧林」，英文名 Genévrière。"
+    trans: {name_original: "Marcel Genévrière", name_zh: "马塞尔·桧林", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1967", "职务": "多米尼克工作室创办人"}
+    tags: [ch22, person, france, interior]
+    rel:
+      - ["institutions/dominique-workshop.md", "associated_institution", "和马塞尔·桧林（Marcel Genévrière, 1885—1967）创办的多米尼克工作室（Dominique）", "第22章 L17"]
+    note: "薄卡：译名可疑，照录。"
+
+  - slug: "primavera"
+    type: "institution"
+    title: "普里马韦拉（巴黎春天工作室）"
+    en: "Primavera"
+    sub_type: "department_store_studio"
+    sec: "ch22.S01"
+    topic: "ch22-s01-department-stores"
+    role: "key_institution"
+    loc: "第22章 L19"
+    desc: "巴黎春天的应用艺术工作室，由 SAD 前会长雷内·吉列尔建立，其妻夏洛特·乔森特-吉列尔任美术总监，为中产阶级提供室内设计与限量家具。"
+    trans: {name_original: "Primavera", name_zh: "普里马韦拉", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"母体": "巴黎春天", "建立者": "雷内·吉列尔", "美术总监": "夏洛特·乔森特-吉列尔"}
+    tags: [ch22, institution, france, department_store]
+    rel:
+      - ["persons/rene-guillere.md", "created_by", "由艺术家-装饰家协会前会长雷内·吉列尔（René Guillere, 1878—1931）建立", "第22章 L19"]
+      - ["persons/charlotte-chaucet-guillere.md", "associated_person", "他任命自己的妻子夏洛特·乔森特-吉列尔（Charlotte Chaucet-Guillere, 1878—1964）担任美术总监", "第22章 L19"]
+    note: "百货公司工作室是法国唯一接近「批量」的渠道。"
+
+  - slug: "rene-guillere"
+    type: "person"
+    title: "雷内·吉列尔"
+    en: "René Guillere"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-department-stores"
+    role: "supporting_person"
+    loc: "第22章 L19"
+    desc: "1878—1931，SAD 前会长，Primavera 的建立者。"
+    trans: {name_original: "René Guillere", name_zh: "雷内·吉列尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1878—1931", "职务": "SAD 前会长、Primavera 建立者"}
+    tags: [ch22, person, france, department_store]
+    rel:
+      - ["institutions/primavera.md", "associated_institution", "由艺术家-装饰家协会前会长雷内·吉列尔（René Guillere, 1878—1931）建立", "第22章 L19"]
+    note: "薄卡。"
+
+  - slug: "charlotte-chaucet-guillere"
+    type: "person"
+    title: "夏洛特·乔森特-吉列尔"
+    en: "Charlotte Chaucet-Guillere"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-department-stores"
+    role: "supporting_person"
+    loc: "第22章 L19"
+    desc: "1878—1964，早年学画，为巴黎春天设计餐厅与卧室用品系列，任 Primavera 美术总监。"
+    trans: {name_original: "Charlotte Chaucet-Guillere", name_zh: "夏洛特·乔森特-吉列尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1878—1964", "职务": "Primavera 美术总监", "产品": "餐厅与卧室用品"}
+    tags: [ch22, person, france, department_store]
+    rel:
+      - ["institutions/primavera.md", "associated_institution", "他任命自己的妻子夏洛特·乔森特-吉列尔（Charlotte Chaucet-Guillere, 1878—1964）担任美术总监", "第22章 L19"]
+    note: "薄卡。"
+
+  - slug: "la-maitrise"
+    type: "institution"
+    title: "拉·迈特瑞斯（拉斐德工作室）"
+    en: "La Maîtrise"
+    sub_type: "department_store_studio"
+    sec: "ch22.S01"
+    topic: "ch22-s01-department-stores"
+    role: "key_institution"
+    loc: "第22章 L19"
+    desc: "拉斐德百货商店的工作室，由杜弗莱纳领导；1928 年后随钢管家具潮流转向，贝里安曾在此学习并与勒·柯布西耶、纳雷合作开发家具。"
+    trans: {name_original: "La Maîtrise", name_zh: "拉·迈特瑞斯", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"母体": "拉斐德", "总监": "毛里斯·杜弗莱纳", "后来": "钢管家具"}
+    tags: [ch22, institution, france, department_store]
+    rel:
+      - ["persons/maurice-dufrene.md", "operated_by", "毛里斯·杜弗莱纳（Maurice Dufrene, 1876—1955）领导了拉斐德百货商店的工作室“拉·迈特瑞斯”（La Maîtrise）", "第22章 L19"]
+    note: "贝里安在这里起步，后来把钢管家具带进勒·柯布西耶工作室。"
+
+  - slug: "maurice-dufrene"
+    type: "person"
+    title: "毛里斯·杜弗莱纳"
+    en: "Maurice Dufrène"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-department-stores"
+    role: "key_person"
+    loc: "第22章 L19"
+    desc: "1876—1955，领导拉斐德 La Maîtrise 工作室；19 世纪 90 年代曾管理迈耶-格雷夫的「拉麦森现代」工作室；多才多艺但「没有独特的风格」。"
+    trans: {name_original: "Maurice Dufrène", name_zh: "毛里斯·杜弗莱纳", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1876—1955", "职务": "La Maîtrise 总监", "前职": "拉麦森现代工作室"}
+    tags: [ch22, person, france, furniture]
+    rel:
+      - ["institutions/la-maison-moderne.md", "associated_institution", "杜弗莱纳曾在19世纪90年代管理过朱利叶斯·迈耶-格雷夫的“拉麦森现代”（La Maison Moderne）工作室", "第22章 L19"]
+    note: "薄卡：与福洛并列，是「奢侈品阵营」的代表。"
+
+  - slug: "pomone"
+    type: "institution"
+    title: "波莫纳（乐蓬马歇工作室）"
+    en: "Pomone"
+    sub_type: "department_store_studio"
+    sec: "ch22.S01"
+    topic: "ch22-s01-department-stores"
+    role: "supporting_institution"
+    loc: "第22章 L19"
+    desc: "乐蓬马歇百货公司的工作室，由保罗·福洛负责。"
+    trans: {name_original: "Pomone", name_zh: "波莫纳", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"母体": "乐蓬马歇", "负责人": "保罗·福洛"}
+    tags: [ch22, institution, france, department_store]
+    rel:
+      - ["persons/paul-follot.md", "operated_by", "保罗·福洛（Paul Follot, 1877—1941）负责乐蓬马歇百货公司的工作室“波莫纳”（Pomone）", "第22章 L19"]
+    note: "薄卡。"
+
+  - slug: "paul-follot"
+    type: "person"
+    title: "保罗·福洛"
+    en: "Paul Follot"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-department-stores"
+    role: "supporting_person"
+    loc: "第22章 L19"
+    desc: "1877—1941，乐蓬马歇 Pomone 工作室负责人；曾为迈耶-格雷夫设计铜器、珠宝与纺织品。"
+    trans: {name_original: "Paul Follot", name_zh: "保罗·福洛", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1877—1941", "职务": "Pomone 负责人"}
+    tags: [ch22, person, france, furniture]
+    rel:
+      - ["institutions/pomone.md", "associated_institution", "保罗·福洛（Paul Follot, 1877—1941）负责乐蓬马歇百货公司的工作室“波莫纳”（Pomone）", "第22章 L19"]
+    note: "薄卡。"
+
+  - slug: "studium"
+    type: "institution"
+    title: "斯塔迪（卢浮尔工作室）"
+    en: "Studium"
+    sub_type: "department_store_studio"
+    sec: "ch22.S01"
+    topic: "ch22-s01-department-stores"
+    role: "supporting_institution"
+    loc: "第22章 L19"
+    desc: "附属于卢浮尔大型百货商场的工作室，由科尔曼与玛泰特领导；波切-布尔乔亚曾在此长期工作。"
+    trans: {name_original: "Studium", name_zh: "斯塔迪", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"母体": "卢浮尔百货", "负责人": "艾蒂尔·科尔曼、毛里斯·玛泰特"}
+    tags: [ch22, institution, france, department_store]
+    rel:
+      - ["persons/etienne-kohlmann.md", "operated_by", "由两位年轻的设计师领导，他们是艾蒂尔·科尔曼（Étienne Kohlmann, 1903—1988）", "第22章 L19"]
+      - ["persons/maurice-matet.md", "operated_by", "和毛里斯·玛泰特（Maurice Matet, 1903—1989）", "第22章 L19"]
+    note: "薄卡。"
+
+  - slug: "etienne-kohlmann"
+    type: "person"
+    title: "艾蒂尔·科尔曼"
+    en: "Étienne Kohlmann"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-department-stores"
+    role: "supporting_person"
+    loc: "第22章 L19"
+    desc: "1903—1988，Studium 工作室领导者之一。"
+    trans: {name_original: "Étienne Kohlmann", name_zh: "艾蒂尔·科尔曼", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1988", "职务": "Studium 领导者"}
+    tags: [ch22, person, france, department_store]
+    rel:
+      - ["institutions/studium.md", "associated_institution", "他们是艾蒂尔·科尔曼（Étienne Kohlmann, 1903—1988）", "第22章 L19"]
+    note: "薄卡。"
+
+  - slug: "maurice-matet"
+    type: "person"
+    title: "毛里斯·玛泰特"
+    en: "Maurice Matet"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-department-stores"
+    role: "supporting_person"
+    loc: "第22章 L19"
+    desc: "1903—1989，Studium 工作室领导者之一。"
+    trans: {name_original: "Maurice Matet", name_zh: "毛里斯·玛泰特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1989", "职务": "Studium 领导者"}
+    tags: [ch22, person, france, department_store]
+    rel:
+      - ["institutions/studium.md", "associated_institution", "和毛里斯·玛泰特（Maurice Matet, 1903—1989）", "第22章 L19"]
+    note: "薄卡。"
+
+  - slug: "la-maison-moderne"
+    type: "institution"
+    title: "拉麦森现代"
+    en: "La Maison Moderne"
+    sub_type: "design_firm"
+    sec: "ch22.S01"
+    topic: "ch22-s01-department-stores"
+    role: "supporting_institution"
+    loc: "第22章 L19"
+    desc: "朱利叶斯·迈耶-格雷夫在 19 世纪 90 年代经营的工作室，杜弗莱纳曾任其管理者、福洛曾为其设计铜器珠宝——两人后来都掌管百货公司工作室。"
+    trans: {name_original: "La Maison Moderne", name_zh: "拉麦森现代", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"经营者": "迈耶-格雷夫", "后继者": "杜弗莱纳、福洛"}
+    tags: [ch22, institution, france, design_firm]
+    rel:
+      - ["persons/julius-meyer-grave.md", "created_by", "朱利叶斯·迈耶-格雷夫的“拉麦森现代”（La Maison Moderne）工作室", "第22章 L19"]
+    note: "薄卡：新艺术运动的商业机构，与 1925 年的百货公司工作室是同一批人的两代。"
+
+  - slug: "exposition-1925-verdict"
+    type: "term"
+    title: "1925 年博览会的「现代性」约定与失效"
+    en: "The Modernity Rule and Its Failure"
+    sub_type: "exhibition_policy"
+    sec: "ch22.S01"
+    topic: "ch22-s01-1925-exposition"
+    role: "supporting_term"
+    loc: "第22章 L25"
+    desc: "组委会「并没有严格限定所有展品必须是现代风格的」，因此传统风格的室内与家具广泛展出；1919 年沙龙里那点社会关注在 1925 年的法国馆「已荡然无存」。"
+    trans: {name_original: "règle de modernité", name_zh: "现代性约定", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"约定": "展品须现代（L11）", "实际": "传统风格广泛展出", "结果": "奢侈品阵营主导"}
+    tags: [ch22, term, france, exhibition]
+    rel:
+      - ["events/exposition-1925.md", "commentator_on", "1925年博览会的组委会并没有严格限定所有展品必须是现代风格的", "第22章 L25"]
+    note: "薄卡：把「约定失效」本身当作史实记录。"
+
+  - slug: "waldemar-george"
+    type: "person"
+    title: "瓦德玛·乔治"
+    en: "Waldemar George"
+    sub_type: "critic"
+    sec: "ch22.S01"
+    topic: "ch22-s01-1925-exposition"
+    role: "supporting_person"
+    loc: "第22章 L27"
+    desc: "批评家，对 SAD 的「法国大使馆」展厅与其他奢侈展品做出严厉批评，认为这些建筑师与设计师「献身于金钱的力量」，「对现代生活迫切所需缺乏理解」。"
+    trans: {name_original: "Waldemar George", name_zh: "瓦德玛·乔治", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "批评家", "判语": "献身于金钱的力量", "对象": "法国大使馆展厅"}
+    tags: [ch22, person, france, criticism]
+    rel:
+      - ["works/french-embassy-1925.md", "commentator_on", "批评家瓦德玛·乔治对协会展厅和其他奢侈的展品做出了严厉地批评", "第22章 L27"]
+    note: "本章唯一给出否定判断的当代批评家。"
+
+  - slug: "french-embassy-1925"
+    type: "work"
+    title: "「法国大使馆」展厅"
+    en: "The French Embassy Pavilion, 1925"
+    sub_type: "exhibition_pavilion"
+    sec: "ch22.S01"
+    topic: "ch22-s01-1925-exposition"
+    role: "key_work"
+    loc: "第22章 L29"
+    desc: "SAD 为 1925 年博览会建的展馆，含 25 个装饰华丽的房间，沿庭院三边排列，全面展现协会最著名成员的作品；内部是「各种风格的折中的混合，其中一些彼此对立」。"
+    trans: {name_original: "Pavillon de l'Ambassade Française", name_zh: "法国大使馆", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"房间数": "25", "布局": "庭院三边", "性质": "风格折中的混合", "批评": "瓦德玛·乔治"}
+    tags: [ch22, work, france, exhibition]
+    rel:
+      - ["institutions/societe-des-artistes-decorateurs.md", "created_by", "艺术家 - 装饰家协会为这次展会创建了一间“法国大使馆”", "第22章 L27"]
+      - ["works/groult-sharkskin-commode.md", "includes_unit", "他为大使夫人卧室设计的五斗橱，覆盖鲨鱼皮，点缀象牙装饰", "第22章 L29"]
+    note: "它是 1925 年法国设计的总样本。"
+
+  - slug: "andre-groult"
+    type: "person"
+    title: "安德烈·格鲁特"
+    en: "André Groult"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-french-embassy"
+    role: "key_person"
+    loc: "第22章 L29"
+    desc: "1884—1967，为大使夫人设计卧室，「反映了传统法式的奢侈品位」，家具令人联想到 18 世纪传统；「虽然不是顶级的法国家具设计师之一」，但其五斗橱代表「20 世纪 20 年代装饰风格较柔和的一面」。"
+    trans: {name_original: "André Groult", name_zh: "安德烈·格鲁特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1967", "作品": "大使夫人卧室", "风格": "18 世纪传统的圆润造型"}
+    tags: [ch22, person, france, furniture]
+    rel:
+      - ["works/groult-sharkskin-commode.md", "creator_of", "他为大使夫人卧室设计的五斗橱，覆盖鲨鱼皮，点缀象牙装饰", "第22章 L29"]
+    note: "薄卡。"
+
+  - slug: "groult-sharkskin-commode"
+    type: "work"
+    title: "鲨鱼皮五斗橱"
+    en: "Sharkskin Commode"
+    sub_type: "furniture"
+    sec: "ch22.S01"
+    topic: "ch22-s01-french-embassy"
+    role: "supporting_work"
+    loc: "第22章 L29"
+    desc: "格鲁特 1925 年为大使夫人卧室设计的五斗橱，覆盖鲨鱼皮、点缀象牙装饰，是「装饰艺术」柔和一面的代表（图 22.01）。"
+    trans: {name_original: "commode en peau de requin", name_zh: "鲨鱼皮五斗橱", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "安德烈·格鲁特", "年份": "1925", "材料": "鲨鱼皮、象牙", "图版": "图 22.01"}
+    tags: [ch22, work, france, furniture]
+    rel:
+      - ["terms/art-deco.md", "instantiates", "代表了20世纪20年代装饰风格较柔和的一面", "第22章 L29"]
+    note: "薄卡。"
+
+  - slug: "francis-jourdan"
+    type: "person"
+    title: "弗朗西斯·茹尔丹"
+    en: "Francis Jourdain"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-french-embassy"
+    role: "supporting_person"
+    loc: "第22章 L34"
+    desc: "为「法国大使馆」设计吸烟室及其书柜、壁柜与座椅，「趋向更功能化的设计」。"
+    trans: {name_original: "Francis Jourdain", name_zh: "弗朗西斯·茹尔丹", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作品": "大使馆吸烟室", "倾向": "更功能化"}
+    tags: [ch22, person, france, furniture]
+    rel:
+      - ["works/french-embassy-1925.md", "contributor_to", "而趋向更功能化的设计的是弗朗西斯·茹尔丹设计的吸烟室", "第22章 L34"]
+    note: "薄卡：他是 UAM 的创始成员之一。"
+
+  - slug: "jean-dunand"
+    type: "person"
+    title: "让·杜南"
+    en: "Jean Dunand"
+    sub_type: "lacquer_artist"
+    sec: "ch22.S01"
+    topic: "ch22-s01-french-embassy"
+    role: "key_person"
+    loc: "第22章 L34"
+    desc: "1877—1942，瑞士出生的雕塑学徒，在巴黎随日本漆艺师菅原精造学漆艺，后自建工作室做漆艺屏风与家具；为大使馆设计黑色漆艺吸烟室（几何构成、红色基调、银色阶梯天花板），并开发「碎蛋壳嵌在漆面上」的工艺。"
+    trans: {name_original: "Jean Dunand", name_zh: "让·杜南", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1877—1942", "出身": "瑞士", "师承": "菅原精造", "工艺": "蛋壳镶嵌、镀铜花瓶漆艺"}
+    tags: [ch22, person, france, lacquer]
+    rel:
+      - ["persons/sugawara-seizo.md", "influenced_by", "后在巴黎跟随日本漆艺师菅原精造（Sugawara Seizo, 1884—1937）学习漆艺", "第22章 L34"]
+      - ["works/dunand-eggshell-vase.md", "creator_of", "特别是一种将碎蛋壳嵌在漆面上创作装饰图案的工艺", "第22章 L34"]
+      - ["works/dunand-smoking-room.md", "creator_of", "立体主义的影响也可以在让·杜南（Jean Dunand, 1877—1942）设计的黑色漆艺吸烟室中看到", "第22章 L34"]
+    note: "漆艺是法国装饰艺术里唯一非欧洲的工艺来源，路径是日本。"
+
+  - slug: "sugawara-seizo"
+    type: "person"
+    title: "菅原精造"
+    en: "Sugawara Seizo"
+    sub_type: "lacquer_artist"
+    sec: "ch22.S01"
+    topic: "ch22-s01-french-embassy"
+    role: "supporting_person"
+    loc: "第22章 L34"
+    desc: "1884—1937，在巴黎的日本漆艺师，杜南与艾琳·格雷都曾随他学漆艺。"
+    trans: {name_original: "Sugawara Seizo", name_zh: "菅原精造", name_original_language: "Japanese", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1937", "地点": "巴黎", "学生": "杜南、格雷"}
+    tags: [ch22, person, japan, lacquer]
+    rel:
+      - ["persons/jean-dunand.md", "influenced", "后在巴黎跟随日本漆艺师菅原精造（Sugawara Seizo, 1884—1937）学习漆艺", "第22章 L34"]
+    note: "薄卡：日本工艺进入法国装饰艺术的具体入口。"
+
+  - slug: "dunand-eggshell-vase"
+    type: "work"
+    title: "蛋壳漆艺花瓶"
+    en: "Eggshell Lacquer Vase"
+    sub_type: "vessel"
+    sec: "ch22.S01"
+    topic: "ch22-s01-french-embassy"
+    role: "supporting_work"
+    loc: "第22章 L34"
+    desc: "杜南 1923—1924 年的花瓶，把碎蛋壳嵌在漆面上形成装饰图案（图 22.02）。"
+    trans: {name_original: "vase en coquilles d'œuf", name_zh: "蛋壳漆艺花瓶", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "让·杜南", "年份": "1923—1924", "工艺": "蛋壳镶嵌", "图版": "图 22.02"}
+    tags: [ch22, work, france, lacquer]
+    rel:
+      - ["terms/art-deco.md", "instantiates", "杜南还开发了在镀铜花瓶上做漆艺的特殊工艺", "第22章 L34"]
+    note: "薄卡。"
+
+  - slug: "dunand-smoking-room"
+    type: "work"
+    title: "黑色漆艺吸烟室"
+    en: "The Black Lacquer Smoking Room"
+    sub_type: "interior"
+    sec: "ch22.S01"
+    topic: "ch22-s01-french-embassy"
+    role: "supporting_work"
+    loc: "第22章 L34"
+    desc: "杜南为「法国大使馆」设计的吸烟室：几何构成、红色基调、银色阶梯状天花板，有角度的黑色漆艺面板环绕方形漆艺餐桌与四把扶手椅。"
+    trans: {name_original: "fumoir en laque noire", name_zh: "黑色漆艺吸烟室", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "让·杜南", "色彩": "黑、红、银", "构成": "几何、角度"}
+    tags: [ch22, work, france, interior]
+    rel:
+      - ["works/french-embassy-1925.md", "part_of", "立体主义的影响也可以在让·杜南（Jean Dunand, 1877—1942）设计的黑色漆艺吸烟室中看到", "第22章 L34"]
+    note: "薄卡：装饰艺术里的「立体主义化」室内。"
+
+  - slug: "pierre-patout"
+    type: "person"
+    title: "皮埃尔·帕图"
+    en: "Pierre Patout"
+    sub_type: "architect"
+    sec: "ch22.S01"
+    topic: "ch22-s01-collector-pavilion"
+    role: "key_person"
+    loc: "第22章 L39"
+    desc: "1879—1965，建筑师，设计「收藏家之家」的建筑，「弧线和直线造型的平衡是以秩序感替代新艺术运动的一个极佳的例子」；后为「诺曼底」号设计等候大厅。"
+    trans: {name_original: "Pierre Patout", name_zh: "皮埃尔·帕图", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1879—1965", "作品": "收藏家之家建筑、诺曼底号等候厅", "手法": "弧线与直线的秩序平衡"}
+    tags: [ch22, person, france, architecture]
+    rel:
+      - ["works/hotel-du-collectionneur.md", "creator_of", "帕图（Patout, 1879—1965）设计的这栋建筑", "第22章 L39"]
+      - ["works/normandie.md", "contributor_to", "由法国国家铁路的主设计师皮埃尔·帕图和亨利·帕孔设计", "第22章 L210"]
+    note: "薄卡。"
+
+  - slug: "hotel-du-collectionneur"
+    type: "work"
+    title: "收藏家之家"
+    en: "Hôtel du Collectionneur"
+    sub_type: "exhibition_pavilion"
+    sec: "ch22.S01"
+    topic: "ch22-s01-collector-pavilion"
+    role: "key_work"
+    loc: "第22章 L39"
+    desc: "帕图建筑、鲁尔曼室内，「这个展厅是整个博览会上最受好评的展区」；焦点是主题为音乐的「大沙龙」，陈设鲁尔曼设计的钢琴，圆厅有里加尔以贝多芬交响乐为主题的绘画，壁炉上方挂迪帕的《鹦鹉》。"
+    trans: {name_original: "Hôtel du Collectionneur", name_zh: "收藏家之家", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"建筑": "帕图", "室内": "鲁尔曼", "焦点": "大沙龙与钢琴", "评价": "博览会最受好评的展区"}
+    tags: [ch22, work, france, exhibition]
+    rel:
+      - ["persons/jacques-emile-ruhlmann.md", "created_by", "鲁尔曼为一位富有、有鉴赏力的收藏家设计了这个房间", "第22章 L39"]
+      - ["persons/louis-rigal.md", "contributor_to", "圆形大厅别具特色的绘画出自他的朋友艺术家路易斯·里加尔（Louis Rigal, 1880—1955）之手", "第22章 L39"]
+      - ["persons/jean-dupas.md", "contributor_to", "而他的另一位朋友让·迪帕（Jean Dupas, 1882—1964）创作的巨大的具有异国情调的绘画《鹦鹉》", "第22章 L39"]
+    note: "它是「装饰艺术」在室内尺度上的最高样本。"
+
+  - slug: "jacques-emile-ruhlmann"
+    type: "person"
+    title: "雅克-埃米尔·鲁尔曼"
+    en: "Jacques-Émile Ruhlmann"
+    sub_type: "furniture_maker"
+    sec: "ch22.S01"
+    topic: "ch22-s01-collector-pavilion"
+    role: "key_person"
+    loc: "第22章 L44"
+    desc: "1879—1933，「一般被认为是法国最伟大的装饰艺术风格的家具工艺家」，坚持 18 世纪古典主义，体量「精心地平衡在纤细的锥形腿上」；公开声明「喜欢为有钱人设计」。"
+    trans: {name_original: "Jacques-Émile Ruhlmann", name_zh: "雅克-埃米尔·鲁尔曼", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1879—1933", "风格": "18 世纪古典主义", "公司": "鲁尔曼和罗兰机构", "自述": "喜欢为有钱人设计"}
+    tags: [ch22, person, france, furniture]
+    rel:
+      - ["works/ruhlmann-chariot-cabinet.md", "creator_of", "这两者都在1919年他在“秋季沙龙”展出的餐具柜上体现出来", "第22章 L44"]
+      - ["institutions/ruhlmann-et-laurent.md", "created_by", "鲁尔曼一战前曾短暂创办的“鲁尔曼和罗兰机构”成为法国最负盛名的装饰公司", "第22章 L44"]
+    note: "此人的通行译名另作「埃米尔-雅克·鲁尔曼」（ch17 已建卡），本章照录「雅克-埃米尔」。"
+
+  - slug: "ruhlmann-chariot-cabinet"
+    type: "work"
+    title: "战车橱柜"
+    en: "Chariot Cabinet"
+    sub_type: "furniture"
+    sec: "ch22.S01"
+    topic: "ch22-s01-collector-pavilion"
+    role: "supporting_work"
+    loc: "第22章 L44"
+    desc: "1919 年秋季沙龙展出的梯形餐具柜：华丽乌木面板、小块象牙沿柜顶排成细线、乌木点框住镶嵌象牙的希腊战车图像（图 22.04）。"
+    trans: {name_original: "meuble à hauteur d'appui au char", name_zh: "战车橱柜", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1919", "材料": "乌木、象牙", "图像": "希腊战车", "图版": "图 22.04"}
+    tags: [ch22, work, france, furniture]
+    rel:
+      - ["terms/art-deco.md", "instantiates", "我们可以看到这款梯形橱柜采用了华丽的乌木面板", "第22章 L44"]
+    note: "薄卡。"
+
+  - slug: "louis-rigal"
+    type: "person"
+    title: "路易斯·里加尔"
+    en: "Louis Rigal"
+    sub_type: "painter"
+    sec: "ch22.S01"
+    topic: "ch22-s01-collector-pavilion"
+    role: "supporting_person"
+    loc: "第22章 L39"
+    desc: "1880—1955，画家，为「收藏家之家」圆厅作以贝多芬交响乐为主题的绘画。"
+    trans: {name_original: "Louis Rigal", name_zh: "路易斯·里加尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1880—1955", "作品": "圆厅贝多芬主题绘画"}
+    tags: [ch22, person, france, painting]
+    rel:
+      - ["works/hotel-du-collectionneur.md", "associated_work", "圆形大厅别具特色的绘画出自他的朋友艺术家路易斯·里加尔（Louis Rigal, 1880—1955）之手", "第22章 L39"]
+    note: "薄卡。"
+
+  - slug: "jean-dupas"
+    type: "person"
+    title: "让·迪帕"
+    en: "Jean Dupas"
+    sub_type: "painter"
+    sec: "ch22.S01"
+    topic: "ch22-s01-collector-pavilion"
+    role: "supporting_person"
+    loc: "第22章 L39"
+    desc: "1882—1964，画家，为「收藏家之家」作巨幅异国情调绘画《鹦鹉》，悬挂在壁炉上方。"
+    trans: {name_original: "Jean Dupas", name_zh: "让·迪帕", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1964", "作品": "《鹦鹉》"}
+    tags: [ch22, person, france, painting]
+    rel:
+      - ["works/hotel-du-collectionneur.md", "associated_work", "而他的另一位朋友让·迪帕（Jean Dupas, 1882—1964）创作的巨大的具有异国情调的绘画《鹦鹉》", "第22章 L39"]
+    note: "薄卡。"
+
+  - slug: "ruhlmann-et-laurent"
+    type: "institution"
+    title: "鲁尔曼和罗兰机构"
+    en: "Ruhlmann et Laurent"
+    sub_type: "design_firm"
+    sec: "ch22.S01"
+    topic: "ch22-s01-collector-pavilion"
+    role: "supporting_institution"
+    loc: "第22章 L44"
+    desc: "鲁尔曼一战前短暂创办的公司，「成为法国最负盛名的装饰公司，尽管它从未盈利，并且只是家族生意」。"
+    trans: {name_original: "Ruhlmann et Laurent", name_zh: "鲁尔曼和罗兰机构", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"创办": "一战前", "性质": "家族生意", "状态": "最负盛名但从未盈利"}
+    tags: [ch22, institution, france, furniture]
+    rel:
+      - ["persons/jacques-emile-ruhlmann.md", "associated_person", "鲁尔曼一战前曾短暂创办的“鲁尔曼和罗兰机构”", "第22章 L44"]
+    note: "薄卡。"
+
+  - slug: "jacques-doucet"
+    type: "person"
+    title: "雅克·杜塞"
+    en: "Jacques Doucet"
+    sub_type: "couturier_collector"
+    sec: "ch22.S01"
+    topic: "ch22-s01-fashion-patronage"
+    role: "key_person"
+    loc: "第22章 L46"
+    desc: "1853—1929，女装设计师，「可能是最活跃的一位」时装界赞助人：雇格雷做漆艺屏风、雇勒格林做非洲原型家具，曾拥有毕加索《亚维农少女》。"
+    trans: {name_original: "Jacques Doucet", name_zh: "雅克·杜塞", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1853—1929", "身份": "女装设计师、收藏家", "委托": "格雷、勒格林", "收藏": "《亚维农少女》"}
+    tags: [ch22, person, france, fashion]
+    rel:
+      - ["persons/eileen-gray.md", "commissioner_of", "他聘请了年轻的爱尔兰设计师艾琳·格雷（Eileen Gray, 1879—1976）为他设计一些家具", "第22章 L46"]
+      - ["persons/pierre-legrain.md", "commissioner_of", "杜塞也是皮埃尔·勒格林（Pierre Legrain, 1889—1929）的主要客户", "第22章 L46"]
+    note: "他是「时装界—装饰艺术」这条资金链的关键节点。"
+
+  - slug: "eileen-gray"
+    type: "person"
+    title: "艾琳·格雷"
+    en: "Eileen Gray"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-fashion-patronage"
+    role: "key_person"
+    loc: "第22章 L46"
+    desc: "1879—1976，爱尔兰设计师，1914 年完成第一项委托（漆艺屏风），后为塔尔博特夫人设计整间公寓与「床船」；1926 年前后转向钢管与玻璃家具，以灵活与可折叠加为设计标准。"
+    trans: {name_original: "Eileen Gray", name_zh: "艾琳·格雷", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1879—1976", "国籍": "爱尔兰", "第一项委托": "1914 漆艺屏风", "转向": "1926 前后钢管家具"}
+    tags: [ch22, person, france, furniture]
+    rel:
+      - ["works/gray-lacquer-screen.md", "creator_of", "格雷1914年完成了她的第一项设计委托，一座漆艺屏风", "第22章 L46"]
+      - ["works/talbot-apartment.md", "creator_of", "格雷设计了整个塔尔博特公寓的室内", "第22章 L51"]
+      - ["persons/sugawara-seizo.md", "influenced_by", "在杜南向菅原精选学习漆艺前，艾琳·格雷就曾追随他深入研究漆艺", "第22章 L51"]
+    note: "她横跨本章三节：S01 的漆艺、S03 的钢管、S03 的 UAM。"
+
+  - slug: "gray-lacquer-screen"
+    type: "work"
+    title: "漆艺屏风（格雷，1914）"
+    en: "Gray's Lacquer Screen, 1914"
+    sub_type: "furniture"
+    sec: "ch22.S01"
+    topic: "ch22-s01-fashion-patronage"
+    role: "supporting_work"
+    loc: "第22章 L46"
+    desc: "格雷为杜塞完成的第一项设计委托，也是她漆艺时期的起点。"
+    trans: {name_original: "paravent en laque", name_zh: "漆艺屏风", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "艾琳·格雷", "年份": "1914", "委托": "雅克·杜塞"}
+    tags: [ch22, work, france, furniture]
+    rel:
+      - ["persons/eileen-gray.md", "created_by", "格雷1914年完成了她的第一项设计委托，一座漆艺屏风", "第22章 L46"]
+    note: "薄卡。"
+
+  - slug: "pierre-legrain"
+    type: "person"
+    title: "皮埃尔·勒格林"
+    en: "Pierre Legrain"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-fashion-patronage"
+    role: "key_person"
+    loc: "第22章 L46"
+    desc: "1889—1929，为杜塞设计灵感源自非洲凳与头枕的家具；主要用木材，深受阿善堤、恩贡贝、芒贝图等地区雕刻的影响，也尝试新材料（毛刺枫木配鲨鱼皮方块）。"
+    trans: {name_original: "Pierre Legrain", name_zh: "皮埃尔·勒格林", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1929", "材料": "木材、毛刺枫木、鲨鱼皮", "来源": "西非与中非雕刻"}
+    tags: [ch22, person, france, furniture]
+    rel:
+      - ["terms/african-form-reception.md", "associated_work", "深受非洲阿善堤、恩贡贝和芒贝图语地区以及其他西部、中部非洲部落的雕刻师所做器物的影响", "第22章 L46"]
+    note: "本章唯一把「非洲原型」写成具体器物的段落。"
+
+  - slug: "african-form-reception"
+    type: "term"
+    title: "非洲形式的挪用"
+    en: "Appropriation of African Forms"
+    sub_type: "reception"
+    sec: "ch22.S01"
+    topic: "ch22-s01-fashion-patronage"
+    role: "supporting_term"
+    loc: "第22章 L186"
+    desc: "法国装饰艺术把非洲凳、头枕与雕刻的形式当作「原型」使用，与殖民展的展示逻辑同源：形式被取用，制作者不被记录。"
+    trans: {name_original: "réception des formes africaines", name_zh: "非洲形式的挪用", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"对象": "阿善堤、恩贡贝、芒贝图", "使用者": "勒格林等", "语境": "殖民展与殖民地木材贸易"}
+    tags: [ch22, term, france, colonialism]
+    rel:
+      - ["events/colonial-exposition-1931.md", "associated_event", "20世纪20年代SAD展览并没有如何表现法国巨大的殖民帝国的状况", "第22章 L186"]
+    note: "薄卡：把「异国情调」还原为殖民关系。"
+
+  - slug: "suzanne-talbot"
+    type: "person"
+    title: "苏珊娜·塔尔博特夫人"
+    en: "Madame Suzanne Talbot"
+    sub_type: "patron"
+    sec: "ch22.S01"
+    topic: "ch22-s01-fashion-patronage"
+    role: "supporting_person"
+    loc: "第22章 L51"
+    desc: "经营昂贵女帽沙龙的客户，委托格雷设计整间公寓，耗时约四年。"
+    trans: {name_original: "Madame Suzanne Talbot", name_zh: "苏珊娜·塔尔博特夫人", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "女帽商", "委托": "整间公寓"}
+    tags: [ch22, person, france, fashion]
+    rel:
+      - ["works/talbot-apartment.md", "commissioner_of", "她最大的一项委托来自苏珊娜·塔尔博特夫人", "第22章 L51"]
+    note: "薄卡。"
+
+  - slug: "talbot-apartment"
+    type: "work"
+    title: "塔尔博特公寓室内"
+    en: "The Talbot Apartment"
+    sub_type: "interior"
+    sec: "ch22.S01"
+    topic: "ch22-s01-fashion-patronage"
+    role: "supporting_work"
+    loc: "第22章 L51"
+    desc: "格雷用漆艺面板覆盖整个门厅，并在沙龙里做了一张漆艺与镶嵌龟壳的独木舟沙发——「床船」，人可以斜倚在沙发里。"
+    trans: {name_original: "appartement Talbot", name_zh: "塔尔博特公寓", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"设计者": "艾琳·格雷", "工期": "约四年", "代表件": "床船"}
+    tags: [ch22, work, france, interior]
+    rel:
+      - ["works/gray-bed-boat.md", "includes_unit", "创作了一张漆艺和镶嵌龟壳的独木舟沙发，这款沙发也被称为“床船”", "第22章 L51"]
+    note: "薄卡。"
+
+  - slug: "gray-bed-boat"
+    type: "work"
+    title: "「床船」沙发"
+    en: "The Bed-Boat Sofa"
+    sub_type: "furniture"
+    sec: "ch22.S01"
+    topic: "ch22-s01-fashion-patronage"
+    role: "supporting_work"
+    loc: "第22章 L51"
+    desc: "漆艺与镶嵌龟壳的独木舟形沙发，人可斜倚其中，是格雷漆艺时期的代表件。"
+    trans: {name_original: "canapé pirogue", name_zh: "床船", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "艾琳·格雷", "材料": "漆、龟壳", "形态": "独木舟"}
+    tags: [ch22, work, france, furniture]
+    rel:
+      - ["works/talbot-apartment.md", "part_of", "创作了一张漆艺和镶嵌龟壳的独木舟沙发，这款沙发也被称为“床船”", "第22章 L51"]
+    note: "薄卡。"
+
+  - slug: "madeleine-vionnet"
+    type: "person"
+    title: "马德琳·维奥"
+    en: "Madeleine Vionnet"
+    sub_type: "couturier"
+    sec: "ch22.S01"
+    topic: "ch22-s01-fashion-patronage"
+    role: "supporting_person"
+    loc: "第22章 L53"
+    desc: "1876—1975，设计有造型感服装的先锋女裁缝，与女帽商艾格尼丝夫人一起委托杜南设计许多家具。"
+    trans: {name_original: "Madeleine Vionnet", name_zh: "马德琳·维奥", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1876—1975", "身份": "女裁缝", "委托": "杜南"}
+    tags: [ch22, person, france, fashion]
+    rel:
+      - ["persons/jean-dunand.md", "commissioner_of", "马德琳·维奥（Madeleine Vionnet, 1876—1975）和女帽商人艾格尼丝夫人（生卒不详）委托让·杜南设计了许多家具", "第22章 L53"]
+      - ["persons/george-lepape.md", "visualized_in", "包括可可·香奈儿、让娜·朗文和玛德琳·维奥", "第22章 L230"]
+    note: "薄卡。"
+
+  - slug: "madame-agnes"
+    type: "person"
+    title: "艾格尼丝夫人"
+    en: "Madame Agnès"
+    sub_type: "milliner"
+    sec: "ch22.S01"
+    topic: "ch22-s01-fashion-patronage"
+    role: "supporting_person"
+    loc: "第22章 L53"
+    desc: "女帽商人，生卒不详，与维奥一同委托杜南设计家具。"
+    trans: {name_original: "Madame Agnès", name_zh: "艾格尼丝夫人", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "身份": "女帽商"}
+    tags: [ch22, person, france, fashion]
+    rel:
+      - ["persons/jean-dunand.md", "associated_person", "女帽商人艾格尼丝夫人（生卒不详）委托让·杜南设计了许多家具", "第22章 L53"]
+    note: "薄卡。"
+
+  - slug: "armand-albert-rateau"
+    type: "person"
+    title: "阿曼德-阿尔伯特·拉托"
+    en: "Armand-Albert Rateau"
+    sub_type: "designer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-fashion-patronage"
+    role: "supporting_person"
+    loc: "第22章 L53"
+    desc: "1882—1938，「不那么知名但很活跃」的家具、室内与装饰艺术品设计师；为朗文装修公寓，做庞贝风格青铜家具与球形香水瓶，后任朗文装饰工作室经理。"
+    trans: {name_original: "Armand-Albert Rateau", name_zh: "阿曼德-阿尔伯特·拉托", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1938", "客户": "让娜·朗文", "风格": "庞贝风格青铜"}
+    tags: [ch22, person, france, furniture]
+    rel:
+      - ["persons/jeanne-lanvin.md", "commissioner_of", "他为第一位制作男装、女装和童装的女裁缝让娜·朗文（Jeanne Lanvin, 1867—1946）装修了公寓", "第22章 L53"]
+    note: "薄卡。"
+
+  - slug: "jeanne-lanvin"
+    type: "person"
+    title: "让娜·朗文"
+    en: "Jeanne Lanvin"
+    sub_type: "couturier"
+    sec: "ch22.S01"
+    topic: "ch22-s01-fashion-patronage"
+    role: "supporting_person"
+    loc: "第22章 L53"
+    desc: "1867—1946，「第一位制作男装、女装和童装的女裁缝」，委托拉托装修公寓与店铺，并设立「朗文装饰工作室」。"
+    trans: {name_original: "Jeanne Lanvin", name_zh: "让娜·朗文", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1867—1946", "身份": "女裁缝", "机构": "朗文装饰工作室"}
+    tags: [ch22, person, france, fashion]
+    rel:
+      - ["institutions/lanvin-decoration.md", "created_by", "后来担任了这家公司的室内设计部门“朗文装饰工作室”的经理", "第22章 L53"]
+      - ["persons/george-lepape.md", "visualized_in", "包括可可·香奈儿、让娜·朗文和玛德琳·维奥", "第22章 L230"]
+    note: "薄卡。"
+
+  - slug: "lanvin-decoration"
+    type: "institution"
+    title: "朗文装饰工作室"
+    en: "Lanvin Décoration"
+    sub_type: "design_department"
+    sec: "ch22.S01"
+    topic: "ch22-s01-fashion-patronage"
+    role: "supporting_institution"
+    loc: "第22章 L53"
+    desc: "朗文时装公司的室内设计部门，由拉托担任经理——时装屋自建设计部门的早期例子。"
+    trans: {name_original: "Lanvin Décoration", name_zh: "朗文装饰工作室", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"母体": "朗文时装", "经理": "拉托"}
+    tags: [ch22, institution, france, fashion]
+    rel:
+      - ["persons/armand-albert-rateau.md", "associated_person", "后来担任了这家公司的室内设计部门“朗文装饰工作室”的经理", "第22章 L53"]
+    note: "薄卡。"
+
+  - slug: "julius-meyer-grave"
+    type: "person"
+    title: "朱利叶斯·迈耶-格雷夫"
+    en: "Julius Meier-Graefe"
+    sub_type: "dealer"
+    sec: "ch22.S01"
+    topic: "ch22-s01-department-stores"
+    role: "supporting_person"
+    loc: "第22章 L19"
+    desc: "19 世纪末巴黎「拉麦森现代」工作室的经营者；杜弗莱纳曾任其管理者，福洛为其设计铜器、珠宝与纺织品。"
+    trans: {name_original: "Julius Meier-Graefe", name_zh: "朱利叶斯·迈耶-格雷夫", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"机构": "拉麦森现代", "后继者": "杜弗莱纳、福洛"}
+    tags: [ch22, person, germany, design_firm]
+    rel:
+      - ["institutions/la-maison-moderne.md", "creator_of", "朱利叶斯·迈耶-格雷夫的“拉麦森现代”（La Maison Moderne）工作室", "第22章 L19"]
+    note: "薄卡：新艺术运动商业机构的主人，本章只作为「上一代」出现。"

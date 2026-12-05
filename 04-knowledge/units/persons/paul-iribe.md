@@ -50,6 +50,36 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: publications/profit-and-loss.md
+    relation_type: text_author_of
+    evidence: "发表了一篇文章《利润与损失》"
+    evidence_ref:
+      doc_id: world-design-history-ch22
+      source_file: 02-sources/world-design-history-ch22/full.md
+      location: "第22章 L200"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: terms/standardisation.md
+    relation_type: challenges_claim
+    evidence: "对他而言，选择在于“标准化和个性化”"
+    evidence_ref:
+      doc_id: world-design-history-ch22
+      source_file: 02-sources/world-design-history-ch22/full.md
+      location: "第22章 L200"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: institutions/deutscher-werkbund.md
+    relation_type: commentator_on
+    evidence: "他批评德国和瑞士对法国装饰艺术的毒害，尤其是德意志制造联盟和勒·柯布西耶"
+    evidence_ref:
+      doc_id: world-design-history-ch22
+      source_file: 02-sources/world-design-history-ch22/full.md
+      location: "第22章 L200"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

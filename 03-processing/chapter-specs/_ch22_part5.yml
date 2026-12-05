@@ -1,0 +1,1296 @@
+  - slug: "george-barbier"
+    type: "person"
+    title: "乔治·巴比尔"
+    en: "George Barbier"
+    sub_type: "illustrator"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_person"
+    loc: "第22章 L228"
+    desc: "1882—1932，插画家；战后《公报》《时尚花园》等巴黎顶级时尚杂志的主要插图作者之一。"
+    trans: {name_original: "George Barbier", name_zh: "乔治·巴比尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1932", "阵地": "时尚杂志插画"}
+    tags: [ch22, person, france, illustration]
+    rel:
+      - ["publications/gazette-du-bon-ton.md", "contributor_to", "继续成为乔治·巴比尔（George Barbier, 1882—1932）", "第22章 L228"]
+    note: "薄卡：四人并列，本章不作个别评价。"
+
+  - slug: "george-lepape"
+    type: "person"
+    title: "乔治·勒帕普"
+    en: "George Lepape"
+    sub_type: "illustrator"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "key_person"
+    loc: "第22章 L230"
+    desc: "1887—1971，插画家；先为《时尚》纽约版与伦敦版画插图，后为法国版画封面直到 1939 年；风格转向立体主义美学，主题变为高而苗条、运动短发的新女性。"
+    trans: {name_original: "George Lepape", name_zh: "乔治·勒帕普", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1971", "阵地": "《时尚》法国版封面", "风格": "立体主义化的人物"}
+    tags: [ch22, person, france, illustration]
+    rel:
+      - ["publications/vogue.md", "contributor_to", "接着他为法国版绘制封面直到1939年", "第22章 L230"]
+      - ["terms/fashion-illustration.md", "instantiates", "他的风格逐渐转变，更接近20世纪20年代的立体主义美学", "第22章 L230"]
+    note: "他是「时装画 → 立体主义」这条转变的样本。"
+
+  - slug: "charles-martin"
+    type: "person"
+    title: "查尔斯·马丁"
+    en: "Charles Martin"
+    sub_type: "illustrator"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "key_person"
+    loc: "第22章 L228"
+    desc: "1884—1934，插画家；大量参考毕加索与莫迪利亚尼，细曲线与斜角线的混合、体现体量的色条产生轻盈感，「与法国战后的情感产生了共鸣」。"
+    trans: {name_original: "Charles Martin", name_zh: "查尔斯·马丁", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1934", "参照": "毕加索／莫迪利亚尼", "手法": "细曲线＋斜角线＋色条"}
+    tags: [ch22, person, france, illustration]
+    rel:
+      - ["publications/gazette-du-bon-ton.md", "contributor_to", "查尔斯·马丁（Charles Martin, 1884—1934）等插画家", "第22章 L228"]
+      - ["works/mouvement-et-divertissement.md", "illustrator_of", "他的风格可以在吕西安·沃格尔委托他为作曲家埃里克·萨蒂1923年出版的钢琴曲《运动和娱乐》的珍藏本插图上", "第22章 L228"]
+    note: "本章唯一对插画风格作判断的段落：「轻盈」对应战后情绪。"
+
+  - slug: "jardin-des-modes"
+    type: "publication"
+    title: "《时尚花园》"
+    en: "Jardin des Modes"
+    sub_type: "magazine"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_publication"
+    loc: "第22章 L228"
+    desc: "战前巴黎顶级时尚杂志之一，战后继续出版，是巴比尔、勒帕普、马蒂、马丁等人的主要阵地。"
+    trans: {name_original: "Jardin des Modes", name_zh: "时尚花园", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"类型": "时尚杂志", "时期": "战前至战后"}
+    tags: [ch22, publication, france, magazine]
+    rel:
+      - ["persons/george-lepape.md", "illustrated_by", "第一次世界大战后，Gazette du Bon Ton、Jardin des Modes和其他战前巴黎顶级时尚杂志继续成为", "第22章 L228"]
+    note: "薄卡。"
+
+  - slug: "art-gout-beaute"
+    type: "publication"
+    title: "《艺术、品味、美》"
+    en: "Art, Goût, Beauté"
+    sub_type: "magazine"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_publication"
+    loc: "第22章 L228"
+    desc: "战后的新杂志，以手绘插画闻名，为时装插画家提供新的发表机会。"
+    trans: {name_original: "Art, Goût, Beauté", name_zh: "艺术、品味、美", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"类型": "新杂志", "特点": "手绘插画"}
+    tags: [ch22, publication, france, magazine]
+    rel:
+      - ["terms/fashion-illustration.md", "exemplified_by", "新的杂志，如《艺术、品味、美》以手绘插画闻名", "第22章 L228"]
+    note: "薄卡。"
+
+  - slug: "femme-chic"
+    type: "publication"
+    title: "《时尚女人》"
+    en: "Femme Chic"
+    sub_type: "magazine"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_publication"
+    loc: "第22章 L228"
+    desc: "战后新杂志，同样为时装插画家提供机会。"
+    trans: {name_original: "Femme Chic", name_zh: "时尚女人", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"类型": "新杂志", "功能": "插画阵地"}
+    tags: [ch22, publication, france, magazine]
+    rel:
+      - ["terms/fashion-illustration.md", "exemplified_by", "《时尚女人》也为这些插画家提供了机会", "第22章 L228"]
+    note: "薄卡。"
+
+  - slug: "mouvement-et-divertissement"
+    type: "work"
+    title: "《运动和娱乐》珍藏本插图"
+    en: "Sports et Divertissements"
+    sub_type: "book_illustration"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "key_work"
+    loc: "第22章 L228"
+    desc: "萨蒂 1923 年出版的钢琴曲集，由沃格尔委托马丁绘制珍藏本插图（彩图 13），是马丁「细曲线＋色条」风格的代表。"
+    trans: {name_original: "Sports et Divertissements", name_zh: "运动和娱乐", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作曲家": "萨蒂", "年份": "1923", "插图": "查尔斯·马丁", "委托": "沃格尔", "图版": "彩图 13"}
+    tags: [ch22, work, france, illustration]
+    rel:
+      - ["persons/charles-martin.md", "created_by", "他为作曲家埃里克·萨蒂1923年出版的钢琴曲《运动和娱乐》的珍藏本插图", "第22章 L228"]
+      - ["persons/lucien-vogel.md", "commissioned_by", "吕西安·沃格尔委托他为作曲家埃里克·萨蒂1923年出版的钢琴曲", "第22章 L228"]
+    note: "薄卡：时装插画家的技艺被用在乐谱上，说明这类插图是「书籍装饰」而非时尚附属。"
+
+  - slug: "erik-satie"
+    type: "person"
+    title: "埃里克·萨蒂"
+    en: "Erik Satie"
+    sub_type: "composer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_person"
+    loc: "第22章 L228"
+    desc: "作曲家；1923 年钢琴曲集《运动和娱乐》的珍藏本由沃格尔委托马丁插图。"
+    trans: {name_original: "Erik Satie", name_zh: "埃里克·萨蒂", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "作曲家", "作品": "《运动和娱乐》"}
+    tags: [ch22, person, france, music]
+    rel:
+      - ["works/mouvement-et-divertissement.md", "creator_of", "作曲家埃里克·萨蒂1923年出版的钢琴曲《运动和娱乐》", "第22章 L228"]
+    note: "薄卡。"
+
+  - slug: "lucien-vogel"
+    type: "person"
+    title: "吕西安·沃格尔"
+    en: "Lucien Vogel"
+    sub_type: "publisher"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "key_person"
+    loc: "第22章 L230"
+    desc: "出版人；1925 年《公报》停刊后由康泰纳仕接手，1928 年创办几乎全用照片的新闻周刊《Vu》，并委托马丁为萨蒂乐谱画插图。"
+    trans: {name_original: "Lucien Vogel", name_zh: "吕西安·沃格尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"刊物": "《公报》／《Vu》", "1928": "创办 Vu", "合作": "康泰纳仕"}
+    tags: [ch22, person, france, publishing]
+    rel:
+      - ["publications/vu.md", "creator_of", "1928年，吕西安·沃格尔创办了一本新的新闻周刊 $Vu$ 杂志", "第22章 L234"]
+      - ["publications/gazette-du-bon-ton.md", "publisher_of", "1925年吕西安·沃格尔的Gazette du Bon Ton杂志停刊", "第22章 L230"]
+    note: "他是本章平面设计一节的「枢纽人物」：一本停刊的杂志、一本新创的图片周刊。"
+
+  - slug: "conde-nast"
+    type: "institution"
+    title: "康泰纳仕"
+    en: "Condé Nast"
+    sub_type: "publisher"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "key_institution"
+    loc: "第22章 L230"
+    desc: "美国出版商；1920 年推出法国版《时尚》，1925 年收购《公报》并入《时尚》，1928 年聘阿迦任德国版美术总监。"
+    trans: {name_original: "Condé Nast", name_zh: "康泰纳仕", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"国别": "美国", "1920": "法国版 Vogue", "1925": "收购 Gazette", "1928": "聘阿迦"}
+    tags: [ch22, institution, usa, publishing]
+    rel:
+      - ["publications/vogue.md", "publisher_of", "美国出版商康泰纳仕收购了这本杂志并将它合并到了自己的《时尚》杂志中", "第22章 L230"]
+      - ["persons/mehemed-fehmy-agha.md", "commissioned_by", "美国出版商康泰纳仕收购了这本杂志并将它合并到了自己的《时尚》杂志中", "第22章 L230"]
+    note: "本章的「跨大西洋」线索：法国版面后来去了纽约。"
+
+  - slug: "vogue"
+    type: "publication"
+    title: "《时尚》（Vogue）"
+    en: "Vogue"
+    sub_type: "magazine"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "key_publication"
+    loc: "第22章 L230"
+    desc: "1920 年出法国版；1925 年吞并《公报》，其插画家转而为它工作；勒帕普画法国版封面至 1939 年；阿迦把法国版广告部分改成现代风格。"
+    trans: {name_original: "Vogue", name_zh: "时尚", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"法国版": "1920", "并入": "Gazette du Bon Ton", "封面": "勒帕普至 1939"}
+    tags: [ch22, publication, france, usa, magazine]
+    rel:
+      - ["institutions/conde-nast.md", "published_by", "康泰纳仕在1920年推出了法国版《时尚》杂志", "第22章 L230"]
+      - ["persons/george-lepape.md", "illustrated_by", "接着他为法国版绘制封面直到1939年", "第22章 L230"]
+    note: "薄卡：本章对 Vogue 只记人事，不记版式。"
+
+  - slug: "coco-chanel"
+    type: "person"
+    title: "可可·香奈儿"
+    en: "Coco Chanel"
+    sub_type: "fashion_designer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_person"
+    loc: "第22章 L230"
+    desc: "新锐法国女性设计师之一；勒帕普笔下「高而苗条、运动短发」的新女性所穿的别致服装出自她与朗文、维奥之手。"
+    trans: {name_original: "Coco Chanel", name_zh: "可可·香奈儿", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "时装设计师", "被画入": "勒帕普封面"}
+    tags: [ch22, person, france, fashion]
+    rel:
+      - ["persons/george-lepape.md", "visualized_in", "穿着几位新锐法国女性设计师创作的别致的服装，包括可可·香奈儿", "第22章 L230"]
+    note: "薄卡：她是被「画」的一方，本章不评其设计。"
+
+  - slug: "leon-benigni"
+    type: "person"
+    title: "列昂·贝尼尼"
+    en: "Leon Benigni"
+    sub_type: "illustrator"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_person"
+    loc: "第22章 L230"
+    desc: "1892—1948，插画家；擅长描绘新造型的男士与「时髦女郎」。"
+    trans: {name_original: "Leon Benigni", name_zh: "列昂·贝尼尼", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1948", "题材": "新造型男女"}
+    tags: [ch22, person, france, illustration]
+    rel:
+      - ["terms/fashion-illustration.md", "contributor_to", "还有列昂·贝尼尼（Leon Benigni, 1892—1948）", "第22章 L230"]
+    note: "薄卡。"
+
+  - slug: "edouard-halouze"
+    type: "person"
+    title: "爱德华·赫卢兹"
+    en: "Edouard Halouze"
+    sub_type: "illustrator"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_person"
+    loc: "第22章 L230"
+    desc: "1900—卒年不详，插画家；擅长新造型的男女与「时髦女郎」。"
+    trans: {name_original: "Edouard Halouze", name_zh: "爱德华·赫卢兹", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1900—不详", "题材": "新造型男女"}
+    tags: [ch22, person, france, illustration]
+    rel:
+      - ["terms/fashion-illustration.md", "contributor_to", "爱德华·赫卢兹（Edouard Halouze, 1900—？）", "第22章 L230"]
+    note: "薄卡：卒年原文作「？」，照录。"
+
+  - slug: "guy-arnoux"
+    type: "person"
+    title: "盖伊·阿诺克斯"
+    en: "Guy Arnoux"
+    sub_type: "illustrator"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_person"
+    loc: "第22章 L230"
+    desc: "1886—1951，插画家；擅长新造型的男女与「时髦女郎」。"
+    trans: {name_original: "Guy Arnoux", name_zh: "盖伊·阿诺克斯", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1951", "题材": "新造型男女"}
+    tags: [ch22, person, france, illustration]
+    rel:
+      - ["terms/fashion-illustration.md", "contributor_to", "盖伊·阿诺克斯（Guy Arnoux, 1886—1951）", "第22章 L230"]
+    note: "薄卡。"
+
+  - slug: "garcia-benito"
+    type: "person"
+    title: "爱德华·加西亚·贝尼托"
+    en: "Edouard Garcia Benito"
+    sub_type: "illustrator"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_person"
+    loc: "第22章 L230"
+    desc: "1891—1981，西班牙插画家；擅长新造型的男女与「时髦女郎」。"
+    trans: {name_original: "Edouard Garcia Benito", name_zh: "爱德华·加西亚·贝尼托", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1981", "国别": "西班牙", "题材": "新造型男女"}
+    tags: [ch22, person, spain, illustration]
+    rel:
+      - ["terms/fashion-illustration.md", "contributor_to", "和西班牙人爱德华·加西亚·贝尼托（Edouard Garcia Benito, 1891—1981）", "第22章 L230"]
+    note: "薄卡。"
+
+  - slug: "christian-berard"
+    type: "person"
+    title: "克里斯蒂安·贝拉尔"
+    en: "Christian Bérard"
+    sub_type: "illustrator"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_person"
+    loc: "第22章 L232"
+    desc: "1902—1949，插画家；1925 年后摄影渐替时装画，但《时尚》等刊仍用他的插图强调著名服装设计师的作品。"
+    trans: {name_original: "Christian Bérard", name_zh: "克里斯蒂安·贝拉尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1949", "功能": "强调服装设计师作品"}
+    tags: [ch22, person, france, illustration]
+    rel:
+      - ["publications/vogue.md", "contributor_to", "但《时尚》和其他杂志的时尚编辑还继续使用埃尔特（Erté, 1892—1990）、克里斯蒂安·贝拉尔", "第22章 L232"]
+    note: "薄卡。"
+
+  - slug: "rene-bouet-willaumez"
+    type: "person"
+    title: "雷内·布埃-维劳米斯"
+    en: "René Bouét-Willaumez"
+    sub_type: "illustrator"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_person"
+    loc: "第22章 L232"
+    desc: "1900—1979，插画家；摄影时代仍为时尚杂志画强调服装的插图。"
+    trans: {name_original: "René Bouét-Willaumez", name_zh: "雷内·布埃-维劳米斯", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1979", "功能": "时装插图"}
+    tags: [ch22, person, france, illustration]
+    rel:
+      - ["publications/vogue.md", "contributor_to", "雷内·布埃-维劳米斯（René Bouét-Willaumez, 1900—1979）", "第22章 L232"]
+    note: "薄卡。"
+
+  - slug: "drian"
+    type: "person"
+    title: "德里昂"
+    en: "Drian"
+    sub_type: "illustrator"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_person"
+    loc: "第22章 L232"
+    desc: "1885—1961，插画家；摄影时代仍为时尚杂志画强调服装的插图。"
+    trans: {name_original: "Drian", name_zh: "德里昂", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1961", "功能": "时装插图"}
+    tags: [ch22, person, france, illustration]
+    rel:
+      - ["publications/vogue.md", "contributor_to", "德里昂（Drian, 1885—1961）", "第22章 L232"]
+    note: "薄卡。"
+
+  - slug: "rene-bouche"
+    type: "person"
+    title: "雷内·鲍奇"
+    en: "René Bouché"
+    sub_type: "illustrator"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_person"
+    loc: "第22章 L232"
+    desc: "1906—1963，插画家；摄影时代仍为时尚杂志画强调服装的插图。"
+    trans: {name_original: "René Bouché", name_zh: "雷内·鲍奇", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1906—1963", "功能": "时装插图"}
+    tags: [ch22, person, france, illustration]
+    rel:
+      - ["publications/vogue.md", "contributor_to", "和雷内·鲍奇（René Bouché, 1906—1963）等插画家的插图", "第22章 L232"]
+    note: "薄卡。"
+
+  - slug: "horst-p-horst"
+    type: "person"
+    title: "霍斯特·P. 霍斯特"
+    en: "Horst P. Horst"
+    sub_type: "photographer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_person"
+    loc: "第22章 L232"
+    desc: "1906—1999，法国达达主义艺术家身份的时尚摄影师；与曼·雷同列顶级。"
+    trans: {name_original: "Horst P. Horst", name_zh: "霍斯特·P. 霍斯特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1906—1999", "身份": "时尚摄影师", "关联": "达达"}
+    tags: [ch22, person, france, photography]
+    rel:
+      - ["publications/vogue.md", "contributor_to", "顶级的时尚摄影师包括与马塞尔·杜尚合作过的曼·雷（Man Ray, 1890—1976）和法国达达主义艺术家霍斯特·P. 霍斯特", "第22章 L232"]
+    note: "薄卡。"
+
+  - slug: "hoyningen-huene"
+    type: "person"
+    title: "乔治·霍宁根-霍恩"
+    en: "George Hoyningen-Huene"
+    sub_type: "photographer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "supporting_person"
+    loc: "第22章 L232"
+    desc: "1900—1968，时尚摄影师；与曼·雷、霍斯特同列顶级。"
+    trans: {name_original: "George Hoyningen-Huene", name_zh: "乔治·霍宁根-霍恩", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1968", "身份": "时尚摄影师"}
+    tags: [ch22, person, france, photography]
+    rel:
+      - ["publications/vogue.md", "contributor_to", "乔治·霍宁根-霍恩（George Hoyningen-Heune, 1900—1968）", "第22章 L232"]
+    note: "薄卡。"
+
+  - slug: "fashion-illustration"
+    type: "term"
+    title: "时装插画"
+    en: "Fashion Illustration"
+    sub_type: "genre"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "key_term"
+    loc: "第22章 L232"
+    desc: "巴黎时尚杂志的核心体裁；战后受立体主义影响扩大，1925 年后逐渐被摄影替代，但编辑仍用插图强调服装设计师的作品。"
+    trans: {name_original: "Illustration de mode", name_zh: "时装插画", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"阵地": "时尚杂志", "转折": "1925 年后被摄影替代", "残留功能": "强调服装"}
+    tags: [ch22, term, france, illustration]
+    rel:
+      - ["terms/photography-replaces-illustration.md", "predecessor_of", "1925年后，摄影逐渐开始替代时装画", "第22章 L232"]
+    note: "薄卡：本章把它写成「被替代但仍被保留」的体裁。"
+
+  - slug: "photography-replaces-illustration"
+    type: "term"
+    title: "摄影取代插图"
+    en: "Photography Replaces Illustration"
+    sub_type: "historical_shift"
+    sec: "ch22.S09"
+    topic: "ch22-s09-fashion-illustration"
+    role: "key_term"
+    loc: "第22章 L232"
+    desc: "1925 年后摄影逐渐替代时装画；「然而，法国并没有像德国那样，争论是否以摄影取代插图，这里在所有形式的商业美术中使用照片成为『新排版设计』的基本宗旨」。"
+    trans: {name_original: "Passage à la photographie", name_zh: "摄影取代插图", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"时间": "1925 后", "法国特点": "不争论，直接采用", "德国": "有争论"}
+    tags: [ch22, term, france, photography]
+    rel:
+      - ["terms/new-typography.md", "instantiates", "在所有形式的商业美术中使用照片成为“新排版设计”的基本宗旨", "第22章 L232"]
+    note: "这条对比是本章对法德平面设计差异最凝练的一句。"
+
+  - slug: "vu"
+    type: "publication"
+    title: "《Vu》"
+    en: "Vu"
+    sub_type: "magazine"
+    sec: "ch22.S09"
+    topic: "ch22-s09-vu"
+    role: "key_publication"
+    loc: "第22章 L234"
+    desc: "1928 年沃格尔创办的新闻周刊，几乎全部依赖照片，是法国第一本这样的杂志；也为跨页广告与摄影报道提供版面。"
+    trans: {name_original: "Vu", name_zh: "Vu", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"创办": "1928", "创办人": "沃格尔", "特点": "几乎全照片", "地位": "法国第一本"}
+    tags: [ch22, publication, france, magazine, photography]
+    rel:
+      - ["persons/lucien-vogel.md", "published_by", "1928年，吕西安·沃格尔创办了一本新的新闻周刊 $Vu$ 杂志", "第22章 L234"]
+      - ["terms/photo-reportage.md", "instantiates", "它几乎全部依赖照片，成为法国第一本这样的杂志", "第22章 L234"]
+    note: "薄卡：Vu 是本章图片报道的载体。"
+
+  - slug: "rene-zuber"
+    type: "person"
+    title: "雷内·朱伯"
+    en: "René Zuber"
+    sub_type: "photographer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-vu"
+    role: "supporting_person"
+    loc: "第22章 L236"
+    desc: "1902—1979，摄影家；最初着迷于伦格-帕契连续排列、轮廓清晰的照片，1930 年代与布歇搭档制作更多报道。"
+    trans: {name_original: "René Zuber", name_zh: "雷内·朱伯", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1979", "参照": "伦格-帕契", "搭档": "布歇"}
+    tags: [ch22, person, france, photography]
+    rel:
+      - ["publications/vu.md", "contributor_to", "许多摄影家开始为Vu杂志以及其他杂志制作扩展人物报道", "第22章 L236"]
+      - ["persons/pierre-boucher.md", "associated_person", "他与皮埃尔·布歇（Pierre Boucher, 1908—2000）成为搭档", "第22章 L236"]
+    note: "薄卡。"
+
+  - slug: "pierre-boucher"
+    type: "person"
+    title: "皮埃尔·布歇"
+    en: "Pierre Boucher"
+    sub_type: "photographer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-vu"
+    role: "key_person"
+    loc: "第22章 L236"
+    desc: "1908—2000，摄影家；对罗德钦科的构成主义摄影与莫霍利的「新视角」特别有兴趣，为《工艺美术图形》做摄影封面，也在《Vu》发表；热衷蒙太奇、曝光过度、叠像。"
+    trans: {name_original: "Pierre Boucher", name_zh: "皮埃尔·布歇", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1908—2000", "参照": "罗德钦科／莫霍利", "技术": "蒙太奇／叠像"}
+    tags: [ch22, person, france, photography]
+    rel:
+      - ["publications/vu.md", "contributor_to", "也在Vu杂志发表摄影图片", "第22章 L236"]
+      - ["publications/arts-et-metiers-graphiques.md", "contributor_to", "他为平面设计杂志《工艺美术图形》创作了一些摄影封面", "第22章 L236"]
+      - ["persons/alexander-rodchenko.md", "influenced_by", "布歇对亚历山大·罗德钦科的构成主义摄影作品和包豪斯导师拉兹洛·莫霍利-纳吉的“新视角”特别有兴趣", "第22章 L236"]
+    note: "他是本章「法国吸收德俄摄影」的具体接口。"
+
+  - slug: "francois-kollar"
+    type: "person"
+    title: "弗朗索瓦·科勒"
+    en: "François Kollar"
+    sub_type: "photographer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-vu"
+    role: "supporting_person"
+    loc: "第22章 L238"
+    desc: "1904—1979，商业与工业摄影师；客户包括克里斯托夫勒、爱马仕、科蒂，为《时尚芭莎》与斯基亚帕雷、香奈儿拍时装，也为《Vu》等以插图为主的杂志工作。"
+    trans: {name_original: "François Kollar", name_zh: "弗朗索瓦·科勒", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1979", "客户": "Christofle／Hermès／Coty", "刊物": "Harper's Bazaar／Vu"}
+    tags: [ch22, person, france, photography]
+    rel:
+      - ["publications/vu.md", "contributor_to", "还为一些以插图为主的杂志，如Vu等工作", "第22章 L238"]
+    note: "薄卡。"
+
+  - slug: "roger-parry"
+    type: "person"
+    title: "罗杰·帕瑞"
+    en: "Roger Parry"
+    sub_type: "photographer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-vu"
+    role: "supporting_person"
+    loc: "第22章 L238"
+    desc: "1905—1977，摄影家；为在《Vu》这类插图杂志上刊登广告的公司拍摄商业广告。"
+    trans: {name_original: "Roger Parry", name_zh: "罗杰·帕瑞", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1905—1977", "业务": "广告摄影"}
+    tags: [ch22, person, france, photography]
+    rel:
+      - ["publications/vu.md", "contributor_to", "特别是为在Vu这样的插图杂志上刊登广告的公司拍摄商业广告的摄影家", "第22章 L238"]
+    note: "薄卡。"
+
+  - slug: "florence-henri"
+    type: "person"
+    title: "弗洛伦斯·亨利"
+    en: "Florence Henri"
+    sub_type: "photographer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-vu"
+    role: "supporting_person"
+    loc: "第22章 L238"
+    desc: "1893—1982，莫霍利-纳吉在包豪斯的前学生；从事广告摄影，为《Vu》一类刊物上的广告拍摄。"
+    trans: {name_original: "Florence Henri", name_zh: "弗洛伦斯·亨利", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1982", "师承": "莫霍利-纳吉", "业务": "广告摄影"}
+    tags: [ch22, person, france, photography]
+    rel:
+      - ["persons/moholy-nagy.md", "influenced_by", "拉兹洛·莫霍利-纳吉在包豪斯的前学生弗洛伦斯·亨利", "第22章 L238"]
+    note: "薄卡：包豪斯影响法国广告摄影的直接证据。"
+
+  - slug: "andre-vigneau"
+    type: "person"
+    title: "安德烈·维哥诺"
+    en: "André Vigneau"
+    sub_type: "photographer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-vu"
+    role: "supporting_person"
+    loc: "第22章 L257"
+    desc: "1892—1968，摄影家；为佩鲁贾鞋拍摄的广告把鞋子表现为神秘之物，放在黑白格子里，「格子营造和传递了一种秩序感」。"
+    trans: {name_original: "André Vigneau", name_zh: "安德烈·维哥诺", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1968", "代表作": "佩鲁贾鞋广告", "手法": "黑白格子＋物神化"}
+    tags: [ch22, person, france, photography]
+    rel:
+      - ["terms/photography-replaces-illustration.md", "instantiates", "安德烈·维哥诺为佩鲁贾鞋拍摄的广告体现了这种混合效果", "第22章 L257"]
+    note: "薄卡：本章用它说明「新客观主义＋超现实主义」的混合。"
+
+  - slug: "photo-reportage-france"
+    type: "term"
+    title: "法国的图片报道"
+    en: "Photo-Reportage in France"
+    sub_type: "genre"
+    sec: "ch22.S09"
+    topic: "ch22-s09-vu"
+    role: "supporting_term"
+    loc: "第22章 L234"
+    desc: "1920 年代末起，摄影家为《Vu》等杂志制作「扩展人物报道」与复杂跨页广告；德国插图杂志（《柏林画报》《慕尼黑画报》）被视为「以新方式看待世界的典范」。"
+    trans: {name_original: "Grand reportage photographique", name_zh: "图片报道", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"载体": "Vu", "范本": "德国插图杂志", "形式": "跨页"}
+    tags: [ch22, term, france, photography]
+    rel:
+      - ["publications/vu.md", "instantiates", "许多摄影家开始为Vu杂志以及其他杂志制作扩展人物报道", "第22章 L236"]
+      - ["publications/berliner-illustrierte-zeitung.md", "derived_from", "德国的插图杂志，如《柏林插画杂志》《慕尼黑插画杂志》以及其他杂志成为以新方式看待世界的典范", "第22章 L234"]
+    note: "薄卡：法国图片报道是「学德国」的产物，本章明写。"
+
+  - slug: "leonetto-cappiello"
+    type: "person"
+    title: "莱奥内托·卡皮耶罗"
+    en: "Leonetto Cappiello"
+    sub_type: "poster_designer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "key_person"
+    loc: "第22章 L259"
+    desc: "以单一人物的动作表现产品或事件、省略背景细节的能力，影响了后一代法国海报设计师；20 世纪初起点缀巴黎户外广告牌。"
+    trans: {name_original: "Leonetto Cappiello", name_zh: "莱奥内托·卡皮耶罗", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"国别": "意大利／法国", "手法": "单人物＋去背景", "影响": "后一代海报设计师"}
+    tags: [ch22, person, france, poster]
+    rel:
+      - ["terms/poster-language.md", "popularizer_of", "他以单一人物的动作表现一个产品或事件，而省略掉背景细节的能力，影响了后一代的法国海报设计师", "第22章 L259"]
+    note: "他是本章海报谱系的起点：卡桑德拉们「偏离」的正是他。"
+
+  - slug: "jean-dylen"
+    type: "person"
+    title: "让·迪兰"
+    en: "Jean d'Ylen"
+    sub_type: "poster_designer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "supporting_person"
+    loc: "第22章 L259"
+    desc: "1886—1938，海报设计师；与勒·莫尼耶一样「只是延续了卡皮耶罗的风格」。"
+    trans: {name_original: "Jean d'Ylen", name_zh: "让·迪兰", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1938", "路线": "延续卡皮耶罗"}
+    tags: [ch22, person, france, poster]
+    rel:
+      - ["persons/leonetto-cappiello.md", "influenced_by", "如让·迪兰（Jean d'Ylen, 1886—1938）", "第22章 L259"]
+    note: "薄卡。"
+
+  - slug: "henri-le-monnier"
+    type: "person"
+    title: "亨利·勒·莫尼耶"
+    en: "Henri Le Monnier"
+    sub_type: "poster_designer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "supporting_person"
+    loc: "第22章 L259"
+    desc: "1893—1978，海报设计师；与迪兰一样延续卡皮耶罗的风格。"
+    trans: {name_original: "Henri Le Monnier", name_zh: "亨利·勒·莫尼耶", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1978", "路线": "延续卡皮耶罗"}
+    tags: [ch22, person, france, poster]
+    rel:
+      - ["persons/leonetto-cappiello.md", "influenced_by", "和亨利·勒·莫尼耶（Henri Le Monnier, 1893—1978）只是延续了卡皮耶罗的风格", "第22章 L259"]
+    note: "薄卡。"
+
+  - slug: "a-m-cassandre"
+    type: "person"
+    title: "A. M. 卡桑德拉"
+    en: "A. M. Cassandre"
+    sub_type: "poster_designer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "key_person"
+    loc: "第22章 L261"
+    desc: "1901—1968，海报设计师、字体设计师；以图像与文字的片段创造新海报语言，迫使观众自行填补信息；厚重无衬线字体、喷笔大师，偶用照片拼贴；1930 年代亦办过小规模学校，学生包括萨维那。"
+    trans: {name_original: "A. M. Cassandre", name_zh: "卡桑德拉", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1968", "手法": "片段拼合／立体主义", "字体": "Bifur／Acier／Peignot", "学校": "1930s"}
+    tags: [ch22, person, france, poster, type_design]
+    rel:
+      - ["works/intransigeant-poster.md", "creator_of", "卡桑德拉 1925 年为巴黎报纸《不妥协者》（L'Intransigeant）制作的海报", "第22章 L261"]
+      - ["works/nord-express-poster.md", "creator_of", "他为法国铁路设计的海报《北线快车》", "第22章 L269"]
+      - ["persons/raymond-savignac.md", "influenced", "他的一些学生，如雷蒙德·萨维那（Raymond Savignac, 1907—2002）也成为成功的海报艺术家", "第22章 L286"]
+    note: "本章把「片段拼合」列为三条优点的来源：直接、简洁、夸张。"
+
+  - slug: "jean-carlu"
+    type: "person"
+    title: "让·卡吕"
+    en: "Jean Carlu"
+    sub_type: "poster_designer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "key_person"
+    loc: "第22章 L271"
+    desc: "1900—1997，海报设计师；采立体主义手法但不如卡桑德拉动感；1932 年成立「和平平面宣传事务所」，1937 年任巴黎国际展公共宣传主管。"
+    trans: {name_original: "Jean Carlu", name_zh: "让·卡吕", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1997", "手法": "立体主义", "1932": "和平平面宣传事务所", "1937": "巴黎展宣传主管"}
+    tags: [ch22, person, france, poster]
+    rel:
+      - ["works/odeon-poster.md", "creator_of", "1929年他为由奥迪恩唱片公司设计的海报包括一些环的形式", "第22章 L271"]
+      - ["works/disarmament-poster.md", "creator_of", "1932年他的海报《为了国家裁军》采用了安德烈·维哥诺拍摄的一张照片的一部分", "第22章 L271"]
+      - ["institutions/uam.md", "member_of", "加入联盟的平面设计师有A.M.卡桑德拉、让·卡吕和保罗·柯林", "第22章 L119"]
+    note: "他是本章唯一「组织型」海报设计师：办事务所、管展览宣传。"
+
+  - slug: "paul-colin"
+    type: "person"
+    title: "保罗·柯林"
+    en: "Paul Colin"
+    sub_type: "poster_designer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "key_person"
+    loc: "第22章 L284"
+    desc: "1892—1985，海报设计师；擅长音乐厅与夜总会演员，1925 年画约瑟芬·贝克；开办学校，几千名海报设计师在此受教，学生包括威勒摩特与勒平。"
+    trans: {name_original: "Paul Colin", name_zh: "保罗·柯林", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1985", "题材": "音乐厅演员", "学校": "几千名学生"}
+    tags: [ch22, person, france, poster]
+    rel:
+      - ["persons/josephine-beck.md", "visualized_in", "柯林描绘了她和一些伴奏的音乐家", "第22章 L284"]
+      - ["persons/bernard-villemot.md", "influenced", "其中包括伯纳德·威勒摩特（BernardVillemot, 1911—1989）", "第22章 L286"]
+    note: "薄卡。"
+
+  - slug: "charles-loupot"
+    type: "person"
+    title: "查尔斯·卢波"
+    en: "Charles Loupot"
+    sub_type: "poster_designer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "key_person"
+    loc: "第22章 L273"
+    desc: "1892—1962，海报设计师；最著名的是为圣·拉斐尔奎宁水做的系列海报（1937 起），用红白两名侍者的商标形象，「有趣而不是抽象」。"
+    trans: {name_original: "Charles Loupot", name_zh: "查尔斯·卢波", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1962", "代表作": "圣·拉斐尔奎宁水", "特点": "人物商标"}
+    tags: [ch22, person, france, poster]
+    rel:
+      - ["works/saint-raphael-posters.md", "creator_of", "查尔斯·卢波最为人所记住的是他为奎宁水生产商圣·拉斐尔制作的系列海报", "第22章 L273"]
+    note: "薄卡。"
+
+  - slug: "intransigeant-poster"
+    type: "work"
+    title: "《不妥协者》海报"
+    en: "L'Intransigeant Poster"
+    sub_type: "poster"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "key_work"
+    loc: "第22章 L261"
+    desc: "1925 年为巴黎报纸《不妥协者》作（图 22.16）：为表现报纸传递新闻的速度，选择「一个电报线连接耳朵的男人头部」，画面只有头、电线柱、电线与足够鲜明的报纸标题。"
+    trans: {name_original: "L'Intransigeant", name_zh: "不妥协者", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "卡桑德拉", "年份": "1925", "元素": "头／电线柱／电线／标题", "图版": "图 22.16"}
+    tags: [ch22, work, france, poster]
+    rel:
+      - ["persons/a-m-cassandre.md", "created_by", "卡桑德拉 1925 年为巴黎报纸《不妥协者》（L'Intransigeant）制作的海报", "第22章 L261"]
+      - ["terms/poster-language.md", "instantiates", "卡桑德拉的海报精于通过图像和文字的片段创造一种全新的海报语言", "第22章 L263"]
+    note: "本章用它演示「片段替代整体」：电线＝速度。"
+
+  - slug: "poster-language"
+    type: "term"
+    title: "片段拼合的海报语言"
+    en: "Fragmentary Poster Language"
+    sub_type: "design_method"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "key_term"
+    loc: "第22章 L263"
+    desc: "用图像与文字的片段组合，迫使观众自行填补失去的信息，如同布拉克与毕加索的立体主义静物；三条优点：去除无关细节使陈述直接、部分可替代整体使陈述简洁、可借夸张使陈述精彩。"
+    trans: {name_original: "Langage fragmentaire de l'affiche", name_zh: "片段拼合", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"来源": "立体主义", "机制": "观众补全", "优点": "直接／简洁／夸张"}
+    tags: [ch22, term, france, poster]
+    rel:
+      - ["works/intransigeant-poster.md", "exemplified_by", "正如布拉克和毕加索在他们早期的立体派静物绘画中所做的那样", "第22章 L263"]
+      - ["terms/analytic-cubism.md", "derived_from", "这种新语言在一些方面解放了艺术家", "第22章 L263"]
+    note: "这条是本章对海报「怎么读」最系统的一段，故单列。"
+
+  - slug: "odeon-poster"
+    type: "work"
+    title: "奥迪恩唱片海报"
+    en: "Odéon Poster"
+    sub_type: "poster"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "supporting_work"
+    loc: "第22章 L271"
+    desc: "1929 年卡吕为奥迪恩唱片公司设计：由环构成，一个是唱片，另一个是「Odéon」中的「O」，两者合起来成为唱片的标志。"
+    trans: {name_original: "Odéon", name_zh: "奥迪恩", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "卡吕", "年份": "1929", "手法": "双环同构"}
+    tags: [ch22, work, france, poster]
+    rel:
+      - ["persons/jean-carlu.md", "created_by", "1929年他为由奥迪恩唱片公司设计的海报包括一些环的形式", "第22章 L271"]
+    note: "薄卡：字母即图形。"
+
+  - slug: "disarmament-poster"
+    type: "work"
+    title: "《为了国家裁军》"
+    en: "Pour le Désarmement"
+    sub_type: "poster"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "supporting_work"
+    loc: "第22章 L271"
+    desc: "1932 年卡吕的政治海报，采用维哥诺拍摄的一张照片的一部分，表现一位极度痛苦的母亲与孩子的头部，炸弹在面前落下时他们尖叫的样子。"
+    trans: {name_original: "Pour le désarmement", name_zh: "为了国家裁军", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "卡吕", "年份": "1932", "素材": "维哥诺照片"}
+    tags: [ch22, work, france, poster, politics]
+    rel:
+      - ["persons/jean-carlu.md", "created_by", "1932年他的海报《为了国家裁军》采用了安德烈·维哥诺拍摄的一张照片的一部分", "第22章 L271"]
+      - ["persons/andre-vigneau.md", "contributor_to", "采用了安德烈·维哥诺拍摄的一张照片的一部分", "第22章 L271"]
+    note: "薄卡：摄影进入政治海报。"
+
+  - slug: "saint-raphael-posters"
+    type: "work"
+    title: "圣·拉斐尔奎宁水系列海报"
+    en: "Saint-Raphaël Posters"
+    sub_type: "poster_series"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "supporting_work"
+    loc: "第22章 L273"
+    desc: "1937 年起卢波为该公司重设计商标并作系列海报：一名红色、一名白色的侍者，一个矮胖一个瘦高（图 22.18）。"
+    trans: {name_original: "Saint-Raphaël", name_zh: "圣·拉斐尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "卢波", "起始": "1937", "形象": "红白侍者"}
+    tags: [ch22, work, france, poster]
+    rel:
+      - ["persons/charles-loupot.md", "created_by", "从1937年开始，他用这家公司重新设计的商标创作了一系列海报", "第22章 L273"]
+      - ["terms/french-trademark-tradition.md", "instantiates", "卢波设计的人物形象展现了法国人偏好的商标和标志风格，应该是有趣的而不是抽象的", "第22章 L273"]
+    note: "薄卡。"
+
+  - slug: "dubonnet-logo"
+    type: "work"
+    title: "杜本内开胃酒的小胡子男人"
+    en: "Dubonnet Man"
+    sub_type: "trademark"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "supporting_work"
+    loc: "第22章 L273"
+    desc: "卡桑德拉为杜本内开胃酒设计的标志，一个小胡子男人；与卢波的侍者一样，体现「法国人偏好的商标和标志风格，应该是有趣的而不是抽象的」。"
+    trans: {name_original: "Dubonnet", name_zh: "杜本内", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "卡桑德拉", "类型": "人物商标"}
+    tags: [ch22, work, france, trademark]
+    rel:
+      - ["persons/a-m-cassandre.md", "created_by", "这个现象在卡桑德拉为杜本内的开胃酒设计的标志中的小胡子男人身上也能看到", "第22章 L273"]
+      - ["terms/french-trademark-tradition.md", "instantiates", "这个现象在卡桑德拉为杜本内的开胃酒设计的标志中的小胡子男人身上也能看到", "第22章 L273"]
+    note: "薄卡。"
+
+  - slug: "josephine-beck"
+    type: "person"
+    title: "约瑟芬·贝克"
+    en: "Josephine Baker"
+    sub_type: "performer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "supporting_person"
+    loc: "第22章 L284"
+    desc: "黑人舞蹈家与歌手，1925 年巴黎音乐厅最流行的表演者；柯林描绘她与伴奏音乐家（彩图 14），但「黑人音乐家的形象不太好看」，暴露了他对非洲裔美国人面相的不熟悉。"
+    trans: {name_original: "Josephine Baker", name_zh: "约瑟芬·贝克", name_original_language: "American", translation_status: "confirmed"}
+    fields: {"身份": "舞蹈家／歌手", "年份": "1925", "图版": "彩图 14"}
+    tags: [ch22, person, usa, france, performance]
+    rel:
+      - ["persons/paul-colin.md", "visualized_in", "柯林描绘了她和一些伴奏的音乐家", "第22章 L284"]
+    note: "本章在这里记下了柯林沿用殖民地刻板形象的失误，卡片照录。"
+
+  - slug: "mistinguett"
+    type: "person"
+    title: "蜜丝婷瑰"
+    en: "Mistinguett"
+    sub_type: "performer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "supporting_person"
+    loc: "第22章 L284"
+    desc: "法国最流行的歌唱家之一；盖斯曼的许多海报描绘她的形象，他也设计她的道具与礼服。"
+    trans: {name_original: "Mistinguett", name_zh: "蜜丝婷瑰", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "歌唱家", "海报作者": "盖斯曼"}
+    tags: [ch22, person, france, performance]
+    rel:
+      - ["persons/charles-gesmar.md", "visualized_in", "查尔斯·盖斯曼（Charles Gesmar, 1900—1928）的许多海报中描绘了她的形象", "第22章 L284"]
+    note: "薄卡。"
+
+  - slug: "charles-gesmar"
+    type: "person"
+    title: "查尔斯·盖斯曼"
+    en: "Charles Gesmar"
+    sub_type: "poster_designer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "supporting_person"
+    loc: "第22章 L284"
+    desc: "1900—1928，海报设计师；画蜜丝婷瑰，并设计她的道具与礼服。"
+    trans: {name_original: "Charles Gesmar", name_zh: "查尔斯·盖斯曼", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1928", "对象": "蜜丝婷瑰"}
+    tags: [ch22, person, france, poster]
+    rel:
+      - ["persons/mistinguett.md", "associated_person", "查尔斯·盖斯曼（Charles Gesmar, 1900—1928）的许多海报中描绘了她的形象", "第22章 L284"]
+    note: "薄卡。"
+
+  - slug: "bernard-villemot"
+    type: "person"
+    title: "伯纳德·威勒摩特"
+    en: "Bernard Villemot"
+    sub_type: "poster_designer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "supporting_person"
+    loc: "第22章 L286"
+    desc: "1911—1989，柯林学校出身，「下一代的重要的海报艺术家」。"
+    trans: {name_original: "Bernard Villemot", name_zh: "伯纳德·威勒摩特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1911—1989", "师承": "柯林学校"}
+    tags: [ch22, person, france, poster]
+    rel:
+      - ["persons/paul-colin.md", "influenced_by", "几千名有抱负的海报设计师在那里接受教育。其中包括伯纳德·威勒摩特", "第22章 L286"]
+    note: "薄卡。"
+
+  - slug: "herbert-leupin"
+    type: "person"
+    title: "赫伯特·勒平"
+    en: "Herbert Leupin"
+    sub_type: "poster_designer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "supporting_person"
+    loc: "第22章 L286"
+    desc: "1916—1999，瑞士人，柯林学校出身，「下一代的重要的海报艺术家」。"
+    trans: {name_original: "Herbert Leupin", name_zh: "赫伯特·勒平", name_original_language: "Swiss", translation_status: "confirmed"}
+    fields: {"生卒": "1916—1999", "国别": "瑞士", "师承": "柯林学校"}
+    tags: [ch22, person, switzerland, poster]
+    rel:
+      - ["persons/paul-colin.md", "influenced_by", "和瑞士人赫伯特·勒平（Herbert Leupin, 1916—1999）", "第22章 L286"]
+    note: "薄卡。"
+
+  - slug: "raymond-savignac"
+    type: "person"
+    title: "雷蒙德·萨维那"
+    en: "Raymond Savignac"
+    sub_type: "poster_designer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-posters"
+    role: "supporting_person"
+    loc: "第22章 L286"
+    desc: "1907—2002，卡桑德拉 1930 年代所办小规模学校的学生，后成为成功的海报艺术家。"
+    trans: {name_original: "Raymond Savignac", name_zh: "雷蒙德·萨维那", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1907—2002", "师承": "卡桑德拉"}
+    tags: [ch22, person, france, poster]
+    rel:
+      - ["persons/a-m-cassandre.md", "influenced_by", "他的一些学生，如雷蒙德·萨维那（Raymond Savignac, 1907—2002）也成为成功的海报艺术家", "第22章 L286"]
+    note: "薄卡。"
+
+  - slug: "michelin-man"
+    type: "work"
+    title: "米其林人"
+    en: "Michelin Man (Bibendum)"
+    sub_type: "trademark"
+    sec: "ch22.S09"
+    topic: "ch22-s09-trademarks"
+    role: "key_work"
+    loc: "第22章 L290"
+    desc: "身体像一堆轮胎的「米其林人」，最早法国商标之一；把产品特点并进形象，成为「具有一种幽默感的人物商标」的先驱。"
+    trans: {name_original: "Bibendum", name_zh: "米其林人", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"类型": "人物商标", "特点": "身体＝轮胎堆", "地位": "最早商标之一"}
+    tags: [ch22, work, france, trademark]
+    rel:
+      - ["institutions/michelin.md", "associated_institution", "身体像一堆轮胎的“米其林人”是最早的法国商标之一", "第22章 L290"]
+      - ["terms/french-trademark-tradition.md", "instantiates", "这个合并了产品特点的奇形怪状的形象，成为具有一种幽默感的人物商标的先驱", "第22章 L290"]
+    note: "薄卡：它是「产品即形象」的原型。"
+
+  - slug: "benjamin-rabier"
+    type: "person"
+    title: "本杰明·拉比耶"
+    en: "Benjamin Rabier"
+    sub_type: "illustrator"
+    sec: "ch22.S09"
+    topic: "ch22-s09-trademarks"
+    role: "key_person"
+    loc: "第22章 L292"
+    desc: "1864—1939，多产插图画家、广告美术家、儿童书插画家与漫画家；「微笑奶牛」与「鲸鱼盐」等商标的设计者。"
+    trans: {name_original: "Benjamin Rabier", name_zh: "本杰明·拉比耶", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1864—1939", "身份": "插图／广告／漫画", "商标": "微笑奶牛、鲸鱼盐"}
+    tags: [ch22, person, france, illustration, trademark]
+    rel:
+      - ["works/smiling-cow.md", "creator_of", "这个商标的设计者是本杰明·拉比耶（Benjamin Rabier, 1864—1939）", "第22章 L292"]
+      - ["works/whale-salt.md", "creator_of", "以生动的鲸鱼设计的“鲸鱼盐”标志可能最为著名", "第22章 L292"]
+    note: "本章把他当作「装饰艺术家转商标」的典型。"
+
+  - slug: "smiling-cow"
+    type: "work"
+    title: "「微笑奶牛」商标"
+    en: "La Vache qui Rit"
+    sub_type: "trademark"
+    sec: "ch22.S09"
+    topic: "ch22-s09-trademarks"
+    role: "key_work"
+    loc: "第22章 L292"
+    desc: "1921 年起，一只戴着小奶酪制耳坠的微笑奶牛成为奶酪公司商标，公司也与标志同名；拉比耶设计（图 22.19）。"
+    trans: {name_original: "La Vache qui rit", name_zh: "微笑奶牛", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"起始": "1921", "设计": "拉比耶", "图版": "图 22.19"}
+    tags: [ch22, work, france, trademark]
+    rel:
+      - ["persons/benjamin-rabier.md", "created_by", "这个商标的设计者是本杰明·拉比耶（Benjamin Rabier, 1864—1939）", "第22章 L292"]
+      - ["terms/french-trademark-tradition.md", "instantiates", "一些最著名的标志是人物或动物，它们与那时的产品密切关联", "第22章 L292"]
+    note: "薄卡。"
+
+  - slug: "whale-salt"
+    type: "work"
+    title: "「鲸鱼盐」商标"
+    en: "Whale Salt Trademark"
+    sub_type: "trademark"
+    sec: "ch22.S09"
+    topic: "ch22-s09-trademarks"
+    role: "supporting_work"
+    loc: "第22章 L292"
+    desc: "拉比耶众多商标中以生动鲸鱼设计的一个，本章称其「可能最为著名」。"
+    trans: {name_original: "Sel de la baleine", name_zh: "鲸鱼盐", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"设计": "拉比耶", "形象": "鲸鱼"}
+    tags: [ch22, work, france, trademark]
+    rel:
+      - ["persons/benjamin-rabier.md", "created_by", "在拉比耶的其他许多商标中，以生动的鲸鱼设计的“鲸鱼盐”标志可能最为著名", "第22章 L292"]
+    note: "薄卡。"
+
+  - slug: "french-trademark-tradition"
+    type: "term"
+    title: "法国的人物／动物商标传统"
+    en: "French Figurative Trademark"
+    sub_type: "design_concept"
+    sec: "ch22.S09"
+    topic: "ch22-s09-trademarks"
+    role: "key_term"
+    loc: "第22章 L290"
+    desc: "法国没有德夫克那样的商标理论家，「法国商标更多来自本地文化，而不是字母或抽象形态的图形变形」；人与动物商标在数量上绝对压过抽象标识，被视为深厚海报传统的结果。"
+    trans: {name_original: "Marque figurative française", name_zh: "人物商标传统", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"对照": "德国德夫克", "来源": "海报传统", "形态": "人物／动物"}
+    tags: [ch22, term, france, trademark]
+    rel:
+      - ["persons/wilhelm-defke.md", "challenged_by", "法国没有德国的威廉·德夫克这样的商标或标志设计理论家", "第22章 L290"]
+      - ["works/michelin-man.md", "exemplified_by", "因而，法国商标更多来自本地文化，而不是字母或抽象形态的图形变形", "第22章 L290"]
+    note: "这条是本章对「法德平面设计差异」的第二个解释（第一个是「不争论摄影」）。"
+
+  - slug: "deberny-et-peignot"
+    type: "institution"
+    title: "德贝尔尼和佩尼奥公司"
+    en: "Deberny et Peignot"
+    sub_type: "type_foundry"
+    sec: "ch22.S09"
+    topic: "ch22-s09-peignot"
+    role: "key_institution"
+    loc: "第22章 L301"
+    desc: "1923 年两家字体公司合并而成，20 世纪二三十年代最重要的造字公司；查尔斯·佩尼奥领导，委托艺术家设计字体，出版《工艺美术图形》，并代理「未来体」的法国版权。"
+    trans: {name_original: "Deberny et Peignot", name_zh: "德贝尔尼和佩尼奥", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1923", "领导": "查尔斯·佩尼奥", "字体": "Sphinx／Bifur／Acier／Peignot", "杂志": "《工艺美术图形》"}
+    tags: [ch22, institution, france, type_foundry]
+    rel:
+      - ["institutions/peignot-et-cie.md", "merged_into", "1923年，两个重要的字体公司合并组成了“德贝尔尼和佩尼奥”公司", "第22章 L301"]
+      - ["persons/charles-peignot.md", "operated_by", "乔治的儿子，查尔斯·佩尼奥（Charles Peignot, 1897—1983）在合并后领导了新的造字厂", "第22章 L301"]
+      - ["works/bifur.md", "creator_of", "卡桑德拉设计了“德贝尔尼和佩尼奥”公司最激进的一种字体“毕弗”体", "第22章 L303"]
+    note: "这是 ch12 培诺特铸字厂的后身，故与既有单元建合并关系而非新铸字厂。"
+
+  - slug: "charles-peignot"
+    type: "person"
+    title: "查尔斯·佩尼奥"
+    en: "Charles Peignot"
+    sub_type: "type_designer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-peignot"
+    role: "key_person"
+    loc: "第22章 L301"
+    desc: "1897—1983，乔治·佩尼奥之子；合并后领导新厂，推出 Sphinx、委托卡桑德拉设计 Bifur／Acier／Peignot，1927 年创办《工艺美术图形》，与沃克斯合作「印刷娱乐」样本书，并建平面设计工作室。"
+    trans: {name_original: "Charles Peignot", name_zh: "查尔斯·佩尼奥", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1983", "职务": "造字厂主持", "字体": "Sphinx／Bifur／Acier／Peignot", "刊物": "《工艺美术图形》"}
+    tags: [ch22, person, france, type_design, publishing]
+    rel:
+      - ["institutions/deberny-et-peignot.md", "associated_institution", "在合并后领导了新的造字厂", "第22章 L301"]
+      - ["works/sphinx.md", "creator_of", "他推出了自己的实验性的字体“斯芬克斯”（Sphinx）", "第22章 L301"]
+      - ["publications/arts-et-metiers-graphiques.md", "creator_of", "1927年他出版了一本新的设计杂志《工艺美术图形》", "第22章 L309"]
+    note: "本章把他写成「字体—杂志—教育」三合一的组织者。"
+
+  - slug: "sphinx"
+    type: "work"
+    title: "「斯芬克斯」体"
+    en: "Sphinx"
+    sub_type: "typeface"
+    sec: "ch22.S09"
+    topic: "ch22-s09-peignot"
+    role: "supporting_work"
+    loc: "第22章 L301"
+    desc: "佩尼奥完成父亲未竟数种字体后推出的实验性字体，具 19 世纪罗马粗黑体（Fat Face）特点，又加了一点花体，赋予装饰性。"
+    trans: {name_original: "Sphinx", name_zh: "斯芬克斯", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"设计": "查尔斯·佩尼奥", "基础": "Fat Face", "加工": "花体装饰"}
+    tags: [ch22, work, france, typeface]
+    rel:
+      - ["persons/charles-peignot.md", "created_by", "他推出了自己的实验性的字体“斯芬克斯”（Sphinx）", "第22章 L301"]
+    note: "薄卡：它是佩尼奥的「转折前」作品。"
+
+  - slug: "bifur"
+    type: "work"
+    title: "「毕弗」体"
+    en: "Bifur"
+    sub_type: "typeface"
+    sec: "ch22.S09"
+    topic: "ch22-s09-peignot"
+    role: "key_work"
+    loc: "第22章 L303"
+    desc: "卡桑德拉设计、1929 年发布的重要装饰艺术风格字体（彩图 15）：几何形状与粗细线条的组合把它与立体派美学联系在一起，主要用于广告；卡桑德拉视其为「像铁路标志一样明确」的实用字体。"
+    trans: {name_original: "Bifur", name_zh: "毕弗", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"设计": "卡桑德拉", "发布": "1929", "用途": "广告", "图版": "彩图 15"}
+    tags: [ch22, work, france, typeface]
+    rel:
+      - ["persons/a-m-cassandre.md", "created_by", "卡桑德拉设计了“德贝尔尼和佩尼奥”公司最激进的一种字体“毕弗”体（Bifur）", "第22章 L303"]
+      - ["institutions/deberny-et-peignot.md", "associated_institution", "这种字体在1929年发布后成为一种重要的装饰艺术风格的字体", "第22章 L303"]
+    note: "本章给了一句关键判语：字体功能「像铁路标志一样明确」。"
+
+  - slug: "acier"
+    type: "work"
+    title: "「钢铁」体"
+    en: "Acier"
+    sub_type: "typeface"
+    sec: "ch22.S09"
+    topic: "ch22-s09-peignot"
+    role: "supporting_work"
+    loc: "第22章 L305"
+    desc: "1930 年卡桑德拉为德贝尔尼和佩尼奥设计的第二款字体，大写为粗壮无衬线，颜色采用黑白灰组合。"
+    trans: {name_original: "Acier", name_zh: "钢铁", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"设计": "卡桑德拉", "年份": "1930", "特征": "粗无衬线／黑白灰"}
+    tags: [ch22, work, france, typeface]
+    rel:
+      - ["persons/a-m-cassandre.md", "created_by", "那一年，卡桑德拉为“德贝尔尼和佩尼奥”公司设计了第二款字体“钢铁”体（Acier）", "第22章 L305"]
+    note: "薄卡。"
+
+  - slug: "peignot-typeface"
+    type: "work"
+    title: "「佩尼奥」体"
+    en: "Peignot"
+    sub_type: "typeface"
+    sec: "ch22.S09"
+    topic: "ch22-s09-peignot"
+    role: "supporting_work"
+    loc: "第22章 L305"
+    desc: "1933 或 1934 年开始设计、1937 年发布的书籍／展示两用字体，仿安色尔体，多字母大小写同形；1937 年被巴黎国际展选为官方字体。"
+    trans: {name_original: "Peignot", name_zh: "佩尼奥体", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"发布": "1937", "特征": "大小写同形", "荣誉": "1937 巴黎展官方字体"}
+    tags: [ch22, work, france, typeface]
+    rel:
+      - ["persons/a-m-cassandre.md", "created_by", "卡桑德拉开始为这家造字厂设计第三种字体，1937年发布时称为“佩尼奥”体（Peignot）", "第22章 L305"]
+      - ["events/paris-1937-exposition.md", "associated_event", "1937年“佩尼奥”体被巴黎国际展选为官方字体", "第22章 L305"]
+    note: "薄卡：一款字体被国家展览选为官方字体，是本章「字体＝国家形象」的例证。"
+
+  - slug: "banjo"
+    type: "work"
+    title: "「班卓琴」体"
+    en: "Banjo"
+    sub_type: "typeface"
+    sec: "ch22.S09"
+    topic: "ch22-s09-peignot"
+    role: "supporting_work"
+    loc: "第22章 L307"
+    desc: "1932 年推出，纤细大写适合时装广告，但「延伸出去而又紧凑的字母间距形成了极端的对比」，使字体脆弱而不显眼。"
+    trans: {name_original: "Banjo", name_zh: "班卓琴", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1932", "用途": "时装广告", "缺陷": "字距失衡"}
+    tags: [ch22, work, france, typeface]
+    rel:
+      - ["institutions/deberny-et-peignot.md", "associated_institution", "这家公司1932年推出的“班卓琴”体（Banjo）", "第22章 L307"]
+    note: "薄卡：本章唯一明确记录「失败」的一款字体。"
+
+  - slug: "marcel-jacno"
+    type: "person"
+    title: "马塞尔·贾诺"
+    en: "Marcel Jacno"
+    sub_type: "type_designer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-peignot"
+    role: "supporting_person"
+    loc: "第22章 L307"
+    desc: "1904—1989，平面设计师；设计 1934 年「电影」体的三维字母。"
+    trans: {name_original: "Marcel Jacno", name_zh: "马塞尔·贾诺", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1989", "作品": "电影体（Film）"}
+    tags: [ch22, person, france, type_design]
+    rel:
+      - ["institutions/deberny-et-peignot.md", "contributor_to", "以平面设计师马塞尔·贾诺（Marcel Jacno, 1904—1989）设计的三维字母组成", "第22章 L307"]
+    note: "薄卡。"
+
+  - slug: "arts-et-metiers-graphiques"
+    type: "publication"
+    title: "《工艺美术图形》"
+    en: "Arts et Métiers Graphiques"
+    sub_type: "magazine"
+    sec: "ch22.S09"
+    topic: "ch22-s09-peignot"
+    role: "key_publication"
+    loc: "第22章 L309"
+    desc: "佩尼奥 1927 年创办、持续到 1939 年的设计杂志；受德国《Gebrauchsgraphik》影响，但以更宽的文化视角对待排版，重印刷史、限量版书与字体文章，并出摄影与广告特刊；字体全部取自本公司目录。"
+    trans: {name_original: "Arts et Métiers Graphiques", name_zh: "工艺美术图形", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"创办": "1927", "止于": "1939", "范本": "Gebrauchsgraphik", "策略": "用自家字体排版"}
+    tags: [ch22, publication, france, magazine, type_design]
+    rel:
+      - ["persons/charles-peignot.md", "published_by", "1927年他出版了一本新的设计杂志《工艺美术图形》", "第22章 L309"]
+      - ["publications/gebrauchsgraphik.md", "influenced_by", "可能受到它的德国前辈《工艺美术工作者》（Gebrauchsgraphik）的影响", "第22章 L309"]
+    note: "它的编辑动力是「把排版与布局和纯艺术更紧密地联系在一起」。"
+
+  - slug: "maximilian-vox"
+    type: "person"
+    title: "马西米兰·沃克斯"
+    en: "Maximilian Vox"
+    sub_type: "typographer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-peignot"
+    role: "supporting_person"
+    loc: "第22章 L311"
+    desc: "1894—1974，排版师、美术总监与批评家；与佩尼奥合作「印刷娱乐」系列样本书。"
+    trans: {name_original: "Maximilian Vox", name_zh: "马西米兰·沃克斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1974", "身份": "排版师／批评家", "合作": "印刷娱乐"}
+    tags: [ch22, person, france, typography]
+    rel:
+      - ["works/printing-games.md", "creator_of", "佩尼奥也与排版师、美术总监和批评家马西米兰·沃克斯（Maximilian Vox，1894—1974）合作", "第22章 L311"]
+    note: "薄卡。"
+
+  - slug: "printing-games"
+    type: "work"
+    title: "「印刷娱乐」样本书系列"
+    en: "Les Jeux de l'Imprimerie"
+    sub_type: "specimen_book_series"
+    sec: "ch22.S09"
+    topic: "ch22-s09-peignot"
+    role: "supporting_work"
+    loc: "第22章 L311"
+    desc: "佩尼奥与沃克斯合作的系列样本书；每本试图成为印刷者的灵感来源，既有新鲜的视觉表达，也有让·科克托等名家的文本，「试图捕捉一种字体的精神」。"
+    trans: {name_original: "Les Jeux de l'imprimerie", name_zh: "印刷娱乐", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"合作": "佩尼奥＋沃克斯", "内容": "视觉＋名家文本", "目的": "捕捉字体精神"}
+    tags: [ch22, work, france, typography]
+    rel:
+      - ["persons/charles-peignot.md", "created_by", "以“印刷娱乐”为标题制作了一系列令人惊叹的样本书", "第22章 L311"]
+      - ["persons/maximilian-vox.md", "created_by", "佩尼奥也与排版师、美术总监和批评家马西米兰·沃克斯（Maximilian Vox，1894—1974）合作", "第22章 L311"]
+    note: "薄卡。"
+
+  - slug: "alexandre-tolmer"
+    type: "person"
+    title: "亚历山大·托尔梅"
+    en: "Alexandre Tolmer"
+    sub_type: "printer"
+    sec: "ch22.S09"
+    topic: "ch22-s09-tolmer"
+    role: "key_person"
+    loc: "第22章 L313"
+    desc: "法国印刷商与设计批评家；1931 年出版《布局的理论与实践》，以英语印行附法语摘要，主张自古至今的艺术知识可以丰富排版艺术。"
+    trans: {name_original: "Alexandre Tolmer", name_zh: "亚历山大·托尔梅", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "印刷商／批评家", "著作": "《布局的理论与实践》1931"}
+    tags: [ch22, person, france, typography]
+    rel:
+      - ["publications/tolmer-layout-book.md", "text_author_of", "1931年，法国印刷商和设计批评家亚历山大·托尔梅出版了一本重要的著作《布局的理论与实践》", "第22章 L313"]
+    note: "薄卡。"
+
+  - slug: "tolmer-layout-book"
+    type: "publication"
+    title: "《布局的理论与实践》"
+    en: "Theory and Practice of Layout"
+    sub_type: "book"
+    sec: "ch22.S09"
+    topic: "ch22-s09-tolmer"
+    role: "key_publication"
+    loc: "第22章 L313"
+    desc: "1931 年以英语出版、附法语摘要；设计丰厚，把摄影与艺术同昂贵纸张、印刷技艺结合；主张艺术知识可丰富排版，但「完全与奇肖尔德和他的『新排版』的德国支持者不同」——后者主张与历史彻底决裂。"
+    trans: {name_original: "Theory and Practice of Layout", name_zh: "布局的理论与实践", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"作者": "托尔梅", "年份": "1931", "语言": "英语＋法语摘要", "对立面": "奇肖尔德的新排版"}
+    tags: [ch22, publication, france, typography]
+    rel:
+      - ["persons/alexandre-tolmer.md", "authored_by", "亚历山大·托尔梅出版了一本重要的著作《布局的理论与实践》", "第22章 L313"]
+      - ["terms/new-typography.md", "challenged_by", "但他的方法完全与扬·奇肖尔德和他的“新排版”的德国支持者不同", "第22章 L313"]
+    note: "德国批评家的评语被原样引用：「有趣或者如此疯狂，以至于不能满足德国人的趣味」。"
+
+  - slug: "mehemed-fehmy-agha"
+    type: "person"
+    title: "穆罕默德·费迈·阿迦"
+    en: "Mehemed Fehmy Agha"
+    sub_type: "art_director"
+    sec: "ch22.S09"
+    topic: "ch22-s09-agha-brodovitch"
+    role: "key_person"
+    loc: "第22章 L315"
+    desc: "1896—1978，乌克兰出生的土耳其人；漫画家与插画家，曾在基辅短暂读艺术学校，后到巴黎学东方语言；辞去多兰社工作，把法国版《时尚》广告部分改为现代风格，1928 年被康泰纳仕聘为德国版美术总监，后赴纽约。"
+    trans: {name_original: "Mehemed Fehmy Agha", name_zh: "穆罕默德·费迈·阿迦", name_original_language: "Turkish", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1978", "出身": "乌克兰／土耳其", "1928": "Vogue 德国版", "后赴": "纽约"}
+    tags: [ch22, person, france, usa, art_direction]
+    rel:
+      - ["publications/vogue.md", "contributor_to", "在巴黎他通过将优雅的法国时装画和法国排版中新的富有装饰性的现代主义组合起来，帮助将《时尚》杂志法国版的广告部分改为现代风格", "第22章 L315"]
+      - ["institutions/conde-nast.md", "associated_institution", "他的作品令《时尚》杂志的出版商康泰纳仕印象深刻", "第22章 L315"]
+    note: "他是「法国版面去纽约」这条线的第一人。"
+
+  - slug: "alexey-brodovitch"
+    type: "person"
+    title: "阿列克谢·布罗多维奇"
+    en: "Alexey Brodovitch"
+    sub_type: "art_director"
+    sec: "ch22.S09"
+    topic: "ch22-s09-agha-brodovitch"
+    role: "key_person"
+    loc: "第22章 L317"
+    desc: "俄国难民；1924 年艺术家舞会海报竞赛获胜，1925 年装饰艺术博览会得五枚奖章；为巴黎春天、乐蓬马歇做海报，为普吕尼耶餐厅作壁画；1928 年入奥克斯第三区的「阿瑟利亚」工作室；受立体主义、纯粹主义与超现实主义影响。"
+    trans: {name_original: "Alexey Brodovitch", name_zh: "阿列克谢·布罗多维奇", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"出身": "俄国难民", "1925": "五枚奖章", "1928": "阿瑟利亚", "影响": "立体主义／纯粹主义／超现实主义"}
+    tags: [ch22, person, russia, france, art_direction]
+    rel:
+      - ["works/madelios-catalogue.md", "creator_of", "1928年他为“马迪里奥斯”商店设计的目录封面", "第22章 L319"]
+      - ["institutions/athelia.md", "associated_institution", "巴黎百货公司“奥克斯第三区”（Aux Trois Quartiers）聘请布罗多维奇为他们新建的设计工作室“阿瑟利亚”（Athélia）工作", "第22章 L317"]
+      - ["persons/a-m-cassandre.md", "influenced_by", "和他欣赏的卡桑德拉相似，布罗多维奇受到立体主义以及勒·柯布西耶和奥泽方的纯粹主义绘画的影响", "第22章 L319"]
+    note: "本章把他与卡桑德拉并置：同一套立体主义语法，加了超现实主义的模糊。"
+
+  - slug: "athelia"
+    type: "institution"
+    title: "「阿瑟利亚」工作室"
+    en: "Athélia"
+    sub_type: "design_studio"
+    sec: "ch22.S09"
+    topic: "ch22-s09-agha-brodovitch"
+    role: "supporting_institution"
+    loc: "第22章 L317"
+    desc: "巴黎百货公司「奥克斯第三区」1928 年新建的设计工作室；工作范围涉及室内、展示、印刷品与广告，布罗多维奇在此做男装店目录与主店临时立面装饰。"
+    trans: {name_original: "Athélia", name_zh: "阿瑟利亚", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1928", "所属": "奥克斯第三区", "范围": "室内／展示／印刷／广告"}
+    tags: [ch22, institution, france, design_studio]
+    rel:
+      - ["institutions/aux-trois-quartiers.md", "part_of", "巴黎百货公司“奥克斯第三区”（Aux Trois Quartiers）聘请布罗多维奇为他们新建的设计工作室", "第22章 L317"]
+      - ["persons/alexey-brodovitch.md", "operated_by", "聘请布罗多维奇为他们新建的设计工作室“阿瑟利亚”（Athélia）工作", "第22章 L317"]
+    note: "薄卡：百货公司自设设计工作室，是本章「商业艺术的组织化」例证。"
+
+  - slug: "aux-trois-quartiers"
+    type: "institution"
+    title: "奥克斯第三区百货公司"
+    en: "Aux Trois Quartiers"
+    sub_type: "department_store"
+    sec: "ch22.S09"
+    topic: "ch22-s09-agha-brodovitch"
+    role: "supporting_institution"
+    loc: "第22章 L317"
+    desc: "巴黎百货公司，1928 年建「阿瑟利亚」设计工作室，聘布罗多维奇负责目录、广告与店面装饰。"
+    trans: {name_original: "Aux Trois Quartiers", name_zh: "奥克斯第三区", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"类型": "百货公司", "工作室": "阿瑟利亚"}
+    tags: [ch22, institution, france, retail]
+    rel:
+      - ["institutions/athelia.md", "host_of", "聘请布罗多维奇为他们新建的设计工作室“阿瑟利亚”（Athélia）工作", "第22章 L317"]
+    note: "薄卡。"
+
+  - slug: "madelios-catalogue"
+    type: "work"
+    title: "「马迪里奥斯」目录封面"
+    en: "Madelios Catalogue Cover"
+    sub_type: "catalogue"
+    sec: "ch22.S09"
+    topic: "ch22-s09-agha-brodovitch"
+    role: "key_work"
+    loc: "第22章 L319"
+    desc: "1928 年布罗多维奇为男装店「马迪里奥斯」设计：汇集立体主义常用片段——马德琳教堂的古典立面、富有表现力的树枝、近乎黄金分割的几何分割；文字条与构成线框住教堂与文本，喷笔制造梦幻色调。"
+    trans: {name_original: "Madelios", name_zh: "马迪里奥斯", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "布罗多维奇", "年份": "1928", "元素": "教堂立面／树枝／黄金分割", "技法": "喷笔"}
+    tags: [ch22, work, france, graphic_design]
+    rel:
+      - ["persons/alexey-brodovitch.md", "created_by", "1928年他为“马迪里奥斯”商店设计的目录封面汇集了立体主义", "第22章 L319"]
+      - ["persons/a-m-cassandre.md", "derived_from", "和卡桑德拉一样，他使用喷笔实现色调的微妙过度", "第22章 L321"]
+    note: "本章称这种「几何造型＋情绪模糊」为两次大战之间法国平面设计的一种特殊手法。"

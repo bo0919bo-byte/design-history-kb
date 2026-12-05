@@ -70,6 +70,16 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: persons/julius-meyer-grave.md
+    relation_type: creator_of
+    evidence: "朱利叶斯·迈耶-格雷夫的“拉麦森现代”（La Maison Moderne）工作室"
+    evidence_ref:
+      doc_id: world-design-history-ch22
+      source_file: 02-sources/world-design-history-ch22/full.md
+      location: "第22章 L19"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述
