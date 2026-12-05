@@ -1,0 +1,506 @@
+  - slug: "helios-publicitas"
+    type: "institution"
+    title: "赫利奥斯-百讯达"
+    en: "Helios-Publicitas"
+    sub_type: "agency"
+    sec: "ch24.S17"
+    topic: "ch24-s17-advertising-agencies"
+    role: "supporting_institution"
+    loc: "第24章 L645"
+    desc: "马德里的西班牙广告公司，1920 年代与洛斯·蒂罗勒斯、公共盛会一起构成西班牙本土广告业的主体。名称中的「百讯达」（Publicitas）源自瑞士广告代理，说明瑞士资本与技术已进入西班牙市场。"
+    trans: {name_original: "Helios-Publicitas", name_zh: "赫利奥斯-百讯达", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "马德里", "类型": "广告公司", "年代": "1920 年代", "关联": "瑞士 Publicitas"}
+    tags: [ch24, institution, spain, advertising]
+    rel:
+      - ["institutions/publicitas.md", "associated_institution", "在马德里开设办事处的外国广告公司还有瑞士的“百迅达”（Publicitas）", "第24章 L645"]
+    note: "公司名里带着瑞士代理的名字，本身就是外资进入的证据。"
+
+  - slug: "los-tiroleses"
+    type: "institution"
+    title: "洛斯·蒂罗勒斯"
+    en: "Los Tiroleses"
+    sub_type: "agency"
+    sec: "ch24.S17"
+    topic: "ch24-s17-advertising-agencies"
+    role: "context_institution"
+    loc: "第24章 L641"
+    desc: "马德里的西班牙广告公司，1920 年代西班牙广告业蓬勃发展的三家本土公司之一，宣传化妆品、食品、香烟与进口电影、汽车。"
+    trans: {name_original: "Los Tiroleses", name_zh: "洛斯·蒂罗勒斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "马德里", "类型": "广告公司", "客户": "国货与进口商品"}
+    tags: [ch24, institution, spain, advertising]
+    rel:
+      - ["institutions/publicidad-gala.md", "associated_institution", "“洛斯·蒂罗勒斯”（Los Tiroleses）是位于马德里的西班牙公司", "第24章 L641"]
+    note: "西班牙广告业在 1920 年代才成规模，比德美晚约二十年。"
+
+  - slug: "publicidad-gala"
+    type: "institution"
+    title: "公共盛会"
+    en: "Publicidad Gala"
+    sub_type: "agency"
+    sec: "ch24.S17"
+    topic: "ch24-s17-advertising-agencies"
+    role: "supporting_institution"
+    loc: "第24章 L641"
+    desc: "巴塞罗那的广告公司，与马德里的赫利奥斯-百讯达、洛斯·蒂罗勒斯并列。它说明西班牙广告业按城市分裂：马德里服务全国客户，巴塞罗那服务工业与地方品牌。"
+    trans: {name_original: "Publicidad Gala", name_zh: "公共盛会", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "巴塞罗那", "类型": "广告公司"}
+    tags: [ch24, institution, spain, advertising]
+    rel:
+      - ["institutions/helios-publicitas.md", "associated_institution", "而“公共盛会”（Publicidad Gala）则是一家位于巴塞罗那的公司", "第24章 L641"]
+    note: "巴塞罗那的广告业与工业客户绑定，马德里的则与出版、电影绑定。"
+
+  - slug: "seix-barral"
+    type: "institution"
+    title: "塞斯·巴拉尔"
+    en: "Seix Barral"
+    sub_type: "publisher"
+    sec: "ch24.S17"
+    topic: "ch24-s17-advertising-agencies"
+    role: "key_institution"
+    loc: "第24章 L643"
+    desc: "巴塞罗那的出版社与印刷企业，不是严格意义上的广告公司，却聘请阿尔萨斯设计师弗兰茨·史朱沃（曾在巴黎德尔格兄弟工作）主持设计。史朱沃把大量法国与德国的新概念带入，被塞斯雇佣的年轻西班牙设计师与插画家吸收。"
+    trans: {name_original: "Seix Barral", name_zh: "塞斯·巴拉尔", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "巴塞罗那", "类型": "出版社/印刷", "艺术指导": "弗兰茨·史朱沃", "影响": "法国、德国新概念"}
+    tags: [ch24, institution, spain, publisher]
+    rel:
+      - ["persons/franz-schuwer.md", "associated_person", "塞斯聘请了来自法国阿尔萨斯的设计师弗兰茨·史朱沃（Franz Schuwer，生卒不详）", "第24章 L643"]
+      - ["persons/ricard-giralt-miracle.md", "associated_person", "理查德·格拉特·米拉克莱（Ricard Giralt Miracle, 1911—1994）", "第24章 L643"]
+    note: "西班牙现代平面设计的「学校」其实是一家出版社的编辑室。"
+
+  - slug: "franz-schuwer"
+    type: "person"
+    title: "弗兰茨·史朱沃"
+    en: "Franz Schuwer"
+    sub_type: "graphic_designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-advertising-agencies"
+    role: "supporting_person"
+    loc: "第24章 L643"
+    desc: "来自法国阿尔萨斯的设计师（生卒不详），曾在巴黎为大型印刷、出版与广告公司德尔格兄弟工作，后被塞斯·巴拉尔聘到巴塞罗那。他把法国与德国的新概念引入，影响了塞斯雇佣的年轻西班牙设计师与插画家。"
+    trans: {name_original: "Franz Schuwer", name_zh: "弗兰茨·史朱沃", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"出身": "阿尔萨斯", "经历": "巴黎 Draeger Frères", "任职": "Seix Barral 艺术指导"}
+    tags: [ch24, person, spain, graphic_design]
+    rel:
+      - ["institutions/draeger-freres.md", "member_of", "他在巴黎为法国大型印刷、出版和广告公司“德尔格兄弟”（Draeger Frères）工作", "第24章 L643"]
+      - ["institutions/seix-barral.md", "member_of", "塞斯聘请了来自法国阿尔萨斯的设计师弗兰茨·史朱沃（Franz Schuwer，生卒不详）", "第24章 L643"]
+    note: "一个阿尔萨斯人把巴黎的印刷标准带进巴塞罗那，是本章最典型的「技术移民」案例。"
+
+  - slug: "draeger-freres"
+    type: "institution"
+    title: "德尔格兄弟"
+    en: "Draeger Frères"
+    sub_type: "printer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-advertising-agencies"
+    role: "context_institution"
+    loc: "第24章 L643"
+    desc: "巴黎的大型印刷、出版与广告公司，史朱沃的原雇主。它是法国印刷工艺向国外输出的中介机构。"
+    trans: {name_original: "Draeger Frères", name_zh: "德尔格兄弟", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"地点": "巴黎", "行业": "印刷/出版/广告"}
+    tags: [ch24, institution, spain, printing]
+    rel:
+      - ["persons/franz-schuwer.md", "associated_person", "他在巴黎为法国大型印刷、出版和广告公司“德尔格兄弟”（Draeger Frères）工作", "第24章 L643"]
+    note: "与瑞士的 Fretz Brothers 同类：印刷厂承担设计教育与技术扩散。"
+
+  - slug: "marti-bas"
+    type: "person"
+    title: "马蒂·巴斯"
+    en: "Martí Bas"
+    sub_type: "graphic_designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-advertising-agencies"
+    role: "key_person"
+    loc: "第24章 L665"
+    desc: "巴塞罗那平面设计师（1910—1966），在塞斯·巴拉尔接受史朱沃带来的法德新概念，后成为内战时期「专业设计师联盟」的创始成员之一。他的经历连接商业设计与政治宣传两端。"
+    trans: {name_original: "Martí Bas", name_zh: "马蒂·巴斯", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1910—1966", "身份": "平面设计师", "受训": "Seix Barral", "组织": "专业设计师联盟 1936"}
+    tags: [ch24, person, spain, graphic_design]
+    rel:
+      - ["institutions/seix-barral.md", "member_of", "马蒂·巴斯（Martí Bas, 1910—1966）", "第24章 L643"]
+      - ["institutions/sindicat-de-dibuixants-professionals.md", "member_of", "他们于1936年创立了“专业设计师联盟”（Sindicat de Dibuixants Profesionals）", "第24章 L665"]
+    note: "塞斯的编辑室培养出的年轻人，后来画了内战海报。"
+
+  - slug: "lorenzo-goni"
+    type: "person"
+    title: "洛伦佐·戈尼伊"
+    en: "Lorenzo Goñi"
+    sub_type: "graphic_designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-advertising-agencies"
+    role: "key_person"
+    loc: "第24章 L643"
+    desc: "巴塞罗那平面设计师（1911—1992），在塞斯·巴拉尔受史朱沃影响，1936 年参与创立专业设计师联盟。1938 年设计《你，你为胜利做了什么？》海报，借鉴弗莱格的美国一战征兵海报与摩尔（Dmitri Moor）的俄国革命海报。"
+    trans: {name_original: "Lorenzo Goñi", name_zh: "洛伦佐·戈尼伊", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1911—1992", "身份": "平面设计师", "代表作": "《你，你为胜利做了什么？》1938", "参照": "弗莱格、摩尔"}
+    tags: [ch24, person, spain, graphic_design]
+    rel:
+      - ["institutions/seix-barral.md", "member_of", "洛伦佐·戈尼伊（Lorenzo Goñi 1911—1992）", "第24章 L643"]
+      - ["works/goni-you-poster-1938.md", "creator_of", "戈尼伊在1938年设计了《“你，你为胜利做了什么？”》（And you, what have you done for victory?）这张海报", "第24章 L665"]
+    note: "内战海报的两大来源：美国征兵画与俄国革命画。"
+
+  - slug: "goni-you-poster-1938"
+    type: "work"
+    title: "你，你为胜利做了什么？"
+    en: "And you, what have you done for victory?"
+    sub_type: "poster"
+    sec: "ch24.S18"
+    topic: "ch24-s18-republican-posters"
+    role: "key_work"
+    loc: "第24章 L665"
+    desc: "戈尼伊 1938 年的共和国宣传海报，直接指出观众本人，借鉴弗莱格的美国一战征兵海报（指人的山姆大叔）与摩尔（Dmitri Moor）的俄国革命海报。它是西班牙内战「质询式」宣传的典型。"
+    trans: {name_original: "And you, what have you done for victory?", name_zh: "你，你为胜利做了什么？", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"作者": "戈尼伊", "年代": "1938", "手法": "直接质询+手指指向", "来源": "弗莱格、摩尔"}
+    tags: [ch24, work, spain, poster]
+    rel:
+      - ["persons/lorenzo-goni.md", "created_by", "戈尼伊在1938年设计了《“你，你为胜利做了什么？”》", "第24章 L665"]
+      - ["persons/james-montgomery-flagg.md", "derived_from", "借鉴自詹姆斯·蒙哥马利·弗莱格（James Montgomery Flagg）的美国一战征兵海报", "第24章 L665"]
+      - ["persons/dmitry-moor.md", "derived_from", "以及其后俄罗斯海报艺术家德米特里·摩尔（Dmitri Moor）的俄国十月革命", "第24章 L665"]
+    note: "同一构图在三个国家、三场战争里重复使用，是宣传海报的「通用句型」。"
+
+  - slug: "evarist-mora"
+    type: "person"
+    title: "埃瓦里斯特·莫拉"
+    en: "Evarist Mora"
+    sub_type: "graphic_designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-advertising-agencies"
+    role: "supporting_person"
+    loc: "第24章 L643"
+    desc: "巴塞罗那平面设计师（1904—1987），塞斯·巴拉尔培养的年轻一代，内战时期为共和党设计平版印刷海报。"
+    trans: {name_original: "Evarist Mora", name_zh: "埃瓦里斯特·莫拉", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1987", "身份": "平面设计师", "内战": "共和党海报"}
+    tags: [ch24, person, spain, graphic_design]
+    rel:
+      - ["institutions/seix-barral.md", "member_of", "埃瓦里斯特·莫拉（Evarist Mora, 1904—1987）", "第24章 L643"]
+      - ["institutions/sindicat-de-dibuixants-professionals.md", "associated_person", "这些海报的设计者还包括埃瓦里斯特·莫拉（Evarist Mora）", "第24章 L669"]
+    note: "塞斯培养的一代人，内战中是海报的主力。"
+
+  - slug: "ricard-giralt-miracle"
+    type: "person"
+    title: "理查德·格拉特·米拉克莱"
+    en: "Ricard Giralt Miracle"
+    sub_type: "graphic_designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-advertising-agencies"
+    role: "supporting_person"
+    loc: "第24章 L643"
+    desc: "巴塞罗那平面设计师与字体设计师（1911—1994），塞斯·巴拉尔一代的成员，后来成为西班牙书籍设计与字体设计的重要人物。"
+    trans: {name_original: "Ricard Giralt Miracle", name_zh: "理查德·格拉特·米拉克莱", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1911—1994", "身份": "平面设计师、字体设计师"}
+    tags: [ch24, person, spain, graphic_design]
+    rel:
+      - ["institutions/seix-barral.md", "member_of", "理查德·格拉特·米拉克莱（Ricard Giralt Miracle, 1911—1994）", "第24章 L643"]
+    note: "塞斯系里唯一以字体见长的人，与「拉丁图形」运动相关。"
+
+  - slug: "nicolau-miralles"
+    type: "person"
+    title: "尼克劳·米拉莱斯"
+    en: "Nicolau Miralles"
+    sub_type: "illustrator"
+    sec: "ch24.S17"
+    topic: "ch24-s17-advertising-agencies"
+    role: "supporting_person"
+    loc: "第24章 L643"
+    desc: "巴塞罗那插画家（又名 Lau.），塞斯·巴拉尔一代成员。原文在姓名后以「又名 Lau.」标注其笔名。"
+    trans: {name_original: "Nicolau Miralles", name_zh: "尼克劳·米拉莱斯", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"身份": "插画家", "笔名": "Lau."}
+    tags: [ch24, person, spain, illustration]
+    rel:
+      - ["institutions/seix-barral.md", "member_of", "和尼克劳·米拉莱斯（Nicolau Miralles，又名 Lau.）", "第24章 L643"]
+    note: "笔名制度在西班牙插画界很常见。"
+
+  - slug: "maga"
+    type: "institution"
+    title: "玛嘉广告公司"
+    en: "Maga"
+    sub_type: "agency"
+    sec: "ch24.S17"
+    topic: "ch24-s17-advertising-agencies"
+    role: "context_institution"
+    loc: "第24章 L645"
+    desc: "意大利米兰的广告公司，在马德里设办事处，向西班牙客户出售由意大利主要广告艺术家设计海报的使用权。它代表「卖稿」而非「定制」的跨国广告模式。"
+    trans: {name_original: "Maga", name_zh: "玛嘉广告公司", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"总部": "米兰", "分支": "马德里", "模式": "出售海报使用权"}
+    tags: [ch24, institution, spain, advertising]
+    rel:
+      - ["institutions/j-walter-thompson.md", "associated_institution", "米兰的一家广告公司“玛嘉”（Maga）在马德里开设了一个办事处", "第24章 L645"]
+    note: "意大利广告以「卖现成稿」进入西班牙，比本地定制更便宜。"
+
+  - slug: "j-walter-thompson"
+    type: "institution"
+    title: "J. 沃尔特·汤普森公司"
+    en: "J. Walter Thompson"
+    sub_type: "agency"
+    sec: "ch24.S17"
+    topic: "ch24-s17-advertising-agencies"
+    role: "context_institution"
+    loc: "第24章 L481"
+    desc: "美国广告代理，在马德里设过一个短暂存在的分公司，专门服务通用汽车的客户。它是达兰 1919 年赴美考察时仰慕的纽约广告领袖，也是美国广告模式进入欧洲的通道。"
+    trans: {name_original: "J. Walter Thompson", name_zh: "J. 沃尔特·汤普森公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"国别": "美国", "分支": "马德里（短暂）", "客户": "通用汽车"}
+    tags: [ch24, institution, spain, advertising]
+    rel:
+      - ["persons/max-dalang.md", "influenced", "达兰对纽约广告领袖J.沃尔特·汤普森（J. Walter Thompson）的理念", "第24章 L481"]
+    note: "同一个美国代理，影响了瑞士的达兰，也在西班牙试过水。"
+
+  - slug: "publicitas"
+    type: "institution"
+    title: "百迅达"
+    en: "Publicitas"
+    sub_type: "agency"
+    sec: "ch24.S17"
+    topic: "ch24-s17-advertising-agencies"
+    role: "context_institution"
+    loc: "第24章 L641"
+    desc: "瑞士广告代理，在马德里设办事处。它是瑞士广告业向外输出的代表，也解释了为何马德里的本土公司会叫「赫利奥斯-百讯达」。"
+    trans: {name_original: "Publicitas", name_zh: "百迅达", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"国别": "瑞士", "分支": "马德里", "业务": "广告代理"}
+    tags: [ch24, institution, spain, advertising]
+    rel:
+      - ["institutions/helios-publicitas.md", "associated_institution", "在马德里开设办事处的外国广告公司还有瑞士的“百迅达”（Publicitas）", "第24章 L645"]
+    note: "瑞士不只出口海报与字体，也出口广告代理制度。"
+
+  - slug: "pere-catala-pic"
+    type: "person"
+    title: "普雷·卡塔拉·匹克"
+    en: "Pere Català Pic"
+    sub_type: "photographer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-magazines"
+    role: "key_person"
+    loc: "第24章 L647"
+    desc: "加泰罗尼亚摄影家与广告设计师（1899—1971），德国「新摄影」的支持者，以犀利的产品特写为特色，并常将其融入表现性构图，如为 Citronitrina 药片设计的广告。内战期间他的一张照片成为最有影响力的海报《粉碎法西斯主义》的主体。"
+    trans: {name_original: "Pere Català Pic", name_zh: "普雷·卡塔拉·匹克", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1971", "身份": "摄影家、广告设计师", "取向": "新摄影", "代表作": "《粉碎法西斯主义》"}
+    tags: [ch24, person, spain, photography]
+    rel:
+      - ["works/citronitrina-ad.md", "creator_of", "如他为“希托尼特里纳”（Citronitrina）药片设计的广告", "第24章 L647"]
+      - ["works/aixafem-el-feixisme-poster.md", "creator_of", "以普雷·卡塔拉·匹克（Pere Català Pic）的一张照片为主体的海报是内战时期最有影响力的海报之一", "第24章 L673"]
+    note: "他是西班牙把「新摄影」直接转成政治图像的人。"
+
+  - slug: "citronitrina-ad"
+    type: "work"
+    title: "希托尼特里纳药片广告"
+    en: "Citronitrina Advertisement"
+    sub_type: "advertisement"
+    sec: "ch24.S17"
+    topic: "ch24-s17-magazines"
+    role: "supporting_work"
+    loc: "第24章 L647"
+    desc: "卡塔拉·匹克为 Citronitrina 药片设计的广告，以犀利的产品特写融入表现性构图。它是西班牙广告摄影最早摆脱插画的例子之一。"
+    trans: {name_original: "Citronitrina", name_zh: "希托尼特里纳药片广告", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"作者": "卡塔拉·匹克", "产品": "药片", "手法": "特写+表现性构图"}
+    tags: [ch24, work, spain, advertisement]
+    rel:
+      - ["persons/pere-catala-pic.md", "created_by", "如他为“希托尼特里纳”（Citronitrina）药片设计的广告", "第24章 L647"]
+    note: "药品广告是 1930 年代欧洲摄影广告最常见的入口。"
+
+  - slug: "josep-sala"
+    type: "person"
+    title: "何塞普·萨拉"
+    en: "Josep Sala"
+    sub_type: "photographer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-magazines"
+    role: "key_person"
+    loc: "第24章 L647"
+    desc: "巴塞罗那广告摄影师（1896—1962），制作犀利聚焦特写镜头的摄影广告，客户包括珠宝公司洛卡与化妆品公司 Myrurgia。1932 年起任《八方》艺术总监，推动该刊把摄影与封面、内页版式结合。"
+    trans: {name_original: "Josep Sala", name_zh: "何塞普·萨拉", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1962", "身份": "广告摄影师", "客户": "Roca、Myrurgia", "职务": "《八方》艺术总监"}
+    tags: [ch24, person, spain, photography]
+    rel:
+      - ["institutions/roca.md", "associated_person", "珠宝公司“洛卡”（Roca）和化妆品公司“密露芝亚”（Myrurgia）是他的客户", "第24章 L647"]
+      - ["publications/daci-dalla.md", "contributor_to", "这是由广告摄影师何塞普·萨拉（Josep Sala, 1896—1962）推动的，他也是杂志的艺术总监", "第24章 L651"]
+    note: "摄影师兼任杂志艺术总监，是西班牙图像现代化的关键岗位。"
+
+  - slug: "roca"
+    type: "institution"
+    title: "洛卡珠宝公司"
+    en: "Roca"
+    sub_type: "manufacturer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-magazines"
+    role: "context_institution"
+    loc: "第24章 L647"
+    desc: "巴塞罗那珠宝公司，萨拉的摄影广告客户。珠宝是西班牙少数愿意为高质量产品摄影付费的行业。"
+    trans: {name_original: "Roca", name_zh: "洛卡珠宝公司", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"行业": "珠宝", "地点": "巴塞罗那", "摄影": "萨拉"}
+    tags: [ch24, institution, spain, jewellery]
+    rel:
+      - ["persons/josep-sala.md", "associated_person", "珠宝公司“洛卡”（Roca）和化妆品公司“密露芝亚”（Myrurgia）是他的客户", "第24章 L647"]
+    note: "与瑞士的家具纺织客户对照：南欧的摄影客户是奢侈品行业。"
+
+  - slug: "nuevo-mundo"
+    type: "publication"
+    title: "新世界"
+    en: "Nuevo Mundo"
+    sub_type: "magazine"
+    sec: "ch24.S17"
+    topic: "ch24-s17-magazines"
+    role: "supporting_work"
+    loc: "第24章 L649"
+    desc: "马德里的中产阶级流行杂志，封面以装饰风格插图为主。它与《反思》《黑白》《八方》一起构成西班牙 1920—30 年代插图刊物的主体。"
+    trans: {name_original: "Nuevo Mundo", name_zh: "新世界", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "马德里", "类型": "画报", "封面": "装饰风格插图"}
+    tags: [ch24, publication, spain, magazine]
+    rel:
+      - ["publications/blanco-y-negro.md", "associated_work", "这一点在《新世界》（Nuevo Mundo）、《反思》（Reflejos）、《黑白》（Blanco y Negro）和《八方》（D'Acii d'Allà）的许多封面上都显而易见", "第24章 L649"]
+    note: "西班牙没有「新版面」杂志，只有插图画报。"
+
+  - slug: "reflejos"
+    type: "publication"
+    title: "反思"
+    en: "Reflejos"
+    sub_type: "magazine"
+    sec: "ch24.S17"
+    topic: "ch24-s17-magazines"
+    role: "supporting_work"
+    loc: "第24章 L649"
+    desc: "西班牙中产阶级流行杂志，封面以装饰风格插图为主，与《新世界》《黑白》《八方》并列。"
+    trans: {name_original: "Reflejos", name_zh: "反思", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"类型": "画报", "封面": "装饰风格插图"}
+    tags: [ch24, publication, spain, magazine]
+    rel:
+      - ["publications/nuevo-mundo.md", "associated_work", "这一点在《新世界》（Nuevo Mundo）、《反思》（Reflejos）、《黑白》（Blanco y Negro）和《八方》（D'Acii d'Allà）的许多封面上都显而易见", "第24章 L649"]
+    note: "刊名与内容都指向都市中产的自我观看。"
+
+  - slug: "blanco-y-negro"
+    type: "publication"
+    title: "黑白"
+    en: "Blanco y Negro"
+    sub_type: "magazine"
+    sec: "ch24.S17"
+    topic: "ch24-s17-magazines"
+    role: "supporting_work"
+    loc: "第24章 L649"
+    desc: "马德里的画报，与《新世界》《反思》同类，封面以装饰风格插图为主。它是西班牙最早使用大量照片的刊物之一，但版式仍属插图传统。"
+    trans: {name_original: "Blanco y Negro", name_zh: "黑白", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "马德里", "类型": "画报", "特征": "插图封面"}
+    tags: [ch24, publication, spain, magazine]
+    rel:
+      - ["publications/nuevo-mundo.md", "associated_work", "《黑白》（Blanco y Negro）和《八方》（D'Acii d'Allà）的许多封面上都显而易见", "第24章 L649"]
+    note: "刊名即印刷术语，说明图像复制技术本身就是刊物身份。"
+
+  - slug: "daci-dalla"
+    type: "publication"
+    title: "八方"
+    en: "D'Ací d'Allà"
+    sub_type: "magazine"
+    sec: "ch24.S17"
+    topic: "ch24-s17-magazines"
+    role: "key_work"
+    loc: "第24章 L649"
+    desc: "巴塞罗那出版的画报（原文拼作 D'Acii d'Allà），有醒目的内页插图与封面，是创造性使用图像的领导者。1932 年起在艺术总监萨拉推动下把摄影与封面、内页版式结合；波兰设计师阿姆斯特使它在设计上发生很大改变。"
+    trans: {name_original: "D'Ací d'Allà", name_zh: "八方", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"地点": "巴塞罗那", "类型": "画报", "艺术总监": "萨拉", "转折": "1932 引入摄影"}
+    tags: [ch24, publication, spain, magazine]
+    rel:
+      - ["persons/josep-sala.md", "contributor_to", "这是由广告摄影师何塞普·萨拉（Josep Sala, 1896—1962）推动的，他也是杂志的艺术总监", "第24章 L651"]
+      - ["persons/mauricio-amster.md", "contributor_to", "波兰设计师毛利西奥·阿姆斯特（Mauricio Amster, 1907—1980）使得杂志在设计方面发生了很大的改变", "第24章 L651"]
+      - ["persons/will-faber.md", "contributor_to", "1932年从德国移民到西班牙的平面设计师威尔·法伯（Will Faber, 1901—1987）以一种清新的风格绘制了许多封面", "第24章 L649"]
+    note: "《八方》是西班牙唯一接近「新版面」的刊物，但它的核心仍是插图与照片的拼合。"
+
+  - slug: "will-faber"
+    type: "person"
+    title: "威尔·法伯"
+    en: "Will Faber"
+    sub_type: "graphic_designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-magazines"
+    role: "supporting_person"
+    loc: "第24章 L649"
+    desc: "德国平面设计师（1901—1987），1932 年移民西班牙，以清新风格为《八方》绘制了许多封面。不同封面使用不同字体，形成创新的折中形式。"
+    trans: {name_original: "Will Faber", name_zh: "威尔·法伯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1987", "国别": "德国→西班牙", "作品": "《八方》封面"}
+    tags: [ch24, person, spain, graphic_design]
+    rel:
+      - ["publications/daci-dalla.md", "contributor_to", "以一种清新的风格绘制了许多封面", "第24章 L649"]
+    note: "与阿姆斯特一样，出版商靠移民设计师完成现代化。"
+
+  - slug: "mauricio-amster"
+    type: "person"
+    title: "毛利西奥·阿姆斯特"
+    en: "Mauricio Amster"
+    sub_type: "graphic_designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-magazines"
+    role: "key_person"
+    loc: "第24章 L651"
+    desc: "波兰平面设计师（1907—1980），1929 年移民马德里，曾在柏林学习排版、摄影蒙太奇与绘画新潮流。他使《八方》在设计上发生很大改变，内战时期制作了许多把照片与文字结合的壁画式海报（图 24.31 同期）。"
+    trans: {name_original: "Mauricio Amster", name_zh: "毛利西奥·阿姆斯特", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1907—1980", "国别": "波兰→西班牙", "学习": "柏林", "任职": "《八方》"}
+    tags: [ch24, person, spain, graphic_design]
+    rel:
+      - ["publications/daci-dalla.md", "contributor_to", "波兰设计师毛利西奥·阿姆斯特（Mauricio Amster, 1907—1980）使得杂志在设计方面发生了很大的改变", "第24章 L651"]
+      - ["works/aixafem-el-feixisme-poster.md", "associated_work", "阿姆斯特也制作了很多以壁画形式结合照片和文字的海报（图24.31）", "第24章 L673"]
+    note: "柏林—马德里—巴塞罗那的迁移路线，是 1930 年代设计人才的典型轨迹。"
+
+  - slug: "arte-magazine"
+    type: "publication"
+    title: "艺术"
+    en: "Arte"
+    sub_type: "magazine"
+    sec: "ch24.S17"
+    topic: "ch24-s17-magazines"
+    role: "supporting_work"
+    loc: "第24章 L653"
+    desc: "1934—1935 年由克罗斯-比达尔在莱里达（Lleida）创立并编辑的前卫出版物，以排版知名。它发表关于广告、设计与排版视觉问题的文章，是西班牙唯一以排版为核心议题的杂志。"
+    trans: {name_original: "Arte", name_zh: "艺术", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"出版": "1934—1935", "地点": "莱里达", "创办": "克罗斯-比达尔", "主题": "排版"}
+    tags: [ch24, publication, spain, magazine]
+    rel:
+      - ["persons/enric-crous-vidal.md", "creator_of", "这是一本在1934年至1935年由安瑞科·克罗斯-比达尔（Enric Crous-Vidal, 1908—1987）在莱里达（Lleida）创立和编辑的前卫出版物", "第24章 L653"]
+    note: "西班牙的「排版理论」只存在于一本只办了两年的地方杂志。"
+
+  - slug: "enric-crous-vidal"
+    type: "person"
+    title: "安瑞科·克罗斯-比达尔"
+    en: "Enric Crous-Vidal"
+    sub_type: "graphic_designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-magazines"
+    role: "key_person"
+    loc: "第24章 L653"
+    desc: "加泰罗尼亚平面设计师与字体设计师（1908—1987），1931 年在莱里达创立自己的设计工作室，1934—1935 年办《艺术》杂志。1939 年佛朗哥上台后移民法国，先做印刷，后成为成功字体设计师，并推动「拉丁图形」运动。"
+    trans: {name_original: "Enric Crous-Vidal", name_zh: "安瑞科·克罗斯-比达尔", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1908—1987", "身份": "平面与字体设计师", "杂志": "Arte 1934—1935", "流亡": "1939 赴法"}
+    tags: [ch24, person, spain, typeface]
+    rel:
+      - ["publications/arte-magazine.md", "creator_of", "由安瑞科·克罗斯-比达尔（Enric Crous-Vidal, 1908—1987）在莱里达（Lleida）创立和编辑的前卫出版物", "第24章 L653"]
+      - ["terms/grafica-latina.md", "creator_of", "后来，他成为一个成功的字体设计师，并成为“拉丁图形”（grafica latina）运动的强大推动者", "第24章 L653"]
+    note: "流亡让他的字体事业成功，也让西班牙失去了他。"
+
+  - slug: "grafica-latina"
+    type: "term"
+    title: "拉丁图形"
+    en: "gráfica latina"
+    sub_type: "movement"
+    sec: "ch24.S17"
+    topic: "ch24-s17-magazines"
+    role: "term_anchor"
+    loc: "第24章 L653"
+    desc: "1930 年代末由克罗斯- Vidal 等人在法国推动的字体与平面运动，反对盎格鲁-撒克逊与德国字体的简单直接，追求更委婉、更具装饰性的设计。它是西班牙「反无衬线」传统在流亡中的延续。"
+    trans: {name_original: "gráfica latina", name_zh: "拉丁图形", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"兴起": "1930 年代末", "地点": "法国", "主张": "反几何、重装饰", "推动者": "克罗斯-比达尔、门多萨"}
+    tags: [ch24, term, spain, typography]
+    rel:
+      - ["persons/enric-crous-vidal.md", "creator_of", "成为“拉丁图形”（grafica latina）运动的强大推动者", "第24章 L653"]
+      - ["persons/guillermo-de-mendoza.md", "associated_person", "这一风格的另一个西班牙支持者是吉尔勒莫·门多萨（Guillermo de Mendoza, 1895—1944）", "第24章 L653"]
+    note: "「拉丁图形」是对「瑞士风格」最早的自觉反命题，虽然它发生在流亡中。"
+
+  - slug: "guillermo-de-mendoza"
+    type: "person"
+    title: "吉尔勒莫·门多萨"
+    en: "Guillermo de Mendoza"
+    sub_type: "type_designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-magazines"
+    role: "supporting_person"
+    loc: "第24章 L653"
+    desc: "西班牙工业绘图员出身的排版与字体设计者（1895—1944），「拉丁图形」的另一位支持者。他原计划为西班牙每个地区设计一种字体，但因英年早逝未能实现。"
+    trans: {name_original: "Guillermo de Mendoza", name_zh: "吉尔勒莫·门多萨", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1944", "身份": "工业绘图员、字体设计者", "计划": "每地区一种字体（未完成）"}
+    tags: [ch24, person, spain, typeface]
+    rel:
+      - ["terms/grafica-latina.md", "associated_person", "这一风格的另一个西班牙支持者是吉尔勒莫·门多萨（Guillermo de Mendoza, 1895—1944）", "第24章 L653"]
+    note: "「为每个地区设计一种字体」是西班牙地方主义的字体版想象。"

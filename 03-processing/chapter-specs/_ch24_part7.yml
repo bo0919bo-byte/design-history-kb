@@ -1,0 +1,751 @@
+  - slug: "kunstgewerbemuseum-zurich"
+    type: "institution"
+    title: "苏黎世应用艺术博物馆"
+    en: "Kunstgewerbemuseum Zürich"
+    sub_type: "museum"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_institution"
+    loc: "第24章 L392"
+    desc: "1875 年建立于苏黎世的瑞士德语区应用艺术博物馆。它与 1878 年的应用艺术学校、1887 年的巴塞尔综合贸易学校一起，构成瑞士设计文化的支柱。1930 年代它与巴塞尔博物馆通过一系列展览推动现代家居设计。"
+    trans: {name_original: "Kunstgewerbemuseum Zürich", name_zh: "苏黎世应用艺术博物馆", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1875", "地点": "苏黎世", "角色": "展览与收藏", "相关": "应用艺术学校 1878"}
+    tags: [ch24, institution, switzerland, museum]
+    rel:
+      - ["works/landi-mural.md", "host_of", "画在一家知名酒店的墙壁上", "第24章 L423"]
+      - ["institutions/kunstgewerbeschule-zurich.md", "associated_institution", "苏黎世先后于1875年和1878年建立了应用艺术博物馆和应用艺术学校", "第24章 L392"]
+    note: "瑞士的「博物馆+学校」成对设立，是它区别于德法行会传统的关键。"
+
+  - slug: "kunstgewerbeschule-zurich"
+    type: "institution"
+    title: "苏黎世应用艺术学校"
+    en: "Kunstgewerbeschule Zürich"
+    sub_type: "school"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_institution"
+    loc: "第24章 L392"
+    desc: "1878 年建立于苏黎世的应用艺术学校，与 1875 年的应用艺术博物馆配套。它是瑞士德语区设计教育的核心机构之一，后来的「瑞士风格」平面设计教学与职业化大多经由此类学校完成。"
+    trans: {name_original: "Kunstgewerbeschule Zürich", name_zh: "苏黎世应用艺术学校", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1878", "地点": "苏黎世", "类型": "应用艺术学校", "配套": "应用艺术博物馆 1875"}
+    tags: [ch24, institution, switzerland, school]
+    rel:
+      - ["institutions/kunstgewerbemuseum-zurich.md", "associated_institution", "苏黎世先后于1875年和1878年建立了应用艺术博物馆和应用艺术学校", "第24章 L392"]
+      - ["institutions/basel-allgemeine-gewerbeschule.md", "associated_institution", "尤其是苏黎世和巴塞尔的应用艺术及贸易方面的学校和博物馆", "第24章 L392"]
+    note: "苏黎世与巴塞尔两处「学校+博物馆」，是理解瑞士平面设计职业化的制度底座。"
+
+  - slug: "basel-allgemeine-gewerbeschule"
+    type: "institution"
+    title: "巴塞尔综合贸易学校"
+    en: "Basel Allgemeine Gewerbeschule"
+    sub_type: "school"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_institution"
+    loc: "第24章 L392"
+    desc: "1887 年在巴塞尔建立的综合贸易学校（德语原名为 Basel Allgemeine Gewerbeschule）。它与苏黎世的应用艺术学校并列为瑞士德语区设计教育的两大支柱，后来的巴塞尔平面设计学派即从此校发展出来。"
+    trans: {name_original: "Basel Allgemeine Gewerbeschule", name_zh: "巴塞尔综合贸易学校", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1887", "地点": "巴塞尔", "类型": "综合贸易学校", "后续": "巴塞尔平面设计学派"}
+    tags: [ch24, institution, switzerland, school]
+    rel:
+      - ["institutions/kunstgewerbeschule-zurich.md", "associated_institution", "于1887年建立了巴塞尔综合贸易学校（Basel Allgemeine Gewerbeschule）", "第24章 L392"]
+    note: "「贸易学校」而非「美术学院」的名称，说明瑞士把设计当成职业教育。"
+
+  - slug: "musee-industriel-lausanne"
+    type: "institution"
+    title: "洛桑工业艺术博物馆"
+    en: "Musée industriel de Lausanne"
+    sub_type: "museum"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_institution"
+    loc: "第24章 L392"
+    desc: "1862 年建于洛桑的工业艺术博物馆，是瑞士最早的应用艺术机构。它的建立受到森佩尔的理论活动、艺术学院成立与伦敦南肯辛顿博物馆的先例推动。"
+    trans: {name_original: "Musée industriel de Lausanne", name_zh: "洛桑工业艺术博物馆", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1862", "地点": "洛桑", "类型": "工业艺术博物馆", "语区": "法语区"}
+    tags: [ch24, institution, switzerland, museum]
+    rel:
+      - ["institutions/ecole-arts-appliques-geneve.md", "predecessor_of", "1862年洛桑市建造了一座工业艺术博物馆，1869年日内瓦创立了一所应用艺术学校", "第24章 L392"]
+    note: "法语区的博物馆比德语区早 13 年，制度扩散沿语区推进。"
+
+  - slug: "ecole-arts-appliques-geneve"
+    type: "institution"
+    title: "日内瓦应用艺术学校"
+    en: "École des Arts Appliqués, Genève"
+    sub_type: "school"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_institution"
+    loc: "第24章 L392"
+    desc: "1869 年在日内瓦创立的应用艺术学校，继洛桑工业艺术博物馆之后，是瑞士法语区第二所应用艺术机构。它与德语区的苏黎世、巴塞尔机构一起构成全国网络。"
+    trans: {name_original: "École des Arts Appliqués", name_zh: "日内瓦应用艺术学校", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1869", "地点": "日内瓦", "类型": "应用艺术学校", "语区": "法语区"}
+    tags: [ch24, institution, switzerland, school]
+    rel:
+      - ["institutions/musee-industriel-lausanne.md", "successor_of", "1862年洛桑市建造了一座工业艺术博物馆，1869年日内瓦创立了一所应用艺术学校", "第24章 L392"]
+    note: "法语区先博物馆后学校，德语区则博物馆与学校配套设立。"
+
+  - slug: "ecole-arts-appliques-la-chaux-de-fonds"
+    type: "institution"
+    title: "拉绍德封应用艺术学校"
+    en: "École d'Arts Appliqués, La Chaux-de-Fonds"
+    sub_type: "school"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_institution"
+    loc: "第24章 L394"
+    desc: "瑞士制表业中心拉绍德封的应用艺术学校。1903 年查尔斯·拉波拉特尼任校长，主要训练学生设计极具艺术性的表壳；他担心机器取代手工，说服学校资助在德国进行的应用艺术研究项目，1910 年委派勒·柯布西耶负责。"
+    trans: {name_original: "École d'Arts Appliqués de La Chaux-de-Fonds", name_zh: "拉绍德封应用艺术学校", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"地点": "拉绍德封", "校长": "拉波拉特尼 1903—", "主业": "表壳设计", "项目": "1910 德国应用艺术研究（柯布西耶）"}
+    tags: [ch24, institution, switzerland, school]
+    rel:
+      - ["persons/charles-leplattenier.md", "associated_person", "1903年，艺术家兼工匠查尔斯·拉波拉特尼（Charles L'Eplattinier, 1874—1946）成为拉绍德封（La Chaux-de-Fonds）应用艺术学校的校长", "第24章 L394"]
+      - ["publications/etude-mouvement-art-decoratif-allemagne.md", "commissioned_by", "1910年，学校委派勒·柯布西耶负责这个项目", "第24章 L394"]
+    note: "一所钟表业城市的地方学校，间接把「德意志制造联盟」的知识送进法国，是本章最出人意料的传导链。"
+
+  - slug: "la-chaux-de-fonds"
+    type: "place"
+    title: "拉绍德封"
+    en: "La Chaux-de-Fonds"
+    sub_type: "city"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_place"
+    loc: "第24章 L394"
+    desc: "瑞士汝拉山区的制表业中心城市。1903 年起拉波拉特尼在此主持应用艺术学校，训练表壳设计；勒·柯布西耶即其最著名的学生。城市以单一产业支撑一所设计学校，是瑞士设计地理的典型。"
+    trans: {name_original: "La Chaux-de-Fonds", name_zh: "拉绍德封", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"国别": "瑞士", "产业": "制表业", "机构": "应用艺术学校", "名人": "勒·柯布西耶"}
+    tags: [ch24, place, switzerland]
+    rel:
+      - ["institutions/ecole-arts-appliques-la-chaux-de-fonds.md", "location_of", "当时，拉绍德封是瑞士制表业的中心", "第24章 L394"]
+    note: "与荷兰的希尔弗瑟姆（广播城）同类：单一产业城市孕育专门设计教育。"
+
+  - slug: "charles-leplattenier"
+    type: "person"
+    title: "查尔斯·拉波拉特尼"
+    en: "Charles L'Eplattenier"
+    sub_type: "designer"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_person"
+    loc: "第24章 L394"
+    desc: "瑞士艺术家兼工匠（1874—1946），1903 年任拉绍德封应用艺术学校校长，勒·柯布西耶最著名的老师。他主要训练学生设计极具艺术性的表壳，但担心机器取代人工手艺，因此推动学校资助德国应用艺术研究，并成为 1913 年 L'Oeuvre 的创办成员。"
+    trans: {name_original: "Charles L'Eplattenier", name_zh: "查尔斯·拉波拉特尼", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1874—1946", "身份": "艺术家、工匠、校长", "任职": "拉绍德封应用艺术学校 1903", "学生": "勒·柯布西耶", "组织": "L'Oeuvre 创办成员"}
+    tags: [ch24, person, switzerland, education]
+    rel:
+      - ["institutions/ecole-arts-appliques-la-chaux-de-fonds.md", "member_of", "1903年，艺术家兼工匠查尔斯·拉波拉特尼（Charles L'Eplattinier, 1874—1946）成为拉绍德封（La Chaux-de-Fonds）应用艺术学校的校长", "第24章 L394"]
+      - ["persons/le-corbusier.md", "influenced", "他最著名的学生是查尔斯·爱德华·让纳雷（Charles Eduard Jeanneret），也就是知名的勒·柯布西耶（Le Corbusier）", "第24章 L394"]
+      - ["institutions/loeuvre.md", "member_of", "拉波拉特尼（L'Eplattinier）和柯布西耶都是其创办成员", "第24章 L396"]
+    note: "他的矛盾——既做艺术表壳又怕机器——是瑞士应用艺术改革的原动力。"
+
+  - slug: "etude-mouvement-art-decoratif-allemagne"
+    type: "work"
+    title: "德国装饰艺术运动研究"
+    en: "Étude sur le mouvement d'art décoratif en Allemagne"
+    sub_type: "treatise"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_work"
+    loc: "第24章 L394"
+    desc: "勒·柯布西耶 1912 年完成的调查报告，由拉绍德封应用艺术学校资助、1910 年委派他赴德调研。他在德国会见了所有应用艺术改革运动的重要人物，随后热情论述该项目在提升工业产品设计上的潜力。这份报告是把德国制造联盟经验输入法语世界的第一份系统文本。"
+    trans: {name_original: "Étude sur le mouvement d'art décoratif en Allemagne", name_zh: "德国装饰艺术运动研究", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"完成": "1912", "作者": "勒·柯布西耶", "委托": "拉绍德封应用艺术学校 1910", "内容": "德国应用艺术改革与工业设计"}
+    tags: [ch24, work, switzerland, treatise]
+    rel:
+      - ["persons/le-corbusier.md", "created_by", "两年后柯布西耶完成了他的报告《德国装饰艺术运动研究》（Étude sur le movement d'art decorative en Allemagne）", "第24章 L394"]
+      - ["institutions/ecole-arts-appliques-la-chaux-de-fonds.md", "commissioned_by", "学校委派勒·柯布西耶负责这个项目", "第24章 L394"]
+      - ["institutions/deutscher-werkbund.md", "commentator_on", "在德国，他与所有应用艺术改革运动的重要人物进行了会面", "第24章 L394"]
+    note: "瑞士出钱、德国提供经验、法国接收结论——设计知识的跨国循环。"
+
+  - slug: "loeuvre"
+    type: "institution"
+    title: "工作（L'Oeuvre）"
+    en: "L'Oeuvre"
+    sub_type: "association"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_institution"
+    loc: "第24章 L396"
+    desc: "1913 年成立的瑞士法语区组织，名称意为「工作」，受德意志制造联盟机构推动。拉波拉特尼与柯布西耶都是创办成员。它迅速开始出版期刊，并进行出版、演讲与展览活动，是瑞士法语区现代设计最集中的组织载体。"
+    trans: {name_original: "L'Oeuvre", name_zh: "工作", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1913", "语区": "法语区", "创办成员": "拉波拉特尼、柯布西耶", "活动": "期刊、演讲、展览"}
+    tags: [ch24, institution, switzerland, association]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "derived_from", "1913年，瑞士成立了两个受到德意志工业同盟机构推动的组织", "第24章 L396"]
+      - ["persons/charles-leplattenier.md", "associated_person", "拉波拉特尼（L'Eplattinier）和柯布西耶都是其创办成员", "第24章 L396"]
+      - ["institutions/swiss-werkbund.md", "associated_institution", "还有一个是工业同盟的瑞士分部，位于德语区", "第24章 L396"]
+    note: "同一国内按语区裂成两个制造联盟式组织，是瑞士设计的结构性特征。"
+
+  - slug: "swiss-werkbund"
+    type: "institution"
+    title: "瑞士制造联盟"
+    en: "Swiss Werkbund"
+    sub_type: "association"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_institution"
+    loc: "第24章 L396"
+    desc: "1913 年成立的德意志制造联盟瑞士分部，位于瑞士德语区，与法语区的 L'Oeuvre 同年成立。它同样出版期刊、举办演讲与展览；1918 年举办展览会（以住房为主，兼含应用艺术），并参加 1922 年第一次国家应用艺术展览会。"
+    trans: {name_original: "Swiss Werkbund", name_zh: "瑞士制造联盟", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1913", "语区": "德语区", "隶属": "德意志制造联盟分部", "展览": "1918、1922"}
+    tags: [ch24, institution, switzerland, association]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "part_of", "还有一个是工业同盟的瑞士分部，位于德语区", "第24章 L396"]
+      - ["events/swiss-applied-arts-exhibition-1922.md", "associated_event", "之后就是1922年的第一次国家应用艺术展览会，瑞士工业同盟和工作（L'Oeuvre）都参加了此次展览", "第24章 L398"]
+    note: "德语区分部与法语区 L'Oeuvre 并存，是「一国两制」的设计组织格局。"
+
+  - slug: "swiss-national-exhibition-1914"
+    type: "event"
+    title: "1914 年瑞士国家展览会"
+    en: "Swiss National Exhibition 1914"
+    sub_type: "exhibition"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_event"
+    loc: "第24章 L398"
+    desc: "1914 年在伯尔尼举办的瑞士国家展览会。它提供了一份关于瑞士工业的基本认知，展馆包罗机械、农业、装饰艺术与平面艺术；其特色是一个带教堂、示范农场和工业展示的「瑞士村」，表明组织者把传统当作民族认同的重要部分。"
+    trans: {name_original: "Swiss National Exhibition", name_zh: "1914 年瑞士国家展览会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"时间": "1914", "地点": "伯尔尼", "范围": "机械、农业、装饰艺术、平面艺术", "特色": "瑞士村"}
+    tags: [ch24, event, switzerland, exhibition]
+    rel:
+      - ["works/swiss-village.md", "exemplified_by", "然而这次展览会的特色是一个带有教堂、示范农场和工业展示的瑞士村", "第24章 L398"]
+      - ["events/landi-1939.md", "predecessor_of", "1939年，瑞士政府举办了自1914年以来的第一次全国展览", "第24章 L414"]
+    note: "1914 与 1939 两次国家展都把「村庄」放在中心，瑞士的民族叙事靠乡村而非工业。"
+
+  - slug: "swiss-village"
+    type: "work"
+    title: "瑞士村（Dörfli）"
+    en: "Swiss Village / Dörfli"
+    sub_type: "exhibition_building"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_work"
+    loc: "第24章 L398"
+    desc: "瑞士国家展览会中的传统村落展区，1914 年伯尔尼版带教堂、示范农场与工业展示，1939 年苏黎世版仍以它为主要看点。它把「传统村落」制度化为国家展的固定节目，是瑞士设计史中反复出现的保守装置。"
+    trans: {name_original: "Dörfli", name_zh: "瑞士村", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"出现": "1914、1939 国家展", "内容": "教堂、示范农场、工业展示", "功能": "民族认同展示"}
+    tags: [ch24, work, switzerland, exhibition]
+    rel:
+      - ["events/swiss-national-exhibition-1914.md", "part_of", "然而这次展览会的特色是一个带有教堂、示范农场和工业展示的瑞士村", "第24章 L398"]
+      - ["events/landi-1939.md", "part_of", "与1914年那场展览会一样，传统村落（又被称作“Dörfli”）是其主要的看点", "第24章 L421"]
+    note: "与比利时的「古老的布鲁塞尔」同型：历史复原作为国家展品。"
+
+  - slug: "swiss-applied-arts-exhibition-1922"
+    type: "event"
+    title: "第一次国家应用艺术展览会"
+    en: "First National Exhibition of Applied Arts"
+    sub_type: "exhibition"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_event"
+    loc: "第24章 L398"
+    desc: "1922 年举办的瑞士第一次国家应用艺术展览会，瑞士制造联盟与 L'Oeuvre 都参加。它是 1918 年制造联盟展览之后，德语区与法语区组织第一次在同一国家展上并列出现。"
+    trans: {name_original: "Erste Schweizerische Ausstellung für angewandte Kunst", name_zh: "第一次国家应用艺术展览会", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"时间": "1922", "参展": "瑞士制造联盟、L'Oeuvre", "性质": "国家级应用艺术展"}
+    tags: [ch24, event, switzerland, exhibition]
+    rel:
+      - ["institutions/swiss-werkbund.md", "associated_event", "之后就是1922年的第一次国家应用艺术展览会，瑞士工业同盟和工作（L'Oeuvre）都参加了此次展览", "第24章 L398"]
+      - ["institutions/loeuvre.md", "associated_event", "瑞士工业同盟和工作（L'Oeuvre）都参加了此次展览", "第24章 L398"]
+    note: "1922 年的联合参展是两语区组织少有的合作时刻。"
+
+  - slug: "sigfried-giedion"
+    type: "person"
+    title: "西格弗里德·吉迪翁"
+    en: "Sigfried Giedion"
+    sub_type: "historian"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_person"
+    loc: "第24章 L400"
+    desc: "瑞士机械工程师出身的建筑与设计史家（1888—1968），在德国随沃尔夫林学习艺术史，活跃于德国现代运动，任国际现代建筑协会（CIAM）秘书长。他是瑞士现代家居产品实际生产的主要推动者：1928 年参与创立 CIAM，1931 年开办「住宅需求」公司，并向阿尔托、布鲁尔等国外设计师委托项目。"
+    trans: {name_original: "Sigfried Giedion", name_zh: "西格弗里德·吉迪翁", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1968", "身份": "工程师、建筑史家", "职务": "CIAM 秘书长", "企业": "wohnbedarf 1931", "师承": "沃尔夫林"}
+    tags: [ch24, person, switzerland, modernism]
+    rel:
+      - ["institutions/ciam.md", "member_of", "并成为新的国际现代建筑协会（CIAM）的秘书长", "第24章 L400"]
+      - ["institutions/wohnbedarf.md", "creator_of", "吉迪翁开了一家名为“住宅需求”（wohnbedarf）的公司", "第24章 L402"]
+      - ["works/built-in-flashlight-lamp.md", "creator_of", "这款灯由吉迪翁和来自包豪斯的亨·布雷登迪克（Hin Bredendieck, 1904—1995）设计", "第24章 L402"]
+      - ["persons/werner-moser.md", "associated_person", "在两个伙伴——建筑师维尔纳·莫泽（Werner Moser, 1896—1970）和实业家鲁道夫·格雷伯（Rudolf Graber，生卒不详）的帮助下", "第24章 L402"]
+    note: "他同时是史家、组织者与商人，这种三重身份在 1920 年代末的欧洲很典型。"
+
+  - slug: "wohnbedarf"
+    type: "institution"
+    title: "住宅需求"
+    en: "wohnbedarf"
+    sub_type: "company"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_institution"
+    loc: "第24章 L402"
+    desc: "1931 年由吉迪翁与维尔纳·莫泽、鲁道夫·格雷伯合办的公司，在苏黎世与巴塞尔设零售店，出售现代家居产品。当时瑞士家具市场仍被历史风格主导，公司主要供应商是钢管家具厂「十二月工厂」与木制家具厂「豪尔根-格拉鲁斯」，产品由瑞士建筑师设计，也向阿尔托、布鲁尔等国外设计师委托。"
+    trans: {name_original: "wohnbedarf", name_zh: "住宅需求", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1931", "创办": "吉迪翁、莫泽、格雷伯", "门店": "苏黎世、巴塞尔", "供应商": "Embru-Werke、Horgen-Glarus", "特色产品": "内置闪光灯落地灯"}
+    tags: [ch24, institution, switzerland, retail]
+    rel:
+      - ["persons/siegfried-giedion.md", "created_by", "吉迪翁开了一家名为“住宅需求”（wohnbedarf）的公司", "第24章 L402"]
+      - ["institutions/embru-werke.md", "associated_institution", "公司主要的供应商是生产大量钢管家具的“十二月工厂”（Embru-Werke）", "第24章 L402"]
+      - ["institutions/horgen-glarus.md", "associated_institution", "和欧洲最古老的家具公司之一的“豪尔根-格拉鲁斯”（Horgen-Glarus），它主要供应木质桌椅", "第24章 L402"]
+      - ["persons/alvar-aalto.md", "associated_person", "比如芬兰的阿尔瓦·阿尔托（Alvar Aalto）和德国的马谢·布鲁尔", "第24章 L402"]
+    note: "瑞士没有大众家居运动，却有一家把现代家具商品化的公司——制度替代了运动。"
+
+  - slug: "werner-moser"
+    type: "person"
+    title: "维尔纳·莫泽"
+    en: "Werner Moser"
+    sub_type: "architect"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_person"
+    loc: "第24章 L402"
+    desc: "瑞士建筑师（1896—1970），「住宅需求」的三位创办者之一与主要设计师。他设计了一款钢管折叠桌，由「十二月工厂」制造，也可搭配实心材料或玻璃圆板出售。"
+    trans: {name_original: "Werner Moser", name_zh: "维尔纳·莫泽", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1970", "身份": "建筑师", "企业": "wohnbedarf 创办者", "代表作": "钢管折叠桌"}
+    tags: [ch24, person, switzerland, furniture]
+    rel:
+      - ["institutions/wohnbedarf.md", "member_of", "在两个伙伴——建筑师维尔纳·莫泽（Werner Moser, 1896—1970）和实业家鲁道夫·格雷伯（Rudolf Graber，生卒不详）的帮助下", "第24章 L402"]
+      - ["works/moser-folding-table.md", "creator_of", "莫泽设计了一款钢管折叠桌，由“十二月工厂”负责制造", "第24章 L402"]
+    note: "钢管折叠桌是瑞士版「标准件家具」，但未形成大规模市场。"
+
+  - slug: "rudolf-graber"
+    type: "person"
+    title: "鲁道夫·格雷伯"
+    en: "Rudolf Graber"
+    sub_type: "industrialist"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_person"
+    loc: "第24章 L402"
+    desc: "瑞士实业家（生卒不详），「住宅需求」公司三位创办者之一。他的在场说明这家公司不是纯建筑师合作社，而有产业资本参与零售与生产组织。"
+    trans: {name_original: "Rudolf Graber", name_zh: "鲁道夫·格雷伯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "身份": "实业家", "企业": "wohnbedarf 创办者"}
+    tags: [ch24, person, switzerland, business]
+    rel:
+      - ["institutions/wohnbedarf.md", "member_of", "实业家鲁道夫·格雷伯（Rudolf Graber，生卒不详）的帮助下，吉迪翁开了一家名为“住宅需求”（wohnbedarf）的公司", "第24章 L402"]
+    note: "现代设计的推广常需一位不问美学的合伙人。"
+
+  - slug: "moser-folding-table"
+    type: "work"
+    title: "钢管折叠桌"
+    en: "Moser Folding Table"
+    sub_type: "furniture"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_work"
+    loc: "第24章 L402"
+    desc: "维尔纳·莫泽为「住宅需求」设计的钢管折叠桌，由「十二月工厂」制造，可搭配实心材料或玻璃制成的圆板出售。它是瑞士现代家具少见的、进入零售目录的标准件产品。"
+    trans: {name_original: "Moser Folding Table", name_zh: "钢管折叠桌", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "维尔纳·莫泽", "材料": "钢管", "制造": "Embru-Werke", "销售": "wohnbedarf"}
+    tags: [ch24, work, switzerland, furniture]
+    rel:
+      - ["persons/werner-moser.md", "created_by", "莫泽设计了一款钢管折叠桌，由“十二月工厂”负责制造", "第24章 L402"]
+      - ["institutions/embru-werke.md", "created_by", "莫泽设计了一款钢管折叠桌，由“十二月工厂”负责制造", "第24章 L402"]
+    note: "与荷兰 Giso 灯、德国法兰克福厨房同类：现代主义的「可复制物件」。"
+
+  - slug: "embru-werke"
+    type: "institution"
+    title: "十二月工厂"
+    en: "Embru-Werke"
+    sub_type: "furniture_manufacturer"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_institution"
+    loc: "第24章 L402"
+    desc: "瑞士钢管家具制造厂，是「住宅需求」公司的主要供应商，生产大量钢管家具，包括莫泽设计的折叠桌。它属于 1930 年代少数愿意按现代设计批量生产的瑞士工厂。"
+    trans: {name_original: "Embru-Werke", name_zh: "十二月工厂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"行业": "钢管家具", "角色": "wohnbedarf 主要供应商", "产品": "折叠桌等"}
+    tags: [ch24, institution, switzerland, furniture]
+    rel:
+      - ["institutions/wohnbedarf.md", "associated_institution", "公司主要的供应商是生产大量钢管家具的“十二月工厂”（Embru-Werke）", "第24章 L402"]
+    note: "钢管家具在瑞士靠一家工厂支撑，规模远小于德国的 Thonet。"
+
+  - slug: "horgen-glarus"
+    type: "institution"
+    title: "豪尔根-格拉鲁斯"
+    en: "Horgen-Glarus"
+    sub_type: "furniture_manufacturer"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_institution"
+    loc: "第24章 L402"
+    desc: "欧洲最古老的家具公司之一，主要供应木质桌椅，是「住宅需求」的第二家主要供应商。它的存在说明瑞士现代家具的供应链一半仍是传统木工厂。"
+    trans: {name_original: "Horgen-Glarus", name_zh: "豪尔根-格拉鲁斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"行业": "木质家具", "特点": "欧洲最古老家具公司之一", "角色": "wohnbedarf 供应商"}
+    tags: [ch24, institution, switzerland, furniture]
+    rel:
+      - ["institutions/wohnbedarf.md", "associated_institution", "和欧洲最古老的家具公司之一的“豪尔根-格拉鲁斯”（Horgen-Glarus），它主要供应木质桌椅", "第24章 L402"]
+    note: "「最古老的公司」供应「最新的风格」，瑞士现代设计的保守底色。"
+
+  - slug: "max-ernst-haefeli"
+    type: "person"
+    title: "麦克斯·恩斯特·艾弗里"
+    en: "Max Ernst Haefeli"
+    sub_type: "architect"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_person"
+    loc: "第24章 L402"
+    desc: "瑞士建筑师（1901—1976），为「十二月工厂」与「豪尔根-格拉鲁斯」设计家具，是「住宅需求」产品的主要瑞士设计者之一。后来成为苏黎世现代建筑的重要人物。"
+    trans: {name_original: "Max Ernst Haefeli", name_zh: "麦克斯·恩斯特·艾弗里", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1976", "身份": "建筑师", "客户": "Embru-Werke、Horgen-Glarus"}
+    tags: [ch24, person, switzerland, furniture]
+    rel:
+      - ["institutions/embru-werke.md", "associated_person", "比如麦克斯·恩斯特·艾弗里（Max Ernst Haefeli, 1901—1976）以及“住宅需求”的创立者之一维尔纳·莫泽", "第24章 L402"]
+      - ["institutions/wohnbedarf.md", "associated_person", "这两家公司制造的家具大部分由瑞士的建筑师设计", "第24章 L402"]
+    note: "瑞士现代家具的设计者几乎都是建筑师，没有独立家具设计师职业。"
+
+  - slug: "built-in-flashlight-lamp"
+    type: "work"
+    title: "「内置闪光灯」落地灯"
+    en: "Built-in Flashlight Lamp"
+    sub_type: "product"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_work"
+    loc: "第24章 L402"
+    desc: "「住宅需求」最具特色的产品：一种便宜的、可发出间接灯光的落地灯，由吉迪翁与来自包豪斯的亨·布雷登迪克设计，图尔吉的灯饰制造商 BAG 生产。它是瑞士少数真正投产并商品化的现代灯具。"
+    trans: {name_original: "Built-in Flashlight Lamp", name_zh: "「内置闪光灯」落地灯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "吉迪翁、布雷登迪克", "制造": "BAG（图尔吉）", "特点": "间接照明、低价", "销售": "wohnbedarf"}
+    tags: [ch24, work, switzerland, lighting]
+    rel:
+      - ["persons/siegfried-giedion.md", "created_by", "这款灯由吉迪翁和来自包豪斯的亨·布雷登迪克（Hin Bredendieck, 1904—1995）设计", "第24章 L402"]
+      - ["persons/hin-bredendieck.md", "created_by", "这款灯由吉迪翁和来自包豪斯的亨·布雷登迪克（Hin Bredendieck, 1904—1995）设计", "第24章 L402"]
+      - ["institutions/bag-turgi.md", "created_by", "并由位于图尔吉（Turgi）的灯饰制造商BAG进行生产", "第24章 L402"]
+    note: "与荷兰 Giso 灯构成一对：两国都用「一盏灯」证明现代主义可以便宜。"
+
+  - slug: "bag-turgi"
+    type: "institution"
+    title: "BAG 灯饰制造厂"
+    en: "BAG, Turgi"
+    sub_type: "manufacturer"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "context_institution"
+    loc: "第24章 L402"
+    desc: "位于图尔吉（Turgi）的瑞士灯饰制造商，生产吉迪翁与布雷登迪克设计的「内置闪光灯」落地灯。它代表瑞士中小型精密制造企业介入现代设计的路径。"
+    trans: {name_original: "BAG", name_zh: "BAG 灯饰制造厂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "图尔吉", "行业": "灯具制造", "产品": "内置闪光灯落地灯"}
+    tags: [ch24, institution, switzerland, lighting]
+    rel:
+      - ["works/built-in-flashlight-lamp.md", "created_by", "并由位于图尔吉（Turgi）的灯饰制造商BAG进行生产", "第24章 L402"]
+    note: "小厂接单生产现代灯具，是瑞士工业结构的常态。"
+
+  - slug: "e-paillard"
+    type: "institution"
+    title: "派拉德公司"
+    en: "E. Paillard & Cie"
+    sub_type: "manufacturer"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_institution"
+    loc: "第24章 L408"
+    desc: "瑞士公司，自 1898 年起制造唱机。1925 年生产了一种与众不同的精密设备——微型扩音器（微型唱机），金属装置内安装听筒与扬声器，由匈牙利两兄弟尼古拉斯与艾铁恩·沃达斯设计。公司也创造了一系列唱机原型，其中一些以不同品牌销往国外。"
+    trans: {name_original: "E. Paillard & Cie", name_zh: "派拉德公司", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"起源": "1898 年起制造唱机", "产品": "微型扩音器 1925", "设计": "沃达斯兄弟", "出口": "以不同品牌销往国外"}
+    tags: [ch24, institution, switzerland, manufacturing]
+    rel:
+      - ["works/paillard-microphone.md", "created_by", "1925年，自1898年起制造唱机的一家名为“派拉德”的公司（E. Paillard & Cie）生产了一种与众不同的精密设备——微型扩音器", "第24章 L408"]
+    note: "「同一个产品换品牌出口」是瑞士精密工业的常规做法。"
+
+  - slug: "paillard-microphone"
+    type: "work"
+    title: "微型扩音器"
+    en: "Paillard Microphone"
+    sub_type: "product"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_work"
+    loc: "第24章 L408"
+    desc: "派拉德公司 1925 年生产的微型精密设备（微型唱机），金属装置内安装听筒与扬声器，由匈牙利兄弟尼古拉斯与艾铁恩·沃达斯设计。它是瑞士「把大机器缩成小物件」能力的样本。"
+    trans: {name_original: "Paillard Microphone", name_zh: "微型扩音器", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年代": "1925", "制造": "E. Paillard", "设计": "沃达斯兄弟", "特点": "听筒与扬声器内置"}
+    tags: [ch24, work, switzerland, product]
+    rel:
+      - ["institutions/e-paillard.md", "created_by", "生产了一种与众不同的精密设备——微型扩音器", "第24章 L408"]
+      - ["persons/vadasz-brothers.md", "created_by", "这种微型唱机由匈牙利的两兄弟尼古拉斯（Nicolas，生卒不详）和艾铁恩·沃达斯（Etienne Vadasz，生卒不详）设计", "第24章 L408"]
+    note: "与 Compass Camera 并列：瑞士的小型化能力是其设计优势。"
+
+  - slug: "vadasz-brothers"
+    type: "person"
+    title: "沃达斯兄弟"
+    en: "Nicolas & Etienne Vadasz"
+    sub_type: "engineer"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_person"
+    loc: "第24章 L408"
+    desc: "匈牙利工程师兄弟（尼古拉斯与艾铁恩，生卒均不详），设计了派拉德公司 1925 年的微型扩音器/微型唱机。他们是瑞士精密工业依赖外国工程师的例证之一。"
+    trans: {name_original: "Nicolas & Etienne Vadasz", name_zh: "沃达斯兄弟", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"国别": "匈牙利", "身份": "工程师", "作品": "派拉德微型扩音器"}
+    tags: [ch24, person, switzerland, engineering]
+    rel:
+      - ["works/paillard-microphone.md", "creator_of", "这种微型唱机由匈牙利的两兄弟尼古拉斯（Nicolas，生卒不详）和艾铁恩·沃达斯（Etienne Vadasz，生卒不详）设计", "第24章 L408"]
+    note: "与保罗·亚雷一样：中东欧工程师是瑞士技术设计的外部智力来源。"
+
+  - slug: "compass-camera"
+    type: "work"
+    title: "指南针相机"
+    en: "Compass Camera"
+    sub_type: "product"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_work"
+    loc: "第24章 L410"
+    desc: "日内瓦积家公司 1937 年生产的微型相机，平整而不笨重，可以轻松装进口袋（图 24.17）。它是瑞士精密仪器设计的代表：把复杂机构压进极小的体积，外观完全服从携带。"
+    trans: {name_original: "Compass Camera", name_zh: "指南针相机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年代": "1937", "制造": "积家", "地点": "日内瓦", "特点": "平整、可装入口袋", "图版": "图 24.17"}
+    tags: [ch24, work, switzerland, product]
+    rel:
+      - ["institutions/jaeger-le-coultre.md", "created_by", "是由日内瓦的一家公司“积家”（Jaeger Le Coultre）于1937年生产的指南针相机（Compass Camera）", "第24章 L410"]
+    note: "「精密」在瑞士是一种设计语言，不只是工艺水平。"
+
+  - slug: "jaeger-le-coultre"
+    type: "institution"
+    title: "积家公司"
+    en: "Jaeger-LeCoultre"
+    sub_type: "manufacturer"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_institution"
+    loc: "第24章 L410"
+    desc: "日内瓦的瑞士钟表与精密仪器公司，1937 年生产指南针相机（Compass Camera）。它代表瑞士最强的工业门类——手表与精密仪器——向小型相机延伸的产品策略。"
+    trans: {name_original: "Jaeger-LeCoultre", name_zh: "积家公司", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"地点": "日内瓦", "行业": "钟表、精密仪器", "产品": "指南针相机 1937"}
+    tags: [ch24, institution, switzerland, manufacturing]
+    rel:
+      - ["works/compass-camera.md", "created_by", "是由日内瓦的一家公司“积家”（Jaeger Le Coultre）于1937年生产的指南针相机", "第24章 L410"]
+    note: "钟表技术溢出到相机，是瑞士设计最独特的一条产业路径。"
+
+  - slug: "autophon"
+    type: "institution"
+    title: "奥托弗恩公司"
+    en: "Autophon"
+    sub_type: "manufacturer"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_institution"
+    loc: "第24章 L410"
+    desc: "瑞士收音机制造商，1932 年开始生产。其 305S 系列原型几乎完全复制 1928 年沃尔特·凯斯廷设计的德国收音机——这是瑞士设计「跟随而非首创」的一个直接证据。"
+    trans: {name_original: "Autophon", name_zh: "奥托弗恩公司", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"行业": "收音机", "起始": "1932", "产品": "305S 系列"}
+    tags: [ch24, institution, switzerland, manufacturing]
+    rel:
+      - ["works/autophon-305s.md", "created_by", "瑞士的收音机则是由奥托弗恩（Autophon）公司制造的", "第24章 L410"]
+      - ["persons/walter-kesting.md", "associated_person", "几乎完全复制1928年由沃尔特·凯斯廷（Walter Kesting）设计的德国收音机", "第24章 L410"]
+    note: "复制而非授权，说明 1930 年代欧洲外观设计几乎没有知识产权壁垒。"
+
+  - slug: "autophon-305s"
+    type: "work"
+    title: "奥托弗恩 305S 收音机"
+    en: "Autophon 305S"
+    sub_type: "product"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_work"
+    loc: "第24章 L410"
+    desc: "奥托弗恩公司 1930 年代的收音机原型，几乎完全复制沃尔特·凯斯廷 1928 年设计的德国机型。它被本章用来证明瑞士在消费电子外观上依赖德国原型。"
+    trans: {name_original: "Autophon 305S", name_zh: "奥托弗恩 305S 收音机", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年代": "1930 年代", "制造": "Autophon", "原型": "凯斯廷 1928 德国机型"}
+    tags: [ch24, work, switzerland, product]
+    rel:
+      - ["institutions/autophon.md", "created_by", "瑞士的收音机则是由奥托弗恩（Autophon）公司制造的", "第24章 L410"]
+      - ["persons/walter-kesting.md", "derived_from", "几乎完全复制1928年由沃尔特·凯斯廷（Walter Kesting）设计的德国收音机", "第24章 L410"]
+    note: "与荷兰飞利浦自建实验室形成对照：瑞士小厂走仿制路线。"
+
+  - slug: "walter-kesting"
+    type: "person"
+    title: "沃尔特·凯斯廷"
+    en: "Walter Kesting"
+    sub_type: "designer"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "context_person"
+    loc: "第24章 L410"
+    desc: "德国收音机设计师，1928 年设计的一款机型被瑞士奥托弗恩公司 305S 系列几乎完全复制。他在本章只作为「被复制的原型作者」出现，说明德国在消费电子外观上的领先。"
+    trans: {name_original: "Walter Kesting", name_zh: "沃尔特·凯斯廷", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"国别": "德国", "身份": "收音机设计师", "年代": "1928"}
+    tags: [ch24, person, switzerland, product_design]
+    rel:
+      - ["works/autophon-305s.md", "creator_of", "几乎完全复制1928年由沃尔特·凯斯廷（Walter Kesting）设计的德国收音机", "第24章 L410"]
+    note: "德国原型、瑞士复制——1930 年代欧洲设计流向的一个小证据。"
+
+  - slug: "sbb"
+    type: "institution"
+    title: "瑞士联邦铁路公司"
+    en: "Swiss Federal Railways"
+    sub_type: "company"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_institution"
+    loc: "第24章 L412"
+    desc: "瑞士国营铁路机构。1930 年代它选择流线型作为数款新火车的首选风格，第一列是 1935 年投入运行的「红箭」有轨电车。铁路是瑞士少数系统性采用现代造型的公共机构。"
+    trans: {name_original: "Schweizerische Bundesbahnen", name_zh: "瑞士联邦铁路公司", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"类型": "国营铁路", "选型": "流线型", "代表": "红箭 1935"}
+    tags: [ch24, institution, switzerland, transport]
+    rel:
+      - ["works/red-arrow.md", "commissioned_by", "20世纪30年代，瑞士联邦铁路公司（SBB）仍选择流线型作为数列新火车的首选风格", "第24章 L412"]
+      - ["persons/paul-jaray.md", "associated_person", "很可能借鉴了匈牙利工程师保罗·亚雷（Paul Jaray, 1899—1974）早前在瑞士做顾问工作时开发的原型流线型汽车车体", "第24章 L412"]
+    note: "与比利时国铁、荷兰 PTT 并列：欧洲现代设计最稳定的客户是国家机构。"
+
+  - slug: "red-arrow"
+    type: "work"
+    title: "红箭"
+    en: "Red Arrow"
+    sub_type: "vehicle"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_work"
+    loc: "第24章 L412"
+    desc: "瑞士联邦铁路 1935 年投入运行的有轨电车，第一列采用流线型的新车。车体有改良的流线型外观，很可能借鉴保罗·亚雷早前在瑞士开发的原型流线型汽车车体。它不拖动其他车辆，功能更像铁路上的公交车，大玻璃窗为进山滑雪的乘客提供视野。"
+    trans: {name_original: "Red Arrow", name_zh: "红箭", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"投入": "1935", "运营": "SBB", "造型": "流线型", "来源": "亚雷原型车体", "功能": "铁路公交/观光"}
+    tags: [ch24, work, switzerland, transport]
+    rel:
+      - ["institutions/sbb.md", "operated_by", "其中第一列就是“红箭”（Red Arrow）火车，它是一辆1935年开始投入运行的有轨电车", "第24章 L412"]
+      - ["persons/paul-jaray.md", "derived_from", "很可能借鉴了匈牙利工程师保罗·亚雷（Paul Jaray, 1899—1974）早前在瑞士做顾问工作时开发的原型流线型汽车车体", "第24章 L412"]
+    note: "流线型从汽车移到铁路，是 1930 年代「速度美学」的典型跨媒介传播。"
+
+  - slug: "paul-jaray"
+    type: "person"
+    title: "保罗·亚雷"
+    en: "Paul Jaray"
+    sub_type: "engineer"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_person"
+    loc: "第24章 L412"
+    desc: "匈牙利工程师（1899—1974），流线型车体的早期开发者，曾在瑞士做顾问工作并开发原型流线型汽车车体。瑞士「红箭」电车的造型很可能借鉴了他。他是 1930 年代流线型风格的技术源头之一。"
+    trans: {name_original: "Paul Jaray", name_zh: "保罗·亚雷", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1974", "国别": "匈牙利", "领域": "流线型车体", "影响": "SBB 红箭"}
+    tags: [ch24, person, switzerland, engineering]
+    rel:
+      - ["works/red-arrow.md", "creator_of", "很可能借鉴了匈牙利工程师保罗·亚雷（Paul Jaray, 1899—1974）早前在瑞士做顾问工作时开发的原型流线型汽车车体", "第24章 L412"]
+    note: "流线型不是造型风格，而是一套空气动力学专利与工程咨询业务。"
+
+  - slug: "landi-1939"
+    type: "event"
+    title: "1939 年瑞士国家展览会"
+    en: "Schweizerische Landesausstellung (Landi)"
+    sub_type: "exhibition"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_event"
+    loc: "第24章 L421"
+    desc: "1939 年瑞士政府在苏黎世河岸举办的全国展览（Landi），是 1914 年以来的第一次。最初为庆祝工业成就，后因纳粹在东欧进击与意大利法西斯逼近而改为「精神抵御」主题，目标是提高民族凝聚力。它同时容纳传统村落「Dörfli」与现代的兰迪椅，约 80 名设计师参与海报、展品与宣传册。"
+    trans: {name_original: "Schweizerische Landesausstellung", name_zh: "瑞士国家展览会", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"时间": "1939", "地点": "苏黎世", "主题": "精神抵御", "规模": "约 80 名设计师", "标志物": "兰迪椅"}
+    tags: [ch24, event, switzerland, exhibition]
+    rel:
+      - ["works/landi-chair.md", "exemplified_by", "组织者委托设计了大量的建筑物和一款户外家具——由汉斯·科雷（Hans Coray, 1906—1991）设计的“兰迪”（Landi）椅", "第24章 L421"]
+      - ["persons/pierre-gauchat.md", "associated_person", "这在皮埃尔·戈沙（Pierre Gauchat, 1902—1956）设计的由三个部分组成的海报上可以体现出来", "第24章 L419"]
+      - ["works/swiss-village.md", "includes_unit", "与1914年那场展览会一样，传统村落（又被称作“Dörfli”）是其主要的看点", "第24章 L421"]
+      - ["persons/hans-erni.md", "associated_person", "展览会栩栩如生的立体布景是由画家兼海报设计师汉斯·艾尔尼（Hans Erni，1909—？）设计的一幅巨大壁画", "第24章 L423"]
+    note: "1939 年的瑞士把「传统」与「现代」并置成国防叙事，兰迪椅因此成为国家符号。"
+
+  - slug: "pierre-gauchat"
+    type: "person"
+    title: "皮埃尔·戈沙"
+    en: "Pierre Gauchat"
+    sub_type: "graphic_designer"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_person"
+    loc: "第24章 L419"
+    desc: "瑞士平面设计师（1902—1956），为 1939 年瑞士国家展览会设计了三部分组成的海报：四个身着传统衣裙、面带微笑的女性，代表瑞士不同语种的群体（彩图 23）。这张海报把多语国家的统一表达为女性形象的并列。"
+    trans: {name_original: "Pierre Gauchat", name_zh: "皮埃尔·戈沙", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1956", "身份": "平面设计师", "作品": "兰迪展三连海报", "图版": "彩图 23"}
+    tags: [ch24, person, switzerland, graphic_design]
+    rel:
+      - ["events/landi-1939.md", "associated_event", "这在皮埃尔·戈沙（Pierre Gauchat, 1902—1956）设计的由三个部分组成的海报上可以体现出来", "第24章 L419"]
+      - ["works/gauchat-landi-poster.md", "creator_of", "海报上描绘了四个身着传统衣裙、面带微笑的女性，展现了瑞士不同语种的群体（彩图23）", "第24章 L419"]
+    note: "瑞士国家形象的标准配方：传统服饰 + 多语并列 + 微笑。"
+
+  - slug: "gauchat-landi-poster"
+    type: "work"
+    title: "兰迪展三连海报"
+    en: "Landi Poster"
+    sub_type: "poster"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_work"
+    loc: "第24章 L419"
+    desc: "皮埃尔·戈沙为 1939 年瑞士国家展览会设计的三部分海报，画面是四位身着传统衣裙、面带微笑的女性，代表瑞士不同语种的群体（彩图 23）。它以最简化的方式把「多语共和」转成可印刷的图像。"
+    trans: {name_original: "Landi Poster", name_zh: "兰迪展三连海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "皮埃尔·戈沙", "年代": "1939", "结构": "三联", "图版": "彩图 23"}
+    tags: [ch24, work, switzerland, poster]
+    rel:
+      - ["persons/pierre-gauchat.md", "created_by", "海报上描绘了四个身着传统衣裙、面带微笑的女性，展现了瑞士不同语种的群体（彩图23）", "第24章 L419"]
+      - ["events/landi-1939.md", "part_of", "这在皮埃尔·戈沙（Pierre Gauchat, 1902—1956）设计的由三个部分组成的海报上可以体现出来", "第24章 L419"]
+    note: "与 ch23 英国「帝国」海报对照：一个讲语种，一个讲领土。"
+
+  - slug: "hans-coray"
+    type: "person"
+    title: "汉斯·科雷"
+    en: "Hans Coray"
+    sub_type: "designer"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_person"
+    loc: "第24章 L421"
+    desc: "瑞士设计师（1906—1991），1938 年为 1939 年瑞士国家展览会设计「兰迪」椅。椅子可折叠堆放，弯曲的铝制框架，椅背与椅面的小孔既是减重也是装饰，成为展览会的标志性印记。它是瑞士对现代家具史最重要的单件贡献。"
+    trans: {name_original: "Hans Coray", name_zh: "汉斯·科雷", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1906—1991", "身份": "设计师", "代表作": "兰迪椅 1938", "材料": "弯曲铝板"}
+    tags: [ch24, person, switzerland, furniture]
+    rel:
+      - ["works/landi-chair.md", "creator_of", "由汉斯·科雷（Hans Coray, 1906—1991）设计的“兰迪”（Landi）椅", "第24章 L421"]
+      - ["events/landi-1939.md", "associated_event", "这款椅子成为此次展览会标志性的印记", "第24章 L421"]
+    note: "一把户外椅成了国家展的图腾，是设计史上少见的「公共家具」案例。"
+
+  - slug: "landi-chair"
+    type: "work"
+    title: "兰迪椅"
+    en: "Landi Chair"
+    sub_type: "furniture"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "key_work"
+    loc: "第24章 L421"
+    desc: "汉斯·科雷 1938 年为 1939 年瑞士国家展览会设计的户外椅（图 24.18）。可折叠堆放，弯曲的铝制框架，椅背与椅面的小孔既起装饰作用也减轻重量。它是此次展览会的标志性物件，也是瑞士铝加工工业与设计结合的产物。"
+    trans: {name_original: "Landi Chair", name_zh: "兰迪椅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "汉斯·科雷", "年代": "1938", "材料": "弯曲铝板", "特点": "可堆叠、打孔减重", "图版": "图 24.18"}
+    tags: [ch24, work, switzerland, furniture]
+    rel:
+      - ["persons/hans-coray.md", "created_by", "由汉斯·科雷（Hans Coray, 1906—1991）设计的“兰迪”（Landi）椅", "第24章 L421"]
+      - ["events/landi-1939.md", "part_of", "这款椅子可以折叠堆放，具有弯曲的铝制框架，椅背和椅面上的小孔可以起到装饰作用（图24.18）", "第24章 L421"]
+    note: "与荷兰的钢管椅、德国的悬臂椅并列，兰迪椅的独特处是「为展览会量产」而非为家庭。"
+
+  - slug: "hans-erni"
+    type: "person"
+    title: "汉斯·艾尔尼"
+    en: "Hans Erni"
+    sub_type: "painter"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_person"
+    loc: "第24章 L423"
+    desc: "瑞士画家与海报设计师（1909—？），为 1939 年瑞士国家展览会设计了栩栩如生的立体布景：一幅比足球场还长的巨大壁画，画在一家知名酒店的墙壁上，从田园乡村活动到水电站，全方位传达瑞士生活，并对活跃的公民作乐观化表现。"
+    trans: {name_original: "Hans Erni", name_zh: "汉斯·艾尔尼", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1909—？", "身份": "画家、海报设计师", "作品": "兰迪展巨幅壁画", "题材": "乡村到水电站"}
+    tags: [ch24, person, switzerland, mural]
+    rel:
+      - ["works/landi-mural.md", "creator_of", "展览会栩栩如生的立体布景是由画家兼海报设计师汉斯·艾尔尼（Hans Erni，1909—？）设计的一幅巨大壁画", "第24章 L423"]
+      - ["events/landi-1939.md", "associated_event", "这幅壁画比足球场还要长，画在一家知名酒店的墙壁上", "第24章 L423"]
+    note: "巨幅壁画是 1930 年代国家展的通用手段，意大利与德国用法相同，目的相反。"
+
+  - slug: "landi-mural"
+    type: "work"
+    title: "兰迪展巨幅壁画"
+    en: "Landi Mural"
+    sub_type: "painting"
+    sec: "ch24.S12"
+    topic: "ch24-s12-swiss-institutions"
+    role: "supporting_work"
+    loc: "第24章 L423"
+    desc: "汉斯·艾尔尼为 1939 年瑞士国家展览会设计的巨幅壁画，比足球场还长，画在一家知名酒店的墙上。内容从田园乡村活动到水电站，全方位传达瑞士生活的各个方面，以乐观化的公民形象支撑国家抵御战争阴云。"
+    trans: {name_original: "Landi Mural", name_zh: "兰迪展巨幅壁画", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "汉斯·艾尔尼", "年代": "1939", "尺寸": "长于足球场", "内容": "乡村活动至水电站"}
+    tags: [ch24, work, switzerland, mural]
+    rel:
+      - ["persons/hans-erni.md", "created_by", "展览会栩栩如生的立体布景是由画家兼海报设计师汉斯·艾尔尼（Hans Erni，1909—？）设计的一幅巨大壁画", "第24章 L423"]
+      - ["events/landi-1939.md", "part_of", "这幅壁画比足球场还要长，画在一家知名酒店的墙壁上", "第24章 L423"]
+    note: "壁画的尺度本身就是论点：国家有多大，画面就要多长。"

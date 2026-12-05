@@ -1,0 +1,536 @@
+  - slug: "jean-francois-van-royen"
+    type: "person"
+    title: "让·弗朗索瓦·凡·罗延"
+    en: "Jean François van Royen"
+    sub_type: "design_director"
+    sec: "ch24.S09"
+    topic: "ch24-s09-van-royen"
+    role: "key_person"
+    loc: "第24章 L288"
+    desc: "荷兰邮政（PTT）设计体系的建立者（1878—1942），1904 年入职，1920 年升任董事会秘书长。受拉斯金与莫里斯影响，却不像莫里斯那样怀疑机械化，反而认可机械化是现代世界的一部分。他负责 PTT 的通讯簿、宣传材料、邮票、电话机、公用电话亭、建筑与办公家具；1922 年接任皮纳特的 VANK 董事长，也是 BKI 联合创始人。1927 年设 PPD 后仍主导设计选择。"
+    trans: {name_original: "Jean François van Royen", name_zh: "让·弗朗索瓦·凡·罗延", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1878—1942", "任职": "PTT 1904—1942，秘书长 1920", "组织": "VANK 董事长 1922、BKI 联合创始人", "立场": "接受机械化、以机器制品传播美感"}
+    tags: [ch24, person, netherlands, design_administration]
+    rel:
+      - ["institutions/ptt.md", "member_of", "凡·罗延于1904年作为一名员工加入PTT，到1920年时，他通过自己的努力晋升为PTT董事会秘书长", "第24章 L288"]
+      - ["institutions/vank.md", "member_of", "1922年，他继任了皮纳特的职位，成为 VANK 的董事长", "第24章 L290"]
+      - ["institutions/ppd.md", "associated_institution", "但在1927年，公司建立了一个新的分部PPD", "第24章 L292"]
+    note: "凡·罗延是荷兰的皮克（ch23），但 PTT 的体量小于伦敦运输局。"
+
+  - slug: "ptt"
+    type: "institution"
+    title: "荷兰邮政"
+    en: "PTT"
+    sub_type: "public_agency"
+    sec: "ch24.S09"
+    topic: "ch24-s09-van-royen"
+    role: "key_institution"
+    loc: "第24章 L288"
+    desc: "荷兰国家邮政与电信机构，1920—1930 年代在凡·罗延主导下建立统一设计形象：邮票、宣传册、电话机、公用电话亭、信箱、运货卡车、建筑与办公家具。1927 年成立 PPD（媒体与宣传服务部），1938 年出版《PTT 之书》。它把「新版面」的摄影与排版带进国家印刷品，是荷兰设计制度化最完整的案例。"
+    trans: {name_original: "PTT", name_zh: "荷兰邮政", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"类型": "国家邮政与电信", "设计主管": "凡·罗延 1904—1942", "分部": "PPD 1927", "出版物": "《PTT 之书》1938"}
+    tags: [ch24, institution, netherlands, public_agency]
+    rel:
+      - ["persons/jean-francois-van-royen.md", "associated_person", "凡·罗延于1904年作为一名员工加入PTT", "第24章 L288"]
+      - ["works/ptt-book.md", "commissioned_by", "兹瓦特为这家公司所做的主要项目是《PTT之书》（Het boek van PTT）", "第24章 L298"]
+    note: "PTT 是荷兰「公共机构做设计」的模板，与英国 GPO、伦敦运输局并列。"
+
+  - slug: "ppd"
+    type: "institution"
+    title: "媒体和宣传服务部"
+    en: "PPD"
+    sub_type: "public_agency"
+    sec: "ch24.S09"
+    topic: "ch24-s09-van-royen"
+    role: "supporting_institution"
+    loc: "第24章 L292"
+    desc: "PTT 1927 年建立的新分部，全称媒体和宣传服务部，从事信息材料生产制作。由德·佩特负责，他常请应用艺术研究所主管、BKI 联合创始人豪维推荐设计师，因此风格较宽泛。PPD 的成立意味着 PTT 的设计工作从「一个人决定」变成「一个部门协调」。"
+    trans: {name_original: "PPD", name_zh: "媒体和宣传服务部", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"成立": "1927", "隶属": "PTT", "负责人": "P.G. 德·佩特", "顾问": "W.F. 豪维"}
+    tags: [ch24, institution, netherlands, public_agency]
+    rel:
+      - ["institutions/ptt.md", "part_of", "但在1927年，公司建立了一个新的分部PPD——媒体和宣传服务部", "第24章 L292"]
+    note: "PPD 是荷兰公共机构内部「设计协调部门」的雏形。"
+
+  - slug: "p-g-de-pater"
+    type: "person"
+    title: "P. G. 德·佩特"
+    en: "P. G. de Pater"
+    sub_type: "administrator"
+    sec: "ch24.S09"
+    topic: "ch24-s09-van-royen"
+    role: "supporting_person"
+    loc: "第24章 L292"
+    desc: "PTT 新分部 PPD 的负责人（生卒不详），负责信息材料生产制作，常请豪维推荐设计师。他的角色说明 PTT 的设计选择在 1927 年后部分从凡·罗延转移到部门层面。"
+    trans: {name_original: "P. G. de Pater", name_zh: "P. G. 德·佩特", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"身份": "PPD 负责人", "生卒": "不详", "工作": "信息材料生产、设计师遴选"}
+    tags: [ch24, person, netherlands, administration]
+    rel:
+      - ["institutions/ppd.md", "member_of", "该部门由P.G.德·佩特（P.G.de Pater，生卒不详）负责", "第24章 L292"]
+    note: "原文未给生卒，卡片照录。"
+
+  - slug: "w-f-gouwe"
+    type: "person"
+    title: "W. F. 豪维"
+    en: "W. F. Gouwe"
+    sub_type: "administrator"
+    sec: "ch24.S09"
+    topic: "ch24-s09-van-royen"
+    role: "supporting_person"
+    loc: "第24章 L292"
+    desc: "应用艺术研究所主管、BKI 联合创始人，常向 PPD 推荐设计师。他的推荐名单风格较宽泛，使 PTT 在 1930 年代能同时使用兹瓦特、舒特马、基尔扬与更传统的设计师。"
+    trans: {name_original: "W. F. Gouwe", name_zh: "W. F. 豪维", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"身份": "应用艺术研究所主管", "组织": "BKI 联合创始人", "作用": "向 PPD 推荐设计师"}
+    tags: [ch24, person, netherlands, administration]
+    rel:
+      - ["institutions/bond-voor-kunst-in-industrie.md", "member_of", "豪维是应用艺术研究所（Institute for Applied Arts）的主管，也是BKI的联合创始人", "第24章 L292"]
+    note: "豪维是荷兰设计界「推荐人」角色，连接机构与自由设计师。"
+
+  - slug: "ptt-book"
+    type: "work"
+    title: "《PTT 之书》"
+    en: "Het boek van PTT"
+    sub_type: "book"
+    sec: "ch24.S09"
+    topic: "ch24-s09-van-royen"
+    role: "key_work"
+    loc: "第24章 L298"
+    desc: "兹瓦特为 PTT 设计的主要项目，1930 年勾勒框架、1938 年出版，主要供学龄儿童阅读。书中运用了他此前作品里的所有方法，也借鉴了其他人的方法。它是荷兰「新版面」进入公共教育读物的代表，也是 PTT 设计体系的总展示。"
+    trans: {name_original: "Het boek van PTT", name_zh: "《PTT 之书》", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"设计": "兹瓦特", "框架": "1930", "出版": "1938", "读者": "学龄儿童"}
+    tags: [ch24, work, netherlands, book]
+    rel:
+      - ["persons/piet-zwart.md", "created_by", "兹瓦特为这家公司所做的主要项目是《PTT之书》（Het boek van PTT）", "第24章 L298"]
+    note: "一本给儿童的书承担了「国家现代主义」的普及任务。"
+
+  - slug: "nicolaas-de-koo"
+    type: "person"
+    title: "尼古拉斯·P. 德·古"
+    en: "Nicolaas P. de Koo"
+    sub_type: "graphic_designer"
+    sec: "ch24.S09"
+    topic: "ch24-s09-van-royen"
+    role: "supporting_person"
+    loc: "第24章 L298"
+    desc: "荷兰设计师（1881—1960），原为室内设计师，1930 年代转为平面设计师，负责 PTT 的整体形象；也为鹿特丹学院协会设计信笺、报告，为鹿特丹市创作大量说明图表。"
+    trans: {name_original: "Nicolaas P. de Koo", name_zh: "尼古拉斯·P. 德·古", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1881—1960", "身份": "室内→平面设计师", "客户": "PTT、鹿特丹学院协会、鹿特丹市"}
+    tags: [ch24, person, netherlands, graphic_design]
+    rel:
+      - ["institutions/ptt.md", "member_of", "在那几年负责PTT的整体形象", "第24章 L298"]
+    note: "德·古的「说明图表」是荷兰信息设计的早期形态。"
+
+  - slug: "h-n-werkman"
+    type: "person"
+    title: "昂德里克·尼古拉斯·沃克曼"
+    en: "H. N. Werkman"
+    sub_type: "printer_artist"
+    sec: "ch24.S09"
+    topic: "ch24-s09-werkman"
+    role: "key_person"
+    loc: "第24章 L304"
+    desc: "荷兰印刷工人与艺术家（1882—1945），大部分时间在格罗宁根经营小印刷公司。他做结婚证、出生证、宣传册、信笺、海报，1923 年起出版小杂志《下一个电话》。他把线性文本与铅字盘里字体和元素的构成形态结合，以字母大小、粗细、位置变化创造新设计；在 600 多张「druksels」中以不同印制工艺实验纹理。他不属于任何派别。"
+    trans: {name_original: "Hendrik Nicolaas Werkman", name_zh: "昂德里克·尼古拉斯·沃克曼", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1945", "身份": "印刷工人、艺术家", "地点": "格罗宁根", "刊物": "《下一个电话》1923", "作品": "600 多张 druksels"}
+    tags: [ch24, person, netherlands, printing]
+    rel:
+      - ["publications/the-next-call.md", "creator_of", "因此1923年他开始出版一种小杂志，英文名为《下一个电话》（The Next Call）", "第24章 L304"]
+      - ["terms/druksels.md", "creator_of", "在600多张单型印刷品——沃克曼称之为“印刷品”（druksels）", "第24章 L304"]
+    note: "沃克曼 1945 年被纳粹处决，是本章另一位死于战争的設計者。"
+
+  - slug: "the-next-call"
+    type: "publication"
+    title: "《下一个电话》"
+    en: "The Next Call"
+    sub_type: "magazine"
+    sec: "ch24.S09"
+    topic: "ch24-s09-werkman"
+    role: "key_work"
+    loc: "第24章 L306"
+    desc: "沃克曼 1923 年起出版的小杂志，英文名 The Next Call。他把杂志分发给朋友与合作人，作为「打击当地艺术家组织里一些自鸣得意同行」的平台——德·普勒格就属于那个组织。版式显示他对陈旧传统的蔑视与对自我观点的支持（彩图 22）。"
+    trans: {name_original: "The Next Call", name_zh: "《下一个电话》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"创刊": "1923", "出版者": "沃克曼", "发行": "私下分发给朋友", "图版": "彩图 22"}
+    tags: [ch24, publication, netherlands, magazine]
+    rel:
+      - ["persons/h-n-werkman.md", "published_by", "因此1923年他开始出版一种小杂志，英文名为《下一个电话》（The Next Call）", "第24章 L304"]
+    note: "这本杂志的发行量极小，却在设计史上影响很大——典型的「小刊物、大影响」。"
+
+  - slug: "druksels"
+    type: "term"
+    title: "druksels（印刷品）"
+    en: "druksels"
+    sub_type: "printing_term"
+    sec: "ch24.S09"
+    topic: "ch24-s09-werkman"
+    role: "term_anchor"
+    loc: "第24章 L304"
+    desc: "沃克曼对自己 600 多张单型印刷品的称呼。这些作品用铅字盘里的字体与元素构成，以不同印制工艺形成多种纹理，特意突出手工印制的不完美，对机械复制的清晰度并不感兴趣。它是荷兰「印刷作为艺术」的独特类别。"
+    trans: {name_original: "druksels", name_zh: "druksels（印刷品）", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"创造者": "沃克曼", "数量": "600 多张", "材料": "铅字、印刷元素", "特征": "手工不完美、纹理实验"}
+    tags: [ch24, term, netherlands, printing]
+    rel:
+      - ["persons/h-n-werkman.md", "popularized_by", "沃克曼称之为“印刷品”（druksels）", "第24章 L304"]
+    note: "druksels 不是版画，也不是海报，是印刷机上的「现成品艺术」。"
+
+  - slug: "willem-sandberg"
+    type: "person"
+    title: "威廉·桑德伯格"
+    en: "Willem Sandberg"
+    sub_type: "graphic_designer"
+    sec: "ch24.S09"
+    topic: "ch24-s09-sandberg"
+    role: "key_person"
+    loc: "第24章 L308–L310"
+    desc: "荷兰平面设计师（1897—1984），未受正式设计训练，早年学艺术、法律与人文，1926 年在维也纳接触纽拉特的 ISOTYPE。回荷兰后用纽拉特的系统做项目；1928 年为市立博物馆残疾人就业展设计图表，1936 年成为该馆策展人，组织绘画、雕刻与设计展览。他视沃克曼为良师，但受影响的是方法而非形式。"
+    trans: {name_original: "Willem Sandberg", name_zh: "威廉·桑德伯格", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1984", "身份": "平面设计师、策展人", "机构": "市立博物馆 1936", "方法": "ISOTYPE、开放的项目思维", "师承": "沃克曼（方法上）"}
+    tags: [ch24, person, netherlands, graphic_design]
+    rel:
+      - ["institutions/stedelijk-museum.md", "member_of", "1936年，博物馆聘请他担任策展人", "第24章 L312"]
+      - ["terms/isotype.md", "associated_work", "他开始接触社会学家奥托·纽拉特（Otto Neurath）发明的图形统计系统“ISOTYPE”", "第24章 L308–L310"]
+    note: "桑德伯格战后成为荷兰最重要博物馆设计师，本章只记其战前起步。"
+
+  - slug: "otto-neurath"
+    type: "person"
+    title: "奥托·纽拉特"
+    en: "Otto Neurath"
+    sub_type: "sociologist"
+    sec: "ch24.S09"
+    topic: "ch24-s09-sandberg"
+    role: "supporting_person"
+    loc: "第24章 L308–L310"
+    desc: "奥地利社会学家与哲学家，发明图形统计系统 ISOTYPE（International System of Typographic Picture Education）。1926 年桑德伯格在维也纳学习哲学时接触这一系统，回荷兰后用于展览图表。ISOTYPE 是「用图形而非文字做统计」的早期方法，也是信息设计的源头之一。"
+    trans: {name_original: "Otto Neurath", name_zh: "奥托·纽拉特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "社会学家、哲学家", "发明": "ISOTYPE", "影响": "桑德伯格、荷兰展览图表"}
+    tags: [ch24, person, austria, information_design]
+    rel:
+      - ["terms/isotype.md", "creator_of", "社会学家奥托·纽拉特（Otto Neurath）发明的图形统计系统“ISOTYPE”", "第24章 L308–L310"]
+    note: "纽拉特属于维也纳学派，本章只从「方法输入荷兰」的角度建卡。"
+
+  - slug: "isotype"
+    type: "term"
+    title: "ISOTYPE"
+    en: "ISOTYPE"
+    sub_type: "method"
+    sec: "ch24.S09"
+    topic: "ch24-s09-sandberg"
+    role: "term_anchor"
+    loc: "第24章 L308–L310"
+    desc: "国际图形统计教育系统（International System of Typographic Picture Education），由纽拉特发明。它用统一的图形符号代替文字与数字来表达统计量，使复杂数据可被普通观众读懂。桑德伯格 1928 年的残疾人就业展图表是它在荷兰的第一次应用。"
+    trans: {name_original: "ISOTYPE", name_zh: "ISOTYPE", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"全称": "International System of Typographic Picture Education", "发明者": "纽拉特", "方法": "图形符号化统计", "荷兰应用": "桑德伯格 1928"}
+    tags: [ch24, term, information_design, method]
+    rel:
+      - ["persons/otto-neurath.md", "created_by", "社会学家奥托·纽拉特（Otto Neurath）发明的图形统计系统“ISOTYPE”", "第24章 L308–L310"]
+    note: "ISOTYPE 是本章与 ch33 信息设计、ch28 美国图表传统的接口。"
+
+  - slug: "stedelijk-museum"
+    type: "institution"
+    title: "阿姆斯特丹市立博物馆"
+    en: "Stedelijk Museum"
+    sub_type: "museum"
+    sec: "ch24.S09"
+    topic: "ch24-s09-sandberg"
+    role: "key_institution"
+    loc: "第24章 L312"
+    desc: "阿姆斯特丹的现代艺术博物馆。1928 年桑德伯格为它做残疾人就业展图表；1936 年聘他为策展人，他开始组织绘画、雕刻与设计展览，并为设计展制作大量图表与材料。战后它成为荷兰现代设计展览的中心。"
+    trans: {name_original: "Stedelijk Museum", name_zh: "阿姆斯特丹市立博物馆", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"类型": "现代艺术博物馆", "地点": "阿姆斯特丹", "策展人": "桑德伯格 1936", "早期项目": "1928 残疾人就业展"}
+    tags: [ch24, institution, netherlands, museum]
+    rel:
+      - ["persons/willem-sandberg.md", "associated_person", "1936年，博物馆聘请他担任策展人", "第24章 L312"]
+    note: "市立博物馆把「展览图表」变成设计对象，是荷兰信息设计的机构基础。"
+
+  - slug: "dick-elffers"
+    type: "person"
+    title: "迪克·埃尔夫"
+    en: "Dick Elffers"
+    sub_type: "graphic_designer"
+    sec: "ch24.S09"
+    topic: "ch24-s09-elffers"
+    role: "supporting_person"
+    loc: "第24章 L316"
+    desc: "荷兰设计师（1910—1990），在鹿特丹学院受教于琼戈特，接受「主观性对平面设计师必要」的论断，随后为舒特马与兹瓦特各做三年助理。早期广告与日历反映两人在排版与摄影上的影响，也实验蒙太奇；1937 年突破摄影限制、放下老师对绘画的敌意，五六十年代以绘画海报闻名。"
+    trans: {name_original: "Dick Elffers", name_zh: "迪克·埃尔夫", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1910—1990", "身份": "平面设计师", "师承": "琼戈特、舒特马、兹瓦特", "转向": "1937 后绘画海报"}
+    tags: [ch24, person, netherlands, graphic_design]
+    rel:
+      - ["persons/jac-jongert.md", "associated_person", "最有影响力的老师是雅各·琼戈特", "第24章 L316"]
+      - ["persons/paul-schuitema.md", "associated_person", "他随后的三年却为保罗·舒特马做助理", "第24章 L316"]
+    note: "埃尔夫是「客观主义训练出主观主义者」的样本。"
+
+  - slug: "isad"
+    type: "institution"
+    title: "高等装饰艺术学院"
+    en: "Institut Supérieur des Arts Décoratifs (ISAD)"
+    sub_type: "art_school"
+    sec: "ch24.S10"
+    topic: "ch24-s10-van-de-velde"
+    role: "key_institution"
+    loc: "第24章 L330"
+    desc: "1927 年在布鲁塞尔拉坎布尔修道院成立的高等装饰艺术学院，由凡·德·威尔德组建并领导。师资包括布尔热瓦、何斯德、麦恩、德·桑德里尔、德·洛克、德尔沃。课程先有剧院设计、应用艺术装饰、纺织，之后加建筑；学院有印刷厂，凡·德·威尔德在此复兴传统美术印刷。他认为 ISAD 可排欧洲第三，前两名是魏玛工艺美术学校与包豪斯。"
+    trans: {name_original: "Institut Supérieur des Arts Décoratifs", name_zh: "高等装饰艺术学院", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1927", "地点": "拉坎布尔修道院", "创办": "凡·德·威尔德", "课程": "剧院、装饰、纺织、建筑", "印刷厂": "有，复兴美术印刷"}
+    tags: [ch24, institution, belgium, education]
+    rel:
+      - ["persons/henry-van-de-velde.md", "creator_of", "高等装饰艺术学院（Institut Supérieur des Arts Décoratifs，简称ISAD）于1927年在历史上著名的香格里拉坎布尔修道院（Abbey of La Cambre）敞开了大门", "第24章 L330"]
+    note: "ISAD 是比利时唯一成体系的现代设计学校，被称为「比利时包豪斯」。"
+
+  - slug: "la-cambre"
+    type: "institution"
+    title: "拉坎布尔修道院"
+    en: "Abbey of La Cambre"
+    sub_type: "building"
+    sec: "ch24.S10"
+    topic: "ch24-s10-van-de-velde"
+    role: "supporting_institution"
+    loc: "第24章 L330"
+    desc: "布鲁塞尔的历史修道院，1927 年成为 ISAD 校址。把现代设计学校放进一座旧修道院，本身就是比利时现代主义的姿态：不拆旧建筑，在其中办新教育。"
+    trans: {name_original: "Abbey of La Cambre", name_zh: "拉坎布尔修道院", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"类型": "历史修道院", "地点": "布鲁塞尔", "用途": "ISAD 校址 1927"}
+    tags: [ch24, institution, belgium, architecture]
+    rel:
+      - ["institutions/isad.md", "location_of", "于1927年在历史上著名的香格里拉坎布尔修道院（Abbey of La Cambre）敞开了大门", "第24章 L330"]
+    note: "建筑与机构的双重身份，卡片按 institution 建以承载位置关系。"
+
+  - slug: "victor-bourgeois"
+    type: "person"
+    title: "维克多·布尔热瓦"
+    en: "Victor Bourgeois"
+    sub_type: "architect"
+    sec: "ch24.S10"
+    topic: "ch24-s10-seven-arts"
+    role: "supporting_person"
+    loc: "第24章 L330"
+    desc: "比利时建筑师（1897—1962），ISAD 教师、「7 艺术」成员。他与弟弟皮埃尔·布尔热瓦（诗人）一起参与这场运动，是比利时现代建筑与先锋艺术之间的桥梁。"
+    trans: {name_original: "Victor Bourgeois", name_zh: "维克多·布尔热瓦", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1962", "身份": "建筑师", "组织": "ISAD 教师、「7 艺术」成员"}
+    tags: [ch24, person, belgium, architecture]
+    rel:
+      - ["terms/seven-arts.md", "member_of", "建筑师维克多·布尔热瓦", "第24章 L330"]
+      - ["institutions/isad.md", "member_of", "其中有建筑师维克多·布尔热瓦（Victor Bourgeois, 1897—1962）", "第24章 L330"]
+    note: "布尔热瓦兄弟是「7 艺术」的组织核心。"
+
+  - slug: "huib-hoste"
+    type: "person"
+    title: "休·何斯德"
+    en: "Huib Hoste"
+    sub_type: "architect"
+    sec: "ch24.S10"
+    topic: "ch24-s10-seven-arts"
+    role: "supporting_person"
+    loc: "第24章 L330"
+    desc: "比利时建筑师与家具设计师（1881—1957），ISAD 教师、「7 艺术」成员。1925 年巴黎展比利时馆的功能主义室内由他与塞尔夫朗克、凯塞尔斯合作完成。"
+    trans: {name_original: "Huib Hoste", name_zh: "休·何斯德", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1881—1957", "身份": "建筑师、家具设计师", "组织": "ISAD、「7 艺术」", "代表作": "1925 比利时馆功能主义室内"}
+    tags: [ch24, person, belgium, architecture]
+    rel:
+      - ["terms/seven-arts.md", "member_of", "建筑师兼家具设计师休·何斯德", "第24章 L336"]
+      - ["institutions/isad.md", "member_of", "休·何斯德（Huib Hoste, 1881—1957）", "第24章 L330"]
+    note: "何斯德是「7 艺术」里唯一有建成室内的人。"
+
+  - slug: "joris-minne"
+    type: "person"
+    title: "乔伊斯·麦恩"
+    en: "Joris Minne"
+    sub_type: "engraver"
+    sec: "ch24.S10"
+    topic: "ch24-s10-van-de-velde"
+    role: "supporting_person"
+    loc: "第24章 L330"
+    desc: "比利时雕刻师（1897—1987），ISAD 教师。他的加入使 ISAD 的印刷与书籍艺术有木刻与版画的传统根基。"
+    trans: {name_original: "Joris Minne", name_zh: "乔伊斯·麦恩", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1987", "身份": "雕刻师", "任职": "ISAD 教师"}
+    tags: [ch24, person, belgium, printmaking]
+    rel:
+      - ["institutions/isad.md", "member_of", "雕刻师乔伊斯·麦恩（Joris Minne, 1897—1987）", "第24章 L330"]
+    note: "麦恩代表 ISAD 的「手工艺」一支，与印刷厂互为支撑。"
+
+  - slug: "elizabeth-de-saedeleer"
+    type: "person"
+    title: "伊丽莎白·德·桑德里尔"
+    en: "Elizabeth De Saedeleer"
+    sub_type: "textile_designer"
+    sec: "ch24.S10"
+    topic: "ch24-s10-van-de-velde"
+    role: "supporting_person"
+    loc: "第24章 L330"
+    desc: "比利时纺织设计师（1902—1972），ISAD 教师。她把纺织纳入这所学校的课程，使「材料与织物」成为比利时现代设计的一部分。"
+    trans: {name_original: "Elizabeth De Saedeleer", name_zh: "伊丽莎白·德·桑德里尔", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1972", "身份": "纺织设计师", "任职": "ISAD 教师"}
+    tags: [ch24, person, belgium, textile]
+    rel:
+      - ["institutions/isad.md", "member_of", "纺织家伊丽莎白·德·桑德里尔（Elizabeth De Saedeleer, 1902—1972）", "第24章 L330"]
+    note: "纺织是 ISAD 最早的三个课程方向之一。"
+
+  - slug: "lucien-de-roeck"
+    type: "person"
+    title: "卢西恩·德·洛克"
+    en: "Lucien de Roeck"
+    sub_type: "graphic_designer"
+    sec: "ch24.S10"
+    topic: "ch24-s10-van-de-velde"
+    role: "supporting_person"
+    loc: "第24章 L330"
+    desc: "比利时印刷工人与海报艺术家（1915—2002），ISAD 教师，对字体设计有浓厚兴趣。他也是比利时少数以现代风格做海报的人之一。"
+    trans: {name_original: "Lucien de Roeck", name_zh: "卢西恩·德·洛克", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1915—2002", "身份": "印刷工人、海报艺术家", "任职": "ISAD 教师", "兴趣": "字体设计"}
+    tags: [ch24, person, belgium, graphic_design]
+    rel:
+      - ["institutions/isad.md", "member_of", "印刷工人兼海报艺术家卢西恩·德·洛克（Lucien de Roeck, 1915—2002）", "第24章 L330"]
+    note: "德·洛克后为 1958 布鲁塞尔世博会设计标志，本章只记其 ISAD 阶段。"
+
+  - slug: "paul-delvaux"
+    type: "person"
+    title: "保罗·德尔沃"
+    en: "Paul Delvaux"
+    sub_type: "painter"
+    sec: "ch24.S10"
+    topic: "ch24-s10-van-de-velde"
+    role: "supporting_person"
+    loc: "第24章 L330"
+    desc: "比利时超现实主义画家（1897—1994），ISAD 教师。原文把他的生卒写作 1897—1944，实为 1894—1994；卡片按通行生卒，fields 记原文。"
+    trans: {name_original: "Paul Delvaux", name_zh: "保罗·德尔沃", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1994（原文作 1897—1944）", "身份": "超现实主义画家", "任职": "ISAD 教师"}
+    tags: [ch24, person, belgium, painting]
+    rel:
+      - ["institutions/isad.md", "member_of", "以及超现实主义画家保罗·德尔沃（Paul Delvaux, 1897—1944）", "第24章 L330"]
+    note: "原文生卒有误（1894—1994），卡片按通行说法并在 fields 注明。"
+
+  - slug: "seven-arts"
+    type: "term"
+    title: "「7 艺术」"
+    en: "7 Arts"
+    sub_type: "movement"
+    sec: "ch24.S10"
+    topic: "ch24-s10-seven-arts"
+    role: "term_anchor"
+    loc: "第24章 L336"
+    desc: "1922—1929 年活跃于比利时的先锋运动，成员有画家、雕塑家、建筑师、规划师、设计师与作家，相信艺术统一性；运动与同名法语期刊都由此得名。杰出人物包括巴格涅特、布尔热瓦兄弟、何斯德、梅斯、佩特斯、塞尔夫朗克。它没有任何统一视觉风格，但对批量生产与社会需求持开放态度。"
+    trans: {name_original: "7 Arts", name_zh: "「7 艺术」", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年代": "1922—1929", "成员": "画家、雕塑家、建筑师、规划师、设计师、作家", "主张": "艺术统一性、支持标准化", "刊物": "《7 艺术》"}
+    tags: [ch24, term, belgium, avant_garde]
+    rel:
+      - ["persons/marcel-baugniet.md", "exemplified_by", "其中杰出人物包括设计师兼理论家马塞尔·巴格涅特（Marcel Baugniet, 1896—1995）", "第24章 L336"]
+      - ["persons/karl-maes.md", "exemplified_by", "画家兼设计师卡尔·梅斯（Karl Maes, 1900—1974）", "第24章 L336"]
+    note: "「7 艺术」与风格派同时代，但没有风格派的形式语法。"
+
+  - slug: "marcel-baugniet"
+    type: "person"
+    title: "马塞尔·巴格涅特"
+    en: "Marcel Baugniet"
+    sub_type: "designer"
+    sec: "ch24.S10"
+    topic: "ch24-s10-seven-arts"
+    role: "key_person"
+    loc: "第24章 L336"
+    desc: "比利时设计师与理论家（1896—1995），「7 艺术」核心成员。他擅长木制家具以及用于盛大庆典的镀铬与玻璃制品；曾在广告公司「闪烁工作坊」任总监，很可能在此时期设计了比利时第一批现代商业海报，1924 年为飞利浦的阿根廷灯泡做宣传材料。他也是「7 艺术」里少数不忽视功能性的人。"
+    trans: {name_original: "Marcel Baugniet", name_zh: "马塞尔·巴格涅特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1995", "身份": "设计师、理论家", "组织": "「7 艺术」", "公司": "Atelier Fulgura", "客户": "飞利浦 Argenta 1924"}
+    tags: [ch24, person, belgium, design]
+    rel:
+      - ["terms/seven-arts.md", "member_of", "其中杰出人物包括设计师兼理论家马塞尔·巴格涅特（Marcel Baugniet, 1896—1995）", "第24章 L336"]
+      - ["institutions/atelier-fulgura.md", "member_of", "他曾经在一家名为“闪烁工作坊”（Atelier Fulgura）的广告公司做过一段时间的总监", "第24章 L369"]
+    note: "巴格涅特是「7 艺术」中唯一把设计做成商业服务的人。"
+
+  - slug: "karl-maes"
+    type: "person"
+    title: "卡尔·梅斯"
+    en: "Karl Maes"
+    sub_type: "designer"
+    sec: "ch24.S10"
+    topic: "ch24-s10-seven-arts"
+    role: "supporting_person"
+    loc: "第24章 L336"
+    desc: "比利时画家与设计师（1900—1974），「7 艺术」成员。他最喜欢家具设计，做餐厅套房、椅子、床与展示柜，由布鲁塞尔的维克多·德·康塞尔工厂生产。他与杜斯伯格往来频繁，但家具既没有风格派的严谨，也没有斯坦、布鲁尔、密斯的工业化优雅。"
+    trans: {name_original: "Karl Maes", name_zh: "卡尔·梅斯", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1974", "身份": "画家、设计师", "组织": "「7 艺术」", "客户": "Victor de Cunsel 工厂"}
+    tags: [ch24, person, belgium, furniture]
+    rel:
+      - ["terms/seven-arts.md", "member_of", "画家兼设计师卡尔·梅斯（Karl Maes, 1900—1974）", "第24章 L336"]
+    note: "梅斯的家具是「7 艺术」在形式上的短板：有态度，没有语法。"
+
+  - slug: "jozef-peeters"
+    type: "person"
+    title: "约瑟夫·佩特斯"
+    en: "Jozef Peeters"
+    sub_type: "painter_designer"
+    sec: "ch24.S10"
+    topic: "ch24-s10-seven-arts"
+    role: "supporting_person"
+    loc: "第24章 L336"
+    desc: "比利时画家与设计师（1895—1960），「7 艺术」成员，尤其活跃于杂志封面与海报，采取与艺术作品相似的装饰态度。他与米歇尔·瑟福尔共同编辑佛兰德先锋期刊《综述》（1921—1925），并为其设计封面；海报中的几何字母稠密怪异（图 24.14）。"
+    trans: {name_original: "Jozef Peeters", name_zh: "约瑟夫·佩特斯", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1960", "身份": "画家、设计师", "组织": "「7 艺术」", "刊物": "《综述》1921—1925 联合编辑"}
+    tags: [ch24, person, belgium, graphic_design]
+    rel:
+      - ["terms/seven-arts.md", "member_of", "画家兼设计师约瑟夫·佩特斯（Jozef Peeters, 1895—1960）", "第24章 L336"]
+    note: "佩特斯的几何字母是比利时版「风格派语法」，但更装饰。"
+
+  - slug: "victor-servranckx"
+    type: "person"
+    title: "维克多·塞尔夫朗克"
+    en: "Victor Servranckx"
+    sub_type: "artist"
+    sec: "ch24.S10"
+    topic: "ch24-s10-seven-arts"
+    role: "supporting_person"
+    loc: "第24章 L336"
+    desc: "比利时艺术家与设计师（1897—1965），「7 艺术」成员。1925 年与何斯德、凯塞尔斯合作完成巴黎展比利时馆的功能主义室内。"
+    trans: {name_original: "Victor Servranckx", name_zh: "维克多·塞尔夫朗克", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1965", "身份": "艺术家、设计师", "组织": "「7 艺术」", "代表作": "1925 比利时馆功能主义室内"}
+    tags: [ch24, person, belgium, art]
+    rel:
+      - ["terms/seven-arts.md", "member_of", "艺术家兼设计师维克多·塞尔夫朗克（Victor Servranckx, 1897—1965）", "第24章 L336"]
+    note: "塞尔夫朗克与何斯德、凯塞尔斯的三人组合是「7 艺术」唯一建成的室内。"
+
+  - slug: "willy-kessels"
+    type: "person"
+    title: "威利·凯塞尔斯"
+    en: "Willy Kessels"
+    sub_type: "interior_designer"
+    sec: "ch24.S10"
+    topic: "ch24-s10-seven-arts"
+    role: "supporting_person"
+    loc: "第24章 L340"
+    desc: "比利时室内设计师与摄影师（1898—1974），与塞尔夫朗克、何斯德合作 1925 年巴黎比利时馆的功能主义室内。他的双重身份说明比利时先锋运动里「室内」与「摄影」是同一批人。"
+    trans: {name_original: "Willy Kessels", name_zh: "威利·凯塞尔斯", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1974", "身份": "室内设计师、摄影师", "代表作": "1925 比利时馆功能主义室内"}
+    tags: [ch24, person, belgium, interior]
+    rel:
+      - ["terms/seven-arts.md", "member_of", "室内设计师及摄影师威利·凯塞尔斯（Willy Kessels, 1898—1974）", "第24章 L340"]
+    note: "凯塞尔斯是比利时「7 艺术」与摄影之间的连接。"
+
+  - slug: "de-coene-freres"
+    type: "institution"
+    title: "德科恩兄弟公司"
+    en: "De Coene Frères"
+    sub_type: "furniture_manufacturer"
+    sec: "ch24.S10"
+    topic: "ch24-s10-belgian-tradition"
+    role: "key_institution"
+    loc: "第24章 L324"
+    desc: "比利时当时首屈一指的家具制造商，1925 年巴黎展比利时馆的主要参展商。早先生产受工艺美术与新艺术影响的家具（包括凡·德·威尔德的设计），但在巴黎展上主要以传统历史风格为特色；1925 年后也开始制造现代艺术风格家具。1937 年巴黎展的工匠卧室由它制作（图 24.13）。"
+    trans: {name_original: "De Coene Frères", name_zh: "德科恩兄弟公司", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"类型": "家具制造商", "1925 展": "传统历史风格", "1925 后": "现代艺术风格", "1937 展": "工匠卧室"}
+    tags: [ch24, institution, belgium, furniture]
+    rel:
+      - ["works/belgian-pavilion-1925.md", "contributor_to", "其中一名主要的参展商是比利时当时首屈一指的家具制造商——德科恩兄弟（De Coene Frères）公司", "第24章 L324"]
+    note: "德科恩兄弟的转向说明比利时现代家具是「被展馆逼出来的」。"
+
+  - slug: "atelier-fulgura"
+    type: "institution"
+    title: "闪烁工作坊"
+    en: "Atelier Fulgura"
+    sub_type: "advertising_agency"
+    sec: "ch24.S10"
+    topic: "ch24-s10-seven-arts"
+    role: "supporting_institution"
+    loc: "第24章 L369"
+    desc: "比利时广告公司，巴格涅特曾任总监。很可能在这一时期，他设计了比利时第一批现代商业海报，1924 年为飞利浦的阿根廷（Argenta）灯泡制作宣传材料。"
+    trans: {name_original: "Atelier Fulgura", name_zh: "闪烁工作坊", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"类型": "广告公司", "总监": "巴格涅特", "客户": "飞利浦 Argenta"}
+    tags: [ch24, institution, belgium, advertising]
+    rel:
+      - ["persons/marcel-baugniet.md", "associated_person", "他曾经在一家名为“闪烁工作坊”（Atelier Fulgura）的广告公司做过一段时间的总监", "第24章 L369"]
+    note: "Atelier Fulgura 是比利时现代广告的起点之一。"

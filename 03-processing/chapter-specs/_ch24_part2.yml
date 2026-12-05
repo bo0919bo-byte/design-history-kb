@@ -1,0 +1,666 @@
+  - slug: "de-stijl"
+    type: "term"
+    title: "风格派"
+    en: "De Stijl"
+    sub_type: "movement"
+    sec: "ch24.S03"
+    topic: "ch24-s03-de-stijl"
+    role: "term_anchor"
+    loc: "第24章 L73"
+    desc: "1917 年由凡·杜斯伯格创立的荷兰先锋运动。1918 年签署第一份宣言的画家、雕刻家、建筑家与诗人相信「一种全球通用的形式语言可以克服战争所带来的破坏」，预示新的精神意识。成员包括蒙德里安、哈查尔、范特霍夫、维尔斯。同名期刊《风格》传达其理念，创刊号登载蒙德里安关于「新鲜血液」（新造型主义）的长文。它对家具、室内、印刷与建筑都产生了极大影响。"
+    trans: {name_original: "De Stijl", name_zh: "风格派", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"创立": "1917 年，凡·杜斯伯格", "宣言": "1918 年，八人签署", "核心": "水平线、垂直线、三原色", "刊物": "《风格》1917—1931", "影响": "家具、室内、印刷、建筑"}
+    tags: [ch24, term, netherlands, avant_garde]
+    rel:
+      - ["persons/theo-van-doesburg.md", "creator_of", "风格派（De Stijl）是由荷兰人特奥·凡·杜斯伯格（Theo van Doesburg, 1888—1931）于1917年创立的先锋运动", "第24章 L73"]
+      - ["persons/piet-mondrian.md", "associated_person", "还包括艺术家皮特·蒙德里安（Piet Mondrian, 1872—1944）", "第24章 L73"]
+      - ["terms/neue-sachlichkeit.md", "influenced", "风格派的原则却在德国出现的新客观主义（Neue Sachlichkeit）中产生了广泛的影响", "第24章 L98"]
+    note: "风格派在本章被当作「荷兰对现代主义的形式贡献」，其组织史在第 13、18、21 章已有铺垫。"
+
+  - slug: "piet-mondrian"
+    type: "person"
+    title: "皮特·蒙德里安"
+    en: "Piet Mondrian"
+    sub_type: "painter"
+    sec: "ch24.S03"
+    topic: "ch24-s03-de-stijl"
+    role: "key_person"
+    loc: "第24章 L73"
+    desc: "荷兰画家（1872—1944），风格派 1918 年宣言签署者之一，为运动提供了大部分视觉与哲学灵感。他受哲学家舍恩马克尔斯影响，相信水平线、垂直线与三原色具有精神意义，因而与自然世界完全决裂，创造基于形状与色彩的形式体系绘画。他在《风格》创刊号发表「新鲜血液」（新造型主义）长文，并与杜斯伯格共同改定杂志标志，用无衬线字体与大红色首字母。"
+    trans: {name_original: "Piet Mondrian", name_zh: "皮特·蒙德里安", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1872—1944", "身份": "画家", "思想来源": "舍恩马克尔斯", "刊物": "《风格》创刊号「新鲜血液」", "标志": "与杜斯伯格共同改定，无衬线＋大红首字母"}
+    tags: [ch24, person, netherlands, painting]
+    rel:
+      - ["terms/de-stijl-movement.md", "associated_person", "还包括艺术家皮特·蒙德里安（Piet Mondrian, 1872—1944）", "第24章 L73"]
+      - ["persons/m-h-j-schoenmaekers.md", "influenced_by", "其实他是受荷兰哲学家M.H.J.舍恩马克尔斯（M.H.J.Schoenmaekers）作品的影响", "第24章 L75"]
+    note: "蒙德里安在全书首次建卡；他与杜斯伯格的合作与分歧是风格派内部史的主线。"
+
+  - slug: "vilmos-huszar"
+    type: "person"
+    title: "维尔莫什·哈查尔"
+    en: "Vilmos Huszár"
+    sub_type: "painter_designer"
+    sec: "ch24.S03"
+    topic: "ch24-s03-de-stijl"
+    role: "key_person"
+    loc: "第24章 L73"
+    desc: "匈牙利裔荷兰画家与设计师（1884—1960），风格派 1918 年宣言签署者。他为《风格》设计最初封面（1917），把「De Stijl」字样做成模块化的抽象形式；1926 年前后为维多利亚埃及香烟公司设计 Miss Blanche 系列广告，从风格派的几何黑白转向更传统的广告技术，并把品牌名两词结合成附加身份。他也为 Bruynzeel 设计标志与月历。"
+    trans: {name_original: "Vilmos Huszár", name_zh: "维尔莫什·哈查尔", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1960", "身份": "画家、平面设计师", "代表作": "《风格》封面 1917、Miss Blanche 广告 1926、Bruynzeel 标志", "迁徙": "匈牙利 → 荷兰"}
+    tags: [ch24, person, netherlands, graphic_design]
+    rel:
+      - ["terms/de-stijl-movement.md", "associated_person", "维尔莫什·哈查尔(Vilmos Huszár, 1884—1960)", "第24章 L73"]
+      - ["works/de-stijl-cover-1917.md", "creator_of", "哈查尔为《风格》杂志设计了最初的封面", "第24章 L163"]
+    note: "哈查尔是风格派里最像「职业平面设计师」的成员。"
+
+  - slug: "robert-van-t-hoff"
+    type: "person"
+    title: "罗伯特·范特霍夫"
+    en: "Robert van 't Hoff"
+    sub_type: "architect"
+    sec: "ch24.S03"
+    topic: "ch24-s03-de-stijl"
+    role: "supporting_person"
+    loc: "第24章 L73"
+    desc: "荷兰建筑师（1887—1979），风格派 1918 年宣言签署者。1919 年与杜斯伯格合作完成第一个表达风格派原则的室内设计——为和平主义者巴特·德·里赫特改造住宅，暖房用黑、绿、橙三色方形图案布置四面墙与天花板。"
+    trans: {name_original: "Robert van 't Hoff", name_zh: "罗伯特·范特霍夫", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1979", "身份": "建筑师", "代表作": "德·里赫特住宅暖房 1919（与杜斯伯格）"}
+    tags: [ch24, person, netherlands, architecture]
+    rel:
+      - ["terms/de-stijl-movement.md", "associated_person", "建筑师罗伯特·范特霍夫（Robert van t'Hoff, 1887—1979）", "第24章 L73"]
+      - ["works/de-ligt-house.md", "creator_of", "1919年凡·杜斯伯格与建筑师范特霍夫创造出了第一个表达风格派原则的室内设计作品", "第24章 L79"]
+    note: "德·里赫特住宅是风格派从绘画走向空间的第一次尝试。"
+
+  - slug: "jan-wils"
+    type: "person"
+    title: "扬·维尔斯"
+    en: "Jan Wils"
+    sub_type: "architect"
+    sec: "ch24.S03"
+    topic: "ch24-s03-de-stijl"
+    role: "supporting_person"
+    loc: "第24章 L73"
+    desc: "荷兰建筑师（1891—1972），风格派 1918 年宣言签署者，也是最早签署宣言的人之一。兹瓦特 1919—1921 年曾为他做绘图员，这段经历把风格派的几何语法传给了荷兰「新版面」的主将。"
+    trans: {name_original: "Jan Wils", name_zh: "扬·维尔斯", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1972", "身份": "建筑师", "关联": "兹瓦特 1919—1921 年为其绘图员"}
+    tags: [ch24, person, netherlands, architecture]
+    rel:
+      - ["terms/de-stijl-movement.md", "associated_person", "和扬·维尔斯（Jan Wils, 1891—1972）", "第24章 L73"]
+      - ["persons/piet-zwart.md", "associated_person", "他曾为建筑师扬·威尔斯（Jan Wils）做过绘图员", "第24章 L245"]
+    note: "维尔斯是风格派与「新版面」之间的人事连接。"
+
+  - slug: "bart-van-der-leck"
+    type: "person"
+    title: "巴特·范·德·列克"
+    en: "Bart van der Leck"
+    sub_type: "painter_designer"
+    sec: "ch24.S03"
+    topic: "ch24-s03-de-stijl"
+    role: "supporting_person"
+    loc: "第24章 L75"
+    desc: "荷兰画家与设计师（1876—1958），不是风格派正式成员，却很可能是第一位调色板上仅有原色的风格派画家。1920 年为 Calvé 植物油设计海报，用抽象视觉语言与原色描绘柜台后的杂货店；图像难以辨认，海报从未印刷。他也为 Metz & Co 设计地毯与宣传字体。"
+    trans: {name_original: "Bart van der Leck", name_zh: "巴特·范·德·列克", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1876—1958", "身份": "画家、设计师", "地位": "非正式成员，最早只用原色", "代表作": "Calvé 海报 1920（未印）、Metz 地毯与字体"}
+    tags: [ch24, person, netherlands, painting]
+    rel:
+      - ["terms/de-stijl-movement.md", "associated_person", "巴特·范·德·列克（Bart van der Leck,1876—1958）虽然不是风格派的正式成员", "第24章 L75"]
+      - ["works/calve-poster.md", "creator_of", "1920年左右，Calvé公司聘请列克为他们公司的一种植物油产品设计海报", "第24章 L172"]
+    note: "「未印刷的海报」说明风格派语法在商业传播上的极限。"
+
+  - slug: "m-h-j-schoenmaekers"
+    type: "person"
+    title: "M. H. J. 舍恩马克尔斯"
+    en: "M. H. J. Schoenmaekers"
+    sub_type: "philosopher"
+    sec: "ch24.S03"
+    topic: "ch24-s03-de-stijl"
+    role: "supporting_person"
+    loc: "第24章 L75"
+    desc: "荷兰哲学家，宣扬水平线、垂直线与三原色的精神意义。蒙德里安受其影响，与自然世界完全决裂，创造基于形状与色彩的形式体系绘画，以表现他所追寻的纯粹状态。舍恩马克尔斯是风格派理论中最容易被忽略的一环：没有他，三原色只是配色方案，不是世界观。"
+    trans: {name_original: "M. H. J. Schoenmaekers", name_zh: "M. H. J. 舍恩马克尔斯", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"身份": "哲学家", "主张": "水平线、垂直线、三原色的精神意义", "影响": "蒙德里安与风格派理论"}
+    tags: [ch24, person, netherlands, philosophy]
+    rel:
+      - ["persons/piet-mondrian.md", "influenced", "其实他是受荷兰哲学家M.H.J.舍恩马克尔斯（M.H.J.Schoenmaekers）作品的影响", "第24章 L75"]
+    note: "只作思想来源建卡，不进入设计实践脉络。"
+
+  - slug: "piet-klaarhamer"
+    type: "person"
+    title: "皮特·克拉哈默尔"
+    en: "Piet Klaarhamer"
+    sub_type: "architect"
+    sec: "ch24.S03"
+    topic: "ch24-s03-de-stijl"
+    role: "supporting_person"
+    loc: "第24章 L81"
+    desc: "荷兰建筑师与家具设计师（1874—1954），在乌德勒支工艺美术博物馆学习工业艺术，开家具设计夜课。里特维德、范·德·列克、哈查尔都曾是他的学生。贝尔拉格与他的家具设计，加上赖特与马金托什的作品，是里特维德早期设计的可能来源。"
+    trans: {name_original: "Piet Klaarhamer", name_zh: "皮特·克拉哈默尔", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1874—1954", "身份": "建筑师、家具设计师", "教学": "乌德勒支家具设计夜课", "学生": "里特维德、范·德·列克、哈查尔"}
+    tags: [ch24, person, netherlands, furniture]
+    rel:
+      - ["persons/gerrit-rietveld.md", "influenced", "他曾经上过建筑师皮特·克拉哈默尔（Piet Klaarhamer, 1874—1954）的家具设计夜课", "第24章 L81"]
+    note: "克拉哈默尔是荷兰设计教育「师徒制」的代表，与 S12 的学校制对照。"
+
+  - slug: "truus-schroeder"
+    type: "person"
+    title: "特鲁斯·施罗德"
+    en: "Truus Schröder-Schrader"
+    sub_type: "client_designer"
+    sec: "ch24.S03"
+    topic: "ch24-s03-de-stijl"
+    role: "supporting_person"
+    loc: "第24章 L94"
+    desc: "荷兰客户与共同设计者（1889—1985），1924—1925 年与里特维德共同设计施罗德住宅。她在二楼引入可移动板的设计，使房间构造可以改变；这一想法是住宅「可变平面」的核心，也说明风格派的室内并非只由建筑师决定。"
+    trans: {name_original: "Truus Schröder-Schrader", name_zh: "特鲁斯·施罗德", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1985", "身份": "客户、共同设计者", "贡献": "二楼可移动板与可变房间", "合作": "里特维德 1924—1925"}
+    tags: [ch24, person, netherlands, architecture]
+    rel:
+      - ["works/schroeder-house.md", "creator_of", "里特维德在1924年至1925年与他的客户特鲁斯·施罗德夫人（Mrs. Truus Schröder-Schrader）共同设计的住宅", "第24章 L94"]
+    note: "施罗德夫人是本章少见的「客户作为共同设计者」案例。"
+
+  - slug: "red-blue-chair"
+    type: "work"
+    title: "红蓝椅"
+    en: "Red and Blue Chair"
+    sub_type: "furniture"
+    sec: "ch24.S03"
+    topic: "ch24-s03-rietveld"
+    role: "key_work"
+    loc: "第24章 L83"
+    desc: "里特维德 1918 年设计的扶手椅，由木板制作的椅背、座位与侧部构成，用一系列直木支撑。它是一件雕塑性质的作品，也是风格派「线与面」语法在家具上的第一次完整表达。里特维德从未标准化生产，只不断改进并在工坊做样品；最初颜色是染的，1923 年才做出原色与黑色版本（彩图 20）。"
+    trans: {name_original: "Red and Blue Chair", name_zh: "红蓝椅", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设计": "里特维德 1918", "结构": "木板＋直木支撑", "色彩": "1923 年原色与黑色版", "生产": "从未标准化，仅工坊样品", "图版": "彩图 20"}
+    tags: [ch24, work, netherlands, furniture]
+    rel:
+      - ["persons/gerrit-rietveld.md", "created_by", "他于1918年设计了后来被称作“红蓝椅”（Red and Blue Chair）的扶手椅", "第24章 L83"]
+      - ["terms/de-stijl-movement.md", "instantiates", "里特维德从未标准化这款座椅的生产，而是不断改进", "第24章 L90"]
+    note: "「从未量产」与「现代家具原型」并存，是本章反复出现的悖论。"
+
+  - slug: "schroeder-house"
+    type: "work"
+    title: "施罗德住宅"
+    en: "Schröder House"
+    sub_type: "building"
+    sec: "ch24.S03"
+    topic: "ch24-s03-rietveld"
+    role: "key_work"
+    loc: "第24章 L94"
+    desc: "乌德勒支一排传统住宅区尽头的住宅，1924—1925 年由里特维德与施罗德夫人共同设计。基本框架、水平面、垂直面与线性梁柱构成外观，加入红、黄、黑三色；二楼用可移动板改变房间构造；地板分为灰、红、黑、白四色互嵌方形，部分嵌固家具与独立家具沿用水平面与垂直面。作者认为就风格派的形式与色彩原则而言，没有比它更具代表性的作品。"
+    trans: {name_original: "Schröder House", name_zh: "施罗德住宅", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"年代": "1924—1925", "地点": "乌德勒支", "设计": "里特维德＋施罗德夫人", "特征": "可移动板、四色地板、水平垂直面", "图版": "图 24.04"}
+    tags: [ch24, work, netherlands, architecture]
+    rel:
+      - ["persons/gerrit-rietveld.md", "creator_of", "里特维德在1924年至1925年与他的客户特鲁斯·施罗德夫人（Mrs. Truus Schröder-Schrader）共同设计的住宅", "第24章 L94"]
+      - ["terms/de-stijl-movement.md", "instantiates", "就风格派的形式和色彩原则来看，没有比施罗德住宅更具有代表性的", "第24章 L96"]
+    note: "施罗德住宅是风格派唯一建成并保持原状的住宅。"
+
+  - slug: "rietveld-sideboard"
+    type: "work"
+    title: "榉木餐具柜"
+    en: "Beechwood Sideboard"
+    sub_type: "furniture"
+    sec: "ch24.S03"
+    topic: "ch24-s03-rietveld"
+    role: "supporting_work"
+    loc: "第24章 L92"
+    desc: "里特维德 1919 年设计的餐具柜，分为板、线性支架与方形抽屉三部分。它显露柜子的结构、强调功能，开放式构架让人想起哥德温 1867 年的日式餐具柜；但里特维德更进一步，把餐具柜构想为有显著特性的各独立组件的组合。"
+    trans: {name_original: "Beechwood Sideboard", name_zh: "榉木餐具柜", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年代": "1919", "材料": "榉木", "结构": "板＋线性支架＋方形抽屉", "参照": "哥德温 1867 日式餐具柜"}
+    tags: [ch24, work, netherlands, furniture]
+    rel:
+      - ["persons/gerrit-rietveld.md", "created_by", "以里特维德1919年设计的榉木餐具柜为例", "第24章 L92"]
+    note: "这件柜子是里特维德「组件化」思想比红蓝椅更清晰的证明。"
+
+  - slug: "neue-sachlichkeit"
+    type: "term"
+    title: "新客观主义"
+    en: "Neue Sachlichkeit"
+    sub_type: "movement"
+    sec: "ch24.S03"
+    topic: "ch24-s03-neue-sachlichkeit"
+    role: "term_anchor"
+    loc: "第24章 L98"
+    desc: "1920 年代德国出现的艺术与建筑倾向，风格派的几何原则在其中产生了广泛影响。杜斯伯格 1920—1923 年居德国，把它带回荷兰，荷兰称之为「新客观性」（Nieuwe Zakelijkheid）。它同时是风格派的出口与荷兰功能主义的前奏。"
+    trans: {name_original: "Neue Sachlichkeit", name_zh: "新客观主义", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"起源": "1920 年代德国", "荷兰名称": "Nieuwe Zakelijkheid", "中介": "杜斯伯格 1920—1923 居德", "作用": "风格派 → 荷兰功能主义"}
+    tags: [ch24, term, germany, architecture]
+    rel:
+      - ["terms/de-stijl-movement.md", "influenced_by", "风格派的原则却在德国出现的新客观主义（Neue Sachlichkeit）中产生了广泛的影响", "第24章 L98"]
+    note: "这条出口说明风格派不是荷兰的孤立现象，而是国际链条的一环。"
+
+  - slug: "j-j-p-oud"
+    type: "person"
+    title: "J. J. P. 奥德"
+    en: "J. J. P. Oud"
+    sub_type: "architect"
+    sec: "ch24.S04"
+    topic: "ch24-s04-de-opbouw"
+    role: "key_person"
+    loc: "第24章 L102"
+    desc: "荷兰建筑师（1890—1963），De Opbouw 成员，风格派早期合作者。他既参与风格派的室内实验，又在功能主义里主张更灵活地看待量产。1920 年代为 Metz & Co 用钢管材料设计家具，说明他的实践横跨两个阵营。"
+    trans: {name_original: "J. J. P. Oud", name_zh: "J. J. P. 奥德", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1963", "身份": "建筑师", "组织": "De Opbouw", "家具": "为 Metz & Co 做钢管家具"}
+    tags: [ch24, person, netherlands, architecture]
+    rel:
+      - ["institutions/de-opbouw.md", "member_of", "成员包括J. J. P. 奥德（J. J. P. Oud）", "第24章 L102"]
+      - ["institutions/metz-and-co.md", "associated_person", "特别是J.J.P.奥德和马特·斯坦。奥德以钢管材料进行工作", "第24章 L125"]
+    note: "奥德在风格派与功能主义之间，是荷兰现代建筑最正统的一条线。"
+
+  - slug: "de-opbouw"
+    type: "institution"
+    title: "「基建」建筑俱乐部"
+    en: "De Opbouw"
+    sub_type: "architectural_group"
+    sec: "ch24.S04"
+    topic: "ch24-s04-de-opbouw"
+    role: "key_institution"
+    loc: "第24章 L102"
+    desc: "1920 年由功能主义思想激发的建筑俱乐部，成员包括奥德、凡·德·瓦特、吉斯本与斯坦。它反对阿姆斯特丹学派的个人表现与反机械化，同时以比风格派理论家更灵活的方式阐述大规模生产的潜力。"
+    trans: {name_original: "De Opbouw", name_zh: "「基建」建筑俱乐部", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"成立": "1920 年", "成员": "奥德、凡·德·瓦特、吉斯本、斯坦", "立场": "功能主义、支持量产", "对手": "阿姆斯特丹学派"}
+    tags: [ch24, institution, netherlands, architecture]
+    rel:
+      - ["persons/mart-stam.md", "member_of", "成员包括J. J. P. 奥德（J. J. P. Oud）、L. C. 凡·德·瓦特（L. C. van der Vlugt, 1894—1936）、W. H. 吉斯本（W. H. Gispen, 1890—1981）和马特·斯坦（Mart Stam, 1899—1986）", "第24章 L102"]
+    note: "De Opbouw 是荷兰功能主义的组织核心，与风格派并行而不合流。"
+
+  - slug: "w-h-gispen"
+    type: "person"
+    title: "W. H. 吉斯本"
+    en: "W. H. Gispen"
+    sub_type: "industrial_designer"
+    sec: "ch24.S04"
+    topic: "ch24-s04-gispen"
+    role: "key_person"
+    loc: "第24章 L102"
+    desc: "荷兰工业设计师与制造商（1890—1981），1916 年创立由铁匠制作、定制金属制品的工坊，1919 年转向铜铸灯批量生产。1926 年开始生产覆平面玻璃外壳的现代吊灯，以 Giso 为商品名，通过部件标准化生产大量不同型号；1927 年试验金属家具，1929 年钢管家具产量已与 Giso 灯相当。范内尔工厂的照明与钢管家具委托让他进入这一市场。"
+    trans: {name_original: "W. H. Gispen", name_zh: "W. H. 吉斯本", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1981", "公司": "W. H. Gispen & Co. 1916", "产品": "Giso 灯 1926、钢管家具 1929", "方法": "部件标准化", "客户": "范内尔工厂"}
+    tags: [ch24, person, netherlands, industrial_design]
+    rel:
+      - ["institutions/de-opbouw.md", "member_of", "W. H. 吉斯本（W. H. Gispen, 1890—1981）", "第24章 L102"]
+      - ["works/giso-lamp.md", "creator_of", "1926年，吉斯本开始生产一系列现代化的吊灯", "第24章 L104"]
+      - ["institutions/van-nelle.md", "associated_institution", "因为得到范内尔（Van Nelle）烟草、咖啡和茶公司为其新工厂提供照明和钢管家具的委托", "第24章 L104"]
+    note: "吉斯本是荷兰少数把「标准件」真正做成产品族的设计师。"
+
+  - slug: "giso-lamp"
+    type: "work"
+    title: "Giso 灯"
+    en: "Giso Lamp"
+    sub_type: "lighting"
+    sec: "ch24.S04"
+    topic: "ch24-s04-gispen"
+    role: "key_work"
+    loc: "第24章 L104"
+    desc: "吉斯本 1926 年开始生产的现代吊灯系列，覆一层平面玻璃外壳，由金属盘将其与接线分开。通过部件标准化，公司能生产大量不同类型，并以 Giso 为商品名销售。它是荷兰功能主义「用标准件做产品族」的最早成功案例（图 24.05）。"
+    trans: {name_original: "Giso", name_zh: "Giso 灯", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"年代": "1926 起", "设计": "吉斯本", "结构": "平面玻璃外壳＋金属盘", "方法": "部件标准化、多型号", "图版": "图 24.05"}
+    tags: [ch24, work, netherlands, lighting]
+    rel:
+      - ["persons/w-h-gispen.md", "created_by", "1926年，吉斯本开始生产一系列现代化的吊灯", "第24章 L104"]
+    note: "Giso 的广告海报也由吉斯本公司自己设计，是企业识别的早期形态。"
+
+  - slug: "van-nelle"
+    type: "institution"
+    title: "范内尔公司"
+    en: "Van Nelle"
+    sub_type: "manufacturer"
+    sec: "ch24.S04"
+    topic: "ch24-s04-gispen"
+    role: "key_institution"
+    loc: "第24章 L111"
+    desc: "荷兰烟草、咖啡与茶公司，1920 年代由布林克曼与凡·德·瓦特设计新厂房（钢铁与玻璃），并委托吉斯本提供照明与钢管家具、琼戈特负责全部平面设计。它是荷兰「企业整体形象」最完整的案例：建筑、家具、广告由同一套现代主义语言统一。"
+    trans: {name_original: "Van Nelle", name_zh: "范内尔公司", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"行业": "烟草、咖啡、茶", "厂房": "布林克曼＋凡·德·瓦特", "家具与照明": "吉斯本", "平面": "琼戈特 1923 起"}
+    tags: [ch24, institution, netherlands, manufacturer]
+    rel:
+      - ["persons/johannes-brinkman.md", "associated_institution", "建筑师乔纳斯·布林克曼（Johannes Brinkman, 1902—1949）和 L. C. 凡·德·瓦特（L. C. van der Vlugt, 1894—1936）设计的", "第24章 L111"]
+      - ["persons/jac-jongert.md", "associated_person", "1923年，他成为该公司广告部的负责人", "第24章 L235"]
+    note: "范内尔是本章「企业作为设计总包」的最佳样本。"
+
+  - slug: "johannes-brinkman"
+    type: "person"
+    title: "乔纳斯·布林克曼"
+    en: "Johannes Brinkman"
+    sub_type: "architect"
+    sec: "ch24.S04"
+    topic: "ch24-s04-gispen"
+    role: "supporting_person"
+    loc: "第24章 L111"
+    desc: "荷兰建筑师（1902—1949），与凡·德·瓦特合作设计范内尔工厂，属「新建筑」（Nieuwe Bouwen）运动。这座钢铁与玻璃厂房是荷兰功能主义最著名的工业建筑。"
+    trans: {name_original: "Johannes Brinkman", name_zh: "乔纳斯·布林克曼", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1949", "身份": "建筑师", "代表作": "范内尔工厂（与凡·德·瓦特）", "运动": "新建筑"}
+    tags: [ch24, person, netherlands, architecture]
+    rel:
+      - ["institutions/van-nelle.md", "creator_of", "建筑师乔纳斯·布林克曼（Johannes Brinkman, 1902—1949）和 L. C. 凡·德·瓦特（L. C. van der Vlugt, 1894—1936）设计的", "第24章 L111"]
+    note: "布林克曼与凡·德·瓦特的组合是荷兰工业建筑的标准搭档。"
+
+  - slug: "l-c-van-der-vlugt"
+    type: "person"
+    title: "L. C. 凡·德·瓦特"
+    en: "L. C. van der Vlugt"
+    sub_type: "architect"
+    sec: "ch24.S04"
+    topic: "ch24-s04-gispen"
+    role: "supporting_person"
+    loc: "第24章 L102"
+    desc: "荷兰建筑师（1894—1936），De Opbouw 成员，与布林克曼合作范内尔工厂。他是荷兰「新建筑」运动的核心人物之一，作品把钢铁、玻璃与标准化构件带进工业建筑。"
+    trans: {name_original: "L. C. van der Vlugt", name_zh: "L. C. 凡·德·瓦特", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1936", "身份": "建筑师", "组织": "De Opbouw", "代表作": "范内尔工厂"}
+    tags: [ch24, person, netherlands, architecture]
+    rel:
+      - ["institutions/de-opbouw.md", "member_of", "L. C. 凡·德·瓦特（L. C. van der Vlugt, 1894—1936）", "第24章 L102"]
+    note: "凡·德·瓦特 1936 年早逝，未见到范内尔工厂成为现代建筑经典。"
+
+  - slug: "nieuwe-bouwen"
+    type: "term"
+    title: "新建筑"
+    en: "Nieuwe Bouwen"
+    sub_type: "movement"
+    sec: "ch24.S04"
+    topic: "ch24-s04-de-opbouw"
+    role: "term_anchor"
+    loc: "第24章 L111"
+    desc: "荷兰功能主义建筑运动的名称，与 De Opbouw、范内尔工厂、布林克曼与凡·德·瓦特的实践相连。它主张钢铁、玻璃、标准化构件与开放平面，是荷兰对国际式（International Style）的本国版本。"
+    trans: {name_original: "Nieuwe Bouwen", name_zh: "新建筑", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"国别": "荷兰", "主张": "钢铁、玻璃、标准构件、开放平面", "代表": "范内尔工厂", "对应": "国际式"}
+    tags: [ch24, term, netherlands, architecture]
+    rel:
+      - ["persons/johannes-brinkman.md", "exemplified_by", "他们与“新建筑”（Nieuwe Bouwen）运动有所关联", "第24章 L111"]
+    note: "「新建筑」与「新客观性」是同一件事的荷兰叫法。"
+
+  - slug: "leerdam"
+    type: "institution"
+    title: "莱尔丹玻璃公司"
+    en: "Leerdam"
+    sub_type: "glass_manufacturer"
+    sec: "ch24.S04"
+    topic: "ch24-s04-leerdam"
+    role: "key_institution"
+    loc: "第24章 L117"
+    desc: "1875 年成立的荷兰玻璃公司。1919 年受总经理库赤斯「精心设计的产品有助于促进人类精神进步」的思想启发，聘请巴泽尔、琼戈特等艺术家设计。从巴泽尔开始，公司源源不断生产朴实无华却优雅大方的玻璃器皿；此后有德·罗姆 1923—1926 的标准水晶、贝尔拉格的 Ovata、科皮尔的 Peer 与 Glide。"
+    trans: {name_original: "Leerdam", name_zh: "莱尔丹玻璃公司", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"成立": "1875 年", "总经理": "库赤斯", "设计者": "巴泽尔、琼戈特、德·罗姆、贝尔拉格、科皮尔", "产品": "标准水晶、Ovata、Peer、Glide"}
+    tags: [ch24, institution, netherlands, glass]
+    rel:
+      - ["persons/k-p-c-de-bazel.md", "associated_person", "如建筑师K.P.C.德·巴泽尔（K.P.C.deBazel,1869—1923）", "第24章 L117"]
+      - ["persons/andries-copier.md", "associated_person", "1914年他作为一名设计师加入了莱尔丹公司", "第24章 L119"]
+    note: "莱尔丹是荷兰「艺术家进入工厂」最早的成功案例，比 BKI 早五年。"
+
+  - slug: "k-p-c-de-bazel"
+    type: "person"
+    title: "K. P. C. 德·巴泽尔"
+    en: "K. P. C. de Bazel"
+    sub_type: "architect_designer"
+    sec: "ch24.S04"
+    topic: "ch24-s04-leerdam"
+    role: "supporting_person"
+    loc: "第24章 L117"
+    desc: "荷兰建筑师与理论家（1869—1923），莱尔丹公司 1919 年后的第一位设计主持。他从理论出发，让公司开始生产朴实无华却优雅大方的玻璃器皿，为后续德·罗姆、贝尔拉格、科皮尔的设计定下基调。"
+    trans: {name_original: "K. P. C. de Bazel", name_zh: "K. P. C. 德·巴泽尔", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1869—1923", "身份": "建筑师、理论家", "任职": "莱尔丹 1919 起"}
+    tags: [ch24, person, netherlands, glass]
+    rel:
+      - ["institutions/leerdam.md", "associated_person", "如建筑师K.P.C.德·巴泽尔（K.P.C.deBazel,1869—1923）", "第24章 L117"]
+    note: "德·巴泽尔的「理论先行」让莱尔丹的产品线一开始就有统一语言。"
+
+  - slug: "andries-copier"
+    type: "person"
+    title: "安德里斯·德克·科皮尔"
+    en: "Andries Dirk Copier"
+    sub_type: "glass_designer"
+    sec: "ch24.S04"
+    topic: "ch24-s04-leerdam"
+    role: "key_person"
+    loc: "第24章 L119"
+    desc: "荷兰玻璃设计师（1901—1991），1914 年以印刷工人身份加入莱尔丹，后来监督公司 1920—30 年代的大部分产品。1927 年做 Peer 器皿，1930 年前后做 Glide 水晶玻璃，以简单几何形式与实用目的为基础。1929 年的三原色不透明玻璃仙人掌盆受风格派影响：黑色底座上的立方体或长方形是模块化结构，侧面有切口，可以多种方式组合。"
+    trans: {name_original: "Andries Dirk Copier", name_zh: "安德里斯·德克·科皮尔", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1991", "身份": "玻璃设计师", "任职": "莱尔丹 1914 起", "代表作": "Peer 1927、Glide 1930、仙人掌盆 1929"}
+    tags: [ch24, person, netherlands, glass]
+    rel:
+      - ["institutions/leerdam.md", "member_of", "1914年他作为一名设计师加入了莱尔丹公司", "第24章 L119"]
+    note: "科皮尔的仙人掌盆是风格派语法进入日用品的最清晰案例。"
+
+  - slug: "metz-and-co"
+    type: "institution"
+    title: "梅茨公司"
+    en: "Metz & Co."
+    sub_type: "department_store"
+    sec: "ch24.S04"
+    topic: "ch24-s04-metz"
+    role: "key_institution"
+    loc: "第24章 L121"
+    desc: "荷兰百货公司，19 世纪以纺织商起家。1900 年德·里乌夫成为店主，1902 年获得伦敦利伯提商品的售卖许可权，在工艺美术产品之外增加维也纳、法国与荷兰工业艺术家的商品。1919 年左右开始自产，聘布朗伯格设计家具，后由皮纳特接任；1930 年委托里特维德做实验椅，1934 年做 Krat 系列。它也分销莱尔丹玻璃、德·普勒格纺织、德·迪斯泰尔陶瓷。"
+    trans: {name_original: "Metz & Co.", name_zh: "梅茨公司", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"类型": "百货公司", "店主": "约瑟夫·德·里乌夫 1900", "许可": "利伯提 1902", "自产": "1919 起", "设计者": "布朗伯格、皮纳特、里特维德、奥德、斯坦"}
+    tags: [ch24, institution, netherlands, retail]
+    rel:
+      - ["persons/joseph-de-leeuw.md", "associated_person", "1900年成为商店主人的约瑟夫·德·里乌夫（Joseph de Leeuw）", "第24章 L121"]
+      - ["persons/paul-bromberg.md", "associated_person", "就聘请了保罗·布朗伯格（Paul Bromberg）为其设计家具", "第24章 L123"]
+    note: "梅茨是荷兰唯一同时代理前卫与传统的百货公司。"
+
+  - slug: "joseph-de-leeuw"
+    type: "person"
+    title: "约瑟夫·德·里乌夫"
+    en: "Joseph de Leeuw"
+    sub_type: "retailer"
+    sec: "ch24.S04"
+    topic: "ch24-s04-metz"
+    role: "key_person"
+    loc: "第24章 L127"
+    desc: "梅茨公司店主（1900 年起）。他的策略是「补贴先锋、量产传统」：最初支持德·普勒格、德·迪斯泰尔等本地小企业，之后委托里特维德、范·德·列克做一小批前卫家具与地毯以迎合有限市场，对生产进行补贴以推动宣传，然后制造更多传统式样。他被作者称为「设计师们的慷慨赞助人」。"
+    trans: {name_original: "Joseph de Leeuw", name_zh: "约瑟夫·德·里乌夫", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"身份": "梅茨公司店主", "策略": "补贴先锋、量产传统", "委托": "里特维德、范·德·列克、奥德、斯坦、Djo-Bourgeois、德劳内"}
+    tags: [ch24, person, netherlands, retail]
+    rel:
+      - ["institutions/metz-and-co.md", "associated_person", "1900年成为商店主人的约瑟夫·德·里乌夫（Joseph de Leeuw）", "第24章 L121"]
+      - ["persons/gerrit-rietveld.md", "commissioned_by", "德里乌夫在1930年左右已经与里特维德取得联系，并委托他制作了一系列实验性椅子", "第24章 L123"]
+    note: "德·里乌夫的「补贴」模式，是本章对「谁来承担前卫成本」的答案。"
+
+  - slug: "paul-bromberg"
+    type: "person"
+    title: "保罗·布朗伯格"
+    en: "Paul Bromberg"
+    sub_type: "interior_designer"
+    sec: "ch24.S04"
+    topic: "ch24-s04-metz"
+    role: "supporting_person"
+    loc: "第24章 L123"
+    desc: "荷兰室内设计师，1919 年左右受梅茨聘为家具设计师与室内顾问。1924 年离开梅茨、加入海牙学派的潘德尔，之后担任影响力很大的《室内设计》（Binnenhuis）杂志编辑。他的流动说明荷兰零售与室内设计两个圈子是同一批人。"
+    trans: {name_original: "Paul Bromberg", name_zh: "保罗·布朗伯格", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"身份": "室内设计师", "任职": "梅茨 1919 → 潘德尔 1924", "编辑": "《室内设计》"}
+    tags: [ch24, person, netherlands, interior]
+    rel:
+      - ["institutions/metz-and-co.md", "member_of", "就聘请了保罗·布朗伯格（Paul Bromberg）为其设计家具", "第24章 L123"]
+      - ["institutions/pander.md", "member_of", "1924年，布朗伯格离开梅茨，加入海牙学派的潘德尔公司", "第24章 L123"]
+    note: "《室内设计》杂志让布朗伯格成为荷兰室内设计的舆论节点。"
+
+  - slug: "krat-furniture"
+    type: "work"
+    title: "Krat 系列家具"
+    en: "Krat Furniture"
+    sub_type: "furniture_series"
+    sec: "ch24.S04"
+    topic: "ch24-s04-metz"
+    role: "supporting_work"
+    loc: "第24章 L123"
+    desc: "里特维德 1934 年为梅茨设计的低价家具系列，为周末度假房做模块化部件。部件由廉价木板制造，可拆卸运输，由客户轻松组装，包括几把椅子、桌子与一个书架；其中一把椅子的靠垫用范·德·列克设计的织物。它是 1930 年代经济危机下「可负担的现代家具」的直接回应。"
+    trans: {name_original: "Krat", name_zh: "Krat 系列家具", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"年代": "1934", "设计": "里特维德", "客户": "梅茨", "特征": "廉价木板、可拆装、客户自组装", "织物": "范·德·列克"}
+    tags: [ch24, work, netherlands, furniture]
+    rel:
+      - ["persons/gerrit-rietveld.md", "created_by", "1934年里特维德还设计了名为Krat的一系列造价较低的家具", "第24章 L123"]
+      - ["institutions/metz-and-co.md", "commissioned_by", "德里乌夫在1930年左右已经与里特维德取得联系", "第24章 L123"]
+    note: "Krat 是里特维德对「量产」问题的最后一次回答：不是标准件，是平板包装。"
+
+  - slug: "otti-berger"
+    type: "person"
+    title: "奥提·伯杰"
+    en: "Otti Berger"
+    sub_type: "textile_designer"
+    sec: "ch24.S04"
+    topic: "ch24-s04-metz"
+    role: "supporting_person"
+    loc: "第24章 L121"
+    desc: "包豪斯出身的纺织设计师（1898—1944），在德·普勒格合作制纺织公司任设计师。她的出现说明荷兰零售（梅茨分销德·普勒格织物）与包豪斯之间有一条人事通道。原文 L121 用「他」，实为女性。"
+    trans: {name_original: "Otti Berger", name_zh: "奥提·伯杰", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1944", "身份": "纺织设计师", "任职": "德·普勒格", "来源": "包豪斯学生与教师", "原文": "L121 误作「他」"}
+    tags: [ch24, person, netherlands, textile]
+    rel:
+      - ["institutions/de-ploeg.md", "member_of", "德·普勒格纺织公司这家合作制企业中有一位设计师最有特点——奥提·伯杰（Otti Berger, 1898—1944）", "第24章 L121"]
+    note: "伯杰 1944 年死于奥斯维辛，是本章最沉重的一个人物结局。"
+
+  - slug: "de-ploeg"
+    type: "institution"
+    title: "德·普勒格纺织公司"
+    en: "De Ploeg"
+    sub_type: "textile_manufacturer"
+    sec: "ch24.S04"
+    topic: "ch24-s04-metz"
+    role: "supporting_institution"
+    loc: "第24章 L306"
+    desc: "荷兰合作制纺织公司，由梅茨分销其织物。公司内有包豪斯出身的奥提·伯杰任设计师。它也出现在沃克曼的《下一个电话》里——沃克曼把杂志当作「打击当地艺术家组织里一些自鸣得意同行」的平台，德·普勒格就属于那个组织。"
+    trans: {name_original: "De Ploeg", name_zh: "德·普勒格纺织公司", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"性质": "合作制纺织企业", "分销": "梅茨", "设计师": "奥提·伯杰", "关联": "沃克曼《下一个电话》的讽刺对象"}
+    tags: [ch24, institution, netherlands, textile]
+    rel:
+      - ["persons/otti-berger.md", "associated_person", "德·普勒格纺织公司这家合作制企业中有一位设计师最有特点", "第24章 L121"]
+    note: "德·普勒格把「合作制」与「包豪斯设计」放在同一家公司里。"
+
+  - slug: "holland-kitchen"
+    type: "work"
+    title: "「荷兰式」厨房"
+    en: "Holland Kitchen"
+    sub_type: "kitchen"
+    sec: "ch24.S04"
+    topic: "ch24-s04-kitchen"
+    role: "key_work"
+    loc: "第24章 L129"
+    desc: "1929 年由荷兰家庭主妇协会委托、建筑师扬森设计的厨房。起因是法兰克福厨房不适合典型荷兰家庭布局；它彰显了美国与德国的时间与运动研究成果，成为此后一系列「科学」厨房的先例。"
+    trans: {name_original: "Holland Kitchen", name_zh: "「荷兰式」厨房", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"年代": "1929", "委托": "荷兰家庭主妇协会", "设计": "J. W. 扬森", "参照": "法兰克福厨房、时间与运动研究"}
+    tags: [ch24, work, netherlands, domestic]
+    rel:
+      - ["works/frankfurt-kitchen.md", "derived_from", "法兰克福厨房的主要问题是它并不适合典型的荷兰家庭的布局", "第24章 L129"]
+      - ["persons/j-w-janzen.md", "created_by", "它由建筑师J.W.扬森（J.W.Janzen，生卒不详）设计", "第24章 L129"]
+    note: "荷兰厨房的起点不是「效率」，是「布局不匹配」——一个很具体的本地问题。"
+
+  - slug: "j-w-janzen"
+    type: "person"
+    title: "J. W. 扬森"
+    en: "J. W. Janzen"
+    sub_type: "architect"
+    sec: "ch24.S04"
+    topic: "ch24-s04-kitchen"
+    role: "supporting_person"
+    loc: "第24章 L129"
+    desc: "荷兰建筑师（生卒不详），1929 年为荷兰家庭主妇协会设计「荷兰式」厨房。他把美国与德国的时间—运动研究转成适合荷兰家庭布局的橱柜与动线。"
+    trans: {name_original: "J. W. Janzen", name_zh: "J. W. 扬森", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"身份": "建筑师", "生卒": "不详", "代表作": "荷兰式厨房 1929"}
+    tags: [ch24, person, netherlands, domestic]
+    rel:
+      - ["works/holland-kitchen.md", "creator_of", "它由建筑师J.W.扬森（J.W.Janzen，生卒不详）设计", "第24章 L129"]
+    note: "原文未给生卒，卡片照录「生卒不详」。"
+
+  - slug: "bruynzeel-kitchen"
+    type: "work"
+    title: "Bruynzeel 厨房"
+    en: "Bruynzeel Kitchen"
+    sub_type: "kitchen"
+    sec: "ch24.S04"
+    topic: "ch24-s04-kitchen"
+    role: "key_work"
+    loc: "第24章 L131"
+    desc: "兹瓦特 1936—1938 年为热带木材公司 Bruynzeel 设计的厨房，由标准化组件组成，可依个人偏好拼合成可用空间。1938 年第一代上市，战后一个拥有更多可能性的版本取而代之，为现代功能厨房设定了标准（图 24.06）。"
+    trans: {name_original: "Bruynzeel Kitchen", name_zh: "Bruynzeel 厨房", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"年代": "1936—1938", "设计": "皮特·兹瓦特", "客户": "Bruynzeel", "特征": "标准组件、可拼合", "图版": "图 24.06"}
+    tags: [ch24, work, netherlands, domestic]
+    rel:
+      - ["persons/piet-zwart.md", "creator_of", "为Bruynzeel公司设计了一个厨房", "第24章 L131"]
+      - ["institutions/bruynzeel.md", "commissioned_by", "为Bruynzeel公司设计了一个厨房", "第24章 L131"]
+    note: "Bruynzeel 厨房是荷兰「系统厨房」的原型，比德国法兰克福厨房更接近今日橱柜。"
+
+  - slug: "bruynzeel"
+    type: "institution"
+    title: "Bruynzeel 木工公司"
+    en: "Bruynzeel"
+    sub_type: "manufacturer"
+    sec: "ch24.S04"
+    topic: "ch24-s04-kitchen"
+    role: "supporting_institution"
+    loc: "第24章 L174"
+    desc: "荷兰专门生产热带木材产品的工厂，1920 年代初期是欧洲机械化程度最高的木工公司。哈查尔 1917 年为它设计风格化标志、1927 年做广告月历；兹瓦特 1931 年承担其全部广告，1936—1938 年设计标准组件厨房。"
+    trans: {name_original: "Bruynzeel", name_zh: "Bruynzeel 木工公司", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"行业": "热带木材与木制品", "特点": "1920 年代初欧洲机械化程度最高", "设计者": "哈查尔（标志）、兹瓦特（广告、厨房）"}
+    tags: [ch24, institution, netherlands, manufacturer]
+    rel:
+      - ["persons/vilmos-huszar.md", "associated_person", "1917年哈查尔将该公司的标志风格化", "第24章 L174"]
+      - ["persons/piet-zwart.md", "associated_person", "兹瓦特于1931年开始承担起Bruynzeel所有的广告业务", "第24章 L257"]
+    note: "Bruynzeel 同时使用哈查尔与兹瓦特，说明荷兰企业识别的两代交接。"
+
+  - slug: "otto-van-tussenbroek"
+    type: "person"
+    title: "奥托·凡·图森布鲁克"
+    en: "Otto van Tussenbroek"
+    sub_type: "industrial_designer"
+    sec: "ch24.S04"
+    topic: "ch24-s04-appliances"
+    role: "supporting_person"
+    loc: "第24章 L133"
+    desc: "荷兰艺术家与工业设计师（1882—1957），为凡·德·赫姆公司设计以 Erres 品牌销售的流线型收音机与真空吸尘器。SZ3 吸尘器形状犹如齐柏林飞艇，是标准的流线型；虽然不是功能主义外观，却能让家庭主妇的家务更有效率。"
+    trans: {name_original: "Otto van Tussenbroek", name_zh: "奥托·凡·图森布鲁克", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1957", "身份": "艺术家、工业设计师", "客户": "Van Der Heem / Erres", "代表作": "SZ3 吸尘器、流线型收音机"}
+    tags: [ch24, person, netherlands, industrial_design]
+    rel:
+      - ["institutions/van-der-heem.md", "associated_institution", "为凡·德·赫姆（Van Der Heem）设计的流线型收音机和真空吸尘器", "第24章 L133"]
+    note: "Erres 是荷兰「流线型外壳＋功能主义内核」的标准案例。"
+
+  - slug: "ari-verbeek"
+    type: "person"
+    title: "阿里·费尔贝克"
+    en: "Ari Verbeek"
+    sub_type: "industrial_designer"
+    sec: "ch24.S04"
+    topic: "ch24-s04-appliances"
+    role: "supporting_person"
+    loc: "第24章 L133"
+    desc: "荷兰设计师（1893—1970），为「发现」（Inventum）公司设计镀铬钢管电加热器，是矿物燃料的现代替代品。他也设计钢管家具，把悬臂原则用在加热器上：结构取决于用户偏好，可容纳一到三个可拆卸加热线圈，看起来像技术设备而不是传统家具。"
+    trans: {name_original: "Ari Verbeek", name_zh: "阿里·费尔贝克", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1970", "身份": "工业设计师", "客户": "Inventum", "代表作": "镀铬钢管加热器", "原则": "悬臂结构、可拆线圈"}
+    tags: [ch24, person, netherlands, industrial_design]
+    rel:
+      - ["institutions/inventum.md", "associated_institution", "阿里·费尔贝克（Ari Verbeek, 1893—1970）为“发现”（Inventum）公司设计的矿物燃料的现代替代品", "第24章 L133"]
+    note: "费尔贝克把家具的悬臂原则移到家电，是荷兰功能主义「跨品类」的证据。"
+
+  - slug: "van-der-heem"
+    type: "institution"
+    title: "凡·德·赫姆公司"
+    en: "Van Der Heem"
+    sub_type: "appliance_manufacturer"
+    sec: "ch24.S04"
+    topic: "ch24-s04-appliances"
+    role: "supporting_institution"
+    loc: "第24章 L133"
+    desc: "荷兰电器制造商，以 Erres 品牌销售收音机与真空吸尘器，设计由凡·图森布鲁克负责。SZ3 吸尘器的流线型外壳说明荷兰家电在 1930 年代同时采用美国式造型与欧洲式功能。"
+    trans: {name_original: "Van Der Heem", name_zh: "凡·德·赫姆公司", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"品牌": "Erres", "产品": "收音机、SZ3 真空吸尘器", "设计": "凡·图森布鲁克"}
+    tags: [ch24, institution, netherlands, appliance]
+    rel:
+      - ["persons/otto-van-tussenbroek.md", "associated_person", "为凡·德·赫姆（Van Der Heem）设计的流线型收音机和真空吸尘器", "第24章 L133"]
+    note: "Erres 是荷兰 1930 年代家电的主要品牌之一。"
+
+  - slug: "inventum"
+    type: "institution"
+    title: "「发现」公司"
+    en: "Inventum"
+    sub_type: "appliance_manufacturer"
+    sec: "ch24.S04"
+    topic: "ch24-s04-appliances"
+    role: "supporting_institution"
+    loc: "第24章 L133"
+    desc: "荷兰电器公司，生产镀铬钢管电加热器、暖脚炉、炉子与茶壶。它的加热器由费尔贝克设计，用悬臂结构与可拆线圈，被作者称为「看起来像一个技术设备而不是传统的家具」。"
+    trans: {name_original: "Inventum", name_zh: "「发现」公司", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"产品": "电加热器、暖脚炉、炉子、茶壶", "设计": "阿里·费尔贝克"}
+    tags: [ch24, institution, netherlands, appliance]
+    rel:
+      - ["persons/ari-verbeek.md", "associated_person", "为“发现”（Inventum）公司设计的矿物燃料的现代替代品", "第24章 L133"]
+    note: "Inventum 的产品线说明荷兰小家电在 1930 年代已系列化。"

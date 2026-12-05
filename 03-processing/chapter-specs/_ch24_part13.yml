@@ -1,0 +1,474 @@
+  - slug: "francesc-dassis-gali"
+    type: "person"
+    title: "弗朗西斯·阿西斯·加里"
+    en: "Francesc d'Assís Galí"
+    sub_type: "painter"
+    sec: "ch24.S17"
+    topic: "ch24-s17-madrid-designers"
+    role: "key_person"
+    loc: "第24章 L623"
+    desc: "加泰罗尼亚画家与教师（1880—1956），1906 年在巴塞罗那创办「艺术学校」（Escola d'Art），米罗曾在此学习。他讲授从希腊、佛罗伦萨到立体主义与野兽派的传统，1920 年代把教学法传播到加泰罗尼亚其他艺校；同时活跃于商业与文化海报，以强有力的中心图像与对比背景著称。"
+    trans: {name_original: "Francesc d'Assís Galí", name_zh: "弗朗西斯·阿西斯·加里", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1880—1956", "身份": "画家、教师、海报设计师", "办学": "Escola d'Art 1906", "学生": "米罗"}
+    tags: [ch24, person, spain, education]
+    rel:
+      - ["institutions/escola-dart.md", "creator_of", "1906年，弗朗西斯·阿西斯·加里（Francesc d'Assis Galí, 1880—1956）在巴塞罗那成立了一所重要的艺术学院——名为“艺术学校”（Escola d'Art）", "第24章 L623"]
+      - ["works/gali-expo-poster-1929.md", "creator_of", "这在他为巴塞罗那万国博览会设计的获奖海报中体现得尤为明显", "第24章 L623"]
+      - ["persons/joan-miro.md", "influenced", "艺术家米罗曾在这里学习", "第24章 L623"]
+    note: "西班牙的现代设计教育不是国立艺校，而是一位画家的私人学校。"
+
+  - slug: "escola-dart"
+    type: "institution"
+    title: "艺术学校"
+    en: "Escola d'Art"
+    sub_type: "school"
+    sec: "ch24.S17"
+    topic: "ch24-s17-madrid-designers"
+    role: "supporting_institution"
+    loc: "第24章 L623"
+    desc: "加里 1906 年在巴塞罗那创办的艺术学院，米罗曾在此学习。它把传统艺术训练与立体主义、野兽派的形式实验结合，1920 年代其教学法扩散到加泰罗尼亚其他艺校。"
+    trans: {name_original: "Escola d'Art", name_zh: "艺术学校", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"创办": "1906", "地点": "巴塞罗那", "创办人": "加里", "学生": "米罗"}
+    tags: [ch24, institution, spain, school]
+    rel:
+      - ["persons/francesc-dassis-gali.md", "associated_person", "在巴塞罗那成立了一所重要的艺术学院——名为“艺术学校”（Escola d'Art）", "第24章 L623"]
+    note: "西班牙没有包豪斯式的国立设计学校，私立艺校承担了先锋教育。"
+
+  - slug: "gali-expo-poster-1929"
+    type: "work"
+    title: "巴塞罗那国际展览海报"
+    en: "Barcelona International Exhibition Poster"
+    sub_type: "poster"
+    sec: "ch24.S17"
+    topic: "ch24-s17-madrid-designers"
+    role: "supporting_work"
+    loc: "第24章 L623"
+    desc: "加里为 1929 年巴塞罗那国际展览设计的获奖海报（图 24.30）：一个优雅的女人一手握和平鸽、一手持加泰罗尼亚旗，飘浮在工厂与轮船烟囱上空。这些元素象征加泰罗尼亚的工业，也是现代性的标志性图景。"
+    trans: {name_original: "Cartell de l'Exposició Internacional", name_zh: "巴塞罗那国际展览海报", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"作者": "加里", "年代": "1929", "图像": "女人、和平鸽、加泰罗尼亚旗、工厂烟囱", "图版": "图 24.30"}
+    tags: [ch24, work, spain, poster]
+    rel:
+      - ["persons/francesc-dassis-gali.md", "created_by", "这在他为巴塞罗那万国博览会设计的获奖海报中体现得尤为明显", "第24章 L623"]
+      - ["events/barcelona-1929-exhibition.md", "part_of", "这在他为巴塞罗那万国博览会设计的获奖海报中体现得尤为明显", "第24章 L623"]
+    note: "与瑞士戈沙的兰迪海报同型：国家形象=女性身体+产业符号。"
+
+  - slug: "joan-miro"
+    type: "person"
+    title: "琼·米罗"
+    en: "Joan Miró"
+    sub_type: "painter"
+    sec: "ch24.S18"
+    topic: "ch24-s18-paris-1937"
+    role: "context_person"
+    loc: "第24章 L623"
+    desc: "加泰罗尼亚画家，早年在巴塞罗那加里的「艺术学校」学习，后赴巴黎，与毕加索、达利一样在法国首都获得名声。1937 年为巴黎世博会西班牙馆创作巨幅壁画。"
+    trans: {name_original: "Joan Miró", name_zh: "琼·米罗", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"身份": "画家", "出身": "巴塞罗那", "学校": "Escola d'Art", "作品": "1937 西班牙馆壁画"}
+    tags: [ch24, person, spain, painting]
+    rel:
+      - ["institutions/escola-dart.md", "member_of", "艺术家米罗曾在这里学习", "第24章 L623"]
+      - ["works/spanish-pavilion-1937.md", "associated_work", "除了有毕加索的《格尔尼卡》和琼·米罗（Joan Miro）的巨幅壁画外", "第24章 L683"]
+    note: "本章只记他与设计教育、展馆的关系，不展开绘画。"
+
+  - slug: "federico-ribas"
+    type: "person"
+    title: "费德里科·里巴斯"
+    en: "Federico Ribas"
+    sub_type: "illustrator"
+    sec: "ch24.S17"
+    topic: "ch24-s17-madrid-designers"
+    role: "key_person"
+    loc: "第24章 L625"
+    desc: "马德里顶尖商业艺术家（1890—1952），以艺术家身份转入设计。一战前在布宜诺斯艾利斯与巴黎的时尚杂志任艺术总监，后回马德里长期担任「芬芳少女」（Perfumería Gal）艺术总监，设计包装、广告与海报，风格参考厄特与谢雷特。他也为 Calber、Myrurgia 等香水品牌工作。"
+    trans: {name_original: "Federico Ribas", name_zh: "费德里科·里巴斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1952", "身份": "插画家、艺术总监", "任职": "Perfumería Gal", "风格参照": "厄特、谢雷特"}
+    tags: [ch24, person, spain, illustration]
+    rel:
+      - ["institutions/perfumeria-gal.md", "member_of", "在马德里，他担任“芬芳少女”（Perfumería Gal）的艺术总监", "第24章 L625"]
+      - ["persons/erte.md", "influenced_by", "参考了厄特（Erté）在巴黎为一些法国时尚杂志设计的时装插图和杂志封面", "第24章 L625"]
+      - ["persons/jules-cheret.md", "influenced_by", "以及法国世纪之交的艺术家朱尔斯·谢雷特（Jules Chéret）设计的海报", "第24章 L625"]
+    note: "西班牙商业艺术的最高水平由巴黎时装插图定义，而非德国功能主义。"
+
+  - slug: "perfumeria-gal"
+    type: "institution"
+    title: "芬芳少女"
+    en: "Perfumería Gal"
+    sub_type: "manufacturer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-madrid-designers"
+    role: "supporting_institution"
+    loc: "第24章 L625"
+    desc: "马德里的女性香水与化妆品公司，里巴斯在此任艺术总监多年，负责包装、广告与海报。它是西班牙 1920 年代商业设计最重要的客户之一。"
+    trans: {name_original: "Perfumería Gal", name_zh: "芬芳少女", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"行业": "香水与化妆品", "地点": "马德里", "艺术总监": "里巴斯"}
+    tags: [ch24, institution, spain, cosmetics]
+    rel:
+      - ["persons/federico-ribas.md", "associated_person", "在马德里，他担任“芬芳少女”（Perfumería Gal）的艺术总监", "第24章 L625"]
+    note: "化妆品业是南欧少数投资品牌形象的本土行业。"
+
+  - slug: "eduardo-jenner"
+    type: "person"
+    title: "爱德华多·詹纳"
+    en: "Eduardo Jenner"
+    sub_type: "designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-madrid-designers"
+    role: "supporting_person"
+    loc: "第24章 L625"
+    desc: "巴塞罗那 Myrurgia 化妆品公司的艺术总监（1882—1967）。他与马德里的里巴斯、巴尔托洛齐构成西班牙香水广告的三个中心。"
+    trans: {name_original: "Eduardo Jenner", name_zh: "爱德华多·詹纳", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1967", "身份": "艺术总监", "机构": "Myrurgia"}
+    tags: [ch24, person, spain, illustration]
+    rel:
+      - ["institutions/myrurgia.md", "member_of", "巴塞罗那的“Myrurgia”，后者的艺术总监是爱德华多·詹纳（Eduardo Jenner, 1882—1967）", "第24章 L625"]
+    note: "巴塞罗那的香水品牌把艺术总监制度化了。"
+
+  - slug: "myrurgia"
+    type: "institution"
+    title: "Myrurgia"
+    en: "Myrurgia"
+    sub_type: "manufacturer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-madrid-designers"
+    role: "supporting_institution"
+    loc: "第24章 L625"
+    desc: "巴塞罗那的香水与化妆品公司，艺术总监为詹纳。它也是摄影广告的客户：萨拉为其制作过犀利特写的摄影广告。"
+    trans: {name_original: "Myrurgia", name_zh: "Myrurgia", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"行业": "香水/化妆品", "地点": "巴塞罗那", "艺术总监": "詹纳", "摄影": "萨拉"}
+    tags: [ch24, institution, spain, cosmetics]
+    rel:
+      - ["persons/eduardo-jenner.md", "associated_person", "后者的艺术总监是爱德华多·詹纳（Eduardo Jenner, 1882—1967）", "第24章 L625"]
+      - ["persons/josep-sala.md", "associated_person", "珠宝公司“洛卡”（Roca）和化妆品公司“密露芝亚”（Myrurgia）是他的客户", "第24章 L647"]
+    note: "同一个客户同时使用插画与摄影两条路线。"
+
+  - slug: "salvador-bartolozzi"
+    type: "person"
+    title: "塞尔瓦多·巴尔托洛齐"
+    en: "Salvador Bartolozzi"
+    sub_type: "illustrator"
+    sec: "ch24.S17"
+    topic: "ch24-s17-madrid-designers"
+    role: "key_person"
+    loc: "第24章 L625"
+    desc: "马德里插画家与设计师（1882—1950），1906 年返马德里前为巴黎多家图片杂志画插画，1917 年任加耶哈出版社艺术总监。海报大量获奖，兼具设计感与说明性；为 1929 年塞维利亚伊比利亚美洲展设计的海报让女人们身着美洲各地生产的裙子。他也为 Floralia 香水公司做广告。"
+    trans: {name_original: "Salvador Bartolozzi", name_zh: "塞尔瓦多·巴尔托洛齐", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1950", "身份": "插画家、艺术总监", "任职": "Calleja 1917", "作品": "1929 塞维利亚展海报"}
+    tags: [ch24, person, spain, illustration]
+    rel:
+      - ["institutions/calleja.md", "member_of", "1917年，他成为加耶哈（Calleja）出版社的艺术总监", "第24章 L631"]
+      - ["works/bartolozzi-ibero-american-poster-1929.md", "creator_of", "例如他为1929年塞利维亚的拉丁美洲展（Exposición Ibero-America）设计的海报", "第24章 L631"]
+      - ["institutions/perfumeria-floralia.md", "associated_person", "马德里的“Perfumería Floralia”也是其中之一，里巴斯的对手塞尔瓦多·巴尔托洛齐（Salvador Bartolozzi, 1882—1950）为这家公司设计了广告和海报", "第24章 L625"]
+    note: "他与里巴斯是马德里商业插画的双峰，路线相近而客户不同。"
+
+  - slug: "calleja"
+    type: "institution"
+    title: "加耶哈出版社"
+    en: "Calleja"
+    sub_type: "publisher"
+    sec: "ch24.S17"
+    topic: "ch24-s17-madrid-designers"
+    role: "supporting_institution"
+    loc: "第24章 L631"
+    desc: "马德里的出版社，1917 年起由巴尔托洛齐任艺术总监。它代表西班牙印刷与插图出版的商业基础，是插画家转向海报与书籍设计的机构依托。"
+    trans: {name_original: "Calleja", name_zh: "加耶哈出版社", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "马德里", "类型": "出版社", "艺术总监": "巴尔托洛齐 1917"}
+    tags: [ch24, institution, spain, publisher]
+    rel:
+      - ["persons/salvador-bartolozzi.md", "associated_person", "1917年，他成为加耶哈（Calleja）出版社的艺术总监", "第24章 L631"]
+    note: "出版社是西班牙插画家最稳定的雇主。"
+
+  - slug: "bartolozzi-ibero-american-poster-1929"
+    type: "work"
+    title: "伊比利亚美洲展海报"
+    en: "Exposición Ibero-Americana Poster"
+    sub_type: "poster"
+    sec: "ch24.S17"
+    topic: "ch24-s17-madrid-designers"
+    role: "supporting_work"
+    loc: "第24章 L631"
+    desc: "巴尔托洛齐为 1929 年塞维利亚伊比利亚美洲展设计的海报：女人们身着美洲各地生产的裙子。它把「泛西班牙裔」的政治口号转成服饰地图，是说明性海报的范例。"
+    trans: {name_original: "Cartel de la Exposición Ibero-Americana", name_zh: "伊比利亚美洲展海报", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"作者": "巴尔托洛齐", "年代": "1929", "图像": "身着美洲各地裙子的女性"}
+    tags: [ch24, work, spain, poster]
+    rel:
+      - ["persons/salvador-bartolozzi.md", "created_by", "他为1929年塞利维亚的拉丁美洲展（Exposición Ibero-America）设计的海报，海报上的女人们身着美洲各地生产的裙子", "第24章 L631"]
+      - ["events/ibero-american-exposition-1929.md", "part_of", "为1929年塞利维亚的拉丁美洲展（Exposición Ibero-America）设计的海报", "第24章 L631"]
+    note: "与加里的巴塞罗那海报同年：一个讲工业，一个讲亲缘。"
+
+  - slug: "perfumeria-floralia"
+    type: "institution"
+    title: "Floralia 香水公司"
+    en: "Perfumería Floralia"
+    sub_type: "manufacturer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-madrid-designers"
+    role: "context_institution"
+    loc: "第24章 L625"
+    desc: "马德里的香水公司，巴尔托洛齐为其设计广告与海报。它与芬芳少女构成马德里香水广告的竞争关系。"
+    trans: {name_original: "Perfumería Floralia", name_zh: "Floralia 香水公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"行业": "香水", "地点": "马德里", "设计": "巴尔托洛齐"}
+    tags: [ch24, institution, spain, cosmetics]
+    rel:
+      - ["persons/salvador-bartolozzi.md", "associated_person", "为这家公司设计了广告和海报", "第24章 L625"]
+    note: "品牌竞争推动了西班牙商业插图的水准。"
+
+  - slug: "rafael-de-penagos"
+    type: "person"
+    title: "拉斐尔·佩纳戈斯"
+    en: "Rafael de Penagos"
+    sub_type: "illustrator"
+    sec: "ch24.S17"
+    topic: "ch24-s17-madrid-designers"
+    role: "key_person"
+    loc: "第24章 L633"
+    desc: "马德里插画家（1889—1954），在巴黎随哈维尔·戈斯学习，1914 年回西班牙开始广泛的艺术实践：为杂志、出版社工作，同时设计大量海报。他笔下的女人比传统「妖艳风格」更自信、更具攻击性，被评论家比作「现代的夏娃」；他后期也为共和党设计内战海报。"
+    trans: {name_original: "Rafael de Penagos", name_zh: "拉斐尔·佩纳戈斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1954", "身份": "插画家", "师承": "哈维尔·戈斯", "特征": "「现代的夏娃」"}
+    tags: [ch24, person, spain, illustration]
+    rel:
+      - ["persons/javier-gose.md", "influenced_by", "他的导师是哈维尔·戈斯（Javier Gosé, 1876—1915）", "第24章 L633"]
+      - ["works/penagos-suderal-poster.md", "creator_of", "这可以从“Suderal”除臭剂的海报中看出", "第24章 L633"]
+    note: "他是本章唯一横跨商业插图与内战宣传的老一代设计师。"
+
+  - slug: "javier-gose"
+    type: "person"
+    title: "哈维尔·戈斯"
+    en: "Javier Gosé"
+    sub_type: "illustrator"
+    sec: "ch24.S17"
+    topic: "ch24-s17-madrid-designers"
+    role: "supporting_person"
+    loc: "第24章 L633"
+    desc: "西班牙插画家（1876—1915），法国女装设计师保罗·波烈的助手，在巴黎活动。他是佩纳戈斯的老师，也是西班牙插画与巴黎时尚体系之间的直接通道。"
+    trans: {name_original: "Javier Gosé", name_zh: "哈维尔·戈斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1876—1915", "身份": "插画家", "任职": "保罗·波烈助手", "学生": "佩纳戈斯"}
+    tags: [ch24, person, spain, illustration]
+    rel:
+      - ["persons/paul-poiret.md", "associated_person", "他是法国女装设计师保罗·波烈（Paul Poiret）的助手", "第24章 L633"]
+      - ["persons/rafael-de-penagos.md", "influenced", "他的导师是哈维尔·戈斯（Javier Gosé, 1876—1915）", "第24章 L633"]
+    note: "「波烈的助手」这个身份把西班牙插画接进巴黎时装工业。"
+
+  - slug: "penagos-suderal-poster"
+    type: "work"
+    title: "Suderal 除臭剂海报"
+    en: "Suderal Poster"
+    sub_type: "poster"
+    sec: "ch24.S17"
+    topic: "ch24-s17-madrid-designers"
+    role: "supporting_work"
+    loc: "第24章 L633"
+    desc: "佩纳戈斯为 Suderal 除臭剂设计的海报，画中西班牙女性以神秘形象出现而不做写实描绘。它被用来说明他笔下「现代的夏娃」——自信、不屈服于男人的新女性形象。"
+    trans: {name_original: "Suderal", name_zh: "Suderal 除臭剂海报", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"作者": "佩纳戈斯", "产品": "除臭剂", "形象": "神秘的新女性"}
+    tags: [ch24, work, spain, poster]
+    rel:
+      - ["persons/rafael-de-penagos.md", "created_by", "这可以从“Suderal”除臭剂的海报中看出，海报中的西班牙女性具有一种神秘的形象，而不做写实的描绘", "第24章 L633"]
+    note: "女性形象的变化是西班牙商业设计最实质的现代性。"
+
+  - slug: "josep-morrell"
+    type: "person"
+    title: "约瑟夫·莫雷尔"
+    en: "Josep Morrell"
+    sub_type: "graphic_designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-deco-posters"
+    role: "key_person"
+    loc: "第24章 L635"
+    desc: "巴塞罗那装饰风格海报的主要代表（1899—1949），对其他西班牙设计师影响很大，技巧多元：Molfort 丝袜海报诙谐地画一个穿浴袍的男人在穿丝袜；20 世纪福克斯的电影海报加入严肃情感；Monopol 汽油海报从一只虫子的视角刻画气泵。"
+    trans: {name_original: "Josep Morrell", name_zh: "约瑟夫·莫雷尔", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1949", "身份": "海报设计师", "风格": "装饰（Deco）", "客户": "Molfort、20 世纪福克斯、Monopol"}
+    tags: [ch24, person, spain, poster]
+    rel:
+      - ["works/morrell-monopol-poster.md", "creator_of", "他的“莫诺普尔汽油”（Monopol Gasoline）海报作品从一只虫子的视角来刻画一个气泵", "第24章 L635"]
+    note: "莫雷尔的「虫子视角」是西班牙装饰海报里少见的真正发明。"
+
+  - slug: "morrell-monopol-poster"
+    type: "work"
+    title: "莫诺普尔汽油海报"
+    en: "Monopol Gasoline Poster"
+    sub_type: "poster"
+    sec: "ch24.S17"
+    topic: "ch24-s17-deco-posters"
+    role: "supporting_work"
+    loc: "第24章 L635"
+    desc: "莫雷尔的 Monopol 汽油海报，从一只虫子的视角刻画气泵，气泵因此被夸张放大，与工人的肌肉和文字部分的线条形成对比。它是西班牙装饰海报中构图最大胆的一件。"
+    trans: {name_original: "Monopol Gasoline", name_zh: "莫诺普尔汽油海报", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"作者": "莫雷尔", "产品": "汽油", "手法": "极端视角+夸张比例"}
+    tags: [ch24, work, spain, poster]
+    rel:
+      - ["persons/josep-morrell.md", "created_by", "他的“莫诺普尔汽油”（Monopol Gasoline）海报作品从一只虫子的视角来刻画一个气泵", "第24章 L635"]
+    note: "视角实验在南欧比在瑞士更常见——装饰传统反而给了构图的自由。"
+
+  - slug: "antonio-moline"
+    type: "person"
+    title: "安东尼奥·莫林"
+    en: "Antonio Moliné"
+    sub_type: "graphic_designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-deco-posters"
+    role: "supporting_person"
+    loc: "第24章 L637"
+    desc: "巴塞罗那装饰风格海报艺术家（1907—1937），与里维拉、阿卢马并列。他在内战开始后不久去世。"
+    trans: {name_original: "Antonio Moliné", name_zh: "安东尼奥·莫林", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1907—1937", "身份": "海报设计师", "风格": "装饰"}
+    tags: [ch24, person, spain, poster]
+    rel:
+      - ["persons/josep-morrell.md", "influenced_by", "巴塞罗那以装饰风格进行创作的海报艺术家还包括：安东尼奥·莫林（Antonio Moline, 1907—1937）", "第24章 L637"]
+    note: "三十岁去世，是西班牙设计断层的一粒沙。"
+
+  - slug: "paco-ribera"
+    type: "person"
+    title: "帕科·里维拉"
+    en: "Paco Ribera"
+    sub_type: "graphic_designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-deco-posters"
+    role: "supporting_person"
+    loc: "第24章 L637"
+    desc: "巴塞罗那装饰风格海报艺术家（生卒不详），与莫林、阿卢马同属一批。"
+    trans: {name_original: "Paco Ribera", name_zh: "帕科·里维拉", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "身份": "海报设计师", "风格": "装饰"}
+    tags: [ch24, person, spain, poster]
+    rel:
+      - ["persons/josep-morrell.md", "influenced_by", "帕科·里维拉（Paco Ribera, 生卒不详）", "第24章 L637"]
+    note: "生平资料稀少，只能作为风格群体的一员登记。"
+
+  - slug: "josep-aluma"
+    type: "person"
+    title: "何塞普·阿卢马"
+    en: "Josep Alumà"
+    sub_type: "graphic_designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-deco-posters"
+    role: "supporting_person"
+    loc: "第24章 L637"
+    desc: "巴塞罗那装饰风格海报艺术家（1897—1975），与莫林、里维拉并列。他的职业生涯跨越内战，属少数在战后继续工作的商业设计师。"
+    trans: {name_original: "Josep Alumà", name_zh: "何塞普·阿卢马", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1975", "身份": "海报设计师", "风格": "装饰"}
+    tags: [ch24, person, spain, poster]
+    rel:
+      - ["persons/josep-morrell.md", "influenced_by", "和何塞普·阿卢马（Josep Aluma, 1897—1975）", "第24章 L637"]
+    note: "装饰风格在战后仍可用，先锋语汇则不能。"
+
+  - slug: "antoni-clave"
+    type: "person"
+    title: "安东尼·克拉夫"
+    en: "Antoni Clavé"
+    sub_type: "painter"
+    sec: "ch24.S17"
+    topic: "ch24-s17-deco-posters"
+    role: "key_person"
+    loc: "第24章 L637"
+    desc: "巴塞罗那画家、雕塑家与电影海报设计师（1913—2005），1930 年代初专攻电影海报，为米高梅等公司工作。灵感来自立体主义构成与纯粹主义的干净外形，被评价为当时西班牙最具创新性的设计师：只用少数阴沉戏剧性的图像组合代表整部电影。"
+    trans: {name_original: "Antoni Clavé", name_zh: "安东尼·克拉夫", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1913—2005", "身份": "画家、电影海报设计师", "客户": "米高梅等", "来源": "立体主义+纯粹主义"}
+    tags: [ch24, person, spain, poster]
+    rel:
+      - ["works/clave-jekyll-hyde-poster-1932.md", "creator_of", "例如，在1932年上映的恐怖片《化身博士》（Dr. Jekyll and Mr. Hyde）海报中", "第24章 L637"]
+    note: "克拉夫把艺术文化带进电影海报，是本章评价最高的西班牙设计师。"
+
+  - slug: "clave-jekyll-hyde-poster-1932"
+    type: "work"
+    title: "《化身博士》海报"
+    en: "Dr. Jekyll and Mr. Hyde Poster"
+    sub_type: "poster"
+    sec: "ch24.S17"
+    topic: "ch24-s17-deco-posters"
+    role: "key_work"
+    loc: "第24章 L637"
+    desc: "克拉夫 1932 年为恐怖片《化身博士》设计的海报，以克制的方式呈现主角的双重个性，而不使用可怕的绘画元素——尽管后者更具商业潜力。它代表西班牙电影海报在视觉复杂度上的最高点。"
+    trans: {name_original: "Dr. Jekyll and Mr. Hyde", name_zh: "《化身博士》海报", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"作者": "克拉夫", "年代": "1932", "影片": "《化身博士》", "手法": "克制的双重形象"}
+    tags: [ch24, work, spain, poster]
+    rel:
+      - ["persons/antoni-clave.md", "created_by", "他就以一种克制的方式呈现了主角的双重个性，而不是利用可怕的绘画元素来刻画", "第24章 L637"]
+    note: "「不用怪物画怪物」——1930 年代电影海报的现代性就在这句里。"
+
+  - slug: "arturo-ballester"
+    type: "person"
+    title: "阿图罗·巴利斯特"
+    en: "Arturo Ballester"
+    sub_type: "graphic_designer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-deco-posters"
+    role: "key_person"
+    loc: "第24章 L639"
+    desc: "瓦伦西亚商业海报与平面设计的重要人物（1892—1981）。他与普罗米修斯出版社合作七年，为杰克·伦敦与布拉斯科的小说设计系列封面。内战时成为共和党一方知名海报设计师，特别推崇设计苏联电影海报的斯坦伯格兄弟。"
+    trans: {name_original: "Arturo Ballester", name_zh: "阿图罗·巴利斯特", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1981", "城市": "瓦伦西亚", "合作": "Prometeo 出版社 7 年", "参照": "斯坦伯格兄弟"}
+    tags: [ch24, person, spain, graphic_design]
+    rel:
+      - ["institutions/prometeo.md", "associated_person", "巴利斯特还很积极地与几个出版社合作，尤其是普罗米修斯（Prometeo）出版社", "第24章 L639"]
+      - ["persons/josep-renau.md", "associated_person", "阿图罗·巴利斯特（Arturo Ballester, 1892—1981）和何塞普·雷诺（Josep Renau, 1907—1982）是瓦伦西亚20世纪30年代初商业海报领域和其他平面设计领域里的重要人物", "第24章 L639"]
+    note: "瓦伦西亚是西班牙第三个设计中心，长期被巴塞罗那与马德里遮住。"
+
+  - slug: "prometeo"
+    type: "institution"
+    title: "普罗米修斯出版社"
+    en: "Prometeo"
+    sub_type: "publisher"
+    sec: "ch24.S17"
+    topic: "ch24-s17-deco-posters"
+    role: "supporting_institution"
+    loc: "第24章 L639"
+    desc: "瓦伦西亚的出版社，由小说家布拉斯科·艾贝尼兹创立。巴利斯特与之合作七年直到它关闭，为杰克·伦敦与布拉斯科本人的小说设计了一系列引人注目的封面。"
+    trans: {name_original: "Prometeo", name_zh: "普罗米修斯出版社", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "瓦伦西亚", "创办": "布拉斯科·艾贝尼兹", "设计": "巴利斯特 7 年"}
+    tags: [ch24, institution, spain, publisher]
+    rel:
+      - ["persons/vicente-blasco-ibanez.md", "creator_of", "这家出版社是由当地小说家文森特·布拉斯科·艾贝尼兹（Vicente Blasco Ibanez）创立的", "第24章 L639"]
+      - ["persons/arturo-ballester.md", "associated_person", "他与这家出版社合作长达7年，直到最终关闭", "第24章 L639"]
+    note: "一家出版社的关闭，等于一位设计师最重要的客户消失。"
+
+  - slug: "vicente-blasco-ibanez"
+    type: "person"
+    title: "文森特·布拉斯科·艾贝尼兹"
+    en: "Vicente Blasco Ibáñez"
+    sub_type: "writer"
+    sec: "ch24.S17"
+    topic: "ch24-s17-deco-posters"
+    role: "context_person"
+    loc: "第24章 L639"
+    desc: "瓦伦西亚小说家，普罗米修斯出版社的创办者。他的小说与杰克·伦敦的译作是巴利斯特封面设计的主要对象。"
+    trans: {name_original: "Vicente Blasco Ibáñez", name_zh: "文森特·布拉斯科·艾贝尼兹", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"身份": "小说家", "创办": "Prometeo 出版社", "影响": "书籍封面设计"}
+    tags: [ch24, person, spain, literature]
+    rel:
+      - ["institutions/prometeo.md", "creator_of", "这家出版社是由当地小说家文森特·布拉斯科·艾贝尼兹（Vicente Blasco Ibanez）创立的", "第24章 L639"]
+    note: "作家自办出版社，是南欧文学与设计结合的一种方式。"
+
+  - slug: "josep-renau"
+    type: "person"
+    title: "何塞普·雷诺"
+    en: "Josep Renau"
+    sub_type: "graphic_designer"
+    sec: "ch24.S18"
+    topic: "ch24-s18-renau"
+    role: "key_person"
+    loc: "第24章 L679"
+    desc: "瓦伦西亚平面设计师（1907—1982），1930 年代初商业海报的重要人物，内战时成为共和党最著名的摄影蒙太奇海报作者。他受哈特菲尔德影响，善用喷枪，为《十月》《研究》《新文化》等左派杂志设计封面；曾任共和政府美术总干事，负责普拉多博物馆藏画的撤离，并委托毕加索创作《格尔尼卡》。"
+    trans: {name_original: "Josep Renau", name_zh: "何塞普·雷诺", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1907—1982", "城市": "瓦伦西亚", "手法": "摄影蒙太奇+喷枪", "职务": "共和政府美术总干事"}
+    tags: [ch24, person, spain, graphic_design]
+    rel:
+      - ["persons/john-heartfield.md", "influenced_by", "翰·霍姆菲尔德（John Heartfield）的作品，深深影响了西班牙与摄影蒙太奇技术最密切的艺术家——雷诺", "第24章 L679"]
+      - ["persons/pablo-picasso.md", "associated_person", "他还委托毕加索创作了大型壁画来描绘德国轰炸西班牙小镇格尔尼卡（Guernica）的场景", "第24章 L681"]
+      - ["publications/octubre.md", "contributor_to", "为数个左派杂志如《十月》（Octubre）、《研究》（Estudios）和由他编辑的《新文化》（Nueva Culture）设计了摄影蒙太奇封面和排版", "第24章 L679"]
+    note: "雷诺是西班牙设计政治化的顶点：设计师同时是政府官员与艺术保护者。"
+
+  - slug: "octubre"
+    type: "publication"
+    title: "十月"
+    en: "Octubre"
+    sub_type: "magazine"
+    sec: "ch24.S18"
+    topic: "ch24-s18-renau"
+    role: "supporting_work"
+    loc: "第24章 L679"
+    desc: "瓦伦西亚的左派杂志，雷诺为其设计摄影蒙太奇封面与排版。它与《研究》《新文化》一起构成雷诺 1930 年代的刊物群。"
+    trans: {name_original: "Octubre", name_zh: "十月", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "瓦伦西亚", "性质": "左派杂志", "设计": "雷诺"}
+    tags: [ch24, publication, spain, periodical]
+    rel:
+      - ["persons/josep-renau.md", "contributor_to", "为数个左派杂志如《十月》（Octubre）、《研究》（Estudios）和由他编辑的《新文化》（Nueva Culture）设计了摄影蒙太奇封面和排版", "第24章 L679"]
+    note: "与 ch21 的 AIZ 同类：左翼刊物是摄影蒙太奇的主要出口。"

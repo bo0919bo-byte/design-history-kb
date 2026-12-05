@@ -1,0 +1,35 @@
+  - slug: "barcelona-pavilion"
+    type: "work"
+    title: "巴塞罗那德国馆"
+    en: "Barcelona Pavilion"
+    sub_type: "exhibition_pavilion"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "key_work"
+    loc: "第24章 L594"
+    desc: "密斯·凡·德·罗为 1929 年巴塞罗那国际展览设计的德国馆（图 24.28），优雅简约，与主导整个展览的新百年主义建筑截然不同。密斯也为馆内设计了专属家具：带弯曲铁件与皮软垫的长椅、铬合金支柱的玻璃桌。这些现代家具在展览的家具与装饰品中脱颖而出，满足了西班牙喜爱现代主义的建筑师与设计师。"
+    trans: {name_original: "Barcelona Pavilion", name_zh: "巴塞罗那德国馆", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "密斯·凡·德·罗", "年代": "1929", "风格": "现代主义", "家具": "巴塞罗那椅、玻璃桌", "图版": "图 24.28"}
+    tags: [ch24, work, spain, architecture]
+    rel:
+      - ["persons/mies-van-der-rohe.md", "created_by", "优雅简约的德国馆是由密斯·凡·德·罗设计的（图24.28）", "第24章 L594"]
+      - ["events/barcelona-1929-exhibition.md", "part_of", "优雅简约的德国馆是由密斯·凡·德·罗设计的（图24.28）", "第24章 L594"]
+      - ["terms/noucentisme.md", "challenged_by", "这个场馆与主导整个展览的“新百年主义”主义的建筑截然不同", "第24章 L594"]
+    note: "与 ch21 的魏玛德国部分互为镜像：同一座馆，在德国是展品，在西班牙是异数。"
+
+  - slug: "dimitri-moor"
+    type: "person"
+    title: "德米特里·摩尔"
+    en: "Dimitri Moor"
+    sub_type: "graphic_designer"
+    sec: "ch24.S18"
+    topic: "ch24-s18-republican-posters"
+    role: "context_person"
+    loc: "第24章 L665"
+    desc: "俄国革命与苏联早期海报艺术家，以「你志愿参军了吗？」一类直接质询式征兵海报闻名。戈尼伊 1938 年的《你，你为胜利做了什么？》在借鉴弗莱格的美国一战海报之外，也继承了摩尔以来的俄国革命海报传统。"
+    trans: {name_original: "Dimitri Moor", name_zh: "德米特里·摩尔", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"国别": "俄国/苏联", "领域": "政治海报", "手法": "直接质询、强对比", "影响": "戈尼伊 1938"}
+    tags: [ch24, person, spain, poster]
+    rel:
+      - ["works/goni-you-poster-1938.md", "influenced", "以及其后俄罗斯海报艺术家德米特里·摩尔（Dmitri Moor）的俄国十月革命", "第24章 L665"]
+    note: "本章只在一条引证里出现，但它是内战海报谱系中不可省的一环。"

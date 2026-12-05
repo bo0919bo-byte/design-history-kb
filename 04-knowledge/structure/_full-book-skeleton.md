@@ -59,7 +59,7 @@ updated: 2026-12-05
 | 21 | 魏玛德国 | 1918—1933 | 594 | 56 | 11 | 主题 |
 | 22 | 法国 | 1918—1939 | 420 | 42 | 10 | 主题 |
 | 23 | 英国 | 1918—1939 | 528 | 49 | 13 | 主题 |
-| 24 | 西欧与南欧 | 1918—1939 | 956 | 93 | 7 | 地区 |
+| 24 | 西欧与南欧 | 1900—1939 | 955 | 77 | 21 | 地区 |
 | 25 | 中欧和东欧 | 1918—1939 | 911 | 92 | 10 | 地区 |
 | 26 | 斯堪的纳维亚 | 1918—1939 | 415 | 40 | 6 | 地区 |
 | 27 | 意大利、德国、苏联和葡萄牙 | 1918—1939 | 923 | 86 | 6 | 地区＋专题 |
@@ -1381,3 +1381,70 @@ S14 的 L556–L731 共 176 行，是《世纪词典与百科全书》`hare-` �
 ### 已知欠账
 
 数据流 0/23：二十三个章源（ch01—ch23）都没有 compact-v4 ingest 包，`dataflow_issues` 记 23 条（每加一章 +1）。Frontmatter 0/24 已归零；**证据引用 4089/4089**、Markdown 断链 0、UNVERIFIED 0、MIGRATION_TODO 0。同名跨类型组 7 组（比上章多一组：本章 `terms/beggarstaff-brothers` 与 ch09 `institutions/beggarstaff-brothers` 同 slug——前者是招贴风格代称、后者是设计事务所，两卡已互补 `disambiguation`）、无消歧 0。`taxonomy.md` 的 `work`／`institution` 枚举仍缺「生产组织」一支；本章新增子类型含 `state_agency`／`marketing_board`／`design_consultancy`／`advertising_agency`／`railway_company`／`locomotive`／`ocean_liner`／`airline`／`aircraft`／`typeface`／`type_foundry`／`printer`／`publisher`／`furniture_maker`／`pottery`／`textile_mill`／`carpet_manufacturer`／`radio_manufacturer`／`lighting_manufacturer`／`automaker`／`coachbuilder`／`petrol_brand`／`poster_campaign`／`trade_mark` 等，待 `taxonomy.md` 统一收编。两处历史同名重复（`publications/ephemeris` 与 `vedomosti`、`la-nacion` 与 `the-nation`）仍待处理。
+
+## 二十九、第 24 章（2026-12-05 已完成）
+
+**状态**：已完成（`world-design-history-ch24`，955 行，正文 L5–L756，参考文献 L757–L955）。21 节 / 77 专题 / 467 张 KU。
+
+**范围**：1900—1939 年的荷兰、比利时、瑞士、西班牙、希腊。与第 21、22、23 章构成对照：**德国把设计变成标准，法国把它变成国家身份，英国把它变成行政制度，而这一章的五国把它变成五种「没有包豪斯时怎么办」的答案**——荷兰靠协会与市政委托，比利时靠一个人（凡·德·威尔德）与一所学校（ISAD），瑞士靠学校（Kunstgewerbeschule）与广告代理（Max Dalang），西班牙靠展览（1929）与内战宣传部，希腊靠难民手艺与斯维塔蒂斯学校（1926）。本章因此不宜按「国别设计史」读，宜按「制度形态对照」读。
+
+### 结构（21 节 / 77 专题）
+
+- S01 简介：五个国家的政治地图（L6–L13）——荷兰中立与君主立宪、比利时工业化与殖民、瑞士联邦与语言分区、西班牙失去帝国、希腊从奥斯曼解体；「五个小国如何各自回答同一个问题」
+- S02 荷兰：阿姆斯特丹学派与海牙学派（L14–L70）——VANK 1904、三方同盟、Jaarbeurs、BKI 1924；贝尔拉格与克雷莫／德克勒克／凡·德·梅的船屋；沃达与潘德尔、梅茨
+- S03 风格派（L71–L99）——1917 创刊、杜斯伯格、蒙德里安、范·德·列克、哈查尔、范特霍夫、维尔斯；红蓝椅 1918、施罗德住宅 1924
+- S04 荷兰功能主义（L100–L138）——De Opbouw 1920（奥德、凡·德·瓦特、吉斯本、斯坦）；莱尔丹玻璃与科皮尔；梅茨与里特维德 Krat；兹瓦特与 Bruynzeel 厨房
+- S05 飞利浦与福克（L139–L156）——卡尔夫 1925 入飞利浦、Philishave 1939；福克 F.VII 与安东尼·福克
+- S06 平面设计：德·鲁斯、凡·科里本与风格派版面（L157–L222）——TFA 与卢泰西亚体、凡·科里本 Romulus；卢泰西亚样张块（L184–L222）；兹瓦特自称 typotekt
+- S07 广告和海报设计（L223–L240）——斯吕特、斯洛特、凡·德·赫姆、海克斯；琼戈特与范内尔（Van Nelle）
+- S08 「新版面」及其荷兰信徒（L241–L285）——舒特马、基尔扬、奥修斯、科尔索夫、OV20；新艺术学校与雪铁龙、罗斯
+- S09 荷兰邮局（PTT）与其他现代主义者（L286–L317）——凡·罗延、《PTT 之书》、邮票与《下一个电话》；沃克曼与德鲁克塞尔；桑德伯格；埃尔夫斯
+- S10 比利时：凡·德·威尔德、ISAD 与「7 艺术」（L318–L341）——威尔德 1926 返比、ISAD 1927；「7 艺术」1922 与梅斯、佩特斯；巴格涅特
+- S11 1930 年代展览与比利时平面设计（L342–L387）——1930 安特卫普航海殖民展、1935 布鲁塞尔世博与「古老的布鲁塞尔」；SNCB 与凡·德·埃尔斯特别针；马福特、宾德、马格利特与超现实主义
+- S12 瑞士：从森佩尔到兰迪展（L388–L424）——森佩尔与苏黎世工艺博物馆；L'Œuvre 1913、SWB 与 wohnbedarf；吉迪翁；兰迪 1939 与科雷椅
+- S13 瑞士：从商业艺术到平面设计（L425–L452）——霍德勒、艾米特、贾科梅蒂、卡迪诺；曼戈尔德、鲍姆贝格尔、施特克林、莫拉克；PKZ 与汉堡-凯尔
+- S14 瑞士：欧洲先锋派与「新版面」（L453–L537）——陶柏-阿尔普、沙文斯基、巴尔莫、比尔；《新生活》；达兰 1916 与斯坦科夫斯基、诺伊堡、洛斯；奇肖尔德 1933 来巴塞尔
+- S15 瑞士：其他取向与女性设计师（L538–L572）——凯勒五十年教学与卡奇、艾迪本、麦丁格；芬斯勒摄影；Graphis 与赫德格；豪特、阿伦巴赫-梅尔、哈斯鲍尔
+- S16 西班牙：从 1888 到 1929 年巴塞罗那展（L573–L618）——地方主义者联盟、曼科穆尼塔特；新百年主义与奥尔斯；1929 展与密斯德国馆；GATEPAC 1930 与 A.C.；Hispano-Suiza
+- S17 西班牙：商业艺术、排版与编辑设计（L619–L654）——加里与 Escola d'Art；里巴斯、巴尔托洛齐、佩纳戈斯；装饰海报（莫雷尔、克拉夫、巴利斯特）；广告公司与 JWT；《八方》《艺术》
+- S18 西班牙内战与政治海报（L655–L686）——1936 政变、宣传部、Sindicat de Dibuixants；丰奇塞雷、戈麦斯、蒙莱昂；雷诺与摄影蒙太奇；1937 巴黎馆与《格尔尼卡》
+- S19 希腊：工业化冲动与斯维塔蒂斯学校（L687–L724）——韦尼泽洛斯、士麦那 1922、梅塔克萨斯与 EON；亚戈「脆弱的创新」；希腊产品常设展与 Thermis；斯维塔蒂斯学校 1926
+- S20 希腊：广告、商业艺术与旅游海报（L725–L756）——19 家代理、GEO 1919；Papastratos、Kodak、Singer；GNTO 1927 与波丽克罗尼埃迪；古纳罗伯勒斯 1940
+- S21 参考文献（L757–L955）——12 个子标题；五国研究的不平衡本身就是论点。**不产卡**。
+
+**节切分的三个决定**：① 全章 `##` 共 43 个，其中 7 个含「·」——`## 141 · 简介` 是页码粘连，另 6 个是国别与文献分组（`## · 比利时` 的「·」后还带空格）；② 五个国别标题本身多无正文（荷兰总述 L16–L28、瑞士 L390–L423、西班牙 L575–L579、希腊 L689–L697，比利时 L318 后直接进入凡·德·威尔德），总述并入该国第一节，不单建节；③ `## LETTERGIETERIJ HAARLEM`（L184–L222）是卢泰西亚体整页样张、`## · 参考文献`（L757）下辖 12 个二级标题，都不按 `##` 切节。若按 `##` 总数切，会得到五个空国别节、十二个文献节与一个样张节（共 43 节）。
+
+### 数量
+
+| 指标 | 之前 | 现在 |
+|---|---|---|
+| KU 总数 | 4089 | 4554（+465） |
+| 结构节点 | — | 1035（2/24/239/772） |
+| 关系总数 | 16747 | 18249（explicit 7739、inferred 10510、双向补全 5225） |
+| 翻译索引 | 3793 | 4238 |
+
+卡片构成：人物 192、机构 127、作品 94、出版 20、事件 16、术语 12、地点 4（合计 465；初稿 483，剔 18 张跨章重复卡）。正文 751 行，密度约 1.6 行一卡。`problems=0`、`warnings=0`、断链 0、Frontmatter 缺失 0、证据引用 4554/4554。
+
+### 五个判断
+
+1. **现代主义有五种制度形态**。荷兰靠协会（VANK 1904、BKI 1924）与市政委托（阿姆斯特丹学派的社会住宅、克雷莫的四百座桥，L32–L46）；比利时靠一个人（凡·德·威尔德 1926 返比）与一所学校（ISAD 1927，L330）；瑞士靠学校（Kunstgewerbeschule）与广告代理（达兰 1916，L481）；西班牙靠展览（1929，L587）与内战宣传部（L663）；希腊靠难民手艺（L701）与斯维塔蒂斯学校（L717）。**没有包豪斯的国家，用别的东西代替包豪斯**。
+2. **荷兰是「新版面」在欧洲最彻底的落地点**。兹瓦特自称 typotekt、把版面当建筑（L247）；舒特马把摄影当阶级斗争的武器（L263）；基尔扬把「新版面」写进海牙皇家艺术学院课程（L271）；PTT 让这三种方法进入邮票、电话亭与《PTT 之书》（L296–L298）。**德国提出规则，荷兰把规则做成日常**。
+3. **瑞士完成了平面设计的职业化**。凯勒在苏黎世应用艺术学校教了五十年（L540），达兰 1916 年把艺术工作室改成按分工与战略计划运作的广告代理（L481），斯坦科夫斯基带来「工业广告」（L485–L489），洛斯把构成主义变成可传授的方法（L501），比尔提出「具象艺术」（L507–L516）。**战后所谓「瑞士风格」，本章已全部就位**。
+4. **比利时与西班牙的现代主义都被政治压住**。比利时 1935 年世博会由保守委员会主办、把凡·德·威尔德排除在外，主展品是「古老的布鲁塞尔」（L349）；西班牙 1929 年展由「新百年主义」主导，密斯的德国馆反而是异类（L587–L594）。**不是没来，是没有获得国家订单**。
+5. **希腊证明设计史可以没有设计运动**。希腊没有 VANK、没有制造联盟、没有风格派；它有 150 万士麦那难民带来的手艺（L701）、一场「要不要工业化」的全国辩论（L711）、一所 1926 年创办的工艺学校（L717）、1940 年雅典的 19 家广告公司（L743）。亚戈称之为「基础的、更成熟的职业的雏形期」（L723）。
+
+### 本章特有的解析问题（六组，全部登记在 `parsing_notes` 与章节注记）
+
+注记全文见 `structure/chapters/ch24-western-southern-europe.md`「解析质量注记」，七组摘要：① 43 个 `##` 切 21 节（7 含「·」、五国总述并入首节、卢泰西亚样张块与参考文献不细分）；② 伪标题 3 处（L186 `# LUTETIA ROMEIN`、L361 `# GHI/EN MEN GIVEN`、L751 `# Η ΠΑΝΑΓΙΑ ΜΑΖΙΤΟΥ`）；③ 图版插入切断正文 3 处（L104→L110、L359→L363、L439→L445）＋样张块 2 处（L196–L208、L550–L555）＋空行误切 4 处；④ 图 24.01–24.34 共 34 幅无缺号，「图 24.xx」与「图24.xx」混用，彩图 6 幅（20–25）；⑤ 年代疑点（L571「1993 年」、L330 德尔沃 1897—1944、L611 Luiz／Luis）；⑥ 译名混乱 10 组（巴利斯特／巴列斯特尔、萨托／Soto、萨图／Satue、澳大利亚／Austrian、歌手／Singer、Baumberge／Baumberger、L'Eplattinier／L'Eplattenier、Fernandal／Fernando、Diggelman／Diggelmann、Sluiters／Sluijters）；⑦ 跨章重复剔除 18 张（同 slug 6 张 + 同实体异写 12 张）。
+
+### 跨章共享（本章只建关系、不建卡）
+
+引用既有实体 **60 余个、130 余条关系**，其中高频：`persons/henry-van-de-velde`（8）、`terms/de-stijl-movement`（7）、`persons/leo-marfurt`（7）、`persons/gerrit-rietveld`（6）、`institutions/bauhaus`（6）、`institutions/philips`（5）、`persons/anton-stankowski`（5）、`persons/jan-tschichold`（5）、`institutions/deutscher-werkbund`（4）、`persons/imre-reiner`（4）、`works/hispano-suiza`（4）。
+
+**剔除 18 张**：同 slug 6 张（`institutions/vank`／ch12、`terms/neue-sachlichkeit`／ch21、`persons/victor-bourgeois`／ch21、`persons/edward-penfield`／ch13、`persons/marc-birkigt`／ch17、`persons/artemis-yagou`／ch11）＋同实体异写 12 张（`sjoerd-de-roos`／ch12、`dmitry-moor`／ch20、`siegfried-giedion`／ch13、`jjp-oud`／ch21、`bauer-foundry`／ch21、`london-and-north-eastern-railway`／ch23、`singer-sewing-machine-company`／ch13、`eastman-kodak`／ch13、`monotype-corporation`／ch23、`de-stijl-movement`／ch22、`corvinus-typeface`／ch21、`publications/etude-mouvement-art-decoratif-allemagne`／ch17）。**后遗症**：同一实体两个译名并存（德·罗斯／舒尔德·亨德里克·德·鲁斯、莫尔／摩尔、吉迪恩／吉迪翁、乌德／奥德、辛格公司／胜家缝纫机公司），检索会分叉。
+
+**本章新建的跨章接口**：`institutions/swiss-werkbund`（瑞士制造联盟，对照 ch10 德国）、`institutions/isad`（比利时职业教育的唯一制度，直通 ch25 中欧）、`institutions/gatepac`（西班牙唯一有自己杂志的现代建筑组织）、`institutions/sncb`（国家铁路的企业形象）、`institutions/sivitanidios-school`（希腊职业化尝试）、`works/landi-chair`（兰迪椅，铝与冲压的民用化）、`works/guernica`（国家委托先锋艺术的顶点，接 ch22 巴黎 1937 展）、`terms/greekness`（「希腊特色」，直通 ch35 后殖民身份设计）、`terms/new-typography` 的荷兰落地（本章只建关系，术语卡在 ch21）。
+
+### 已知欠账
+
+数据流 0/24：二十四个章源（ch01—ch24）都没有 compact-v4 ingest 包，`dataflow_issues` 记 24 条（每加一章 +1）。Frontmatter 0/24 已归零；**证据引用 4554/4554**、Markdown 断链 0、UNVERIFIED 0、MIGRATION_TODO 0。同名跨类型组 9 组（比上章多两组：本章 `belgian-pavilion`＝1925／1937 两届展馆同前缀，`bauhaus-exhibition`＝1923／1929 两届展同前缀，四张卡已互补 `disambiguation`）、无消歧 0 组。`taxonomy.md` 的 `work`／`institution` 枚举仍缺「生产组织」一支；本章新增子类型含 `design_agency`／`poster_designer`／`type_designer`／`museum_director`／`tourist_board`／`railway_company`／`exhibition_pavilion`／`applied_arts_school`／`typeface`／`kitchen`／`radio_manufacturer`／`aircraft`／`automaker`／`ceramics`／`textile`／`corporate_identity` 等，待 `taxonomy.md` 统一收编。两处历史同名重复（`publications/ephemeris` 与 `vedomosti`、`la-nacion` 与 `the-nation`）仍待处理；本章另留下 11 组同实体双译名（见上节）。克洛福德生卒矛盾（ch23 记 1840—1922 与 1931 年活动并存）未结。

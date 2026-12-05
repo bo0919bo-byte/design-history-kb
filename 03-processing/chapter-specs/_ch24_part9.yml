@@ -1,0 +1,347 @@
+  - slug: "das-neue-leben"
+    type: "institution"
+    title: "新生活派"
+    en: "Das Neue Leben"
+    sub_type: "association"
+    sec: "ch24.S14"
+    topic: "ch24-s14-dada-zurich"
+    role: "supporting_institution"
+    loc: "第24章 L457"
+    desc: "约 1918 年在苏黎世成立的艺术团体，成员包括瑞士与外国抽象艺术家。它主张艺术家应参与国家生活，这一主张很可能解释了为什么其中一些成员转向平面设计。"
+    trans: {name_original: "Das Neue Leben", name_zh: "新生活派", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "约 1918", "地点": "苏黎世", "主张": "艺术家参与国家生活", "后果": "部分成员转向平面设计"}
+    tags: [ch24, institution, switzerland, avant_garde]
+    rel:
+      - ["terms/constructivism.md", "associated_institution", "一群由瑞士和外国抽象艺术家组成的新生活派（Das Neue Leben）在苏黎世成立", "第24章 L457"]
+    note: "从「艺术介入生活」到「艺术家做平面设计」，这条转化在瑞士走得比德国更早。"
+
+  - slug: "xanti-schawinsky"
+    type: "person"
+    title: "桑迪·沙文斯基"
+    en: "Xanti Schawinsky"
+    sub_type: "designer"
+    sec: "ch24.S14"
+    topic: "ch24-s14-abc"
+    role: "supporting_person"
+    loc: "第24章 L459"
+    desc: "瑞士设计师（1904—1979），1920 年代赴包豪斯学习，是瑞士学生进入包豪斯的代表人物之一（与巴尔莫、比尔并列）。后来在舞台与图像设计上发展。"
+    trans: {name_original: "Xanti Schawinsky", name_zh: "桑迪·沙文斯基", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1979", "身份": "设计师", "学校": "包豪斯"}
+    tags: [ch24, person, switzerland, bauhaus]
+    rel:
+      - ["institutions/bauhaus.md", "member_of", "以桑迪·沙文斯基（Xanti Schawinsky, 1904—1979）、西奥·巴尔莫（Theo Ballmer, 1902—1965）和马克斯·比尔（Max Bill, 1908—1994）为代表，开启了在包豪斯的学习之路", "第24章 L459"]
+    note: "瑞士没有包豪斯，但有一批去包豪斯上学的学生。"
+
+  - slug: "theo-ballmer"
+    type: "person"
+    title: "西奥·巴尔莫"
+    en: "Theo Ballmer"
+    sub_type: "graphic_designer"
+    sec: "ch24.S14"
+    topic: "ch24-s14-abc"
+    role: "key_person"
+    loc: "第24章 L459"
+    desc: "瑞士平面设计师（1902—1965），曾在包豪斯学习，后在巴塞尔应用艺术学校教授摄影与设计。1920 年代后期以大辐手绘字体为主要创作形式，也是其海报的主要特征；数年后为瑞士共产党创作系列海报时，把摄影与活版印刷结合起来。"
+    trans: {name_original: "Theo Ballmer", name_zh: "西奥·巴尔莫", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1965", "身份": "平面设计师、教师", "学校": "包豪斯", "任教": "巴塞尔应用艺术学校", "特征": "手绘大字体"}
+    tags: [ch24, person, switzerland, graphic_design]
+    rel:
+      - ["institutions/bauhaus.md", "member_of", "西奥·巴尔莫（Theo Ballmer, 1902—1965）", "第24章 L459"]
+      - ["works/ballmer-neues-bauen-poster-1928.md", "creator_of", "大尺幅手绘字体是他的主要创作形式，也是其海报设计的主要特征（图24.26）", "第24章 L560"]
+      - ["institutions/basel-allgemeine-gewerbeschule.md", "member_of", "在巴塞尔，曾就读于包豪斯的西奥·巴尔莫（Theo Ballmer, 1902—1965）在应用艺术学校教授摄影和设计", "第24章 L560"]
+    note: "巴尔莫把包豪斯的字体课带到巴塞尔，是瑞士「字体+摄影」教学链的一环。"
+
+  - slug: "max-bill"
+    type: "person"
+    title: "马克斯·比尔"
+    en: "Max Bill"
+    sub_type: "designer"
+    sec: "ch24.S14"
+    topic: "ch24-s14-bill"
+    role: "key_person"
+    loc: "第24章 L459"
+    desc: "瑞士画家、雕刻家、平面设计师、产品设计师、建筑师与教育家（1908—1994）。1927—1928 年在包豪斯随莫霍利-纳吉、克利、康定斯基学习，接受「艺术统一性」理念。1928 年底回瑞士后以多重身份执业：1936 年发表「具象建筑」宣言，1931 年做 Negerkunst 海报，1936 年米兰三年展瑞士馆获金奖。他是瑞士现代主义最有制度权力的人，也是战后「瑞士风格」的定义者之一。"
+    trans: {name_original: "Max Bill", name_zh: "马克斯·比尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1908—1994", "身份": "设计师、艺术家、教育家", "学校": "包豪斯 1927—1928", "工作室": "bill-reklame", "代表": "米兰三年展瑞士馆 1936 金奖"}
+    tags: [ch24, person, switzerland, modernism]
+    rel:
+      - ["institutions/bauhaus.md", "member_of", "马克斯·比尔（Max Bill, 1908—1994）为代表，开启了在包豪斯的学习之路", "第24章 L459"]
+      - ["terms/konkrete-gestaltung.md", "creator_of", "他发表了一个开创性的宣言——“具象建筑”（konkrete gestaltung）", "第24章 L507"]
+      - ["works/negerkunst-poster-1931.md", "creator_of", "而是在米色的背景上展示了一个扩张的白色圆形（图24.24）", "第24章 L518"]
+      - ["institutions/bill-reklame.md", "creator_of", "最初他称自己的工作室为“比尔广告”（bill-reklame）", "第24章 L518"]
+      - ["events/milan-triennale-1936.md", "associated_event", "而最重要的是他在1936年米兰三年展（Milan Triennale）为瑞士馆所做的设计", "第24章 L524"]
+      - ["persons/verena-loewensberg.md", "associated_person", "马克斯·比尔以及设计师汉斯·科雷的妻子维丽娜·罗温伯格（Verena Loewensberg, 1912—1986）", "第24章 L503"]
+    note: "比尔的权力来自制度位置（学校、展览、协会），而不只是作品。"
+
+  - slug: "carola-giedion-welcker"
+    type: "person"
+    title: "卡罗拉·吉迪翁·维科尔"
+    en: "Carola Giedion-Welcker"
+    sub_type: "critic"
+    sec: "ch24.S14"
+    topic: "ch24-s14-abc"
+    role: "supporting_person"
+    loc: "第24章 L459"
+    desc: "瑞士艺术评论家（1893—1979），西格弗里德·吉迪翁的妻子。两人搬到德绍后开始推广包豪斯，并与巴塞尔博物馆馆长施密特一起支持构成主义艺术，尤其鼓励年轻艺术家投入。"
+    trans: {name_original: "Carola Giedion-Welcker", name_zh: "卡罗拉·吉迪翁·维科尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1979", "身份": "艺术评论家", "关系": "吉迪翁之妻", "主张": "推广包豪斯与构成主义"}
+    tags: [ch24, person, switzerland, criticism]
+    rel:
+      - ["persons/siegfried-giedion.md", "associated_person", "艺术评论家西格弗里德·吉迪翁和他的妻子卡罗拉·吉迪翁·维科尔（Carola Giedion-Welcker, 1893—1979）在搬到德绍后开始推广包豪斯", "第24章 L459"]
+      - ["institutions/bauhaus.md", "associated_institution", "在搬到德绍后开始推广包豪斯", "第24章 L459"]
+    note: "瑞士现代主义的传播靠一对评论家夫妇，而不是靠一场运动。"
+
+  - slug: "georg-schmidt"
+    type: "person"
+    title: "格奥尔·施密特"
+    en: "Georg Schmidt"
+    sub_type: "museum_director"
+    sec: "ch24.S14"
+    topic: "ch24-s14-abc"
+    role: "supporting_person"
+    loc: "第24章 L459"
+    desc: "瑞士艺术评论家（1896—1965），巴塞尔应用艺术博物馆馆长。他与吉迪翁夫妇一起热情支持构成主义艺术，1929 年第二届包豪斯展览先在巴塞尔应用艺术博物馆举办，之后移往苏黎世。"
+    trans: {name_original: "Georg Schmidt", name_zh: "格奥尔·施密特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1965", "身份": "博物馆馆长、评论家", "机构": "巴塞尔应用艺术博物馆", "事件": "1929 包豪斯展"}
+    tags: [ch24, person, switzerland, museum]
+    rel:
+      - ["institutions/kunstgewerbemuseum-basel.md", "member_of", "巴塞尔应用艺术博物馆馆长格奥尔·施密特（Georg Schmidt, 1896—1965）", "第24章 L459"]
+      - ["events/bauhaus-exhibition-1929.md", "associated_event", "首先是在巴塞尔应用艺术博物馆，之后在苏黎世的应用艺术博物馆举办", "第24章 L459"]
+    note: "瑞士的博物馆馆长是先锋艺术的实际赞助人。"
+
+  - slug: "kunstgewerbemuseum-basel"
+    type: "institution"
+    title: "巴塞尔应用艺术博物馆"
+    en: "Gewerbemuseum Basel"
+    sub_type: "museum"
+    sec: "ch24.S14"
+    topic: "ch24-s14-abc"
+    role: "supporting_institution"
+    loc: "第24章 L459"
+    desc: "巴塞尔的应用艺术博物馆，1929 年第二届包豪斯展览的首站，馆长施密特是瑞士构成主义艺术的重要支持者。它与苏黎世应用艺术博物馆一起，通过展览把国际先锋带进瑞士。"
+    trans: {name_original: "Gewerbemuseum Basel", name_zh: "巴塞尔应用艺术博物馆", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "巴塞尔", "类型": "应用艺术博物馆", "馆长": "格奥尔·施密特", "事件": "1929 包豪斯展首站"}
+    tags: [ch24, institution, switzerland, museum]
+    rel:
+      - ["events/bauhaus-exhibition-1929.md", "hosted_by", "首先是在巴塞尔应用艺术博物馆，之后在苏黎世的应用艺术博物馆举办", "第24章 L459"]
+    note: "「博物馆办先锋展」是瑞士模式，与德国的学校模式不同。"
+
+  - slug: "abc-magazine"
+    type: "publication"
+    title: "ABC：为建筑做出贡献"
+    en: "ABC: Beiträge zum Bauen"
+    sub_type: "magazine"
+    sec: "ch24.S14"
+    topic: "ch24-s14-abc"
+    role: "key_work"
+    loc: "第24章 L461"
+    desc: "1924 年起由马特·斯坦等人在瑞士创办的建筑激进派杂志，「ABC」意为「为建筑做出贡献」（Beiträge zum Bauen），既是小组名也是刊名。利西茨基设计封面，系列 2 大胆采用「ABC」三个大字配纯色背景；内文较传统。封面的大写字母构成而非内文排布，代表早期构成主义风格，并很快成为瑞士平面设计的重要部分。"
+    trans: {name_original: "ABC: Beiträge zum Bauen", name_zh: "ABC：为建筑做出贡献", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创刊": "1924", "地点": "瑞士", "成员": "马特·斯坦等", "封面": "利西茨基", "含义": "为建筑做出贡献"}
+    tags: [ch24, publication, switzerland, avant_garde]
+    rel:
+      - ["persons/el-lissitzky.md", "contributor_to", "利西茨基的封面设计经历了几次更迭，其中系列2大胆采用“ABC”三个大字，并配以纯色背景", "第24章 L461"]
+      - ["persons/mart-stam.md", "associated_person", "不久他就遇到了荷兰建筑师马特·斯坦", "第24章 L461"]
+    note: "「影响力在封面，不在内文」——一本只留下版式的杂志。"
+
+  - slug: "die-kunstismen"
+    type: "work"
+    title: "艺术的价值"
+    en: "Die Kunstismen"
+    sub_type: "book"
+    sec: "ch24.S14"
+    topic: "ch24-s14-abc"
+    role: "key_work"
+    loc: "第24章 L463"
+    desc: "利西茨基与汉斯·阿尔普合著的书（1925），调查 1914 到 1924 年的所有艺术运动。利西茨基的封面把「艺术馆」（Kunstismen）一词分成几部分以框定所探讨的运动（图 24.21）；页面布局以白色空间为主，插入艺术家照片、作品与最小号标题。它对瑞士后来基于先锋技巧的海报、手册与广告材料影响很大。"
+    trans: {name_original: "Die Kunstismen", name_zh: "艺术的价值", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"出版": "1925", "作者": "利西茨基、汉斯·阿尔普", "封面": "利西茨基", "图版": "图 24.21", "范围": "1914—1924 所有艺术运动"}
+    tags: [ch24, work, switzerland, book]
+    rel:
+      - ["persons/el-lissitzky.md", "created_by", "比 ABC 杂志更具影响力的是利西茨基与德裔法国艺术家汉斯·阿尔普合著的书《艺术的价值》（Die Kunstismen）", "第24章 L463"]
+      - ["persons/hans-arp.md", "created_by", "利西茨基与德裔法国艺术家汉斯·阿尔普合著的书《艺术的价值》（Die Kunstismen）", "第24章 L463"]
+    note: "瑞士平面设计的「版面教科书」其实是一本俄德合作的艺术运动目录。"
+
+  - slug: "russian-exhibition-1929"
+    type: "event"
+    title: "俄罗斯展"
+    en: "Russian Exhibition"
+    sub_type: "exhibition"
+    sec: "ch24.S14"
+    topic: "ch24-s14-abc"
+    role: "supporting_event"
+    loc: "第24章 L467"
+    desc: "利西茨基 1925 年回莫斯科后协助组织的大型展览，1929 年转移至苏黎世应用艺术博物馆。展会海报以照片蒙太奇把一个苏联男青年与一个苏联女青年的头像叠合在一起，推动了瑞士设计师对照片蒙太奇的运用。"
+    trans: {name_original: "Russian Exhibition", name_zh: "俄罗斯展", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"组织": "利西茨基", "时间": "1929（苏黎世）", "地点": "苏黎世应用艺术博物馆", "手法": "照片蒙太奇"}
+    tags: [ch24, event, switzerland, exhibition]
+    rel:
+      - ["persons/el-lissitzky.md", "associated_event", "利西茨基于1925年返回莫斯科，几年后他协助组织了一场大型的“俄罗斯展”（Russian Exhibition）", "第24章 L467"]
+      - ["institutions/kunstgewerbemuseum-zurich.md", "hosted_by", "该展会于1929年又转移至苏黎世应用艺术博物馆", "第24章 L467"]
+    note: "瑞士摄影蒙太奇的直接来源是苏联宣传展，而不是达达。"
+
+  - slug: "bauhaus-exhibition-1923"
+    type: "event"
+    title: "第一届包豪斯展览（苏黎世）"
+    en: "First Bauhaus Exhibition, Zurich"
+    sub_type: "exhibition"
+    sec: "ch24.S14"
+    topic: "ch24-s14-abc"
+    role: "supporting_event"
+    loc: "第24章 L459"
+    disambiguation: "1923 年魏玛包豪斯展与「号角屋」（Haus am Horn）；与 1929 年德绍展（events/bauhaus-exhibition-1929）不是同一届。"
+    desc: "1923 年在苏黎世举办的第一届包豪斯展览。它是瑞士与包豪斯最早的制度接触，此后数名瑞士学生（沙文斯基、巴尔莫、比尔）赴德求学。"
+    trans: {name_original: "First Bauhaus Exhibition", name_zh: "第一届包豪斯展览（苏黎世）", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"时间": "1923", "地点": "苏黎世", "影响": "瑞士学生赴包豪斯"}
+    tags: [ch24, event, switzerland, bauhaus]
+    rel:
+      - ["institutions/bauhaus.md", "associated_event", "1923年，第一届包豪斯展览在苏黎世举办", "第24章 L459"]
+      - ["events/bauhaus-exhibition-1929.md", "predecessor_of", "1929年，瑞士举行了第二届包豪斯展览", "第24章 L459"]
+    note: "展览先于学生：瑞士是通过展覧认识包豪斯的。"
+
+  - slug: "bauhaus-exhibition-1929"
+    type: "event"
+    title: "第二届包豪斯展览（巴塞尔／苏黎世）"
+    en: "Second Bauhaus Exhibition"
+    sub_type: "exhibition"
+    sec: "ch24.S14"
+    topic: "ch24-s14-abc"
+    role: "supporting_event"
+    loc: "第24章 L459"
+    disambiguation: "1929 年德绍包豪斯展，布鲁尔家具与样板住宅；与 1923 年魏玛展（events/bauhaus-exhibition-1923）不是同一届。"
+    desc: "1929 年在瑞士举办的第二届包豪斯展览，首站巴塞尔应用艺术博物馆，之后移往苏黎世应用艺术博物馆。主要展出汉斯·迈耶的作品——这位瑞士建筑师当时已接替格罗皮乌斯任包豪斯校长。"
+    trans: {name_original: "Second Bauhaus Exhibition", name_zh: "第二届包豪斯展览", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"时间": "1929", "地点": "巴塞尔、苏黎世", "主角": "汉斯·迈耶"}
+    tags: [ch24, event, switzerland, bauhaus]
+    rel:
+      - ["institutions/bauhaus.md", "associated_event", "1929年，瑞士举行了第二届包豪斯展览", "第24章 L459"]
+      - ["persons/hannes-meyer.md", "associated_person", "这次展览主要展出汉斯·迈耶（Hannes Meyer）的作品", "第24章 L459"]
+    note: "一位瑞士人当包豪斯校长，才让包豪斯在瑞士被大规模展出。"
+
+  - slug: "walter-cyliax"
+    type: "person"
+    title: "沃尔特·塞利克斯"
+    en: "Walter Cyliax"
+    sub_type: "graphic_designer"
+    sec: "ch24.S14"
+    topic: "ch24-s14-cyliax"
+    role: "key_person"
+    loc: "第24章 L469"
+    desc: "德国平面设计师（1899—1945），曾就读莱比锡平面艺术学院（奇肖尔德同校）。1924 年成为苏黎世「弗雷茨兄弟」印刷厂艺术总监，为客户出版物做现代化，包括为瑞士工业同盟月刊《工作》设计有力的版式；1933 年协助发行《印刷月刊》。他强烈支持德国「新摄影」，是最早用摄影替代绘画的海报作者之一。"
+    trans: {name_original: "Walter Cyliax", name_zh: "沃尔特·塞利克斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1945", "国别": "德国", "学校": "莱比锡平面艺术学院", "职位": "Fretz Brothers 艺术总监 1924", "刊物": "Das Werk、TM"}
+    tags: [ch24, person, switzerland, graphic_design]
+    rel:
+      - ["institutions/fretz-brothers.md", "member_of", "1924年塞利克斯成为苏黎世“弗雷茨兄弟”（Fretz Brothers）印刷厂的艺术总监", "第24章 L469"]
+      - ["publications/typographische-monatsblatter.md", "contributor_to", "1933年，他还协助发行了瑞士重要的平面设计杂志《印刷月刊》（Typographische Monatsblätter）", "第24章 L469"]
+      - ["publications/das-werk.md", "contributor_to", "其中也包括为瑞士工业同盟的月刊《工作》（Das Werk）设计了一种有力量感的平面版式", "第24章 L469"]
+    note: "瑞士平面设计的理论化由一位德国人启动——这是本章的反讽之一。"
+
+  - slug: "fretz-brothers"
+    type: "institution"
+    title: "弗雷茨兄弟印刷厂"
+    en: "Fretz Brothers"
+    sub_type: "printer"
+    sec: "ch24.S14"
+    topic: "ch24-s14-cyliax"
+    role: "supporting_institution"
+    loc: "第24章 L469"
+    desc: "苏黎世的印刷厂。1924 年起塞利克斯任艺术总监，为客户出版物做现代化；赫伯特·马特后来也为其设计宣传材料。它是瑞士「印刷厂即设计机构」模式的代表。"
+    trans: {name_original: "Fretz Brothers", name_zh: "弗雷茨兄弟印刷厂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "苏黎世", "类型": "印刷厂", "艺术总监": "塞利克斯 1924", "设计师": "赫伯特·马特"}
+    tags: [ch24, institution, switzerland, printing]
+    rel:
+      - ["persons/walter-cyliax.md", "associated_person", "1924年塞利克斯成为苏黎世“弗雷茨兄弟”（Fretz Brothers）印刷厂的艺术总监", "第24章 L469"]
+      - ["persons/herbert-matter.md", "associated_person", "尤其是相比起赫伯特·马特（Herbert Matter, 1907—1984）为TM设计的封面和为“弗雷茨兄弟”印刷厂设计的宣传材料", "第24章 L469"]
+    note: "在欧洲，印刷厂比广告公司更早成为平面设计的组织者。"
+
+  - slug: "das-werk"
+    type: "publication"
+    title: "工作"
+    en: "Das Werk"
+    sub_type: "magazine"
+    sec: "ch24.S14"
+    topic: "ch24-s14-cyliax"
+    role: "supporting_work"
+    loc: "第24章 L469"
+    desc: "瑞士工业同盟的月刊《工作》（Das Werk）。塞利克斯在弗雷茨兄弟任职期间为它设计了一种有力量感的平面版式，使它成为瑞士德语区现代设计与建筑的主要论坛。"
+    trans: {name_original: "Das Werk", name_zh: "工作", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"类型": "月刊", "出版": "瑞士工业同盟", "版式": "塞利克斯"}
+    tags: [ch24, publication, switzerland, periodical]
+    rel:
+      - ["institutions/swiss-werkbund.md", "published_by", "为瑞士工业同盟的月刊《工作》（Das Werk）设计了一种有力量感的平面版式", "第24章 L469"]
+      - ["persons/walter-cyliax.md", "associated_work", "为瑞士工业同盟的月刊《工作》（Das Werk）设计了一种有力量感的平面版式", "第24章 L469"]
+    note: "与荷兰的《Wendingen》、德国的《Die Form》并列：协会刊物是各国现代设计的理论载体。"
+
+  - slug: "typographische-monatsblatter"
+    type: "publication"
+    title: "印刷月刊"
+    en: "Typographische Monatsblätter"
+    sub_type: "magazine"
+    sec: "ch24.S14"
+    topic: "ch24-s14-cyliax"
+    role: "key_work"
+    loc: "第24章 L469"
+    desc: "瑞士印刷协会出版的月刊，简称「TM」。1933 年由塞利克斯协助发行。它通过发表设计与印刷的历史与理论文章，以及刊物自身的版面设计，把平面艺术的新思想引入印刷业。它是瑞士平面设计「有理论」的标志。"
+    trans: {name_original: "Typographische Monatsblätter", name_zh: "印刷月刊", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"简称": "TM", "出版": "瑞士印刷协会", "起始": "1933", "内容": "设计史与印刷理论"}
+    tags: [ch24, publication, switzerland, typography]
+    rel:
+      - ["persons/walter-cyliax.md", "contributor_to", "1933年，他还协助发行了瑞士重要的平面设计杂志《印刷月刊》（Typographische Monatsblätter）", "第24章 L469"]
+      - ["persons/herbert-matter.md", "contributor_to", "尤其是相比起赫伯特·马特（Herbert Matter, 1907—1984）为TM设计的封面", "第24章 L469"]
+    note: "TM 让瑞士的版面讨论从手艺变成理论，是「瑞士风格」的文本前提。"
+
+  - slug: "herbert-matter"
+    type: "person"
+    title: "赫伯特·马特"
+    en: "Herbert Matter"
+    sub_type: "graphic_designer"
+    sec: "ch24.S14"
+    topic: "ch24-s14-matter"
+    role: "key_person"
+    loc: "第24章 L473"
+    desc: "瑞士平面设计师与摄影师（1907—1984）。先在日内瓦学艺术，后去巴黎随莱热与奥占芳学习，在巴黎从事摄影，被 Debernet & Peignot 印刷厂聘用负责排版与摄影，也曾与卡桑德尔共事。1932 年回瑞士后受国家旅游局委托设计系列海报，以彩色照片与蒙太奇创造「雪山+人脸」的现代旅游图像。"
+    trans: {name_original: "Herbert Matter", name_zh: "赫伯特·马特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1907—1984", "身份": "平面设计师、摄影师", "师承": "莱热、奥占芳", "合作": "卡桑德尔、Debernet & Peignot", "客户": "瑞士国家旅游局"}
+    tags: [ch24, person, switzerland, photography]
+    rel:
+      - ["works/matter-winter-holiday-poster-1934.md", "creator_of", "马特使用彩色照片和照片蒙太奇手法创造了一系列海报", "第24章 L473"]
+      - ["institutions/swiss-national-tourist-office.md", "associated_institution", "1932年马特回到瑞士后，瑞士国家旅游局聘请他设计了一系列海报", "第24章 L473"]
+      - ["persons/a-m-cassandre.md", "associated_person", "他还曾与海报艺术家A.M.卡桑德尔共事", "第24章 L473"]
+    note: "马特是「摄影进入海报」的关键人物，也是瑞士图像出口的第一人。"
+
+  - slug: "matter-winter-holiday-poster-1934"
+    type: "work"
+    title: "冬日假期，双休假日"
+    en: "Winter Holiday Poster"
+    sub_type: "poster"
+    sec: "ch24.S14"
+    topic: "ch24-s14-matter"
+    role: "key_work"
+    loc: "第24章 L473"
+    desc: "马特 1934 年为瑞士国家旅游局设计的海报（图 24.22）。以彩色照片与照片蒙太奇构成：白雪覆盖的山上出现英俊男人与漂亮女人的脸庞，脸后是滑雪者的身影或滑雪缆车，画面印有邻近欧洲国家的多种语言文字。"
+    trans: {name_original: "Winter Holiday Poster", name_zh: "冬日假期，双休假日", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "赫伯特·马特", "年代": "1934", "客户": "瑞士国家旅游局", "手法": "彩色照片+蒙太奇", "图版": "图 24.22", "文字": "多语种"}
+    tags: [ch24, work, switzerland, poster]
+    rel:
+      - ["persons/herbert-matter.md", "created_by", "图 24.22：赫伯特·马特，《冬日假期，双休假日》，海报，1934 年", "第24章 L478"]
+      - ["institutions/swiss-national-tourist-office.md", "commissioned_by", "瑞士国家旅游局聘请他设计了一系列海报，对瑞士这一度假胜地进行宣传", "第24章 L473"]
+    note: "旅游海报是瑞士设计最成功的出口品，比家具与字体更早国际化。"
+
+  - slug: "swiss-national-tourist-office"
+    type: "institution"
+    title: "瑞士国家旅游局"
+    en: "Swiss National Tourist Office"
+    sub_type: "public_agency"
+    sec: "ch24.S14"
+    topic: "ch24-s14-matter"
+    role: "supporting_institution"
+    loc: "第24章 L473"
+    desc: "瑞士官方的旅游推广机构。1932 年起委托赫伯特·马特设计系列海报，特别宣传滑雪；1935 年又把比尔设计的摄影展示方式用于布鲁塞尔世博会。它把国家形象当成可设计的商品。"
+    trans: {name_original: "Swiss National Tourist Office", name_zh: "瑞士国家旅游局", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"类型": "国家旅游机构", "设计委托": "马特 1932 起", "展览": "布鲁塞尔 1935"}
+    tags: [ch24, institution, switzerland, tourism]
+    rel:
+      - ["persons/herbert-matter.md", "associated_person", "1932年马特回到瑞士后，瑞士国家旅游局聘请他设计了一系列海报", "第24章 L473"]
+      - ["persons/max-bill.md", "associated_person", "瑞士旅游局在1935年将其应用于布鲁塞尔世界博览会", "第24章 L524"]
+    note: "国家做客户、摄影做语言——瑞士旅游海报是「国家品牌」的早期样板。"

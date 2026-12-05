@@ -1,0 +1,689 @@
+  - slug: "catalonia"
+    type: "place"
+    title: "加泰罗尼亚"
+    en: "Catalonia"
+    sub_type: "region"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "key_place"
+    loc: "第24章 L575"
+    desc: "西班牙最强大的工业区域，巴塞罗那为其中心。1888 年巴塞罗那世界博览会后工业持续发展；1901 年地方主义者联盟、1914 年联邦组织的建立激起自治抗争，但未动摇其工业地位。本章的西班牙现代设计几乎全部发生在加泰罗尼亚。"
+    trans: {name_original: "Catalonia", name_zh: "加泰罗尼亚", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"国别": "西班牙", "中心": "巴塞罗那", "产业": "纺织、金属、汽车", "政治": "自治运动"}
+    tags: [ch24, place, spain]
+    rel:
+      - ["events/barcelona-universal-exhibition-1888.md", "location_of", "在1888年的巴塞罗那世界博览会（Barcelona's Universal Exhibition）上，加泰罗尼亚（Catalonia）的工业发展被广为称道", "第24章 L575"]
+    note: "西班牙一章实际上是加泰罗尼亚一章，这是本章的结构性事实。"
+
+  - slug: "barcelona-universal-exhibition-1888"
+    type: "event"
+    title: "1888 年巴塞罗那世界博览会"
+    en: "Barcelona Universal Exhibition 1888"
+    sub_type: "world_exposition"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_event"
+    loc: "第24章 L585"
+    desc: "1888 年巴塞罗那举办的世界博览会。加泰罗尼亚的工业发展在此被广为称道，并在此后继续发展。1929 年展览被设定为「足以重现 1888 年国际展览会盛况」的大型活动，两场博览会因此构成巴塞罗那现代性的两个节点。"
+    trans: {name_original: "Barcelona Universal Exhibition", name_zh: "1888 年巴塞罗那世界博览会", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"时间": "1888", "地点": "巴塞罗那", "意义": "加泰罗尼亚工业的公开亮相"}
+    tags: [ch24, event, spain, exhibition]
+    rel:
+      - ["events/barcelona-1929-exhibition.md", "predecessor_of", "被设定为一场全国性的足以重现巴塞罗那1888年国际展览会盛况的大型展览", "第24章 L585"]
+    note: "两次博览会之间的四十年，就是加泰罗尼亚现代设计的历史跨度。"
+
+  - slug: "lliga-regionalista"
+    type: "institution"
+    title: "地方主义者联盟"
+    en: "Lliga Regionalista"
+    sub_type: "political_party"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "context_institution"
+    loc: "第24章 L577"
+    desc: "1901 年成立的加泰罗尼亚地方主义政党。它的建立激起加泰罗尼亚人民争取自主权的抗争，但并未影响该地区的工业地位。本章只把它作为政治背景，说明设计制度与国家政治的纠缠。"
+    trans: {name_original: "Lliga Regionalista", name_zh: "地方主义者联盟", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"成立": "1901", "性质": "地方主义政党", "地区": "加泰罗尼亚"}
+    tags: [ch24, institution, spain, politics]
+    rel:
+      - ["institutions/mancomunitat.md", "predecessor_of", "即使1901年“地方主义者联盟”（Lliga Regionalista）的建立以及1914年半自治领导机构“联邦组织”（Mancomunitat）的建立", "第24章 L577"]
+    note: "政治自治与工业现代化在加泰罗尼亚是同一件事的两面。"
+
+  - slug: "mancomunitat"
+    type: "institution"
+    title: "联邦组织"
+    en: "Mancomunitat"
+    sub_type: "public_agency"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "context_institution"
+    loc: "第24章 L577"
+    desc: "1914 年成立的加泰罗尼亚半自治领导机构。它推动自治抗争，直到一战结束后被普里莫·德·里维拉镇压。其存在说明加泰罗尼亚在 1910 年代已有准国家的文化与教育行政。"
+    trans: {name_original: "Mancomunitat", name_zh: "联邦组织", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"成立": "1914", "性质": "半自治机构", "结局": "被里维拉镇压"}
+    tags: [ch24, institution, spain, politics]
+    rel:
+      - ["persons/miguel-primo-de-rivera.md", "challenged_by", "这场运动一直持续到一战结束，随后被米戈尔·普里莫·德·里维拉（General Miguel Primo de Rivera）将军镇压", "第24章 L577"]
+    note: "加泰罗尼亚的自治机构只存在十余年，却支撑了 FAD 与 1929 展的筹备。"
+
+  - slug: "miguel-primo-de-rivera"
+    type: "person"
+    title: "米戈尔·普里莫·德·里维拉"
+    en: "Miguel Primo de Rivera"
+    sub_type: "head_of_state"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_person"
+    loc: "第24章 L583"
+    desc: "西班牙将军与独裁者（1923—1930 执政）。他镇压加泰罗尼亚自治运动，重视大型公共工程，在工业发展中实施官僚控制，从而阻止制造业多元化与自由化。他也支持 1929 年巴塞罗那与塞维利亚两场展览，把它们当作提高国内凝聚力与泛西班牙裔团结的手段。"
+    trans: {name_original: "Miguel Primo de Rivera", name_zh: "米戈尔·普里莫·德·里维拉", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"执政": "1923—1930", "身份": "将军、独裁者", "政策": "公共工程+官僚控制", "文化": "支持 1929 两展"}
+    tags: [ch24, person, spain, politics]
+    rel:
+      - ["events/barcelona-1929-exhibition.md", "associated_event", "直到1923年普里莫·德·里维拉开始独裁统治后，这一计划才得以重启", "第24章 L585"]
+      - ["institutions/fad.md", "associated_institution", "使他们获得了西班牙独裁统治者普里莫·德·里维拉的支持，从而在国内举办了类似的展会", "第24章 L583"]
+    note: "独裁者支持装饰艺术，却不支持功能主义——西班牙的现代性由此分裂。"
+
+  - slug: "francisco-franco"
+    type: "person"
+    title: "弗朗西斯科·弗兰科"
+    en: "Francisco Franco"
+    sub_type: "head_of_state"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "context_person"
+    loc: "第24章 L577"
+    desc: "西班牙将军，1936 年发动反对共和政府的军事政变，1939 年 4 月击败共和党并建立独裁统治。他的胜利终结了西班牙先锋设计与政治海报的高峰，大多数活跃设计师被迫流亡。"
+    trans: {name_original: "Francisco Franco", name_zh: "弗朗西斯科·弗兰科", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"身份": "将军、独裁者", "政变": "1936", "胜利": "1939 年 4 月"}
+    tags: [ch24, person, spain, politics]
+    rel:
+      - ["events/spanish-civil-war.md", "associated_event", "1936年，西班牙内战开始，第二共和国结束，随之而来的是1939年弗朗西斯科·弗兰科（Francisco Franco）将军的独裁统治", "第24章 L577"]
+    note: "本章不写法西斯政治，只记录它对设计生态的摧毁。"
+
+  - slug: "spanish-civil-war"
+    type: "event"
+    title: "西班牙内战"
+    en: "Spanish Civil War"
+    sub_type: "war"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_event"
+    loc: "第24章 L657"
+    desc: "1936—1939 年的西班牙内战。它结束了第二共和国，也造就了西班牙政治海报的黄金期：共和党政府成立宣传部，组织工作室与平版印刷车间大量制作海报，多数设计师自愿为其工作。"
+    trans: {name_original: "Spanish Civil War", name_zh: "西班牙内战", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"时间": "1936—1939", "双方": "共和党/国民军", "结果": "弗兰科胜利", "设计": "政治海报高峰"}
+    tags: [ch24, event, spain, war]
+    rel:
+      - ["persons/francisco-franco.md", "associated_person", "这场反对共和党政府的政变是由弗朗西斯科·弗兰科将军率领的", "第24章 L657"]
+    note: "内战是本章唯一让西班牙设计进入国际视野的事件，代价是流亡。"
+
+  - slug: "fad"
+    type: "institution"
+    title: "装饰艺术推广协会"
+    en: "Fomento de las Artes Decorativas"
+    sub_type: "association"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "key_institution"
+    loc: "第24章 L579"
+    desc: "1903 年由加泰罗尼亚艺术家、工匠、建筑师与实业家成立，受英德等国装饰艺术改革鼓舞。宗旨是提高装饰艺术的文化潜力并开拓其经济效益；活动包括课程、展览与比赛，以提高制成品质量。它组织促成了西班牙参加 1925 年巴黎装饰艺术博览会并获奖颇丰。"
+    trans: {name_original: "Fomento de las Artes Decorativas", name_zh: "装饰艺术推广协会", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1903", "缩写": "FAD", "手段": "课程、展览、比赛", "成果": "1925 巴黎博览会"}
+    tags: [ch24, institution, spain, association]
+    rel:
+      - ["events/exposition-1925.md", "associated_event", "FAD实质上组织促成了西班牙参加1925年的巴黎装饰艺术博览会（Exposition des Arts Décoratifs）", "第24章 L579"]
+      - ["persons/josep-puig-i-cadafalch.md", "associated_person", "一群加泰罗尼亚的艺术家、工匠、建筑师和实业家成立了“装饰艺术推广协会”（Fomento de las Arts Decorativas）", "第24章 L579"]
+    note: "FAD 是西班牙唯一的「艺术与工业」组织，比德国制造联盟晚六年。"
+
+  - slug: "barcelona-1929-exhibition"
+    type: "event"
+    title: "1929 年巴塞罗那国际展览"
+    en: "Barcelona International Exhibition 1929"
+    sub_type: "world_exposition"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "key_event"
+    loc: "第24章 L583"
+    desc: "1929 年举办的巴塞罗那国际展览，源头是 1913 年电气制造商提出的「电器工业国际展览」，后被扩大为重现 1888 年盛况的全国性大展，因一战推迟，1923 年里维拉上台后重启，主题扩展到工业、体育与艺术。整体设计基于「新百年主义」，密斯的德国馆则与之截然不同。"
+    trans: {name_original: "Exposición Internacional de Barcelona", name_zh: "1929 年巴塞罗那国际展览", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"时间": "1929", "缘起": "1913 电器工业展", "场地": "蒙特伊克山", "基调": "新百年主义"}
+    tags: [ch24, event, spain, exhibition]
+    rel:
+      - ["terms/noucentisme.md", "associated_event", "何塞普·普格·卡特费茨的设计，甚至是展览整体的设计都是基于“新百年主义”（Noucentisme）", "第24章 L587"]
+      - ["works/palau-nacional-barcelona.md", "includes_unit", "设计的国家宫（National Palace）是巴塞罗那展览中的一个建筑群作品", "第24章 L587"]
+      - ["works/barcelona-pavilion.md", "includes_unit", "优雅简约的德国馆是由密斯·凡·德·罗设计的（图24.28）", "第24章 L594"]
+      - ["events/ibero-american-exposition-1929.md", "associated_event", "他还提议在塞维利亚同时举办平行展——“伊比利亚美洲展”（Exposición Ibero-Americana）", "第24章 L585"]
+    note: "一场展览里同时有国家宫与德国馆——西班牙现代性的分裂被空间化。"
+
+  - slug: "ibero-american-exposition-1929"
+    type: "event"
+    title: "伊比利亚美洲展"
+    en: "Exposición Ibero-Americana"
+    sub_type: "exhibition"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_event"
+    loc: "第24章 L587"
+    desc: "1929 年在塞维利亚举办的平行展，由里维拉提议，目的是促进西班牙与其他西语国家和地区的友好关系。它远比巴塞罗那展览保守。"
+    trans: {name_original: "Exposición Ibero-Americana", name_zh: "伊比利亚美洲展", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"时间": "1929", "地点": "塞维利亚", "目的": "泛西班牙裔团结", "基调": "保守"}
+    tags: [ch24, event, spain, exhibition]
+    rel:
+      - ["events/barcelona-1929-exhibition.md", "associated_event", "两个展览都在1929年举办。巴塞罗那的展览远比塞维利亚相对保守的展览精彩", "第24章 L587"]
+    note: "同一年的两场展，一场讲工业现代性，一场讲殖民亲缘。"
+
+  - slug: "noucentisme"
+    type: "term"
+    title: "新百年主义"
+    en: "Noucentisme"
+    sub_type: "movement"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "term_anchor"
+    loc: "第24章 L587"
+    desc: "1906 年左右由欧金尼·奥尔斯从加泰罗尼亚文化与哲学角度表述的文化主义，主张回归古典、完美的秩序与文明，作为现代主义自发性与折中主义的「解药」。在 1929 年巴塞罗那展上它没有精确的视觉形象，但散发传统气息，并拒绝德国等地流行的技术化简约形式。"
+    trans: {name_original: "Noucentisme", name_zh: "新百年主义", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"提出": "约 1906", "提出者": "欧金尼·奥尔斯", "主张": "古典秩序", "对立": "现代主义自发性"}
+    tags: [ch24, term, spain, movement]
+    rel:
+      - ["persons/eugeni-dors.md", "creator_of", "记者兼评论家欧金尼·奥尔斯（Eugeni d'Ors, 1881—1954）在1906年左右，从加泰罗尼亚文化和哲学的角度表述了对这一主义的理解", "第24章 L587"]
+      - ["institutions/gatepac.md", "challenged_by", "新百年主义者拒绝接受现代建筑和设计技术上的、简约的形式", "第24章 L587"]
+    note: "「新百年」既是民族复兴纲领，也是反功能主义的审美立场。"
+
+  - slug: "eugeni-dors"
+    type: "person"
+    title: "欧金尼·奥尔斯"
+    en: "Eugeni d'Ors"
+    sub_type: "critic"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_person"
+    loc: "第24章 L587"
+    desc: "加泰罗尼亚记者与评论家（1881—1954），约 1906 年提出「新百年主义」的文化纲领，主张回归古典秩序与文明。他的理论为 1929 年巴塞罗那展的整体设计提供了思想框架。"
+    trans: {name_original: "Eugeni d'Ors", name_zh: "欧金尼·奥尔斯", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1881—1954", "身份": "记者、评论家", "理论": "新百年主义"}
+    tags: [ch24, person, spain, criticism]
+    rel:
+      - ["terms/noucentisme.md", "creator_of", "从加泰罗尼亚文化和哲学的角度表述了对这一主义的理解", "第24章 L587"]
+    note: "西班牙现代设计的对手不是传统工匠，而是一位评论家的古典纲领。"
+
+  - slug: "josep-puig-i-cadafalch"
+    type: "person"
+    title: "何塞普·普格·卡特费茨"
+    en: "Josep Puig i Cadafalch"
+    sub_type: "architect"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "key_person"
+    loc: "第24章 L579"
+    desc: "加泰罗尼亚建筑师（1867—1956），现代主义运动代表之一，1929 年巴塞罗那国际展览国家宫的设计者。他的设计甚至展览整体都基于「新百年主义」，与密斯的德国馆形成直接对照。"
+    trans: {name_original: "Josep Puig i Cadafalch", name_zh: "何塞普·普格·卡特费茨", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1867—1956", "身份": "建筑师", "代表作": "国家宫 1929", "立场": "新百年主义"}
+    tags: [ch24, person, spain, architecture]
+    rel:
+      - ["works/palau-nacional-barcelona.md", "creator_of", "何塞普·普格·卡特费茨（1867—1956）设计的国家宫（National Palace）是巴塞罗那展览中的一个建筑群作品", "第24章 L587"]
+      - ["institutions/fad.md", "member_of", "一群加泰罗尼亚的艺术家、工匠、建筑师和实业家成立了“装饰艺术推广协会”", "第24章 L579"]
+    note: "与高迪并列的加泰罗尼亚现代主义三巨头之一，本章以他代表「官方」一翼。"
+
+  - slug: "palau-nacional-barcelona"
+    type: "work"
+    title: "国家宫"
+    en: "Palau Nacional"
+    sub_type: "building"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "key_work"
+    loc: "第24章 L587"
+    desc: "普格·卡特费茨设计的大型建筑群，占据 1929 年巴塞罗那展览场地的大部分面积，从蒙特伊克山顶延伸到市中心南部。它的新百年主义风格代表展览的官方基调，后来成为加泰罗尼亚国家艺术博物馆。"
+    trans: {name_original: "Palau Nacional", name_zh: "国家宫", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"设计": "普格·卡特费茨", "年代": "1929", "位置": "蒙特伊克山", "风格": "新百年主义"}
+    tags: [ch24, work, spain, architecture]
+    rel:
+      - ["persons/josep-puig-i-cadafalch.md", "created_by", "设计的国家宫（National Palace）是巴塞罗那展览中的一个建筑群作品", "第24章 L587"]
+      - ["events/barcelona-1929-exhibition.md", "part_of", "占据了整个展览场地的大部分面积", "第24章 L587"]
+    note: "国家宫与德国馆在同一座山上，相距不到一公里，代表两个欧洲。"
+
+  - slug: "gatepac"
+    type: "institution"
+    title: "西班牙当代建筑进步建筑师和技工团"
+    en: "GATEPAC"
+    sub_type: "association"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "key_institution"
+    loc: "第24章 L596"
+    desc: "1930 年成立的西班牙理性主义建筑组织，全称 Grupo de Artistas y Técnicos Españoles para el Progreso de la Arquitectura Contemporánea。它吸纳了 1928 年成立的加泰罗尼亚组织 GATCPAC 及其他团体，形成全国网络，并在 1931—1937 年出版杂志《A.C.》。"
+    trans: {name_original: "Grupo de Artistas y Técnicos Españoles para el Progreso de la Arquitectura Contemporánea", name_zh: "西班牙当代建筑进步建筑师和技工团", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1930", "前身": "GATCPAC 1928", "刊物": "A.C. 1931—1937", "性质": "理性主义组织"}
+    tags: [ch24, institution, spain, architecture]
+    rel:
+      - ["publications/ac-magazine.md", "associated_work", "1931 年至 1937 年，GATEPAC 出版了一本重要杂志", "第24章 L600"]
+      - ["persons/josep-lluis-sert.md", "member_of", "GATCPAC的初创会员在1928年聚集在一起", "第24章 L596"]
+      - ["institutions/ciam.md", "associated_institution", "1930年，一个自称“西班牙当代建筑进步建筑师和技工团”", "第24章 L598"]
+    note: "GATEPAC 是西班牙唯一把「现代建筑」组织成全国网络的力量，也是内战前的设计基础设施。"
+
+  - slug: "josep-lluis-sert"
+    type: "person"
+    title: "约瑟夫·尤伊斯·塞尔特"
+    en: "Josep Lluís Sert"
+    sub_type: "architect"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "key_person"
+    loc: "第24章 L596"
+    desc: "加泰罗尼亚建筑师（1901—1983），曾在巴黎与勒·柯布西耶、皮埃尔·让纳雷短期共事，1928 年参与创立 GATCPAC，后成为 GATEPAC 的核心。1937 年与拉卡萨共同设计巴黎世博会西班牙馆，展出毕加索《格尔尼卡》。他后来长期主持 CIAM。"
+    trans: {name_original: "Josep Lluís Sert", name_zh: "约瑟夫·尤伊斯·塞尔特", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1983", "身份": "建筑师", "组织": "GATCPAC/GATEPAC", "代表作": "巴黎世博会西班牙馆 1937"}
+    tags: [ch24, person, spain, architecture]
+    rel:
+      - ["institutions/gatepac.md", "member_of", "其中包括曾在巴黎与勒·柯布西耶（Le Corbusier）和皮埃尔·让纳雷（Pierre Jeanneret）短期共事过的约瑟夫·尤伊斯·塞尔特（Josep Lluís Sert, 1901—1983）", "第24章 L596–L598"]
+      - ["persons/le-corbusier.md", "associated_person", "其中包括曾在巴黎与勒·柯布西耶（Le Corbusier）和皮埃尔·让纳雷（Pierre", "第24章 L596"]
+      - ["works/spanish-pavilion-1937.md", "creator_of", "由理性主义建筑师约瑟夫·尤伊斯·塞尔特（Josep Lluis Sert）和路易斯·拉卡萨（Luis Lacasa, 1899—1966）设计的展馆", "第24章 L683"]
+    note: "塞尔特把西班牙理性主义接进 CIAM 的国际网络，是本章最重要的制度连接。"
+
+  - slug: "josep-torres-clave"
+    type: "person"
+    title: "何塞普·托雷斯·格拉夫"
+    en: "Josep Torres Clavé"
+    sub_type: "architect"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_person"
+    loc: "第24章 L598"
+    desc: "加泰罗尼亚建筑师（1906—1939），GATCPAC 初创会员，与塞尔特、罗德里格斯·阿里亚斯一起设计小规模个性化生产的家具。1939 年去世，即内战结束之年。"
+    trans: {name_original: "Josep Torres Clavé", name_zh: "何塞普·托雷斯·格拉夫", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1906—1939", "身份": "建筑师", "组织": "GATCPAC"}
+    tags: [ch24, person, spain, architecture]
+    rel:
+      - ["institutions/gatepac.md", "member_of", "以及何塞普·托雷斯·格拉夫（Josep Torres Clave, 1906—1939）", "第24章 L598"]
+      - ["works/midva-furniture.md", "creator_of", "GATEPAC建筑师塞尔特、罗德里格斯·阿里亚斯和托雷斯·格拉夫设计的家具可以在个别项目上进行小规模个性化生产", "第24章 L604"]
+    note: "西班牙理性主义者的生卒年本身就是政治史：他在内战结束那年去世。"
+
+  - slug: "raimon-duran-reynals"
+    type: "person"
+    title: "莱蒙·杜兰·雷诺兹"
+    en: "Raimon Duran Reynals"
+    sub_type: "architect"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_person"
+    loc: "第24章 L598"
+    desc: "加泰罗尼亚建筑师（1895—1966），GATCPAC 初创会员之一。他代表加泰罗尼亚理性主义中较偏传统建筑教育的一翼。"
+    trans: {name_original: "Raimon Duran Reynals", name_zh: "莱蒙·杜兰·雷诺兹", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1966", "身份": "建筑师", "组织": "GATCPAC"}
+    tags: [ch24, person, spain, architecture]
+    rel:
+      - ["institutions/gatepac.md", "member_of", "莱蒙·杜兰·雷诺兹（Raimon Duran Reynals, 1895—1966）", "第24章 L598"]
+    note: "GATCPAC 的成员并不都是激进现代主义者。"
+
+  - slug: "german-rodriguez-arias"
+    type: "person"
+    title: "赫尔曼·罗德里格斯·阿里亚斯"
+    en: "Germán Rodríguez Arias"
+    sub_type: "architect"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_person"
+    loc: "第24章 L598"
+    desc: "加泰罗尼亚建筑师（1902—1987），GATCPAC 初创会员，后移居智利。他与塞尔特、托雷斯·格拉夫一起设计理性主义家具，并参与 MIDVA 商店的相关工作。"
+    trans: {name_original: "Germán Rodríguez Arias", name_zh: "赫尔曼·罗德里格斯·阿里亚斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1987", "身份": "建筑师", "组织": "GATCPAC"}
+    tags: [ch24, person, spain, architecture]
+    rel:
+      - ["institutions/gatepac.md", "member_of", "赫尔曼·罗德里格斯·阿里亚斯（Germán Rodríguez Arias, 1902—1987）", "第24章 L598"]
+      - ["works/midva-furniture.md", "creator_of", "GATEPAC建筑师塞尔特、罗德里格斯·阿里亚斯和托雷斯·格拉夫设计的家具", "第24章 L604"]
+    note: "流亡是西班牙现代主义者的共同结局。"
+
+  - slug: "sixt-illescas"
+    type: "person"
+    title: "西克斯特·伊列斯卡斯"
+    en: "Sixt Illescas"
+    sub_type: "architect"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_person"
+    loc: "第24章 L598"
+    desc: "加泰罗尼亚建筑师（1903—1986），GATCPAC 初创会员之一，属巴塞罗那理性主义第一代。"
+    trans: {name_original: "Sixt Illescas", name_zh: "西克斯特·伊列斯卡斯", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1986", "身份": "建筑师", "组织": "GATCPAC"}
+    tags: [ch24, person, spain, architecture]
+    rel:
+      - ["institutions/gatepac.md", "member_of", "西克斯特·伊列斯卡斯（Sixt Illescas, 1903—1986）", "第24章 L598"]
+    note: "GATCPAC 五人初创会中最年轻者之一。"
+
+  - slug: "fernando-garcia-mercadell"
+    type: "person"
+    title: "费尔南达·加西亚·梅卡达"
+    en: "Fernando García Mercadal"
+    sub_type: "architect"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_person"
+    loc: "第24章 L598"
+    desc: "马德里理性主义建筑师的领军人物（1896—1986），汉斯·珀尔茨希的门徒、勒·柯布西耶的仰慕者。里维拉统治结束后，理性主义从巴塞罗那扩展到圣塞巴斯蒂安、萨拉戈萨、毕尔巴鄂与马德里，他代表了马德里一翼。"
+    trans: {name_original: "Fernando García Mercadal", name_zh: "费尔南达·加西亚·梅卡达", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1986", "身份": "建筑师", "师承": "珀尔茨希", "城市": "马德里"}
+    tags: [ch24, person, spain, architecture]
+    rel:
+      - ["persons/hans-poelzig.md", "influenced_by", "他是德国建筑师汉斯·珀尔茨希（Hans Poelzig）的门徒", "第24章 L598"]
+      - ["institutions/gatepac.md", "member_of", "费尔南达·加西亚（Fernandal García Mercadal, 1896—1986）是马德里理性主义建筑师中的领军人物", "第24章 L598"]
+    note: "原文作「费尔南达」，通行译名为费尔南多，卡内按原文。"
+
+  - slug: "ac-magazine"
+    type: "publication"
+    title: "A.C.：当代活动文献"
+    en: "A.C.: Documentos de Actividad Contemporánea"
+    sub_type: "magazine"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "key_work"
+    loc: "第24章 L600"
+    desc: "GATEPAC 1931—1937 年出版的杂志，提倡建筑与设计领域最新的理性主义趋势，表现第二共和国的开放性。版式现代，以大量精彩照片与照片组合为特色，原型是德国的《新法兰克福》。"
+    trans: {name_original: "A.C.: Documentos de Actividad Contemporánea", name_zh: "A.C.：当代活动文献", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"出版": "1931—1937", "主办": "GATEPAC", "原型": "Das Neue Frankfurt", "特色": "照片组合"}
+    tags: [ch24, publication, spain, periodical]
+    rel:
+      - ["institutions/gatepac.md", "published_by", "1931 年至 1937 年，GATEPAC 出版了一本重要杂志", "第24章 L600"]
+      - ["publications/das-neue-frankfurt.md", "derived_from", "其原型是德国的《新法兰克福》（Das Neue Frankfurt）", "第24章 L600"]
+    note: "西班牙的现代主义杂志直接照搬法兰克福的编辑模式，是魏玛经验的南欧移植。"
+
+  - slug: "das-neue-frankfurt"
+    type: "publication"
+    title: "新法兰克福"
+    en: "Das Neue Frankfurt"
+    sub_type: "magazine"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_work"
+    loc: "第24章 L600"
+    desc: "德国杂志，提倡在建筑、设计与城市规划领域广泛使用现代方法。它是西班牙《A.C.》的原型，也是本章唯一被明确指认为「南方模仿对象」的德国刊物。"
+    trans: {name_original: "Das Neue Frankfurt", name_zh: "新法兰克福", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"国别": "德国", "主张": "现代建筑与规划", "影响": "A.C. 杂志"}
+    tags: [ch24, publication, spain, periodical]
+    rel:
+      - ["publications/ac-magazine.md", "influenced", "其原型是德国的《新法兰克福》（Das Neue Frankfurt）", "第24章 L600"]
+    note: "与 ch21 的新法兰克福住宅计划同源，此处只取其刊物身份。"
+
+  - slug: "midva"
+    type: "institution"
+    title: "今日住所家具装饰"
+    en: "MIDVA"
+    sub_type: "retail"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_institution"
+    loc: "第24章 L602"
+    desc: "巴塞罗那理性主义建筑师开设的家具店，全称 Muebles y Decoración para la Vivienda Actual。出售构架简单、标准化的便宜家具，也售卖进口产品如布鲁尔、阿尔托的家具与 Thonet 椅子。它与苏黎世 wohnbedarf 同类。"
+    trans: {name_original: "Muebles y Decoración para la Vivienda Actual", name_zh: "今日住所家具装饰", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "巴塞罗那", "性质": "家具零售", "产品": "标准化便宜家具+进口货", "参照": "wohnbedarf"}
+    tags: [ch24, institution, spain, retail]
+    rel:
+      - ["institutions/wohnbedarf.md", "associated_institution", "和苏黎世的wohnbedarf公司一样，他们也售卖进口产品", "第24章 L602"]
+      - ["institutions/thonet.md", "associated_institution", "还有索耐特（Thonet）的椅子", "第24章 L602"]
+      - ["persons/josep-lluis-sert.md", "associated_institution", "巴塞罗那的建筑师认识到需要为他们正在设计的新建筑增添具有理性主义线条的家具", "第24章 L602"]
+    note: "巴塞罗那版「好设计商店」，规模小于苏黎世，命运被内战切断。"
+
+  - slug: "midva-furniture"
+    type: "work"
+    title: "MIDVA 理性主义家具"
+    en: "MIDVA Furniture"
+    sub_type: "furniture"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_work"
+    loc: "第24章 L602"
+    desc: "塞尔特、罗德里格斯·阿里亚斯与托雷斯·格拉夫为个别项目设计、小规模个性化生产的家具。它们填补了新建筑内部「理性主义线条家具」的空缺，但没有进入批量生产。"
+    trans: {name_original: "MIDVA Furniture", name_zh: "MIDVA 理性主义家具", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"设计": "塞尔特、罗德里格斯·阿里亚斯、托雷斯·格拉夫", "生产": "小规模个性化", "销售": "MIDVA"}
+    tags: [ch24, work, spain, furniture]
+    rel:
+      - ["institutions/midva.md", "associated_institution", "他们开了一家名为“今日住所家具装饰”（Muebles y Decoración para la Vivienda Actual，简称MIDVA）的商店", "第24章 L602"]
+      - ["persons/josep-lluis-sert.md", "creator_of", "GATEPAC建筑师塞尔特、罗德里格斯·阿里亚斯和托雷斯·格拉夫设计的家具可以在个别项目上进行小规模个性化生产", "第24章 L604"]
+    note: "「小规模个性化生产」是南欧现代家具的普遍状态：有设计，没工业。"
+
+  - slug: "rolaco-mac"
+    type: "institution"
+    title: "罗拉科-马克公司"
+    en: "Rolaco-MAC"
+    sub_type: "furniture_manufacturer"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "key_institution"
+    loc: "第24章 L604"
+    desc: "马德里现代家具的首要生产商，1932 年由两家金属家具公司合并而成。专注钢管家具，拥有密斯与布鲁尔产品在西班牙的独家生产权，并与加西亚·梅卡达、费杜奇·鲁伊斯等本地设计师合作。"
+    trans: {name_original: "Rolaco-MAC", name_zh: "罗拉科-马克公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1932", "地点": "马德里", "专长": "钢管家具", "授权": "密斯、布鲁尔西班牙独家"}
+    tags: [ch24, institution, spain, furniture]
+    rel:
+      - ["persons/mies-van-der-rohe.md", "associated_person", "并拥有密斯·凡·德·罗和马谢·布鲁尔的产品在西班牙的独家生产权", "第24章 L604"]
+      - ["persons/luis-feduchi-ruiz.md", "associated_person", "这家公司也和马德里当地的设计师如加西亚·梅卡达（García Mercadal）和路易斯·费杜奇·鲁伊斯（Luiz Feduchi Ruiz, 1901—1975）合作", "第24章 L604"]
+    note: "西班牙现代家具靠「代理外国设计」起步，这是南欧工业化的典型路径。"
+
+  - slug: "luis-feduchi-ruiz"
+    type: "person"
+    title: "路易斯·费杜奇·鲁伊斯"
+    en: "Luis Feduchi Ruiz"
+    sub_type: "designer"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_person"
+    loc: "第24章 L604"
+    desc: "马德里设计师（1901—1975），1931—1933 年与易塞德为装饰艺术大楼设计家具，全部由 Rolaco-MAC 生产。他的灵感来自法国装饰设计师而非德国功能主义，但椅子坐垫与靠背有金属架构支撑。后任该公司艺术总监，参与奇科特酒吧家具设计。"
+    trans: {name_original: "Luis Feduchi Ruiz", name_zh: "路易斯·费杜奇·鲁伊斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1975", "身份": "设计师", "作品": "装饰艺术大楼家具", "取向": "法国装饰风格+金属结构"}
+    tags: [ch24, person, spain, furniture]
+    rel:
+      - ["institutions/rolaco-mac.md", "member_of", "这家公司也和马德里当地的设计师如加西亚·梅卡达（García Mercadal）和路易斯·费杜奇·鲁伊斯（Luiz Feduchi Ruiz, 1901—1975）合作", "第24章 L604"]
+      - ["works/edificio-carrion.md", "creator_of", "1931至1933年，鲁伊斯和文森特·易塞德（Vicente Eced, 1902—1978）为马德里市区的装饰艺术大楼（Art Deco Carrión）设计家具", "第24章 L604"]
+      - ["works/bar-chicote.md", "creator_of", "他参与了马德里“奇科特酒吧”（Bar Chicote）的家具设计", "第24章 L611"]
+    note: "西班牙的「现代家具」是法式装饰+钢管结构，而不是包豪斯式的类型化。"
+
+  - slug: "vicente-eced"
+    type: "person"
+    title: "文森特·易塞德"
+    en: "Vicente Eced"
+    sub_type: "designer"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_person"
+    loc: "第24章 L604"
+    desc: "马德里设计师（1902—1978），1931—1933 年与费杜奇·鲁伊斯合作设计装饰艺术大楼的全部家具，由 Rolaco-MAC 生产。"
+    trans: {name_original: "Vicente Eced", name_zh: "文森特·易塞德", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1978", "身份": "设计师", "作品": "装饰艺术大楼家具"}
+    tags: [ch24, person, spain, furniture]
+    rel:
+      - ["works/edificio-carrion.md", "creator_of", "鲁伊斯和文森特·易塞德（Vicente Eced, 1902—1978）为马德里市区的装饰艺术大楼（Art Deco Carrión）设计家具", "第24章 L604"]
+    note: "与费杜奇长期搭档，构成马德里商业室内的设计组合。"
+
+  - slug: "edificio-carrion"
+    type: "work"
+    title: "装饰艺术大楼"
+    en: "Art Deco Carrión"
+    sub_type: "building"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "key_work"
+    loc: "第24章 L604"
+    desc: "马德里市区的 16 层多功能大楼（Edificio Carrión），含酒店、餐厅、美国酒吧与著名的首都电影院（Capitol Cinema）。1931—1933 年其家具由费杜奇·鲁伊斯与易塞德设计、Rolaco-MAC 生产，是西班牙装饰艺术风格商业室内的代表。"
+    trans: {name_original: "Edificio Carrión", name_zh: "装饰艺术大楼", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "马德里", "层数": "16", "功能": "酒店、餐厅、酒吧、首都电影院", "家具": "费杜奇·鲁伊斯、易塞德 1931—1933"}
+    tags: [ch24, work, spain, architecture]
+    rel:
+      - ["institutions/rolaco-mac.md", "commissioned_by", "这些家具全部由Rolaco-MAC公司生产", "第24章 L604"]
+      - ["persons/luis-feduchi-ruiz.md", "created_by", "为马德里市区的装饰艺术大楼（Art Deco Carrión）设计家具", "第24章 L604"]
+    note: "西班牙的「装饰艺术」不是展览风格，而是电影院的商业室内。"
+
+  - slug: "bar-chicote"
+    type: "work"
+    title: "奇科特酒吧"
+    en: "Bar Chicote"
+    sub_type: "interior"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_work"
+    loc: "第24章 L611"
+    desc: "马德里的著名酒吧，由路易斯·古铁雷斯·索托设计，家具由费杜奇·鲁伊斯设计：舒适坐垫结合钢管支撑架。它是马德里 1930 年代「装饰艺术+钢管」室内语言的典型。"
+    trans: {name_original: "Bar Chicote", name_zh: "奇科特酒吧", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "马德里", "室内设计": "古铁雷斯·索托", "家具": "费杜奇·鲁伊斯", "特征": "坐垫+钢管"}
+    tags: [ch24, work, spain, interior]
+    rel:
+      - ["persons/luis-gutierrez-soto.md", "created_by", "这家酒吧由另一个马德里设计师路易斯·萨托（Luiz Gutiérrez Soto, 1890—1977）设计", "第24章 L611"]
+      - ["persons/luis-feduchi-ruiz.md", "created_by", "而家具设计则来自舒适的坐垫和钢管支撑架的结合", "第24章 L611"]
+    note: "酒吧是 1930 年代马德里现代室内最集中的展示场。"
+
+  - slug: "luis-gutierrez-soto"
+    type: "person"
+    title: "路易斯·古铁雷斯·索托"
+    en: "Luis Gutiérrez Soto"
+    sub_type: "architect"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_person"
+    loc: "第24章 L611"
+    desc: "马德里建筑师（1890—1977），奇科特酒吧的设计者。他的作品把装饰艺术语汇带入马德里的商业与休闲空间。原文此处译作「路易斯·萨托」，为同人异译。"
+    trans: {name_original: "Luis Gutiérrez Soto", name_zh: "路易斯·古铁雷斯·索托", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1977", "身份": "建筑师", "作品": "奇科特酒吧"}
+    tags: [ch24, person, spain, architecture]
+    rel:
+      - ["works/bar-chicote.md", "creator_of", "这家酒吧由另一个马德里设计师路易斯·萨托（Luiz Gutiérrez Soto, 1890—1977）设计", "第24章 L611"]
+    note: "译名混乱已登记：萨托/索托为同一人。"
+
+  - slug: "solac"
+    type: "institution"
+    title: "Solac 家用电器公司"
+    en: "Electrodomésticos Solac"
+    sub_type: "manufacturer"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_institution"
+    loc: "第24章 L613"
+    desc: "1925 年成立的西班牙小家电公司，专注烤面包机与熨斗。新兴中产阶级的需求刺激了这类本地公司的建立，使其产品在进口货前具有竞争力。其设计师更像艺术家，把传统家具的装饰元素搬到金属家电上。"
+    trans: {name_original: "Electrodomésticos Solac", name_zh: "Solac 家用电器公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1925", "产品": "烤面包机、熨斗", "设计特征": "家具装饰元素移植"}
+    tags: [ch24, institution, spain, manufacturing]
+    rel:
+      - ["works/solac-toaster-1930.md", "created_by", "例如 Solac 家用电器公司（Electrodomésticos Solac），它建立于 1925 年", "第24章 L613"]
+    note: "「把家电做成家具」是南欧家电设计的通病，也是本章的批判点。"
+
+  - slug: "solac-toaster-1930"
+    type: "work"
+    title: "Solac 烤面包机"
+    en: "Solac Toaster"
+    sub_type: "appliance"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_work"
+    loc: "第24章 L613"
+    desc: "1930 年的 Solac 烤面包机：外壳装饰有镶板，由四个金属支柱支撑壳体。它把家具的装饰语汇用在金属家电上，是西班牙家电设计「未现代化」的典型例子。"
+    trans: {name_original: "Solac Toaster", name_zh: "Solac 烤面包机", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"年代": "1930", "制造": "Solac", "特征": "镶板外壳+四支柱"}
+    tags: [ch24, work, spain, appliance]
+    rel:
+      - ["institutions/solac.md", "created_by", "一个典型例子就是 1930 年的烤面包机，它的外壳装饰有镶板，由四个金属支柱支撑壳体", "第24章 L613"]
+    note: "与荷兰 Giso 灯、德国法兰克福厨房并置，可看出「现代家电」的门槛在哪里。"
+
+  - slug: "iberia-radio"
+    type: "work"
+    title: "Iberia 收音机"
+    en: "Iberia Radio"
+    sub_type: "appliance"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_work"
+    loc: "第24章 L613"
+    desc: "1940 年前后另一家西班牙公司的收音机，美国流线型设计体现明显，但使用木制而非金属外壳——公司仍未意识到现代家电不必沿用传统家具的形式与材料。"
+    trans: {name_original: "Iberia Radio", name_zh: "Iberia 收音机", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"年代": "约 1940", "风格": "美国流线型", "材料": "木制外壳"}
+    tags: [ch24, work, spain, appliance]
+    rel:
+      - ["terms/streamline-style.md", "instantiates", "在另一个公司的产品 Iberia 收音机（Iberia radio）上，美国流线型设计体现得十分明显", "第24章 L613"]
+    note: "流线型外壳+木质结构：风格进来了，材料观没进来。"
+
+  - slug: "la-cuadra"
+    type: "work"
+    title: "La Cuadra 汽车"
+    en: "La Cuadra"
+    sub_type: "automobile"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_work"
+    loc: "第24章 L615"
+    desc: "西班牙第一款汽车，1898 年生产，鲜为人知。它是一辆电动汽车，引擎由瑞士的马克·毕吉特设计。1902 年生产它的公司所有权变更并改名为希斯巴诺-苏莎。"
+    trans: {name_original: "La Cuadra", name_zh: "La Cuadra 汽车", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"年代": "1898", "类型": "电动汽车", "引擎": "马克·毕吉特", "后续": "改名希斯巴诺-苏莎 1902"}
+    tags: [ch24, work, spain, automobile]
+    rel:
+      - ["persons/marc-birkigt.md", "created_by", "它的引擎由瑞士的马克·毕吉特（Marc Birkigt, 1878—1953）设计", "第24章 L615"]
+      - ["works/hispano-suiza.md", "predecessor_of", "1902年，生产过La Cuadra汽车的公司发生了所有权变更，并更名为希斯巴诺-苏莎（Hispano-Suiza）", "第24章 L617"]
+    note: "西班牙汽车工业的第一辆车是电动的，这一点常被忽略。"
+
+  - slug: "elizalde"
+    type: "work"
+    title: "Elizalde 汽车"
+    en: "Elizalde"
+    sub_type: "automobile"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_work"
+    loc: "第24章 L615"
+    desc: "西班牙豪华汽车，1914 年开始生产，1928 年停产，存在时间相对短暂。它与 La Cuadra、希斯巴诺-苏莎一起构成西班牙早期汽车工业的三条线。"
+    trans: {name_original: "Elizalde", name_zh: "Elizalde 汽车", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"类型": "豪华汽车", "生产": "1914—1928"}
+    tags: [ch24, work, spain, automobile]
+    rel:
+      - ["works/hispano-suiza.md", "associated_work", "另一款西班牙汽车是 Elizalde，这款豪华型汽车的存在时间相对短暂，1914 年开始生产，1928 年停产", "第24章 L615"]
+    note: "西班牙汽车业的三条线最终只剩希斯巴诺-苏莎进入国际史。"
+
+  - slug: "marc-birkigt"
+    type: "person"
+    title: "马克·毕吉特"
+    en: "Marc Birkigt"
+    sub_type: "engineer"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "key_person"
+    loc: "第24章 L615"
+    desc: "瑞士工程师（1878—1953），设计 La Cuadra 电动汽车的引擎，1902 年公司改名希斯巴诺-苏莎后仍任首席工程师。一战期间该公司成为飞机引擎领域的领先制造商，战后他把航空技术带回汽车引擎。"
+    trans: {name_original: "Marc Birkigt", name_zh: "马克·毕吉特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1878—1953", "国别": "瑞士", "身份": "工程师", "任职": "Hispano-Suiza 首席工程师"}
+    tags: [ch24, person, spain, engineering]
+    rel:
+      - ["works/la-cuadra.md", "creator_of", "它的引擎由瑞士的马克·毕吉特（Marc Birkigt, 1878—1953）设计", "第24章 L615"]
+      - ["works/hispano-suiza.md", "associated_person", "但马克依然是公司的首席工程师", "第24章 L617"]
+    note: "与亚雷、沃达斯兄弟同类：南欧工业的技术核心常由中欧/瑞士工程师担当。"
+
+  - slug: "emilio-basagoiti"
+    type: "person"
+    title: "埃米利奥·巴萨高迪"
+    en: "Emilio Basagoiti"
+    sub_type: "designer"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "supporting_person"
+    loc: "第24章 L617"
+    desc: "在巴塞罗那工作室工作的意大利设计师（生卒不详），设计希斯巴诺-苏莎许多高端车型的车身。他是南欧汽车设计中「外国车身设计师+本国工程」模式的代表。"
+    trans: {name_original: "Emilio Basagoiti", name_zh: "埃米利奥·巴萨高迪", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"国别": "意大利", "身份": "车身设计师", "客户": "Hispano-Suiza"}
+    tags: [ch24, person, spain, automobile]
+    rel:
+      - ["works/hispano-suiza.md", "associated_person", "许多高端车型都是由巴塞罗那工作室的意大利设计师埃米利奥·巴萨高迪（Emilio Basagoiti，生卒不详）设计的", "第24章 L617"]
+    note: "车身由意大利人画、引擎由瑞士人做、工厂在西班牙——跨国分工的早期样本。"
+
+  - slug: "hispano-suiza-j12"
+    type: "work"
+    title: "希斯巴诺-苏莎 J-12"
+    en: "Hispano-Suiza J-12"
+    sub_type: "automobile"
+    sec: "ch24.S16"
+    topic: "ch24-s16-fad"
+    role: "key_work"
+    loc: "第24章 L617"
+    desc: "希斯巴诺-苏莎 1930 年代的顶级车型（图 24.29）：强大发动机、圆形挡泥板与拱形车背，成为世界最知名、最昂贵的汽车之一。公司全盛期即 1930 年代，汽车业务随二战到来停止，战后转向航空制造。"
+    trans: {name_original: "Hispano-Suiza J-12", name_zh: "希斯巴诺-苏莎 J-12", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"年代": "1930 年代", "制造": "Hispano-Suiza", "特征": "圆形挡泥板、拱形车背", "图版": "图 24.29"}
+    tags: [ch24, work, spain, automobile]
+    rel:
+      - ["works/hispano-suiza.md", "created_by", "装备有强大发动机、圆形挡泥板和拱形车背的J-12汽车成为世界最知名和昂贵的汽车之一（图24.29）", "第24章 L617"]
+      - ["persons/emilio-basagoiti.md", "associated_work", "许多高端车型都是由巴塞罗那工作室的意大利设计师埃米利奥·巴萨高迪（Emilio Basagoiti，生卒不详）设计的", "第24章 L617"]
+    note: "与 ch22 法国的 Hispano-Suiza 车身并列：同一品牌两国生产，本章取西班牙侧。"

@@ -1,0 +1,417 @@
+  - slug: "ernst-keller"
+    type: "person"
+    title: "恩斯特·凯勒"
+    en: "Ernst Keller"
+    sub_type: "teacher"
+    sec: "ch24.S15"
+    topic: "ch24-s15-keller"
+    role: "key_person"
+    loc: "第24章 L535"
+    desc: "瑞士平面设计教师（1891—1968），1918 年起在苏黎世应用艺术学校执教近五十年，培养了大批瑞士杰出平面设计师，是瑞士工业同盟成员。他不支持特定形式或新技术，而开发了一套教学模式：要求学生先分析问题或简报，再构想合理答案。他本人做过纹章、官方文件、邮票与建筑标识，海报以手势图像与刻字为特征。"
+    trans: {name_original: "Ernst Keller", name_zh: "恩斯特·凯勒", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1968", "身份": "教师、平面设计师", "执教": "苏黎世应用艺术学校 1918 起", "专长": "纹章、官方文件、邮票、标识"}
+    tags: [ch24, person, switzerland, education]
+    rel:
+      - ["institutions/kunstgewerbeschule-zurich.md", "member_of", "他是瑞士工业同盟的一员，于1918年开始在苏黎世应用艺术学校执教", "第24章 L540"]
+      - ["institutions/swiss-werkbund.md", "member_of", "他是瑞士工业同盟的一员", "第24章 L540"]
+      - ["works/keller-rational-building-poster-1931.md", "creator_of", "图 24.25：恩斯特·凯勒，《理性的建筑施工》（Rational Building Construction），海报，1931 年", "第24章 L535"]
+      - ["persons/walter-herdeg.md", "influenced", "20世纪二三十年代，凯勒的许多学生成为著名的平面设计师", "第24章 L544"]
+    note: "凯勒的教学法是瑞士「重方法不重样式」的源头，也是「瑞士风格」能成为可输出方法的原因。"
+
+  - slug: "keller-rational-building-poster-1931"
+    type: "work"
+    title: "理性的建筑施工"
+    en: "Rational Building Construction"
+    sub_type: "poster"
+    sec: "ch24.S15"
+    topic: "ch24-s15-keller"
+    role: "supporting_work"
+    loc: "第24章 L535"
+    desc: "凯勒 1931 年的海报（图 24.25），以手势图像与刻字为特征。它代表凯勒海报的典型方法：不追求风格化的新意，而用尽可能严谨的方式组织图像与字。"
+    trans: {name_original: "Rational Building Construction", name_zh: "理性的建筑施工", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "恩斯特·凯勒", "年代": "1931", "图版": "图 24.25", "特征": "手势图像+刻字"}
+    tags: [ch24, work, switzerland, poster]
+    rel:
+      - ["persons/ernst-keller.md", "created_by", "图 24.25：恩斯特·凯勒，《理性的建筑施工》（Rational Building Construction），海报，1931 年", "第24章 L535"]
+    note: "一张教学者的海报：结构清楚，但不属于任何「主义」。"
+
+  - slug: "walter-kach"
+    type: "person"
+    title: "沃尔特·卡奇"
+    en: "Walter Kach"
+    sub_type: "teacher"
+    sec: "ch24.S15"
+    topic: "ch24-s15-keller"
+    role: "supporting_person"
+    loc: "第24章 L544"
+    desc: "瑞士平面设计师与教师（1901—1970），凯勒的学生，后回到苏黎世应用艺术学校任教。他属把凯勒的教学法制度化的一代。"
+    trans: {name_original: "Walter Kach", name_zh: "沃尔特·卡奇", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1970", "身份": "平面设计师、教师", "师承": "凯勒", "任教": "苏黎世应用艺术学校"}
+    tags: [ch24, person, switzerland, education]
+    rel:
+      - ["persons/ernst-keller.md", "influenced_by", "卡奇、威廉姆和斯坦纳回到了苏黎世应用艺术学校当老师", "第24章 L544"]
+    note: "学生回校当老师——凯勒体系自我复制的方式。"
+
+  - slug: "hermann-eidenbenz"
+    type: "person"
+    title: "赫尔曼·艾迪本"
+    en: "Hermann Eidenbenz"
+    sub_type: "graphic_designer"
+    sec: "ch24.S15"
+    topic: "ch24-s15-keller"
+    role: "supporting_person"
+    loc: "第24章 L544"
+    desc: "瑞士平面设计师（1902—1993），凯勒的学生，1930 年代瑞士商业海报的重要作者。他的职业生涯说明凯勒门下毕业生的去向：企业、出版社与学校。"
+    trans: {name_original: "Hermann Eidenbenz", name_zh: "赫尔曼·艾迪本", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1993", "身份": "平面设计师", "师承": "凯勒"}
+    tags: [ch24, person, switzerland, graphic_design]
+    rel:
+      - ["persons/ernst-keller.md", "influenced_by", "凯勒的许多学生成为著名的平面设计师，其中有：沃尔特·卡奇（Walter Kach, 1901—1970）、赫尔曼·艾迪本（Hermann Eidenbenz, 1902—1993）", "第24章 L544"]
+    note: "凯勒门下最「商业」的一位，作品以消费品海报为主。"
+
+  - slug: "gerard-miedinger"
+    type: "person"
+    title: "杰拉尔·麦丁格"
+    en: "Gerard Miedinger"
+    sub_type: "graphic_designer"
+    sec: "ch24.S15"
+    topic: "ch24-s15-keller"
+    role: "supporting_person"
+    loc: "第24章 L544"
+    desc: "瑞士平面设计师（1912—1995），凯勒的学生。他与字体设计师马克斯·米丁格的姓氏相近但为不同人，本章只记其为凯勒门下著名学生之一。"
+    trans: {name_original: "Gerard Miedinger", name_zh: "杰拉尔·麦丁格", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1912—1995", "身份": "平面设计师", "师承": "凯勒"}
+    tags: [ch24, person, switzerland, graphic_design]
+    rel:
+      - ["persons/ernst-keller.md", "influenced_by", "杰拉尔·麦丁格（Gerard Miedinger, 1912—1995）", "第24章 L544"]
+    note: "姓名易与 Helvetica 设计者 Max Miedinger 混淆，此处按原文保留。"
+
+  - slug: "alfred-willimann"
+    type: "person"
+    title: "阿尔佛雷德·威廉姆"
+    en: "Alfred Willimann"
+    sub_type: "teacher"
+    sec: "ch24.S15"
+    topic: "ch24-s15-keller"
+    role: "supporting_person"
+    loc: "第24章 L544"
+    desc: "瑞士平面设计师与教师（1900—1957），凯勒的学生，后回苏黎世应用艺术学校任教。他以字体与标识设计见长。"
+    trans: {name_original: "Alfred Willimann", name_zh: "阿尔佛雷德·威廉姆", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1957", "身份": "平面设计师、教师", "师承": "凯勒"}
+    tags: [ch24, person, switzerland, education]
+    rel:
+      - ["persons/ernst-keller.md", "influenced_by", "阿尔佛雷德·威廉姆（Alfred Willimann, 1900—1957）", "第24章 L544"]
+    note: "凯勒门下「回校任教」三人之一。"
+
+  - slug: "heiri-steiner"
+    type: "person"
+    title: "亨利·斯坦纳"
+    en: "Heiri Steiner"
+    sub_type: "graphic_designer"
+    sec: "ch24.S15"
+    topic: "ch24-s15-keller"
+    role: "supporting_person"
+    loc: "第24章 L544"
+    desc: "瑞士平面设计师（1906—1983），凯勒的学生，后回苏黎世应用艺术学校任教，以书籍与展览设计知名。"
+    trans: {name_original: "Heiri Steiner", name_zh: "亨利·斯坦纳", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1906—1983", "身份": "平面设计师、教师", "师承": "凯勒"}
+    tags: [ch24, person, switzerland, graphic_design]
+    rel:
+      - ["persons/ernst-keller.md", "influenced_by", "亨利·斯坦纳（Heiri Steiner, 1906—1983）", "第24章 L544"]
+    note: "凯勒门下第三位回校者，教学链因此闭合。"
+
+  - slug: "walter-herdeg"
+    type: "person"
+    title: "沃尔特·哈代格"
+    en: "Walter Herdeg"
+    sub_type: "graphic_designer"
+    sec: "ch24.S15"
+    topic: "ch24-s15-keller"
+    role: "supporting_person"
+    loc: "第24章 L544"
+    desc: "瑞士平面设计师（1908—1995），凯勒的学生，瑞士平面设计联合会官方杂志 Graphis 的创办者。Graphis 通过发表各国平面设计新趋势的插图文章，战后成为世界闻名杂志，仅次于德国 Das Plakat 与 Gebrauchsgrafik。"
+    trans: {name_original: "Walter Herdeg", name_zh: "沃尔特·哈代格", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1908—1995", "身份": "平面设计师、出版人", "师承": "凯勒", "创办": "Graphis"}
+    tags: [ch24, person, switzerland, publishing]
+    rel:
+      - ["publications/graphis.md", "creator_of", "哈代格成为瑞士平面设计联合会的官方杂志 Graphis 的创办者", "第24章 L544"]
+      - ["persons/ernst-keller.md", "influenced_by", "哈代格成为瑞士平面设计联合会的官方杂志 Graphis 的创办者", "第24章 L544"]
+    note: "把瑞士设计变成国际知识产品的不是设计师，是编辑。"
+
+  - slug: "graphis"
+    type: "publication"
+    title: "Graphis"
+    en: "Graphis"
+    sub_type: "magazine"
+    sec: "ch24.S15"
+    topic: "ch24-s15-keller"
+    role: "key_work"
+    loc: "第24章 L544"
+    desc: "瑞士平面设计联合会的官方杂志，由哈代格创办。它通过出版各国平面设计新趋势的插图文章，战后成为世界闻名杂志，仅次于德国 Das Plakat 与 Gebrauchsgrafik。它是瑞士设计国际化的主要媒介。"
+    trans: {name_original: "Graphis", name_zh: "Graphis", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"类型": "设计杂志", "创办": "沃尔特·哈代格", "主办": "瑞士平面设计联合会", "影响": "战后国际知名"}
+    tags: [ch24, publication, switzerland, design_press]
+    rel:
+      - ["persons/walter-herdeg.md", "created_by", "哈代格成为瑞士平面设计联合会的官方杂志 Graphis 的创办者", "第24章 L544"]
+      - ["institutions/swiss-graphic-designers-association.md", "published_by", "哈代格成为瑞士平面设计联合会的官方杂志 Graphis 的创办者", "第24章 L544"]
+    note: "瑞士设计出口的三件套：旅游海报、Graphis、后来的国际风格。"
+
+  - slug: "hans-finsler"
+    type: "person"
+    title: "汉斯·芬斯勒"
+    en: "Hans Finsler"
+    sub_type: "photographer"
+    sec: "ch24.S15"
+    topic: "ch24-s15-photography"
+    role: "key_person"
+    loc: "第24章 L546"
+    desc: "德国出生的摄影师（1891—1972），1932 年来到苏黎世，在苏黎世应用艺术学校执教三十余年，开设了该校第一门摄影课。他是「新摄影」的支持者，作品以对物体与材料的精细特写为特征；除教学外还经营商业工作室，为瑞士重要制造商（尤其家具与纺织）拍摄产品。"
+    trans: {name_original: "Hans Finsler", name_zh: "汉斯·芬斯勒", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1972", "国别": "德国→瑞士", "任教": "苏黎世应用艺术学校 1932 起", "贡献": "第一门摄影课", "风格": "新摄影、材料特写"}
+    tags: [ch24, person, switzerland, photography]
+    rel:
+      - ["institutions/kunstgewerbeschule-zurich.md", "member_of", "苏黎世应用艺术学校的其他教师包括摄影师汉斯·芬斯勒（Hans Finsler, 1891—1972）", "第24章 L546"]
+      - ["terms/new-typography.md", "associated_institution", "作为新摄影的支持者，他的作品特征是对物体及材料的精细特写", "第24章 L546"]
+    note: "摄影课进入设计学校，是瑞士区别于德法英的关键制度设置。"
+
+  - slug: "ballmer-neues-bauen-poster-1928"
+    type: "work"
+    title: "新建筑"
+    en: "Neues Bauen"
+    sub_type: "poster"
+    sec: "ch24.S15"
+    topic: "ch24-s15-photography"
+    role: "key_work"
+    loc: "第24章 L550–L553"
+    desc: "巴尔莫 1928 年为德国制造联盟巡回展「新建筑」设计的海报（图 24.26），以大尺幅手绘字体为主要特征。它把展览标题本身做成图像，是瑞士「字体即海报」路线的代表作。"
+    trans: {name_original: "Neues Bauen", name_zh: "新建筑", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "西奥·巴尔莫", "年代": "1928", "客户": "德国制造联盟巡回展", "图版": "图 24.26", "特征": "手绘大字体"}
+    tags: [ch24, work, switzerland, poster]
+    rel:
+      - ["persons/theo-ballmer.md", "created_by", "20世纪20年代后期，大尺幅手绘字体是他的主要创作形式，也是其海报设计的主要特征（图24.26）", "第24章 L560"]
+      - ["institutions/deutscher-werkbund.md", "commissioned_by", "WANDER AUSSTELLUNG DES DEUTSCHEN WERKBUNDES", "第24章 L550–L553"]
+    note: "瑞士人给德国制造联盟做的巡回展海报，是两国设计网络交叉的证据。"
+
+  - slug: "corvinus"
+    type: "work"
+    title: "Corvinus"
+    en: "Corvinus"
+    sub_type: "typeface"
+    sec: "ch24.S15"
+    topic: "ch24-s15-type-design"
+    role: "supporting_work"
+    loc: "第24章 L562"
+    desc: "莱内尔 1929—1934 年设计的字体，由粗细不同的字母组成，衬线很细，上行字符与下行字符都很短。各版本沿袭 19 世纪现代字体的奇特比例。它是瑞士少数由本国设计师创造、并由德国铸造厂生产的字体。"
+    trans: {name_original: "Corvinus", name_zh: "Corvinus", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "伊姆雷·莱内尔", "年代": "1929—1934", "特征": "粗细混合、细衬线", "生产": "Bauer"}
+    tags: [ch24, work, switzerland, typeface]
+    rel:
+      - ["persons/imre-reiner.md", "created_by", "“Corvinus”字体设计于1929年到1934年间，由粗细不同的字母组成", "第24章 L562"]
+      - ["institutions/bauer-foundry.md", "created_by", "他的字体设计主要由斯图加特的鲍尔（Bauer）铸造厂及伦敦的蒙纳（Monotype）公司制作", "第24章 L562"]
+    note: "「瑞士字体」其实由德国铸造厂出品——产业的地理与设计的地理不重合。"
+
+  - slug: "gotica"
+    type: "work"
+    title: "Gotica"
+    en: "Gotica"
+    sub_type: "typeface"
+    sec: "ch24.S15"
+    topic: "ch24-s15-type-design"
+    role: "supporting_work"
+    loc: "第24章 L562"
+    desc: "莱内尔 1933 年的字体，一种传统黑色字母（黑体/哥特体）与现代转角设计的奇异混合。它体现莱内尔「不拘一格」的取向：同时使用历史形式与现代几何。"
+    trans: {name_original: "Gotica", name_zh: "Gotica", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "伊姆雷·莱内尔", "年代": "1933", "特征": "黑体+现代转角"}
+    tags: [ch24, work, switzerland, typeface]
+    rel:
+      - ["persons/imre-reiner.md", "created_by", "“Gotica”字体（1933），一种传统黑色字母和现代转角设计的奇异混合", "第24章 L562"]
+    note: "1933 年的黑体实验在德国已被政治化，在瑞士仍只是形式问题。"
+
+  - slug: "matura"
+    type: "work"
+    title: "Matura"
+    en: "Matura"
+    sub_type: "typeface"
+    sec: "ch24.S15"
+    topic: "ch24-s15-type-design"
+    role: "supporting_work"
+    loc: "第24章 L562"
+    desc: "莱内尔 1939 年的字体，由粗线条与略圆的字母组成，设计生硬。它属于莱内尔为标题与题目所做的展示字体系列。"
+    trans: {name_original: "Matura", name_zh: "Matura", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "伊姆雷·莱内尔", "年代": "1939", "特征": "粗线条、略圆"}
+    tags: [ch24, work, switzerland, typeface]
+    rel:
+      - ["persons/imre-reiner.md", "created_by", "“Matura”（1939），一种由粗线条及略圆形字母组成的生硬设计", "第24章 L562"]
+    note: "1939 年的展示字体，正逢瑞士国家展的「精神抵御」气氛。"
+
+  - slug: "symphonie"
+    type: "work"
+    title: "Symphonie"
+    en: "Symphonie"
+    sub_type: "typeface"
+    sec: "ch24.S15"
+    topic: "ch24-s15-type-design"
+    role: "supporting_work"
+    loc: "第24章 L562"
+    desc: "莱内尔 1938 年设计的「优美」字体，属其书法倾向的一端。它与 Matura 的生硬形成对照，显示莱内尔在同一时期能在两种气质间切换。"
+    trans: {name_original: "Symphonie", name_zh: "Symphonie", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "伊姆雷·莱内尔", "年代": "1938", "特征": "优美、书法性"}
+    tags: [ch24, work, switzerland, typeface]
+    rel:
+      - ["persons/imre-reiner.md", "created_by", "以及“Symphonie”（1938），一种优美的字体", "第24章 L562"]
+    note: "莱内尔一人身上并存书法与几何两种字体观。"
+
+  - slug: "bauer-type-foundry"
+    type: "institution"
+    title: "鲍尔铸造厂"
+    en: "Bauer Type Foundry"
+    sub_type: "type_foundry"
+    sec: "ch24.S15"
+    topic: "ch24-s15-type-design"
+    role: "supporting_institution"
+    loc: "第24章 L562"
+    desc: "斯图加特的字体铸造厂，生产莱内尔的字体设计。它是 1920—30 年代欧洲最重要的独立铸字厂之一，也是德国字体工业向瑞士设计师开放生产能力的通道。"
+    trans: {name_original: "Bauer Type Foundry", name_zh: "鲍尔铸造厂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "斯图加特", "行业": "铸字", "产品": "莱内尔字体"}
+    tags: [ch24, institution, switzerland, type_foundry]
+    rel:
+      - ["persons/imre-reiner.md", "associated_person", "他的字体设计主要由斯图加特的鲍尔（Bauer）铸造厂及伦敦的蒙纳（Monotype）公司制作", "第24章 L562"]
+    note: "瑞士没有铸字厂，字体只能外包给德国与英国。"
+
+  - slug: "monotype"
+    type: "institution"
+    title: "蒙纳公司"
+    en: "Monotype"
+    sub_type: "type_foundry"
+    sec: "ch24.S15"
+    topic: "ch24-s15-type-design"
+    role: "context_institution"
+    loc: "第24章 L562"
+    desc: "伦敦的排版机械与字体公司，与鲍尔铸造厂一起生产莱内尔的字体。它代表英国在字体工业上的另一条技术路线：排字机而非铸字。"
+    trans: {name_original: "Monotype", name_zh: "蒙纳公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"地点": "伦敦", "行业": "排字机与字体", "产品": "莱内尔字体"}
+    tags: [ch24, institution, switzerland, type_foundry]
+    rel:
+      - ["persons/imre-reiner.md", "associated_person", "斯图加特的鲍尔（Bauer）铸造厂及伦敦的蒙纳（Monotype）公司制作", "第24章 L562"]
+    note: "一家瑞士设计师的字体同时由德英两厂出品，说明字体业的跨国分工。"
+
+  - slug: "dora-hauth"
+    type: "person"
+    title: "多拉·豪特"
+    en: "Dora Hauth"
+    sub_type: "painter"
+    sec: "ch24.S15"
+    topic: "ch24-s15-women"
+    role: "key_person"
+    loc: "第24章 L571"
+    desc: "瑞士画家与海报设计师（1874—1957）。她 1920 年代的海报展现社会图景，如酗酒之风与妇女投票权问题（图 24.27）。在 1920—30 年代知名女性平面设计师不多的情况下，她是最活跃的少数之一。"
+    trans: {name_original: "Dora Hauth", name_zh: "多拉·豪特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1874—1957", "身份": "画家、海报设计师", "题材": "社会议题", "图版": "图 24.27"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["works/hauth-women-vote-poster-1920.md", "creator_of", "她 20 世纪 20 年代的海报展现了某些社会图景，如酗酒之风和妇女的投票权问题（图 24.27）", "第24章 L571"]
+    note: "瑞士女性投票权直到 1971 年才在联邦层面实现，她的海报因此格外早。"
+
+  - slug: "hauth-women-vote-poster-1920"
+    type: "work"
+    title: "为保护年轻人和弱者，给女性权利投票"
+    en: "To Protect the Young and the Weak, Yes to Women's Right to Vote"
+    sub_type: "poster"
+    sec: "ch24.S15"
+    topic: "ch24-s15-women"
+    role: "supporting_work"
+    loc: "第24章 L567"
+    desc: "多拉·豪特 1920 年的海报（图 24.27），标题为「为保护年轻人和弱者，给女性权利投票」。它是瑞士极少数把女性投票权做成公共图像的商业/政治海报。"
+    trans: {name_original: "To Protect the Young and the Weak", name_zh: "为保护年轻人和弱者，给女性权利投票", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "多拉·豪特", "年代": "1920", "议题": "女性投票权", "图版": "图 24.27"}
+    tags: [ch24, work, switzerland, poster]
+    rel:
+      - ["persons/dora-hauth.md", "created_by", "图 24.27：多拉·豪特，《为保护年轻人和弱者，给女性权利投票》", "第24章 L567"]
+    note: "与比利时、荷兰的妇女参政海报同期，瑞士的版本更强调「保护」而非「权利」。"
+
+  - slug: "frida-allenbach-meier"
+    type: "person"
+    title: "弗里达·阿伦巴赫·梅尔"
+    en: "Frida Allenbach-Meier"
+    sub_type: "graphic_designer"
+    sec: "ch24.S15"
+    topic: "ch24-s15-women"
+    role: "supporting_person"
+    loc: "第24章 L571"
+    desc: "在伯尔尼工作的瑞士平面设计师（1907—2002），是巴塞尔与苏黎世两个中心之外少数采用新设计取向的设计师。她以一个大胆设想赢得瑞士邮局外部标识竞争，方案特点是小写无衬线字体；原文此处记「1993 年」，应为 1930 年代之误。"
+    trans: {name_original: "Frida Allenbach-Meier", name_zh: "弗里达·阿伦巴赫·梅尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1907—2002", "工作地": "伯尔尼", "成就": "瑞士邮局外部标识竞赛", "特征": "小写无衬线"}
+    tags: [ch24, person, switzerland, graphic_design]
+    rel:
+      - ["institutions/swiss-post.md", "associated_institution", "她用一个大胆的设想赢得了瑞士邮局外部标识的竞争", "第24章 L571"]
+    note: "原文「1993 年」与人物生平不符，已登记为年代疑点。"
+
+  - slug: "swiss-post"
+    type: "institution"
+    title: "瑞士邮局"
+    en: "Swiss Post"
+    sub_type: "public_agency"
+    sec: "ch24.S15"
+    topic: "ch24-s15-women"
+    role: "context_institution"
+    loc: "第24章 L571"
+    desc: "瑞士国家邮政机构。1930 年代它举办外部标识设计竞赛，由伯尔尼设计师阿伦巴赫·梅尔以一个小写无衬线方案中标。它与荷兰 PTT、比利时国铁并列，是国家机构做设计的另一例。"
+    trans: {name_original: "Die Schweizerische Post", name_zh: "瑞士邮局", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"类型": "国家邮政", "事件": "外部标识竞赛", "中标": "阿伦巴赫·梅尔"}
+    tags: [ch24, institution, switzerland, public_agency]
+    rel:
+      - ["persons/frida-allenbach-meier.md", "associated_person", "她用一个大胆的设想赢得了瑞士邮局外部标识的竞争", "第24章 L571"]
+    note: "邮政系统的标识竞赛是瑞士少数向女性设计师开放的公共委托。"
+
+  - slug: "helene-haasbauer-wallrath"
+    type: "person"
+    title: "海琳·哈斯鲍尔-瓦拉斯"
+    en: "Helene Haasbauer-Wallrath"
+    sub_type: "graphic_designer"
+    sec: "ch24.S15"
+    topic: "ch24-s15-women"
+    role: "supporting_person"
+    loc: "第24章 L571"
+    desc: "瑞士海报艺术家（1885—1968），曾在巴塞尔应用艺术学校短期授课，也以现代风格创作。她最著名的作品是 1930 年苏黎世应用艺术博物馆「实用厨房」展的海报。"
+    trans: {name_original: "Helene Haasbauer-Wallrath", name_zh: "海琳·哈斯鲍尔-瓦拉斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1968", "身份": "海报艺术家、教师", "代表作": "「实用厨房」展海报 1930"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["works/haasbauer-practical-kitchen-poster-1930.md", "creator_of", "她最著名的作品是为1930年在苏黎世应用艺术博物馆举办的“实用厨房”（The Practical Kitchen）展览创作的海报", "第24章 L571"]
+      - ["institutions/kunstgewerbemuseum-zurich.md", "associated_institution", "在苏黎世应用艺术博物馆举办的“实用厨房”（The Practical Kitchen）展览", "第24章 L571"]
+    note: "「实用厨房」展把家务现代化带进博物馆，与德国法兰克福厨房同题。"
+
+  - slug: "haasbauer-practical-kitchen-poster-1930"
+    type: "work"
+    title: "「实用厨房」展海报"
+    en: "The Practical Kitchen Poster"
+    sub_type: "poster"
+    sec: "ch24.S15"
+    topic: "ch24-s15-women"
+    role: "supporting_work"
+    loc: "第24章 L571"
+    desc: "哈斯鲍尔-瓦拉斯为 1930 年苏黎世应用艺术博物馆「实用厨房」（The Practical Kitchen）展设计的海报。它是瑞士把厨房效率问题公共化的图像，也是女性设计师参与现代主义议题的少数案例。"
+    trans: {name_original: "The Practical Kitchen Poster", name_zh: "「实用厨房」展海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "哈斯鲍尔-瓦拉斯", "年代": "1930", "展览": "实用厨房", "地点": "苏黎世应用艺术博物馆"}
+    tags: [ch24, work, switzerland, poster]
+    rel:
+      - ["persons/helene-haasbauer-wallrath.md", "created_by", "她最著名的作品是为1930年在苏黎世应用艺术博物馆举办的“实用厨房”（The Practical Kitchen）展览创作的海报", "第24章 L571"]
+      - ["events/practical-kitchen-exhibition-1930.md", "part_of", "为1930年在苏黎世应用艺术博物馆举办的“实用厨房”（The Practical Kitchen）展览创作的海报", "第24章 L571"]
+    note: "厨房展是 1920 年代末欧洲的共同议题：德国做样板，瑞士做展览。"
+
+  - slug: "practical-kitchen-exhibition-1930"
+    type: "event"
+    title: "「实用厨房」展"
+    en: "The Practical Kitchen Exhibition"
+    sub_type: "exhibition"
+    sec: "ch24.S15"
+    topic: "ch24-s15-women"
+    role: "supporting_event"
+    loc: "第24章 L571"
+    desc: "1930 年在苏黎世应用艺术博物馆举办的展览，主题是实用厨房。它把家务劳动的技术合理化带进博物馆，是瑞士对「新居住」议题的回应。"
+    trans: {name_original: "The Practical Kitchen", name_zh: "「实用厨房」展", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"时间": "1930", "地点": "苏黎世应用艺术博物馆", "主题": "厨房效率"}
+    tags: [ch24, event, switzerland, exhibition]
+    rel:
+      - ["institutions/kunstgewerbemuseum-zurich.md", "hosted_by", "为1930年在苏黎世应用艺术博物馆举办的“实用厨房”（The Practical Kitchen）展览创作的海报", "第24章 L571"]
+    note: "与德国法兰克福厨房（ch21）对照：一个做产品，一个做展览。"

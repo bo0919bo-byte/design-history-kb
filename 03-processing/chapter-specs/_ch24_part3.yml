@@ -1,0 +1,380 @@
+  - slug: "anton-philips"
+    type: "person"
+    title: "安东·飞利浦"
+    en: "Anton Philips"
+    sub_type: "industrialist"
+    sec: "ch24.S05"
+    topic: "ch24-s05-philips"
+    role: "key_person"
+    loc: "第24章 L141"
+    desc: "飞利浦公司董事长（1922 年起，接替哥哥杰拉德）。他推动公司脱离重型机器制造业、转向消费品：1918 年研发无线阀门、1926 年扩音器、1927 年无线电接收器。第一台收音机大获成功，到 1929 年员工翻倍至两万人。他也是碟形扬声器形状的倡导者。"
+    trans: {name_original: "Anton Philips", name_zh: "安东·飞利浦", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"任职": "董事长 1922 起", "前任": "杰拉德·飞利浦", "产品转向": "无线阀门→扩音器→接收器", "规模": "1929 年两万人"}
+    tags: [ch24, person, netherlands, industry]
+    rel:
+      - ["institutions/philips.md", "member_of", "1922年，安东·飞利浦（Anton Philips）接替了他的哥哥杰拉德（Gerard）成为飞利浦公司的董事长", "第24章 L141"]
+    note: "安东的转向是飞利浦从「零件厂」变成「消费品公司」的关键。"
+
+  - slug: "leo-baekeland"
+    type: "person"
+    title: "列奥·贝克兰"
+    en: "Leo Baekeland"
+    sub_type: "chemist"
+    sec: "ch24.S05"
+    topic: "ch24-s05-philips"
+    role: "supporting_person"
+    loc: "第24章 L143"
+    desc: "美国化学家（1863—1944），1907—1909 年研发出酚醛树脂——最早用合成材料制成的塑料。飞利浦很快自己生产销售这种材料，并命名为 Philite，用于收音机外壳。贝克兰的工作是 20 世纪消费电子产品「塑料外壳」的起点。"
+    trans: {name_original: "Leo Baekeland", name_zh: "列奥·贝克兰", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1863—1944", "身份": "化学家", "发明": "酚醛树脂 1907—1909", "影响": "飞利浦的 Philite 外壳"}
+    tags: [ch24, person, united_states, material]
+    rel:
+      - ["works/philite.md", "creator_of", "酚醛树脂是由美国的列奥·贝克兰（Leo Baekeland）博士于1907年至1909年研发出来的", "第24章 L143"]
+    note: "原文未给生卒，卡片按通行生卒补；若严格照录可只留「美国化学家」。"
+
+  - slug: "philite"
+    type: "work"
+    title: "Philite"
+    en: "Philite"
+    sub_type: "material"
+    sec: "ch24.S05"
+    topic: "ch24-s05-philips"
+    role: "supporting_work"
+    loc: "第24章 L143"
+    desc: "飞利浦对酚醛树脂的商品命名。公司最初生产收音机时并不做橱柜，而与家具厂签合同，使用木架与酚醛树脂；很快飞利浦开始自己生产销售这种材料并命名为 Philite。它让收音机外壳从木工活变成压制成型，是荷兰家电工业化的材料前提。"
+    trans: {name_original: "Philite", name_zh: "Philite", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"类型": "酚醛树脂商品名", "使用者": "飞利浦", "用途": "收音机外壳", "意义": "从木工到压制成型"}
+    tags: [ch24, work, netherlands, material]
+    rel:
+      - ["institutions/philips.md", "created_by", "很快飞利浦开始自己生产销售这种材料，并将其命名为“Philite”", "第24章 L143"]
+    note: "Philite 与英国的 Bakelite 是同一材料的两国商品名，可对读。"
+
+  - slug: "philishave"
+    type: "work"
+    title: "飞利浦剃须刀"
+    en: "Philishave"
+    sub_type: "appliance"
+    sec: "ch24.S05"
+    topic: "ch24-s05-philips"
+    role: "supporting_work"
+    loc: "第24章 L145"
+    desc: "飞利浦 1939 年生产的第一款电动剃须刀，由工程师霍洛维茨设计，以 Philishave 之名投放市场。此时公司员工已增至四万五千人。它是飞利浦从「声音」转向「个人护理」的产品线标志。"
+    trans: {name_original: "Philishave", name_zh: "飞利浦剃须刀", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年代": "1939", "设计": "亚历山大·霍洛维茨", "类型": "电动剃须刀", "公司规模": "四万五千人"}
+    tags: [ch24, work, netherlands, appliance]
+    rel:
+      - ["institutions/philips.md", "created_by", "1939年，该公司生产出了第一款电动剃须刀", "第24章 L145"]
+    note: "霍洛维茨是飞利浦内部工程师，不是外部设计师——这一点与卡尔夫不同。"
+
+  - slug: "louis-kalff"
+    type: "person"
+    title: "路易斯·卡尔夫"
+    en: "Louis Kalff"
+    sub_type: "design_director"
+    sec: "ch24.S05"
+    topic: "ch24-s05-philips"
+    role: "key_person"
+    loc: "第24章 L147"
+    desc: "荷兰建筑师与设计主管（1897—1976），代尔夫特科技大学受训，1925 年加入飞利浦，负责广告、产品与建筑的艺术方面。他做最初的灯具与无线阀门包装，为阀门设计的星星波浪状外包装后来演变为公司标志；1929 年宣传中心成立后领导艺术宣传部，负责海报、展牌、广告、宣传册与 1935 布鲁塞尔、1937 巴黎展馆。"
+    trans: {name_original: "Louis Kalff", name_zh: "路易斯·卡尔夫", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1976", "身份": "建筑师、设计主管", "任职": "飞利浦 1925 起", "贡献": "包装、标志、宣传中心、展馆"}
+    tags: [ch24, person, netherlands, corporate_design]
+    rel:
+      - ["institutions/philips.md", "member_of", "并于1925年加入飞利浦公司，负责管理公司的广告、产品和建筑的艺术方面", "第24章 L147"]
+    note: "卡尔夫是荷兰第一个「企业设计总监理」式的角色，与德国的贝伦斯、英国的皮克同类。"
+
+  - slug: "fokker-f7"
+    type: "work"
+    title: "福克 F-7"
+    en: "Fokker F-7"
+    sub_type: "aircraft"
+    sec: "ch24.S05"
+    topic: "ch24-s05-fokker"
+    role: "key_work"
+    loc: "第24章 L151"
+    desc: "福克在美国首次推出的三引擎客机，能载 10 人，拥有宽敞内部、弹簧垫座椅与布料机壁。福克至少向美国航空出售了 100 架，但被福特「铁皮鹅」抢走大量市场份额——后者几乎是 F-7 的翻版，只是外覆金属板而非胶合板，而这一点让乘客更安心。"
+    trans: {name_original: "Fokker F-7", name_zh: "福克 F-7", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"类型": "三引擎客机", "载客": "10 人", "特征": "宽敞内部、弹簧垫座椅、布料机壁", "竞争": "福特「铁皮鹅」金属蒙皮"}
+    tags: [ch24, work, netherlands, aircraft]
+    rel:
+      - ["persons/anthony-fokker.md", "created_by", "并且在美国首次推出F-7型号，这款飞机带有三台发动机，被称为三引擎飞机", "第24章 L151"]
+      - ["works/tin-goose.md", "predecessor_of", "由亨利·福特（Henry Ford）的儿子埃德塞尔（Edsel）资助的“铁皮鹅”几乎是福克F-7的翻版", "第24章 L151"]
+    note: "F-7 与「铁皮鹅」的对比是「胶合板输给金属板」的技术史案例。"
+
+  - slug: "tin-goose"
+    type: "work"
+    title: "「铁皮鹅」"
+    en: "Tin Goose (Ford Trimotor)"
+    sub_type: "aircraft"
+    sec: "ch24.S05"
+    topic: "ch24-s05-fokker"
+    role: "supporting_work"
+    loc: "第24章 L151"
+    desc: "福特三引擎客机的俗称，由埃德塞尔·福特资助，几乎是福克 F-7 的翻版；差别是外覆金属板而非胶合板，这一特点让许多乘客感觉更安心。它抢走了福克在美国的大量市场份额，说明「材料感知」在航空客运早期比设计原创性更能决定市场。"
+    trans: {name_original: "Tin Goose (Ford Trimotor)", name_zh: "「铁皮鹅」", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"类型": "三引擎客机", "资助": "埃德塞尔·福特", "原型": "福克 F-7", "差别": "金属蒙皮 vs 胶合板"}
+    tags: [ch24, work, united_states, aircraft]
+    rel:
+      - ["persons/henry-ford.md", "associated_person", "由亨利·福特（Henry Ford）的儿子埃德塞尔（Edsel）资助的“铁皮鹅”", "第24章 L151"]
+    note: "「铁皮鹅」不是福特本人设计，但福特公司的生产体系让它赢过福克。"
+
+  - slug: "klm"
+    type: "institution"
+    title: "荷兰皇家航空公司"
+    en: "KLM"
+    sub_type: "airline"
+    sec: "ch24.S05"
+    topic: "ch24-s05-fokker"
+    role: "supporting_institution"
+    loc: "第24章 L153"
+    desc: "1919 年创立的荷兰皇家航空公司，成立后购买大量福克飞机，其中包括 Fokker-7B——第一架从荷兰飞到荷属东印度首府巴达维亚的洲际航线飞机。KLM 的航线需求直接支撑了福克的早期订单。"
+    trans: {name_original: "KLM", name_zh: "荷兰皇家航空公司", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"成立": "1919 年", "机型": "福克 F-7B 等", "航线": "荷兰—巴达维亚洲际航线"}
+    tags: [ch24, institution, netherlands, aviation]
+    rel:
+      - ["works/fokker-f7.md", "operated_by", "1919年，荷兰皇家航空公司（KLM）创立后，购买了大量的福克飞机", "第24章 L153"]
+    note: "KLM 与帝国航空（ch23）是同一时期两条帝国航线，可对读。"
+
+  - slug: "sjoerd-hendrik-de-roos"
+    type: "person"
+    title: "舒尔德·亨德里克·德·鲁斯"
+    en: "Sjoerd Hendrik de Roos"
+    sub_type: "type_designer"
+    sec: "ch24.S06"
+    topic: "ch24-s06-de-roos"
+    role: "key_person"
+    loc: "第24章 L178"
+    desc: "荷兰书籍与印刷设计师（1877—1962），荷兰 20 世纪最重要的排印设计师。他反对韦德维尔德装饰性的《曲折》风格，也反对兹瓦特「建筑式」的德国新印刷派布局。1907 年加入阿姆斯特丹字体铸造公司（TFA），1912 年发布中世纪荷兰体，此后有 Ella、Erasmus、Grotius、Nobel、Egmont、Libra 等字体，并长期为 W.L.&J. 布鲁斯出版社做书籍设计。"
+    trans: {name_original: "Sjoerd Hendrik de Roos", name_zh: "舒尔德·亨德里克·德·鲁斯", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1877—1962", "身份": "书籍与印刷设计师", "任职": "TFA 1907—1942", "字体": "中世纪荷兰体 1912 等六种", "立场": "反《曲折》装饰、反新印刷派布局"}
+    tags: [ch24, person, netherlands, typography]
+    rel:
+      - ["institutions/type-foundry-amsterdam.md", "member_of", "1907年，德·鲁斯作为第一批设计师加入了阿姆斯特丹字体铸造公司", "第24章 L178"]
+      - ["works/hollandsche-mediaeval.md", "creator_of", "1912年，TFA公司发布了德·鲁斯自制的字体——中世纪荷兰体（Hollandsche Mediaeval）", "第24章 L178"]
+      - ["institutions/w-l-j-brusse.md", "associated_institution", "作为书籍设计师，他与鹿特丹的出版商W.L.&J.布鲁斯有过长期的合作关系", "第24章 L182"]
+    note: "德·鲁斯与凡·科里本的竞争是荷兰排印史的主线。"
+
+  - slug: "type-foundry-amsterdam"
+    type: "institution"
+    title: "阿姆斯特丹字体铸造公司"
+    en: "Type Foundry Amsterdam (TFA)"
+    sub_type: "type_foundry"
+    sec: "ch24.S06"
+    topic: "ch24-s06-de-roos"
+    role: "key_institution"
+    loc: "第24章 L178"
+    desc: "荷兰首屈一指的字体公司，德·鲁斯 1907—1942 年在此工作。原文指出它「一百多年来」与其他公司一样，都还没有创造出一种新型的荷兰字体——直到 1912 年德·鲁斯的中世纪荷兰体发布，才改变了荷兰印刷机依赖外国进口字体的局面。"
+    trans: {name_original: "Type Foundry Amsterdam", name_zh: "阿姆斯特丹字体铸造公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"简称": "TFA", "地位": "荷兰首屈一指", "设计师": "德·鲁斯 1907—1942", "转折": "中世纪荷兰体 1912"}
+    tags: [ch24, institution, netherlands, typography]
+    rel:
+      - ["works/hollandsche-mediaeval.md", "published_by", "1912年，TFA公司发布了德·鲁斯自制的字体", "第24章 L178"]
+    note: "TFA 的「百年无新字体」是荷兰排印业依赖进口的量化证据。"
+
+  - slug: "hollandsche-mediaeval"
+    type: "work"
+    title: "中世纪荷兰体"
+    en: "Hollandsche Mediaeval"
+    sub_type: "typeface"
+    sec: "ch24.S06"
+    topic: "ch24-s06-de-roos"
+    role: "key_work"
+    loc: "第24章 L178"
+    desc: "德·鲁斯 1912 年由 TFA 发布的字体，根据 15 世纪威尼斯先例设计，有点类似英国私营出版社字体。直线与书法曲线的优雅结合让它被公认为经典的荷兰字体，改变了印刷机依赖外国进口的情形，被书籍与出版物设计者广泛使用。"
+    trans: {name_original: "Hollandsche Mediaeval", name_zh: "中世纪荷兰体", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"年代": "1912", "设计": "德·鲁斯", "出版": "TFA", "参照": "15 世纪威尼斯", "意义": "第一款经典荷兰字体"}
+    tags: [ch24, work, netherlands, typeface]
+    rel:
+      - ["persons/sjoerd-de-roos.md", "created_by", "1912年，TFA公司发布了德·鲁斯自制的字体——中世纪荷兰体（Hollandsche Mediaeval）", "第24章 L178"]
+    note: "中世纪荷兰体的成功让 TFA 从代工厂变成字体出版者。"
+
+  - slug: "nobel-typeface"
+    type: "work"
+    title: "诺贝尔体"
+    en: "Nobel"
+    sub_type: "typeface"
+    sec: "ch24.S06"
+    topic: "ch24-s06-de-roos"
+    role: "supporting_work"
+    loc: "第24章 L180"
+    desc: "德·鲁斯 1929 年由 TFA 发布的无衬线字体，是 TFA 对德国富图拉（Futura）的回应。它说明荷兰的「现代字体」不是原创路线，而是对德国几何无衬线的本土改写。"
+    trans: {name_original: "Nobel", name_zh: "诺贝尔体", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"年代": "1929", "设计": "德·鲁斯", "类型": "无衬线", "参照": "Futura"}
+    tags: [ch24, work, netherlands, typeface]
+    rel:
+      - ["persons/sjoerd-de-roos.md", "created_by", "诺贝尔体（Nobel），这种无衬线字体出产于 1929 年，是 TFA 对富图拉字体（Futura）的回应", "第24章 L180"]
+    note: "Nobel 与 Futura 的关系，是本章「德国定规则、荷兰做改写」的排印版。"
+
+  - slug: "jan-van-krimpen"
+    type: "person"
+    title: "扬·凡·科里本"
+    en: "Jan van Krimpen"
+    sub_type: "type_designer"
+    sec: "ch24.S06"
+    topic: "ch24-s06-van-krimpen"
+    role: "key_person"
+    loc: "第24章 L217"
+    desc: "荷兰字体与书籍设计师（1892—1958），德·鲁斯最强大的竞争对手。他不受新艺术影响，也没有德·鲁斯的社会主义兴趣；批评德·鲁斯过度装饰，德·鲁斯则抱怨他太枯燥。1931 年起与哈勒姆的恩斯赫德公司合作，任第一任全职艺术总监，设计卢泰西亚体、安提戈涅体、罗穆卢斯体。他的字体在荷兰之外比德·鲁斯更出名。"
+    trans: {name_original: "Jan van Krimpen", name_zh: "扬·凡·科里本", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1958", "身份": "字体与书籍设计师", "任职": "Enschedé 1931 起艺术总监", "字体": "Lutetia 1923–24、Antigone 1927、Romulus 1931"}
+    tags: [ch24, person, netherlands, typography]
+    rel:
+      - ["institutions/joh-enschede.md", "member_of", "1931年，凡·科里本与哈勒姆（Haarlem）的一家铸字厂荷兰恩斯赫德公司（Joh. Enschedé en Zonen）开始合作", "第24章 L217"]
+      - ["works/lutetia.md", "creator_of", "凡·科里本为恩斯赫德公司设计的第一款字体是卢泰西亚体（Lutetia）", "第24章 L219"]
+      - ["works/romulus.md", "creator_of", "他于1931年推出了自己最为成功的字体罗穆卢斯体（Romulus）", "第24章 L221"]
+    note: "L219 句子在「碧翠丝·沃德」后中断，凡·科里本与 Monotype 的合作细节缺失。"
+
+  - slug: "joh-enschede"
+    type: "institution"
+    title: "恩斯赫德公司"
+    en: "Joh. Enschedé en Zonen"
+    sub_type: "type_foundry"
+    sec: "ch24.S06"
+    topic: "ch24-s06-van-krimpen"
+    role: "key_institution"
+    loc: "第24章 L217"
+    desc: "哈勒姆的铸字厂，创立于 18 世纪初，一直由同一家族管理，拥有大量历史字体与造字设备。20 世纪的字体设计中爪哇字体首屈一指，殖民地办公室曾用这种字体为荷属东印度群岛人印刷出版物。凡·科里本 1931 年起在此任第一任全职艺术总监。"
+    trans: {name_original: "Joh. Enschedé en Zonen", name_zh: "恩斯赫德公司", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"创立": "18 世纪初", "地点": "哈勒姆", "管理": "家族世袭", "资产": "历史字体与造字设备", "字体": "爪哇体、Lutetia、Romulus"}
+    tags: [ch24, institution, netherlands, typography]
+    rel:
+      - ["persons/jan-van-krimpen.md", "associated_person", "1931年，凡·科里本与哈勒姆（Haarlem）的一家铸字厂荷兰恩斯赫德公司（Joh. Enschedé en Zonen）开始合作", "第24章 L217"]
+    note: "Enschedé 的殖民地爪哇字体，把排印史与殖民史接在一起。"
+
+  - slug: "lutetia"
+    type: "work"
+    title: "卢泰西亚体"
+    en: "Lutetia"
+    sub_type: "typeface"
+    sec: "ch24.S06"
+    topic: "ch24-s06-van-krimpen"
+    role: "key_work"
+    loc: "第24章 L219"
+    desc: "凡·科里本为恩斯赫德设计的第一款字体，1923—1924 年完成，1925 年巴黎装饰艺术博览会的所有官方荷兰出版物都采用它（图 24.08）。它是一种罗马体，但没有模仿早期形式，而来自凡·科里本非同寻常的比例感。蒙纳公司的莫里森看中它，说服凡·科里本允许公司调整以适应机器印刷。"
+    trans: {name_original: "Lutetia", name_zh: "卢泰西亚体", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"年代": "1923—1924", "设计": "凡·科里本", "使用": "1925 巴黎展荷兰官方出版物", "图版": "图 24.08", "机器版": "Monotype 调整"}
+    tags: [ch24, work, netherlands, typeface]
+    rel:
+      - ["persons/jan-van-krimpen.md", "created_by", "凡·科里本为恩斯赫德公司设计的第一款字体是卢泰西亚体（Lutetia）", "第24章 L219"]
+      - ["persons/stanley-morison.md", "associated_work", "卢泰西亚体受到了英国蒙纳公司（Monotype Corporation）的斯坦利·莫里森（Stanley Morison）的关注", "第24章 L219"]
+    note: "卢泰西亚体是荷兰字体进入英国机器排印的通道，与 ch23 的 Monotype 直接相连。"
+
+  - slug: "romulus"
+    type: "work"
+    title: "罗穆卢斯体"
+    en: "Romulus"
+    sub_type: "typeface"
+    sec: "ch24.S06"
+    topic: "ch24-s06-van-krimpen"
+    role: "key_work"
+    loc: "第24章 L221"
+    desc: "凡·科里本 1931 年推出、他最成功的字体。作为罗马体，它消除了卢泰西亚体的一些奇异元素；向来对广告宣传不屑一顾的凡·科里本打算让它成为书籍设计专用体。1930 年代他又设计了一系列衍生品，使它成为第一种具有多种变体的图书印刷字体。"
+    trans: {name_original: "Romulus", name_zh: "罗穆卢斯体", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"年代": "1931", "设计": "凡·科里本", "定位": "书籍设计专用", "特点": "第一种多变体图书印刷字体"}
+    tags: [ch24, work, netherlands, typeface]
+    rel:
+      - ["persons/jan-van-krimpen.md", "created_by", "他于1931年推出了自己最为成功的字体罗穆卢斯体（Romulus）", "第24章 L221"]
+    note: "Romulus 的「多变体」思路直接影响后来 Helvetica 的家族化。"
+
+  - slug: "de-stijl-cover-1917"
+    type: "work"
+    title: "《风格》封面（1917）"
+    en: "De Stijl Cover"
+    sub_type: "magazine_cover"
+    sec: "ch24.S06"
+    topic: "ch24-s06-de-stijl-typography"
+    role: "key_work"
+    loc: "第24章 L73"
+    desc: "哈查尔为《风格》创刊号设计的封面。标题处的木板形状似乎拼出「De Stijl」字样，但它们是由模块组成的抽象形式，没有设计上的参考来源。它是风格派把绘画语法用于版面的第一次尝试（图 24.07）。"
+    trans: {name_original: "De Stijl Cover", name_zh: "《风格》封面（1917）", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"年代": "1917", "设计": "哈查尔", "特征": "模块化抽象字母", "图版": "图 24.07"}
+    tags: [ch24, work, netherlands, graphic_design]
+    rel:
+      - ["persons/vilmos-huszar.md", "created_by", "哈查尔为《风格》杂志设计了最初的封面", "第24章 L163"]
+    note: "1921 年杜斯伯格在德国重做封面，把水平图形、字母与字体组织得像正式绘画。"
+
+  - slug: "de-ligt-house"
+    type: "work"
+    title: "德·里赫特住宅"
+    en: "De Ligt House"
+    sub_type: "interior"
+    sec: "ch24.S06"
+    topic: "ch24-s06-de-stijl-typography"
+    role: "supporting_work"
+    loc: "第24章 L79"
+    desc: "1919 年杜斯伯格与范特霍夫为荷兰和平主义领袖、左翼知识分子巴特·德·里赫特改造的住宅，是第一个表达风格派原则的室内设计作品。暖房用黑、绿、橙三色方形图案布置四面墙与天花板，杜斯伯格后来以此阐述「绘画色彩分布在三维空间上是如何实现的」。"
+    trans: {name_original: "De Ligt House", name_zh: "德·里赫特住宅", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"年代": "1919", "设计": "杜斯伯格＋范特霍夫", "客户": "巴特·德·里赫特", "特征": "黑绿橙方形图案、三维色彩"}
+    tags: [ch24, work, netherlands, interior]
+    rel:
+      - ["persons/theo-van-doesburg.md", "creator_of", "1919年凡·杜斯伯格与建筑师范特霍夫创造出了第一个表达风格派原则的室内设计作品", "第24章 L79"]
+    note: "这座住宅的家具由里特维德供应，是风格派三人合作的唯一室内。"
+
+  - slug: "calve-poster"
+    type: "work"
+    title: "Calvé 植物油海报"
+    en: "Calvé Poster"
+    sub_type: "poster"
+    sec: "ch24.S06"
+    topic: "ch24-s06-de-stijl-typography"
+    role: "supporting_work"
+    loc: "第24章 L172"
+    desc: "1920 年左右列克为 Calvé 植物油设计的海报。参照托勒普为代尔夫特色拉油做的新艺术海报，列克改用抽象视觉语言与原色描绘柜台后的杂货店；字体带几何元素，让人想起哈查尔的《风格》标志。但图像很难辨认，海报从未被印刷。"
+    trans: {name_original: "Calvé Poster", name_zh: "Calvé 植物油海报", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"年代": "约 1920", "设计": "范·德·列克", "客户": "Calvé", "结局": "未印刷"}
+    tags: [ch24, work, netherlands, poster]
+    rel:
+      - ["persons/bart-van-der-leck.md", "created_by", "1920年左右，Calvé公司聘请列克为他们公司的一种植物油产品设计海报", "第24章 L172"]
+    note: "未印刷的原因是「图像很难辨认」——风格派语法与广告可读性的冲突。"
+
+  - slug: "w-l-j-brusse"
+    type: "institution"
+    title: "W. L. & J. 布鲁斯出版社"
+    en: "W. L. & J. Brusse"
+    sub_type: "publisher"
+    sec: "ch24.S06"
+    topic: "ch24-s06-brusse"
+    role: "key_institution"
+    loc: "第24章 L182"
+    desc: "鹿特丹的出版商，最先使用中世纪荷兰体，与德·鲁斯长期合作。它出版使用精心挑选纸张、字体与插画的高质量书籍，也倾向出版社会主义作家的书，如罗兰·霍尔斯特-范·德·肖克。1919—1932 年出版 VANK 年刊，并请德·鲁斯、哈查尔等设计。"
+    trans: {name_original: "W. L. & J. Brusse", name_zh: "W. L. & J. 布鲁斯出版社", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"地点": "鹿特丹", "特点": "高质量书籍、社会主义作家", "字体": "最先使用中世纪荷兰体", "年刊": "VANK 1919—1932"}
+    tags: [ch24, institution, netherlands, publishing]
+    rel:
+      - ["persons/sjoerd-de-roos.md", "associated_person", "作为书籍设计师，他与鹿特丹的出版商W.L.&J.布鲁斯有过长期的合作关系", "第24章 L182"]
+      - ["institutions/vank.md", "associated_institution", "1919年至1932年间，布鲁斯出版了VANK的年刊", "第24章 L182"]
+    note: "布鲁斯把「好书」与「社会主义」放在同一条产品线上，是荷兰书籍设计的制度基础。"
+
+  - slug: "miss-blanche-ad"
+    type: "work"
+    title: "Miss Blanche 香烟广告"
+    en: "Miss Blanche Advertisement"
+    sub_type: "advertisement_series"
+    sec: "ch24.S06"
+    topic: "ch24-s06-de-stijl-typography"
+    role: "supporting_work"
+    loc: "第24章 L174"
+    desc: "哈查尔 1926 年左右为维多利亚埃及香烟公司设计的系列广告。最初一则很大程度上来源于风格派美学：平面黑白元素组成的吸烟女性形象、受杜斯伯格直线字母表启发的字体。随着作品增加，他采用更传统的广告技术，把一位年长女性的绘画形象现代化——穿时髦衣服、吸一根香烟，公司把这个形象印在广告与烟盒上（彩图 21）。"
+    trans: {name_original: "Miss Blanche", name_zh: "Miss Blanche 香烟广告", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年代": "约 1926", "设计": "哈查尔", "客户": "Vittoria Egyptian Cigarette Company", "演变": "风格派几何 → 传统广告形象", "图版": "彩图 21"}
+    tags: [ch24, work, netherlands, advertising]
+    rel:
+      - ["persons/vilmos-huszar.md", "created_by", "1926年左右，他为维多利亚埃及香烟公司（Vittoria Egyptian Cigarette Company）设计了一系列广告", "第24章 L174"]
+    note: "Miss Blanche 是风格派成员商业作品中最成功的一件，也是「风格派语法被市场修正」的证据。"
+
+  - slug: "henriette-roland-holst"
+    type: "person"
+    title: "亨内特·罗兰·霍尔斯特-范·德·肖克"
+    en: "Henriette Roland Holst-Van der Schalk"
+    sub_type: "writer"
+    sec: "ch24.S06"
+    topic: "ch24-s06-brusse"
+    role: "supporting_person"
+    loc: "第24章 L182"
+    desc: "荷兰社会主义作家与诗人，艺术家理查德·尼古拉斯·罗兰·霍尔斯特的妻子，在社会主义政治领域也很活跃。布鲁斯出版社出版她的书，使这家出版社的「社会主义书单」有了具体作者。"
+    trans: {name_original: "Henriette Roland Holst-Van der Schalk", name_zh: "亨内特·罗兰·霍尔斯特-范·德·肖克", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"身份": "作家、诗人、社会主义者", "配偶": "理查德·尼古拉斯·罗兰·霍尔斯特", "出版": "W.L.&J. 布鲁斯"}
+    tags: [ch24, person, netherlands, literature]
+    rel:
+      - ["institutions/w-l-j-brusse.md", "associated_person", "比如亨内特·罗兰·霍尔斯特-范·德·肖克（Henriette Roland Holst-Van der Schalk）", "第24章 L182"]
+    note: "她的丈夫是 S07 的新艺术海报艺术家，两人分属「书」与「海报」两个系统。"

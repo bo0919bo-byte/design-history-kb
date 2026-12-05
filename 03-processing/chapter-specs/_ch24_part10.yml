@@ -1,0 +1,545 @@
+  - slug: "max-dalang"
+    type: "person"
+    title: "马克斯·达兰"
+    en: "Max Dalang"
+    sub_type: "advertising_director"
+    sec: "ch24.S14"
+    topic: "ch24-s14-dalang"
+    role: "key_person"
+    loc: "第24章 L481"
+    desc: "瑞士广告代理商与企业家（1882—1965）。1916 年以「美国式的高效率」创立艺术广告局，1919 年赴美学习泰勒的科学管理、福特汽车厂的应用、J.沃尔特·汤普森的广告理念与闵斯特伯格的「广告策划」理论。回苏黎世后把艺术工作室改为按分工与战略计划运作的代理机构。1924 年首次使用「工业广告」一词。达兰公司是瑞士构成主义广告的重镇。"
+    trans: {name_original: "Max Dalang", name_zh: "马克斯·达兰", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1965", "身份": "广告代理商", "创业": "1916 艺术广告局", "赴美": "1919", "术语": "工业广告 1924"}
+    tags: [ch24, person, switzerland, advertising]
+    rel:
+      - ["institutions/atelier-fuer-kuenstlerische-reklame.md", "creator_of", "商人达兰以一种美国式的高效率在1916年创立了艺术广告局（Atelier für Künstlerische Reklame）", "第24章 L481"]
+      - ["persons/richard-paul-lohse.md", "associated_person", "1922年到1930年，洛斯继续在达兰公司担任设计师", "第24章 L483"]
+      - ["persons/hans-neuburg.md", "associated_person", "同年，达兰聘请了汉斯·诺伊堡（Hans Neuburg, 1904—1983）担任广告撰稿人", "第24章 L483"]
+      - ["persons/anton-stankowski.md", "associated_person", "斯坦科夫斯基于1929年加入达兰公司", "第24章 L487"]
+    note: "达兰把「广告」从画室手艺变成按目标群体组织的服务业，这是瑞士设计职业化的关键一步。"
+
+  - slug: "atelier-fuer-kuenstlerische-reklame"
+    type: "institution"
+    title: "艺术广告局"
+    en: "Atelier für Künstlerische Reklame"
+    sub_type: "agency"
+    sec: "ch24.S14"
+    topic: "ch24-s14-dalang"
+    role: "key_institution"
+    loc: "第24章 L481"
+    desc: "达兰 1916 年在苏黎世创立的广告机构，最初是艺术工作室，美国之行后改为基于分工与战略计划的广告代理，后改名麦克斯·达兰广告公司（Max Dalang A.G. Reklame）。1920 年代它聚集了洛斯、卡瑞吉、诺伊堡、斯坦科夫斯基，并设专门部门做工业广告。"
+    trans: {name_original: "Atelier für Künstlerische Reklame", name_zh: "艺术广告局", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1916", "地点": "苏黎世", "创办人": "达兰", "改名": "Max Dalang A.G. Reklame", "部门": "工业广告专部"}
+    tags: [ch24, institution, switzerland, advertising]
+    rel:
+      - ["persons/max-dalang.md", "created_by", "商人达兰以一种美国式的高效率在1916年创立了艺术广告局（Atelier für Künstlerische Reklame）", "第24章 L481"]
+      - ["persons/alois-carigiet.md", "associated_person", "其最大特点是该公司的设计师——画家兼图形艺术家阿洛伊斯·卡瑞吉（Alois Carigiet, 1902—1985）的说明性广告和海报", "第24章 L483"]
+      - ["persons/anton-stankowski.md", "associated_person", "斯坦科夫斯基于1929年加入达兰公司", "第24章 L487"]
+    note: "瑞士第一家真正意义上的广告代理，比美国晚约二十年。"
+
+  - slug: "alois-carigiet"
+    type: "person"
+    title: "阿洛伊斯·卡瑞吉"
+    en: "Alois Carigiet"
+    sub_type: "illustrator"
+    sec: "ch24.S14"
+    topic: "ch24-s14-dalang"
+    role: "supporting_person"
+    loc: "第24章 L483"
+    desc: "瑞士画家与图形艺术家（1902—1985），达兰公司 1920 年代早期广告的最大特色：说明性广告与海报。1927 年离开公司自创工作室。他代表达兰在「工业广告」转向之前的传统路线。"
+    trans: {name_original: "Alois Carigiet", name_zh: "阿洛伊斯·卡瑞吉", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1985", "身份": "画家、图形艺术家", "任职": "达兰公司至 1927", "风格": "说明性广告"}
+    tags: [ch24, person, switzerland, illustration]
+    rel:
+      - ["institutions/atelier-fuer-kuenstlerische-reklame.md", "member_of", "其最大特点是该公司的设计师——画家兼图形艺术家阿洛伊斯·卡瑞吉（Alois Carigiet, 1902—1985）的说明性广告和海报", "第24章 L483"]
+    note: "达兰公司的「前史」由他代表：好看、说明、不构成主义。"
+
+  - slug: "hans-neuburg"
+    type: "person"
+    title: "汉斯·诺伊堡"
+    en: "Hans Neuburg"
+    sub_type: "graphic_designer"
+    sec: "ch24.S14"
+    topic: "ch24-s14-dalang"
+    role: "key_person"
+    loc: "第24章 L483"
+    desc: "瑞士广告撰稿人与平面设计师（1904—1983），1927 年由达兰聘为撰稿人。他既不是艺术家也不是设计师，却对「工业广告」理念极感兴趣；离开达兰后自办工作室，1933—1937 年出版简报《工业广告》并大量演讲、撰文推广「工业制图」。他为 Sulzer、Liebig 等客户做整套广告素材，从标志到报纸广告、海报与价格表。"
+    trans: {name_original: "Hans Neuburg", name_zh: "汉斯·诺伊堡", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1983", "身份": "广告撰稿人、平面设计师", "任职": "达兰 1927—", "简报": "Industry-Advertising 1933—1937", "客户": "Sulzer、Liebig"}
+    tags: [ch24, person, switzerland, advertising]
+    rel:
+      - ["institutions/atelier-fuer-kuenstlerische-reklame.md", "member_of", "同年，达兰聘请了汉斯·诺伊堡（Hans Neuburg, 1904—1983）担任广告撰稿人", "第24章 L483"]
+      - ["publications/industry-advertising.md", "creator_of", "诺伊堡通过他在1933年至1937年间出版的简报", "第24章 L491"]
+      - ["institutions/sulzer-brothers.md", "associated_institution", "诺伊堡和他共同完成了温特图尔（Winterthur）的一家工程公司——苏尔寿兄弟（Sulzer Brothers）公司的广告活动", "第24章 L493"]
+    note: "「工业制图」由斯坦科夫斯基引入、由诺伊堡传播——瑞士版的理论与实践分工。"
+
+  - slug: "industry-advertising"
+    type: "publication"
+    title: "工业广告"
+    en: "Industry-Advertising"
+    sub_type: "periodical"
+    sec: "ch24.S14"
+    topic: "ch24-s14-dalang"
+    role: "supporting_work"
+    loc: "第24章 L491"
+    desc: "诺伊堡 1933—1937 年自办的简报（Industry-Advertising），用来宣传「工业制图」理念。它篇幅小、印量少，却是瑞士工业广告方法论最早的系统文本。"
+    trans: {name_original: "Industry-Advertising", name_zh: "工业广告", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"出版": "1933—1937", "创办": "汉斯·诺伊堡", "主张": "工业制图"}
+    tags: [ch24, publication, switzerland, advertising]
+    rel:
+      - ["persons/hans-neuburg.md", "created_by", "在自己的工作室，诺伊堡通过他在1933年至1937年间出版的简报", "第24章 L491"]
+    note: "一份个人简报把「工业广告」变成可传授的方法。"
+
+  - slug: "sulzer-brothers"
+    type: "institution"
+    title: "苏尔寿兄弟公司"
+    en: "Sulzer Brothers"
+    sub_type: "manufacturer"
+    sec: "ch24.S14"
+    topic: "ch24-s14-dalang"
+    role: "supporting_institution"
+    loc: "第24章 L493"
+    desc: "温特图尔的瑞士工程公司。斯坦科夫斯基与诺伊堡为其做广告：使用 Akzidenz Grotesk 字体但手绘徽标，使标志在不同载体上调整比例与角度；并用简单图解描述复杂过程，例如在燃料锅炉小册子封面上印一朵云说明空气调节。"
+    trans: {name_original: "Sulzer Brothers", name_zh: "苏尔寿兄弟公司", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "温特图尔", "行业": "工程/机械", "广告": "斯坦科夫斯基、诺伊堡", "手法": "图解+手绘徽标"}
+    tags: [ch24, institution, switzerland, manufacturing]
+    rel:
+      - ["persons/hans-neuburg.md", "associated_person", "诺伊堡和他共同完成了温特图尔（Winterthur）的一家工程公司——苏尔寿兄弟（Sulzer Brothers）公司的广告活动", "第24章 L493"]
+      - ["persons/anton-stankowski.md", "associated_person", "诺伊堡和他共同完成了温特图尔（Winterthur）的一家工程公司——苏尔寿兄弟（Sulzer Brothers）公司的广告活动", "第24章 L493"]
+    note: "「用图解讲流程」是瑞士工业广告最实用的发明。"
+
+  - slug: "liebig"
+    type: "institution"
+    title: "李比希公司"
+    en: "Liebig"
+    sub_type: "manufacturer"
+    sec: "ch24.S14"
+    topic: "ch24-s14-dalang"
+    role: "context_institution"
+    loc: "第24章 L495"
+    desc: "固体肉汤（浓缩汤料）生产商。1933—1935 年由诺伊堡任艺术指导：他与斯坦科夫斯基不用几何标识，而用流畅的绿色笔迹重设计创立者签名，用于包装、广告与海报；广告主体是微笑的年轻家庭主妇，照片被放大变形以传达满足感。"
+    trans: {name_original: "Liebig", name_zh: "李比希公司", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"行业": "食品（固体肉汤）", "广告": "诺伊堡、斯坦科夫斯基 1933—1935", "手法": "签名笔迹+变形照片"}
+    tags: [ch24, institution, switzerland, advertising]
+    rel:
+      - ["persons/hans-neuburg.md", "associated_person", "如在1933到1935年间他为李比希（Liebig）——一家固体肉汤生产商提供的艺术指导", "第24章 L495"]
+    note: "工业广告的方法被反向用于消费品：同一批人、另一套语言。"
+
+  - slug: "injecta"
+    type: "institution"
+    title: "Injecta 压铸厂"
+    en: "Injecta"
+    sub_type: "manufacturer"
+    sec: "ch24.S14"
+    topic: "ch24-s14-dalang"
+    role: "context_institution"
+    loc: "第24章 L487"
+    desc: "瑞士压铸企业，达兰公司的工业客户之一。斯坦科夫斯基 1930 年起为它与 Thécla 钢铁厂制作摄影广告，把无趣的注塑工业部件照片组织成鲜明的图形构成。"
+    trans: {name_original: "Injecta", name_zh: "Injecta 压铸厂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"行业": "压铸", "广告": "斯坦科夫斯基 1930 起"}
+    tags: [ch24, institution, switzerland, manufacturing]
+    rel:
+      - ["persons/anton-stankowski.md", "associated_person", "到了1930年他也为公司的工业客户如Injecta压铸厂和Thécla钢铁厂制作摄影广告", "第24章 L487"]
+    note: "工业客户给了摄影师「把零件拍成图形」的机会。"
+
+  - slug: "thecla-steelworks"
+    type: "institution"
+    title: "德克拉钢铁厂"
+    en: "Thécla"
+    sub_type: "manufacturer"
+    sec: "ch24.S14"
+    topic: "ch24-s14-dalang"
+    role: "context_institution"
+    loc: "第24章 L489"
+    desc: "瑞士钢铁厂，达兰公司的工业客户。斯坦科夫斯基为它做的广告把注塑工业部件的照片组织成鲜明的图形构成，是瑞士「工业制图」最常被引用的案例。"
+    trans: {name_original: "Thécla", name_zh: "德克拉钢铁厂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"行业": "钢铁", "广告": "斯坦科夫斯基", "手法": "部件照片图形化"}
+    tags: [ch24, institution, switzerland, manufacturing]
+    rel:
+      - ["persons/anton-stankowski.md", "associated_person", "而在为“德克拉”（Thécla）钢铁厂制作广告时，斯坦科夫斯基将无趣的注塑工业部件照片组织成鲜明的图形构成", "第24章 L489"]
+    note: "与荷兰兹瓦特的「文字性工业广告」正相反：瑞士走摄影一路。"
+
+  - slug: "hans-trommer"
+    type: "person"
+    title: "汉斯·特罗默尔"
+    en: "Hans Trommer"
+    sub_type: "graphic_designer"
+    sec: "ch24.S14"
+    topic: "ch24-s14-lohse"
+    role: "supporting_person"
+    loc: "第24章 L497"
+    desc: "瑞士平面设计师（1904—1989），曾在达兰公司短暂任职，1931 年与洛斯合办「广告图形」工作室，宣称可提供插图与摄影的全方位服务。1934 年初工作室结束，他转向电影制作。"
+    trans: {name_original: "Hans Trommer", name_zh: "汉斯·特罗默尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1989", "身份": "平面设计师", "工作室": "Atelier für Reklame-Grafik 1931—1934", "后转": "电影"}
+    tags: [ch24, person, switzerland, graphic_design]
+    rel:
+      - ["institutions/atelier-fuer-reklame-grafik.md", "creator_of", "并与平面设计师汉斯·特罗默尔（Hans Trommer, 1904—1989）共同成立了一个工作室——广告图形（Atelier für Reklame-Grafik）工作室", "第24章 L497"]
+      - ["institutions/atelier-fuer-kuenstlerische-reklame.md", "member_of", "特罗默尔也曾在达兰公司短暂任职", "第24章 L497"]
+    note: "瑞士平面设计师转电影，1930 年代不是孤例。"
+
+  - slug: "atelier-fuer-reklame-grafik"
+    type: "institution"
+    title: "广告图形工作室"
+    en: "Atelier für Reklame-Grafik"
+    sub_type: "agency"
+    sec: "ch24.S14"
+    topic: "ch24-s14-lohse"
+    role: "supporting_institution"
+    loc: "第24章 L497"
+    desc: "洛斯与特罗默尔 1931 年合办的工作室，宣传文字称可提供插图与摄影的全方位服务：商标、目录、海报、传单、文具与展台设计。他们融合风格派、俄罗斯构成主义与德绍包豪斯，但没有把工业制图当主业。工作室只维持到 1934 年初。"
+    trans: {name_original: "Atelier für Reklame-Grafik", name_zh: "广告图形工作室", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1931", "结束": "1934", "创办": "洛斯、特罗默尔", "服务": "商标至展台的全套"}
+    tags: [ch24, institution, switzerland, advertising]
+    rel:
+      - ["persons/richard-paul-lohse.md", "creator_of", "洛斯1931年离开达兰公司，并与平面设计师汉斯·特罗默尔（Hans Trommer, 1904—1989）共同成立了一个工作室——广告图形（Atelier für Reklame-Grafik）工作室", "第24章 L497"]
+      - ["persons/hans-trommer.md", "creator_of", "共同成立了一个工作室——广告图形（Atelier für Reklame-Grafik）工作室", "第24章 L497"]
+    note: "经济衰退让「全能工作室」只活了三年，却训练出瑞士第一代独立设计师。"
+
+  - slug: "jean-christophe-verlag"
+    type: "institution"
+    title: "让·克里斯托弗出版社"
+    en: "Jean Christophe-Verlag"
+    sub_type: "publisher"
+    sec: "ch24.S14"
+    topic: "ch24-s14-lohse"
+    role: "context_institution"
+    loc: "第24章 L499"
+    desc: "瑞士进步派出版社，洛斯为其设计图书封面。这类委托把构成主义带进书籍，而不只是海报与广告。"
+    trans: {name_original: "Jean Christophe-Verlag", name_zh: "让·克里斯托弗出版社", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"类型": "出版社", "取向": "政治进步", "设计": "洛斯"}
+    tags: [ch24, institution, switzerland, publisher]
+    rel:
+      - ["persons/richard-paul-lohse.md", "associated_person", "洛斯还开始为政治上的进步出版商设计图书封面，例如让·克里斯托弗出版社（Jean Christophe-Verlag）", "第24章 L499"]
+    note: "1930 年代瑞士的构成主义封面几乎都来自左翼出版社。"
+
+  - slug: "europa-verlag"
+    type: "institution"
+    title: "欧罗巴出版社"
+    en: "Europa Verlag"
+    sub_type: "publisher"
+    sec: "ch24.S14"
+    topic: "ch24-s14-lohse"
+    role: "context_institution"
+    loc: "第24章 L499"
+    desc: "瑞士流亡者与左翼知识界的出版社，洛斯为其设计封面。它与让·克里斯托弗出版社、古腾堡图书协会一起，构成洛斯政治性书籍设计的客户群。"
+    trans: {name_original: "Europa Verlag", name_zh: "欧罗巴出版社", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"类型": "出版社", "取向": "流亡/左翼", "设计": "洛斯"}
+    tags: [ch24, institution, switzerland, publisher]
+    rel:
+      - ["persons/richard-paul-lohse.md", "associated_person", "欧罗巴出版社（Europa Verlag）和古腾堡图书协会（Gutenberg Book Guild）", "第24章 L499"]
+    note: "流亡出版是 1930 年代瑞士平面设计政治化的物质基础。"
+
+  - slug: "lohse-geld-cover-1938"
+    type: "work"
+    title: "GELD 封面"
+    en: "GELD Cover"
+    sub_type: "cover"
+    sec: "ch24.S14"
+    topic: "ch24-s14-lohse"
+    role: "supporting_work"
+    loc: "第24章 L499"
+    desc: "洛斯 1938 年设计的书籍封面 GELD（图 24.23）。它把照片与文字结合成充满政治色彩的封面，方式类似哈特菲尔德为德国左翼马立克出版社所做的封面。"
+    trans: {name_original: "GELD", name_zh: "GELD 封面", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "洛斯", "年代": "1938", "类型": "书籍封面", "图版": "图 24.23"}
+    tags: [ch24, work, switzerland, cover]
+    rel:
+      - ["persons/richard-paul-lohse.md", "created_by", "图 24.23：理查德·保罗·洛斯，GELD，封面，1938 年", "第24章 L507"]
+      - ["institutions/malik-verlag.md", "associated_institution", "正如约翰·哈特菲尔德为德国左翼马立克出版社（Malik Verlag）所设计的封面那样（图24.23）", "第24章 L499"]
+    note: "瑞士版的政治蒙太奇比哈特菲尔德克制，但方法同源。"
+
+  - slug: "richard-paul-lohse"
+    type: "person"
+    title: "理查德·保罗·洛斯"
+    en: "Richard Paul Lohse"
+    sub_type: "graphic_designer"
+    sec: "ch24.S14"
+    topic: "ch24-s14-lohse"
+    role: "key_person"
+    loc: "第24章 L483"
+    desc: "瑞士平面设计师与画家（1902—1988）。1918 年在苏黎世应用艺术学校学徒，1922—1930 年在达兰公司任设计师，1931 年与特罗默尔合办工作室，1934 年起独立执业。他把构成主义从风格变成方法：模块、系列、规则；1942 年后把这套规则用于油画。他还是苏黎世具象艺术家核心成员、安联与独立平面设计师协会的联合创始人。"
+    trans: {name_original: "Richard Paul Lohse", name_zh: "理查德·保罗·洛斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1988", "身份": "平面设计师、画家", "任职": "达兰 1922—1930", "方法": "模块与系列", "组织": "安联、SBG"}
+    tags: [ch24, person, switzerland, graphic_design]
+    rel:
+      - ["institutions/atelier-fuer-kuenstlerische-reklame.md", "member_of", "1922年到1930年，洛斯继续在达兰公司担任设计师", "第24章 L483"]
+      - ["institutions/atelier-fuer-reklame-grafik.md", "creator_of", "洛斯1931年离开达兰公司", "第24章 L497"]
+      - ["institutions/allianz.md", "creator_of", "并和抽象艺术家里奥·卢比（Leo Leuppi, 1893—1972）一起成为安联（Allianz）的联合创始人", "第24章 L503"]
+      - ["works/lohse-geld-cover-1938.md", "creator_of", "图 24.23：理查德·保罗·洛斯，GELD，封面，1938 年", "第24章 L507"]
+    note: "洛斯是瑞士构成主义从海报走向「系统设计」的枢纽人物。"
+
+  - slug: "camille-graeser"
+    type: "person"
+    title: "卡米尔·格雷塞"
+    en: "Camille Graeser"
+    sub_type: "painter"
+    sec: "ch24.S14"
+    topic: "ch24-s14-lohse"
+    role: "supporting_person"
+    loc: "第24章 L503"
+    desc: "瑞士具象艺术家（1882—1980），苏黎世具象艺术家核心成员之一，与洛斯、比尔、罗温伯格并列。他原为室内设计师与广告设计师，后转向具象绘画。"
+    trans: {name_original: "Camille Graeser", name_zh: "卡米尔·格雷塞", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1980", "身份": "具象艺术家", "团体": "苏黎世具象艺术家"}
+    tags: [ch24, person, switzerland, concrete_art]
+    rel:
+      - ["persons/richard-paul-lohse.md", "associated_person", "和卡米尔·格雷塞（Camille Graeser, 1882—1980）、马克斯·比尔", "第24章 L503"]
+    note: "「具象艺术」在瑞士是一个有组织、有展览的流派，不只是风格描述。"
+
+  - slug: "verena-loewensberg"
+    type: "person"
+    title: "维丽娜·罗温伯格"
+    en: "Verena Loewensberg"
+    sub_type: "painter"
+    sec: "ch24.S14"
+    topic: "ch24-s14-lohse"
+    role: "supporting_person"
+    loc: "第24章 L503"
+    desc: "瑞士设计师与具象艺术家（1912—1986），汉斯·科雷的妻子，苏黎世具象艺术家核心成员。她与洛斯、比尔、格雷塞一起构成瑞士具象艺术的四人组。"
+    trans: {name_original: "Verena Loewensberg", name_zh: "维丽娜·罗温伯格", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1912—1986", "身份": "设计师、具象艺术家", "关系": "汉斯·科雷之妻"}
+    tags: [ch24, person, switzerland, concrete_art]
+    rel:
+      - ["persons/hans-coray.md", "associated_person", "设计师汉斯·科雷的妻子维丽娜·罗温伯格（Verena Loewensberg, 1912—1986）", "第24章 L503"]
+      - ["persons/richard-paul-lohse.md", "associated_person", "洛斯成为苏黎世具象艺术家的核心成员", "第24章 L503"]
+    note: "她同时连接「兰迪椅」与「具象艺术」两个圈子。"
+
+  - slug: "leo-leuppi"
+    type: "person"
+    title: "里奥·卢比"
+    en: "Leo Leuppi"
+    sub_type: "painter"
+    sec: "ch24.S14"
+    topic: "ch24-s14-lohse"
+    role: "supporting_person"
+    loc: "第24章 L503"
+    desc: "瑞士抽象艺术家（1893—1972），与洛斯一起创办安联（Allianz）。安联通过展览与出版物倡导现代艺术，是瑞士先锋艺术的组织平台。"
+    trans: {name_original: "Leo Leuppi", name_zh: "里奥·卢比", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1972", "身份": "抽象艺术家", "组织": "安联联合创始人"}
+    tags: [ch24, person, switzerland, abstract_art]
+    rel:
+      - ["institutions/allianz.md", "creator_of", "并和抽象艺术家里奥·卢比（Leo Leuppi, 1893—1972）一起成为安联（Allianz）的联合创始人", "第24章 L503"]
+    note: "安联把艺术家与设计师放进同一个组织，是瑞士的特殊之处。"
+
+  - slug: "allianz"
+    type: "institution"
+    title: "安联"
+    en: "Allianz"
+    sub_type: "association"
+    sec: "ch24.S14"
+    topic: "ch24-s14-lohse"
+    role: "supporting_institution"
+    loc: "第24章 L503"
+    desc: "瑞士艺术家协会，通过展览会与出版物倡导现代艺术，由洛斯与卢比联合创办。它是 1930 年代瑞士先锋艺术少有的常设组织。"
+    trans: {name_original: "Allianz", name_zh: "安联", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"类型": "艺术家协会", "创办": "洛斯、卢比", "手段": "展览、出版物"}
+    tags: [ch24, institution, switzerland, association]
+    rel:
+      - ["persons/richard-paul-lohse.md", "associated_person", "成为安联（Allianz）的联合创始人", "第24章 L503"]
+      - ["persons/leo-leuppi.md", "associated_person", "并和抽象艺术家里奥·卢比（Leo Leuppi, 1893—1972）一起成为安联（Allianz）的联合创始人", "第24章 L503"]
+    note: "与荷兰 De 8、比利时「7 艺术」同类：小国的先锋靠协会生存。"
+
+  - slug: "swiss-graphic-designers-association"
+    type: "institution"
+    title: "瑞士平面设计师协会"
+    en: "Schweizerischer Bund der Graphiker (SBG)"
+    sub_type: "association"
+    sec: "ch24.S14"
+    topic: "ch24-s14-lohse"
+    role: "supporting_institution"
+    loc: "第24章 L503"
+    desc: "洛斯 1933 年参与创办的「独立平面设计师协会」，1938 年正式成为官方认可的瑞士平面设计师协会。它标志平面设计在瑞士取得职业地位，与商业艺术分离。"
+    trans: {name_original: "Schweizerischer Bund der Graphiker", name_zh: "瑞士平面设计师协会", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创办": "1933（独立协会）", "官方认可": "1938", "创办人之一": "洛斯"}
+    tags: [ch24, institution, switzerland, association]
+    rel:
+      - ["persons/richard-paul-lohse.md", "creator_of", "1933年，他成为独立平面设计师协会的联合创始人", "第24章 L503"]
+    note: "「职业化」的标志不是学校，而是官方认可的协会。"
+
+  - slug: "konkrete-gestaltung"
+    type: "term"
+    title: "具象建筑"
+    en: "konkrete Gestaltung"
+    sub_type: "concept"
+    sec: "ch24.S14"
+    topic: "ch24-s14-bill"
+    role: "term_anchor"
+    loc: "第24章 L507"
+    desc: "比尔 1936 年在苏黎世美术馆现代艺术与雕塑展简介中提出的宣言。他主张自然不是艺术的来源，艺术是通过形式与颜色的系统组织而产生的。这一主张符合更广泛的具象艺术精神，也与斯坦科夫斯基、诺伊堡提倡的工业制图初衷相合。"
+    trans: {name_original: "konkrete Gestaltung", name_zh: "具象建筑", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"提出": "1936", "作者": "马克斯·比尔", "场合": "苏黎世美术馆展览简介", "主张": "形式与颜色的系统组织"}
+    tags: [ch24, term, switzerland, concrete_art]
+    rel:
+      - ["persons/max-bill.md", "creator_of", "他发表了一个开创性的宣言——“具象建筑”（konkrete gestaltung）", "第24章 L507"]
+      - ["terms/constructivism.md", "derived_from", "这个术语源自特奥·凡·杜斯伯格", "第24章 L516"]
+    note: "「具象」在瑞士不是风格名，而是一套反自然的构成主张。"
+
+  - slug: "bill-reklame"
+    type: "institution"
+    title: "比尔广告"
+    en: "bill-reklame"
+    sub_type: "agency"
+    sec: "ch24.S14"
+    topic: "ch24-s14-bill"
+    role: "supporting_institution"
+    loc: "第24章 L518"
+    desc: "比尔 1928 年底回瑞士后自设的工作室，最初称「比尔广告」（bill-reklame）。他主要通过平面设计谋生，因为很难得到建筑委托；工作室承接海报、目录、企业标志与刊物设计。"
+    trans: {name_original: "bill-reklame", name_zh: "比尔广告", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1928 后", "创办": "马克斯·比尔", "业务": "平面设计、广告"}
+    tags: [ch24, institution, switzerland, advertising]
+    rel:
+      - ["persons/max-bill.md", "creator_of", "最初他称自己的工作室为“比尔广告”（bill-reklame）", "第24章 L518"]
+    note: "未来的国际风格代言人，靠广告工作室养活自己。"
+
+  - slug: "negerkunst-poster-1931"
+    type: "work"
+    title: "《黑人艺术》海报"
+    en: "Negerkunst Poster"
+    sub_type: "poster"
+    sec: "ch24.S14"
+    topic: "ch24-s14-bill"
+    role: "key_work"
+    loc: "第24章 L518"
+    desc: "比尔 1931 年为苏黎世应用艺术博物馆「南非史前岩石艺术展」设计的海报（图 24.24）。他摒弃说明性陈腔滥调，在米色背景上放了一个扩张的白色圆形，具有作为早期艺术展览抽象隐喻的原始感。它借鉴奇肖尔德、拜耶、德克赛尔等人的海报，把排版与图像统一为一种正式秩序。"
+    trans: {name_original: "Negerkunst", name_zh: "《黑人艺术》海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "马克斯·比尔", "年代": "1931", "客户": "苏黎世应用艺术博物馆", "图像": "米色底+白色圆形", "图版": "图 24.24"}
+    tags: [ch24, work, switzerland, poster]
+    rel:
+      - ["persons/max-bill.md", "created_by", "图 24.24：马克斯·比尔，《黑人艺术》（Negerkunst），海报，1931 年", "第24章 L513"]
+      - ["institutions/kunstgewerbemuseum-zurich.md", "commissioned_by", "他早期的一个委托是为苏黎世应用艺术博物馆内的南非史前岩石艺术展设计海报和目录册", "第24章 L518"]
+    note: "一个圆代替一件展品——瑞士海报的抽象转向由博物馆委托完成。"
+
+  - slug: "information-magazine"
+    type: "publication"
+    title: "信息"
+    en: "Information"
+    sub_type: "magazine"
+    sec: "ch24.S14"
+    topic: "ch24-s14-bill"
+    role: "supporting_work"
+    loc: "第24章 L522"
+    desc: "瑞士社会主义杂志，1932 年起由比尔设计，他为此投入数年。用红、白、黑三种构成主义颜色做出强烈的红色报头，形状像一面三角旗；内容被限定在框架内，常配醒目的摄影或绘画。希特勒当选德国总理前，《信息》持强烈反纳粹立场，以纳粹符号（照片、标志、德文尖角体）针锋相对。"
+    trans: {name_original: "Information", name_zh: "信息", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "马克斯·比尔", "起始": "1932", "颜色": "红白黑", "立场": "反纳粹"}
+    tags: [ch24, publication, switzerland, periodical]
+    rel:
+      - ["persons/max-bill.md", "creator_of", "1932年，他开始设计社会主义杂志《信息》（Information）", "第24章 L522"]
+    note: "瑞士政治平面设计最集中的一处，也是比尔少见的党派立场。"
+
+  - slug: "milan-triennale-1936"
+    type: "event"
+    title: "1936 年米兰三年展"
+    en: "Milan Triennale 1936"
+    sub_type: "exhibition"
+    sec: "ch24.S14"
+    topic: "ch24-s14-bill"
+    role: "key_event"
+    loc: "第24章 L524"
+    desc: "第六届米兰三年展。比尔为瑞士馆设计了一个大型三维空间，把展品纳入他对物体、照片与雕塑形体的创造性安排；意大利杂志 Casabella 的评论家认为非常精致。瑞士馆获金奖，使瑞士被视作成功实践现代主义的国家。"
+    trans: {name_original: "Milan Triennale 1936", name_zh: "1936 年米兰三年展", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"时间": "1936", "地点": "米兰", "瑞士馆设计": "马克斯·比尔", "结果": "金奖"}
+    tags: [ch24, event, switzerland, exhibition]
+    rel:
+      - ["persons/max-bill.md", "associated_event", "而最重要的是他在1936年米兰三年展（Milan Triennale）为瑞士馆所做的设计", "第24章 L524"]
+    note: "瑞士的国际设计声誉不是靠产品，而是靠一次展馆设计建立。"
+
+  - slug: "benno-schwabe"
+    type: "institution"
+    title: "本诺·施瓦贝出版社"
+    en: "Benno Schwabe"
+    sub_type: "publisher"
+    sec: "ch24.S14"
+    topic: "ch24-s14-tschichold-basel"
+    role: "supporting_institution"
+    loc: "第24章 L526"
+    desc: "巴塞尔的出版社，奇肖尔德 1933 年到巴塞尔后最初为其工作，并在其保证订阅数的前提下出版了《不对称排版》。它说明奇肖尔德的「新版面」转向是在商业出版条件下完成的。"
+    trans: {name_original: "Benno Schwabe", name_zh: "本诺·施瓦贝出版社", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "巴塞尔", "类型": "出版社", "关系": "奇肖尔德雇主"}
+    tags: [ch24, institution, switzerland, publisher]
+    rel:
+      - ["persons/jan-tschichold.md", "associated_person", "在巴塞尔，奇肖尔德最初为图书出版商本诺·施瓦贝（Benno Schwabe）工作", "第24章 L526"]
+    note: "出版商的保守口味是奇肖尔德妥协的现实原因。"
+
+  - slug: "typographische-gestaltung"
+    type: "work"
+    title: "不对称排版"
+    en: "Typographische Gestaltung"
+    sub_type: "treatise"
+    sec: "ch24.S14"
+    topic: "ch24-s14-tschichold-basel"
+    role: "key_work"
+    loc: "第24章 L528"
+    desc: "奇肖尔德 1935 年的书（英译本作 Asymmetric Typography）。它清楚表明他对「新版面」不再像八年前那样苛刻：承认无衬线字体不再是最佳选择，允许缩进段落而非每行左对齐，但仍以几何形式作为版面来源。这是「新版面」内部的第一道裂缝。"
+    trans: {name_original: "Typographische Gestaltung", name_zh: "不对称排版", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"出版": "1935", "作者": "奇肖尔德", "英译": "Asymmetric Typography", "要点": "对无衬线与左对齐的让步"}
+    tags: [ch24, work, switzerland, typography]
+    rel:
+      - ["persons/jan-tschichold.md", "created_by", "1935年，奇肖尔德的书《不对称排版》（Typographische Gestaltung", "第24章 L528"]
+      - ["institutions/benno-schwabe.md", "published_by", "由他的雇主在保证订阅数的前提下出版", "第24章 L530"]
+    note: "「新版面」的自我修正发生在瑞士，而不是德国。"
+
+  - slug: "georg-trump-city"
+    type: "work"
+    title: "乔治·特朗普城"
+    en: "Georg Trump's City"
+    sub_type: "typeface"
+    sec: "ch24.S14"
+    topic: "ch24-s14-tschichold-basel"
+    role: "supporting_work"
+    loc: "第24章 L530"
+    desc: "乔治·特朗普设计的 City 字体。奇肖尔德在《不对称排版》里用它的封面书名与扉页姓名所选的华丽字体，作为自己态度转变的证据——从「新版面」的严格规则向传统排版让步。"
+    trans: {name_original: "City", name_zh: "乔治·特朗普城", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "乔治·特朗普", "类型": "字体", "使用者": "奇肖尔德 1935"}
+    tags: [ch24, work, switzerland, typeface]
+    rel:
+      - ["persons/jan-tschichold.md", "associated_work", "这种态度的转变明显地体现在他对《乔治·特朗普城》（Georg Trump's City）封面书名和扉页个人姓名华丽字体的选择上", "第24章 L530"]
+    note: "一张封面能当作思想转向的证据，这在字体史里很少见。"
+
+  - slug: "penrose-annual"
+    type: "publication"
+    title: "彭罗斯年刊"
+    en: "Penrose Annual"
+    sub_type: "periodical"
+    sec: "ch24.S14"
+    topic: "ch24-s14-tschichold-basel"
+    role: "supporting_work"
+    loc: "第24章 L532"
+    desc: "英国印刷与平面设计年刊。奇肖尔德 1938 年为它做的设计仍明显体现他在 1930 年代为瑞士博物馆创作海报与目录时的「新版面」守则。"
+    trans: {name_original: "Penrose Annual", name_zh: "彭罗斯年刊", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"国别": "英国", "类型": "印刷设计年刊", "设计": "奇肖尔德 1938"}
+    tags: [ch24, publication, switzerland, printing]
+    rel:
+      - ["persons/jan-tschichold.md", "contributor_to", "这些守则在他1938年在英国出版的《彭罗斯年刊》（Penrose Annual）的设计中体现得也很明显", "第24章 L532"]
+    note: "奇肖尔德把「新版面」带出瑞士，也带回英国。"
+
+  - slug: "birkhauser"
+    type: "institution"
+    title: "Birkhäuser 出版社"
+    en: "Birkhäuser"
+    sub_type: "publisher"
+    sec: "ch24.S14"
+    topic: "ch24-s14-tschichold-basel"
+    role: "context_institution"
+    loc: "第24章 L532"
+    desc: "巴塞尔的出版社，奇肖尔德 1941 年后为其设计书籍。这一时期他对「新版面」的矛盾态度在书籍设计上变得明显，也预示战后他对僵化「新版面」的反对。"
+    trans: {name_original: "Birkhäuser", name_zh: "Birkhäuser 出版社", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "巴塞尔", "类型": "出版社", "设计": "奇肖尔德 1941 后"}
+    tags: [ch24, institution, switzerland, publisher]
+    rel:
+      - ["persons/jan-tschichold.md", "associated_person", "特别是1941年后在为巴塞尔出版商Birkhäuser设计时", "第24章 L532"]
+    note: "战后瑞士书籍设计的传统主义一翼从这里生长。"
+
+  - slug: "kunsthaus-zurich"
+    type: "institution"
+    title: "苏黎世美术馆"
+    en: "Kunsthaus Zürich"
+    sub_type: "museum"
+    sec: "ch24.S14"
+    topic: "ch24-s14-bill"
+    role: "supporting_institution"
+    loc: "第24章 L507"
+    desc: "苏黎世的美术馆。1936 年其现代艺术与雕塑展的简介成为比尔发表「具象建筑」宣言的场所；它也是瑞士接收国际先锋艺术的窗口之一。"
+    trans: {name_original: "Kunsthaus Zürich", name_zh: "苏黎世美术馆", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "苏黎世", "类型": "美术馆", "事件": "1936 具象建筑宣言"}
+    tags: [ch24, institution, switzerland, museum]
+    rel:
+      - ["terms/konkrete-gestaltung.md", "host_of", "1936年在苏黎世美术馆（Zurich Kunsthaus）现代艺术和雕塑重要展览简介中", "第24章 L507"]
+    note: "宣言发表在展览简介上，说明瑞士的现代主义走的是「展览—文本」路径。"

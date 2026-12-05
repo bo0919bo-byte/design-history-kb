@@ -1,0 +1,468 @@
+  - slug: "league-of-nations"
+    type: "institution"
+    title: "国际联盟"
+    en: "League of Nations"
+    sub_type: "international_organisation"
+    sec: "ch24.S01"
+    topic: "ch24-s01-league-of-nations"
+    role: "context_institution"
+    loc: "第24章 L8"
+    desc: "1920 年成立于日内瓦的国际组织。作者对它的判断很直接：它在建立欧洲各国外交关系上有一定成就，但「完全不能阻止欧洲各地独裁统治的兴起」。对设计史而言，它的意义是提供了一个失败的政治框架——1922 年意大利、1926 年葡萄牙、1933 年德国、1939 年西班牙，四个独裁政权依次登场，设计制度的空间随之收缩。"
+    trans: {name_original: "The League of Nations", name_zh: "国际联盟", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1920 年，日内瓦", "功能": "协调欧洲各国外交关系", "局限": "不能阻止独裁统治的兴起", "书中列举": "1922 意大利、1926 葡萄牙、1933 德国、1939 西班牙"}
+    tags: [ch24, institution, international, politics]
+    note: "只作政治框架，不进入设计脉络；与 S01 的政治地图卡互为背景。"
+
+  - slug: "rexist-party"
+    type: "institution"
+    title: "雷克斯特党"
+    en: "Rexist Party"
+    sub_type: "political_party"
+    sec: "ch24.S01"
+    topic: "ch24-s01-rexist-party"
+    role: "context_institution"
+    loc: "第24章 L10"
+    desc: "比利时 1930 年代的右翼运动，原文系于「19 世纪 30 年代」（应为 1930 年代），企图取代国家的民主政府、建立独裁的社团主义国家。它的存在解释了为什么比利时的现代主义在 1930 年代后期要面对一个法西斯化的公共空间——马格利特 1939 年的《雷克斯主义的真实面孔》就是直接回应。"
+    trans: {name_original: "Rexist Party", name_zh: "雷克斯特党", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"国别": "比利时", "性质": "右翼／法西斯运动", "主张": "取代民主政府，建立独裁的社团主义国家", "原文年代": "「19 世纪 30 年代」，应为 1930 年代"}
+    tags: [ch24, institution, belgium, politics]
+    rel:
+      - ["works/rexist-face-poster.md", "associated_institution", "马格利特对于模糊图像的兴趣在反对雷克斯主义（Rexism）的一幅政治海报中可见一斑", "第24章 L386"]
+    note: "原文「19 世纪 30 年代」为「1930 年代」之误，卡片按 1930 年代处理并在 fields 记原文。"
+
+  - slug: "vank"
+    type: "institution"
+    title: "工艺和工业艺术协会"
+    en: "Vereeniging van Ambachts-en Nijverheidskunst (VANK)"
+    sub_type: "design_association"
+    sec: "ch24.S02"
+    topic: "ch24-s02-vank"
+    role: "key_institution"
+    loc: "第24章 L16"
+    desc: "1904 年成立的荷兰工艺与工业艺术协会，简称 VANK，旨在促进艺术与工业更紧密地联系。它支持艺术家与工匠的广泛兴趣，每年办展览、赞助实用美术竞赛、出版年刊。与英国工艺美术学会相似，但更早把「工业」写进名字。皮纳特是创始成员之一，1913—1922 年任主席，也是提高荷兰产品美感的主要倡导者。"
+    trans: {name_original: "Vereeniging van Ambachts-en Nijverheidskunst", name_zh: "工艺和工业艺术协会", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"成立": "1904 年", "简称": "VANK", "宗旨": "促进艺术与工业更紧密地联系", "活动": "年度展览、实用美术竞赛、年刊", "主席": "威廉·皮纳特 1913—1922"}
+    tags: [ch24, institution, netherlands, design_reform]
+    rel:
+      - ["persons/willem-penaat.md", "associated_person", "家具设计师威廉·皮纳特（Willem Penaat, 1875—1957）是VANK的创始人之一", "第24章 L16"]
+    note: "VANK 是荷兰设计组织化的起点，但只管艺术家与工匠，不管工业产能。"
+
+  - slug: "willem-penaat"
+    type: "person"
+    title: "威廉·皮纳特"
+    en: "Willem Penaat"
+    sub_type: "furniture_designer"
+    sec: "ch24.S02"
+    topic: "ch24-s02-vank"
+    role: "key_person"
+    loc: "第24章 L16"
+    desc: "荷兰家具设计师与室内建筑师（1875—1957），VANK 创始人之一、1913—1922 年主席，也是荷兰三方同盟的组织推动者。1922 年接任凡·罗延的 VANK 董事长职位之前，他先在 Metz & Co 为 PTT 办公室订制家具；他的素雅木质家具令人想起海牙学派的精简设计，但由机器制造而非手工。"
+    trans: {name_original: "Willem Penaat", name_zh: "威廉·皮纳特", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1875—1957", "身份": "家具设计师、室内建筑师", "职务": "VANK 创始人之一、主席 1913—1922", "关联": "荷兰三方同盟、Metz & Co、PTT 办公家具"}
+    tags: [ch24, person, netherlands, furniture]
+    rel:
+      - ["institutions/vank.md", "member_of", "家具设计师威廉·皮纳特（Willem Penaat, 1875—1957）是VANK的创始人之一", "第24章 L16"]
+      - ["institutions/dutch-triple-alliance.md", "creator_of", "他为荷兰三方同盟（Dutch Triple Alliance）的成立提供了组织支持", "第24章 L18"]
+      - ["institutions/metz-and-co.md", "associated_institution", "布朗伯格的继承者是威廉·皮纳特（Willem Penaat），一名在VANK早期活跃的知名室内建筑师", "第24章 L123"]
+    note: "皮纳特在 VANK、三方同盟、Metz、PTT 四处出现，是荷兰设计组织化的连接人物。"
+
+  - slug: "dutch-triple-alliance"
+    type: "institution"
+    title: "荷兰三方同盟"
+    en: "Dutch Triple Alliance"
+    sub_type: "design_association"
+    sec: "ch24.S02"
+    topic: "ch24-s02-vank"
+    role: "key_institution"
+    loc: "第24章 L18"
+    desc: "仿照德意志制造同盟成立的三方组织，旨在把艺术、工业与商业的代表集中起来。皮纳特在成为 VANK 主席后为它提供组织支持，但一战爆发与「联合一些合适同行的尝试失败」使成立一再延迟。它的失败说明荷兰的工业界还没有准备好接受制造联盟式的合作。"
+    trans: {name_original: "Dutch Triple Alliance", name_zh: "荷兰三方同盟", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"性质": "艺术、工业、商业三方联合组织", "样板": "德意志制造同盟", "推动者": "威廉·皮纳特", "结局": "一战爆发与同行联合失败，成立延迟"}
+    tags: [ch24, institution, netherlands, design_reform]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "derived_from", "该同盟与德意志制造同盟很相似——旨在将艺术、工业和商业的代表集中起来", "第24章 L18"]
+    note: "荷兰版制造联盟，未真正运作；与 BKI 1924 构成两次失败尝试。"
+
+  - slug: "nederlandsche-jaarbeurs"
+    type: "institution"
+    title: "荷兰工业博览会"
+    en: "Nederlandsche Jaarbeurs"
+    sub_type: "trade_fair"
+    sec: "ch24.S02"
+    topic: "ch24-s02-vank"
+    role: "key_institution"
+    loc: "第24章 L24"
+    desc: "1917 年在荷兰举办第一次展览会的工业博览会。起初目的是让荷兰产品更为人所知，1921 年后邀请其他国家参展。荷兰工业公司一开始没有意识到展览会的价值，几年后参展方越来越多。知名设计师创作的年度海报反映了荷兰图形风格的变化：从新艺术的装饰设计变为受现代思潮影响的更简洁的设计。"
+    trans: {name_original: "Nederlandsche Jaarbeurs", name_zh: "荷兰工业博览会", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"首届": "1917 年", "开放外国参展": "1921 年后", "副产品": "年度海报成为荷兰图形风格的记录", "风格变化": "新艺术装饰 → 现代简洁"}
+    tags: [ch24, institution, netherlands, exhibition]
+    rel:
+      - ["works/jaarbeurs-poster-1917.md", "commissioned_by", "知名设计师创作的展览会年度海报也反映出荷兰图形风格的变化", "第24章 L24"]
+    note: "年度海报序列是本章少见的「风格演变有连续实物证据」的案例。"
+
+  - slug: "bond-voor-kunst-in-industrie"
+    type: "institution"
+    title: "工业艺术协会"
+    en: "Bond voor Kunst in Industrie (BKI)"
+    sub_type: "design_association"
+    sec: "ch24.S02"
+    topic: "ch24-s02-vank"
+    role: "key_institution"
+    loc: "第24章 L290"
+    desc: "1924 年由一群理想主义的艺术制造商创立，简称 BKI，关注重点是工业产品。创始人希望创造具有美感的产品，像工艺美术运动的前辈那样，但希望通过机器生产而不是手工实现。尽管做出了努力，两次大战期间手工艺品在荷兰依然很强势，基本没有公司能证明大规模生产的经济与美学潜力，家具业尤其继续以工坊形式生产。"
+    trans: {name_original: "Bond voor Kunst in Industrie", name_zh: "工业艺术协会", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"成立": "1924 年", "简称": "BKI", "主张": "以机器生产实现工艺美术的美感理想", "结果": "手工艺仍强势，家具业维持工坊生产"}
+    tags: [ch24, institution, netherlands, design_reform]
+    rel:
+      - ["persons/jean-francois-van-royen.md", "associated_person", "在此期间，他也是前面提及过的 BKI（工业艺术协会）的联合创始人", "第24章 L290"]
+    note: "BKI 是荷兰唯一明确以「工业产品」为对象的协会，但凡·罗延的参与说明它与 PTT 相通。"
+
+  - slug: "jaarbeurs-poster-1917"
+    type: "work"
+    title: "《工业博览会》海报"
+    en: "Jaarbeurs Poster"
+    sub_type: "poster"
+    sec: "ch24.S02"
+    topic: "ch24-s02-vank"
+    role: "supporting_work"
+    loc: "第24章 L21"
+    desc: "卡谢为 1917 年荷兰工业博览会设计的海报，图 24.01。它是博览会年度海报序列的第一张，也标记了荷兰图形风格的转折点：从新艺术的装饰设计变为受现代思潮影响的更简洁的设计。"
+    trans: {name_original: "Jaarbeurs Poster", name_zh: "《工业博览会》海报", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"设计者": "卡罗尔·阿道夫·莱恩·卡谢", "年代": "1917", "图版": "图 24.01", "意义": "年度海报序列的起点"}
+    tags: [ch24, work, netherlands, poster]
+    rel:
+      - ["institutions/nederlandsche-jaarbeurs.md", "commissioned_by", "知名设计师创作的展览会年度海报也反映出荷兰图形风格的变化", "第24章 L24"]
+      - ["persons/carel-adolph-lion-cachet.md", "created_by", "图 24.01: 卡罗尔·阿道夫·莱恩·卡谢 (Carel Adolphe Lion Cachet), 《工业博览会》, 海报, 1917 年。", "第24章 L21"]
+    note: "卡谢本人在 S07 建卡（新艺术海报一代），此处只作海报作品。"
+
+  - slug: "amsterdam-school"
+    type: "term"
+    title: "阿姆斯特丹学派"
+    en: "Amsterdam School"
+    sub_type: "movement"
+    sec: "ch24.S02"
+    topic: "ch24-s02-amsterdam-school"
+    role: "term_anchor"
+    loc: "第24章 L32"
+    desc: "20 世纪初荷兰的建筑与设计学派，反对贝尔拉格的理性主义，转向表现主义与更主观的装饰。格拉塔 1916 年归纳其两条原则：相信建筑与雕塑艺术都可与铁制品和彩色玻璃结合；反对大批量生产。这两条都直接来自工艺美术运动。学派在 1923 年德克勒克去世后迅速消失。"
+    trans: {name_original: "Amsterdam School", name_zh: "阿姆斯特丹学派", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"对立面": "贝尔拉格的理性主义", "风格": "表现主义、主观装饰", "两条原则": "建筑与工艺结合；反对批量生产", "终结": "1923 年德克勒克去世"}
+    tags: [ch24, term, netherlands, architecture]
+    rel:
+      - ["persons/michel-de-klerk.md", "exemplified_by", "这一学派主要的建筑师有米歇尔·德·克勒克（Michel de Klerk, 1884—1923）", "第24章 L32"]
+      - ["persons/piet-kramer.md", "exemplified_by", "这一学派主要的建筑师有米歇尔·德·克勒克（Michel de Klerk, 1884—1923）和皮特·克雷莫（Piet Kramer, 1881—1961）", "第24章 L32"]
+      - ["publications/wendingen.md", "associated_work", "文化杂志《曲折》（Wendingen）月刊传达了许多阿姆斯特丹学派的价值观", "第24章 L50"]
+    note: "学派的社会住宅由市议会社民党人补贴，这一点使它区别于纯艺术运动。"
+
+  - slug: "michel-de-klerk"
+    type: "person"
+    title: "米歇尔·德·克勒克"
+    en: "Michel de Klerk"
+    sub_type: "architect"
+    sec: "ch24.S02"
+    topic: "ch24-s02-amsterdam-school"
+    role: "key_person"
+    loc: "第24章 L32"
+    desc: "阿姆斯特丹学派主要建筑师（1884—1923）。与克雷莫、凡·德·梅合作船屋（1912—1916），在阿姆斯特丹南部设计社会住宅（1913—1920）与「黎明」住房协会的雕塑性建筑。他的家具体现东方韵味的奢华：异域木材、鱼和青蛙头部雕刻、昂贵织物，保证它不能被大批生产——这些为特订室内做的家具，对普通公寓来说太大了。"
+    trans: {name_original: "Michel de Klerk", name_zh: "米歇尔·德·克勒克", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1923", "身份": "建筑师、家具设计师", "代表作": "船屋、阿姆斯特丹南部社会住宅、「黎明」住房", "家具特征": "异域木材、动物雕刻、昂贵织物、无法量产"}
+    tags: [ch24, person, netherlands, architecture]
+    rel:
+      - ["works/scheepvaarthuis.md", "creator_of", "1912年至1916年间，德克勒克、克雷莫和扬·凡·德·梅（Jan van der Mey, 1878—", "第24章 L34"]
+      - ["terms/amsterdam-school.md", "associated_person", "这一学派主要的建筑师有米歇尔·德·克勒克（Michel de Klerk, 1884—1923）", "第24章 L32"]
+    note: "德·克勒克的家具是「反量产」的极端案例，与 S04 的功能主义正好相反。"
+
+  - slug: "piet-kramer"
+    type: "person"
+    title: "皮特·克雷莫"
+    en: "Piet Kramer"
+    sub_type: "architect"
+    sec: "ch24.S02"
+    topic: "ch24-s02-amsterdam-school"
+    role: "key_person"
+    loc: "第24章 L40"
+    desc: "阿姆斯特丹学派建筑师（1881—1961），德·克勒克的合作者。为海牙「蜂巢」百货做室内（1924—1926），把零售空间变成梦幻景观；市建筑与工程部门还聘他为阿姆斯特丹设计 400 多座桥梁。他与雕塑家克洛普共同设计家具，风格不如德·克勒克华丽但同样稳重。"
+    trans: {name_original: "Piet Kramer", name_zh: "皮特·克雷莫", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1881—1961", "身份": "建筑师", "代表作": "蜂巢百货室内 1924—1926、阿姆斯特丹 400 多座桥梁", "合作者": "德·克勒克、克洛普"}
+    tags: [ch24, person, netherlands, architecture]
+    rel:
+      - ["institutions/de-bijenkorf.md", "creator_of", "克雷莫为海牙的蜂巢（De Bijenkorf）百货公司所做的室内设计，于1924年至1926年间完成", "第24章 L40"]
+      - ["persons/hildo-krop.md", "associated_person", "克雷莫和雕塑家克洛普共同设计了家具", "第24章 L46"]
+    note: "400 多座桥梁是阿姆斯特丹学派「市政委托」规模的最好证据。"
+
+  - slug: "jan-van-der-mey"
+    type: "person"
+    title: "扬·凡·德·梅"
+    en: "Jan van der Mey"
+    sub_type: "architect"
+    sec: "ch24.S02"
+    topic: "ch24-s02-amsterdam-school"
+    role: "supporting_person"
+    loc: "第24章 L34"
+    desc: "阿姆斯特丹学派建筑师（1878—1949），船屋的三位设计者之一。这一项目是学派在建筑与室内上的首个案例，六家航运公司办公室共用一栋装饰极丰富的建筑，支持了「建筑与工艺结合可以创造伟大艺术」的理论。"
+    trans: {name_original: "Jan van der Mey", name_zh: "扬·凡·德·梅", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1878—1949", "身份": "建筑师", "代表作": "船屋（与德克勒克、克雷莫合作）"}
+    tags: [ch24, person, netherlands, architecture]
+    rel:
+      - ["works/scheepvaarthuis.md", "creator_of", "德克勒克、克雷莫和扬·凡·德·梅（Jan van der Mey, 1878—", "第24章 L34"]
+    note: "船屋是「六家航运公司共用办公楼」，委托方本身就是殖民贸易的产物。"
+
+  - slug: "jan-gratama"
+    type: "person"
+    title: "扬·格拉塔"
+    en: "Jan Gratama"
+    sub_type: "architect"
+    sec: "ch24.S02"
+    topic: "ch24-s02-amsterdam-school"
+    role: "supporting_person"
+    loc: "第24章 L32"
+    desc: "荷兰建筑师（1877—1947），1916 年为阿姆斯特丹学派命名并归纳其哲学：坚信建筑与雕塑艺术可与铁制品、彩色玻璃结合；反对大批量生产。这两条原则把学派牢牢接在工艺美术运动上。"
+    trans: {name_original: "Jan Gratama", name_zh: "扬·格拉塔", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1877—1947", "身份": "建筑师、评论者", "贡献": "1916 年为阿姆斯特丹学派命名并总结两条原则"}
+    tags: [ch24, person, netherlands, architecture]
+    rel:
+      - ["terms/amsterdam-school.md", "commentator_on", "建筑师扬·格拉塔（Jan Gratama, 1877—1947）在 1916 年称之为阿姆斯特丹学派的哲学", "第24章 L32"]
+    note: "学派的名字与纲领都出自格拉塔，但设计作品主要归于德克勒克与克雷莫。"
+
+  - slug: "scheepvaarthuis"
+    type: "work"
+    title: "船屋"
+    en: "Scheepvaarthuis"
+    sub_type: "building"
+    sec: "ch24.S02"
+    topic: "ch24-s02-amsterdam-school"
+    role: "key_work"
+    loc: "第24章 L34"
+    desc: "阿姆斯特丹的航运公司联合办公楼，六家航运公司办公室所在地，1912—1916 年由德克勒克、克雷莫、凡·德·梅合作设计。室内外装饰极为丰富，是阿姆斯特丹学派在建筑与室内上的首个案例，也是「建筑与工艺结合创造伟大艺术」这一理论最早的实物证明——作者指出，这一理论后来成为包豪斯设计宣言的基础。"
+    trans: {name_original: "Scheepvaarthuis", name_zh: "船屋", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"年代": "1912—1916", "地点": "阿姆斯特丹", "功能": "六家航运公司办公室", "设计者": "德克勒克、克雷莫、凡·德·梅", "意义": "阿姆斯特丹学派首个建筑与室内案例"}
+    tags: [ch24, work, netherlands, architecture]
+    rel:
+      - ["terms/amsterdam-school.md", "instantiates", "这两种原则在阿姆斯特丹学派的建筑与室内设计的首个案例——船屋（Scheepvarthuis）中可见一斑", "第24章 L34"]
+    note: "作者把船屋与包豪斯宣言连起来，是本章少见的跨章判断。"
+
+  - slug: "hildo-krop"
+    type: "person"
+    title: "希尔多·克洛普"
+    en: "Hildo Krop"
+    sub_type: "sculptor"
+    sec: "ch24.S02"
+    topic: "ch24-s02-amsterdam-school"
+    role: "supporting_person"
+    loc: "第24章 L38"
+    desc: "荷兰雕塑家（1884—1970），为阿姆斯特丹学派的住宅区、学校与桥梁雕刻人物与动物形状的石雕。他与克雷莫共同设计家具，风格不如德·克勒克华丽但同样稳重。原文 L46 把名字误作「克罗普」。"
+    trans: {name_original: "Hildo Krop", name_zh: "希尔多·克洛普", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1970", "身份": "雕塑家", "贡献": "住宅区、学校、桥梁的石雕；与克雷莫合作家具", "原文误写": "L46 作「克罗普」"}
+    tags: [ch24, person, netherlands, sculpture]
+    rel:
+      - ["terms/amsterdam-school.md", "associated_person", "住宅区、各种各样的学校和桥梁主要以克洛普（Hildo Krop, 1884—1970）雕刻的人物或动物形状的石雕装饰", "第24章 L38"]
+    note: "雕塑在阿姆斯特丹学派里不是装饰，是「总体艺术」的组成部分。"
+
+  - slug: "de-bijenkorf"
+    type: "institution"
+    title: "蜂巢百货"
+    en: "De Bijenkorf"
+    sub_type: "department_store"
+    sec: "ch24.S02"
+    topic: "ch24-s02-amsterdam-school"
+    role: "key_institution"
+    loc: "第24章 L40"
+    desc: "海牙的百货公司，1924—1926 年由克雷莫做室内设计。他把零售空间变成梦幻景观：图案繁复的地毯、彩色玻璃、挂毯与窗帘，以不同颜色和尺寸展现相关元素。这一项目说明荷兰的现代室内设计最早不是从效率出发，而是从「零售剧场」出发。"
+    trans: {name_original: "De Bijenkorf", name_zh: "蜂巢百货", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"类型": "百货公司", "地点": "海牙", "室内设计": "克雷莫 1924—1926", "特征": "繁复地毯、彩色玻璃、挂毯与窗帘"}
+    tags: [ch24, institution, netherlands, retail]
+    rel:
+      - ["persons/piet-kramer.md", "associated_person", "克雷莫为海牙的蜂巢（De Bijenkorf）百货公司所做的室内设计", "第24章 L40"]
+    note: "与 Metz & Co 的「现代零售」形成对照：一家做剧场，一家做产品线。"
+
+  - slug: "hendricus-wijdeveld"
+    type: "person"
+    title: "亨德里库斯·韦德维尔德"
+    en: "Hendricus Theodorus Wijdeveld"
+    sub_type: "architect_designer"
+    sec: "ch24.S02"
+    topic: "ch24-s02-amsterdam-school"
+    role: "key_person"
+    loc: "第24章 L50"
+    desc: "荷兰建筑师、图形设计师（1885—1987），《曲折》创刊人（1918）与长期主编（至 1925 年）。他的设计根植于 19 世纪末荷兰新艺术（Nieuwe Kunst）的密集装饰，也借用爪哇装饰的繁复；用铅字盘元素设计字体，用最小铅框挤紧，形成后来被称为「曲折风格」的字体。他还设计海报、书籍封面、藏书票、执照、文具与装饰品。"
+    trans: {name_original: "Hendricus Theodorus Wijdeveld", name_zh: "亨德里库斯·韦德维尔德", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1987", "身份": "建筑师、图形设计师", "刊物": "《曲折》1918—1932，主编至 1925", "字体": "「曲折风格」", "影响来源": "荷兰新艺术、爪哇装饰"}
+    tags: [ch24, person, netherlands, graphic_design]
+    rel:
+      - ["publications/wendingen.md", "creator_of", "它由建筑师亨利迪克斯·西奥多勒斯·韦德维尔德（Hendricus Theodorus Wijdeveld, 1885—1987）创刊于1918年", "第24章 L50"]
+    note: "原文译名「亨利迪克斯」把 Hendricus 误拆，卡片按通译作亨德里库斯。"
+
+  - slug: "herman-finsterlin"
+    type: "person"
+    title: "赫尔曼·芬斯特林"
+    en: "Herman Finsterlin"
+    sub_type: "architect"
+    sec: "ch24.S02"
+    topic: "ch24-s02-amsterdam-school"
+    role: "supporting_person"
+    loc: "第24章 L50"
+    desc: "德国表现主义建筑师（1887—1973），被韦德维尔德邀请为《曲折》设计封面。他的参与说明这本荷兰杂志的国际视野：封面作者既有荷兰人，也有德国表现主义者与俄罗斯前卫艺术家（利西茨基）。"
+    trans: {name_original: "Herman Finsterlin", name_zh: "赫尔曼·芬斯特林", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1973", "身份": "建筑师", "与《曲折》": "受邀设计封面"}
+    tags: [ch24, person, germany, architecture]
+    rel:
+      - ["publications/wendingen.md", "contributor_to", "如德国表现主义派的赫尔曼·芬斯特林（Herman Finsterlin, 1887—1973）", "第24章 L50"]
+    note: "《曲折》的封面序列是荷兰与欧洲先锋派的一个小交叉点。"
+
+  - slug: "hague-school"
+    type: "term"
+    title: "海牙学派"
+    en: "de Nieuwe Haagse School"
+    sub_type: "movement"
+    sec: "ch24.S02"
+    topic: "ch24-s02-hague-school"
+    role: "term_anchor"
+    loc: "第24章 L59"
+    desc: "阿姆斯特丹学派建筑师口中的「新海牙学派」。他们受贝尔拉格理性主义训练，却反对老一辈的古板；以沃达为代表，把赖特的草原风格家具做成商品，1925 年后又像巴黎设计师一样加铬合金条与手柄。海牙是荷兰受法国装饰风格影响最大的地区。"
+    trans: {name_original: "de Nieuwe Haagse School", name_zh: "海牙学派", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"师承": "贝尔拉格", "代表": "亨克·沃达", "风格来源": "赖特草原风格 → 法国装饰风格", "转折": "1925 年后加铬合金条与手柄"}
+    tags: [ch24, term, netherlands, furniture]
+    rel:
+      - ["persons/henk-wouda.md", "exemplified_by", "其中一些人，如亨克·沃达（Henk Wouda, 1885—1946）", "第24章 L59"]
+      - ["institutions/pander.md", "associated_institution", "回到海牙后，沃达于1917年加入潘德尔（Pander）公司", "第24章 L59"]
+    note: "海牙学派是「商业化的赖特」，与阿姆斯特丹学派的理想主义互为反面。"
+
+  - slug: "henk-wouda"
+    type: "person"
+    title: "亨克·沃达"
+    en: "Henk Wouda"
+    sub_type: "furniture_designer"
+    sec: "ch24.S02"
+    topic: "ch24-s02-hague-school"
+    role: "key_person"
+    loc: "第24章 L59"
+    desc: "荷兰家具与室内设计师（1885—1946），贝尔拉格的学生，曾在慕尼黑 Pössenbacher 工作室受分离派影响，1917 年加入潘德尔并成为现代室内设计部负责人。他的椅子让人想起赖特为罗比住宅设计的直背座椅，但常用荷属东印度带来的异域木材与强烈色彩。1930 年因高档家具需求下降辞去潘德尔职位，成为自由室内设计师。"
+    trans: {name_original: "Henk Wouda", name_zh: "亨克·沃达", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1946", "身份": "家具与室内设计师", "师承": "贝尔拉格、慕尼黑 Pössenbacher", "任职": "潘德尔 1917—1930", "风格": "赖特式直背 + 异域木材 + 强烈色彩"}
+    tags: [ch24, person, netherlands, furniture]
+    rel:
+      - ["institutions/pander.md", "member_of", "回到海牙后，沃达于1917年加入潘德尔（Pander）公司", "第24章 L59"]
+      - ["terms/hague-school.md", "associated_person", "其中一些人，如亨克·沃达（Henk Wouda, 1885—1946）", "第24章 L59"]
+    note: "沃达 1930 年离职是荷兰高档家具市场崩溃的直接结果。"
+
+  - slug: "pander"
+    type: "institution"
+    title: "潘德尔公司"
+    en: "Pander"
+    sub_type: "furniture_manufacturer"
+    sec: "ch24.S02"
+    topic: "ch24-s02-hague-school"
+    role: "key_institution"
+    loc: "第24章 L59"
+    desc: "荷兰最大的室内设计公司之一，专注造价昂贵的工程并提供全套服务：为大型私人住宅、公司与机构做一次性室内，也生产销售单件与整套家具。1911 年起成为荷兰第一家聘请现代风格设计师的家具公司，此前这些设计师主要做远洋客轮家具。1933 年聘比利时设计师塞米，为项目带来法国装饰风格。"
+    trans: {name_original: "Pander", name_zh: "潘德尔公司", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"性质": "室内设计与家具制造", "特点": "全套服务、昂贵工程、复古与现代并存", "首创": "1911 年起聘现代风格设计师", "企业杂志": "《居家》（Thuis）"}
+    tags: [ch24, institution, netherlands, furniture]
+    rel:
+      - ["persons/henk-wouda.md", "associated_person", "回到海牙后，沃达于1917年加入潘德尔（Pander）公司", "第24章 L59"]
+      - ["persons/j-f-semey.md", "associated_person", "1933年，潘德尔公司聘请了比利时设计师塞米（J.F.Semey,1891—1973）", "第24章 L69"]
+    note: "潘德尔把「远洋客轮家具」的设计经验转为民用，是荷兰室内设计职业化的载体。"
+
+  - slug: "cor-alons"
+    type: "person"
+    title: "科尔·艾伦斯"
+    en: "Cor Alons"
+    sub_type: "furniture_designer"
+    sec: "ch24.S02"
+    topic: "ch24-s02-hague-school"
+    role: "supporting_person"
+    loc: "第24章 L63"
+    desc: "荷兰设计师（1892—1967），在沃达领导的潘德尔部门工作，1921 年离开自立，1923 年与史班嘉德共同创立室内设计公司。他们沿用沃达的直角与喷漆处理，也设计彩色玻璃、陶瓷与搪瓷厨具。"
+    trans: {name_original: "Cor Alons", name_zh: "科尔·艾伦斯", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1967", "身份": "家具与室内设计师", "公司": "1923 与史班嘉德合创", "其他设计": "彩色玻璃、陶瓷、搪瓷厨具"}
+    tags: [ch24, person, netherlands, furniture]
+    rel:
+      - ["institutions/pander.md", "member_of", "在沃达领导的部门里工作的设计师包括科尔·艾伦斯(Cor Alons, 1892—1967)", "第24章 L63"]
+      - ["persons/frits-spanjaard.md", "associated_person", "并于1923年与弗里茨·史班嘉德（Frits Spanjaard, 1889—1978）共同创立了一家室内设计公司", "第24章 L63"]
+    note: "艾伦斯是「潘德尔系」出走开工作室的代表。"
+
+  - slug: "frits-spanjaard"
+    type: "person"
+    title: "弗里茨·史班嘉德"
+    en: "Frits Spanjaard"
+    sub_type: "furniture_designer"
+    sec: "ch24.S02"
+    topic: "ch24-s02-hague-school"
+    role: "supporting_person"
+    loc: "第24章 L65"
+    desc: "荷兰家具设计师（1889—1978），曾在 LOV 家具厂任设计师，1923 年与艾伦斯合创室内设计公司。他的经历把 LOV 的理想主义（为工人生产家具）与海牙学派的商业化接在一起。"
+    trans: {name_original: "Frits Spanjaard", name_zh: "弗里茨·史班嘉德", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1978", "身份": "家具设计师", "经历": "LOV → 1923 与艾伦斯合创公司"}
+    tags: [ch24, person, netherlands, furniture]
+    rel:
+      - ["institutions/lov.md", "member_of", "在加入艾伦斯前，史班嘉德在海牙附近富有理想主义的LOV家具厂担任设计师", "第24章 L65"]
+    note: "史班嘉德的路径是「理想主义工厂 → 商业工作室」。"
+
+  - slug: "lov"
+    type: "institution"
+    title: "LOV 家具厂"
+    en: "LOV"
+    sub_type: "furniture_manufacturer"
+    sec: "ch24.S02"
+    topic: "ch24-s02-hague-school"
+    role: "key_institution"
+    loc: "第24章 L65"
+    desc: "1910 年由佩尔特在海牙附近创立的家具厂。目标是不诉诸革命地改革社会：提高工人阶级生活水平、为工人生产家具、建立住房系统。为赚利润主要生产高档手工家具，1915 年后转现代风格，也生产经济版。管理上允许工人有发言权、分享利润，是荷兰第一家实行八小时工作制与带薪休假的家具厂。1935 年在大萧条中倒闭。"
+    trans: {name_original: "LOV", name_zh: "LOV 家具厂", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"创立": "1910 年，佩尔特", "目标": "为工人生产家具、建立住房系统", "管理创新": "工人发言权、利润分享、八小时工作制、带薪休假", "结局": "1935 年倒闭"}
+    tags: [ch24, institution, netherlands, furniture]
+    rel:
+      - ["persons/gerrit-pelt.md", "creator_of", "这个家具厂是1910年由杰瑞特·佩尔特（Gerrit Pelt, 1864—1956）创立的", "第24章 L65"]
+    note: "LOV 的失败说明「低成本家具」在荷兰没有市场，与英国「优秀设计」的失败同构。"
+
+  - slug: "gerrit-pelt"
+    type: "person"
+    title: "杰瑞特·佩尔特"
+    en: "Gerrit Pelt"
+    sub_type: "industrialist"
+    sec: "ch24.S02"
+    topic: "ch24-s02-hague-school"
+    role: "supporting_person"
+    loc: "第24章 L65"
+    desc: "LOV 家具厂创始人（1864—1956）。他试图用企业改革代替社会革命：给工人发言权、分享利润、八小时工作制与带薪休假。这些措施在荷兰家具业是首创，但没能为手工家具开发出足够市场，公司 1935 年倒闭。"
+    trans: {name_original: "Gerrit Pelt", name_zh: "杰瑞特·佩尔特", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1864—1956", "身份": "企业家", "创办": "LOV 1910", "主张": "以企业改革代替革命"}
+    tags: [ch24, person, netherlands, industry]
+    rel:
+      - ["institutions/lov.md", "creator_of", "这个家具厂是1910年由杰瑞特·佩尔特（Gerrit Pelt, 1864—1956）创立的", "第24章 L65"]
+    note: "佩尔特是本章唯一把「劳动条件」当设计问题的企业家。"
+
+  - slug: "j-f-semey"
+    type: "person"
+    title: "J. F. 塞米"
+    en: "J. F. Semey"
+    sub_type: "interior_designer"
+    sec: "ch24.S02"
+    topic: "ch24-s02-hague-school"
+    role: "supporting_person"
+    loc: "第24章 L69"
+    desc: "比利时室内设计师（1891—1973），1933 年被潘德尔聘为室内设计项目负责人，带来法国装饰风格；也做船舶内饰，1936—1938 年完成荷美邮轮「新阿姆斯特丹」号的室内设计。"
+    trans: {name_original: "J. F. Semey", name_zh: "J. F. 塞米", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1973", "身份": "室内设计师", "任职": "潘德尔 1933 起", "船舶": "「新阿姆斯特丹」号 1936—1938"}
+    tags: [ch24, person, belgium, interior]
+    rel:
+      - ["institutions/pander.md", "member_of", "1933年，潘德尔公司聘请了比利时设计师塞米（J.F.Semey,1891—1973）", "第24章 L69"]
+      - ["works/nieuw-amsterdam.md", "creator_of", "他于1936年至1938年完成了荷美邮轮“新阿姆斯特丹”（Nieuw Amsterdam）号的室内设计", "第24章 L69"]
+    note: "塞米把法国装饰风格带进荷兰海运室内，是 S02 与 S09/S11 的连接点。"
+
+  - slug: "nieuw-amsterdam"
+    type: "work"
+    title: "「新阿姆斯特丹」号"
+    en: "Nieuw Amsterdam"
+    sub_type: "ocean_liner"
+    sec: "ch24.S02"
+    topic: "ch24-s02-hague-school"
+    role: "supporting_work"
+    loc: "第24章 L69"
+    desc: "荷美邮轮公司的客轮，1936—1938 年由塞米完成室内设计。它是荷兰少数以「法国装饰风格」而非功能主义为基调的大型室内项目，与英国玛丽女王号、法国诺曼底号构成 1930 年代客轮室内的三个方向。"
+    trans: {name_original: "Nieuw Amsterdam", name_zh: "「新阿姆斯特丹」号", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"船东": "荷美邮轮（Holland-America Line）", "室内": "塞米 1936—1938", "风格": "法国装饰风格"}
+    tags: [ch24, work, netherlands, ocean_liner]
+    rel:
+      - ["persons/j-f-semey.md", "created_by", "他于1936年至1938年完成了荷美邮轮“新阿姆斯特丹”（Nieuw Amsterdam）号的室内设计", "第24章 L69"]
+    note: "与 ch23 的玛丽女王号对读：英国用殖民地木材，荷兰用法国装饰。"

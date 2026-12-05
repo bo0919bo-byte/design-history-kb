@@ -1,0 +1,349 @@
+  - slug: "francisco-largo-caballero"
+    type: "person"
+    title: "弗朗西斯科·拉戈·卡瓦列罗"
+    en: "Francisco Largo Caballero"
+    sub_type: "politician"
+    sec: "ch24.S18"
+    topic: "ch24-s18-republican-posters"
+    role: "supporting_person"
+    loc: "第24章 L661"
+    desc: "西班牙共和党政府首脑，领导位于马德里的政府。1936 年底政府短暂移至瓦伦西亚，最后定于巴塞罗那。他也是 1937 年巴黎世博会西班牙馆项目的推动者，旨在为共和党从国外获得经济与政治支持。"
+    trans: {name_original: "Francisco Largo Caballero", name_zh: "弗朗西斯科·拉戈·卡瓦列罗", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"身份": "共和党政府首脑", "迁都": "马德里→瓦伦西亚→巴塞罗那", "项目": "1937 巴黎西班牙馆"}
+    tags: [ch24, person, spain, politics]
+    rel:
+      - ["works/spanish-pavilion-1937.md", "associated_person", "这是共和党政府首脑拉戈·卡瓦列罗推动的项目", "第24章 L683"]
+      - ["events/spanish-civil-war.md", "associated_event", "位于马德里的共和党政府由弗朗西斯科·拉戈·卡瓦列罗（Francisco Largo Caballero）领导", "第24章 L661"]
+    note: "共和政府在战争中三迁其都，宣传机器却始终运转。"
+
+  - slug: "junta-delegada-de-defensa-de-madrid"
+    type: "institution"
+    title: "马德里防卫委员会"
+    en: "Junta Delegada de Defensa de Madrid"
+    sub_type: "public_agency"
+    sec: "ch24.S18"
+    topic: "ch24-s18-republican-posters"
+    role: "supporting_institution"
+    loc: "第24章 L663"
+    desc: "内战期间马德里的防卫机构，设有专门致力于宣传与新闻工作的部门。很少有官方组织像它一样把宣传制度化。"
+    trans: {name_original: "Junta Delegada de Defensa de Madrid", name_zh: "马德里防卫委员会", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "马德里", "性质": "防卫机构", "部门": "宣传与新闻"}
+    tags: [ch24, institution, spain, propaganda]
+    rel:
+      - ["institutions/commissariat-of-propaganda.md", "associated_institution", "很少有官方组织像马德里防卫委员会（Junta Delegada de Defensa de Madrid）一样有一个部门专门致力于宣传和新闻工作", "第24章 L663"]
+    note: "西班牙内战的宣传组织是后来各国宣传部的前身之一。"
+
+  - slug: "commissariat-of-propaganda"
+    type: "institution"
+    title: "宣传委员会"
+    en: "Commissariat of Propaganda"
+    sub_type: "public_agency"
+    sec: "ch24.S18"
+    topic: "ch24-s18-republican-posters"
+    role: "key_institution"
+    loc: "第24章 L663"
+    desc: "巴塞罗那的宣传机构，积极为海报提供素材；阿拉贡、瓦伦西亚与其他城市亦有同类机构。战争开始不久，共和国政府即成立宣传部来制作大量海报。"
+    trans: {name_original: "Commissariat of Propaganda", name_zh: "宣传委员会", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"地点": "巴塞罗那", "职能": "海报素材与制作", "同类": "阿拉贡、瓦伦西亚"}
+    tags: [ch24, institution, spain, propaganda]
+    rel:
+      - ["works/aixafem-el-feixisme-poster.md", "commissioned_by", "这是为加泰罗尼亚宣传委员会而制作的", "第24章 L673"]
+      - ["events/spanish-civil-war.md", "associated_event", "在巴塞罗那，宣传委员会（Commissariat of Propaganda）积极为海报提供素材", "第24章 L663"]
+    note: "共和党在物资上劣势，却在宣传组织上占优。"
+
+  - slug: "sindicat-de-dibuixants-professionals"
+    type: "institution"
+    title: "专业设计师联盟"
+    en: "Sindicat de Dibuixants Professionals"
+    sub_type: "association"
+    sec: "ch24.S18"
+    topic: "ch24-s18-republican-posters"
+    role: "key_institution"
+    loc: "第24章 L665"
+    desc: "1936 年由巴塞罗那一群激进艺术家与设计师创立，成员包括赫利奥斯·戈麦斯、马蒂·巴斯、卡尔斯·丰奇塞雷与洛伦佐·戈尼伊。它是内战中最早加入共和党事业的设计师组织，也是西班牙设计师第一次以工会形式集体行动。"
+    trans: {name_original: "Sindicat de Dibuixants Professionals", name_zh: "专业设计师联盟", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"成立": "1936", "地点": "巴塞罗那", "成员": "戈麦斯、巴斯、丰奇塞雷、戈尼伊", "性质": "设计师工会"}
+    tags: [ch24, institution, spain, association]
+    rel:
+      - ["persons/carles-fontsere.md", "member_of", "其中包括赫利奥斯·戈麦斯（Helios Gómez, 1905—1956）、马蒂·巴斯、卡尔斯·丰奇塞雷（Carles Fontseré, 1916—2007）和洛伦佐·戈尼伊", "第24章 L665"]
+      - ["persons/helios-gomez.md", "member_of", "最先加入共和党事业的人当中有巴塞罗那一群激进的艺术家和设计师", "第24章 L665"]
+    note: "设计师工会化，是西班牙内战对设计史最独特的制度贡献。"
+
+  - slug: "helios-gomez"
+    type: "person"
+    title: "赫利奥斯·戈麦斯"
+    en: "Helios Gómez"
+    sub_type: "graphic_designer"
+    sec: "ch24.S18"
+    topic: "ch24-s18-republican-posters"
+    role: "supporting_person"
+    loc: "第24章 L665"
+    desc: "巴塞罗那设计师与画家（1905—1956），专业设计师联盟的创始成员之一，属最早加入共和党事业的激进艺术家群体。"
+    trans: {name_original: "Helios Gómez", name_zh: "赫利奥斯·戈麦斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1905—1956", "身份": "设计师、画家", "组织": "专业设计师联盟"}
+    tags: [ch24, person, spain, graphic_design]
+    rel:
+      - ["institutions/sindicat-de-dibuixants-professionals.md", "creator_of", "其中包括赫利奥斯·戈麦斯（Helios Gómez, 1905—1956）", "第24章 L665"]
+    note: "吉普赛出身的无政府主义画家，是联盟里最激进的一位。"
+
+  - slug: "carles-fontsere"
+    type: "person"
+    title: "卡尔斯·丰奇塞雷"
+    en: "Carles Fontserè"
+    sub_type: "graphic_designer"
+    sec: "ch24.S18"
+    topic: "ch24-s18-republican-posters"
+    role: "supporting_person"
+    loc: "第24章 L665"
+    desc: "巴塞罗那海报设计师（1916—2007），1936 年参与创立专业设计师联盟，是内战海报最年轻的作者之一，战后流亡墨西哥。"
+    trans: {name_original: "Carles Fontserè", name_zh: "卡尔斯·丰奇塞雷", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"生卒": "1916—2007", "身份": "海报设计师", "组织": "专业设计师联盟", "流亡": "墨西哥"}
+    tags: [ch24, person, spain, poster]
+    rel:
+      - ["institutions/sindicat-de-dibuixants-professionals.md", "creator_of", "卡尔斯·丰奇塞雷（Carles Fontseré, 1916—2007）和洛伦佐·戈尼伊", "第24章 L665"]
+    note: "二十岁画海报、二十三岁流亡，是这一代西班牙设计师的普遍命运。"
+
+  - slug: "josep-bardasano"
+    type: "person"
+    title: "何塞普·巴达萨诺"
+    en: "Josep Bardasano"
+    sub_type: "graphic_designer"
+    sec: "ch24.S18"
+    topic: "ch24-s18-republican-posters"
+    role: "supporting_person"
+    loc: "第24章 L669"
+    desc: "西班牙内战海报设计师（1910—1979），属平版印刷海报的主要作者群，作品多为共和党的生产与军事动员主题。"
+    trans: {name_original: "Josep Bardasano", name_zh: "何塞普·巴达萨诺", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1910—1979", "身份": "海报设计师", "技法": "平版印刷"}
+    tags: [ch24, person, spain, poster]
+    rel:
+      - ["terms/lithographic-poster.md", "uses_procedure", "大多数海报都是采用平版印刷的", "第24章 L669"]
+    note: "平版印刷是内战海报的物质条件，也是其视觉特征（平涂色块）的来源。"
+
+  - slug: "josep-espert"
+    type: "person"
+    title: "何塞普·艾斯博特"
+    en: "Josep Espert"
+    sub_type: "graphic_designer"
+    sec: "ch24.S18"
+    topic: "ch24-s18-republican-posters"
+    role: "supporting_person"
+    loc: "第24章 L669"
+    desc: "西班牙内战海报设计师（1907—？），与巴达萨诺、布里奥内斯、巴利斯特同属平版印刷海报作者群。"
+    trans: {name_original: "Josep Espert", name_zh: "何塞普·艾斯博特", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1907—？", "身份": "海报设计师", "技法": "平版印刷"}
+    tags: [ch24, person, spain, poster]
+    rel:
+      - ["terms/lithographic-poster.md", "uses_procedure", "这些海报的设计者还包括埃瓦里斯特·莫拉（Evarist Mora）、何塞普·巴达萨诺（Josep Bardasano, 1910—1979）、何塞普·艾斯博特（Josep Espert 1907—?）", "第24章 L669"]
+    note: "生卒不全，是内战设计师群体的普遍状态。"
+
+  - slug: "jose-briones"
+    type: "person"
+    title: "何塞·布里奥内斯"
+    en: "José Briones"
+    sub_type: "graphic_designer"
+    sec: "ch24.S18"
+    topic: "ch24-s18-republican-posters"
+    role: "supporting_person"
+    loc: "第24章 L669"
+    desc: "西班牙内战海报设计师（1905—1975），属共和党平版印刷海报的主要作者。"
+    trans: {name_original: "José Briones", name_zh: "何塞·布里奥内斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1905—1975", "身份": "海报设计师"}
+    tags: [ch24, person, spain, poster]
+    rel:
+      - ["terms/lithographic-poster.md", "uses_procedure", "何塞·布里奥内斯（José Briones, 1905—1975）", "第24章 L669"]
+    note: "内战海报的作者群大多在 30 岁上下，是西班牙第一代职业设计师。"
+
+  - slug: "stenberg-brothers"
+    type: "person"
+    title: "斯坦伯格兄弟"
+    en: "Stenberg Brothers"
+    sub_type: "graphic_designer"
+    sec: "ch24.S18"
+    topic: "ch24-s18-republican-posters"
+    role: "context_person"
+    loc: "第24章 L669"
+    desc: "苏联电影海报设计师（弗拉基米尔与格奥尔基），以构成主义构图与摄影蒙太奇著称。巴利斯特特别推崇他们，说明苏联电影海报是西班牙内战海报的重要参照。"
+    trans: {name_original: "Stenberg Brothers", name_zh: "斯坦伯格兄弟", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"国别": "苏联", "领域": "电影海报", "手法": "构成主义+蒙太奇", "影响": "巴利斯特"}
+    tags: [ch24, person, spain, poster]
+    rel:
+      - ["persons/arturo-ballester.md", "influenced", "巴列斯特尔特别推崇设计苏联电影海报的斯坦伯格兄弟（Stenberg Brothers）", "第24章 L669"]
+    note: "苏联电影海报是 1930 年代欧洲商业海报最常被偷学的对象。"
+
+  - slug: "manuel-monleon"
+    type: "person"
+    title: "曼纽尔·蒙莱昂"
+    en: "Manuel Monleón"
+    sub_type: "graphic_designer"
+    sec: "ch24.S18"
+    topic: "ch24-s18-republican-posters"
+    role: "supporting_person"
+    loc: "第24章 L673"
+    desc: "瓦伦西亚海报设计师（1904—1976），与同乡雷诺一样以照片合成方式制作内战海报，是西班牙摄影蒙太奇海报的另一位代表。"
+    trans: {name_original: "Manuel Monleón", name_zh: "曼纽尔·蒙莱昂", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1976", "城市": "瓦伦西亚", "手法": "照片合成"}
+    tags: [ch24, person, spain, poster]
+    rel:
+      - ["persons/josep-renau.md", "associated_person", "曼纽尔·蒙莱昂（Manuel Monleón, 1904—1976）则与他的瓦伦西亚（Valencian）同胞何塞普·雷诺（Josep Renau）一样，以照片合成的方式来制作海报", "第24章 L673"]
+    note: "瓦伦西亚成了摄影蒙太奇海报的第二中心。"
+
+  - slug: "aixafem-el-feixisme-poster"
+    type: "work"
+    title: "粉碎法西斯主义"
+    en: "Aixafem el Feixisme"
+    sub_type: "poster"
+    sec: "ch24.S18"
+    topic: "ch24-s18-republican-posters"
+    role: "key_work"
+    loc: "第24章 L673"
+    desc: "以内战时期最有影响力的照片之一为主体的海报（图 24.31）：照片上一个农民脚踩在象征法西斯主义的有裂痕的纳粹十字标志上。为加泰罗尼亚宣传委员会制作。"
+    trans: {name_original: "Aixafem el Feixisme", name_zh: "粉碎法西斯主义", name_original_language: "Catalan", translation_status: "confirmed"}
+    fields: {"年代": "约 1936", "主体": "卡塔拉·匹克的照片", "客户": "加泰罗尼亚宣传委员会", "图版": "图 24.31"}
+    tags: [ch24, work, spain, poster]
+    rel:
+      - ["persons/pere-catala-pic.md", "created_by", "以普雷·卡塔拉·匹克（Pere Català Pic）的一张照片为主体的海报是内战时期最有影响力的海报之一", "第24章 L673"]
+      - ["institutions/commissariat-of-propaganda.md", "commissioned_by", "这是为加泰罗尼亚宣传委员会而制作的，题为《粉碎法西斯主义》（Aixafem el Feixisme）", "第24章 L673"]
+    note: "一张新闻照片直接变成海报，标志西班牙宣传图像从绘画转向摄影。"
+
+  - slug: "renau-agriculture-poster"
+    type: "work"
+    title: "农业宣传海报"
+    en: "Renau Agriculture Poster"
+    sub_type: "poster"
+    sec: "ch24.S18"
+    topic: "ch24-s18-renau"
+    role: "supporting_work"
+    loc: "第24章 L679"
+    desc: "雷诺为共产党设计的摄影蒙太奇海报之一（彩图 24）：敌人在田野上伸出一只大手试图阻止农民耕种，一把刺刀插进这只手。它把农业政策转成动作明确的图像。"
+    trans: {name_original: "Renau Agriculture Poster", name_zh: "农业宣传海报", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"作者": "雷诺", "手法": "摄影蒙太奇+喷枪", "符号": "巨手、刺刀、田野", "图版": "彩图 24"}
+    tags: [ch24, work, spain, poster]
+    rel:
+      - ["persons/josep-renau.md", "created_by", "他在海报中使用富有战斗性的符号进行农业宣传，海报中敌人的一只大手伸向田野，试图阻止农民耕种它", "第24章 L679"]
+    note: "雷诺把「敌人的手」做成可复用的视觉符号，是宣传海报的典型语法。"
+
+  - slug: "nueva-culture"
+    type: "publication"
+    title: "新文化"
+    en: "Nueva Cultura"
+    sub_type: "magazine"
+    sec: "ch24.S18"
+    topic: "ch24-s18-renau"
+    role: "supporting_work"
+    loc: "第24章 L679"
+    desc: "由雷诺编辑的左派杂志，在瓦伦西亚出版。他与《十月》《研究》一起为这些刊物设计摄影蒙太奇封面与排版。"
+    trans: {name_original: "Nueva Cultura", name_zh: "新文化", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "瓦伦西亚", "性质": "左派文化杂志", "编辑": "雷诺"}
+    tags: [ch24, publication, spain, periodical]
+    rel:
+      - ["persons/josep-renau.md", "contributor_to", "和由他编辑的《新文化》（Nueva Culture）设计了摄影蒙太奇封面和排版", "第24章 L679"]
+    note: "编辑、设计、撰稿由一人承担，是战争时期刊物的常态。"
+
+  - slug: "estudios"
+    type: "publication"
+    title: "研究"
+    en: "Estudios"
+    sub_type: "magazine"
+    sec: "ch24.S18"
+    topic: "ch24-s18-renau"
+    role: "supporting_work"
+    loc: "第24章 L679"
+    desc: "瓦伦西亚的左派杂志，雷诺为其设计摄影蒙太奇封面与排版，与《十月》《新文化》并列。"
+    trans: {name_original: "Estudios", name_zh: "研究", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "瓦伦西亚", "性质": "左派杂志", "设计": "雷诺"}
+    tags: [ch24, publication, spain, periodical]
+    rel:
+      - ["persons/josep-renau.md", "contributor_to", "为数个左派杂志如《十月》（Octubre）、《研究》（Estudios）", "第24章 L679"]
+    note: "同一设计师包办多家刊物，是西班牙左翼出版的实际状况。"
+
+  - slug: "prado"
+    type: "institution"
+    title: "普拉多博物馆"
+    en: "Museo del Prado"
+    sub_type: "museum"
+    sec: "ch24.S18"
+    topic: "ch24-s18-renau"
+    role: "supporting_institution"
+    loc: "第24章 L681"
+    desc: "马德里的国家美术馆。内战期间，任美术总干事的雷诺负责监督其珍贵绘画的撤离，以避免敌军空袭。这一行动是战争中对艺术遗产最大规模的保护之一。"
+    trans: {name_original: "Museo del Prado", name_zh: "普拉多博物馆", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"地点": "马德里", "类型": "国家美术馆", "事件": "内战藏画撤离"}
+    tags: [ch24, institution, spain, museum]
+    rel:
+      - ["persons/josep-renau.md", "associated_person", "他负责监督马德里普拉多(Prado)博物馆许多珍贵绘画的撤离工作", "第24章 L681"]
+    note: "设计师担任美术总干事并组织撤画，是西班牙内战独有的荒诞与壮举。"
+
+  - slug: "spanish-pavilion-1937"
+    type: "work"
+    title: "1937 年巴黎世博会西班牙馆"
+    en: "Spanish Pavilion, Paris 1937"
+    sub_type: "exhibition_pavilion"
+    sec: "ch24.S18"
+    topic: "ch24-s18-paris-1937"
+    role: "key_work"
+    loc: "第24章 L683"
+    desc: "由理性主义建筑师塞尔特与拉卡萨设计的共和国展馆，展出毕加索《格尔尼卡》、米罗的巨幅壁画，以及雷诺拍摄的《加泰罗尼亚农民的反抗》系列壁画式照片。目的是通过描绘社会与地区性日常生产活动，展现西班牙的现代感。"
+    trans: {name_original: "Pabellón de España, París 1937", name_zh: "1937 年巴黎世博会西班牙馆", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"设计": "塞尔特、拉卡萨", "时间": "1937", "展品": "《格尔尼卡》、米罗壁画、雷诺照片", "目的": "争取国际支持"}
+    tags: [ch24, work, spain, exhibition]
+    rel:
+      - ["persons/josep-lluis-sert.md", "created_by", "由理性主义建筑师约瑟夫·尤伊斯·塞尔特（Josep Lluis Sert）和路易斯·拉卡萨（Luis Lacasa, 1899—1966）设计的展馆", "第24章 L683"]
+      - ["works/guernica.md", "includes_unit", "除了有毕加索的《格尔尼卡》和琼·米罗（Joan Miro）的巨幅壁画外", "第24章 L683"]
+      - ["persons/josep-renau.md", "associated_work", "还有雷诺拍摄的名为《加泰罗尼亚农民的反抗》（Catalan Peasant in Revolt）的一系列壁画式照片", "第24章 L683"]
+      - ["events/paris-1937-exposition.md", "part_of", "毕加索在1937年巴黎世界博览会上为西班牙馆绘制壁画", "第24章 L683"]
+    note: "一座展馆同时容纳绘画、摄影与建筑，是 1930 年代「总体展陈」的最高成就。"
+
+  - slug: "luis-lacasa"
+    type: "person"
+    title: "路易斯·拉卡萨"
+    en: "Luis Lacasa"
+    sub_type: "architect"
+    sec: "ch24.S18"
+    topic: "ch24-s18-paris-1937"
+    role: "supporting_person"
+    loc: "第24章 L683"
+    desc: "西班牙建筑师（1899—1966），与塞尔特共同设计 1937 年巴黎世博会西班牙馆。他代表共和政府一侧的官方建筑力量。"
+    trans: {name_original: "Luis Lacasa", name_zh: "路易斯·拉卡萨", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1966", "身份": "建筑师", "作品": "巴黎西班牙馆 1937"}
+    tags: [ch24, person, spain, architecture]
+    rel:
+      - ["works/spanish-pavilion-1937.md", "creator_of", "约瑟夫·尤伊斯·塞尔特（Josep Lluis Sert）和路易斯·拉卡萨（Luis Lacasa, 1899—1966）设计的展馆", "第24章 L683"]
+    note: "与塞尔特的合作把理性主义与共和国的国家形象绑定。"
+
+  - slug: "guernica"
+    type: "work"
+    title: "格尔尼卡"
+    en: "Guernica"
+    sub_type: "painting"
+    sec: "ch24.S18"
+    topic: "ch24-s18-paris-1937"
+    role: "key_work"
+    loc: "第24章 L681"
+    desc: "毕加索 1937 年为巴黎世博会西班牙馆创作的大型壁画，描绘德国轰炸西班牙小镇格尔尼卡的场景。它由雷诺代表共和政府委托，是 20 世纪最著名的反战图像。"
+    trans: {name_original: "Guernica", name_zh: "格尔尼卡", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"作者": "毕加索", "年代": "1937", "委托": "雷诺（共和政府）", "场合": "巴黎世博会西班牙馆"}
+    tags: [ch24, work, spain, painting]
+    rel:
+      - ["persons/pablo-picasso.md", "created_by", "他还委托毕加索创作了大型壁画来描绘德国轰炸西班牙小镇格尔尼卡（Guernica）的场景", "第24章 L681"]
+      - ["persons/josep-renau.md", "commissioned_by", "他还委托毕加索创作了大型壁画", "第24章 L681"]
+      - ["works/spanish-pavilion-1937.md", "part_of", "毕加索在1937年巴黎世界博览会上为西班牙馆绘制壁画", "第24章 L683"]
+    note: "一幅画由一位官员委托、为一个展馆而作、为一个国家求援——设计史与艺术史在此重合。"
+
+  - slug: "catalan-peasant-in-revolt"
+    type: "work"
+    title: "加泰罗尼亚农民的反抗"
+    en: "Catalan Peasant in Revolt"
+    sub_type: "photograph"
+    sec: "ch24.S18"
+    topic: "ch24-s18-paris-1937"
+    role: "supporting_work"
+    loc: "第24章 L683"
+    desc: "雷诺为 1937 年巴黎西班牙馆拍摄的一系列壁画式照片，与毕加索、米罗的绘画并列展出。它把摄影放大到壁画尺度，用来展示西班牙生活的全景。"
+    trans: {name_original: "Catalan Peasant in Revolt", name_zh: "加泰罗尼亚农民的反抗", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"作者": "雷诺", "年代": "1937", "形式": "壁画式照片系列", "场合": "巴黎西班牙馆"}
+    tags: [ch24, work, spain, photography]
+    rel:
+      - ["persons/josep-renau.md", "created_by", "还有雷诺拍摄的名为《加泰罗尼亚农民的反抗》（Catalan Peasant in Revolt）的一系列壁画式照片", "第24章 L683"]
+      - ["works/spanish-pavilion-1937.md", "part_of", "还有雷诺拍摄的名为《加泰罗尼亚农民的反抗》（Catalan Peasant in Revolt）的一系列壁画式照片", "第24章 L683"]
+    note: "摄影与绘画在同一展馆里争夺墙面，是 1930 年代展陈的核心问题。"

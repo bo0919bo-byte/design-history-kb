@@ -1,0 +1,642 @@
+  - slug: "antwerp-maritime-colonial-exhibition-1930"
+    type: "event"
+    title: "国际海事和殖民地展"
+    en: "International Maritime and Colonial Exhibition"
+    sub_type: "exhibition"
+    sec: "ch24.S11"
+    topic: "ch24-s11-exhibitions"
+    role: "key_event"
+    loc: "第24章 L349"
+    desc: "1930 年在安特卫普举办，纪念比利时从荷兰统治下获得独立一百年。由比利时本国组织，吸引欧洲大多数国家参展，其中包括来自英国的一个巨大展馆。它与 1935 年布鲁塞尔世博会构成比利时 1930 年代「两场自办展」的前一场，主题是海事与殖民地，而非现代设计。"
+    trans: {name_original: "International Maritime and Colonial Exhibition", name_zh: "国际海事和殖民地展", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"时间": "1930", "地点": "安特卫普", "主题": "海事与殖民地", "缘起": "独立一百年", "参展": "欧洲大多数国家、英国大型展馆"}
+    tags: [ch24, event, belgium, exhibition]
+    rel:
+      - ["events/brussels-world-exposition-1935.md", "predecessor_of", "1935年，比利时主办了自1900年巴黎世界博览会以来的第一个世界博览会", "第24章 L349"]
+      - ["places/antwerp.md", "occurred_at", "这一展览举办于安特卫普，吸引了欧洲大多数国家参展", "第24章 L349"]
+    note: "殖民展是比利时国家自我表述的旧格式，与 1937 年馆的「价格分层」形成对照。"
+
+  - slug: "brussels-world-exposition-1935"
+    type: "event"
+    title: "布鲁塞尔世界博览会"
+    en: "Brussels World Exposition"
+    sub_type: "world_exposition"
+    sec: "ch24.S11"
+    topic: "ch24-s11-exhibitions"
+    role: "key_event"
+    loc: "第24章 L349"
+    desc: "1935 年比利时主办的世博会，是自 1900 年巴黎世博会以来的第一个世界博览会。由一个保守派委员会组织，出于政治原因将凡·德·威尔德排除在外，强调比利时的传统而非未来。装饰艺术馆的特色是时尚的奢华物品而非批量生产的产品。"
+    trans: {name_original: "Brussels World Exposition", name_zh: "布鲁塞尔世界博览会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"时间": "1935", "地点": "布鲁塞尔", "组织者": "保守派委员会", "排除": "凡·德·威尔德", "基调": "传统、奢华装饰艺术"}
+    tags: [ch24, event, belgium, exhibition]
+    rel:
+      - ["persons/henry-van-de-velde.md", "associated_person", "这次展览由一个保守派的委员会组织，出于政治原因将凡·德·威尔德排除在外", "第24章 L349"]
+      - ["works/old-brussels-1935.md", "exemplified_by", "比利时对这次展览的主要贡献是“古老的布鲁塞尔”，一个于1750年全面重建的布鲁塞尔", "第24章 L349"]
+    note: "1935 年是比利时设计史的分水岭：国家把「传统」当成展品。"
+
+  - slug: "old-brussels-1935"
+    type: "work"
+    title: "「古老的布鲁塞尔」"
+    en: "Old Brussels"
+    sub_type: "exhibition_building"
+    sec: "ch24.S11"
+    topic: "ch24-s11-exhibitions"
+    role: "supporting_work"
+    loc: "第24章 L349"
+    desc: "1935 年布鲁塞尔世博会上比利时的主要贡献：一个按 1750 年原貌全面重建的布鲁塞尔街区。它是「历史复原」作为国家展陈手段的极端案例——用整片城市布景代替现代设计的展示。"
+    trans: {name_original: "Old Brussels", name_zh: "「古老的布鲁塞尔」", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"时间": "1935", "类型": "历史街区复原", "参照年代": "1750", "场合": "布鲁塞尔世博会"}
+    tags: [ch24, work, belgium, exhibition]
+    rel:
+      - ["events/brussels-world-exposition-1935.md", "part_of", "比利时对这次展览的主要贡献是“古老的布鲁塞尔”，一个于1750年全面重建的布鲁塞尔", "第24章 L349"]
+    note: "与 1937 年巴黎比利时馆的「价格分层」互为反面：一个复原过去，一个陈列当代各阶层。"
+
+  - slug: "belgian-pavilion-1925"
+    type: "work"
+    title: "1925 年巴黎博览会比利时馆"
+    en: "Belgian Pavilion, Exposition des Arts Décoratifs 1925"
+    sub_type: "exhibition_pavilion"
+    sec: "ch24.S11"
+    topic: "ch24-s11-exhibitions"
+    role: "key_work"
+    loc: "第24章 L324"
+    disambiguation: "1925 年巴黎国际装饰艺术与现代工业博览会的比利时馆，霍塔主持；与 1937 年世博会比利时馆（works/belgian-pavilion-1937）不是同一座建筑。"
+    desc: "1925 年巴黎装饰艺术展览会中的比利时馆，由维克多·霍塔设计。霍塔此时已回归保守的新古典主义，这座馆即是证据。比利时人原计划邀请一群年轻建筑师设计一个保障性住房项目，但支持霍塔的有影响力群体反对。馆内传统与现代设计师的家具并列，德科恩兄弟公司是主要参展商，展品以传统历史风格为特色。"
+    trans: {name_original: "Pavillon belge, Exposition des Arts Décoratifs", name_zh: "1925 年巴黎博览会比利时馆", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"时间": "1925", "设计者": "维克多·霍塔", "风格": "新古典主义", "主要参展商": "德科恩兄弟公司", "原计划": "青年建筑师的保障性住房方案（被否决）"}
+    tags: [ch24, work, belgium, exhibition]
+    rel:
+      - ["persons/victor-horta.md", "created_by", "这从他设计的1925年巴黎装饰艺术展览会（Exposition des Arts Décoratifs in Paris）中的比利时馆可见一斑", "第24章 L324"]
+      - ["events/exposition-1925.md", "part_of", "这从他设计的1925年巴黎装饰艺术展览会（Exposition des Arts Décoratifs in Paris）中的比利时馆可见一斑", "第24章 L324"]
+      - ["institutions/de-coene-freres.md", "associated_institution", "其中一名主要的参展商是比利时当时首屈一指的家具制造商——德科恩兄弟（De Coene Frères）公司", "第24章 L324"]
+    note: "这座馆的保守主义折射出比利时对设计的整体态度，是全章论证的起点。"
+
+  - slug: "belgian-pavilion-1937"
+    type: "work"
+    title: "1937 年巴黎博览会比利时馆"
+    en: "Belgian Pavilion, Paris 1937"
+    sub_type: "exhibition_pavilion"
+    sec: "ch24.S11"
+    topic: "ch24-s11-exhibitions"
+    role: "key_work"
+    loc: "第24章 L351"
+    disambiguation: "1937 年巴黎世博会比利时馆，现代主义方案；与 1925 年装饰艺术展比利时馆（works/belgian-pavilion-1925）不是同一座建筑。"
+    desc: "1937 年巴黎世界展览会的比利时馆，由凡·德·威尔德任主要设计师，把德意志制造联盟的两条标准带进方案：强调大众品位，把艺术与科技更紧密地联系起来。展馆以弯曲与直线体量结合大面积玻璃墙，与 1925 年霍塔的新古典主义馆大相径庭。内部按社会阶级装饰不同房间，产品按不同价格层次挑选，部分委托本校师生设计。"
+    trans: {name_original: "Pavillon belge, Exposition internationale 1937", name_zh: "1937 年巴黎博览会比利时馆", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"时间": "1937", "设计者": "凡·德·威尔德", "标准来源": "德意志制造联盟", "结构": "曲面+直线体量、大面积玻璃墙", "陈列原则": "按阶级分房、按价格分层"}
+    tags: [ch24, work, belgium, exhibition]
+    rel:
+      - ["persons/henry-van-de-velde.md", "created_by", "凡·德·威尔德被任命为该项目的主要设计师，并将德国工业同盟的一些标准纳入该计划中", "第24章 L351"]
+      - ["events/paris-1937-exposition.md", "part_of", "当比利时开始为1937年巴黎世界展览会设计展馆时，情况发生了变化", "第24章 L351"]
+      - ["works/belgian-pavilion-1925.md", "successor_of", "这与1925年回归新古典主义理念设计的霍塔馆大相径庭", "第24章 L351"]
+      - ["works/artisan-bedroom-1937.md", "exemplified_by", "其中也有一些豪华的设计，如一间风格相对简洁的工匠卧室（图24.13）", "第24章 L353"]
+    note: "本章唯一把「大众品位」写进国家展馆的案例，但只有少部分产品真正投产。"
+
+  - slug: "artisan-bedroom-1937"
+    type: "work"
+    title: "工匠卧室"
+    en: "Artisan's Bedroom"
+    sub_type: "interior"
+    sec: "ch24.S11"
+    topic: "ch24-s11-exhibitions"
+    role: "supporting_work"
+    loc: "第24章 L347"
+    desc: "德科恩兄弟公司在 1937 年巴黎世博会比利时馆中陈列的工匠卧室（图 24.13）。风格相对简洁，属于馆内「豪华设计」的一档，代表该公司自 1925 年后转向现代艺术风格家具的产品线。"
+    trans: {name_original: "Artisan's Bedroom", name_zh: "工匠卧室", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"时间": "1937", "制造": "德科恩兄弟公司", "场合": "巴黎世博会比利时馆", "图版": "图 24.13"}
+    tags: [ch24, work, belgium, furniture]
+    rel:
+      - ["institutions/de-coene-freres.md", "created_by", "图24.13：德科恩兄弟公司，比利时馆，工匠卧室，巴黎世博会，1937年", "第24章 L347"]
+      - ["works/belgian-pavilion-1937.md", "part_of", "其中也有一些豪华的设计，如一间风格相对简洁的工匠卧室（图24.13）", "第24章 L353"]
+    note: "「工匠卧室」这个名字本身保留了工艺美术运动的语汇，产品却是现代风格。"
+
+  - slug: "sncb"
+    type: "institution"
+    title: "比利时国家铁路公司"
+    en: "Belgian National Railways"
+    sub_type: "company"
+    sec: "ch24.S11"
+    topic: "ch24-s11-exhibitions"
+    role: "supporting_institution"
+    loc: "第24章 L344"
+    desc: "比利时国营铁路机构。1930 年代凡·德·威尔德为其设计铁路车辆内饰，并与一位年轻工程师合作设计了一种用于邮递信件的包裹火车。这类委托是凡·德·威尔德回到比利时后重新进入工业与政府咨询体系的入口。"
+    trans: {name_original: "Belgian National Railways", name_zh: "比利时国家铁路公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"类型": "国营铁路", "委托": "车辆内饰、包裹火车", "设计师": "凡·德·威尔德 1930 年代"}
+    tags: [ch24, institution, belgium, transport]
+    rel:
+      - ["persons/henry-van-de-velde.md", "associated_person", "他为比利时国家铁路公司设计了铁路车辆内饰，并与一位年轻工程师合作设计了一种用于邮递信件的包裹火车", "第24章 L344"]
+    note: "铁路是比利时少有的、愿意请现代设计师的工业客户。"
+
+  - slug: "albert-i"
+    type: "person"
+    title: "阿尔伯特一世"
+    en: "King Albert I"
+    sub_type: "head_of_state"
+    sec: "ch24.S11"
+    topic: "ch24-s11-exhibitions"
+    role: "supporting_person"
+    loc: "第24章 L328"
+    desc: "比利时国王。他鼓励凡·德·威尔德回国，并为其建立新艺术学校开了许可，ISAD 因此在 1927 年得以在拉坎布尔修道院开办。在本章中他不作为设计行动者，只作为制度许可的来源。"
+    trans: {name_original: "Albert I", name_zh: "阿尔伯特一世", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"身份": "比利时国王", "作用": "许可设立 ISAD", "对象": "凡·德·威尔德"}
+    tags: [ch24, person, belgium, patronage]
+    rel:
+      - ["institutions/isad.md", "associated_institution", "在当时的科学艺术部长胡斯曼（Huysmans）的大力支持和国王阿尔伯特一世的许可下", "第24章 L330"]
+      - ["persons/henry-van-de-velde.md", "associated_person", "国王阿尔伯特一世（King Albert I）鼓励他回比利时", "第24章 L328"]
+    note: "王室许可是比利时设计教育唯一的「顶层推动」，与荷兰的市政与企业委托形成对比。"
+
+  - slug: "camille-huysmans"
+    type: "person"
+    title: "卡米勒·胡斯曼"
+    en: "Camille Huysmans"
+    sub_type: "politician"
+    sec: "ch24.S11"
+    topic: "ch24-s11-exhibitions"
+    role: "supporting_person"
+    loc: "第24章 L328"
+    desc: "比利时社会党政治家，时任科学艺术部长。他是凡·德·威尔德早年在社会学家圈子结识的旧识，为其提供了建立并管理新艺术学校的机会；在他的大力支持下，ISAD 于 1927 年开办。"
+    trans: {name_original: "Camille Huysmans", name_zh: "卡米勒·胡斯曼", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"身份": "科学艺术部长", "关系": "凡·德·威尔德旧识", "作用": "促成 ISAD 设立"}
+    tags: [ch24, person, belgium, politics]
+    rel:
+      - ["institutions/isad.md", "associated_institution", "在当时的科学艺术部长胡斯曼（Huysmans）的大力支持和国王阿尔伯特一世的许可下", "第24章 L330"]
+      - ["persons/henry-van-de-velde.md", "associated_person", "凡·德·威尔德早期在社会学家圈子结识的卡米勒·胡斯曼（Camille Huysmans）也给他提供了建立管理新的艺术学校的机会", "第24章 L328"]
+    note: "ISAD 是「部长+国王+归国设计师」三方合成的机构，不是工业或行会发起。"
+
+  - slug: "vander-elst"
+    type: "institution"
+    title: "范德·埃尔斯特烟草公司"
+    en: "Vander Elst"
+    sub_type: "manufacturer"
+    sec: "ch24.S11"
+    topic: "ch24-s11-marfurt"
+    role: "supporting_institution"
+    loc: "第24章 L371"
+    desc: "比利时生产 Belga 香烟的烟草公司。1923 年起与瑞士出生的海报设计师里奥·马福特合作，合作时间超过 50 年，期间公司大部分广告都由马福特负责，以「贝尔加女士」作为品牌商标。"
+    trans: {name_original: "Vander Elst", name_zh: "范德·埃尔斯特烟草公司", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"行业": "烟草", "品牌": "Belga", "合作设计师": "里奥·马福特 1923 起", "合作时长": "50 余年"}
+    tags: [ch24, institution, belgium, advertising]
+    rel:
+      - ["persons/leo-marfurt.md", "associated_person", "他与范德·埃尔斯特（Vander Elst）的合作始于1923年，这是一家生产Belga香烟的烟草公司，两者的合作时间超过50年", "第24章 L371"]
+      - ["works/belga.md", "associated_work", "这是一家生产Belga香烟的烟草公司", "第24章 L371"]
+    note: "一家公司养一位设计师半个世纪，是比利时商业设计最稳定的雇佣关系。"
+
+  - slug: "belga"
+    type: "work"
+    title: "贝尔加香烟"
+    en: "Belga"
+    sub_type: "product"
+    sec: "ch24.S11"
+    topic: "ch24-s11-marfurt"
+    role: "supporting_work"
+    loc: "第24章 L371"
+    desc: "范德·埃尔斯特公司生产的比利时香烟品牌。1920—1970 年代的广告几乎全部由里奥·马福特负责，海报融入德国「实物招贴」（sachplakat）手法：单一物品加大写字母。品牌形象由「贝尔加女士」这一商标人物承担。"
+    trans: {name_original: "Belga", name_zh: "贝尔加香烟", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"类别": "香烟品牌", "生产者": "范德·埃尔斯特", "广告设计师": "里奥·马福特", "风格": "sachplakat（单一物品+大写字母）"}
+    tags: [ch24, work, belgium, advertising]
+    rel:
+      - ["institutions/vander-elst.md", "associated_institution", "这是一家生产Belga香烟的烟草公司", "第24章 L371"]
+      - ["persons/leo-marfurt.md", "popularized_by", "在他们合作期间，公司大部分的广告都由马福特负责", "第24章 L371"]
+      - ["works/miss-belga.md", "associated_work", "以“贝尔加女士”（Miss Belga）作为该品牌的知名商标（图24.15）", "第24章 L371"]
+    note: "Belga 是比利时少数把「实物招贴」语言用到本土消费品上的品牌。"
+
+  - slug: "miss-belga"
+    type: "work"
+    title: "贝尔加女士"
+    en: "Miss Belga"
+    sub_type: "trademark"
+    sec: "ch24.S11"
+    topic: "ch24-s11-marfurt"
+    role: "supporting_work"
+    loc: "第24章 L371"
+    desc: "马福特为 Belga 香烟创造的商标人物，成为该品牌的知名标志（图 24.15）。它把广告中的女性形象固定成可重复使用的符号，是比利时商业设计里延续最久的品牌资产之一。"
+    trans: {name_original: "Miss Belga", name_zh: "贝尔加女士", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"类型": "商标人物", "品牌": "Belga", "设计者": "里奥·马福特", "图版": "图 24.15"}
+    tags: [ch24, work, belgium, advertising]
+    rel:
+      - ["persons/leo-marfurt.md", "created_by", "以“贝尔加女士”（Miss Belga）作为该品牌的知名商标（图24.15）", "第24章 L371"]
+      - ["works/belga.md", "associated_work", "以“贝尔加女士”（Miss Belga）作为该品牌的知名商标（图24.15）", "第24章 L371"]
+    note: "与荷兰的「白小姐」（Miss Blanche）同类：商标人物是 1920 年代广告的标准装置。"
+
+  - slug: "les-creations-publicitaires"
+    type: "institution"
+    title: "广告创作公司"
+    en: "Les Créations Publicitaires"
+    sub_type: "agency"
+    sec: "ch24.S11"
+    topic: "ch24-s11-marfurt"
+    role: "supporting_institution"
+    loc: "第24章 L371"
+    desc: "里奥·马福特 1927 年成立的自有广告公司。它的出现说明比利时最成功的商业海报设计师最终以「代理公司」而非「艺术家工作室」的形式组织生产，这与荷兰 PPD 式的机构内设计部门是两条路径。"
+    trans: {name_original: "Les Créations Publicitaires", name_zh: "广告创作公司", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1927", "创办人": "里奥·马福特", "业务": "商业广告与海报"}
+    tags: [ch24, institution, belgium, advertising]
+    rel:
+      - ["persons/leo-marfurt.md", "created_by", "并于1927年成立了他自己的广告公司，名为“广告创作”（Les Créations Publicitaires）", "第24章 L371"]
+    note: "设计师自办代理公司，是 1920—30 年代欧洲商业设计的普遍出路。"
+
+  - slug: "remington"
+    type: "institution"
+    title: "雷明顿公司"
+    en: "Remington"
+    sub_type: "manufacturer"
+    sec: "ch24.S11"
+    topic: "ch24-s11-marfurt"
+    role: "context_institution"
+    loc: "第24章 L371"
+    desc: "美国打字机与办公机械制造商。马福特为其设计科技类产品海报，这类委托说明比利时设计师的客户并不限于本国企业，也包括进口办公设备与汽车品牌。"
+    trans: {name_original: "Remington", name_zh: "雷明顿公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"行业": "打字机与办公机械", "国别": "美国", "广告": "里奥·马福特"}
+    tags: [ch24, institution, belgium, advertising]
+    rel:
+      - ["persons/leo-marfurt.md", "associated_person", "尤其在设计科技类产品海报方面，如雷明顿（Remington）打字机和从国外进口的克莱斯勒汽车（Chrysler Automobiles）", "第24章 L371"]
+    note: "只为说明马福特的客户结构，不展开企业史。"
+
+  - slug: "chrysler"
+    type: "institution"
+    title: "克莱斯勒汽车公司"
+    en: "Chrysler Automobiles"
+    sub_type: "manufacturer"
+    sec: "ch24.S11"
+    topic: "ch24-s11-marfurt"
+    role: "context_institution"
+    loc: "第24章 L371"
+    desc: "美国汽车制造商，其产品在比利时以进口车身份销售。马福特为其设计广告海报，与雷明顿并列，构成他「科技类产品海报」的客户群。"
+    trans: {name_original: "Chrysler Automobiles", name_zh: "克莱斯勒汽车公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"行业": "汽车", "国别": "美国", "广告": "里奥·马福特"}
+    tags: [ch24, institution, belgium, advertising]
+    rel:
+      - ["persons/leo-marfurt.md", "associated_person", "如雷明顿（Remington）打字机和从国外进口的克莱斯勒汽车（Chrysler Automobiles）", "第24章 L371"]
+    note: "与荷兰的福特、通用一样，美国车企是欧洲商业海报的大客户。"
+
+  - slug: "lner"
+    type: "institution"
+    title: "伦敦及东北铁路公司"
+    en: "London and North Eastern Railway"
+    sub_type: "company"
+    sec: "ch24.S11"
+    topic: "ch24-s11-marfurt"
+    role: "supporting_institution"
+    loc: "第24章 L371"
+    desc: "英国铁路公司，运营「飞翔的苏格兰人」号列车。马福特为该线路的标志性火车创作后立体主义海报，是他最有力量的设计之一。这条委托把比利时设计师接进英国铁路的宣传体系。"
+    trans: {name_original: "London and North Eastern Railway", name_zh: "伦敦及东北铁路公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"国别": "英国", "业务": "铁路运营", "代表列车": "飞翔的苏格兰人", "海报": "里奥·马福特"}
+    tags: [ch24, institution, belgium, transport]
+    rel:
+      - ["works/flying-scotsman.md", "operates", "他最有力量的设计是为英国LNER线路的标志性火车——“飞翔的苏格兰人”（Flying Scotsman）创作的后立体主义（post-Cubist）海报", "第24章 L371"]
+      - ["persons/leo-marfurt.md", "associated_person", "他最有力量的设计是为英国LNER线路的标志性火车", "第24章 L371"]
+    note: "与 ch23 的伦敦运输局并列：英国铁路系统是欧洲最成熟的交通海报客户。"
+
+  - slug: "flying-scotsman"
+    type: "work"
+    title: "飞翔的苏格兰人"
+    en: "Flying Scotsman"
+    sub_type: "vehicle"
+    sec: "ch24.S11"
+    topic: "ch24-s11-marfurt"
+    role: "supporting_work"
+    loc: "第24章 L371"
+    desc: "英国 LNER 线路的标志性蒸汽机车。马福特为其创作的后立体主义海报是他最有力量的设计：以几何切面表现速度，而不是写实描绘车体。"
+    trans: {name_original: "Flying Scotsman", name_zh: "飞翔的苏格兰人", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"类型": "蒸汽机车", "运营": "LNER", "海报": "里奥·马福特", "手法": "后立体主义"}
+    tags: [ch24, work, belgium, poster]
+    rel:
+      - ["institutions/london-and-north-eastern-railway.md", "operated_by", "为英国LNER线路的标志性火车——“飞翔的苏格兰人”（Flying Scotsman）创作的后立体主义（post-Cubist）海报", "第24章 L371"]
+      - ["persons/leo-marfurt.md", "associated_work", "他最有力量的设计是为英国LNER线路的标志性火车", "第24章 L371"]
+    note: "同一列车在 ch23 的英国交通海报里也出现过，此处只取其比利时设计师版本。"
+
+  - slug: "auguste-mambour"
+    type: "person"
+    title: "奥古斯特·曼波"
+    en: "August Mambour"
+    sub_type: "painter"
+    sec: "ch24.S11"
+    topic: "ch24-s11-marfurt"
+    role: "supporting_person"
+    loc: "第24章 L373"
+    desc: "比利时画家与海报设计师（1896—1968），曾作为室内设计师在国营法布里克公司（F.N.）工作，该公司生产枪械、汽车与摩托车。他以现代风格设计海报，是比利时少数把工业客户与先锋语汇结合的人。"
+    trans: {name_original: "August Mambour", name_zh: "奥古斯特·曼波", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1968", "身份": "画家、室内设计师、海报设计师", "雇主": "国营法布里克公司"}
+    tags: [ch24, person, belgium, graphic_design]
+    rel:
+      - ["institutions/fabrique-nationale.md", "member_of", "他是一位画家，曾作为一名室内设计师在比利时枪械、汽车、摩托车制造商——国营法布里克公司（Fabrique Nationale，又称 F.N.）工作过一段时间", "第24章 L373"]
+    note: "在军工厂里做室内设计，再出来做海报，是比利时设计师的典型混合职业。"
+
+  - slug: "fabrique-nationale"
+    type: "institution"
+    title: "国营法布里克公司"
+    en: "Fabrique Nationale"
+    sub_type: "manufacturer"
+    sec: "ch24.S11"
+    topic: "ch24-s11-marfurt"
+    role: "context_institution"
+    loc: "第24章 L373"
+    desc: "比利时国营军工企业，生产枪械、汽车与摩托车，又称 F.N.。它雇佣画家奥古斯特·曼波做室内设计，是比利时少数与先锋艺术家有正式雇佣关系的大企业。"
+    trans: {name_original: "Fabrique Nationale", name_zh: "国营法布里克公司", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"别名": "F.N.", "行业": "枪械、汽车、摩托车", "雇员": "奥古斯特·曼波（室内设计）"}
+    tags: [ch24, institution, belgium, manufacturing]
+    rel:
+      - ["persons/auguste-mambour.md", "associated_person", "国营法布里克公司（Fabrique Nationale，又称 F.N.）工作过一段时间", "第24章 L373"]
+    note: "兵器工业是比利时少数资本密集的行业，也是现代设计潜在的雇主。"
+
+  - slug: "jos-coene"
+    type: "person"
+    title: "乔斯·科恩"
+    en: "Jos Coene"
+    sub_type: "graphic_designer"
+    sec: "ch24.S11"
+    topic: "ch24-s11-marfurt"
+    role: "supporting_person"
+    loc: "第24章 L373"
+    desc: "比利时海报设计师（生卒不详）。他设计了一张泽布吕赫海滨度假地「微笑着的一家人」海报，人物以喷枪画出，让人想起奥地利设计师约瑟夫·宾德的英俊喷枪形象。他是比利时少数用现代喷枪技法做旅游广告的人。"
+    trans: {name_original: "Jos Coene", name_zh: "乔斯·科恩", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "身份": "海报设计师", "代表作": "泽布吕赫度假海报", "参照": "约瑟夫·宾德"}
+    tags: [ch24, person, belgium, graphic_design]
+    rel:
+      - ["works/zeebrugge-family-poster.md", "creator_of", "他曾设计了一张在海滨度假胜地泽布吕赫（Zeebrugge）微笑着的一家人的海报", "第24章 L373"]
+      - ["persons/jozef-binder.md", "influenced_by", "这幅海报让人们想起奥地利设计师约瑟夫·宾德（Joseph Binder）英俊的喷枪人物形象", "第24章 L373"]
+    note: "比利时旅游海报的现代性来自奥地利，而不是本国先锋运动。"
+
+  - slug: "zeebrugge-family-poster"
+    type: "work"
+    title: "泽布吕赫度假海报"
+    en: "Zeebrugge Poster"
+    sub_type: "poster"
+    sec: "ch24.S11"
+    topic: "ch24-s11-marfurt"
+    role: "supporting_work"
+    loc: "第24章 L373"
+    desc: "乔斯·科恩为海滨度假胜地泽布吕赫设计的海报，画面上是一家人微笑的形象，以喷枪绘制，风格接近奥地利设计师约瑟夫·宾德。它是比利时旅游广告里少见的「现代喷枪人物」样本。"
+    trans: {name_original: "Zeebrugge Poster", name_zh: "泽布吕赫度假海报", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"设计者": "乔斯·科恩", "地点": "泽布吕赫", "技法": "喷枪", "题材": "度假家庭"}
+    tags: [ch24, work, belgium, poster]
+    rel:
+      - ["persons/jos-coene.md", "created_by", "他曾设计了一张在海滨度假胜地泽布吕赫（Zeebrugge）微笑着的一家人的海报", "第24章 L373"]
+      - ["places/zeebrugge.md", "location_of", "他曾设计了一张在海滨度假胜地泽布吕赫（Zeebrugge）微笑着的一家人的海报", "第24章 L373"]
+    note: "旅游海报是比利时商业设计里最接近国际风格的一支。"
+
+  - slug: "zeebrugge"
+    type: "place"
+    title: "泽布吕赫"
+    en: "Zeebrugge"
+    sub_type: "port_city"
+    sec: "ch24.S11"
+    topic: "ch24-s11-marfurt"
+    role: "supporting_place"
+    loc: "第24章 L373"
+    desc: "比利时北海沿岸的海滨度假地与港口城市。1920—30 年代成为旅游海报的题材，乔斯·科恩在此取景设计家庭度假海报。"
+    trans: {name_original: "Zeebrugge", name_zh: "泽布吕赫", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"国别": "比利时", "类型": "海滨度假地、港口", "相关作品": "泽布吕赫度假海报"}
+    tags: [ch24, place, belgium]
+    rel:
+      - ["works/zeebrugge-family-poster.md", "location_of", "在海滨度假胜地泽布吕赫（Zeebrugge）微笑着的一家人的海报", "第24章 L373"]
+    note: "与荷兰的海滨与阿姆斯特丹学派度假建筑同属「休闲地理」。"
+
+  - slug: "jozef-binder"
+    type: "person"
+    title: "约瑟夫·宾德"
+    en: "Joseph Binder"
+    sub_type: "graphic_designer"
+    sec: "ch24.S11"
+    topic: "ch24-s11-marfurt"
+    role: "context_person"
+    loc: "第24章 L373"
+    desc: "奥地利海报设计师（1898—1972），以喷枪绘制的英俊人物形象著称。本章只在对比中出现：乔斯·科恩的泽布吕赫海报「让人们想起」他的喷枪人物，说明比利时商业海报的现代语汇部分来自维也纳。"
+    trans: {name_original: "Joseph Binder", name_zh: "约瑟夫·宾德", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1972", "国别": "奥地利", "技法": "喷枪", "影响": "乔斯·科恩等比利时海报设计师"}
+    tags: [ch24, person, belgium, graphic_design]
+    rel:
+      - ["persons/jos-coene.md", "influenced", "这幅海报让人们想起奥地利设计师约瑟夫·宾德（Joseph Binder）英俊的喷枪人物形象", "第24章 L373"]
+    note: "奥地利不在本章五国之内，只作为风格来源出现。"
+
+  - slug: "rene-magritte"
+    type: "person"
+    title: "勒内·马格利特"
+    en: "René Magritte"
+    sub_type: "painter"
+    sec: "ch24.S11"
+    topic: "ch24-s11-magritte"
+    role: "key_person"
+    loc: "第24章 L386"
+    desc: "比利时最杰出的超现实主义艺术家（1896—1967），也经常在广告业工作。约 1926 年创作第一幅超现实主义绘画时，他为一个时装目录绘制插图。1930 年从巴黎回到布鲁塞尔，同年哥哥成立广告公司「东戈」，运营至 1935 年。他的绘画处理图像与文字的模糊性，但他设计的海报与广告更直截了当。"
+    trans: {name_original: "René Magritte", name_zh: "勒内·马格利特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1967", "身份": "画家、广告插画师", "归国": "1930 年回布鲁塞尔", "代理": "Dongo 1930—1935"}
+    tags: [ch24, person, belgium, surrealism]
+    rel:
+      - ["terms/surrealism.md", "member_of", "比利时最杰出的超现实主义艺术家，也经常在广告业工作", "第24章 L386"]
+      - ["institutions/dongo.md", "associated_institution", "同年他的哥哥成立了一家广告公司，他们将其工作室命名为“东戈”（Dongo）", "第24章 L386"]
+      - ["works/treachery-of-images.md", "creator_of", "如《形象的叛逆》（The Treachery of Images），画面上描绘了一只烟斗", "第24章 L386"]
+      - ["works/rexist-face-poster.md", "associated_work", "然而，马格利特对于模糊图像的兴趣在反对雷克斯主义（Rexism）的一幅政治海报中可见一斑", "第24章 L386"]
+    note: "画家靠广告维生不是妥协，而是比利时缺少艺术市场时的常态。"
+
+  - slug: "dongo"
+    type: "institution"
+    title: "东戈工作室"
+    en: "Dongo"
+    sub_type: "agency"
+    sec: "ch24.S11"
+    topic: "ch24-s11-magritte"
+    role: "supporting_institution"
+    loc: "第24章 L386"
+    desc: "马格利特的哥哥 1930 年在布鲁塞尔成立的广告公司，工作室命名为「东戈」，运营至 1935 年。马格利特为其工作，这段经历是他把绘画中的图像游戏转化为商业图像的中介。"
+    trans: {name_original: "Dongo", name_zh: "东戈工作室", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1930", "停业": "1935", "创办人": "马格利特之兄", "成员": "勒内·马格利特"}
+    tags: [ch24, institution, belgium, advertising]
+    rel:
+      - ["persons/rene-magritte.md", "associated_person", "同年他的哥哥成立了一家广告公司，他们将其工作室命名为“东戈”（Dongo），该工作室一直运营至1935年", "第24章 L386"]
+    note: "家族作坊式广告公司，规模远小于马福特的 Les Créations Publicitaires。"
+
+  - slug: "rexism"
+    type: "term"
+    title: "雷克斯主义"
+    en: "Rexism"
+    sub_type: "movement"
+    sec: "ch24.S11"
+    topic: "ch24-s11-magritte"
+    role: "term_anchor"
+    loc: "第24章 L386"
+    desc: "比利时 1930 年代晚期的一场法西斯政治运动。本章只把它作为设计语境：它是比利时极少数被商业海报直接反对的政治力量，马格利特的《雷克斯主义的真实面孔》即针对它而作。"
+    trans: {name_original: "Rexism", name_zh: "雷克斯主义", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"时间": "1930 年代晚期", "国别": "比利时", "性质": "法西斯政治运动", "相关作品": "《雷克斯主义的真实面孔》"}
+    tags: [ch24, term, belgium, politics]
+    rel:
+      - ["works/rexist-face-poster.md", "associated_work", "雷克斯主义是比利时20世纪30年代晚期的一场法西斯政治运动", "第24章 L386"]
+    note: "不作为政治史条目展开，只记录它与一张海报的对立关系。"
+
+  - slug: "rexist-face-poster"
+    type: "work"
+    title: "雷克斯主义的真实面孔"
+    en: "The True Face of Rexism"
+    sub_type: "poster"
+    sec: "ch24.S11"
+    topic: "ch24-s11-magritte"
+    role: "key_work"
+    loc: "第24章 L383"
+    desc: "勒内·马格利特 1939 年的政治海报（图 24.16）。画面上一位男士在镜子里看到的不是自己，而是希特勒的形象。它把马格利特对图像与身份模糊性的兴趣转成一句直白的政治判断：雷克斯主义者的自我认同就是法西斯。"
+    trans: {name_original: "The True Face of Rexism", name_zh: "雷克斯主义的真实面孔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"时间": "1939", "作者": "勒内·马格利特", "类型": "政治海报", "图版": "图 24.16", "图像": "镜中映出希特勒"}
+    tags: [ch24, work, belgium, poster]
+    rel:
+      - ["persons/rene-magritte.md", "created_by", "图24.16：勒内·马格利特，《雷克斯主义的真实面孔》，海报，1939年", "第24章 L383"]
+      - ["terms/rexism.md", "commentator_on", "在这张海报上，一位男士在镜子里看到的不是自己而是希特勒的形象（图24.16）", "第24章 L386"]
+    note: "比利时极少数直接反法西斯的商业图像，也是本章唯一带明确政治立场的作品。"
+
+  - slug: "treachery-of-images"
+    type: "work"
+    title: "形象的叛逆"
+    en: "The Treachery of Images"
+    sub_type: "painting"
+    sec: "ch24.S11"
+    topic: "ch24-s11-magritte"
+    role: "supporting_work"
+    loc: "第24章 L386"
+    desc: "马格利特的绘画，画面上描绘了一只烟斗，下面却写着「这不是一只烟斗」。本章用它说明马格利特对视觉与文字语言模糊性的兴趣——这种兴趣在他的商业海报里被压平为可读的标语式图像。"
+    trans: {name_original: "The Treachery of Images", name_zh: "形象的叛逆", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "勒内·马格利特", "类型": "绘画", "图像": "烟斗与「这不是一只烟斗」", "主题": "图像与文字的背离"}
+    tags: [ch24, work, belgium, painting]
+    rel:
+      - ["persons/rene-magritte.md", "created_by", "如《形象的叛逆》（The Treachery of Images），画面上描绘了一只烟斗，其下面却写有一行字“这不是一只烟斗”", "第24章 L386"]
+    note: "与《雷克斯主义的真实面孔》构成一对：一个是谜，一个是判断。"
+
+  - slug: "surrealism"
+    type: "term"
+    title: "超现实主义"
+    en: "Surrealism"
+    sub_type: "movement"
+    sec: "ch24.S11"
+    topic: "ch24-s11-magritte"
+    role: "term_anchor"
+    loc: "第24章 L375"
+    desc: "1920 年代从达达发展出的文学与艺术运动，中心在巴黎，但在比利时等国有少部分活跃的艺术家与作家。本章只取其在比利时的分支：马格利特与广告业的关系，以及超现实主义图像如何进入商业海报。"
+    trans: {name_original: "Surrealism", name_zh: "超现实主义", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"兴起": "1920 年代", "中心": "巴黎", "比利时代表": "勒内·马格利特", "与设计关系": "广告插画、政治海报"}
+    tags: [ch24, term, belgium, surrealism]
+    rel:
+      - ["persons/rene-magritte.md", "associated_person", "超现实主义的中心在巴黎，但是其他一些国家也有少部分活跃的", "第24章 L375"]
+    note: "本章不建巴黎超现实主义群像，只保留比利时接口。"
+
+  - slug: "isad-press"
+    type: "institution"
+    title: "ISAD 印刷店"
+    en: "ISAD Press"
+    sub_type: "workshop"
+    sec: "ch24.S11"
+    topic: "ch24-s11-belgian-graphic"
+    role: "supporting_institution"
+    loc: "第24章 L357"
+    desc: "凡·德·威尔德担任 ISAD 校长后的第一个举措：在校内设立印刷店，并在那里设计了许多比利时作家的书籍。虽然数量不多，但材质、设计、排版与插图都是高品质设计的典范，延续了英国私人出版运动的路子。"
+    trans: {name_original: "Atelier d'imprimerie de l'ISAD", name_zh: "ISAD 印刷店", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"设立": "1927 年后", "创办人": "凡·德·威尔德", "业务": "书籍设计、排版、印刷", "参照": "英国私人出版运动"}
+    tags: [ch24, institution, belgium, printing]
+    rel:
+      - ["persons/henry-van-de-velde.md", "created_by", "他作为学校领导的第一个举措就是设立印刷店", "第24章 L357"]
+      - ["institutions/isad.md", "part_of", "他作为学校领导的第一个举措就是设立印刷店，并在那里设计了许多比利时作家的书籍", "第24章 L357"]
+      - ["works/futura.md", "associated_work", "ISAD印刷店中有一种被称作“Futura”的字体，凡·德·威尔德在其出现之后就掌握了", "第24章 L359"]
+    note: "印刷店是 ISAD 与包豪斯最直接的对应物：两者都把印刷当成教学核心。"
+
+  - slug: "independant"
+    type: "work"
+    title: "独立体"
+    en: "Indépendent"
+    sub_type: "typeface"
+    sec: "ch24.S11"
+    topic: "ch24-s11-belgian-graphic"
+    role: "supporting_work"
+    loc: "第24章 L359"
+    desc: "1930 年的一种展示性铅字，由比利时商业广告艺术家 G. 科莱特与 J. 杜富尔设计（二人生卒不详）。由浓黑线条组成，更适用于大字标题与题目，而非正文。凡·德·威尔德买了几个不同尺寸与重量的独立体，因为比利时没有与 Futura 相对应的本国字体。"
+    trans: {name_original: "Indépendent", name_zh: "独立体", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年代": "1930", "设计者": "G. 科莱特、J. 杜富尔", "特征": "浓黑线条", "用途": "标题与题目", "使用者": "凡·德·威尔德"}
+    tags: [ch24, work, belgium, typeface]
+    rel:
+      - ["persons/henry-van-de-velde.md", "associated_work", "虽然凡·德·威尔德买了几个不同尺寸、重量的独立体（Indépendent）", "第24章 L359"]
+      - ["works/futura.md", "associated_work", "比利时没有相对应的字体，虽然凡·德·威尔德买了几个不同尺寸、重量的独立体（Indépendent）", "第24章 L359"]
+    note: "「本国无对应字体」是理解比利时设计依附性的关键事实。"
+
+  - slug: "argenta"
+    type: "work"
+    title: "阿根廷灯泡"
+    en: "Argenta"
+    sub_type: "product"
+    sec: "ch24.S11"
+    topic: "ch24-s11-belgian-graphic"
+    role: "supporting_work"
+    loc: "第24章 L369"
+    desc: "荷兰飞利浦公司的灯泡产品。1924 年马塞尔·巴格涅特为其制作宣传材料，很可能是他在 Atelier Fulgura 任总监期间完成的，被视为比利时第一批现代商业海报之一。"
+    trans: {name_original: "Argenta", name_zh: "阿根廷灯泡", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"产品": "灯泡", "品牌": "飞利浦", "宣传设计": "马塞尔·巴格涅特 1924", "意义": "比利时第一批现代商业海报"}
+    tags: [ch24, work, belgium, advertising]
+    rel:
+      - ["persons/marcel-baugniet.md", "associated_work", "1924年他为荷兰飞利浦公司的阿根廷（Argenta）灯泡制作了宣传材料", "第24章 L369"]
+      - ["institutions/philips.md", "associated_institution", "1924年他为荷兰飞利浦公司的阿根廷（Argenta）灯泡制作了宣传材料", "第24章 L369"]
+    note: "荷兰的产品、比利时的设计师、跨国的广告——小国设计网络的实际形态。"
+
+  - slug: "the-overview"
+    type: "publication"
+    title: "综述"
+    en: "The Overview"
+    sub_type: "magazine"
+    sec: "ch24.S11"
+    topic: "ch24-s11-belgian-graphic"
+    role: "key_work"
+    loc: "第24章 L369"
+    desc: "佛兰德先锋期刊，1921—1925 年出版。约瑟夫·佩特斯与米歇尔·瑟福尔同为联合编辑，佩特斯为其设计了一些封面。它是比利时「7 艺术」之外的另一条先锋出版线，语种为佛兰德语。"
+    trans: {name_original: "The Overview", name_zh: "综述", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"出版": "1921—1925", "地区": "佛兰德", "编辑": "约瑟夫·佩特斯、米歇尔·瑟福尔", "封面": "佩特斯"}
+    tags: [ch24, publication, belgium, periodical]
+    rel:
+      - ["persons/jozef-peeters.md", "contributor_to", "他和米歇尔·瑟福尔（Michel Seuphor，又名“Fernant Berckelaers”）都是佛兰德先锋期刊《综述》（The Overview）的联合编辑", "第24章 L369"]
+      - ["persons/michel-seuphor.md", "contributor_to", "他和米歇尔·瑟福尔（Michel Seuphor，又名“Fernant Berckelaers”）都是佛兰德先锋期刊《综述》（The Overview）的联合编辑", "第24章 L369"]
+    note: "与法语区的《7 艺术》并立，说明比利时先锋出版按语族分裂。"
+
+  - slug: "michel-seuphor"
+    type: "person"
+    title: "米歇尔·瑟福尔"
+    en: "Michel Seuphor"
+    sub_type: "writer"
+    sec: "ch24.S11"
+    topic: "ch24-s11-belgian-graphic"
+    role: "supporting_person"
+    loc: "第24章 L369"
+    desc: "比利时艺术家与作家，本名 Fernant Berckelaers。他与约瑟夫·佩特斯同为佛兰德先锋期刊《综述》的联合编辑（1921—1925），后来成为抽象艺术的重要记述者。"
+    trans: {name_original: "Michel Seuphor", name_zh: "米歇尔·瑟福尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"本名": "Fernant Berckelaers", "身份": "艺术家、作家", "职务": "《综述》联合编辑 1921—1925"}
+    tags: [ch24, person, belgium, editor]
+    rel:
+      - ["publications/the-overview.md", "contributor_to", "他和米歇尔·瑟福尔（Michel Seuphor，又名“Fernant Berckelaers”）都是佛兰德先锋期刊《综述》（The Overview）的联合编辑", "第24章 L369"]
+      - ["persons/jozef-peeters.md", "associated_person", "他和米歇尔·瑟福尔（Michel Seuphor，又名“Fernant Berckelaers”）都是佛兰德先锋期刊《综述》（The Overview）的联合编辑", "第24章 L369"]
+    note: "以编辑身份进入设计史，而非以设计师身份。"
+
+  - slug: "pierre-bourgeois"
+    type: "person"
+    title: "皮埃尔·布尔热瓦"
+    en: "Pierre Bourgeois"
+    sub_type: "poet"
+    sec: "ch24.S11"
+    topic: "ch24-s11-belgian-graphic"
+    role: "supporting_person"
+    loc: "第24章 L336"
+    desc: "比利时诗人（1898—1976），建筑师维克多·布尔热瓦之弟，「7 艺术」成员。他的在场说明这场运动把诗人也算进「第七艺术」的统一计划里——成员包括画家、雕塑家、建筑师、规划师、设计师与作家。"
+    trans: {name_original: "Pierre Bourgeois", name_zh: "皮埃尔·布尔热瓦", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1976", "身份": "诗人", "关系": "维克多·布尔热瓦之弟", "团体": "7 艺术"}
+    tags: [ch24, person, belgium, seven_arts]
+    rel:
+      - ["terms/seven-arts.md", "member_of", "他的弟弟诗人皮埃尔·布尔热瓦（Pierre Bourgeois, 1898—1976）", "第24章 L336"]
+      - ["persons/victor-bourgeois.md", "associated_person", "他的弟弟诗人皮埃尔·布尔热瓦（Pierre Bourgeois, 1898—1976）", "第24章 L336"]
+    note: "「7 艺术」把文学纳入统一艺术，这在先锋运动中并不多见。"
+
+  - slug: "victor-de-cunsel"
+    type: "institution"
+    title: "维克多·德·康塞尔家具工厂"
+    en: "Victor de Cunsel"
+    sub_type: "furniture_manufacturer"
+    sec: "ch24.S11"
+    topic: "ch24-s11-belgian-graphic"
+    role: "supporting_institution"
+    loc: "第24章 L340"
+    desc: "布鲁塞尔的家具工厂，生产卡尔·梅斯设计的餐厅套房、椅子、床与木质展示柜。它说明「7 艺术」虽然主张批量生产，实际仍依赖小规模家具厂完成单件或成套制作。"
+    trans: {name_original: "Victor de Cunsel", name_zh: "维克多·德·康塞尔家具工厂", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"地点": "布鲁塞尔", "行业": "家具制造", "客户": "卡尔·梅斯"}
+    tags: [ch24, institution, belgium, furniture]
+    rel:
+      - ["persons/karl-maes.md", "associated_person", "他设计餐厅套房、椅子、床以及由布鲁塞尔维克多·德·康塞尔（Victor de Cunsel）家具工厂生产的木质展示柜", "第24章 L340"]
+    note: "「7 艺术」的批量生产主张与实际的小厂生产之间存在落差。"

@@ -1,0 +1,401 @@
+  - slug: "ferdinand-hodler"
+    type: "person"
+    title: "费迪南德·霍德勒"
+    en: "Ferdinand Hodler"
+    sub_type: "painter"
+    sec: "ch24.S13"
+    topic: "ch24-s13-poster-pioneers"
+    role: "key_person"
+    loc: "第24章 L429"
+    desc: "瑞士画家（1853—1918）。1904 年他在维也纳分离派展览馆大厅办画展，为此创作了一幅醒目的海报，引起本国第一批海报设计师的兴趣。他的艺术也启发了卡蒂诺克斯 1914 年那张绿马国家展海报。"
+    trans: {name_original: "Ferdinand Hodler", name_zh: "费迪南德·霍德勒", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1853—1918", "身份": "画家", "海报": "1904 维也纳分离派画展", "影响": "卡蒂诺克斯、艾米特等"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["persons/emile-cardinaux.md", "influenced", "他很可能受到了霍德勒（Hodler）艺术的启发", "第24章 L429"]
+    note: "瑞士海报的第一推动力来自绘画，而不是广告业。"
+
+  - slug: "cuno-amiet"
+    type: "person"
+    title: "库诺·艾米特"
+    en: "Cuno Amiet"
+    sub_type: "painter"
+    sec: "ch24.S13"
+    topic: "ch24-s13-poster-pioneers"
+    role: "supporting_person"
+    loc: "第24章 L427"
+    desc: "瑞士画家（1868—1961），受霍德勒海报影响的第一批本国海报设计师之一。他的海报以绘画为主、加文案，题材多为文化而非商业。"
+    trans: {name_original: "Cuno Amiet", name_zh: "库诺·艾米特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1868—1961", "身份": "画家、海报设计师", "题材": "文化海报"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["persons/ferdinand-hodler.md", "influenced_by", "这其中有库诺·艾米特（Cuno Amiet, 1868—1961）", "第24章 L427"]
+    note: "「画家海报」一代的共同特征：图像强、文字弱。"
+
+  - slug: "augusto-giacometti"
+    type: "person"
+    title: "奥古斯托·贾科梅蒂"
+    en: "Augusto Giacometti"
+    sub_type: "painter"
+    sec: "ch24.S13"
+    topic: "ch24-s13-poster-pioneers"
+    role: "supporting_person"
+    loc: "第24章 L427"
+    desc: "瑞士画家（1877—1947），格劳宾登贾科梅蒂家族成员，第一批受霍德勒影响的本国海报设计师之一。他的海报同属「加文案的绘画」，主题偏文化。"
+    trans: {name_original: "Augusto Giacometti", name_zh: "奥古斯托·贾科梅蒂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1877—1947", "身份": "画家、海报设计师", "家族": "贾科梅蒂"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["persons/ferdinand-hodler.md", "influenced_by", "奥古斯托·贾科梅蒂（Augusto Giacometti, 1877—1947）", "第24章 L427"]
+    note: "与雕塑家阿尔贝托·贾科梅蒂同族，本章只取其海报身份。"
+
+  - slug: "emile-cardinaux"
+    type: "person"
+    title: "埃米尔·卡蒂诺克斯"
+    en: "Émile Cardinaux"
+    sub_type: "painter"
+    sec: "ch24.S13"
+    topic: "ch24-s13-poster-pioneers"
+    role: "key_person"
+    loc: "第24章 L429"
+    desc: "瑞士画家与海报设计师（1877—1936），第一批受霍德勒影响的本国海报作者。他为 1914 年伯尔尼瑞士国家展览会设计的海报画了一位穿地域服饰的农民横跨在巨大的绿马上，因公众困惑而被一幅更保守的风景画海报取代。"
+    trans: {name_original: "Émile Cardinaux", name_zh: "埃米尔·卡蒂诺克斯", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1877—1936", "身份": "画家、海报设计师", "代表作": "1914 国家展绿马海报", "结局": "被风景画海报取代"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["works/cardinaux-expo-poster-1914.md", "creator_of", "卡蒂诺克斯为1914年伯尔尼举办的瑞士国家展览会设计的海报描绘了一位身着地域服饰的农民横跨在一匹巨大的绿色马背上", "第24章 L429"]
+      - ["events/swiss-national-exhibition-1914.md", "associated_event", "卡蒂诺克斯为1914年伯尔尼举办的瑞士国家展览会设计的海报", "第24章 L429"]
+    note: "被撤换的海报比被采用的那张更有名——瑞士现代性受阻的缩影。"
+
+  - slug: "cardinaux-expo-poster-1914"
+    type: "work"
+    title: "1914 年国家展绿马海报"
+    en: "Cardinaux Poster, Swiss National Exhibition 1914"
+    sub_type: "poster"
+    sec: "ch24.S13"
+    topic: "ch24-s13-poster-pioneers"
+    role: "key_work"
+    loc: "第24章 L429"
+    desc: "卡蒂诺克斯为 1914 年伯尔尼瑞士国家展览会设计的海报：一位身着地域服饰的农民横跨在巨大的绿马上，手举装饰国家象征的横幅，似乎在表达瑞士传统与价值观的力量。绿马引起公众困惑，最终被一幅不会引起争议的风景画海报取代。"
+    trans: {name_original: "Cardinaux Poster 1914", name_zh: "1914 年国家展绿马海报", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"作者": "卡蒂诺克斯", "年代": "1914", "图像": "农民、绿马、国家象征横幅", "结局": "被撤换"}
+    tags: [ch24, work, switzerland, poster]
+    rel:
+      - ["persons/emile-cardinaux.md", "created_by", "卡蒂诺克斯为1914年伯尔尼举办的瑞士国家展览会设计的海报描绘了一位身着地域服饰的农民横跨在一匹巨大的绿色马背上", "第24章 L429"]
+      - ["events/swiss-national-exhibition-1914.md", "part_of", "卡蒂诺克斯为1914年伯尔尼举办的瑞士国家展览会设计的海报", "第24章 L429"]
+      - ["persons/ferdinand-hodler.md", "derived_from", "他很可能受到了霍德勒（Hodler）艺术的启发", "第24章 L429"]
+    note: "瑞士国家展的第一张「现代」海报被公众否决，说明先锋与民族叙事的冲突。"
+
+  - slug: "burkhard-mangold"
+    type: "person"
+    title: "伯克哈特·曼戈尔德"
+    en: "Burkhard Mangold"
+    sub_type: "graphic_designer"
+    sec: "ch24.S13"
+    topic: "ch24-s13-poster-pioneers"
+    role: "supporting_person"
+    loc: "第24章 L431"
+    desc: "瑞士第一批现代海报艺术家之一（1873—1950）。他的作品以叙事场景为特色，但叙事与商业目的紧密相连，类似 19 世纪末美国海报设计师爱德华·潘菲尔德。他也是施特克林的老师。"
+    trans: {name_original: "Burkhard Mangold", name_zh: "伯克哈特·曼戈尔德", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1873—1950", "身份": "海报设计师", "特点": "叙事+商业", "学生": "施特克林"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["persons/niklaus-stoecklin.md", "influenced", "之后成为巴塞尔伯克哈特·曼戈尔德的一名学生", "第24章 L439"]
+      - ["persons/edward-penfield.md", "associated_person", "这与19世纪末的美国海报设计师爱德华·潘菲尔德（Edward Penfield）相似", "第24章 L431"]
+    note: "叙事海报在瑞士没有断代，而是被商业吸收。"
+
+  - slug: "edward-penfield"
+    type: "person"
+    title: "爱德华·潘菲尔德"
+    en: "Edward Penfield"
+    sub_type: "illustrator"
+    sec: "ch24.S13"
+    topic: "ch24-s13-poster-pioneers"
+    role: "context_person"
+    loc: "第24章 L431"
+    desc: "19 世纪末美国海报设计师，以简洁的叙事场景与平涂色块著称。本章只把他作为比较对象：曼戈尔德的叙事海报与商业目的结合的方式「与他相似」。"
+    trans: {name_original: "Edward Penfield", name_zh: "爱德华·潘菲尔德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"国别": "美国", "年代": "19 世纪末", "身份": "海报设计师", "特点": "叙事场景+平涂"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["persons/burkhard-mangold.md", "influenced", "这与19世纪末的美国海报设计师爱德华·潘菲尔德（Edward Penfield）相似", "第24章 L431"]
+    note: "美国杂志海报是欧洲商业海报的早期范本之一。"
+
+  - slug: "otto-baumberger"
+    type: "person"
+    title: "奥托·鲍姆贝格尔"
+    en: "Otto Baumberger"
+    sub_type: "graphic_designer"
+    sec: "ch24.S13"
+    topic: "ch24-s13-baumberger"
+    role: "key_person"
+    loc: "第24章 L433"
+    desc: "瑞士现代海报的奠基者之一（1889—1961），关注巴黎、柏林与慕尼黑的艺术与广告新趋势。1919 年为帽商鲍曼设计的礼帽海报是他的突破：构图简洁、单一物件加文字，显示出对卡蒂诺克斯等本土绘画传统的背离。1923 年的 PKZ 大衣海报获国际认可。"
+    trans: {name_original: "Otto Baumberger", name_zh: "奥托·鲍姆贝格尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1961", "身份": "海报设计师", "突破": "1919 鲍曼礼帽", "国际认可": "1923 PKZ 大衣"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["works/baumberger-baumann-poster-1919.md", "creator_of", "奥托·鲍姆贝格尔的一大突破是其1919年为帽商鲍曼（Baumann）设计的海报", "第24章 L433"]
+      - ["works/baumberger-pkz-poster-1923.md", "creator_of", "鲍姆贝格尔极具意义的1923年的海报描绘了外套的一部分", "第24章 L447"]
+      - ["institutions/burger-kehl.md", "associated_institution", "鲍姆贝格尔和施特克林都是这家公司的优秀海报设计师", "第24章 L447"]
+    note: "鲍姆贝格尔一个人身上完成了从「画家海报」到「实物招贴」的过渡。"
+
+  - slug: "baumberger-baumann-poster-1919"
+    type: "work"
+    title: "鲍曼帽店海报"
+    en: "Baumann Hat Poster"
+    sub_type: "poster"
+    sec: "ch24.S13"
+    topic: "ch24-s13-baumberger"
+    role: "supporting_work"
+    loc: "第24章 L433"
+    desc: "鲍姆贝格尔 1919 年为苏黎世帽商鲍曼设计的海报：一顶黑色高顶礼帽置于简单背景中，下方配以文字。构图简洁，是瑞士早期「实物招贴」的代表，也标志着他与本土绘画传统的分离。"
+    trans: {name_original: "Baumann Hat Poster", name_zh: "鲍曼帽店海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "鲍姆贝格尔", "年代": "1919", "客户": "帽商鲍曼", "图像": "黑色高顶礼帽"}
+    tags: [ch24, work, switzerland, poster]
+    rel:
+      - ["persons/otto-baumberger.md", "created_by", "奥托·鲍姆贝格尔的一大突破是其1919年为帽商鲍曼（Baumann）设计的海报", "第24章 L433"]
+    note: "一顶帽子、一片空白、一行字——瑞士海报的语法从此确立。"
+
+  - slug: "niklaus-stoecklin"
+    type: "person"
+    title: "尼克劳斯·施特克林"
+    en: "Niklaus Stoecklin"
+    sub_type: "graphic_designer"
+    sec: "ch24.S13"
+    topic: "ch24-s13-baumberger"
+    role: "key_person"
+    loc: "第24章 L439"
+    desc: "瑞士海报设计师（1896—1982），曾在慕尼黑学习应用艺术，后成为曼戈尔德的学生。1927 年的加巴止咳药海报是德国「实物招贴」在瑞士最好的作品之一。技法多样，也能做传统海报，有时画面带超现实主义意蕴；他还为 PKZ 画过背对观众的男子。"
+    trans: {name_original: "Niklaus Stoecklin", name_zh: "尼克劳斯·施特克林", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1982", "身份": "海报设计师", "师承": "曼戈尔德", "代表作": "加巴止咳药 1927", "其他": "PKZ 背对观众的男子"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["works/stoecklin-gaba-poster-1927.md", "creator_of", "他于1927年设计的加巴（Gaba）止咳药海报是德国“sachplakat”海报风格在瑞士最好的作品之一", "第24章 L439"]
+      - ["persons/burkhard-mangold.md", "influenced_by", "之后成为巴塞尔伯克哈特·曼戈尔德的一名学生", "第24章 L439"]
+      - ["institutions/burger-kehl.md", "associated_institution", "公司其他三幅与众不同的海报是尼克劳斯·施特克林创作的海报", "第24章 L451"]
+    note: "施特克林的「一粒药片」是瑞士最常被引用的招贴图像。"
+
+  - slug: "stoecklin-gaba-poster-1927"
+    type: "work"
+    title: "加巴止咳药海报"
+    en: "Gaba Cough Drops Poster"
+    sub_type: "poster"
+    sec: "ch24.S13"
+    topic: "ch24-s13-baumberger"
+    role: "key_work"
+    loc: "第24章 L439"
+    desc: "施特克林 1927 年为加巴止咳药设计的海报（图 24.19）：一粒黑色菱形药片正掉入一个蓝色剪影人的嘴巴里。它是德国「实物招贴」（sachplakat）在瑞士最好的作品之一，也是把产品动作直接变成画面结构的范例。"
+    trans: {name_original: "Gaba Poster", name_zh: "加巴止咳药海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "施特克林", "年代": "1927", "图像": "黑色药片落入蓝色剪影人", "图版": "图 24.19", "风格": "sachplakat"}
+    tags: [ch24, work, switzerland, poster]
+    rel:
+      - ["persons/niklaus-stoecklin.md", "created_by", "他于1927年设计的加巴（Gaba）止咳药海报是德国“sachplakat”海报风格在瑞士最好的作品之一", "第24章 L439"]
+    note: "与英国、德国的实物招贴并列：瑞士版更冷、更几何。"
+
+  - slug: "otto-morach"
+    type: "person"
+    title: "奥托·莫拉克"
+    en: "Otto Morach"
+    sub_type: "painter"
+    sec: "ch24.S13"
+    topic: "ch24-s13-baumberger"
+    role: "supporting_person"
+    loc: "第24章 L433"
+    desc: "瑞士画家与海报设计师（1887—1973），与鲍姆贝格尔、施特克林并列，关注巴黎、柏林、慕尼黑的广告新趋势。他的作品介于表现主义绘画与现代海报之间。"
+    trans: {name_original: "Otto Morach", name_zh: "奥托·莫拉克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1973", "身份": "画家、海报设计师", "取向": "表现主义与现代广告之间"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["persons/otto-baumberger.md", "associated_person", "奥托·莫拉克（Otto Morach, 1887—1973），他们更关注起源于巴黎、柏林和慕尼黑的艺术及广告方面的新趋势", "第24章 L433"]
+    note: "「三人家」中他最少被讨论，但代表了表现主义一翼。"
+
+  - slug: "wolfensberger"
+    type: "institution"
+    title: "沃尔芬博格印刷厂"
+    en: "J. E. Wolfensberger"
+    sub_type: "printer"
+    sec: "ch24.S13"
+    topic: "ch24-s13-baumberger"
+    role: "supporting_institution"
+    loc: "第24章 L433"
+    desc: "苏黎世的平版印刷厂，业主 J. E. 沃尔芬博格在 1920—30 年代发布了许多新颖的瑞士广告海报。它说明瑞士现代海报的物质基础是 litho 印刷厂，而不只是设计师。"
+    trans: {name_original: "J. E. Wolfensberger", name_zh: "沃尔芬博格印刷厂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "苏黎世", "工艺": "平版印刷", "活跃": "1920—30 年代"}
+    tags: [ch24, institution, switzerland, printing]
+    rel:
+      - ["persons/otto-baumberger.md", "associated_person", "苏黎世的平版印刷商J.E.沃尔芬博格（J.E.Wolfensberger）在20世纪二三十年代期间发布了许多新颖的瑞士广告海报", "第24章 L433"]
+    note: "与荷兰的 Senefelder、德国的印刷厂一样，海报史要写印刷厂。"
+
+  - slug: "hugo-laubi"
+    type: "person"
+    title: "雨果·劳比"
+    en: "Hugo Laubi"
+    sub_type: "graphic_designer"
+    sec: "ch24.S13"
+    topic: "ch24-s13-baumberger"
+    role: "supporting_person"
+    loc: "第24章 L439"
+    desc: "瑞士海报设计师（1888—1959），不太出名但采纳了鲍姆贝格尔与施特克林开创的现代风格。他的存在说明瑞士现代海报在 1920 年代已形成可模仿的范式。"
+    trans: {name_original: "Hugo Laubi", name_zh: "雨果·劳比", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1959", "身份": "海报设计师", "取向": "鲍姆贝格尔—施特克林范式"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["persons/otto-baumberger.md", "influenced_by", "一些不太出名的设计师如雨果·劳比（Hugo Laubi, 1888—1959）", "第24章 L439"]
+    note: "「不太出名」的一代才是范式真正扩散的证据。"
+
+  - slug: "carl-boeckli"
+    type: "person"
+    title: "卡尔·伯克利"
+    en: "Carl Böckli"
+    sub_type: "illustrator"
+    sec: "ch24.S13"
+    topic: "ch24-s13-baumberger"
+    role: "supporting_person"
+    loc: "第24章 L439"
+    desc: "瑞士插画家与海报设计师（1889—1970），以漫画与讽刺画知名，同时也采纳了鲍姆贝格尔、施特克林的现代海报风格。"
+    trans: {name_original: "Carl Böckli", name_zh: "卡尔·伯克利", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1970", "身份": "插画家、海报设计师"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["persons/niklaus-stoecklin.md", "influenced_by", "卡尔·伯克利（Carl Böckli, 1889—1970）", "第24章 L439"]
+    note: "报纸漫画与商业海报在瑞士由同一批人承担。"
+
+  - slug: "charles-kuhn"
+    type: "person"
+    title: "查尔斯·库恩"
+    en: "Charles Kuhn"
+    sub_type: "graphic_designer"
+    sec: "ch24.S13"
+    topic: "ch24-s13-baumberger"
+    role: "supporting_person"
+    loc: "第24章 L38"
+    desc: "瑞士海报设计师（1903—1999），属采纳鲍姆贝格尔与施特克林现代风格的较年轻一代。原文此处跨页断行，姓名被切成两行（L439「Charles」/L445「Kuhn」）。"
+    trans: {name_original: "Charles Kuhn", name_zh: "查尔斯·库恩", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1999", "身份": "海报设计师", "文本状态": "跨页断行"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["persons/otto-baumberger.md", "influenced_by", "Kuhn, 1903—1999）亦采纳了鲍姆贝格尔和施特克林所开创的现代风格", "第24章 L445"]
+    note: "卡在 L439/L445 之间的断行，是本卷 OCR 的典型图版断口。"
+
+  - slug: "burger-kehl"
+    type: "institution"
+    title: "汉堡-凯尔公司"
+    en: "Burger-Kehl & Co."
+    sub_type: "company"
+    sec: "ch24.S13"
+    topic: "ch24-s13-pkz"
+    role: "key_institution"
+    loc: "第24章 L447"
+    desc: "瑞士男士服装连锁店，以「PKZ」商标推广时尚男装。1908 年先委托慕尼黑霍尔维恩以新德国式平面广告推销，不久改请瑞士艺术家；1920—30 年代持续聘请鲍姆贝格尔、施特克林等顶级海报设计师，是瑞士海报史上最稳定的客户。"
+    trans: {name_original: "Burger-Kehl & Co.", name_zh: "汉堡-凯尔公司", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"行业": "男装连锁", "商标": "PKZ", "早期": "霍尔维恩 1908", "设计师": "鲍姆贝格尔、施特克林、狄格曼、波克哈瑟"}
+    tags: [ch24, institution, switzerland, fashion]
+    rel:
+      - ["works/pkz.md", "associated_work", "以“PKZ”的商标推广自己的时尚男装", "第24章 L447"]
+      - ["persons/ludwig-hohlwein.md", "associated_person", "早在1908年，“汉堡-凯尔”就委托慕尼黑的路德维希·霍尔维恩（Ludwig Hohlwein）公司创作海报", "第24章 L447"]
+    note: "一家连锁店用三十年养出一套瑞士海报语言。"
+
+  - slug: "pkz"
+    type: "work"
+    title: "PKZ 商标"
+    en: "PKZ"
+    sub_type: "trademark"
+    sec: "ch24.S13"
+    topic: "ch24-s13-pkz"
+    role: "key_work"
+    loc: "第24章 L447"
+    desc: "汉堡-凯尔公司的男装商标。与其他制造商不同，PKZ 的广告给设计师很大想象空间：依托对服装质量的自信，用各种新颖图片展现形象——大衣的一角、一个盒子、一枚纽扣、背对观众的男子。"
+    trans: {name_original: "PKZ", name_zh: "PKZ 商标", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"类型": "服装商标", "所有者": "Burger-Kehl", "广告策略": "多样图像、宽松授权"}
+    tags: [ch24, work, switzerland, trademark]
+    rel:
+      - ["institutions/burger-kehl.md", "created_by", "以“PKZ”的商标推广自己的时尚男装", "第24章 L447"]
+      - ["works/baumberger-pkz-poster-1923.md", "associated_work", "而外套上缝制有明显的“PKZ”商标标签（图24.20）", "第24章 L447"]
+    note: "「商标即广告主角」在瑞士由 PKZ 完成，比德国 sachplakat 更彻底。"
+
+  - slug: "baumberger-pkz-poster-1923"
+    type: "work"
+    title: "PKZ 大衣海报"
+    en: "PKZ Overcoat Poster"
+    sub_type: "poster"
+    sec: "ch24.S13"
+    topic: "ch24-s13-pkz"
+    role: "key_work"
+    loc: "第24章 L447"
+    desc: "鲍姆贝格尔 1923 年的 PKZ 海报（图 24.20）：只画外套的一部分，衣上缝着明显的「PKZ」商标标签。它获得国际认可，作为唯一瑞士案例刊登在奇肖尔德 1925 年《印刷月刊》「基本排版」特刊上。"
+    trans: {name_original: "PKZ Overcoat Poster", name_zh: "PKZ 大衣海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "鲍姆贝格尔", "年代": "1923", "图像": "大衣局部+PKZ 标签", "图版": "图 24.20", "国际曝光": "TM 1925 特刊唯一瑞士案例"}
+    tags: [ch24, work, switzerland, poster]
+    rel:
+      - ["persons/otto-baumberger.md", "created_by", "鲍姆贝格尔极具意义的1923年的海报描绘了外套的一部分，而外套上缝制有明显的“PKZ”商标标签（图24.20）", "第24章 L447"]
+      - ["publications/typographische-monatsblatter.md", "published_by", "作为唯一一个瑞士案例刊登在了德国扬·奇肖尔德", "第24章 L447"]
+    note: "瑞士海报进入德国「新版面」话语的唯一入口，就是这件大衣。"
+
+  - slug: "johann-arnhold"
+    type: "person"
+    title: "约翰·阿尔纳"
+    en: "Johann Arnhold"
+    sub_type: "illustrator"
+    sec: "ch24.S13"
+    topic: "ch24-s13-pkz"
+    role: "supporting_person"
+    loc: "第24章 L451"
+    desc: "奥地利出生的设计师（1891—？），原文称其为「澳大利亚设计师」（疑为 Austrian 误译）。他与布莱瑟尔一起为 PKZ 描绘干净利落、优雅地身着品牌服饰的男子。"
+    trans: {name_original: "Johann Arnhold", name_zh: "约翰·阿尔纳", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1891—？", "原文国别": "「澳大利亚」（疑 Austrian）", "客户": "PKZ"}
+    tags: [ch24, person, switzerland, fashion]
+    rel:
+      - ["institutions/burger-kehl.md", "associated_person", "而澳大利亚设计师约翰·阿尔纳（Johann Arnhold, 1891—？）和赫尔曼·布莱瑟尔（Hermann Blaser，生卒不详）描绘干净利落的男子优雅地身着“PKZ”服饰", "第24章 L451"]
+    note: "国别误译已登记进 parsing_notes，不据以改写史实。"
+
+  - slug: "hermann-blaser"
+    type: "person"
+    title: "赫尔曼·布莱瑟尔"
+    en: "Hermann Blaser"
+    sub_type: "illustrator"
+    sec: "ch24.S13"
+    topic: "ch24-s13-pkz"
+    role: "supporting_person"
+    loc: "第24章 L451"
+    desc: "瑞士插画家（生卒不详），与阿尔纳一起为 PKZ 绘制身着品牌服饰的优雅男子，属于 PKZ 广告中「人物插画」一路。"
+    trans: {name_original: "Hermann Blaser", name_zh: "赫尔曼·布莱瑟尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "身份": "插画家", "客户": "PKZ"}
+    tags: [ch24, person, switzerland, fashion]
+    rel:
+      - ["institutions/burger-kehl.md", "associated_person", "赫尔曼·布莱瑟尔（Hermann Blaser，生卒不详）描绘干净利落的男子优雅地身着“PKZ”服饰", "第24章 L451"]
+    note: "PKZ 同时使用抽象物件与写实人物两条路线。"
+
+  - slug: "alex-diggelman"
+    type: "person"
+    title: "亚历克斯·狄格曼"
+    en: "Alex Diggelmann"
+    sub_type: "graphic_designer"
+    sec: "ch24.S13"
+    topic: "ch24-s13-pkz"
+    role: "supporting_person"
+    loc: "第24章 L451"
+    desc: "瑞士设计师（1902—1987），为 PKZ 画了一张只露出盒子一角衬衫的海报。这类「只给局部」的构图是瑞士实物招贴的延伸。"
+    trans: {name_original: "Alex Diggelmann", name_zh: "亚历克斯·狄格曼", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1987", "身份": "设计师", "客户": "PKZ", "手法": "局部构图"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["institutions/burger-kehl.md", "associated_person", "亚历克斯·狄格曼（Alex Diggelman, 1902—1987）的海报描绘的是一个“PKZ”的盒子，盒子只露出了衬衫的一小部分", "第24章 L451"]
+    note: "原文拼作 Diggelman，通行拼法为 Diggelmann，卡内以原文为准。"
+
+  - slug: "peter-birkhauser"
+    type: "person"
+    title: "彼得·波克哈瑟"
+    en: "Peter Birkhäuser"
+    sub_type: "illustrator"
+    sec: "ch24.S13"
+    topic: "ch24-s13-pkz"
+    role: "supporting_person"
+    loc: "第24章 L451"
+    desc: "瑞士插画家（1911—1976），为 PKZ 画了一张以一枚大纽扣为主体、底部配 PKZ 商标字样的海报。他的后期作品转向神话与心理主题。"
+    trans: {name_original: "Peter Birkhäuser", name_zh: "彼得·波克哈瑟", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1911—1976", "身份": "插画家", "客户": "PKZ", "图像": "大纽扣"}
+    tags: [ch24, person, switzerland, poster]
+    rel:
+      - ["institutions/burger-kehl.md", "associated_person", "还有彼得·波克哈瑟（Peter Birkhauser, 1911—1976）创作的海报，描绘了一个大大的纽扣，底部配以“PKZ”商标字样", "第24章 L451"]
+    note: "商品的一个零件被放大成全部画面——PKZ 系列的共同方法。"

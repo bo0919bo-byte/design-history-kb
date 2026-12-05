@@ -1,0 +1,445 @@
+  - slug: "maria-nicholas"
+    type: "person"
+    title: "玛丽亚·尼古拉斯"
+    en: "Maria Nicholas"
+    sub_type: "historian"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_person"
+    loc: "第24章 L727"
+    desc: "研究希腊广告史的学者。她指出 1924 年希腊共和国的建立开放了大众传媒，预示广告公司的蓬勃发展；并记录了报社工作人员按客户提交的副本设计与排布广告的早期状态。"
+    trans: {name_original: "Maria Nicholas", name_zh: "玛丽亚·尼古拉斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "广告史学者", "论点": "共和国开放大众传媒"}
+    tags: [ch24, person, greece, historiography]
+    rel:
+      - ["institutions/lambropoulos-brothers.md", "commentator_on", "正如玛丽亚·尼古拉斯（Maria Nicholas）所指出的，1924年希腊共和国的建立开放了大众传媒", "第24章 L727"]
+    note: "本章的希腊广告部分同样依赖一位学者的研究。"
+
+  - slug: "lambropoulos-brothers"
+    type: "institution"
+    title: "朗布罗普洛斯兄弟百货公司"
+    en: "Lambropoulos Brothers"
+    sub_type: "retail"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "key_institution"
+    loc: "第24章 L727"
+    desc: "雅典的百货公司。1924 年它在报纸上刊出一整版广告，由大幅图像与底部一条文案线构成，这在希腊报纸界尚属首例。它是希腊广告视觉化的第一个大客户。"
+    trans: {name_original: "Lambropoulos Brothers", name_zh: "朗布罗普洛斯兄弟百货公司", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"地点": "雅典", "行业": "百货零售", "事件": "1924 整版广告"}
+    tags: [ch24, institution, greece, retail]
+    rel:
+      - ["works/lambropoulos-ad-1924.md", "commissioned_by", "可以为雅典的朗布罗普洛斯兄弟（Lambropoulos Brothers）百货公司出版一整版广告的程度", "第24章 L727"]
+    note: "百货公司是各国广告视觉化的第一推手，希腊也不例外。"
+
+  - slug: "lambropoulos-ad-1924"
+    type: "work"
+    title: "朗布罗普洛斯整版广告"
+    en: "Lambropoulos Full-page Advertisement"
+    sub_type: "advertisement"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_work"
+    loc: "第24章 L727"
+    desc: "1924 年雅典朗布罗普洛斯兄弟百货公司的整版报纸广告，由大幅图像与底部一条文案线构成，是希腊报纸史上第一例。它标志希腊广告从「文字通告」转向「图像+文案」的现代版面。"
+    trans: {name_original: "Lambropoulos Advertisement", name_zh: "朗布罗普洛斯整版广告", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"年代": "1924", "媒介": "报纸整版", "结构": "大图+底部文案线", "意义": "希腊首例"}
+    tags: [ch24, work, greece, advertisement]
+    rel:
+      - ["institutions/lambropoulos-brothers.md", "created_by", "可以为雅典的朗布罗普洛斯兄弟（Lambropoulos Brothers）百货公司出版一整版广告", "第24章 L727"]
+    note: "一整版广告在 1924 年的雅典是新闻，不是常态。"
+
+  - slug: "kastanakis-spachis"
+    type: "institution"
+    title: "卡赞扎基斯-斯波拉凯斯工作室"
+    en: "Kastanakis-Spachis"
+    sub_type: "agency"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "key_institution"
+    loc: "第24章 L737"
+    desc: "希腊最早的广告与商业艺术工作室之一，主要成员为尼可斯·卡赞扎基斯与 A. 斯波拉凯斯。客户包括帕帕斯查特斯烟草公司，为其以不同现代风格设计第一批海报。其设计最接近试验图像片段与排版的法国现代海报，以及只在广告对象大图上加公司名、不设文案线的德国海报。"
+    trans: {name_original: "Kastanakis-Spachis", name_zh: "卡赞扎基斯-斯波拉凯斯工作室", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"性质": "广告/商业艺术工作室", "成员": "卡赞扎基斯、斯波拉凯斯", "客户": "Papastratos", "参照": "法国现代海报、德国实物招贴"}
+    tags: [ch24, institution, greece, advertising]
+    rel:
+      - ["institutions/papastratos.md", "associated_institution", "该工作室的客户包括“帕帕斯查特斯”（Papastratos）烟草公司", "第24章 L737"]
+      - ["persons/nikos-kastanakis.md", "associated_person", "其主要成员有尼可斯·卡赞扎基斯（Nikos Kastanakis，生卒不详）", "第24章 L737"]
+    note: "希腊现代海报的第一课同时来自巴黎与柏林，而不是来自包豪斯。"
+
+  - slug: "nikos-kastanakis"
+    type: "person"
+    title: "尼可斯·卡赞扎基斯"
+    en: "Nikos Kastanakis"
+    sub_type: "graphic_designer"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_person"
+    loc: "第24章 L737"
+    desc: "希腊广告与商业艺术家（生卒不详），卡赞扎基斯-斯波拉凯斯工作室主要成员，为帕帕斯查特斯烟草设计第一批现代风格海报。"
+    trans: {name_original: "Nikos Kastanakis", name_zh: "尼可斯·卡赞扎基斯", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "身份": "商业艺术家", "工作室": "Kastanakis-Spachis"}
+    tags: [ch24, person, greece, graphic_design]
+    rel:
+      - ["institutions/kastanakis-spachis.md", "member_of", "其主要成员有尼可斯·卡赞扎基斯（Nikos Kastanakis，生卒不详）和A.斯波拉凯斯（A. Spachis，生卒不详）", "第24章 L737"]
+    note: "与作家卡赞扎基斯同姓但无关，勿混。"
+
+  - slug: "a-spachis"
+    type: "person"
+    title: "A. 斯波拉凯斯"
+    en: "A. Spachis"
+    sub_type: "graphic_designer"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_person"
+    loc: "第24章 L737"
+    desc: "希腊商业艺术家（生卒不详），卡赞扎基斯-斯波拉凯斯工作室的另一位主要成员。"
+    trans: {name_original: "A. Spachis", name_zh: "A. 斯波拉凯斯", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "身份": "商业艺术家", "工作室": "Kastanakis-Spachis"}
+    tags: [ch24, person, greece, graphic_design]
+    rel:
+      - ["institutions/kastanakis-spachis.md", "member_of", "和A.斯波拉凯斯（A. Spachis，生卒不详）", "第24章 L737"]
+    note: "原文只给首字母，说明史料本身就残缺。"
+
+  - slug: "papastratos"
+    type: "institution"
+    title: "帕帕斯查特斯烟草公司"
+    en: "Papastratos"
+    sub_type: "manufacturer"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_institution"
+    loc: "第24章 L737"
+    desc: "希腊烟草公司，卡赞扎基斯-斯波拉凯斯工作室的客户，委托其设计了第一批现代风格海报（图 24.33）。烟草是希腊广告业最大的本土客户之一。"
+    trans: {name_original: "Papastratos", name_zh: "帕帕斯查特斯烟草公司", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"行业": "烟草", "广告": "Kastanakis-Spachis", "图版": "图 24.33"}
+    tags: [ch24, institution, greece, tobacco]
+    rel:
+      - ["works/papastratos-poster-1930s.md", "commissioned_by", "并为这家公司以不同的现代风格设计了第一批海报（图24.33）", "第24章 L737"]
+    note: "与比利时的 Belga 同类：香烟是欧洲商业海报的第一大客户。"
+
+  - slug: "papastratos-poster-1930s"
+    type: "work"
+    title: "帕帕斯查特斯香烟海报"
+    en: "Papastratos Cigarette Poster"
+    sub_type: "poster"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_work"
+    loc: "第24章 L737"
+    desc: "卡赞扎基斯与斯波拉凯斯 1930 年代为帕帕斯查特斯香烟设计的海报（图 24.33），同时体现法国现代海报的图像片段试验与德国「只放产品大图+公司名」的实物招贴手法。"
+    trans: {name_original: "Papastratos Poster", name_zh: "帕帕斯查特斯香烟海报", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"作者": "卡赞扎基斯、斯波拉凯斯", "年代": "1930 年代", "产品": "香烟", "图版": "图 24.33"}
+    tags: [ch24, work, greece, poster]
+    rel:
+      - ["institutions/kastanakis-spachis.md", "created_by", "为这家公司以不同的现代风格设计了第一批海报（图24.33）", "第24章 L737"]
+      - ["institutions/papastratos.md", "associated_work", "该工作室的客户包括“帕帕斯查特斯”（Papastratos）烟草公司", "第24章 L737"]
+    note: "希腊第一代现代海报，方法上是法德合成的。"
+
+  - slug: "geo-agency"
+    type: "institution"
+    title: "GEO 广告公司"
+    en: "GEO"
+    sub_type: "agency"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_institution"
+    loc: "第24章 L739"
+    desc: "1919 年由画家兼雕刻家西奥多洛保罗斯创办的希腊早期广告公司。除广告海报外，创办人还为雅典报纸画讽刺漫画，是最早用四色印刷印海报的艺术家之一。"
+    trans: {name_original: "GEO", name_zh: "GEO 广告公司", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"成立": "1919", "创办人": "西奥多洛保罗斯", "技术": "四色印刷"}
+    tags: [ch24, institution, greece, advertising]
+    rel:
+      - ["persons/aggelos-theodoropoulos.md", "creator_of", "另一个早期的广告公司是 GEO，由毕业于美术学院的画家兼雕刻家艾格拉斯·西奥多洛保罗斯（Aggelos Theodoropoulos, 1883—1965）创办于 1919 年", "第24章 L739"]
+    note: "四色印刷在希腊要到战后才普及，GEO 是提前十余年的孤例。"
+
+  - slug: "aggelos-theodoropoulos"
+    type: "person"
+    title: "艾格拉斯·西奥多洛保罗斯"
+    en: "Aggelos Theodoropoulos"
+    sub_type: "painter"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_person"
+    loc: "第24章 L739"
+    desc: "希腊画家、雕刻家与广告公司创办人（1883—1965），毕业于美术学院，1919 年创办 GEO。他为雅典报纸画讽刺漫画，是最早用四色印刷技术印海报的艺术家之一。"
+    trans: {name_original: "Aggelos Theodoropoulos", name_zh: "艾格拉斯·西奥多洛保罗斯", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1965", "身份": "画家、雕刻家", "公司": "GEO 1919", "技术": "四色印刷"}
+    tags: [ch24, person, greece, advertising]
+    rel:
+      - ["institutions/geo-agency.md", "creator_of", "由毕业于美术学院的画家兼雕刻家艾格拉斯·西奥多洛保罗斯（Aggelos Theodoropoulos, 1883—1965）创办于 1919 年", "第24章 L739"]
+    note: "希腊广告公司的创办人多是美术学院出身的画家。"
+
+  - slug: "kodak"
+    type: "institution"
+    title: "柯达公司"
+    en: "Kodak"
+    sub_type: "manufacturer"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "context_institution"
+    loc: "第24章 L741"
+    desc: "美国摄影器材公司，其电影产品在希腊由本地代理分销，是希腊广告公司的重要外国客户。它与胜家缝纫机一起代表进口品牌在希腊的广告投放。"
+    trans: {name_original: "Kodak", name_zh: "柯达公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"国别": "美国", "行业": "摄影器材/电影", "市场": "希腊进口代理"}
+    tags: [ch24, institution, greece, advertising]
+    rel:
+      - ["institutions/singer-sewing-machine-company.md", "associated_institution", "以及分销进口产品如柯达（Kodak）电影和歌手（Singer）缝纫机公司", "第24章 L741"]
+    note: "希腊广告业一半的收入来自外国品牌。"
+
+  - slug: "singer"
+    type: "institution"
+    title: "胜家缝纫机公司"
+    en: "Singer"
+    sub_type: "manufacturer"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "context_institution"
+    loc: "第24章 L741"
+    desc: "美国缝纫机制造商（原文译作「歌手」公司），在希腊由本地代理分销，与柯达并列成为希腊广告公司的外国客户。胜家的全球代理网络是 20 世纪初跨国广告的模板。"
+    trans: {name_original: "Singer", name_zh: "胜家缝纫机公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"国别": "美国", "行业": "缝纫机", "原文译名": "歌手"}
+    tags: [ch24, institution, greece, advertising]
+    rel:
+      - ["institutions/eastman-kodak.md", "associated_institution", "以及分销进口产品如柯达（Kodak）电影和歌手（Singer）缝纫机公司", "第24章 L741"]
+    note: "「歌手」是 Singer 的音译误译，已登记。"
+
+  - slug: "greka"
+    type: "institution"
+    title: "格瑞克"
+    en: "Greka"
+    sub_type: "agency"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_institution"
+    loc: "第24章 L743"
+    desc: "科斯塔斯·科加斯 1927 年创办的希腊广告公司，与 DITS、阿尔玛、梅涅特、米诺斯同属 1920—30 年代兴起的一批商业艺术工作室。"
+    trans: {name_original: "Greka", name_zh: "格瑞克", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"成立": "1927", "创办人": "科斯塔斯·科加斯", "性质": "商业艺术工作室"}
+    tags: [ch24, institution, greece, advertising]
+    rel:
+      - ["institutions/minos.md", "associated_institution", "由科斯塔斯·科加斯（Kostas Kotzias，生卒不详）创办于1927年的“格瑞克”（Greka）", "第24章 L743"]
+    note: "名字即「希腊的」，商标式命名在广告业很常见。"
+
+  - slug: "dits"
+    type: "institution"
+    title: "DITS"
+    en: "DITS"
+    sub_type: "agency"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_institution"
+    loc: "第24章 L743"
+    desc: "塞奥佐罗·塔桑蒂利斯 1927 年创办的希腊广告公司，与 Greka 同年成立，属 1920—30 年代雅典广告业扩张的一部分。"
+    trans: {name_original: "DITS", name_zh: "DITS", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"成立": "1927", "创办人": "塞奥佐罗·塔桑蒂利斯"}
+    tags: [ch24, institution, greece, advertising]
+    rel:
+      - ["institutions/greka.md", "associated_institution", "同年由塞奥佐罗·塔桑蒂利斯（Theodoros Tsantilis）创办的“DITS”", "第24章 L743"]
+    note: "缩写式公司名，是 1930 年代广告业现代化的标志之一。"
+
+  - slug: "alma"
+    type: "institution"
+    title: "阿尔玛"
+    en: "Alma"
+    sub_type: "agency"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_institution"
+    loc: "第24章 L743"
+    desc: "塔索斯·巴瑞利斯创办的希腊广告公司，与 Greka、DITS、梅涅特、米诺斯并列。原文未记成立年份。"
+    trans: {name_original: "Alma", name_zh: "阿尔玛", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"创办人": "塔索斯·巴瑞利斯", "性质": "广告公司"}
+    tags: [ch24, institution, greece, advertising]
+    rel:
+      - ["institutions/greka.md", "associated_institution", "由塔索斯·巴瑞利斯（Tassos Bryonis）创办的“阿尔玛”（Alma）", "第24章 L743"]
+    note: "公司名多取短词，便于记忆与招牌。"
+
+  - slug: "menetor"
+    type: "institution"
+    title: "梅涅特"
+    en: "Menetor"
+    sub_type: "agency"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_institution"
+    loc: "第24章 L743"
+    desc: "由塔基斯·西奥多洛保罗斯与艾格拉斯·特洛安诺斯创办的希腊广告公司，属 1927 年前后兴起的一批工作室。"
+    trans: {name_original: "Menetor", name_zh: "梅涅特", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"创办人": "塔基斯·西奥多洛保罗斯、艾格拉斯·特洛安诺斯"}
+    tags: [ch24, institution, greece, advertising]
+    rel:
+      - ["institutions/greka.md", "associated_institution", "由塔基斯·西奥多洛保罗斯（Takis Theofilopoulos）和艾格拉斯·特洛安诺斯（Aggelos Troianos）创办的“梅涅特”（Menetor）", "第24章 L743"]
+    note: "两人合办是希腊广告公司的常见结构。"
+
+  - slug: "minos"
+    type: "institution"
+    title: "米诺斯"
+    en: "Minos"
+    sub_type: "agency"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "key_institution"
+    loc: "第24章 L737"
+    desc: "米诺斯·西米尼迪斯创立的希腊广告公司，成为希腊最大的广告公司之一，在产品营销、市场调研及相关领域扮演先驱者角色。它是希腊唯一从「商业艺术工作室」发展为「全能代理」的公司。"
+    trans: {name_original: "Minos", name_zh: "米诺斯", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"创办人": "米诺斯·西米尼迪斯", "地位": "希腊最大广告公司之一", "业务": "营销、市场调研"}
+    tags: [ch24, institution, greece, advertising]
+    rel:
+      - ["institutions/greka.md", "associated_institution", "以及由米诺斯·西米尼迪斯（Minos Symeonidis）创立的“米诺斯”（Minos），这家公司成为希腊最大的广告公司之一", "第24章 L743"]
+    note: "「市场调研」进入希腊广告业，比设计专业化更早。"
+
+  - slug: "panos-aravantinos"
+    type: "person"
+    title: "帕诺思·艾拉凡提诺斯"
+    en: "Panos Aravantinos"
+    sub_type: "painter"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_person"
+    loc: "第24章 L745"
+    desc: "希腊画家与舞台布景师（1884—1930），也创作广告海报。他代表希腊商业艺术的「自由职业艺术家」类型：不隶属于代理公司，而按项目接单。"
+    trans: {name_original: "Panos Aravantinos", name_zh: "帕诺思·艾拉凡提诺斯", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1930", "身份": "画家、布景师", "类型": "自由职业"}
+    tags: [ch24, person, greece, poster]
+    rel:
+      - ["institutions/minos.md", "associated_person", "在这段时期创作广告海报的艺术家，主要是自由职业者，其中包括知名的画家兼布景师帕诺思·艾拉凡提诺斯（Panos Aravantinos, 1884—1930）", "第24章 L745"]
+    note: "希腊没有「设计师」职业，只有接海报的画家。"
+
+  - slug: "theo-theologidis"
+    type: "person"
+    title: "科斯塔斯·西奥罗基蒂斯"
+    en: "Kostas Theologidis (Theo)"
+    sub_type: "graphic_designer"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_person"
+    loc: "第24章 L745"
+    desc: "希腊广告海报作者（生卒不详），以「西奥」（Theo）之名活动，属自由职业艺术家群体。"
+    trans: {name_original: "Kostas Theologidis", name_zh: "科斯塔斯·西奥罗基蒂斯", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "别名": "Theo", "类型": "自由职业"}
+    tags: [ch24, person, greece, poster]
+    rel:
+      - ["institutions/minos.md", "associated_person", "被称为“西奥”（Theo）的科斯塔斯·西奥罗基蒂斯（Kostas Theologidis，生卒不详）", "第24章 L745"]
+    note: "署笔名在希腊海报界普遍，作者身份因此难以追踪。"
+
+  - slug: "stephanos-almaliotis"
+    type: "person"
+    title: "斯蒂芬诺斯·艾尔玛利奥提斯"
+    en: "Stephanos Almaliotis"
+    sub_type: "graphic_designer"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_person"
+    loc: "第24章 L745"
+    desc: "希腊海报设计师（生卒不详），设计了希腊第一批海报，属自由职业艺术家群体。"
+    trans: {name_original: "Stephanos Almaliotis", name_zh: "斯蒂芬诺斯·艾尔玛利奥提斯", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "成就": "希腊第一批海报"}
+    tags: [ch24, person, greece, poster]
+    rel:
+      - ["institutions/minos.md", "associated_person", "设计了希腊第一批海报的斯蒂芬诺斯·艾尔玛利奥提斯（Stephanos Almaliotis，生卒不详）", "第24章 L745"]
+    note: "「第一批海报」的作者生卒不详，是希腊设计史的常态。"
+
+  - slug: "perikles-vyzantios"
+    type: "person"
+    title: "帕里克里斯·维赞提奥斯"
+    en: "Perikles Vyzantios"
+    sub_type: "graphic_designer"
+    sec: "ch24.S20"
+    topic: "ch24-s20-agencies"
+    role: "supporting_person"
+    loc: "第24章 L745"
+    desc: "希腊海报设计师（1893—1972），为希腊国家彩票管理中心及其他机构工作过，是少数有稳定机构客户的自由职业者。"
+    trans: {name_original: "Perikles Vyzantios", name_zh: "帕里克里斯·维赞提奥斯", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1972", "客户": "国家彩票管理中心等"}
+    tags: [ch24, person, greece, poster]
+    rel:
+      - ["institutions/minos.md", "associated_person", "以及为希腊国家彩票管理中心和其他机构工作过的帕里克里斯·维赞提奥斯（Perikles Vyzantios, 1893—1972）", "第24章 L745"]
+    note: "国家彩票是希腊少数长期委托海报的公共机构。"
+
+  - slug: "greek-national-tourist-office"
+    type: "institution"
+    title: "希腊国家旅游局"
+    en: "Greek National Tourism Organisation"
+    sub_type: "public_agency"
+    sec: "ch24.S20"
+    topic: "ch24-s20-tourism"
+    role: "key_institution"
+    loc: "第24章 L747"
+    desc: "1927 年希腊在新闻和旅游部下设的旅游局，开始委托艺术家制作旅行海报吸引外国旅行者。它把「欧洲文明源泉」的历史资本转成可印刷的旅游图像，是希腊设计最重要的公共客户。"
+    trans: {name_original: "Greek National Tourism Organisation", name_zh: "希腊国家旅游局", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1927", "隶属": "新闻和旅游部", "业务": "委托旅行海报", "目的": "吸引外国游客"}
+    tags: [ch24, institution, greece, tourism]
+    rel:
+      - ["persons/celest-polychroniadi.md", "associated_person", "包括希腊为数不多的女海报设计师之一的赛勒斯·波丽克罗尼埃迪（Celest Polychroniadi, 1904—1985）也被邀请创作海报", "第24章 L747"]
+    note: "与瑞士国家旅游局并列：两国都把国家形象做成海报出口。"
+
+  - slug: "celest-polychroniadi"
+    type: "person"
+    title: "赛勒斯·波丽克罗尼埃迪"
+    en: "Celest Polychroniadi"
+    sub_type: "graphic_designer"
+    sec: "ch24.S20"
+    topic: "ch24-s20-tourism"
+    role: "key_person"
+    loc: "第24章 L747"
+    desc: "希腊少数女性海报设计师之一（1904—1985），受国家旅游局邀请创作旅行海报，作品重点突出希腊的历史宝藏与其他受欢迎的景点（彩图 25）。"
+    trans: {name_original: "Celest Polychroniadi", name_zh: "赛勒斯·波丽克罗尼埃迪", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1985", "身份": "海报设计师", "客户": "国家旅游局", "图版": "彩图 25"}
+    tags: [ch24, person, greece, poster]
+    rel:
+      - ["institutions/greek-national-tourist-office.md", "associated_institution", "也被邀请创作海报", "第24章 L747"]
+      - ["works/polychroniadi-travel-poster.md", "creator_of", "这些海报中的一部分重点突出希腊的历史宝藏和其他受欢迎的景点（彩图25）", "第24章 L747"]
+    note: "与瑞士、比利时的女性设计师并置：她们都从国家委托进入设计史。"
+
+  - slug: "polychroniadi-travel-poster"
+    type: "work"
+    title: "希腊旅游海报"
+    en: "Greek Travel Poster"
+    sub_type: "poster"
+    sec: "ch24.S20"
+    topic: "ch24-s20-tourism"
+    role: "supporting_work"
+    loc: "第24章 L747"
+    desc: "波丽克罗尼埃迪为国家旅游局创作的旅行海报（彩图 25），重点突出希腊的历史宝藏与热门景点。它把考古遗址转成旅游图像，是希腊国家形象出口的最早样本。"
+    trans: {name_original: "Greek Travel Poster", name_zh: "希腊旅游海报", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"作者": "波丽克罗尼埃迪", "客户": "国家旅游局", "题材": "历史遗迹", "图版": "彩图 25"}
+    tags: [ch24, work, greece, poster]
+    rel:
+      - ["persons/celest-polychroniadi.md", "created_by", "这些海报中的一部分重点突出希腊的历史宝藏和其他受欢迎的景点（彩图25）", "第24章 L747"]
+      - ["institutions/greek-national-tourist-office.md", "commissioned_by", "开始委托有关人士制作旅行海报来吸引外国旅行者", "第24章 L747"]
+    note: "「古代遗迹」是希腊唯一可出口的视觉资源，也是它现代设计的负担。"
+
+  - slug: "georgios-gounaropoulos"
+    type: "person"
+    title: "乔治斯·古纳罗伯勒斯"
+    en: "Georgios Gounaropoulos"
+    sub_type: "painter"
+    sec: "ch24.S20"
+    topic: "ch24-s20-tourism"
+    role: "supporting_person"
+    loc: "第24章 L747"
+    desc: "希腊画家（1889—1977），1940 年设计著名海报《胜利，自由：圣母与他同在》，描绘圣母玛利亚拥抱奔赴战场的希腊士兵（图 24.34）。这张海报被用来号召希腊人民在二战中坚持抵抗。"
+    trans: {name_original: "Georgios Gounaropoulos", name_zh: "乔治斯·古纳罗伯勒斯", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1977", "身份": "画家", "代表作": "《胜利，自由》1940", "图版": "图 24.34"}
+    tags: [ch24, person, greece, poster]
+    rel:
+      - ["works/gounaropoulos-victory-poster-1940.md", "creator_of", "他描绘了一个圣母玛利亚拥抱着的希腊士兵奔赴战场的场景（图24.34）", "第24章 L747"]
+    note: "希腊的抵抗海报回到拜占庭圣像传统，与 EON 的古典主义形成对照。"
+
+  - slug: "gounaropoulos-victory-poster-1940"
+    type: "work"
+    title: "胜利，自由：圣母与他同在"
+    en: "Victory, Freedom. May the Virgin Be With Him"
+    sub_type: "poster"
+    sec: "ch24.S20"
+    topic: "ch24-s20-tourism"
+    role: "key_work"
+    loc: "第24章 L753"
+    desc: "古纳罗伯勒斯 1940 年的著名海报（图 24.34），描绘圣母玛利亚拥抱奔赴战场的希腊士兵，标题为「胜利，自由：圣母与他同在」。它号召希腊人在二战中坚持抵抗，是希腊极少数进入国际视野的宣传海报。"
+    trans: {name_original: "Victory, Freedom. May the Virgin Be With Him", name_zh: "胜利，自由：圣母与他同在", name_original_language: "Greek", translation_status: "confirmed"}
+    fields: {"作者": "古纳罗伯勒斯", "年代": "1940", "图像": "圣母与士兵", "图版": "图 24.34", "用途": "二战抵抗宣传"}
+    tags: [ch24, work, greece, poster]
+    rel:
+      - ["persons/georgios-gounaropoulos.md", "created_by", "图 24.34：乔治斯·古纳罗伯勒斯，《胜利，自由：圣母与他同在》（Victory, Freedom. May the Virgin Be With Him），海报，1940 年", "第24章 L753"]
+    note: "本章最后一张图不是现代主义，而是圣像——希腊设计史以宗教图像收尾。"
