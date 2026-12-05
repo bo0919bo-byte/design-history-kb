@@ -1,0 +1,595 @@
+  - slug: "dada"
+    type: "term"
+    title: "达达主义"
+    en: "Dada"
+    sub_type: "movement"
+    sec: "ch18.S07"
+    topic: "ch18-s07-zurich"
+    role: "key_term"
+    loc: "第18章 L484"
+    desc: "1916—1919 年活跃于苏黎世、随后扩散到柏林与巴黎的运动。「达达」在法语里是儿童对「木马」的称呼，是从词典里随机抽出的词；与其他先锋派不同，它「没有明确定义该组织的纲领」，创立者朝几个不同方向发展：柏林的政治行动、巴黎的美学终端。"
+    trans: {name_original: "dada", name_zh: "达达", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其命名、年代与三个方向。", "命名": "词典随机抽取，「木马」", "活跃": "1916—1919，苏黎世", "分支": "柏林（政治）、巴黎（美学）", "特征": "无纲领"}
+    tags: [ch18, term, switzerland, movement]
+    rel:
+      - ["institutions/cabaret-voltaire.md", "associated_institution", "这吸引了其他人到伏尔泰酒馆", "第18章 L486"]
+      - ["publications/dada-journal.md", "instantiates", "这个团体的第二份期刊, 直接命名为《达达》, 最早发行于 1917 年", "第18章 L488"]
+      - ["terms/readymade.md", "associated_work", "他认为“现成品”即是艺术", "第18章 L509"]
+    note: "「没有纲领」是它的纲领——这句话是本章对达达最准确的概括。"
+
+  - slug: "hugo-ball"
+    type: "person"
+    title: "雨果·鲍尔"
+    en: "Hugo Ball"
+    sub_type: "writer"
+    sec: "ch18.S07"
+    topic: "ch18-s07-zurich"
+    role: "key_person"
+    loc: "第18章 L482"
+    desc: "德国作家（1886—1927），与亨宁一起在苏黎世活动；创作由无意义音节组成的「语音诗」，有时穿着圆柱形纸板服装朗诵，并把歌舞表演描述为「对现行社会秩序的抵制」——「我们的歌舞表演是一种姿态」。"
+    trans: {name_original: "Hugo Ball", name_zh: "雨果·鲍尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其语音诗与姿态宣言。", "生卒": "1886—1927", "形式": "语音诗（无意义音节）", "服装": "圆柱形纸板"}
+    tags: [ch18, person, germany, performance]
+    rel:
+      - ["terms/phonetic-poem.md", "introduced_by", "鲍尔创作了语音诗（phonetic poem），由无意义音节组成", "第18章 L482"]
+      - ["institutions/cabaret-voltaire.md", "associated_person", "亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）", "第18章 L482"]
+      - ["terms/zaum.md", "associated_person", "由无意义音节组成", "第18章 L482"]
+    note: "「无意义音节」与俄国的 zaum 是同一件事的两个版本，彼此并不知道。"
+
+  - slug: "emmy-hennings"
+    type: "person"
+    title: "艾美·亨宁"
+    en: "Emmy Hennings"
+    sub_type: "performer"
+    sec: "ch18.S07"
+    topic: "ch18-s07-zurich"
+    role: "minor_person"
+    loc: "第18章 L482"
+    desc: "德国表演者（1885—1948），鲍尔的搭档，1916 年在苏黎世创立伏尔泰酒馆（本章明确把创立者写作她，而不是鲍尔）。"
+    trans: {name_original: "Emmy Hennings", name_zh: "艾美·亨宁", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其创立者身份。", "生卒": "1885—1948", "事件": "1916 创立伏尔泰酒馆"}
+    tags: [ch18, person, germany, performance]
+    rel:
+      - ["institutions/cabaret-voltaire.md", "created_by", "亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）", "第18章 L482"]
+    note: "达达的起点由一位女性创立——本章的措辞值得注意。"
+
+  - slug: "cabaret-voltaire"
+    type: "institution"
+    title: "伏尔泰酒馆"
+    en: "Cabaret Voltaire"
+    sub_type: "venue"
+    sec: "ch18.S07"
+    topic: "ch18-s07-zurich"
+    role: "key_institution"
+    loc: "第18章 L482"
+    desc: "1916 年由亨宁在苏黎世创立的空间，以挑衅性的表演（舞者、音乐家、诗人）成为达达的诞生地；鲍尔称其为「一种姿态」，是对「屈辱的时代」的拒绝。"
+    trans: {name_original: "Cabaret Voltaire", name_zh: "伏尔泰酒馆", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其创立、表演与宣言。", "创立": "1916，亨宁", "地点": "苏黎世", "性质": "表演空间"}
+    tags: [ch18, institution, switzerland, venue]
+    rel:
+      - ["persons/emmy-hennings.md", "created_by", "亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）", "第18章 L482"]
+      - ["persons/tristan-tzara.md", "associated_person", "这吸引了其他人到伏尔泰酒馆，包括特里斯坦·扎拉（Tristan Tzara, 1896—1963年）", "第18章 L486"]
+      - ["publications/cabaret-voltaire-magazine.md", "associated_institution", "他们的第一份出版物是《伏尔泰酒馆》，仅发行了一期", "第18章 L488"]
+    note: "一间酒馆，比任何宣言都更有效地把一群人变成了运动。"
+
+  - slug: "phonetic-poem"
+    type: "term"
+    title: "语音诗"
+    en: "Phonetic poem"
+    sub_type: "form"
+    sec: "ch18.S07"
+    topic: "ch18-s07-zurich"
+    role: "minor_term"
+    loc: "第18章 L482"
+    desc: "鲍尔在伏尔泰酒馆表演的诗体：由无意义音节组成，脱离语义，只保留声音与节奏；朗诵时配合圆柱形纸板服装。它是达达「取消意义」的第一种形式。"
+    trans: {name_original: "phonetisches Gedicht", name_zh: "语音诗", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其构成与表演方式。", "构成": "无意义音节", "表演": "纸板服装朗诵"}
+    tags: [ch18, term, switzerland, performance]
+    rel:
+      - ["persons/hugo-ball.md", "introduced_by", "鲍尔创作了语音诗（phonetic poem），由无意义音节组成", "第18章 L482"]
+      - ["terms/zaum.md", "associated_work", "由无意义音节组成，他有时在一个烦琐的圆柱形纸板服装上朗诵", "第18章 L482"]
+    note: "声音先于语义，是达达与俄国未来派的共同起点。"
+
+  - slug: "tristan-tzara"
+    type: "person"
+    title: "特里斯坦·扎拉"
+    en: "Tristan Tzara"
+    sub_type: "poet"
+    sec: "ch18.S07"
+    topic: "ch18-s07-dada-publications"
+    role: "key_person"
+    loc: "第18章 L486"
+    desc: "罗马尼亚诗人（1896—1963），伏尔泰酒馆的核心成员，后成为达达的主要发言人：接管《达达》编辑后改版第三期，1918 年在该期发表「达达宣言」，把达达定义为对现状的否定与对资产阶级的批判；1919 年迁居巴黎后，其排版方式被皮卡比亚的《391》大幅塑造。"
+    trans: {name_original: "Tristan Tzara", name_zh: "特里斯坦·扎拉", name_original_language: "Romanian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其编辑、宣言与巴黎转向。", "生卒": "1896—1963", "刊物": "《达达》第 3 期起", "宣言": "1918 年《达达宣言》"}
+    tags: [ch18, person, romania, typography]
+    rel:
+      - ["publications/dada-journal.md", "created_by", "第三期引入了一个更具戏剧性的格式", "第18章 L488"]
+      - ["works/dada-manifesto-1918.md", "creator_of", "他的 “达达宣言” 于 1918 年发表在第三期", "第18章 L490"]
+      - ["works/dada-3-cover.md", "creator_of", "他为杂志的标题选择了红色而不是黑色的大型哥特式粗体字", "第18章 L502"]
+      - ["persons/francis-picabia.md", "influenced_by", "他自己的出版设计方式，反而被皮比亚的《391》挑衅的排版和图像大大地塑造了", "第18章 L530"]
+    note: "他从「诗人」变成「主编」，再变成「排版作者」——本章的典型职业路径。"
+
+  - slug: "marcel-janco"
+    type: "person"
+    title: "马塞尔·简科"
+    en: "Marcel Janco"
+    sub_type: "painter"
+    sec: "ch18.S07"
+    topic: "ch18-s07-dada-publications"
+    role: "minor_person"
+    loc: "第18章 L486"
+    desc: "罗马尼亚艺术家（1895—1985），伏尔泰酒馆成员；与爱坡一起为达达出版物与苏黎世的活动制作大部分图像，包括达达画廊海报与杂志小木刻；其表现主义手法「并没有新的见地」。"
+    trans: {name_original: "Marcel Janco", name_zh: "马塞尔·简科", name_original_language: "Romanian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图像生产与风格判断。", "生卒": "1895—1985", "产出": "达达画廊海报、杂志小木刻"}
+    tags: [ch18, person, romania, illustration]
+    rel:
+      - ["works/dada-gallery-poster.md", "creator_of", "如在他的达达画廊的海报和达达杂志的小木刻所看到的", "第18章 L504"]
+      - ["works/antipyrine.md", "illustrator_of", "图 18.21：马塞尔·简科，为特里斯坦·扎拉设计的封面，《安替比林先生的第一次天体冒险》，1916 年", "第18章 L500"]
+      - ["persons/wassily-kandinsky.md", "influenced_by", "在苏黎世，简科和爱坡都受到了表现主义者特别是康定斯基的影响", "第18章 L530"]
+    note: "本章对简科的评价很低，但对「谁做了图像」记得很清楚。"
+
+  - slug: "richard-huelsenbeck"
+    type: "person"
+    title: "理查德·胡森贝克"
+    en: "Richard Huelsenbeck"
+    sub_type: "writer"
+    sec: "ch18.S07"
+    topic: "ch18-s07-zurich"
+    role: "minor_person"
+    loc: "第18章 L486"
+    desc: "德国作家（1892—1974），伏尔泰酒馆成员、「同时诗」的作者之一；1918 年回到柏林，把达达带向政治行动的方向。"
+    trans: {name_original: "Richard Huelsenbeck", name_zh: "理查德·胡森贝克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其同时诗与柏林转向。", "生卒": "1892—1974"}
+    tags: [ch18, person, germany, performance]
+    rel:
+      - ["works/lamiral-cherche.md", "creator_of", "杂志最具创新性的贡献是其出版的理查德·胡森贝克、马塞尔·简科和特里斯坦·扎拉的“同时诗”（poème simultanée）", "第18章 L488"]
+    note: "柏林分支的政治化由他带回德国。"
+
+  - slug: "hans-arp"
+    type: "person"
+    title: "汉斯·爱坡"
+    en: "Hans (Jean) Arp"
+    sub_type: "artist"
+    sec: "ch18.S07"
+    topic: "ch18-s07-dada-publications"
+    role: "minor_person"
+    loc: "第18章 L486"
+    desc: "法国艺术家（1887—1966，出生地为阿尔萨斯），伏尔泰酒馆成员；与简科一起承担达达出版物大部分图像，包括《伏尔泰酒馆》封面的金箔小木刻。"
+    trans: {name_original: "Hans (Jean) Arp", name_zh: "汉斯·爱坡", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图像与封面木刻。", "生卒": "1887—1966", "手法": "金箔小木刻"}
+    tags: [ch18, person, france, illustration]
+    rel:
+      - ["publications/cabaret-voltaire-magazine.md", "illustrated_by", "它的特点是一个强烈的红色封面和一个由汉斯·爱坡印在金箔上的小木刻", "第18章 L488"]
+    note: "「金箔」这种材料本身就与反艺术的主张相矛盾——达达的张力在此。"
+
+  - slug: "cabaret-voltaire-magazine"
+    type: "publication"
+    title: "《伏尔泰酒馆》"
+    en: "Cabaret Voltaire"
+    sub_type: "magazine"
+    sec: "ch18.S07"
+    topic: "ch18-s07-dada-publications"
+    role: "minor_publication"
+    loc: "第18章 L488"
+    desc: "达达的第一份出版物，仅出一期：强烈的红色封面加爱坡印在金箔上的小木刻；最具创新性的是刊出胡森贝克、简科、扎拉的「同时诗」《海军上将寻找出租的房子》，其布局描绘三位诗人各自的声音，「并回忆起了一个乐谱」。"
+    trans: {name_original: "Cabaret Voltaire", name_zh: "伏尔泰酒馆", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其封面与同时诗。", "期数": "1 期", "封面": "红底＋金箔木刻", "创新": "同时诗排版"}
+    tags: [ch18, publication, switzerland, magazine]
+    rel:
+      - ["persons/hans-arp.md", "illustrated_by", "它的特点是一个强烈的红色封面和一个由汉斯·爱坡印在金箔上的小木刻", "第18章 L488"]
+      - ["works/lamiral-cherche.md", "includes_unit", "杂志最具创新性的贡献是其出版的理查德·胡森贝克、马塞尔·简科和特里斯坦·扎拉的“同时诗”", "第18章 L488"]
+    note: "一期就停，却留下了「同时诗」这个版面发明。"
+
+  - slug: "lamiral-cherche"
+    type: "work"
+    title: "《海军上将寻找出租的房子》"
+    en: "L'Amiral cherche une maison à louer"
+    sub_type: "visual_poem"
+    sec: "ch18.S07"
+    topic: "ch18-s07-dada-publications"
+    role: "key_work"
+    loc: "第18章 L488"
+    desc: "胡森贝克、简科、扎拉合作的「同时诗」，刊于《伏尔泰酒馆》：排版本身普通，但布局并置三位诗人各自的声音，视觉上「回忆起了一个乐谱」——三个人同时说话，页面就是总谱。"
+    trans: {name_original: "L'Amiral cherche une maison à louer", name_zh: "海军上将寻找出租的房子", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其三人合写与乐谱式布局。", "形式": "同时诗", "布局": "三条并行声音", "类比": "乐谱"}
+    tags: [ch18, work, switzerland, typography]
+    rel:
+      - ["persons/richard-huelsenbeck.md", "created_by", "理查德·胡森贝克、马塞尔·简科和特里斯坦·扎拉的“同时诗”（poème simultanée）", "第18章 L488"]
+      - ["terms/simultaneism.md", "exemplified_by", "这首诗的排版是普通的，但其布局描绘了三位诗人的独立的声音，并回忆起了一个乐谱", "第18章 L488"]
+    note: "把「同时」从绘画搬到声音，再落到版面——这是达达的技术贡献。"
+
+  - slug: "dada-journal"
+    type: "publication"
+    title: "《达达》"
+    en: "Dada"
+    sub_type: "magazine"
+    sec: "ch18.S07"
+    topic: "ch18-s07-dada-publications"
+    role: "key_publication"
+    loc: "第18章 L488"
+    desc: "达达团体的第二份期刊，1917 年创刊、1919 年止共七期；前两期仍像传统文学评论，扎拉接管编辑后第三期改为更具戏剧性的格式，1918 年在该期发表《达达宣言》。"
+    trans: {name_original: "Dada", name_zh: "达达", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其期数、改版与宣言。", "年代": "1917—1919", "期数": "7 期", "改版": "第 3 期（扎拉）"}
+    tags: [ch18, publication, switzerland, magazine]
+    rel:
+      - ["persons/tristan-tzara.md", "created_by", "第三期引入了一个更具戏剧性的格式", "第18章 L488"]
+      - ["works/dada-manifesto-1918.md", "published_by", "他的 “达达宣言” 于 1918 年发表在第三期", "第18章 L490"]
+    note: "从「文学评论」到「戏剧性格式」，一本期刊用三期完成了自我改造。"
+
+  - slug: "dada-manifesto-1918"
+    type: "work"
+    title: "《达达宣言》（1918）"
+    en: "Dada Manifesto 1918"
+    sub_type: "manifesto"
+    sec: "ch18.S07"
+    topic: "ch18-s07-dada-publications"
+    role: "minor_work"
+    loc: "第18章 L490"
+    desc: "扎拉发表于《达达》第三期的宣言，「以最为普通的方式表达达达主义，作为对现状的否定和对资产阶级的批判」。"
+    trans: {name_original: "Manifeste Dada 1918", name_zh: "达达宣言", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其发表位置与两项内容。", "年份": "1918", "发表": "《达达》第 3 期", "内容": "否定现状、批判资产阶级"}
+    tags: [ch18, work, switzerland, manifesto]
+    rel:
+      - ["persons/tristan-tzara.md", "created_by", "他的 “达达宣言” 于 1918 年发表在第三期", "第18章 L490"]
+      - ["terms/dada.md", "supports_claim", "作为对现状的否定和对资产阶级的批判", "第18章 L490"]
+    note: "达达「没有纲领」，但仍要一份宣言——这本身是达达式的矛盾。"
+
+  - slug: "dada-3-cover"
+    type: "work"
+    title: "《达达》第 3 期封面"
+    en: "Dada no. 3 cover"
+    sub_type: "cover"
+    sec: "ch18.S07"
+    topic: "ch18-s07-dada-publications"
+    role: "minor_work"
+    loc: "第18章 L502"
+    desc: "扎拉设计的《达达》第 3 期封面（1918）：标题用红色的大型哥特式粗体字（而非黑色），与法国理性主义哲学家笛卡尔的引语并列——本章认为这是对杂志《爆炸》第一期封面的回应。"
+    trans: {name_original: "Dada no. 3 cover", name_zh: "达达第 3 期封面", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其字体与并置。", "年份": "1918", "字体": "红色哥特粗体", "并置": "笛卡尔引语"}
+    tags: [ch18, work, switzerland, cover]
+    rel:
+      - ["persons/tristan-tzara.md", "created_by", "他为杂志的标题选择了红色而不是黑色的大型哥特式粗体字", "第18章 L502"]
+      - ["publications/blast.md", "associated_work", "类似于杂志《爆炸》的第一个封面", "第18章 L502"]
+    note: "红色哥特体＋笛卡尔，是「非理性形式＋理性文本」的一次刻意错配。"
+
+  - slug: "antipyrine"
+    type: "work"
+    title: "《安替比林先生的第一次天体冒险》"
+    en: "La Première aventure céleste de M. Antipyrine"
+    sub_type: "book"
+    sec: "ch18.S07"
+    topic: "ch18-s07-dada-publications"
+    role: "minor_work"
+    loc: "第18章 L500"
+    desc: "扎拉 1916 年的作品，封面由简科设计，以木刻与彩色拼贴构成；书名把药品名（安替比林）当作人物名，是达达命名法的样本。"
+    trans: {name_original: "La Première aventure céleste de M. Antipyrine", name_zh: "安替比林先生的第一次天体冒险", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其封面与命名。", "年份": "1916", "封面": "简科"}
+    tags: [ch18, work, switzerland, book]
+    rel:
+      - ["persons/marcel-janco.md", "illustrated_by", "图 18.21：马塞尔·简科，为特里斯坦·扎拉设计的封面", "第18章 L500"]
+      - ["persons/tristan-tzara.md", "created_by", "《安替比林先生的第一次天体冒险》，1916 年", "第18章 L500"]
+    note: "把药名当人名，等于宣布「专有名词也可以是随机物」。"
+
+  - slug: "dada-gallery-poster"
+    type: "work"
+    title: "达达画廊海报"
+    en: "Galerie Dada poster"
+    sub_type: "poster"
+    sec: "ch18.S07"
+    topic: "ch18-s07-dada-publications"
+    role: "minor_work"
+    loc: "第18章 L504"
+    desc: "简科为苏黎世达达画廊所作的海报，与其杂志小木刻同属一批图像；本章判断其表现主义手法「并没有新的见地」——达达的贡献在组织与版面，不在绘画语言。"
+    trans: {name_original: "Galerie Dada poster", name_zh: "达达画廊海报", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其作者与评价。", "作者": "简科", "本章评价": "表现主义手法，无新见地"}
+    tags: [ch18, work, switzerland, poster]
+    rel:
+      - ["persons/marcel-janco.md", "creator_of", "如在他的达达画廊的海报和达达杂志的小木刻所看到的", "第18章 L504"]
+    note: "本章对达达的「图像」评价不高，对它的「组织」评价很高。"
+
+  - slug: "armory-show-1913"
+    type: "event"
+    title: "军械库展览（1913）"
+    en: "Armory Show"
+    sub_type: "exhibition"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "key_event"
+    loc: "第18章 L507"
+    desc: "1913 年在纽约开幕的「国际现代艺术展览会」，杜尚《下楼梯的裸女》在此引起哗然；这次展览把欧洲先锋派整体带到美国，也把「艺术的定义」变成公共争论。"
+    trans: {name_original: "International Exhibition of Modern Art", name_zh: "军械库展览", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其年份与杜尚作品的反应。", "年份": "1913", "地点": "纽约", "事件": "《下楼梯的裸女》引起哗然"}
+    tags: [ch18, event, america, exhibition]
+    rel:
+      - ["works/nude-descending-a-staircase.md", "host_of", "国际现代艺术展览会(International Exhibition of Modern Art)，又称军械库展览，于1913年在纽约开幕", "第18章 L507"]
+      - ["terms/readymade.md", "associated_event", "1913年，杜尚建造了他的第一个“现成品”（readymades）", "第18章 L507"]
+    note: "美国现代主义的入场式，也是杜尚职业生涯的转折点。"
+
+  - slug: "marcel-duchamp"
+    type: "person"
+    title: "马塞尔·杜尚"
+    en: "Marcel Duchamp"
+    sub_type: "artist"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "key_person"
+    loc: "第18章 L507"
+    desc: "法国艺术家（1887—1968），1913 年在军械库展览以《下楼梯的裸女》引起哗然，同年做出第一批「现成品」；1915 年赴纽约至 1919 年回巴黎。其核心主张是「艺术可以是一个想法，也可以是一个对象」，对象或图像的意义可以「通过将它放在一个新的上下文中来进行改变」。"
+    trans: {name_original: "Marcel Duchamp", name_zh: "马塞尔·杜尚", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其现成品与两件代表作。", "生卒": "1887—1968", "主张": "艺术可以是想法，也可以是对象", "纽约": "1915—1919"}
+    tags: [ch18, person, france, art]
+    rel:
+      - ["works/nude-descending-a-staircase.md", "creator_of", "法国艺术家马塞尔·杜尚（Marcel Duchamp, 1887—1968年）的绘画作品《下楼梯的裸女》（Nude Descending a Staircase）引起了人们的一片哗然", "第18章 L507"]
+      - ["terms/readymade.md", "introduced_by", "1913年，杜尚建造了他的第一个“现成品”（readymades）", "第18章 L507"]
+      - ["works/lhooq.md", "creator_of", "杜尚最风趣的视觉“现成品”是他1919年重新加工达·芬奇的《蒙娜丽莎》的明信片", "第18章 L519"]
+      - ["works/apolinere-enameled.md", "creator_of", "后者的一个例子是杜尚改变了一个金属的法国广告标志", "第18章 L512"]
+    note: "全章的终点：艺术的定义被搬出画廊，设计从此可以「引用」任何东西。"
+
+  - slug: "nude-descending-a-staircase"
+    type: "work"
+    title: "《下楼梯的裸女》"
+    en: "Nude Descending a Staircase"
+    sub_type: "painting"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "minor_work"
+    loc: "第18章 L507"
+    desc: "杜尚的油画，1913 年在军械库展览引起哗然：类似巴拉的《拴着皮带的狗》，以不同运动阶段的机械人物表现下楼；同时像最复杂的立体主义画面一样打破对绘画的理解。"
+    trans: {name_original: "Nude Descending a Staircase", name_zh: "下楼梯的裸女", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其运动表现与双重来源。", "展示": "1913 军械库展览", "手法": "运动阶段并置", "来源": "巴拉＋分析性立体主义"}
+    tags: [ch18, work, france, painting]
+    rel:
+      - ["persons/marcel-duchamp.md", "created_by", "法国艺术家马塞尔·杜尚（Marcel Duchamp, 1887—1968年）的绘画作品《下楼梯的裸女》", "第18章 L507"]
+      - ["works/leash-in-motion.md", "derived_from", "类似于巴拉的《拴着皮带的狗》，这幅画描绘了不同运动阶段的机械人物", "第18章 L507"]
+      - ["terms/analytic-cubism.md", "associated_work", "但像1910至1911年的最复杂的立体主义画面一样，它打破了以往对画作的理解", "第18章 L507"]
+    note: "同一幅画同时引用未来主义的运动与立体主义的碎片——这是 1913 年的汇流点。"
+
+  - slug: "readymade"
+    type: "term"
+    title: "现成品"
+    en: "Readymade"
+    sub_type: "concept"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "key_term"
+    loc: "第18章 L507"
+    desc: "杜尚 1913 年起制造的类别：把日常对象（瓶架、倒装在凳子上的自行车轮、瓷质小便池、明信片）放到展览语境中并宣布为艺术。其要点不是物件，而是「宣布」这个动作与语境的置换。"
+    trans: {name_original: "readymade", name_zh: "现成品", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其定义、例子与关键机制。", "起点": "1913", "例子": "瓶架、车轮、小便池、明信片", "机制": "宣布＋语境置换"}
+    tags: [ch18, term, france, art]
+    rel:
+      - ["persons/marcel-duchamp.md", "introduced_by", "1913年，杜尚建造了他的第一个“现成品”（readymades）", "第18章 L507"]
+      - ["works/fountain.md", "exemplified_by", "他向纽约独立艺术家协会（New York's Society of Independent Artists）组织的一个展览提交了一个瓷质小便池", "第18章 L509"]
+      - ["terms/collage.md", "associated_work", "一个对象或图像的意义可以简单地通过将它放在一个新的上下文中来进行改变", "第18章 L512"]
+    note: "与拼贴同源：都是「把上下文当材料」。"
+
+  - slug: "fountain"
+    type: "work"
+    title: "《泉》（瓷质小便池）"
+    en: "Fountain"
+    sub_type: "readymade"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "minor_work"
+    loc: "第18章 L509"
+    desc: "杜尚提交给纽约独立艺术家协会展览的瓷质小便池，署名「杂种狗」（R. Mutt），被拒绝展出；随后他在杂志《盲人》上记录了整个事件，阿波利奈尔在巴黎撰文支持。"
+    trans: {name_original: "Fountain", name_zh: "泉", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其提交、被拒与记录。", "署名": "杂种狗（R. Mutt）", "结果": "被拒", "记录": "《盲人》杂志"}
+    tags: [ch18, work, america, readymade]
+    rel:
+      - ["terms/readymade.md", "exemplified_by", "将这一说法推到极限", "第18章 L509"]
+      - ["publications/the-blind-man.md", "published_by", "然而，艺术家在一本名为《盲人》（The Blind Man）的杂志上记录了整个事件", "第18章 L509"]
+    note: "被拒这件事本身成了作品的一部分——这是达达的运作方式。"
+
+  - slug: "the-blind-man"
+    type: "publication"
+    title: "《盲人》"
+    en: "The Blind Man"
+    sub_type: "magazine"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "minor_publication"
+    loc: "第18章 L509"
+    desc: "记录杜尚小便池事件的杂志；杜尚借它把一次拒展变成公开争论，阿波利奈尔随后在巴黎撰文支持。"
+    trans: {name_original: "The Blind Man", name_zh: "盲人", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其记录功能。", "事件": "小便池被拒展"}
+    tags: [ch18, publication, america, magazine]
+    rel:
+      - ["works/fountain.md", "published_by", "记录了整个事件", "第18章 L509"]
+    note: "一本小杂志把「拒展」变成「事件」，这是先锋派的公关技术。"
+
+  - slug: "lhooq"
+    type: "work"
+    title: "《L.H.O.O.Q.》"
+    en: "L.H.O.O.Q."
+    sub_type: "readymade"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "key_work"
+    loc: "第18章 L519"
+    desc: "杜尚 1919 年在达·芬奇《蒙娜丽莎》明信片上画上山羊胡、并在下方写「L.H.O.O.Q.」的作品；用法语快速读出即「她有一个热屁股」。本章称它是杜尚「最风趣的视觉现成品」。"
+    trans: {name_original: "L.H.O.O.Q.", name_zh: "L.H.O.O.Q.", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其手法与谐音。", "年份": "1919", "手法": "明信片＋胡须＋字母", "谐音": "Elle a chaud au cul"}
+    tags: [ch18, work, france, readymade]
+    rel:
+      - ["persons/marcel-duchamp.md", "creator_of", "杜尚最风趣的视觉“现成品”是他1919年重新加工达·芬奇的《蒙娜丽莎》的明信片", "第18章 L519"]
+      - ["terms/readymade.md", "variant_of", "在蒙娜丽莎的脸上画了一个法国山羊胡子", "第18章 L519"]
+    note: "两个小动作（胡子＋字母）就改写了一幅名作的意义——这是「改动即创作」。"
+
+  - slug: "apolinere-enameled"
+    type: "work"
+    title: "《阿波利内尔搪瓷》"
+    en: "Apolinère Enameled"
+    sub_type: "readymade"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "minor_work"
+    loc: "第18章 L512"
+    desc: "杜尚改动一块法国 Sapolin 搪瓷广告牌：把「Sapolin」改为「Apolinère」、把「Enamel」改为「Enameled」，暗示诗人阿波利奈尔与画中的床，构成性阅读。本章用它说明「几个小手势」即可改变一件商业印刷品的意义。"
+    trans: {name_original: "Apolinère Enameled", name_zh: "阿波利内尔搪瓷", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其改动与暗示。", "原件": "Sapolin Enamel 广告牌", "改动": "改两个词"}
+    tags: [ch18, work, france, readymade]
+    rel:
+      - ["persons/marcel-duchamp.md", "creator_of", "后者的一个例子是杜尚改变了一个金属的法国广告标志", "第18章 L512"]
+      - ["persons/guillaume-apollinaire.md", "associated_person", "这张床代表了诗人阿波利奈尔", "第18章 L512"]
+    note: "这是全章唯一一件直接改动商业广告的作品——设计史意义最大。"
+
+  - slug: "francis-picabia"
+    type: "person"
+    title: "弗朗西斯·皮卡比亚"
+    en: "Francis Picabia"
+    sub_type: "artist"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "key_person"
+    loc: "第18章 L523"
+    desc: "法国与西班牙混血艺术家（1879—1953），与斯蒂格利茨合作《291》，创作「机械化」肖像（以机器替代人、常带性暗示）；1917 年在巴塞罗那创办《391》，1918 年到苏黎世，其排版与图像反过来塑造了扎拉的设计方式。"
+    trans: {name_original: "Francis Picabia", name_zh: "弗朗西斯·皮卡比亚", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其《291》《391》与对扎拉的影响。", "生卒": "1879—1953", "刊物": "《291》《391》", "手法": "机械化肖像"}
+    tags: [ch18, person, france, typography]
+    rel:
+      - ["publications/291.md", "associated_person", "及出生在巴黎的法国和西班牙混血弗朗西斯·皮比亚（Francis Picabia, 1879—1953年）", "第18章 L523"]
+      - ["publications/391.md", "created_by", "1917年，皮比亚在巴塞罗那开始创办一份尖刻的文学报。他将之称为《391》", "第18章 L526"]
+      - ["terms/mechanomorphic-portrait.md", "introduced_by", "皮比亚为《291》创作了一组他称之为“机械化”的肖像画", "第18章 L523"]
+      - ["persons/tristan-tzara.md", "influenced", "他自己的出版设计方式，反而被皮比亚的《391》挑衅的排版和图像大大地塑造了", "第18章 L530"]
+    note: "他从纽约到巴塞罗那再到苏黎世，是达达网络里移动最多的人。"
+
+  - slug: "mechanomorphic-portrait"
+    type: "term"
+    title: "机械化肖像"
+    en: "Mechanomorphic portrait"
+    sub_type: "form"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "minor_term"
+    loc: "第18章 L523"
+    desc: "皮卡比亚在《291》上创作的一组肖像：用机器部件替代人，常带性暗示。例如把斯蒂格利茨画成「一个破碎的波纹管相机，在工作状态下由汽车制动器在空挡中变速」。"
+    trans: {name_original: "mechanomorphic portrait", name_zh: "机械化肖像", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其定义与一例。", "手法": "机器替代人", "例子": "斯蒂格利茨＝破碎的波纹管相机"}
+    tags: [ch18, term, america, portrait]
+    rel:
+      - ["persons/alfred-stieglitz.md", "subject_of", "皮比亚自己代表斯蒂格利茨作为一个破碎的波纹管相机", "第18章 L523"]
+    note: "把人物画成机器，是工业时代肖像的第三种解法。"
+
+  - slug: "291"
+    type: "publication"
+    title: "《291》"
+    en: "291"
+    sub_type: "magazine"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "key_publication"
+    loc: "第18章 L523"
+    desc: "斯蒂格利茨 1915 年开始出版的艺术杂志，刊名取自其 1905 年起经营的现代艺术画廊地址；合作者包括代·萨亚斯与皮卡比亚。刊中实验「同时诗」与「机械化肖像」，是美国本土最早的先锋派版面实验。"
+    trans: {name_original: "291", name_zh: "291", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其年份、命名与两类实验。", "创刊": "1915", "命名": "画廊门牌号", "实验": "同时诗、机械化肖像"}
+    tags: [ch18, publication, america, magazine]
+    rel:
+      - ["persons/alfred-stieglitz.md", "created_by", "美国摄影师阿尔弗雷德·斯蒂格利茨（Alfred Stieglitz, 1864—1946年）开始出版一本名为《291》的艺术杂志", "第18章 L523"]
+      - ["terms/mechanomorphic-portrait.md", "associated_work", "皮比亚为《291》创作了一组他称之为“机械化”的肖像画", "第18章 L523"]
+    note: "刊名就是门牌号：杂志与画廊是同一件事。"
+
+  - slug: "391"
+    type: "publication"
+    title: "《391》"
+    en: "391"
+    sub_type: "magazine"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "minor_publication"
+    loc: "第18章 L526"
+    desc: "皮卡比亚 1917 年在巴塞罗那创办的「尖刻的文学报」，刊名向斯蒂格利茨的《291》致敬；合作者包括杜尚与曼·雷。1918 年他到苏黎世后又出一期，并为扎拉的《达达》第 4—5 期创作机器图纸。"
+    trans: {name_original: "391", name_zh: "391", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其创办、致敬与合作者。", "创办": "1917，巴塞罗那", "致敬": "《291》", "合作": "杜尚、曼·雷"}
+    tags: [ch18, publication, france, magazine]
+    rel:
+      - ["persons/francis-picabia.md", "created_by", "1917年，皮比亚在巴塞罗那开始创办一份尖刻的文学报。他将之称为《391》", "第18章 L526"]
+      - ["publications/291.md", "successor_of", "他将之称为《391》，以此向斯蒂格利茨致敬", "第18章 L526"]
+      - ["persons/man-ray.md", "associated_person", "他的合作者包括马塞尔·杜尚和曼·雷（Man Ray, 1890—1976年）", "第18章 L526"]
+    note: "291→391，数字本身完成了跨大西洋的接力。"
+
+  - slug: "alfred-stieglitz"
+    type: "person"
+    title: "阿尔弗雷德·斯蒂格利茨"
+    en: "Alfred Stieglitz"
+    sub_type: "photographer"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "minor_person"
+    loc: "第18章 L523"
+    desc: "美国摄影师（1864—1946），1905 年起经营现代艺术画廊，1915 年创办杂志《291》；本章记他是美国先锋派版面的出版人，也是皮卡比亚「机械化肖像」的对象。"
+    trans: {name_original: "Alfred Stieglitz", name_zh: "阿尔弗雷德·斯蒂格利茨", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其画廊与杂志。", "生卒": "1864—1946", "画廊": "1905 年起"}
+    tags: [ch18, person, america, photography]
+    rel:
+      - ["publications/291.md", "created_by", "美国摄影师阿尔弗雷德·斯蒂格利茨（Alfred Stieglitz, 1864—1946年）开始出版一本名为《291》的艺术杂志", "第18章 L523"]
+    note: "摄影师办杂志，图像与印刷在他手里是同一件事。"
+
+  - slug: "man-ray"
+    type: "person"
+    title: "曼·雷"
+    en: "Man Ray"
+    sub_type: "photographer"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "minor_person"
+    loc: "第18章 L526"
+    desc: "美国摄影师（1890—1976），《391》的合作者，一战后成为巴黎达达与超现实主义的一员。"
+    trans: {name_original: "Man Ray", name_zh: "曼·雷", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其合作与后期归属。", "生卒": "1890—1976"}
+    tags: [ch18, person, america, photography]
+    note: "本章只一句，功能是把纽约与巴黎的线接上。"
+
+  - slug: "new-york-dada"
+    type: "term"
+    title: "「纽约达达」命名的恰当性"
+    en: "The 'New York Dada' question"
+    sub_type: "concept"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "minor_term"
+    loc: "第18章 L530"
+    desc: "本章的一个史学判断：1918 年之前杜尚与皮卡比亚都未曾与达达主义有任何牵连，因此用「纽约达达主义」命名两人同在纽约的那段时期「并不恰当」；但两人共享的图像概念关系，对达达与后来的超现实主义产生了重要影响。"
+    trans: {name_original: "New York Dada", name_zh: "纽约达达", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其反驳与保留。", "反驳": "1918 年前两人与达达无关", "保留": "概念关系确有影响"}
+    tags: [ch18, term, america, historiography]
+    rel:
+      - ["persons/marcel-duchamp.md", "associated_person", "1918年之前，杜尚和皮比亚都未曾与达达主义有任何牵连", "第18章 L530"]
+      - ["terms/dada.md", "challenges_claim", "以“纽约达达主义”这一术语对两人同在纽约的那段时期进行命名并不恰当", "第18章 L530"]
+    note: "本章唯一一处直接反驳通行史学命名的地方。"
+
+  - slug: "marius-de-zayas"
+    type: "person"
+    title: "马里乌斯·代·萨亚斯"
+    en: "Marius de Zayas"
+    sub_type: "writer"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "minor_person"
+    loc: "第18章 L523"
+    desc: "墨西哥艺术家与作家（1880—1961），斯蒂格利茨《291》的合作者，阿波利奈尔的朋友，第一个把新视觉诗歌介绍到美国；与诗人迈尔合作了一首「同时诗」。"
+    trans: {name_original: "Marius de Zayas", name_zh: "马里乌斯·代·萨亚斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其同时诗与译介。", "生卒": "1880—1961", "贡献": "同时诗、引入视觉诗"}
+    tags: [ch18, person, mexico, typography]
+    rel:
+      - ["terms/simultaneism.md", "exemplified_by", "他曾与诗人阿格奈什·埃恩斯特·迈尔（Agnes Ernst Meyer, 1887—1970年）合作了一首“同时诗”", "第18章 L523"]
+      - ["publications/291.md", "contributed_by", "与斯蒂格利茨合作的是墨西哥艺术家马里乌斯·代·萨亚斯（Marius de Zayas, 1880—1961年）", "第18章 L523"]
+    note: "「同时诗」在三个城市各出现一次：苏黎世、纽约、佛罗伦萨（《拉谢巴》）。"
+
+  - slug: "agnes-ernst-meyer"
+    type: "person"
+    title: "阿格奈什·埃恩斯特·迈尔"
+    en: "Agnes Ernst Meyer"
+    sub_type: "poet"
+    sec: "ch18.S07"
+    topic: "ch18-s07-new-york"
+    role: "minor_person"
+    loc: "第18章 L523"
+    desc: "美国诗人（1887—1970），与代·萨亚斯在《291》上合作「同时诗」：以她的自由文本为基础，页面被分成若干小块面，结合特殊字词、不寻常的字体与他自己的抽象画。"
+    trans: {name_original: "Agnes Ernst Meyer", name_zh: "阿格奈什·埃恩斯特·迈尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其同时诗。", "生卒": "1887—1970"}
+    tags: [ch18, person, america, poetry]
+    rel:
+      - ["terms/simultaneism.md", "exemplified_by", "这首诗以迈尔的自由文本为基础。他将页面分开若干小块面", "第18章 L523"]
+    note: "她的自由文本是那首同时诗的底稿。"

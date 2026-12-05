@@ -1,0 +1,789 @@
+  - slug: "avant-garde"
+    type: "term"
+    title: "先锋派"
+    en: "Avant-garde"
+    sub_type: "concept"
+    sec: "ch18.S01"
+    topic: "ch18-s01-avant-garde-term"
+    role: "key_term"
+    loc: "第18章 L9"
+    desc: "原指军队在战场上的前卫位置，19 世纪被移用到艺术与社会思想上：指自认为走在时代前面、并以形式创新为手段的那批诗人、画家与设计师。本章的用法是批判性的——它把「走在前面」当成一个位置，而不是一种价值。"
+    trans: {name_original: "avant-garde", name_zh: "先锋派", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其语义转移与在艺术中的用法。", "军事来源": "军队在战场上的位置", "转入艺术": "1845 年拉夫丹的论文", "本章用法": "位置而非价值"}
+    tags: [ch18, term, france, concept]
+    rel:
+      - ["persons/gabriel-desire-laverdant.md", "introduced_by", "1845年，一个叫加布里埃尔·德西雷·拉夫丹（Gabriel Désiré Laverdant）的法国人，写了一篇关于艺术使命的论文", "第18章 L9"]
+      - ["terms/blank-space-as-syntax.md", "associated_person", "19世纪初，“先锋”（avant-garde）这一术语最开始是用来描述军队在战场上的位置，而现在也用来描述艺术", "第18章 L9"]
+    note: "「先锋」在本章不是褒词：作者始终在问，走在前面的人究竟改了什么。"
+
+  - slug: "gabriel-desire-laverdant"
+    type: "person"
+    title: "加布里埃尔·德西雷·拉夫丹"
+    en: "Gabriel Désiré Laverdant"
+    sub_type: "writer"
+    sec: "ch18.S01"
+    topic: "ch18-s01-avant-garde-term"
+    role: "minor_person"
+    loc: "第18章 L9"
+    desc: "法国作家，1845 年发表关于艺术使命的论文，主张最前卫的社会潮流应由艺术家代表，是把军事术语「先锋」正式用于艺术的第一人。"
+    trans: {name_original: "Gabriel Désiré Laverdant", name_zh: "加布里埃尔·德西雷·拉夫丹", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其 1845 年论文与术语转用。", "年代": "1845 年", "主张": "艺术家的地位应在社会的前列"}
+    tags: [ch18, person, france, theory]
+    rel:
+      - ["terms/avant-garde.md", "popularizer_of", "意在说明最前卫的社会潮流，他声称艺术家的地位应在社会的前列", "第18章 L9"]
+    note: "术语的发明者往往比术语的实践者更容易被忘掉。"
+
+  - slug: "gustave-courbet"
+    type: "person"
+    title: "居斯塔夫·库尔贝"
+    en: "Gustave Courbet"
+    sub_type: "painter"
+    sec: "ch18.S01"
+    topic: "ch18-s01-painting"
+    role: "minor_person"
+    loc: "第18章 L11"
+    desc: "法国画家（1819—1877），以现实主义描绘乡村社会，是本章叙述的法国绘画连续实验的起点：先把「画什么」从学院题材里解放出来。"
+    trans: {name_original: "Gustave Courbet", name_zh: "居斯塔夫·库尔贝", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其现实主义乡村题材。", "生卒": "1819—1877", "路线": "现实主义"}
+    tags: [ch18, person, france, painting]
+    rel:
+      - ["terms/impressionism.md", "predecessor_of", "居斯塔夫·库尔贝（Gustave Courbet, 1819—1877年）关于现实主义的乡村社会的绘画", "第18章 L11"]
+    note: "本章对库尔贝只给一句，因为重点在「之后怎么画」。"
+
+  - slug: "edouard-manet"
+    type: "person"
+    title: "爱德华·马奈"
+    en: "Édouard Manet"
+    sub_type: "painter"
+    sec: "ch18.S01"
+    topic: "ch18-s01-painting"
+    role: "minor_person"
+    loc: "第18章 L11"
+    desc: "法国画家（1832—1883），早期作品的当代题材响应波德莱尔「描绘现实生活」的号召，是先锋派绘画从文学纲领转入画面的关键人物。"
+    trans: {name_original: "Édouard Manet", name_zh: "爱德华·马奈", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与波德莱尔的关系。", "生卒": "1832—1883"}
+    tags: [ch18, person, france, painting]
+    rel:
+      - ["persons/charles-baudelaire.md", "influenced_by", "响应查尔斯·波德莱尔（Charles Baudelaire）的号召去描绘现实生活", "第18章 L11"]
+    note: "「当代生活的画家」这一纲领，先由诗人写出，再由画家画出。"
+
+  - slug: "impressionism"
+    type: "term"
+    title: "印象派"
+    en: "Impressionism"
+    sub_type: "movement"
+    sec: "ch18.S01"
+    topic: "ch18-s01-painting"
+    role: "key_term"
+    loc: "第18章 L11"
+    desc: "19 世纪后期法国画派，把重心从题材转到作画技巧与光线：雷诺阿画中产阶级休闲，莫奈研究同一干草堆在不同时段的光。本章把它当作「技巧取代素材」的第一阶段。"
+    trans: {name_original: "Impressionnisme", name_zh: "印象派", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其「技巧优先」的转向。", "重心": "光线与笔触，不是题材", "本章定位": "主体与技巧关系断裂的第一步"}
+    tags: [ch18, term, france, painting]
+    rel:
+      - ["persons/auguste-renoir.md", "exemplified_by", "奥古斯特·雷诺阿（Auguste Renoir, 1841—1919年）用手势笔触描绘了法国中产阶级的休闲生活", "第18章 L11"]
+      - ["persons/claude-monet.md", "exemplified_by", "克劳德·莫奈（Claude Monet, 1840—1926年）探索了光线变化的特质", "第18章 L11"]
+    note: "印象派在本书里不是终点，是「素材—技巧」断裂的第一刀。"
+
+  - slug: "auguste-renoir"
+    type: "person"
+    title: "奥古斯特·雷诺阿"
+    en: "Auguste Renoir"
+    sub_type: "painter"
+    sec: "ch18.S01"
+    topic: "ch18-s01-painting"
+    role: "minor_person"
+    loc: "第18章 L11"
+    desc: "法国画家（1841—1919），以手势笔触描绘中产阶级休闲生活，其技法要求观者注意「怎么画」而非「画什么」。"
+    trans: {name_original: "Auguste Renoir", name_zh: "奥古斯特·雷诺阿", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其笔触与题材。", "生卒": "1841—1919"}
+    tags: [ch18, person, france, painting]
+    note: "与莫奈并列，代表印象派的两种侧重：人物与光。"
+
+  - slug: "claude-monet"
+    type: "person"
+    title: "克劳德·莫奈"
+    en: "Claude Monet"
+    sub_type: "painter"
+    sec: "ch18.S01"
+    topic: "ch18-s01-painting"
+    role: "minor_person"
+    loc: "第18章 L11"
+    desc: "法国画家（1840—1926），以同一干草堆在不同时段的光线变化为题材，把「时间」引入画面，是印象派光线研究的代表。"
+    trans: {name_original: "Claude Monet", name_zh: "克劳德·莫奈", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其光线研究。", "生卒": "1840—1926", "方法": "同一对象、不同时段"}
+    tags: [ch18, person, france, painting]
+    note: "连作（series）是本章唯一提到的「以时间为变量」的画法。"
+
+  - slug: "georges-seurat"
+    type: "person"
+    title: "乔治·修拉"
+    en: "Georges Seurat"
+    sub_type: "painter"
+    sec: "ch18.S01"
+    topic: "ch18-s01-painting"
+    role: "minor_person"
+    loc: "第18章 L13"
+    desc: "法国画家（1859—1891），分析颜色之间的关系，得出「画由成千上万的小点构成」的结论，把绘画推向近乎印刷的分色逻辑。"
+    trans: {name_original: "Georges Seurat", name_zh: "乔治·修拉", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其点彩分析。", "生卒": "1859—1891", "方法": "颜色关系分析→小点"}
+    tags: [ch18, person, france, painting]
+    rel:
+      - ["terms/impressionism.md", "associated_person", "印象派画家对色彩学说有浓厚的兴趣", "第18章 L11"]
+    note: "点彩与印刷网点在技术上同源，本章虽未点明，位置正好在印刷之前。"
+
+  - slug: "paul-cezanne"
+    type: "person"
+    title: "保罗·塞尚"
+    en: "Paul Cézanne"
+    sub_type: "painter"
+    sec: "ch18.S01"
+    topic: "ch18-s01-painting"
+    role: "key_person"
+    loc: "第18章 L13"
+    desc: "法国画家（1839—1906），在普罗旺斯艾克斯用平色画蒙特·圣-维克多山，激进地改变了画面的空间传统；本章把他列为立体主义的直接前驱，「他比之前更强调画中的形式元素，为像毕加索和乔治·布拉克这样的艺术家铺了路」。"
+    trans: {name_original: "Paul Cézanne", name_zh: "保罗·塞尚", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其平色与空间处理、以及对立体主义的铺垫。", "生卒": "1839—1906", "地点": "普罗旺斯艾克斯", "方法": "平色对抗传统透视"}
+    tags: [ch18, person, france, painting]
+    rel:
+      - ["works/mont-sainte-victoire.md", "creator_of", "通过用平色画蒙特·圣-维克多（Mont Sainte-Victoire），激进地改变了错觉图片空间的传统", "第18章 L13"]
+      - ["persons/pablo-picasso.md", "influenced", "他比之前更强调画中的形式元素，为像毕加索（Picasso）和乔治·布拉克这样的艺术家铺了路", "第18章 L17"]
+    note: "本章对塞尚的判断很清楚：他不是画风景，是在改空间规则。"
+
+  - slug: "mont-sainte-victoire"
+    type: "work"
+    title: "蒙特·圣-维克多山（塞尚系列）"
+    en: "Mont Sainte-Victoire"
+    sub_type: "painting"
+    sec: "ch18.S01"
+    topic: "ch18-s01-painting"
+    role: "minor_work"
+    loc: "第18章 L13"
+    desc: "塞尚以平色反复描绘的普罗旺斯山景系列，用色块并置取代明暗透视，是「空间被重新组织」的样本。"
+    trans: {name_original: "Mont Sainte-Victoire", name_zh: "蒙特·圣-维克多山", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其平色画法的作用。", "画法": "平色", "效果": "取消错觉空间"}
+    tags: [ch18, work, france, painting]
+    rel:
+      - ["persons/paul-cezanne.md", "created_by", "保罗·塞尚（Paul Cézanne, 1839—1906年）在普罗旺斯艾克斯，通过用平色画蒙特·圣-维克多（Mont Sainte-Victoire），激进地改变了错觉图片空间的传统", "第18章 L13"]
+    note: "同一座山被画了几十次——连作方法在这里被用于「结构」而不是「光」。"
+
+  - slug: "arthur-rimbaud"
+    type: "person"
+    title: "亚瑟·兰波"
+    en: "Arthur Rimbaud"
+    sub_type: "poet"
+    sec: "ch18.S01"
+    topic: "ch18-s01-symbolist-poetry"
+    role: "minor_person"
+    loc: "第18章 L15"
+    desc: "法国诗人（1854—1891），在《元音》中提出五个元音与特定颜色的对应，是象征主义「通感」的典型文本。"
+    trans: {name_original: "Arthur Rimbaud", name_zh: "亚瑟·兰波", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记《元音》的通感。", "生卒": "1854—1891"}
+    tags: [ch18, person, france, poetry]
+    rel:
+      - ["works/voyelles-rimbaud.md", "creator_of", "在亚瑟·兰波（Arthur Rimbaud, 1854—1891年）的诗歌“元音”（Voyelles）中，他发现了五个元音与特定颜色之间存在一致性", "第18章 L15"]
+    note: "通感是「字有颜色」的许可证，也是后来彩色排版的诗学依据。"
+
+  - slug: "voyelles-rimbaud"
+    type: "work"
+    title: "《元音》"
+    en: "Voyelles"
+    sub_type: "poem"
+    sec: "ch18.S01"
+    topic: "ch18-s01-symbolist-poetry"
+    role: "minor_work"
+    loc: "第18章 L15"
+    desc: "兰波的诗作，主张五个元音各对应一种颜色；本章用它说明象征主义如何把「声音」与「视觉」绑定。"
+    trans: {name_original: "Voyelles", name_zh: "元音", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其通感主张。", "主张": "元音＝颜色"}
+    tags: [ch18, work, france, poetry]
+    rel:
+      - ["persons/arthur-rimbaud.md", "created_by", "在亚瑟·兰波（Arthur Rimbaud, 1854—1891年）的诗歌“元音”（Voyelles）中，他发现了五个元音与特定颜色之间存在一致性", "第18章 L15"]
+    note: "一首诗给出了「色—声」对应的规则，这在设计上就是配色表的雏形。"
+
+  - slug: "paul-verlaine"
+    type: "person"
+    title: "保罗·魏尔伦"
+    en: "Paul Verlaine"
+    sub_type: "poet"
+    sec: "ch18.S01"
+    topic: "ch18-s01-symbolist-poetry"
+    role: "minor_person"
+    loc: "第18章 L15"
+    desc: "法国诗人（1844—1896），以自由诗体挑战传统诗歌形式，追求诗歌与音乐之间的关系。"
+    trans: {name_original: "Paul Verlaine", name_zh: "保罗·魏尔伦", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其自由诗体。", "生卒": "1844—1896"}
+    tags: [ch18, person, france, poetry]
+    note: "自由诗体是「行」的解体，马拉美则把「页」也解体了。"
+
+  - slug: "stephane-mallarme"
+    type: "person"
+    title: "史蒂芬·马拉美"
+    en: "Stéphane Mallarmé"
+    sub_type: "poet"
+    sec: "ch18.S01"
+    topic: "ch18-s01-symbolist-poetry"
+    role: "key_person"
+    loc: "第18章 L15"
+    desc: "法国诗人（1842—1898），把页面本身当作作品：在《骰子一掷，不会改变偶然》中，文字按掷骰的姿态分布，空白承担分句功能。本章称他是「真正把精力直接转移到页面文字的视觉布局的人」。"
+    trans: {name_original: "Stéphane Mallarmé", name_zh: "史蒂芬·马拉美", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其版面实验。", "生卒": "1842—1898", "代表作": "《骰子一掷，不会改变偶然》（1897）", "贡献": "空白＝句法"}
+    tags: [ch18, person, france, poetry, typography]
+    rel:
+      - ["works/un-coup-de-des.md", "creator_of", "他于1897年首次", "第18章 L15"]
+      - ["terms/blank-space-as-syntax.md", "introduced_by", "对于马拉美来说，页面上空白空间的作用远不止背景这么简单，它传递了一种静谧感，页面上的文字就像其中的声音", "第18章 L19"]
+      - ["persons/pierre-albert-birot.md", "influenced", "他不仅受阿波利奈尔启发，还大力地推广了多种形式的视觉诗", "第18章 L99"]
+    note: "全章的起点：他把「版式」从容器变成了内容。"
+
+  - slug: "un-coup-de-des"
+    type: "work"
+    title: "《骰子一掷，不会改变偶然》"
+    en: "Un coup de dés jamais n'abolira le hasard"
+    sub_type: "poem"
+    sec: "ch18.S01"
+    topic: "ch18-s01-symbolist-poetry"
+    role: "key_work"
+    loc: "第18章 L19"
+    desc: "马拉美 1897 年发表于《大都市》的长诗，以掷骰的姿态排布文字，混用不同大小的罗马体与斜体；1914 年版减少字体种类以求朴素清晰。它是现代「版面即作品」的起点。"
+    trans: {name_original: "Un coup de dés jamais n'abolira le hasard", name_zh: "骰子一掷，不会改变偶然", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其版面与两版差异。", "初版": "1897 年 5 月《大都市》", "版面": "按掷骰姿态分布，空白承担分句", "1914 年版": "减少字体种类"}
+    tags: [ch18, work, france, typography]
+    rel:
+      - ["persons/stephane-mallarme.md", "created_by", "发表在英国杂志《国际都市》（Cosmopolis）的诗《骰子一掷，不会改变偶然》", "第18章 L19"]
+      - ["publications/cosmopolis-1897.md", "published_by", "发表在英国杂志《国际都市》（Cosmopolis）的诗《骰子一掷，不会改变偶然》", "第18章 L19"]
+      - ["terms/blank-space-as-syntax.md", "exemplified_by", "他设定了词与空格（声音与视觉）间中等的空间大小，用直观感觉改变了文本的排版", "第18章 L19"]
+      - ["works/la-prose-du-transsiberien.md", "predecessor_of", "马拉美的《骰子一掷，不会改变偶然》很显然是这本书的先例", "第18章 L78"]
+    note: "后来的视觉诗、自由词、达达排版都自称它的后代。"
+
+  - slug: "cosmopolis-1897"
+    type: "publication"
+    title: "《大都市》"
+    en: "Cosmopolis"
+    sub_type: "magazine"
+    sec: "ch18.S01"
+    topic: "ch18-s01-symbolist-poetry"
+    role: "minor_publication"
+    loc: "第18章 L19"
+    desc: "1897 年发表马拉美《骰子一掷，不会改变偶然》的英文杂志；本章只用它标定该诗初版的发表位置。"
+    trans: {name_original: "Cosmopolis", name_zh: "大都市", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其发表关系。", "年份": "1897"}
+    tags: [ch18, publication, magazine]
+    rel:
+      - ["works/un-coup-de-des.md", "published_by", "发表在英国杂志《国际都市》（Cosmopolis）的诗《骰子一掷，不会改变偶然》", "第18章 L19"]
+    note: "一份国际性杂志，恰好说明先锋派的读者是跨国的。"
+
+  - slug: "blank-space-as-syntax"
+    type: "term"
+    title: "空白作为句法"
+    en: "Blank space as syntax"
+    sub_type: "concept"
+    sec: "ch18.S01"
+    topic: "ch18-s01-symbolist-poetry"
+    role: "key_term"
+    loc: "第18章 L19"
+    desc: "马拉美在《骰子一掷》中确立的规则：页面上的空白不只是背景，它传递静谧感、控制节奏、参与分句。这是本章全部排版实验的理论起点——后来马里内蒂把同一块白变成噪音。"
+    trans: {name_original: "blanc typographique", name_zh: "空白作为句法", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记马拉美一侧的定义与马里内蒂的反用。", "提出者": "马拉美", "功能": "分句、停顿、静谧感", "反用者": "马里内蒂（噪音）"}
+    tags: [ch18, term, typography, france]
+    rel:
+      - ["persons/stephane-mallarme.md", "introduced_by", "他设定了词与空格（声音与视觉）间中等的空间大小，用直观感觉改变了文本的排版", "第18章 L19"]
+      - ["terms/words-in-freedom.md", "challenged_by", "马拉美是在寂静的空间嵌入文本，但是，马里内蒂所做的恰恰相反，从而产生一个充满了噪音的文本", "第18章 L393"]
+    note: "同一个技术点可以指向完全相反的美学——本章的方法论就在这一句里。"
+
+  - slug: "avant-garde-patronage"
+    type: "term"
+    title: "先锋派的赞助与遗产"
+    en: "Patronage of the avant-garde"
+    sub_type: "concept"
+    sec: "ch18.S01"
+    topic: "ch18-s01-patronage"
+    role: "key_term"
+    loc: "第18章 L21"
+    desc: "本章对先锋派经济条件的判断：无论批判多激进，艺术家都有赞助人购买作品、委托任务或资助出版，很多人还有继承的遗产可以支撑自己的道路；而先锋派本身也正是工业革命与资本主义的产物。"
+    trans: {name_original: "patronage", name_zh: "赞助", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其三项来源与一个前提。", "来源": "购买、委托、出版资助", "补充": "继承的遗产", "前提": "工业革命与资本主义"}
+    tags: [ch18, term, economy]
+    rel:
+      - ["terms/avant-garde-absorption.md", "associated_person", "如果没有19世纪后期工业革命的发展和资本主义的崛起，先锋派艺术也不可能形成", "第18章 L21"]
+    note: "「反叛也要付房租」——本章对英雄叙事的唯一一次降温。"
+
+  - slug: "avant-garde-absorption"
+    type: "term"
+    title: "先锋形式进入主流"
+    en: "Absorption of the avant-garde"
+    sub_type: "concept"
+    sec: "ch18.S01"
+    topic: "ch18-s01-patronage"
+    role: "minor_term"
+    loc: "第18章 L23"
+    desc: "本章的结论性判断：新的先锋文学与视觉形式起初只以细微差别融入文化主流，但广告、出版设计、家具设计、外观设计与建筑设计都因先锋派的出现而改变。"
+    trans: {name_original: "absorption into the mainstream", name_zh: "进入主流", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其四个被改变的设计门类。", "门类": "广告、出版、家具、外观、建筑", "机制": "细微差别先行"}
+    tags: [ch18, term, design-history]
+    rel:
+      - ["terms/collage.md", "exemplified_by", "广告、出版设计、家具设计、外观设计及建筑设计都因为先锋派的出现而发生了改变", "第18章 L23"]
+    note: "这句话是全章的总纲：先锋派的设计遗产是技术，不是风格。"
+
+  - slug: "paul-gauguin"
+    type: "person"
+    title: "保罗·高更"
+    en: "Paul Gauguin"
+    sub_type: "painter"
+    sec: "ch18.S02"
+    topic: "ch18-s02-gauguin-woodcut"
+    role: "key_person"
+    loc: "第18章 L27"
+    desc: "法国画家（1848—1903），离开法国赴塔希提，以木版画承载强烈情感：《香味》（Noa Noa）用粗略刻痕记录岛上的生活。本章把他视为德国表现主义画家的「前辈」。"
+    trans: {name_original: "Paul Gauguin", name_zh: "保罗·高更", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其木版画与对桥社的示范。", "生卒": "1848—1903", "地点": "塔希提", "手段": "木版画"}
+    tags: [ch18, person, france, printmaking]
+    rel:
+      - ["works/noa-noa.md", "creator_of", "他以这种方式粗略地刻了他的插画《香味》（Noa Noa）（Fragrant Scent），作品诠释了他在塔希提岛的生活", "第18章 L27"]
+      - ["institutions/die-brucke.md", "influenced", "他对原始生活和原始艺术形式的痴迷，使他成为一群来自德累斯顿（Dresden）的年轻艺术家心中的前辈", "第18章 L31"]
+    note: "高更在本书里的位置不是后印象派，而是「木版画的复兴者」。"
+
+  - slug: "noa-noa"
+    type: "work"
+    title: "《香味》（Noa Noa）"
+    en: "Noa Noa"
+    sub_type: "print_series"
+    sec: "ch18.S02"
+    topic: "ch18-s02-gauguin-woodcut"
+    role: "key_work"
+    loc: "第18章 L27"
+    desc: "高更在塔希提创作的木版画与文字作品，1896 年首次出版；以粗刻痕表达对岛上生活的情感，是表现主义版画的直接范本。"
+    trans: {name_original: "Noa Noa", name_zh: "香味", name_original_language: "Tahitian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其刻法与出版年。", "年代": "1893—1894 作，1896 出版", "技法": "木版画粗刻", "图注异文": "图 18.02 图注作「令人愉悦的地方（Nave Nave Fenua）」"}
+    tags: [ch18, work, printmaking]
+    rel:
+      - ["persons/paul-gauguin.md", "created_by", "他以这种方式粗略地刻了他的插画《香味》（Noa Noa）（Fragrant Scent），作品诠释了他在塔希提岛的生活，该作品于1896年首次出版", "第18章 L27"]
+      - ["persons/thomas-bewick.md", "challenged_by", "托马斯·比维克（Thomas Bewick）发明的木版雕刻艺术，因为不能画出优美的线条而被弃用", "第18章 L27"]
+    note: "「不优美」的线条在这里第一次成了优点。"
+
+  - slug: "woodcut-revival"
+    type: "term"
+    title: "木版画的复兴"
+    en: "Woodcut revival"
+    sub_type: "technique"
+    sec: "ch18.S02"
+    topic: "ch18-s02-gauguin-woodcut"
+    role: "key_term"
+    loc: "第18章 L27"
+    desc: "19 世纪末画家重新使用木版（而非木口木刻），以粗线、直刀与不规则木板纹理作为表现手段。高更是起点，桥社把它变成书籍与期刊封面的标准工艺。"
+    trans: {name_original: "woodcut revival", name_zh: "木版画的复兴", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其工艺特征与两个使用群体。", "特征": "粗线、直刀、保留木纹", "群体": "高更、桥社"}
+    tags: [ch18, term, printmaking]
+    rel:
+      - ["persons/albrecht-durer.md", "predecessor_of", "在15世纪末到16世纪初，随着阿尔布雷特·丢勒（Albrecht Dürer）精湛的木版画的出现，这些艺术家见证了传统木版画达到顶峰", "第18章 L35"]
+      - ["persons/thomas-bewick.md", "successor_of", "后来又因为平版印刷术的出现，旧式木版画遭受进一步遗弃", "第18章 L27"]
+    note: "工艺史的回头路：越原始的手段越能表达「现代」的情绪。"
+  - slug: "die-brucke"
+    type: "institution"
+    title: "桥社"
+    en: "Die Brücke"
+    sub_type: "artist_group"
+    sec: "ch18.S02"
+    topic: "ch18-s02-brucke"
+    role: "key_institution"
+    loc: "第18章 L31"
+    desc: "1905 年（原文误作 1995 年）成立于德累斯顿的艺术家小组，成员基尔希纳、黑克尔、施密特－劳特劳夫；受民族志博物馆的非洲与大洋洲雕刻启发，以粗直线条刻木版，为书籍、期刊与展览目录做封面，是表现主义进入设计史的主要通道。"
+    trans: {name_original: "Die Brücke", name_zh: "桥", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其成立、成员与版面产出。", "成立": "1905 年，德累斯顿（原文作 1995）", "成员": "基尔希纳、黑克尔、施密特－劳特劳夫", "来源": "民族志博物馆的雕刻", "产出": "书籍插图、期刊封面、展览目录"}
+    tags: [ch18, institution, germany, artist_group]
+    rel:
+      - ["works/brucke-manifesto-1906.md", "creator_of", "柯克纳在对“桥”派发表的1906宣言中，重点介绍了他手绘的棱角分明的字体", "第18章 L35"]
+      - ["institutions/dresden-ethnographic-museum.md", "influenced_by", "受德累斯顿民族志博物馆（Dresden's Ethnographic Museum）的启发，他们的非洲和海洋雕刻品依赖于又粗又直的线条", "第18章 L35"]
+      - ["publications/der-anbruch.md", "associated_institution", "这些期刊与表现主义运动有关，如：《黎明》（Der Anbruch）（Dawn），由黑克尔雕刻的标题", "第18章 L35"]
+    note: "一个画家团体，靠封面与插图而不是油画进入设计史。"
+
+  - slug: "ernst-ludwig-kirchner"
+    type: "person"
+    title: "恩斯特·路德维希·基尔希纳"
+    en: "Ernst Ludwig Kirchner"
+    sub_type: "painter"
+    sec: "ch18.S02"
+    topic: "ch18-s02-brucke"
+    role: "key_person"
+    loc: "第18章 L31"
+    desc: "德国画家（1880—1938），桥社核心人物；1906 年为桥社宣言手绘棱角分明的字体，并为多布林、海姆等人的书作标题页与插图。"
+    trans: {name_original: "Ernst Ludwig Kirchner", name_zh: "恩斯特·路德维希·基尔希纳", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其宣言字体与书籍插图。", "生卒": "1880—1938", "代表作": "1906 年桥社宣言木版"}
+    tags: [ch18, person, germany, printmaking]
+    rel:
+      - ["works/brucke-manifesto-1906.md", "creator_of", "柯克纳在对“桥”派发表的1906宣言中，重点介绍了他手绘的棱角分明的字体，堪称是前无古人", "第18章 L35"]
+    note: "「前无古人」的评价是本章给的，不是后人追认。"
+
+  - slug: "erich-heckel"
+    type: "person"
+    title: "埃里希·黑克尔"
+    en: "Erich Heckel"
+    sub_type: "painter"
+    sec: "ch18.S02"
+    topic: "ch18-s02-brucke"
+    role: "minor_person"
+    loc: "第18章 L31"
+    desc: "德国画家（1883—1970），桥社成员；为奥斯卡·王尔德《雷丁监狱之歌》设计标题页与插图，并为《黎明》刻标题。"
+    trans: {name_original: "Erich Heckel", name_zh: "埃里希·黑克尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其书籍与期刊版面。", "生卒": "1883—1970"}
+    tags: [ch18, person, germany, printmaking]
+    rel:
+      - ["works/ballad-of-reading-gaol.md", "illustrator_of", "黑克尔设计了标题页，用常规的字母去衬托他为作家奥斯卡·王尔德的《雷丁监狱之歌》（Ballad of Reading Gaol）所作的插图", "第18章 L35"]
+    note: "用「常规字母」衬托木刻插图，是一次有意的字体分工。"
+
+  - slug: "karl-schmidt-rottluff"
+    type: "person"
+    title: "卡尔·施密特－劳特劳夫"
+    en: "Karl Schmidt-Rottluff"
+    sub_type: "painter"
+    sec: "ch18.S02"
+    topic: "ch18-s02-brucke"
+    role: "minor_person"
+    loc: "第18章 L31"
+    desc: "德国画家（1884—1976），桥社成员之一，以粗犷木刻与棱角造型参与小组的书籍与封面工作。"
+    trans: {name_original: "Karl Schmidt-Rottluff", name_zh: "卡尔·施密特－劳特劳夫", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其成员身份。", "生卒": "1884—1976"}
+    tags: [ch18, person, germany, printmaking]
+    rel:
+      - ["institutions/die-brucke.md", "member_of", "这些年轻艺术家包括厄恩斯特·路德维希·柯克纳（Ernst Ludwig Kirchner, 1880—1938年）、埃里希·黑克尔（Erich Heckel, 1883—1970年）和卡尔·施密特-劳特劳夫（Karl Schmidt-Rotluff, 1884—1976年）", "第18章 L31"]
+    note: "本章对他的着墨最少，但三人小组的结构值得记。"
+
+  - slug: "brucke-manifesto-1906"
+    type: "work"
+    title: "桥社宣言（1906）"
+    en: "Brücke Manifesto"
+    sub_type: "manifesto"
+    sec: "ch18.S02"
+    topic: "ch18-s02-brucke"
+    role: "key_work"
+    loc: "第18章 L35"
+    desc: "基尔希纳 1906 年为桥社所作的宣言木版，以手绘的棱角字体为主体，在纸上用随意的水墨斑点突出木板的不规则平面。"
+    trans: {name_original: "Brücke Manifest", name_zh: "桥社宣言", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其字体与印法。", "年代": "1906", "作者": "基尔希纳", "手法": "手绘棱角字体＋水墨斑点"}
+    tags: [ch18, work, germany, manifesto]
+    rel:
+      - ["persons/ernst-ludwig-kirchner.md", "created_by", "柯克纳在对“桥”派发表的1906宣言中，重点介绍了他手绘的棱角分明的字体", "第18章 L35"]
+      - ["institutions/die-brucke.md", "part_of", "1995年，他们组成了一个叫“桥”（Die Brücke）（The Bridge）的小组", "第18章 L31"]
+    note: "宣言的第一件作品就是字体——这是本章反复出现的模式。"
+
+  - slug: "dresden-ethnographic-museum"
+    type: "institution"
+    title: "德累斯顿民族志博物馆"
+    en: "Dresden Ethnographic Museum"
+    sub_type: "museum"
+    sec: "ch18.S02"
+    topic: "ch18-s02-brucke"
+    role: "minor_institution"
+    loc: "第18章 L35"
+    desc: "桥社艺术家形式资源的来源地：馆藏的非洲与大洋洲雕刻以粗而直的线条刻成，直接影响了他们的木版语言。"
+    trans: {name_original: "Dresden's Ethnographic Museum", name_zh: "德累斯顿民族志博物馆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形式影响。", "地点": "德累斯顿", "影响": "粗而直的线条"}
+    tags: [ch18, institution, germany, museum]
+    rel:
+      - ["institutions/die-brucke.md", "influenced", "受德累斯顿民族志博物馆（Dresden's Ethnographic Museum）的启发，他们的非洲和海洋雕刻品依赖于又粗又直的线条", "第18章 L35"]
+    note: "殖民地的物在这里成了欧洲前卫的形式库存。"
+
+  - slug: "der-anbruch"
+    type: "publication"
+    title: "《黎明》"
+    en: "Der Anbruch"
+    sub_type: "magazine"
+    sec: "ch18.S02"
+    topic: "ch18-s02-brucke"
+    role: "minor_publication"
+    loc: "第18章 L35"
+    desc: "与表现主义运动有关的柏林文化期刊，标题由黑克尔雕刻，是桥社成员进入期刊封面的三条通道之一。"
+    trans: {name_original: "Der Anbruch", name_zh: "黎明", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其封面作者。", "封面": "黑克尔刻标题"}
+    tags: [ch18, publication, germany, magazine]
+    rel:
+      - ["persons/erich-heckel.md", "illustrated_by", "《黎明》（Der Anbruch）（Dawn），由黑克尔雕刻的标题", "第18章 L35"]
+    note: "刊名「黎明」本身就是表现主义的语气。"
+
+  - slug: "die-aktion"
+    type: "publication"
+    title: "《行动》"
+    en: "Die Aktion"
+    sub_type: "magazine"
+    sec: "ch18.S02"
+    topic: "ch18-s02-brucke"
+    role: "minor_publication"
+    loc: "第18章 L35"
+    desc: "由弗兰茨·菲弗特编辑的柏林文化期刊，与表现主义运动相关，桥社艺术家为其刻封面木版插图。"
+    trans: {name_original: "Die Aktion", name_zh: "行动", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其编辑与封面。", "编辑": "弗兰茨·菲弗特"}
+    tags: [ch18, publication, germany, magazine]
+    rel:
+      - ["persons/franz-pfemfert.md", "created_by", "《行动》（Die Aktion）（Action），由弗兰茨·菲弗特（Franz Pfemfert）编辑", "第18章 L35"]
+    note: "政治性期刊，封面却由画家刻——文字与图像的分工尚未专业化。"
+
+  - slug: "der-sturm"
+    type: "publication"
+    title: "《风暴》"
+    en: "Der Sturm"
+    sub_type: "magazine"
+    sec: "ch18.S02"
+    topic: "ch18-s02-brucke"
+    role: "minor_publication"
+    loc: "第18章 L35"
+    desc: "由赫瓦尔·瓦尔登编辑的柏林期刊，与表现主义运动相关，桥社艺术家为其刻封面；后来也成为德国介绍未来主义与抽象艺术的阵地。"
+    trans: {name_original: "Der Sturm", name_zh: "风暴", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其编辑与封面。", "编辑": "赫瓦尔·瓦尔登"}
+    tags: [ch18, publication, germany, magazine]
+    rel:
+      - ["persons/herwarth-walden.md", "created_by", "《风暴》（Der Sturm）（The Storm），由赫瓦尔·瓦尔登（Herwarth Walden）编辑", "第18章 L35"]
+    note: "本章只把它算作桥社通道，但它同时是未来主义的德国入口。"
+
+  - slug: "franz-pfemfert"
+    type: "person"
+    title: "弗兰茨·菲弗特"
+    en: "Franz Pfemfert"
+    sub_type: "editor"
+    sec: "ch18.S02"
+    topic: "ch18-s02-brucke"
+    role: "minor_person"
+    loc: "第18章 L35"
+    desc: "德国编辑，《行动》的主编；本章只记他把表现主义画家引入期刊封面这一事实。"
+    trans: {name_original: "Franz Pfemfert", name_zh: "弗兰茨·菲弗特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其编辑身份。", "刊物": "《行动》"}
+    tags: [ch18, person, germany, editor]
+    note: "编辑在先锋派网络里的位置，往往比画家更关键。"
+
+  - slug: "herwarth-walden"
+    type: "person"
+    title: "赫瓦尔·瓦尔登"
+    en: "Herwarth Walden"
+    sub_type: "editor"
+    sec: "ch18.S02"
+    topic: "ch18-s02-brucke"
+    role: "minor_person"
+    loc: "第18章 L35"
+    desc: "德国编辑，《风暴》主编；本章只记其为桥社艺术家提供封面阵地。"
+    trans: {name_original: "Herwarth Walden", name_zh: "赫瓦尔·瓦尔登", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其编辑身份。", "刊物": "《风暴》"}
+    tags: [ch18, person, germany, editor]
+    note: "与菲弗特成对：一个政治，一个艺术。"
+
+  - slug: "ballad-of-reading-gaol"
+    type: "work"
+    title: "《雷丁监狱之歌》（黑克尔插图本）"
+    en: "The Ballad of Reading Gaol"
+    sub_type: "book"
+    sec: "ch18.S02"
+    topic: "ch18-s02-brucke"
+    role: "minor_work"
+    loc: "第18章 L35"
+    desc: "奥斯卡·王尔德的长诗，由黑克尔设计标题页并作木刻插图：标题页用常规字母，与插图的粗刻形成对照。"
+    trans: {name_original: "The Ballad of Reading Gaol", name_zh: "雷丁监狱之歌", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其插图本。", "作者": "奥斯卡·王尔德", "插图": "黑克尔", "版面手法": "常规字母托粗刻插图"}
+    tags: [ch18, work, book, illustration]
+    rel:
+      - ["persons/oscar-wilde.md", "created_by", "他为作家奥斯卡·王尔德的《雷丁监狱之歌》（Ballad of Reading Gaol）所作的插图", "第18章 L35"]
+      - ["persons/erich-heckel.md", "illustrated_by", "黑克尔设计了标题页，用常规的字母去衬托他为作家奥斯卡·王尔德的《雷丁监狱之歌》（Ballad of Reading Gaol）所作的插图", "第18章 L35"]
+    note: "书名页与插图用两套语言，这是编辑设计的雏形。"
+
+  - slug: "oskar-kokoschka"
+    type: "person"
+    title: "奥斯卡·柯克西卡"
+    en: "Oskar Kokoschka"
+    sub_type: "painter"
+    sec: "ch18.S02"
+    topic: "ch18-s02-vienna"
+    role: "key_person"
+    loc: "第18章 L35"
+    desc: "奥地利画家（1886—1980），在维也纳以平版海报为艺术展与戏剧做宣传；1908 年维也纳艺术展的《圣母怜子》海报以两个危险人物与上下压满的黑体字构成，并作木版画诗集《睡梦中的男孩》。"
+    trans: {name_original: "Oskar Kokoschka", name_zh: "奥斯卡·柯克西卡", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其海报与木版诗集。", "生卒": "1886—1980", "代表作": "1908 年《圣母怜子》海报", "手法": "几行重黑刻字压住画面"}
+    tags: [ch18, person, austria, poster]
+    rel:
+      - ["works/kokoschka-pieta-poster.md", "creator_of", "柯克西卡在 1908 年维也纳艺术展中为戏剧表演绘制的海报，展现了他对《圣母怜子》（Pietà）特有的诠释", "第18章 L39"]
+      - ["works/die-traumenden-knaben.md", "creator_of", "柯克西卡曾经用木版画去表现他1908年创作的诗“睡梦中的男孩”（Die Träumenden Knaben）", "第18章 L39"]
+      - ["terms/larisch-lettering-theory.md", "influenced_by", "这大概是由鲁道夫·冯·拉里奇（Rudolph von Larisch）的刻字理论中衍生出来的", "第18章 L37"]
+    note: "维也纳的表现主义把海报当作情绪装置，不当作信息工具。"
+
+  - slug: "egon-schiele"
+    type: "person"
+    title: "埃贡·席勒"
+    en: "Egon Schiele"
+    sub_type: "painter"
+    sec: "ch18.S02"
+    topic: "ch18-s02-vienna"
+    role: "minor_person"
+    loc: "第18章 L35"
+    desc: "奥地利画家（1890—1918），与柯克西卡、奥本海姆同为维也纳平版展览海报的作者；作品带极端情绪与绝望感。"
+    trans: {name_original: "Egon Schiele", name_zh: "埃贡·席勒", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其海报参与。", "生卒": "1890—1918"}
+    tags: [ch18, person, austria, poster]
+    rel:
+      - ["terms/expressionism.md", "associated_person", "这些艺术家画的画带有极端的情绪和绝望的情感", "第18章 L37"]
+    note: "维也纳一组的共同点是「情绪」，不是技法。"
+
+  - slug: "max-oppenheim"
+    type: "person"
+    title: "马克斯·奥本海姆"
+    en: "Max Oppenheimer"
+    sub_type: "painter"
+    sec: "ch18.S02"
+    topic: "ch18-s02-vienna"
+    role: "minor_person"
+    loc: "第18章 L35"
+    desc: "奥地利画家（1885—1954），与柯克西卡、席勒一起为维也纳的艺术展与戏剧作平版海报。"
+    trans: {name_original: "Max Oppenheimer", name_zh: "马克斯·奥本海姆", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其海报参与。", "生卒": "1885—1954"}
+    tags: [ch18, person, austria, poster]
+    note: "三人组里最容易被漏掉的一个。"
+
+  - slug: "larisch-lettering-theory"
+    type: "term"
+    title: "拉里奇的刻字理论"
+    en: "Rudolph von Larisch's lettering theory"
+    sub_type: "theory"
+    sec: "ch18.S02"
+    topic: "ch18-s02-vienna"
+    role: "minor_term"
+    loc: "第18章 L37"
+    desc: "鲁道夫·冯·拉里奇提出的书写与刻字教学法，先影响维也纳分离派的绘画方式，再衍生出柯克西卡海报中「几行重黑刻字」的用法。"
+    trans: {name_original: "Larisch's lettering theory", name_zh: "拉里奇刻字理论", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其对海报字体的影响。", "提出者": "鲁道夫·冯·拉里奇", "效果": "重黑刻字压住画面"}
+    tags: [ch18, term, austria, typography]
+    rel:
+      - ["persons/rudolph-von-larisch.md", "introduced_by", "在他们的海报中使用几行重黑色的刻字，这大概是由鲁道夫·冯·拉里奇（Rudolph von Larisch）的刻字理论中衍生出来的", "第18章 L37"]
+    note: "刻字教学进入美术学院，是奥地利的制度优势。"
+
+  - slug: "rudolph-von-larisch"
+    type: "person"
+    title: "鲁道夫·冯·拉里奇"
+    en: "Rudolph von Larisch"
+    sub_type: "teacher"
+    sec: "ch18.S02"
+    topic: "ch18-s02-vienna"
+    role: "minor_person"
+    loc: "第18章 L37"
+    desc: "奥地利刻字教师，其理论先影响维也纳分离派，再经柯克西卡等人进入海报；本章把他列为维也纳字体风格的源头。"
+    trans: {name_original: "Rudolph von Larisch", name_zh: "鲁道夫·冯·拉里奇", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其教学影响。", "身份": "刻字教师"}
+    tags: [ch18, person, austria, typography]
+    note: "一个教师的名字，串起了分离派与表现主义两代字体。"
+
+  - slug: "kokoschka-pieta-poster"
+    type: "work"
+    title: "《圣母怜子》海报（1908）"
+    en: "Kokoschka's Pietà poster"
+    sub_type: "poster"
+    sec: "ch18.S02"
+    topic: "ch18-s02-vienna"
+    role: "minor_work"
+    loc: "第18章 L39"
+    desc: "柯克西卡为 1908 年维也纳艺术展的戏剧表演所作海报：两个危险人物居中，画面顶部与底部被大量黑色字体包围。"
+    trans: {name_original: "Pietà poster", name_zh: "圣母怜子海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其构图。", "年代": "1908", "构图": "上下黑字夹住人物"}
+    tags: [ch18, work, austria, poster]
+    rel:
+      - ["persons/oskar-kokoschka.md", "created_by", "柯克西卡在 1908 年维也纳艺术展中为戏剧表演绘制的海报，展现了他对《圣母怜子》（Pietà）特有的诠释", "第18章 L39"]
+      - ["terms/larisch-lettering-theory.md", "exemplified_by", "画面的顶部和底部都被大量黑色的字体所包围", "第18章 L39"]
+    note: "字在这里不是说明，是围栏。"
+
+  - slug: "die-traumenden-knaben"
+    type: "work"
+    title: "《睡梦中的男孩》"
+    en: "Die Träumenden Knaben"
+    sub_type: "book"
+    sec: "ch18.S02"
+    topic: "ch18-s02-vienna"
+    role: "minor_work"
+    loc: "第18章 L39"
+    desc: "柯克西卡 1908 年的诗集，自作木版画，借用弗洛伊德梦的解析；是维也纳表现主义「图文同作者」的样本。"
+    trans: {name_original: "Die Träumenden Knaben", name_zh: "睡梦中的男孩", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其木版与心理来源。", "年代": "1908", "来源": "弗洛伊德梦的解析"}
+    tags: [ch18, work, austria, book]
+    rel:
+      - ["persons/oskar-kokoschka.md", "created_by", "柯克西卡曾经用木版画去表现他1908年创作的诗“睡梦中的男孩”（Die Träumenden Knaben）", "第18章 L39"]
+    note: "书在这里成了病历与诗的结合体。"
+
+  - slug: "expressionism"
+    type: "term"
+    title: "表现主义"
+    en: "Expressionism"
+    sub_type: "movement"
+    sec: "ch18.S02"
+    topic: "ch18-s02-sachplakat-relation"
+    role: "key_term"
+    loc: "第18章 L41"
+    desc: "以强烈情绪与扭曲形式为特征的运动，本章的处理很克制：它「对商业艺术几乎没什么影响」，其设计资源主要来自德国书籍插图传统与排字师库奇的字体；它的贡献是让版面带上个人姿态。"
+    trans: {name_original: "Expressionismus", name_zh: "表现主义", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其对商业艺术的影响判断与版面来源。", "影响判断": "对商业艺术几乎无影响", "版面来源": "德国书籍插图传统、库奇的字体", "留下": "个人姿态"}
+    tags: [ch18, term, germany, movement]
+    rel:
+      - ["terms/sachplakat.md", "associated_work", "表现主义派的海报和书籍设计不可能远离同属一个时期的来自柏林和慕尼黑的“适当海报派”（Sachplakat）艺术家的图形", "第18章 L41"]
+      - ["persons/rudolf-koch.md", "associated_person", "他们的设计回归到了德国传统的书本插图和类似鲁道夫·库奇（一位受过专业训练的排字设计师）创作的字体", "第18章 L41"]
+      - ["institutions/die-brucke.md", "exemplified_by", "1995年，他们组成了一个叫“桥”（Die Brücke）（The Bridge）的小组", "第18章 L31"]
+    note: "本章对表现主义的评价，是全书最不客气的几处之一。"
+
+  - slug: "blue-rider"
+    type: "institution"
+    title: "青骑士社"
+    en: "Der Blaue Reiter"
+    sub_type: "artist_group"
+    sec: "ch18.S02"
+    topic: "ch18-s02-blue-rider"
+    role: "minor_institution"
+    loc: "第18章 L39"
+    desc: "慕尼黑的艺术家组织，核心人物是来自俄罗斯的康定斯基；成员以木版画为主要表达方式，并自办年鉴。"
+    trans: {name_original: "Der Blaue Reiter", name_zh: "青骑士", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其核心人物与年鉴。", "地点": "慕尼黑", "核心": "康定斯基"}
+    tags: [ch18, institution, germany, artist_group]
+    rel:
+      - ["persons/wassily-kandinsky.md", "associated_person", "社里的核心人物是来自俄罗斯的瓦西里·康定斯基（Wassily Kandinsky, 1866—1944年）", "第18章 L39"]
+      - ["works/blue-rider-almanac.md", "creator_of", "他用木版画制成1912年出版的《青骑士年历》（Blaue Reiter Almanach）的封面", "第18章 L41"]
+    note: "与桥社成对：一个在德累斯顿刻书，一个在慕尼黑编年鉴。"
+
+  - slug: "wassily-kandinsky"
+    type: "person"
+    title: "瓦西里·康定斯基"
+    en: "Wassily Kandinsky"
+    sub_type: "painter"
+    sec: "ch18.S02"
+    topic: "ch18-s02-blue-rider"
+    role: "key_person"
+    loc: "第18章 L39"
+    desc: "俄裔画家（1866—1944），青骑士社核心，被很多学者认为是第一个画纯抽象画的人；以木版为《青骑士年历》（1912）作封面、为《和谐》（1913）作插图。"
+    trans: {name_original: "Wassily Kandinsky", name_zh: "瓦西里·康定斯基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其抽象画地位与两本书。", "生卒": "1866—1944", "地位": "第一个画纯抽象画的人（本章转述学界说法）"}
+    tags: [ch18, person, russia, painting]
+    rel:
+      - ["works/blue-rider-almanac.md", "creator_of", "他用木版画制成1912年出版的《青骑士年历》（Blaue Reiter Almanach）的封面以及他自己1913年出版的著作《和谐》（Klänge）的插图", "第18章 L41"]
+      - ["works/klange.md", "creator_of", "以及他自己1913年出版的著作《和谐》（Klänge）的插图", "第18章 L41"]
+    note: "抽象画的第一批读者，是在年鉴与诗集里遇到它的。"
+
+  - slug: "blue-rider-almanac"
+    type: "work"
+    title: "《青骑士年历》"
+    en: "Blaue Reiter Almanach"
+    sub_type: "book"
+    sec: "ch18.S02"
+    topic: "ch18-s02-blue-rider"
+    role: "minor_work"
+    loc: "第18章 L41"
+    desc: "1912 年出版的年鉴，封面由康定斯基以木版制作；是青骑士社把绘画、音乐与民间艺术并置的编辑实验。"
+    trans: {name_original: "Blaue Reiter Almanach", name_zh: "青骑士年历", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其封面与年份。", "年份": "1912", "封面": "康定斯基木版"}
+    tags: [ch18, work, germany, book]
+    rel:
+      - ["persons/wassily-kandinsky.md", "created_by", "他用木版画制成1912年出版的《青骑士年历》（Blaue Reiter Almanach）的封面", "第18章 L41"]
+    note: "「年历」这种体裁本身就是跨门类的容器。"
+
+  - slug: "klange"
+    type: "work"
+    title: "《和谐》"
+    en: "Klänge"
+    sub_type: "book"
+    sec: "ch18.S02"
+    topic: "ch18-s02-blue-rider"
+    role: "minor_work"
+    loc: "第18章 L41"
+    desc: "康定斯基 1913 年出版的著作，自配木版插图，把诗与抽象图形放在同一页面上。"
+    trans: {name_original: "Klänge", name_zh: "和谐", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其插图。", "年份": "1913", "插图": "康定斯基木版"}
+    tags: [ch18, work, germany, book]
+    rel:
+      - ["persons/wassily-kandinsky.md", "created_by", "以及他自己1913年出版的著作《和谐》（Klänge）的插图", "第18章 L41"]
+    note: "声音（Klang）作为书名，说明他要把页面当乐器。"

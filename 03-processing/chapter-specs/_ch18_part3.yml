@@ -1,0 +1,746 @@
+  - slug: "pablo-picasso"
+    type: "person"
+    title: "巴勃罗·毕加索"
+    en: "Pablo Picasso"
+    sub_type: "painter"
+    sec: "ch18.S03"
+    topic: "ch18-s03-analytic-cubism"
+    role: "key_person"
+    loc: "第18章 L52"
+    desc: "西班牙画家（1881—1973），分析性立体主义的主将之一：1906 年《亚维农的少女》用多切面与多透视建立立体主义技法的基础，1912 年又以《有藤椅的静物》把真实材料贴到画布上，开启拼贴。本章称他是「把物件的物质性推到极限」的人。"
+    trans: {name_original: "Pablo Picasso", name_zh: "巴勃罗·毕加索", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其分析期与拼贴两件事。", "生卒": "1881—1973", "代表作": "《亚维农的少女》《有藤椅的静物》《苏士酒的酒瓶》"}
+    tags: [ch18, person, spain, painting]
+    rel:
+      - ["works/les-demoiselles-davignon.md", "creator_of", "毕加索1906年创作的绘画作品《亚维农的少女》（Les Demoiselles d'Avignon）首次为深层次的立体主义技巧提供一个基础", "第18章 L56"]
+      - ["works/still-life-with-chair-caning.md", "creator_of", "毕加索以他1912年的作品《有藤椅的静物》（Still Life With Chair Caning），进一步加强了立体主义画的物质性", "第18章 L60"]
+      - ["works/bottle-of-suze.md", "creator_of", "1912年《苏士酒的酒瓶》（Bottle of Suze）几乎都是由物体碎片组成", "第18章 L70"]
+      - ["terms/collage.md", "introduced_by", "这种把一块物体粘贴到油画布上的形式叫作“拼贴画”（collage）", "第18章 L60"]
+      - ["persons/paul-cezanne.md", "influenced_by", "他比之前更强调画中的形式元素，为像毕加索（Picasso）和乔治·布拉克这样的艺术家铺了路", "第18章 L17"]
+    note: "本章对毕加索的兴趣集中在「他把什么东西放进了画面」，不是他画了什么。"
+
+  - slug: "georges-braque"
+    type: "person"
+    title: "乔治·布拉克"
+    en: "Georges Braque"
+    sub_type: "painter"
+    sec: "ch18.S03"
+    topic: "ch18-s03-analytic-cubism"
+    role: "key_person"
+    loc: "第18章 L52"
+    desc: "法国画家（1882—1963），与毕加索并列为分析性立体主义的两位代表；1907 年在埃斯塔克把房屋画成三维平面，被瓦克塞尔说成「把一切精简成立方体」，立体主义由此得名；1912 年做出首幅「粘贴画」。"
+    trans: {name_original: "Georges Braque", name_zh: "乔治·布拉克", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其埃斯塔克组画与粘贴画。", "生卒": "1882—1963", "命名事件": "1907 年埃斯塔克组画，瓦克塞尔评「精简成立方体」", "技法": "papier collé"}
+    tags: [ch18, person, france, painting]
+    rel:
+      - ["terms/papier-colle.md", "introduced_by", "布拉克创作了他首幅“粘贴画”（papier collé）", "第18章 L62"]
+      - ["works/fruit-dish-and-glass.md", "creator_of", "把两张墙纸用假的木纹表面贴到油画布上，并把作品命名为《水果盘和玻璃盘》（Fruit Dish and Glass）", "第18章 L62"]
+      - ["works/still-life-with-tenora.md", "creator_of", "如《单簧管》（Still Life with Tenora）（图18.04），这幅画中他结合了报纸碎片与其他粘贴的材料和绘图", "第18章 L62"]
+      - ["persons/louis-vauxcelles.md", "associated_person", "批评家路易斯·瓦克塞尔（Louis Vauxcelles）发现乔治·布拉克把所有东西都精简成立方体", "第18章 L58"]
+    note: "布拉克的名字与「粘贴画」绑在一起，但他的起点是「把房子画成平面」。"
+
+  - slug: "guillaume-apollinaire"
+    type: "person"
+    title: "纪尧姆·阿波利奈尔"
+    en: "Guillaume Apollinaire"
+    sub_type: "poet"
+    sec: "ch18.S03"
+    topic: "ch18-s03-analytic-cubism"
+    role: "key_person"
+    loc: "第18章 L52"
+    desc: "法国诗人（1880—1918），立体主义的领军支持者：1913 年出版论文集《立体主义画家》，划分包括俄耳甫斯主义在内的四种立体主义；受马拉美启发发明「视觉诗」，1916 年出版《视觉诗》集。本章称他是把立体主义与俄耳甫斯主义的时空体验「转化成页面中文字的布局」的人。"
+    trans: {name_original: "Guillaume Apollinaire", name_zh: "纪尧姆·阿波利奈尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其评论与视觉诗两条线。", "生卒": "1880—1918", "论文集": "《立体主义画家》（1913）", "诗": "《文字海洋》（1914）、《视觉诗》（1916）"}
+    tags: [ch18, person, france, poetry, typography]
+    rel:
+      - ["works/les-peintres-cubistes.md", "creator_of", "在他1913年出版的论文集《立体主义画家》（Les Peintres cubistes）（The Cubist Painters）写道", "第18章 L52"]
+      - ["terms/calligramme.md", "introduced_by", "这激发纪尧姆·阿波利奈尔构思一种他自己的诗文形式，叫“视觉诗”（calligramme）", "第18章 L82"]
+      - ["works/lettre-ocean.md", "creator_of", "他其中一篇写自1914年名为“文字海洋”（Lettre-Océan）的诗", "第18章 L82"]
+      - ["works/il-pleut.md", "creator_of", "《雨》（Il Pleut），里面文字的排布就像一大片雨水", "第18章 L90"]
+      - ["persons/stephane-mallarme.md", "influenced_by", "阿波利奈尔被马拉美这种通过用文字和图像对本质的刺激性呼唤所打动", "第18章 L82"]
+      - ["persons/pierre-albert-birot.md", "influenced", "他不仅受阿波利奈尔启发，还大力地推广了多种形式的视觉诗", "第18章 L99"]
+    note: "他是本章唯一同时是理论家、诗人与排版发明者的人。"
+
+  - slug: "les-peintres-cubistes"
+    type: "work"
+    title: "《立体主义画家》"
+    en: "Les Peintres cubistes"
+    sub_type: "essay"
+    sec: "ch18.S03"
+    topic: "ch18-s03-analytic-cubism"
+    role: "key_work"
+    loc: "第18章 L52"
+    desc: "阿波利奈尔 1913 年出版的论文集，提出「立体主义针对的不是艺术模仿，而是艺术创新」，并划分出四种立体主义，其中包括「俄耳甫斯立体主义」。它是立体主义的第一个理论框架。"
+    trans: {name_original: "Les Peintres cubistes", name_zh: "立体主义画家", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其定义与四分法。", "年份": "1913", "核心句": "针对的不是艺术模仿，而是艺术创新", "四分法": "含俄耳甫斯立体主义"}
+    tags: [ch18, work, france, theory]
+    rel:
+      - ["persons/guillaume-apollinaire.md", "created_by", "在他1913年出版的论文集《立体主义画家》（Les Peintres cubistes）（The Cubist Painters）写道", "第18章 L52"]
+      - ["terms/orphism.md", "introduced_by", "阿波利奈尔勾画了四种立体主义，其中一种他称之为俄耳甫斯立体主义（Orphic Cubism）或俄耳甫斯主义（Orphism）", "第18章 L72"]
+    note: "一场运动要有名字与分类，才算进入历史——这篇文章提供了两者。"
+
+  - slug: "les-demoiselles-davignon"
+    type: "work"
+    title: "《亚维农的少女》"
+    en: "Les Demoiselles d'Avignon"
+    sub_type: "painting"
+    sec: "ch18.S03"
+    topic: "ch18-s03-analytic-cubism"
+    role: "key_work"
+    loc: "第18章 L56"
+    desc: "毕加索 1906 年的油画：五个巴塞罗那红灯区的妓女被多切面地描绘在棱角分明的背景中，同一画面并用多个透视，还混入数张抽象化的非洲面具。本章把它定为「立体主义技巧的第一个基础」。"
+    trans: {name_original: "Les Demoiselles d'Avignon", name_zh: "亚维农的少女", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其多切面与多透视。", "年份": "1906", "手法": "多切面、多透视、非洲面具"}
+    tags: [ch18, work, france, painting]
+    rel:
+      - ["persons/pablo-picasso.md", "created_by", "毕加索1906年创作的绘画作品《亚维农的少女》（Les Demoiselles d'Avignon）首次为深层次的立体主义技巧提供一个基础", "第18章 L56"]
+      - ["terms/analytic-cubism.md", "exemplified_by", "毕加索用多切面的方法描绘女性的身体，并把她们置于棱角分明的背景中", "第18章 L56"]
+    note: "一张画里同时有好几个视点，等于取消了「唯一正确的位置」。"
+
+  - slug: "louis-vauxcelles"
+    type: "person"
+    title: "路易·瓦克塞尔"
+    en: "Louis Vauxcelles"
+    sub_type: "critic"
+    sec: "ch18.S03"
+    topic: "ch18-s03-analytic-cubism"
+    role: "minor_person"
+    loc: "第18章 L58"
+    desc: "法国艺术批评家，1907 年看布拉克埃斯塔克组画时说他「把所有东西都精简成立方体」，「立体主义」这个术语由此而来——本章特别注明这「可能不经意间」提供了名称。"
+    trans: {name_original: "Louis Vauxcelles", name_zh: "路易·瓦克塞尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其命名事件。", "事件": "1907 年评布拉克「立方体」"}
+    tags: [ch18, person, france, criticism]
+    rel:
+      - ["terms/analytic-cubism.md", "name_authority_for", "批评家路易斯·瓦克塞尔（Louis Vauxcelles）发现乔治·布拉克把所有东西都精简成立方体，可能不经意间提供了这一术语", "第18章 L58"]
+    note: "一个贬义的形容词，最后成了运动的名字。"
+
+  - slug: "analytic-cubism"
+    type: "term"
+    title: "分析性立体主义"
+    en: "Analytic Cubism"
+    sub_type: "movement"
+    sec: "ch18.S03"
+    topic: "ch18-s03-analytic-cubism"
+    role: "key_term"
+    loc: "第18章 L52"
+    desc: "1909—1912 年毕加索与布拉克的阶段：把对象分析、拆分、再重组，用视觉线索与片段代表整体，几乎抹掉主题。本章的关键判断是「局部可以代表整体」，这一条后来直接变成广告的构图法。"
+    trans: {name_original: "Cubisme analytique", name_zh: "分析性立体主义", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其时段与「局部代整体」的方法。", "时段": "1909—1912", "方法": "拆分、重组、局部代替整体"}
+    tags: [ch18, term, france, painting]
+    rel:
+      - ["terms/synthetic-cubism.md", "predecessor_of", "立体主义画派的下一个阶段是综合立体画派，始于1912年", "第18章 L66"]
+      - ["works/la-portugaise.md", "exemplified_by", "布拉克1911年创作的作品《葡萄牙人》（La Portugaise）描绘的应该是一位音乐家的肖像，但他隐藏了人物形象", "第18章 L58"]
+    note: "「看一部分就能认出整体」——这是符号学，也是广告。"
+
+  - slug: "la-portugaise"
+    type: "work"
+    title: "《葡萄牙人》"
+    en: "La Portugaise"
+    sub_type: "painting"
+    sec: "ch18.S03"
+    topic: "ch18-s03-analytic-cubism"
+    role: "minor_work"
+    loc: "第18章 L58"
+    desc: "布拉克 1911 年的油画：本应是一位音乐家的肖像，人物形象被藏进线条与平面组成的茂密灌木丛，只用轻微色调差别区分；画面还以钢印压入文字与数字，破坏透视错觉。"
+    trans: {name_original: "La Portugaise", name_zh: "葡萄牙人", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其隐去人物与钢印文字。", "年份": "1911", "手法": "隐去形象、钢印文字与数字"}
+    tags: [ch18, work, france, painting]
+    rel:
+      - ["persons/georges-braque.md", "created_by", "布拉克1911年创作的作品《葡萄牙人》（La Portugaise）描绘的应该是一位音乐家的肖像", "第18章 L58"]
+    note: "文字第一次被压进画面，不是写上去的。"
+
+  - slug: "still-life-with-chair-caning"
+    type: "work"
+    title: "《有藤椅的静物》"
+    en: "Still Life With Chair Caning"
+    sub_type: "collage"
+    sec: "ch18.S03"
+    topic: "ch18-s03-collage"
+    role: "key_work"
+    loc: "第18章 L60"
+    desc: "毕加索 1912 年的拼贴：把一块印有藤椅图案的工业产油布贴到画布上，再用一条麻绳围住画框；本章称它「进一步加强了立体主义画的物质性」。它是 collage 一词的来源作品。"
+    trans: {name_original: "Still Life With Chair Caning", name_zh: "有藤椅的静物", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其材料与做法。", "年份": "1912", "材料": "工业印刷油布、麻绳", "意义": "拼贴的开端"}
+    tags: [ch18, work, france, collage]
+    rel:
+      - ["persons/pablo-picasso.md", "created_by", "毕加索以他1912年的作品《有藤椅的静物》（Still Life With Chair Caning），进一步加强了立体主义画的物质性", "第18章 L60"]
+      - ["terms/collage.md", "exemplified_by", "这种把一块物体粘贴到油画布上的形式叫作“拼贴画”（collage）", "第18章 L60"]
+    note: "一块工业印刷品走进画面，这是「现成图像」第一次被当作材料。"
+
+  - slug: "collage"
+    type: "term"
+    title: "拼贴"
+    en: "Collage"
+    sub_type: "technique"
+    sec: "ch18.S03"
+    topic: "ch18-s03-collage"
+    role: "key_term"
+    loc: "第18章 L60"
+    desc: "把现成物体（报纸、墙纸、油布、标签）粘贴到画面上的做法，由毕加索与布拉克在 1912 年确立。本章把它视为先锋派交给商业设计的第一件工具：意义可以由上下文决定，而不是由制作决定。"
+    trans: {name_original: "collage", name_zh: "拼贴", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其定义与两项来源材料。", "确立": "1912，毕加索与布拉克", "材料": "报纸、墙纸、油布、标签", "设计遗产": "上下文决定意义"}
+    tags: [ch18, term, france, technique]
+    rel:
+      - ["terms/papier-colle.md", "associated_person", "布拉克创作了他首幅“粘贴画”（papier collé）", "第18章 L62"]
+      - ["works/still-life-with-chair-caning.md", "exemplified_by", "这种把一块物体粘贴到油画布上的形式叫作“拼贴画”（collage）", "第18章 L60"]
+      - ["terms/avant-garde-absorption.md", "predecessor_of", "广告、出版设计、家具设计、外观设计及建筑设计都因为先锋派的出现而发生了改变", "第18章 L23"]
+    note: "本章的因果链：拼贴 → 蒙太奇 → 广告构图。"
+
+  - slug: "papier-colle"
+    type: "term"
+    title: "粘贴画"
+    en: "Papier collé"
+    sub_type: "technique"
+    sec: "ch18.S03"
+    topic: "ch18-s03-collage"
+    role: "minor_term"
+    loc: "第18章 L62"
+    desc: "布拉克在毕加索首次拼贴数月后做出的变体：不用油布，而把墙纸与假木纹纸贴到画布上，只画出实物的一部分，使画与纸融为一体。拼贴偏重「贴物」，粘贴画偏重「贴纸」。"
+    trans: {name_original: "papier collé", name_zh: "粘贴画", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与拼贴的分工。", "作者": "布拉克", "材料": "墙纸、假木纹纸"}
+    tags: [ch18, term, france, technique]
+    rel:
+      - ["persons/georges-braque.md", "introduced_by", "布拉克创作了他首幅“粘贴画”（papier collé）", "第18章 L62"]
+      - ["works/fruit-dish-and-glass.md", "exemplified_by", "把两张墙纸用假的木纹表面贴到油画布上", "第18章 L62"]
+    note: "纸与画的关系被重新定义：纸不再是承载物，是画面的一部分。"
+
+  - slug: "fruit-dish-and-glass"
+    type: "work"
+    title: "《水果盘和玻璃盘》"
+    en: "Fruit Dish and Glass"
+    sub_type: "collage"
+    sec: "ch18.S03"
+    topic: "ch18-s03-collage"
+    role: "minor_work"
+    loc: "第18章 L62"
+    desc: "布拉克的首幅粘贴画：两张墙纸以假木纹贴到画布上，玻璃与水果盘只以速写勾出一部分，使画与墙纸混为一体；画中还嵌入「酒吧」「ale」等文字片段。"
+    trans: {name_original: "Fruit Dish and Glass", name_zh: "水果盘和玻璃盘", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其材料与文字片段。", "材料": "墙纸、假木纹", "文字": "「酒吧」、「ale」"}
+    tags: [ch18, work, france, collage]
+    rel:
+      - ["persons/georges-braque.md", "created_by", "并把作品命名为《水果盘和玻璃盘》（Fruit Dish and Glass）", "第18章 L62"]
+      - ["terms/papier-colle.md", "exemplified_by", "把两张墙纸用假的木纹表面贴到油画布上", "第18章 L62"]
+    note: "墙纸的花纹不需要画，它就是花纹本身。"
+
+  - slug: "still-life-with-tenora"
+    type: "work"
+    title: "《单簧管》"
+    en: "Still Life with Tenora"
+    sub_type: "collage"
+    sec: "ch18.S03"
+    topic: "ch18-s03-collage"
+    role: "minor_work"
+    loc: "第18章 L62"
+    desc: "布拉克的粘贴画作品，结合报纸碎片、其他粘贴材料与绘图；是「报纸作为画面材料」的典型样本。"
+    trans: {name_original: "Still Life with Tenora", name_zh: "单簧管", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其材料组合。", "材料": "报纸碎片＋粘贴＋绘图"}
+    tags: [ch18, work, france, collage]
+    rel:
+      - ["persons/georges-braque.md", "created_by", "如《单簧管》（Still Life with Tenora）（图18.04），这幅画中他结合了报纸碎片与其他粘贴的材料和绘图", "第18章 L62"]
+    note: "报纸进画面，意味着「当天的新闻」也可以是颜料。"
+
+  - slug: "synthetic-cubism"
+    type: "term"
+    title: "综合立体主义"
+    en: "Synthetic Cubism"
+    sub_type: "movement"
+    sec: "ch18.S03"
+    topic: "ch18-s03-synthetic-cubism"
+    role: "key_term"
+    loc: "第18章 L66"
+    desc: "1912 年起、延续到 1920 年代的阶段：形更简单、色更明亮、对象更容易辨认，并向装饰性与海报构图靠拢。本章的判断是，正是这种「可读性」让立体主义能进入杂志插图与海报。"
+    trans: {name_original: "Cubisme synthétique", name_zh: "综合立体主义", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其起点与可读性转向。", "起点": "1912", "方向": "更简单、更易识别、趋向装饰"}
+    tags: [ch18, term, france, painting]
+    rel:
+      - ["persons/fernand-leger.md", "associated_person", "莱热更喜欢描绘当代生活，所以他融合了现实主义的技艺，朝着更具解释性和装饰性的风格发展", "第18章 L66"]
+      - ["works/the-city-leger.md", "exemplified_by", "莱热1919年的画作《城市》（The City）就采用了让观众更易理解的绘画技巧", "第18章 L66"]
+    note: "「看得懂」是综合期的技术选择，也是它能被商业吸收的原因。"
+
+  - slug: "juan-gris"
+    type: "person"
+    title: "胡安·格里斯"
+    en: "Juan Gris"
+    sub_type: "painter"
+    sec: "ch18.S03"
+    topic: "ch18-s03-synthetic-cubism"
+    role: "minor_person"
+    loc: "第18章 L66"
+    desc: "西班牙画家（1887—1927），综合立体主义代表；把物体片段嵌入整齐分布的线性构图，方向是「更简单易懂」地描绘生活与肖像。"
+    trans: {name_original: "Juan Gris", name_zh: "胡安·格里斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其线性构图。", "生卒": "1887—1927"}
+    tags: [ch18, person, spain, painting]
+    rel:
+      - ["terms/synthetic-cubism.md", "associated_person", "格里斯把物体片段嵌入到整齐分布的线性构图中", "第18章 L66"]
+    note: "格里斯的「整齐」与毕加索的「复杂」正好互补。"
+
+  - slug: "albert-gleizes"
+    type: "person"
+    title: "阿尔伯特·格莱兹"
+    en: "Albert Gleizes"
+    sub_type: "painter"
+    sec: "ch18.S03"
+    topic: "ch18-s03-synthetic-cubism"
+    role: "minor_person"
+    loc: "第18章 L66"
+    desc: "法国画家（1881—1953），综合立体主义群体成员，把立体主义向不同方向发展。"
+    trans: {name_original: "Albert Gleizes", name_zh: "阿尔伯特·格莱兹", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其群体身份。", "生卒": "1881—1953"}
+    tags: [ch18, person, france, painting]
+    note: "本章只列名，功能是说明「立体主义不止毕加索与布拉克」。"
+
+  - slug: "jean-metzinger"
+    type: "person"
+    title: "让·梅青格尔"
+    en: "Jean Metzinger"
+    sub_type: "painter"
+    sec: "ch18.S03"
+    topic: "ch18-s03-synthetic-cubism"
+    role: "minor_person"
+    loc: "第18章 L66"
+    desc: "法国画家（1883—1956），综合立体主义群体成员，与格莱兹同为运动的理论整理者之一。"
+    trans: {name_original: "Jean Metzinger", name_zh: "让·梅青格尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其群体身份。", "生卒": "1883—1956"}
+    tags: [ch18, person, france, painting]
+    note: "「吉恩·梅青格尔」为原文译名，通译让·梅青格尔。"
+
+  - slug: "fernand-leger"
+    type: "person"
+    title: "费尔南德·莱热"
+    en: "Fernand Léger"
+    sub_type: "painter"
+    sec: "ch18.S03"
+    topic: "ch18-s03-synthetic-cubism"
+    role: "key_person"
+    loc: "第18章 L66"
+    desc: "法国画家（1881—1955），综合立体主义中「描绘当代生活」的一支：融合写实技艺，走向解释性与装饰性，其风格很快成为杂志插图与海报设计的过渡形态；1918 年起与诗人桑德拉尔合作书籍插图。"
+    trans: {name_original: "Fernand Léger", name_zh: "费尔南德·莱热", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其装饰性转向与插图合作。", "生卒": "1881—1955", "转向": "写实技艺＋装饰性", "合作": "桑德拉尔（1918 起）"}
+    tags: [ch18, person, france, painting]
+    rel:
+      - ["works/the-city-leger.md", "creator_of", "莱热1919年的画作《城市》（The City）就采用了让观众更易理解的绘画技巧", "第18章 L66"]
+      - ["persons/blaise-cendrars.md", "associated_person", "1918年，费尔南德·莱热开始与诗人布莱斯·桑德拉尔（Blaise Cendrars, 1897—1961年）合作", "第18章 L70"]
+      - ["works/jai-tue.md", "illustrator_of", "起初，费尔南德·莱热为布莱斯·桑德拉尔的诗《我是凶手》（J'ai tué）（I Killed）画插图", "第18章 L70"]
+      - ["works/la-fin-du-monde.md", "illustrator_of", "又为他的《巴黎圣母院的天使记录的世界末日》（La fin du monde filmée par l'ange de Notre Dame）作了插图", "第18章 L70"]
+    note: "他是立体主义画家里最像平面设计师的一位。"
+
+  - slug: "the-city-leger"
+    type: "work"
+    title: "《城市》"
+    en: "The City"
+    sub_type: "painting"
+    sec: "ch18.S03"
+    topic: "ch18-s03-synthetic-cubism"
+    role: "minor_work"
+    loc: "第18章 L66"
+    desc: "莱热 1919 年的油画：以丰富色彩描绘城市生活，前景画电线杆、电网、公寓楼与两个看不清脸的行人，构图参照海报。本章用它说明立体主义「向海报构图靠拢」。"
+    trans: {name_original: "The City", name_zh: "城市", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其海报式构图。", "年份": "1919", "构图": "电线杆、电网、公寓、行人"}
+    tags: [ch18, work, france, painting]
+    rel:
+      - ["persons/fernand-leger.md", "created_by", "莱热1919年的画作《城市》（The City）就采用了让观众更易理解的绘画技巧", "第18章 L66"]
+    note: "电线杆放在最前面，是把「现代设施」当成前景。"
+
+  - slug: "blaise-cendrars"
+    type: "person"
+    title: "布莱斯·桑德拉尔"
+    en: "Blaise Cendrars"
+    sub_type: "poet"
+    sec: "ch18.S03"
+    topic: "ch18-s03-synthetic-cubism"
+    role: "minor_person"
+    loc: "第18章 L70"
+    desc: "法国诗人（1887—1961，原文作 1897），与莱热合作《我是凶手》《世界末日》插图本，并与索尼娅·德劳内合作《跨西伯利亚和法国小珍妮的散文》——两本书都是「诗与印刷同谋」的样本。"
+    trans: {name_original: "Blaise Cendrars", name_zh: "布莱斯·桑德拉尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两本书的合作。", "生卒": "1887—1961（原文作 1897）", "合作": "莱热、索尼娅·德劳内"}
+    tags: [ch18, person, france, poetry]
+    rel:
+      - ["works/la-prose-du-transsiberien.md", "creator_of", "这首诗讲述了火车之旅的故事，桑德拉尔和他的妻子试图用多种方式传达旅行的音韵", "第18章 L78"]
+      - ["terms/simultaneism.md", "associated_person", "这种同步性体验在罗伯特·德劳内的绘画及“西伯利亚的散文”（La prose du Transsiberien）图文搭配中有所体现", "第18章 L97"]
+    note: "他的诗是为「印刷」写的，不是为「朗读」写的。"
+
+  - slug: "jai-tue"
+    type: "work"
+    title: "《我是凶手》"
+    en: "J'ai tué"
+    sub_type: "book"
+    sec: "ch18.S03"
+    topic: "ch18-s03-synthetic-cubism"
+    role: "minor_work"
+    loc: "第18章 L70"
+    desc: "桑德拉尔的诗，由莱热作插图（1918）；插画构图虚实结合，并沿用布拉克与毕加索用过的文字片段手法。"
+    trans: {name_original: "J'ai tué", name_zh: "我是凶手", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其插图。", "年份": "1918", "插图": "莱热"}
+    tags: [ch18, work, book, illustration]
+    rel:
+      - ["persons/fernand-leger.md", "illustrated_by", "起初，费尔南德·莱热为布莱斯·桑德拉尔的诗《我是凶手》（J'ai tué）（I Killed）画插图", "第18章 L70"]
+    note: "书名本身就是排版材料：一句话可以当标题，也可以当图形。"
+
+  - slug: "la-fin-du-monde"
+    type: "work"
+    title: "《世界末日》插图本"
+    en: "La fin du monde filmée par l'ange de Notre Dame"
+    sub_type: "book"
+    sec: "ch18.S03"
+    topic: "ch18-s03-synthetic-cubism"
+    role: "minor_work"
+    loc: "第18章 L70"
+    desc: "桑德拉尔诗作，莱热 1919 年作插图，以彩色印刷复制；莱热把「十二月三十一日」等词语当作构图中的正式元素，使日期在视觉上成为诗的要素。"
+    trans: {name_original: "La fin du monde filmée par l'ange de Notre Dame", name_zh: "巴黎圣母院的天使记录的世界末日", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其彩色印刷与文字入画。", "年份": "1919", "手法": "彩色印刷、文字作为构图元素"}
+    tags: [ch18, work, book, illustration]
+    rel:
+      - ["persons/fernand-leger.md", "illustrated_by", "又为他的《巴黎圣母院的天使记录的世界末日》（La fin du monde filmée par l'ange de Notre Dame）作了插图", "第18章 L70"]
+    note: "「十二月三十一日」被排进画面，是日期第一次成为版式主角。"
+
+  - slug: "bottle-of-suze"
+    type: "work"
+    title: "《苏士酒的酒瓶》"
+    en: "Bottle of Suze"
+    sub_type: "collage"
+    sec: "ch18.S03"
+    topic: "ch18-s03-synthetic-cubism"
+    role: "minor_work"
+    loc: "第18章 L70"
+    desc: "毕加索 1912 年的拼贴：几乎全由物体碎片构成——报纸专栏、墙纸条、开胃酒标签、一片彩纸；酒瓶、玻璃与桌子以不同透视角度呈现，但都容易辨认。"
+    trans: {name_original: "Bottle of Suze", name_zh: "苏士酒的酒瓶", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其碎片构成与可辨识性。", "年份": "1912", "材料": "报纸、墙纸、酒标、彩纸"}
+    tags: [ch18, work, france, collage]
+    rel:
+      - ["persons/pablo-picasso.md", "created_by", "1912年《苏士酒的酒瓶》（Bottle of Suze）几乎都是由物体碎片组成", "第18章 L70"]
+      - ["terms/synthetic-cubism.md", "exemplified_by", "虽然酒瓶、玻璃和桌子以不同的透视角度展示，与之前抽象的线索提示很不一样", "第18章 L70"]
+    note: "酒标是印刷品，把它贴进画里等于让「品牌」参与构图。"
+
+  - slug: "orphism"
+    type: "term"
+    title: "俄耳甫斯主义"
+    en: "Orphism"
+    sub_type: "movement"
+    sec: "ch18.S03"
+    topic: "ch18-s03-orphism"
+    role: "key_term"
+    loc: "第18章 L72"
+    desc: "阿波利奈尔在《立体主义画家》中划出的第四种立体主义，特征是「从他们自己创作的元素中作画」：以色环与旋转形状构成纯粹的色彩和谐。德劳内为代表，其色彩理论随后被索尼娅·德劳内带进服装与纺织品。"
+    trans: {name_original: "Orphisme", name_zh: "俄耳甫斯主义", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其定义与向装饰艺术的转移。", "命名": "阿波利奈尔（1913）", "代表": "罗伯特·德劳内", "转移": "索尼娅·德劳内→服装、纺织"}
+    tags: [ch18, term, france, painting]
+    rel:
+      - ["persons/robert-delaunay.md", "associated_person", "俄耳甫斯立体主义的领军艺术家是罗伯特·德劳内", "第18章 L72"]
+      - ["persons/sonia-delaunay.md", "associated_person", "她是第一个将俄甫耳斯主义的一些颜色理论运用到衣服和纺织品设计的", "第18章 L76"]
+      - ["terms/simultaneism.md", "associated_person", "这种同步性体验在罗伯特·德劳内的绘画及“西伯利亚的散文”（La prose du Transsiberien）图文搭配中有所体现", "第18章 L97"]
+    note: "本章唯一一个从画布走到布料上的流派。"
+
+  - slug: "robert-delaunay"
+    type: "person"
+    title: "罗伯特·德劳内"
+    en: "Robert Delaunay"
+    sub_type: "painter"
+    sec: "ch18.S03"
+    topic: "ch18-s03-orphism"
+    role: "key_person"
+    loc: "第18章 L72"
+    desc: "法国画家（1885—1941），俄耳甫斯主义的领军者；早期画埃菲尔铁塔、圣塞维林教堂、橄榄球运动员与飞行员布莱里奥，1913 年起改用彩色圆圈与旋转形状构成的「盘型」，以表达和谐的用色。"
+    trans: {name_original: "Robert Delaunay", name_zh: "罗伯特·德劳内", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其盘型与题材转移。", "生卒": "1885—1941", "题材": "埃菲尔铁塔、教堂、运动员、飞机→盘型", "年份转折": "1913"}
+    tags: [ch18, person, france, painting]
+    rel:
+      - ["terms/orphism.md", "exemplified_by", "俄耳甫斯立体主义的领军艺术家是罗伯特·德劳内", "第18章 L72"]
+      - ["terms/simultaneism.md", "introduced_by", "到1913年，德劳内为了使用彩色的圆圈和其他旋转形状组成的“盘型”素材，放弃了其他所有题材", "第18章 L72"]
+    note: "从「画什么」到「只画色环」，这是一次彻底的提纯。"
+
+  - slug: "sonia-delaunay"
+    type: "person"
+    title: "索尼娅·德劳内"
+    en: "Sonia Delaunay"
+    sub_type: "designer"
+    sec: "ch18.S03"
+    topic: "ch18-s03-orphism"
+    role: "key_person"
+    loc: "第18章 L76"
+    desc: "法国艺术家（1885—1979，原文作 Delaunay-Terk），第一个把俄耳甫斯主义的色彩理论用于服装与纺织品设计的人；也为兰波、阿波利奈尔、桑德拉尔的诗集做抽象装帧，并与桑德拉尔合制《跨西伯利亚和法国小珍妮的散文》。"
+    trans: {name_original: "Sonia Delaunay-Terk", name_zh: "索尼娅·德劳内－特克", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其纺织品与书籍装帧。", "生卒": "1885—1979", "贡献": "色彩理论→服装与纺织", "书籍": "《跨西伯利亚和法国小珍妮的散文》（1913）"}
+    tags: [ch18, person, france, textile]
+    rel:
+      - ["terms/orphism.md", "contributed_by", "她是第一个将俄甫耳斯主义的一些颜色理论运用到衣服和纺织品设计的", "第18章 L76"]
+      - ["works/la-prose-du-transsiberien.md", "creator_of", "图 18.06: 索尼娅·德拉奈－特克和布莱斯·桑德拉尔，《跨西伯利亚和法国小珍妮的散文》，书内页，1913 年", "第18章 L76"]
+    note: "本章唯一一位把绘画理论变成商品的艺术家。"
+
+  - slug: "la-prose-du-transsiberien"
+    type: "work"
+    title: "《跨西伯利亚和法国小珍妮的散文》"
+    en: "La prose du Transsibérien et de la petite Jehanne de France"
+    sub_type: "book"
+    sec: "ch18.S03"
+    topic: "ch18-s03-orphism"
+    role: "key_work"
+    loc: "第18章 L76"
+    desc: "桑德拉尔诗与索尼娅·德劳内的水彩、地图合成的一本书（1913）：文字在左页平行排列，色彩在右页围绕空白展开，书顶有跨西伯利亚快车路线图；印 150 份，展开长度被设想为与埃菲尔铁塔等高。"
+    trans: {name_original: "La prose du Transsibérien et de la petite Jehanne de France", name_zh: "跨西伯利亚和法国小珍妮的散文", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其版面结构、印量与尺度。", "年份": "1913", "结构": "平行诗行＋水彩＋路线图", "印量": "150 份", "尺度": "展开长度拟与埃菲尔铁塔等高"}
+    tags: [ch18, work, france, book]
+    rel:
+      - ["persons/blaise-cendrars.md", "created_by", "这首诗讲述了火车之旅的故事，桑德拉尔和他的妻子试图用多种方式传达旅行的音韵", "第18章 L78"]
+      - ["persons/sonia-delaunay.md", "illustrated_by", "图 18.06: 索尼娅·德拉奈－特克和布莱斯·桑德拉尔，《跨西伯利亚和法国小珍妮的散文》，书内页，1913 年", "第18章 L76"]
+      - ["works/un-coup-de-des.md", "successor_of", "马拉美的《骰子一掷，不会改变偶然》很显然是这本书的先例", "第18章 L78"]
+    note: "书被当成一段路程来设计：长度、节奏、地图都是版面参数。"
+
+  - slug: "simultaneism"
+    type: "term"
+    title: "同时性"
+    en: "Simultaneity"
+    sub_type: "concept"
+    sec: "ch18.S03"
+    topic: "ch18-s03-orphism"
+    role: "minor_term"
+    loc: "第18章 L97"
+    desc: "源自立体主义与俄耳甫斯主义的概念：在同一画面上并置不同时空的体验。马里内蒂把它扩展为「多种感觉同时发生」的新感性，阿波利奈尔则把它转译为页面上的文字布局。"
+    trans: {name_original: "simultanéité", name_zh: "同时性", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两次转译。", "来源": "立体主义、俄耳甫斯主义", "转译者": "马里内蒂（感觉）、阿波利奈尔（版面）"}
+    tags: [ch18, term, concept]
+    rel:
+      - ["terms/words-in-freedom.md", "associated_person", "马里内蒂宣称未来主义代表了速度和同时性的新感性", "第18章 L384"]
+      - ["terms/calligramme.md", "associated_person", "阿波利奈尔的贡献在于构成立体主义和俄耳甫斯主义对时空的新体验，转化成页面中文字的布局", "第18章 L97"]
+    note: "一个绘画概念，最后落在排版上——本章的核心迁移路径。"
+
+  - slug: "calligramme"
+    type: "term"
+    title: "视觉诗"
+    en: "Calligramme"
+    sub_type: "form"
+    sec: "ch18.S03"
+    topic: "ch18-s03-calligram"
+    role: "key_term"
+    loc: "第18章 L82"
+    desc: "阿波利奈尔发明的诗体：由成像的文本构成，图像与诗歌主题吻合；文本的排列、字体、字号与位置都参与表意。它是「文字成为图形」的正式命名。"
+    trans: {name_original: "calligramme", name_zh: "视觉诗", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其定义与代表篇目。", "发明者": "阿波利奈尔", "特征": "成像的文本，位置即意义", "代表": "《文字海洋》《雨》《小车》"}
+    tags: [ch18, term, france, typography]
+    rel:
+      - ["works/lettre-ocean.md", "exemplified_by", "他其中一篇写自1914年名为“文字海洋”（Lettre-Océan）的诗", "第18章 L82"]
+      - ["works/il-pleut.md", "exemplified_by", "《雨》（Il Pleut），里面文字的排布就像一大片雨水", "第18章 L90"]
+      - ["terms/poeme-affiche.md", "successor_of", "《诗歌海报》（poème-affiche）和《诗歌招贴》（poème-pancarte）的诗歌形式都采用了潦草的广告字体", "第18章 L99"]
+    note: "视觉诗是「版面即语义」的第一次命名，也是广告字体的诗学版本。"
+
+  - slug: "lettre-ocean"
+    type: "work"
+    title: "《文字海洋》"
+    en: "Lettre-Océan"
+    sub_type: "poem"
+    sec: "ch18.S03"
+    topic: "ch18-s03-calligram"
+    role: "minor_work"
+    loc: "第18章 L82"
+    desc: "阿波利奈尔 1914 年的视觉诗：以复杂的文本布局表达他与在墨西哥的弟弟之间跨大西洋的通信；依字体大小、风格与文字位置的不同表达层次，被德拉克称为「一种拼贴画」。"
+    trans: {name_original: "Lettre-Océan", name_zh: "文字海洋", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其布局与通信主题。", "年份": "1914", "主题": "跨大西洋通信", "解读": "德拉克：一种拼贴画"}
+    tags: [ch18, work, france, typography]
+    rel:
+      - ["persons/guillaume-apollinaire.md", "creator_of", "他其中一篇写自1914年名为“文字海洋”（Lettre-Océan）的诗", "第18章 L82"]
+      - ["terms/collage.md", "exemplified_by", "这首诗是一种拼贴画，语言的片段部分是视觉上的排列", "第18章 L84"]
+    note: "一封跨洋的信被排成一张图——通信本身成了版面。"
+
+  - slug: "il-pleut"
+    type: "work"
+    title: "《雨》"
+    en: "Il Pleut"
+    sub_type: "poem"
+    sec: "ch18.S03"
+    topic: "ch18-s03-calligram"
+    role: "minor_work"
+    loc: "第18章 L90"
+    desc: "阿波利奈尔收入《视觉诗》（1916）的名篇：文字的排布像一大片雨水从页面上落下，是视觉诗最常被引用的样本。"
+    trans: {name_original: "Il Pleut", name_zh: "雨", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其雨水状排布。", "年份": "1916 收入《视觉诗》", "图像": "雨水"}
+    tags: [ch18, work, france, typography]
+    rel:
+      - ["persons/guillaume-apollinaire.md", "creator_of", "《雨》（Il Pleut），里面文字的排布就像一大片雨水", "第18章 L90"]
+      - ["terms/calligramme.md", "exemplified_by", "《雨》（Il Pleut），里面文字的排布就像一大片雨水", "第18章 L90"]
+    note: "雨是内容，也是排版的形状——两者在此不可分。"
+
+  - slug: "sic"
+    type: "publication"
+    title: "《SIC》"
+    en: "SIC"
+    sub_type: "magazine"
+    sec: "ch18.S03"
+    topic: "ch18-s03-calligram"
+    role: "minor_publication"
+    loc: "第18章 L99"
+    desc: "1916—1919 年由阿尔伯特－比罗特出版并编辑的先锋派杂志；版面由不同作者的视觉诗、艺术家的线条画与木版画、以及偶尔以不寻常排列出现的混合字体文本组成。本章称它是阿尔伯特－比罗特对实验印刷最重要的贡献。"
+    trans: {name_original: "SIC", name_zh: "SIC", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其版面构成与年代。", "年代": "1916—1919", "编者": "阿尔伯特－比罗特", "版面": "视觉诗＋线条画＋木版＋混合字体"}
+    tags: [ch18, publication, france, magazine]
+    rel:
+      - ["persons/pierre-albert-birot.md", "created_by", "是1916至1919年期间先锋派杂志SIC的出版人和编辑", "第18章 L99"]
+      - ["terms/calligramme.md", "associated_work", "杂志页面由不同作者写的视觉诗、先锋派艺术家的线条画和木版画", "第18章 L99"]
+    note: "一本杂志的每一页都由不同作者拼成——这是「编辑即作者」。"
+
+  - slug: "pierre-albert-birot"
+    type: "person"
+    title: "皮埃尔·阿尔伯特－比罗特"
+    en: "Pierre Albert-Birot"
+    sub_type: "poet"
+    sec: "ch18.S03"
+    topic: "ch18-s03-calligram"
+    role: "minor_person"
+    loc: "第18章 L99"
+    desc: "法国诗人（1876—1967），《SIC》的出版人与编辑；受阿波利奈尔启发，发明「海报诗」（poème-affiche）与「招贴诗」（poème-pancarte）两种采用潦草广告字体的诗歌形式。"
+    trans: {name_original: "Pierre Albert-Birot", name_zh: "皮埃尔·阿尔伯特－比罗特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其杂志与两种诗体。", "生卒": "1876—1967", "刊物": "《SIC》（1916—1919）", "诗体": "海报诗、招贴诗"}
+    tags: [ch18, person, france, poetry]
+    rel:
+      - ["persons/stephane-mallarme.md", "influenced_by", "他不仅受阿波利奈尔启发，还大力地推广了多种形式的视觉诗", "第18章 L99"]
+      - ["terms/poeme-affiche.md", "introduced_by", "《诗歌海报》（poème-affiche）和《诗歌招贴》（poème-pancarte）的诗歌形式都采用了潦草的广告字体", "第18章 L99"]
+    note: "他把「广告字体」当成诗的材料，这是先锋派与商业印刷最直接的握手。"
+
+  - slug: "poeme-affiche"
+    type: "term"
+    title: "海报诗与招贴诗"
+    en: "Poème-affiche / poème-pancarte"
+    sub_type: "form"
+    sec: "ch18.S03"
+    topic: "ch18-s03-calligram"
+    role: "minor_term"
+    loc: "第18章 L99"
+    desc: "阿尔伯特－比罗特发明的两种视觉诗形式：以潦草的广告字体排印，让诗直接占据街头海报与标语牌的位置。它把视觉诗从书页推到公共空间。"
+    trans: {name_original: "poème-affiche", name_zh: "海报诗", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两种形式与字体来源。", "形式": "海报诗、招贴诗", "字体": "潦草的广告字体", "空间": "街头"}
+    tags: [ch18, term, france, typography]
+    rel:
+      - ["persons/pierre-albert-birot.md", "introduced_by", "《诗歌海报》（poème-affiche）和《诗歌招贴》（poème-pancarte）的诗歌形式都采用了潦草的广告字体", "第18章 L99"]
+    note: "诗从书页走上街头，字体就从「书写」变成「叫卖」。"
+
+  - slug: "facet-motif"
+    type: "term"
+    title: "切面母题"
+    en: "Facet motif"
+    sub_type: "concept"
+    sec: "ch18.S03"
+    topic: "ch18-s03-architecture"
+    role: "minor_term"
+    loc: "第18章 L182"
+    desc: "立体主义的「切面」被移用为装饰基本图案的做法：布拉格先锋派把它用于目录页、酒吧海报、门廊与家具，成为捷克立体主义的识别符。"
+    trans: {name_original: "facet", name_zh: "切面", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其从绘画到装饰的转移。", "来源": "立体主义的切面", "用途": "目录页、海报、建筑与家具"}
+    tags: [ch18, term, czech, decoration]
+    rel:
+      - ["persons/vratislav-hugo-brunner.md", "exemplified_by", "在几个平面项目，梅尼协会展览的目录页以及一家酒吧的海报中采用了切面", "第18章 L182"]
+    note: "绘画语法变成装饰母题，是立体主义进入日用品的第一步。"
+
+  - slug: "vratislav-hugo-brunner"
+    type: "person"
+    title: "弗拉蒂斯拉夫·胡戈·布鲁内尔"
+    en: "Vratislav Hugo Brunner"
+    sub_type: "designer"
+    sec: "ch18.S03"
+    topic: "ch18-s03-architecture"
+    role: "minor_person"
+    loc: "第18章 L182"
+    desc: "捷克平面设计师（1886—1928），梅尼协会会员；在展览目录页与酒吧海报中采用立体主义切面，是布拉格把切面用于平面设计的代表。"
+    trans: {name_original: "Vratislav Hugo Brunner", name_zh: "弗拉蒂斯拉夫·胡戈·布鲁纳", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其切面平面作品。", "生卒": "1886—1928"}
+    tags: [ch18, person, czech, graphic-design]
+    rel:
+      - ["institutions/manes-association.md", "member_of", "弗雷夫雨果·布鲁内尔（Vratislav Hugo Brunner, 1886—1928年）是雕塑艺术家梅尼协会（Manes Association of Plastic Artists）的会员", "第18章 L182"]
+      - ["terms/facet-motif.md", "exemplified_by", "在几个平面项目，梅尼协会展览的目录页以及一家酒吧的海报中采用了切面", "第18章 L182"]
+    note: "布拉格是本章唯一把立体主义做成日常平面的地方。"
+
+  - slug: "manes-association"
+    type: "institution"
+    title: "梅尼协会"
+    en: "Manes Association of Plastic Artists"
+    sub_type: "artist_group"
+    sec: "ch18.S03"
+    topic: "ch18-s03-architecture"
+    role: "minor_institution"
+    loc: "第18章 L182"
+    desc: "布拉格的造型艺术家协会，布鲁内尔为其会员；协会展览的目录页成为切面设计的试验场。"
+    trans: {name_original: "Manes Association of Plastic Artists", name_zh: "梅尼协会", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其展览目录。", "地点": "布拉格"}
+    tags: [ch18, institution, czech, artist_group]
+    rel:
+      - ["persons/vratislav-hugo-brunner.md", "associated_person", "弗雷夫雨果·布鲁内尔（Vratislav Hugo Brunner, 1886—1928年）是雕塑艺术家梅尼协会（Manes Association of Plastic Artists）的会员", "第18章 L182"]
+    note: "协会目录是「切面」进入印刷品的入口。"
+
+  - slug: "josef-gocar"
+    type: "person"
+    title: "约瑟夫·古卡尔"
+    en: "Josef Gočár"
+    sub_type: "architect"
+    sec: "ch18.S03"
+    topic: "ch18-s03-architecture"
+    role: "minor_person"
+    loc: "第18章 L178"
+    desc: "捷克建筑师（1880—1945），布拉格立体主义小组成员，把切面语言用于建筑与装饰。"
+    trans: {name_original: "Josef Gočár", name_zh: "约瑟夫·古卡尔", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其小组成员身份。", "生卒": "1880—1945"}
+    tags: [ch18, person, czech, architecture]
+    rel:
+      - ["terms/facet-motif.md", "associated_person", "在布拉格，有一小部分捷克建筑设计师，如约瑟夫·古卡尔（Josef Gočár, 1880—1945年）", "第18章 L178"]
+    note: "本章只列名，功能是标出布拉格一组的存在。"
+
+  - slug: "josef-chochol"
+    type: "person"
+    title: "约瑟夫·乔霍尔"
+    en: "Josef Chochol"
+    sub_type: "architect"
+    sec: "ch18.S03"
+    topic: "ch18-s03-architecture"
+    role: "minor_person"
+    loc: "第18章 L178"
+    desc: "捷克建筑师（1880—1956），布拉格立体主义小组成员之一。"
+    trans: {name_original: "Josef Chochol", name_zh: "约瑟夫·乔霍尔", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其小组成员身份。", "生卒": "1880—1956"}
+    tags: [ch18, person, czech, architecture]
+    note: "原文译名「乔乔升」，此处按通译记作乔霍尔。"
+
+  - slug: "vlastislav-hofman"
+    type: "person"
+    title: "弗拉斯蒂斯拉夫·霍夫曼"
+    en: "Vlastislav Hofman"
+    sub_type: "architect"
+    sec: "ch18.S03"
+    topic: "ch18-s03-architecture"
+    role: "minor_person"
+    loc: "第18章 L178"
+    desc: "捷克建筑师（1884—1964），布拉格立体主义小组成员，兼做舞台与平面设计。"
+    trans: {name_original: "Vlastislav Hofman", name_zh: "弗拉斯蒂斯拉夫·霍夫曼", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其小组成员身份。", "生卒": "1884—1964"}
+    tags: [ch18, person, czech, architecture]
+    note: "原文此处作「瓦拉是提拉夫·霍夫曼」，系解析错行。"
+
+  - slug: "pavel-janak"
+    type: "person"
+    title: "帕维尔·贾尼亚克"
+    en: "Pavel Janák"
+    sub_type: "architect"
+    sec: "ch18.S03"
+    topic: "ch18-s03-architecture"
+    role: "minor_person"
+    loc: "第18章 L180"
+    desc: "捷克建筑师与理论家，1912 年发表关于家具的文章《家具和其他物品》，主张家具「只有实用意义」、不具备艺术性质，并把反功能主义的论断引入装饰艺术——本章把他写成布拉格立体主义的理论口。"
+    trans: {name_original: "Pavel Janák", name_zh: "帕维尔·贾尼亚克", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其家具论文与理论立场。", "文章": "《家具和其他物品》（1912）", "主张": "家具只有实用意义"}
+    tags: [ch18, person, czech, theory]
+    rel:
+      - ["terms/facet-motif.md", "associated_person", "正如贾尼亚克反对建筑学中功能主义占主导地位那样，布拉格的艺术家把这一论断引入装饰艺术", "第18章 L180"]
+    note: "他的主张表面反艺术，实际是为「装饰」争合法性。"
+
+  - slug: "maison-cubiste-ch18"
+    type: "work"
+    title: "立体派宅院（1912）"
+    en: "Maison Cubiste"
+    sub_type: "installation"
+    sec: "ch18.S03"
+    topic: "ch18-s03-architecture"
+    role: "minor_work"
+    loc: "第18章 L100"
+    desc: "1912 年由杜尚－维伦主持、十二位艺术家协作的室内装置，在装饰艺术沙龙展出；本章的判语是立体主义「对建筑学和装饰艺术只有微弱的影响」，这座宅院就是那个「微弱」的证据。"
+    trans: {name_original: "Maison Cubiste", name_zh: "立体派宅院", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与立体主义建筑的关系判断。", "年份": "1912", "主持": "雷蒙德·杜尚－维伦", "本章判断": "影响微弱"}
+    tags: [ch18, work, france, interior]
+    rel:
+      - ["persons/raymond-duchamp-villon.md", "created_by", "雷蒙德·杜尚－维伦（Raymond Duchamp-Villon）的梅森立体主义（Maison Cubiste）（见第十七章）", "第18章 L100"]
+      - ["terms/facet-motif.md", "associated_work", "立体主义对建筑学和装饰艺术只有微弱的影响", "第18章 L100"]
+    note: "它与 ch17 的 `works/maison-cubiste` 是同一件事，本章只作关系引用。"

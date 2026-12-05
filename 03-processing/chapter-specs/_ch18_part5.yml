@@ -1,0 +1,648 @@
+  - slug: "russian-symbolism"
+    type: "term"
+    title: "俄国象征主义"
+    en: "Russian Symbolism"
+    sub_type: "movement"
+    sec: "ch18.S05"
+    topic: "ch18-s05-symbolism-collectors"
+    role: "minor_term"
+    loc: "第18章 L430"
+    desc: "19 世纪末至 20 世纪初俄国诗歌与艺术的主导潮流：布赖森、别雷、勃洛克对神秘主义感兴趣，并与画家库兹涅佐夫、米尔托相互影响。本章把它当作未来主义的直接前身。"
+    trans: {name_original: "Russian Symbolism", name_zh: "俄国象征主义", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其人物与神秘主义倾向。", "诗人": "布赖森、别雷、勃洛克", "画家": "库兹涅佐夫、米尔托"}
+    tags: [ch18, term, russia, movement]
+    rel:
+      - ["institutions/mir-iskusstva-group.md", "predecessor_of", "与米尔·伊斯库斯瓦（Mir Iskusstva）或艺术世界集团相比", "第18章 L430"]
+    note: "俄国线从这里起：先是象征主义，再是被象征主义激怒的未来主义。"
+
+  - slug: "mir-iskusstva-group"
+    type: "institution"
+    title: "艺术世界集团（米尔·伊斯库斯瓦）"
+    en: "Mir Iskusstva"
+    sub_type: "artist_group"
+    sec: "ch18.S05"
+    topic: "ch18-s05-symbolism-collectors"
+    role: "minor_institution"
+    loc: "第18章 L430"
+    desc: "俄国的艺术团体与刊物（「米尔·伊斯库斯瓦」），领军人物为伯尼斯，经理为佳吉列夫；关注高更、凡·高、塞尚所属的后印象派，把俄国艺术家与作家的注意力转向当代欧洲运动。"
+    trans: {name_original: "Mir Iskusstva", name_zh: "艺术世界", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其领军人物与欧洲取向。", "领军": "伯尼斯", "经理": "佳吉列夫", "取向": "后印象派与当代欧洲"}
+    tags: [ch18, institution, russia, artist_group]
+    rel:
+      - ["persons/alexander-benois.md", "associated_person", "其领军人物艺术家亚历山大·伯尼斯（Alexander Benois, 1870—1960年）", "第18章 L430"]
+      - ["persons/sergei-diaghilev.md", "associated_person", "和经理谢尔盖·列夫（Sergei Diaghilev）", "第18章 L430"]
+    note: "俄国与西欧的接口不是学院，是这个团体与它的刊物。"
+
+  - slug: "sergei-shchukin"
+    type: "person"
+    title: "谢尔盖·希丘金"
+    en: "Sergei Shchukin"
+    sub_type: "collector"
+    sec: "ch18.S05"
+    topic: "ch18-s05-symbolism-collectors"
+    role: "minor_person"
+    loc: "第18章 L432"
+    desc: "俄国商人收藏家（1854—1936），与莫罗索夫同为最早购入马蒂斯野兽派绘画与毕加索早期立体派作品的人；年轻俄国艺术家通过参观其住宅接触西欧现代主义。"
+    trans: {name_original: "Sergei Shchukin", name_zh: "谢尔盖·希丘金", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其收藏与开放参观。", "生卒": "1854—1936", "收藏": "马蒂斯、毕加索"}
+    tags: [ch18, person, russia, collector]
+    rel:
+      - ["terms/russian-avant-garde-reception.md", "contributed_by", "是最早购买亨利·马蒂斯野兽派绘画作品及毕加索的早期立体派作品的艺术收藏家", "第18章 L432"]
+    note: "本章对俄国先锋派的解释是「客厅里的现代主义」。"
+
+  - slug: "ivan-morosov"
+    type: "person"
+    title: "伊万·莫罗索夫"
+    en: "Ivan Morosov"
+    sub_type: "collector"
+    sec: "ch18.S05"
+    topic: "ch18-s05-symbolism-collectors"
+    role: "minor_person"
+    loc: "第18章 L432"
+    desc: "俄国商人收藏家（1871—1921），与希丘金一起把野兽派与立体主义原作带进俄国，使年轻艺术家能直接面对西欧现代主义。"
+    trans: {name_original: "Ivan Morosov", name_zh: "伊万·莫罗索夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其收藏。", "生卒": "1871—1921"}
+    tags: [ch18, person, russia, collector]
+    note: "与希丘金成对：两个人的收藏构成了一所没有课表的学校。"
+
+  - slug: "russian-avant-garde-reception"
+    type: "term"
+    title: "俄国先锋派的接受路径"
+    en: "Russian reception of the avant-garde"
+    sub_type: "concept"
+    sec: "ch18.S05"
+    topic: "ch18-s05-symbolism-collectors"
+    role: "minor_term"
+    loc: "第18章 L432"
+    desc: "本章对俄国先锋派起源的解释：不是通过学院或展览制度，而是通过两位商人收藏家的住宅——「参观这些收藏家的住宅，发现年轻的俄罗斯艺术家能够了解野兽派、立体主义、后印象主义和印象主义」。"
+    trans: {name_original: "reception", name_zh: "接受路径", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其机制。", "机制": "私人收藏开放参观", "结果": "直接面对原作"}
+    tags: [ch18, term, russia, art-history]
+    rel:
+      - ["persons/sergei-shchukin.md", "exemplified_by", "参观这些收藏家的住宅，发现年轻的俄罗斯艺术家能够了解野兽派、立体主义、后印象主义和印象主义", "第18章 L432"]
+    note: "机构史之外的另一种传播史：靠客厅，不靠美术馆。"
+
+  - slug: "natalia-goncharova"
+    type: "person"
+    title: "纳塔莉亚·贡查诺娃"
+    en: "Natalia Goncharova"
+    sub_type: "painter"
+    sec: "ch18.S05"
+    topic: "ch18-s05-rayonism"
+    role: "key_person"
+    loc: "第18章 L432"
+    desc: "俄国画家（1881—1962），与拉里奥诺夫、马勒维奇一起回归民间艺术与农民生活；1913 年画《骑自行车的人》回应巴拉的《运动的皮带》，同年与拉里奥诺夫发起辐射主义；并为克鲁乔内赫的《老式的爱》《世界各地》作插图和封面。"
+    trans: {name_original: "Natalia Goncharova", name_zh: "纳塔莉亚·贡查诺娃", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其绘画、辐射主义与书籍插图。", "生卒": "1881—1962", "运动": "辐射主义（1913）", "书籍": "《老式的爱》《世界各地》"}
+    tags: [ch18, person, russia, painting]
+    rel:
+      - ["terms/rayonism.md", "introduced_by", "那一年，贡查诺娃和她的丈夫拉里奥诺夫发起了一场被称为辐射主义（Luchizm）的运动", "第18章 L432"]
+      - ["works/cyclist-1913.md", "creator_of", "她在1913年初画了一个骑自行车的人，用她自己的版本诠释了巴拉的《拴着皮带的狗》", "第18章 L432"]
+      - ["works/old-fashioned-love.md", "illustrator_of", "贡查诺娃画了《老式的爱》的插图，带有强烈的辐射主义色彩", "第18章 L438"]
+      - ["works/worldbackwards.md", "illustrator_of", "每个封面都有纳塔莉亚·贡查诺娃设计的，黑色、绿色的叶形图案", "第18章 L440"]
+    note: "她一个人串起了绘画、运动与手工书三条线。"
+
+  - slug: "mikhail-larionov"
+    type: "person"
+    title: "米哈伊尔·拉里奥诺夫"
+    en: "Mikhail Larionov"
+    sub_type: "painter"
+    sec: "ch18.S05"
+    topic: "ch18-s05-rayonism"
+    role: "minor_person"
+    loc: "第18章 L432"
+    desc: "俄国画家（1881—1964），贡查诺娃的丈夫；1913 年与她共同发起辐射主义，并与她合著《老式的爱》《地狱游戏》。"
+    trans: {name_original: "Mikhail Larionov", name_zh: "米哈伊尔·拉里奥诺夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其辐射主义与合著。", "生卒": "1881—1964", "运动": "辐射主义"}
+    tags: [ch18, person, russia, painting]
+    rel:
+      - ["terms/rayonism.md", "introduced_by", "那一年，贡查诺娃和她的丈夫拉里奥诺夫发起了一场被称为辐射主义（Luchizm）的运动", "第18章 L432"]
+      - ["works/a-game-in-hell.md", "creator_of", "克鲁乔内赫与贡查诺娃和拉里奥诺夫合著了两本小书：《老式的爱》（Old-Fashioned Love）和《地狱游戏》（A Game in Hell）", "第18章 L438"]
+    note: "夫妻二人共同署名一场运动，这在先锋派里并不常见。"
+
+  - slug: "kazimir-malevich"
+    type: "person"
+    title: "卡齐米尔·马勒维奇"
+    en: "Kazimir Malevich"
+    sub_type: "painter"
+    sec: "ch18.S05"
+    topic: "ch18-s05-rayonism"
+    role: "key_person"
+    loc: "第18章 L432"
+    desc: "俄国画家（1878—1935），三人中采用立体主义技法最多者，越来越抽象地描绘农民的工作场景；1913 年为克鲁乔内赫的《仔猪》《这样的话》《让我们抱怨吧》作立体派石版。"
+    trans: {name_original: "Kazimir Malevich", name_zh: "卡齐米尔·马勒维奇", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其立体主义阶段与三本书。", "生卒": "1878—1935", "方向": "立体主义→抽象", "书籍": "《仔猪》《这样的话》《让我们抱怨吧》"}
+    tags: [ch18, person, russia, painting]
+    rel:
+      - ["works/piglets.md", "illustrator_of", "卡齐米尔·马勒维奇为一本诗集《仔猪》（Piglets）创作了一个平版印刷的立体派风格的农妇头像", "第18章 L444"]
+      - ["works/the-word-as-such.md", "illustrator_of", "并为克鲁乔内赫的宣言《这样的话》（The Word as Such）和诗歌《让我们抱怨吧》（Let's Grumble）创作了更抽象的立体派平版印刷作品", "第18章 L444"]
+    note: "本章只写他的 1913 年，不写后来的《白上白》。"
+
+  - slug: "rayonism"
+    type: "term"
+    title: "辐射主义"
+    en: "Rayonism"
+    sub_type: "movement"
+    sec: "ch18.S05"
+    topic: "ch18-s05-rayonism"
+    role: "minor_term"
+    loc: "第18章 L432"
+    desc: "贡查诺娃与拉里奥诺夫 1913 年发起的俄国运动：用「辐射」这一术语描述绘画对象与形式射出的光线，是俄国第一个自办的抽象倾向运动。"
+    trans: {name_original: "Luchizm", name_zh: "辐射主义", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其提出者与定义。", "年份": "1913", "提出者": "贡查诺娃、拉里奥诺夫", "定义": "对象射出的光线"}
+    tags: [ch18, term, russia, movement]
+    rel:
+      - ["persons/natalia-goncharova.md", "introduced_by", "那一年，贡查诺娃和她的丈夫拉里奥诺夫发起了一场被称为辐射主义（Luchizm）的运动", "第18章 L432"]
+    note: "俄国唯一一次「先命名再画」的运动。"
+
+  - slug: "cyclist-1913"
+    type: "work"
+    title: "《骑自行车的人》"
+    en: "Cyclist"
+    sub_type: "painting"
+    sec: "ch18.S05"
+    topic: "ch18-s05-rayonism"
+    role: "minor_work"
+    loc: "第18章 L432"
+    desc: "贡查诺娃 1913 年初的画作，以重复形与线条表现骑车人的移动，是她对巴拉《运动的皮带》的「自己的版本」。"
+    trans: {name_original: "Cyclist", name_zh: "骑自行车的人", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与巴拉的关系。", "年份": "1913", "参照": "巴拉的《运动的皮带》"}
+    tags: [ch18, work, russia, painting]
+    rel:
+      - ["persons/natalia-goncharova.md", "created_by", "她在1913年初画了一个骑自行车的人，用她自己的版本诠释了巴拉的《拴着皮带的狗》", "第18章 L432"]
+      - ["works/leash-in-motion.md", "derived_from", "她在1913年初画了一个骑自行车的人，用她自己的版本诠释了巴拉的《拴着皮带的狗》", "第18章 L432"]
+    note: "「自己的版本」四个字，写清了影响与抄袭的界线。"
+
+  - slug: "hylaea"
+    type: "institution"
+    title: "海琳斯"
+    en: "Hylaea"
+    sub_type: "artist_group"
+    sec: "ch18.S05"
+    topic: "ch18-s05-hylaea"
+    role: "key_institution"
+    loc: "第18章 L434"
+    desc: "俄国先锋派诗人与画家的主要团体，自称「海琳斯」以表示与黑海附近希腊人的祖先关系；按康普顿的解读，其目的是联结原始根源、绕过西欧影响，并从俄语的独特性与民间经验出发建立明确的俄国文化。"
+    trans: {name_original: "Hylaea", name_zh: "海琳斯", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其命名意图与成员。", "命名": "黑海希腊祖先", "目的": "绕过西欧影响", "成员": "波里克兄弟、马雅可夫斯基、赫列勃尼科夫、克鲁乔内赫"}
+    tags: [ch18, institution, russia, artist_group]
+    rel:
+      - ["works/a-slap-in-the-face-of-public-taste.md", "creator_of", "1912年，海琳斯他们第一次公开发表宣言，《一个公众品位的耳光》（A Slap in the Face of Public Taste）", "第18章 L438"]
+      - ["terms/zaum.md", "associated_institution", "并且发明了一种跨国性的语言，“zaum”，这一语言没有任何意义", "第18章 L436"]
+    note: "「认祖归宗」在这里是一种去欧洲化的策略。"
+
+  - slug: "a-slap-in-the-face-of-public-taste"
+    type: "work"
+    title: "《一个公众品位的耳光》"
+    en: "A Slap in the Face of Public Taste"
+    sub_type: "manifesto"
+    sec: "ch18.S05"
+    topic: "ch18-s05-hylaea"
+    role: "minor_work"
+    loc: "第18章 L438"
+    desc: "海琳斯 1912 年首次公开发表的宣言：驳斥普希金、陀思妥耶夫斯基与托尔斯泰，并声称诗人有权用新造的词扩大词汇量。"
+    trans: {name_original: "A Slap in the Face of Public Taste", name_zh: "一个公众品位的耳光", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其被驳斥的作家与主张。", "年份": "1912", "对象": "普希金、陀思妥耶夫斯基、托尔斯泰", "主张": "诗人有权造词"}
+    tags: [ch18, work, russia, manifesto]
+    rel:
+      - ["institutions/hylaea.md", "created_by", "1912年，海琳斯他们第一次公开发表宣言，《一个公众品位的耳光》（A Slap in the Face of Public Taste）", "第18章 L438"]
+      - ["terms/zaum.md", "supports_claim", "并声称诗人有权使用新组成的词来扩大词汇量", "第18章 L438"]
+    note: "宣言的对象是本国的经典作家——俄国的先锋派先打自己人。"
+
+  - slug: "zaum"
+    type: "term"
+    title: "跨国语言（zaum）"
+    en: "Zaum"
+    sub_type: "language"
+    sec: "ch18.S05"
+    topic: "ch18-s05-hylaea"
+    role: "key_term"
+    loc: "第18章 L436"
+    desc: "赫列勃尼科夫与克鲁乔内赫发明的「跨国性语言」，本身没有任何意义；其目的是用语言的新方法理解当代世界并想象未来。配套主张包括「不寻常的计、押韵、字体、颜色、文字顺序」。"
+    trans: {name_original: "заумь (zaum)", name_zh: "跨国语言", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其定义与配套主张。", "发明者": "赫列勃尼科夫、克鲁乔内赫", "特征": "没有意义", "配套": "计、押韵、字体、颜色、词序"}
+    tags: [ch18, term, russia, language]
+    rel:
+      - ["persons/velimir-khlebnikov.md", "introduced_by", "尤其赫列勃尼科夫和克鲁乔内赫对俄语的语言结构非常感兴趣", "第18章 L436"]
+      - ["persons/alexei-kruchenykh.md", "introduced_by", "并且发明了一种跨国性的语言，“zaum”，这一语言没有任何意义", "第18章 L436"]
+    note: "「无意义」是方法：先取消词义，才能重排字体与词序。"
+
+  - slug: "velimir-khlebnikov"
+    type: "person"
+    title: "韦利米尔·赫列勃尼科夫"
+    en: "Velimir Khlebnikov"
+    sub_type: "poet"
+    sec: "ch18.S05"
+    topic: "ch18-s05-hylaea"
+    role: "minor_person"
+    loc: "第18章 L434"
+    desc: "俄国诗人（1885—1922），海琳斯成员，与克鲁乔内赫共同发明 zaum，并对俄语的语言结构极感兴趣；1912 年与克鲁乔内赫合出《世界各地》。"
+    trans: {name_original: "Velimir Khlebnikov", name_zh: "韦利米尔·赫列勃尼科夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其 zaum 与合著。", "生卒": "1885—1922"}
+    tags: [ch18, person, russia, poetry]
+    rel:
+      - ["works/worldbackwards.md", "creator_of", "克鲁乔内赫和赫列勃尼科夫在1912年出版的诗集《世界各地》（Worldbackwards）", "第18章 L440"]
+    note: "革命后他工作相对孤立——本章用一句话交代了结局。"
+
+  - slug: "alexei-kruchenykh"
+    type: "person"
+    title: "阿列克谢·克鲁乔内赫"
+    en: "Alexei Kruchenykh"
+    sub_type: "poet"
+    sec: "ch18.S05"
+    topic: "ch18-s05-hylaea"
+    role: "key_person"
+    loc: "第18章 L434"
+    desc: "俄国诗人（1886—1970），zaum 的发明者之一，也是俄国未来主义手工书的主要制作者：与贡查诺娃、拉里奥诺夫合著《老式的爱》《地狱游戏》，与马勒维奇合作《仔猪》等，与罗赞诺伐合作《宇宙战争》。他「希望他的设计能破坏一本精心制作的书的思想」。"
+    trans: {name_original: "Alexei Kruchenykh", name_zh: "阿列克谢·克鲁乔内赫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其手工书系列。", "生卒": "1886—1970", "主张": "破坏精装书的观念", "合作者": "贡查诺娃、拉里奥诺夫、马勒维奇、罗赞诺伐"}
+    tags: [ch18, person, russia, book]
+    rel:
+      - ["works/old-fashioned-love.md", "creator_of", "克鲁乔内赫与贡查诺娃和拉里奥诺夫合著了两本小书", "第18章 L438"]
+      - ["works/worldbackwards.md", "creator_of", "克鲁乔内赫和赫列勃尼科夫在1912年出版的诗集《世界各地》（Worldbackwards）", "第18章 L440"]
+      - ["works/universal-war.md", "creator_of", "1916年，她和克鲁乔内赫制作了一种不同的书，他们称之为《宇宙战争》（Universal War）", "第18章 L444"]
+      - ["terms/russian-handmade-book.md", "introduced_by", "克鲁乔内赫希望他的设计能破坏一本精心制作的书的思想", "第18章 L440"]
+    note: "全章最接近「书籍设计」的人，而他做的事是拆书。"
+
+  - slug: "vladimir-mayakovsky"
+    type: "person"
+    title: "弗拉基米尔·马雅可夫斯基"
+    en: "Vladimir Mayakovsky"
+    sub_type: "poet"
+    sec: "ch18.S05"
+    topic: "ch18-s05-hylaea"
+    role: "minor_person"
+    loc: "第18章 L434"
+    desc: "俄国诗人（1893—1930），海琳斯成员；1920 年代成为「革命的诗意代言人」（本章只记此一节）。"
+    trans: {name_original: "Vladimir Mayakovsky", name_zh: "弗拉基米尔·马雅可夫斯基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其成员身份与后期角色。", "生卒": "1893—1930"}
+    tags: [ch18, person, russia, poetry]
+    note: "本章把他留给后面的苏联章节。"
+
+  - slug: "david-burliuk"
+    type: "person"
+    title: "大卫·波里克"
+    en: "David Burliuk"
+    sub_type: "painter"
+    sec: "ch18.S05"
+    topic: "ch18-s05-hylaea"
+    role: "minor_person"
+    loc: "第18章 L434"
+    desc: "俄国画家与评论家（1882—1967），海琳斯成员；革命后离开俄国，先去日本、后去美国，是这场运动流散的代表人物。"
+    trans: {name_original: "David Burliuk", name_zh: "大卫·波里克", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其成员身份与流散路线。", "生卒": "1882—1967", "路线": "日本→美国"}
+    tags: [ch18, person, russia, painting]
+    note: "他的路线说明「先锋」在 1917 年后不再是一国之事。"
+
+  - slug: "old-fashioned-love"
+    type: "work"
+    title: "《老式的爱》"
+    en: "Old-Fashioned Love"
+    sub_type: "book"
+    sec: "ch18.S05"
+    topic: "ch18-s05-handmade-books"
+    role: "minor_work"
+    loc: "第18章 L438"
+    desc: "克鲁乔内赫与贡查诺娃、拉里奥诺夫 1912 年合著的小书：贡查诺娃作带辐射主义色彩的插图；手写诗与粗糙插图对照，文本故意保留印刷错误、漏掉逗号与句号，并以「笨蛋」「呕吐」等词并列浪漫的陈词滥调。"
+    trans: {name_original: "Old-Fashioned Love", name_zh: "老式的爱", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其插图与故意错排。", "年份": "1912", "插图": "贡查诺娃（辐射主义色彩）", "手法": "手写诗、故意错字、漏标点"}
+    tags: [ch18, work, russia, book]
+    rel:
+      - ["persons/alexei-kruchenykh.md", "created_by", "克鲁乔内赫与贡查诺娃和拉里奥诺夫合著了两本小书：《老式的爱》（Old-Fashioned Love）", "第18章 L438"]
+      - ["terms/russian-handmade-book.md", "exemplified_by", "文本还包含故意印刷错误和遗漏的逗号和句号", "第18章 L438"]
+    note: "印刷错误在这里是设计决策，不是事故。"
+
+  - slug: "a-game-in-hell"
+    type: "work"
+    title: "《地狱游戏》"
+    en: "A Game in Hell"
+    sub_type: "book"
+    sec: "ch18.S05"
+    topic: "ch18-s05-handmade-books"
+    role: "minor_work"
+    loc: "第18章 L438"
+    desc: "克鲁乔内赫与贡查诺娃、拉里奥诺夫 1912 年合著的另一本小书，与《老式的爱》同年出版，同属石版手工书系列。"
+    trans: {name_original: "A Game in Hell", name_zh: "地狱游戏", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其年份与合作者。", "年份": "1912"}
+    tags: [ch18, work, russia, book]
+    rel:
+      - ["persons/alexei-kruchenykh.md", "created_by", "和《地狱游戏》（A Game in Hell）", "第18章 L438"]
+    note: "两本小书同年出版，构成一组。"
+
+  - slug: "worldbackwards"
+    type: "work"
+    title: "《世界各地》"
+    en: "Worldbackwards"
+    sub_type: "book"
+    sec: "ch18.S05"
+    topic: "ch18-s05-handmade-books"
+    role: "key_work"
+    loc: "第18章 L440"
+    desc: "克鲁乔内赫与赫列勃尼科夫 1912 年出版的诗集，插图来自不同艺术家：手写诗与橡皮图章、模板复制的诗、土豆切割印相间；封面由贡查诺娃设计成黑绿两色的叶形图案，或在小写字上贴金纸；并用两种重量与颜色的纸。"
+    trans: {name_original: "Worldbackwards", name_zh: "世界各地", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其混用工艺与两种纸。", "年份": "1912", "工艺": "手写、橡皮图章、模板、土豆切割", "封面": "贡查诺娃的叶形图案"}
+    tags: [ch18, work, russia, book]
+    rel:
+      - ["persons/alexei-kruchenykh.md", "created_by", "克鲁乔内赫和赫列勃尼科夫在1912年出版的诗集《世界各地》（Worldbackwards）", "第18章 L440"]
+      - ["persons/natalia-goncharova.md", "illustrated_by", "每个封面都有纳塔莉亚·贡查诺娃设计的，黑色、绿色的叶形图案", "第18章 L440"]
+      - ["terms/russian-handmade-book.md", "exemplified_by", "用手写的诗与那些用橡皮图章、模板复制的诗，及土豆切割相间", "第18章 L440"]
+    note: "一本书里混四种印刷工艺，等于把「统一性」当作敌人。"
+
+  - slug: "piglets"
+    type: "work"
+    title: "《仔猪》"
+    en: "Piglets"
+    sub_type: "book"
+    sec: "ch18.S05"
+    topic: "ch18-s05-handmade-books"
+    role: "minor_work"
+    loc: "第18章 L444"
+    desc: "1913 年的诗集，马勒维奇为其作平版印刷的立体派风格农妇头像；封面由克鲁乔内赫特别排版，而非按文字内容安排。"
+    trans: {name_original: "Piglets", name_zh: "仔猪", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其插图与封面排版。", "年份": "1913", "插图": "马勒维奇（立体派农妇头像）"}
+    tags: [ch18, work, russia, book]
+    rel:
+      - ["persons/kazimir-malevich.md", "illustrated_by", "卡齐米尔·马勒维奇为一本诗集《仔猪》（Piglets）创作了一个平版印刷的立体派风格的农妇头像", "第18章 L444"]
+    note: "封面排版与内容脱钩，是「设计自主」的极端例子。"
+
+  - slug: "the-word-as-such"
+    type: "work"
+    title: "《这样的话》"
+    en: "The Word as Such"
+    sub_type: "manifesto"
+    sec: "ch18.S05"
+    topic: "ch18-s05-handmade-books"
+    role: "minor_work"
+    loc: "第18章 L444"
+    desc: "克鲁乔内赫的宣言，1913 年出版，马勒维奇为其作更抽象的立体派石版；它与《让我们抱怨吧》同属「词本身」这一纲领。"
+    trans: {name_original: "The Word as Such", name_zh: "这样的话", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其出版与插图。", "年份": "1913", "插图": "马勒维奇"}
+    tags: [ch18, work, russia, manifesto]
+    rel:
+      - ["persons/alexei-kruchenykh.md", "created_by", "并为克鲁乔内赫的宣言《这样的话》（The Word as Such）", "第18章 L444"]
+      - ["terms/zaum.md", "supports_claim", "并为克鲁乔内赫的宣言《这样的话》（The Word as Such）和诗歌《让我们抱怨吧》（Let's Grumble）创作了更抽象的立体派平版印刷作品", "第18章 L444"]
+    note: "标题就是纲领：词不再指物，词只指词。"
+
+  - slug: "lets-grumble"
+    type: "work"
+    title: "《让我们抱怨吧》"
+    en: "Let's Grumble"
+    sub_type: "book"
+    sec: "ch18.S05"
+    topic: "ch18-s05-handmade-books"
+    role: "minor_work"
+    loc: "第18章 L444"
+    desc: "克鲁乔内赫的诗作，1913 年出版，马勒维奇作抽象立体派石版插图，与《这样的话》构成同一批「词本身」出版物。"
+    trans: {name_original: "Let's Grumble", name_zh: "让我们抱怨吧", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其出版与插图。", "年份": "1913", "插图": "马勒维奇"}
+    tags: [ch18, work, russia, book]
+    rel:
+      - ["persons/kazimir-malevich.md", "illustrated_by", "和诗歌《让我们抱怨吧》（Let's Grumble）创作了更抽象的立体派平版印刷作品", "第18章 L444"]
+    note: "书名是语气，不是主题——这正是 zaum 的方向。"
+
+  - slug: "universal-war"
+    type: "work"
+    title: "《宇宙战争》"
+    en: "Universal War"
+    sub_type: "book"
+    sec: "ch18.S05"
+    topic: "ch18-s05-handmade-books"
+    role: "key_work"
+    loc: "第18章 L444"
+    desc: "克鲁乔内赫与罗赞诺伐 1916 年制作的书：十二篇跨国语言诗，配「跨国绘画」拼贴；只发行 100 册，每本完全手工制作，拼贴在深蓝底上用彩色纸拼成。本章特别指出它与《Zang Tumb Tumb》不同——既不提倡也不批评战争。"
+    trans: {name_original: "Universal War", name_zh: "宇宙战争", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其工艺、印量与战争立场。", "年份": "1916", "印量": "100 册，全手工", "工艺": "深蓝底＋彩纸拼贴", "立场": "既不提倡也不批评战争"}
+    tags: [ch18, work, russia, book]
+    rel:
+      - ["persons/alexei-kruchenykh.md", "created_by", "1916年，她和克鲁乔内赫制作了一种不同的书，他们称之为《宇宙战争》（Universal War）", "第18章 L444"]
+      - ["persons/olga-rozanova.md", "illustrator_of", "这些拼贴画是在深蓝色的背景下将各种彩色纸拼贴成型，极有可能是罗赞诺伐创作的", "第18章 L446"]
+      - ["works/zang-tumb-tumb.md", "challenged_by", "与马里内蒂的《Zang Tumb Tumb》不同，这本书既不提倡也不批评战争", "第18章 L444"]
+    note: "100 册全手工，是本章对「限量」最彻底的一次实践。"
+
+  - slug: "olga-rozanova"
+    type: "person"
+    title: "奥尔加·罗赞诺伐"
+    en: "Olga Rozanova"
+    sub_type: "painter"
+    sec: "ch18.S05"
+    topic: "ch18-s05-handmade-books"
+    role: "minor_person"
+    loc: "第18章 L444"
+    desc: "俄国画家（1886—1918），1913 年起与克鲁乔内赫合作、后结为夫妻；为《他们知道你》作手写文字与无序装饰，为《宇宙战争》作彩纸拼贴（也有评论认为克鲁乔内赫参与）。"
+    trans: {name_original: "Olga Rozanova", name_zh: "奥尔加·罗赞诺伐", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两本书的工作。", "生卒": "1886—1918", "手法": "手写文字、彩纸拼贴"}
+    tags: [ch18, person, russia, book]
+    rel:
+      - ["works/universal-war.md", "illustrated_by", "这些拼贴画是在深蓝色的背景下将各种彩色纸拼贴成型，极有可能是罗赞诺伐创作的", "第18章 L446"]
+    note: "她是本章少数几位以「合作者」身份被写进书籍史的艺术家。"
+
+  - slug: "russian-handmade-book"
+    type: "term"
+    title: "俄国未来主义手工书"
+    en: "Russian futurist handmade book"
+    sub_type: "form"
+    sec: "ch18.S05"
+    topic: "ch18-s05-handmade-books"
+    role: "key_term"
+    loc: "第18章 L438"
+    desc: "1912—1916 年俄国未来派的小册子：石版或锌版印刷，手写诗与图章、模板、土豆切割混用，故意错排、漏标点，常见限量（如 100 册）与全手工装订。它的目的是「破坏一本精心制作的书的思想」。"
+    trans: {name_original: "futurist handmade book", name_zh: "未来主义手工书", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其工艺、印量与意图。", "工艺": "石版、锌版、图章、模板、土豆切割", "特征": "故意错排、混用纸张", "意图": "破坏精装书观念"}
+    tags: [ch18, term, russia, book]
+    rel:
+      - ["persons/alexei-kruchenykh.md", "introduced_by", "克鲁乔内赫希望他的设计能破坏一本精心制作的书的思想", "第18章 L440"]
+      - ["terms/arts-and-crafts.md", "challenged_by", "大多数俄罗斯未来主义的书籍是用石版印刷，有时是用锌板印刷", "第18章 L438"]
+    note: "与莫里斯同用「手工」，目的相反：一个修复秩序，一个制造混乱。"
+
+  - slug: "ferroconcrete-poem"
+    type: "term"
+    title: "钢筋混凝土的诗"
+    en: "Ferroconcrete poem"
+    sub_type: "form"
+    sec: "ch18.S05"
+    topic: "ch18-s05-kamensky"
+    role: "key_term"
+    loc: "第18章 L453"
+    desc: "卡门斯基发明的诗体：在箱形框架内组织文本，框架「类似于为浇注混凝土准备的模具」，文字即配筋。它是俄国线唯一提出可与马里内蒂「自由词」相比的视觉印刷理论。"
+    trans: {name_original: "железобетонные поэмы", name_zh: "钢筋混凝土的诗", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其定义与代表作。", "发明者": "卡门斯基", "结构": "箱形框架＋文本", "代表作": "《1914与牛跳探戈》"}
+    tags: [ch18, term, russia, typography]
+    rel:
+      - ["persons/vasily-kamensky.md", "introduced_by", "创作了他称之为的“钢筋混凝土的诗”（ferroconcrete poems）", "第18章 L453"]
+      - ["works/tango-with-cows.md", "exemplified_by", "卡门斯基的签名书《1914与牛跳探戈》（Tango with Cows of 1914）是印在华丽的壁纸上", "第18章 L453"]
+      - ["terms/words-in-freedom.md", "associated_work", "诗人瓦西里·卡门斯基（Vasily Kamensky, 1884—1961年）这样做了", "第18章 L453"]
+    note: "把混凝土施工法拿来命名诗——工业隐喻在这里是结构原则。"
+
+  - slug: "vasily-kamensky"
+    type: "person"
+    title: "瓦西里·卡门斯基"
+    en: "Vasily Kamensky"
+    sub_type: "poet"
+    sec: "ch18.S05"
+    topic: "ch18-s05-kamensky"
+    role: "minor_person"
+    loc: "第18章 L453"
+    desc: "俄国诗人（1884—1961），发明「钢筋混凝土的诗」；其签名书《1914与牛跳探戈》印在华丽壁纸上、右角被切断，页面上以直线与不规则线分隔、混排字体字号。"
+    trans: {name_original: "Vasily Kamensky", name_zh: "瓦西里·卡门斯基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其诗体与一本书。", "生卒": "1884—1961", "诗体": "钢筋混凝土的诗"}
+    tags: [ch18, person, russia, typography]
+    rel:
+      - ["terms/ferroconcrete-poem.md", "introduced_by", "创作了他称之为的“钢筋混凝土的诗”（ferroconcrete poems）", "第18章 L453"]
+      - ["works/tango-with-cows.md", "creator_of", "卡门斯基的签名书《1914与牛跳探戈》（Tango with Cows of 1914）", "第18章 L453"]
+    note: "他是俄国线上唯一「先有理论、后有作品」的人。"
+
+  - slug: "tango-with-cows"
+    type: "work"
+    title: "《1914 与牛跳探戈》"
+    en: "Tango with Cows"
+    sub_type: "book"
+    sec: "ch18.S05"
+    topic: "ch18-s05-kamensky"
+    role: "key_work"
+    loc: "第18章 L453"
+    desc: "卡门斯基 1914 年的签名书：印在华丽壁纸上，右角被切断以破坏页面方形；每页用直线或不规则线分隔，单词按不同布局排列，字体、大小、粗细大胆混用。其中《君士坦丁堡》《希丘金的豪宅》《浴室》把页面当作空间来安排文字。"
+    trans: {name_original: "Tango with Cows", name_zh: "与牛跳探戈", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其材料与三首诗的空间手法。", "年份": "1914", "材料": "壁纸、切角", "诗": "《君士坦丁堡》《希丘金的豪宅》《浴室》"}
+    tags: [ch18, work, russia, typography]
+    rel:
+      - ["persons/vasily-kamensky.md", "created_by", "卡门斯基的签名书《1914与牛跳探戈》（Tango with Cows of 1914）", "第18章 L453"]
+      - ["terms/ferroconcrete-poem.md", "exemplified_by", "他以直线或不规则线在每个页面上做间隔，以不同的布局排列单词", "第18章 L453"]
+    note: "壁纸做书，等于宣布「纸本身就是装饰」。"
+
+  - slug: "susan-compton"
+    type: "person"
+    title: "苏珊·康普顿"
+    en: "Susan Compton"
+    sub_type: "scholar"
+    sec: "ch18.S05"
+    topic: "ch18-s05-hylaea"
+    role: "minor_person"
+    loc: "第18章 L434"
+    desc: "研究俄国先锋派的学者，本章引用她对「海琳斯」命名的解读：联结原始根源，从而绕过来自西欧的影响。"
+    trans: {name_original: "Susan Compton", name_zh: "苏珊·康普顿", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其一句判断。", "领域": "俄国先锋派研究"}
+    tags: [ch18, person, britain, scholarship]
+    note: "本章少见的引入二手研究，用来支撑「去西欧化」的判断。"
+
+  - slug: "vorticism"
+    type: "term"
+    title: "旋涡主义"
+    en: "Vorticism"
+    sub_type: "movement"
+    sec: "ch18.S06"
+    topic: "ch18-s06-vorticism"
+    role: "key_term"
+    loc: "第18章 L461"
+    desc: "英国唯一自办的先锋派运动：在马里内蒂的影响下由刘易斯等人组织，以杂志《爆炸》（1914—1915）为阵地，把未来主义的宣言格式改造成英国版本；因一战而中止。本章的判语是「如果马里内蒂对俄国几乎没有影响，那他在英国的影响则是相当大的」。"
+    trans: {name_original: "Vorticism", name_zh: "旋涡主义", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其组织、刊物与终止。", "阵地": "《爆炸》（1914—1915）", "来源": "马里内蒂在伦敦的活动", "终止": "第一次世界大战"}
+    tags: [ch18, term, britain, movement]
+    rel:
+      - ["publications/blast.md", "instantiates", "在1913年末，刘易斯和他圈子中的其他的人开始筹划一本杂志", "第18章 L463"]
+      - ["persons/percy-wyndham-lewis.md", "created_by", "在1913年末，刘易斯和他圈子中的其他的人开始筹划一本杂志", "第18章 L463"]
+      - ["terms/italian-futurism.md", "derived_from", "如果说马里内蒂对俄国的先锋派画家和诗人几乎没有影响，那他在英国的影响则是相当大的", "第18章 L461"]
+    note: "英国的先锋派只留下一本杂志和两期封面，但它是本章唯一「自制」的英国运动。"
+
+  - slug: "percy-wyndham-lewis"
+    type: "person"
+    title: "珀西·温德姆·刘易斯"
+    en: "Percy Wyndham Lewis"
+    sub_type: "painter"
+    sec: "ch18.S06"
+    topic: "ch18-s06-vorticism"
+    role: "key_person"
+    loc: "第18章 L463"
+    desc: "英国画家与作家（1882—1957），旋涡主义的组织者与《爆炸》的主编：其宣言仿马里内蒂的「赞扬与谴责」格式，攻击英国生活的方方面面；排版上只用一种字体，靠字号与大小写交替制造修辞强调。"
+    trans: {name_original: "Percy Wyndham Lewis", name_zh: "珀西·温德姆·刘易斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其杂志与排版手法。", "生卒": "1882—1957", "刊物": "《爆炸》", "手法": "单一字体＋字号与大小写对比"}
+    tags: [ch18, person, britain, typography]
+    rel:
+      - ["publications/blast.md", "created_by", "在1913年末，刘易斯和他圈子中的其他的人开始筹划一本杂志", "第18章 L463"]
+      - ["terms/vorticism.md", "created_by", "在1913年末，刘易斯和他圈子中的其他的人开始筹划一本杂志", "第18章 L463"]
+    note: "「一种字体、多种字号」是他对马里内蒂「二十种字体」的回答。"
+
+  - slug: "blast"
+    type: "publication"
+    title: "《爆炸》"
+    en: "Blast"
+    sub_type: "magazine"
+    sec: "ch18.S06"
+    topic: "ch18-s06-vorticism"
+    role: "key_publication"
+    loc: "第18章 L463"
+    desc: "旋涡主义的杂志，1914 年创刊、1915 年出第二期；刊名由内文森建议。刘易斯的宣言以马里内蒂式的赞美与谴责点评英国生活，排版靠字号与大小写交替强调；第二期封面以士兵与尖步枪的有角绘图支持英国参战。"
+    trans: {name_original: "Blast", name_zh: "爆炸", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两期与排版、封面。", "创刊": "1914", "第二期": "1915（士兵与步枪封面）", "排版": "单一字体、字号对比"}
+    tags: [ch18, publication, britain, magazine]
+    rel:
+      - ["persons/percy-wyndham-lewis.md", "created_by", "在1913年末，刘易斯和他圈子中的其他的人开始筹划一本杂志", "第18章 L463"]
+      - ["persons/crw-nevinson.md", "associated_person", "马里内蒂的弟子内文森建议了这个名字“爆炸”（Blast）", "第18章 L465"]
+    note: "一本杂志两期就结束，却定义了英国的先锋派。"
+
+  - slug: "crw-nevinson"
+    type: "person"
+    title: "C. R. W. 内文森"
+    en: "C. R. W. Nevinson"
+    sub_type: "painter"
+    sec: "ch18.S06"
+    topic: "ch18-s06-vorticism"
+    role: "minor_person"
+    loc: "第18章 L461"
+    desc: "英国画家（1889—1946），本章称他是「在马里内蒂影响下唯一被转变成未来主义者的英国画家」，并为刘易斯的杂志建议了刊名「爆炸」。"
+    trans: {name_original: "C. R. W. Nevinson", name_zh: "C. R. W. 内文森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其转向与命名。", "生卒": "1889—1946", "贡献": "刊名「爆炸」"}
+    tags: [ch18, person, britain, painting]
+    rel:
+      - ["terms/italian-futurism.md", "influenced_by", "只将一个英国画家C.R.W.内文森（C.R.W.Nevinson,1889—1946年）转变为未来主义者", "第18章 L461"]
+    note: "「唯一被转变的人」也是「命名的人」——英国线由他起头。"
+
+  - slug: "ezra-pound"
+    type: "person"
+    title: "埃兹拉·庞德"
+    en: "Ezra Pound"
+    sub_type: "poet"
+    sec: "ch18.S06"
+    topic: "ch18-s06-vorticism"
+    role: "minor_person"
+    loc: "第18章 L461"
+    desc: "美国诗人（1885—1972，长期旅居英国与意大利），本章称他「充分地运用」马里内蒂的想法来形成自己的诗学，是旋涡主义在美国一侧的关键人物。"
+    trans: {name_original: "Ezra Pound", name_zh: "埃兹拉·庞德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其借用未来主义。", "生卒": "1885—1972", "身份": "美国外籍诗人"}
+    tags: [ch18, person, america, poetry]
+    rel:
+      - ["terms/italian-futurism.md", "influenced_by", "其他的艺术家特别是美国外籍诗人埃兹拉·庞德（Ezra Pound）也充分地运用他的想法形成了与之类", "第18章 L461"]
+    note: "本章对他只有一句，但这一句是「理论转用」而非「风格模仿」。"
+
+  - slug: "poetry-and-drama"
+    type: "publication"
+    title: "《诗歌和戏剧》"
+    en: "Poetry and Drama"
+    sub_type: "magazine"
+    sec: "ch18.S06"
+    topic: "ch18-s06-vorticism"
+    role: "minor_publication"
+    loc: "第18章 L461"
+    desc: "英国文学杂志，1913 年把整期焦点集中于未来主义，并译载马里内蒂的宣言《语法的破坏—无线想象力—言论自由》；是英国接受未来主义的文字通道。"
+    trans: {name_original: "Poetry and Drama", name_zh: "诗歌和戏剧", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其 1913 年专号。", "年份": "1913", "内容": "未来主义专号、宣言译文"}
+    tags: [ch18, publication, britain, magazine]
+    rel:
+      - ["works/technical-manifesto-futurist-literature.md", "published_by", "包括其翻译的马里内蒂的宣言“语法的破坏—无线想象力—言论自由”", "第18章 L461"]
+    note: "先有译本，再有运动——英国线是「读来的」先锋派。"
+
+  - slug: "sackville-gallery-1912"
+    type: "event"
+    title: "萨克维尔画廊未来主义展（1912）"
+    en: "Sackville Gallery Futurist Exhibition"
+    sub_type: "exhibition"
+    sec: "ch18.S06"
+    topic: "ch18-s06-vorticism"
+    role: "minor_event"
+    loc: "第18章 L461"
+    desc: "1912 年在伦敦萨克维尔画廊举办的意大利未来主义画家大型展览，是马里内蒂把运动带进英国的关键事件——两年前（1910）他刚在伦敦朗诵过宣言。"
+    trans: {name_original: "Sackville Gallery exhibition", name_zh: "萨克维尔画廊展", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其年份与地点。", "年份": "1912", "地点": "伦敦萨克维尔画廊"}
+    tags: [ch18, event, britain, exhibition]
+    rel:
+      - ["terms/italian-futurism.md", "associated_event", "两年后在该市的萨克维尔画廊（Sackville Gallery）举行了一个关于意大利未来主义画家的大型展览", "第18章 L461"]
+    note: "朗诵先于展览：声音先到，画后到。"

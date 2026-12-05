@@ -1,0 +1,636 @@
+  - slug: "italian-futurism"
+    type: "term"
+    title: "意大利未来主义"
+    en: "Italian Futurism"
+    sub_type: "movement"
+    sec: "ch18.S04"
+    topic: "ch18-s04-marinetti"
+    role: "key_term"
+    loc: "第18章 L185"
+    desc: "1909 年由马里内蒂在巴黎发起、随即以米兰为基地的运动：以速度、战争与技术为新美学，覆盖诗歌、绘画、雕塑、建筑、音乐、服装、家具与平面设计。本章把它当作「宣言—期刊—排版」三位一体的运动样本。"
+    trans: {name_original: "Futurismo", name_zh: "未来主义", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其组织、媒介与排版遗产。", "起点": "1909 年《费加罗报》宣言", "基地": "米兰", "覆盖": "诗、画、雕塑、建筑、音乐、服装、家具、平面"}
+    tags: [ch18, term, italy, movement]
+    rel:
+      - ["works/futurist-manifesto-1909.md", "instantiates", "1909年2月，菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti, 1876—1944年）在法国《费加罗报》（Le Figaro）发表了未来主义运动（Futurist movement）宣言", "第18章 L185"]
+      - ["terms/words-in-freedom.md", "has_subject", "随后，他介绍了词位假释（parole in libertà）或称为“自由词”（words in liberty）的概念", "第18章 L384"]
+      - ["persons/filippo-tommaso-marinetti.md", "created_by", "1909年2月，菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti, 1876—1944年）在法国《费加罗报》（Le Figaro）发表了未来主义运动（Futurist movement）宣言", "第18章 L185"]
+    note: "本章不评价它的政治，只记录它如何组织媒介。"
+
+  - slug: "filippo-tommaso-marinetti"
+    type: "person"
+    title: "菲利波·托马索·马里内蒂"
+    en: "Filippo Tommaso Marinetti"
+    sub_type: "poet"
+    sec: "ch18.S04"
+    topic: "ch18-s04-marinetti"
+    role: "key_person"
+    loc: "第18章 L185"
+    desc: "意大利诗人（1876—1944），未来主义的发起者与经理人：1905 年创办《诗歌号》，1909 年在《费加罗报》发表宣言，1912 年写《未来主义文学的技术宣言》，1914 年出版《Zang Tumb Tumb》，并为运动设计文具与标志。本章称他是「精心策划和推广这些新方向的艺术和建筑」的人。"
+    trans: {name_original: "Filippo Tommaso Marinetti", name_zh: "菲利波·托马索·马里内蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其宣言、期刊、排版与视觉识别。", "生卒": "1876—1944", "期刊": "《诗歌号》（1905—1909）", "排版": "《Zang Tumb Tumb》（1914）", "政治": "第二阶段加入法西斯党"}
+    tags: [ch18, person, italy, typography]
+    rel:
+      - ["works/futurist-manifesto-1909.md", "creator_of", "在法国《费加罗报》（Le Figaro）发表了未来主义运动（Futurist movement）宣言", "第18章 L185"]
+      - ["publications/poesia.md", "created_by", "在1905年他创立了一个文学杂志《诗歌号》（Poesia），并且一直在米兰出版至1909年", "第18章 L187"]
+      - ["works/technical-manifesto-futurist-literature.md", "creator_of", "在他写于1912年的《未来主义文学的技术宣言》（Technical Manifesto of Futurist Literature）中", "第18章 L384"]
+      - ["terms/words-in-freedom.md", "introduced_by", "随后，他介绍了词位假释（parole in libertà）或称为“自由词”（words in liberty）的概念", "第18章 L384"]
+      - ["works/zang-tumb-tumb.md", "creator_of", "马里内蒂首次在他的著作Zang Tumb Tumb中展示他的新排版技术", "第18章 L393"]
+      - ["works/in-the-evening-lying-on-her-bed.md", "creator_of", "在 1919 年题为 “在晚上，躺在床上，她阅读着来自前方她的炮兵的信”", "第18章 L395"]
+      - ["works/futurist-stationery.md", "creator_of", "为了给未来主义者建立视觉识别，马里内蒂设计了文具和明信片，用于通信和宣布事件", "第18章 L422"]
+      - ["terms/futurism-second-phase.md", "introduced_by", "在被称为未来主义的第二阶段，马里内蒂加入了法西斯党派", "第18章 L426"]
+      - ["terms/simultaneism.md", "associated_person", "马里内蒂宣称未来主义代表了速度和同时性的新感性", "第18章 L384"]
+    note: "本章的隐藏主角：一个人同时是诗人、广告经理与排版发明者。"
+
+  - slug: "futurist-manifesto-1909"
+    type: "work"
+    title: "未来主义宣言（1909）"
+    en: "Futurist Manifesto"
+    sub_type: "manifesto"
+    sec: "ch18.S04"
+    topic: "ch18-s04-marinetti"
+    role: "key_work"
+    loc: "第18章 L185"
+    desc: "1909 年 2 月 20 日发表于巴黎《费加罗报》头版的宣言：以侵略性的隐喻宣告速度、战争与暴力的新世界，并挑战传统的美。「一个在散弹上呼啸的汽车似乎比胜利女神更美丽」是其中最著名的一句（原文被图版切断）。"
+    trans: {name_original: "Manifeste du Futurisme", name_zh: "未来主义宣言", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其发表位置、时间与美学主张。", "发表": "1909 年 2 月 20 日《费加罗报》", "主张": "速度、战争、暴力", "名句": "散弹上呼啸的汽车比胜利女神更美丽"}
+    tags: [ch18, work, italy, manifesto]
+    rel:
+      - ["persons/filippo-tommaso-marinetti.md", "created_by", "在法国《费加罗报》（Le Figaro）发表了未来主义运动（Futurist movement）宣言", "第18章 L185"]
+      - ["terms/italian-futurism.md", "instantiates", "宣言富含侵略性的隐喻以及挑战了对于美的传统观念", "第18章 L189"]
+      - ["works/zang-tumb-tumb.md", "predecessor_of", "马里内蒂首次在他的著作Zang Tumb Tumb中展示他的新排版技术", "第18章 L393"]
+    note: "在外国首都的头版发宣言，是这场运动最初的设计决策。"
+
+  - slug: "poesia"
+    type: "publication"
+    title: "《诗歌号》"
+    en: "Poesia"
+    sub_type: "magazine"
+    sec: "ch18.S04"
+    topic: "ch18-s04-marinetti"
+    role: "minor_publication"
+    loc: "第18章 L187"
+    desc: "马里内蒂 1905 年在米兰创办、出版至 1909 年的文学杂志，推广「自由诗体」；封面由马提尼绘制，用裸女射杀雌雄同体怪物的图像宣告新诗战胜旧文化。"
+    trans: {name_original: "Poesia", name_zh: "诗歌号", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其年代、地点与封面。", "年代": "1905—1909", "地点": "米兰", "封面": "马提尼"}
+    tags: [ch18, publication, italy, magazine]
+    rel:
+      - ["persons/filippo-tommaso-marinetti.md", "created_by", "在1905年他创立了一个文学杂志《诗歌号》（Poesia），并且一直在米兰出版至1909年", "第18章 L187"]
+      - ["works/poesia-cover-1905.md", "associated_work", "封面插图是由意大利艺术家和插画家阿尔贝托·马提尼（Alberto Martin, 1876—1954年）所作", "第18章 L187"]
+    note: "宣言不是从天而降：先有四年杂志做铺垫。"
+
+  - slug: "alberto-martini"
+    type: "person"
+    title: "阿尔贝托·马提尼"
+    en: "Alberto Martini"
+    sub_type: "illustrator"
+    sec: "ch18.S04"
+    topic: "ch18-s04-marinetti"
+    role: "minor_person"
+    loc: "第18章 L187"
+    desc: "意大利艺术家与插画家（1876—1954，原文作 Alberto Martin），为《诗歌号》第 4 期作封面：裸体女人在山顶用弓箭射杀多乳的雌雄同体怪物，象征新诗战胜旧文化。"
+    trans: {name_original: "Alberto Martini", name_zh: "阿尔贝托·马提尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其封面图像。", "生卒": "1876—1954", "图像志": "裸女射杀雌雄同体怪物"}
+    tags: [ch18, person, italy, illustration]
+    rel:
+      - ["works/poesia-cover-1905.md", "creator_of", "它描绘了一个裸体女人在山顶上，象征着马里内蒂的创新诗学", "第18章 L187"]
+    note: "图像先于文字给出运动的世界观：杀死旧文化。"
+
+  - slug: "poesia-cover-1905"
+    type: "work"
+    title: "《诗歌号》第 4 期封面"
+    en: "Poesia no. 4 cover"
+    sub_type: "cover"
+    sec: "ch18.S04"
+    topic: "ch18-s04-marinetti"
+    role: "minor_work"
+    loc: "第18章 L187"
+    desc: "马提尼 1905 年为《诗歌号》第 4 期所作封面：裸体女人在山顶，刚用弓箭杀死一个多乳的雌雄同体怪物，重回象征主义的图像风格，却用于宣告未来主义的诗学。"
+    trans: {name_original: "Poesia no. 4 cover", name_zh: "诗歌号第 4 期封面", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图像与象征。", "年份": "1905", "象征": "新诗战胜旧文化"}
+    tags: [ch18, work, italy, cover]
+    rel:
+      - ["persons/alberto-martini.md", "created_by", "封面插图是由意大利艺术家和插画家阿尔贝托·马提尼（Alberto Martin, 1876—1954年）所作", "第18章 L187"]
+      - ["publications/poesia.md", "part_of", "封面插图是由意大利艺术家和插画家阿尔贝托·马提尼（Alberto Martin, 1876—1954年）所作", "第18章 L187"]
+    note: "用一个旧风格画一个反旧风格的纲领——这是先锋派的常见悖论。"
+
+  - slug: "umberto-boccioni"
+    type: "person"
+    title: "翁贝托·薄邱尼"
+    en: "Umberto Boccioni"
+    sub_type: "painter"
+    sec: "ch18.S04"
+    topic: "ch18-s04-painters"
+    role: "minor_person"
+    loc: "第18章 L374"
+    desc: "意大利画家与雕塑家（1882—1916），被马里内蒂招募的未来主义画家群成员；其抽象雕塑《拳头》后来成为马里内蒂文具标志的原型。"
+    trans: {name_original: "Umberto Boccioni", name_zh: "翁贝托·薄邱尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其群体身份与《拳头》。", "生卒": "1882—1916"}
+    tags: [ch18, person, italy, painting]
+    rel:
+      - ["terms/italian-futurism.md", "contributed_by", "他招募了一群意大利艺术家，包括翁贝托·薄邱尼（Umberto Boccioni, 1882—1916年）", "第18章 L374"]
+      - ["works/the-fist.md", "creator_of", "最终采用了一个基于薄邱尼抽象雕塑“拳头”（The Fist）的动态版本", "第18章 L422"]
+    note: "画家的雕塑变成运动的商标，是本章最完整的一次「艺术→VI」。"
+
+  - slug: "carlo-carra"
+    type: "person"
+    title: "卡洛·卡拉"
+    en: "Carlo Carrà"
+    sub_type: "painter"
+    sec: "ch18.S04"
+    topic: "ch18-s04-painters"
+    role: "minor_person"
+    loc: "第18章 L374"
+    desc: "意大利画家（1881—1966），未来主义画家群成员，被鼓励以油画表达速度感。"
+    trans: {name_original: "Carlo Carrà", name_zh: "卡洛·卡拉", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其群体身份。", "生卒": "1881—1966"}
+    tags: [ch18, person, italy, painting]
+    note: "本章只列名。"
+
+  - slug: "luigi-russolo"
+    type: "person"
+    title: "路易吉·卢梭罗"
+    en: "Luigi Russolo"
+    sub_type: "painter"
+    sec: "ch18.S04"
+    topic: "ch18-s04-painters"
+    role: "minor_person"
+    loc: "第18章 L374"
+    desc: "意大利画家与作曲家（1885—1947），未来主义群体中负责「音乐」的一支，以噪音乐闻名（本章只列名）。"
+    trans: {name_original: "Luigi Russolo", name_zh: "路易吉·卢梭罗", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其群体身份。", "生卒": "1885—1947", "通译": "卢索洛"}
+    tags: [ch18, person, italy, music]
+    note: "他说明未来主义不只管视觉，也管听觉。"
+
+  - slug: "giacomo-balla"
+    type: "person"
+    title: "贾科莫·巴拉"
+    en: "Giacomo Balla"
+    sub_type: "painter"
+    sec: "ch18.S04"
+    topic: "ch18-s04-balla-fashion"
+    role: "key_person"
+    loc: "第18章 L374"
+    desc: "意大利画家（1871—1958，原文误作 1895—1911），未来主义中转向服装与家具的人：提倡「有力的肌肉颜色」、动态与不对称线条，认为风格应不断改变以刺激工业生产，并画出未来主义家具与实物。"
+    trans: {name_original: "Giacomo Balla", name_zh: "贾科莫·巴拉", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其服装、家具与「风格更新」主张。", "生卒": "1871—1958（原文误作 1895—1911）", "主张": "风格应经常改变以刺激生产", "产出": "服装宣言、家具图纸与实物"}
+    tags: [ch18, person, italy, furniture]
+    rel:
+      - ["works/leash-in-motion.md", "creator_of", "巴拉在1912创作的《运动的皮带》（Leash in Motion）", "第18章 L374"]
+      - ["terms/futurist-fashion.md", "introduced_by", "在几个关于未来主义服装的宣言中，他敦促使用“有力的肌肉颜色”（forceful MUSCULAR colors）的材料", "第18章 L376"]
+      - ["works/balla-furniture.md", "creator_of", "他绘制了许多未来主义家具图纸，并真正创造了几个木制部分", "第18章 L376"]
+    note: "本章唯一提出「样式更新＝工业需求」这一逻辑的人。"
+
+  - slug: "gino-severini"
+    type: "person"
+    title: "基诺·塞维里尼"
+    en: "Gino Severini"
+    sub_type: "painter"
+    sec: "ch18.S04"
+    topic: "ch18-s04-painters"
+    role: "minor_person"
+    loc: "第18章 L374"
+    desc: "意大利画家（1883—1966），未来主义画家群成员，长期在巴黎活动，是把意大利未来主义与法国立体主义连接起来的人（本章只列名）。"
+    trans: {name_original: "Gino Severini", name_zh: "基诺·塞维里尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其群体身份。", "生卒": "1883—1966"}
+    tags: [ch18, person, italy, painting]
+    note: "他在巴黎的位置，解释了未来主义为何能借用立体主义的语汇。"
+
+  - slug: "leash-in-motion"
+    type: "work"
+    title: "《运动的皮带》"
+    en: "Leash in Motion"
+    sub_type: "painting"
+    sec: "ch18.S04"
+    topic: "ch18-s04-painters"
+    role: "minor_work"
+    loc: "第18章 L374"
+    desc: "巴拉 1912 年的画作，以重复的形与线条表现狗与皮带同时移动的状态，是「速度感」在画面上的标准解法——后来被贡查诺娃直接借用。"
+    trans: {name_original: "Leash in Motion", name_zh: "运动的皮带", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其运动表现。", "年份": "1912", "手法": "重复形与线"}
+    tags: [ch18, work, italy, painting]
+    rel:
+      - ["persons/giacomo-balla.md", "created_by", "巴拉在1912创作的《运动的皮带》（Leash in Motion）", "第18章 L374"]
+    note: "「同时移动」的画法，后来成了广告表现速度的通用语法。"
+
+  - slug: "the-fist"
+    type: "work"
+    title: "《拳头》（薄邱尼雕塑）"
+    en: "The Fist"
+    sub_type: "sculpture"
+    sec: "ch18.S04"
+    topic: "ch18-s04-identity"
+    role: "minor_work"
+    loc: "第18章 L422"
+    desc: "薄邱尼的抽象雕塑，被马里内蒂改造为未来主义文具与明信片的标志：一只正伸向前方的紧握拳头。它是运动视觉识别的核心图形。"
+    trans: {name_original: "The Fist", name_zh: "拳头", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其作为标志原型。", "作者": "薄邱尼", "用途": "运动标志"}
+    tags: [ch18, work, italy, sculpture]
+    rel:
+      - ["persons/umberto-boccioni.md", "created_by", "最终采用了一个基于薄邱尼抽象雕塑“拳头”（The Fist）的动态版本", "第18章 L422"]
+      - ["works/futurist-stationery.md", "part_of", "他修改后的图形是一只正伸向前方的紧握的拳头", "第18章 L422"]
+    note: "雕塑的抽象形被压平成一个商标——这是「艺术授权」的早期形态。"
+
+  - slug: "futurist-fashion"
+    type: "term"
+    title: "未来主义服装"
+    en: "Futurist fashion"
+    sub_type: "program"
+    sec: "ch18.S04"
+    topic: "ch18-s04-balla-fashion"
+    role: "minor_term"
+    loc: "第18章 L376"
+    desc: "巴拉参与的一系列服装宣言：主张使用「有力的肌肉颜色」的材料，线条要动态而不对称，并认为风格应不断改变，以刺激工业生产、制造新奇感。"
+    trans: {name_original: "moda futurista", name_zh: "未来主义服装", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其材料与更新逻辑。", "色彩": "肌肉色", "线条": "动态、不对称", "逻辑": "风格更新刺激生产"}
+    tags: [ch18, term, italy, fashion]
+    rel:
+      - ["persons/giacomo-balla.md", "introduced_by", "在几个关于未来主义服装的宣言中，他敦促使用“有力的肌肉颜色”（forceful MUSCULAR colors）的材料", "第18章 L376"]
+    note: "「新奇感」被明确写成工业需求，这是本章最接近市场的一句话。"
+
+  - slug: "balla-furniture"
+    type: "work"
+    title: "巴拉的未来主义家具"
+    en: "Balla's futurist furniture"
+    sub_type: "furniture"
+    sec: "ch18.S04"
+    topic: "ch18-s04-balla-fashion"
+    role: "minor_work"
+    loc: "第18章 L376"
+    desc: "巴拉绘制的一批未来主义家具图纸，并有少量实物：由动态形状、激进图案与强烈色彩构成，刻意离开所有历史风格与「自由风格」（意大利版新艺术）。"
+    trans: {name_original: "futurist furniture", name_zh: "未来主义家具", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形式与所反对的风格。", "形式": "动态形状、激进图案、强烈色彩", "反对": "历史风格、自由风格"}
+    tags: [ch18, work, italy, furniture]
+    rel:
+      - ["persons/giacomo-balla.md", "creator_of", "他绘制了许多未来主义家具图纸，并真正创造了几个木制部分", "第18章 L376"]
+      - ["terms/stile-liberty.md", "challenged_by", "离开了所有历史风格以及自由风格，这是意大利版的新艺术", "第18章 L376"]
+    note: "家具是本章唯一被未来主义「做出来」的日用品。"
+
+  - slug: "antonio-sant-elia"
+    type: "person"
+    title: "安东尼奥·圣埃利亚"
+    en: "Antonio Sant'Elia"
+    sub_type: "architect"
+    sec: "ch18.S04"
+    topic: "ch18-s04-santelia"
+    role: "key_person"
+    loc: "第18章 L378"
+    desc: "意大利建筑师（1888—1916），由马里内蒂引入未来主义；其《未来派建筑的宣言》主张建筑源于最先进的技术与科学，设想每代人都会颠覆上一代的城市：发电站、外挂电梯、为汽车与飞机重排的街道。一战中阵亡。"
+    trans: {name_original: "Antonio Sant'Elia", name_zh: "安东尼奥·圣埃利亚", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其宣言与城市图像。", "生卒": "1888—1916", "主张": "建筑源于技术与科学", "图像志": "发电站、外挂电梯、汽车与飞机"}
+    tags: [ch18, person, italy, architecture]
+    rel:
+      - ["works/futurist-architecture-manifesto.md", "creator_of", "在由马里内蒂大量剪辑的安东尼奥的“未来派建筑的宣言”中，安东尼奥·圣埃利亚呼吁建筑是源自最先进的技术和科学的", "第18章 L378"]
+      - ["works/sant-elia-city.md", "creator_of", "他设想的城市景象具有特色突出的工业结构，例如发电站和强调在外面运行的办公楼电梯", "第18章 L378"]
+    note: "他的城市没有历史层：一切都可以被下一代拆掉重建。"
+
+  - slug: "futurist-architecture-manifesto"
+    type: "work"
+    title: "《未来派建筑的宣言》"
+    en: "Manifesto of Futurist Architecture"
+    sub_type: "manifesto"
+    sec: "ch18.S04"
+    topic: "ch18-s04-santelia"
+    role: "minor_work"
+    loc: "第18章 L378"
+    desc: "圣埃利亚的建筑宣言，由马里内蒂大量编辑：主张建筑应源自最先进的技术与科学，每代人都应颠覆上一代的城市，并适应汽车与飞机。"
+    trans: {name_original: "Manifesto dell'Architettura Futurista", name_zh: "未来派建筑的宣言", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其主张与编者。", "作者": "圣埃利亚", "编者": "马里内蒂", "主张": "技术优先、代际颠覆"}
+    tags: [ch18, work, italy, manifesto]
+    rel:
+      - ["persons/antonio-sant-elia.md", "created_by", "安东尼奥·圣埃利亚呼吁建筑是源自最先进的技术和科学的", "第18章 L378"]
+      - ["persons/filippo-tommaso-marinetti.md", "contributed_by", "在由马里内蒂大量剪辑的安东尼奥的“未来派建筑的宣言”中", "第18章 L378"]
+    note: "「大量剪辑」四个字，说明宣言是编辑产物，不是作者独白。"
+
+  - slug: "sant-elia-city"
+    type: "work"
+    title: "圣埃利亚的未来城市图"
+    en: "Sant'Elia's Città Nuova"
+    sub_type: "drawing"
+    sec: "ch18.S04"
+    topic: "ch18-s04-santelia"
+    role: "minor_work"
+    loc: "第18章 L378"
+    desc: "圣埃利亚所绘的未来城市：以发电站等工业结构为地标，办公楼电梯暴露在外，街道与站场为汽车与飞机重新组织（图 18.11 为「飞机和带有电梯的火车站」，约 1914）。"
+    trans: {name_original: "Città Nuova", name_zh: "新城市", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图像要素。", "要素": "发电站、外挂电梯、汽车与飞机", "图版": "图 18.11，约 1914"}
+    tags: [ch18, work, italy, architecture]
+    rel:
+      - ["persons/antonio-sant-elia.md", "created_by", "他设想的城市景象具有特色突出的工业结构，例如发电站和强调在外面运行的办公楼电梯", "第18章 L378"]
+    note: "把电梯放到室外，是「结构即装饰」的宣言式做法。"
+
+  - slug: "mario-chiattone"
+    type: "person"
+    title: "马里奥·奇通"
+    en: "Mario Chiattone"
+    sub_type: "architect"
+    sec: "ch18.S04"
+    topic: "ch18-s04-santelia"
+    role: "minor_person"
+    loc: "第18章 L382"
+    desc: "意大利建筑师（1891—1957），以图纸补充圣埃利亚的未来城市愿景，是这条建筑线在圣埃利亚死后的延续者之一。"
+    trans: {name_original: "Mario Chiattone", name_zh: "马里奥·奇通", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其补充图纸。", "生卒": "1891—1957"}
+    tags: [ch18, person, italy, architecture]
+    rel:
+      - ["works/sant-elia-city.md", "associated_person", "圣埃利亚的城市愿景被马里奥·奇通（Mario Chiattone, 1891—1957年）的图纸补充", "第18章 L382"]
+    note: "「补充」而非「继承」——本章的措辞很谨慎。"
+
+  - slug: "virgilio-marchi"
+    type: "person"
+    title: "弗吉尔奥·马奇"
+    en: "Virgilio Marchi"
+    sub_type: "architect"
+    sec: "ch18.S04"
+    topic: "ch18-s04-santelia"
+    role: "minor_person"
+    loc: "第18章 L382"
+    desc: "意大利建筑师（1895—1960），在圣埃利亚死后短暂延续其城市愿景；此后转向舞台设计（本章只记此一节）。"
+    trans: {name_original: "Virgilio Marchi", name_zh: "弗吉尔奥·马奇", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其短暂延续。", "生卒": "1895—1960"}
+    tags: [ch18, person, italy, architecture]
+    note: "这条建筑线随作者阵亡而中断，是本章唯一明确写出「死于一战」的段落。"
+
+  - slug: "words-in-freedom"
+    type: "term"
+    title: "自由词"
+    en: "Parole in libertà"
+    sub_type: "technique"
+    sec: "ch18.S04"
+    topic: "ch18-s04-words-in-freedom"
+    role: "key_term"
+    loc: "第18章 L384"
+    desc: "马里内蒂 1912—1913 年提出的写作与排版方法：破坏语法、只用不定式、废除副词与形容词、以标点与数学符号传达运动，并把字体、字号、颜色与空白当作语气。德拉克称之为「语言的重新排序」。本章把它视为把「同时性」翻译成版面的技术。"
+    trans: {name_original: "parole in libertà", name_zh: "自由词", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其规则、来源与两件代表作。", "提出": "1912—1913", "规则": "破坏语法、只用不定式、废副词形容词", "手段": "字体、字号、颜色、空白", "来源": "立体主义与俄耳甫斯主义的「同时性」"}
+    tags: [ch18, term, italy, typography]
+    rel:
+      - ["persons/filippo-tommaso-marinetti.md", "introduced_by", "随后，他介绍了词位假释（parole in libertà）或称为“自由词”（words in liberty）的概念", "第18章 L384"]
+      - ["works/zang-tumb-tumb.md", "exemplified_by", "马里内蒂首次在他的著作Zang Tumb Tumb中展示他的新排版技术", "第18章 L393"]
+      - ["terms/blank-space-as-syntax.md", "challenges_claim", "马拉美是在寂静的空间嵌入文本，但是，马里内蒂所做的恰恰相反，从而产生一个充满了噪音的文本", "第18章 L393"]
+      - ["terms/simultaneism.md", "derived_from", "“同时性”源自于立体派和俄尔甫斯流派，将多种艺术形式的体验描述在一起", "第18章 L384"]
+    note: "全章的排版技术顶点：字的一切属性都成了语气。"
+
+  - slug: "technical-manifesto-futurist-literature"
+    type: "work"
+    title: "《未来主义文学的技术宣言》"
+    en: "Technical Manifesto of Futurist Literature"
+    sub_type: "manifesto"
+    sec: "ch18.S04"
+    topic: "ch18-s04-words-in-freedom"
+    role: "minor_work"
+    loc: "第18章 L384"
+    desc: "马里内蒂 1912 年的宣言：呼吁破坏语法、独家采用不定式、废除副词与形容词，用标点与惯例的数学符号传达运动，并提出「自由词」概念。"
+    trans: {name_original: "Manifesto tecnico della letteratura futurista", name_zh: "未来主义文学的技术宣言", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其四条主张。", "年份": "1912", "主张": "破坏语法、只用不定式、废副词形容词、数学符号"}
+    tags: [ch18, work, italy, manifesto]
+    rel:
+      - ["persons/filippo-tommaso-marinetti.md", "created_by", "在他写于1912年的《未来主义文学的技术宣言》（Technical Manifesto of Futurist Literature）中，马里内蒂呼吁破坏语法", "第18章 L384"]
+      - ["terms/words-in-freedom.md", "introduced_by", "随后，他介绍了词位假释（parole in libertà）或称为“自由词”（words in liberty）的概念", "第18章 L384"]
+    note: "技术的宣言先于技术的作品两年——这场运动总是先立规矩。"
+
+  - slug: "zang-tumb-tumb"
+    type: "work"
+    title: "《Zang Tumb Tumb》"
+    en: "Zang Tumb Tumb"
+    sub_type: "book"
+    sec: "ch18.S04"
+    topic: "ch18-s04-words-in-freedom"
+    role: "key_work"
+    loc: "第18章 L393"
+    desc: "马里内蒂 1912 年写、1914 年出版的书，写巴尔干战争中保加利亚人围攻阿德里亚诺波利斯：混合字体与字号、以字母重复延长声音、把词间空白纳入整页模式，并嵌入直线与曲线构成的图像。本章称它是「充满了噪音的文本」。"
+    trans: {name_original: "Zang Tumb Tumb", name_zh: "Zang Tumb Tumb", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其排版手法与题材。", "写作/出版": "1912 写，1914 出版", "题材": "巴尔干战争、围攻阿德里亚诺波利斯", "手法": "混排字体字号、字母重复、空白入版"}
+    tags: [ch18, work, italy, typography]
+    rel:
+      - ["persons/filippo-tommaso-marinetti.md", "created_by", "马里内蒂首次在他的著作Zang Tumb Tumb中展示他的新排版技术", "第18章 L393"]
+      - ["terms/words-in-freedom.md", "exemplified_by", "他混合字体和字号，通过单个字母的不断重复扩展词汇的声音", "第18章 L393"]
+      - ["works/un-coup-de-des.md", "variant_of", "他在诗中完成的是延伸马拉美的意图，像对待页面上的文字一样对待诗意的文本而无须言语", "第18章 L393"]
+    note: "它与《骰子一掷》是同一条技术路线的两极：一个静，一个吵。"
+
+  - slug: "in-the-evening-lying-on-her-bed"
+    type: "work"
+    title: "《在晚上，躺在床上，她阅读着来自前方的她的炮兵的信》"
+    en: "In the Evening, Lying on Her Bed, She Reread the Letter from Her Artilleryman at the Front"
+    sub_type: "poem"
+    sec: "ch18.S04"
+    topic: "ch18-s04-words-in-freedom"
+    role: "minor_work"
+    loc: "第18章 L395"
+    desc: "马里内蒂 1919 年的视觉诗：以刺耳词汇写战场与情欲的交织，彻底打碎排版页面，把语言、声音、表情符号与混乱形状合成一个视觉构成，本章称它「比打印页面更接近立体派拼贴」。"
+    trans: {name_original: "In the Evening, Lying on Her Bed...", name_zh: "在晚上，躺在床上……", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其排版构成。", "年份": "1919", "构图": "语言＋声音＋符号＋混乱形状"}
+    tags: [ch18, work, italy, typography]
+    rel:
+      - ["persons/filippo-tommaso-marinetti.md", "creator_of", "在 1919 年题为 “在晚上，躺在床上，她阅读着来自前方她的炮兵的信”", "第18章 L395"]
+      - ["terms/collage.md", "associated_work", "比打印页面更接近立体派拼贴", "第18章 L395"]
+    note: "标题本身是一句话的情节，版面则是这句话的爆炸。"
+
+  - slug: "les-mots-en-liberte-futuristes"
+    type: "work"
+    title: "《未来主义自由之言》"
+    en: "Les mots en liberté futuristes"
+    sub_type: "book"
+    sec: "ch18.S04"
+    topic: "ch18-s04-words-in-freedom"
+    role: "minor_work"
+    loc: "第18章 L401"
+    desc: "马里内蒂 1919 年出版的视觉诗集，汇集其自由词实验，展示了一个「普遍的未来主义理论」，也标出它与传统印刷内容的距离。"
+    trans: {name_original: "Les mots en liberté futuristes", name_zh: "未来主义自由之言", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其年份与性质。", "年份": "1919", "性质": "自由词诗集"}
+    tags: [ch18, work, italy, typography]
+    rel:
+      - ["persons/filippo-tommaso-marinetti.md", "created_by", "当他已经出版了一本名为《未来主义自由之言》（Les mots en liberté futuristes）（Words in Futurist Liberty）视觉诗诗集后", "第18章 L401"]
+    note: "把实验收成一本集子，等于给运动做了一次「理论总结」。"
+
+  - slug: "lacerba"
+    type: "publication"
+    title: "《拉谢巴》"
+    en: "Lacerba"
+    sub_type: "magazine"
+    sec: "ch18.S04"
+    topic: "ch18-s04-lacerba"
+    role: "key_publication"
+    loc: "第18章 L416"
+    desc: "1913—1915 年由帕皮尼与索菲奇创办的文化与政治报纸（佛罗伦萨）；创刊不久即刊发马里内蒂的未来主义宣言，并在卷首提供未来主义者的自由诗。它是意大利自由词图像的主要发表阵地。"
+    trans: {name_original: "Lacerba", name_zh: "拉谢巴", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其年代、创办者与版面功能。", "年代": "1913—1915", "创办": "帕皮尼、索菲奇", "功能": "刊发宣言、卷首自由诗"}
+    tags: [ch18, publication, italy, magazine]
+    rel:
+      - ["persons/giovanni-papini.md", "created_by", "开创了一份文化和政治报纸《拉谢巴》（Lacerba），此报纸的出版一直持续到1915年", "第18章 L416"]
+      - ["persons/ardengo-soffici.md", "created_by", "开创了一份文化和政治报纸《拉谢巴》（Lacerba），此报纸的出版一直持续到1915年", "第18章 L416"]
+      - ["works/al-buffet-della-stazione.md", "published_by", "他创作了一幅静物画，包括一杯咖啡，茶托上正在燃烧的香烟", "第18章 L416"]
+    note: "意大利的期刊是宣言的延伸；苏黎世的期刊是宣言的否定（见 S07）。"
+
+  - slug: "giovanni-papini"
+    type: "person"
+    title: "乔凡尼·帕皮尼"
+    en: "Giovanni Papini"
+    sub_type: "writer"
+    sec: "ch18.S04"
+    topic: "ch18-s04-lacerba"
+    role: "minor_person"
+    loc: "第18章 L416"
+    desc: "意大利作家（1881—1956），1913 年初与索菲奇创办《拉谢巴》，把未来主义宣言引入这份佛罗伦萨的文化与政治报纸。"
+    trans: {name_original: "Giovanni Papini", name_zh: "乔凡尼·帕皮尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其创办者身份。", "生卒": "1881—1956"}
+    tags: [ch18, person, italy, editor]
+    note: "他与索菲奇的分工，是「编辑—版面」的分工。"
+
+  - slug: "ardengo-soffici"
+    type: "person"
+    title: "阿尔登格·索菲奇"
+    en: "Ardengo Soffici"
+    sub_type: "painter"
+    sec: "ch18.S04"
+    topic: "ch18-s04-lacerba"
+    role: "minor_person"
+    loc: "第18章 L416"
+    desc: "意大利画家与作家（1879—1964），《拉谢巴》创办者之一；其视觉诗《在车站的自助餐》以自排文本代替剪报拼贴，被认为在形式上最接近立体派拼贴，后收入《BIF & ZF + 18》（1915）。"
+    trans: {name_original: "Ardengo Soffici", name_zh: "阿尔登格·索菲奇", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其期刊与两件作品。", "生卒": "1879—1964", "作品": "《在车站的自助餐》、《BIF & ZF + 18》"}
+    tags: [ch18, person, italy, typography]
+    rel:
+      - ["works/al-buffet-della-stazione.md", "creator_of", "这也反映在他的视觉诗“在车站的自助餐”（Al Buffet della Stazione）", "第18章 L416"]
+      - ["works/bif-zf-18.md", "creator_of", "索菲奇在他1915年出版的著作《BIF & ZF + 18: 同时性和抒情化学》（BIF &ZF + 18: Simultaneità e Chimismi Lirici）中", "第18章 L418"]
+      - ["terms/words-in-freedom.md", "associated_person", "索菲奇为《拉谢巴》页面创作的词语组合，有点类似于马里内蒂的，尽管他的创作更为克制", "第18章 L416"]
+    note: "同样的手法，更克制的用量——本章用「克制」两个字区分了他与马里内蒂。"
+
+  - slug: "francesco-cangiullo"
+    type: "person"
+    title: "弗朗切斯科·坎吉洛"
+    en: "Francesco Cangiullo"
+    sub_type: "poet"
+    sec: "ch18.S04"
+    topic: "ch18-s04-lacerba"
+    role: "minor_person"
+    loc: "第18章 L416"
+    desc: "意大利未来主义诗人（1884—1977），以「自由词图像」（ tavole parolibere）闻名：用字母组合成跳舞的人物轮廓，不用任何插图；代表作《合唱女郎》（1915）与《咖啡协奏曲：惊喜字母表》（1919）。"
+    trans: {name_original: "Francesco Cangiullo", name_zh: "弗朗切斯科·坎吉洛", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两种自由词图像。", "生卒": "1884—1977", "手法": "字母组成人物轮廓", "代表作": "《合唱女郎》、《咖啡协奏曲》"}
+    tags: [ch18, person, italy, typography]
+    rel:
+      - ["works/chorus-girls.md", "creator_of", "在“合唱女郎”（Chorus Girls）中，一组1915年的无文字照片，坎吉洛用字母组合成跳舞的人物轮廓", "第18章 L416"]
+      - ["works/caffe-concerto.md", "creator_of", "在他1919年出版的书《咖啡协奏曲：惊喜字母表》", "第18章 L418"]
+      - ["terms/words-in-freedom.md", "exemplified_by", "坎吉洛以他的“avole parolibere”或“自由词图像”（freeword pictures）远离自由话语的文本作为起源", "第18章 L416"]
+    note: "他证明字母本身就是图形，不必再画任何东西。"
+
+  - slug: "paolo-buzzi"
+    type: "person"
+    title: "保罗·布吉"
+    en: "Paolo Buzzi"
+    sub_type: "poet"
+    sec: "ch18.S04"
+    topic: "ch18-s04-lacerba"
+    role: "minor_person"
+    loc: "第18章 L416"
+    desc: "意大利未来主义诗人（1874—1956），《拉谢巴》卷首自由诗的供稿者之一（本章只列名）。"
+    trans: {name_original: "Paolo Buzzi", name_zh: "保罗·布吉", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其供稿身份。", "生卒": "1874—1956"}
+    tags: [ch18, person, italy, poetry]
+    note: "本章只列名，功能是补全《拉谢巴》的作者群。"
+
+  - slug: "chorus-girls"
+    type: "work"
+    title: "《合唱女郎》"
+    en: "Chorus Girls"
+    sub_type: "visual_poem"
+    sec: "ch18.S04"
+    topic: "ch18-s04-lacerba"
+    role: "minor_work"
+    loc: "第18章 L416"
+    desc: "坎吉洛 1915 年的「无文字照片」（tavole parolibere）：用字母组合成跳舞的人物轮廓，再把这些轮廓排成运动的形态——全图没有一个插画形象。"
+    trans: {name_original: "Chorus Girls", name_zh: "合唱女郎", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其字母构图。", "年份": "1915", "手法": "字母构成人物、排成运动"}
+    tags: [ch18, work, italy, typography]
+    rel:
+      - ["persons/francesco-cangiullo.md", "creator_of", "坎吉洛用字母组合成跳舞的人物轮廓，然后把他们放置成运动的形态", "第18章 L416"]
+    note: "舞者的身体是字母，节奏是排版的间距。"
+
+  - slug: "caffe-concerto"
+    type: "work"
+    title: "《咖啡协奏曲：惊喜字母表》"
+    en: "Caffè Concerto: Alfabeto a Sorpresa"
+    sub_type: "book"
+    sec: "ch18.S04"
+    topic: "ch18-s04-lacerba"
+    role: "minor_work"
+    loc: "第18章 L418"
+    desc: "坎吉洛 1919 年出版的书，收录更多「动画的自由文字式」图像：把字母当动画帧来排，制造文字在页面上运动的错觉。"
+    trans: {name_original: "Caffè Concerto: Alfabeto a Sorpresa", name_zh: "咖啡协奏曲：惊喜字母表", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其字母动画。", "年份": "1919", "手法": "字母的动态排列"}
+    tags: [ch18, work, italy, typography]
+    rel:
+      - ["persons/francesco-cangiullo.md", "creator_of", "在他1919年出版的书《咖啡协奏曲：惊喜字母表》", "第18章 L418"]
+    note: "「惊喜字母表」这个名字本身就是对活字的一次挑衅。"
+
+  - slug: "al-buffet-della-stazione"
+    type: "work"
+    title: "《在车站的自助餐》"
+    en: "Al Buffet della Stazione"
+    sub_type: "visual_poem"
+    sec: "ch18.S04"
+    topic: "ch18-s04-lacerba"
+    role: "minor_work"
+    loc: "第18章 L416"
+    desc: "索菲奇的视觉诗：以一杯咖啡、茶托上燃烧的香烟与一份报纸构成静物，报上「黎明」的消息用多种字体排印，对角线从画面顶部延伸至咖啡杯。本章说它与立体派拼贴最接近，区别在于「由自己的排版文本组成而不是依靠粘贴报纸」。"
+    trans: {name_original: "Al Buffet della Stazione", name_zh: "在车站的自助餐", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其构图与与拼贴的差别。", "构图": "咖啡、烟、报纸、对角线", "关键差别": "自排文本，不贴报纸"}
+    tags: [ch18, work, italy, typography]
+    rel:
+      - ["persons/ardengo-soffici.md", "creator_of", "这也反映在他的视觉诗“在车站的自助餐”（Al Buffet della Stazione）", "第18章 L416"]
+      - ["terms/collage.md", "variant_of", "主要的区别在于，他由自己的排版文本组成而不是依靠粘贴报纸", "第18章 L418"]
+    note: "用排版「假装」拼贴——这一步把印刷本身变成了材料。"
+
+  - slug: "bif-zf-18"
+    type: "work"
+    title: "《BIF & ZF + 18：同时性和抒情化学》"
+    en: "BIF & ZF + 18: Simultaneità e Chimismi Lirici"
+    sub_type: "book"
+    sec: "ch18.S04"
+    topic: "ch18-s04-lacerba"
+    role: "minor_work"
+    loc: "第18章 L418"
+    desc: "索菲奇 1915 年出版的著作，收录《在车站的自助餐》及其他排版形式的诗，是意大利「同时性」在书页上的集中呈现。"
+    trans: {name_original: "BIF & ZF + 18: Simultaneità e Chimismi Lirici", name_zh: "同时性和抒情化学", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其收录关系。", "年份": "1915"}
+    tags: [ch18, work, italy, typography]
+    rel:
+      - ["persons/ardengo-soffici.md", "created_by", "索菲奇在他1915年出版的著作《BIF & ZF + 18: 同时性和抒情化学》", "第18章 L418"]
+      - ["terms/simultaneism.md", "exemplified_by", "连同其他排版形式的诗一起，转载了“在车站的自助餐”", "第18章 L418"]
+    note: "书名把「同时性」直接写进了标题——理论自觉到这种程度。"
+
+  - slug: "futurist-stationery"
+    type: "work"
+    title: "未来主义文具与明信片"
+    en: "Futurist stationery"
+    sub_type: "stationery"
+    sec: "ch18.S04"
+    topic: "ch18-s04-identity"
+    role: "minor_work"
+    loc: "第18章 L422"
+    desc: "马里内蒂为运动设计的文具与明信片，用于通信与宣布事件；经过几个版本后，最终采用以薄邱尼雕塑《拳头》为基础的动态图形，一侧是长文，另一侧是口号「三月，不腐烂」。"
+    trans: {name_original: "futurist stationery", name_zh: "未来主义文具", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图形与口号。", "图形": "拳头的动态版", "口号": "三月，不腐烂（March, Don't Rot）"}
+    tags: [ch18, work, italy, identity]
+    rel:
+      - ["persons/filippo-tommaso-marinetti.md", "creator_of", "为了给未来主义者建立视觉识别，马里内蒂设计了文具和明信片", "第18章 L422"]
+      - ["works/the-fist.md", "includes_unit", "最终采用了一个基于薄邱尼抽象雕塑“拳头”（The Fist）的动态版本", "第18章 L422"]
+    note: "在信纸上做品牌，比在企业里做品牌早了二十年。"
+
+  - slug: "futurism-second-phase"
+    type: "term"
+    title: "未来主义的第二阶段"
+    en: "Second Futurism"
+    sub_type: "period"
+    sec: "ch18.S04"
+    topic: "ch18-s04-identity"
+    role: "minor_term"
+    loc: "第18章 L426"
+    desc: "1918 年一战结束后，马里内蒂加入法西斯党派，试图把未来主义变成更公开的政治运动；本章称之为「未来主义最激进阶段的结论」。"
+    trans: {name_original: "secondo futurismo", name_zh: "第二未来主义", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其政治转向。", "起点": "1918 年后", "事件": "马里内蒂加入法西斯党"}
+    tags: [ch18, term, italy, politics]
+    rel:
+      - ["persons/filippo-tommaso-marinetti.md", "associated_person", "在被称为未来主义的第二阶段，马里内蒂加入了法西斯党派", "第18章 L426"]
+    note: "本章用一句话处理了这场运动最麻烦的后半段，不辩护也不回避。"
