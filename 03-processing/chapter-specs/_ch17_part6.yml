@@ -1,0 +1,608 @@
+  - slug: "giovanni-giolitti"
+    type: "person"
+    title: "乔瓦尼·乔利蒂"
+    en: "Giovanni Giolitti"
+    sub_type: "politician"
+    sec: "ch17.S06"
+    topic: "ch17-s06-industry"
+    role: "minor_person"
+    loc: "第17章 L392"
+    desc: "意大利首相（1842—1928，1903—1914 年间多次执政），任内推行禁止童工、强制休息日、限制妇女工时，并支持市政交通、住房与污水处理方案，政策集中于有工业基础的北方。"
+    trans: {name_original: "Giovanni Giolitti", name_zh: "乔瓦尼·乔利蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其社会改革与地域偏向。", "改革": "禁童工、强制休息日、限妇女工时", "偏向": "资源集中于北部"}
+    tags: [ch17, person, italy, politics]
+    rel:
+      - ["terms/italian-north-south-gap.md", "associated_person", "这些政策主要集中在有充分资源和工业基础的意大利北部", "第17章 L392"]
+    note: "意大利的设计史集中在都灵与米兰，这是政策与资源共同的结果。"
+  - slug: "italian-north-south-gap"
+    type: "term"
+    title: "意大利的南北差距"
+    en: "Italian North-South Gap"
+    sub_type: "economic_structure"
+    sec: "ch17.S06"
+    topic: "ch17-s06-industry"
+    role: "term_anchor"
+    loc: "第17章 L390"
+    desc: "1896—1913 年意大利工业生产总值翻倍，增长集中在北方；农业占主导的南方落后，个人收入降至北方一半。"
+    trans: {name_original: "Italian north-south gap", name_zh: "意大利南北差距", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记经济事实。", "增长": "1896—1913 年产值翻倍", "差距": "南方收入约为北方一半"}
+    tags: [ch17, term, italy, economy]
+    rel:
+      - ["institutions/fiat.md", "associated_work", "在 1896 年至 1913 年间，意大利的工业生产总值增加了一倍", "第17章 L390"]
+    note: "设计的分布跟着工业走，而不是跟着国界走。"
+  - slug: "maria-montessori"
+    type: "person"
+    title: "玛丽亚·蒙台梭利"
+    en: "Maria Montessori"
+    sub_type: "educator"
+    sec: "ch17.S06"
+    topic: "ch17-s06-industry"
+    role: "key_person"
+    loc: "第17章 L394"
+    desc: "意大利教育家（1870—1952），设计了一套基于材料的教育体系：抛弃使工作「看起来像机器」的固定课桌，改用小桌椅、矮柜与儿童尺寸的水池，重新安排教室动线，并创制「物化的抽象」教具。"
+    trans: {name_original: "Maria Montessori", name_zh: "玛丽亚·蒙台梭利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其教育环境设计。", "生卒": "1870—1952", "起点": "为心理失常儿童工作，1906 年接管圣洛伦佐学校", "方法": "物化的抽象"}
+    tags: [ch17, person, italy, design_education]
+    rel:
+      - ["terms/materialized-abstractions.md", "creator_of", "蒙台梭利称这些东西是“物化的抽象”（materialized abstractions）", "第17章 L396"]
+      - ["works/montessori-classroom.md", "creator_of", "事实上，他重构了传统的教室结构", "第17章 L398"]
+    note: "她是本章唯一把「使用者动作」当作设计对象的人，而她的成果「在一定程度上并没有被理解为设计」（L405）。"
+  - slug: "materialized-abstractions"
+    type: "term"
+    title: "物化的抽象"
+    en: "Materialized Abstractions"
+    sub_type: "design_concept"
+    sec: "ch17.S06"
+    topic: "ch17-s06-industry"
+    role: "term_anchor"
+    loc: "第17章 L396"
+    desc: "蒙台梭利对教具的称呼：彩色棒、立方体与片状物把长度、大小、颜色等概念做成可触摸的物体，儿童每天一点进步，最终「吸收材料体现的概念」。"
+    trans: {name_original: "Materialized abstractions", name_zh: "物化的抽象", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记这一概念与器物。", "器物": "彩色棒、立方体、片状物", "目标": "让概念可被手操作"}
+    tags: [ch17, term, italy, design_education]
+    rel:
+      - ["persons/maria-montessori.md", "introduced_by", "蒙台梭利称这些东西是“物化的抽象”（materialized abstractions）", "第17章 L396"]
+      - ["works/montessori-materials.md", "visualized_in", "这些东西采用了多彩的棒、立方体和片状物的形式", "第17章 L396"]
+    note: "把抽象变成可触摸的尺寸——这是本章对「设计」最宽的一次定义。"
+  - slug: "montessori-materials"
+    type: "work"
+    title: "蒙台梭利教具"
+    en: "Montessori Materials"
+    sub_type: "teaching_aid"
+    sec: "ch17.S06"
+    topic: "ch17-s06-industry"
+    role: "minor_work"
+    loc: "第17章 L398"
+    desc: "彩色棒、立方体、片状物，以及帮助儿童练习扣衬衫扣子等日常任务的设备；配套矮柜与儿童尺寸水池，使儿童能自行取用与清洁。"
+    trans: {name_original: "Montessori materials", name_zh: "蒙台梭利教具", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其品类与功能。", "品类": "彩色棒、立方体、片状物、扣纽练习器", "配套": "矮柜、儿童水池"}
+    tags: [ch17, work, italy, design_education]
+    rel:
+      - ["persons/maria-montessori.md", "creator_of", "她还放置了一些小椅子用来休息。同时，她设计了各种东西来帮助孩子们学习科学概念", "第17章 L394"]
+      - ["terms/materialized-abstractions.md", "instantiates", "这些东西采用了多彩的棒、立方体和片状物的形式", "第17章 L396"]
+    note: "教具是最早被系统设计的「学习界面」。"
+  - slug: "montessori-classroom"
+    type: "work"
+    title: "蒙台梭利教室"
+    en: "Montessori Classroom"
+    sub_type: "interior"
+    sec: "ch17.S06"
+    topic: "ch17-s06-industry"
+    role: "key_work"
+    loc: "第17章 L398"
+    desc: "把「老师桌子在前、学生成行面对老师」的独裁空间，改为更有活力、更解放的空间：学生可自主活动，老师可自由在户内外移动并与个别学生或团体互动（图 17.21）。"
+    trans: {name_original: "Montessori classroom", name_zh: "蒙台梭利教室", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记空间改造。", "改动": "撤掉固定课桌、加小桌椅与矮柜、开放动线", "对照": "裴斯塔洛齐与弗勒贝尔只做教具"}
+    tags: [ch17, work, italy, interior]
+    rel:
+      - ["persons/maria-montessori.md", "creator_of", "事实上，他重构了传统的教室结构", "第17章 L398"]
+      - ["persons/johann-pestalozzi.md", "successor_of", "比如瑞士的约翰·弗里德里希·裴斯塔洛齐（Johan Friedrich Pestalozzi, 1746—1827年）", "第17章 L403"]
+    note: "本章的核心判断：她是第一个认识到「重构整个教育环境」比做教具更重要的人。"
+  - slug: "johann-pestalozzi"
+    type: "person"
+    title: "约翰·弗里德里希·裴斯塔洛齐"
+    en: "Johann Friedrich Pestalozzi"
+    sub_type: "educator"
+    sec: "ch17.S06"
+    topic: "ch17-s06-industry"
+    role: "minor_person"
+    loc: "第17章 L403"
+    desc: "瑞士教育家（1746—1827），在蒙台梭利之前就为儿童设计教育器材，但未重构教育环境。"
+    trans: {name_original: "Johann Friedrich Pestalozzi", name_zh: "裴斯塔洛齐", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只作对照。", "生卒": "1746—1827", "贡献": "教育器材，非环境"}
+    tags: [ch17, person, switzerland, education]
+    rel:
+      - ["works/montessori-classroom.md", "influenced", "之前也有许多有这种想法的人，比如瑞士的约翰·弗里德里希·裴斯塔洛齐", "第17章 L403"]
+    note: "「不是第一个做教具的人，是第一个改环境的人」——本章的分界线。"
+  - slug: "mucca-locomotive"
+    type: "work"
+    title: "「牛」机车"
+    en: "Mucca Locomotive"
+    sub_type: "machine"
+    sec: "ch17.S06"
+    topic: "ch17-s06-industry"
+    role: "minor_work"
+    loc: "第17章 L409"
+    desc: "1900 年巴黎世博会首次露面的机车，在技术与形式两方面都有创新；底本行末断在「它的设计者」，设计者姓名丢失。"
+    trans: {name_original: "Mucca locomotive", name_zh: "牛机车", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其创新与缺项。", "年代": "1900 年巴黎世博会", "缺项": "设计者姓名在断点处丢失"}
+    tags: [ch17, work, italy, railway]
+    rel:
+      - ["terms/italian-north-south-gap.md", "associated_work", "1905年，意大利铁路系统的统一使新型的机车设计产生", "第17章 L409"]
+    note: "卡片如实标注：设计者不可知，不是遗漏，是底本缺。"
+  - slug: "edoardo-bianchi"
+    type: "person"
+    title: "埃尔多·比安奇"
+    en: "Edoardo Bianchi"
+    sub_type: "industrialist"
+    sec: "ch17.S06"
+    topic: "ch17-s06-industry"
+    role: "minor_person"
+    loc: "第17章 L411"
+    desc: "意大利自行车与摩托车制造商（1865—1946），1900 年引入装引擎的四轮车，1903 年在米兰工厂开发新型机动车并允许客户定制铝质车身与发动机，1912 年已生产汽车、火车与救护车。"
+    trans: {name_original: "Edoardo Bianchi", name_zh: "埃尔多·比安奇", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其机动车路线。", "生卒": "1865—1946", "路径": "自行车→摩托车→汽车", "特点": "可定制车身与发动机"}
+    tags: [ch17, person, italy, automobile]
+    rel:
+      - ["works/bianchi-vetturetta.md", "creator_of", "这个公司当年的产品样本主打六款不同的“veturettes”", "第17章 L411"]
+    note: "意大利的小厂用「可定制」对抗美国的标准件。"
+  - slug: "bianchi-vetturetta"
+    type: "work"
+    title: "比安奇小型车（veturetta）"
+    en: "Bianchi Vetturetta"
+    sub_type: "vehicle"
+    sec: "ch17.S06"
+    topic: "ch17-s06-industry"
+    role: "minor_work"
+    loc: "第17章 L411"
+    desc: "1903 年比安奇产品样本中的六款小型车，客户可定制铝质车身与自选发动机。"
+    trans: {name_original: "Bianchi vetturetta", name_zh: "比安奇小型车", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其定制模式。", "年代": "1903 年", "模式": "铝质车身＋自选发动机"}
+    tags: [ch17, work, italy, vehicle]
+    rel:
+      - ["persons/edoardo-bianchi.md", "created_by", "并且人们可以定制铝质车身和自主选择发动机", "第17章 L411"]
+    note: "定制是意大利工业的强项，也是它无法规模化的原因。"
+  - slug: "olivetti"
+    type: "institution"
+    title: "奥利维蒂公司"
+    en: "Olivetti & Company"
+    sub_type: "manufactory"
+    sec: "ch17.S06"
+    topic: "ch17-s06-olivetti"
+    role: "key_institution"
+    loc: "第17章 L413"
+    desc: "1908 年由卡米约·奥利维蒂建立以生产打字机；与美国公司不同，它把打字机与手写传统、文化成就联系，并对外展现良好的员工工作环境。"
+    trans: {name_original: "Olivetti & Company", name_zh: "奥利维蒂公司", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其文化定位。", "建立": "1908 年", "定位": "打字机＝文化产物", "环境": "干净明亮、新式设备"}
+    tags: [ch17, institution, italy, office]
+    rel:
+      - ["persons/camillo-olivetti.md", "creator_of", "于1908年由卡米约·奥利维蒂（Camillo Olivetti, 1868—1943年）建立来生产打字机", "第17章 L413"]
+      - ["works/olivetti-mi.md", "creator_of", "在1911年的都灵展览会上，他展示了自己设计的第一个模型——MI", "第17章 L415"]
+    note: "「理解科技的文化内涵」——这是奥利维蒂与美国对手的差别。"
+  - slug: "camillo-olivetti"
+    type: "person"
+    title: "卡米约·奥利维蒂"
+    en: "Camillo Olivetti"
+    sub_type: "industrialist"
+    sec: "ch17.S06"
+    topic: "ch17-s06-olivetti"
+    role: "key_person"
+    loc: "第17章 L413"
+    desc: "意大利企业家（1868—1943），都灵理工学院电气工程出身，后赴美学自动化与机械，1908 年创办打字机公司；1911 年展示 MI 模型，称「一台打印机不应该只是客厅中的便宜货，它更应该表现出一种优雅与严肃」。"
+    trans: {name_original: "Camillo Olivetti", name_zh: "卡米约·奥利维蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其产品与文化策略。", "生卒": "1868—1943", "教育": "都灵理工＋美国", "主张": "优雅与严肃"}
+    tags: [ch17, person, italy, office]
+    rel:
+      - ["institutions/olivetti.md", "creator_of", "于1908年由卡米约·奥利维蒂（Camillo Olivetti, 1868—1943年）建立来生产打字机", "第17章 L413"]
+      - ["works/dante-olivetti-poster.md", "commissioned_by", "这一点在艺术家特奥多罗·沃尔夫·法拉利（Teodoro Wolf Ferrari, 1878—1945年）为MI设计的海报上有着明显的体现", "第17章 L417"]
+    note: "他是本章唯一把「产品定位」讲得比「产品造型」更清楚的制造商。"
+  - slug: "olivetti-mi"
+    type: "work"
+    title: "奥利维蒂 MI 打字机"
+    en: "Olivetti MI"
+    sub_type: "product"
+    sec: "ch17.S06"
+    topic: "ch17-s06-olivetti"
+    role: "key_work"
+    loc: "第17章 L415"
+    desc: "1911 年都灵展览会上展出的第一款奥利维蒂打字机，外形酷似美国对手，但后续型号在尼扎索利负责产品设计后变得出众。"
+    trans: {name_original: "Olivetti MI", name_zh: "奥利维蒂 MI", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其首展与后续。", "年代": "1911 年", "外形": "近似美国机型", "后续": "尼扎索利参与后更出众"}
+    tags: [ch17, work, italy, office]
+    rel:
+      - ["institutions/olivetti.md", "created_by", "在1911年的都灵展览会上，他展示了自己设计的第一个模型——MI", "第17章 L415"]
+      - ["persons/marcello-nizzoli.md", "associated_person", "尤其是由雕塑家马尔切洛·尼扎索利（Marcello Nizzoli）负责产品设计之后", "第17章 L415"]
+    note: "第一台像对手，第二代才成为自己——意大利工业设计的典型曲线。"
+  - slug: "marcello-nizzoli"
+    type: "person"
+    title: "马尔切洛·尼扎索利"
+    en: "Marcello Nizzoli"
+    sub_type: "designer"
+    sec: "ch17.S06"
+    topic: "ch17-s06-olivetti"
+    role: "minor_person"
+    loc: "第17章 L415"
+    desc: "意大利雕塑家与设计师，负责奥利维蒂打字机的产品设计，使其后续型号「变得更加出众」。"
+    trans: {name_original: "Marcello Nizzoli", name_zh: "马尔切洛·尼扎索利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与奥利维蒂的关系。", "出身": "雕塑", "角色": "产品设计"}
+    tags: [ch17, person, italy, industrial_design]
+    rel:
+      - ["works/olivetti-mi.md", "associated_person", "尤其是由雕塑家马尔切洛·尼扎索利（Marcello Nizzoli）负责产品设计之后", "第17章 L415"]
+    note: "雕塑家进工厂，是意大利工业设计的一条常见路径。"
+  - slug: "dante-olivetti-poster"
+    type: "work"
+    title: "奥利维蒂 MI 海报（但丁）"
+    en: "Dante Olivetti Poster"
+    sub_type: "poster"
+    sec: "ch17.S06"
+    topic: "ch17-s06-olivetti"
+    role: "minor_work"
+    loc: "第17章 L417"
+    desc: "特奥多罗·沃尔夫·法拉利为 MI 设计的海报（彩图 66）：但丁站在打字机后面并指着它，寓意打印机是伟大作家身份的延续。"
+    trans: {name_original: "Dante Olivetti poster", name_zh: "奥利维蒂但丁海报", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记画面与寓意。", "人物": "但丁与《神曲》", "寓意": "打字机＝作家身份的延续"}
+    tags: [ch17, work, italy, poster]
+    rel:
+      - ["persons/teodoro-wolf-ferrari.md", "creator_of", "这一点在艺术家特奥多罗·沃尔夫·法拉利（Teodoro Wolf Ferrari, 1878—1945年）为MI设计的海报上有着明显的体现", "第17章 L417"]
+      - ["institutions/olivetti.md", "commissioned_by", "奥利维蒂把他的打印机和传统的手写联系在一起", "第17章 L417"]
+    note: "把机器嫁给文学，是本章最聪明的一次产品叙事。"
+  - slug: "teodoro-wolf-ferrari"
+    type: "person"
+    title: "特奥多罗·沃尔夫·法拉利"
+    en: "Teodoro Wolf Ferrari"
+    sub_type: "artist"
+    sec: "ch17.S06"
+    topic: "ch17-s06-olivetti"
+    role: "minor_person"
+    loc: "第17章 L417"
+    desc: "意大利艺术家（1878—1945），为奥利维蒂 MI 打字机设计但丁主题海报。"
+    trans: {name_original: "Teodoro Wolf Ferrari", name_zh: "特奥多罗·沃尔夫·法拉利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记此一张海报。", "生卒": "1878—1945", "作品": "奥利维蒂但丁海报"}
+    tags: [ch17, person, italy, poster]
+    rel:
+      - ["works/dante-olivetti-poster.md", "creator_of", "这一点在艺术家特奥多罗·沃尔夫·法拉利（Teodoro Wolf Ferrari, 1878—1945年）为MI设计的海报上有着明显的体现", "第17章 L417"]
+    note: "画家做广告，在意大利是常态。"
+  - slug: "ricordi"
+    type: "institution"
+    title: "里科尔迪印刷公司"
+    en: "Officine Grafiche Ricordi"
+    sub_type: "printing_firm"
+    sec: "ch17.S06"
+    topic: "ch17-s06-posters"
+    role: "minor_institution"
+    loc: "第17章 L425"
+    desc: "米兰的平版印刷公司，19 世纪 90 年代发起大幅广告海报潮流并延续到新世纪，雇用达多维奇、拉什科夫、特尔齐、莫萨恩等艺术家为客户设计海报。"
+    trans: {name_original: "Officine Grafiche Ricordi", name_zh: "里科尔迪印刷公司", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其海报生产。", "地点": "米兰", "模式": "印刷厂＋艺术家", "客户": "Mele 百货、电影公司、食品与红酒商"}
+    tags: [ch17, institution, italy, poster]
+    rel:
+      - ["persons/marcello-dudovich.md", "associated_institution", "很多年来它委任 Ricordi 公司设计海报，而其官方设计师就是达多维奇", "第17章 L432"]
+      - ["institutions/mele-department-store.md", "associated_institution", "E. and A. Mele & Cie 是一家那不勒斯的时装百货", "第17章 L432"]
+    note: "意大利的海报由印刷厂组织，这与德国由协会与杂志组织不同。"
+  - slug: "mele-department-store"
+    type: "institution"
+    title: "Mele 时装百货"
+    en: "E. and A. Mele & Cie"
+    sub_type: "retailer"
+    sec: "ch17.S06"
+    topic: "ch17-s06-posters"
+    role: "minor_institution"
+    loc: "第17章 L432"
+    desc: "那不勒斯的时装百货，多年委托里科尔迪设计海报，官方设计师为达多维奇；1890—1915 年间亦雇用拉什科夫与特尔齐。"
+    trans: {name_original: "E. and A. Mele & Cie", name_zh: "Mele 时装百货", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其海报委托。", "地点": "那不勒斯", "设计师": "达多维奇、拉什科夫、特尔齐"}
+    tags: [ch17, institution, italy, retail]
+    rel:
+      - ["works/mele-poster.md", "commissioned_by", "很多年来它委任 Ricordi 公司设计海报，而其官方设计师就是达多维奇", "第17章 L432"]
+    note: "百货公司是意大利海报最主要的买主。"
+  - slug: "mele-poster"
+    type: "work"
+    title: "Mele 百货海报"
+    en: "Mele et Cie Poster"
+    sub_type: "poster"
+    sec: "ch17.S06"
+    topic: "ch17-s06-posters"
+    role: "minor_work"
+    loc: "第17章 L420"
+    desc: "达多维奇的 Mele 百货海报（图 17.22，1913），面向新兴的意大利中产阶级，「他们从海报的意象中了解如何穿着和行动」。"
+    trans: {name_original: "Mele et Cie poster", name_zh: "Mele 百货海报", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其受众。", "年代": "1913 年", "受众": "新兴中产阶级", "功能": "教人如何穿着与行动"}
+    tags: [ch17, work, italy, poster]
+    rel:
+      - ["persons/marcello-dudovich.md", "created_by", "而其官方设计师就是达多维奇（图 17.22）", "第17章 L432"]
+      - ["institutions/mele-department-store.md", "created_by", "很多年来它委任 Ricordi 公司设计海报", "第17章 L432"]
+    note: "海报在这一段里承担了「生活方式的教科书」功能。"
+  - slug: "achille-mauzan"
+    type: "person"
+    title: "阿希尔·莫萨恩"
+    en: "Achille Mauzan"
+    sub_type: "poster_artist"
+    sec: "ch17.S06"
+    topic: "ch17-s06-posters"
+    role: "minor_person"
+    loc: "第17章 L434"
+    desc: "法国海报艺术家（1883—1952），艺术学校毕业后定居都灵，为意大利无声电影业设计海报，1912 年起在米兰为里科尔迪工作，并与公司代表创办广告社「嚣」（Clamor）。"
+    trans: {name_original: "Achille Mauzan", name_zh: "阿希尔·莫萨恩", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其都灵与米兰时期。", "生卒": "1883—1952", "客户": "无声电影、食品与红酒", "创业": "广告社「嚣」"}
+    tags: [ch17, person, italy, poster]
+    rel:
+      - ["institutions/ricordi.md", "associated_institution", "自1912年，莫萨恩在米兰为Ricordi公司工作", "第17章 L434"]
+    note: "意大利电影海报的中心在都灵，这是产业地理的细节。"
+  - slug: "nebiolo-foundry"
+    type: "institution"
+    title: "内比奥罗铸造厂"
+    en: "Nebiolo Foundry"
+    sub_type: "type_foundry"
+    sec: "ch17.S06"
+    topic: "ch17-s06-posters"
+    role: "minor_institution"
+    loc: "第17章 L436"
+    desc: "都灵的铸字厂，1911 年创造威尼斯字体（Inkunabula），基于 1476 年拉特多尔特在威尼斯使用的字母表；后又铸人文字体与鲁诺字体，表现出对古典主义的倾向。"
+    trans: {name_original: "Nebiolo Foundry", name_zh: "内比奥罗铸造厂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其三款字体。", "地点": "都灵", "字体": "威尼斯、人文字体、鲁诺", "取向": "回到 15 世纪意大利印刷"}
+    tags: [ch17, institution, italy, typography]
+    rel:
+      - ["works/inkunabula-font.md", "creator_of", "1911年，内比奥罗铸造厂（Nebiolo Foundry）在都灵创造出了威尼斯字体（Inkunabula）", "第17章 L436"]
+      - ["persons/raffaello-bertieri.md", "associated_person", "虽然拉法洛·伯捷里（Rafaello Bertieri）为《复兴运动画报》选择了威尼斯字体", "第17章 L436"]
+    note: "意大利的字体现代化走的是「回到源头」，与德国走「罗马化」不同。"
+  - slug: "inkunabula-font"
+    type: "work"
+    title: "威尼斯字体"
+    en: "Inkunabula"
+    sub_type: "typeface"
+    sec: "ch17.S06"
+    topic: "ch17-s06-posters"
+    role: "minor_work"
+    loc: "第17章 L436"
+    desc: "1911 年内比奥罗铸字厂据 1476 年拉特多尔特威尼斯字母表所作（图 17.23）；被批评字母间隙过大，且「从概念上来讲是一种折返，而不是创新」。"
+    trans: {name_original: "Inkunabula", name_zh: "威尼斯字体", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其来源与批评。", "年代": "1911 年", "来源": "拉特多尔特 1476 年字母表", "批评": "折返而非创新"}
+    tags: [ch17, work, italy, typeface]
+    rel:
+      - ["institutions/nebiolo-foundry.md", "created_by", "1911年，内比奥罗铸造厂（Nebiolo Foundry）在都灵创造出了威尼斯字体（Inkunabula）", "第17章 L436"]
+      - ["terms/stile-liberty.md", "successor_of", "内比奥罗铸造厂的字体还是表现出了对古典主义的倾向，并背离了自由风格的装饰性字体", "第17章 L436"]
+    note: "「折返」的判断很尖锐：历史复兴不等于现代设计。"
+  - slug: "raffaello-bertieri"
+    type: "person"
+    title: "拉法洛·伯捷里"
+    en: "Raffaello Bertieri"
+    sub_type: "type_designer"
+    sec: "ch17.S06"
+    topic: "ch17-s06-posters"
+    role: "minor_person"
+    loc: "第17章 L438"
+    desc: "意大利字体与印刷设计者，为《复兴运动画报》选用威尼斯字体，是「反对装饰性表现、主张每种字体有自己的表现力与用途」的领头发言人；底本拼作 Rafaello Bertieri。"
+    trans: {name_original: "Raffaello Bertieri", name_zh: "拉法洛·伯捷里", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其主张。", "主张": "字体须易读，并为文字的合适表现", "拼写": "底本作 Rafaello"}
+    tags: [ch17, person, italy, typography]
+    rel:
+      - ["works/inkunabula-font.md", "associated_person", "虽然拉法洛·伯捷里（Rafaello Bertieri）为《复兴运动画报》选择了威尼斯字体", "第17章 L436"]
+    note: "四国字体争论的共同点是：都要求「易读」作为现代性的证明。"
+  - slug: "gundolph-albertus"
+    type: "person"
+    title: "贡多夫·阿尔伯图斯"
+    en: "Gundolph Albertus"
+    sub_type: "craftsman"
+    sec: "ch17.S07"
+    topic: "ch17-s07-scandinavia"
+    role: "minor_person"
+    loc: "第17章 L452"
+    desc: "丹麦工匠（1887—1970），被格奥尔格·詹森雇用，后成为该公司的产品主管；与哈拉尔德·尼尔森、亨宁·科佩尔同属詹森扩张期雇用的工匠群体。"
+    trans: {name_original: "Gundolph Albertus", name_zh: "贡多夫·阿尔伯图斯", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其入职与职位。", "生卒": "1887—1970", "职位": "产品主管", "雇主": "格奥尔格·詹森公司"}
+    tags: [ch17, person, denmark, silver]
+    rel:
+      - ["persons/georg-jensen.md", "member_of", "他又雇用了另外的工匠，如后来成为产品主管的贡多夫·阿尔伯图斯（Gundolph Albertus, 1887—1970年）", "第17章 L452"]
+      - ["persons/johan-rohde.md", "associated_person", "另一个善于设计餐具和其他银制品的银匠约翰·罗德（Johan Rohde, 1856—1935年）加入了他的工作室", "第17章 L452"]
+    note: "「产品主管」这个职位本身，说明银匠工作室已经变成有产品线的公司。"
+  - slug: "rohde-oak-cutlery"
+    type: "work"
+    title: "罗德橡木餐具"
+    en: "Rohde Oak Cutlery"
+    sub_type: "tableware"
+    sec: "ch17.S06"
+    topic: "ch17-s07-scandinavia"
+    role: "minor_work"
+    loc: "第17章 L449"
+    desc: "1915 年的橡木餐具（图 17.24），把手有优雅的雕塑造型，底部有小装饰图案。"
+    trans: {name_original: "Rohde oak cutlery", name_zh: "罗德橡木餐具", name_original_language: "Danish", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其形制。", "年代": "1915 年", "材料": "橡木"}
+    tags: [ch17, work, denmark, tableware]
+    rel:
+      - ["persons/johan-rohde.md", "created_by", "1915年，罗德设计了有优雅雕塑把手和底部有小型装饰性图案的橡木餐具", "第17章 L452"]
+    note: "这一件是本章斯堪的纳维亚段唯一被图示的产品。"
+  - slug: "nilfisk"
+    type: "institution"
+    title: "菲斯克和尼尔森公司"
+    en: "Fisker and Nielsen"
+    sub_type: "manufactory"
+    sec: "ch17.S06"
+    topic: "ch17-s07-scandinavia"
+    role: "minor_institution"
+    loc: "第17章 L454"
+    desc: "丹麦公司，其力奇（Nilfisk）真空清洁机是欧洲第一台电用清洁机，1910 年推向市场。"
+    trans: {name_original: "Fisker and Nielsen", name_zh: "菲斯克和尼尔森公司", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其产品。", "产品": "力奇真空清洁机", "年代": "1910 年"}
+    tags: [ch17, institution, denmark, appliance]
+    rel:
+      - ["works/nilfisk-vacuum.md", "creator_of", "他的力奇（Nilfisk）真空清洁机是欧洲第一台电用清洁机，于1910年推向市场", "第17章 L454"]
+    note: "欧洲第一台电动清洁机出自丹麦，而非英德。"
+  - slug: "nilfisk-vacuum"
+    type: "work"
+    title: "力奇真空清洁机"
+    en: "Nilfisk Vacuum Cleaner"
+    sub_type: "appliance"
+    sec: "ch17.S06"
+    topic: "ch17-s07-scandinavia"
+    role: "minor_work"
+    loc: "第17章 L454"
+    desc: "1910 年上市的欧洲第一台电动清洁机。"
+    trans: {name_original: "Nilfisk vacuum cleaner", name_zh: "力奇真空清洁机", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其「第一」。", "年代": "1910 年", "意义": "欧洲首台"}
+    tags: [ch17, work, denmark, appliance]
+    rel:
+      - ["institutions/nilfisk.md", "created_by", "他的力奇（Nilfisk）真空清洁机是欧洲第一台电用清洁机", "第17章 L454"]
+    note: "家电在欧洲的普及，先在丹麦与瑞典出现。"
+  - slug: "electrolux"
+    type: "institution"
+    title: "伊莱克斯"
+    en: "Electrolux"
+    sub_type: "manufactory"
+    sec: "ch17.S06"
+    topic: "ch17-s07-scandinavia"
+    role: "minor_institution"
+    loc: "第17章 L454"
+    desc: "瑞典电器公司，1912 年上市由阿克塞尔·温纳·格伦发明的第一台真空清洁机「力士1号」。"
+    trans: {name_original: "Electrolux", name_zh: "伊莱克斯", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其首款产品。", "产品": "力士1号（1912）", "发明人": "阿克塞尔·温纳·格伦"}
+    tags: [ch17, institution, sweden, appliance]
+    rel:
+      - ["works/lux-i.md", "creator_of", "伊莱克斯公司（Electrolux）由阿克塞尔·温纳·格伦（Axel Wenner-Gren, 1881—1961年）发明的第一台真空清洁机“力士1号”（Lux I），于1912年上市", "第17章 L454"]
+    note: "瑞典把家电做成了出口产业，设计却仍归工程师。"
+  - slug: "lux-i"
+    type: "work"
+    title: "力士 1 号"
+    en: "Lux I"
+    sub_type: "appliance"
+    sec: "ch17.S06"
+    topic: "ch17-s07-scandinavia"
+    role: "minor_work"
+    loc: "第17章 L454"
+    desc: "1912 年上市的伊莱克斯第一台真空清洁机。"
+    trans: {name_original: "Lux I", name_zh: "力士 1 号", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其上市年代。", "年代": "1912 年", "公司": "伊莱克斯"}
+    tags: [ch17, work, sweden, appliance]
+    rel:
+      - ["institutions/electrolux.md", "created_by", "伊莱克斯公司（Electrolux）由阿克塞尔·温纳·格伦（Axel Wenner-Gren, 1881—1961年）发明的第一台真空清洁机", "第17章 L454"]
+    note: "家电谱系在斯堪的纳维亚由工程师主导，这正是本节要说明的事。"
+  - slug: "axel-wenner-gren"
+    type: "person"
+    title: "阿克塞尔·温纳·格伦"
+    en: "Axel Wenner-Gren"
+    sub_type: "industrialist"
+    sec: "ch17.S06"
+    topic: "ch17-s07-scandinavia"
+    role: "minor_person"
+    loc: "第17章 L454"
+    desc: "瑞典企业家（1881—1961），发明并推广伊莱克斯第一台真空清洁机「力士1号」。"
+    trans: {name_original: "Axel Wenner-Gren", name_zh: "阿克塞尔·温纳·格伦", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记此一产品。", "生卒": "1881—1961", "产品": "力士1号"}
+    tags: [ch17, person, sweden, appliance]
+    rel:
+      - ["works/lux-i.md", "creator_of", "由阿克塞尔·温纳·格伦（Axel Wenner-Gren, 1881—1961年）发明的第一台真空清洁机", "第17章 L454"]
+    note: "发明家兼企业家，是家电史上典型的角色。"
+  - slug: "dutch-craft-industry-association"
+    type: "institution"
+    title: "荷兰工艺与工业艺术协会"
+    en: "Nederlandsche Vereeniging voor Ambachts en Nijverheidskunst"
+    sub_type: "association"
+    sec: "ch17.S07"
+    topic: "ch17-s07-netherlands"
+    role: "minor_institution"
+    loc: "第17章 L458"
+    desc: "1904 年成立，围绕「艺术工艺与工业设计的区分」展开辩论，一些人认为实业家不应加入协会；1914 年前后参与筹建荷兰版制造联盟「三联盟」。"
+    trans: {name_original: "Nederlandsche Vereeniging voor Ambachts en Nijverheidskunst", name_zh: "荷兰工艺与工业艺术协会", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其争论与筹建。", "成立": "1904 年", "争论": "实业家是否可入会", "后续": "三联盟（Driebond）"}
+    tags: [ch17, institution, netherlands, craft]
+    rel:
+      - ["institutions/driebond.md", "predecessor_of", "寻找荷兰版的制造联盟，其被称为德里伯德(Driebond)或“三联盟”（Triple Union）", "第17章 L458"]
+    note: "荷兰的争论比德国更早触及「工艺 vs 工业」的身份问题。"
+  - slug: "driebond"
+    type: "institution"
+    title: "三联盟（Driebond）"
+    en: "Driebond"
+    sub_type: "association"
+    sec: "ch17.S06"
+    topic: "ch17-s07-netherlands"
+    role: "minor_institution"
+    loc: "第17章 L458"
+    desc: "荷兰拟仿德意志制造联盟而设的组织，计划研究其历史与组织，被第一次世界大战阻止，直到战后才继续。"
+    trans: {name_original: "Driebond", name_zh: "三联盟", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其计划与中断。", "参照": "德意志制造联盟", "中断": "第一次世界大战"}
+    tags: [ch17, institution, netherlands]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "influenced_by", "虽然计划去研究德意志制造联盟的历史和组织", "第17章 L458"]
+      - ["institutions/dutch-craft-industry-association.md", "associated_institution", "这个协会参与了一项与其他组织之间的讨论，寻找荷兰版的制造联盟", "第17章 L458"]
+    note: "制度建设的时机，被一场战争改写。"
+  - slug: "philips"
+    type: "institution"
+    title: "飞利浦"
+    en: "Philips"
+    sub_type: "manufactory"
+    sec: "ch17.S06"
+    topic: "ch17-s07-netherlands"
+    role: "minor_institution"
+    loc: "第17章 L458"
+    desc: "1891 年由工程师杰拉德·飞利浦成立以生产灯泡，1903 年成为欧洲第三大灯泡制造商；为教堂设计蜡烛形灯泡，1907 年生产钨丝灯泡，一战初期进入商业照明与其他电器市场。"
+    trans: {name_original: "Philips", name_zh: "飞利浦", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其产品节点。", "成立": "1891 年", "排序": "1903 年欧洲第三", "产品": "蜡烛形灯泡、钨丝灯泡（1907）"}
+    tags: [ch17, institution, netherlands, electricity]
+    rel:
+      - ["persons/gerard-philips.md", "creator_of", "一位名为杰拉德·飞利浦的工程师（Gerard Philips, 1858—1942年）成立了一家公司生产灯泡", "第17章 L458"]
+      - ["works/church-candle-bulb.md", "creator_of", "比如成功地为教堂设计了蜡烛形状的灯泡", "第17章 L458"]
+    note: "「为教堂做蜡烛形灯泡」是本章最具体的一次形式转译。"
+  - slug: "gerard-philips"
+    type: "person"
+    title: "杰拉德·飞利浦"
+    en: "Gerard Philips"
+    sub_type: "engineer"
+    sec: "ch17.S06"
+    topic: "ch17-s07-netherlands"
+    role: "minor_person"
+    loc: "第17章 L458"
+    desc: "荷兰工程师（1858—1942），1891 年成立以自己姓氏命名的灯泡公司。"
+    trans: {name_original: "Gerard Philips", name_zh: "杰拉德·飞利浦", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其创业。", "生卒": "1858—1942", "公司": "飞利浦"}
+    tags: [ch17, person, netherlands, industry]
+    rel:
+      - ["institutions/philips.md", "creator_of", "一位名为杰拉德·飞利浦的工程师（Gerard Philips, 1858—1942年）成立了一家公司生产灯泡", "第17章 L458"]
+    note: "以姓氏命名的公司，是这一时期电气业的标准做法。"
+  - slug: "church-candle-bulb"
+    type: "work"
+    title: "教堂蜡烛形灯泡"
+    en: "Church Candle Bulb"
+    sub_type: "product"
+    sec: "ch17.S06"
+    topic: "ch17-s07-netherlands"
+    role: "minor_work"
+    loc: "第17章 L458"
+    desc: "飞利浦为教堂设计的蜡烛形灯泡，把电灯做成既有灯具的形状，是本章最直接的一次形式移植。"
+    trans: {name_original: "Church candle bulb", name_zh: "教堂蜡烛形灯泡", name_original_language: "Dutch", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其形式来源。", "来源": "教堂蜡烛", "客户": "教堂"}
+    tags: [ch17, work, netherlands, product]
+    rel:
+      - ["institutions/philips.md", "created_by", "比如成功地为教堂设计了蜡烛形状的灯泡", "第17章 L458"]
+    note: "新技术先进旧形式，再慢慢长出自己的形式——本章反复出现的节奏。"
+  - slug: "sergei-witte"
+    type: "person"
+    title: "谢尔盖·维特"
+    en: "Sergei Witte"
+    sub_type: "politician"
+    sec: "ch17.S08"
+    topic: "ch17-s08-russia"
+    role: "minor_person"
+    loc: "第17章 L462"
+    desc: "俄国财政部长（1849—1915），1880 年代工业化进程的主要推动者，使外国资源在俄国工业进步中扮演越来越重要的角色。"
+    trans: {name_original: "Sergei Witte", name_zh: "谢尔盖·维特", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其外资政策。", "生卒": "1849—1915", "手段": "引进外资修铁路、开矿"}
+    tags: [ch17, person, russia, politics]
+    rel:
+      - ["institutions/putilov-company.md", "associated_person", "在维特的作用下，国外资源在俄罗斯工业进步中，扮演着越来越重要的角色", "第17章 L462"]
+    note: "外资修路、进口成品——俄国因此「几乎没有对工业设计师的需求」。"
+  - slug: "putilov-company"
+    type: "institution"
+    title: "普梯洛夫公司"
+    en: "Putilov Company"
+    sub_type: "manufactory"
+    sec: "ch17.S06"
+    topic: "ch17-s08-russia"
+    role: "key_institution"
+    loc: "第17章 L464"
+    desc: "圣彼得堡的工厂，革命前俄国最成功的工业企业；以克虏伯为原型，靠国家军事订货，1903 年大额军单后转为主要的大炮供应商，并设造船部门造鱼雷艇、潜艇与轮船。"
+    trans: {name_original: "Putilov Company", name_zh: "普梯洛夫公司", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其产品转向。", "原型": "克虏伯", "转折": "1903 年军单", "产品": "机车→大炮、机枪、鱼雷、军舰"}
+    tags: [ch17, institution, russia, armament]
+    rel:
+      - ["institutions/krupp.md", "influenced_by", "普梯洛夫公司的原型是德国的克虏伯公司", "第17章 L464"]
+      - ["persons/sergei-witte.md", "associated_person", "在维特的作用下，国外资源在俄罗斯工业进步中，扮演着越来越重要的角色", "第17章 L462"]
+    note: "「革命前俄罗斯的设计主要是工程设计，并注重运输和军事」——本章对俄国的判语。"

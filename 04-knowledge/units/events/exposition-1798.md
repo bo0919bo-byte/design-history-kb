@@ -18,6 +18,7 @@ topic_memberships:
     role: evidence_event
     primary: true
     scope_note: "法国第一届官方工业博览会，1798 年举办，为此设计建造「工业圣殿」并设评审团奖项。"
+disambiguation: "同名组内的区分：adjectival 意义上的「博览会」通名；本篇指 1798 年法国第一届官方工业博览会，与 1925 年巴黎装饰艺术博览会不同届、不同性质。"
 hierarchy_scope_note: "ch08.S05 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
 sub_type: exhibition
 tags: [ch08, event, exhibition, france]

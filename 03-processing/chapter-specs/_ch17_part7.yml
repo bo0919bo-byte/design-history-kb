@@ -1,0 +1,849 @@
+  - slug: "scientific-management"
+    type: "term"
+    title: "科学管理"
+    en: "Scientific Management"
+    sub_type: "management_system"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "term_anchor"
+    loc: "第17章 L472"
+    desc: "泰勒提出的方法：由中央管理部门规划工作、提供材料并监督进度，用计时器分析每项任务的耗时，移除不必要与重复的动作，为每项任务设定固定时间；把人力劳动集成到更大的生产系统中。"
+    trans: {name_original: "Scientific management", name_zh: "科学管理", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记方法与其代价。", "手段": "计时器、动作分析、固定时间", "代价": "限制工人自主决策权、牺牲工作满意度", "扩散": "德、英、法派研究人员赴美学习"}
+    tags: [ch17, term, america, management]
+    rel:
+      - ["persons/frederick-winslow-taylor.md", "introduced_by", "最伟大的理论家就是弗雷德里克·温斯洛·泰勒", "第17章 L472"]
+      - ["publications/principles-of-scientific-management.md", "visualized_in", "泰勒的著作《科学管理的原则》（The Principles of Scientific Management）", "第17章 L482"]
+      - ["terms/moving-assembly-line.md", "successor_of", "福特尝试通过对时间和动作的研究将工人们的操作流程化", "第17章 L91"]
+    note: "「泰勒的想法与拉斯金和莫里斯的理论对立」——本章自己给出了这条对立线。"
+  - slug: "frederick-winslow-taylor"
+    type: "person"
+    title: "弗雷德里克·温斯洛·泰勒"
+    en: "Frederick Winslow Taylor"
+    sub_type: "engineer"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "key_person"
+    loc: "第17章 L472"
+    desc: "美国工程师（1865—1915），效率研究的理论家；早期项目把伯利恒钢铁厂工人从 500 人减到 140 人，并重新设计工人的铁铲以让他们可以铲一整天；后成为许多公司的顾问，批判管理者的放任态度。"
+    trans: {name_original: "Frederick Winslow Taylor", name_zh: "弗雷德里克·温斯洛·泰勒", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其方法与两个案例。", "生卒": "1865—1915", "案例": "伯利恒 500→140 人、铁铲重设计", "侧重": "时间，而非动作"}
+    tags: [ch17, person, america, management]
+    rel:
+      - ["institutions/bethlehem-steel.md", "associated_institution", "泰勒早期的一个项目把伯利恒钢铁厂的工人数量，从500人减少到了140人", "第17章 L472"]
+      - ["publications/principles-of-scientific-management.md", "creator_of", "泰勒的著作《科学管理的原则》（The Principles of Scientific Management）", "第17章 L482"]
+    note: "重设铁铲是本章最典型的一次「工具设计由效率决定」。"
+  - slug: "principles-of-scientific-management"
+    type: "publication"
+    title: "《科学管理的原则》"
+    en: "The Principles of Scientific Management"
+    sub_type: "treatise"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "key_publication"
+    loc: "第17章 L482"
+    desc: "1911 年出版，广泛推广高效动作，声称科学管理的目的在于保证雇主与雇员成功的最大可能性（效率与薪资提高、雇主劳动成本更低）；但雇主只把工人当成机器，这一因素泰勒并未纳入理论。"
+    trans: {name_original: "The Principles of Scientific Management", name_zh: "《科学管理的原则》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其主张与遗漏。", "年代": "1911 年", "遗漏": "雇主只把工人当机器"}
+    tags: [ch17, publication, america, management]
+    rel:
+      - ["persons/frederick-winslow-taylor.md", "created_by", "泰勒的著作《科学管理的原则》（The Principles of Scientific Management）", "第17章 L482"]
+      - ["terms/motion-study.md", "associated_work", "1911年，吉尔布雷斯和泰勒针对他们研究的方法出版了书籍", "第17章 L482"]
+    note: "1911 年同时出了泰勒的书与吉尔布雷斯的书，这是效率运动的分水岭年。"
+  - slug: "bethlehem-steel"
+    type: "institution"
+    title: "伯利恒钢铁厂"
+    en: "Bethlehem Steel"
+    sub_type: "factory"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "minor_institution"
+    loc: "第17章 L472"
+    desc: "泰勒早期效率实验的现场：工人数量由 500 减到 140，铁铲按「能铲一整天」的标准重新设计。"
+    trans: {name_original: "Bethlehem Steel", name_zh: "伯利恒钢铁厂", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记此一实验。", "结果": "500 人→140 人", "工具": "铁铲重设计"}
+    tags: [ch17, institution, america, industry]
+    rel:
+      - ["persons/frederick-winslow-taylor.md", "associated_institution", "泰勒早期的一个项目把伯利恒钢铁厂的工人数量，从500人减少到了140人", "第17章 L472"]
+    note: "工具被人数改写——效率运动最早的「设计决策」。"
+  - slug: "frank-gilbreth"
+    type: "person"
+    title: "弗兰克·吉尔布雷斯"
+    en: "Frank Gilbreth"
+    sub_type: "engineer"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "key_person"
+    loc: "第17章 L482"
+    desc: "美国效率专家（1868—1924），把动作研究重点放在动作本身：与妻子莉莲用延时拍摄记录工人动作，再分解找出无用动作（图 17.25）。"
+    trans: {name_original: "Frank Gilbreth", name_zh: "弗兰克·吉尔布雷斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其动作研究。", "生卒": "1868—1924", "方法": "延时拍摄＋动作分解", "与泰勒之别": "泰勒重时间，他重动作"}
+    tags: [ch17, person, america, management]
+    rel:
+      - ["terms/motion-study.md", "creator_of", "他将动作研究的重点放在动作本身", "第17章 L482"]
+      - ["persons/lillian-gilbreth.md", "associated_person", "他和他的妻子莉莲（Lillian, 1878—1972年），一位心理学家", "第17章 L482"]
+    note: "摄影成为设计工具，最早不是在广告里，是在车间里。"
+  - slug: "lillian-gilbreth"
+    type: "person"
+    title: "莉莲·吉尔布雷斯"
+    en: "Lillian Gilbreth"
+    sub_type: "psychologist"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "minor_person"
+    loc: "第17章 L482"
+    desc: "美国心理学家（1878—1972），与丈夫弗兰克共同以延时拍摄研究工人动作，是效率运动中少见的女性理论贡献者。"
+    trans: {name_original: "Lillian Gilbreth", name_zh: "莉莲·吉尔布雷斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其合作。", "生卒": "1878—1972", "角色": "心理学家"}
+    tags: [ch17, person, america, management]
+    rel:
+      - ["persons/frank-gilbreth.md", "associated_person", "他和他的妻子莉莲（Lillian, 1878—1972年），一位心理学家", "第17章 L482"]
+      - ["terms/motion-study.md", "associated_person", "把工人的动作用延时拍摄拍下来，然后分解动作看看哪些动作是无用的", "第17章 L482"]
+    note: "本章记名的女性设计相关工作者，这是第一位。"
+  - slug: "motion-study"
+    type: "term"
+    title: "动作研究"
+    en: "Motion Study"
+    sub_type: "research_method"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "term_anchor"
+    loc: "第17章 L482"
+    desc: "用延时拍摄记录工人动作并分解，找出无用动作；与泰勒的时间研究并列，构成效率运动的两种方法。"
+    trans: {name_original: "Motion study", name_zh: "动作研究", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其方法。", "手段": "延时拍摄＋分解", "目标": "去除无用动作"}
+    tags: [ch17, term, america, management]
+    rel:
+      - ["persons/frank-gilbreth.md", "introduced_by", "他将动作研究的重点放在动作本身", "第17章 L482"]
+      - ["terms/scientific-management.md", "associated_work", "1911年，吉尔布雷斯和泰勒针对他们研究的方法出版了书籍", "第17章 L482"]
+    note: "时间与动作两派，最后合成流水线的节拍。"
+  - slug: "bundy-time-clock"
+    type: "work"
+    title: "邦迪打卡钟"
+    en: "Bundy Time Clock"
+    sub_type: "machine"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "minor_work"
+    loc: "第17章 L484"
+    desc: "1888 年威拉德·邦迪发明的秘钥记录时钟：给员工一定数量的钥匙，在一张纸上盖上钥匙序号与插入时间。"
+    trans: {name_original: "Bundy time clock", name_zh: "邦迪打卡钟", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其机制。", "年代": "1888 年", "机制": "钥匙序号＋插入时间"}
+    tags: [ch17, work, america, office]
+    rel:
+      - ["institutions/international-time-recording.md", "predecessor_of", "威拉德·邦迪制造公司的名字很快就改成国际时间记录公司", "第17章 L486"]
+    note: "打卡钟是「把人的时间变成数据」的第一台机器。"
+  - slug: "international-time-recording"
+    type: "institution"
+    title: "国际时间记录公司"
+    en: "International Time Recording Company"
+    sub_type: "manufactory"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "minor_institution"
+    loc: "第17章 L486"
+    desc: "由邦迪制造公司改名而来，1911 年与美国磅秤公司、制表机公司合并为计算制表记录公司（CTR），1924 年正式命名为 IBM。"
+    trans: {name_original: "International Time Recording Company", name_zh: "国际时间记录公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记合并链条。", "1911": "三公司合并为 CTR", "1924": "改名 IBM"}
+    tags: [ch17, institution, america, office]
+    rel:
+      - ["institutions/ibm.md", "predecessor_of", "1911年，公司与美国磅秤公司和制表机公司", "第17章 L486"]
+      - ["works/bundy-time-clock.md", "created_by", "威拉德·邦迪制造公司的名字很快就改成国际时间记录公司", "第17章 L486"]
+    note: "IBM 的起点是三样东西：钟、磅秤、打孔卡。"
+  - slug: "ibm"
+    type: "institution"
+    title: "IBM（计算制表记录公司）"
+    en: "International Business Machines"
+    sub_type: "manufactory"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "key_institution"
+    loc: "第17章 L486"
+    desc: "1911 年由国际时间记录公司、美国磅秤公司与制表机公司合并为计算制表记录公司，1915 年更名，1924 年正式命名为 IBM；结合了时钟、商用磅秤与打孔卡制造。"
+    trans: {name_original: "International Business Machines", name_zh: "国际商业机器公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其前身与合并逻辑。", "1911": "CTR 成立", "1924": "定名 IBM", "初衷": "与福特、泰勒相似的效率愿景"}
+    tags: [ch17, institution, america, computing]
+    rel:
+      - ["persons/herman-hollerith.md", "associated_person", "其中，打孔卡是由赫尔曼·霍尔瑞斯（Herman Hollerith, 1860—1929年）在1881年设计的", "第17章 L486"]
+      - ["works/punch-card-machine.md", "associated_work", "它可以把人口普查的数据更高效地制成表", "第17章 L486"]
+    note: "「把机器的角色从执行物理动作转变为执行精神任务」——本章对 IBM 前身最准确的判断（L488）。"
+  - slug: "herman-hollerith"
+    type: "person"
+    title: "赫尔曼·霍尔瑞斯"
+    en: "Herman Hollerith"
+    sub_type: "engineer"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "minor_person"
+    loc: "第17章 L486"
+    desc: "美国工程师（1860—1929），1881 年设计打孔卡，其突破在于用机器用电阅读、计数与分类打孔卡，使十年工作量一年即可完成。"
+    trans: {name_original: "Herman Hollerith", name_zh: "赫尔曼·霍尔瑞斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其打孔卡系统。", "生卒": "1860—1929", "效率": "十年工作量→一年"}
+    tags: [ch17, person, america, computing]
+    rel:
+      - ["works/punch-card-machine.md", "creator_of", "其中，打孔卡是由赫尔曼·霍尔瑞斯（Herman Hollerith, 1860—1929年）在1881年设计的", "第17章 L486"]
+    note: "设计史在这里与计算史重叠：卡片格式就是最初的信息界面。"
+  - slug: "punch-card-machine"
+    type: "work"
+    title: "打孔卡制表机"
+    en: "Punch Card Machine"
+    sub_type: "machine"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "minor_work"
+    loc: "第17章 L486"
+    desc: "1881 年设计的打孔卡系统，用电阅读、计数与分类卡片，用于人口普查制表，也用于跟踪员工出勤。"
+    trans: {name_original: "Punch card machine", name_zh: "打孔卡制表机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其用途。", "用途": "人口普查、出勤记录", "原理": "电读卡＋分类"}
+    tags: [ch17, work, america, computing]
+    rel:
+      - ["persons/herman-hollerith.md", "created_by", "其中，打孔卡是由赫尔曼·霍尔瑞斯（Herman Hollerith, 1860—1929年）在1881年设计的", "第17章 L486"]
+      - ["institutions/ibm.md", "associated_institution", "时间卡机在放入打孔卡后可以印上员工到达和离开的时间", "第17章 L486"]
+    note: "卡片既统计人口，也统计工人——同一套格式，两种治理。"
+  - slug: "walter-dill-scott"
+    type: "person"
+    title: "沃尔特·迪尔·斯科特"
+    en: "Walter Dill Scott"
+    sub_type: "psychologist"
+    sec: "ch17.S09"
+    topic: "ch17-s09-advertising"
+    role: "key_person"
+    loc: "第17章 L534"
+    desc: "美国西北大学心理学教授（1869—1955），1903 年《广告理论》与 1910 年扩展版《广告心理学》奠定广告的心理学基础：人们更回应简短、简单、带强烈语言色彩与情感共鸣的表述。"
+    trans: {name_original: "Walter Dill Scott", name_zh: "沃尔特·迪尔·斯科特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两本书与主张。", "生卒": "1869—1955", "著作": "《广告理论》（1903）、《广告心理学》（1910）", "结论": "情感与简短优先"}
+    tags: [ch17, person, america, advertising]
+    rel:
+      - ["publications/psychology-of-advertising.md", "creator_of", "1903年出版的《广告理论》（The Theory of Advertising）和它1910年的扩展版本《广告心理学》", "第17章 L534"]
+      - ["publications/increasing-human-efficiency-in-business.md", "creator_of", "心理学家沃尔特·迪尔·斯科特（Walter Dill Scott）在他的书籍《提高企业的人类管理效率》", "第17章 L494"]
+    note: "广告从「审美」变成「说服」，这一步由心理学完成。"
+  - slug: "psychology-of-advertising"
+    type: "publication"
+    title: "《广告心理学》"
+    en: "The Psychology of Advertising"
+    sub_type: "treatise"
+    sec: "ch17.S09"
+    topic: "ch17-s09-advertising"
+    role: "minor_publication"
+    loc: "第17章 L534"
+    desc: "1910 年出版的扩展版（前身为 1903 年《广告理论》），涉广告各方面，主张简短、简单、强烈语言色彩与情感共鸣的表述更有效；其理论推动市场调研人员在广告设计中发挥作用。"
+    trans: {name_original: "The Psychology of Advertising", name_zh: "《广告心理学》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其主张。", "年代": "1910 年", "前身": "《广告理论》（1903）", "后果": "市场调研进入广告流程"}
+    tags: [ch17, publication, america, advertising]
+    rel:
+      - ["persons/walter-dill-scott.md", "created_by", "1903年出版的《广告理论》（The Theory of Advertising）和它1910年的扩展版本《广告心理学》", "第17章 L534"]
+    note: "「广告成为更科学的方法」——本章对这个词的使用是描述，不是褒扬。"
+  - slug: "increasing-human-efficiency-in-business"
+    type: "publication"
+    title: "《提高企业的人类管理效率》"
+    en: "Increasing Human Efficiency in Business"
+    sub_type: "treatise"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "minor_publication"
+    loc: "第17章 L494"
+    desc: "1911 年出版，前几章分析广告业的心理基础；此后其他书籍跟风，提倡像研究工厂劳动一样研究办公室职员的工作。"
+    trans: {name_original: "Increasing Human Efficiency in Business", name_zh: "《提高企业的人类管理效率》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其扩散作用。", "年代": "1911 年", "后果": "效率研究从工厂进入办公室"}
+    tags: [ch17, publication, america, management]
+    rel:
+      - ["persons/walter-dill-scott.md", "created_by", "心理学家沃尔特·迪尔·斯科特（Walter Dill Scott）在他的书籍《提高企业的人类管理效率》", "第17章 L494"]
+      - ["terms/scientific-management.md", "popularized_by", "提倡研究办公室职员的工作，就像泰勒和他的同事研究工厂中的劳动一样", "第17章 L494"]
+    note: "同一年（1911），泰勒出书、斯科特出书——效率运动同时向车间与办公室扩张。"
+  - slug: "christine-frederick"
+    type: "person"
+    title: "克里斯汀·弗雷德里克"
+    en: "Christine Frederick"
+    sub_type: "home_economist"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "key_person"
+    loc: "第17章 L496"
+    desc: "美国家政学家（1887—1970），把科学管理用于家务：1915 年《家务工程》把自己描述为「家庭效率工程师」，主张标准高度的柜台与工作平台、可拉出的滚珠轴承抽屉、可控温火炉、白色搪瓷洗涤槽与汽油垃圾焚化炉。"
+    trans: {name_original: "Christine Frederick", name_zh: "克里斯汀·弗雷德里克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其厨房方案。", "生卒": "1887—1970", "著作": "《家务工程》（1915）", "主张": "标准高度柜台、省力设备"}
+    tags: [ch17, person, america, domestic]
+    rel:
+      - ["publications/household-engineering.md", "creator_of", "在她1915年写的书《家务工程：科学管理家务》", "第17章 L496"]
+      - ["persons/catherine-beecher.md", "successor_of", "按照凯萨琳·毕秋（Catherine Beecher）的说法，他在早期提倡重新设计厨房的火炉和储物柜", "第17章 L496"]
+    note: "厨房的标准化，是效率运动最持久的一次落地。"
+  - slug: "household-engineering"
+    type: "publication"
+    title: "《家务工程》"
+    en: "Household Engineering: Scientific Management in the Home"
+    sub_type: "treatise"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "minor_publication"
+    loc: "第17章 L496"
+    desc: "1915 年出版，详述理想厨房：滚珠轴承抽屉、可控热火炉、白色搪瓷洗涤槽、汽油垃圾焚化炉，并论及洗碗机、烤面包机、洗衣机与熨斗等此前只在宾馆与商业企业使用的电器。"
+    trans: {name_original: "Household Engineering: Scientific Management in the Home", name_zh: "《家务工程》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其设备清单。", "年代": "1915 年", "清单": "抽屉、火炉、洗涤槽、焚化炉、洗碗机", "影响": "影响厨房设备生产商"}
+    tags: [ch17, publication, america, domestic]
+    rel:
+      - ["persons/christine-frederick.md", "created_by", "在她1915年写的书《家务工程：科学管理家务》", "第17章 L496"]
+      - ["terms/scientific-management.md", "derived_from", "把科学的管理理论应用到家务管理中", "第17章 L496"]
+    note: "家电从商用转家用，靠的是一本家政书。"
+  - slug: "catherine-beecher"
+    type: "person"
+    title: "凯萨琳·毕秋"
+    en: "Catherine Beecher"
+    sub_type: "writer"
+    sec: "ch17.S09"
+    topic: "ch17-s09-scientific-management"
+    role: "minor_person"
+    loc: "第17章 L496"
+    desc: "美国牧师家庭出身的作家，早于弗雷德里克提倡重新设计厨房火炉与储物柜，使主妇更好地管理家务。"
+    trans: {name_original: "Catherine Beecher", name_zh: "凯萨琳·毕秋", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其先例地位。", "主张": "重设火炉与储物柜"}
+    tags: [ch17, person, america, domestic]
+    rel:
+      - ["persons/christine-frederick.md", "predecessor_of", "按照凯萨琳·毕秋（Catherine Beecher）的说法，他在早期提倡重新设计厨房的火炉和储物柜", "第17章 L496"]
+    note: "美国家政设计有一条从 19 世纪中到 20 世纪初的女性线索。"
+  - slug: "clarence-saunders"
+    type: "person"
+    title: "克雷伦斯·桑德斯"
+    en: "Clarence Saunders"
+    sub_type: "retailer"
+    sec: "ch17.S09"
+    topic: "ch17-s09-retail"
+    role: "key_person"
+    loc: "第17章 L506"
+    desc: "美国零售商（1881—1953），1916 年转型传统干货店，1917 年为第一家自助杂货店申请专利，店名「猪仔超市」；顾客在货架间自选后到柜台结账，店员职责从下单改为补货与结账。"
+    trans: {name_original: "Clarence Saunders", name_zh: "克雷伦斯·桑德斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其自助模式。", "生卒": "1881—1953", "专利": "1917 年", "前提": "商品必须预先包装"}
+    tags: [ch17, person, america, retail]
+    rel:
+      - ["institutions/piggly-wiggly.md", "creator_of", "在田纳西州的孟菲斯，他把这家店命名为猪仔超市", "第17章 L506"]
+      - ["terms/self-service-retail.md", "introducer_of", "桑德斯在1917年为第一家自助杂货店申请专利", "第17章 L506"]
+    note: "自助服务把「包装」和「品牌」变成了购物的前提。"
+  - slug: "piggly-wiggly"
+    type: "institution"
+    title: "猪仔超市"
+    en: "Piggly Wiggly"
+    sub_type: "retailer"
+    sec: "ch17.S09"
+    topic: "ch17-s09-retail"
+    role: "minor_institution"
+    loc: "第17章 L501"
+    desc: "1917 年开在孟菲斯的第一家自助杂货店（图 17.27），以货架、购物篮、收银台与包装商品构成新的零售空间；桑德斯对上百家杂货铺颁授经销权，概念迅速传开。"
+    trans: {name_original: "Piggly Wiggly", name_zh: "猪仔超市", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其空间与推广。", "地点": "孟菲斯，田纳西", "要素": "货架、购物篮、收银台", "推广": "上百家加盟"}
+    tags: [ch17, institution, america, retail]
+    rel:
+      - ["persons/clarence-saunders.md", "creator_of", "在田纳西州的孟菲斯，他把这家店命名为猪仔超市", "第17章 L506"]
+      - ["terms/self-service-retail.md", "exemplified_by", "让顾客可以在一行行的货架上选择他们需要的商品，然后去柜台结账", "第17章 L506"]
+    note: "零售空间第一次被当作完整的设计对象来考虑。"
+  - slug: "self-service-retail"
+    type: "term"
+    title: "自助零售"
+    en: "Self-Service Retail"
+    sub_type: "retail_system"
+    sec: "ch17.S09"
+    topic: "ch17-s09-retail"
+    role: "term_anchor"
+    loc: "第17章 L506"
+    desc: "顾客自选、柜台结账的零售模式；其成立条件是商品预先包装，因此顾客须从报纸、广告牌等广告中识得品牌；也促成更多冷冻机与更广的商品选择。"
+    trans: {name_original: "Self-service retail", name_zh: "自助零售", name_original_language: "English", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其条件与后果。", "条件": "预包装＋品牌认知", "后果": "冷冻设备与品类扩张", "前身": "店员下单、打包、交货"}
+    tags: [ch17, term, america, retail]
+    rel:
+      - ["persons/clarence-saunders.md", "introduced_by", "桑德斯在1917年为第一家自助杂货店申请专利", "第17章 L506"]
+      - ["institutions/piggly-wiggly.md", "exemplified_by", "让顾客可以在一行行的货架上选择他们需要的商品", "第17章 L506"]
+    note: "包装设计因零售模式而成为必需，不是因审美而出现。"
+  - slug: "cash-register"
+    type: "work"
+    title: "收银机"
+    en: "Cash Register"
+    sub_type: "machine"
+    sec: "ch17.S09"
+    topic: "ch17-s09-retail"
+    role: "minor_work"
+    loc: "第17章 L512"
+    desc: "1879 年由詹姆斯与约翰·瑞迪兄弟发明；帕特森接管后加纸卷记录交易，机器自动出示收据，不再需要人手记录；1906 年国家收银机公司推销第一部电动收银机，由凯特林设计。"
+    trans: {name_original: "Cash register", name_zh: "收银机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其改进链。", "发明": "1879 年，瑞迪兄弟", "改进": "帕特森加纸卷", "电动": "1906 年，凯特林设计"}
+    tags: [ch17, work, america, retail]
+    rel:
+      - ["institutions/national-cash-register.md", "created_by", "他创建了国家收银机公司（National Cash Register Company）", "第17章 L512"]
+      - ["persons/john-henry-patterson.md", "associated_person", "最终交由约翰·亨利·帕特森（John Henry Patterson, 1844—1922年）管理", "第17章 L512"]
+    note: "收银机把「交易」变成可记录的格式，与打卡钟同属一类机器。"
+  - slug: "national-cash-register"
+    type: "institution"
+    title: "国家收银机公司"
+    en: "National Cash Register Company"
+    sub_type: "manufactory"
+    sec: "ch17.S09"
+    topic: "ch17-s09-retail"
+    role: "minor_institution"
+    loc: "第17章 L512"
+    desc: "帕特森创建的公司，以激进的销售策略在全国促销收银机；1906 年推销第一部电动收银机（凯特林设计）。"
+    trans: {name_original: "National Cash Register Company", name_zh: "国家收银机公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其销售与产品。", "创办": "约翰·亨利·帕特森", "产品": "纸卷收银机、电动收银机（1906）"}
+    tags: [ch17, institution, america, retail]
+    rel:
+      - ["persons/john-henry-patterson.md", "creator_of", "他创建了国家收银机公司（National Cash Register Company）", "第17章 L512"]
+      - ["works/cash-register.md", "creator_of", "1906年，国家收银机公司开始推销第一部电动收银机", "第17章 L512"]
+    note: "销售策略与机器设计在 NCR 是同一件事。"
+  - slug: "john-henry-patterson"
+    type: "person"
+    title: "约翰·亨利·帕特森"
+    en: "John Henry Patterson"
+    sub_type: "industrialist"
+    sec: "ch17.S09"
+    topic: "ch17-s09-retail"
+    role: "minor_person"
+    loc: "第17章 L512"
+    desc: "美国企业家（1844—1922），接管瑞迪兄弟的小公司后创建国家收银机公司，以激进销售策略促销，并为收银机加纸卷记录交易。"
+    trans: {name_original: "John Henry Patterson", name_zh: "约翰·亨利·帕特森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两项动作。", "生卒": "1844—1922", "动作": "创办 NCR、加纸卷"}
+    tags: [ch17, person, america, retail]
+    rel:
+      - ["institutions/national-cash-register.md", "creator_of", "他创建了国家收银机公司（National Cash Register Company）", "第17章 L512"]
+      - ["works/cash-register.md", "associated_person", "帕特森通过给收银机加上纸卷去记录交易，改进了收银机", "第17章 L512"]
+    note: "「机器自动出示收据」——把信任交给机器，是零售设计的一次制度创新。"
+  - slug: "horn-and-hardart"
+    type: "institution"
+    title: "霍恩与哈达特公司"
+    en: "Horn & Hardart"
+    sub_type: "restaurant_chain"
+    sec: "ch17.S09"
+    topic: "ch17-s09-retail"
+    role: "minor_institution"
+    loc: "第17章 L514"
+    desc: "1902 年在费城开第一家无人餐馆，模式受德国基兹扎纳公司启发：由墙分隔的小隔间、玻璃铰链门后有煮好的食物，顾客投币取餐，食物由墙后的厨师放置（图 17.28）。"
+    trans: {name_original: "Horn & Hardart", name_zh: "霍恩与哈达特公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其自动化餐厅。", "年代": "1902 年，费城", "机制": "投币＋玻璃门＋后场补货"}
+    tags: [ch17, institution, america, food]
+    rel:
+      - ["works/automaton-restaurant.md", "creator_of", "霍恩与哈达特的无人餐馆由若干个由墙分割开的小隔间组成", "第17章 L514"]
+    note: "自动贩卖机与无人餐馆，是本章「界面替代服务」的最早形态。"
+  - slug: "automaton-restaurant"
+    type: "work"
+    title: "无人餐馆"
+    en: "Automaton Restaurant"
+    sub_type: "interior"
+    sec: "ch17.S09"
+    topic: "ch17-s09-retail"
+    role: "minor_work"
+    loc: "第17章 L508"
+    desc: "1902 年的自助餐厅形式（图 17.28）：墙上的小隔间、玻璃铰链门、投币取餐，服务被机械界面替代。"
+    trans: {name_original: "Automaton restaurant", name_zh: "无人餐馆", name_original_language: "English", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其机制。", "年代": "1902 年", "机制": "投币取餐"}
+    tags: [ch17, work, america, interior]
+    rel:
+      - ["institutions/horn-and-hardart.md", "created_by", "1902年，霍恩与哈达特公司（Horn & Hardart）在费城开了第一家无人餐馆", "第17章 L514"]
+    note: "服务业的「界面化」，比自助超市更进一步。"
+  - slug: "arthur-pulos"
+    type: "person"
+    title: "亚瑟·普罗斯"
+    en: "Arthur Pulos"
+    sub_type: "historian"
+    sec: "ch17.S09"
+    topic: "ch17-s09-design-gap"
+    role: "minor_person"
+    loc: "第17章 L518"
+    desc: "美国设计史学家，本书引用他的判断：产品缺乏的是新型、有辨识度的图案设计与能充分展现功能的艺术形式，而不是照搬旧样式与古老装饰形式、把产品特征隐藏于冗余装饰中。"
+    trans: {name_original: "Arthur Pulos", name_zh: "亚瑟·普罗斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其判断。", "判断": "缺的是「表现功能的形式」", "被引章节": "审美标准的缺乏"}
+    tags: [ch17, person, america, historiography]
+    rel:
+      - ["terms/american-design-gap.md", "commentator_on", "历史学家亚瑟·普罗斯（Arthur Pulos）说产品缺乏的是新型的、有辨识度的图案设计", "第17章 L518"]
+    note: "本章对美国审美空缺的判断，主要依据这位史学家。"
+  - slug: "american-design-gap"
+    type: "term"
+    title: "美国设计的审美空缺"
+    en: "American Design Gap"
+    sub_type: "design_condition"
+    sec: "ch17.S09"
+    topic: "ch17-s09-design-gap"
+    role: "term_anchor"
+    loc: "第17章 L518"
+    desc: "20 世纪初美国新产品数量超过任何地方，外观却多照搬旧图案书与新艺术装饰；原因被归为设计教育的缺失——没有像英国中央工艺美术学校或德国穆特修斯改革那样的国家推力。"
+    trans: {name_original: "American design gap", name_zh: "美国设计的审美空缺", name_original_language: "English", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记症状与归因。", "症状": "卷曲图案装饰火炉、收银机", "归因": "设计教育缺失", "转折": "1912 年纽瓦克展"}
+    tags: [ch17, term, america, design_education]
+    rel:
+      - ["persons/arthur-pulos.md", "commentator_on", "历史学家亚瑟·普罗斯（Arthur Pulos）说产品缺乏的是新型的、有辨识度的图案设计", "第17章 L518"]
+      - ["events/modern-german-applied-arts-1912.md", "associated_event", "解决政府对提高美国艺术设计的质量缺乏动力的方法就是1912年在纽瓦克博物馆举办展览", "第17章 L526"]
+      - ["publications/the-negro-artisan.md", "associated_work", "他强烈地呼吁应该对黑人学生进行进一步的技能训练和提高黑人学生的就业机会", "第17章 L524"]
+    note: "本章把「审美」问题写成「制度」问题，这是它最有用的一步。"
+  - slug: "web-dubois"
+    type: "person"
+    title: "W. E. B. 杜波依斯"
+    en: "W. E. B. DuBois"
+    sub_type: "scholar"
+    sec: "ch17.S09"
+    topic: "ch17-s09-design-gap"
+    role: "minor_person"
+    loc: "第17章 L524"
+    desc: "美国黑人学者，1902 年编辑《黑人艺术家》，记录黑人学院与协会的工业培训，以及毕业生面临的三重障碍：低薪水、与白人竞争、对最先进机械与工业发展缺乏认知。"
+    trans: {name_original: "W. E. B. DuBois", name_zh: "W. E. B. 杜波依斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记这份调查。", "年代": "1902 年", "三重障碍": "低薪、与白人竞争、技术认知缺乏"}
+    tags: [ch17, person, america, race]
+    rel:
+      - ["publications/the-negro-artisan.md", "creator_of", "这篇报道是由一个黑人学者W.E.B.杜波依斯（W.E.B.DuBois）在1902年编辑的", "第17章 L524"]
+    note: "本章唯一处理种族与设计教育关系的地方，出自一位黑人学者之手。"
+  - slug: "john-cotton-dana"
+    type: "person"
+    title: "约翰·科顿·达纳"
+    en: "John Cotton Dana"
+    sub_type: "museum_director"
+    sec: "ch17.S09"
+    topic: "ch17-s09-design-gap"
+    role: "key_person"
+    loc: "第17章 L526"
+    desc: "纽瓦克博物馆主管（1856—1929），1912 年举办「现代德国实用艺术」展，展出 1,300 件由制造联盟挑选的德国实用与图形艺术样品，是现代欧洲设计首次在美国展出。"
+    trans: {name_original: "John Cotton Dana", name_zh: "约翰·科顿·达纳", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记这次展览。", "生卒": "1856—1929", "展品": "1,300 件", "先例": "纽约大都会艺术博物馆拒绝办展"}
+    tags: [ch17, person, america, museum]
+    rel:
+      - ["institutions/newark-museum.md", "associated_institution", "1912年在纽瓦克博物馆举办展览", "第17章 L526"]
+      - ["events/modern-german-applied-arts-1912.md", "creator_of", "展出的是约翰·科顿·达纳（John Cotton Dana, 1856—1929年）提出的“现代德国实用艺术”", "第17章 L526"]
+    note: "德国设计进入美国，靠的是一座市立博物馆，不是联邦政策。"
+  - slug: "newark-museum"
+    type: "institution"
+    title: "纽瓦克博物馆"
+    en: "Newark Museum"
+    sub_type: "museum"
+    sec: "ch17.S09"
+    topic: "ch17-s09-design-gap"
+    role: "minor_institution"
+    loc: "第17章 L526"
+    desc: "达纳主持的博物馆，1912 年展出德国制造联盟选送的 1,300 件实用与图形艺术样品，并列出新泽西本地制造的陶瓷与纺织品作为商业产品例证。"
+    trans: {name_original: "Newark Museum", name_zh: "纽瓦克博物馆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两次展陈。", "1912": "现代德国实用艺术", "本地": "新泽西陶瓷与纺织品"}
+    tags: [ch17, institution, america, museum]
+    rel:
+      - ["persons/john-cotton-dana.md", "associated_person", "达纳是博物馆的主管", "第17章 L526"]
+      - ["events/modern-german-applied-arts-1912.md", "host_of", "1912年在纽瓦克博物馆举办展览", "第17章 L526"]
+    note: "博物馆展出商用产品，在当时是一个立场。"
+  - slug: "modern-german-applied-arts-1912"
+    type: "event"
+    title: "「现代德国实用艺术」展（1912）"
+    en: "Modern German Applied Arts Exhibition 1912"
+    sub_type: "exhibition"
+    sec: "ch17.S09"
+    topic: "ch17-s09-design-gap"
+    role: "key_event"
+    loc: "第17章 L526"
+    desc: "现代欧洲设计首次在美国展出，1,300 件展品由德意志制造联盟挑选；纽约大都会艺术博物馆曾拒绝，理由是「不展出商用产品」，但展览的成功促使其改变主意。"
+    trans: {name_original: "Modern German Applied Arts Exhibition", name_zh: "现代德国实用艺术展", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其规模与阻力。", "年代": "1912 年", "展品": "1,300 件", "阻力": "大都会博物馆拒绝"}
+    tags: [ch17, event, america, exhibition]
+    rel:
+      - ["institutions/newark-museum.md", "hosted_by", "1912年在纽瓦克博物馆举办展览", "第17章 L526"]
+      - ["institutions/deutscher-werkbund.md", "associated_institution", "引用了1,300个由德意志制造联盟挑选出来的德国实用和图形艺术的样品", "第17章 L526"]
+    note: "「不展出商用产品」——美国博物馆的分类制度，本身就是设计史的一道门槛。"
+  - slug: "met-designer-and-museum-1917"
+    type: "event"
+    title: "「设计师和博物馆」展（1917）"
+    en: "The Designer and the Museum"
+    sub_type: "exhibition"
+    sec: "ch17.S09"
+    topic: "ch17-s09-design-gap"
+    role: "minor_event"
+    loc: "第17章 L526"
+    desc: "纽约大都会艺术博物馆首次展出美国工业艺术品，但展品取自自家收藏，而非从制造商中挑选。"
+    trans: {name_original: "The Designer and the Museum", name_zh: "设计师和博物馆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其展品来源。", "年代": "1917 年", "来源": "馆藏而非厂商"}
+    tags: [ch17, event, america, exhibition]
+    rel:
+      - ["events/modern-german-applied-arts-1912.md", "successor_of", "1917年，纽约大都会艺术博物馆在名为“设计师和博物馆”（The Designer and the Museum）的展览中首次展出了美国工业艺术品", "第17章 L526"]
+    note: "被纽瓦克逼出来的转变，但展品仍不是商品。"
+  - slug: "fisk-tires"
+    type: "work"
+    title: "菲斯克轮胎商标（1907）"
+    en: "Fisk Tires Trademark"
+    sub_type: "trademark"
+    sec: "ch17.S09"
+    topic: "ch17-s09-advertising"
+    role: "minor_work"
+    loc: "第17章 L538"
+    desc: "广告艺术家博尔·E. 格里芬设计的商标：穿睡衣的小男孩一手拿轮胎、一手拿蜡烛打哈欠，理念是一个拙劣的双关「是时候换胎了吧？」（Time to Re-tire?）。"
+    trans: {name_original: "Fisk Tires trademark", name_zh: "菲斯克轮胎商标", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图像与双关。", "年代": "1907 年", "设计": "博尔·E. 格里芬", "手法": "双关＋儿童形象"}
+    tags: [ch17, work, america, trademark]
+    rel:
+      - ["persons/burr-griffin.md", "created_by", "这个商标是由广告艺术家博尔·E.格里芬（Burr E. Griffin，生卒年不详）设计的", "第17章 L538"]
+      - ["terms/american-design-gap.md", "exemplified_by", "商标的设计过分依赖人的主观情感", "第17章 L538"]
+    note: "「建立在偶然性的基础上」——本章对早期美国商标最尖锐的一句评语。"
+  - slug: "burr-griffin"
+    type: "person"
+    title: "博尔·E. 格里芬"
+    en: "Burr E. Griffin"
+    sub_type: "advertising_artist"
+    sec: "ch17.S09"
+    topic: "ch17-s09-advertising"
+    role: "minor_person"
+    loc: "第17章 L538"
+    desc: "美国广告艺术家，1907 年设计菲斯克轮胎商标。"
+    trans: {name_original: "Burr E. Griffin", name_zh: "博尔·E. 格里芬", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记此一商标。", "作品": "菲斯克轮胎商标"}
+    tags: [ch17, person, america, advertising]
+    rel:
+      - ["works/fisk-tires.md", "creator_of", "这个商标是由广告艺术家博尔·E.格里芬（Burr E. Griffin，生卒年不详）设计的", "第17章 L538"]
+    note: "广告艺术家在这一代承担了商标设计。"
+  - slug: "campbell-kids"
+    type: "work"
+    title: "金宝来儿童"
+    en: "Campbell Kids"
+    sub_type: "trademark"
+    sec: "ch17.S09"
+    topic: "ch17-s09-advertising"
+    role: "minor_work"
+    loc: "第17章 L538"
+    desc: "约 1910 年由格雷丝·威德赛姆·德雷顿为金宝来汤罐头设计的儿童形象，是「以儿童代言」这一策略的典型。"
+    trans: {name_original: "Campbell Kids", name_zh: "金宝来儿童", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形象与年代。", "年代": "约 1910 年", "设计": "格雷丝·威德赛姆·德雷顿"}
+    tags: [ch17, work, america, trademark]
+    rel:
+      - ["persons/grace-drayton.md", "created_by", "费城卡通画师、儿童图书插图画家格雷丝·威德赛姆·德雷顿（Grace Wiederseim Drayton, 1877—1936年）在1910年左右为金宝来汤罐头设计了“金宝来儿童”", "第17章 L538"]
+    note: "儿童形象是这一时期商标的共同语法，因为它承诺「无害」。"
+  - slug: "grace-drayton"
+    type: "person"
+    title: "格雷丝·威德赛姆·德雷顿"
+    en: "Grace Wiederseim Drayton"
+    sub_type: "illustrator"
+    sec: "ch17.S09"
+    topic: "ch17-s09-advertising"
+    role: "minor_person"
+    loc: "第17章 L538"
+    desc: "费城卡通画师与儿童图书插图画家（1877—1936），约 1910 年为金宝来汤罐头设计「金宝来儿童」。"
+    trans: {name_original: "Grace Wiederseim Drayton", name_zh: "格雷丝·威德赛姆·德雷顿", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记此一形象。", "生卒": "1877—1936", "作品": "金宝来儿童"}
+    tags: [ch17, person, america, illustration]
+    rel:
+      - ["works/campbell-kids.md", "creator_of", "格雷丝·威德赛姆·德雷顿（Grace Wiederseim Drayton, 1877—1936年）在1910年左右为金宝来汤罐头设计了“金宝来儿童”", "第17章 L538"]
+    note: "女性插画家在商业图像里留下了比在「艺术」里更清楚的痕迹。"
+  - slug: "charles-dana-gibson"
+    type: "person"
+    title: "查尔斯·丹吉布森"
+    en: "Charles Dana Gibson"
+    sub_type: "illustrator"
+    sec: "ch17.S09"
+    topic: "ch17-s09-illustration"
+    role: "key_person"
+    loc: "第17章 L544"
+    desc: "美国插画家（1867—1944），所绘「吉布森女孩」是干练、神采奕奕、带独立女性气质又含女权意味的形象；一战前成为国民偶像，其形象被授权用于烟灰缸、桌布、枕头套与纪念汤匙。"
+    trans: {name_original: "Charles Dana Gibson", name_zh: "查尔斯·丹吉布森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记此一形象与授权。", "生卒": "1867—1944", "形象": "吉布森女孩", "延伸": "形象授权商品"}
+    tags: [ch17, person, america, illustration]
+    rel:
+      - ["works/gibson-girl.md", "creator_of", "丹吉布森绘制的人物“女孩丹吉布森”", "第17章 L544"]
+      - ["persons/jc-leyendecker.md", "associated_person", "有一些像查尔斯·丹吉布森(Charles Dana Gibson, 1867—1944 年)和 J.C. 雷恩德克", "第17章 L544"]
+    note: "形象授权是本章最早的商品化路径，比产品设计更早成熟。"
+  - slug: "gibson-girl"
+    type: "work"
+    title: "吉布森女孩"
+    en: "Gibson Girl"
+    sub_type: "illustration"
+    sec: "ch17.S09"
+    topic: "ch17-s09-illustration"
+    role: "key_work"
+    loc: "第17章 L544"
+    desc: "丹吉布森笔下的女性形象，一战前成为国民偶像，出现在杂志与烟灰缸、桌布、枕头套、纪念汤匙等再生产品上。"
+    trans: {name_original: "Gibson Girl", name_zh: "吉布森女孩", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形象与扩散。", "作者": "丹吉布森", "扩散": "杂志＋家居小物授权"}
+    tags: [ch17, work, america, illustration]
+    rel:
+      - ["persons/charles-dana-gibson.md", "created_by", "丹吉布森绘制的人物“女孩丹吉布森”", "第17章 L544"]
+    note: "一个插图形象成为国民模特，这是印刷媒介的力量。"
+  - slug: "jc-leyendecker"
+    type: "person"
+    title: "J. C. 雷恩德克"
+    en: "J. C. Leyendecker"
+    sub_type: "illustrator"
+    sec: "ch17.S09"
+    topic: "ch17-s09-illustration"
+    role: "key_person"
+    loc: "第17章 L546"
+    desc: "美国插画家（1874—1951），所绘「箭领男士」高挑、彬彬有礼、温文尔雅；1905—1930 年持续刊登该形象，把箭牌建成美国最成功的男衬衫品牌，同时为《周六晚报》设计上百个封面。"
+    trans: {name_original: "J. C. Leyendecker", name_zh: "J. C. 雷恩德克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记此一形象与刊期。", "生卒": "1874—1951", "形象": "箭领男士", "刊期": "1905—1930"}
+    tags: [ch17, person, america, illustration]
+    rel:
+      - ["works/arrow-collar-man.md", "creator_of", "J.C. 雷恩德克的作品箭领男士（Arrow Collar Man）", "第17章 L546"]
+      - ["persons/charles-dana-gibson.md", "associated_person", "他与上文提到的女孩丹吉布森地位相当", "第17章 L546"]
+    note: "一个形象持续投放二十五年，这是「品牌人格」的早期形态。"
+  - slug: "arrow-collar-man"
+    type: "work"
+    title: "箭领男士"
+    en: "Arrow Collar Man"
+    sub_type: "illustration"
+    sec: "ch17.S09"
+    topic: "ch17-s09-illustration"
+    role: "minor_work"
+    loc: "第17章 L546"
+    desc: "雷恩德克笔下的男性形象，1905—1930 年持续作为箭牌衬衫广告主角，使该品牌成为美国最成功的男衬衫品牌。"
+    trans: {name_original: "Arrow Collar Man", name_zh: "箭领男士", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其投放期。", "作者": "雷恩德克", "投放": "1905—1930"}
+    tags: [ch17, work, america, illustration]
+    rel:
+      - ["persons/jc-leyendecker.md", "created_by", "J.C. 雷恩德克的作品箭领男士（Arrow Collar Man）", "第17章 L546"]
+    note: "男性形象与女性形象同时成为国民偶像，这是杂志时代的对称现象。"
+  - slug: "atf"
+    type: "institution"
+    title: "美国文字创建公司（ATF）"
+    en: "American Type Founders"
+    sub_type: "type_foundry"
+    sec: "ch17.S09"
+    topic: "ch17-s09-typography"
+    role: "key_institution"
+    loc: "第17章 L550"
+    desc: "1892 年由 23 家铸字厂联合建立，1933 年破产前一直是世界最大的铸字厂；为避开整行铸排机的竞争，它召集本顿父子研制自动刻字机，并设立第一个字体设计部。"
+    trans: {name_original: "American Type Founders", name_zh: "美国文字创建公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其合并与设计部。", "成立": "1892 年，23 家合并", "结束": "1933 年破产", "创新": "自动刻字机、字体设计部"}
+    tags: [ch17, institution, america, typography]
+    rel:
+      - ["persons/linn-boyd-benton.md", "associated_person", "美国文字创建公司召集它的合伙公司，本顿、瓦尔多公司", "第17章 L550"]
+      - ["persons/morris-fuller-benton.md", "associated_person", "本顿雇用了自己的儿子莫里斯·福勒·本顿（Morris Fuller Benton, 1872—1948年）", "第17章 L565"]
+    note: "字体生产工业化，是美国对「效率」的又一次回答。"
+  - slug: "morris-fuller-benton"
+    type: "person"
+    title: "莫里斯·福勒·本顿"
+    en: "Morris Fuller Benton"
+    sub_type: "type_designer"
+    sec: "ch17.S09"
+    topic: "ch17-s09-typography"
+    role: "key_person"
+    loc: "第17章 L565"
+    desc: "美国字体设计师（1872—1948），1898 年任 ATF 字体设计部主管，一生设计超过 260 种字体；先标准化各厂不同大小与样式的字体，后自行设计，包括富兰克林哥特风、奥沃、以及据科尔威手绘字的两个字体。"
+    trans: {name_original: "Morris Fuller Benton", name_zh: "莫里斯·福勒·本顿", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其标准化与代表作。", "生卒": "1872—1948", "产量": "逾 260 种", "代表作": "富兰克林哥特风（1912）"}
+    tags: [ch17, person, america, typography]
+    rel:
+      - ["works/franklin-gothic.md", "creator_of", "在本顿设计的字体中，其中一个用得最久的是富兰克林哥特风字体", "第17章 L628"]
+      - ["works/hobo-font.md", "creator_of", "在1911年，本顿还创作了一种新颖的字体，叫奥沃字体（Hobo）", "第17章 L630"]
+      - ["persons/linn-boyd-benton.md", "associated_person", "本顿雇用了自己的儿子莫里斯·福勒·本顿", "第17章 L550"]
+    note: "「标准化」先于「创作」——这是 ATF 设计部的顺序。"
+  - slug: "franklin-gothic"
+    type: "work"
+    title: "富兰克林哥特风"
+    en: "Franklin Gothic"
+    sub_type: "typeface"
+    sec: "ch17.S09"
+    topic: "ch17-s09-typography"
+    role: "key_work"
+    loc: "第17章 L628"
+    desc: "1912 年本顿设计的字体，对 19 世纪传统英格兰无衬线体作现代化改良（图 17.29），是他用得最久的一款；衍生出斜体、简体、极简体、宽体、阴影字与草书等变体。"
+    trans: {name_original: "Franklin Gothic", name_zh: "富兰克林哥特风", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其来源与变体。", "年代": "1912 年", "来源": "19 世纪英格兰无衬线", "变体": "斜、简、极简、宽、阴影、草书"}
+    tags: [ch17, work, america, typeface]
+    rel:
+      - ["persons/morris-fuller-benton.md", "created_by", "在本顿设计的字体中，其中一个用得最久的是富兰克林哥特风字体", "第17章 L628"]
+    note: "美国字体最成功的一款，是对英国旧体的「现代化」而不是新造。"
+  - slug: "hobo-font"
+    type: "work"
+    title: "奥沃字体"
+    en: "Hobo"
+    sub_type: "typeface"
+    sec: "ch17.S09"
+    topic: "ch17-s09-typography"
+    role: "minor_work"
+    loc: "第17章 L630"
+    desc: "1911 年本顿创作的字体，与艾克曼的某款字体相似，但含小写字母高度与特殊曲线等元素；这种风格 19 世纪已在木版画设计中盛行。"
+    trans: {name_original: "Hobo", name_zh: "奥沃字体", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其年代与来源。", "年代": "1911 年", "来源": "19 世纪木版画字体"}
+    tags: [ch17, work, america, typeface]
+    rel:
+      - ["persons/morris-fuller-benton.md", "created_by", "在1911年，本顿还创作了一种新颖的字体，叫奥沃字体（Hobo）", "第17章 L630"]
+    note: "「新颖」其实是把木版画的老风格搬进金属字。"
+  - slug: "chinese-type"
+    type: "work"
+    title: "「中文字体」"
+    en: "Chinese Type"
+    sub_type: "typeface"
+    sec: "ch17.S09"
+    topic: "ch17-s09-typography"
+    role: "minor_work"
+    loc: "第17章 L630"
+    desc: "1883 年由克利夫兰字体铸造公司出版的字体（图 17.30），以曲线与尖锐楔形笔画为特征，融合多种中国书法笔画；本书判断它更可能源自中国餐馆招牌与广告里的「大杂烩」（chop suey）字体。"
+    trans: {name_original: "Chinese type", name_zh: "中文字体", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其来源判断。", "年代": "1883 年", "出版": "克利夫兰字体铸造公司", "判断": "源自餐馆招牌的「大杂烩」"}
+    tags: [ch17, work, america, typeface]
+    rel:
+      - ["institutions/cleveland-foundry.md", "created_by", "中文字体，1883年由克利夫兰字体铸造公司出版", "第17章 L630"]
+      - ["terms/oriental-type-genre.md", "exemplified_by", "中文字体更可能是来源于各种各样“大杂烩”（chop suey）的字体", "第17章 L630"]
+    note: "「中文字体」不是汉字设计，是美国对中国的想象被铸成铅字。"
+  - slug: "oriental-type-genre"
+    type: "term"
+    title: "「部落／东方」字体类型"
+    en: "Oriental Type Genre"
+    sub_type: "type_genre"
+    sec: "ch17.S09"
+    topic: "ch17-s09-typography"
+    role: "term_anchor"
+    loc: "第17章 L630"
+    desc: "19 世纪美国铸字厂的异域字体类型，与移民涌入相关：不讲英语书写系统的「部落语言」多被做成卡通式字体，最早者为 1867 年布鲁斯的「1048 号装饰字体」（后改名「米吉它」Mikita）。"
+    trans: {name_original: "Oriental type genre", name_zh: "东方字体类型", name_original_language: "English", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其成因与两例。", "成因": "移民与异域想象", "例证": "米吉它、中文字体", "判断": "多源自招牌与漫画，而非书写系统"}
+    tags: [ch17, term, america, typography]
+    rel:
+      - ["works/chinese-type.md", "exemplified_by", "中文字体更可能是来源于各种各样“大杂烩”（chop suey）的字体", "第17章 L630"]
+      - ["persons/paul-shaw.md", "commentator_on", "字体史学家保罗·肖（Paul Shaw）说，最古老的部落字体是布鲁斯的“1048号装饰字体”", "第17章 L630"]
+    note: "字体史在这里记录了美国如何「观看」他者。"
+  - slug: "paul-shaw"
+    type: "person"
+    title: "保罗·肖"
+    en: "Paul Shaw"
+    sub_type: "historian"
+    sec: "ch17.S09"
+    topic: "ch17-s09-typography"
+    role: "minor_person"
+    loc: "第17章 L630"
+    desc: "字体史学家，本书引用他对「部落字体」源流的判断（最早者为布鲁斯 1867 年的 1048 号装饰字体）。"
+    trans: {name_original: "Paul Shaw", name_zh: "保罗·肖", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其判断。", "领域": "字体史", "被引": "部落字体的最早实例"}
+    tags: [ch17, person, historiography]
+    rel:
+      - ["terms/oriental-type-genre.md", "commentator_on", "字体史学家保罗·肖（Paul Shaw）说，最古老的部落字体是布鲁斯的“1048号装饰字体”", "第17章 L630"]
+    note: "本章对异域字体的判断，依据当代字体史研究。"
+  - slug: "cleveland-foundry"
+    type: "institution"
+    title: "克利夫兰字体铸造公司"
+    en: "Cleveland Type Foundry"
+    sub_type: "type_foundry"
+    sec: "ch17.S09"
+    topic: "ch17-s09-typography"
+    role: "minor_institution"
+    loc: "第17章 L630"
+    desc: "1883 年出版「中文字体」（图 17.30）的美国铸字厂。"
+    trans: {name_original: "Cleveland Type Foundry", name_zh: "克利夫兰字体铸造公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记此一款字体。", "出版": "中文字体（1883）"}
+    tags: [ch17, institution, america, typography]
+    rel:
+      - ["works/chinese-type.md", "creator_of", "中文字体，1883年由克利夫兰字体铸造公司出版", "第17章 L630"]
+    note: "一家地方铸字厂，留下了美国东方主义字体的样本。"
+  - slug: "elizabeth-colwell"
+    type: "person"
+    title: "伊丽莎白·科尔威"
+    en: "Elizabeth Colwell"
+    sub_type: "lettering_artist"
+    sec: "ch17.S09"
+    topic: "ch17-s09-typography"
+    role: "minor_person"
+    loc: "第17章 L626"
+    desc: "美国手绘字艺术家（1881—1954），为数不多的女性商业艺术家；1916 年本顿据其手绘字引进科尔威手绘字体与斜体两款。"
+    trans: {name_original: "Elizabeth Colwell", name_zh: "伊丽莎白·科尔威", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两款字体。", "生卒": "1881—1954", "字体": "科尔威手绘字体及斜体（1916）"}
+    tags: [ch17, person, america, typography]
+    rel:
+      - ["persons/morris-fuller-benton.md", "associated_person", "1916年，本顿引进了两个基于科尔威的字体", "第17章 L626"]
+    note: "手绘字被铸成金属字，是商业美术进入字体工业的通道。"
+  - slug: "aiga"
+    type: "institution"
+    title: "美国平面设计协会（AIGA）"
+    en: "American Institute of Graphic Arts"
+    sub_type: "association"
+    sec: "ch17.S09"
+    topic: "ch17-s09-typography"
+    role: "minor_institution"
+    loc: "第17章 L632"
+    desc: "1914 年在纽约成立，由字体艺术、海报艺术、书本设计的领军人物与印刷厂主联合建立；计划通过出版、排版与国内外印刷艺术展提升字体艺术水平，最初急需艺术家、印刷商、出版商、蚀刻师、雕刻师、摄影师等各类人才入会。"
+    trans: {name_original: "American Institute of Graphic Arts", name_zh: "美国平面设计协会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其成立与议程。", "成立": "1914 年，纽约", "成员": "设计师与印刷业者", "转向": "从印刷技术转向设计师"}
+    tags: [ch17, institution, america, graphic_design]
+    rel:
+      - ["institutions/atf.md", "associated_institution", "一小部分在字体艺术、海报艺术、书本设计领域的领军人物和一些印刷厂的老板联合起来", "第17章 L632"]
+    note: "「逐渐开始激发设计师的兴趣，而不是找那些在出版行业工作的人」——行业身份在此定型。"

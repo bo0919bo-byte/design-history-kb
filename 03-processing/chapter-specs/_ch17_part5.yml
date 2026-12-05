@@ -1,0 +1,487 @@
+  - slug: "harry-peach"
+    type: "person"
+    title: "哈利·皮奇"
+    en: "Harry Peach"
+    sub_type: "designer"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "key_person"
+    loc: "第17章 L326"
+    desc: "英国设计企业家（1874—1936），由拉斯金与莫里斯培养起对工艺的兴趣，但更受莱瑟比影响，主张对工业生产系统作温和改革；1907 年成立德律阿得斯手工艺公司。"
+    trans: {name_original: "Harry Peach", name_zh: "哈利·皮奇", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两个公司。", "生卒": "1874—1936", "立场": "尊重工艺方法，但不抵制资本主义"}
+    tags: [ch17, person, britain, craft]
+    rel:
+      - ["institutions/dryad-handicrafts.md", "creator_of", "1907年，皮奇成立了德律阿得斯手工艺公司", "第17章 L326"]
+      - ["institutions/design-and-industries-association.md", "associated_institution", "他们之中有哈利·皮奇", "第17章 L341"]
+    note: "英国工艺美术运动退潮后，留下的是这种「温和改革者」。"
+  - slug: "dryad-handicrafts"
+    type: "institution"
+    title: "德律阿得斯手工艺公司"
+    en: "Dryad Handicrafts"
+    sub_type: "workshop"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "key_institution"
+    loc: "第17章 L326"
+    desc: "1907 年成立，以手工生产高品质藤家具为宗旨；其产品轻、耐久、与热带气候文化相容，在英国本土与殖民地都卖得好。"
+    trans: {name_original: "Dryad Handicrafts", name_zh: "德律阿得斯手工艺公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其产品与市场。", "材料": "藤", "市场": "英国与殖民地", "设计": "本杰明·弗莱彻"}
+    tags: [ch17, institution, britain, furniture]
+    rel:
+      - ["persons/harry-peach.md", "associated_person", "1907年，皮奇成立了德律阿得斯手工艺公司", "第17章 L326"]
+      - ["works/abundance-chair.md", "commissioned_by", "本杰明·弗莱彻设计，德律阿得斯公司的产“Abundance”款座椅", "第17章 L333"]
+    note: "殖民地气候成了英国设计的卖点——这是本章少见的反向市场逻辑。"
+  - slug: "benjamin-fletcher"
+    type: "person"
+    title: "本杰明·弗莱彻"
+    en: "Benjamin Fletcher"
+    sub_type: "designer"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "minor_person"
+    loc: "第17章 L326"
+    desc: "莱斯特艺术学校校长（1868—1951），德律阿得斯的设计师；从贝伦斯、里默斯米德、霍夫曼处看到现代藤家具的先例，却拒绝大陆的几何倾向，偏好藤条曲线的形式。"
+    trans: {name_original: "Benjamin Fletcher", name_zh: "本杰明·弗莱彻", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其材料立场。", "生卒": "1868—1951", "立场": "曲线的藤，而非几何的大陆风格"}
+    tags: [ch17, person, britain, furniture]
+    rel:
+      - ["works/abundance-chair.md", "creator_of", "本杰明·弗莱彻设计，德律阿得斯公司的产“Abundance”款座椅", "第17章 L333"]
+      - ["persons/peter-behrens.md", "influenced_by", "弗莱彻从彼得·贝伦斯、理查德·利莫切米德（Richard Riemerschmid）和约瑟夫·霍夫曼等德国和奥地利设计师工作中，为现代藤家具发现了一个有力的先例", "第17章 L326"]
+    note: "看到先例、拒绝跟随——英国这一段最典型的态度。"
+  - slug: "abundance-chair"
+    type: "work"
+    title: "「Abundance」藤椅"
+    en: "Abundance Chair"
+    sub_type: "furniture"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "minor_work"
+    loc: "第17章 L326"
+    desc: "1907 年弗莱彻为德律阿得斯设计的藤椅（图 17.18），以曲线形式体现对材料的诚实，是英国版「现代家具」的样本。"
+    trans: {name_original: "Abundance chair", name_zh: "Abundance 藤椅", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形式取向。", "年代": "1907 年", "材料": "藤", "取向": "曲线而非几何"}
+    tags: [ch17, work, britain, furniture]
+    rel:
+      - ["persons/benjamin-fletcher.md", "created_by", "本杰明·弗莱彻设计，德律阿得斯公司的产“Abundance”款座椅", "第17章 L333"]
+      - ["institutions/dryad-handicrafts.md", "created_by", "本杰明·弗莱彻设计，德律阿得斯公司的产“Abundance”款座椅", "第17章 L333"]
+    note: "「对材料的诚实」在英国是曲线，在德国是网格。"
+  - slug: "roger-fry"
+    type: "person"
+    title: "罗杰·弗莱"
+    en: "Roger Fry"
+    sub_type: "critic"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "key_person"
+    loc: "第17章 L330"
+    desc: "英国艺术评论家（1866—1934），法国后印象派与立体派的拥护者，1913 年成立欧米茄工坊，仿照维也纳工坊与马丁工作室；宣称「艺术家的创作不仅满足需要，更为满足精神的快乐」。"
+    trans: {name_original: "Roger Fry", name_zh: "罗杰·弗莱", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其工坊与主张。", "生卒": "1866—1934", "参照": "维也纳工坊、马丁工作室", "主张": "装饰的意义大于设计"}
+    tags: [ch17, person, britain, decorative_arts]
+    rel:
+      - ["institutions/omega-workshops.md", "creator_of", "由艺术评论家罗杰·弗莱（Roger Fry, 1866—1934 年）于 1913 年成立", "第17章 L330"]
+      - ["works/amenophis-textile.md", "creator_of", "突出的例子包括“阿蒙诺菲斯”（Amenophis），由罗杰·弗莱设计的具有鲜艳颜色的旋转图案", "第17章 L337"]
+    note: "评论家办工坊，是英国把「趣味」直接变成商品的路径。"
+  - slug: "omega-workshops"
+    type: "institution"
+    title: "欧米茄工坊"
+    en: "Omega Workshops"
+    sub_type: "workshop"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "key_institution"
+    loc: "第17章 L330"
+    desc: "1913 年成立，由邓肯·格兰特与瓦妮莎·贝尔共同指导，为面料、油漆家具、陶瓷、彩色玻璃、地毯、壁画甚至菜单卡做设计；产品面向少数人，纺织品最成功，被法国刊载、英国其他公司模仿。"
+    trans: {name_original: "Omega Workshops", name_zh: "欧米茄工坊", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其组织与产品。", "指导": "格兰特与贝尔", "圈层": "布鲁姆斯伯里文学社", "最成功": "纺织品"}
+    tags: [ch17, institution, britain, decorative_arts]
+    rel:
+      - ["persons/roger-fry.md", "associated_person", "由艺术评论家罗杰·弗莱（Roger Fry, 1866—1934 年）于 1913 年成立", "第17章 L333"]
+      - ["persons/vanessa-bell.md", "associated_person", "由邓肯·格兰特（Duncan Grant, 1885—1978年）和瓦妮·莎贝尔（Vanessa Bell, 1879—1961年）共同指导", "第17章 L337"]
+    note: "阿什比骂它「违背真理与美的犯罪」，艺术史家却说它地位重要——评价的分裂本身是史料。"
+  - slug: "vanessa-bell"
+    type: "person"
+    title: "瓦妮莎·贝尔"
+    en: "Vanessa Bell"
+    sub_type: "artist"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "minor_person"
+    loc: "第17章 L337"
+    desc: "英国画家（1879—1961），欧米茄工坊的共同指导者，布鲁姆斯伯里圈成员，小说家弗吉尼亚·伍尔夫的姐妹。"
+    trans: {name_original: "Vanessa Bell", name_zh: "瓦妮莎·贝尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其工坊角色。", "生卒": "1879—1961", "圈层": "布鲁姆斯伯里"}
+    tags: [ch17, person, britain, art]
+    rel:
+      - ["institutions/omega-workshops.md", "associated_institution", "由邓肯·格兰特（Duncan Grant, 1885—1978年）和瓦妮·莎贝尔（Vanessa Bell, 1879—1961年）共同指导", "第17章 L337"]
+    note: "英国现代装饰艺术的主持者是两位画家，不是设计师。"
+  - slug: "duncan-grant"
+    type: "person"
+    title: "邓肯·格兰特"
+    en: "Duncan Grant"
+    sub_type: "artist"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "minor_person"
+    loc: "第17章 L337"
+    desc: "英国画家（1885—1978），欧米茄工坊共同指导者，布鲁姆斯伯里圈成员。"
+    trans: {name_original: "Duncan Grant", name_zh: "邓肯·格兰特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其工坊角色。", "生卒": "1885—1978", "圈层": "布鲁姆斯伯里"}
+    tags: [ch17, person, britain, art]
+    rel:
+      - ["institutions/omega-workshops.md", "associated_institution", "由邓肯·格兰特（Duncan Grant, 1885—1978年）和瓦妮·莎贝尔", "第17章 L337"]
+    note: "工坊的两位主持都是画家，这解释了它「重装饰、轻结构」的取向。"
+  - slug: "amenophis-textile"
+    type: "work"
+    title: "「阿蒙诺菲斯」织物"
+    en: "Amenophis Textile"
+    sub_type: "textile"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "minor_work"
+    loc: "第17章 L337"
+    desc: "罗杰·弗莱设计的鲜艳旋转图案织物（彩图 63），是欧米茄工坊商业上最成功的产品类型之一。"
+    trans: {name_original: "Amenophis textile", name_zh: "阿蒙诺菲斯织物", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图案与商业表现。", "设计": "罗杰·弗莱", "图案": "鲜艳的旋转纹样", "影响": "被法国刊载、英国公司模仿"}
+    tags: [ch17, work, britain, textile]
+    rel:
+      - ["persons/roger-fry.md", "created_by", "由罗杰·弗莱设计的具有鲜艳颜色的旋转图案", "第17章 L337"]
+      - ["institutions/omega-workshops.md", "created_by", "突出的例子包括“阿蒙诺菲斯”（Amenophis）", "第17章 L337"]
+    note: "埃及题材＋野兽派色彩，是英国对「异域」的一次现代用法。"
+  - slug: "design-and-industries-association"
+    type: "institution"
+    title: "设计与产业协会（DIA）"
+    en: "Design and Industries Association"
+    sub_type: "association"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "key_institution"
+    loc: "第17章 L343"
+    desc: "1915 年成立，目的是使朴素诚信的商品以平实价格面向公众；座右铭「适用性」，重点是普通与有用而非独特与奢侈；早期活动之一是仿照制造联盟，在展览中说服厂家生产符合目标的货物。"
+    trans: {name_original: "Design and Industries Association", name_zh: "设计与产业协会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其宗旨与活动。", "成立": "1915 年", "座右铭": "适用性（fitness for purpose）", "成员": "皮奇、皮克、海奥、斯塔博、里奇、莱斯比"}
+    tags: [ch17, institution, britain, design_reform]
+    rel:
+      - ["terms/fitness-for-purpose.md", "associated_work", "该组织的座右铭是“适用性”（fitness for purpose）", "第17章 L343"]
+      - ["persons/william-lethaby.md", "associated_person", "集团高级政治家是威廉·莱斯比（William Lethaby）", "第17章 L341"]
+    note: "英国没有制造联盟，但有 DIA——更小、更道德、更不产业。"
+  - slug: "fitness-for-purpose"
+    type: "term"
+    title: "适用性"
+    en: "Fitness for Purpose"
+    sub_type: "design_principle"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "term_anchor"
+    loc: "第17章 L343"
+    desc: "DIA 的座右铭，标志其重点在普通与有用，而非独特与奢侈；莱斯比在成立演讲中说：「设计不是好奇地扭曲各种形式或一些残暴的强行拼合，它应该以合适的意义，按照自己的顺序结束。」"
+    trans: {name_original: "Fitness for purpose", name_zh: "适用性", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记这条判据。", "对立面": "独特与奢侈", "配套": "平实价格、朴素诚信"}
+    tags: [ch17, term, britain, design_principle]
+    rel:
+      - ["institutions/design-and-industries-association.md", "associated_work", "该组织的座右铭是“适用性”（fitness for purpose）", "第17章 L343"]
+      - ["persons/william-lethaby.md", "associated_person", "莱斯比在一次纪念设计与产业协会成立的演讲时说道", "第17章 L343"]
+    note: "「适用性」是本章唯一一条被写进组织章程的设计原则。"
+  - slug: "william-lethaby"
+    type: "person"
+    title: "威廉·莱斯比"
+    en: "William Lethaby"
+    sub_type: "architect"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "minor_person"
+    loc: "第17章 L341"
+    desc: "英国建筑师与教育家，DIA 的核心人物；信条「做好需要做的事」；认为工业品在现代社会必不可少，但缺乏个性、技艺较少。"
+    trans: {name_original: "William Lethaby", name_zh: "威廉·莱斯比", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其信条与判断。", "信条": "做好需要做的事", "判断": "工业品缺个性、技艺较少"}
+    tags: [ch17, person, britain, design_reform]
+    rel:
+      - ["institutions/design-and-industries-association.md", "associated_person", "集团高级政治家是威廉·莱斯比（William Lethaby）", "第17章 L341"]
+      - ["persons/edward-johnston.md", "associated_person", "爱德华·詹姆斯在中央工艺美术学校是威廉·莱斯比的得意门生", "第17章 L371"]
+    note: "「做好需要做的事」——这句话把设计从艺术判断改成了任务判断。"
+  - slug: "frank-pick"
+    type: "person"
+    title: "弗兰克·皮克"
+    en: "Frank Pick"
+    sub_type: "administrator"
+    sec: "ch17.S05"
+    topic: "ch17-s05-london-transport"
+    role: "key_person"
+    loc: "第17章 L367"
+    desc: "伦敦地铁交通管理者（1878—1941），1906 年加入地铁系统，1909 年任交通发展主任，任务有二：规划线路发展与延伸、为地铁站招揽张贴广告；他用委托制度、字体与标识做出最早的企业视觉系统。"
+    trans: {name_original: "Frank Pick", name_zh: "弗兰克·皮克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其委托与视觉系统。", "生卒": "1878—1941", "出身": "图形艺术方面毫无背景", "手段": "发光板、分区、委托艺术家、定制字体"}
+    tags: [ch17, person, britain, transport]
+    rel:
+      - ["works/london-underground-roundel.md", "commissioned_by", "皮克开始思考为伦敦地铁设定一个明显的现代图形风格", "第17章 L373"]
+      - ["works/railway-type.md", "commissioned_by", "皮克要求他寻找一种十分现代化的字体", "第17章 L371"]
+      - ["persons/edward-johnston.md", "associated_person", "他选择了书法家爱德华·詹姆斯（Edward Johnston）来完成这个任务", "第17章 L371"]
+    note: "一个没有图形背景的行政人员，做出了英国设计史上最完整的视觉系统。"
+  - slug: "london-underground-roundel"
+    type: "work"
+    title: "伦敦地铁圆标"
+    en: "London Underground Roundel"
+    sub_type: "trademark"
+    sec: "ch17.S05"
+    topic: "ch17-s05-london-transport"
+    role: "key_work"
+    loc: "第17章 L380"
+    desc: "红色圆形与一条蓝线，白色站名印在其上；詹斯顿把红色圆形改为圆圈，把不起眼的简要字体换为自己设计的整齐间距字体（彩图 64）；虽经微调，仍是地铁系统最持久的标志。"
+    trans: {name_original: "London Underground roundel", name_zh: "伦敦地铁圆标", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形制与改版。", "构成": "红圆＋蓝线＋白字", "改版者": "爱德华·詹斯顿", "本章未载": "后续版本谱系"}
+    tags: [ch17, work, britain, trademark]
+    rel:
+      - ["persons/edward-johnston.md", "created_by", "詹姆斯变红色圆形为圆圈，把原来不起眼的简要字体变为他自己设计的整齐间距的字体", "第17章 L380"]
+      - ["persons/frank-pick.md", "commissioned_by", "皮克开始思考为伦敦地铁设定一个明显的现代图形风格", "第17章 L373"]
+    note: "商业标识被书法家改写，是英国把「字」当公共设施的证据。"
+  - slug: "railway-type"
+    type: "work"
+    title: "铁路体"
+    en: "Johnston Railway Type"
+    sub_type: "typeface"
+    sec: "ch17.S05"
+    topic: "ch17-s05-london-transport"
+    role: "key_work"
+    loc: "第17章 L371"
+    desc: "1916 年詹斯顿完成的无衬线字体：清晰、饱满、带微妙书法笔触与非凡分寸感（图 17.20）；起初用于平版印刷字模以适应不同印刷机，一战后制成各种字号与材质。"
+    trans: {name_original: "Johnston Railway type", name_zh: "铁路体", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其设计者与用途。", "年代": "1916 年", "设计者": "爱德华·詹斯顿", "特点": "书法笔触的无衬线"}
+    tags: [ch17, work, britain, typography]
+    rel:
+      - ["persons/edward-johnston.md", "creator_of", "詹姆斯在1916年研究出了一种清晰、饱满、带有微妙的书法笔触又带有非凡的分寸感的字体", "第17章 L371"]
+      - ["persons/frank-pick.md", "commissioned_by", "皮克对地铁图形使用的字体不满意，所以他决定使用一种新字体", "第17章 L371"]
+    note: "第一款为「系统」而非为「书」设计的字体——这是字体史的分界。"
+  - slug: "john-hassall"
+    type: "person"
+    title: "约翰·哈索尔"
+    en: "John Hassall"
+    sub_type: "illustrator"
+    sec: "ch17.S05"
+    topic: "ch17-s05-london-transport"
+    role: "minor_person"
+    loc: "第17章 L365"
+    desc: "英国插画师（1868—1948），以漫画式社会描绘闻名；1909 年为伦敦和东北铁路的斯凯格内斯海报画「不倒翁沿海岸跳跃」，也为《素描》周刊、剧院、芥末、雀巢与吸尘器公司作画。"
+    trans: {name_original: "John Hassall", name_zh: "约翰·哈索尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其广告与海报。", "生卒": "1868—1948", "类型": "漫画式叙事插图"}
+    tags: [ch17, person, britain, poster]
+    rel:
+      - ["works/skegness-poster.md", "creator_of", "他为伦敦和东北铁路创作的1909海报上所画：不倒翁沿着斯凯格内斯的海岸跳跃不休", "第17章 L365"]
+    note: "英国海报仍属「叙事插图」传统，与德国实情招贴相反。"
+  - slug: "skegness-poster"
+    type: "work"
+    title: "「斯凯格内斯是如此令人心旷神怡」海报"
+    en: "Skegness is SO Bracing"
+    sub_type: "poster"
+    sec: "ch17.S05"
+    topic: "ch17-s05-london-transport"
+    role: "minor_work"
+    loc: "第17章 L361"
+    desc: "1909 年为伦敦和东北铁路所作（图 17.19），画面是不倒翁沿着斯凯格内斯海岸跳跃；海报文字被 OCR 识别成独立标题 `# SKEGNESS`。"
+    trans: {name_original: "Skegness is SO Bracing", name_zh: "斯凯格内斯海报", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记画面与用途。", "年代": "1909 年", "客户": "伦敦和东北铁路", "形象": "跳跃的不倒翁"}
+    tags: [ch17, work, britain, poster]
+    rel:
+      - ["persons/john-hassall.md", "created_by", "他为伦敦和东北铁路创作的1909海报上所画", "第17章 L365"]
+    note: "铁路公司卖的是海滨，不是火车——英国海报的功能逻辑。"
+  - slug: "mcknight-kauffer"
+    type: "person"
+    title: "E. 麦克奈特·考夫"
+    en: "E. McKnight Kauffer"
+    sub_type: "graphic_designer"
+    sec: "ch17.S05"
+    topic: "ch17-s05-london-transport"
+    role: "minor_person"
+    loc: "第17章 L369"
+    desc: "美国艺术家（1890—1954），1915 年从巴黎到伦敦，为地铁制作四幅海报，使公司广告更具程式化外观；其沃特福德海报借鉴日本印刷方式，以非对称构图描绘高度轮廓化的树与拱桥。"
+    trans: {name_original: "E. McKnight Kauffer", name_zh: "E. 麦克奈特·考夫", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其地铁海报。", "生卒": "1890—1954", "方法": "日本版画式非对称构图", "赞助者": "皮克"}
+    tags: [ch17, person, britain, poster]
+    rel:
+      - ["works/watford-poster.md", "creator_of", "考夫为沃特福德（Watford）设计的海报建议了日本印刷方式", "第17章 L369"]
+      - ["persons/frank-pick.md", "associated_person", "皮克成为他的主要赞助者", "第17章 L369"]
+    note: "英国地铁的现代形象，由一位美国人与一位书法家共同完成。"
+  - slug: "watford-poster"
+    type: "work"
+    title: "沃特福德地铁海报"
+    en: "Watford Poster"
+    sub_type: "poster"
+    sec: "ch17.S05"
+    topic: "ch17-s05-london-transport"
+    role: "minor_work"
+    loc: "第17章 L369"
+    desc: "考夫为地铁所作：借鉴日本印刷方式，以非对称构图描绘高度轮廓化、抽象化的树与穿过河流的拱桥。"
+    trans: {name_original: "Watford poster", name_zh: "沃特福德海报", name_original_language: "English", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其构图来源。", "手法": "日本版画式轮廓与留白", "客户": "伦敦地铁"}
+    tags: [ch17, work, britain, poster]
+    rel:
+      - ["persons/mcknight-kauffer.md", "created_by", "考夫为沃特福德（Watford）设计的海报建议了日本印刷方式", "第17章 L369"]
+    note: "日本主义在 1910 年代的英国海报里第二次生效。"
+  - slug: "imprint"
+    type: "publication"
+    title: "《印记》"
+    en: "The Imprint"
+    sub_type: "magazine"
+    sec: "ch17.S05"
+    topic: "ch17-s05-london-transport"
+    role: "minor_publication"
+    loc: "第17章 L382"
+    desc: "由梅内尔与鸽子出版社的梅森办的同名杂志，用「印记字体」，目的是强调工艺在印刷每个环节的作用（书法与插图）；只存在不到一年，却引起关于国营印刷与私人印刷的广泛讨论。"
+    trans: {name_original: "The Imprint", name_zh: "《印记》", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其主张与寿命。", "字体": "印记字体（改编自卡斯龙）", "寿命": "不到一年", "讨论": "国营印刷与私人印刷之别"}
+    tags: [ch17, publication, britain, typography]
+    rel:
+      - ["persons/gerard-meynell.md", "creator_of", "印记字体被印刷工杰拉德·梅内尔（Gerard Meynell, 1877—1943年）", "第17章 L382"]
+      - ["persons/j-h-mason.md", "creator_of", "鸽子出版社的工作者J. H. 梅森（J. H. Mason", "第17章 L382"]
+    note: "「梅内尔希望提出实践性的私人出版社福音」——杂志是运动的手册。"
+  - slug: "gerard-meynell"
+    type: "person"
+    title: "杰拉德·梅内尔"
+    en: "Gerard Meynell"
+    sub_type: "printer"
+    sec: "ch17.S05"
+    topic: "ch17-s05-london-transport"
+    role: "minor_person"
+    loc: "第17章 L382"
+    desc: "英国印刷工（1877—1943），与鸽子出版社的梅森一起把印记字体用于同名杂志《印记》。"
+    trans: {name_original: "Gerard Meynell", name_zh: "杰拉德·梅内尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记此一刊物。", "生卒": "1877—1943", "刊物": "《印记》"}
+    tags: [ch17, person, britain, typography]
+    rel:
+      - ["publications/imprint.md", "creator_of", "印记字体被印刷工杰拉德·梅内尔（Gerard Meynell, 1877—1943年）", "第17章 L382"]
+    note: "印刷工办杂志，是英国私人出版社运动的标准动作。"
+  - slug: "j-h-mason"
+    type: "person"
+    title: "J. H. 梅森"
+    en: "J. H. Mason"
+    sub_type: "printer"
+    sec: "ch17.S05"
+    topic: "ch17-s05-london-transport"
+    role: "minor_person"
+    loc: "第17章 L382"
+    desc: "鸽子出版社的工作者（1875—1951），与梅内尔一起设计并使用印记字体。"
+    trans: {name_original: "J. H. Mason", name_zh: "J. H. 梅森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记此一字体。", "生卒": "1875—1951", "机构": "鸽子出版社"}
+    tags: [ch17, person, britain, typography]
+    rel:
+      - ["publications/imprint.md", "creator_of", "鸽子出版社的工作者J. H. 梅森（J. H. Mason", "第17章 L382"]
+      - ["institutions/doves-press.md", "associated_institution", "鸽子出版社的工作者J. H. 梅森（J. H. Mason", "第17章 L382"]
+    note: "私人出版社的排字工，是英国字体质量的实际守护者。"
+  - slug: "cunard"
+    type: "institution"
+    title: "丘纳德航运公司"
+    en: "Cunard Line"
+    sub_type: "shipping_company"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "minor_institution"
+    loc: "第17章 L345"
+    desc: "英国航运公司，1907 年起服役卢西塔尼亚号与毛里塔尼亚号，1914 年阿基塔尼亚号投入运营；它雇用不同的设计师为每一个内部船舱设计，风格偏复兴式。"
+    trans: {name_original: "Cunard Line", name_zh: "丘纳德航运公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其船舶与室内制度。", "船舶": "卢西塔尼亚、毛里塔尼亚、阿基塔尼亚", "制度": "每舱独立设计师", "对手": "白星公司"}
+    tags: [ch17, institution, britain, shipping]
+    rel:
+      - ["works/rms-lusitania.md", "commissioned_by", "丘纳德公司的两个豪华远洋班轮开始服役，卢西塔尼亚号（Lusitania）和毛里塔尼亚号（Mauritania）", "第17章 L345"]
+      - ["persons/leonard-peskett.md", "associated_person", "丘纳德公司的高级海军建筑师，伦纳德·帕斯凯迪（Leonard Peskett, 1861—1924年）", "第17章 L347"]
+    note: "与白星公司「全船一种风格」相反，丘纳德用设计师分工——这是本章室内设计的对照实验。"
+  - slug: "rms-lusitania"
+    type: "work"
+    title: "卢西塔尼亚号"
+    en: "RMS Lusitania"
+    sub_type: "ship"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "minor_work"
+    loc: "第17章 L345"
+    desc: "1907 年服役的豪华远洋班轮，由帕斯凯迪设计，与毛里塔尼亚号一起被寄予与德国轮船竞争的重任；英国政府为其提供资助。"
+    trans: {name_original: "RMS Lusitania", name_zh: "卢西塔尼亚号", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其服役与竞争。", "服役": "1907 年", "对手": "德意志号、德皇威廉格罗斯号"}
+    tags: [ch17, work, britain, shipping]
+    rel:
+      - ["institutions/cunard.md", "created_by", "丘纳德公司的两个豪华远洋班轮开始服役，卢西塔尼亚号（Lusitania）", "第17章 L345"]
+      - ["persons/leonard-peskett.md", "created_by", "丘纳德公司的高级海军建筑师，伦纳德·帕斯凯迪（Leonard Peskett, 1861—1924年），设计了这两艘船", "第17章 L347"]
+    note: "班轮是这一时期最大的人造室内，也是设计竞争最激烈的地方。"
+  - slug: "aquitania"
+    type: "work"
+    title: "阿基塔尼亚号"
+    en: "RMS Aquitania"
+    sub_type: "ship"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "minor_work"
+    loc: "第17章 L349"
+    desc: "1914 年首航，为与白星公司的奥运号、泰坦尼克号竞争而建；内部有帕拉第奥式休息室、路易十六风格餐厅、伊丽莎白时代烧烤房与埃及灵感的游泳池。"
+    trans: {name_original: "RMS Aquitania", name_zh: "阿基塔尼亚号", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其室内风格。", "首航": "1914 年", "室内": "四种历史风格并置"}
+    tags: [ch17, work, britain, shipping]
+    rel:
+      - ["institutions/cunard.md", "created_by", "紧接着在1914年，第三艘班轮阿基塔尼亚号（Aquitania）投入运营", "第17章 L345"]
+      - ["terms/period-revival-interior.md", "exemplified_by", "阿基塔尼亚号内部有帕拉弟奥建筑风格式的休息室，路易十六风格的餐厅", "第17章 L349"]
+    note: "「每舱一种历史风格」在商业上是卖点，在批评上是靶子。"
+  - slug: "period-revival-interior"
+    type: "term"
+    title: "复兴式舱室"
+    en: "Period Revival Interior"
+    sub_type: "design_style"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "term_anchor"
+    loc: "第17章 L349"
+    desc: "丘纳德为每个船舱雇用不同设计师、各用一种历史复兴风格的做法：毛里塔尼亚号电梯包 15 世纪花格团纹，吸烟室用意大利文艺复兴样式，木镶板由 300 名巴勒斯坦工匠现场制作。"
+    trans: {name_original: "Period revival interior", name_zh: "复兴式舱室", name_original_language: "English", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其做法与例证。", "做法": "每舱一位设计师、一种历史风格", "极端例": "300 名工匠现场做木饰", "对照": "白星公司的统一风格"}
+    tags: [ch17, term, britain, interior]
+    rel:
+      - ["institutions/cunard.md", "associated_institution", "丘纳德公司雇用了不同的设计师为每一个内部船舱进行设计", "第17章 L349"]
+      - ["works/aquitania.md", "exemplified_by", "阿基塔尼亚号内部有帕拉弟奥建筑风格式的休息室", "第17章 L349"]
+    note: "奢侈在这里等于「多种历史同时在场」。"
+  - slug: "leonard-peskett"
+    type: "person"
+    title: "伦纳德·帕斯凯迪"
+    en: "Leonard Peskett"
+    sub_type: "naval_architect"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "minor_person"
+    loc: "第17章 L347"
+    desc: "丘纳德公司高级海军建筑师（1861—1924），设计卢西塔尼亚号、毛里塔尼亚号与阿基塔尼亚号。"
+    trans: {name_original: "Leonard Peskett", name_zh: "伦纳德·帕斯凯迪", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其三艘船。", "生卒": "1861—1924", "作品": "三艘丘纳德班轮"}
+    tags: [ch17, person, britain, shipping]
+    rel:
+      - ["works/rms-lusitania.md", "creator_of", "丘纳德公司的高级海军建筑师，伦纳德·帕斯凯迪（Leonard Peskett, 1861—1924年），设计了这两艘船", "第17章 L347"]
+      - ["persons/isambard-kingdom-brunel.md", "successor_of", "是1858年第一艘超过伊桑巴德王国布鲁内尔号（Isambard Kingdom Brunel）的轮船", "第17章 L345"]
+    note: "海军建筑师是这一段最被忽视的设计职业。"
+  - slug: "white-star-line"
+    type: "institution"
+    title: "白星航运公司"
+    en: "White Star Line"
+    sub_type: "shipping_company"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "minor_institution"
+    loc: "第17章 L345"
+    desc: "1902 年被 J. P. 摩根收购的英国航运公司，挂美国国旗航行；其奥运号 1911 年首航为当时最豪华轮船，泰坦尼克号次年完工但首航沉没，公司随后倒闭并被丘纳德收购。"
+    trans: {name_original: "White Star Line", name_zh: "白星航运公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其船舶与结局。", "船舶": "凯尔特人号、塞德里克号、波罗的海号、亚得里亚海号、奥运号、泰坦尼克号", "结局": "沉船后倒闭，被丘纳德收购"}
+    tags: [ch17, institution, britain, shipping]
+    rel:
+      - ["works/titanic.md", "commissioned_by", "泰坦尼克号于第二年建造完工，但首航便沉没了", "第17章 L347"]
+      - ["institutions/cunard.md", "predecessor_of", "这场灾难导致白星公司的倒闭，并被丘纳德收购", "第17章 L347"]
+    note: "「全船统一风格」的路线随船一起沉了。"
+  - slug: "titanic"
+    type: "work"
+    title: "泰坦尼克号"
+    en: "RMS Titanic"
+    sub_type: "ship"
+    sec: "ch17.S05"
+    topic: "ch17-s05-applied-art"
+    role: "minor_work"
+    loc: "第17章 L347"
+    desc: "1912 年完工、首航即沉没的班轮，是白星公司「同一等级船舶只用同一种内部设计」路线的终点。"
+    trans: {name_original: "RMS Titanic", name_zh: "泰坦尼克号", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其设计与结局。", "完工": "1912 年", "设计路线": "全船统一内部设计"}
+    tags: [ch17, work, britain, shipping]
+    rel:
+      - ["institutions/white-star-line.md", "created_by", "泰坦尼克号于第二年建造完工，但首航便沉没了", "第17章 L347"]
+    note: "本章只用它作对照：统一与分工，两种室内制度的分野。"

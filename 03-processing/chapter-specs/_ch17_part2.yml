@@ -1,0 +1,1014 @@
+  - slug: "electrification"
+    type: "term"
+    title: "电气化与新的产品谱系"
+    en: "Electrification"
+    sub_type: "technological_condition"
+    sec: "ch17.S01"
+    topic: "ch17-s01-electrification"
+    role: "term_anchor"
+    loc: "第17章 L9"
+    desc: "1900 年高压交流电供电技术投用后，电力被工业制造广泛利用：公共交通电气化，小型电机带出制冷、制热、烹饪、清扫与照明一整条家电谱系。"
+    trans: {name_original: "Electrification", name_zh: "电气化", name_original_language: "English", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记技术条件与产品谱系。", "配套问题": "标准化——不同家电须在不同系统中传递电流", "本章未载": "各国电网建设的具体进程"}
+    tags: [ch17, term, technology]
+    rel:
+      - ["terms/standardization-of-appliances.md", "associated_work", "以便不同的家电在不同的系统中都能够传递电流", "第17章 L9"]
+      - ["terms/scientific-management.md", "predecessor_of", "电力被工业制造广泛利用", "第17章 L9"]
+    note: "技术先给出可能性，制度随后才决定谁能用上它。"
+  - slug: "standardization-of-appliances"
+    type: "term"
+    title: "家电的标准化问题"
+    en: "Standardization of Appliances"
+    sub_type: "technical_standard"
+    sec: "ch17.S01"
+    topic: "ch17-s01-electrification"
+    role: "term_anchor"
+    loc: "第17章 L9"
+    desc: "电力普及后出现的接口问题：不同家电必须在不同供电系统中兼容，标准化因此从工厂问题变成日用品问题。"
+    trans: {name_original: "Standardization of appliances", name_zh: "家电的标准化问题", name_original_language: "English", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记问题的存在，不记解决过程。", "范围": "电流、电压与插接方式", "本章未载": "各国标准制定的机构与年代"}
+    tags: [ch17, term, standard]
+    rel:
+      - ["terms/types-versus-freedom.md", "associated_work", "标准化问题依然需要注意", "第17章 L9"]
+    note: "同一个词，在德国指「类型化」，在美国指「互换件」，指向的都是大规模市场。"
+  - slug: "designer-engineer-divide"
+    type: "term"
+    title: "设计师与工程师的分工"
+    en: "Designer-Engineer Divide"
+    sub_type: "professional_structure"
+    sec: "ch17.S01"
+    topic: "ch17-s01-electrification"
+    role: "term_anchor"
+    loc: "第17章 L13"
+    desc: "19 世纪设计学院建立后，设计对产品质量的重要性已被认可，但还没有任何国家把设计与机械文化完全连起来：小公司看重德莱赛式的自由设计师，大公司依靠发明家、机械师与工程师。"
+    trans: {name_original: "Designer-engineer divide", name_zh: "设计师与工程师的分工", name_original_language: "English", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记这一分工在 1907 年前的状态。", "小公司": "克里斯托弗·德莱赛式设计师", "大公司": "发明家、机械师、工程师", "转折": "1907 年德意志制造联盟"}
+    tags: [ch17, term, profession]
+    rel:
+      - ["persons/christopher-dresser.md", "associated_person", "小公司极为看重克里斯托弗·德莱赛（Christopher Dresser）这样的设计师", "第17章 L13"]
+      - ["institutions/deutscher-werkbund.md", "successor_of", "随着1907年德意志制造联盟的成立", "第17章 L13"]
+    note: "「设计师」不是天生的职业，是分工到某一步才出现的岗位。"
+
+  - slug: "nicholas-joseph-cugnot"
+    type: "person"
+    title: "尼古拉斯－约瑟夫·库诺"
+    en: "Nicholas-Joseph Cugnot"
+    sub_type: "inventor"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_person"
+    loc: "第17章 L23"
+    desc: "法国发明家，1769 年制作蒸汽机驱动的火炮牵引车，可拉一门大炮并载四人，时速两英里，但极难操控。"
+    trans: {name_original: "Nicholas-Joseph Cugnot", name_zh: "尼古拉斯－约瑟夫·库诺", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记这台蒸汽牵引车。", "年代": "1769 年", "性能": "载四人，每小时两英里，极难操控", "本章未载": "其军事工程生涯"}
+    tags: [ch17, person, automobile]
+    rel:
+      - ["works/cugnot-steam-carriage.md", "creator_of", "库诺曾在1769年制作过一辆由蒸汽机驱动的火炮牵引车", "第17章 L23"]
+    note: "「无马马车」的想象比内燃机早了一百多年。"
+  - slug: "cugnot-steam-carriage"
+    type: "work"
+    title: "库诺的蒸汽牵引车"
+    en: "Cugnot Steam Carriage"
+    sub_type: "vehicle"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_work"
+    loc: "第17章 L23"
+    desc: "1769 年的蒸汽动力火炮牵引车，是汽车史前史的第一件实物，因操控困难而未进入实用。"
+    trans: {name_original: "Cugnot steam carriage", name_zh: "库诺的蒸汽牵引车", name_original_language: "French", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其失败原因。", "动力": "蒸汽机", "问题": "极难操控", "本章未载": "存世实物与复原"}
+    tags: [ch17, work, vehicle]
+    rel:
+      - ["persons/nicholas-joseph-cugnot.md", "created_by", "库诺曾在1769年制作过一辆由蒸汽机驱动的火炮牵引车", "第17章 L23"]
+    note: "蒸汽车的问题从来不是动力，是控制。"
+  - slug: "gottlieb-daimler"
+    type: "person"
+    title: "戈特利布·戴姆勒"
+    en: "Gottlieb Daimler"
+    sub_type: "engineer"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "key_person"
+    loc: "第17章 L25"
+    desc: "德国工程师（1834—1900），与迈巴赫把内燃机做得更小更轻、转速更高，1885 年获四冲程专利并造出世界第一辆摩托车，次年做出第一台四轮机动车。"
+    trans: {name_original: "Gottlieb Daimler", name_zh: "戈特利布·戴姆勒", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其发动机路线。", "生卒": "1834—1900", "贡献": "小型化高速内燃机、摩托车、四轮机动车", "侧重": "着迷于发动机本身而非其应用"}
+    tags: [ch17, person, automobile, germany]
+    rel:
+      - ["persons/wilhelm-maybach.md", "associated_person", "戴姆勒和迈巴赫在1885年携手获得了四冲程内燃机的专利", "第17章 L30"]
+      - ["works/daimler-motorcycle-1885.md", "creator_of", "同年，他们制造了一台摩托车", "第17章 L30"]
+    note: "「相比发动机的实际应用，戴姆勒更着迷于发动机本身的改进」——工程师型创新者的典型。"
+  - slug: "daimler-motorcycle-1885"
+    type: "work"
+    title: "戴姆勒与迈巴赫的摩托车（1885）"
+    en: "Daimler Reitwagen"
+    sub_type: "vehicle"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_work"
+    loc: "第17章 L30"
+    desc: "1885 年制成的摩托车，本书称为世界第一辆摩托车，是四冲程内燃机第一次装到两轮车上。"
+    trans: {name_original: "Daimler Reitwagen", name_zh: "戴姆勒摩托车", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其「第一辆」的位置。", "年代": "1885 年", "意义": "内燃机两轮化的起点", "本章未载": "车架与传动细节"}
+    tags: [ch17, work, vehicle]
+    rel:
+      - ["persons/gottlieb-daimler.md", "created_by", "同年，他们制造了一台摩托车", "第17章 L30"]
+    note: "先有两轮，再有四轮——自行车工业的顺序在德国也一样。"
+  - slug: "wilhelm-maybach"
+    type: "person"
+    title: "威廉·迈巴赫"
+    en: "Wilhelm Maybach"
+    sub_type: "engineer"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "key_person"
+    loc: "第17章 L30"
+    desc: "德国工程师（1846—1929），戴姆勒的长期合作者，1893 年设计现代前驱汽化器，与戴姆勒共同完成四冲程内燃机的小型化。"
+    trans: {name_original: "Wilhelm Maybach", name_zh: "威廉·迈巴赫", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与戴姆勒的合作。", "生卒": "1846—1929", "贡献": "前驱汽化器（1893）", "本章未载": "其后来独立创办的品牌"}
+    tags: [ch17, person, automobile, germany]
+    rel:
+      - ["persons/gottlieb-daimler.md", "associated_person", "威廉·迈巴赫（Wilhelm Maybach, 1846—1929年）", "第17章 L30"]
+    note: "化油器是把燃料变成可控变量的那一步，比车架更决定汽车能否量产。"
+  - slug: "karl-benz"
+    type: "person"
+    title: "卡尔·本茨"
+    en: "Karl Benz"
+    sub_type: "engineer"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "key_person"
+    loc: "第17章 L30"
+    desc: "德国工程师（1844—1929），1886 年造出三轮燃油汽车，1894 年奔驰一号系列获专利成为第一辆系列型汽车，两年后造出第一台机动公交车。"
+    trans: {name_original: "Karl Benz", name_zh: "卡尔·本茨", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其产品序列。", "生卒": "1844—1929", "产品": "三轮车（1886）、系列车（1894）、机动公交车（1896）", "轶事": "妻子与两个儿子完成 65 英里试驾后大众才开始购买"}
+    tags: [ch17, person, automobile, germany]
+    rel:
+      - ["works/benz-patent-motorwagen.md", "creator_of", "本茨设计制作了一辆由发动机驱动的三轮燃油汽车", "第17章 L30"]
+    note: "「起初众人对他的这项发明持怀疑态度」——汽车的第一场营销是一次家庭试驾。"
+  - slug: "benz-patent-motorwagen"
+    type: "work"
+    title: "本茨三轮燃油汽车（1886）"
+    en: "Benz Patent-Motorwagen"
+    sub_type: "vehicle"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "key_work"
+    loc: "第17章 L30"
+    desc: "1886 年的三轮汽油动力车，图 17.01 即为其实物照片，被本书认定为汽油动力汽车生产的起点。"
+    trans: {name_original: "Benz Patent-Motorwagen", name_zh: "本茨专利机动车", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其历史位置。", "年代": "1886 年", "形制": "三轮、汽油发动机", "本章未载": "功率与结构参数"}
+    tags: [ch17, work, vehicle]
+    rel:
+      - ["persons/karl-benz.md", "created_by", "本茨设计制作了一辆由发动机驱动的三轮燃油汽车", "第17章 L30"]
+    note: "三轮而非四轮，是转向结构决定的，不是审美选择。"
+  - slug: "panhard-levassor"
+    type: "institution"
+    title: "潘哈德－勒瓦索尔公司"
+    en: "Panhard-Levassor"
+    sub_type: "manufactory"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "key_institution"
+    loc: "第17章 L34"
+    desc: "法国机械制造商，先为戴姆勒生产发动机，后自产汽车；1891 年做出发动机前置、后轮驱动的布置，多数制造商沿用至 1930 年代。"
+    trans: {name_original: "Panhard-Levassor", name_zh: "潘哈德－勒瓦索尔公司", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两项技术决定。", "1891": "发动机前置＋后轮驱动", "1895": "把引擎封闭在前部轻微曲面的金属箱内，即金属引擎盖", "本章未载": "公司后续沿革"}
+    tags: [ch17, institution, automobile, france]
+    rel:
+      - ["terms/horseless-carriage.md", "predecessor_of", "潘哈德－勒瓦索尔（Panhard-Levassor）1895年的设计即是明证", "第17章 L42"]
+      - ["terms/french-road-signage.md", "associated_work", "勒瓦所做出了一个新设计是将发动机前置并采用后轮驱动", "第17章 L34"]
+    note: "发动机移到前面，才需要「引擎盖」这个新零件——布置决定造型。"
+  - slug: "armand-peugeot"
+    type: "person"
+    title: "阿尔芒·标致"
+    en: "Armand Peugeot"
+    sub_type: "industrialist"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_person"
+    loc: "第17章 L34"
+    desc: "法国五金工具与金属加工企业主（1849—1915），1880 年代把企业转为自行车制造，1889 年开始生产小型动力车。"
+    trans: {name_original: "Armand Peugeot", name_zh: "阿尔芒·标致", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其转型路径。", "生卒": "1849—1915", "路径": "五金→自行车→小型动力车", "本章未载": "标致家族其他成员"}
+    tags: [ch17, person, automobile, france]
+    rel:
+      - ["institutions/panhard-levassor.md", "associated_institution", "这家公司将其产品出售给经营五金工具金属加工企业的阿尔芒·标致", "第17章 L34"]
+    note: "自行车厂转产汽车，是 1900 年前后最普遍的一条产业路径。"
+  - slug: "albert-de-dion"
+    type: "person"
+    title: "艾伯特·德·迪翁"
+    en: "Albert De Dion"
+    sub_type: "industrialist"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_person"
+    loc: "第17章 L36"
+    desc: "法国伯爵（1856—1946），1881 年雇巴黎手工匠人做蒸汽马车，1895 年与伯顿转研燃油发动机，与标致、勒瓦索、戴姆勒竞争。"
+    trans: {name_original: "Albert De Dion", name_zh: "艾伯特·德·迪翁", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其动力路线转换。", "生卒": "1856—1946", "转折": "1894 年路面试验中蒸汽车几乎全军覆没", "本章未载": "德·迪翁-布顿公司后续"}
+    tags: [ch17, person, automobile, france]
+    rel:
+      - ["works/de-dion-steam-carriage.md", "creator_of", "伯爵艾伯特·德·迪翁（Albert De Dion, 1856—1946 年）曾在 1881 年雇佣两名巴黎手工匠人制作了一辆蒸汽马车", "第17章 L36"]
+    note: "1894 年的路面试验，是蒸汽车退出竞赛的判决日。"
+  - slug: "de-dion-steam-carriage"
+    type: "work"
+    title: "德·迪翁的蒸汽马车（1881）"
+    en: "De Dion Steam Carriage"
+    sub_type: "vehicle"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_work"
+    loc: "第17章 L36"
+    desc: "1881 年由两名巴黎手工匠人制作的蒸汽马车，成品未达委托者要求，随后被燃油路线取代。"
+    trans: {name_original: "De Dion steam carriage", name_zh: "德·迪翁蒸汽马车", name_original_language: "French", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其失败。", "年代": "1881 年", "制作者": "两名巴黎手工匠人", "本章未载": "结构细节"}
+    tags: [ch17, work, vehicle]
+    rel:
+      - ["persons/albert-de-dion.md", "commissioned_by", "雇佣两名巴黎手工匠人制作了一辆蒸汽马车", "第17章 L36"]
+    note: "手工匠人能做出来，但做不出可复制的产品。"
+  - slug: "michelin"
+    type: "institution"
+    title: "米其林公司"
+    en: "Michelin"
+    sub_type: "manufactory"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "key_institution"
+    loc: "第17章 L38"
+    desc: "法国橡胶企业，米其林兄弟首批在汽车上使用充气轮胎，1895 年赛后法国车厂纷纷改用；1900 年发行城市与住宿指南以刺激自驾游。"
+    trans: {name_original: "Michelin", name_zh: "米其林公司", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记轮胎与指南两件事。", "技术": "充气轮胎取代实心橡胶", "副产品": "1898 年必比登标识、1900 年米其林指南", "本章未载": "公司财务与家族结构"}
+    tags: [ch17, institution, automobile, france]
+    rel:
+      - ["works/bibendum.md", "creator_of", "在1898年，安德烈·米其林制作了米其林的经典标识：米其林橡胶人", "第17章 L38"]
+      - ["terms/french-road-signage.md", "associated_work", "米其林公司还在1900年发行了一系列关于城市和住宿的指南", "第17章 L49"]
+    note: "轮胎公司办路标与指南，是因为它的产品需要路。"
+  - slug: "bibendum"
+    type: "work"
+    title: "必比登（米其林橡胶人）"
+    en: "Bibendum"
+    sub_type: "trademark"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "key_work"
+    loc: "第17章 L38"
+    desc: "1898 年由马吕斯·罗西永（笔名 O'Galup）据米其林兄弟堆叠轮胎的展示设计的标识；名字来自一张海报：管状人喝下混着尖刺、钉子和玻璃的饮料，寓意其强韧。"
+    trans: {name_original: "Bibendum", name_zh: "必比登", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记形象来源与命名。", "设计者": "马吕斯·罗西永（O'Galup）", "命名": "拉丁语「饮料」", "本章未载": "标识的后续改版"}
+    tags: [ch17, work, trademark, france]
+    rel:
+      - ["institutions/michelin.md", "created_by", "安德烈·米其林制作了米其林的经典标识：米其林橡胶人", "第17章 L38"]
+      - ["persons/marius-rossillon.md", "created_by", "这个标识委托艺术家马吕斯·罗西永", "第17章 L38"]
+    note: "商标的强韧要靠一张「喝下钉子和玻璃」的海报来讲——形象先于产品说明。"
+  - slug: "marius-rossillon"
+    type: "person"
+    title: "马吕斯·罗西永"
+    en: "Marius Rossillon"
+    sub_type: "poster_artist"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_person"
+    loc: "第17章 L38"
+    desc: "法国海报艺术家（1867—1946），笔名 O'Galup，必比登的绘制者。"
+    trans: {name_original: "Marius Rossillon", name_zh: "马吕斯·罗西永", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其笔名与代表作。", "生卒": "1867—1946", "笔名": "O'Galup", "本章未载": "其他海报作品"}
+    tags: [ch17, person, poster, france]
+    rel:
+      - ["works/bibendum.md", "creator_of", "这个标识委托艺术家马吕斯·罗西永", "第17章 L38"]
+    note: "无名工匠堆轮胎，有名艺术家拿署名——设计史记录的是后者。"
+  - slug: "giovanni-battista-pirelli"
+    type: "person"
+    title: "乔凡尼·巴蒂斯塔·皮雷利"
+    en: "Giovanni Battista Pirelli"
+    sub_type: "industrialist"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_person"
+    loc: "第17章 L40"
+    desc: "米兰企业家（1848—1932），米其林在充气轮胎上的主要竞争对手，1892 年把充气内胎从轮胎中分离出来。"
+    trans: {name_original: "Giovanni Battista Pirelli", name_zh: "乔凡尼·巴蒂斯塔·皮雷利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其技术区分。", "生卒": "1848—1932", "贡献": "内胎与轮胎分离（1892）", "本章未载": "倍耐力公司史"}
+    tags: [ch17, person, rubber, italy]
+    rel:
+      - ["institutions/michelin.md", "associated_person", "米其林在充气轮胎上的一个主要竞争对手是米兰人乔凡尼·巴蒂斯塔·皮雷利", "第17章 L40"]
+    note: "内胎可换，轮胎可留——这一分拆决定了汽车的使用成本。"
+  - slug: "horseless-carriage"
+    type: "term"
+    title: "「无马马车」"
+    en: "Horseless Carriage"
+    sub_type: "design_concept"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "term_anchor"
+    loc: "第17章 L42"
+    desc: "发动机装在车后时，带车灯的马车形式可原样保留，「无马马车」之名也继续通用；直到发动机移到前部，金属引擎盖才作为新组件出现。"
+    trans: {name_original: "Horseless carriage", name_zh: "无马马车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记这一命名与造型的关系。", "成立条件": "发动机后置", "失效条件": "发动机前置，需要引擎盖", "本章未载": "该词在美国的流行程度"}
+    tags: [ch17, term, automobile]
+    rel:
+      - ["institutions/panhard-levassor.md", "successor_of", "而当勒瓦索尔将发动机移至车体前部后，一个新设计组件必须添加，即金属引擎盖", "第17章 L42"]
+      - ["terms/french-road-signage.md", "associated_work", "只要发动机安装在车的后部，有车灯的马车形式即可保留", "第17章 L42"]
+      - ["persons/john-boyd-dunlop.md", "associated_person", "1887年苏格兰发明家J.B.邓洛普（J.B. Dunlop, 1840—1921年）在制作一辆三轮车有一个重大的改进", "第17章 L40"]
+    note: "命名跟着布置走：布置一改，旧名字就不够用了。"
+  - slug: "french-road-signage"
+    type: "term"
+    title: "法国的道路标识系统"
+    en: "French Road Signage"
+    sub_type: "infrastructure"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "term_anchor"
+    loc: "第17章 L49"
+    desc: "法国以法定要求地方政府高标准维护道路；1890 年前后的自行车运动带出早期标识，法国旅游俱乐部随后设路标，通用汽车协会出台 15 项简化警示符号（斜坡、陡坡、曲线、急弯），并出现最早的里程标。"
+    trans: {name_original: "French road signage", name_zh: "法国道路标识系统", name_original_language: "French", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记标识与道路两件事。", "制度": "地方政府须以高标准维护道路", "符号": "15 项简化警示符号与里程标", "本章未载": "标识的图形样式"}
+    tags: [ch17, term, infrastructure, france]
+    rel:
+      - ["institutions/michelin.md", "associated_institution", "为了刺激自驾游，米其林公司还在1900年发行了一系列关于城市和住宿的指南", "第17章 L49"]
+    note: "汽车工业的第一项公共设计，是路而不是车。"
+  - slug: "fiat"
+    type: "institution"
+    title: "菲亚特"
+    en: "Fabbrica Italiani Automobili Torino"
+    sub_type: "manufactory"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "key_institution"
+    loc: "第17章 L51"
+    desc: "1899 年建于都灵的意大利汽车公司，创始人为阿涅利；采用发动机前置等欧洲最先进技术，同时自研定制车与航海航空引擎。"
+    trans: {name_original: "Fabbrica Italiani Automobili Torino", name_zh: "菲亚特", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其早期技术路线。", "建立": "1899 年，都灵", "技术": "发动机前置等欧洲最先进技术", "本章未载": "后续车型与规模"}
+    tags: [ch17, institution, automobile, italy]
+    rel:
+      - ["persons/giovanni-agnelli.md", "created_by", "创始人是乔瓦尼·阿涅利", "第17章 L51"]
+    note: "「最初这家公司采用了欧洲最先进的技术」——意大利的起点是引进，不是发明。"
+  - slug: "giovanni-agnelli"
+    type: "person"
+    title: "乔瓦尼·阿涅利"
+    en: "Giovanni Agnelli"
+    sub_type: "industrialist"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_person"
+    loc: "第17章 L51"
+    desc: "菲亚特创始人（1866—1945），本书原文拼作 Giovanni Agneli。"
+    trans: {name_original: "Giovanni Agnelli", name_zh: "乔瓦尼·阿涅利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其创始身份。", "生卒": "1866—1945", "拼写": "底本作 Agneli，应为 Agnelli", "本章未载": "其政治与军事经历"}
+    tags: [ch17, person, automobile, italy]
+    rel:
+      - ["institutions/fiat.md", "creator_of", "创始人是乔瓦尼·阿涅利", "第17章 L51"]
+    note: "底本拼写有误，卡片照录并注明。"
+  - slug: "ettore-bugatti"
+    type: "person"
+    title: "埃托雷·布加蒂"
+    en: "Ettore Bugatti"
+    sub_type: "designer"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "key_person"
+    loc: "第17章 L57"
+    desc: "意大利裔法国汽车设计师，有独特机械天赋却选择到米兰艺术学院求学，1909 年自办公司，1911 年造出革命性的 13 型赛车，并生产豪华轿车、旅行车与火车车辆。"
+    trans: {name_original: "Ettore Bugatti", name_zh: "埃托雷·布加蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其教育与产品序列。", "教育": "米兰艺术学院", "产品": "13 型赛车、豪华轿车、旅行车、火车车辆", "本章未载": "家族工艺传统（底本仅存「术后裔」残句）"}
+    tags: [ch17, person, automobile, italy]
+    rel:
+      - ["works/bugatti-type-13.md", "creator_of", "1909年，埃托雷创办了自己的公司并于1911年制造了一辆具有革命性意义的赛车", "第17章 L57"]
+    note: "机械天赋＋艺术学院——本章对「设计师」的定义是这两者的叠加。"
+  - slug: "bugatti-type-13"
+    type: "work"
+    title: "布加蒂 13 型赛车"
+    en: "Bugatti Type 13"
+    sub_type: "vehicle"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_work"
+    loc: "第17章 L57"
+    desc: "1911 年的赛车（图 17.03），被本书称为「具有革命性意义」，是布加蒂自办公司后的第一款重要产品。"
+    trans: {name_original: "Bugatti Type 13", name_zh: "布加蒂 13 型", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其历史评价。", "年代": "1911 年", "评价": "具有革命性意义", "本章未载": "发动机与底盘参数"}
+    tags: [ch17, work, vehicle]
+    rel:
+      - ["persons/ettore-bugatti.md", "created_by", "1909年，埃托雷创办了自己的公司并于1911年制造了一辆具有革命性意义的赛车", "第17章 L57"]
+    note: "赛车是这一时期汽车设计的技术展示窗口。"
+  - slug: "rolls-royce-silver-ghost"
+    type: "work"
+    title: "劳斯莱斯「银魂」"
+    en: "Rolls-Royce Silver Ghost"
+    sub_type: "vehicle"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_work"
+    loc: "第17章 L59"
+    desc: "1907 年由罗伊斯制造的奢华型轿车（图 17.04）；他没有扩大生产线，而是持续为小部分市场制造同一产品直到 1925 年。"
+    trans: {name_original: "Rolls-Royce Silver Ghost", name_zh: "劳斯莱斯银魂", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其生产策略。", "年代": "1907 年", "策略": "不扩产，单一产品供应小市场至 1925 年", "本章未载": "车身与工艺细节"}
+    tags: [ch17, work, vehicle, britain]
+    rel:
+      - ["persons/henry-royce.md", "created_by", "亨利·罗伊斯（Henry Royce, 1863—1933年）在1907年制造了一台奢华型轿车", "第17章 L59"]
+    note: "「没有扩大生产线」——英国的反例说明，好设计不等于产业能力。"
+  - slug: "henry-royce"
+    type: "person"
+    title: "亨利·罗伊斯"
+    en: "Henry Royce"
+    sub_type: "engineer"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_person"
+    loc: "第17章 L59"
+    desc: "英国工程师（1863—1933），1907 年造出「银魂」，坚持小批量精制而非扩大生产。"
+    trans: {name_original: "Henry Royce", name_zh: "亨利·罗伊斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其生产选择。", "生卒": "1863—1933", "选择": "小批量精制，不扩产", "本章未载": "与罗尔斯的分工"}
+    tags: [ch17, person, automobile, britain]
+    rel:
+      - ["works/rolls-royce-silver-ghost.md", "creator_of", "亨利·罗伊斯（Henry Royce, 1863—1933年）在1907年制造了一台奢华型轿车", "第17章 L59"]
+    note: "英国的高端路线与美国的低价路线，在此分岔。"
+  - slug: "herbert-austin"
+    type: "person"
+    title: "赫伯特·奥斯汀"
+    en: "Herbert Austin"
+    sub_type: "industrialist"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_person"
+    loc: "第17章 L59"
+    desc: "英国汽车制造商（1866—1941），1905 年开始造车，直到 1922 年「奥斯汀 7 号」面市才真正打开局面。"
+    trans: {name_original: "Herbert Austin", name_zh: "赫伯特·奥斯汀", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其产品节点。", "生卒": "1866—1941", "转折": "1922 年奥斯汀 7 号", "本章未载": "其美国经历"}
+    tags: [ch17, person, automobile, britain]
+    rel:
+      - ["works/austin-seven.md", "creator_of", "直到 1922 年 “奥斯汀 7 号” （Austin Seven）的面市才真正打开局面", "第17章 L59"]
+    note: "英国的小型车晚了美国十几年，这是产业规模差的结果。"
+  - slug: "austin-seven"
+    type: "work"
+    title: "奥斯汀 7 号"
+    en: "Austin Seven"
+    sub_type: "vehicle"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_work"
+    loc: "第17章 L59"
+    desc: "1922 年面市的小型车，是奥斯汀真正打开市场的产品，也是英国对福特路线的迟来回应。"
+    trans: {name_original: "Austin Seven", name_zh: "奥斯汀 7 号", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其市场意义。", "年代": "1922 年", "意义": "英国小型车打开局面", "本章未载": "产量与价格"}
+    tags: [ch17, work, vehicle, britain]
+    rel:
+      - ["persons/herbert-austin.md", "created_by", "“奥斯汀 7 号” （Austin Seven）的面市", "第17章 L59"]
+    note: "英国版的「人民汽车」比 T 型车晚了十四年。"
+  - slug: "hispano-suiza"
+    type: "work"
+    title: "西斯巴诺－苏伊扎汽车"
+    en: "Hispano-Suiza"
+    sub_type: "vehicle"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_work"
+    loc: "第17章 L61"
+    desc: "巴塞罗那制造的传奇奢华汽车，由瑞士设计师马克·别澳格凯特（Marc Birgkit）设计，是「主要生产中心之外」的著名案例。"
+    trans: {name_original: "Hispano-Suiza", name_zh: "西斯巴诺－苏伊扎", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其产地与设计者。", "产地": "巴塞罗那", "设计": "瑞士设计师马克·别澳格凯特", "本章未载": "公司与航空发动机业务"}
+    tags: [ch17, work, vehicle, spain]
+    rel:
+      - ["persons/marc-birkigt.md", "created_by", "由瑞士设计师马克·别澳格凯特（Marc Birgkit, 1878—1953年）所设计", "第17章 L61"]
+    note: "边缘产地的奢华车，靠设计者个人的跨国流动成立。"
+  - slug: "marc-birkigt"
+    type: "person"
+    title: "马克·别澳格凯特"
+    en: "Marc Birkigt"
+    sub_type: "engineer"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_person"
+    loc: "第17章 L61"
+    desc: "瑞士设计师（1878—1953），西斯巴诺－苏伊扎的设计者；底本拼作 Marc Birgkit。"
+    trans: {name_original: "Marc Birkigt", name_zh: "马克·别澳格凯特", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记此一项。", "生卒": "1878—1953", "拼写": "底本作 Birgkit", "本章未载": "其他工程"}
+    tags: [ch17, person, automobile, switzerland]
+    rel:
+      - ["works/hispano-suiza.md", "creator_of", "由瑞士设计师马克·别澳格凯特（Marc Birgkit, 1878—1953年）所设计", "第17章 L61"]
+    note: "名字的拼写在底本里就不稳，卡片标注不改。"
+  - slug: "finnish-car-poster"
+    type: "work"
+    title: "芬兰汽车公司海报"
+    en: "Bill-aktie-Bolaget Car Poster"
+    sub_type: "poster"
+    sec: "ch17.S02"
+    topic: "ch17-s02-car-origins"
+    role: "minor_work"
+    loc: "第17章 L61"
+    desc: "卡伦-卡勒拉为芬兰汽车公司所作的海报，描绘疯司机绑架女人，借民歌史诗的雪橇意象解释汽车（彩图 59）。"
+    trans: {name_original: "Bill-aktie-Bolaget poster", name_zh: "芬兰汽车公司海报", name_original_language: "Finnish", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记画面与用意。", "画面": "疯司机绑架女人", "用意": "唤起史诗中雪橇带走女人的记忆", "本章未载": "印制与发行"}
+    tags: [ch17, work, poster, finland]
+    rel:
+      - ["persons/akseli-gallen-kallela.md", "created_by", "早期一个芬兰艺术家阿克塞里·卡伦-卡勒拉", "第17章 L61"]
+    note: "本章最不寻常的一张汽车海报，恰恰不是工业国的产物。"
+
+  - slug: "ransom-olds"
+    type: "person"
+    title: "兰塞姆·奥茨"
+    en: "Ransom Olds"
+    sub_type: "industrialist"
+    sec: "ch17.S02"
+    topic: "ch17-s02-american-car"
+    role: "key_person"
+    loc: "第17章 L69"
+    desc: "美国汽车制造商（1864—1950），最先为开拓更广阔市场而开发低价汽车，奥斯莫比的曲面仪表盘即由他借鉴雪橇与马车原理设计。"
+    trans: {name_original: "Ransom Olds", name_zh: "兰塞姆·奥茨", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其低价路线与仪表盘。", "生卒": "1864—1950", "贡献": "低价车、曲面仪表盘（1901—1905 沿用）", "本章未载": "奥兹莫比尔公司后续"}
+    tags: [ch17, person, automobile, america]
+    rel:
+      - ["works/oldsmobile-dashboard.md", "creator_of", "美国第一批汽车制作最大的设计亮点在于奥斯莫比的曲面仪表盘", "第17章 L77"]
+      - ["persons/henry-ford.md", "influenced", "同他的竞争对手兰塞姆·奥茨一样，福特认识到一个欧洲制造商未意识到的事实", "第17章 L87"]
+    note: "低价不是福特的发明，奥茨先做；福特做的是把低价变成系统。"
+  - slug: "oldsmobile-dashboard"
+    type: "work"
+    title: "奥斯莫比曲面仪表盘"
+    en: "Oldsmobile Curved Dashboard"
+    sub_type: "component"
+    sec: "ch17.S02"
+    topic: "ch17-s02-american-car"
+    role: "key_work"
+    loc: "第17章 L77"
+    desc: "奥茨借鉴雪橇与马车原理设计的曲面仪表盘，自 1901 年至 1905 年一直用于汽车设计，是「美国第一批汽车最大的设计亮点」。"
+    trans: {name_original: "Oldsmobile curved dashboard", name_zh: "奥斯莫比曲面仪表盘", name_original_language: "English", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其来源与沿用期。", "来源": "雪橇与马车的挡板", "沿用": "1901—1905", "本章未载": "材料与制造工艺"}
+    tags: [ch17, work, component, america]
+    rel:
+      - ["persons/ransom-olds.md", "created_by", "它是兰塞姆·奥茨（Ransom Olds）借鉴雪橇和马车的原理而设计的", "第17章 L77"]
+    note: "马车零件的形状，被移植成汽车零件的形状——这是本章最朴素的一次设计迁移。"
+  - slug: "duryea-brothers"
+    type: "person"
+    title: "杜里埃兄弟"
+    en: "Charles and Frank Duryea"
+    sub_type: "inventor"
+    sec: "ch17.S02"
+    topic: "ch17-s02-american-car"
+    role: "minor_person"
+    loc: "第17章 L71"
+    desc: "自行车机械师兄弟，1893 年研制出美国第一台燃油驱动机动车；受本茨三轮车启发而未用戴姆勒与迈巴赫的新技术，几乎没有创新，以大舵柄控制方向与速度。"
+    trans: {name_original: "Duryea brothers", name_zh: "杜里埃兄弟", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章合并兄弟二人为一张卡。", "年代": "1893 年", "特征": "马车原型＋自行车齿轮、大舵柄操控", "本章未载": "兄弟后来分道"}
+    tags: [ch17, person, automobile, america]
+    rel:
+      - ["works/duryea-motor-wagon.md", "creator_of", "最终于1893年研制出了美国第一台燃油驱动机动车", "第17章 L71"]
+    note: "「几乎没有创新」——美国第一辆车是拼装，不是发明。"
+  - slug: "duryea-motor-wagon"
+    type: "work"
+    title: "杜里埃机动车（1893）"
+    en: "Duryea Motor Wagon"
+    sub_type: "vehicle"
+    sec: "ch17.S02"
+    topic: "ch17-s02-american-car"
+    role: "minor_work"
+    loc: "第17章 L71"
+    desc: "在折叠式车上安装内燃机与折叠顶棚，带自行车齿轮与锯条结构，用大舵柄控制方向与速度（图 17.05）。"
+    trans: {name_original: "Duryea motor wagon", name_zh: "杜里埃机动车", name_original_language: "English", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其拼装特征。", "年代": "1893 年", "结构": "马车车身＋内燃机＋自行车零件", "本章未载": "功率与产量"}
+    tags: [ch17, work, vehicle, america]
+    rel:
+      - ["persons/duryea-brothers.md", "created_by", "最终于1893年研制出了美国第一台燃油驱动机动车", "第17章 L71"]
+    note: "车身是借的，动力是买的，控制是自行车的。"
+  - slug: "car-body-industry"
+    type: "term"
+    title: "车身业的三分"
+    en: "Car Body Industry"
+    sub_type: "industrial_structure"
+    sec: "ch17.S02"
+    topic: "ch17-s02-american-car"
+    role: "term_anchor"
+    loc: "第17章 L79"
+    desc: "美国汽车业早期很少自制车身，车身业很快分为三类：为大批量生产做车身、车身定制设计、小批量（半定制或系列定制）；后者由五家公司垄断。"
+    trans: {name_original: "Car body industry", name_zh: "车身业的三分", name_original_language: "English", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记三分结构。", "三类": "大批量／定制设计／半定制", "垄断者": "威尔逊、费希博德、布里格、美利、巴德", "本章未载": "各家的产量份额"}
+    tags: [ch17, term, automobile, america]
+    rel:
+      - ["institutions/fisher-body.md", "exemplified_by", "即C.R.威尔逊公司（C.R.Wilson Co.）、费希博德公司（Fisher Body）", "第17章 L79"]
+    note: "设计在这一刻被分成「画形状」与「做车身」两个行当。"
+  - slug: "fisher-body"
+    type: "institution"
+    title: "费希博德公司"
+    en: "Fisher Body"
+    sub_type: "manufactory"
+    sec: "ch17.S02"
+    topic: "ch17-s02-american-car"
+    role: "minor_institution"
+    loc: "第17章 L79"
+    desc: "垄断半定制车身的五家公司之一，后来成为通用汽车的车身部门；其创始人后代中有多位成为汽车业的设计与制造骨干。"
+    trans: {name_original: "Fisher Body", name_zh: "费希博德公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其行业位置。", "类型": "半定制车身", "后来": "并入通用汽车", "本章未载": "并入年代与交易"}
+    tags: [ch17, institution, automobile, america]
+    rel:
+      - ["terms/car-body-industry.md", "exemplified_by", "费希博德公司（Fisher Body）", "第17章 L79"]
+    note: "车身厂先于汽车厂拥有造型能力，这是美国汽车设计史的结构性事实。"
+  - slug: "andrew-e-johnson"
+    type: "person"
+    title: "安德鲁·E. 约翰逊"
+    en: "Andrew E. Johnson"
+    sub_type: "educator"
+    sec: "ch17.S02"
+    topic: "ch17-s02-ford"
+    role: "minor_person"
+    loc: "第17章 L102"
+    desc: "美国车厢制造学院校长（1854—1943），1900 年后把课程从马车转向汽车外形设计，学校更名为「纽约车辆设计工艺技术学院」，数十年间培养了 2,000 名以上学生。"
+    trans: {name_original: "Andrew E. Johnson", name_zh: "安德鲁·E. 约翰逊", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其主持的课程转向。", "生卒": "1854—1943", "转向": "马车车身→汽车外形设计", "本章未载": "学院的具体课程"}
+    tags: [ch17, person, design_education, america]
+    rel:
+      - ["institutions/carriage-design-school.md", "associated_institution", "它的校长安德鲁·E.约翰逊（Andrew E Johnson, 1854—1943年）主持了这一变革", "第17章 L102"]
+    note: "美国最早的汽车设计教育，是从马车学校改过来的。"
+  - slug: "carriage-design-school"
+    type: "institution"
+    title: "纽约车辆设计工艺技术学院"
+    en: "New York School of Automobile Vehicle Designing"
+    sub_type: "school"
+    sec: "ch17.S02"
+    topic: "ch17-s02-ford"
+    role: "minor_institution"
+    loc: "第17章 L102"
+    desc: "1880 年由国家车厢制造协会创办于大都会艺术博物馆，原为车厢制造学院，1900 年后转教汽车外形设计并改名。"
+    trans: {name_original: "New York School of Automobile Vehicle Designing", name_zh: "纽约车辆设计工艺技术学院", name_original_language: "English", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其前身与改名。", "创办": "1880 年，大都会艺术博物馆", "改名依据": "马车需求减少，汽车需求出现", "本章未载": "学制与课程表"}
+    tags: [ch17, institution, design_education, america]
+    rel:
+      - ["persons/andrew-e-johnson.md", "associated_person", "它的校长安德鲁·E.约翰逊（Andrew E Johnson, 1854—1943年）主持了这一变革", "第17章 L102"]
+    note: "设计教育的机构比产业晚半步转身，这正是本章反复出现的时差。"
+  - slug: "charles-kettering"
+    type: "person"
+    title: "查尔斯·凯特林"
+    en: "Charles Kettering"
+    sub_type: "engineer"
+    sec: "ch17.S02"
+    topic: "ch17-s02-ford"
+    role: "minor_person"
+    loc: "第17章 L104"
+    desc: "美国工程师（1876—1958），1909 年与人合办代顿工程试验公司（德科），改进照明与点火系统并发明电启动，1912 年被凯迪拉克采用；此前他在国家收银机公司研发部工作。"
+    trans: {name_original: "Charles Kettering", name_zh: "查尔斯·凯特林", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两段任职。", "生卒": "1876—1958", "贡献": "电启动、电动收银机（1906）", "本章未载": "弗林特的后续事业"}
+    tags: [ch17, person, engineering, america]
+    rel:
+      - ["institutions/delco.md", "creator_of", "与人合办了代顿工程试验公司（德科）", "第17章 L104"]
+      - ["institutions/national-cash-register.md", "associated_institution", "这个收银机由查尔斯·凯特灵（Charles Kettering）设计", "第17章 L512"]
+    note: "同一个人既做收银机也做汽车电器——美国工程界的流动性。"
+  - slug: "delco"
+    type: "institution"
+    title: "代顿工程试验公司（德科）"
+    en: "Dayton Engineering Laboratories Company (Delco)"
+    sub_type: "design_firm"
+    sec: "ch17.S02"
+    topic: "ch17-s02-ford"
+    role: "minor_institution"
+    loc: "第17章 L104"
+    desc: "1909 年成立的汽车电器公司，改进照明与点火并发明电启动，1912 年为凯迪拉克采用，1916 年成为通用汽车子公司。"
+    trans: {name_original: "Dayton Engineering Laboratories Company", name_zh: "代顿工程试验公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其产品与归属变化。", "建立": "1909 年", "产品": "照明、点火、电启动", "本章未载": "并入通用的具体交易"}
+    tags: [ch17, institution, component, america]
+    rel:
+      - ["persons/charles-kettering.md", "created_by", "与人合办了代顿工程试验公司（德科）", "第17章 L104"]
+      - ["institutions/general-motors.md", "part_of", "1916年，德科成为通用汽车的子公司", "第17章 L104"]
+    note: "零件供应商被整车厂收编，是美国汽车业整合的第一步。"
+  - slug: "cadillac"
+    type: "institution"
+    title: "凯迪拉克汽车公司"
+    en: "Cadillac Automobile Company"
+    sub_type: "manufactory"
+    sec: "ch17.S02"
+    topic: "ch17-s02-american-car"
+    role: "minor_institution"
+    loc: "第17章 L83"
+    desc: "由福特离开后的亨利·福特公司发展而来，利兰加入并运营后改名；它在生产中引用标准配件，显著提高效率，1912 年采用德科的电启动。"
+    trans: {name_original: "Cadillac Automobile Company", name_zh: "凯迪拉克汽车公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其标准化做法。", "关键决定": "引用标准配件", "后果": "汽车制造从车间手工艺变为机械化过程", "本章未载": "品牌后来的定位"}
+    tags: [ch17, institution, automobile, america]
+    rel:
+      - ["persons/henry-leland.md", "associated_person", "工程师亨利·利兰（Henry Leland, 1843—1932年）加入并运营新的公司", "第17章 L83"]
+      - ["institutions/general-motors.md", "part_of", "合并后的别克、奥兹、凯迪拉克和其他一些小公司组成了通用汽车集团公司", "第17章 L83"]
+    note: "「标准配件」这四个字，把手工车间变成了工厂。"
+  - slug: "henry-leland"
+    type: "person"
+    title: "亨利·利兰"
+    en: "Henry Leland"
+    sub_type: "engineer"
+    sec: "ch17.S02"
+    topic: "ch17-s02-american-car"
+    role: "minor_person"
+    loc: "第17章 L83"
+    desc: "美国工程师（1843—1932），加入并运营凯迪拉克，引用标准配件；此举把惠特尼为军队造火枪的互换件概念移植到汽车上。"
+    trans: {name_original: "Henry Leland", name_zh: "亨利·利兰", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其互换件决定。", "生卒": "1843—1932", "参照": "伊莱·惠特尼为军队生产火枪的做法", "本章未载": "林肯汽车的创办"}
+    tags: [ch17, person, automobile, america]
+    rel:
+      - ["institutions/cadillac.md", "associated_institution", "工程师亨利·利兰（Henry Leland, 1843—1932年）加入并运营新的公司", "第17章 L83"]
+    note: "互换件的谱系从军械厂一路走到汽车厂，这是美国制造的主线。"
+  - slug: "general-motors"
+    type: "institution"
+    title: "通用汽车集团公司"
+    en: "General Motors"
+    sub_type: "holding_company"
+    sec: "ch17.S02"
+    topic: "ch17-s02-american-car"
+    role: "key_institution"
+    loc: "第17章 L83"
+    desc: "1908 年美国汽车业第一次大规模合并的产物，由别克、奥兹、凯迪拉克等组成；1916 年收编德科。"
+    trans: {name_original: "General Motors", name_zh: "通用汽车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形成与收编。", "成立": "1908 年", "成员": "别克、奥兹、凯迪拉克等", "本章未载": "杜兰特的经营起伏"}
+    tags: [ch17, institution, automobile, america]
+    rel:
+      - ["persons/william-c-durant.md", "associated_person", "如通用汽车的创始人威廉·C.杜兰特", "第17章 L102"]
+      - ["institutions/cadillac.md", "includes_unit", "合并后的别克、奥兹、凯迪拉克和其他一些小公司组成了通用汽车集团公司", "第17章 L83"]
+    note: "合并让「造型」第一次可以跨品牌统一，也让设计部门有了位置。"
+  - slug: "william-c-durant"
+    type: "person"
+    title: "威廉·C. 杜兰特"
+    en: "William C. Durant"
+    sub_type: "industrialist"
+    sec: "ch17.S02"
+    topic: "ch17-s02-ford"
+    role: "minor_person"
+    loc: "第17章 L102"
+    desc: "通用汽车创始人（1861—1974），出身于约翰逊主持的车厢制造学院的 2,000 余名学生之列。"
+    trans: {name_original: "William C. Durant", name_zh: "威廉·C. 杜兰特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其教育来源。", "生卒": "1861—1974", "出身": "车厢制造学院学生", "本章未载": "其商业生涯"}
+    tags: [ch17, person, automobile, america]
+    rel:
+      - ["institutions/general-motors.md", "creator_of", "如通用汽车的创始人威廉·C.杜兰特（William C. Durant, 1861—1974年）", "第17章 L102"]
+    note: "马车学校的学生办了汽车公司——转行是这一代美国企业家的常态。"
+  - slug: "pope-manufacturing"
+    type: "institution"
+    title: "教皇制造公司"
+    en: "Pope Manufacturing Company"
+    sub_type: "manufactory"
+    sec: "ch17.S02"
+    topic: "ch17-s02-american-car"
+    role: "minor_institution"
+    loc: "第17章 L81"
+    desc: "原为美国领先的自行车公司，1897 年开始销售「哥伦比亚牌」电动汽车，1899 年仅纽约就有 100 多辆电动出租车；1901 年后因财务问题停滞。"
+    trans: {name_original: "Pope Manufacturing Company", name_zh: "教皇制造公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其电动车业务。", "产品": "哥伦比亚牌电动车（1897）", "规模": "纽约电动出租车逾百辆（1899）", "本章未载": "公司重组细节"}
+    tags: [ch17, institution, automobile, america]
+    rel:
+      - ["works/columbia-electric.md", "creator_of", "该公司于1897年开始销售“哥伦比亚牌”（Columbia）电动汽车", "第17章 L81"]
+    note: "美国电动车比欧洲超前三十年，然后被汽油车取代。"
+  - slug: "columbia-electric"
+    type: "work"
+    title: "哥伦比亚牌电动汽车"
+    en: "Columbia Electric"
+    sub_type: "vehicle"
+    sec: "ch17.S02"
+    topic: "ch17-s02-american-car"
+    role: "minor_work"
+    loc: "第17章 L81"
+    desc: "1897 年上市的电动车，作为出租车特别受欢迎，1899 年纽约已逾百辆。"
+    trans: {name_original: "Columbia electric", name_zh: "哥伦比亚牌电动汽车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其应用场景。", "年代": "1897 年", "场景": "城市出租车", "本章未载": "续航与充电方式"}
+    tags: [ch17, work, vehicle, america]
+    rel:
+      - ["institutions/pope-manufacturing.md", "created_by", "该公司于1897年开始销售“哥伦比亚牌”（Columbia）电动汽车", "第17章 L81"]
+    note: "电动车的第一批用户是出租车队，不是私人。"
+  - slug: "henry-ford"
+    type: "person"
+    title: "亨利·福特"
+    en: "Henry Ford"
+    sub_type: "industrialist"
+    sec: "ch17.S02"
+    topic: "ch17-s02-ford"
+    role: "key_person"
+    loc: "第17章 L87"
+    desc: "美国汽车制造商（1863—1947），自行车机械师出身，1908 年造出最便宜的 T 型车，1910 年在高地公园以每十秒一台的节拍生产，产量从 1910 年 32,000 台增至 1916 年 735,000 台。"
+    trans: {name_original: "Henry Ford", name_zh: "亨利·福特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其生产体系与造型政策。", "生卒": "1863—1947", "信条": "在合理的价格面前，更广泛的人群会来购买汽车", "造型": "拒绝改变造型，牢牢把握黑色"}
+    tags: [ch17, person, automobile, america]
+    rel:
+      - ["works/model-t.md", "creator_of", "1908年，福特制造了最便宜的车，“Model T”型汽车", "第17章 L89"]
+      - ["terms/moving-assembly-line.md", "introducer_of", "福特最经典的革新是组装了一条安装底盘流水线", "第17章 L91"]
+    note: "福特的贡献不在车，在节拍。"
+  - slug: "model-t"
+    type: "work"
+    title: "T 型车"
+    en: "Model T"
+    sub_type: "vehicle"
+    sec: "ch17.S02"
+    topic: "ch17-s02-ford"
+    role: "key_work"
+    loc: "第17章 L89"
+    desc: "1908 年推出的最便宜的车，是汽车从奢侈品变成中产商品的分界；福特多年拒绝改动其基本设计与颜色。"
+    trans: {name_original: "Model T", name_zh: "T 型车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其价格与造型政策。", "年代": "1908 年", "产量": "1910 年 32,000 台 → 1916 年 735,000 台", "造型": "长期不变、以黑色为主"}
+    tags: [ch17, work, vehicle, america]
+    rel:
+      - ["persons/henry-ford.md", "created_by", "1908年，福特制造了最便宜的车，“Model T”型汽车", "第17章 L89"]
+      - ["institutions/highland-park-plant.md", "created_by", "1910年，福特在密歇根的高地公园开了一家新的工厂", "第17章 L89"]
+    note: "「拒绝改变造型」在此不是保守，而是价格策略的一部分。"
+  - slug: "highland-park-plant"
+    type: "institution"
+    title: "高地公园工厂"
+    en: "Highland Park Plant"
+    sub_type: "factory"
+    sec: "ch17.S02"
+    topic: "ch17-s02-ford"
+    role: "key_institution"
+    loc: "第17章 L89"
+    desc: "1910 年建于密歇根的福特新厂，以每十秒一台的节拍生产 T 型车；工人跟着传送带的节奏工作，底盘装配线把装配时间从 12 小时以上减到不到 3 小时。"
+    trans: {name_original: "Highland Park plant", name_zh: "高地公园工厂", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其生产组织。", "节拍": "每十秒一台", "装配线": "底盘组装 12 小时 → 3 小时以内", "本章未载": "厂房设计与工人构成"}
+    tags: [ch17, institution, factory, america]
+    rel:
+      - ["persons/henry-ford.md", "associated_person", "1910年，福特在密歇根的高地公园开了一家新的工厂", "第17章 L89"]
+      - ["terms/moving-assembly-line.md", "exemplified_by", "这条组装线将底盘组装时间从12小时以上减少到不到3小时", "第17章 L96"]
+    note: "工厂本身成了本章最重要的「设计物」之一。"
+  - slug: "moving-assembly-line"
+    type: "term"
+    title: "流水线（移动装配线）"
+    en: "Moving Assembly Line"
+    sub_type: "production_system"
+    sec: "ch17.S02"
+    topic: "ch17-s02-ford"
+    role: "term_anchor"
+    loc: "第17章 L96"
+    desc: "福特把连续传送带装到工位旁，让部件来到工人手边，工人跟着传送带的节奏工作；结果成本与技术门槛同时下降，「很多人不需要培训就可以胜任这份工作」。"
+    trans: {name_original: "Moving assembly line", name_zh: "移动装配线", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其机制与后果。", "机制": "连续传送带＋时间与动作研究", "后果": "成本下降、技术要求下降、工人陷入机器式劳作", "本章未载": "具体工序与设备"}
+    tags: [ch17, term, production, america]
+    rel:
+      - ["persons/henry-ford.md", "introduced_by", "福特最经典的革新是组装了一条安装底盘流水线", "第17章 L91"]
+      - ["terms/scientific-management.md", "associated_work", "福特尝试通过对时间和动作的研究将工人们的操作流程化", "第17章 L91"]
+    note: "莫里斯批判的「工厂体系」，在福特这里获得了最完整的形态。"
+  - slug: "joseph-galamb"
+    type: "person"
+    title: "约瑟夫·加兰"
+    en: "Joseph Galamb"
+    sub_type: "engineer"
+    sec: "ch17.S02"
+    topic: "ch17-s02-ford"
+    role: "minor_person"
+    loc: "第17章 L98"
+    desc: "福特公司首席设计师（1881—1955），匈牙利受教育的机械工程师，1907 年带队开发「汽车犁」（后称拖拉机），1917 年开始生产福特森 F 型。"
+    trans: {name_original: "Joseph Galamb", name_zh: "约瑟夫·加兰", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其拖拉机工作。", "生卒": "1881—1955", "产品": "汽车犁→福特森 F 型（1917）", "本章未载": "其在 T 型车上的角色"}
+    tags: [ch17, person, engineering, america]
+    rel:
+      - ["works/fordson-f.md", "creator_of", "1917年，他开始生产“福特森F型”", "第17章 L98"]
+    note: "「首席设计师」在这里是机械工程师，不是造型师。"
+  - slug: "fordson-f"
+    type: "work"
+    title: "福特森 F 型拖拉机"
+    en: "Fordson Model F"
+    sub_type: "machine"
+    sec: "ch17.S02"
+    topic: "ch17-s02-ford"
+    role: "minor_work"
+    loc: "第17章 L98"
+    desc: "1917 年开始生产的首批量产轻型拖拉机，沿用福特汽车的生产技术；有遇小沟壑易翻倒的严重缺陷，仍在几年内占据美国主要份额并出口，包括进口给 1917 年执政的苏维埃政府。"
+    trans: {name_original: "Fordson Model F", name_zh: "福特森 F 型", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其量产方式与缺陷。", "年代": "1917 年", "缺陷": "遇到小沟壑容易翻倒", "本章未载": "技术参数"}
+    tags: [ch17, work, machine, america]
+    rel:
+      - ["persons/joseph-galamb.md", "created_by", "1917年，他开始生产“福特森F型”", "第17章 L98"]
+      - ["terms/moving-assembly-line.md", "uses_procedure", "它应用了福特汽车的一些生产技术", "第17章 L98"]
+    note: "同一套流水线，从车换到拖拉机，只用了七年。"
+  - slug: "wright-brothers"
+    type: "person"
+    title: "莱特兄弟"
+    en: "Wilbur and Orville Wright"
+    sub_type: "inventor"
+    sec: "ch17.S02"
+    topic: "ch17-s02-aviation"
+    role: "key_person"
+    loc: "第17章 L108"
+    desc: "美国自行车机械师兄弟，被认为是第一架动力飞机的设计者，1903 年试飞成功，1909 年赢得美国军方购机合同，开启军用航空。"
+    trans: {name_original: "Wright brothers", name_zh: "莱特兄弟", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章合并兄弟二人。", "生卒": "威尔伯 1867—1912，奥维尔 1871—1948", "方法": "风道中试验 200 个以上模型", "本章未载": "专利诉讼"}
+    tags: [ch17, person, aviation, america]
+    rel:
+      - ["works/wright-flyer-1903.md", "creator_of", "他们的设计在1903年试飞成功", "第17章 L108"]
+      - ["terms/bicycle-to-aircraft.md", "exemplified_by", "自行车工业为汽车工业奠定了技术和生产模式的基础，它同样也为航空工业的发展打下了基础", "第17章 L108"]
+    note: "自行车铺出来的技术链，终点是飞机。"
+  - slug: "wright-flyer-1903"
+    type: "work"
+    title: "莱特飞行者（1903）"
+    en: "Wright Flyer"
+    sub_type: "aircraft"
+    sec: "ch17.S02"
+    topic: "ch17-s02-aviation"
+    role: "key_work"
+    loc: "第17章 L108"
+    desc: "第一架动力飞机（图 17.07），最初设计有两个向外扩张的机翼以捕捉气流；定型前在风道中试验过 200 个以上模型。"
+    trans: {name_original: "Wright Flyer", name_zh: "莱特飞行者", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其机翼与试验方法。", "年代": "1903 年", "特征": "双翼外张以捕捉气流", "本章未载": "动力与操控细节"}
+    tags: [ch17, work, aircraft, america]
+    rel:
+      - ["persons/wright-brothers.md", "created_by", "他们的设计在1903年试飞成功", "第17章 L108"]
+    note: "先做滑翔机、再做风道、最后上动力——这是本章最像「设计方法」的一段。"
+  - slug: "bicycle-to-aircraft"
+    type: "term"
+    title: "自行车工业作为技术母体"
+    en: "Bicycle Industry as Technical Base"
+    sub_type: "technology_transfer"
+    sec: "ch17.S02"
+    topic: "ch17-s02-aviation"
+    role: "term_anchor"
+    loc: "第17章 L108"
+    desc: "自行车工业为汽车提供金属辐条、滚珠轴承、链条传动与传动装置，也为航空提供技术与生产模式；汽车与飞机的最早设计者多是自行车机械师。"
+    trans: {name_original: "Bicycle industry as technical base", name_zh: "自行车工业作为技术母体", name_original_language: "English", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记这条转移链。", "零件": "辐条、滚珠轴承、链条传动", "人物": "杜里埃兄弟、福特、莱特兄弟", "本章未载": "欧洲自行车业的具体差异"}
+    tags: [ch17, term, technology]
+    rel:
+      - ["terms/moving-assembly-line.md", "predecessor_of", "很多美国汽车制造商都是自行车企业起家", "第17章 L71"]
+      - ["persons/wright-brothers.md", "associated_person", "这两位自行车机械师被认为是第一架动力飞机的设计者", "第17章 L108"]
+    note: "本章的技术史有一条清晰的接力：自行车→汽车→飞机。"
+  - slug: "otto-lilienthal"
+    type: "person"
+    title: "奥托·李林塔尔"
+    en: "Otto Lilienthal"
+    sub_type: "inventor"
+    sec: "ch17.S02"
+    topic: "ch17-s02-aviation"
+    role: "minor_person"
+    loc: "第17章 L114"
+    desc: "德国飞行先驱（1848—1896），1891 年在柏林附近试飞柳木骨与棉纤维制作的滑翔机，未及加装机械动力即遇难。"
+    trans: {name_original: "Otto Lilienthal", name_zh: "奥托·李林塔尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其滑翔机与结局。", "生卒": "1848—1896", "材料": "柳木骨＋棉纤维", "本章未载": "其飞行理论著作"}
+    tags: [ch17, person, aviation, germany]
+    rel:
+      - ["works/lilienthal-glider.md", "creator_of", "1891年，德国人奥托·李林塔尔（Otto Lilienthal, 1848—1896年）在柏林附近试飞了由柳木骨和棉纤维制作的滑翔机", "第17章 L114"]
+    note: "动力之前必须先有人证明「滑翔可行」。"
+  - slug: "lilienthal-glider"
+    type: "work"
+    title: "李林塔尔滑翔机"
+    en: "Lilienthal Glider"
+    sub_type: "aircraft"
+    sec: "ch17.S02"
+    topic: "ch17-s02-aviation"
+    role: "minor_work"
+    loc: "第17章 L114"
+    desc: "1891 年的柳木骨棉纤维滑翔机，是动力飞机之前最重要的一步实证。"
+    trans: {name_original: "Lilienthal glider", name_zh: "李林塔尔滑翔机", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其材料。", "年代": "1891 年", "材料": "柳木骨、棉纤维", "本章未载": "翼展与飞行距离"}
+    tags: [ch17, work, aircraft, germany]
+    rel:
+      - ["persons/otto-lilienthal.md", "created_by", "1891年，德国人奥托·李林塔尔（Otto Lilienthal, 1848—1896年）在柏林附近试飞了由柳木骨和棉纤维制作的滑翔机", "第17章 L114"]
+    note: "无动力飞行先成立，动力才有意义。"
+  - slug: "alberto-santos-dumont"
+    type: "person"
+    title: "阿尔贝托·桑托斯－杜蒙特"
+    en: "Alberto Santos-Dumont"
+    sub_type: "inventor"
+    sec: "ch17.S02"
+    topic: "ch17-s02-aviation"
+    role: "minor_person"
+    loc: "第17章 L114"
+    desc: "巴西发明家（1873—1932），在巴黎试验充氦飞船，1906 年成功制作欧洲第一架飞机。"
+    trans: {name_original: "Alberto Santos-Dumont", name_zh: "阿尔贝托·桑托斯－杜蒙特", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其飞船与欧洲第一架飞机。", "生卒": "1873—1932", "年代": "1906 年欧洲第一架飞机", "本章未载": "其在巴西的后续"}
+    tags: [ch17, person, aviation, brazil]
+    rel:
+      - ["persons/wright-brothers.md", "associated_person", "桑托斯－杜蒙特（Santos-Dumont）在效仿莱特兄弟的发明之前独自研制了一系列诸如飞船之类的飞行器", "第17章 L114"]
+    note: "「欧洲第一架」与「世界第一架」的差别，是本章少见的国别竞争痕迹。"
+  - slug: "louis-bleriot"
+    type: "person"
+    title: "路易斯·布莱里奥"
+    en: "Louis Blériot"
+    sub_type: "inventor"
+    sec: "ch17.S02"
+    topic: "ch17-s02-aviation"
+    role: "minor_person"
+    loc: "第17章 L116"
+    desc: "法国飞行家，1909 年飞越英吉利海峡，推动了飞行器在欧洲的发展。"
+    trans: {name_original: "Louis Blériot", name_zh: "路易斯·布莱里奥", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记这次飞越。", "年代": "1909 年", "意义": "把飞机从实验推向公共事件", "本章未载": "其飞机型号"}
+    tags: [ch17, person, aviation, france]
+    rel:
+      - ["persons/wright-brothers.md", "influenced_by", "法国人路易斯·布莱里奥（Louis Blériot）在1909年飞跃英国海峡", "第17章 L116"]
+    note: "飞越海峡是把技术变成新闻的那一刻。"
+  - slug: "hugo-junkers"
+    type: "person"
+    title: "雨果·容克斯"
+    en: "Hugo Junkers"
+    sub_type: "engineer"
+    sec: "ch17.S02"
+    topic: "ch17-s02-aviation"
+    role: "minor_person"
+    loc: "第17章 L116"
+    desc: "德国工程师（1859—1935），1910 年获双翼飞机专利并在德绍建立航空制造企业。"
+    trans: {name_original: "Hugo Junkers", name_zh: "雨果·容克斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其专利与企业。", "生卒": "1859—1935", "地点": "德绍", "本章未载": "全金属飞机的后续发展"}
+    tags: [ch17, person, aviation, germany]
+    rel:
+      - ["persons/wright-brothers.md", "influenced_by", "1910年，德国人雨果·容克斯（Hugo Junkers, 1859—1935年）拿到了双翼飞机的专利权", "第17章 L116"]
+    note: "德国把航空迅速产业化，与它在汽车上的迟缓形成对照。"
+  - slug: "richard-pearse"
+    type: "person"
+    title: "理查德·皮尔斯"
+    en: "Richard Pearse"
+    sub_type: "inventor"
+    sec: "ch17.S02"
+    topic: "ch17-s02-aviation"
+    role: "minor_person"
+    loc: "第17章 L108"
+    desc: "新西兰人（1877—1953），其竹架单翼飞机被认为与莱特兄弟的飞机同期出现。"
+    trans: {name_original: "Richard Pearse", name_zh: "理查德·皮尔斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记这处并行的说法。", "生卒": "1877—1953", "材料": "竹架单翼", "本章未载": "试飞记录"}
+    tags: [ch17, person, aviation, new-zealand]
+    rel:
+      - ["persons/wright-brothers.md", "associated_person", "有人认为，新西兰人理查德·皮尔斯（Richard Pearse, 1877—1953年）的竹架单翼飞机与莱特兄弟的飞机是同一时期出现的", "第17章 L108"]
+    note: "「第一架」的判断依赖记录，而不只依赖飞行。"

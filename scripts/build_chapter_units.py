@@ -32,8 +32,21 @@ BASE = Path(__file__).resolve().parents[1]
 UNITS = BASE / "04-knowledge" / "units"
 STRUCT = BASE / "04-knowledge" / "structure"
 SPECS = BASE / "03-processing" / "chapter-specs"
-TODAY = "2026-12-04"
-REVIEW_DUE = "2027-12-04"
+def _today() -> str:
+    from datetime import date
+
+    return date.today().isoformat()
+
+
+def _review_due(day: str) -> str:
+    from datetime import date
+
+    y, m, d = (int(x) for x in day.split("-"))
+    return date(y + 1, m, d).isoformat()
+
+
+TODAY = _today()
+REVIEW_DUE = _review_due(TODAY)
 
 TYPE_DIRS = {
     "person": "persons",

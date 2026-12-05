@@ -1,0 +1,497 @@
+  - slug: "roger-marx"
+    type: "person"
+    title: "罗杰·马克思"
+    en: "Roger Marx"
+    sub_type: "critic"
+    sec: "ch17.S04"
+    topic: "ch17-s04-decorative-arts"
+    role: "key_person"
+    loc: "第17章 L286"
+    desc: "法国改革家（1859—1913），自 1880 年起呼吁结束美术与实用艺术之间的等级限制；1891 年国家美术协会的首届沙龙承认实用艺术产品的价值，1894 年他倡导的装饰艺术大会决定成立艺术家装饰协会。"
+    trans: {name_original: "Roger Marx", name_zh: "罗杰·马克思", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其制度性呼吁。", "生卒": "1859—1913", "成果": "沙龙承认实用艺术（1891）、装饰艺术大会（1894）"}
+    tags: [ch17, person, france, design_politics]
+    rel:
+      - ["terms/decorative-arts-legitimacy.md", "associated_person", "自1880年开始，他就呼吁结束对美术和实用艺术的等级限制", "第17章 L286"]
+      - ["institutions/societe-des-artistes-decorateurs.md", "associated_institution", "参会者决定成立一个艺术家装饰协会（Société des Artistes Décorateurs）", "第17章 L286"]
+    note: "法国这一段的设计史，是先把「装饰」从低级艺术里救出来。"
+  - slug: "decorative-arts-legitimacy"
+    type: "term"
+    title: "装饰艺术的合法化"
+    en: "Legitimation of the Decorative Arts"
+    sub_type: "institutional_change"
+    sec: "ch17.S04"
+    topic: "ch17-s04-decorative-arts"
+    role: "term_anchor"
+    loc: "第17章 L286"
+    desc: "19 世纪法国把家具与时装的位置排在绘画与雕塑之下；改革者用沙龙、大会与协会三步，把实用艺术纳入官方承认的艺术范畴，最终通向 1925 年的国际装饰艺术与现代工业展览会。"
+    trans: {name_original: "Legitimation of the decorative arts", name_zh: "装饰艺术的合法化", name_original_language: "French", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记制度三步。", "三步": "沙龙（1891）→大会（1894）→协会（1901，首展 1904）", "终点": "1925 年装饰艺术展"}
+    tags: [ch17, term, france, institution]
+    rel:
+      - ["persons/roger-marx.md", "associated_person", "自1880年开始，他就呼吁结束对美术和实用艺术的等级限制", "第17章 L286"]
+      - ["events/exposition-1925.md", "predecessor_of", "这也促成了1925年国际装饰艺术与现代工业展览会", "第17章 L286"]
+    note: "「等级」不是趣味问题，是学院与沙龙的名录问题。"
+  - slug: "societe-des-artistes-decorateurs"
+    type: "institution"
+    title: "艺术家装饰协会"
+    en: "Société des Artistes Décorateurs"
+    sub_type: "association"
+    sec: "ch17.S04"
+    topic: "ch17-s04-decorative-arts"
+    role: "minor_institution"
+    loc: "第17章 L286"
+    desc: "1894 年装饰艺术大会决定成立，1901 年正式成立，1904 年办首届实用艺术展览，随后一系列展览促成 1925 年国际装饰艺术与现代工业展览会。"
+    trans: {name_original: "Société des Artistes Décorateurs", name_zh: "艺术家装饰协会", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其成立与展览。", "决定": "1894 年", "成立": "1901 年", "首展": "1904 年"}
+    tags: [ch17, institution, france, decorative_arts]
+    rel:
+      - ["terms/decorative-arts-legitimacy.md", "exemplified_by", "参会者决定成立一个艺术家装饰协会（Société des Artistes Décorateurs）", "第17章 L286"]
+      - ["events/exposition-1925.md", "host_of", "这也促成了1925年国际装饰艺术与现代工业展览会", "第17章 L286"]
+    note: "协会把「装饰艺术家」变成一种可署名的职业身份。"
+  - slug: "exposition-1925"
+    type: "event"
+    title: "巴黎国际装饰艺术与现代工业展览会（1925）"
+    en: "Exposition Internationale des Arts Décoratifs et Industriels Modernes"
+    sub_type: "exhibition"
+    sec: "ch17.S04"
+    topic: "ch17-s04-decorative-arts"
+    role: "minor_event"
+    loc: "第17章 L286"
+    disambiguation: "同名组内的区分：adjectival 意义上的「博览会」通名；本篇指 1925 年巴黎装饰艺术博览会，与 1798 年法国工业博览会、以及 1855—1900 五届世界博览会不同届、不同性质。"
+    desc: "1925 年举办，是法国装饰艺术合法化进程的终点，也是「装饰艺术」（Art Deco）得名之源；其前身是 1904 年起艺术家装饰协会的一系列展览。"
+    trans: {name_original: "Exposition Internationale des Arts Décoratifs et Industriels Modernes", name_zh: "国际装饰艺术与现代工业展览会", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与前史的关系。", "年代": "1925 年", "前史": "1901 年协会、1904 年首展", "本章未载": "展会内容（属后章）"}
+    tags: [ch17, event, france, exhibition]
+    rel:
+      - ["institutions/societe-des-artistes-decorateurs.md", "hosted_by", "这也促成了1925年国际装饰艺术与现代工业展览会", "第17章 L286"]
+    note: "本章时间下限是 1917 年，这条线却指向 1925 年——制度的滞后比产品长。"
+  - slug: "auguste-perret"
+    type: "person"
+    title: "奥古斯特·佩雷"
+    en: "Auguste Perret"
+    sub_type: "architect"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "minor_person"
+    loc: "第17章 L290"
+    desc: "法国建筑师（1874—1954），使用钢筋混凝土的先驱，与加尼尔、柯布西耶并列被本书举为把建筑推向现代的三人。"
+    trans: {name_original: "Auguste Perret", name_zh: "奥古斯特·佩雷", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其材料贡献。", "生卒": "1874—1954", "材料": "钢筋混凝土"}
+    tags: [ch17, person, france, architecture]
+    rel:
+      - ["terms/constructeur.md", "associated_person", "如使用钢筋混凝土的先驱奥古斯特·佩雷（Auguste Perret, 1874—1954年）", "第17章 L290"]
+    note: "材料先行者在这一章里只是名字，真正的争论在家具上。"
+  - slug: "tony-garnier"
+    type: "person"
+    title: "托尼·加尼尔"
+    en: "Tony Garnier"
+    sub_type: "architect"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "minor_person"
+    loc: "第17章 L290"
+    desc: "法国建筑师（1869—1948），提出新的工业城市城市化方案。"
+    trans: {name_original: "Tony Garnier", name_zh: "托尼·加尼尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其城市方案。", "生卒": "1869—1948", "方案": "工业城市"}
+    tags: [ch17, person, france, architecture]
+    rel:
+      - ["terms/constructeur.md", "associated_person", "提出的新的工业城市城市化方案的托尼·加尼尔（Tony Garnier, 1869—1948年）", "第17章 L290"]
+    note: "「工业城市」是本章唯一的社会尺度设计。"
+  - slug: "le-corbusier"
+    type: "person"
+    title: "勒·柯布西耶"
+    en: "Le Corbusier"
+    sub_type: "architect"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "key_person"
+    loc: "第17章 L314"
+    desc: "瑞士建筑师（1887—1965），在法国积极介绍现代建筑与设计原则；1912 年出版《德国的装饰艺术运动》，把法国现状写作「不管格拉塞，不管拉斯金，不管莫里斯」，1917 年定居巴黎。"
+    trans: {name_original: "Le Corbusier", name_zh: "勒·柯布西耶", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其 1912 年的书与 1917 年定居。", "生卒": "1887—1965", "原名": "查尔斯·让妮雷（Charles Jeanneret）", "判语": "法国装饰艺术「不管格拉塞，不管拉斯金，不管莫里斯」"}
+    tags: [ch17, person, france, architecture]
+    rel:
+      - ["publications/etude-mouvement-art-decoratif-allemagne.md", "creator_of", "勒·柯布西耶在1912年出版了一本名为《德国的装饰艺术运动》", "第17章 L314"]
+      - ["terms/decorative-arts-legitimacy.md", "challenges_claim", "表达出法国所处的那种毫无亮点，无可展示的尴尬境地", "第17章 L314"]
+    note: "一个瑞士人替法国写出了判决书——这是本章最锋利的一处外来视角。"
+  - slug: "etude-mouvement-art-decoratif-allemagne"
+    type: "publication"
+    title: "《德国的装饰艺术运动》"
+    en: "Étude sur le Mouvement d'Art Décoratif en Allemagne"
+    sub_type: "treatise"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "minor_publication"
+    loc: "第17章 L314"
+    desc: "1912 年出版，称赞作者在德国观察到的实用艺术新方向，并以此对比法国「毫无亮点、无可展示」的现状。"
+    trans: {name_original: "Étude sur le Mouvement d'Art Décoratif en Allemagne", name_zh: "《德国的装饰艺术运动》", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其论点。", "作者": "勒·柯布西耶", "论点": "德国有方向，法国无方向"}
+    tags: [ch17, publication, france, germany]
+    rel:
+      - ["persons/le-corbusier.md", "created_by", "勒·柯布西耶在1912年出版了一本名为《德国的装饰艺术运动》", "第17章 L314"]
+    note: "法国设计改革的最有力文本，出自一位瑞士人之手。"
+  - slug: "paul-poiret"
+    type: "person"
+    title: "保罗·波烈"
+    en: "Paul Poiret"
+    sub_type: "fashion_designer"
+    sec: "ch17.S04"
+    topic: "ch17-s04-poiret"
+    role: "key_person"
+    loc: "第17章 L292"
+    desc: "法国时装设计师（1879—1944），推出以直线为基础的古典女装，灵感来自俄罗斯芭蕾、穆斯林头巾与自身对女性的理解；1911 年成立马丁工作室，是法国第一个创新香水系列的时装设计师。"
+    trans: {name_original: "Paul Poiret", name_zh: "保罗·波烈", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其服装路线与工作室。", "生卒": "1879—1944", "贡献": "直线女装、马丁工作室、香水瓶、时装画册", "本章未载": "其商业失败"}
+    tags: [ch17, person, france, fashion]
+    rel:
+      - ["institutions/atelier-martine.md", "creator_of", "回到巴黎后，他成立了马丁工作室（Atelier Martine）", "第17章 L292"]
+      - ["works/les-robes-de-paul-poiret.md", "commissioned_by", "第一版图册名为《保罗·艾里布讲述保罗·波烈的服装设计》", "第17章 L296"]
+    note: "他把时尚、室内、香水合成一个「整体审美」，这是本章最完整的品牌工程。"
+  - slug: "atelier-martine"
+    type: "institution"
+    title: "马丁工作室"
+    en: "Atelier Martine"
+    sub_type: "workshop"
+    sec: "ch17.S04"
+    topic: "ch17-s04-poiret"
+    role: "minor_institution"
+    loc: "第17章 L292"
+    desc: "1911 年成立，成员是工人家庭的年轻女孩；波烈在自己的学校教她们刺绣、修花、编织，并安排去工厂学陶瓷绘画，香水瓶亦由她们手工绘制；1911—1929 年运营，商品由女孩们销售。"
+    trans: {name_original: "Atelier Martine", name_zh: "马丁工作室", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其人员与产品。", "成员": "工人家庭的年轻女孩", "产品": "纺织、壁纸、地毯、陶瓷、香水瓶", "存续": "1911—1929"}
+    tags: [ch17, institution, france, decorative_arts]
+    rel:
+      - ["persons/paul-poiret.md", "associated_person", "他成立了马丁工作室（Atelier Martine）", "第17章 L292"]
+      - ["works/maison-martine-interior.md", "creator_of", "特色的印刷织物有窗帘、墙纸、玻璃、风扇、陶瓷、刺绣、地毯等", "第17章 L292"]
+    note: "把「未受训练者的直觉」产品化，是本章对设计教育最激进的一次反问。"
+  - slug: "maison-martine-interior"
+    type: "work"
+    title: "马丁之家的室内装饰"
+    en: "la Maison Martine"
+    sub_type: "interior"
+    sec: "ch17.S04"
+    topic: "ch17-s04-poiret"
+    role: "minor_work"
+    loc: "第17章 L292"
+    desc: "马丁工作室成立六个月内开设的商店，出售窗帘、墙纸、玻璃、风扇、陶瓷、刺绣、地毯；共同特点是浓厚色彩的树状图案（彩图 62）。"
+    trans: {name_original: "la Maison Martine", name_zh: "马丁之家", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其品类与母题。", "母题": "浓厚色彩的树状图案", "品类": "窗帘、墙纸、玻璃、陶瓷、地毯"}
+    tags: [ch17, work, france, interior]
+    rel:
+      - ["institutions/atelier-martine.md", "created_by", "波烈在艺术家盖伊－皮尔·福孔内（Guy-Pierre Fauconnet, 1882—1920年）的指导下又开了一家名为马丁之家（la Maison Martine）的商店", "第17章 L292"]
+    note: "「减少裙子布料和家具装饰之间的差异」——时装与室内被同一套图案统一。"
+  - slug: "les-robes-de-paul-poiret"
+    type: "work"
+    title: "《保罗·艾里布讲述保罗·波烈的服装设计》"
+    en: "Les robes de Paul Poiret racontées par Paul Iribe"
+    sub_type: "album"
+    sec: "ch17.S04"
+    topic: "ch17-s04-poiret"
+    role: "key_work"
+    loc: "第17章 L296"
+    desc: "波烈的第一版时装画册（1908，图 17.17），委托保罗·艾里布设计；艾里布的线条带有比亚兹莱痕迹——精致线条、浅浅阴影与空白背景。"
+    trans: {name_original: "Les robes de Paul Poiret racontées par Paul Iribe", name_zh: "《保罗·艾里布讲述保罗·波烈的服装设计》", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图版风格。", "年代": "1908 年", "绘者": "保罗·艾里布", "参照": "比亚兹莱的线条与空白背景"}
+    tags: [ch17, work, france, fashion]
+    rel:
+      - ["persons/paul-iribe.md", "illustrated_by", "第一版图册名为《保罗·艾里布讲述保罗·波烈的服装设计》", "第17章 L296"]
+      - ["persons/paul-poiret.md", "commissioned_by", "第一版图册名为《保罗·艾里布讲述保罗·波烈的服装设计》", "第17章 L296"]
+    note: "时装画册是「用印刷品卖衣服」的第一种系统做法。"
+  - slug: "paul-iribe"
+    type: "person"
+    title: "保罗·艾里布"
+    en: "Paul Iribe"
+    sub_type: "illustrator"
+    sec: "ch17.S04"
+    topic: "ch17-s04-poiret"
+    role: "minor_person"
+    loc: "第17章 L296"
+    desc: "法国插图与海报艺术家（1883—1935），曾在美术学院学习，同学中有巴比尔、马蒂、马丁、莱帕普等后来的著名时装插画师；其线条受比亚兹莱影响。"
+    trans: {name_original: "Paul Iribe", name_zh: "保罗·艾里布", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其画册与风格来源。", "生卒": "1883—1935", "影响": "比亚兹莱"}
+    tags: [ch17, person, france, illustration]
+    rel:
+      - ["works/les-robes-de-paul-poiret.md", "illustrator_of", "第一版图册名为《保罗·艾里布讲述保罗·波烈的服装设计》", "第17章 L296"]
+    note: "时装插画在法国形成了一个小圈子，这是它成为独立行业的证据。"
+  - slug: "les-choses-de-paul-poiret"
+    type: "work"
+    title: "《保罗·波烈之物》"
+    en: "Les choses de Paul Poiret"
+    sub_type: "album"
+    sec: "ch17.S04"
+    topic: "ch17-s04-poiret"
+    role: "minor_work"
+    loc: "第17章 L296"
+    desc: "1911 年出版的波烈第二本画册，由莱帕普设计；修长的女性形象让人联想到比亚兹莱，人物置于色彩丰富的背景中，或受野兽派与俄罗斯芭蕾的东方人物美影响。"
+    trans: {name_original: "Les choses de Paul Poiret", name_zh: "《保罗·波烈之物》", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其绘者与风格。", "年代": "1911 年", "绘者": "乔治斯·莱帕普", "风格": "比亚兹莱线条＋野兽派背景"}
+    tags: [ch17, work, france, fashion]
+    rel:
+      - ["persons/georges-lepape.md", "illustrated_by", "由乔治斯·莱帕普（Georges Lepape）设计", "第17章 L296"]
+      - ["persons/paul-poiret.md", "commissioned_by", "波烈在1911年出版了第二本画册，《保罗·波烈之物》", "第17章 L296"]
+    note: "第二本比第一本更商业化：人物修长、背景艳丽，更像广告。"
+  - slug: "georges-lepape"
+    type: "person"
+    title: "乔治斯·莱帕普"
+    en: "Georges Lepape"
+    sub_type: "illustrator"
+    sec: "ch17.S04"
+    topic: "ch17-s04-poiret"
+    role: "minor_person"
+    loc: "第17章 L298"
+    desc: "法国时装插画师（1887—1971），其修长女性形象成为法国许多杂志时尚插画的原型，包括《时尚公报》。"
+    trans: {name_original: "Georges Lepape", name_zh: "乔治斯·莱帕普", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形象与影响。", "生卒": "1887—1971", "影响": "成为杂志时尚插画的原型"}
+    tags: [ch17, person, france, illustration]
+    rel:
+      - ["works/les-choses-de-paul-poiret.md", "illustrator_of", "由乔治斯·莱帕普（Georges Lepape）设计", "第17章 L296"]
+      - ["publications/gazette-du-bon-ton.md", "associated_work", "莱帕普所塑造的人物形象成为法国许多杂志时尚插画的原型", "第17章 L298"]
+    note: "一个插画家的形象成为一代杂志的语法。"
+  - slug: "gazette-du-bon-ton"
+    type: "publication"
+    title: "《时尚公报》"
+    en: "Gazette du Bon Ton"
+    sub_type: "magazine"
+    sec: "ch17.S04"
+    topic: "ch17-s04-poiret"
+    role: "minor_publication"
+    loc: "第17章 L298"
+    desc: "1912—1925 年由吕西安·沃格尔出版与编辑，刊登巴黎首席评论家对音乐、芭蕾、戏剧的评论与时尚插画；整本采用科钦字体，印刷与排版最高档。"
+    trans: {name_original: "Gazette du Bon Ton", name_zh: "《时尚公报》", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其字体与定位。", "年代": "1912—1925", "字体": "科钦", "编者": "吕西安·沃格尔"}
+    tags: [ch17, publication, france, fashion]
+    rel:
+      - ["persons/lucien-vogel.md", "creator_of", "该杂志是由企业家吕西安·沃格尔（Lucien Vogel, 1886—1954年）在1912—1925年间出版和编辑的", "第17章 L298"]
+      - ["works/cochin-font.md", "uses_procedure", "整部杂志采用科钦（Cochin）字样", "第17章 L298"]
+    note: "一本杂志用一款字体定义自己的身份，这是法国平面设计的做法。"
+  - slug: "lucien-vogel"
+    type: "person"
+    title: "吕西安·沃格尔"
+    en: "Lucien Vogel"
+    sub_type: "publisher"
+    sec: "ch17.S04"
+    topic: "ch17-s04-poiret"
+    role: "minor_person"
+    loc: "第17章 L298"
+    desc: "法国出版人（1886—1954），1912—1925 年出版并编辑《时尚公报》。"
+    trans: {name_original: "Lucien Vogel", name_zh: "吕西安·沃格尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记此一刊物。", "生卒": "1886—1954", "刊物": "《时尚公报》"}
+    tags: [ch17, person, france, publishing]
+    rel:
+      - ["publications/gazette-du-bon-ton.md", "creator_of", "该杂志是由企业家吕西安·沃格尔（Lucien Vogel, 1886—1954年）在1912—1925年间出版和编辑的", "第17章 L298"]
+    note: "出版人是这一段法国平面设计真正的组织者。"
+  - slug: "cochin-font"
+    type: "work"
+    title: "科钦字体"
+    en: "Cochin"
+    sub_type: "typeface"
+    sec: "ch17.S04"
+    topic: "ch17-s04-poiret"
+    role: "minor_work"
+    loc: "第17章 L298"
+    desc: "1912 年乔治·佩尼托为佩尼托铸造厂设计的字体，《时尚公报》全书采用；与德国的西文粗体字、英国的印记、意大利的威尼斯并列为战前各国的「国民字体」尝试。"
+    trans: {name_original: "Cochin", name_zh: "科钦字体", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其设计者与用法。", "年代": "1912 年", "设计者": "乔治·佩尼托", "铸造厂": "佩尼托"}
+    tags: [ch17, work, typeface, france]
+    rel:
+      - ["persons/georges-peignot.md", "creator_of", "科钦字体是1912年乔治·佩尼托（Georges Peignot）为佩尼托铸造厂", "第17章 L298"]
+      - ["publications/gazette-du-bon-ton.md", "associated_work", "整部杂志采用科钦（Cochin）字样", "第17章 L298"]
+    note: "战前四国各有一款「自己的」字体，这是民族印刷风格的竞赛。"
+  - slug: "erte"
+    type: "person"
+    title: "埃尔特（罗马·迪提尔弗）"
+    en: "Erté (Romain de Tirtoff)"
+    sub_type: "designer"
+    sec: "ch17.S04"
+    topic: "ch17-s04-poiret"
+    role: "minor_person"
+    loc: "第17章 L296"
+    desc: "俄裔法国设计师（1892—1990），原名罗马·迪提尔弗；先为波烈的东方芭蕾《尖塔》等改进服装，后兼做电影、戏剧与音乐剧服装。"
+    trans: {name_original: "Erté (Romain de Tirtoff)", name_zh: "埃尔特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与波烈的关系。", "生卒": "1892—1990", "原名": "罗马·迪提尔弗"}
+    tags: [ch17, person, france, fashion]
+    rel:
+      - ["persons/paul-poiret.md", "associated_person", "最初他只是帮助波烈改进东方芭蕾舞乐尖塔（Le Minaret）和其他一些项目的服装", "第17章 L296"]
+    note: "时装、舞台、电影在这一代是同一种技能的三个出口。"
+  - slug: "munich-werkstatten-paris-1910"
+    type: "event"
+    title: "慕尼黑工作室的巴黎沙龙展（1910）"
+    en: "Munich Workshops at the Paris Salon 1910"
+    sub_type: "exhibition"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "key_event"
+    loc: "第17章 L306"
+    desc: "1910 年巴黎沙龙上，慕尼黑工作室展示 18 个房间的家具，震动法国评论界；里默斯米德、布鲁诺·保罗、贝尔奇奇、巴尔等人参展，法国评论家弗努尔仍称「我们拉丁式的品位永远无法向德国的品位靠拢」。"
+    trans: {name_original: "Munich Workshops at the Paris Salon 1910", name_zh: "慕尼黑工作室的巴黎沙龙展", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记这次展览与反应。", "规模": "18 个房间的家具", "反应": "震惊与抵制并存", "后果": "促生「建设者」与「善用色彩者」两类法国设计师"}
+    tags: [ch17, event, france, germany]
+    rel:
+      - ["persons/richard-riemerschmid.md", "associated_person", "展出者中有不少德国领先的家具和室内设计师，如理查德·里默斯米德", "第17章 L306"]
+      - ["persons/bruno-paul.md", "associated_person", "如理查德·里默斯米德（Richard Riemerschmid）、布鲁诺·保罗（Bruno Paul）", "第17章 L306"]
+    note: "法国设计史的分期，被一次外国展览改写。"
+  - slug: "constructeur"
+    type: "term"
+    title: "「建设者」与「善用色彩者」"
+    en: "Constructeur and Colorist"
+    sub_type: "critical_category"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "term_anchor"
+    loc: "第17章 L306"
+    desc: "1910 年展览后法国评论界给两类设计师的称呼：「建设者」受德国技术的效率与冷静管理影响，「善用色彩者」则对德国式的强烈明亮色彩保有敬意。"
+    trans: {name_original: "Constructeur and colorist", name_zh: "建设者与善用色彩者", name_original_language: "French", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记这两个称呼。", "建设者": "重结构与效率", "善用色彩者": "重色彩与装饰", "代表": "弗朗西斯·乔代恩属前者"}
+    tags: [ch17, term, france, criticism]
+    rel:
+      - ["persons/francis-jourdain.md", "exemplified_by", "而这位主席的儿子弗朗西斯（Francis）正是一位“建设者”", "第17章 L308"]
+      - ["events/munich-werkstatten-paris-1910.md", "associated_event", "那些被德国技术的高效性和冷静的管理深深影响的设计师被我们称为“建设者”", "第17章 L306"]
+    note: "两个称呼其实是法国设计界对德国压力的两种应激反应。"
+  - slug: "francis-jourdain"
+    type: "person"
+    title: "弗朗西斯·乔代恩"
+    en: "Francis Jourdain"
+    sub_type: "designer"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "key_person"
+    loc: "第17章 L308"
+    desc: "法国家具设计师（1876—1958），1903 年起在秋季沙龙展出，持续简化作品并以低价出售，1912 年建立现代工作室；本书称他是「第一个将家具的功能信奉为家具设计准则的设计师」。"
+    trans: {name_original: "Francis Jourdain", name_zh: "弗朗西斯·乔代恩", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其功能主义与低价路线。", "生卒": "1876—1958", "方法": "简化＋低价＋整洁", "工作室": "现代工作室（1912）"}
+    tags: [ch17, person, france, furniture]
+    rel:
+      - ["institutions/ateliers-modernes.md", "creator_of", "1912年建立了自己的工作室——现代工作室（Ateliers Modernes）", "第17章 L308"]
+      - ["terms/constructeur.md", "exemplified_by", "而这位主席的儿子弗朗西斯（Francis）正是一位“建设者”", "第17章 L308"]
+      - ["persons/eugene-gaillard.md", "successor_of", "从某种程度上来说，他是乔代恩追寻极简主义的先驱和引路人", "第17章 L310"]
+    note: "「不昂贵但整洁」——法国功能主义的口号是价格，不是形式。"
+  - slug: "ateliers-modernes"
+    type: "institution"
+    title: "现代工作室"
+    en: "Ateliers Modernes"
+    sub_type: "workshop"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "minor_institution"
+    loc: "第17章 L308"
+    desc: "1912 年由弗朗西斯·乔代恩建立，以简化设计与低价出售为路线，与沙龙上昂贵奢华的展品形成对照。"
+    trans: {name_original: "Ateliers Modernes", name_zh: "现代工作室", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其定位。", "建立": "1912 年", "路线": "简化、低价、整洁"}
+    tags: [ch17, institution, france, furniture]
+    rel:
+      - ["persons/francis-jourdain.md", "associated_person", "1912年建立了自己的工作室——现代工作室（Ateliers Modernes）", "第17章 L308"]
+    note: "同一座城市里，工作室与沙龙给出两种价格。"
+  - slug: "a-propos-du-mobilier"
+    type: "publication"
+    title: "《关于家具》"
+    en: "À propos du mobilier"
+    sub_type: "treatise"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "minor_publication"
+    loc: "第17章 L310"
+    desc: "1906 年出版，主张家具的价值来自「设计的特殊意义和目的」，并强调家具要「美观且实用」。"
+    trans: {name_original: "À propos du mobilier", name_zh: "《关于家具》", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其论点。", "作者": "欧仁·盖拉德", "论点": "目的决定价值；美观且实用"}
+    tags: [ch17, publication, france, furniture]
+    rel:
+      - ["persons/eugene-gaillard.md", "created_by", "1906年，盖拉德出版了一本名为《关于家具》（A propos du mobilier）的书", "第17章 L310"]
+    note: "法国功能主义的文本证据，比它的产品更早。"
+  - slug: "folding-bed-selmersheim"
+    type: "work"
+    title: "塞勒斯海姆的折叠床"
+    en: "Selmersheim Folding Bed"
+    sub_type: "furniture"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "minor_work"
+    loc: "第17章 L310"
+    desc: "1903 年的折叠床，不用时可放入衣柜；弗朗茨·乔代恩拥护这一理念，市场与百货公司却拒绝，称之为「囚犯的家具」。"
+    trans: {name_original: "Selmersheim folding bed", name_zh: "塞勒斯海姆折叠床", name_original_language: "French", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其命运。", "年代": "1903 年", "绰号": "囚犯的家具"}
+    tags: [ch17, work, france, furniture]
+    rel:
+      - ["persons/tony-selmersheim.md", "created_by", "合作推出了一个折叠床的设计理念", "第17章 L310"]
+    note: "功能主义在欧洲的第一批失败，是被使用者判的。"
+  - slug: "maison-cubiste"
+    type: "work"
+    title: "立体派宅院"
+    en: "Maison Cubiste"
+    sub_type: "interior"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "minor_work"
+    loc: "第17章 L312"
+    desc: "1912 年沙龙展出的项目：三个全尺寸房间，由安德烈·马尔领头、12 位艺术家与立体派艺术家协作，外观由杜尚-维伦设计，内部家具、地毯与陶瓷用厚重颜色与粗犷形式。"
+    trans: {name_original: "Maison Cubiste", name_zh: "立体派宅院", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其组织与形式。", "年代": "1912 年", "规模": "三个房间、十二位艺术家", "外观": "杜尚-维伦的对称立面"}
+    tags: [ch17, work, france, interior]
+    rel:
+      - ["persons/andre-mare.md", "created_by", "并且由设计师安德烈·马尔（André Mare, 1885—1932年）领头", "第17章 L312"]
+      - ["persons/raymond-duchamp-villon.md", "created_by", "由艺术家雷蒙德·杜尚-维伦（Raymond Duchamp-Villon, 1876—1918年）设计的对称外观", "第17章 L312"]
+    note: "把绘画搬进室内，是法国对「整体艺术」的第一次立体主义回答。"
+  - slug: "andre-mare"
+    type: "person"
+    title: "安德烈·马尔"
+    en: "André Mare"
+    sub_type: "designer"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "minor_person"
+    loc: "第17章 L312"
+    desc: "法国设计师（1885—1932），立体派宅院项目的领头人。"
+    trans: {name_original: "André Mare", name_zh: "安德烈·马尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记此一项目。", "生卒": "1885—1932", "角色": "立体派宅院领头"}
+    tags: [ch17, person, france, interior]
+    rel:
+      - ["works/maison-cubiste.md", "creator_of", "并且由设计师安德烈·马尔（André Mare, 1885—1932年）领头", "第17章 L312"]
+    note: "集体创作需要一个领头的设计师，这是新出现的角色。"
+  - slug: "raymond-duchamp-villon"
+    type: "person"
+    title: "雷蒙德·杜尚-维伦"
+    en: "Raymond Duchamp-Villon"
+    sub_type: "artist"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "minor_person"
+    loc: "第17章 L312"
+    desc: "法国立体派艺术家（1876—1918），设计立体派宅院的对称外观，基于经典的小平面元素。"
+    trans: {name_original: "Raymond Duchamp-Villon", name_zh: "雷蒙德·杜尚-维伦", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其立面设计。", "生卒": "1876—1918", "手法": "小平面元素构成对称立面"}
+    tags: [ch17, person, france, art]
+    rel:
+      - ["works/maison-cubiste.md", "creator_of", "由艺术家雷蒙德·杜尚-维伦（Raymond Duchamp-Villon, 1876—1918年）设计的对称外观", "第17章 L312"]
+    note: "外观是雕塑家的作品，内部是装饰艺术家的作品——这就是「整体艺术」的分工。"
+  - slug: "nancy-troy"
+    type: "person"
+    title: "南锡·特洛伊"
+    en: "Nancy Troy"
+    sub_type: "historian"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "minor_person"
+    loc: "第17章 L312"
+    desc: "艺术史学家，本书引用她对 1912 年立体派宅院的记述，用以说明法国装饰艺术与绘画的交叉。"
+    trans: {name_original: "Nancy Troy", name_zh: "南锡·特洛伊", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其判断来源。", "角色": "艺术史学家", "被引内容": "立体派宅院的组织与意义"}
+    tags: [ch17, person, historiography]
+    rel:
+      - ["works/maison-cubiste.md", "commentator_on", "艺术历史学家南锡·特洛伊（Nancy Troy）提到他记忆犹新的一个项目", "第17章 L312"]
+    note: "本章叙述依赖的少数当代研究之一。"
+  - slug: "ruhlmann"
+    type: "person"
+    title: "埃米尔-雅克·鲁尔曼"
+    en: "Émile-Jacques Ruhlmann"
+    sub_type: "designer"
+    sec: "ch17.S04"
+    topic: "ch17-s04-constructeurs"
+    role: "minor_person"
+    loc: "第17章 L312"
+    desc: "法国家具设计师，选择采用几个世纪前的法国风格，与更简化的「建设者」思想持续竞争。"
+    trans: {name_original: "Émile-Jacques Ruhlmann", name_zh: "埃米尔-雅克·鲁尔曼", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与建设者的对立。", "路线": "历史风格的精致家具", "对手": "乔代恩式极简"}
+    tags: [ch17, person, france, furniture]
+    rel:
+      - ["terms/constructeur.md", "challenged_by", "和埃米尔·雅克·鲁尔曼（Emile-Jacques Ruhlmann）这种选择采用几个世纪前法国风格的艺术家的艺术风格保持一种竞争", "第17章 L312"]
+    note: "法国装饰艺术的「另一条路」在 1925 年赢了场面，却没赢下批量。"

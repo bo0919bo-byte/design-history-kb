@@ -1,0 +1,916 @@
+  - slug: "prussian-trade-ministry"
+    type: "institution"
+    title: "普鲁士商业贸易部"
+    en: "Prussian Ministry of Trade and Commerce"
+    sub_type: "government_body"
+    sec: "ch17.S03"
+    topic: "ch17-s03-design-education"
+    role: "minor_institution"
+    loc: "第17章 L132"
+    desc: "穆特修斯回国后进入柏林的该部门，负责德国工艺美术教育的改革；他借此任命新艺术运动的主要设计师与建筑师担任重点院校董事。"
+    trans: {name_original: "Prussian Ministry of Trade and Commerce", name_zh: "普鲁士商业贸易部", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其教育改革职能。", "手段": "任命院校董事", "后果": "贝伦斯、波尔兹格、保罗分别掌校", "本章未载": "部门建制"}
+    tags: [ch17, institution, germany, design_education]
+    rel:
+      - ["persons/hermann-muthesius.md", "associated_person", "穆特修斯进入柏林的普鲁士商业贸易政府部门", "第17章 L132"]
+      - ["institutions/kunstgewerbeschule-dusseldorf.md", "associated_institution", "彼得·贝伦斯（Peyer Behrens）任杜塞尔多夫工艺美院（Kunstgewerbeschule）董事", "第17章 L132"]
+    note: "教育改革在这段历史里是行政动作，不是学术争论。"
+  - slug: "kunstgewerbeschule-dusseldorf"
+    type: "institution"
+    title: "杜塞尔多夫工艺美院"
+    en: "Kunstgewerbeschule Düsseldorf"
+    sub_type: "school"
+    sec: "ch17.S03"
+    topic: "ch17-s03-design-education"
+    role: "minor_institution"
+    loc: "第17章 L132"
+    desc: "贝伦斯任董事的工艺美院，他为所有设计专业学生设置与战后包豪斯类似的预科课程，让学生实际感受不同材料；学院内任用了艾姆克与劳依里克斯。"
+    trans: {name_original: "Kunstgewerbeschule Düsseldorf", name_zh: "杜塞尔多夫工艺美院", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其预科与人事。", "预科": "材料体验课程，早于包豪斯", "人事": "艾姆克、劳依里克斯", "本章未载": "学制与规模"}
+    tags: [ch17, institution, germany, design_education]
+    rel:
+      - ["persons/peter-behrens.md", "associated_person", "彼得·贝伦斯（Peyer Behrens）任杜塞尔多夫工艺美院（Kunstgewerbeschule）董事", "第17章 L132"]
+      - ["persons/johannes-lauweriks.md", "associated_person", "荷兰建筑师约翰内斯·L.M.劳依里克斯（Johannes L.M.Lauweriks, 1864—1932年）", "第17章 L132"]
+    note: "包豪斯的预科不是 1919 年的发明，1900 年代已在杜塞尔多夫出现。"
+  - slug: "hans-poelzig"
+    type: "person"
+    title: "汉斯·波尔兹格"
+    en: "Hans Poelzig"
+    sub_type: "architect"
+    sec: "ch17.S03"
+    topic: "ch17-s03-design-education"
+    role: "minor_person"
+    loc: "第17章 L132"
+    desc: "德国建筑师（1869—1936），任布雷斯劳皇家工艺美院董事，其课程大纲「不仅包括设计技巧，同时还包括价值观」。"
+    trans: {name_original: "Hans Poelzig", name_zh: "汉斯·波尔兹格", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其课程主张。", "生卒": "1869—1936", "主张": "设计技巧与价值观并重", "本章未载": "其建筑作品"}
+    tags: [ch17, person, germany, design_education]
+    rel:
+      - ["institutions/breslau-royal-school.md", "associated_institution", "汉斯·波尔兹格（Hans Poelzig, 1869—1936年）任布雷斯劳皇家工艺美院董事", "第17章 L132"]
+    note: "「价值观」进课程表，是德国设计教育区别于英国的地方。"
+  - slug: "breslau-royal-school"
+    type: "institution"
+    title: "布雷斯劳皇家工艺美院"
+    en: "Royal School of Arts and Crafts, Breslau"
+    sub_type: "school"
+    sec: "ch17.S03"
+    topic: "ch17-s03-design-education"
+    role: "minor_institution"
+    loc: "第17章 L132"
+    desc: "波尔兹格任董事的工艺美院，课程把设计技巧与价值观并列，是德国艺术院校改革的一支。"
+    trans: {name_original: "Royal School of Arts and Crafts, Breslau", name_zh: "布雷斯劳皇家工艺美院", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其课程特点。", "董事": "汉斯·波尔兹格", "课程": "设计技巧＋价值观", "本章未载": "校史"}
+    tags: [ch17, institution, germany, design_education]
+    rel:
+      - ["persons/hans-poelzig.md", "associated_person", "汉斯·波尔兹格（Hans Poelzig, 1869—1936年）任布雷斯劳皇家工艺美院董事", "第17章 L132"]
+    note: "三所学校，三种改革，同属一个部门——德国教育的集中度是本章的隐含条件。"
+  - slug: "johannes-lauweriks"
+    type: "person"
+    title: "约翰内斯·L. M. 劳依里克斯"
+    en: "Johannes L. M. Lauweriks"
+    sub_type: "architect"
+    sec: "ch17.S03"
+    topic: "ch17-s03-design-education"
+    role: "minor_person"
+    loc: "第17章 L132"
+    desc: "荷兰建筑师（1864—1932），参加过荷兰新艺术运动，带来基于几何网格的教学模式：网格由正方形内切圆的分割与重复演化而来，可表达建筑内部比例、家具与平面布局。"
+    trans: {name_original: "Johannes L. M. Lauweriks", name_zh: "约翰内斯·L. M. 劳依里克斯", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其网格理论。", "生卒": "1864—1932", "方法": "正方形内切圆的分割与重复", "本章未载": "其建筑实践"}
+    tags: [ch17, person, netherlands, design_theory]
+    rel:
+      - ["terms/lauweriks-grid.md", "creator_of", "劳依里克斯带来的基于几何学网格的新教学模式对贝伦斯产生了很大的影响", "第17章 L132"]
+    note: "把比例写成可教的网格，是设计教育走向可复制的关键一步。"
+  - slug: "lauweriks-grid"
+    type: "term"
+    title: "劳依里克斯网格"
+    en: "Lauweriks Grid"
+    sub_type: "design_method"
+    sec: "ch17.S03"
+    topic: "ch17-s03-design-education"
+    role: "term_anchor"
+    loc: "第17章 L132"
+    desc: "由正方形内切圆的分割与重复生成的几何网格，用来确定建筑内部比例与维度，以及家具与平面设计的布局；贝伦斯把它用在涡轮机工厂与产品目录上。"
+    trans: {name_original: "Lauweriks grid", name_zh: "劳依里克斯网格", name_original_language: "Dutch", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其构造与应用。", "构造": "正方形＋内切圆＋重复分割", "应用": "建筑比例、家具、版面", "本章未载": "其神秘主义背景"}
+    tags: [ch17, term, design_method]
+    rel:
+      - ["persons/johannes-lauweriks.md", "introduced_by", "劳依里克斯带来的基于几何学网格的新教学模式对贝伦斯产生了很大的影响", "第17章 L132"]
+      - ["works/aeg-turbine-factory.md", "visualized_in", "这种做法贯彻着劳依里克斯的网格设计理念", "第17章 L156"]
+    note: "网格是本章「理性」的具体形态，不是形容词。"
+  - slug: "weimar-school-of-arts"
+    type: "institution"
+    title: "魏玛工艺美术学校"
+    en: "Weimar School of Arts and Crafts"
+    sub_type: "school"
+    sec: "ch17.S03"
+    topic: "ch17-s03-design-education"
+    role: "minor_institution"
+    loc: "第17章 L136"
+    desc: "1902 年凡·德·维尔德受邀任萨克森－魏玛大公的艺术顾问，两年后受邀任新建工艺美术学校校长，开展工艺培训并建立学生与当地艺术家、企业家的合作；校舍 1908 年建成，他任教至 1914 年。"
+    trans: {name_original: "Weimar School of Arts and Crafts", name_zh: "魏玛工艺美术学校", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记 1902—1914 年。", "校长": "亨利·凡·德·维尔德", "方法": "工艺培训＋学生与企业合作", "本章未载": "与后来包豪斯校舍的承继关系"}
+    tags: [ch17, institution, germany, design_education]
+    rel:
+      - ["persons/henry-van-de-velde.md", "associated_person", "大公邀请他担任新建的工艺美术学校的校长", "第17章 L136"]
+    note: "包豪斯的前身之一，在魏玛，由比利时人主持。"
+  - slug: "friedrich-naumann"
+    type: "person"
+    title: "弗里德里希·瑙曼"
+    en: "Friedrich Naumann"
+    sub_type: "politician"
+    sec: "ch17.S03"
+    topic: "ch17-s03-werkbund"
+    role: "key_person"
+    loc: "第17章 L142"
+    desc: "德国政治家（1860—1919），认为审美问题对社会与政治十分重要；1907 年 10 月参加慕尼黑成立大会并帮助订立联盟章程，制作首本宣传手册《德国实用艺术》，主张提升劳动力价值、维护工人利益。"
+    trans: {name_original: "Friedrich Naumann", name_zh: "弗里德里希·瑙曼", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其联盟工作。", "生卒": "1860—1919", "类比": "把制造联盟比作海军联盟", "本章未载": "其政党活动"}
+    tags: [ch17, person, germany, politics]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "associated_institution", "瑙曼参加了在慕尼黑举行的成立大会，同时帮助订立了联盟章程", "第17章 L142"]
+      - ["publications/deutsche-gewerbekunst.md", "creator_of", "他还制作了联盟最初的宣传手册《德国实用艺术》", "第17章 L142"]
+    note: "把设计组织说成「海军联盟」，是本章最直白的一次国家竞争修辞。"
+  - slug: "deutsche-gewerbekunst"
+    type: "publication"
+    title: "《德国实用艺术》"
+    en: "Deutsche Gewerbekunst"
+    sub_type: "pamphlet"
+    sec: "ch17.S03"
+    topic: "ch17-s03-werkbund"
+    role: "minor_publication"
+    loc: "第17章 L142"
+    desc: "制造联盟最初的宣传手册，由瑙曼制作，引用许多艺术家与工匠的观点，主张联盟应提升劳动力价值、维护工人利益。"
+    trans: {name_original: "Deutsche Gewerbekunst", name_zh: "《德国实用艺术》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其功能。", "作者": "弗里德里希·瑙曼", "主张": "提升劳动力价值、维护工人利益", "本章未载": "册子篇幅与发行量"}
+    tags: [ch17, publication, germany]
+    rel:
+      - ["persons/friedrich-naumann.md", "created_by", "他还制作了联盟最初的宣传手册《德国实用艺术》", "第17章 L142"]
+    note: "一个设计组织的成立文件，先谈劳动价值，再谈品位。"
+  - slug: "karl-schmidt"
+    type: "person"
+    title: "卡尔·施密特"
+    en: "Karl Schmidt"
+    sub_type: "designer"
+    sec: "ch17.S03"
+    topic: "ch17-s03-werkbund"
+    role: "minor_person"
+    loc: "第17章 L142"
+    desc: "德累斯顿工作室的创立者（1873—1948），聘用了德国一些优秀家具设计师，拥有最先进的机械技术，主旨是为大众市场生产相对便宜的优质家具与家庭产品；他与瑙曼一起完善了联盟的组织蓝图。"
+    trans: {name_original: "Karl Schmidt", name_zh: "卡尔·施密特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其工作室与联盟工作。", "生卒": "1873—1948", "产品": "大众市场可负担的优质家具", "本章未载": "工厂规模"}
+    tags: [ch17, person, germany, furniture]
+    rel:
+      - ["institutions/dresdner-werkstatten.md", "creator_of", "卡尔·施密特是德累斯顿工作室（Dresdner Werkstatten）的创立者", "第17章 L142"]
+      - ["institutions/deutscher-werkbund.md", "associated_institution", "他与卡尔·施密特（Karl Schmidt, 1873—1948年）一起完善了联盟的组织蓝图", "第17章 L142"]
+    note: "「为大众市场生产便宜的优质家具」——这句目标比任何宣言都更接近现代设计。"
+  - slug: "dresdner-werkstatten"
+    type: "institution"
+    title: "德累斯顿工作室"
+    en: "Dresdner Werkstätten"
+    sub_type: "workshop"
+    sec: "ch17.S03"
+    topic: "ch17-s03-werkbund"
+    role: "minor_institution"
+    loc: "第17章 L142"
+    desc: "施密特创立的手工艺工坊，以最先进机械技术生产面向大众市场的家具与家庭用品，是制造联盟「批量＋品质」主张的企业样本。"
+    trans: {name_original: "Dresdner Werkstätten", name_zh: "德累斯顿工作室", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其定位。", "创立者": "卡尔·施密特", "模式": "机械技术＋大众市场", "本章未载": "后来的德意志工坊合并"}
+    tags: [ch17, institution, germany, furniture]
+    rel:
+      - ["persons/karl-schmidt.md", "associated_person", "卡尔·施密特是德累斯顿工作室（Dresdner Werkstatten）的创立者", "第17章 L142"]
+    note: "工坊＋机器，是制造联盟与英国工艺美术运动的分界。"
+  - slug: "josef-maria-olbrich"
+    type: "person"
+    title: "约瑟夫·玛丽亚·奥尔布里奇"
+    en: "Josef Maria Olbrich"
+    sub_type: "architect"
+    sec: "ch17.S03"
+    topic: "ch17-s03-werkbund"
+    role: "minor_person"
+    loc: "第17章 L144"
+    desc: "奥地利分离派建筑师，制造联盟最早加入的设计师之一（与霍夫曼同时）。"
+    trans: {name_original: "Josef Maria Olbrich", name_zh: "约瑟夫·玛丽亚·奥尔布里奇", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其加入联盟。", "流派": "维也纳分离派", "本章未载": "其建筑作品"}
+    tags: [ch17, person, austria, architecture]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "member_of", "奥地利分离派建筑师约瑟夫·玛丽亚·奥尔布里奇（Josef Maria Olbrich）", "第17章 L144"]
+    note: "联盟从一开始就是跨国的。"
+  - slug: "werkbund-founding-1907"
+    type: "event"
+    title: "德意志制造联盟成立（1907）"
+    en: "Founding of the Deutscher Werkbund"
+    sub_type: "founding"
+    sec: "ch17.S03"
+    topic: "ch17-s03-werkbund"
+    role: "key_event"
+    loc: "第17章 L126"
+    desc: "1907 年 10 月在慕尼黑召开成立大会，瑙曼参与订立章程；创始成员包括制造商、政治家、教育者与设计师，1909 年会员增至 700 人，其中有格罗皮乌斯与密斯·凡·德·罗。"
+    trans: {name_original: "Founding of the Deutscher Werkbund", name_zh: "德意志制造联盟成立", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记成立与规模。", "时间": "1907 年 10 月，慕尼黑", "规模": "1909 年 700 人", "本章未载": "章程条文"}
+    tags: [ch17, event, germany]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "associated_event", "1907年10月制造联盟成立之时，瑙曼参加了在慕尼黑举行的成立大会", "第17章 L142"]
+      - ["persons/friedrich-naumann.md", "associated_person", "1907年10月制造联盟成立之时，瑙曼参加了在慕尼黑举行的成立大会", "第17章 L142"]
+      - ["publications/das-englische-haus.md", "associated_work", "《英国之家》是第一本向德国民众全面介绍工艺美术运动历史的著作", "第17章 L130"]
+    note: "德国成为「世界上第一个把设计师和工艺制作者联合起来的国家」（L13）。"
+  - slug: "aeg"
+    type: "institution"
+    title: "德国通用电力公司（AEG）"
+    en: "Allgemeine Elektricitäts-Gesellschaft"
+    sub_type: "manufactory"
+    sec: "ch17.S03"
+    topic: "ch17-s03-aeg"
+    role: "key_institution"
+    loc: "第17章 L150"
+    desc: "拉特瑙创办的电气公司，最早获得爱迪生白炽灯泡的德国生产权，后扩展到吊扇、电茶壶等民用电器，并成为发电机、有线电台、通讯设备与发动机制造商；1907 年聘贝伦斯为「艺术总监」。"
+    trans: {name_original: "Allgemeine Elektricitäts-Gesellschaft", name_zh: "德国通用电力公司", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其产品谱系与设计制度。", "创始人": "埃米尔·拉特瑙", "设计制度": "1907 年聘贝伦斯掌管全部设计", "本章未载": "公司规模与财务"}
+    tags: [ch17, institution, germany, electricity]
+    rel:
+      - ["persons/emil-rathenau.md", "creator_of", "公司的创始人埃米尔·拉特瑙（Emil Rathenau, 1838—1915年）", "第17章 L150"]
+      - ["persons/peter-behrens.md", "associated_person", "聘请了彼得·贝伦斯作为“艺术总监”", "第17章 L150"]
+    note: "第一次有公司把「全部设计」交给一个人——这是设计管理的起点。"
+  - slug: "emil-rathenau"
+    type: "person"
+    title: "埃米尔·拉特瑙"
+    en: "Emil Rathenau"
+    sub_type: "industrialist"
+    sec: "ch17.S03"
+    topic: "ch17-s03-aeg"
+    role: "minor_person"
+    loc: "第17章 L150"
+    desc: "AEG 创始人（1838—1915），先取得爱迪生白炽灯泡的德国生产权，再把产品线扩展到民用电器与发电机、通讯设备。"
+    trans: {name_original: "Emil Rathenau", name_zh: "埃米尔·拉特瑙", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其产品扩张路线。", "生卒": "1838—1915", "起点": "爱迪生灯泡的德国生产权", "本章未载": "其金融运作"}
+    tags: [ch17, person, germany, industry]
+    rel:
+      - ["institutions/aeg.md", "creator_of", "公司的创始人埃米尔·拉特瑙（Emil Rathenau, 1838—1915年）最早获得爱迪生白炽灯泡的德国生产权", "第17章 L150"]
+    note: "从一只灯泡到整条电器谱系，产品线是这一代电气公司的共同路径。"
+  - slug: "aeg-turbine-factory"
+    type: "work"
+    title: "AEG 涡轮机工厂"
+    en: "AEG Turbine Factory"
+    sub_type: "building"
+    sec: "ch17.S03"
+    topic: "ch17-s03-aeg"
+    role: "key_work"
+    loc: "第17章 L156"
+    desc: "1909 年贝伦斯与工程师卡尔·伯恩哈德合作设计的厂房：大块石料堆砌在钢结构框架中，堆砌不连贯，中间夹大钢框玻璃窗构成独立车间，贯彻劳依里克斯的网格理念。"
+    trans: {name_original: "AEG Turbine Factory", name_zh: "AEG 涡轮机工厂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其结构与网格。", "结构": "石料＋钢框架＋玻璃窗", "合作者": "卡尔·伯恩哈德", "本章未载": "厂房尺寸与工艺"}
+    tags: [ch17, work, architecture, germany]
+    rel:
+      - ["persons/peter-behrens.md", "created_by", "奠定贝伦斯工业建筑师声望的设计是其在1909年所设计的涡轮机工厂", "第17章 L156"]
+      - ["terms/lauweriks-grid.md", "visualizes", "这种做法贯彻着劳依里克斯的网格设计理念", "第17章 L156"]
+    note: "工厂被当成纪念碑设计，这是工业建筑第一次获得这种待遇。"
+  - slug: "aeg-kettle"
+    type: "work"
+    title: "AEG 电水壶"
+    en: "AEG Electric Kettle"
+    sub_type: "product"
+    sec: "ch17.S03"
+    topic: "ch17-s03-aeg"
+    role: "key_work"
+    loc: "第17章 L164"
+    desc: "1909 年贝伦斯统一公司电水壶：三种基本形状（圆形、八边形、椭圆形）× 不同材质（黄铜、铜、镍）× 不同肌理（光滑、锻痕、条纹），另有两种把手与不同底座，并配产品目录展示组合。"
+    trans: {name_original: "AEG electric kettle", name_zh: "AEG 电水壶", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形制系统。", "三形": "圆、八边、椭圆", "三材": "黄铜、铜、镍", "三肌理": "光滑、锻痕、条纹"}
+    tags: [ch17, work, product, germany]
+    rel:
+      - ["persons/peter-behrens.md", "created_by", "贝伦斯还统一了公司的电水壶设计", "第17章 L164"]
+      - ["terms/types-versus-freedom.md", "exemplified_by", "贝伦斯构思了三种基本形状：圆形、八边形以及椭圆形", "第17章 L164"]
+      - ["works/aeg-product-catalogue.md", "associated_work", "贝伦斯设计了一份产品目录来展示不同的产品外观和肌理", "第17章 L164"]
+    note: "「在规模化生产中保留下手工工艺的痕迹」——锻痕是选择，不是遗留。"
+  - slug: "aeg-product-catalogue"
+    type: "work"
+    title: "AEG 产品目录"
+    en: "AEG Product Catalogue"
+    sub_type: "print"
+    sec: "ch17.S03"
+    topic: "ch17-s03-aeg"
+    role: "minor_work"
+    loc: "第17章 L166"
+    desc: "为推广新水壶而设计的目录，以二维方式展示不同外观与肌理，并对不同系列的产品信息与价格作分区；封面常用劳依里克斯式的比例划分。"
+    trans: {name_original: "AEG product catalogue", name_zh: "AEG 产品目录", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其版面方法。", "方法": "比例分区＋圆形方形装饰图案", "功能": "把产品系列变成可比较的信息表", "本章未载": "印数与发行"}
+    tags: [ch17, work, print, germany]
+    rel:
+      - ["persons/peter-behrens.md", "created_by", "贝伦斯设计了一份产品目录来展示不同的产品外观和肌理", "第17章 L164"]
+    note: "目录是把「系列」变成商品的最早媒介之一。"
+  - slug: "aeg-logo-and-antiqua"
+    type: "work"
+    title: "AEG 六边形标识与西文粗体字"
+    en: "AEG Hexagon Logo and Antiqua Type"
+    sub_type: "trademark"
+    sec: "ch17.S03"
+    topic: "ch17-s03-aeg"
+    role: "key_work"
+    loc: "第17章 L176"
+    desc: "1908 年贝伦斯设计的蜂窝状六边形标识，配以同年设计的手写体 Antiqua（从罗马铭文演变）；此前公司曾用施瓦奇滕的过度华丽标识与艾克曼的字体。"
+    trans: {name_original: "AEG hexagon logo and Antiqua", name_zh: "AEG 六边形标识与西文粗体字", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记标识与字体两项。", "标识": "蜂窝状六边形", "字体": "Antiqua，源自罗马铭文", "本章未载": "标识的后续改版"}
+    tags: [ch17, work, trademark, germany]
+    rel:
+      - ["persons/peter-behrens.md", "creator_of", "贝伦斯在1908年设计的标识是一个蜂窝状的六边形", "第17章 L176"]
+      - ["persons/otto-eckmann.md", "predecessor_of", "直到他们委任艺术排版和平面艺术家奥托·艾克曼（Otto Eckmann）来设计1900年巴黎世界博览会的产品目录", "第17章 L176"]
+    note: "标识＋字体＝一个可复制的视觉系统，这是 CI 的雏形。"
+  - slug: "aeg-metal-thread-lamp-poster"
+    type: "work"
+    title: "AEG「金属线程灯」海报"
+    en: "AEG Metal Filament Lamp Poster"
+    sub_type: "poster"
+    sec: "ch17.S03"
+    topic: "ch17-s03-aeg"
+    role: "key_work"
+    loc: "第17章 L178"
+    desc: "贝伦斯的 AEG 海报（图 17.09）：白炽灯泡从内切于海报形状的圆圈中的三角形顶端倒挂，公司名以 Antiqua 呈现，虚线划分版面，点状图案表现集中照明。"
+    trans: {name_original: "AEG metal filament lamp poster", name_zh: "AEG 金属线程灯海报", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记画面结构。", "核心图形": "倒挂的灯泡＋内切圆", "排版": "虚线分区、点状光晕", "本章未载": "印刷规格"}
+    tags: [ch17, work, poster, germany]
+    rel:
+      - ["persons/peter-behrens.md", "creator_of", "贝伦斯为德国通用电力公司的“金属线程灯”", "第17章 L178"]
+      - ["works/louis-schmidt-aeg-poster.md", "successor_of", "让人不再以1888年路易斯·施密特（Louis Schmidt）所做的海报那样，以传统的视角去看待这个灯泡", "第17章 L178"]
+    note: "同一个灯泡，从「光之女神高举火炬」变成「几何中的光源」——这就是现代海报的分界。"
+  - slug: "louis-schmidt-aeg-poster"
+    type: "work"
+    title: "施密特的 AEG 海报（1888）"
+    en: "Louis Schmidt AEG Poster"
+    sub_type: "poster"
+    sec: "ch17.S03"
+    topic: "ch17-s03-aeg"
+    role: "minor_work"
+    loc: "第17章 L178"
+    desc: "1888 年的 AEG 海报：光之女神高举灯泡如持火炬，坐在带翅膀的轮子上，轮下是地球，上面醒目印着公司全称——贝伦斯海报所取代的旧范式。"
+    trans: {name_original: "Louis Schmidt AEG poster", name_zh: "施密特的 AEG 海报", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其图像程式。", "图像": "光之女神＋带翼轮子＋地球", "功能": "以神话解释电力", "本章未载": "尺寸与印量"}
+    tags: [ch17, work, poster, germany]
+    rel:
+      - ["institutions/aeg.md", "commissioned_by", "让人不再以1888年路易斯·施密特（Louis Schmidt）所做的海报那样", "第17章 L178"]
+    note: "被取代的不是画得好坏，而是「用电要讲神话」这套解释方式。"
+  - slug: "types-versus-freedom"
+    type: "term"
+    title: "类型化与自由创作之争"
+    en: "Typisierung versus Artistic Freedom"
+    sub_type: "design_debate"
+    sec: "ch17.S03"
+    topic: "ch17-s03-werkbund"
+    role: "term_anchor"
+    loc: "第17章 L195"
+    desc: "1914 年科隆展会上，穆特修斯主张「类型化」（Typisierung）以保证「有效通用和一贯的好品位」、服务德国出口；凡·德·维尔德主张艺术家是「燃烧的理想主义者，自由不羁的创作者」，风格应先于固定形式。"
+    trans: {name_original: "Typisierung versus artistic freedom", name_zh: "类型化与自由创作之争", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记 1914 年这一次交锋。", "穆特修斯立场": "标准化服务出口工业", "凡·德·维尔德立场": "风格是个人表达，不是牢笼", "本章未载": "争论的后续影响"}
+    tags: [ch17, term, debate, germany]
+    rel:
+      - ["persons/hermann-muthesius.md", "associated_person", "穆特修斯传阅了参与者的十种不同主张，提出了标准化形式的意见", "第17章 L187"]
+      - ["persons/henry-van-de-velde.md", "challenged_by", "亨利·凡·德·维尔德和其他人一起，强烈反对穆特修斯的提议", "第17章 L189"]
+      - ["works/karl-arnold-cartoon.md", "visualized_in", "他在一组漫画中嘲讽了凡·德·维尔德和穆特修斯", "第17章 L195"]
+    note: "争论被概括为「强制标准」与「自由创作」，但底本指出：真正的问题是出口。"
+  - slug: "karl-arnold-cartoon"
+    type: "work"
+    title: "卡尔·阿诺德的椅子漫画"
+    en: "Karl Arnold Cartoon"
+    sub_type: "cartoon"
+    sec: "ch17.S03"
+    topic: "ch17-s03-werkbund"
+    role: "minor_work"
+    loc: "第17章 L195"
+    desc: "《同步画派》漫画家卡尔·阿诺德（1883—1953）的一组漫画（图 17.11）：凡·德·维尔德拿个人主义至上的椅子，穆特修斯拿标准化的椅子，而家具木工手里那把「才是真正能坐的椅子」。"
+    trans: {name_original: "Karl Arnold cartoon", name_zh: "卡尔·阿诺德的椅子漫画", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记画面与寓意。", "三人": "个人主义者、标准化者、木匠", "寓意": "两种主张都不等于「能坐」", "本章未载": "发表期号"}
+    tags: [ch17, work, cartoon, germany]
+    rel:
+      - ["persons/karl-arnold.md", "created_by", "卡尔·阿诺德（Karl Arnold, 1883—1953年）是一个为慕尼黑幽默杂志同步画派（Simplicissimus）工作的漫画家", "第17章 L195"]
+      - ["publications/simplicissimus.md", "published_by", "为慕尼黑幽默杂志同步画派（Simplicissimus）工作的漫画家", "第17章 L195"]
+    note: "漫画家比理论家更早指出：争论的双方都不是使用者。"
+  - slug: "karl-arnold"
+    type: "person"
+    title: "卡尔·阿诺德"
+    en: "Karl Arnold"
+    sub_type: "cartoonist"
+    sec: "ch17.S03"
+    topic: "ch17-s03-werkbund"
+    role: "minor_person"
+    loc: "第17章 L195"
+    desc: "慕尼黑《同步画派》漫画家（1883—1953），以椅子漫画记录 1914 年制造联盟的争论。"
+    trans: {name_original: "Karl Arnold", name_zh: "卡尔·阿诺德", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记这一组漫画。", "生卒": "1883—1953", "供职": "《同步画派》", "本章未载": "其他作品"}
+    tags: [ch17, person, cartoon, germany]
+    rel:
+      - ["works/karl-arnold-cartoon.md", "creator_of", "他在一组漫画中嘲讽了凡·德·维尔德和穆特修斯", "第17章 L195"]
+    note: "设计史的争论，常常靠漫画留下来。"
+  - slug: "bruno-taut"
+    type: "person"
+    title: "布鲁诺·陶特"
+    en: "Bruno Taut"
+    sub_type: "architect"
+    sec: "ch17.S03"
+    topic: "ch17-s03-werkbund"
+    role: "minor_person"
+    loc: "第17章 L185"
+    desc: "德国建筑师（1880—1938），1914 年为德国玻璃工业设计小型玻璃展台，展台承载保罗·谢尔巴特的神秘主义哲学。"
+    trans: {name_original: "Bruno Taut", name_zh: "布鲁诺·陶特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记玻璃展台。", "生卒": "1880—1938", "作品": "1914 年玻璃展台", "本章未载": "其住宅与城市设想"}
+    tags: [ch17, person, architecture, germany]
+    rel:
+      - ["works/glass-pavilion-1914.md", "creator_of", "建筑师布鲁诺·陶特（Bruno Taut, 1880—1938）为德国玻璃工业设计的", "第17章 L185"]
+      - ["persons/paul-scheerbart.md", "associated_person", "展现作家保罗·谢尔巴特（Paul Scheerbart, 1863—1915年）所创作的神秘主义哲学的小型玻璃展台", "第17章 L185"]
+    note: "展台是「材料—哲学—展览」三件事叠在一起的最早样本之一。"
+  - slug: "glass-pavilion-1914"
+    type: "work"
+    title: "玻璃工业展台（1914）"
+    en: "Glass Pavilion 1914"
+    sub_type: "building"
+    sec: "ch17.S03"
+    topic: "ch17-s03-werkbund"
+    role: "minor_work"
+    loc: "第17章 L185"
+    desc: "1914 年科隆展会上为德国玻璃工业设计的小型玻璃展台，与格罗皮乌斯和迈耶的理性工厂模型、凡·德·维尔德的写实剧院设计同场并列。"
+    trans: {name_original: "Glass Pavilion 1914", name_zh: "玻璃工业展台", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其展场位置。", "设计": "布鲁诺·陶特", "哲学来源": "保罗·谢尔巴特", "本章未载": "建造与拆除"}
+    tags: [ch17, work, exhibition, germany]
+    rel:
+      - ["persons/bruno-taut.md", "created_by", "布鲁诺·陶特（Bruno Taut, 1880—1938）为德国玻璃工业设计的", "第17章 L185"]
+      - ["events/cologne-werkbund-1914.md", "part_of", "1914年，制造联盟已经壮大到足以独立组织展会", "第17章 L185"]
+    note: "同一个展场上三种风格并列——这就是 1914 年的德国。"
+  - slug: "paul-scheerbart"
+    type: "person"
+    title: "保罗·谢尔巴特"
+    en: "Paul Scheerbart"
+    sub_type: "writer"
+    sec: "ch17.S03"
+    topic: "ch17-s03-werkbund"
+    role: "minor_person"
+    loc: "第17章 L185"
+    desc: "德国作家（1863—1915），其神秘主义哲学成为 1914 年玻璃展台的观念来源。"
+    trans: {name_original: "Paul Scheerbart", name_zh: "保罗·谢尔巴特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与玻璃展台的关系。", "生卒": "1863—1915", "角色": "为建筑提供哲学文本", "本章未载": "其著作"}
+    tags: [ch17, person, literature, germany]
+    rel:
+      - ["works/glass-pavilion-1914.md", "influenced", "保罗·谢尔巴特（Paul Scheerbart, 1863—1915年）所创作的神秘主义哲学的小型玻璃展台", "第17章 L185"]
+    note: "建筑与文学在德国这一段是互相供货的。"
+  - slug: "cologne-werkbund-1914"
+    type: "event"
+    title: "科隆制造联盟展（1914）"
+    en: "Werkbund Exhibition Cologne 1914"
+    sub_type: "exhibition"
+    sec: "ch17.S03"
+    topic: "ch17-s03-werkbund"
+    role: "key_event"
+    loc: "第17章 L185"
+    desc: "制造联盟第一次独立组织的展会，展位从格罗皮乌斯与迈耶的理性工厂模型、凡·德·维尔德的写实剧院，到陶特的玻璃展台；同期会议上的标准化之争使这次展会成为设计史的分水岭。"
+    trans: {name_original: "Werkbund Exhibition Cologne 1914", name_zh: "科隆制造联盟展", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记展位与会议。", "时间": "1914 年 7 月初", "分歧": "展台风格各异，会议上是标准与自由的争论", "本章未载": "参观人数"}
+    tags: [ch17, event, exhibition, germany]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "hosted_by", "1914年，制造联盟已经壮大到足以独立组织展会", "第17章 L185"]
+      - ["terms/types-versus-freedom.md", "associated_event", "1914年7月初的展会体现出的分歧最明显之处不是各种风格的展台，而是同时举行的会议上的不同声音", "第17章 L187"]
+    note: "一次展会同时办了三件事：展览、会议、分裂。"
+  - slug: "verein-der-plakatfreunde"
+    type: "institution"
+    title: "海报之友协会"
+    en: "Verein der Plakatfreunde"
+    sub_type: "association"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "minor_institution"
+    loc: "第17章 L201"
+    desc: "1905 年成立的海报收藏者与设计者组织，由汉斯·萨克斯建立，随后发行月刊《海报》，集中发布商业艺术的阐述与讨论。"
+    trans: {name_original: "Verein der Plakatfreunde", name_zh: "海报之友协会", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与《海报》的关系。", "成立": "1905 年", "创办人": "汉斯·萨克斯", "本章未载": "会员与活动"}
+    tags: [ch17, institution, germany, poster]
+    rel:
+      - ["persons/hans-sachs.md", "creator_of", "建立了海报之友协会", "第17章 L201"]
+      - ["publications/das-plakat.md", "associated_institution", "随后发行的月刊《海报》（Das Plakat）", "第17章 L201"]
+    note: "先有收藏者，再有刊物，最后才有行业标准。"
+  - slug: "das-plakat"
+    type: "publication"
+    title: "《海报》"
+    en: "Das Plakat"
+    sub_type: "magazine"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "key_publication"
+    loc: "第17章 L239"
+    desc: "1910 年由汉斯·萨克斯创办的月刊，最初针对海报艺术，11 年间扩展到包装、商标等工业商业艺术；通过作品展示与批评文章，让年轻艺术家看到「作为商业设计师谋生」的可能。"
+    trans: {name_original: "Das Plakat", name_zh: "《海报》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其议程与影响。", "创办": "1910 年，汉斯·萨克斯", "扩展": "海报→包装→商标", "本章未载": "发行量与编辑团队"}
+    tags: [ch17, publication, germany, poster]
+    rel:
+      - ["persons/hans-sachs.md", "creator_of", "1910年，汉斯·萨克斯创办《海报》（Das Plakat）", "第17章 L239"]
+      - ["institutions/verein-der-plakatfreunde.md", "published_by", "随后发行的月刊《海报》（Das Plakat）", "第17章 L201"]
+      - ["terms/gebrauchsgraphik.md", "popularized_by", "“Gebrauschgraphik”这一术语最初是用来描述“功能性图形”", "第17章 L239"]
+    note: "一本杂志把「商业设计师」变成一种可谋生的职业身份。"
+  - slug: "gebrauchsgraphik"
+    type: "term"
+    title: "功能性图形"
+    en: "Gebrauchsgraphik"
+    sub_type: "professional_term"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "term_anchor"
+    loc: "第17章 L239"
+    desc: "用来描述「功能性图形」的德语词，经《海报》传播后，成为商业艺术自我命名的依据，也进入实用艺术院校的课程。"
+    trans: {name_original: "Gebrauchsgraphik", name_zh: "功能性图形", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其命名功能。", "含义": "以功能而非装饰为目的的图形", "后果": "商业艺术进入院校课程", "本章未载": "该词在英语世界的对应"}
+    tags: [ch17, term, germany, graphic_design]
+    rel:
+      - ["publications/das-plakat.md", "popularized_by", "“Gebrauschgraphik”这一术语最初是用来描述“功能性图形”", "第17章 L239"]
+      - ["institutions/schule-reimann.md", "influenced", "杂志也影响了很多实用艺术院校，将商业艺术加入学校的课程中", "第17章 L239"]
+    note: "给一个行当取名，等于给它发执照。"
+  - slug: "hans-sachs"
+    type: "person"
+    title: "汉斯·萨克斯"
+    en: "Hans Sachs"
+    sub_type: "collector"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "minor_person"
+    loc: "第17章 L201"
+    desc: "德国海报收藏者（1881—1974），以谢列特、图卢兹－劳特累克、穆夏等法国作品起手，后转向德国商业艺术，建立海报之友协会并创办《海报》。"
+    trans: {name_original: "Hans Sachs", name_zh: "汉斯·萨克斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其收藏与办刊。", "生卒": "1881—1974", "起点": "法国海报", "本章未载": "其收藏规模与去向"}
+    tags: [ch17, person, poster, germany]
+    rel:
+      - ["institutions/verein-der-plakatfreunde.md", "creator_of", "建立了海报之友协会", "第17章 L201"]
+      - ["publications/das-plakat.md", "creator_of", "1910年，汉斯·萨克斯创办《海报》（Das Plakat）", "第17章 L239"]
+    note: "收藏家办刊，是设计批评制度化的一种轻量形式。"
+  - slug: "lucian-bernhard"
+    type: "person"
+    title: "卢西恩·伯恩哈德"
+    en: "Lucian Bernhard"
+    sub_type: "poster_artist"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "key_person"
+    loc: "第17章 L205"
+    desc: "德国海报设计师（1883—1972），提出「适当的海报派」（sachplakat）或「实情招贴」的雏形：把比格斯塔夫兄弟的写实图片、单调颜色与少量文字组合成新形式；1910 年后自办铅字铸造厂并设计字体。"
+    trans: {name_original: "Lucian Bernhard", name_zh: "卢西恩·伯恩哈德", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其海报方法与字体。", "生卒": "1883—1972", "方法": "单一物体＋大字号＋纯色背景", "本章未载": "其美国时期"}
+    tags: [ch17, person, poster, germany]
+    rel:
+      - ["works/priester-match-poster.md", "creator_of", "他参加了普里斯特火柴（Priester Match Company）公司发起的海报设计大赛", "第17章 L207"]
+      - ["terms/sachplakat.md", "introducer_of", "提出了平面海报这一想法，而这正是“适当的海报派”（sachplakat）或“实情招贴”", "第17章 L205"]
+    note: "把「说清楚」当作海报的第一功能——这是德国商业艺术的转折点。"
+  - slug: "sachplakat"
+    type: "term"
+    title: "实情招贴（适当的海报派）"
+    en: "Sachplakat"
+    sub_type: "poster_genre"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "term_anchor"
+    loc: "第17章 L205"
+    desc: "以单一物体、大字号与纯色背景构成的德国海报类型，与谢列特、穆夏式的陈述性、装饰性海报相对；伯恩哈德、尔特与吉普开斯是主要实践者。"
+    trans: {name_original: "Sachplakat", name_zh: "实情招贴", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形式特征。", "特征": "物体＋文字，无场景、无装饰", "对照": "法国陈述式海报", "本章未载": "该词的确切提出者"}
+    tags: [ch17, term, poster, germany]
+    rel:
+      - ["persons/lucian-bernhard.md", "introduced_by", "提出了平面海报这一想法，而这正是“适当的海报派”（sachplakat）或“实情招贴”", "第17章 L205"]
+      - ["works/manoli-poster.md", "exemplified_by", "每个物体都有着粗线条描绘的轮廓并用单一色调填实", "第17章 L209"]
+    note: "「实情」二字把广告从绘画里分了出来。"
+  - slug: "priester-match-poster"
+    type: "work"
+    title: "普里斯特火柴海报"
+    en: "Priester Match Poster"
+    sub_type: "poster"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "key_work"
+    loc: "第17章 L207"
+    desc: "伯恩哈德的获奖作品：用木质火柴的堆叠拼出文字「Priester」，而不是罗列大字；黑色大理石纹背景与火柴形成对比。"
+    trans: {name_original: "Priester match poster", name_zh: "普里斯特火柴海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其构成方式。", "手法": "火柴堆叠成字", "背景": "黑色大理石纹", "本章未载": "尺寸与获奖年份"}
+    tags: [ch17, work, poster, germany]
+    rel:
+      - ["persons/lucian-bernhard.md", "created_by", "他参加了普里斯特火柴（Priester Match Company）公司发起的海报设计大赛", "第17章 L207"]
+    note: "产品自己写字——这是把「物」当排版用的最早范例之一。"
+  - slug: "manoli-poster"
+    type: "work"
+    title: "玛诺利香烟海报"
+    en: "Manoli Cigarette Poster"
+    sub_type: "poster"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "minor_work"
+    loc: "第17章 L209"
+    desc: "1911 年伯恩哈德为玛诺利所作（图 17.12）：静态摄影般的物体、粗线轮廓、单一色调填实，文字以大字号与商品竞争。"
+    trans: {name_original: "Manoli cigarette poster", name_zh: "玛诺利香烟海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其视觉规则。", "年代": "1911 年", "规则": "轮廓＋单色＋大字", "本章未载": "印刷工艺"}
+    tags: [ch17, work, poster, germany]
+    rel:
+      - ["persons/lucian-bernhard.md", "created_by", "海报中的物体通常是静态摄影的一双鞋或是阿德勒的打字机，又或是玛诺利的一盒烟", "第17章 L209"]
+      - ["terms/sachplakat.md", "instantiates", "每个物体都有着粗线条描绘的轮廓并用单一色调填实", "第17章 L209"]
+    note: "把商品画成「标本」，反而让它更像商品。"
+  - slug: "hans-rudi-erdt"
+    type: "person"
+    title: "汉斯·鲁迪·尔特"
+    en: "Hans Rudi Erdt"
+    sub_type: "poster_artist"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "minor_person"
+    loc: "第17章 L211"
+    desc: "德国商业艺术家（1881—1918），曾在慕尼黑学实用艺术，为欧宝汽车所作海报最著名：留白胡子的中年人、机车头盔与护目镜，底部大字「Opel」。"
+    trans: {name_original: "Hans Rudi Erdt", name_zh: "汉斯·鲁迪·尔特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其欧宝海报。", "生卒": "1881—1918", "风格": "实情招贴，但不似伯恩哈德专一", "本章未载": "其他客户"}
+    tags: [ch17, person, poster, germany]
+    rel:
+      - ["works/opel-poster.md", "creator_of", "尔特最出名的“适当的海报派”风格的作品是为汽车制造企业做的设计的，即“欧宝”（Opel）", "第17章 L221"]
+      - ["terms/sachplakat.md", "associated_person", "尔特和吉普开斯通常都是表现“适当的海报派”风格的", "第17章 L221"]
+    note: "汽车广告的第一批主角是人，不是车。"
+  - slug: "opel-poster"
+    type: "work"
+    title: "欧宝汽车海报（1911）"
+    en: "Opel Poster"
+    sub_type: "poster"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "minor_work"
+    loc: "第17章 L221"
+    desc: "尔特 1911 年的欧宝海报（图 17.14）：白胡子中年人、机车头盔与护目镜，底部大字「Opel」。"
+    trans: {name_original: "Opel poster", name_zh: "欧宝汽车海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记画面。", "年代": "1911 年", "人物": "戴护目镜的中年男子", "本章未载": "车型与文案"}
+    tags: [ch17, work, poster, germany]
+    rel:
+      - ["persons/hans-rudi-erdt.md", "created_by", "尔特最出名的“适当的海报派”风格的作品是为汽车制造企业做的设计的", "第17章 L221"]
+    note: "速度感由护目镜承担，而不是由车承担。"
+  - slug: "ludwig-hohlwein"
+    type: "person"
+    title: "路德维希·霍尔维恩"
+    en: "Ludwig Hohlwein"
+    sub_type: "poster_artist"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "key_person"
+    loc: "第17章 L233"
+    desc: "慕尼黑海报设计师（1874—1949），德国最高产的海报作者之一；建筑学出身，擅构图与人物设计，为服装、酒、香烟、巧克力与运输业作海报，无助手，一切自办。"
+    trans: {name_original: "Ludwig Hohlwein", name_zh: "路德维希·霍尔维恩", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其风格与客户。", "生卒": "1874—1949", "手法": "粗体字成块、无衬线贯穿底部、面部略模糊以表「一类人」", "本章未载": "其后与国家社会主义的关系"}
+    tags: [ch17, person, poster, germany]
+    rel:
+      - ["works/scherrer-poster.md", "creator_of", "其中最负盛名的是刻画着一个穿着红背心、方格裤、皮革马靴的男子", "第17章 L237"]
+      - ["institutions/beggarstaff-brothers.md", "influenced_by", "他受到了比格斯塔夫兄弟的平面图形和背景设计的影响", "第17章 L233"]
+    note: "「面部画得略显模糊，是为了更多地表达一类人物」——类型化不只发生在产品上。"
+  - slug: "scherrer-poster"
+    type: "work"
+    title: "谢勒男装海报"
+    en: "Hermann Scherrer Poster"
+    sub_type: "poster"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "minor_work"
+    loc: "第17章 L237"
+    desc: "霍尔维恩为裁缝赫尔曼·谢勒所作（彩图 60）：红背心、方格裤、皮革马靴的男子，一手缰绳一手短马鞭，牛头犬咬住靴子；单色背景、文字点缀左上角。"
+    trans: {name_original: "Hermann Scherrer poster", name_zh: "谢勒男装海报", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记画面与版面。", "道具": "缰绳、马鞭、牛头犬", "版面": "单色背景＋左上角文字", "本章未载": "年代与尺寸"}
+    tags: [ch17, work, poster, germany]
+    rel:
+      - ["persons/ludwig-hohlwein.md", "created_by", "其中最负盛名的是刻画着一个穿着红背心、方格裤、皮革马靴的男子", "第17章 L237"]
+    note: "英伦符号被德国海报借用来卖衣服，这是贸易与图像的双向流动。"
+  - slug: "schule-reimann"
+    type: "institution"
+    title: "莱曼学院"
+    en: "Schule Reimann"
+    sub_type: "school"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "minor_institution"
+    loc: "第17章 L239"
+    desc: "柏林最早进行课程改革的私立学校，提供海报艺术、功能性图形、包装与商标、时尚与室内设计等应用艺术科目。"
+    trans: {name_original: "Schule Reimann", name_zh: "莱曼学院", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其课程。", "性质": "私立", "科目": "海报、功能性图形、包装与商标、时尚、室内", "本章未载": "学制与师资"}
+    tags: [ch17, institution, germany, design_education]
+    rel:
+      - ["terms/gebrauchsgraphik.md", "associated_institution", "杂志也影响了很多实用艺术院校，将商业艺术加入学校的课程中", "第17章 L239"]
+    note: "私立学校比国立院校更早接纳商业艺术。"
+  - slug: "fritz-helmuth-ehmcke"
+    type: "person"
+    title: "弗里茨·海尔姆斯·艾姆克"
+    en: "Fritz Helmuth Ehmcke"
+    sub_type: "graphic_designer"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "key_person"
+    loc: "第17章 L241"
+    desc: "德国平面设计师（1868—1965），1900 年与贝尔维、克莱肯斯在柏林建立 Steglitzer 工作坊，以排版而非插画为基础；1903 年应贝伦斯之邀到杜塞尔多夫任教并开创州级印字课程，1911 年为制造联盟设计图标与海报。"
+    trans: {name_original: "Fritz Helmuth Ehmcke", name_zh: "弗里茨·海尔姆斯·艾姆克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其工作坊与教学。", "生卒": "1868—1965", "立场": "1920 年拒绝加入现代主义阵营", "本章未载": "其字体作品细目"}
+    tags: [ch17, person, graphic_design, germany]
+    rel:
+      - ["institutions/steglitzer-werkstatt.md", "creator_of", "艾姆克和他的两个同学", "第17章 L241"]
+      - ["works/werkbund-poster-1911.md", "creator_of", "艾姆克也为德意志工艺联盟设计了新的图标和海报", "第17章 L243"]
+      - ["persons/anna-simons.md", "influenced_by", "作为一名字体设计师，艾姆克受到安娜·西蒙斯（Anna Simons）的影响", "第17章 L270"]
+    note: "以排版为基础的工作坊，是德国平面设计专业化的起点。"
+  - slug: "steglitzer-werkstatt"
+    type: "institution"
+    title: "Steglitzer 工作坊"
+    en: "Steglitzer Werkstatt"
+    sub_type: "workshop"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "minor_institution"
+    loc: "第17章 L241"
+    desc: "1900 年艾姆克、贝尔维、克莱肯斯在柏林建立的工作坊，只有几部印刷机与若干铅字样（含贝伦斯的一款），以排版为基础设计小图像、卡片、明信片、商标与出版商标志。"
+    trans: {name_original: "Steglitzer Werkstatt", name_zh: "Steglitzer 工作坊", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其方法与客户。", "方法": "排版先行", "客户": "黏合剂（Syndetikon）等", "本章未载": "存续时间"}
+    tags: [ch17, institution, germany, graphic_design]
+    rel:
+      - ["persons/fritz-helmuth-ehmcke.md", "associated_person", "艾姆克和他的两个同学", "第17章 L241"]
+    note: "一台印刷机＋几套字，就是一间设计工作室的最小配置。"
+  - slug: "werkbund-poster-1911"
+    type: "work"
+    title: "制造联盟展览海报（1911）"
+    en: "Werkbund Exhibition Poster 1911"
+    sub_type: "poster"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "minor_work"
+    loc: "第17章 L246"
+    desc: "艾姆克为德意志制造联盟设计的图标与展览海报（图 17.15），是其功能性图形主张的代表作。"
+    trans: {name_original: "Werkbund exhibition poster 1911", name_zh: "制造联盟展览海报", name_original_language: "German", translation_status: "inferred"}
+    fields: {"scope_note": "本章只记其归属。", "设计": "弗里茨·海尔姆斯·艾姆克", "年代": "1911 年", "本章未载": "画面细节"}
+    tags: [ch17, work, poster, germany]
+    rel:
+      - ["persons/fritz-helmuth-ehmcke.md", "created_by", "艾姆克也为德意志工艺联盟设计了新的图标和海报", "第17章 L243"]
+      - ["institutions/deutscher-werkbund.md", "commissioned_by", "艾姆克也为德意志工艺联盟设计了新的图标和海报", "第17章 L243"]
+    note: "组织自己也要有标识——这是制造联盟学到的第一课。"
+  - slug: "wilhelm-deffke"
+    type: "person"
+    title: "威廉·F. 德法克"
+    en: "Wilhelm F. Deffke"
+    sub_type: "graphic_designer"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "minor_person"
+    loc: "第17章 L252"
+    desc: "德国商标设计师（1887—1950），装订出身，1909—1910 年在贝伦斯工作室工作，1915 年与亨基尔斯合办威廉韦尔克工作室，1916 年出版《商标与企业标识》，把好商标定义为「形状简洁具体、充满力量美感、设计独特」。"
+    trans: {name_original: "Wilhelm F. Deffke", name_zh: "威廉·F. 德法克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其商标主张。", "生卒": "1887—1950", "著作": "《商标与企业标识》（1916）", "本章未载": "底本关于卐字符号的传闻不予采信"}
+    tags: [ch17, person, trademark, germany]
+    rel:
+      - ["publications/handelsmarken-und-fabrizeichen.md", "creator_of", "1916年，他们发布了一本提升自我的书《商标与企业标识》", "第17章 L252"]
+      - ["persons/peter-behrens.md", "associated_person", "在1909至1910年德法克在彼得·贝伦斯的工作室工作", "第17章 L252"]
+    note: "底本此处夹有一段关于卐字符号的传闻，本书自己已注明「没有任何证据」，卡片不采信、不复述。"
+  - slug: "handelsmarken-und-fabrizeichen"
+    type: "publication"
+    title: "《商标与企业标识》"
+    en: "Handelsmarken und Fabrizeichen"
+    sub_type: "treatise"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "minor_publication"
+    loc: "第17章 L252"
+    desc: "1916 年出版，引言把好商标定义为「形状简洁具体，充满力量美感，设计独特」，并把商标史上溯到古代记号；书中提供文字、抽象形式与简化的人与动物形象等做法。"
+    trans: {name_original: "Handelsmarken und Fabrizeichen", name_zh: "《商标与企业标识》", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其定义与图例类型。", "定义": "简洁、有力、独特", "图例": "文字、抽象形式、简化人形与动物", "本章未载": "作者的分工"}
+    tags: [ch17, publication, trademark, germany]
+    rel:
+      - ["persons/wilhelm-deffke.md", "created_by", "1916年，他们发布了一本提升自我的书《商标与企业标识》", "第17章 L252"]
+    note: "「设计独特」被写进商标定义，这是平面设计自我立法的一步。"
+  - slug: "owh-hadank"
+    type: "person"
+    title: "O. W. H. 哈丹克"
+    en: "O. W. H. Hadank"
+    sub_type: "graphic_designer"
+    sec: "ch17.S03"
+    topic: "ch17-s03-commercial-art"
+    role: "minor_person"
+    loc: "第17章 L256"
+    desc: "德国企业标识与包装设计师（1889—1965），在柏林学商业艺术，被视为复杂项目（包装、大型企业标识）设计的第一人；能在狭小包装上重绘历史字符。"
+    trans: {name_original: "O. W. H. Hadank", name_zh: "O. W. H. 哈丹克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其包装与标识。", "生卒": "1889—1965", "主张": "企业标志应融合现代与传统刻字，或仅用一个小图标", "本章未载": "其客户名录"}
+    tags: [ch17, person, trademark, germany]
+    rel:
+      - ["persons/wilhelm-deffke.md", "associated_person", "德法克和亨基尔斯在很多基础的事情上的观点都是统一的", "第17章 L256"]
+    note: "包装是最小的版面，也是最难重绘历史字符的地方。"
+  - slug: "emil-rudolf-weiss"
+    type: "person"
+    title: "埃米尔·鲁道夫·韦斯"
+    en: "Emil Rudolf Weiss"
+    sub_type: "type_designer"
+    sec: "ch17.S03"
+    topic: "ch17-s03-typography"
+    role: "minor_person"
+    loc: "第17章 L266"
+    desc: "德国字体与书籍设计师（1875—1942），1908 年起做字体设计，1913 年由鲍尔公司发布；其维斯哥特字体把罗马字母的明晰与德文活字结合，是德国出版业最易读的一款。"
+    trans: {name_original: "Emil Rudolf Weiss", name_zh: "埃米尔·鲁道夫·韦斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其字体与书籍封面。", "生卒": "1875—1942", "方法": "罗马字母＋德文活字", "本章未载": "其书法与教学"}
+    tags: [ch17, person, typography, germany]
+    rel:
+      - ["works/weiss-fraktur.md", "creator_of", "其中一个例子就是维斯哥特字体（Weiss-Fraktur）", "第17章 L264"]
+    note: "「易读性让它空前闻名」——德国字体争论最终由读者裁决。"
+  - slug: "weiss-fraktur"
+    type: "work"
+    title: "维斯哥特字体"
+    en: "Weiss-Fraktur"
+    sub_type: "typeface"
+    sec: "ch17.S03"
+    topic: "ch17-s03-typography"
+    role: "minor_work"
+    loc: "第17章 L264"
+    desc: "韦斯设计的字体（图 17.16），在罗马体的明晰与德文活字的传统之间取平衡，成为德国出版工业最易读的一款；也用于《寺经》这类跨巴洛克、古典与罗马诗文的书籍封面。"
+    trans: {name_original: "Weiss-Fraktur", name_zh: "维斯哥特字体", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其定位。", "发布": "1913 年，鲍尔公司", "特点": "罗马体与德文活字的结合", "本章未载": "字形细节"}
+    tags: [ch17, work, typeface, germany]
+    rel:
+      - ["persons/emil-rudolf-weiss.md", "created_by", "其中一个例子就是维斯哥特字体（Weiss-Fraktur）", "第17章 L264"]
+    note: "战前德国「到处泛滥着罗马样式的铅字体」，这款是其中最成功的折中。"
+  - slug: "rudolf-koch"
+    type: "person"
+    title: "鲁道夫·库奇"
+    en: "Rudolf Koch"
+    sub_type: "type_designer"
+    sec: "ch17.S03"
+    topic: "ch17-s03-typography"
+    role: "minor_person"
+    loc: "第17章 L276"
+    desc: "德国字体设计师（1876—1934），1906 年起在金世博出版社任排字设计师，设计多款黑体字与卡贝尔字体（1920 年代主要无衬线体之一）；其字体基础是他本人的手写。"
+    trans: {name_original: "Rudolf Koch", name_zh: "鲁道夫·库奇", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其字体与手写关系。", "生卒": "1876—1934", "作品": "卡贝尔字体", "本章未载": "其书法教学"}
+    tags: [ch17, person, typography, germany]
+    rel:
+      - ["works/kabel-font.md", "creator_of", "他也设计了卡贝尔字体（Kabel）", "第17章 L276"]
+      - ["persons/william-morris.md", "associated_person", "在中世纪手工技艺方面，鲁道夫·库奇或许是最接近于威廉·莫里斯的艺术家", "第17章 L276"]
+    note: "「所有他所创造的字体的基础都是他那一手绝妙的好字」——手工与工业在此并未对立。"
+  - slug: "kabel-font"
+    type: "work"
+    title: "卡贝尔字体"
+    en: "Kabel"
+    sub_type: "typeface"
+    sec: "ch17.S03"
+    topic: "ch17-s03-typography"
+    role: "minor_work"
+    loc: "第17章 L276"
+    desc: "库奇设计的无衬线字体，是 1920 年代最主要的无衬线体之一。"
+    trans: {name_original: "Kabel", name_zh: "卡贝尔字体", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其地位。", "设计": "鲁道夫·库奇", "年代": "1920 年代", "本章未载": "字形与字重"}
+    tags: [ch17, work, typeface, germany]
+    rel:
+      - ["persons/rudolf-koch.md", "created_by", "他也设计了卡贝尔字体（Kabel）", "第17章 L276"]
+    note: "德国在无衬线体上的领先，从战前一直延续到魏玛时期。"
+  - slug: "janus-presse"
+    type: "institution"
+    title: "杰纳斯出版社"
+    en: "Janus-Presse"
+    sub_type: "press"
+    sec: "ch17.S03"
+    topic: "ch17-s03-typography"
+    role: "minor_institution"
+    loc: "第17章 L274"
+    desc: "1906 年蒂曼与波舍尔成立的德国首家私人出版社，只出过几本书，却对德国商业印刷业起了关键作用。"
+    trans: {name_original: "Janus-Presse", name_zh: "杰纳斯出版社", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其首创位置。", "成立": "1906 年", "创办人": "瓦尔特·蒂曼、卡尔·埃内斯特·波舍尔", "本章未载": "书目"}
+    tags: [ch17, institution, press, germany]
+    rel:
+      - ["persons/walter-tiemann.md", "creator_of", "1906年，蒂曼和印花工卡尔·埃内斯特·波舍尔", "第17章 L274"]
+    note: "私人出版社的意义不在产量，在示范。"
+  - slug: "walter-tiemann"
+    type: "person"
+    title: "瓦尔特·蒂曼"
+    en: "Walter Tiemann"
+    sub_type: "type_designer"
+    sec: "ch17.S03"
+    topic: "ch17-s03-typography"
+    role: "minor_person"
+    loc: "第17章 L272"
+    desc: "德国书籍设计师与字体设计师（1876—1951），1903 年起在莱比锡国家图形艺术学院任教并成为董事，后为金世博公司首席独立设计师。"
+    trans: {name_original: "Walter Tiemann", name_zh: "瓦尔特·蒂曼", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其教职与出版社。", "生卒": "1876—1951", "创办": "杰纳斯出版社（1906）", "本章未载": "其字体作品"}
+    tags: [ch17, person, typography, germany]
+    rel:
+      - ["institutions/janus-presse.md", "creator_of", "1906年，蒂曼和印花工卡尔·埃内斯特·波舍尔", "第17章 L274"]
+      - ["institutions/klingspor.md", "associated_institution", "他成为金世博公司(Klingspor)的首席独立设计师", "第17章 L272"]
+    note: "出版社、学院、铸字厂三种身份在一个人身上重合。"
+  - slug: "klingspor"
+    type: "institution"
+    title: "金世博铸字厂"
+    en: "Gebrüder Klingspor"
+    sub_type: "type_foundry"
+    sec: "ch17.S03"
+    topic: "ch17-s03-typography"
+    role: "minor_institution"
+    loc: "第17章 L258"
+    desc: "德国主要铸字厂之一（与鲍尔、斯坦普尔、贝特霍尔德、舍尔特、吉塞克并列），库奇与蒂曼在此工作，以大胆采用未受排版训练的艺术家建议著称。"
+    trans: {name_original: "Gebrüder Klingspor", name_zh: "金世博铸字厂", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其地位与人。", "地位": "德国主要铸字厂之一", "人物": "库奇、蒂曼", "本章未载": "字体目录"}
+    tags: [ch17, institution, typography, germany]
+    rel:
+      - ["persons/rudolf-koch.md", "associated_institution", "从1906年开始，他整个职业生涯，都在金世博出版社作为一名排字设计师奋斗着", "第17章 L276"]
+    note: "铸字厂肯听艺术家的话，是德国字体领先的组织原因。"
+  - slug: "leipzig-1914-exhibition"
+    type: "event"
+    title: "莱比锡图书工业与图形艺术国际展（1914）"
+    en: "International Exhibition for the Book Industry and Graphic Arts"
+    sub_type: "exhibition"
+    sec: "ch17.S03"
+    topic: "ch17-s03-typography"
+    role: "minor_event"
+    loc: "第17章 L278"
+    desc: "1914 年莱比锡的国际展览，汇集德国战前的排字、印刷与书籍艺术，展示阿什比、克兰等人的作品，并设「妇女之家」推动女性在印刷与其他艺术中的参与。"
+    trans: {name_original: "International Exhibition for the Book Industry and Graphic Arts", name_zh: "莱比锡图书工业与图形艺术国际展", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其范围与「妇女之家」。", "时间": "1914 年", "专题": "「妇女之家」", "本章未载": "展品目录"}
+    tags: [ch17, event, exhibition, germany]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "associated_event", "德国战前所有排字术、印刷和图书艺术都汇集于1914年莱比锡举办的图书工业和图形艺术国际展览会中", "第17章 L278"]
+      - ["persons/walter-crane.md", "associated_person", "例如查尔斯·罗伯特·阿什比（Charles Robert Ashbee）和瓦尔特·克兰（Walter Crane）的作品", "第17章 L278"]
+    note: "本章唯一记女性从业者的地方，出现的仍是一个「组织」，不是名字（L278）。"
