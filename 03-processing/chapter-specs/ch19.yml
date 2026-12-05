@@ -1,0 +1,1741 @@
+chapter:
+  slug: "first-world-war"
+  title: "第19章 第一次世界大战"
+  title_en: "Chapter 19 The First World War"
+  book_order: 19
+  period: "1914—1918"
+  source_doc: "world-design-history-ch19"
+  source_lines: 125
+  range: "第19章 L1–L90"
+  status: "active"
+  scope_note: "本章是全书最短的正文（86 行），却处理了一个转折：战争把「设计」从风格问题变成系统问题——武器、飞机、飞艇、海报，四类东西第一次都要在几个月内完成迭代。它同时是全书唯一一次统计国家级别的图像生产（美国一国约 2,500 幅海报）。"
+  body: |
+    1914—1918 年这四年，把一个此前分散在各章的东西集中起来了：**设计第一次成为国家能力**。此前的章节里，设计的主语是公司、行会、学院或运动；在这一章，主语是总参谋部与宣传部。四类对象同时被推上这个位置——火炮与机枪（克虏伯、维克斯）、坦克（英国 1916—1918）、飞机与飞艇（德·哈维兰、布雷盖、福克、容克斯、齐柏林）、宣传海报（英国、美国、德国各一套制度）。
+
+    本章对设计史有五个贡献。
+
+    第一，**它把「迭代」的时间尺度改了**。德·哈维兰在战争结束前造了五个不同型号的飞机（L31）；英国坦克从「小威利」到「马克 I」再到「马克 V」只用了两年（L19–L21）。**和平时期的型号周期是十年，战时的型号周期是十个月**——这一条决定了此后整个 20 世纪的工业设计节奏。
+
+    第二，**它证明「功能优先」不等于「形式消失」**。克虏伯的「长马克斯」炮管 112 英尺、重 180 吨、需要 60 人装填（L17）；霍尔维恩为伤残基金画的海报「消除所有无关的细节，在一个空白的背景下设置对称图来平衡他在图下方放置的一行浓密的哥特字母」（L83）。**一端是极端工程，一端是极端版面，中间没有过渡**。
+
+    第三，**它把宣传从修辞变成了一套有编制、有预算、有部门的产业**。英国从马斯特曼的战时宣传部到 1917 年的信息科、再升级为信息部（比弗布鲁克、诺斯克利夫，L69）；美国参战即设公共信息委员会，克瑞尔手下约 20 个部门，另设「绘画宣传部」由吉布森领导（L71）。**这是「宣传部」作为一种设计组织第一次出现**。
+
+    第四，**它暴露了先锋派与大众图像之间的断裂**。本章的判语很清楚：「这一时期对于图像宣传的需求是强大的，但海报设计仍脱离了当时的先锋运动，如立体主义和未来主义运动」（L85）。**第 18 章刚把立体主义与未来主义写成版面的源头，第 19 章就告诉你：战时的海报一张都没用它们**。
+
+    第五，**它把敌方的形象工业化**。美国海报把德国人画成「野兽」：罗利的《野人或家庭》、诺顿的《远离美国》、霍普斯的《毁灭这只怪兽》（L73）；德国则「频繁采用传统的德国黑字母」，宣称「具有强烈的民族认同感的德国黑字母更适合战时使用」（L79）。**两边的做法一样：把字体与身体都变成国籍的标记**。
+  thesis:
+    - "战争把设计的迭代周期从十年压到十个月：德·哈维兰造了五个型号，英国坦克两年换三代。"
+    - "功能优先不等于形式消失：一端是 112 英尺的炮管，一端是空白背景上的对称图与哥特字母。"
+    - "宣传第一次成为有编制、有预算、有部门的产业：英国信息部、美国公共信息委员会与绘画宣传部。"
+    - "战时海报与先锋派脱节：立体主义与未来主义没有进入任何一国的宣传图像。"
+    - "敌方的形象被工业化：美国把德国人画成野兽，德国把黑字母变成民族标记。"
+  parsing_notes:
+    - "正文只有 86 行（L5–L90），是全章最短的一章；L92 起为参考文献，L94–L124 为文献综述与分类书目，不产卡。"
+    - "L27–L59 空中战争一节图版极密（图 19.01—19.04 与其版权行交错插入），正文被切成 5 段：L27–L31、L33–L35、L37–L43、L45–L47、L49–L59。引证只取段内完整句。"
+    - "L31 行末被图 19.02 图注插入而断：「法国的路易斯-夏尔乐·布雷盖（Louis-Charles Breguet, 1880—1955年）、」＋图注＋「图 19.01 版权行」＋「德国的安东尼·福克（Anthony Fokker, 1896—1939年）和雨果·容克斯。」——人名列表被切成两半，「德国的」三字紧接在版权行之后。"
+    - "L49 段首「立了一个建造战斗机的工厂」承接上段被图 19.03 截掉的「在德国成」；跨断点不引用。"
+    - "L53 段尾「他通过观察法国上空的热气球飞行」等句与图 19.04 交错，图注「飞行中的齐柏林飞艇，1908 年」夹在两句之间。"
+    - "图 19.01 与图 19.02 的图注互相错位：正文 L31 处写「图 19.02：在索姆河战役中的“马克 I”型坦克，1916 年 9 月」，而该图实际排在「长马克斯」段之后；图 19.01（长马克斯）的图注出现在坦克句之后。图注与正文顺序错乱，卡片按图注文字记，不按位置记。"
+    - "L17「需要60位人员一起装载和发射（图19.01）」与图 19.01 图注「巴波姆附近的“长马克斯”大炮，法国，1918年」相隔 14 行。"
+    - "L71「查尔斯·丹吉布森」为 Charles Dana Gibson 的音译连写（「丹」为 Dana 之省），本规格统一记作查尔斯·丹纳·吉布森，并在 `parsing_notes` 保留原写法。"
+    - "L71 人名与生卒年多误：Louis Fancher 生卒作「1844—1944年」（应为 1884—1964）；Robert Wildhack 应为 Robert Wildhack（1881—1940）通译怀尔德哈克；Fred Cooper 应为 Fred Cooper（1883—1961）。照录不改。"
+    - "L73「H. R. 霍普斯」原文作「哈利·R. 霍普斯（H. R. Hopps, 1869—1937 年）」，名与缩写并列，属原文体例混用。"
+    - "L69「艾尔弗雷德·利特（Alfred Leete, 1882—1933年）1916年的海报」——基奇纳海报的实际年份通常记作 1914，原文作 1916，照录不改并在此标注。"
+    - "L81「鲁登道夫残疾人基金（Luddendorf Fund）」拼写少一个 r（应为 Ludendorff），照录不改。"
+    - "L63「宣传，在国内被称为“公共信息”」一句的主语在英、美、德之间跳换，本规格按国别拆分为三节处理，不把该句当作统一制度描述。"
+    - "L85「意大利的马尔切洛·达多维奇」原文无生卒年，且 Dudovich 通译杜多维奇；照录原名写法。"
+
+sections:
+  - suffix: "S01"
+    title: "简介"
+    title_en: "Introduction"
+    lines: "第19章 L5–L11"
+    lead: "一场由萨拉热窝刺杀引发的战争，把机枪、坦克、潜艇与飞机同时推上前线——此前的战争没有一样是「设计」出来的。"
+    short: "战争的爆发、参战国与技术条件"
+    scope: "本节 7 行。1914 年 8 月爆发与萨拉热窝事件、欧洲的政治经济竞争、同盟国与协约国的构成、1917 年美国参战、伤亡数字与四个帝国的崩溃、机械化战争与堑壕战、雷马克《西线无战事》。"
+    note: "本节只立三张概念卡，把战争本身作为背景，不作叙事主角。"
+    points:
+      - "1914 年 8 月，塞尔维亚民族主义者刺杀斐迪南大公，数月内欧洲大部分国家卷入"
+      - "同盟国：德国、奥匈帝国、奥斯曼帝国；协约国：法国、俄国、意大利、日本（1917 年美国加入）"
+      - "伤亡：800 多万军人、约 1,300 万平民；德、俄、匈、奥斯曼四大帝国崩溃"
+      - "这是汽车与飞机发明之后的第一次机械化战争，传统战场策略瞬间过时"
+      - "机枪、坦克、潜艇、飞机与空中气球取代了普法战争时代的重型火炮逻辑"
+      - "堑壕战：铁丝网包围的战壕、无穷的子弹与炮弹；雷马克《西线无战事》以此为题材"
+  - suffix: "S02"
+    title: "武器与火炮"
+    title_en: "Weapons and Artillery"
+    lines: "第19章 L13–L21"
+    lead: "维克斯买下马克沁，克虏伯造出「贝尔莎」与「长马克斯」，英国则用坦克回答——三国的军工设计走了三条路。"
+    short: "机枪、克虏伯火炮与坦克的三条路线"
+    scope: "本节 9 行。维克斯收购与维氏机枪的改进、1912 年英军采用、装机与装车；德国「机枪 08」的直接复制；克虏伯的贝尔莎大炮与长马克斯（112 英尺炮管、180 吨、60 人操作、75 英里外炮击巴黎）；英国的「小威利」「马克 I」「马克 V」与「惠比特」；施耐德的「焦施耐德」失败。"
+    note: "本节是「战争加速设计迭代」的第一处证据，三种武器的差别在「谁掌握材料与工艺」。"
+    points:
+      - "1896 年维克斯父子公司收购生产马克沁机枪的公司，以减重与高强度合金改进设计"
+      - "1912 年英军采用维氏枪为标准机枪；1916 年后成为英法军机的标准武器，也用于坦克与高射炮"
+      - "德国「机枪 08」几乎是对马克沁的直接复制——德国强在大炮，不强在机枪"
+      - "克虏伯的贝尔莎大炮是可移动榴弹炮，发射一吨重炮弹逾 9 英里，开战初摧毁比利时关键堡垒"
+      - "长马克斯：112 英尺炮管、180 吨、60 人装填，从 75 英里外炮击巴黎，致 1,000 余人死亡"
+      - "英国坦克：小威利→马克 I（1916 末首次行动）→马克 A／惠比特／马克 V（1918 中期，500 辆）"
+      - "马克 V 用可丢弃的圆形支撑框架解决软泥陷车；施耐德的焦施耐德 1917 年表现不佳，法军改用马克 V"
+  - suffix: "S03"
+    title: "海上战争"
+    title_en: "War at Sea"
+    lines: "第19章 L23–L25"
+    lead: "英国有战舰，德国有潜艇：一场以「击沉商船」为手段的消耗战，把客轮也变成了目标。"
+    short: "潜艇战、卢西塔尼亚号与反潜技术"
+    scope: "本节 3 行。英德海上力量对比、德国以 U 型潜艇挑战、鱼雷攻击商船、1915 年击沉卢西塔尼亚号（近 2,000 人）、1916 年 UA 潜艇（甲板炮、19 枚鱼雷）、协约国的深水炸弹与地雷、巡逻队与英吉利海峡绕行。"
+    note: "本节是全章最短的一节（3 行），但它是「无限制潜艇战」与「客轮军事化」两个概念的唯一起点。"
+    points:
+      - "英国战舰更多，德国选择以潜艇（U 型潜艇）挑战"
+      - "以水下鱼雷攻击一连串商船，目标是切断补给而非击沉军舰"
+      - "1915 年击沉英国游轮卢西塔尼亚号，船上近 2,000 名乘客与船员"
+      - "1916 年德国造出更大、航程更远的 UA 潜艇：甲板炮、19 枚鱼雷，但很少投入使用"
+      - "协约国以深水炸弹、地雷与大量巡逻队反制，德潜艇被迫绕行英吉利海峡"
+  - suffix: "S04"
+    title: "空中战争"
+    title_en: "War in the Air"
+    lines: "第19章 L27–L59"
+    lead: "飞机从「观察工具」变成「攻击工具」只用了四年：结构没大变，武器与协调装置变了。"
+    short: "飞机设计的加速、射击协调装置与齐柏林飞艇"
+    scope: "本节 33 行。飞机从观察到攻击的角色转变、木质骨架加帆布的结构延续、德·哈维兰与 BE2／DH4、索普维斯骆驼、布雷盖的旋翼机与「宝玑 14」、纽波特 11／17、福克与射击协调装置（E1 单翼机）、容克斯 J1 的全金属机身、齐柏林飞艇的起源与轰炸、巴恩斯·沃利斯的 R80。"
+    note: "本节图版最密（图 19.01—19.04 与其版权行交错），正文被切成五段；引用一律取段内完整句。"
+    points:
+      - "战略家最初只认飞机的观察功能，到战争结束它已是高度发达的攻击工具"
+      - "结构几乎没变：仍是莱特兄弟式木质框架＋帆布；双座机的观察者很快变成炮手"
+      - "德·哈维兰：BE2 为英军标准机，战前造五个型号；DH4 双座轰炸机被美国生产近 5,000 架"
+      - "索普维斯骆驼击落的敌机多于其他任何协约国机型"
+      - "布雷盖：旋翼机（直升机前身）、宝玑 14（硬铝与铝合金、侦察／轰炸／救护三用），战后创办航空运输公司"
+      - "纽波特 11「宝宝」与纽波特 17：后者被德国最高指挥部复制"
+      - "福克：以施耐德与索尼耶的早期专利为基础，做出射击协调装置，装在 E1 单翼机上"
+      - "容克斯在德绍建厂，J1 全金属单翼机 1916 年底完成，重装甲抗地面火力"
+      - "齐柏林飞艇：1870—1871 年围城时观察气球获得灵感，1900 年首飞，战时用于轰炸（载弹更大、飞得更高、极易被炮火击中）"
+      - "英国巴恩斯·沃利斯为维克斯造三种飞艇，战末与普拉特设计出子弹头的 R80"
+  - suffix: "S05"
+    title: "宣传"
+    title_en: "Propaganda"
+    lines: "第19章 L61–L90"
+    lead: "「宣传」在 1914 年还不是一个部门；到 1918 年，它已经是编制、预算与艺术家的集合。"
+    short: "英、美、德三国的宣传制度与海报"
+    scope: "本节 30 行。宣传一词的教会来源与「公共信息」的委婉说法、宣传的技术手段（高速印刷、飞机撒册）、国内与外国的双重目标；德国战时新闻办公室；英国马斯特曼的战时宣传部与威尔斯、柯南道尔、雷马克斯；1917 年信息科与信息部（比弗布鲁克、诺斯克利夫）；招募委员会与利特、凯利、卢姆利的海报；美国公共信息委员会（克瑞尔、约 20 个部门）与绘画宣传部（吉布森）、弗拉格、克里斯蒂、罗利、诺顿、霍普斯、彭内尔；德国海报之友协会的传统与黑字母的转向、伯恩哈德、尔特、霍尔维恩；法国、意大利、匈牙利的次要案例与「海报脱离先锋派」的判语。"
+    note: "本节是全章的重心（30 行、约 60 张卡），四国分述后统一收在「海报与先锋派脱节」这一判断上。"
+    points:
+      - "「宣传」源自 1622 年宣传圣会；战时在国内被委婉称为「公共信息」"
+      - "手段：高速印刷、飞机与气球投放小册子、海报、报纸、杂志、明信片、邮票"
+      - "国内目标：招募、战争捐款、节约资源、灌输仇恨；国外目标：争取同情、瓦解对方"
+      - "德国：战时新闻办公室与媒体发布；英国：马斯特曼的战时宣传部，凭新闻业专长迅速超过德国"
+      - "英国战时宣传部第一本小册子用雷马克斯的反德漫画；1917 年设信息科，一年内升为信息部（比弗布鲁克、诺斯克利夫）"
+      - "英国海报长期交给打印店制作；招募委员会依靠志愿者制度，故招募海报成为主力"
+      - "利特《你的国家需要你》（1916，基奇纳手指）、凯利《英国女性的呼吁》、卢姆利《爸爸，你在战争中做了什么？》"
+      - "美国：1917 年参战后即设公共信息委员会（克瑞尔），约 20 个部门覆盖所有媒体；绘画宣传部由吉布森领导，从插画家协会招募艺术家"
+      - "美国海报约 2,500 幅，多于任何参战国；吉布森批评早期海报「太过文字化」，要求形象化"
+      - "弗拉格的山姆大叔（仿利特）、克里斯蒂的「克里斯蒂女孩」、罗利《野人或家庭》、诺顿《远离美国》、霍普斯《毁灭这只怪兽》"
+      - "德国：多由海报之友协会委托，设计师出自「适当的海报派」；战时转向传统黑字母以标示民族认同"
+      - "尔特（U 艇潜望镜）、伯恩哈德（护甲拳头砸在黑字母上）、霍尔维恩（卢登道夫基金，空白背景＋对称图＋一行哥特字母）"
+      - "法国（福兰、费夫雷）、意大利（达多维奇、莫萨恩）、匈牙利（比罗）；整体说明性强，无风格创新"
+      - "判语：宣传图像需求强大，但海报设计与立体主义、未来主义等先锋运动脱节"
+
+topics:
+  - slug: "ch19-s01-outbreak"
+    title: "战争的爆发与参战国"
+    section: "S01"
+    lines: "第19章 L7"
+    lead: "一次刺杀、四年的战争、四个帝国的崩溃：本章的背景在此一次交代完。"
+    scope: "萨拉热窝事件、同盟国与协约国的构成、1917 年美国参战、伤亡数字、四大帝国的崩溃。"
+    note: "背景段，只建事件与两个阵营概念。"
+  - slug: "ch19-s01-mechanized-war"
+    title: "机械化战争与堑壕战"
+    section: "S01"
+    lines: "第19章 L9–L11"
+    lead: "机枪让进攻变成自杀，于是双方蹲进战壕——战争的技术条件变了，战术没来得及变。"
+    scope: "汽车与飞机之后的第一次机械化战争、普法战争的重炮逻辑被机枪／坦克／潜艇／飞机取代、堑壕与铁丝网、雷马克《西线无战事》。"
+    note: "本节的核心概念段。"
+  - slug: "ch19-s02-machine-guns"
+    title: "机枪：维克斯与「机枪 08」"
+    section: "S02"
+    lines: "第19章 L13–L15"
+    lead: "维克斯买下马克沁，用合金与减重把它变成标准件；德国则直接复制。"
+    scope: "1896 年维克斯收购、维氏机枪的改进、1912 年英军采用、1916 年后装机装车、德国「机枪 08」的复制、机枪在非洲殖民战争中的使用。"
+    note: "「谁掌握工艺，谁定义标准」的第一例。"
+  - slug: "ch19-s02-krupp"
+    title: "克虏伯：贝尔莎与长马克斯"
+    section: "S02"
+    lines: "第19章 L15–L17"
+    lead: "克虏伯把火炮做成了德国最大的出口品，也把「射程」变成了政治筹码。"
+    scope: "德国在大炮生产上的优势、贝尔莎大炮（可移动榴弹炮、一吨炮弹、逾 9 英里）、摧毁比利时堡垒、长马克斯（112 英尺、180 吨、60 人、75 英里外炮击巴黎）。"
+    note: "本节的重心：极端工程如何改变战术。"
+  - slug: "ch19-s02-tanks"
+    title: "坦克：从「小威利」到「马克 V」"
+    section: "S02"
+    lines: "第19章 L19–L21"
+    lead: "坦克是英国对「机枪＋战壕」的答复：把装甲、履带与旋转炮塔装进同一辆车。"
+    scope: "坦克的定义（履带、旋转炮塔、顶部机枪）、小威利、马克 I、1916 年末首次行动、1917 年 500 辆部署、马克 A 与惠比特、马克 V 的圆形支撑框架、施耐德焦施耐德的失败。"
+    note: "两年三代，是全章迭代速度最快的产品线。"
+  - slug: "ch19-s03-submarines"
+    title: "潜艇战与卢西塔尼亚号"
+    section: "S03"
+    lines: "第19章 L25"
+    lead: "德国用潜艇攻击商船，把「补给线」变成战场，也把客轮变成军事目标。"
+    scope: "英德海上力量对比、U 型潜艇的鱼雷攻击、1915 年卢西塔尼亚号（近 2,000 人）、1916 年 UA 潜艇、协约国深水炸弹与地雷反制。"
+    note: "本节 3 行，概念密度最高。"
+  - slug: "ch19-s04-aircraft"
+    title: "飞机：从观察到攻击"
+    section: "S04"
+    lines: "第19章 L27–L35"
+    lead: "结构几乎没变，角色彻底变了：观察者变成炮手，飞机变成武器平台。"
+    scope: "战略家的观察功能预设、木质框架＋帆布的结构延续、双座机与炮手、德·哈维兰与 BE2／DH4、索普维斯骆驼、布雷盖的旋翼机与宝玑 14、纽波特 11／17。"
+    note: "与下一专题的分界：此段讲机体与用途，下段讲武器协调与全金属。"
+  - slug: "ch19-s04-interrupter"
+    title: "射击协调装置与全金属机身"
+    section: "S04"
+    lines: "第19章 L37–L47"
+    lead: "让子弹穿过旋转的螺旋桨，是这场战争里最精巧的一次机械设计。"
+    scope: "福克在德国建厂、施耐德与索尼耶的早期专利、射击协调装置的原理与 E1 单翼机、容克斯在德绍的全金属 J1。"
+    note: "本节技术含量最高的一段。"
+  - slug: "ch19-s04-airships"
+    title: "齐柏林飞艇与 R80"
+    section: "S04"
+    lines: "第19章 L49–L59"
+    lead: "飞艇比飞机载得多、飞得高，也更容易被打下来——它是被战争淘汰得最快的一种飞行器。"
+    scope: "齐柏林伯爵的设计来源（1870—1871 年围城时的观察气球）、1900 年首飞、战时轰炸用途与弱点、巴恩斯·沃利斯为维克斯造三种飞艇、与普拉特设计 R80、战后转向商业服务。"
+    note: "本节收束空中战争：飞艇是「大即是好」逻辑的终点。"
+  - slug: "ch19-s05-propaganda-machine"
+    title: "宣传：从修辞到部门"
+    section: "S05"
+    lines: "第19章 L63–L67"
+    lead: "「宣传」在 1622 年是一个教会的名字，在 1917 年是一个部的名字。"
+    scope: "宣传一词的教会来源、「公共信息」的委婉说法、技术手段（高速印刷、飞机撒册）、国内与国外双重目标、德国战时新闻办公室、英国战时宣传部与马斯特曼。"
+    note: "本节的概念与制度起点。"
+  - slug: "ch19-s05-britain"
+    title: "英国：从战时宣传部到信息部"
+    section: "S05"
+    lines: "第19章 L67–L71"
+    lead: "英国的宣传优势来自新闻业：记者、报业大亨与作家，比画家更早进场。"
+    scope: "马斯特曼的战时宣传部、威尔斯与柯南道尔、雷马克斯的反德漫画、1917 年信息科与信息部（比弗布鲁克、诺斯克利夫）、海报长期交由打印店、招募委员会与利特／凯利／卢姆利的海报、布兰格温的战争债券画。"
+    note: "英国线的特点是「先有机构，后有设计」。"
+  - slug: "ch19-s05-america"
+    title: "美国：公共信息委员会与绘画宣传部"
+    section: "S05"
+    lines: "第19章 L73–L79"
+    lead: "美国参战最晚，海报最多：约 2,500 幅，来自一批从未画过海报的杂志插画家。"
+    scope: "1917 年公共信息委员会（克瑞尔、约 20 个部门）、绘画宣传部（吉布森）与插画家协会的招募、弗拉格的山姆大叔、克里斯蒂的女孩、罗利《野人或家庭》、诺顿《远离美国》、霍普斯《毁灭这只怪兽》、彭内尔、吉布森对「太过文字化」的批评。"
+    note: "本节是全书唯一给出国家级海报产量的地方。"
+  - slug: "ch19-s05-germany"
+    title: "德国：海报之友协会与黑字母"
+    section: "S05"
+    lines: "第19章 L81–L85"
+    lead: "德国的战时海报延续了「适当的海报派」的图像效率，但把字体换成了黑字母——一次民族主义的排版决定。"
+    scope: "海报之友协会的委托、伯恩哈德／尔特／霍尔维恩／奥本海姆／给普开斯的广告背景、战时图像的强情感要求、黑字母的转向、尔特与伯恩哈德的具体作品、霍尔维恩的卢登道夫基金海报。"
+    note: "与 ch17 的 S03 直接接续：同一批设计师，换了一个用途。"
+  - slug: "ch19-s05-others"
+    title: "其他国家与「海报脱离先锋派」"
+    section: "S05"
+    lines: "第19章 L87–L90"
+    lead: "法国、意大利、匈牙利各有其人，但整场战争的宣传图像没有一张用上立体主义或未来主义。"
+    scope: "福兰与费夫雷（法国）、达多维奇与莫萨恩（意大利）、比罗（匈牙利）、海报的高度说明性、与先锋运动的脱节。"
+    note: "全章的收束判断，也是与第 18 章的对读点。"
+
+cards:
+  - slug: "world-war-i"
+    type: "event"
+    title: "第一次世界大战"
+    en: "World War I"
+    sub_type: "war"
+    sec: "ch19.S01"
+    topic: "ch19-s01-outbreak"
+    role: "key_event"
+    loc: "第19章 L7"
+    desc: "1914 年 8 月至 1918 年底的全球战争：由萨拉热窝刺杀引发，数月内欧洲大部分国家连同奥斯曼与部分亚洲国家卷入；同盟国（德、奥匈、奥斯曼）对协约国（法、俄、意、日，1917 年美国加入），1918 年底协约国获胜。800 多万军人、约 1,300 万平民丧生，德、俄、匈、奥斯曼四大帝国崩溃。"
+    trans: {name_original: "World War I", name_zh: "第一次世界大战", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其技术条件与宣传机器，不写作战史。", "时间": "1914.8—1918 底", "伤亡": "军人 800 多万、平民约 1,300 万", "后果": "四大帝国崩溃"}
+    tags: [ch19, event, war]
+    rel:
+      - ["events/sarajevo-assassination.md", "associated_event", "塞尔维亚民族主义者在萨拉热窝刺杀了奥匈帝国的王位继承人斐迪南大公", "第19章 L7"]
+      - ["terms/mechanized-warfare.md", "instantiates", "这是在汽车和飞机发明之后，成为的第一次机械化的战争", "第19章 L9"]
+      - ["events/sarajevo-assassination.md", "associated_event", "塞尔维亚民族主义者在萨拉热窝刺杀了奥匈帝国的王位继承人斐迪南大公", "第19章 L7"]
+    note: "本章把它当作一条分界线，不是一段战史。"
+
+  - slug: "sarajevo-assassination"
+    type: "event"
+    title: "萨拉热窝事件"
+    en: "Sarajevo assassination"
+    sub_type: "assassination"
+    sec: "ch19.S01"
+    topic: "ch19-s01-outbreak"
+    role: "minor_event"
+    loc: "第19章 L7"
+    desc: "1914 年塞尔维亚民族主义者在萨拉热窝刺杀奥匈帝国王位继承人斐迪南大公；本章称战争「是由一很小的事件所引起的」，而欧洲已有的政治与经济竞争在暗杀后迅速爆发。"
+    trans: {name_original: "Assassination in Sarajevo", name_zh: "萨拉热窝事件", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其触发作用。", "年份": "1914", "地点": "萨拉热窝"}
+    tags: [ch19, event, balkans]
+    rel:
+      - ["events/world-war-i.md", "associated_event", "它是由一很小的事件所引起的", "第19章 L7"]
+    note: "「很小的事件」这个说法本身是本章的判断：结构早已紧绷。"
+
+  - slug: "mechanized-warfare"
+    type: "term"
+    title: "机械化战争"
+    en: "Mechanized warfare"
+    sub_type: "concept"
+    sec: "ch19.S01"
+    topic: "ch19-s01-mechanized-war"
+    role: "key_term"
+    loc: "第19章 L9"
+    desc: "本章的定义：汽车与飞机发明之后的第一次战争，机枪、坦克、潜艇与飞机取代了普法战争时代的重炮逻辑，「传统的战场作战策略瞬间变得过时」。它的后果是堑壕战——双方都蹲在被铁丝网包围的战壕里互射。"
+    trans: {name_original: "mechanized warfare", name_zh: "机械化战争", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其技术清单与战术后果。", "技术": "机枪、坦克、潜艇、飞机、气球", "后果": "传统战术过时、堑壕战"}
+    tags: [ch19, term, war]
+    rel:
+      - ["terms/trench-warfare.md", "associated_person", "双方都蹲在被铁丝网包围的战壕中向敌人发射没完没了的子弹和炮弹", "第19章 L11"]
+      - ["events/world-war-i.md", "instantiates", "第一次世界大战改变了战争的规则", "第19章 L9"]
+    note: "「技术先变、战术后变」是本章所有伤亡数字的隐含解释。"
+
+  - slug: "trench-warfare"
+    type: "term"
+    title: "堑壕战"
+    en: "Trench warfare"
+    sub_type: "concept"
+    sec: "ch19.S01"
+    topic: "ch19-s01-mechanized-war"
+    role: "minor_term"
+    loc: "第19章 L11"
+    desc: "机枪把进攻变成自杀之后的僵局形态：双方蹲在被铁丝网包围的战壕中互射，「没完没了的子弹和炮弹」；雷马克在《西线无战事》里回忆的正是这种经历。"
+    trans: {name_original: "trench warfare", name_zh: "堑壕战", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形态与文学记录。", "形态": "铁丝网＋战壕", "记录者": "雷马克"}
+    tags: [ch19, term, war]
+    rel:
+      - ["works/all-quiet-on-the-western-front.md", "scene_of", "在小说《西线无战事》（All Quiet on the Western Front）中回忆了第一次世界大战中堑壕战的经历", "第19章 L11"]
+    note: "本章用一部小说代替了战地报告，这是刻意的。"
+
+  - slug: "erich-maria-remarque"
+    type: "person"
+    title: "埃里希·玛丽亚·雷马克"
+    en: "Erich Maria Remarque"
+    sub_type: "writer"
+    sec: "ch19.S01"
+    topic: "ch19-s01-mechanized-war"
+    role: "minor_person"
+    loc: "第19章 L11"
+    desc: "德国作家，在《西线无战事》中回忆第一次世界大战的堑壕战经历；本章引用他是为了给「技术条件」配一个体感记录。"
+    trans: {name_original: "Erich Maria Remarque", name_zh: "埃里希·玛丽亚·雷马克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其小说。", "作品": "《西线无战事》", "国籍": "德国"}
+    tags: [ch19, person, germany, literature]
+    rel:
+      - ["works/all-quiet-on-the-western-front.md", "creator_of", "德国作家埃里希·玛丽亚·雷马克（Erich Maria Remarque）在小说《西线无战事》（All Quiet on the Western Front）中回忆了第一次世界大战中堑壕战的经历", "第19章 L11"]
+    note: "原文作「十年战争结束后」，应为战后十年（1929），照录不改。"
+
+  - slug: "all-quiet-on-the-western-front"
+    type: "work"
+    title: "《西线无战事》"
+    en: "All Quiet on the Western Front"
+    sub_type: "novel"
+    sec: "ch19.S01"
+    topic: "ch19-s01-mechanized-war"
+    role: "minor_work"
+    loc: "第19章 L11"
+    desc: "雷马克的小说，以堑壕战经验为题材；本章用它说明机械化战争的体感后果。"
+    trans: {name_original: "All Quiet on the Western Front", name_zh: "西线无战事", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其题材。", "题材": "堑壕战"}
+    tags: [ch19, work, literature]
+    rel:
+      - ["persons/erich-maria-remarque.md", "created_by", "在小说《西线无战事》（All Quiet on the Western Front）中回忆了第一次世界大战中堑壕战的经历", "第19章 L11"]
+    note: "本章唯一一件不以「物件」身份出现的作品。"
+
+  - slug: "vickers-machine-gun"
+    type: "work"
+    title: "维氏机枪"
+    en: "Vickers machine gun"
+    sub_type: "weapon"
+    sec: "ch19.S02"
+    topic: "ch19-s02-machine-guns"
+    role: "key_work"
+    loc: "第19章 L15"
+    desc: "维克斯在马克沁基础上改进的机枪：减轻重量、引入高强度金属合金组件；1912 年成为英军标准机枪，1916 年后成为英法军机的标准武器，也用于英国坦克与高射炮。"
+    trans: {name_original: "Vickers machine gun", name_zh: "维氏机枪", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其改进点与四种装载体。", "改进": "减重、合金组件", "采用": "1912 年英军标准", "装载体": "步兵、飞机、坦克、高射炮"}
+    tags: [ch19, work, britain, weapon]
+    rel:
+      - ["institutions/vickers.md", "created_by", "1896年，维克斯父子公司收购了一家公司", "第19章 L15"]
+      - ["works/maschinengewehr-08.md", "predecessor_of", "德国生产的马克沁机枪的一个型号被称为“机枪08”（Maschinengewehr 08），这几乎是对之前武器的直接复制", "第19章 L15"]
+    note: "同一件武器被装到四个平台上，这是「标准化」的战争版本。"
+
+  - slug: "maschinengewehr-08"
+    type: "work"
+    title: "机枪 08"
+    en: "Maschinengewehr 08"
+    sub_type: "weapon"
+    sec: "ch19.S02"
+    topic: "ch19-s02-machine-guns"
+    role: "minor_work"
+    loc: "第19章 L15"
+    desc: "德国生产的马克沁机枪型号，「几乎是对之前武器的直接复制」；本章用它说明德国强在大炮、不强在机枪。"
+    trans: {name_original: "Maschinengewehr 08", name_zh: "机枪 08", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其复制性质。", "性质": "马克沁的直接复制", "国别": "德国"}
+    tags: [ch19, work, germany, weapon]
+    rel:
+      - ["works/vickers-machine-gun.md", "successor_of", "这几乎是对之前武器的直接复制", "第19章 L15"]
+      - ["institutions/krupp.md", "associated_institution", "德国不是第一个研制现代机枪的国家，但它在大炮生产方面表现出色", "第19章 L17"]
+    note: "「不是第一个研制，但做得最好」——本章对德国军工的总评。"
+
+  - slug: "big-bertha"
+    type: "work"
+    title: "贝尔莎大炮"
+    en: "Big Bertha"
+    sub_type: "artillery"
+    sec: "ch19.S02"
+    topic: "ch19-s02-krupp"
+    role: "key_work"
+    loc: "第19章 L17"
+    desc: "克虏伯工程师设计的可移动榴弹炮，发射重达一吨、射程逾 9 英里的炮弹；开战最初几天摧毁比利时一个关键堡垒，使德军取道比利时向法国推进的路线畅通。"
+    trans: {name_original: "Big Bertha", name_zh: "贝尔莎大炮", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其参数与战术效果。", "弹重": "约 1 吨", "射程": "逾 9 英里", "效果": "摧毁比利时关键堡垒"}
+    tags: [ch19, work, germany, artillery]
+    rel:
+      - ["institutions/krupp.md", "created_by", "特别是克虏伯工程师设计的大炮", "第19章 L17"]
+    note: "「可移动」是它区别于要塞炮的关键——射程与机动第一次同时成立。"
+
+  - slug: "long-max"
+    type: "work"
+    title: "长马克斯"
+    en: "Long Max"
+    sub_type: "artillery"
+    sec: "ch19.S02"
+    topic: "ch19-s02-krupp"
+    role: "key_work"
+    loc: "第19章 L17"
+    desc: "克虏伯的超远程火炮：炮管 112 英尺、全重 180 吨、需 60 人一同装填发射；战争最后几个月，德军用它从 75 英里外向巴黎多次炮击，致 1,000 余人死亡（图 19.01）。"
+    trans: {name_original: "Long Max", name_zh: "长马克斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其三组数字与战果。", "炮管": "112 英尺", "全重": "180 吨", "操作": "60 人", "射程": "75 英里（炮击巴黎）"}
+    tags: [ch19, work, germany, artillery]
+    rel:
+      - ["institutions/krupp.md", "created_by", "克虏伯还生产了名为“长马克斯”（Long Max）的大炮", "第19章 L17"]
+      - ["works/big-bertha.md", "successor_of", "这个大炮的炮管非常奇特，有112英尺长", "第19章 L17"]
+    note: "60 人伺候一门炮——这是「机械」与「人力」比例最悬殊的一件武器。"
+
+  - slug: "tank"
+    type: "term"
+    title: "坦克"
+    en: "Tank"
+    sub_type: "weapon_class"
+    sec: "ch19.S02"
+    topic: "ch19-s02-tanks"
+    role: "minor_term"
+    loc: "第19章 L19"
+    desc: "本章的定义：在履带或踏板上运行的机动装甲车辆，有旋转炮塔且顶部装机枪。英国在研发上最成功，这「帮助协约国赢得了战争」。"
+    trans: {name_original: "tank", name_zh: "坦克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其三要素与战略意义。", "三要素": "履带、旋转炮塔、机枪", "意义": "帮助协约国赢得战争"}
+    tags: [ch19, term, britain, weapon]
+    rel:
+      - ["works/mark-i-tank.md", "exemplified_by", "第二个版本“马克I”（MarkI）型坦克被研发，英国军队采用的就是它", "第19章 L19"]
+    note: "坦克是本章唯一由「防守方」发明并改变战局的武器。"
+
+  - slug: "little-willie"
+    type: "work"
+    title: "小威利"
+    en: "Little Willie"
+    sub_type: "tank"
+    sec: "ch19.S02"
+    topic: "ch19-s02-tanks"
+    role: "minor_work"
+    loc: "第19章 L19"
+    desc: "英国第一辆实验坦克；随后被「马克 I」取代，后者成为英军实际采用的型号。"
+    trans: {name_original: "Little Willie", name_zh: "小威利", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其试验性质。", "性质": "实验车"}
+    tags: [ch19, work, britain, tank]
+    rel:
+      - ["works/mark-i-tank.md", "successor_of", "第一个实验坦克叫作“小威利”（Little Willie），随后第二个版本“马克I”（MarkI）型坦克被研发", "第19章 L19"]
+    note: "它的名字说明当时还带试验色彩——两年后就是 500 辆的部署。"
+
+  - slug: "mark-i-tank"
+    type: "work"
+    title: "马克 I 型坦克"
+    en: "Mark I tank"
+    sub_type: "tank"
+    sec: "ch19.S02"
+    topic: "ch19-s02-tanks"
+    role: "key_work"
+    loc: "第19章 L19"
+    desc: "英国第一款正式采用的坦克，1916 年末首次投入行动（图 19.02）；到 1917 年战斗中已有近 500 辆坦克部署，包括更快更轻的马克 A 与惠比特，帮助英军击穿德军防线。"
+    trans: {name_original: "Mark I", name_zh: "马克 I 型", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其采用与首次行动。", "首战": "1916 年末", "部署": "1917 年近 500 辆"}
+    tags: [ch19, work, britain, tank]
+    rel:
+      - ["works/little-willie.md", "successor_of", "随后第二个版本“马克I”（MarkI）型坦克被研发", "第19章 L19"]
+      - ["works/mark-v-tank.md", "predecessor_of", "1918年中期，英国通过一个圆形支撑框架成功地解决了“马克V”型坦克的这一问题", "第19章 L21"]
+    note: "从试验车到 500 辆只用了两年——这正是本章要讲的迭代速度。"
+
+  - slug: "mark-v-tank"
+    type: "work"
+    title: "马克 V 型坦克"
+    en: "Mark V tank"
+    sub_type: "tank"
+    sec: "ch19.S02"
+    topic: "ch19-s02-tanks"
+    role: "minor_work"
+    loc: "第19章 L21"
+    desc: "英国 1918 年中的改进型：以一个可丢弃的圆形支撑框架解决软泥陷车问题——把框架丢进战壕，它「就像一个踏脚石」使坦克通过。法军放弃自家的焦施耐德后改用它。"
+    trans: {name_original: "Mark V", name_zh: "马克 V 型", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其支撑框架与法军改用。", "改进": "可丢弃的圆形支撑框架", "效果": "通过战壕"}
+    tags: [ch19, work, britain, tank]
+    rel:
+      - ["works/char-schneider.md", "successor_of", "因此法国军队放弃了“焦施耐德”型坦克，而选择了英国的“马克V”型坦克", "第19章 L21"]
+    note: "一块可丢的钢架解决一个战术问题——这是本章最「设计」的一处细节。"
+
+  - slug: "whippet-tank"
+    type: "work"
+    title: "惠比特坦克"
+    en: "Whippet tank"
+    sub_type: "tank"
+    sec: "ch19.S02"
+    topic: "ch19-s02-tanks"
+    role: "minor_work"
+    loc: "第19章 L19"
+    desc: "英国 1917 年部署的更轻更快的坦克之一（与马克 A 并列），用于击穿德军防线；名字取自赛跑犬。"
+    trans: {name_original: "Whippet", name_zh: "惠比特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其定位。", "特点": "更快更轻"}
+    tags: [ch19, work, britain, tank]
+    rel:
+      - ["terms/tank.md", "variant_of", "“惠比特型”（Whippet）坦克，帮助英国击穿了德国防线", "第19章 L19"]
+    note: "以犬种命名，说明它被当作「追击者」而不是「堡垒」。"
+
+  - slug: "char-schneider"
+    type: "work"
+    title: "焦施耐德坦克"
+    en: "Char Schneider"
+    sub_type: "tank"
+    sec: "ch19.S02"
+    topic: "ch19-s02-tanks"
+    role: "minor_work"
+    loc: "第19章 L21"
+    desc: "施耐德 1917 年推出的法国坦克，表现不佳，法军放弃并改用英国马克 V。"
+    trans: {name_original: "Char Schneider", name_zh: "焦施耐德", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其失败。", "年份": "1917", "结果": "被法军放弃"}
+    tags: [ch19, work, france, tank]
+    rel:
+      - ["institutions/schneider-et-cie.md", "created_by", "也生产了他们自己的“焦施耐德”(Char Schneider)型坦克", "第19章 L21"]
+    note: "本章唯一一件被明确写成「失败」的武器。"
+
+  - slug: "u-boat-campaign"
+    type: "term"
+    title: "潜艇战"
+    en: "U-boat campaign"
+    sub_type: "strategy"
+    sec: "ch19.S03"
+    topic: "ch19-s03-submarines"
+    role: "key_term"
+    loc: "第19章 L25"
+    desc: "德国以潜艇（U 型潜艇）挑战英国海上优势的战略：以水下鱼雷攻击一连串商船，目标是切断补给而不是击沉战舰。协约国以深水炸弹、地雷与大量巡逻队反制，德潜艇被迫绕行英吉利海峡。"
+    trans: {name_original: "U-Boot-Krieg", name_zh: "潜艇战", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其目标与反制手段。", "目标": "商船与补给线", "手段": "水下鱼雷", "反制": "深水炸弹、地雷、巡逻队"}
+    tags: [ch19, term, germany, naval]
+    rel:
+      - ["works/u-boat.md", "uses_procedure", "德国人想依靠潜艇或U型潜水艇来挑战英国众多的战舰", "第19章 L25"]
+      - ["works/rms-lusitania.md", "associated_work", "在1915年，德国军队又击沉了英国游轮卢西塔尼亚号（Lusitania）", "第19章 L25"]
+    note: "「攻击商船」是这场战争在海上最重要的设计决策——它把民船变成了军用目标。"
+
+  - slug: "u-boat"
+    type: "work"
+    title: "U 型潜艇"
+    en: "U-boat"
+    sub_type: "submarine"
+    sec: "ch19.S03"
+    topic: "ch19-s03-submarines"
+    role: "minor_work"
+    loc: "第19章 L25"
+    desc: "德国用于挑战英国海上优势的潜艇，以水下鱼雷攻击商船；1916 年发展为更大、航程更远的 UA 型（甲板炮、19 枚鱼雷），但很少在战争结束前投入使用。"
+    trans: {name_original: "U-Boot", name_zh: "U 型潜艇", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其武器与 UA 型改进。", "武器": "鱼雷", "改进": "UA 型：甲板炮、19 枚鱼雷"}
+    tags: [ch19, work, germany, naval]
+    rel:
+      - ["works/ua-submarine.md", "successor_of", "1916年，德国设计师生产了更大、行驶距离更远的UA潜艇", "第19章 L25"]
+    note: "潜艇是本章唯一「以小博大」的成功案例。"
+
+  - slug: "ua-submarine"
+    type: "work"
+    title: "UA 潜艇"
+    en: "UA submarine"
+    sub_type: "submarine"
+    sec: "ch19.S03"
+    topic: "ch19-s03-submarines"
+    role: "minor_work"
+    loc: "第19章 L25"
+    desc: "1916 年德国设计的大型远洋潜艇：航程更远、配甲板炮、可载 19 枚鱼雷；本章注明它「在战争结束之前很少投入使用」。"
+    trans: {name_original: "UA submarine", name_zh: "UA 潜艇", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其参数与服役状况。", "年份": "1916", "载雷": "19 枚"}
+    tags: [ch19, work, germany, naval]
+    rel:
+      - ["works/u-boat.md", "variant_of", "1916年，德国设计师生产了更大、行驶距离更远的UA潜艇", "第19章 L25"]
+    note: "技术到位、时间不够——战时研发的通病。"
+
+  - slug: "aircraft-as-weapon"
+    type: "term"
+    title: "飞机角色的转变"
+    en: "From observation to attack"
+    sub_type: "concept"
+    sec: "ch19.S04"
+    topic: "ch19-s04-aircraft"
+    role: "minor_term"
+    loc: "第19章 L29"
+    desc: "本章的判断：军事战略家最初只认为飞机最重要的是观察功能，到战争结束时它已成为「高度发达的攻击工具」；而结构上「变化并不大」，仍是木质框架上盖帆布。这意味着角色先变、机体后变。"
+    trans: {name_original: "aircraft role change", name_zh: "飞机角色的转变", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其角色与结构的错位。", "原角色": "观察", "末角色": "攻击", "结构": "木质框架＋帆布（几乎未变）"}
+    tags: [ch19, term, aviation, war]
+    rel:
+      - ["works/airco-dh4.md", "exemplified_by", "是一个机身为长方形的双座轰炸机", "第19章 L39"]
+      - ["persons/geoffrey-de-havilland.md", "associated_person", "战争刺激了一些飞机设计的先驱者", "第19章 L31"]
+    note: "本章对技术史最锋利的一句：角色变了，机体没变。"
+
+  - slug: "geoffrey-de-havilland"
+    type: "person"
+    title: "杰弗里·德·哈维兰"
+    en: "Geoffrey De Havilland"
+    sub_type: "engineer"
+    sec: "ch19.S04"
+    topic: "ch19-s04-aircraft"
+    role: "key_person"
+    loc: "第19章 L39"
+    desc: "英国飞机设计师（1882—1965），战前即对飞机感兴趣，设计的 BE2 成为英军陆军航空队标准机；战时不断改型，「在战争结束前制造了五个不同型号」，其 DH4 双座轰炸机被美国生产近 5,000 架。"
+    trans: {name_original: "Geoffrey De Havilland", name_zh: "杰弗里·德·哈维兰", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其机型与型号数量。", "生卒": "1882—1965", "机型": "BE2、DH4", "型号数": "战末前五个"}
+    tags: [ch19, person, britain, aviation]
+    rel:
+      - ["works/airco-dh4.md", "creator_of", "他设计的DH4双翼飞机，是一个机身为长方形的双座轰炸机", "第19章 L39"]
+      - ["works/be2.md", "creator_of", "他设计的第三架BE2型飞机，在战争开始时成为英国陆军航空队的标准军用飞机", "第19章 L39"]
+      - ["terms/aircraft-as-weapon.md", "contributed_by", "后来他不断地对飞机进行修改，在战争结束前制造了五个不同型号的飞机", "第19章 L39"]
+    note: "「五个型号」是全章衡量迭代速度的标尺。"
+
+  - slug: "be2"
+    type: "work"
+    title: "BE2 型飞机"
+    en: "B.E.2"
+    sub_type: "aircraft"
+    sec: "ch19.S04"
+    topic: "ch19-s04-aircraft"
+    role: "minor_work"
+    loc: "第19章 L39"
+    desc: "德·哈维兰设计的第三架飞机，战争开始时成为英国陆军航空队的标准军用飞机；属于木质框架＋帆布的双座观察机。"
+    trans: {name_original: "B.E.2", name_zh: "BE2 型", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其标准机地位。", "角色": "标准军用飞机", "结构": "双翼、木架帆布"}
+    tags: [ch19, work, britain, aircraft]
+    rel:
+      - ["persons/geoffrey-de-havilland.md", "created_by", "他设计的第三架BE2型飞机，在战争开始时成为英国陆军航空队的标准军用飞机", "第19章 L39"]
+    note: "标准机的意义在于「可复制」，不在于先进。"
+
+  - slug: "airco-dh4"
+    type: "work"
+    title: "DH4 双翼轰炸机"
+    en: "Airco DH.4"
+    sub_type: "aircraft"
+    sec: "ch19.S04"
+    topic: "ch19-s04-aircraft"
+    role: "key_work"
+    loc: "第19章 L39"
+    desc: "德·哈维兰设计的机身长方形的双座轰炸机，本章称它「是最能飞的战斗机」；因设计成功，美国选择生产建造近 5,000 台，并于 1917 年投入战争（图 19.03）。"
+    trans: {name_original: "Airco DH.4", name_zh: "DH4 双翼飞机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形制与产量。", "形制": "长方形机身、双座双翼", "产量": "美国近 5,000 架"}
+    tags: [ch19, work, britain, aircraft]
+    rel:
+      - ["persons/geoffrey-de-havilland.md", "created_by", "他设计的DH4双翼飞机，是一个机身为长方形的双座轰炸机，是最能飞的战斗机", "第19章 L39"]
+      - ["terms/mass-production-of-aircraft.md", "exemplified_by", "因此美国选择生产和建造近5000台", "第19章 L39"]
+    note: "「美国选择生产」——设计在英国，产能在美国，这是战时分工。"
+
+  - slug: "mass-production-of-aircraft"
+    type: "term"
+    title: "飞机的批量生产"
+    en: "Mass production of aircraft"
+    sub_type: "concept"
+    sec: "ch19.S04"
+    topic: "ch19-s04-aircraft"
+    role: "minor_term"
+    loc: "第19章 L39"
+    desc: "本章的一个隐含判断：战争把飞机从工坊产品变成可批量生产的军需品——DH4 一国就造近 5,000 架，容克斯 J1 在德绍建厂生产。这与第 17 章福特的流水线逻辑是同一条。"
+    trans: {name_original: "mass production", name_zh: "批量生产", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记两个产量证据。", "证据一": "DH4 近 5,000 架", "证据二": "容克斯德绍工厂"}
+    tags: [ch19, term, aviation, industry]
+    rel:
+      - ["terms/moving-assembly-line.md", "derived_from", "因此美国选择生产和建造近5000台", "第19章 L39"]
+    note: "第 17 章的流水线与本章的飞机产量，是同一条技术线的两端。"
+
+  - slug: "sopwith-camel"
+    type: "work"
+    title: "索普维斯骆驼"
+    en: "Sopwith Camel"
+    sub_type: "aircraft"
+    sec: "ch19.S04"
+    topic: "ch19-s04-aircraft"
+    role: "minor_work"
+    loc: "第19章 L39"
+    desc: "英国战斗机，「比其他协约国的飞机摧毁了更多的敌机」；是战时英国最成功的战斗机型号。"
+    trans: {name_original: "Sopwith Camel", name_zh: "索普维斯骆驼", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其战果。", "战果": "击落敌机多于其他协约国机型"}
+    tags: [ch19, work, britain, aircraft]
+    rel:
+      - ["terms/aircraft-as-weapon.md", "exemplified_by", "另一个成功的飞机设计是英国的“索普维斯骆驼”（Sopwith Camel）型飞机，比其他协约国的飞机摧毁了更多的敌机", "第19章 L39"]
+    note: "名字来自驼峰状的发动机罩——外形与战绩同时被记住。"
+
+  - slug: "louis-charles-breguet"
+    type: "person"
+    title: "路易·夏尔·布雷盖"
+    en: "Louis-Charles Breguet"
+    sub_type: "engineer"
+    sec: "ch19.S04"
+    topic: "ch19-s04-aircraft"
+    role: "minor_person"
+    loc: "第19章 L41"
+    desc: "法国飞机设计师（1880—1955），先造旋翼机（直升机前身），最著名的产品是侦察机「宝玑 14」；他是最早把木材换成硬铝与铝合金的设计师。战后创办航空运输公司，最终成为法国航空。"
+    trans: {name_original: "Louis-Charles Breguet", name_zh: "路易·夏尔·布雷盖", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其材料与两件事。", "生卒": "1880—1955", "材料": "硬铝与铝合金", "战后": "航空运输公司→法国航空"}
+    tags: [ch19, person, france, aviation]
+    rel:
+      - ["works/breguet-14.md", "creator_of", "他设计和制造的“宝玑14”（Breguet 14）型飞机，几乎完全是由硬铝和铝合金材料所制成的", "第19章 L41"]
+      - ["terms/all-metal-airframe.md", "introduced_by", "布雷盖是最早将制造飞机所使用的木材材料换成硬铝和铝合金材料的设计师", "第19章 L41"]
+    note: "他的贡献是材料，不是外形。"
+
+  - slug: "breguet-14"
+    type: "work"
+    title: "宝玑 14 型飞机"
+    en: "Breguet 14"
+    sub_type: "aircraft"
+    sec: "ch19.S04"
+    topic: "ch19-s04-aircraft"
+    role: "minor_work"
+    loc: "第19章 L41"
+    desc: "布雷盖设计的飞机，几乎完全由硬铝与铝合金制成，衍生出水上机等型号，集侦察、轰炸、空中救护于一体，是「通用型」的早期样本。"
+    trans: {name_original: "Breguet 14", name_zh: "宝玑 14 型", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其材料与三用定位。", "材料": "硬铝、铝合金", "定位": "侦察／轰炸／救护通用"}
+    tags: [ch19, work, france, aircraft]
+    rel:
+      - ["persons/louis-charles-breguet.md", "created_by", "他设计和制造的“宝玑14”（Breguet 14）型飞机", "第19章 L41"]
+      - ["terms/all-metal-airframe.md", "exemplified_by", "几乎完全是由硬铝和铝合金材料所制成的", "第19章 L41"]
+    note: "「一机三用」是资源紧张时的设计策略，也是通用化的起点。"
+
+  - slug: "all-metal-airframe"
+    type: "term"
+    title: "全金属机身"
+    en: "All-metal airframe"
+    sub_type: "technique"
+    sec: "ch19.S04"
+    topic: "ch19-s04-aircraft"
+    role: "minor_term"
+    loc: "第19章 L49"
+    desc: "本章记录的材料转向：布雷盖最早以硬铝与铝合金替代木材；容克斯 J1 机身同样采用硬铝，并在德绍建厂。战时的材料短缺与强度需求共同推动了这一转向。"
+    trans: {name_original: "all-metal airframe", name_zh: "全金属机身", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记两位实践者。", "实践者": "布雷盖、容克斯", "材料": "硬铝、铝合金"}
+    tags: [ch19, term, aviation, material]
+    rel:
+      - ["persons/hugo-junkers.md", "contributed_by", "雨果·容克斯的一项重大创新是在德绍创立了自己的飞机制造厂，所生产飞机的机身采用类似于“宝玑 14”型飞机的硬铝", "第19章 L49"]
+    note: "材料史在这里先于外形史——这是本章对飞机设计的判断。"
+
+  - slug: "nieuport-11"
+    type: "work"
+    title: "纽波特 11 型飞机"
+    en: "Nieuport 11"
+    sub_type: "aircraft"
+    sec: "ch19.S04"
+    topic: "ch19-s04-aircraft"
+    role: "minor_work"
+    loc: "第19章 L41"
+    desc: "法国军用战斗机，因体积小巧被称为「宝宝」（Bébé）或「婴儿」；后被体积略大的纽波特 17 接替。"
+    trans: {name_original: "Nieuport 11", name_zh: "纽波特 11 型", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其绰号与接替关系。", "绰号": "宝宝／婴儿"}
+    tags: [ch19, work, france, aircraft]
+    rel:
+      - ["works/nieuport-17.md", "predecessor_of", "而接替“纽波特11”型号飞机的“纽波特17”型飞机体积略大", "第19章 L41"]
+    note: "「宝宝」这个名字说明小尺寸本身是设计目标。"
+
+  - slug: "nieuport-17"
+    type: "work"
+    title: "纽波特 17 型飞机"
+    en: "Nieuport 17"
+    sub_type: "aircraft"
+    sec: "ch19.S04"
+    topic: "ch19-s04-aircraft"
+    role: "minor_work"
+    loc: "第19章 L41"
+    desc: "接替纽波特 11 的法国战斗机，体积略大，「超过其竞争对手福克公司的飞机」；本章注明德国最高指挥部复制了它的设计。"
+    trans: {name_original: "Nieuport 17", name_zh: "纽波特 17 型", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其性能与被复制。", "评价": "超过福克公司的飞机", "被复制": "德国最高指挥部"}
+    tags: [ch19, work, france, aircraft]
+    rel:
+      - ["works/fokker-e1.md", "predecessor_of", "超过其竞争对手福克公司的飞机，事实上，德国最高指挥部复制了它的设计", "第19章 L41"]
+    note: "被敌方复制，是性能优势最硬的证明。"
+
+  - slug: "anthony-fokker"
+    type: "person"
+    title: "安东尼·福克"
+    en: "Anthony Fokker"
+    sub_type: "engineer"
+    sec: "ch19.S04"
+    topic: "ch19-s04-interrupter"
+    role: "key_person"
+    loc: "第19章 L49"
+    desc: "荷兰飞机设计师（1896—1939，原文生卒年有误），战争开始时在德国建立战斗机工厂；以施耐德与索尼耶的早期专利为基础，其工程团队做出射击协调装置，装在 E1 单翼机上。"
+    trans: {name_original: "Anthony Fokker", name_zh: "安东尼·福克", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其工厂与协调装置。", "生卒": "1896—1939（原文如此）", "地点": "德国", "贡献": "射击协调装置"}
+    tags: [ch19, person, netherlands, aviation]
+    rel:
+      - ["terms/interrupter-gear.md", "introduced_by", "福克公司的工程团队设计了一个系统，使机枪发射和飞机的螺旋桨旋转叶片同步运转", "第19章 L49"]
+      - ["works/fokker-e1.md", "creator_of", "第一次被安装在“福克 E1”（Fokker E1）型飞机", "第19章 L49"]
+    note: "荷兰人在德国造飞机——国籍在战时工业里不是决定性的。"
+
+  - slug: "interrupter-gear"
+    type: "term"
+    title: "射击协调装置"
+    en: "Interrupter gear"
+    sub_type: "technique"
+    sec: "ch19.S04"
+    topic: "ch19-s04-interrupter"
+    role: "key_term"
+    loc: "第19章 L49"
+    desc: "使机枪发射与螺旋桨旋转同步的机构：子弹只在桨叶转过时射出，不会打到自己的螺旋桨。福克团队以瑞士工程师施耐德与法国设计师索尼耶的早期专利为基础做出，首次装在福克 E1，此后 E 系列均配备。"
+    trans: {name_original: "Interrupter gear", name_zh: "射击协调装置", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其原理、专利来源与装机序列。", "原理": "射击与桨叶同步", "来源": "施耐德、索尼耶的专利", "首装": "福克 E1"}
+    tags: [ch19, term, aviation, mechanism]
+    rel:
+      - ["persons/anthony-fokker.md", "introduced_by", "福克公司的工程团队设计了一个系统", "第19章 L49"]
+      - ["persons/franz-schneider.md", "derived_from", "基于瑞士工程师弗朗茨·施耐德（Franz Schneider，生卒年不详）和一个法国飞机设计师雷蒙德·索尼耶（Raymond Saulnier, 1881—1964 年）的几项早期专利", "第19章 L49"]
+    note: "「向前射击」这个需求，逼出了一个纯机械的同步器。"
+
+  - slug: "franz-schneider"
+    type: "person"
+    title: "弗朗茨·施耐德"
+    en: "Franz Schneider"
+    sub_type: "engineer"
+    sec: "ch19.S04"
+    topic: "ch19-s04-interrupter"
+    role: "minor_person"
+    loc: "第19章 L49"
+    desc: "瑞士工程师（生卒年不详），持有射击协调装置的早期专利；福克的团队以他的专利为技术起点。"
+    trans: {name_original: "Franz Schneider", name_zh: "弗朗茨·施耐德", name_original_language: "Swiss", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其专利。", "专利": "射击协调装置的早期方案"}
+    tags: [ch19, person, switzerland, mechanism]
+    rel:
+      - ["terms/interrupter-gear.md", "contributor_to", "基于瑞士工程师弗朗茨·施耐德（Franz Schneider，生卒年不详）和一个法国飞机设计师雷蒙德·索尼耶（Raymond Saulnier, 1881—1964 年）的几项早期专利", "第19章 L49"]
+    note: "专利在瑞士、产品在德国——技术国籍与实际国籍不同。"
+
+  - slug: "raymond-saulnier"
+    type: "person"
+    title: "雷蒙德·索尼耶"
+    en: "Raymond Saulnier"
+    sub_type: "engineer"
+    sec: "ch19.S04"
+    topic: "ch19-s04-interrupter"
+    role: "minor_person"
+    loc: "第19章 L49"
+    desc: "法国飞机设计师（1881—1964），与施耐德同为射击协调装置早期专利的持有者。"
+    trans: {name_original: "Raymond Saulnier", name_zh: "雷蒙德·索尼耶", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其专利。", "生卒": "1881—1964"}
+    tags: [ch19, person, france, mechanism]
+    rel:
+      - ["terms/interrupter-gear.md", "contributor_to", "一个法国飞机设计师雷蒙德·索尼耶（Raymond Saulnier, 1881—1964 年）的几项早期专利", "第19章 L49"]
+    note: "法国人先申请专利、德国人先装到飞机上——本章未解释原因，只记事实。"
+
+  - slug: "fokker-e1"
+    type: "work"
+    title: "福克 E1 单翼机"
+    en: "Fokker E.I"
+    sub_type: "aircraft"
+    sec: "ch19.S04"
+    topic: "ch19-s04-interrupter"
+    role: "key_work"
+    loc: "第19章 L49"
+    desc: "第一款安装射击协调装置的飞机，被称为「单翼机」（Eindecker），与双翼机相区别；此后 E 系列飞机都装有该系统，使飞行员可以瞄准机头正前方射击。"
+    trans: {name_original: "Fokker E.I", name_zh: "福克 E1", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其技术首装与形制。", "首装": "射击协调装置", "形制": "单翼机"}
+    tags: [ch19, work, germany, aircraft]
+    rel:
+      - ["persons/anthony-fokker.md", "created_by", "第一次被安装在“福克 E1”（Fokker E1）型飞机", "第19章 L49"]
+      - ["terms/interrupter-gear.md", "includes_unit", "第一次被安装在“福克 E1”（Fokker E1）型飞机，在之后的 E 系列飞机中也都有安装", "第19章 L49"]
+    note: "单翼不只是气动选择，也是「把枪装在机头」的结构前提。"
+
+  - slug: "junkers-j1"
+    type: "work"
+    title: "容克斯 J1 单翼机"
+    en: "Junkers J.1"
+    sub_type: "aircraft"
+    sec: "ch19.S04"
+    topic: "ch19-s04-interrupter"
+    role: "minor_work"
+    loc: "第19章 L51"
+    desc: "容克斯在德绍工厂生产的第一架全金属单翼机，1916 年底完成；重量上有问题，但「沉重的装甲在抵制地面敌人火力时并没有被击落」。"
+    trans: {name_original: "Junkers J.1", name_zh: "容克斯 J1", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其材料、完工时间与装甲优势。", "完工": "1916 年底", "材料": "硬铝", "特点": "重装甲抗地面火力"}
+    tags: [ch19, work, germany, aircraft]
+    rel:
+      - ["persons/hugo-junkers.md", "created_by", "第一架“容克斯 J1”（Junkers J1）型单翼飞机，在1916年底完成", "第19章 L49–L51"]
+      - ["terms/all-metal-airframe.md", "exemplified_by", "所生产飞机的机身采用类似于“宝玑 14”型飞机的硬铝", "第19章 L49"]
+    note: "「重」在这里第一次成为优点——装甲换机动。"
+
+  - slug: "ferdinand-von-zeppelin"
+    type: "person"
+    title: "斐迪南·冯·齐柏林"
+    en: "Count Ferdinand von Zeppelin"
+    sub_type: "engineer"
+    sec: "ch19.S04"
+    topic: "ch19-s04-airships"
+    role: "minor_person"
+    loc: "第19章 L53"
+    desc: "德国飞艇的开发者（1838—1917），1870—1871 年普法战争围攻巴黎期间通过观察法国上空的热气球获得最初设计思路；飞艇 1900 年首次试飞。"
+    trans: {name_original: "Ferdinand von Zeppelin", name_zh: "斐迪南·冯·齐柏林", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其灵感来源与首飞年。", "生卒": "1838—1917", "灵感": "围城期间的观察气球", "首飞": "1900"}
+    tags: [ch19, person, germany, aviation]
+    rel:
+      - ["works/zeppelin-airship.md", "creator_of", "最初的飞艇是以它的开发者命名的", "第19章 L53"]
+    note: "从「看」到「载」：飞艇的起点也是一只观察气球。"
+
+  - slug: "zeppelin-airship"
+    type: "work"
+    title: "齐柏林飞艇"
+    en: "Zeppelin"
+    sub_type: "airship"
+    sec: "ch19.S04"
+    topic: "ch19-s04-airships"
+    role: "key_work"
+    loc: "第19章 L53"
+    desc: "有顶的巨大桁架飞行器，由内燃机驱动；一战期间德国最高指挥部成功用它作轰炸机，因为它能比常规轰炸机携带更大的炸弹、也飞得更高，但「非常容易受到炮火的攻击」（图 19.04）。"
+    trans: {name_original: "Zeppelin", name_zh: "齐柏林飞艇", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其结构与战术优劣。", "结构": "有顶桁架＋内燃机", "优势": "载弹大、飞得高", "弱点": "易被炮火击中"}
+    tags: [ch19, work, germany, aviation]
+    rel:
+      - ["persons/ferdinand-von-zeppelin.md", "created_by", "最初的飞艇是以它的开发者命名的", "第19章 L53"]
+      - ["institutions/zeppelin-company.md", "created_by", "最初的飞艇是以它的开发者命名的，斐迪南·冯·齐柏林（Count Ferdinand von Zeppelin, 1838—1917年）", "第19章 L53"]
+    note: "「载弹大」与「易被击中」是同一件事的两面。"
+
+  - slug: "zeppelin-company"
+    type: "institution"
+    title: "齐柏林飞艇公司"
+    en: "Zeppelin"
+    sub_type: "manufacturer"
+    sec: "ch19.S04"
+    topic: "ch19-s04-airships"
+    role: "minor_institution"
+    loc: "第19章 L53"
+    desc: "以齐柏林命名的飞艇制造企业；本章只以「以它的开发者命名」一句带过，未展开公司史。"
+    trans: {name_original: "Zeppelin", name_zh: "齐柏林", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记命名关系。", "命名": "取自开发者姓氏"}
+    tags: [ch19, institution, germany, aviation]
+    rel:
+      - ["works/zeppelin-airship.md", "created_by", "最初的飞艇是以它的开发者命名的，斐迪南·冯·齐柏林（Count Ferdinand von Zeppelin, 1838—1917年）", "第19章 L53"]
+    note: "企业与发明人同名，是 19 世纪工业的常见形态。"
+
+  - slug: "barnes-wallis"
+    type: "person"
+    title: "巴恩斯·沃利斯"
+    en: "Barnes Neville Wallis"
+    sub_type: "engineer"
+    sec: "ch19.S04"
+    topic: "ch19-s04-airships"
+    role: "minor_person"
+    loc: "第19章 L59"
+    desc: "英国工程师（1887—1979），专攻飞艇设计，战时为维克斯造了三种不同飞艇；战末与普拉特在现有飞艇基础上设计出子弹头、超薄气动外形的 R80。"
+    trans: {name_original: "Barnes Neville Wallis", name_zh: "巴恩斯·沃利斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其飞艇与 R80。", "生卒": "1887—1979", "雇主": "维克斯", "产物": "三种飞艇、R80"}
+    tags: [ch19, person, britain, aviation]
+    rel:
+      - ["works/r80-airship.md", "creator_of", "最终设计出“R80”飞艇", "第19章 L59"]
+      - ["institutions/vickers.md", "associated_institution", "在战争期间为大型英国国防制造商维克斯公司生产了三种不同飞艇", "第19章 L59"]
+    note: "他后来以弹跳炸弹闻名，本章只记飞艇阶段。"
+
+  - slug: "hb-pratt"
+    type: "person"
+    title: "H. B. 普拉特"
+    en: "H. B. Pratt"
+    sub_type: "engineer"
+    sec: "ch19.S04"
+    topic: "ch19-s04-airships"
+    role: "minor_person"
+    loc: "第19章 L59"
+    desc: "英国飞艇设计师（生卒年不详），沃利斯的设计搭档，二人共同完成 R80 飞艇。"
+    trans: {name_original: "H. B. Pratt", name_zh: "H. B. 普拉特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其合作者身份。", "合作": "R80"}
+    tags: [ch19, person, britain, aviation]
+    rel:
+      - ["works/r80-airship.md", "contributed_by", "沃利斯和他的设计搭档H.B.普拉特（H.B.Pratt，生卒年不详）在现有飞艇的基础上开始致力于研究更具流线型的版本，最终设计出“R80”飞艇", "第19章 L59"]
+    note: "本章只给缩写，是解析稿的常见省略。"
+
+  - slug: "r80-airship"
+    type: "work"
+    title: "R80 飞艇"
+    en: "R80 airship"
+    sub_type: "airship"
+    sec: "ch19.S04"
+    topic: "ch19-s04-airships"
+    role: "minor_work"
+    loc: "第19章 L59"
+    desc: "沃利斯与普拉特在现有飞艇基础上设计的流线型飞艇，完成时具备「子弹头和超薄气动形式」；因种种原因在使用有限次数后退役，二人随后转向商业服务的飞艇。"
+    trans: {name_original: "R80", name_zh: "R80 飞艇", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其外形与命运。", "外形": "子弹头、超薄气动", "命运": "有限使用后退役"}
+    tags: [ch19, work, britain, airship]
+    rel:
+      - ["persons/barnes-wallis.md", "created_by", "最终设计出“R80”飞艇", "第19章 L59"]
+      - ["institutions/vickers.md", "associated_institution", "并且在战争期间为大型英国国防制造商维克斯公司生产了三种不同飞艇", "第19章 L59"]
+    note: "流线型在飞艇上先被做出来——比飞机早了一步。"
+
+  - slug: "propaganda"
+    type: "term"
+    title: "宣传"
+    en: "Propaganda"
+    sub_type: "concept"
+    sec: "ch19.S05"
+    topic: "ch19-s05-propaganda-machine"
+    role: "key_term"
+    loc: "第19章 L63"
+    desc: "词源上来自 1622 年成立的「宣传圣会」（天主教会办事处，目的是寻求新信徒）；一战期间在国内被委婉称为「公共信息」，所有协约国与同盟国都用它来获得战争支持与恐吓敌人。本章把它当作一种有组织、有技术手段的设计产业。"
+    trans: {name_original: "propaganda", name_zh: "宣传", name_original_language: "Latin", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其词源、委婉说法与双重目标。", "词源": "1622 年宣传圣会", "战时称呼": "公共信息", "目标": "获得支持、恐吓敌人"}
+    tags: [ch19, term, war, media]
+    rel:
+      - ["institutions/committee-on-public-information.md", "operationalized_by", "美国政府立即成立了一个综合性的宣传机构——公共信息委员会（Committee on Public Information）", "第19章 L71"]
+      - ["persons/marcello-dudovich.md", "associated_person", "意大利的马尔切洛·达多维奇和阿希尔·莫萨恩", "第19章 L85"]
+      - ["institutions/british-propaganda-bureau.md", "operationalized_by", "英国在新闻记者和自由政治家查尔斯F.G.马斯特曼（Charles F.G. Masterman, 1873—1927年）的指导下建立了一个战时宣传部", "第19章 L67"]
+    note: "「宣传」在 1914 年还不是部门，在 1917 年是——本章的核心转变。"
+
+  - slug: "british-propaganda-bureau"
+    type: "institution"
+    title: "英国战时宣传部"
+    en: "Wellington House"
+    sub_type: "government_agency"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "key_institution"
+    loc: "第19章 L67"
+    desc: "英国在得知德国宣传计划后设立的机构，由马斯特曼指导，目的是争取国内外对战争的支持；凭新闻业专长很快超过德国。其第一本小册子用了雷马克斯的反德漫画，成员包括威尔斯与柯南道尔。"
+    trans: {name_original: "War Propaganda Bureau", name_zh: "战时宣传部", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其设立、主持人、成员与第一本小册子。", "主持人": "马斯特曼", "成员": "威尔斯、柯南道尔", "首册": "雷马克斯反德漫画"}
+    tags: [ch19, institution, britain, propaganda]
+    rel:
+      - ["persons/charles-fg-masterman.md", "operated_by", "在新闻记者和自由政治家查尔斯F.G.马斯特曼（Charles F.G. Masterman, 1873—1927年）的指导下建立了一个战时宣传部", "第19章 L67"]
+      - ["works/raemakers-cartoons.md", "published_by", "战时宣传部发行的第一本小册子中展示了荷兰画家、漫画家路易斯·雷马克斯（Louis Raemakers, 1869—1956年）所作的有关德国士兵的贬义漫画插图", "第19章 L67"]
+      - ["institutions/ministry-of-information-1917.md", "predecessor_of", "在1917年初，英国政府成立了一个信息科", "第19章 L67"]
+    note: "「很强的宣传能力来自很强的新闻业」——本章对此有明确判断。"
+
+  - slug: "charles-fg-masterman"
+    type: "person"
+    title: "查尔斯·F. G. 马斯特曼"
+    en: "Charles F. G. Masterman"
+    sub_type: "official"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_person"
+    loc: "第19章 L67"
+    desc: "英国新闻记者与自由党政治家（1873—1927），主持英国战时宣传部；本章把他写作英国宣传体系的实际组织者。"
+    trans: {name_original: "Charles F. G. Masterman", name_zh: "查尔斯·F. G. 马斯特曼", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其主持身份。", "生卒": "1873—1927", "身份": "记者、政治家"}
+    tags: [ch19, person, britain, propaganda]
+    rel:
+      - ["institutions/british-propaganda-bureau.md", "operated_by", "英国在新闻记者和自由政治家查尔斯F.G.马斯特曼（Charles F.G. Masterman, 1873—1927年）的指导下建立了一个战时宣传部", "第19章 L67"]
+    note: "「新闻记者和自由政治家」两个身份并列，是本章对英国宣传气质的解释。"
+
+  - slug: "hg-wells"
+    type: "person"
+    title: "赫伯特·乔治·威尔斯"
+    en: "H. G. Wells"
+    sub_type: "writer"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_person"
+    loc: "第19章 L67"
+    desc: "英国作家（1866—1946），在英国战时宣传部中「发挥了与照片宣传同等重要的作用」。"
+    trans: {name_original: "H. G. Wells", name_zh: "赫伯特·乔治·威尔斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其宣传部角色。", "生卒": "1866—1946"}
+    tags: [ch19, person, britain, literature]
+    rel:
+      - ["institutions/british-propaganda-bureau.md", "member_of", "作家赫伯特·乔治·威尔斯（H.G.Wells, 1866—1946年）", "第19章 L67"]
+    note: "作家进入宣传部，是本章「宣传靠文字而非图像」的旁证。"
+
+  - slug: "arthur-conan-doyle"
+    type: "person"
+    title: "阿瑟·柯南道尔"
+    en: "Arthur Conan Doyle"
+    sub_type: "writer"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_person"
+    loc: "第19章 L67"
+    desc: "英国小说家（1859—1930），与威尔斯同在英国战时宣传部中发挥作用。"
+    trans: {name_original: "Arthur Conan Doyle", name_zh: "阿瑟·柯南道尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其宣传部角色。", "生卒": "1859—1930"}
+    tags: [ch19, person, britain, literature]
+    rel:
+      - ["institutions/british-propaganda-bureau.md", "member_of", "和小说家阿瑟·柯南道尔（Arthur Conan Doyle, 1859—1930年）也在这个宣传部中发挥了与照片宣传同等重要的作用", "第19章 L67"]
+    note: "他与威尔斯并称，说明宣传部的「作家班底」是刻意的。"
+
+  - slug: "louis-raemakers"
+    type: "person"
+    title: "路易斯·雷马克斯"
+    en: "Louis Raemaekers"
+    sub_type: "cartoonist"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_person"
+    loc: "第19章 L67"
+    desc: "荷兰画家与漫画家（1869—1956），为英国战时宣传部第一本小册子作反德漫画，指控德军对比利时平民的暴行。"
+    trans: {name_original: "Louis Raemaekers", name_zh: "路易斯·雷马克斯", name_original_language: "Dutch", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其小册子插图。", "生卒": "1869—1956", "国籍": "荷兰"}
+    tags: [ch19, person, netherlands, cartoon]
+    rel:
+      - ["works/raemakers-cartoons.md", "creator_of", "展示了荷兰画家、漫画家路易斯·雷马克斯（Louis Raemakers, 1869—1956年）所作的有关德国士兵的贬义漫画插图", "第19章 L67"]
+    note: "一个中立国国民画的画，被交战国拿来当宣传——这是宣传的常见来源。"
+
+  - slug: "raemakers-cartoons"
+    type: "work"
+    title: "雷马克斯反德漫画"
+    en: "Raemaekers cartoons"
+    sub_type: "cartoon_series"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_work"
+    loc: "第19章 L67"
+    desc: "雷马克斯所作的贬义漫画，用于英国战时宣传部第一本小册子：指控支持德军的势力对比利时平民实施恐怖行为。"
+    trans: {name_original: "Raemaekers cartoons", name_zh: "雷马克斯漫画", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其用途与指控对象。", "用途": "宣传部首本小册子", "指控": "对ibo比利时平民的暴行"}
+    tags: [ch19, work, cartoon, propaganda]
+    rel:
+      - ["persons/louis-raemakers.md", "created_by", "所作的有关德国士兵的贬义漫画插图", "第19章 L67"]
+    note: "第一本小册子就用漫画而不是照片，说明「图像比统计更快」。"
+
+  - slug: "ministry-of-information-1917"
+    type: "institution"
+    title: "英国信息部（1917）"
+    en: "Ministry of Information"
+    sub_type: "government_agency"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "key_institution"
+    loc: "第19章 L67"
+    desc: "1917 年初英国政府设立的信息科，全面负责小册子、报纸照片、战争画与电影；一年内升格为国家级政府信息部，由比弗布鲁克勋爵负责、诺斯克利夫勋爵参与领导，成为专门对敌国宣传的单位。"
+    trans: {name_original: "Ministry of Information", name_zh: "信息部", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其升级路径与两位报业领导人。", "设立": "1917 年初（信息科）", "升级": "一年内为国家信息部", "领导": "比弗布鲁克、诺斯克利夫"}
+    tags: [ch19, institution, britain, propaganda]
+    rel:
+      - ["persons/lord-beaverbrook.md", "operated_by", "并由加拿大报业大亨比弗布鲁克勋爵（Lord Beaverbrook, 1879—1954年）负责", "第19章 L67"]
+      - ["persons/lord-northcliffe.md", "operated_by", "洛德·诺斯克利夫（Lord Northcliffe, 1865—1922年），另一个报纸大亨", "第19章 L67"]
+    note: "从「科」到「部」只用一年——这就是战时制度的加速度。"
+
+  - slug: "lord-beaverbrook"
+    type: "person"
+    title: "比弗布鲁克勋爵"
+    en: "Lord Beaverbrook"
+    sub_type: "press_owner"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_person"
+    loc: "第19章 L67"
+    desc: "加拿大出身的英国报业大亨（1879—1954），负责英国信息部，将其变成专门对敌国宣传的单位。"
+    trans: {name_original: "Lord Beaverbrook", name_zh: "比弗布鲁克勋爵", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其职务。", "生卒": "1879—1954", "身份": "报业大亨"}
+    tags: [ch19, person, britain, press]
+    rel:
+      - ["institutions/ministry-of-information-1917.md", "operated_by", "该信息科升级为国家级的政府信息部，并由加拿大报业大亨比弗布鲁克勋爵（Lord Beaverbrook, 1879—1954年）负责", "第19章 L67"]
+    note: "报业老板管宣传，是本章反复出现的模式。"
+
+  - slug: "lord-northcliffe"
+    type: "person"
+    title: "诺斯克利夫勋爵"
+    en: "Lord Northcliffe"
+    sub_type: "press_owner"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_person"
+    loc: "第19章 L67"
+    desc: "英国报业大亨（1865—1922），拥有《伦敦时报》等报纸，参与领导英国信息部。"
+    trans: {name_original: "Lord Northcliffe", name_zh: "诺斯克利夫勋爵", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其报纸与职务。", "生卒": "1865—1922", "报纸": "《伦敦时报》"}
+    tags: [ch19, person, britain, press]
+    rel:
+      - ["institutions/ministry-of-information-1917.md", "member_of", "洛德·诺斯克利夫（Lord Northcliffe, 1865—1922年），另一个报纸大亨，拥有《伦敦时报》和一些其他报纸，也是这个信息部的一个领导", "第19章 L67"]
+    note: "两位报业大亨同管一个部，说明宣传与发行是一体的。"
+
+  - slug: "parliamentary-recruiting-committee"
+    type: "institution"
+    title: "招募委员会"
+    en: "Parliamentary Recruiting Committee"
+    sub_type: "government_agency"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_institution"
+    loc: "第19章 L69"
+    desc: "英国议会下属的招募机构：因为英国不实行征兵、依靠志愿者，招募海报成为宣传主力；本章注明「直到 1917 年，信息科或信息部都没有协调好海报的制作，英国海报设计往往是拿给打印店来制作的」。"
+    trans: {name_original: "Parliamentary Recruiting Committee", name_zh: "招募委员会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其职能与海报生产的分散状态。", "职能": "招募志愿者", "生产": "交由打印店制作"}
+    tags: [ch19, institution, britain, propaganda]
+    rel:
+      - ["works/kitchener-poster.md", "commissioned_by", "招募委员会（Parliamentary Recruiting Committee）为达到此目的，通过许多征兵海报进行宣传", "第19章 L69"]
+    note: "「没有协调好海报制作」是本章少见的负面判断。"
+
+  - slug: "kitchener-poster"
+    type: "work"
+    title: "《你的国家需要你》"
+    en: "Your Country Needs You"
+    sub_type: "poster"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "key_work"
+    loc: "第19章 L69"
+    desc: "利特 1916 年（原文）的招募海报：战争部长基奇纳勋爵用一根手指指向潜在新兵，配文「你的国家需要你」；本章说这是「用这张海报来羞辱健全的男人没有参军」的典型招募策略。"
+    trans: {name_original: "Your Country Needs You", name_zh: "你的国家需要你", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其构图与策略。", "作者": "利特", "构图": "手指指向观者", "策略": "羞辱未参军者"}
+    tags: [ch19, work, britain, poster]
+    rel:
+      - ["persons/alfred-leete.md", "creator_of", "艾尔弗雷德·利特（Alfred Leete, 1882—1933年）1916年的海报描绘的是战争部长基奇纳勋爵（Lord Kitchener）用一根手指指向潜在的新兵", "第19章 L69"]
+      - ["persons/lord-kitchener.md", "visualizes", "描绘的是战争部长基奇纳勋爵（Lord Kitchener）用一根手指指向潜在的新兵", "第19章 L69"]
+      - ["works/i-want-you-for-us-army.md", "influenced", "他对海报的概念无疑来自于艾尔弗雷德·利特（Alfred Leete, 1882—1933年）早期的英国海报", "第19章 L73"]
+    note: "「指向观者」这个手势，此后被美国版直接借用。"
+
+  - slug: "alfred-leete"
+    type: "person"
+    title: "艾尔弗雷德·利特"
+    en: "Alfred Leete"
+    sub_type: "illustrator"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_person"
+    loc: "第19章 L69"
+    desc: "英国插画家（1882—1933），作基奇纳招募海报《你的国家需要你》；他的构图后来被美国弗拉格的山姆大叔海报直接借用。"
+    trans: {name_original: "Alfred Leete", name_zh: "艾尔弗雷德·利特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其海报。", "生卒": "1882—1933"}
+    tags: [ch19, person, britain, poster]
+    rel:
+      - ["works/kitchener-poster.md", "creator_of", "艾尔弗雷德·利特（Alfred Leete, 1882—1933年）1916年的海报", "第19章 L69"]
+    note: "原文作 1916 年，通行的年份是 1914——本规格照录并在 parsing_notes 标注。"
+
+  - slug: "lord-kitchener"
+    type: "person"
+    title: "基奇纳勋爵"
+    en: "Lord Kitchener"
+    sub_type: "official"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_person"
+    loc: "第19章 L69"
+    desc: "英国战争部长（1850—1916），利特海报中用手指指向观者的人物；他的形象成为英国招募宣传的核心符号。"
+    trans: {name_original: "Lord Kitchener", name_zh: "基奇纳勋爵", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其作为海报人物。", "生卒": "1850—1916", "职务": "战争部长"}
+    tags: [ch19, person, britain, military]
+    rel:
+      - ["works/kitchener-poster.md", "subject_of", "艾尔弗雷德·利特（Alfred Leete, 1882—1933年）1916年的海报描绘的是战争部长基奇纳勋爵（Lord Kitchener）用一根手指指向潜在的新兵", "第19章 L69"]
+    note: "一张海报把一位部长变成了符号——这是肖像的政治用法。"
+
+  - slug: "british-womens-appeal-poster"
+    type: "work"
+    title: "《英国女性的呼吁——向前进！》"
+    en: "Women of Britain Say 'Go!'"
+    sub_type: "poster"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_work"
+    loc: "第19章 L69"
+    desc: "凯利（生卒年不详）设计的招募海报，以「英国女性的呼吁——向前进！」为标语，把女性形象用作动员男性的工具。"
+    trans: {name_original: "Women of Britain Say 'Go!'", name_zh: "英国女性的呼吁", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其标语与作者。", "作者": "E. V. 凯利", "策略": "以女性形象动员男性"}
+    tags: [ch19, work, britain, poster]
+    rel:
+      - ["persons/ev-kealy.md", "creator_of", "还有一个典型的海报是E.V.凯利（E.V.Kealy，生卒年不详）设计的，在海报的标语中写道“英国女性的呼吁——向前进！”", "第19章 L69"]
+    note: "与克里斯蒂的「女孩」海报构成同一策略的两国版本。"
+
+  - slug: "ev-kealy"
+    type: "person"
+    title: "E. V. 凯利"
+    en: "E. V. Kealy"
+    sub_type: "illustrator"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_person"
+    loc: "第19章 L69"
+    desc: "英国插画师（生卒年不详，原文拼作 E.V.Kealy），作《英国女性的呼吁——向前进！》招募海报。"
+    trans: {name_original: "E. V. Kealy", name_zh: "E. V. 凯利", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其海报。", "生卒": "不详"}
+    tags: [ch19, person, britain, poster]
+    rel:
+      - ["works/british-womens-appeal-poster.md", "creator_of", "还有一个典型的海报是E.V.凯利（E.V.Kealy，生卒年不详）设计的，在海报的标语中写道“英国女性的呼吁——向前进！”", "第19章 L69"]
+    note: "本章唯一一位连生卒年都没有的英国海报作者。"
+
+  - slug: "daddy-what-did-you-do"
+    type: "work"
+    title: "《爸爸，你在战争中做了什么？》"
+    en: "Daddy, what did YOU do in the Great War?"
+    sub_type: "poster"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_work"
+    loc: "第19章 L69"
+    desc: "卢姆利最知名的招募海报：忧郁的父亲坐在扶手椅上，女儿骑在他腿上发问，儿子在地毯上玩玩具士兵与火炮——用「将来的羞耻」代替直接号召（彩图 70）。"
+    trans: {name_original: "Daddy, what did YOU do in the Great War?", name_zh: "爸爸，你在战争中做了什么？", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其画面与策略。", "作者": "卢姆利", "画面": "父亲、女儿、玩玩具兵的儿子", "策略": "以将来的羞耻施压"}
+    tags: [ch19, work, britain, poster]
+    rel:
+      - ["persons/savile-lumley.md", "creator_of", "插画师萨维尔·卢姆利（Savile Lumley, 1876—1960年）最知名的海报是“爸爸，你在战争中做了什么？”", "第19章 L69"]
+    note: "玩具士兵是这张海报的关键道具：下一代在问，这一代答不上来。"
+
+  - slug: "savile-lumley"
+    type: "person"
+    title: "萨维尔·卢姆利"
+    en: "Savile Lumley"
+    sub_type: "illustrator"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_person"
+    loc: "第19章 L69"
+    desc: "英国插画师（1876—1960），作《爸爸，你在战争中做了什么？》，是英国招募海报中最常被引用的一件。"
+    trans: {name_original: "Savile Lumley", name_zh: "萨维尔·卢姆利", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其海报。", "生卒": "1876—1960"}
+    tags: [ch19, person, britain, poster]
+    rel:
+      - ["works/daddy-what-did-you-do.md", "creator_of", "插画师萨维尔·卢姆利（Savile Lumley, 1876—1960年）最知名的海报是“爸爸，你在战争中做了什么？”", "第19章 L69"]
+    note: "他的构图被后世反复戏仿，说明它命中了某种集体记忆。"
+
+  - slug: "frank-brangwyn"
+    type: "person"
+    title: "弗兰克·布兰格温"
+    en: "Frank Brangwyn"
+    sub_type: "artist"
+    sec: "ch19.S05"
+    topic: "ch19-s05-britain"
+    role: "minor_person"
+    loc: "第19章 L69"
+    desc: "英国画家（1867—1956），在本章被举为英国战争海报作者中的「例外」：以严酷的战争暴行图促使公众购买战争债券、为水手与士兵买烟草筹款。"
+    trans: {name_original: "Frank Brangwyn", name_zh: "弗兰克·布兰格温", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其战争债券画。", "生卒": "1867—1956", "用途": "战争债券、烟草基金"}
+    tags: [ch19, person, britain, poster]
+    rel:
+      - ["terms/propaganda.md", "contributor_to", "但是有一个例外是弗兰克·布兰格温（Frank Brangwyn, 1867—1956年），他是一个强大的绘图员，通过绘制严酷战争暴行的图纸，使英国公众购买战争债券", "第19章 L69"]
+    note: "「例外」两个字说明本章认为大多数英国海报作者并不以暴行为主题。"
+
+  - slug: "committee-on-public-information"
+    type: "institution"
+    title: "美国公共信息委员会"
+    en: "Committee on Public Information"
+    sub_type: "government_agency"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "key_institution"
+    loc: "第19章 L71"
+    desc: "美国 1917 年参战后立即成立的综合性宣传机构，由记者克瑞尔领导，约 20 个部门覆盖报纸与杂志广告、公共演讲、漫画与电影；另设「绘画宣传部」，由吉布森领导。"
+    trans: {name_original: "Committee on Public Information", name_zh: "公共信息委员会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其规模与两个层级。", "成立": "1917", "领导": "克瑞尔", "规模": "约 20 个部门", "下设": "绘画宣传部（吉布森）"}
+    tags: [ch19, institution, america, propaganda]
+    rel:
+      - ["persons/george-creel.md", "operated_by", "机构由记者乔治·克瑞尔（George Creel, 1876—1953年）率领", "第19章 L71"]
+      - ["institutions/division-of-pictorial-publicity.md", "contains", "克瑞尔还创建了一个绘画宣传部（Division of Pictorial Publicity）", "第19章 L71"]
+    note: "「20 个部门」这个数字说明：宣传在美国是一次组织设计问题。"
+
+  - slug: "george-creel"
+    type: "person"
+    title: "乔治·克瑞尔"
+    en: "George Creel"
+    sub_type: "journalist"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "minor_person"
+    loc: "第19章 L71"
+    desc: "美国记者（1876—1953），领导公共信息委员会，并创建绘画宣传部；本章把美国宣传体系的组织权交给了他一个人。"
+    trans: {name_original: "George Creel", name_zh: "乔治·克瑞尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其职务。", "生卒": "1876—1953", "身份": "记者"}
+    tags: [ch19, person, america, propaganda]
+    rel:
+      - ["institutions/division-of-pictorial-publicity.md", "created_by", "克瑞尔还创建了一个绘画宣传部（Division of Pictorial Publicity）", "第19章 L71"]
+    note: "记者办宣传，与英国的「报业大亨管部」是同一种人事逻辑。"
+
+  - slug: "division-of-pictorial-publicity"
+    type: "institution"
+    title: "绘画宣传部"
+    en: "Division of Pictorial Publicity"
+    sub_type: "government_agency"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "key_institution"
+    loc: "第19章 L71"
+    desc: "美国公共信息委员会下设的部门，由吉布森领导；吉布森正担任插画家协会主席，从这个协会里招募了大量设计战时海报的艺术家——这是「插画行业整体转为宣传产能」的一次。"
+    trans: {name_original: "Division of Pictorial Publicity", name_zh: "绘画宣传部", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其领导与招募渠道。", "领导": "吉布森", "渠道": "插画家协会（1901 年成立）"}
+    tags: [ch19, institution, america, propaganda]
+    rel:
+      - ["persons/charles-dana-gibson.md", "operated_by", "由著名艺术家查尔斯·丹吉布森领导", "第19章 L71"]
+      - ["institutions/society-of-illustrators.md", "associated_institution", "吉布森正担任插画家协会主席，该协会成立于1901年", "第19章 L71"]
+    note: "一个行业协会，在战时整体变成国家图像产能——这是本章最重要的制度事实。"
+
+  - slug: "society-of-illustrators"
+    type: "institution"
+    title: "插画家协会"
+    en: "Society of Illustrators"
+    sub_type: "professional_body"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "minor_institution"
+    loc: "第19章 L71"
+    desc: "美国插画家行业组织，成立于 1901 年；吉布森任主席时，从协会中招募了大量设计战时海报的艺术家。"
+    trans: {name_original: "Society of Illustrators", name_zh: "插画家协会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其成立年与招募作用。", "成立": "1901", "作用": "向绘画宣传部供人"}
+    tags: [ch19, institution, america, professional]
+    rel:
+      - ["persons/jc-leyendecker.md", "member_of", "约瑟夫·里因德克（Joseph C.Leyendecker, 1874—1951年）", "第19章 L71"]
+    note: "协会是「行业动员」的组织基础，本章只给了一句，但很关键。"
+
+  - slug: "james-montgomery-flagg"
+    type: "person"
+    title: "詹姆斯·蒙哥马利·弗拉格"
+    en: "James Montgomery Flagg"
+    sub_type: "illustrator"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "minor_person"
+    loc: "第19章 L73"
+    desc: "美国插画家，作《我需要你加入美军》：山姆大叔手指指向观者，构图直接来自利特的基奇纳海报（图 19.05）。"
+    trans: {name_original: "James Montgomery Flagg", name_zh: "詹姆斯·蒙哥马利·弗拉格", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其海报与来源。", "作品": "《我需要你加入美军》", "来源": "利特的英国海报"}
+    tags: [ch19, person, america, poster]
+    rel:
+      - ["works/i-want-you-for-us-army.md", "creator_of", "弗拉格的海报显示了这个厉害的人物将手指指向观者", "第19章 L73"]
+      - ["works/kitchener-poster.md", "derived_from", "他对海报的概念无疑来自于艾尔弗雷德·利特（Alfred Leete, 1882—1933年）早期的英国海报", "第19章 L73"]
+    note: "同一手势跨大西洋，换了人物与国名——这是宣传的国际标准化。"
+
+  - slug: "i-want-you-for-us-army"
+    type: "work"
+    title: "《我需要你加入美军》"
+    en: "I Want YOU for U.S. Army"
+    sub_type: "poster"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "key_work"
+    loc: "第19章 L73"
+    desc: "弗拉格 1917 年的招募海报：山姆大叔手指指向观者，文字「我需要你加入美军」；本章注明其构想来自利特的英国海报（图 19.05）。"
+    trans: {name_original: "I Want YOU for U.S. Army", name_zh: "我需要你加入美军", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其构图与来源。", "年份": "1917", "人物": "山姆大叔", "来源": "利特的海报"}
+    tags: [ch19, work, america, poster]
+    rel:
+      - ["persons/james-montgomery-flagg.md", "created_by", "弗拉格的海报显示了这个厉害的人物将手指指向观者，召唤他去参军", "第19章 L73"]
+    note: "它后来成为世界上最被复制的招募图像，但原创性属于英国。"
+
+  - slug: "howard-chandler-christy"
+    type: "person"
+    title: "霍华德·钱德勒·克里斯蒂"
+    en: "Howard Chandler Christy"
+    sub_type: "illustrator"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "minor_person"
+    loc: "第19章 L73"
+    desc: "美国插画家，海军招募海报以「克里斯蒂女孩」为号召：穿海军制服的美丽女子引诱年轻人入伍；另有一幅画穿水手服的年轻女子，告诉潜在的水手「只要她是一个男人就应加入海军」。"
+    trans: {name_original: "Howard Chandler Christy", name_zh: "霍华德·钱德勒·克里斯蒂", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两幅海军招募海报。", "手法": "以女性形象替代权威人物"}
+    tags: [ch19, person, america, poster]
+    rel:
+      - ["terms/christy-girl.md", "creator_of", "霍华德·钱德勒·克里斯蒂在海军制服中描述了一个美丽的克里斯蒂女孩，引诱年轻人加入美国海军", "第19章 L73"]
+      - ["institutions/division-of-pictorial-publicity.md", "member_of", "包括国内一些主要的插画家，如霍华德·钱德勒·克里斯蒂", "第19章 L71"]
+    note: "与山姆大叔同一目标、相反手段：一个用权威施压，一个用欲望引诱。"
+
+  - slug: "christy-girl"
+    type: "term"
+    title: "克里斯蒂女孩"
+    en: "Christy Girl"
+    sub_type: "concept"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "key_term"
+    loc: "第19章 L73"
+    desc: "克里斯蒂笔下的美国女性形象：本章用以指其在海军招募海报中的用法——穿海军制服的美丽女子成为招募符号，与山姆大叔的权威型图像并列。"
+    trans: {name_original: "Christy Girl", name_zh: "克里斯蒂女孩", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其作为招募图像的一面，不记其杂志插画生涯。", "功能": "把参军转化为社交与性别期待"}
+    tags: [ch19, term, america, poster]
+    rel:
+      - ["persons/howard-chandler-christy.md", "created_by", "描述了一个美丽的克里斯蒂女孩", "第19章 L73"]
+      - ["works/i-want-you-for-us-army.md", "variant_of", "不像山姆大叔一样的权威人物，霍华德·钱德勒·克里斯蒂在海军制服中描述了一个美丽的克里斯蒂女孩", "第19章 L73"]
+    note: "同一场招募战里的两种修辞，被同一位艺术家的同行分别执行。"
+
+  - slug: "henry-raleigh"
+    type: "person"
+    title: "亨利·罗利"
+    en: "Henry Raleigh"
+    sub_type: "illustrator"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "minor_person"
+    loc: "第19章 L73"
+    desc: "美国插画家（1880—1944），作《野人或家庭》：一名笨重、不知名的德国士兵正在攻击一名抱着婴儿的年轻妇女。"
+    trans: {name_original: "Henry Raleigh", name_zh: "亨利·罗利", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其一张海报。", "生卒": "1880—1944"}
+    tags: [ch19, person, america, poster]
+    rel:
+      - ["works/hun-or-home.md", "creator_of", "插画家亨利·罗利（Henry Raleigh, 1880—1944 年）绘制的“野人或家庭”（Hun or Home）描绘了一名笨重的、不知名的德国士兵正在攻击一名抱着婴儿的年轻妇女", "第19章 L73"]
+    note: "暴行叙事的标准配方：无害者受威胁，施暴者无面孔。"
+
+  - slug: "hun-or-home"
+    type: "work"
+    title: "《野人或家庭》"
+    en: "Hun or Home"
+    sub_type: "poster"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "key_work"
+    loc: "第19章 L73"
+    desc: "罗利绘制的美国战争海报：一名笨重的、不知名的德国士兵正在攻击一名抱着婴儿的年轻妇女；标题把选择压缩成「要么当野蛮人，要么保住家」。"
+    trans: {name_original: "Hun or Home", name_zh: "野人或家庭", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图像与标题逻辑。", "母题": "德国士兵攻击抱婴妇女"}
+    tags: [ch19, work, america, poster]
+    rel:
+      - ["persons/henry-raleigh.md", "created_by", "绘制的“野人或家庭”（Hun or Home）", "第19章 L73"]
+      - ["terms/propaganda.md", "exemplified_by", "在最令人发指的种族刻板印象中，美国其他海报艺术家将德国人描绘成野兽", "第19章 L73"]
+    note: "把敌国整体动物化，是本章所说「把敌方形象工业化」的最直接样本。"
+
+  - slug: "john-warren-norton"
+    type: "person"
+    title: "约翰·沃伦·诺顿"
+    en: "John Warren Norton"
+    sub_type: "illustrator"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "minor_person"
+    loc: "第19章 L73"
+    desc: "美国插画家（1876—1934），设计海报《远离美国》：画中一双被血湿透的德国靴子，表示德国劫掠的欲望。"
+    trans: {name_original: "John Warren Norton", name_zh: "约翰·沃伦·诺顿", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其一张海报。", "生卒": "1876—1934"}
+    tags: [ch19, person, america, poster]
+    rel:
+      - ["works/keep-these-off-the-usa.md", "creator_of", "约翰·沃伦·诺顿（John Warren Norton, 1876—1934 年）设计的海报“远离美国”（Keep These off the USA）中显示了一双被血湿透的德国靴子", "第19章 L73"]
+    note: "不画人、只画靴子——省略施暴者反而放大恐惧。"
+
+  - slug: "keep-these-off-the-usa"
+    type: "work"
+    title: "《远离美国》"
+    en: "Keep These off the USA"
+    sub_type: "poster"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "key_work"
+    loc: "第19章 L73"
+    desc: "诺顿设计的美国战争海报：画面是一双被血湿透的德国靴子，以「靴子」代指德军踏临，表示德国劫掠的欲望。"
+    trans: {name_original: "Keep These off the USA", name_zh: "远离美国", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图像构成。", "母题": "血靴", "手法": "以物代人"}
+    tags: [ch19, work, america, poster]
+    rel:
+      - ["persons/john-warren-norton.md", "created_by", "设计的海报“远离美国”（Keep These off the USA）", "第19章 L73"]
+      - ["terms/propaganda.md", "exemplified_by", "表示了德国劫掠的欲望", "第19章 L73"]
+    note: "与《野人或家庭》同属「怪诞描述」一路，只是把人物换成了遗物。"
+
+  - slug: "hr-hopps"
+    type: "person"
+    title: "哈利·R. 霍普斯"
+    en: "H. R. Hopps"
+    sub_type: "illustrator"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "minor_person"
+    loc: "第19章 L73"
+    desc: "美国插画家（1869—1937），作《毁灭这只怪兽》：一只可怕的猿猴戴着德军头盔，怀抱一名晕倒的女人（彩图 71）。"
+    trans: {name_original: "H. R. Hopps", name_zh: "哈利·R. 霍普斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其一张海报。", "生卒": "1869—1937"}
+    tags: [ch19, person, america, poster]
+    rel:
+      - ["works/destroy-this-mad-brute.md", "creator_of", "哈利·R. 霍普斯（H. R. Hopps, 1869—1937 年）绘制的“毁灭这只怪兽”（Destroy This Mad Brute）", "第19章 L73"]
+    note: "猿猴加德军头盔，把「野蛮」从行为指控升级为物种指控。"
+
+  - slug: "destroy-this-mad-brute"
+    type: "work"
+    title: "《毁灭这只怪兽》"
+    en: "Destroy This Mad Brute"
+    sub_type: "poster"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "key_work"
+    loc: "第19章 L73"
+    desc: "霍普斯绘制的美国战争海报（彩图 71）：一只可怕的猿猴戴着德军头盔，怀抱一名晕倒的女人；把敌军画成野兽的极端样本。"
+    trans: {name_original: "Destroy This Mad Brute", name_zh: "毁灭这只怪兽", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图像。", "母题": "戴德军盔的猿猴", "图版": "彩图 71"}
+    tags: [ch19, work, america, poster]
+    rel:
+      - ["persons/hr-hopps.md", "created_by", "绘制的“毁灭这只怪兽”（Destroy This Mad Brute），描绘了一个可怕的猿猴戴着德军头盔怀抱着一个晕倒的女人", "第19章 L73"]
+      - ["terms/propaganda.md", "exemplified_by", "美国其他海报艺术家将德国人描绘成野兽", "第19章 L73"]
+    note: "本章对此图的评语是「最令人发指的种族刻板印象」。"
+
+  - slug: "joseph-pennell"
+    type: "person"
+    title: "约瑟夫·彭内尔"
+    en: "Joseph Pennell"
+    sub_type: "illustrator"
+    sec: "ch19.S05"
+    topic: "ch19-s05-america"
+    role: "minor_person"
+    loc: "第19章 L73"
+    desc: "美国艺术家（1857—1926），本章在列举公共信息委员会招募的插画家之后提到其名，句在此处被图版 19.05 截断，后文未续。"
+    trans: {name_original: "Joseph Pennell", name_zh: "约瑟夫·彭内尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只留姓名与生卒，其作品未及展开。", "生卒": "1857—1926", "解析状态": "句末被图版截断"}
+    tags: [ch19, person, america, poster]
+    rel:
+      - ["institutions/division-of-pictorial-publicity.md", "member_of", "艺术家约瑟夫·彭内尔（Joseph Pennell, 1857—1926年）", "第19章 L73"]
+    note: "本章对其只留下姓名，属解析截断造成的欠账。"
+
+  - slug: "blackletter-wartime"
+    type: "term"
+    title: "战时的德国黑字母"
+    en: "Blackletter in Wartime"
+    sub_type: "concept"
+    sec: "ch19.S05"
+    topic: "ch19-s05-germany"
+    role: "key_term"
+    loc: "第19章 L79"
+    desc: "本章指出的战时德国海报特征：与战前海报的重要区别是频繁采用传统的德国黑字母；宣传者宣称，比起早期著名的世界性罗马字母，具有强烈民族认同感的黑字母更适合战时使用。"
+    trans: {name_original: "Blackletter", name_zh: "德国黑字母", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其战时的民族主义用法。", "对照": "罗马字母＝世界性；黑字母＝民族性"}
+    tags: [ch19, term, germany, typography]
+    rel:
+      - ["terms/propaganda.md", "operationalized_by", "与战前海报的一个重要区别是频繁采用传统的德国黑字母", "第19章 L79"]
+      - ["works/luddendorf-fund-poster.md", "illustrated_by", "在一个空白的背景下设置对称图来平衡他在图下方放置的一行浓密的哥特字母", "第19章 L83"]
+    note: "字体在此第一次被当作国籍使用——这是本章「形式选择即立场」的一例。"
+
+  - slug: "julius-gipkens"
+    type: "person"
+    title: "朱利叶斯·给普开斯"
+    en: "Julius Gipkens"
+    sub_type: "graphic_designer"
+    sec: "ch19.S05"
+    topic: "ch19-s05-germany"
+    role: "minor_person"
+    loc: "第19章 L79"
+    desc: "德国海报设计师，本章列为战时宣传海报的主要设计师之一（与伯恩哈德、尔特、奥本海姆、霍尔维恩并列），战前在广告领域成就突出。"
+    trans: {name_original: "Julius Gipkens", name_zh: "朱利叶斯·给普开斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入德国主要宣传海报设计师名单。", "领域": "广告与海报"}
+    tags: [ch19, person, germany, poster]
+    rel:
+      - ["terms/propaganda.md", "contributor_to", "宣传海报的主要设计师包括卢西恩·伯恩哈德、汉斯·鲁迪·尔特、朱利叶斯·给普开斯、路易斯·奥本海姆和路德维希·霍尔维恩", "第19章 L79"]
+      - ["institutions/verein-der-plakatfreunde.md", "member_of", "这些人中很多是由海报之友协会委托的", "第19章 L79"]
+    note: "德国战时海报的国家水准，靠的是战前广告业积累的同一批人。"
+
+  - slug: "louis-oppenheim"
+    type: "person"
+    title: "路易斯·奥本海姆"
+    en: "Louis Oppenheim"
+    sub_type: "graphic_designer"
+    sec: "ch19.S05"
+    topic: "ch19-s05-germany"
+    role: "minor_person"
+    loc: "第19章 L79"
+    desc: "德国海报设计师，本章列为战时宣传海报的主要设计师之一；战前以强烈的图像特征与典型印刷字体见长。"
+    trans: {name_original: "Louis Oppenheim", name_zh: "路易斯·奥本海姆", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入德国主要宣传海报设计师名单。", "领域": "广告与海报"}
+    tags: [ch19, person, germany, poster]
+    rel:
+      - ["terms/propaganda.md", "contributor_to", "朱利叶斯·给普开斯、路易斯·奥本海姆和路德维希·霍尔维恩，他们在广告领域的成就都很突出", "第19章 L79"]
+      - ["institutions/verein-der-plakatfreunde.md", "member_of", "这些人中很多是由海报之友协会委托的", "第19章 L79"]
+    note: "与给普开斯同列，说明德国宣传的班底直接来自「适当的海报派」运动。"
+
+  - slug: "erdt-u-boat-poster"
+    type: "work"
+    title: "尔特的 U 型潜艇海报"
+    en: "Erdt U-boat Poster"
+    sub_type: "poster"
+    sec: "ch19.S05"
+    topic: "ch19-s05-germany"
+    role: "key_work"
+    loc: "第19章 L81"
+    desc: "汉斯·鲁迪·尔特绘制的德国战争海报：一位 U 型潜水艇船长的部分身影透过潜望镜凝视，背景是一个巨大的 U 型潜水艇击沉并包围敌船；用于宣传 U 艇基金。"
+    trans: {name_original: "Erdt U-boat Poster", name_zh: "尔特的 U 型潜艇海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其构图与用途。", "用途": "U 艇基金募款"}
+    tags: [ch19, work, germany, poster]
+    rel:
+      - ["persons/hans-rudi-erdt.md", "created_by", "汉斯·鲁迪·尔特描绘了一位U型潜水艇船长的部分身影透过潜望镜凝视", "第19章 L81"]
+      - ["works/u-boat.md", "visualizes", "他在一个巨大的U型潜水艇上，击沉敌船并且将敌船包围的景象", "第19章 L81"]
+    note: "把潜艇战转成「凝视」——观者被放在潜望镜这一端。"
+
+  - slug: "bernhard-war-loan-poster"
+    type: "work"
+    title: "伯恩哈德的战争贷款海报"
+    en: "Bernhard War Loan Poster"
+    sub_type: "poster"
+    sec: "ch19.S05"
+    topic: "ch19-s05-germany"
+    role: "key_work"
+    loc: "第19章 L81"
+    desc: "伯恩哈德绘制的德国战争贷款海报：一个包裹在护甲里的拳头砸在精心绘制的德国黑字母文本上，文字为「这就是通往和平的道路。敌人要这样！订阅战争贷款。」"
+    trans: {name_original: "Bernhard War Loan Poster", name_zh: "伯恩哈德的战争贷款海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图像与文案。", "用途": "战争贷款", "文字": "这就是通往和平的道路。敌人要这样！订阅战争贷款。"}
+    tags: [ch19, work, germany, poster]
+    rel:
+      - ["persons/lucian-bernhard.md", "created_by", "伯恩哈德的一幅具有典型特色的海报描绘了一个包裹在护甲里的拳头砸在精心绘制的德国黑色字母文本上", "第19章 L81"]
+      - ["terms/blackletter-wartime.md", "instantiates", "砸在精心绘制的德国黑色字母文本上", "第19章 L81"]
+    note: "铁拳砸在黑字母上，是「力量」与「民族字体」的合成图。"
+
+  - slug: "luddendorf-fund-poster"
+    type: "work"
+    title: "卢顿多夫基金海报"
+    en: "Luddendorf Fund Poster"
+    sub_type: "poster"
+    sec: "ch19.S05"
+    topic: "ch19-s05-germany"
+    role: "key_work"
+    loc: "第19章 L83"
+    desc: "霍尔维恩 1918 年为战争致残人员设立的卢顿多夫基金所作海报（图 19.06）：一名受伤士兵一手拄拐、一手拿着工具，一边看着工具一边想象伤愈后重返战斗；背景全空，图下方压一行浓密哥特字母，左右对称。"
+    trans: {name_original: "Luddendorf Fund Poster", name_zh: "卢顿多夫基金海报", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其构图与用途。", "年份": "1918", "图版": "图 19.06", "用途": "战争致残人员基金"}
+    tags: [ch19, work, germany, poster]
+    rel:
+      - ["persons/ludwig-hohlwein.md", "created_by", "霍尔维恩描绘了一个受伤的士兵，一手拿着一根拐杖，一手拿着一些其他的工具", "第19章 L83"]
+      - ["terms/blackletter-wartime.md", "instantiates", "在一个空白的背景下设置对称图来平衡他在图下方放置的一行浓密的哥特字母", "第19章 L83"]
+    note: "本章用它证明「功能优先不等于形式消失」：背景清空，形式反而更硬。"
+
+  - slug: "jules-jean-louis-forain"
+    type: "person"
+    title: "朱尔斯·让·路易·福兰"
+    en: "Jules Jean-Louis Forain"
+    sub_type: "illustrator"
+    sec: "ch19.S05"
+    topic: "ch19-s05-others"
+    role: "minor_person"
+    loc: "第19章 L85"
+    desc: "法国艺术家（1852—1931），本章列为「鲜为人知却十分卓越」的战时海报作者之一，促进了法国的海报宣传（彩图 72 一组）。"
+    trans: {name_original: "Jules Jean-Louis Forain", name_zh: "朱尔斯·让·路易·福兰", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入法国战时海报作者。", "生卒": "1852—1931"}
+    tags: [ch19, person, france, poster]
+    rel:
+      - ["terms/propaganda.md", "contributor_to", "如法国的朱尔斯·让·路易·福兰（Jules Jean-Louis Forain, 1852—1931年）", "第19章 L85"]
+    note: "法国一路仍靠艺术家个人的绘画能力，没有英国那样的编制。"
+
+  - slug: "abel-faivre"
+    type: "person"
+    title: "亚伯·费夫雷"
+    en: "Abel Faivre"
+    sub_type: "illustrator"
+    sec: "ch19.S05"
+    topic: "ch19-s05-others"
+    role: "minor_person"
+    loc: "第19章 L85"
+    desc: "法国艺术家（1867—1945），与福兰并列，本章归入法国战时海报作者（彩图 72）。"
+    trans: {name_original: "Abel Faivre", name_zh: "亚伯·费夫雷", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入法国战时海报作者。", "生卒": "1867—1945"}
+    tags: [ch19, person, france, poster]
+    rel:
+      - ["terms/propaganda.md", "contributor_to", "和亚伯·费夫雷（Abel Faivre, 1867—1945年）（彩图72）", "第19章 L85"]
+    note: "彩图 72 与福兰合为一组，说明本章把两人视为同一路法国宣传。"
+
+  - slug: "mihaly-biro"
+    type: "person"
+    title: "米哈利·比罗"
+    en: "Mihaly Biró"
+    sub_type: "graphic_designer"
+    sec: "ch19.S05"
+    topic: "ch19-s05-others"
+    role: "minor_person"
+    loc: "第19章 L85"
+    desc: "匈牙利海报设计师（1886—1948），本章列为促进本国海报宣传的作者之一。"
+    trans: {name_original: "Mihaly Biró", name_zh: "米哈利·比罗", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入匈牙利战时海报作者。", "生卒": "1886—1948"}
+    tags: [ch19, person, hungary, poster]
+    rel:
+      - ["terms/propaganda.md", "contributor_to", "以及匈牙利的米哈利·比罗（Mihaly Biró, 1886—1948年）都促进了自己国家的海报宣传活动", "第19章 L85"]
+    note: "匈牙利是本章唯一被点名的中欧小国案例。"
+
+  - slug: "poster-vs-avant-garde"
+    type: "term"
+    title: "战时海报与先锋派的脱节"
+    en: "Wartime Poster vs. Avant-garde"
+    sub_type: "concept"
+    sec: "ch19.S05"
+    topic: "ch19-s05-others"
+    role: "key_term"
+    loc: "第19章 L85"
+    desc: "本章的核心判断之一：战时对图像宣传的需求极强，但海报设计仍脱离当时的先锋运动（立体主义、未来主义），而后者将从根本上改变海报的外观与其他流行图形形式；大多数战时时海报高度说明性，并未展示风格创新。"
+    trans: {name_original: "", name_zh: "战时海报与先锋派的脱节", name_original_language: "Chinese", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只作现象判断，未解释成因。", "对照": "需求强 ≠ 形式新"}
+    tags: [ch19, term, poster, avant-garde]
+    rel:
+      - ["terms/italian-futurism.md", "challenged_by", "但海报设计仍脱离了当时的先锋运动，如立体主义和未来主义运动", "第19章 L85"]
+      - ["terms/propaganda.md", "challenges_claim", "大多数海报都具有高度说明性，并没有向媒体展示风格的创新", "第19章 L85"]
+    note: "与 ch18 的判断对得上：可搬用的是技术，不是情绪——而战时不搬。"
