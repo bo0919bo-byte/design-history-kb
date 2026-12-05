@@ -47,3 +47,6 @@ processed/
 # 临时文件
 migration-plan.md
 _catalog.json
+
+# 本地 Agent 状态（非项目数据）
+.workbuddy/

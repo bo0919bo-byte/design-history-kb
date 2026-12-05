@@ -1,0 +1,1034 @@
+  - slug: "vkhutemas"
+    type: "institution"
+    title: "莫斯科高等艺术暨技术学院"
+    en: "Vkhutemas"
+    sub_type: "school"
+    sec: "ch20.S06"
+    topic: "ch20-s06-vkhutemas"
+    role: "key_institution"
+    loc: "第20章 L138"
+    desc: "1920 年 11 月 29 日由列宁签署法令设立，为工业行业培养艺术与设计人才；设绘画、雕塑、纺织、陶瓷、印刷字体插画、木工、金工、建筑八系，先修基础课程再进系三年；三任校长后改名 Vkhutein，1930 年关闭。"
+    trans: {name_original: "Vkhutemas", name_zh: "莫斯科高等艺术暨技术学院", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其制度、课程与三位校长。", "设立": "1920-11-29", "八系": "绘画／雕塑／纺织／陶瓷／印刷字体插画／木工／金工／建筑", "关闭": "1930"}
+    tags: [ch20, institution, russia, school]
+    rel:
+      - ["persons/vladimir-lenin.md", "created_by", "1920年11月29日列宁签署了一条国家法令，允许建立莫斯科高等艺术暨技术学院", "第20章 L138"]
+      - ["terms/basic-course.md", "includes_unit", "在基础课程中，学生学习关于线条、平面、色彩、体积和空间的基础知识", "第20章 L140"]
+      - ["institutions/dermetfak.md", "contains", "木工系和金工系合并成一个“金木系”（Dermetfak）", "第20章 L144"]
+    note: "全世界设计学校的一年制基础课，制度源头在这条法令里。"
+
+  - slug: "svomas"
+    type: "institution"
+    title: "自由艺术工作室"
+    en: "SVOMAS"
+    sub_type: "school"
+    sec: "ch20.S06"
+    topic: "ch20-s06-vkhutemas"
+    role: "minor_institution"
+    loc: "第20章 L138"
+    desc: "1918 年由莫斯科绘画雕塑建筑学院与斯特罗加诺夫应用艺术学院合并而成的第一、第二自由艺术工作室；1920 年在此基础上建立 Vkhutemas。"
+    trans: {name_original: "SVOMAS", name_zh: "自由艺术工作室", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其作为前身。", "成立": "1918"}
+    tags: [ch20, institution, russia, school]
+    rel:
+      - ["institutions/vkhutemas.md", "predecessor_of", "莫斯科高等艺术暨技术学院是在第一和第二自由艺术工作室（SVOMAS）的基础上建立起来的", "第20章 L138"]
+      - ["institutions/moscow-school-of-painting.md", "merged_into", "1918年这两间工作室在沙皇统治之下由两所主要的艺术学校", "第20章 L138"]
+    note: "两所旧学校被合并成一个新机构，两年后又变成另一所。"
+
+  - slug: "moscow-school-of-painting"
+    type: "institution"
+    title: "莫斯科绘画雕塑建筑学院"
+    en: "Moscow School of Painting, Sculpture, and Architecture"
+    sub_type: "school"
+    sec: "ch20.S06"
+    topic: "ch20-s06-vkhutemas"
+    role: "minor_institution"
+    loc: "第20章 L138"
+    desc: "沙俄时期莫斯科的主要艺术学校之一；1918 年与斯特罗加诺夫应用艺术学院合并为自由艺术工作室（SVOMAS）。"
+    trans: {name_original: "Moscow School of Painting, Sculpture, and Architecture", name_zh: "莫斯科绘画雕塑建筑学院", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其合并。", "结局": "1918 年并入 SVOMAS"}
+    tags: [ch20, institution, russia, school]
+    rel:
+      - ["institutions/svomas.md", "merged_into", "莫斯科绘画雕塑建筑学院（Moscow School of Painting, Sculpture, and Architecture）", "第20章 L138"]
+    note: "旧体制的学校被拆成新体制的原料。"
+
+  - slug: "stroganov-school"
+    type: "institution"
+    title: "斯特罗加诺夫应用艺术学院"
+    en: "Stroganov School of Applied Art"
+    sub_type: "school"
+    sec: "ch20.S06"
+    topic: "ch20-s06-vkhutemas"
+    role: "minor_institution"
+    loc: "第20章 L138"
+    desc: "沙俄时期莫斯科的应用艺术学校；1918 年并入自由艺术工作室，其工艺训练传统经菲利波夫等人进入 Vkhutemas 陶瓷系。"
+    trans: {name_original: "Stroganov School of Applied Art", name_zh: "斯特罗加诺夫应用艺术学院", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其合并与对陶瓷系的影响。", "结局": "1918 年并入 SVOMAS"}
+    tags: [ch20, institution, russia, school]
+    rel:
+      - ["institutions/svomas.md", "merged_into", "斯特罗加诺夫应用艺术学院（Stroganov School of Applied Art）合并而成", "第20章 L138"]
+      - ["persons/alexei-filippov.md", "associated_institution", "虽然菲利波夫曾在旧斯特罗加诺夫应用艺术学院求学", "第20章 L162"]
+    note: "俄国的工艺教育传统由这所学校保存，又由它的学生带进新学校。"
+
+  - slug: "rabfak"
+    type: "institution"
+    title: "拉比费克"
+    en: "Rabfak"
+    sub_type: "school_unit"
+    sec: "ch20.S06"
+    topic: "ch20-s06-vkhutemas"
+    role: "minor_institution"
+    loc: "第20章 L140"
+    desc: "Vkhutemas 内的工人教员组织，帮助学习高等课程有困难的工人先补课，再申请进入某一个系继续学习。"
+    trans: {name_original: "Rabfak", name_zh: "拉比费克", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其补习职能。", "对象": "工人学员"}
+    tags: [ch20, institution, russia, school]
+    rel:
+      - ["institutions/vkhutemas.md", "part_of", "学校里有一个工人们的教员组织——“拉比费克”（Rabfak）", "第20章 L140"]
+    note: "「工农出身」的补偿教育，是这套制度里最容易被忽略的一环。"
+
+  - slug: "basic-course"
+    type: "term"
+    title: "基础课程"
+    en: "Basic Course (Vkhutemas)"
+    sub_type: "concept"
+    sec: "ch20.S06"
+    topic: "ch20-s06-vkhutemas"
+    role: "key_term"
+    loc: "第20章 L140"
+    desc: "Vkhutemas 全体新生先修的共同课程：线条、平面、色彩、体积与空间的基础知识，外加科学、语言与艺术史；结业后再进某一个系学三年。诺维茨基任内把基础课从两年缩至一学期。"
+    trans: {name_original: "Basic Course", name_zh: "基础课程", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章把它当作设计教育的基本单位。", "内容": "线条、平面、色彩、体积、空间＋科学、语言、艺术史", "时长": "原两年，后缩至一学期"}
+    tags: [ch20, term, russia, pedagogy]
+    rel:
+      - ["institutions/vkhutemas.md", "part_of", "莫斯科高等艺术暨技术学院的课程包括一套基础课程和很多院系单独开设的课程", "第20章 L140"]
+    note: "此后全世界设计学校的一年制预科，都是这个单位的变体。"
+
+  - slug: "efim-ravdel"
+    type: "person"
+    title: "叶菲姆·瑞伍德"
+    en: "Efim Ravdel"
+    sub_type: "educator"
+    sec: "ch20.S06"
+    topic: "ch20-s06-vkhutemas"
+    role: "minor_person"
+    loc: "第20章 L144"
+    desc: "Vkhutemas 第一任校长（生卒不详），任内把学校发展重点放在探索与实践上。"
+    trans: {name_original: "Efim Ravdel", name_zh: "叶菲姆·瑞伍德", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其任期主张。", "生卒": "不详"}
+    tags: [ch20, person, russia, education]
+    rel:
+      - ["institutions/vkhutemas.md", "operated_by", "在第一任校长叶菲姆·瑞伍德（Efim Ravdel，生卒不详）任职期间，他将学校的发展重点放在了探索与实践上", "第20章 L144"]
+    note: "三任校长各带一个方向，学校十年里改了三次性质。"
+
+  - slug: "vladimir-favorsky"
+    type: "person"
+    title: "弗拉基米尔·法沃尔斯基"
+    en: "Vladimir Favorsky"
+    sub_type: "illustrator"
+    sec: "ch20.S06"
+    topic: "ch20-s06-vkhutemas"
+    role: "minor_person"
+    loc: "第20章 L144"
+    desc: "苏联木刻家（1886—1964），Vkhutemas 第二任校长；在印刷、活字体及插画系任教，让学生追随其保守风格，对木工与金工系没有兴趣甚至试图合并。"
+    trans: {name_original: "Vladimir Favorsky", name_zh: "弗拉基米尔·法沃尔斯基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其校长任期与教学取向。", "生卒": "1886—1964", "专长": "木刻"}
+    tags: [ch20, person, russia, illustration]
+    rel:
+      - ["institutions/vkhutemas.md", "operated_by", "第二任校长弗拉基米尔·法沃尔斯基（Vladimir Favorsky, 1886—1964）是一位专攻传统技艺的木刻艺术家", "第20章 L144"]
+    note: "一个木刻家当设计学校校长，方向立刻向左转。"
+
+  - slug: "pavel-novitsky"
+    type: "person"
+    title: "帕维尔·诺维茨基"
+    en: "Pavel Novitsky"
+    sub_type: "critic"
+    sec: "ch20.S06"
+    topic: "ch20-s06-vkhutemas"
+    role: "minor_person"
+    loc: "第20章 L144"
+    desc: "苏联批评家与社会学家（1888—1971），Vkhutemas 第三任校长；坚信设计是学校的中心任务，任内合并木工与金工为金木系（Dermetfak），基础课由两年缩至一学期，校名改 Vkhutein。"
+    trans: {name_original: "Pavel Novitsky", name_zh: "帕维尔·诺维茨基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其任内的三项改制。", "生卒": "1888—1971"}
+    tags: [ch20, person, russia, education]
+    rel:
+      - ["institutions/vkhutemas.md", "operated_by", "由第三任校长帕维尔·诺维茨基（Pavel Novitsky, 1888—1971）扭转了这一局面", "第20章 L144"]
+      - ["institutions/dermetfak.md", "created_by", "在诺维茨基任职期间，木工系和金工系合并成一个“金木系”（Dermetfak）", "第20章 L144"]
+    note: "「设计才是学校的中心任务」——这句话是他说的，也是他任内的改制依据。"
+
+  - slug: "dermetfak"
+    type: "institution"
+    title: "金木系"
+    en: "Dermetfak"
+    sub_type: "school_unit"
+    sec: "ch20.S06"
+    topic: "ch20-s06-vkhutemas"
+    role: "minor_institution"
+    loc: "第20章 L144"
+    desc: "诺维茨基任内由木工系与金工系合并而成的系；培养方向更细化、更重技术，导致基础课由两年缩至一学期，校名随之改为 Vkhutein（高等艺术工艺学院）。"
+    trans: {name_original: "Dermetfak", name_zh: "金木系", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其合并与后果。", "成立": "诺维茨基任内"}
+    tags: [ch20, institution, russia, school]
+    rel:
+      - ["institutions/vkhutemas.md", "part_of", "木工系和金工系合并成一个“金木系”（Dermetfak）", "第20章 L144"]
+    note: "合并两个系，缩短一半基础课——这是「技术化」的具体代价。"
+
+  - slug: "metfak"
+    type: "institution"
+    title: "金工系"
+    en: "Metfak"
+    sub_type: "school_unit"
+    sec: "ch20.S06"
+    topic: "ch20-s06-rodchenko-metalwork"
+    role: "minor_institution"
+    loc: "第20章 L146"
+    desc: "Vkhutemas 的金工系，由罗德琴科主管并在此教授基础课；他把它当作实验室，力图让学生构思的新物品适应当前实际的工业生产技术条件。"
+    trans: {name_original: "Metfak", name_zh: "金工系", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其主管与教学法。", "主管": "罗德琴科"}
+    tags: [ch20, institution, russia, school]
+    rel:
+      - ["persons/alexander-rodchenko.md", "operated_by", "罗德琴科主管“金工系”（Metfak），他同时也教授基础课", "第20章 L146"]
+    note: "苏联第一套工业设计课程就开在这个系里。"
+
+  - slug: "vkhutein"
+    type: "institution"
+    title: "高等艺术工艺学院"
+    en: "Vkhutein"
+    sub_type: "school"
+    sec: "ch20.S06"
+    topic: "ch20-s06-vkhutemas"
+    role: "minor_institution"
+    loc: "第20章 L144"
+    desc: "Vkhutemas 改制后的校名；基础课缩至一学期，培养方向更细化、更重技术；1930 年关闭。"
+    trans: {name_original: "Vkhutein", name_zh: "高等艺术工艺学院", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其更名与关闭。", "关闭": "1930"}
+    tags: [ch20, institution, russia, school]
+    rel:
+      - ["institutions/vkhutemas.md", "renamed_from", "并且学校名字也变成了高等艺术工艺学院（Vkhutein）", "第20章 L144"]
+    note: "改名之后五年，学校就关了。"
+
+  - slug: "zakhar-bykov"
+    type: "person"
+    title: "扎卡尔·贝科夫"
+    en: "Zakhar Bykov"
+    sub_type: "designer"
+    sec: "ch20.S06"
+    topic: "ch20-s06-rodchenko-metalwork"
+    role: "minor_person"
+    loc: "第20章 L148"
+    desc: "罗德琴科金工系的学生；设计了一种可以很容易拆解、再装进盒子里的书架，被本章称为构成主义设计的杰出代表。"
+    trans: {name_original: "Zakhar Bykov", name_zh: "扎卡尔·贝科夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其书架。", "身份": "Vkhutemas 金工系学生"}
+    tags: [ch20, person, russia, furniture]
+    rel:
+      - ["works/bykov-bookshelf.md", "creator_of", "其中最实用的一个是扎卡尔·贝科夫（Zakhar Bykov）设计的书架", "第20章 L148"]
+    note: "「可拆解、可装箱」是本章对「好设计」下的最具体定义。"
+
+  - slug: "bykov-bookshelf"
+    type: "work"
+    title: "贝科夫书架"
+    en: "Bykov Bookshelf"
+    sub_type: "furniture"
+    sec: "ch20.S06"
+    topic: "ch20-s06-rodchenko-metalwork"
+    role: "minor_work"
+    loc: "第20章 L148"
+    desc: "扎卡尔·贝科夫设计的书架：可以很容易拆解然后装进盒子里；本章称其为构成主义设计的杰出代表，结构坚固且有效利用材料、避免冗余元素。"
+    trans: {name_original: "Bykov Bookshelf", name_zh: "贝科夫书架", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其结构与评价。", "特征": "可拆解、可装箱"}
+    tags: [ch20, work, russia, furniture]
+    rel:
+      - ["persons/zakhar-bykov.md", "created_by", "扎卡尔·贝科夫（Zakhar Bykov）设计的书架，它可以很容易地拆解然后装进盒子里", "第20章 L148"]
+    note: "一件为运输与住房条件设计的家具——这是苏联的现实约束。"
+
+  - slug: "worker-club-model"
+    type: "work"
+    title: "工人俱乐部模型"
+    en: "Worker's Club Model"
+    sub_type: "interior_model"
+    sec: "ch20.S06"
+    topic: "ch20-s06-worker-club"
+    role: "key_work"
+    loc: "第20章 L150"
+    desc: "罗德琴科为 1925 年巴黎装饰艺术与现代工业国际博览会的苏联馆设计的俱乐部模型（图 20.09）：设游戏、阅读、观影与对话四区，书桌贯穿全室，椅子以弯曲与线性元素取得节奏；朴实风格与法国馆的奢华成对比。"
+    trans: {name_original: "Worker's Club", name_zh: "工人俱乐部模型", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其空间与风格对比。", "年份": "1925", "场合": "巴黎装饰艺术与现代工业国际博览会", "图版": "图 20.09"}
+    tags: [ch20, work, russia, interior]
+    rel:
+      - ["persons/alexander-rodchenko.md", "created_by", "从罗德琴科为苏联展馆设计的工人俱乐部模型（图20.09）", "第20章 L150"]
+      - ["institutions/vkhutemas.md", "derived_from", "这个设计集中了基本要素，并传达了共产主义的纪律性", "第20章 L150"]
+    note: "本章对它的评语是「严谨古朴」——构成主义在室内尺度上的一次自证。"
+
+  - slug: "selim-khan-magomedov"
+    type: "person"
+    title: "塞利姆·卡恩·马戈梅多夫"
+    en: "Selim Khan-Magomedov"
+    sub_type: "historian"
+    sec: "ch20.S06"
+    topic: "ch20-s06-worker-club"
+    role: "minor_person"
+    loc: "第20章 L156"
+    desc: "俄国学者，据其观点，1927 年 3 名获艺术工程学位的木工系学生是「首批苏联设计师」。"
+    trans: {name_original: "Selim Khan-Magomedov", name_zh: "塞利姆·卡恩·马戈梅多夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其判断。", "身份": "建筑与设计史学者"}
+    tags: [ch20, person, russia, historian]
+    rel:
+      - ["terms/art-engineering-degree.md", "commentator_on", "根据俄国学者塞利姆·卡恩·马戈梅多夫（Selim Khan-Magomedov）的观点，他们是首批苏联设计师", "第20章 L156"]
+    note: "「设计师」这一职业的起点由一位史学家判定，而非由制度文件。"
+
+  - slug: "art-engineering-degree"
+    type: "term"
+    title: "艺术工程学位"
+    en: "Art Engineering Degree"
+    sub_type: "concept"
+    sec: "ch20.S06"
+    topic: "ch20-s06-worker-club"
+    role: "minor_term"
+    loc: "第20章 L156"
+    desc: "1927 年首次授予 3 名木工系学生的学位；在此之前木工与金工两系没有毕业生，至 1930 年闭校约 20 人获得设计学位。"
+    trans: {name_original: "Art Engineering Degree", name_zh: "艺术工程学位", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章把它当作「苏联设计师」的诞生证明。", "首授": "1927，3 人", "总数": "至 1930 年约 20 人"}
+    tags: [ch20, term, russia, pedagogy]
+    rel:
+      - ["institutions/vkhutemas.md", "part_of", "在1927年3名木工系学生被授予艺术工程学位之前，这两个系尚没有毕业生", "第20章 L156"]
+    note: "十年学校，二十个毕业生——这个数字本身就是本章的论点。"
+
+  - slug: "zemlyanitsyn"
+    type: "person"
+    title: "B. 扎利安尼辛"
+    en: "B. Zemlyanitsyn"
+    sub_type: "designer"
+    sec: "ch20.S06"
+    topic: "ch20-s06-woodwork"
+    role: "minor_person"
+    loc: "第20章 L160"
+    desc: "利西茨基在 Vkhutemas 木工系的学生；设计了一把面向批量生产的折叠椅。"
+    trans: {name_original: "B. Zemlyanitsyn", name_zh: "B. 扎利安尼辛", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其折叠椅。", "身份": "木工系学生"}
+    tags: [ch20, person, russia, furniture]
+    rel:
+      - ["works/zemlyanitsyn-folding-chair.md", "creator_of", "例如他的学生B.扎利安尼辛（B.Zemlyanitsyn）设计的折叠椅", "第20章 L160"]
+    note: "利西茨基关心「可批量生产」，他的学生就做折叠椅。"
+
+  - slug: "zemlyanitsyn-folding-chair"
+    type: "work"
+    title: "扎利安尼辛折叠椅"
+    en: "Zemlyanitsyn Folding Chair"
+    sub_type: "furniture"
+    sec: "ch20.S06"
+    topic: "ch20-s06-woodwork"
+    role: "minor_work"
+    loc: "第20章 L160"
+    desc: "利西茨基的学生扎利安尼辛在木工系设计的折叠椅，属利西茨基所重视的「可以批量生产的产品」一路。"
+    trans: {name_original: "Zemlyanitsyn Folding Chair", name_zh: "扎利安尼辛折叠椅", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其归属与取向。", "取向": "批量生产"}
+    tags: [ch20, work, russia, furniture]
+    rel:
+      - ["persons/zemlyanitsyn.md", "created_by", "他的学生B.扎利安尼辛（B.Zemlyanitsyn）设计的折叠椅", "第20章 L160"]
+      - ["persons/el-lissitzky.md", "commissioned_by", "利西茨基的重点放在了可以批量生产的产品上", "第20章 L160"]
+    note: "与塔特林的「诗意」椅子形成本章内部的一组对照。"
+
+  - slug: "tatlin-bentwood-chair"
+    type: "work"
+    title: "塔特林的弯曲木椅"
+    en: "Tatlin Bentwood Chair"
+    sub_type: "furniture"
+    sec: "ch20.S06"
+    topic: "ch20-s06-woodwork"
+    role: "minor_work"
+    loc: "第20章 L160"
+    desc: "塔特林与学生罗戈任设计的椅子：由弹性弯曲木条组成，木条绑在一起支撑悬臂座椅；属塔特林偏「诗意」的一路。"
+    trans: {name_original: "Tatlin Bentwood Chair", name_zh: "塔特林的弯曲木椅", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其结构与取向。", "结构": "弹性弯曲木条绑扎，支撑悬臂座"}
+    tags: [ch20, work, russia, furniture]
+    rel:
+      - ["persons/vladimir-tatlin.md", "created_by", "他和他的学生罗戈任（Rogozhin）设计的一把椅子由弹性弯曲木条组成", "第20章 L160"]
+      - ["works/zemlyanitsyn-folding-chair.md", "variant_of", "塔特林则倾向于更加诗意的作品", "第20章 L160"]
+    note: "同一门课里，两个老师的家具走向了两个方向。"
+
+  - slug: "tatlin-cup"
+    type: "work"
+    title: "塔特林的儿童护理杯"
+    en: "Tatlin Child's Cup"
+    sub_type: "ceramic"
+    sec: "ch20.S06"
+    topic: "ch20-s06-print-ceramics"
+    role: "minor_work"
+    loc: "第20章 L160"
+    desc: "塔特林在陶瓷系设计的儿童护理杯：柔和弯曲的外形与乳头形杯口象征女人的乳房，表明他对有机元素的重视，与罗德琴科等人的直线型结构成对比。"
+    trans: {name_original: "Tatlin Child's Cup", name_zh: "塔特林的儿童护理杯", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形态与对比。", "特征": "有机曲线"}
+    tags: [ch20, work, russia, ceramics]
+    rel:
+      - ["persons/vladimir-tatlin.md", "created_by", "在陶瓷系他设计出儿童用的护理杯", "第20章 L160"]
+    note: "本章用这只杯子说明构成主义内部也有「有机」与「直线」两派。"
+
+  - slug: "alexei-filippov"
+    type: "person"
+    title: "阿列克谢·菲利波夫"
+    en: "Alexei Filippov"
+    sub_type: "ceramic_designer"
+    sec: "ch20.S06"
+    topic: "ch20-s06-print-ceramics"
+    role: "minor_person"
+    loc: "第20章 L162"
+    desc: "Vkhutemas 陶瓷系最有影响力的教师（生卒不详），曾就读旧斯特罗加诺夫应用艺术学院；反对装饰、支持干净简约的风格。"
+    trans: {name_original: "Alexei Filippov", name_zh: "阿列克谢·菲利波夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其教学取向。", "生卒": "不详"}
+    tags: [ch20, person, russia, ceramics]
+    rel:
+      - ["institutions/vkhutemas.md", "member_of", "在陶瓷系，阿列克谢·菲利波夫（Alexei Filippov，生卒不详）是最有影响力的教师", "第20章 L162"]
+      - ["terms/constructivism.md", "contributor_to", "但他反对装饰，支持干净简约的风格", "第20章 L162"]
+    note: "他的立场与构成主义巧合一致，来路却完全不同。"
+
+  - slug: "nikolai-kuprianov"
+    type: "person"
+    title: "尼古拉·库普里亚诺夫"
+    en: "Nikolai Kuprianov"
+    sub_type: "graphic_designer"
+    sec: "ch20.S06"
+    topic: "ch20-s06-print-ceramics"
+    role: "minor_person"
+    loc: "第20章 L162"
+    desc: "Vkhutemas 平面艺术系教授（1894—1933），赞同构成主义的创新图形风格，引进更实用的排版与出版设计方法。"
+    trans: {name_original: "Nikolai Kuprianov", name_zh: "尼古拉·库普里亚诺夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其教学主张。", "生卒": "1894—1933"}
+    tags: [ch20, person, russia, graphic_design]
+    rel:
+      - ["institutions/vkhutemas.md", "member_of", "另一位教授尼古拉·库普里亚诺夫（Nikolai Kuprianov, 1894—1933）赞同构成主义的创新图形风格", "第20章 L162"]
+    note: "他的学生特林格特与普鲁萨科夫后来成为本书反复出现的书籍设计师。"
+
+  - slug: "solomon-telingater"
+    type: "person"
+    title: "所罗门·特林格特"
+    en: "Solomon Telingater"
+    sub_type: "graphic_designer"
+    sec: "ch20.S06"
+    topic: "ch20-s06-print-ceramics"
+    role: "minor_person"
+    loc: "第20章 L162"
+    desc: "苏联书籍与海报设计师（1903—1969），Vkhutemas 平面艺术系毕业生；1925—1927 年为《印刷生产》做设计，设计全联盟印刷展览目录的索引，混用大量字体做基尔萨诺夫诗集封面。"
+    trans: {name_original: "Solomon Telingater", name_zh: "所罗门·特林格特", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其两处设计。", "生卒": "1903—1969"}
+    tags: [ch20, person, russia, graphic_design]
+    rel:
+      - ["institutions/vkhutemas.md", "associated_institution", "如所罗门·特林格特（Solomon Telingater, 1903—1969）", "第20章 L162"]
+      - ["publications/poligraficheskoe-proizvodstvo.md", "creator_of", "1925年至1927年间，他为印刷工业杂志《印刷生产》（Polografcheskoe Proizvodstvo）做设计", "第20章 L311"]
+    note: "本章把他的名字也写作「西蒙·特林格特」（Simon Telingater），照录。"
+
+  - slug: "nikolai-prusakov"
+    type: "person"
+    title: "尼古拉·普鲁萨科夫"
+    en: "Nikolai Prusakov"
+    sub_type: "graphic_designer"
+    sec: "ch20.S06"
+    topic: "ch20-s06-print-ceramics"
+    role: "minor_person"
+    loc: "第20章 L162"
+    desc: "苏联书籍与海报设计师（1900—1952），Vkhutemas 毕业生；后进入索基诺的雷克拉姆部门做电影海报。"
+    trans: {name_original: "Nikolai Prusakov", name_zh: "尼古拉·普鲁萨科夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其两处身份。", "生卒": "1900—1952"}
+    tags: [ch20, person, russia, graphic_design]
+    rel:
+      - ["institutions/vkhutemas.md", "associated_institution", "尼古拉·普鲁萨科夫（Nikolai Prusakov, 1900—1952）后来成为著名书籍和海报设计师", "第20章 L162"]
+      - ["institutions/reklam.md", "member_of", "三位莫斯科高等艺术暨技术学院的毕业生：尼古拉·普如萨科夫（Nikolai Prusakov, 1900—1952）", "第20章 L258"]
+    note: "学生／雇员的身份转换，是本章后半段人员流动的常态。"
+
+  - slug: "moscow-graphics-institute"
+    type: "institution"
+    title: "莫斯科图形学院"
+    en: "Moscow Graphics Institute"
+    sub_type: "school"
+    sec: "ch20.S06"
+    topic: "ch20-s06-print-ceramics"
+    role: "minor_institution"
+    loc: "第20章 L164"
+    desc: "Vkhutemas 1930 年关闭后由其几个系分化而成的独立学院之一（原文与「高等建筑学院」共用同一英文名，疑为解析或原文重出）。"
+    trans: {name_original: "Moscow Graphics Institute", name_zh: "莫斯科图形学院", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其分化来源。", "成立": "1930 年后"}
+    tags: [ch20, institution, russia, school]
+    rel:
+      - ["institutions/vkhutemas.md", "successor_of", "后来学校的几个系成为独立的学院，如莫斯科图形学院", "第20章 L164"]
+    note: "原文把两个学院写成同一个英文名，属原文疏漏，照录不改。"
+
+  - slug: "textile-design-workshop"
+    type: "institution"
+    title: "第一纺织品印花厂设计车间"
+    en: "First Textile Printing Factory Workshop"
+    sub_type: "workshop"
+    sec: "ch20.S07"
+    topic: "ch20-s07-textile"
+    role: "minor_institution"
+    loc: "第20章 L168"
+    desc: "莫斯科国立第一纺织品印花厂内的设计车间，由斯捷潘诺娃与波波娃响应《真理报》1923 年的号召成立；两人在此把构成主义实验转为印花布图案。"
+    trans: {name_original: "First Textile Printing Factory", name_zh: "第一纺织品印花厂", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其成立与产出。", "成立": "1923", "主持人": "斯捷潘诺娃、波波娃"}
+    tags: [ch20, institution, russia, textile]
+    rel:
+      - ["persons/varvara-stepanova.md", "host_of", "瓦尔瓦拉·斯捷潘诺娃和柳博芙·波波娃响应号召在莫斯科国立第一纺织品印花厂成立了一个设计车间", "第20章 L168"]
+      - ["works/stepanova-textile-designs.md", "commissioner_of", "斯捷潘诺娃创作出了超过150种设计", "第20章 L170"]
+    note: "《真理报》的一篇文章，直接变成了一个设计岗位。"
+
+  - slug: "stepanova-textile-designs"
+    type: "work"
+    title: "斯捷潘诺娃的印花布设计"
+    en: "Stepanova Textile Designs"
+    sub_type: "textile"
+    sec: "ch20.S07"
+    topic: "ch20-s07-textile"
+    role: "key_work"
+    loc: "第20章 L170"
+    desc: "斯捷潘诺娃在印花厂创作的 150 余种设计，约 24 种投入生产；常用两种浓烈色彩，偶尔用黑色；图案源自构成主义的实验设计与材料处理法。"
+    trans: {name_original: "Stepanova Textile Designs", name_zh: "斯捷潘诺娃的印花布设计", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其数量与配色。", "数量": "150 余种，24 种投产", "配色": "两色为主，偶用黑"}
+    tags: [ch20, work, russia, textile]
+    rel:
+      - ["persons/varvara-stepanova.md", "created_by", "斯捷潘诺娃创作出了超过150种设计，其中约24种投入生产", "第20章 L170"]
+      - ["terms/constructivism.md", "instantiates", "这种模式源自构成主义者的实验设计和相应的材料处理方法", "第20章 L170"]
+    note: "本章唯一给出「设计数量／投产数量」两个数字的作品。"
+
+  - slug: "production-clothing"
+    type: "term"
+    title: "生产服装"
+    en: "Production Clothing"
+    sub_type: "concept"
+    sec: "ch20.S07"
+    topic: "ch20-s07-clothing"
+    role: "key_term"
+    loc: "第20章 L170"
+    desc: "斯捷潘诺娃 1923 年文章《现代服装——工作服》中的主张：用大生产替代手工缝制，反对把服装当装饰，推广能实现特定功能的服装；她据此设计工作服与休闲服两类。"
+    trans: {name_original: "Production Clothing", name_zh: "生产服装", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其两类划分。", "两类": "工作服（生产）／休闲服（运动）", "文章": "《现代服装——工作服》，1923"}
+    tags: [ch20, term, russia, clothing]
+    rel:
+      - ["works/stepanova-workwear.md", "exemplified_by", "她设计了两大类服装：工作服（生产服装）和休闲服（运动服装）（彩图03）", "第20章 L170"]
+    note: "「功能服装」这个概念在苏联比在西方早了一代。"
+
+  - slug: "stepanova-workwear"
+    type: "work"
+    title: "斯捷潘诺娃的工作服与休闲服"
+    en: "Stepanova Workwear"
+    sub_type: "clothing"
+    sec: "ch20.S07"
+    topic: "ch20-s07-clothing"
+    role: "minor_work"
+    loc: "第20章 L170"
+    desc: "斯捷潘诺娃依《现代服装——工作服》的主张设计的两类服装：工作服（生产服装）与休闲服（运动服装）（彩图 03）；波波娃则把几何织物结合进服装设计，更重线条典雅。"
+    trans: {name_original: "Stepanova Workwear", name_zh: "斯捷潘诺娃的工作服", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其分类与图版。", "图版": "彩图 03"}
+    tags: [ch20, work, russia, clothing]
+    rel:
+      - ["persons/varvara-stepanova.md", "created_by", "她设计了两大类服装：工作服（生产服装）和休闲服（运动服装）", "第20章 L170"]
+      - ["persons/liubov-popova.md", "associated_work", "波波娃还提出将她和斯捷潘诺娃的几何织物结合设计服装", "第20章 L170"]
+    note: "戏剧服装的「方便活动」原则，两年后变成了成衣理论。"
+
+  - slug: "nedezda-lamanova"
+    type: "person"
+    title: "纳德日达·拉玛诺娃"
+    en: "Nedezda Lamanova"
+    sub_type: "fashion_designer"
+    sec: "ch20.S07"
+    topic: "ch20-s07-clothing"
+    role: "minor_person"
+    loc: "第20章 L174"
+    desc: "俄国服装设计师（1861—1941），革命前已拥有自己的服装店；1918 年成立「当代服装作坊」，用染色粗糙、颜色暗沉的单薄面料做出裁剪精良、线条简洁、简单易造且成本低廉的服装。"
+    trans: {name_original: "Nedezda Lamanova", name_zh: "纳德日达·拉玛诺娃", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其作坊与面料条件。", "生卒": "1861—1941", "作坊": "当代服装作坊，1918"}
+    tags: [ch20, person, russia, clothing]
+    rel:
+      - ["institutions/workshop-contemporary-dress.md", "created_by", "她在1918年成立了“当代服装作坊”（Workshop on Contemporary Dress）", "第20章 L174"]
+    note: "她的名字被断行切成两段（L172／L174），属解析缺陷。"
+
+  - slug: "workshop-contemporary-dress"
+    type: "institution"
+    title: "当代服装作坊"
+    en: "Workshop on Contemporary Dress"
+    sub_type: "workshop"
+    sec: "ch20.S07"
+    topic: "ch20-s07-clothing"
+    role: "minor_institution"
+    loc: "第20章 L174"
+    desc: "拉玛诺娃 1918 年成立的服装作坊，任务是为工人阶级制造实用美观的服装；在面料粗劣的条件下仍做到裁剪精良、成本低廉。"
+    trans: {name_original: "Workshop on Contemporary Dress", name_zh: "当代服装作坊", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其任务。", "成立": "1918"}
+    tags: [ch20, institution, russia, clothing]
+    rel:
+      - ["persons/nedezda-lamanova.md", "operated_by", "她在1918年成立了“当代服装作坊”", "第20章 L174"]
+    note: "革命前有店的设计师，革命后改做工人服装——这是本章唯一一位「旧手艺人」。"
+
+  - slug: "ludmilla-mayakovskaya"
+    type: "person"
+    title: "柳德米拉·马雅科夫斯基亚"
+    en: "Ludmilla Mayakovskaya"
+    sub_type: "textile_designer"
+    sec: "ch20.S07"
+    topic: "ch20-s07-textile"
+    role: "minor_person"
+    loc: "第20章 L176"
+    desc: "苏联纺织品设计师（1884—1963），诗人马雅科夫斯基的姐姐；革命前在斯特罗加诺夫应用艺术学院学纺织品设计，后在丝绸厂学喷绘；20 年代风格取自构成主义几何，也画花朵、闪电与能量爆发。"
+    trans: {name_original: "Ludmilla Mayakovskaya", name_zh: "柳德米拉·马雅科夫斯基亚", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其训练与图案来源。", "生卒": "1884—1963", "关系": "马雅科夫斯基之姐"}
+    tags: [ch20, person, russia, textile]
+    rel:
+      - ["institutions/stroganov-school.md", "associated_institution", "革命前马雅科夫斯基亚在斯特罗加诺夫应用艺术学院研究纺织品设计", "第20章 L176"]
+      - ["terms/constructivism.md", "influenced_by", "虽然她在20世纪20年代的风格灵感来自构成主义几何形式", "第20章 L176"]
+    note: "同一批印花布里，她的图案比斯捷潘诺娃的更「有机」。"
+
+  - slug: "john-bowlt"
+    type: "person"
+    title: "约翰·布朗特"
+    en: "John Bowlt"
+    sub_type: "historian"
+    sec: "ch20.S07"
+    topic: "ch20-s07-furniture"
+    role: "minor_person"
+    loc: "第20章 L178"
+    desc: "艺术史学者；本章引其统计：直到 1929 年，只有四分之一的家具行业控制在国家手中。"
+    trans: {name_original: "John Bowlt", name_zh: "约翰·布朗特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其统计。", "身份": "俄国先锋派研究学者"}
+    tags: [ch20, person, russia, historian]
+    rel:
+      - ["institutions/mosdrev.md", "commentator_on", "历史学家约翰·布朗特（John Bowlt）写道，直到1929年，只有四分之一的家具行业控制在国家手中", "第20章 L178"]
+    note: "本章判断「构成主义没能改变家具业」的数据来源。"
+
+  - slug: "mosdrev"
+    type: "institution"
+    title: "莫斯克雷夫"
+    en: "Mosdrev"
+    sub_type: "state_enterprise"
+    sec: "ch20.S07"
+    topic: "ch20-s07-furniture"
+    role: "minor_institution"
+    loc: "第20章 L178"
+    desc: "莫斯科木材国营机构，制作 Vkhutemas 金木系为工人俱乐部设计的家具；是 1929 年仍由国家控制的那四分之一家具行业之一。"
+    trans: {name_original: "Mosdrev", name_zh: "莫斯克雷夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其生产内容。", "性质": "莫斯科木材国营机构"}
+    tags: [ch20, institution, russia, furniture]
+    rel:
+      - ["institutions/vkhutemas.md", "associated_institution", "它制作了一些莫斯科高等艺术暨技术学院“金木系”为工人俱乐部设计的家具", "第20章 L178"]
+    note: "先锋家具唯一的量产渠道，是一家国营木材厂。"
+
+  - slug: "konstantin-melnikov"
+    type: "person"
+    title: "康斯坦丁·梅尔尼科夫"
+    en: "Konstantin Melnikov"
+    sub_type: "architect"
+    sec: "ch20.S07"
+    topic: "ch20-s07-furniture"
+    role: "minor_person"
+    loc: "第20章 L180"
+    desc: "苏联建筑师（1890—1974），其激进建筑风格与 20 年代商业家具的平庸形成本章的对照。"
+    trans: {name_original: "Konstantin Melnikov", name_zh: "康斯坦丁·梅尔尼科夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其对照作用。", "生卒": "1890—1974"}
+    tags: [ch20, person, russia, architecture]
+    rel:
+      - ["terms/constructivism.md", "associated_person", "这与苏联建筑师康斯坦丁·梅尔尼科夫（Konstantin Melnikov, 1890—1974）", "第20章 L180"]
+    note: "建筑激进、家具平庸——本章用这组对照说明「先锋派只到了建筑」。"
+
+  - slug: "nikolai-ladovsky"
+    type: "person"
+    title: "尼古拉·拉多夫斯基"
+    en: "Nikolai Ladovsky"
+    sub_type: "architect"
+    sec: "ch20.S07"
+    topic: "ch20-s07-furniture"
+    role: "minor_person"
+    loc: "第20章 L180"
+    desc: "苏联建筑师（1881—1941），与梅尔尼科夫、金兹伯格并列的激进建筑一翼。"
+    trans: {name_original: "Nikolai Ladovsky", name_zh: "尼古拉·拉多夫斯基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入三人名单。", "生卒": "1881—1941"}
+    tags: [ch20, person, russia, architecture]
+    rel:
+      - ["terms/constructivism.md", "associated_person", "尼古拉·拉多夫斯基（Nikolai Ladovsky, 1881—1941）", "第20章 L180"]
+    note: "名单式段落里的人物。"
+
+  - slug: "moisei-ginzburg"
+    type: "person"
+    title: "莫伊西·金兹伯格"
+    en: "Moisei Ginzburg"
+    sub_type: "architect"
+    sec: "ch20.S07"
+    topic: "ch20-s07-furniture"
+    role: "minor_person"
+    loc: "第20章 L180"
+    desc: "苏联建筑师（1892—1946），与梅尔尼科夫、拉多夫斯基并列的激进建筑一翼。"
+    trans: {name_original: "Moisei Ginzburg", name_zh: "莫伊西·金兹伯格", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入三人名单。", "生卒": "1892—1946"}
+    tags: [ch20, person, russia, architecture]
+    rel:
+      - ["terms/constructivism.md", "associated_person", "和莫伊西·金兹伯格（Moisei Ginzburg, 1892—1946）等激进的建筑设计风格形成鲜明对比", "第20章 L180"]
+    note: "名单式段落里的人物。"
+
+  - slug: "nikolai-suetin"
+    type: "person"
+    title: "尼古拉·苏丁"
+    en: "Nikolai Suetin"
+    sub_type: "ceramic_designer"
+    sec: "ch20.S07"
+    topic: "ch20-s07-ceramics"
+    role: "minor_person"
+    loc: "第20章 L182"
+    desc: "苏联陶瓷设计师（1897—1954），维特伯斯克艺术学院出身；1923 年到罗蒙诺索夫瓷器厂，把至上主义用于茶壶、茶杯与茶碟（图 20.10），1932 年成为首席艺术家并任职至 1954。"
+    trans: {name_original: "Nikolai Suetin", name_zh: "尼古拉·苏丁", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其瓷器生涯。", "生卒": "1897—1954", "任职": "1932—1954 首席艺术家"}
+    tags: [ch20, person, russia, ceramics]
+    rel:
+      - ["institutions/lomonosov-factory.md", "member_of", "尼古拉·苏丁（Nikolai Suetin, 1897—1954）和伊利亚·查什尼克（Ilya Chashnik, 1902—1929）跟随他们的老师来到列宁格勒", "第20章 L182"]
+      - ["works/suprematist-teapot.md", "creator_of", "他们将至上主义设计应用于茶壶、茶杯和茶碟的现有形态", "第20章 L182"]
+      - ["terms/suprematism.md", "contributor_to", "使它们适合这些物体的弯曲表面（图20.10）", "第20章 L182"]
+    note: "马列维奇的方方块块，最终落在茶壶的曲面上。"
+
+  - slug: "ilya-chashnik"
+    type: "person"
+    title: "伊利亚·查什尼克"
+    en: "Ilya Chashnik"
+    sub_type: "ceramic_designer"
+    sec: "ch20.S07"
+    topic: "ch20-s07-ceramics"
+    role: "minor_person"
+    loc: "第20章 L182"
+    desc: "苏联陶瓷设计师（1902—1929），维特伯斯克艺术学院出身，1923 年到罗蒙诺索夫瓷器厂应用至上主义，1924 年离职，五年后去世。"
+    trans: {name_original: "Ilya Chashnik", name_zh: "伊利亚·查什尼克", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其短暂任职。", "生卒": "1902—1929"}
+    tags: [ch20, person, russia, ceramics]
+    rel:
+      - ["institutions/lomonosov-factory.md", "member_of", "查什尼克于1924年离职，但苏丁继续在工厂工作", "第20章 L182"]
+      - ["works/suprematist-teapot.md", "associated_person", "他们将至上主义设计应用于茶壶、茶杯和茶碟的现有形态", "第20章 L182"]
+    note: "27 岁去世，只留下瓷器。"
+
+  - slug: "suprematist-teapot"
+    type: "work"
+    title: "至上主义茶壶"
+    en: "Suprematist Teapot"
+    sub_type: "ceramic"
+    sec: "ch20.S07"
+    topic: "ch20-s07-ceramics"
+    role: "key_work"
+    loc: "第20章 L185"
+    desc: "苏丁约 1925 年的茶壶（图 20.10）：把至上主义的几何图形应用到茶壶的现有形态与弯曲表面上；马列维奇也试做过茶壶与杯子，但因外形笨拙未投产。"
+    trans: {name_original: "Suprematist Teapot", name_zh: "至上主义茶壶", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形态与图版。", "年份": "约 1925", "图版": "图 20.10"}
+    tags: [ch20, work, russia, ceramics]
+    rel:
+      - ["persons/nikolai-suetin.md", "created_by", "图 20.10：尼古拉·苏丁，至上主义茶壶，约 1925 年", "第20章 L185"]
+      - ["terms/suprematism.md", "instantiates", "他们将至上主义设计应用于茶壶、茶杯和茶碟的现有形态", "第20章 L182"]
+    note: "「适应曲面」是本章对这件作品唯一的技法描述。"
+
+  - slug: "eva-stricker"
+    type: "person"
+    title: "伊娃·斯特里克"
+    en: "Eva Stricker"
+    sub_type: "ceramic_designer"
+    sec: "ch20.S07"
+    topic: "ch20-s07-ceramics"
+    role: "minor_person"
+    loc: "第20章 L188"
+    desc: "匈牙利陶瓷艺术家（1906—2011），前包豪斯学生；1932 年到罗蒙诺索夫工厂在苏丁手下工作，1934 年任苏联玻璃与陶瓷工业艺术总监，1936 年被监禁，1938 年获释后离苏，后以伊娃·齐塞尔之名在国际成名。"
+    trans: {name_original: "Eva Stricker", name_zh: "伊娃·斯特里克", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其任职与被迫离苏。", "生卒": "1906—2011", "后名": "伊娃·齐塞尔（Eva Zeisel）"}
+    tags: [ch20, person, russia, ceramics]
+    rel:
+      - ["institutions/lomonosov-factory.md", "member_of", "匈牙利陶瓷艺术家伊娃·斯特里克（Eva Stricker, 1906—2011）抵达苏联并开始在罗蒙诺索夫工厂工作", "第20章 L188"]
+      - ["terms/suprematism.md", "contributor_to", "将至上主义的装饰应用到了自己的一些设计中", "第20章 L188"]
+    note: "包豪斯学生到苏联工厂，再被监禁——本章唯一的外国人在苏案例。"
+
+  - slug: "dziga-vertov"
+    type: "person"
+    title: "吉加·维尔托夫"
+    en: "Dziga Vertov"
+    sub_type: "filmmaker"
+    sec: "ch20.S08"
+    topic: "ch20-s08-vertov"
+    role: "key_person"
+    loc: "第20章 L192"
+    desc: "苏联新闻短片导演与电影理论家（1896—1954）；1917 年编苏联第一部新闻短片，1922—1925 年制作月刊《电影真理》，相信摄影机可以揭露人眼无法看到的世界。"
+    trans: {name_original: "Dziga Vertov", name_zh: "吉加·维尔托夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其理论主张与两件作品。", "生卒": "1896—1954", "代表作": "《电影真理》《电影之眼》"}
+    tags: [ch20, person, russia, film]
+    rel:
+      - ["publications/kino-pravda.md", "creator_of", "后来又在1922年至1925年间制作了自己的月刊新闻电影《电影真理》（Kino Pravda）", "第20章 L192"]
+      - ["works/kino-glaz-poster.md", "commissioned_by", "罗德琴科还为维尔托夫1924年的电影《电影之眼》（Kino Glaz）设计了一张海报", "第20章 L192"]
+    note: "「我是一台机器」——本章把这句话当作电影版的生产艺术宣言。"
+
+  - slug: "kino-pravda"
+    type: "publication"
+    title: "《电影真理》"
+    en: "Kino Pravda"
+    sub_type: "film_series"
+    sec: "ch20.S08"
+    topic: "ch20-s08-vertov"
+    role: "minor_publication"
+    loc: "第20章 L192"
+    desc: "维尔托夫 1922—1925 年制作的月刊新闻电影；自第 13 部续集起，罗德琴科为其加入字幕，用简单形状、大写字母与箭头与移动画面匹配。"
+    trans: {name_original: "Kino Pravda", name_zh: "电影真理", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其刊期与字幕。", "时间": "1922—1925", "字幕": "罗德琴科自第 13 部起加入"}
+    tags: [ch20, publication, russia, film]
+    rel:
+      - ["persons/dziga-vertov.md", "creator_of", "制作了自己的月刊新闻电影《电影真理》（Kino Pravda）", "第20章 L192"]
+      - ["persons/alexander-rodchenko.md", "contributed_by", "从《电影真理》的第13部续集开始，罗德琴科开始为电影加入字幕", "第20章 L192"]
+    note: "字幕在这里第一次被当作「与画面同步的图形」。"
+
+  - slug: "kino-glaz-poster"
+    type: "work"
+    title: "《电影之眼》海报"
+    en: "Kino Glaz Poster"
+    sub_type: "poster"
+    sec: "ch20.S08"
+    topic: "ch20-s08-vertov"
+    role: "key_work"
+    loc: "第20章 L195"
+    desc: "罗德琴科 1924 年为维尔托夫电影《电影之眼》设计的海报（图 20.11）：三角形结构顶端画一只大眼睛，从底部人眼穿过摄像机到达顶部电影之眼；因影片不循传统叙事，海报以图形强调概念。"
+    trans: {name_original: "Kino Glaz Poster", name_zh: "电影之眼海报", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图形结构。", "年份": "1924", "图版": "图 20.11"}
+    tags: [ch20, work, russia, poster]
+    rel:
+      - ["persons/alexander-rodchenko.md", "created_by", "图 20.11：亚历山大·罗德琴科，《电影之眼》海报，1924 年", "第20章 L195"]
+      - ["works/kino-glaz.md", "associated_work", "由于维尔托夫的电影没有遵循传统的叙事格式，所以罗德琴科在三角形结构的顶部画上大眼睛", "第20章 L192"]
+    note: "海报的三角形结构，是本章「概念图形」最清楚的一例。"
+
+  - slug: "kino-glaz"
+    type: "work"
+    title: "《电影之眼》"
+    en: "Kino Glaz"
+    sub_type: "film"
+    sec: "ch20.S08"
+    topic: "ch20-s08-vertov"
+    role: "minor_work"
+    loc: "第20章 L192"
+    desc: "维尔托夫 1924 年的电影；因不遵循传统叙事格式，罗德琴科的海报用图形而非场景来传达其概念。"
+    trans: {name_original: "Kino Glaz", name_zh: "电影之眼", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其年份与叙事特征。", "年份": "1924"}
+    tags: [ch20, work, russia, film]
+    rel:
+      - ["persons/dziga-vertov.md", "created_by", "维尔托夫1924年的电影《电影之眼》（Kino Glaz）", "第20章 L192"]
+    note: "影片不叙事，海报也就不叙事。"
+
+  - slug: "vsevolod-meyerhold"
+    type: "person"
+    title: "弗谢沃洛德·梅耶赫德"
+    en: "Vsevolod Meyerhold"
+    sub_type: "theater_director"
+    sec: "ch20.S08"
+    topic: "ch20-s08-meyerhold"
+    role: "key_person"
+    loc: "第20章 L197"
+    desc: "俄国戏剧导演（1874—1940），反对舞台假象，发明「生物力学」表演技巧与一套手语；偏爱抽象三维结构而非绘画背景，与波波娃、斯捷潘诺娃长期合作。"
+    trans: {name_original: "Vsevolod Meyerhold", name_zh: "弗谢沃洛德·梅耶赫德", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其导演方法与舞台偏好。", "生卒": "1874—1940", "方法": "生物力学、手语"}
+    tags: [ch20, person, russia, theater]
+    rel:
+      - ["terms/biomechanics.md", "introduced_by", "他发明的一种名为“生物力学”（biomechanics）的表演技巧", "第20章 L197"]
+      - ["works/magnanimous-cuckold-set.md", "commissioned_by", "梅耶赫德将比利时剧作家费尔南德·克朗米林克（Fernand Crommelynk）创作的一出闹剧《慷慨的乌龟》（The Magnanimous Cuckold）搬上了舞台", "第20章 L199"]
+    note: "他的表演理论来自泰勒的效率研究——这是本章最短的一条跨领域线。"
+
+  - slug: "biomechanics"
+    type: "term"
+    title: "生物力学"
+    en: "Biomechanics"
+    sub_type: "concept"
+    sec: "ch20.S08"
+    topic: "ch20-s08-meyerhold"
+    role: "key_term"
+    loc: "第20章 L197"
+    desc: "梅耶赫德发明的表演技巧，灵感来自泰勒提高工人效率的做法；演员以组合手势表达角色的活动与情感，配合抽象三维结构演出。"
+    trans: {name_original: "Biomechanics", name_zh: "生物力学", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与泰勒制的关联。", "来源": "泰勒的效率研究"}
+    tags: [ch20, term, russia, theater]
+    rel:
+      - ["persons/frederick-winslow-taylor.md", "derived_from", "这是从弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）提高工人工作效率的做法中得到的灵感", "第20章 L197"]
+      - ["persons/vsevolod-meyerhold.md", "introduced_by", "他发明的一种名为“生物力学”（biomechanics）的表演技巧", "第20章 L197"]
+    note: "工厂的效率研究，被搬进了剧场——本章的核心类比之一。"
+
+  - slug: "magnanimous-cuckold-set"
+    type: "work"
+    title: "《慷慨的乌龟》舞台装置"
+    en: "The Magnanimous Cuckold Set"
+    sub_type: "stage_set"
+    sec: "ch20.S08"
+    topic: "ch20-s08-stage-design"
+    role: "key_work"
+    loc: "第20章 L202"
+    desc: "波波娃为梅耶赫德改编的克朗米林克闹剧设计的构成主义舞台装置（图 20.12）：一个平台、两个旋转门与几个大圆形物体；她认为这套功能性布置能深化戏剧主题。"
+    trans: {name_original: "The Magnanimous Cuckold", name_zh: "慷慨的乌龟", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其构件与主张。", "年份": "1922", "图版": "图 20.12", "构件": "平台、两扇旋转门、大圆形物体"}
+    tags: [ch20, work, russia, theater]
+    rel:
+      - ["persons/liubov-popova.md", "created_by", "波波娃从构成主义的角度为这部戏剧设计了场景道具", "第20章 L199"]
+      - ["persons/vsevolod-meyerhold.md", "commissioned_by", "创作的一出闹剧《慷慨的乌龟》（The Magnanimous Cuckold）搬上了舞台", "第20章 L199"]
+    note: "舞台第一次成为「可操作的器械」，而不是画出来的背景。"
+
+  - slug: "death-of-tarelkin-set"
+    type: "work"
+    title: "《泰瑞金之死》舞台设计"
+    en: "The Death of Tarelkin Set"
+    sub_type: "stage_set"
+    sec: "ch20.S08"
+    topic: "ch20-s08-stage-design"
+    role: "minor_work"
+    loc: "第20章 L201"
+    desc: "斯捷潘诺娃为梅耶赫德导演的苏科霍夫—科贝林剧作设计的舞台：不是单一孤立的物品，而是多组可环绕、可交互的结构，便于在「生物力学」剧目中完成体操动作；服装用宽松长袍、分明的工作服与彩色帽靴。"
+    trans: {name_original: "The Death of Tarelkin", name_zh: "泰瑞金之死", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其结构与服装。", "特征": "多组可交互结构"}
+    tags: [ch20, work, russia, theater]
+    rel:
+      - ["persons/varvara-stepanova.md", "created_by", "瓦尔瓦拉·斯捷潘诺娃为梅耶赫德导演的另一部作品", "第20章 L201"]
+      - ["terms/biomechanics.md", "instantiates", "从而在“生物力学”剧目中实现体操动作", "第20章 L201"]
+    note: "她的服装预示了两年后的工作服理论。"
+
+  - slug: "earth-in-turmoil-set"
+    type: "work"
+    title: "《混乱中的地球》舞台"
+    en: "The Earth in Turmoil Set"
+    sub_type: "stage_set"
+    sec: "ch20.S08"
+    topic: "ch20-s08-stage-design"
+    role: "minor_work"
+    loc: "第20章 L207"
+    desc: "波波娃与梅耶赫德第二次合作的舞台：红色板条组成的多层框架中放入真实军事物品——货车、步枪、机枪，甚至一辆真正的军用卡车推上舞台；演员与物体之后，口号与字幕在屏幕上闪烁。"
+    trans: {name_original: "The Earth in Turmoil", name_zh: "混乱中的地球", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其真实道具与框架。", "特征": "真军车、红板条框架、屏幕口号"}
+    tags: [ch20, work, russia, theater]
+    rel:
+      - ["persons/liubov-popova.md", "created_by", "《混乱中的地球》（The Earth in Turmoil）中出现了一个巨大的三维拼贴画", "第20章 L207"]
+      - ["persons/vsevolod-meyerhold.md", "commissioned_by", "梅耶赫德和其他导演一直与那些保持着各自独特构成主义风格的设计师合作", "第20章 L207"]
+    note: "把真卡车推上舞台，是把「拼贴」做成三维与实物。"
+
+  - slug: "alexander-tairov"
+    type: "person"
+    title: "亚历山大·泰罗夫"
+    en: "Alexander Tairov"
+    sub_type: "theater_director"
+    sec: "ch20.S08"
+    topic: "ch20-s08-stage-design"
+    role: "minor_person"
+    loc: "第20章 L209"
+    desc: "俄国导演，主持卡莫尼剧院；其上演的《周四的男人》由维斯宁设计木质结构布景，道具几乎占满舞台，演员几乎无法移动。"
+    trans: {name_original: "Alexander Tairov", name_zh: "亚历山大·泰罗夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其剧院与一次失败布景。", "剧院": "卡莫尼剧院"}
+    tags: [ch20, person, russia, theater]
+    rel:
+      - ["institutions/kamerny-theater.md", "operated_by", "在亚历山大·泰罗夫（Alexander Tairov）的卡莫尼剧院（Kamerny Theater）", "第20章 L209"]
+    note: "本章对他只留下一个「布景吃掉舞台」的例子。"
+
+  - slug: "kamerny-theater"
+    type: "institution"
+    title: "卡莫尼剧院"
+    en: "Kamerny Theater"
+    sub_type: "theater"
+    sec: "ch20.S08"
+    topic: "ch20-s08-stage-design"
+    role: "minor_institution"
+    loc: "第20章 L209"
+    desc: "泰罗夫主持的莫斯科剧院；维斯宁在此为《周四的男人》设计了一种烦琐的木质结构布景，为模拟城市加入无数道具与彩色灯光，结果道具几乎占满舞台。"
+    trans: {name_original: "Kamerny Theater", name_zh: "卡莫尼剧院", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其一次布景。", "主持": "泰罗夫"}
+    tags: [ch20, institution, russia, theater]
+    rel:
+      - ["works/thursday-man-set.md", "host_of", "建筑师亚历山大·维斯宁（Alexander Vesnin, 1883—1959）为一出改编自 G. K. 切斯特顿", "第20章 L209"]
+    note: "本章用这个案例说明「过度设计」：结构吞掉了表演。"
+
+  - slug: "thursday-man-set"
+    type: "work"
+    title: "《周四的男人》布景"
+    en: "The Man Who Was Thursday Set"
+    sub_type: "stage_set"
+    sec: "ch20.S08"
+    topic: "ch20-s08-stage-design"
+    role: "minor_work"
+    loc: "第20章 L209"
+    desc: "维斯宁为卡莫尼剧院改编切斯特顿小说的舞台剧设计的木质结构布景：为模拟真实城市场景加入无数道具与多彩灯光，道具几乎占据整个舞台，使演员几乎无法移动。"
+    trans: {name_original: "The Man Who Was Thursday", name_zh: "周四的男人", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其结构与后果。", "问题": "道具占满舞台"}
+    tags: [ch20, work, russia, theater]
+    rel:
+      - ["persons/alexander-vesnin.md", "created_by", "建筑师亚历山大·维斯宁（Alexander Vesnin, 1883—1959）为一出改编自 G. K. 切斯特顿", "第20章 L209"]
+      - ["institutions/kamerny-theater.md", "associated_institution", "在亚历山大·泰罗夫（Alexander Tairov）的卡莫尼剧院（Kamerny Theater）", "第20章 L209"]
+    note: "本章唯一一处直接写「设计失败」的舞台案例。"
+
+  - slug: "zangezi-set"
+    type: "work"
+    title: "《Zangezi》布景"
+    en: "Zangezi Set"
+    sub_type: "stage_set"
+    sec: "ch20.S08"
+    topic: "ch20-s08-stage-design"
+    role: "minor_work"
+    loc: "第20章 L209"
+    desc: "塔特林 1923 年为改编自赫列勃尼科夫著作的舞台剧《Zangezi》设计的布景：一系列抽象的大型木质道具，意在把赫列勃尼科夫对语言的定义比作词义的堆砌组合。"
+    trans: {name_original: "Zangezi", name_zh: "Zangezi", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形制与意图。", "年份": "1923"}
+    tags: [ch20, work, russia, theater]
+    rel:
+      - ["persons/vladimir-tatlin.md", "created_by", "弗拉基米尔·塔特林在1923年为Zangezi设计的布景", "第20章 L209"]
+      - ["persons/velimir-khlebnikov.md", "derived_from", "这部舞台剧改编自俄罗斯未来主义诗人维利米尔·赫列勃尼科夫（Velomir Khlebnikov）的著作", "第20章 L209"]
+    note: "把「词义堆砌」做成道具——本章最抽象的一次舞台翻译。"
+
+  - slug: "all-union-agricultural-exhibition-1923"
+    type: "event"
+    title: "全联盟农业展览会"
+    en: "All-Union Agricultural Exhibition"
+    sub_type: "exhibition"
+    sec: "ch20.S08"
+    topic: "ch20-s08-exhibitions"
+    role: "minor_event"
+    loc: "第20章 L211"
+    desc: "1923 年举办，是第一个集成艺术家与建筑师才华的大型展览；埃克斯特担当领导角色，参与设计各展馆的外部装饰，其中《消息报》赞助的展馆因结构不协调被评为败笔。"
+    trans: {name_original: "All-Union Agricultural Exhibition", name_zh: "全联盟农业展览会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其年份与主持人。", "年份": "1923"}
+    tags: [ch20, event, russia, exhibition]
+    rel:
+      - ["persons/alexandra-ekster.md", "operated_by", "艺术家亚历山德拉·埃克斯特（Alexandra Ekster, 1882—1949）担当了领导角色", "第20章 L211"]
+    note: "展览设计作为专业，从这里开始。"
+
+  - slug: "alexandra-ekster"
+    type: "person"
+    title: "亚历山德拉·埃克斯特"
+    en: "Alexandra Ekster"
+    sub_type: "designer"
+    sec: "ch20.S08"
+    topic: "ch20-s08-exhibitions"
+    role: "minor_person"
+    loc: "第20章 L211"
+    desc: "俄国艺术家（1882—1949），在 1923 年全联盟农业展览会中担当领导角色，设计各展馆的外部装饰。"
+    trans: {name_original: "Alexandra Ekster", name_zh: "亚历山德拉·埃克斯特", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其展览工作。", "生卒": "1882—1949"}
+    tags: [ch20, person, russia, exhibition]
+    rel:
+      - ["events/all-union-agricultural-exhibition-1923.md", "contributor_to", "艺术家亚历山德拉·埃克斯特（Alexandra Ekster, 1882—1949）担当了领导角色", "第20章 L211"]
+    note: "本章对展览的批评很直接：《消息报》展馆「被评为一个败笔」。"
+
+  - slug: "polygraphic-exhibition-1927"
+    type: "work"
+    title: "全联盟印刷展览"
+    en: "All-Union Polygraphic Exhibition"
+    sub_type: "exhibition_design"
+    sec: "ch20.S08"
+    topic: "ch20-s08-exhibitions"
+    role: "key_work"
+    loc: "第20章 L213"
+    desc: "利西茨基 1927 年在莫斯科设计，集中展示全苏联的印刷出版设计：展品主要由粘在平板上的印刷件组成，入口标牌用面板上剪成的大号字母；最受称许的是他与特林格特合作的目录——多个独立文档组成的文件夹而非单独一卷。"
+    trans: {name_original: "All-Union Polygraphic Exhibition", name_zh: "全联盟印刷展览", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其空间与目录。", "年份": "1927", "合作": "特林格特（目录）"}
+    tags: [ch20, work, russia, exhibition]
+    rel:
+      - ["persons/el-lissitzky.md", "created_by", "最为成功的是埃尔·利西茨基（El Lissitzky）于1927年在莫斯科举办的全联盟印刷展览", "第20章 L213"]
+      - ["persons/solomon-telingater.md", "contributed_by", "利西茨基与一位前莫斯科高等艺术暨技术学院的学生西蒙·特林格特（Simon Telingater）合作制作的目录", "第20章 L213"]
+    note: "展览目录做成文件夹——这是本章最接近「信息设计」的一件作品。"
+
+  - slug: "proun-room"
+    type: "work"
+    title: "普罗恩房间"
+    en: "Proun Room"
+    sub_type: "exhibition_space"
+    sec: "ch20.S08"
+    topic: "ch20-s08-exhibitions"
+    role: "minor_work"
+    loc: "第20章 L213"
+    desc: "利西茨基 1923 年在柏林设计的三维空间结构；本章以它说明他「能够合理有效地将字体、印刷文本和三维结构结合在一起」。"
+    trans: {name_original: "Proun Room", name_zh: "普罗恩房间", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其年份与地点。", "年份": "1923", "地点": "柏林"}
+    tags: [ch20, work, russia, exhibition]
+    rel:
+      - ["persons/el-lissitzky.md", "created_by", "特别是1923年他在柏林设计的“普罗恩房间”（Proun Room）", "第20章 L213"]
+      - ["terms/proun.md", "instantiates", "他已经在欧洲创造了几个引人关注的三维空间结构", "第20章 L213"]
+    note: "Proun 从画布走进房间，是本章「版面立体化」的完成。"

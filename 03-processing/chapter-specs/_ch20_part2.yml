@@ -1,0 +1,748 @@
+  - slug: "vitebsk-art-institute"
+    type: "institution"
+    title: "维特伯斯克艺术学院"
+    en: "The Vitebsk Art Institute"
+    sub_type: "school"
+    sec: "ch20.S03"
+    topic: "ch20-s03-suprematism"
+    role: "key_institution"
+    loc: "第20章 L81"
+    desc: "位于栅栏区（Pale of Settlement，大规模犹太人居住地）的艺术学院，内战期间践行先锋派画风的两大中心之一；以马列维奇的至上主义为轴，夏加尔把利西茨基带到这里。"
+    trans: {name_original: "The Vitebsk Art Institute", name_zh: "维特伯斯克艺术学院", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其作为至上主义与 UNOVIS 的场所。", "地点": "维特伯斯克（栅栏区）", "轴心": "马列维奇的至上主义"}
+    tags: [ch20, institution, russia, school]
+    rel:
+      - ["persons/marc-chagall.md", "host_of", "画家马克·夏加尔（Marc Chagall）把利西茨基带到了维特伯斯克艺术学院", "第20章 L85"]
+      - ["terms/unovis.md", "host_of", "利西茨基加入了马列维奇组建的小组“新艺术拥护者”", "第20章 L87"]
+    note: "一所地方学校，成了至上主义唯一成建制的地方。"
+
+  - slug: "suprematism"
+    type: "term"
+    title: "至上主义"
+    en: "Suprematism"
+    sub_type: "concept"
+    sec: "ch20.S03"
+    topic: "ch20-s03-suprematism"
+    role: "key_term"
+    loc: "第20章 L83"
+    desc: "马列维奇 1915 年发起的运动：以紧凑的形式把抽象的彩色图形组合成图案的艺术语言；《黑方块》代表「零度作画」，是纯粹的感觉呈现，而非自然或社会的视觉化。"
+    trans: {name_original: "Suprematism", name_zh: "至上主义", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其作为形式语言的一面。", "发起": "1915", "关键词": "零度作画"}
+    tags: [ch20, term, russia, art_movement]
+    rel:
+      - ["persons/kazimir-malevich.md", "introduced_by", "他曾在1915年发起了至上主义运动", "第20章 L83"]
+      - ["works/black-square.md", "exemplified_by", "典型的至上主义画作就是他1913年创作的《黑方块》（Black Square）", "第20章 L83"]
+    note: "本章把至上主义当作一种可被「应用」的形式语言，而不是一种绘画流派。"
+
+  - slug: "black-square"
+    type: "work"
+    title: "《黑方块》"
+    en: "Black Square"
+    sub_type: "painting"
+    sec: "ch20.S03"
+    topic: "ch20-s03-suprematism"
+    role: "key_work"
+    loc: "第20章 L83"
+    desc: "马列维奇 1913 年的画作：白色底上的黑方块；本章引马列维奇的说法，称其代表「零度作画」，是纯粹的感觉呈现。"
+    trans: {name_original: "Black Square", name_zh: "黑方块", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其作为至上主义范本。", "年份": "1913", "作者": "马列维奇"}
+    tags: [ch20, work, russia, painting]
+    rel:
+      - ["persons/kazimir-malevich.md", "created_by", "他1913年创作的《黑方块》（Black Square），一个以白色为底色的直线构成的图形", "第20章 L83"]
+      - ["terms/suprematism.md", "instantiates", "对于马列维奇来说，黑方块代表“零度作画”", "第20章 L83"]
+    note: "后来被印在茶杯、茶壶与书封上——本章的下游全从这里出发。"
+
+  - slug: "el-lissitzky"
+    type: "person"
+    title: "埃尔·利西茨基"
+    en: "El Lissitzky"
+    sub_type: "designer"
+    sec: "ch20.S03"
+    topic: "ch20-s03-lissitzky-proun"
+    role: "key_person"
+    loc: "第20章 L85"
+    desc: "俄国设计师与建筑师（1890—1941），战前在达姆施塔特研究建筑；1919 年为犹太儿童故事《小山羊》作插图，创造「Proun」，设计《红色的楔子打击白色》与《两个正方形的故事》，后成为苏联最重要的展览设计师。"
+    trans: {name_original: "El Lissitzky", name_zh: "埃尔·利西茨基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其建筑训练、Proun、书籍与展览四事。", "生卒": "1890—1941", "关键词": "Proun、对角线排版、展览设计"}
+    tags: [ch20, person, russia, designer]
+    rel:
+      - ["works/had-gadya.md", "creator_of", "1919年，他采用调整后的立体派（Cubist）画风为传统的逾越节（Passover）故事《小山羊》（Had Gadya）", "第20章 L85"]
+      - ["terms/proun.md", "introduced_by", "在那里他创造了一种新形式的抽象画，称之为“Proun”", "第20章 L85"]
+      - ["works/beat-the-whites.md", "creator_of", "利西茨基在1920年的海报《红色的楔子打击白色》（Beat the Whites with the Red Wedge）（图20.06）", "第20章 L87"]
+      - ["works/two-squares-story.md", "creator_of", "利西茨基也设计了一本儿童读物《两个正方形的故事》（About Two Squares）", "第20章 L92"]
+      - ["works/polygraphic-exhibition-1927.md", "creator_of", "最为成功的是埃尔·利西茨基（El Lissitzky）于1927年在莫斯科举办的全联盟印刷展览", "第20章 L213"]
+    note: "他是本章唯一同时跨书籍、海报与展厅三端的人。"
+
+  - slug: "marc-chagall"
+    type: "person"
+    title: "马克·夏加尔"
+    en: "Marc Chagall"
+    sub_type: "painter"
+    sec: "ch20.S03"
+    topic: "ch20-s03-lissitzky-proun"
+    role: "minor_person"
+    loc: "第20章 L85"
+    desc: "画家；把利西茨基带到维特伯斯克艺术学院，让其领导一个建筑与视觉艺术工作室。"
+    trans: {name_original: "Marc Chagall", name_zh: "马克·夏加尔", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其引荐一事。", "原文写法": "Mark Chagall"}
+    tags: [ch20, person, russia, painter]
+    rel:
+      - ["institutions/vitebsk-art-institute.md", "operated_by", "画家马克·夏加尔（Marc Chagall）把利西茨基带到了维特伯斯克艺术学院", "第20章 L85"]
+    note: "本章对夏加尔只留一句话：他把利西茨基带进了这所学校。"
+
+  - slug: "had-gadya"
+    type: "work"
+    title: "《小山羊》"
+    en: "Had Gadya"
+    sub_type: "illustrated_book"
+    sec: "ch20.S03"
+    topic: "ch20-s03-lissitzky-proun"
+    role: "minor_work"
+    loc: "第20章 L85"
+    desc: "传统的逾越节故事，利西茨基 1919 年以调整后的立体派画风为其及其他犹太儿童故事书作插图；是他参与犹太世俗文化运动的产物。"
+    trans: {name_original: "Had Gadya", name_zh: "小山羊", name_original_language: "Hebrew", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其插图与年份。", "年份": "1919", "风格": "调整后的立体派"}
+    tags: [ch20, work, russia, book]
+    rel:
+      - ["persons/el-lissitzky.md", "illustrated_by", "为传统的逾越节（Passover）故事《小山羊》（Had Gadya）以及其他犹太儿童故事书作了插图", "第20章 L85"]
+    note: "利西茨基的先锋派身份与犹太世俗文化运动在这里重叠。"
+
+  - slug: "proun"
+    type: "term"
+    title: "Proun"
+    en: "Proun"
+    sub_type: "concept"
+    sec: "ch20.S03"
+    topic: "ch20-s03-lissitzky-proun"
+    role: "key_term"
+    loc: "第20章 L85"
+    desc: "利西茨基创造的抽象画形式，是「Project for a New Art」（新艺术项目）的首字母缩略词；1923 年他在柏林把它做成可走进去的「普罗恩房间」。"
+    trans: {name_original: "Proun", name_zh: "新艺术项目", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其定义与空间化。", "全称": "Project for a New Art", "空间化": "1923 年柏林的普罗恩房间"}
+    tags: [ch20, term, russia, abstract_art]
+    rel:
+      - ["persons/el-lissitzky.md", "introduced_by", "称之为“Proun”，它是“Project for a New Art”的首字母缩略词", "第20章 L85"]
+      - ["terms/suprematism.md", "derived_from", "和马列维奇一样也偏爱至上主义", "第20章 L85"]
+    note: "从画到房间——这是本章「版面立体化」的第一步。"
+
+  - slug: "unovis"
+    type: "term"
+    title: "新艺术拥护者（UNOVIS）"
+    en: "UNOVIS"
+    sub_type: "artist_group"
+    sec: "ch20.S03"
+    topic: "ch20-s03-unovis"
+    role: "key_term"
+    loc: "第20章 L87"
+    desc: "马列维奇在维特伯斯克组建的小组；宣言称目标是「创建生活与工程的图形而不仅仅是作画」；成员把至上主义形式语言用于《发言人的论坛报》封面、公共电车侧面与军队招募海报。"
+    trans: {name_original: "UNOVIS", name_zh: "新艺术拥护者", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其宣言与产出。", "地点": "维特伯斯克", "纲领": "创建生活与工程的图形"}
+    tags: [ch20, term, russia, artist_group]
+    rel:
+      - ["persons/kazimir-malevich.md", "created_by", "利西茨基加入了马列维奇组建的小组“新艺术拥护者”", "第20章 L87"]
+      - ["works/speakers-tribunes-cover.md", "creator_of", "马列维奇和他的学生应用利西茨基的形式语言设计了《发言人的论坛报》（Speakers' Tribunes）的封面", "第20章 L87"]
+      - ["works/smolensk-recruit-poster.md", "creator_of", "一个军队的招募海报应用了马列维奇的至上主义形式语言", "第20章 L87"]
+    note: "宣言里那句「而不仅仅是作画」，是俄国版「生产艺术」的第一声。"
+
+  - slug: "speakers-tribunes-cover"
+    type: "work"
+    title: "《发言人的论坛报》封面"
+    en: "Speakers' Tribunes"
+    sub_type: "cover"
+    sec: "ch20.S03"
+    topic: "ch20-s03-unovis"
+    role: "minor_work"
+    loc: "第20章 L87"
+    desc: "马列维奇与学生用利西茨基的形式语言设计的封面；同一套语言还被用于维特伯斯克一列公共电车的侧面图案。"
+    trans: {name_original: "Speakers' Tribunes", name_zh: "发言人的论坛报", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其设计归属。", "延伸": "公共电车侧面"}
+    tags: [ch20, work, russia, cover]
+    rel:
+      - ["terms/unovis.md", "created_by", "设计了《发言人的论坛报》（Speakers' Tribunes）的封面", "第20章 L87"]
+    note: "一列电车的侧面与一本刊物的封面用同一套图形——这就是「生活与工程的图形」。"
+
+  - slug: "smolensk-recruit-poster"
+    type: "work"
+    title: "「你为前线做了什么？」"
+    en: "What Have You Done for the Front?"
+    sub_type: "poster"
+    sec: "ch20.S03"
+    topic: "ch20-s03-unovis"
+    role: "minor_work"
+    loc: "第20章 L87"
+    desc: "罗斯塔通讯社斯摩棱斯克办事处附近的军队招募海报，套用马列维奇的至上主义形式语言，附文「你为前线做了什么？」。"
+    trans: {name_original: "What Have You Done for the Front?", name_zh: "你为前线做了什么？", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其形式来源。", "地点": "斯摩棱斯克"}
+    tags: [ch20, work, russia, poster]
+    rel:
+      - ["terms/suprematism.md", "instantiates", "一个军队的招募海报应用了马列维奇的至上主义形式语言", "第20章 L87"]
+      - ["institutions/rosta.md", "associated_institution", "在罗斯塔通讯社位于斯摩棱斯克（Smolensk）附近的一个办事处的海报中", "第20章 L87"]
+    note: "至上主义唯一一次被用在征兵上——也是它最不合用的一次。"
+
+  - slug: "beat-the-whites"
+    type: "work"
+    title: "《红色的楔子打击白色》"
+    en: "Beat the Whites with the Red Wedge"
+    sub_type: "poster"
+    sec: "ch20.S03"
+    topic: "ch20-s03-unovis"
+    role: "key_work"
+    loc: "第20章 L87"
+    desc: "利西茨基 1920 年的海报（图 20.06）：红色楔子穿透象征白军的白色圆形区域；本章同时指出它「不能有效地将含意传达给广大群众」。"
+    trans: {name_original: "Beat the Whites with the Red Wedge", name_zh: "红色的楔子打击白色", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图像与判语。", "年份": "1920", "图版": "图 20.06"}
+    tags: [ch20, work, russia, poster]
+    rel:
+      - ["persons/el-lissitzky.md", "created_by", "利西茨基在1920年的海报《红色的楔子打击白色》（Beat the Whites with the Red Wedge）（图20.06）", "第20章 L87"]
+      - ["terms/suprematism.md", "instantiates", "采用了一种更具体的至上主义语言变体", "第20章 L87"]
+    note: "本章用这张海报证明：形式的纯度与传达的有效性可以互相抵消。"
+
+  - slug: "two-squares-story"
+    type: "work"
+    title: "《两个正方形的故事》"
+    en: "About Two Squares"
+    sub_type: "childrens_book"
+    sec: "ch20.S03"
+    topic: "ch20-s03-two-squares"
+    role: "key_work"
+    loc: "第20章 L92"
+    desc: "利西茨基 1920 年在维特伯斯克创作的儿童读物（彩图 02）：红黑方块来到地球、经历风暴、最后红色正方覆盖三维结构；1922 年由戈斯达特在柏林出版。"
+    trans: {name_original: "About Two Squares", name_zh: "两个正方形的故事", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其情节、出版与排版法。", "创作": "1920", "出版": "1922，柏林，戈斯达特", "图版": "彩图 02"}
+    tags: [ch20, work, russia, book]
+    rel:
+      - ["persons/el-lissitzky.md", "created_by", "利西茨基也设计了一本儿童读物《两个正方形的故事》（About Two Squares）", "第20章 L92"]
+      - ["institutions/gosizdat.md", "published_by", "直到1922年苏联戈斯达特出版社（Gosizdat）才在柏林出版此书", "第20章 L92"]
+    note: "本章说它的「含意模糊不清」，但这不妨碍它成为排版教材。"
+
+  - slug: "izo"
+    type: "institution"
+    title: "艺术部"
+    en: "IZO (Art Department)"
+    sub_type: "government_body"
+    sec: "ch20.S04"
+    topic: "ch20-s04-izo"
+    role: "key_institution"
+    loc: "第20章 L98"
+    desc: "人民教育委员会（Narkompros）下设的艺术部；职责包括组织美展、设立新博物馆、推行应用艺术，其分部设计了 1200 多张革命纪念日海报、组织近 2000 场扫盲活动。"
+    trans: {name_original: "IZO", name_zh: "艺术部", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其任务与下属分部。", "上级": "Narkompros", "产出": "1200 多张海报、近 2000 场扫盲"}
+    tags: [ch20, institution, russia, government]
+    rel:
+      - ["institutions/narkompros.md", "part_of", "人民教育委员会（Narkompros）是布尔什维克掌权后不久就设立的部门之一。为了完成广泛的教育任务，委员会设立了艺术部", "第20章 L98"]
+      - ["institutions/inkhuk.md", "created_by", "1920年3月由艺术部设立的“艺术文化学院”（INKhUK）", "第20章 L104"]
+      - ["terms/art-and-production.md", "operationalized_by", "艺术部的主要目标是制定一项发展战略，来让艺术家从事工业设计", "第20章 L100"]
+    note: "本章所有机构卡的上游：它既是甲方，也是乙方。"
+
+  - slug: "first-all-russian-conference-art-production"
+    type: "event"
+    title: "第一届全俄艺术与生产会议"
+    en: "First All-Russian Conference on Art and Production"
+    sub_type: "conference"
+    sec: "ch20.S04"
+    topic: "ch20-s04-izo"
+    role: "minor_event"
+    loc: "第20章 L98"
+    desc: "1919 年由艺术部组织召开，是「艺术家进入工业生产」这一议题第一次以国家会议的形式被讨论。"
+    trans: {name_original: "First All-Russian Conference on Art and Production", name_zh: "第一届全俄艺术与生产会议", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其年份与主办方。", "年份": "1919"}
+    tags: [ch20, event, russia, conference]
+    rel:
+      - ["institutions/izo.md", "hosted_by", "组织召开了1919年的第一届全俄艺术与生产会议", "第20章 L98"]
+    note: "与德国制造联盟的争论相比，俄国人直接把它开成了会。"
+
+  - slug: "p-s-strakhov"
+    type: "person"
+    title: "P. S. 斯特拉霍夫"
+    en: "P. S. Strakhov"
+    sub_type: "theorist"
+    sec: "ch20.S04"
+    topic: "ch20-s04-strakhov"
+    role: "minor_person"
+    loc: "第20章 L100"
+    desc: "俄国理论家（生卒不详）；1905 年在圣彼得堡以《技术与生活之美》为题演讲，后出版《技术的美学任务》，主张画家应接受更多技术训练、工程师应加深美学。"
+    trans: {name_original: "P. S. Strakhov", name_zh: "P. S. 斯特拉霍夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其演讲与著作。", "生卒": "不详", "年份": "1905"}
+    tags: [ch20, person, russia, theory]
+    rel:
+      - ["publications/aesthetic-tasks-of-technology.md", "author_of", "他出版了一本详尽论述该问题的书，名为《技术的美学任务》", "第20章 L100"]
+      - ["terms/art-and-production.md", "contributor_to", "在书中他提出画家应该接受更多的技术训练，而工程师需要进一步加深对美学的学习", "第20章 L100"]
+    note: "在德国人已经成立制造联盟的时候，俄国的对应物只有一场演讲和一本书。"
+
+  - slug: "aesthetic-tasks-of-technology"
+    type: "publication"
+    title: "《技术的美学任务》"
+    en: "The Aesthetic Tasks of Technology"
+    sub_type: "treatise"
+    sec: "ch20.S04"
+    topic: "ch20-s04-strakhov"
+    role: "minor_publication"
+    loc: "第20章 L100"
+    desc: "斯特拉霍夫在 1905 年演讲之后出版的著作，详尽论述「艺术家进工业」这一问题：画家需更多技术训练，工程师需加深美学。"
+    trans: {name_original: "The Aesthetic Tasks of Technology", name_zh: "技术的美学任务", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其论点。", "前身": "1905 年演讲《技术与生活之美》"}
+    tags: [ch20, publication, russia, theory]
+    rel:
+      - ["persons/p-s-strakhov.md", "authored_by", "在书中他提出画家应该接受更多的技术训练", "第20章 L100"]
+    note: "俄国版「艺术与工业」纲领的文本起点。"
+
+  - slug: "art-and-production"
+    type: "term"
+    title: "生产艺术"
+    en: "Art into Production"
+    sub_type: "concept"
+    sec: "ch20.S04"
+    topic: "ch20-s04-productivism"
+    role: "key_term"
+    loc: "第20章 L102"
+    desc: "艺术部理论家（布里克、阿尔瓦托夫、库什纳、塔拉布金）在 1920—1921 年间讨论的命题：生产过程中的「生产艺术」特色与「艺术家—制造商」角色；1921 年末布里克主张画家「在生产中绘画」，25 位画家签名拥护。"
+    trans: {name_original: "Production Art", name_zh: "生产艺术", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其两次高潮：1920 年的讨论与 1921 年末的签名。", "理论家": "布里克、阿尔瓦托夫、库什纳、塔拉布金", "口号": "在生产中绘画"}
+    tags: [ch20, term, russia, theory]
+    rel:
+      - ["persons/osip-brik.md", "introduced_by", "奥希普·布里克提出艺术文化学院的画家应该开始在生产中绘画而不是在画架上作画", "第20章 L110"]
+      - ["terms/constructivism.md", "associated_work", "宣布构成主义是唯一一种表现形式", "第20章 L110"]
+    note: "与德国制造联盟之争的差别：德国争标准，俄国争画家还要不要存在。"
+
+  - slug: "osip-brik"
+    type: "person"
+    title: "奥希普·布里克"
+    en: "Osip Brik"
+    sub_type: "theorist"
+    sec: "ch20.S04"
+    topic: "ch20-s04-productivism"
+    role: "minor_person"
+    loc: "第20章 L102"
+    desc: "俄国理论家（1888—1937），生产艺术争论的核心人物；1921 年末提出画家应「在生产中绘画而不是在画架上作画」，促成 25 人签名。"
+    trans: {name_original: "Osip Brik", name_zh: "奥希普·布里克", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其理论主张。", "生卒": "1888—1937"}
+    tags: [ch20, person, russia, theory]
+    rel:
+      - ["terms/art-and-production.md", "introduced_by", "艺术理论家奥希普·布里克提出艺术文化学院的画家应该开始在生产中绘画", "第20章 L110"]
+    note: "一句话把画家赶出画室——这是本章最有后果的一句理论。"
+
+  - slug: "boris-arvatov"
+    type: "person"
+    title: "鲍里斯·阿尔瓦托夫"
+    en: "Boris Arvatov"
+    sub_type: "theorist"
+    sec: "ch20.S04"
+    topic: "ch20-s04-productivism"
+    role: "minor_person"
+    loc: "第20章 L102"
+    desc: "俄国理论家（1896—1940），与布里克、库什纳、塔拉布金共同发起生产艺术与「艺术家—制造商」角色的讨论。"
+    trans: {name_original: "Boris Arvatov", name_zh: "鲍里斯·阿尔瓦托夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入四位理论家。", "生卒": "1896—1940"}
+    tags: [ch20, person, russia, theory]
+    rel:
+      - ["terms/art-and-production.md", "contributor_to", "鲍里斯·阿尔瓦托夫（Boris Arvatov, 1896—1940）", "第20章 L102"]
+    note: "四位理论家中最年轻的一位。"
+
+  - slug: "boris-kushner"
+    type: "person"
+    title: "鲍里斯·库什纳"
+    en: "Boris Kushner"
+    sub_type: "theorist"
+    sec: "ch20.S04"
+    topic: "ch20-s04-productivism"
+    role: "minor_person"
+    loc: "第20章 L102"
+    desc: "俄国理论家（1888—1937），生产艺术争论的参与者之一。"
+    trans: {name_original: "Boris Kushner", name_zh: "鲍里斯·库什纳", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入四位理论家。", "生卒": "1888—1937"}
+    tags: [ch20, person, russia, theory]
+    rel:
+      - ["terms/art-and-production.md", "contributor_to", "鲍里斯·库什纳（Boris Kushner, 1888—1937）", "第20章 L102"]
+    note: "名单式段落里的人物。"
+
+  - slug: "mikhail-tarabukin"
+    type: "person"
+    title: "米克黑尔·塔拉布金"
+    en: "Mikhail Tarabukin"
+    sub_type: "theorist"
+    sec: "ch20.S04"
+    topic: "ch20-s04-productivism"
+    role: "minor_person"
+    loc: "第20章 L102"
+    desc: "俄国理论家（1889—1956），生产艺术争论的参与者之一。"
+    trans: {name_original: "Mikhail Tarabukin", name_zh: "米克黑尔·塔拉布金", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入四位理论家。", "生卒": "1889—1956"}
+    tags: [ch20, person, russia, theory]
+    rel:
+      - ["terms/art-and-production.md", "contributor_to", "米克黑尔·塔拉布金（Mikhail Tarabukin, 1889—1956）", "第20章 L102"]
+    note: "名单式段落里的人物。"
+
+  - slug: "inkhuk"
+    type: "institution"
+    title: "艺术文化学院"
+    en: "INKhUK"
+    sub_type: "research_institute"
+    sec: "ch20.S04"
+    topic: "ch20-s04-inkhuk"
+    role: "key_institution"
+    loc: "第20章 L104"
+    desc: "1920 年 3 月由艺术部设立的研究机构，是生产艺术争论的中心；康定斯基的形式心理学项目被年轻画家否决，转向材料与质感的客观研究；1921 年 3 月内部组建构成主义第一小组。"
+    trans: {name_original: "INKhUK", name_zh: "艺术文化学院", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其三阶段：康定斯基、客观研究、第一小组。", "设立": "1920 年 3 月", "主办": "艺术部"}
+    tags: [ch20, institution, russia, research]
+    rel:
+      - ["persons/wassily-kandinsky.md", "host_of", "最初，画家瓦西里·康定斯基（Wassily Kandinsky, 1866—1944）的兴趣是研究艺术形式对人产生的心理作用", "第20章 L104"]
+      - ["terms/constructivism.md", "source_of", "1921年3月，艺术文化学院内组建了构成主义第一小组", "第20章 L104"]
+    note: "一所研究所决定了此后十年苏联设计的理论边界。"
+
+  - slug: "constructivism"
+    type: "term"
+    title: "构成主义"
+    en: "Constructivism"
+    sub_type: "concept"
+    sec: "ch20.S04"
+    topic: "ch20-s04-inkhuk"
+    role: "key_term"
+    loc: "第20章 L104"
+    desc: "1921 年 3 月在艺术文化学院内由第一小组引入的创作方式：把绘画视为材料组织与产品制造中的一环；反对「为艺术而艺术」，提倡「共产主义在工业生产中的表达」；1921 年末被 25 位画家宣布为唯一表现形式。"
+    trans: {name_original: "Constructivism", name_zh: "构成主义", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其从小组到宣言再到唯一表现形式的三步。", "起点": "1921 年 3 月，第一小组", "宣言": "甘《构成主义》，1922"}
+    tags: [ch20, term, russia, art_movement]
+    rel:
+      - ["persons/alexei-gan.md", "name_authority_for", "他们的理念被编纂进了阿列克谢·甘的宣言——《构成主义》（Constructivism）", "第20章 L104"]
+      - ["terms/art-and-production.md", "derived_from", "该工作小组把构成主义作为关涉各种材料组织和产品制造中画家角色的创作方式引入艺术文化学院", "第20章 L104"]
+    note: "本章的核心术语：它既是美学，也是一份岗位说明书。"
+
+  - slug: "constructivism-manifesto"
+    type: "work"
+    title: "《构成主义》宣言"
+    en: "Constructivism (manifesto)"
+    sub_type: "manifesto"
+    sec: "ch20.S04"
+    topic: "ch20-s04-inkhuk"
+    role: "key_work"
+    loc: "第20章 L107"
+    desc: "阿列克谢·甘 1922 年的宣言（图 20.07）：重申反对「为艺术而艺术」，提倡「共产主义在工业生产中的表达」；封面很可能由罗德琴科设计，简朴的图形样式反映构成主义美学。"
+    trans: {name_original: "Constructivism", name_zh: "构成主义", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其文本主张与封面。", "年份": "1922", "图版": "图 20.07", "封面": "很可能由罗德琴科设计"}
+    tags: [ch20, work, russia, manifesto]
+    rel:
+      - ["persons/alexei-gan.md", "authored_by", "图20.07：阿列克谢·甘，《构成主义》，封面，1922年", "第20章 L107"]
+      - ["persons/alexander-rodchenko.md", "illustrated_by", "宣言封面很可能是由罗德琴科设计的，它简朴的图形样式反映了构成主义美学", "第20章 L105"]
+    note: "一份把「艺术」改写成「生产」的纲领文件。"
+
+  - slug: "alexei-gan"
+    type: "person"
+    title: "阿列克谢·甘"
+    en: "Alexei Gan"
+    sub_type: "theorist"
+    sec: "ch20.S04"
+    topic: "ch20-s04-inkhuk"
+    role: "key_person"
+    loc: "第20章 L104"
+    desc: "俄国理论家与设计师（1889—1940），构成主义第一小组最初的三人之一；1922 年发表《构成主义》宣言；《电影》的前任编辑，1927 年为《当代建筑》（CA）设计封面。"
+    trans: {name_original: "Alexei Gan", name_zh: "阿列克谢·甘", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其宣言与两本刊物。", "生卒": "1889—1940"}
+    tags: [ch20, person, russia, theorist]
+    rel:
+      - ["works/constructivism-manifesto.md", "author_of", "阿列克谢·甘的宣言——《构成主义》（Constructivism）", "第20章 L104"]
+      - ["terms/constructivism.md", "name_authority_for", "在宣言中他重申反对“为艺术而艺术”", "第20章 L104"]
+      - ["publications/ca-contemporary-architecture.md", "created_by", "阿列克谢·甘（Alexei Gan）在1927年采用了相似的手法为构成主义建筑杂志《当代建筑》（CA: Contemporary Architecture）设计了封面", "第20章 L284"]
+    note: "他的名字与「构成主义」这个词绑在一起。"
+
+  - slug: "alexander-rodchenko"
+    type: "person"
+    title: "亚历山大·罗德琴科"
+    en: "Alexander Rodchenko"
+    sub_type: "designer"
+    sec: "ch20.S04"
+    topic: "ch20-s04-inkhuk"
+    role: "key_person"
+    loc: "第20章 L98"
+    desc: "苏联设计师（1891—1956），构成主义第一小组核心；主管 Vkhutemas 金工系并设计苏联第一套工业设计课程；为《左派艺术》《关于它》设计封面，与马雅科夫斯基合办广告代理，为电影做字幕与海报。"
+    trans: {name_original: "Alexander Rodchenko", name_zh: "亚历山大·罗德琴科", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其四重身份：教师、封面设计师、广告人、字幕设计者。", "生卒": "1891—1956"}
+    tags: [ch20, person, russia, designer]
+    rel:
+      - ["terms/constructivism.md", "contributor_to", "第一小组最初的成员包括亚历山大·罗德琴科", "第20章 L104"]
+      - ["institutions/vkhutemas.md", "member_of", "罗德琴科主管“金工系”（Metfak），他同时也教授基础课", "第20章 L146"]
+      - ["works/lef-3-cover.md", "creator_of", "罗德琴科用扩大的方形字母作为《左派艺术》的封面图案", "第20章 L284"]
+      - ["terms/advertising-constructors.md", "introduced_by", "马雅科夫斯基与罗德琴科一起创办了一家广告代理机构", "第20章 L235"]
+    note: "全书出现频次最高的苏联设计师，本章是他的主场。"
+
+  - slug: "varvara-stepanova"
+    type: "person"
+    title: "瓦尔瓦拉·斯捷潘诺娃"
+    en: "Varvara Stepanova"
+    sub_type: "designer"
+    sec: "ch20.S04"
+    topic: "ch20-s04-inkhuk"
+    role: "key_person"
+    loc: "第20章 L104"
+    desc: "苏联设计师（1894—1958），罗德琴科之妻、构成主义第一小组成员；1923 年发表《现代服装——工作服》，设计工作服与休闲服（彩图 03）、印花布与舞台服装。"
+    trans: {name_original: "Varvara Stepanova", name_zh: "瓦尔瓦拉·斯捷潘诺娃", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其服装理论与印花布设计。", "生卒": "1894—1958"}
+    tags: [ch20, person, russia, designer]
+    rel:
+      - ["terms/constructivism.md", "contributor_to", "他的妻子瓦尔瓦拉·斯捷潘诺娃（Varvara Stepanova, 1894—1958）", "第20章 L104"]
+      - ["terms/production-clothing.md", "introduced_by", "在1923年发表的一篇题为《现代服装——工作服》（Present Day Dress—Production Clothing）的文章中", "第20章 L170"]
+      - ["works/stepanova-textile-designs.md", "creator_of", "斯捷潘诺娃创作出了超过150种设计，其中约24种投入生产", "第20章 L170"]
+    note: "她把「功能」写进了衣服的剪裁里。"
+
+  - slug: "liubov-popova"
+    type: "person"
+    title: "柳博芙·波波娃"
+    en: "Liubov Popova"
+    sub_type: "designer"
+    sec: "ch20.S04"
+    topic: "ch20-s04-inkhuk"
+    role: "key_person"
+    loc: "第20章 L110"
+    desc: "俄国艺术家与设计师（1889—1924），生产艺术的签名者之一；与斯捷潘诺娃合作印花布，为梅耶赫德的《慷慨的乌龟》设计舞台装置，服装注重线条典雅。"
+    trans: {name_original: "Liubov Popova", name_zh: "柳博芙·波波娃", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其印花布、服装与舞台装置。", "生卒": "1889—1924"}
+    tags: [ch20, person, russia, designer]
+    rel:
+      - ["terms/art-and-production.md", "contributor_to", "柳博芙·波波娃（Liubov Popova, 1889—1924）", "第20章 L110"]
+      - ["works/magnanimous-cuckold-set.md", "creator_of", "波波娃从构成主义的角度为这部戏剧设计了场景道具", "第20章 L199"]
+    note: "她与斯捷潘诺娃的差别在服装上最明显：一个重线条，一个重功能。"
+
+  - slug: "vladimir-stenberg"
+    type: "person"
+    title: "弗拉基米尔·斯特伯格"
+    en: "Vladimir Stenberg"
+    sub_type: "graphic_designer"
+    sec: "ch20.S04"
+    topic: "ch20-s04-inkhuk"
+    role: "minor_person"
+    loc: "第20章 L104"
+    desc: "苏联海报设计师（1889—1982），构成主义第一小组后期成员；与弟弟吉尔吉·斯特伯格合作电影海报，自制可放大、缩小、变形照片的幻灯机。"
+    trans: {name_original: "Vladimir Stenberg", name_zh: "弗拉基米尔·斯特伯格", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其小组身份与电影海报。", "生卒": "1889—1982"}
+    tags: [ch20, person, russia, poster]
+    rel:
+      - ["terms/constructivism.md", "contributor_to", "后来弗拉基米尔·斯特伯格（Vladimir Stenberg, 1889—1982）和吉欧尔吉·斯特伯格", "第20章 L104"]
+      - ["works/gossip-poster.md", "creator_of", "弗拉基米尔·斯坦伯格和吉尔吉·斯坦伯格，《小道消息》海报，1928 年", "第20章 L260"]
+    note: "兄弟二人的名字在本章出现两种写法（斯特伯格／斯坦伯格），照录。"
+
+  - slug: "gyorgy-stenberg"
+    type: "person"
+    title: "吉尔吉·斯特伯格"
+    en: "Gyorgy Stenberg"
+    sub_type: "graphic_designer"
+    sec: "ch20.S04"
+    topic: "ch20-s04-inkhuk"
+    role: "minor_person"
+    loc: "第20章 L104"
+    desc: "苏联海报设计师（1900—1933），构成主义第一小组后期成员；与兄长合作为索基诺的雷克拉姆部门设计电影海报。"
+    trans: {name_original: "Gyorgy Stenberg", name_zh: "吉尔吉·斯特伯格", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其小组身份与电影海报。", "生卒": "1900—1933", "原文异写": "Gyorgy／Georgii"}
+    tags: [ch20, person, russia, poster]
+    rel:
+      - ["terms/constructivism.md", "contributor_to", "吉欧尔吉·斯特伯格（Gyorgy Stenberg, 1900—1933）兄弟等也加入了他们", "第20章 L104"]
+      - ["works/gossip-poster.md", "creator_of", "斯坦伯格兄弟将两个演员的特写和全景整合起来", "第20章 L265"]
+    note: "33 岁去世，电影海报的两兄弟只合作了不到十年。"
+
+  - slug: "anton-lavinsky"
+    type: "person"
+    title: "安东·拉温斯基"
+    en: "Anton Lavinsky"
+    sub_type: "designer"
+    sec: "ch20.S04"
+    topic: "ch20-s04-inkhuk"
+    role: "minor_person"
+    loc: "第20章 L110"
+    desc: "苏联设计师（1893—1968），生产艺术的签名者之一；后为 Vkhutemas 木工系带来新方向，并设计过促销书籍的街亭。"
+    trans: {name_original: "Anton Lavinsky", name_zh: "安东·拉温斯基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其签名与两处设计。", "生卒": "1893—1968"}
+    tags: [ch20, person, russia, designer]
+    rel:
+      - ["terms/art-and-production.md", "contributor_to", "和安东·拉温斯基（1893—1968），他们都是在20世纪20年代活跃的构成主义设计师", "第20章 L110"]
+      - ["works/gosizdat-book-kiosk.md", "creator_of", "安东·拉温斯基（Anton Lavinsky）设计了一种用于促销书籍的街亭", "第20章 L250"]
+    note: "生卒年被图 20.07 与本段切开，本章按 L110 末与 L112 首拼接。"
+
+  - slug: "sinskulptarkh"
+    type: "term"
+    title: "雕塑与建筑的结合体"
+    en: "Sinskul'ptarkh"
+    sub_type: "artist_group"
+    sec: "ch20.S04"
+    topic: "ch20-s04-architecture-groups"
+    role: "minor_term"
+    loc: "第20章 L114"
+    desc: "1919 年 5 月由几个雕塑家与建筑师创建的小组，研究结合几种不同艺术形式的项目；数月后两名画家（含罗德琴科）加入，更名为「美术、雕塑与建筑的结合体」（Zhivskul'ptarkh）。"
+    trans: {name_original: "Sinskul'ptarkh", name_zh: "雕塑与建筑的结合体", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其成立与更名。", "成立": "1919 年 5 月", "更名": "Zhivskul'ptarkh"}
+    tags: [ch20, term, russia, artist_group]
+    rel:
+      - ["terms/zhivskulptarkh.md", "predecessor_of", "几个月之后，包括罗德琴科在内的两名画家加入了，小组更名为“美术、雕塑与建筑的结合体”", "第20章 L114"]
+    note: "两个名字之间的差别，就是「画家被吸收进来」这件事。"
+
+  - slug: "zhivskulptarkh"
+    type: "term"
+    title: "美术、雕塑与建筑的结合体"
+    en: "Zhivskul'ptarkh"
+    sub_type: "artist_group"
+    sec: "ch20.S04"
+    topic: "ch20-s04-architecture-groups"
+    role: "minor_term"
+    loc: "第20章 L114"
+    desc: "由 Sinskul'ptarkh 更名而来的小组，选建筑公共住房与扩大宣传等项目；参与者主要使用线条与平面等先锋派形式语言；罗德琴科的信息与宣传中心亭子即出自此。"
+    trans: {name_original: "Zhivskul'ptarkh", name_zh: "美术、雕塑与建筑的结合体", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其项目取向。", "手法": "线条与平面"}
+    tags: [ch20, term, russia, artist_group]
+    rel:
+      - ["works/rodchenko-information-pavilion.md", "creator_of", "罗德琴科的项目之一就是设计一个亭子", "第20章 L114"]
+    note: "把「宣传」做成建筑，是这一小组的贡献。"
+
+  - slug: "rodchenko-information-pavilion"
+    type: "work"
+    title: "罗德琴科的信息与宣传亭"
+    en: "Rodchenko Information Pavilion"
+    sub_type: "pavilion"
+    sec: "ch20.S04"
+    topic: "ch20-s04-architecture-groups"
+    role: "minor_work"
+    loc: "第20章 L114"
+    desc: "罗德琴科为 Zhivskul'ptarkh 设计的亭子：一个活跃的信息与宣传中心，结合时钟、广告牌、演讲台、海报收集与书报销售几种功能。"
+    trans: {name_original: "Rodchenko Information Pavilion", name_zh: "罗德琴科的信息与宣传亭", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其功能组合。", "功能": "时钟、广告牌、演讲台、海报、书报销售"}
+    tags: [ch20, work, russia, architecture]
+    rel:
+      - ["terms/zhivskulptarkh.md", "part_of", "他把亭子设计成了一个活跃的信息与宣传中心", "第20章 L114"]
+    note: "一个报亭＋讲台＋广告牌——本章把「媒介组合」推到建筑尺度。"
+
+  - slug: "vladimir-tatlin"
+    type: "person"
+    title: "弗拉基米尔·塔特林"
+    en: "Vladimir Tatlin"
+    sub_type: "artist"
+    sec: "ch20.S04"
+    topic: "ch20-s04-tatlin-tower"
+    role: "key_person"
+    loc: "第20章 L116"
+    desc: "俄国艺术家（1885—1953），《第三国际纪念塔》的作者；后加入 Vkhutemas 木工系，做弯曲木条悬臂椅与陶瓷系儿童护理杯。"
+    trans: {name_original: "Vladimir Tatlin", name_zh: "弗拉基米尔·塔特林", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其纪念塔与家具、陶瓷两事。", "生卒": "1885—1953"}
+    tags: [ch20, person, russia, artist]
+    rel:
+      - ["works/tatlin-tower.md", "creator_of", "弗拉基米尔·塔特林（Vladimir Tatlin, 1885—1953）创作的《第三国际纪念塔》", "第20章 L116"]
+      - ["works/tatlin-bentwood-chair.md", "creator_of", "他和他的学生罗戈任（Rogozhin）设计的一把椅子由弹性弯曲木条组成", "第20章 L160"]
+    note: "他的塔没建成，但他的椅子进了教材。"
+
+  - slug: "tatlin-tower"
+    type: "work"
+    title: "《第三国际纪念塔》"
+    en: "Monument to the Third International"
+    sub_type: "monument"
+    sec: "ch20.S04"
+    topic: "ch20-s04-tatlin-tower"
+    role: "key_work"
+    loc: "第20章 L116"
+    desc: "塔特林 1920 年的纪念塔方案（图 20.08）：直角脊柱与螺旋结合的木质结构，外部三个玻璃构件分别每年、每月、每日旋转一次，分别用于立法议会、行政会议与宣传服务；本欲高过埃菲尔铁塔，因结构过复杂无法建成。"
+    trans: {name_original: "Monument to the Third International", name_zh: "第三国际纪念塔", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其结构、转速与未建成。", "年份": "1920", "图版": "图 20.08", "展出": "1920 年 12 月第八届全国代表大会"}
+    tags: [ch20, work, russia, architecture]
+    rel:
+      - ["persons/vladimir-tatlin.md", "created_by", "创作的《第三国际纪念塔》（Monument to the Third International）", "第20章 L116"]
+      - ["institutions/third-international.md", "commissioned_by", "艺术部用它来纪念第三国际，共产党设立该组织来推动世界各地的革命", "第20章 L116"]
+    note: "本章的判语：这场艺术革命「以建造难度凌驾于国家制造能力之上的项目而告终」。"
+
+  - slug: "third-international"
+    type: "institution"
+    title: "第三国际"
+    en: "The Third International"
+    sub_type: "political_party"
+    sec: "ch20.S04"
+    topic: "ch20-s04-tatlin-tower"
+    role: "minor_institution"
+    loc: "第20章 L116"
+    desc: "共产党设立、用以推动世界各地革命的组织；塔特林的纪念塔即为其而作，1920 年 12 月在第八届全国代表大会上展出模型。"
+    trans: {name_original: "The Third International", name_zh: "第三国际", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其作为纪念塔的委托方。", "职能": "推动世界革命"}
+    tags: [ch20, institution, russia, politics]
+    rel:
+      - ["works/tatlin-tower.md", "commissioner_of", "艺术部用它来纪念第三国际", "第20章 L116"]
+    note: "一个政治组织，成了这座塔的甲方。"
+
+  - slug: "new-economic-policy"
+    type: "term"
+    title: "新经济政策"
+    en: "New Economic Policy (NEP)"
+    sub_type: "policy"
+    sec: "ch20.S05"
+    topic: "ch20-s05-nep"
+    role: "key_term"
+    loc: "第20章 L128"
+    desc: "列宁为促进经济复苏实行的政策，允许资本主义小幅度回归；农业成效最显著，出现「耐普曼」小商贩；至 1928 年第一个五年计划启动时结束。"
+    trans: {name_original: "New Economic Policy", name_zh: "新经济政策", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章把它当作设计获得「客户」的条件。", "时间": "1921—1928", "后果": "出现耐普曼、国营与私营竞争"}
+    tags: [ch20, term, russia, economy]
+    rel:
+      - ["persons/vladimir-lenin.md", "introduced_by", "列宁实行了新经济政策（New Economic Policy，简称NEP）", "第20章 L128"]
+      - ["terms/nepmen.md", "associated_work", "一些被称为“耐普曼”（Nepmen）的小商贩", "第20章 L128"]
+    note: "没有 NEP，就没有本章后半段的广告、包装与商标。"
+
+  - slug: "nepmen"
+    type: "term"
+    title: "耐普曼"
+    en: "Nepmen"
+    sub_type: "concept"
+    sec: "ch20.S05"
+    topic: "ch20-s05-nep"
+    role: "minor_term"
+    loc: "第20章 L128"
+    desc: "NEP 时期的小商贩，为农民与其他有消费能力者提供消费品；国营销售部门因此在广告上必须与私营企业竞争。"
+    trans: {name_original: "Nepmen", name_zh: "耐普曼", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其作为竞争方。", "身份": "小商贩／私营业主"}
+    tags: [ch20, term, russia, economy]
+    rel:
+      - ["terms/new-economic-policy.md", "part_of", "一些被称为“耐普曼”（Nepmen）的小商贩为农民和其他可以消费得起的人提供消费品", "第20章 L128"]
+    note: "本章唯一的「消费者」阶层，也是广告的假想读者。"
+
+  - slug: "goelro"
+    type: "term"
+    title: "电气化俄国计划"
+    en: "GOELRO"
+    sub_type: "policy"
+    sec: "ch20.S05"
+    topic: "ch20-s05-planning"
+    role: "minor_term"
+    loc: "第20章 L130"
+    desc: "为实行普遍电气化制定的第一个经济计划；但直到 1928 年第一个五年计划启动，才妥善协调国内上千个工厂与其他企业的用电。"
+    trans: {name_original: "GOELRO", name_zh: "电气化俄国计划", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其时序落差。", "目标": "普遍电气化"}
+    tags: [ch20, term, russia, economy]
+    rel:
+      - ["events/first-five-year-plan.md", "predecessor_of", "直到1928年第一个五年计划启动时，该计划才妥善地协调了国内上千个工厂和其他企业的用电问题", "第20章 L130"]
+    note: "计划先于执行十年——这是本章对计划经济的一句冷描述。"
+
+  - slug: "glavki"
+    type: "term"
+    title: "格拉奇（托拉斯）"
+    en: "Glavki / Trusts"
+    sub_type: "concept"
+    sec: "ch20.S05"
+    topic: "ch20-s05-planning"
+    role: "minor_term"
+    loc: "第20章 L132"
+    desc: "国民经济最高委员会为管理整个工业行业设立的行政机构（亦称托拉斯），1922 年共成立 430 个；促进了从汽车制造到婴儿奶嘴行业的工业发展，但精密与纪律非常缺乏。"
+    trans: {name_original: "Glavki", name_zh: "格拉奇", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其数量与作用。", "数量": "1922 年 430 个", "性质": "行业管理机构"}
+    tags: [ch20, term, russia, economy]
+    rel:
+      - ["institutions/vsnkh.md", "part_of", "国民经济最高委员会（Vesenkha）建立了一系列名为“格拉奇”（Glavki）或者说是“托拉斯”（Trusts）的行政机构", "第20章 L132"]
+    note: "设计任务的签发单位从此具体到「托拉斯」这一级。"
+
+  - slug: "first-five-year-plan"
+    type: "event"
+    title: "第一个五年计划"
+    en: "The First Five-Year Plan"
+    sub_type: "policy"
+    sec: "ch20.S05"
+    topic: "ch20-s05-planning"
+    role: "minor_event"
+    loc: "第20章 L130"
+    desc: "1928 年启动，目标是发展大型工业企业而非消费行业；它同时结束了 NEP 的开放期、终结了 agitprop 机构的运作，并成为 Vkhutemas 关闭的背景。"
+    trans: {name_original: "The First Five-Year Plan", name_zh: "第一个五年计划", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章把它当作一个时代的分界点。", "启动": "1928"}
+    tags: [ch20, event, russia, economy]
+    rel:
+      - ["terms/new-economic-policy.md", "successor_of", "直到1928年第一个五年计划启动时", "第20章 L130"]
+      - ["institutions/vkhutemas.md", "challenged_by", "到 1930 年学校关闭时，苏联进入了第一个五年计划时期", "第20章 L164"]
+    note: "本章所有线索都在 1928—1930 之间被这条线切断。"

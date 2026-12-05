@@ -1,0 +1,1377 @@
+  - slug: "igor-sikorsky"
+    type: "person"
+    title: "伊戈尔·西科斯基"
+    en: "Igor Sikorsky"
+    sub_type: "engineer"
+    sec: "ch20.S09"
+    topic: "ch20-s09-aviation-tsarist"
+    role: "key_person"
+    loc: "第20章 L217"
+    desc: "俄国航空工程师（1889—1972）；1909 年造第一架试验性双叶旋翼直升机，1911 年做出比外国飞机更快的 S-5，1913 年试飞四引擎 S-21 与客机 S-22「伊利亚·穆罗梅茨」；十月革命后离俄赴美，1939 年在美造出第一架直升机。"
+    trans: {name_original: "Igor Sikorsky", name_zh: "伊戈尔·西科斯基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其四引擎客机与移民美国。", "生卒": "1889—1972", "机型": "S-5、S-21、S-22"}
+    tags: [ch20, person, russia, aviation]
+    rel:
+      - ["works/s-5.md", "creator_of", "并在1911年制造出了比外国飞机还要快的S-5型飞机", "第20章 L217"]
+      - ["works/s-21.md", "creator_of", "这架被命名为S-21的四引擎飞机，在1913年5月进行了第一次试飞", "第20章 L217"]
+      - ["institutions/putilov-company.md", "associated_institution", "当时普提洛夫工厂（Putilov Factory）是火车头和军事设备的主要生产商", "第20章 L217"]
+      - ["institutions/russian-baltic-railroad-car-factory.md", "member_of", "西科斯基被任命为俄国波罗的海铁路车辆厂（Russian Baltic Railroad Car Factory）飞机子公司总工程师", "第20章 L217"]
+    note: "他一个人把俄国航空从零带到四引擎，然后离开了这个国家。"
+
+  - slug: "s-5"
+    type: "work"
+    title: "S-5 型飞机"
+    en: "Sikorsky S-5"
+    sub_type: "aircraft"
+    sec: "ch20.S09"
+    topic: "ch20-s09-aviation-tsarist"
+    role: "minor_work"
+    loc: "第20章 L217"
+    desc: "西科斯基 1911 年制造的固定翼飞机，比当时的外国飞机更快；此前的直升机试验接连失败，他由此转向固定翼。"
+    trans: {name_original: "S-5", name_zh: "S-5 型飞机", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其速度与年份。", "年份": "1911"}
+    tags: [ch20, work, russia, aircraft]
+    rel:
+      - ["persons/igor-sikorsky.md", "created_by", "并在1911年制造出了比外国飞机还要快的S-5型飞机", "第20章 L217"]
+    note: "俄国的第一件「性能超过进口」的产品是一架飞机。"
+
+  - slug: "s-21"
+    type: "work"
+    title: "S-21 四引擎飞机"
+    en: "Sikorsky S-21"
+    sub_type: "aircraft"
+    sec: "ch20.S09"
+    topic: "ch20-s09-aviation-tsarist"
+    role: "minor_work"
+    loc: "第20章 L217"
+    desc: "西科斯基在波罗的海铁路车辆厂支持下制造的第一架四引擎飞机，1913 年 5 月首飞。"
+    trans: {name_original: "S-21", name_zh: "S-21 四引擎飞机", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其首飞。", "年份": "1913", "引擎": "四"}
+    tags: [ch20, work, russia, aircraft]
+    rel:
+      - ["persons/igor-sikorsky.md", "created_by", "这架被命名为S-21的四引擎飞机，在1913年5月进行了第一次试飞", "第20章 L217"]
+    note: "四引擎是此后二十年重型轰炸机的起点。"
+
+  - slug: "s-22-ilya-muromets"
+    type: "work"
+    title: "S-22「伊利亚·穆罗梅茨」"
+    en: "S-22 Ilya Muromets"
+    sub_type: "aircraft"
+    sec: "ch20.S09"
+    topic: "ch20-s09-aviation-tsarist"
+    role: "key_work"
+    loc: "第20章 L217"
+    desc: "西科斯基设计的更大飞机，名字取自俄罗斯民间英雄；有封闭客舱、一间厕所、软垫座椅与机身上方的通气通道；1913 年 12 月首次载客飞行，同型轰炸机在一战中被使用 70 多架。"
+    trans: {name_original: "Ilya Muromets", name_zh: "伊利亚·穆罗梅茨", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其客舱与军用改型。", "首航": "1913 年 12 月", "军用": "一战使用 70 多架"}
+    tags: [ch20, work, russia, aircraft]
+    rel:
+      - ["persons/igor-sikorsky.md", "created_by", "随后西科斯基设计了一个更大的飞机S-22——取名伊利亚·穆罗梅茨（Ilya Muromets）", "第20章 L217"]
+      - ["works/s-21.md", "successor_of", "随后西科斯基设计了一个更大的飞机S-22", "第20章 L217"]
+    note: "客舱里有厕所与软座——这是客机设计史在俄国的一页。"
+
+  - slug: "russian-baltic-railroad-car-factory"
+    type: "institution"
+    title: "波罗的海铁路车辆厂"
+    en: "Russian Baltic Railroad Car Factory"
+    sub_type: "factory"
+    sec: "ch20.S09"
+    topic: "ch20-s09-aviation-tsarist"
+    role: "minor_institution"
+    loc: "第20章 L217"
+    desc: "沙俄的铁路车辆厂，设有飞机子公司；任命西科斯基为总工程师，并批准其制造第一架四引擎飞机的建议。"
+    trans: {name_original: "Russian Baltic Railroad Car Factory", name_zh: "波罗的海铁路车辆厂", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其飞机子公司。", "角色": "S-21／S-22 的制造方"}
+    tags: [ch20, institution, russia, industry]
+    rel:
+      - ["works/s-21.md", "commissioner_of", "公司还批准了他制造第一架四引擎飞机的建议", "第20章 L217"]
+    note: "造火车车厢的厂造出了俄国第一架四引擎飞机——工业基础决定型号谱系。"
+
+  - slug: "andrei-tupolev"
+    type: "person"
+    title: "安德烈·图波列夫"
+    en: "Andrei Tupolev"
+    sub_type: "engineer"
+    sec: "ch20.S09"
+    topic: "ch20-s09-tupolev"
+    role: "key_person"
+    loc: "第20章 L219"
+    desc: "苏联飞机设计师（1889—1972）；与茹科夫斯基共同研究，1922 年任 TsAGI 飞机设计局局长，把设计局变成苏联主要飞机设计中心；团队由工程师、制模工、金属工、机械师、木匠组成，先做全尺寸模型再造成真机。"
+    trans: {name_original: "Andrei Tupolev", name_zh: "安德烈·图波列夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其设计局与 ANT 系列。", "生卒": "1889—1972", "机构": "TsAGI 飞机设计局"}
+    tags: [ch20, person, russia, aviation]
+    rel:
+      - ["institutions/tsagi.md", "operated_by", "在1922年被任命为中央航空水动力研究院（Central Aero-Hydrodynamic Institute）飞机设计局（Aircraft Design Bureau）局长", "第20章 L219"]
+      - ["works/ant-1.md", "creator_of", "图波列夫团队设计制造的第一架飞机是ANT-1", "第20章 L221"]
+      - ["works/ant-9.md", "creator_of", "ANT-9可以算是苏联第一架国内自主设计的客机", "第20章 L221"]
+    note: "「设计局」这个组织形式，是他这一章留给苏联工业的遗产。"
+
+  - slug: "nikolai-zhukovsky"
+    type: "person"
+    title: "尼古拉·茹科夫斯基"
+    en: "Nikolai Zhukovsky"
+    sub_type: "scientist"
+    sec: "ch20.S09"
+    topic: "ch20-s09-tupolev"
+    role: "minor_person"
+    loc: "第20章 L219"
+    desc: "俄国航空先驱（1847—1921），图波列夫曾与之共同研究；TsAGI 的命名即与其学术传统相关。"
+    trans: {name_original: "Nikolai Zhukovsky", name_zh: "尼古拉·茹科夫斯基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与图波列夫的关系。", "生卒": "1847—1921"}
+    tags: [ch20, person, russia, science]
+    rel:
+      - ["persons/andrei-tupolev.md", "associated_person", "由于他有与航空先驱尼古拉·茹科夫斯基（Nikolai Zhukovsky, 1847—1921）共同研究的经历", "第20章 L219"]
+    note: "航空在俄国是先有理论、后有工业的。"
+
+  - slug: "tsagi"
+    type: "institution"
+    title: "中央航空水动力研究院"
+    en: "TsAGI"
+    sub_type: "research_institute"
+    sec: "ch20.S09"
+    topic: "ch20-s09-tupolev"
+    role: "minor_institution"
+    loc: "第20章 L219"
+    desc: "1922 年图波列夫出任其飞机设计局局长；设计局由此成为苏联主要飞机设计中心，团队含工程师、制模工、金属加工工人、机械师与木匠。"
+    trans: {name_original: "Central Aero-Hydrodynamic Institute", name_zh: "中央航空水动力研究院", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其设计局。", "成立": "1922 年任命局长"}
+    tags: [ch20, institution, russia, research]
+    rel:
+      - ["works/ant-2.md", "host_of", "他使飞机设计局变成了苏联主要的飞机设计中心", "第20章 L219"]
+    note: "研究所＋设计局＋试制车间，这是苏联式的「研发一体化」。"
+
+  - slug: "ant-1"
+    type: "work"
+    title: "ANT-1"
+    en: "ANT-1"
+    sub_type: "aircraft"
+    sec: "ch20.S09"
+    topic: "ch20-s09-tupolev"
+    role: "minor_work"
+    loc: "第20章 L221"
+    desc: "图波列夫团队的第一架飞机：单座、木质金属组合结构的单翼机，1923 年完工；名字取自图波列夫姓名的首字母缩写。"
+    trans: {name_original: "ANT-1", name_zh: "ANT-1", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其结构与年份。", "年份": "1923", "结构": "木质＋金属组合"}
+    tags: [ch20, work, russia, aircraft]
+    rel:
+      - ["persons/andrei-tupolev.md", "created_by", "图波列夫团队设计制造的第一架飞机是ANT-1", "第20章 L221"]
+    note: "型号名＝设计师姓名缩写，这是苏联航空工业的命名惯例。"
+
+  - slug: "ant-2"
+    type: "work"
+    title: "ANT-2"
+    en: "ANT-2"
+    sub_type: "aircraft"
+    sec: "ch20.S09"
+    topic: "ch20-s09-tupolev"
+    role: "minor_work"
+    loc: "第20章 L221"
+    desc: "苏联生产的第一架全金属飞机；与属模型机的 ANT-1 不同，它与 20 年代该团队另外 7 架飞机一起投入了生产。"
+    trans: {name_original: "ANT-2", name_zh: "ANT-2", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其全金属与投产。", "意义": "苏联第一架全金属飞机"}
+    tags: [ch20, work, russia, aircraft]
+    rel:
+      - ["works/ant-1.md", "successor_of", "第二架飞机ANT-2是苏联生产的第一架全金属飞机", "第20章 L221"]
+      - ["persons/andrei-tupolev.md", "created_by", "ANT-2与20世纪20年代图波列夫团队设计的其他7架飞机一起投入了生产", "第20章 L221"]
+    note: "全金属机身是本章与 ch19「硬铝」一条线的接点。"
+
+  - slug: "ant-9"
+    type: "work"
+    title: "ANT-9"
+    en: "ANT-9"
+    sub_type: "aircraft"
+    sec: "ch20.S09"
+    topic: "ch20-s09-tupolev"
+    role: "minor_work"
+    loc: "第20章 L221"
+    desc: "苏联第一架国内自主设计的客机（不计西科斯基革命前的设计），可容纳 9 名乘客，兼飞国内与国际航线；在 ANT-2 之后的飞机中，除它之外都是军用机。"
+    trans: {name_original: "ANT-9", name_zh: "ANT-9", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其载客量与定位。", "载客": "9 人", "用途": "国内与国际航线"}
+    tags: [ch20, work, russia, aircraft]
+    rel:
+      - ["persons/andrei-tupolev.md", "created_by", "如果除去西科斯基在革命前的那些成功设计，ANT-9可以算是苏联第一架国内自主设计的客机", "第20章 L221"]
+    note: "「除它之外都是军用机」——本章对苏联航空工业的一句判断。"
+
+  - slug: "amo-factory"
+    type: "institution"
+    title: "阿莫工厂"
+    en: "AMO Factory"
+    sub_type: "factory"
+    sec: "ch20.S09"
+    topic: "ch20-s09-ground-icebreaker"
+    role: "minor_institution"
+    loc: "第20章 L223"
+    desc: "1916 年成立的汽车工厂，1924—1931 年间生产 F-15 卡车，在农产品运输中发挥很大作用。"
+    trans: {name_original: "AMO", name_zh: "阿莫工厂", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其卡车生产。", "成立": "1916"}
+    tags: [ch20, institution, russia, industry]
+    rel:
+      - ["works/f-15-truck.md", "created_by", "1916年成立的阿莫（AMO）工厂在1924年至1931年间就已经生产出一辆卡车F-15", "第20章 L223"]
+    note: "苏联汽车工业的起点，比航空晚了整整一代。"
+
+  - slug: "f-15-truck"
+    type: "work"
+    title: "F-15 卡车"
+    en: "AMO F-15"
+    sub_type: "vehicle"
+    sec: "ch20.S09"
+    topic: "ch20-s09-ground-icebreaker"
+    role: "minor_work"
+    loc: "第20章 L223"
+    desc: "阿莫工厂 1924—1931 年间生产的卡车，主要用于农产品运输；本章以它代表 NEP 时期有限的地面运输成果。"
+    trans: {name_original: "F-15", name_zh: "F-15 卡车", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其用途。", "时间": "1924—1931"}
+    tags: [ch20, work, russia, vehicle]
+    rel:
+      - ["institutions/amo-factory.md", "created_by", "生产出一辆卡车F-15，它在农产品运输中发挥了很大作用", "第20章 L223"]
+    note: "原文作「生产出一辆卡车」，数量表述可疑，照录不改。"
+
+  - slug: "icebreaker"
+    type: "term"
+    title: "破冰船"
+    en: "Icebreaker"
+    sub_type: "concept"
+    sec: "ch20.S09"
+    topic: "ch20-s09-ground-icebreaker"
+    role: "minor_term"
+    loc: "第20章 L225"
+    desc: "坚固船头足以击碎北极坚冰的船；设计可追溯到 1870 年左右，为北极地区的军事、科技与商业运输提供便利；第一艘真正的破冰船是 1899 年首航的「耶尔马克」。"
+    trans: {name_original: "Icebreaker", name_zh: "破冰船", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章把它当作「由地理决定的设计品类」。", "起源": "约 1870", "首艘": "耶尔马克，1899"}
+    tags: [ch20, term, russia, ship]
+    rel:
+      - ["works/yermak.md", "exemplified_by", "第一艘真正的破冰船“耶尔马克”（Yermak）", "第20章 L225"]
+    note: "本章唯一一件「因为国家在地图上的位置而必须发明」的产品。"
+
+  - slug: "yermak"
+    type: "work"
+    title: "「耶尔马克」破冰船"
+    en: "Yermak"
+    sub_type: "ship"
+    sec: "ch20.S09"
+    topic: "ch20-s09-ground-icebreaker"
+    role: "minor_work"
+    loc: "第20章 L225"
+    desc: "第一艘真正的破冰船，由海军上将马卡罗夫在帝国海军建造，1899 年实现首次航行。"
+    trans: {name_original: "Yermak", name_zh: "耶尔马克", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其首航。", "年份": "1899"}
+    tags: [ch20, work, russia, ship]
+    rel:
+      - ["persons/stepan-makarov.md", "created_by", "第一艘真正的破冰船“耶尔马克”（Yermak）是由海军上将斯蒂芬·马卡罗夫（Stepan Makarov, 1848—1904）在帝国海军建造的", "第20章 L225"]
+      - ["terms/icebreaker.md", "instantiates", "并在1899年实现了首次航行", "第20章 L225"]
+    note: "一件纯粹由航道条件逼出来的工程。"
+
+  - slug: "stepan-makarov"
+    type: "person"
+    title: "斯蒂芬·马卡罗夫"
+    en: "Stepan Makarov"
+    sub_type: "naval_officer"
+    sec: "ch20.S09"
+    topic: "ch20-s09-ground-icebreaker"
+    role: "minor_person"
+    loc: "第20章 L225"
+    desc: "俄国海军上将（1848—1904），在帝国海军建造第一艘真正的破冰船「耶尔马克」。"
+    trans: {name_original: "Stepan Makarov", name_zh: "斯蒂芬·马卡罗夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其建造破冰船。", "生卒": "1848—1904"}
+    tags: [ch20, person, russia, navy]
+    rel:
+      - ["works/yermak.md", "creator_of", "是由海军上将斯蒂芬·马卡罗夫（Stepan Makarov, 1848—1904）在帝国海军建造的", "第20章 L225"]
+    note: "军人造民船——北极航道的开发一开始就是国家工程。"
+
+  - slug: "agitation-and-advertising"
+    type: "publication"
+    title: "《鼓动与广告》"
+    en: "Agitation and Advertising"
+    sub_type: "manifesto"
+    sec: "ch20.S10"
+    topic: "ch20-s10-advertising-constructors"
+    role: "key_publication"
+    loc: "第20章 L235"
+    desc: "马雅科夫斯基的宣言：「广告是对工业商业性的鼓吹。没有一种行业，特别是那些发展不够稳固的行业，可以不靠广告存活下去。广告是赢得竞争的武器。」"
+    trans: {name_original: "Agitation and Advertising", name_zh: "鼓动与广告", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其核心论点。", "作者": "马雅科夫斯基", "关键句": "广告是赢得竞争的武器"}
+    tags: [ch20, publication, russia, advertising]
+    rel:
+      - ["persons/vladimir-mayakovsky.md", "authored_by", "在一份名为《鼓动与广告》（Agitation and Advertising）的宣言中", "第20章 L235"]
+      - ["terms/advertising-constructors.md", "source_of", "马雅科夫斯基深知广告对于苏维埃企业来说是另一种鼓吹宣传政治的方式", "第20章 L235"]
+    note: "把广告定义为「武器」，是本章对商业设计最激进的一句定位。"
+
+  - slug: "advertising-constructors"
+    type: "term"
+    title: "广告的建造者"
+    en: "Constructors of Advertising"
+    sub_type: "concept"
+    sec: "ch20.S10"
+    topic: "ch20-s10-advertising-constructors"
+    role: "key_term"
+    loc: "第20章 L235"
+    desc: "马雅科夫斯基与罗德琴科 1923 年合办的广告代理的自称；马雅科夫斯基写文案，罗德琴科带学生做设计与绘制，成品或作橱窗陈列、或平版印刷批量生产。"
+    trans: {name_original: "Constructors of Advertising", name_zh: "广告的建造者", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章把它当作苏联商业设计的工作室形态。", "成立": "1923", "分工": "文案（马雅科夫斯基）／设计（罗德琴科）"}
+    tags: [ch20, term, russia, advertising]
+    rel:
+      - ["persons/vladimir-mayakovsky.md", "created_by", "1923年，马雅科夫斯基与罗德琴科一起创办了一家广告代理机构", "第20章 L235"]
+      - ["persons/alexander-rodchenko.md", "created_by", "他们自称“广告的建造者”", "第20章 L235"]
+      - ["institutions/mosselprom.md", "associated_institution", "广告代理的客户包括销售轻工业产品的国营企业“雷兹诺切斯特”（Rezinotrest）", "第20章 L235"]
+    note: "「建造者」而不是「设计师」——用词本身就是构成主义的自我定位。"
+
+  - slug: "rezinotrest"
+    type: "institution"
+    title: "雷兹诺切斯特"
+    en: "Rezinotrest"
+    sub_type: "state_enterprise"
+    sec: "ch20.S10"
+    topic: "ch20-s10-advertising-constructors"
+    role: "minor_institution"
+    loc: "第20章 L235"
+    desc: "销售轻工业产品的国营企业，是马雅科夫斯基与罗德琴科广告代理的客户之一。"
+    trans: {name_original: "Rezinotrest", name_zh: "雷兹诺切斯特", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其客户身份。", "行业": "轻工业（橡胶等）"}
+    tags: [ch20, institution, russia, enterprise]
+    rel:
+      - ["terms/advertising-constructors.md", "host_of", "广告代理的客户包括销售轻工业产品的国营企业“雷兹诺切斯特”（Rezinotrest）", "第20章 L235"]
+    note: "托拉斯是甲方，设计师是乙方——这是 NEP 时期的新关系。"
+
+  - slug: "gum"
+    type: "institution"
+    title: "古姆百货公司"
+    en: "GUM Department Store"
+    sub_type: "retail"
+    sec: "ch20.S10"
+    topic: "ch20-s10-advertising-constructors"
+    role: "minor_institution"
+    loc: "第20章 L233"
+    desc: "莫斯科的大型百货商场，NEP 时期与国营出版社等机构一同成为广告客户。"
+    trans: {name_original: "GUM", name_zh: "古姆百货公司", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其客户身份。", "地点": "莫斯科"}
+    tags: [ch20, institution, russia, retail]
+    rel:
+      - ["terms/advertising-constructors.md", "host_of", "古姆百货公司（GUM Department Store）", "第20章 L233"]
+    note: "原文的括号被断成两行（L231／L233），属解析缺陷。"
+
+  - slug: "mosselprom"
+    type: "institution"
+    title: "莫塞普罗姆"
+    en: "Mosselprom"
+    sub_type: "state_enterprise"
+    sec: "ch20.S10"
+    topic: "ch20-s10-mosselprom"
+    role: "key_institution"
+    loc: "第20章 L239"
+    desc: "大型国营农产品分销机构，是罗德琴科与马雅科夫斯基最大的客户之一；中央艺术处由现实主义画家耶昂领导，负责徽章、海报、包装、价目表与售货员罩衫等全部图形。"
+    trans: {name_original: "Mosselprom", name_zh: "莫塞普罗姆", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其艺术处与全套图形。", "艺术处": "耶昂领导", "口号": "只在「莫塞普罗姆」才有"}
+    tags: [ch20, institution, russia, enterprise]
+    rel:
+      - ["persons/konstantin-yuon.md", "operated_by", "康斯坦丁·耶昂（Konstantin Yuon, 1875—1958）是一位领导“莫塞普罗姆”中央艺术处的现实主义画家", "第20章 L239"]
+      - ["works/mosselprom-trademark.md", "commissioner_of", "这句广告词也被整合进了罗德琴科设计的商标中", "第20章 L241"]
+    note: "本章唯一给出「企业视觉系统」完整清单的案例。"
+
+  - slug: "dobrolet"
+    type: "institution"
+    title: "多波勒特"
+    en: "Dobrolet"
+    sub_type: "state_enterprise"
+    sec: "ch20.S10"
+    topic: "ch20-s10-advertising-constructors"
+    role: "minor_institution"
+    loc: "第20章 L235"
+    desc: "致力于促进苏维埃航天制造业投资的机构，罗德琴科为其设计商标——可能是苏联第一个把商标构想为抽象图形的设计。"
+    trans: {name_original: "Dobrolet", name_zh: "多波勒特", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其商标。", "行业": "航空制造业投资"}
+    tags: [ch20, institution, russia, enterprise]
+    rel:
+      - ["persons/alexander-rodchenko.md", "host_of", "还为一家致力于促进苏维埃航天制造业投资的机构“多波勒特”（Dobrolet）设计商标", "第20章 L235"]
+    note: "商标在这一章第一次被当作抽象图形来处理。"
+
+  - slug: "konstantin-yuon"
+    type: "person"
+    title: "康斯坦丁·耶昂"
+    en: "Konstantin Yuon"
+    sub_type: "painter"
+    sec: "ch20.S10"
+    topic: "ch20-s10-mosselprom"
+    role: "minor_person"
+    loc: "第20章 L239"
+    desc: "俄国现实主义画家（1875—1958），领导莫塞普罗姆中央艺术处，负责该公司所有图形：从带丰盛产品的农场工人徽章，到海报、包装、价目表与商店烟草售货员的彩色罩衫。"
+    trans: {name_original: "Konstantin Yuon", name_zh: "康斯坦丁·耶昂", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其艺术处职务。", "生卒": "1875—1958", "风格": "现实主义（本章评为「传统且平淡无味」）"}
+    tags: [ch20, person, russia, advertising]
+    rel:
+      - ["institutions/mosselprom.md", "member_of", "领导“莫塞普罗姆”中央艺术处的现实主义画家", "第20章 L239"]
+      - ["terms/brand-identity.md", "contributor_to", "他雇用了很多艺术家试图直观地创造出一个识别形象", "第20章 L239"]
+    note: "本章用他证明：有「系统」，不等于有「风格」。"
+
+  - slug: "brand-identity"
+    type: "term"
+    title: "企业识别形象"
+    en: "Brand Identity"
+    sub_type: "concept"
+    sec: "ch20.S10"
+    topic: "ch20-s10-mosselprom"
+    role: "minor_term"
+    loc: "第20章 L239"
+    desc: "耶昂在莫塞普罗姆试图「直观地创造出一个识别形象」，涉及范围从徽章到海报、包装、价目表与售货员制服；本章的评语是「雅致」但「大部分显得传统且平淡无味」。"
+    trans: {name_original: "Brand Identity", name_zh: "企业识别形象", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其范围与评价。", "范围": "徽章、海报、包装、价目表、制服"}
+    tags: [ch20, term, russia, advertising]
+    rel:
+      - ["institutions/mosselprom.md", "exemplified_by", "他负责设计该公司所有的图形", "第20章 L239"]
+    note: "本章最早出现「全套视觉识别」的实践，虽然做得并不好。"
+
+  - slug: "cigarette-girl-poster"
+    type: "work"
+    title: "《「莫塞普罗姆」香烟女孩》海报"
+    en: "The Cigarette Girl from Mosselprom"
+    sub_type: "poster"
+    sec: "ch20.S10"
+    topic: "ch20-s10-mosselprom"
+    role: "minor_work"
+    loc: "第20章 L239"
+    desc: "M. 布拉诺夫 1927 年为当红默片《「莫塞普罗姆」香烟女孩》绘制的明星海报（彩图 04）；本章用它说明 19 世纪以来的彩色平版印刷仍是广告的主要技术支撑。"
+    trans: {name_original: "The Cigarette Girl from Mosselprom", name_zh: "莫塞普罗姆香烟女孩", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其年份与图版。", "年份": "1927", "作者": "M. 布拉诺夫", "图版": "彩图 04"}
+    tags: [ch20, work, russia, poster]
+    rel:
+      - ["institutions/mosselprom.md", "associated_work", "这体现在1927年M.布拉诺夫（M. Bulanov）为当红默片《“莫塞普罗姆”香烟女孩》（The Cigarette Girl from Mosselprom）描绘明星的一张海报中", "第20章 L239"]
+    note: "同一家公司，两套风格：耶昂的传统一路与罗德琴科的构成一路并存。"
+
+  - slug: "mosselprom-trademark"
+    type: "work"
+    title: "莫塞普罗姆商标"
+    en: "Mosselprom Trademark"
+    sub_type: "trademark"
+    sec: "ch20.S10"
+    topic: "ch20-s10-mosselprom"
+    role: "key_work"
+    loc: "第20章 L244"
+    desc: "罗德琴科 1924 年设计的商标（图 20.13）：把马雅科夫斯基的口号「只在『莫塞普罗姆』才有」整合进图形，「莫塞普罗姆」的建筑上下分别以两个红色箭头与一段曲线环绕。"
+    trans: {name_original: "Mosselprom Trademark", name_zh: "莫塞普罗姆商标", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图形与口号。", "年份": "1924", "图版": "图 20.13"}
+    tags: [ch20, work, russia, trademark]
+    rel:
+      - ["persons/alexander-rodchenko.md", "created_by", "图20.13: 亚历山大·罗德琴科，“莫塞普罗姆”商标，1924年", "第20章 L244"]
+      - ["persons/vladimir-mayakovsky.md", "contributed_by", "马雅科夫斯基创作了一句口号，“只在‘莫塞普罗姆’才有”", "第20章 L241"]
+    note: "口号、图形、建筑三者合一——这是本章最完整的一件标志设计。"
+
+  - slug: "proletarian-candy"
+    type: "work"
+    title: "「无产阶级」糖果包装"
+    en: "Proletarian Candy Wrapper"
+    sub_type: "packaging"
+    sec: "ch20.S10"
+    topic: "ch20-s10-packaging"
+    role: "minor_work"
+    loc: "第20章 L248"
+    desc: "罗德琴科与马雅科夫斯基设计的政治色彩糖果包装：糖纸上描绘布尔什维克政党人物的肖像。"
+    trans: {name_original: "Proletarian", name_zh: "无产阶级", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其图像。", "特征": "政党人物肖像"}
+    tags: [ch20, work, russia, packaging]
+    rel:
+      - ["persons/alexander-rodchenko.md", "created_by", "罗德琴科和马雅科夫斯基还专门研究带有政治色彩的糖果包装", "第20章 L248"]
+      - ["persons/vladimir-mayakovsky.md", "created_by", "比如一个叫“无产阶级”（Proletarian）品牌的包装", "第20章 L248"]
+    note: "包装成为最小的宣传载体。"
+
+  - slug: "red-army-star-caramel"
+    type: "work"
+    title: "「红军星」焦糖糖纸"
+    en: "Red Army Star Caramel"
+    sub_type: "packaging"
+    sec: "ch20.S10"
+    topic: "ch20-s10-packaging"
+    role: "minor_work"
+    loc: "第20章 L248"
+    desc: "马雅科夫斯基为廉价焦糖糖果设计的糖纸：卡通人物延续「罗斯塔之窗」时期的风格，配简短文字，按顺序连起来是一个红军战胜白军的故事。"
+    trans: {name_original: "Red Army Star", name_zh: "红军星", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其连续叙事。", "特征": "糖纸连读成故事"}
+    tags: [ch20, work, russia, packaging]
+    rel:
+      - ["persons/vladimir-mayakovsky.md", "created_by", "马雅科夫斯基为“红军星”（Red Army Star）廉价焦糖糖果做的设计", "第20章 L248"]
+      - ["terms/rosta-windows.md", "derived_from", "糖纸上卡通人物的设计风格是他在“罗斯塔之窗”时期的延续", "第20章 L248"]
+    note: "把连环画印在糖纸上——本章最「轻」的宣传品。"
+
+  - slug: "gosizdat-book-kiosk"
+    type: "work"
+    title: "戈斯达特书籍街亭"
+    en: "Gosizdat Book Kiosk"
+    sub_type: "kiosk"
+    sec: "ch20.S10"
+    topic: "ch20-s10-packaging"
+    role: "minor_work"
+    loc: "第20章 L250"
+    desc: "安东·拉温斯基为促销书籍设计的街亭；同章另记斯捷潘诺娃为书店男售货员与女售货员分别设计便帽与贝雷帽。"
+    trans: {name_original: "Gosizdat Book Kiosk", name_zh: "戈斯达特书籍街亭", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其归属。", "用途": "书籍促销"}
+    tags: [ch20, work, russia, kiosk]
+    rel:
+      - ["persons/anton-lavinsky.md", "created_by", "安东·拉温斯基（Anton Lavinsky）设计了一种用于促销书籍的街亭", "第20章 L250"]
+      - ["institutions/gosizdat.md", "commissioner_of", "其他的构成主义艺术家也为“戈斯达特”的设计项目做出了贡献", "第20章 L250"]
+    note: "促销书籍要用街亭——出版在这里被当作零售来做。"
+
+  - slug: "goskino"
+    type: "institution"
+    title: "戈斯基诺影业"
+    en: "Goskino"
+    sub_type: "film_studio"
+    sec: "ch20.S10"
+    topic: "ch20-s10-film-posters"
+    role: "minor_institution"
+    loc: "第20章 L254"
+    desc: "1922 年政府建立的国营电影机构，1926 年改名为索基诺（Sovkino）；在整个 20 世纪 20 年代与外国惊悚片、喜剧片竞争。"
+    trans: {name_original: "Goskino", name_zh: "戈斯基诺影业", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其设立与改名。", "设立": "1922", "改名": "1926，索基诺"}
+    tags: [ch20, institution, russia, film]
+    rel:
+      - ["institutions/sovkino.md", "renamed_from", "它在1926年被重新命名为索基诺（Sovkino）", "第20章 L254"]
+    note: "电影业一恢复，海报就跟着起来了。"
+
+  - slug: "sovkino"
+    type: "institution"
+    title: "索基诺"
+    en: "Sovkino"
+    sub_type: "film_studio"
+    sec: "ch20.S10"
+    topic: "ch20-s10-film-posters"
+    role: "minor_institution"
+    loc: "第20章 L254"
+    desc: "1926 年由戈斯基诺改名而来的国营电影机构，下设雷克拉姆部门监管本土与引进影片的全部海报设计生产。"
+    trans: {name_original: "Sovkino", name_zh: "索基诺", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其下属部门。", "下属": "雷克拉姆（Reklam）"}
+    tags: [ch20, institution, russia, film]
+    rel:
+      - ["institutions/reklam.md", "contains", "索基诺中由自学成才的艺术家和海报设计师雅科夫·茹科勒斯基（Yakov Ruklevsky, 1884—1965）领导的部门——雷克拉姆电影（Reklam）", "第20章 L258"]
+    note: "一个部门管一国电影海报——这是本章的「集中化设计」样本。"
+
+  - slug: "reklam"
+    type: "institution"
+    title: "雷克拉姆电影"
+    en: "Reklam"
+    sub_type: "design_department"
+    sec: "ch20.S10"
+    topic: "ch20-s10-film-posters"
+    role: "minor_institution"
+    loc: "第20章 L258"
+    desc: "索基诺下属部门，由茹科勒斯基领导，负责监管设计并生产苏联本土与引进电影的所有海报；雇员含斯特伯格兄弟、贝尔斯基、德卢加奇与三位 Vkhutemas 毕业生。"
+    trans: {name_original: "Reklam", name_zh: "雷克拉姆电影", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其人员构成。", "主管": "茹科勒斯基", "雇员": "斯特伯格兄弟、贝尔斯基、德卢加奇、普鲁萨科夫、波里索夫、诺莫夫"}
+    tags: [ch20, institution, russia, film]
+    rel:
+      - ["persons/yakov-ruklevsky.md", "operated_by", "由自学成才的艺术家和海报设计师雅科夫·茹科勒斯基（Yakov Ruklevsky, 1884—1965）领导的部门", "第20章 L258"]
+      - ["works/gossip-poster.md", "commissioner_of", "负责监管设计并生产苏联本土和引进电影的所有海报", "第20章 L258"]
+    note: "电影海报在这里第一次成为「部门产品」，而不是个人作品。"
+
+  - slug: "yakov-ruklevsky"
+    type: "person"
+    title: "雅科夫·茹科勒斯基"
+    en: "Yakov Ruklevsky"
+    sub_type: "poster_artist"
+    sec: "ch20.S10"
+    topic: "ch20-s10-film-posters"
+    role: "minor_person"
+    loc: "第20章 L258"
+    desc: "自学成才的艺术家与海报设计师（1884—1965），领导索基诺的雷克拉姆部门，雇用了斯特伯格兄弟等人。"
+    trans: {name_original: "Yakov Ruklevsky", name_zh: "雅科夫·茹科勒斯基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其部门主管身份。", "生卒": "1884—1965"}
+    tags: [ch20, person, russia, poster]
+    rel:
+      - ["institutions/reklam.md", "member_of", "索基诺中由自学成才的艺术家和海报设计师雅科夫·茹科勒斯基（Yakov Ruklevsky, 1884—1965）领导的部门", "第20章 L258"]
+    note: "「自学成才」在苏联设计界不是例外，是常态。"
+
+  - slug: "anatoly-belsky"
+    type: "person"
+    title: "阿纳托利·贝尔斯基"
+    en: "Anatoly Belsky"
+    sub_type: "graphic_designer"
+    sec: "ch20.S10"
+    topic: "ch20-s10-film-posters"
+    role: "minor_person"
+    loc: "第20章 L258"
+    desc: "苏联电影海报设计师（1896—1970），雷克拉姆部门雇员之一。"
+    trans: {name_original: "Anatoly Belsky", name_zh: "阿纳托利·贝尔斯基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入雇员名单。", "生卒": "1896—1970"}
+    tags: [ch20, person, russia, poster]
+    rel:
+      - ["institutions/reklam.md", "member_of", "阿纳托利·贝尔斯基（Anatoly Belsky, 1896—1970）", "第20章 L258"]
+    note: "名单式段落里的人物。"
+
+  - slug: "mikhail-dlugach"
+    type: "person"
+    title: "米哈伊尔·德卢加奇"
+    en: "Mikhail Dlugach"
+    sub_type: "graphic_designer"
+    sec: "ch20.S10"
+    topic: "ch20-s10-film-posters"
+    role: "minor_person"
+    loc: "第20章 L258"
+    desc: "苏联电影海报设计师（1893—1989），雷克拉姆部门雇员之一。"
+    trans: {name_original: "Mikhail Dlugach", name_zh: "米哈伊尔·德卢加奇", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入雇员名单。", "生卒": "1893—1989"}
+    tags: [ch20, person, russia, poster]
+    rel:
+      - ["institutions/reklam.md", "member_of", "米哈伊尔·德卢加奇（Mikhail Dlugach, 1893—1989）", "第20章 L258"]
+    note: "名单式段落里的人物。"
+
+  - slug: "grigori-borisov"
+    type: "person"
+    title: "格里戈里·波里索夫"
+    en: "Grigori Borisov"
+    sub_type: "graphic_designer"
+    sec: "ch20.S10"
+    topic: "ch20-s10-film-posters"
+    role: "minor_person"
+    loc: "第20章 L258"
+    desc: "苏联电影海报设计师（1899—1942），Vkhutemas 毕业生，雷克拉姆部门雇员之一。"
+    trans: {name_original: "Grigori Borisov", name_zh: "格里戈里·波里索夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入雇员名单。", "生卒": "1899—1942"}
+    tags: [ch20, person, russia, poster]
+    rel:
+      - ["institutions/reklam.md", "member_of", "格里戈里·波里索夫（Grigori Borisov, 1899—1942）", "第20章 L258"]
+      - ["institutions/vkhutemas.md", "associated_institution", "三位莫斯科高等艺术暨技术学院的毕业生", "第20章 L258"]
+    note: "名单式段落里的人物。"
+
+  - slug: "alexander-naumov"
+    type: "person"
+    title: "亚历山大·诺莫夫"
+    en: "Alexander Naumov"
+    sub_type: "graphic_designer"
+    sec: "ch20.S10"
+    topic: "ch20-s10-film-posters"
+    role: "minor_person"
+    loc: "第20章 L258"
+    desc: "苏联电影海报设计师（1899—1928），Vkhutemas 毕业生，雷克拉姆部门雇员之一，29 岁去世。"
+    trans: {name_original: "Alexander Naumov", name_zh: "亚历山大·诺莫夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入雇员名单。", "生卒": "1899—1928"}
+    tags: [ch20, person, russia, poster]
+    rel:
+      - ["institutions/reklam.md", "member_of", "亚历山大·诺莫夫（Alexander Naumov, 1899—1928）", "第20章 L258"]
+    note: "名单式段落里的人物。"
+
+  - slug: "gossip-poster"
+    type: "work"
+    title: "《小道消息》海报"
+    en: "Gossip Poster"
+    sub_type: "film_poster"
+    sec: "ch20.S10"
+    topic: "ch20-s10-film-posters"
+    role: "key_work"
+    loc: "第20章 L260"
+    desc: "斯坦伯格兄弟 1928 年为佩列斯季阿尼探讨「无心之言带来莫名后果」的影片设计的海报（图 20.14）：把两个演员的特写与全景整合，平面与线性元素结合，呈现有轨电车的轮廓。"
+    trans: {name_original: "Gossip", name_zh: "小道消息", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其合成手法与图版。", "年份": "1928", "图版": "图 20.14"}
+    tags: [ch20, work, russia, poster]
+    rel:
+      - ["persons/vladimir-stenberg.md", "created_by", "图 20.14：弗拉基米尔·斯坦伯格和吉尔吉·斯坦伯格，《小道消息》海报，1928 年", "第20章 L260"]
+      - ["persons/gyorgy-stenberg.md", "created_by", "斯坦伯格兄弟将两个演员的特写和全景整合起来", "第20章 L265"]
+      - ["terms/photomontage.md", "instantiates", "尽管他们有时也会用照片或照片碎片组合创作", "第20章 L260"]
+    note: "电影海报在这里第一次用「合成照片」而不是绘画来构图。"
+
+  - slug: "projection-lantern"
+    type: "term"
+    title: "合成照片的幻灯机"
+    en: "Photomontage Lantern"
+    sub_type: "technique"
+    sec: "ch20.S10"
+    topic: "ch20-s10-film-posters"
+    role: "minor_term"
+    loc: "第20章 L260"
+    desc: "斯坦伯格兄弟发明的装置：可以使照片放大、缩小或变形，用这台机器可以合成照片；是他们电影海报方法的物质基础。"
+    trans: {name_original: "Projection Lantern", name_zh: "幻灯机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其功能。", "功能": "放大、缩小、变形、合成"}
+    tags: [ch20, term, russia, technique]
+    rel:
+      - ["persons/vladimir-stenberg.md", "introduced_by", "他们发明了一台可以使照片放大、缩小或变形的幻灯机", "第20章 L260"]
+      - ["terms/photomontage.md", "operationalizes", "用这台机器可以合成照片", "第20章 L260"]
+    note: "一件自制设备，决定了俄国电影海报的视觉语言。"
+
+  - slug: "sergei-eisenstein"
+    type: "person"
+    title: "塞奇·艾森斯坦"
+    en: "Sergei Eisenstein"
+    sub_type: "filmmaker"
+    sec: "ch20.S10"
+    topic: "ch20-s10-film-posters"
+    role: "minor_person"
+    loc: "第20章 L256"
+    desc: "苏联电影导演，被本章列为倡导剪辑与蒙太奇理论、表演艺术与摄影新方法的领头人物之一；罗德琴科曾为其电影制作海报。"
+    trans: {name_original: "Sergei Eisenstein", name_zh: "塞奇·艾森斯坦", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入四人名单。", "领域": "蒙太奇理论"}
+    tags: [ch20, person, russia, film]
+    rel:
+      - ["terms/photomontage.md", "contributor_to", "倡导了很多开创性的电影技巧，包括剪辑和蒙太奇的理论", "第20章 L256"]
+      - ["persons/alexander-rodchenko.md", "associated_person", "罗德琴科也为吉加·维尔托夫（Dziga Vertov）和塞奇·艾森斯坦（Sergei Eisenstein）的电影制作海报", "第20章 L235"]
+    note: "他的剪辑理论与构成主义的拼贴是同一条思路。"
+
+  - slug: "vsevolod-pudovkin"
+    type: "person"
+    title: "弗谢沃洛德·普多夫金"
+    en: "Vsevolod Pudovkin"
+    sub_type: "filmmaker"
+    sec: "ch20.S10"
+    topic: "ch20-s10-film-posters"
+    role: "minor_person"
+    loc: "第20章 L256"
+    desc: "苏联电影导演，与维尔托夫、艾森斯坦、库勒修并列为苏联电影导演界的领头羊。"
+    trans: {name_original: "Vsevolod Pudovkin", name_zh: "弗谢沃洛德·普多夫金", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入四人名单。", "领域": "蒙太奇"}
+    tags: [ch20, person, russia, film]
+    rel:
+      - ["terms/photomontage.md", "contributor_to", "弗谢沃洛德·普多夫金（Vsevolod Pudovkin）和列维·库勒修（Lev Kuleshov）", "第20章 L256"]
+    note: "名单式段落里的人物。"
+
+  - slug: "lev-kuleshov"
+    type: "person"
+    title: "列维·库勒修"
+    en: "Lev Kuleshov"
+    sub_type: "filmmaker"
+    sec: "ch20.S10"
+    topic: "ch20-s10-film-posters"
+    role: "minor_person"
+    loc: "第20章 L256"
+    desc: "苏联电影导演与理论家，与维尔托夫、艾森斯坦、普多夫金并列为苏联电影导演界的领头羊。"
+    trans: {name_original: "Lev Kuleshov", name_zh: "列维·库勒修", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入四人名单。", "领域": "剪辑理论"}
+    tags: [ch20, person, russia, film]
+    rel:
+      - ["terms/photomontage.md", "contributor_to", "列维·库勒修（Lev", "第20章 L256"]
+    note: "他的姓名在 L254 与 L256 之间被断成两段。"
+
+  - slug: "gosizdat"
+    type: "institution"
+    title: "戈斯达特出版社"
+    en: "Gosizdat"
+    sub_type: "state_publisher"
+    sec: "ch20.S11"
+    topic: "ch20-s11-gosizdat"
+    role: "key_institution"
+    loc: "第20章 L269"
+    desc: "1919 年建立的国营出版社，接管大部分私营出版业务；设宣传、技术、教育三个部门，重版文学经典并培养新生代作家；因字体平庸，只能把亮点放在封面，「让封面作为迷你海报」。"
+    trans: {name_original: "Gosizdat", name_zh: "戈斯达特出版社", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其三个部门与封面策略。", "成立": "1919", "部门": "宣传／技术／教育"}
+    tags: [ch20, institution, russia, publishing]
+    rel:
+      - ["terms/cover-as-poster.md", "operationalized_by", "戈斯达特出版社只能把出版书籍的亮点放在封面上，让封面作为迷你海报告诉读者书中的内容", "第20章 L273"]
+      - ["works/two-squares-story.md", "publisher_of", "直到1922年苏联戈斯达特出版社（Gosizdat）才在柏林出版此书", "第20章 L92"]
+    note: "「封面即海报」这一判断，是被字体条件逼出来的。"
+
+  - slug: "cover-as-poster"
+    type: "term"
+    title: "封面作为迷你海报"
+    en: "Cover as Poster"
+    sub_type: "concept"
+    sec: "ch20.S11"
+    topic: "ch20-s11-gosizdat"
+    role: "key_term"
+    loc: "第20章 L273"
+    desc: "本章的判断：俄国错过了工艺美术运动，俄语排版成果有限，布尔什维克沿用一批平庸字体，于是出版社只能把亮点放在封面上，让封面作为迷你海报告诉读者书中的内容；罗德琴科把这一做法推到极致。"
+    trans: {name_original: "Cover as Poster", name_zh: "封面作为迷你海报", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章把它当作苏联书籍设计的核心策略。", "原因": "字体平庸、排版传统弱"}
+    tags: [ch20, term, russia, graphic_design]
+    rel:
+      - ["persons/alexander-rodchenko.md", "introduced_by", "特别是罗德琴科将书籍期刊的封面定义成以宣传书中内容为目的的海报", "第20章 L277"]
+      - ["terms/constructivism.md", "associated_work", "在纺织品、剧院场景和电影海报的设计中，构成主义美学的作品占据了中心地位", "第20章 L277"]
+    note: "内文不行，就把封面做成海报——这是本章对苏联书籍设计最锋利的一句解释。"
+
+  - slug: "kino-fot"
+    type: "publication"
+    title: "《电影》"
+    en: "Kino-fot"
+    sub_type: "periodical"
+    sec: "ch20.S11"
+    topic: "ch20-s11-lef"
+    role: "minor_publication"
+    loc: "第20章 L277"
+    desc: "构成主义的电影杂志；罗德琴科为其设计封面，用加粗字体强调标题，并把放大的版号数作为重要设计元素。"
+    trans: {name_original: "Kino-fot", name_zh: "电影", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其封面手法。", "设计": "罗德琴科"}
+    tags: [ch20, publication, russia, periodical]
+    rel:
+      - ["persons/alexander-rodchenko.md", "illustrator_of", "构成主义电影杂志《电影》（Kino-fot）中，他设计了一种用加粗字体强调标题的封面", "第20章 L277"]
+    note: "「版号数当设计元素」是此后一百年杂志设计的常规操作。"
+
+  - slug: "lef"
+    type: "publication"
+    title: "《左派艺术》"
+    en: "Lef"
+    sub_type: "periodical"
+    sec: "ch20.S11"
+    topic: "ch20-s11-lef"
+    role: "key_publication"
+    loc: "第20章 L277"
+    desc: "马雅科夫斯基任主编的文化杂志（1923—1925），罗德琴科任艺术总监；坚持把前卫激进观点在文学与日常物品设计中付诸实践，封面用扩大的方形字母与对比色，看起来更像小海报。"
+    trans: {name_original: "Lef", name_zh: "左派艺术", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其主张与封面。", "主编": "马雅科夫斯基", "艺术总监": "罗德琴科", "停办": "1925"}
+    tags: [ch20, publication, russia, periodical]
+    rel:
+      - ["persons/vladimir-mayakovsky.md", "operated_by", "1923年，他担任由弗拉基米尔·马雅科夫斯基任主编的文化杂志《左派艺术》（Lef）的艺术总监", "第20章 L277"]
+      - ["works/lef-3-cover.md", "includes_unit", "图20.15：亚历山大·罗德琴科，《左派艺术3》的封面，1923年", "第20章 L281"]
+      - ["publications/novyi-lef.md", "predecessor_of", "1925年《左派艺术》停办，马雅科夫斯基任《新左派艺术》（Novyi Lef）编辑", "第20章 L295"]
+    note: "一本只出到 1925 年的杂志，成了构成主义版面的代名词。"
+
+  - slug: "lef-3-cover"
+    type: "work"
+    title: "《左派艺术 3》封面"
+    en: "Lef 3 Cover"
+    sub_type: "cover"
+    sec: "ch20.S11"
+    topic: "ch20-s11-lef"
+    role: "key_work"
+    loc: "第20章 L281"
+    desc: "罗德琴科 1923 年的封面（图 20.15）：用扩大的方形字母作为图案，色彩用对比强烈的黑红、黑橙、红蓝组合；本章称其「看起来更像小海报」，目的是用更活跃的媒介方式扩大视觉冲击。"
+    trans: {name_original: "Lef 3", name_zh: "左派艺术 3", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其字体与配色。", "年份": "1923", "图版": "图 20.15", "配色": "黑红／黑橙／红蓝"}
+    tags: [ch20, work, russia, cover]
+    rel:
+      - ["persons/alexander-rodchenko.md", "created_by", "罗德琴科用扩大的方形字母作为《左派艺术》的封面图案", "第20章 L284"]
+      - ["terms/cover-as-poster.md", "instantiates", "杂志的封面看起来更像小海报", "第20章 L284"]
+    note: "本章用三个色组说明一件事：对比色是他的版面语法。"
+
+  - slug: "novyi-lef"
+    type: "publication"
+    title: "《新左派艺术》"
+    en: "Novyi Lef"
+    sub_type: "periodical"
+    sec: "ch20.S11"
+    topic: "ch20-s11-lef"
+    role: "minor_publication"
+    loc: "第20章 L295"
+    desc: "《左派艺术》1925 年停办后，马雅科夫斯基改任此刊编辑；罗德琴科作为艺术总监，在 1927—1928 年间用自己的摄影作品设计了一系列封面。"
+    trans: {name_original: "Novyi Lef", name_zh: "新左派艺术", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其接续与摄影封面。", "起始": "1925"}
+    tags: [ch20, publication, russia, periodical]
+    rel:
+      - ["persons/alexander-rodchenko.md", "illustrator_of", "罗德琴科在1927年至1928年间用自己的摄影作品设计了一系列封面", "第20章 L295"]
+      - ["terms/photomontage.md", "instantiates", "用自己的摄影作品设计了一系列封面", "第20章 L295"]
+    note: "从「方形字母」到「自己的照片」——罗德琴科的封面语法换了。"
+
+  - slug: "ca-contemporary-architecture"
+    type: "publication"
+    title: "《当代建筑》"
+    en: "CA: Contemporary Architecture"
+    sub_type: "periodical"
+    sec: "ch20.S11"
+    topic: "ch20-s11-lef"
+    role: "minor_publication"
+    loc: "第20章 L284"
+    desc: "构成主义建筑杂志；《电影》的前任编辑阿列克谢·甘 1927 年用与罗德琴科相似的手法为其设计封面。"
+    trans: {name_original: "CA: Contemporary Architecture", name_zh: "当代建筑", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其封面作者。", "年份": "1927"}
+    tags: [ch20, publication, russia, periodical]
+    rel:
+      - ["persons/alexei-gan.md", "illustrator_of", "阿列克谢·甘（Alexei Gan）在1927年采用了相似的手法为构成主义建筑杂志《当代建筑》", "第20章 L284"]
+    note: "「相似的手法」——本章用这句话说明构成主义封面已成一派。"
+
+  - slug: "mayakovsky-trilogy"
+    type: "work"
+    title: "马雅科夫斯基三本诗集的封面"
+    en: "Mayakovsky Smiles / Laughs / Jeers"
+    sub_type: "cover"
+    sec: "ch20.S11"
+    topic: "ch20-s11-lef"
+    role: "minor_work"
+    loc: "第20章 L286"
+    desc: "罗德琴科为《马雅科夫斯基微笑》《马雅科夫斯基大笑》《马雅科夫斯基嘲讽》三本诗集设计的封面：标题中的字母单独成行，交替使用绿色和红色。"
+    trans: {name_original: "Mayakovsky Smiles / Laughs / Jeers", name_zh: "马雅科夫斯基微笑／大笑／嘲讽", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其排版法。", "手法": "字母单行、绿红交替"}
+    tags: [ch20, work, russia, cover]
+    rel:
+      - ["persons/alexander-rodchenko.md", "created_by", "在罗德琴科给《马雅科夫斯基微笑》（Mayakovsky Smiles）", "第20章 L286"]
+      - ["persons/vladimir-mayakovsky.md", "author_of", "这些书中一部分是马雅科夫斯基的诗集", "第20章 L286"]
+    note: "三本书共用一套排版规则——这就是本章说的「视觉连续性」。"
+
+  - slug: "flight-aviation-verse"
+    type: "work"
+    title: "《飞翔：航空节》"
+    en: "Flight: Aviation Verse"
+    sub_type: "cover"
+    sec: "ch20.S11"
+    topic: "ch20-s11-lef"
+    role: "minor_work"
+    loc: "第20章 L286"
+    desc: "罗德琴科为阿瑟夫编辑的诗集所做的设计：黑色飞机的平面图与有力量感的排版构图结合。"
+    trans: {name_original: "Flight: Aviation Verse", name_zh: "飞翔：航空节", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其构图。", "元素": "黑色飞机平面图＋强力排版"}
+    tags: [ch20, work, russia, cover]
+    rel:
+      - ["persons/alexander-rodchenko.md", "created_by", "他为阿瑟夫编辑的《飞翔：航空节》（Flight: Aviation Verse）所做的设计", "第20章 L286"]
+      - ["persons/nikolai-aseev.md", "author_of", "他为阿瑟夫编辑的《飞翔：航空节》", "第20章 L286"]
+    note: "飞机被压成平面图形——这是本章「图形化」的典型操作。"
+
+  - slug: "nikolai-aseev"
+    type: "person"
+    title: "尼古拉·阿瑟夫"
+    en: "Nikolai Aseev"
+    sub_type: "poet"
+    sec: "ch20.S11"
+    topic: "ch20-s11-lef"
+    role: "minor_person"
+    loc: "第20章 L286"
+    desc: "苏联诗人，左派艺术阵线成员；罗德琴科为其编辑的诗集《飞翔：航空节》做设计。"
+    trans: {name_original: "Nikolai Aseev", name_zh: "尼古拉·阿瑟夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与罗德琴科的一次合作。", "团体": "左派艺术阵线"}
+    tags: [ch20, person, russia, literature]
+    rel:
+      - ["publications/lef.md", "contributor_to", "其他的是左派艺术阵线中不同作家的作品，比如尼古拉·阿瑟夫（Nikolai Aseev）", "第20章 L286"]
+    note: "名单式段落里的人物。"
+
+  - slug: "sergei-tretiakov"
+    type: "person"
+    title: "塞奇·特列季亚科夫"
+    en: "Sergei Tretiakov"
+    sub_type: "writer"
+    sec: "ch20.S11"
+    topic: "ch20-s11-lef"
+    role: "minor_person"
+    loc: "第20章 L286"
+    desc: "苏联作家，左派艺术阵线成员；其作品也在罗德琴科设计封面的书单之内。"
+    trans: {name_original: "Sergei Tretiakov", name_zh: "塞奇·特列季亚科夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入书单。", "团体": "左派艺术阵线"}
+    tags: [ch20, person, russia, literature]
+    rel:
+      - ["publications/lef.md", "contributor_to", "和塞奇·特列季亚科夫（Sergei Tretiakov）", "第20章 L286"]
+    note: "名单式段落里的人物。"
+
+  - slug: "pro-eto"
+    type: "publication"
+    title: "《关于它》"
+    en: "Pro Eto"
+    sub_type: "book"
+    sec: "ch20.S11"
+    topic: "ch20-s11-photomontage"
+    role: "key_publication"
+    loc: "第20章 L288"
+    desc: "马雅科夫斯基 1923 年的诗作，讲述诗人与莉莉·布里克之间的紧张关系；罗德琴科为其设计封面（图 20.16），是首批使用摄影封面的书籍之一，书内另有八张蒙太奇照片（图 20.17）。"
+    trans: {name_original: "Pro Eto", name_zh: "关于它", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其封面与八张蒙太奇照片。", "年份": "1923", "图版": "图 20.16、图 20.17"}
+    tags: [ch20, publication, russia, book]
+    rel:
+      - ["persons/vladimir-mayakovsky.md", "author_of", "罗德琴科为马雅科夫斯基的诗作《关于它》（Pro Eto，图20.16和图20.17）设计封面", "第20章 L288"]
+      - ["persons/alexander-rodchenko.md", "illustrator_of", "书中还用了八张蒙太奇照片", "第20章 L288"]
+      - ["terms/photomontage.md", "exemplified_by", "这是首批使用摄影封面的书籍之一", "第20章 L288"]
+    note: "俄国书籍设计在这里第一次把「照片」放上封面。"
+
+  - slug: "pro-eto-montage"
+    type: "work"
+    title: "《关于它》的蒙太奇照片"
+    en: "Pro Eto Photomontages"
+    sub_type: "photomontage"
+    sec: "ch20.S11"
+    topic: "ch20-s11-photomontage"
+    role: "minor_work"
+    loc: "第20章 L300"
+    desc: "《关于它》书内的八张蒙太奇照片（图 20.17）：由罗德琴科从杂志上剪下的照片碎片与马雅科夫斯基、莉莉·布里克的照片组成；这些照片的使用激发了他对摄影的兴趣。"
+    trans: {name_original: "Pro Eto Photomontages", name_zh: "关于它的蒙太奇照片", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其素材与后果。", "数量": "八张", "图版": "图 20.17"}
+    tags: [ch20, work, russia, photomontage]
+    rel:
+      - ["persons/alexander-rodchenko.md", "created_by", "由罗德琴科从杂志上剪下的照片碎片和马雅科夫斯基与他诗集中女主人公的原型", "第20章 L288"]
+      - ["persons/lili-brik.md", "visualized_in", "他真正的爱人莉莉·布里克的照片组成", "第20章 L288"]
+    note: "八张剪贴照片，把一位设计师变成了摄影师。"
+
+  - slug: "lili-brik"
+    type: "person"
+    title: "莉莉·布里克"
+    en: "Lili Brik"
+    sub_type: "writer"
+    sec: "ch20.S11"
+    topic: "ch20-s11-photomontage"
+    role: "minor_person"
+    loc: "第20章 L288"
+    desc: "马雅科夫斯基的爱人，《关于它》中女主人公的原型；她的照片成为罗德琴科八张蒙太奇照片的素材之一。"
+    trans: {name_original: "Lili Brik", name_zh: "莉莉·布里克", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其作为照片素材。", "关系": "马雅科夫斯基的爱人"}
+    tags: [ch20, person, russia, literature]
+    rel:
+      - ["persons/vladimir-mayakovsky.md", "associated_person", "这部作品讲述了诗人和他的爱人莉莉·布里克（Lili Brik）之间的紧张关系", "第20章 L288"]
+    note: "私生活成了版面素材——这是本章「蒙太奇」最具体的一例。"
+
+  - slug: "photomontage"
+    type: "term"
+    title: "蒙太奇照片"
+    en: "Photomontage"
+    sub_type: "concept"
+    sec: "ch20.S11"
+    topic: "ch20-s11-photomontage"
+    role: "key_term"
+    loc: "第20章 L288"
+    desc: "把照片碎片剪贴、合成、放大的手法；在俄国由罗德琴科的《关于它》与克鲁特西斯的宣传作品两条线推进，克鲁特西斯自称在苏联发明了蒙太奇照片。"
+    trans: {name_original: "Photomontage", name_zh: "蒙太奇照片", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记两条线：书籍（罗德琴科）与宣传（克鲁特西斯）。", "工艺": "剪贴、放大、合成"}
+    tags: [ch20, term, russia, graphic_design]
+    rel:
+      - ["persons/gustav-klutsis.md", "name_authority_for", "克鲁特西斯自称在苏联发明了蒙太奇照片", "第20章 L297"]
+      - ["terms/collage.md", "successor_of", "书中还用了八张蒙太奇照片", "第20章 L288"]
+    note: "与 ch18 的拼贴是同一条逻辑，只是把纸片换成了照片。"
+
+  - slug: "gustav-klutsis"
+    type: "person"
+    title: "古斯塔夫·克鲁特西斯"
+    en: "Gustav Klutsis"
+    sub_type: "graphic_designer"
+    sec: "ch20.S11"
+    topic: "ch20-s11-photomontage"
+    role: "minor_person"
+    loc: "第20章 L297"
+    desc: "苏联设计师（1895—1944），曾在 Vkhutemas 求学与任教；自称在苏联发明蒙太奇照片，大部分努力用于宣传，常与森金合作，并与罗德琴科合作《年轻警卫》列宁特刊。"
+    trans: {name_original: "Gustav Klutsis", name_zh: "古斯塔夫·克鲁特西斯", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其蒙太奇主张与合作。", "生卒": "1895—1944"}
+    tags: [ch20, person, russia, graphic_design]
+    rel:
+      - ["terms/photomontage.md", "introduced_by", "克鲁特西斯自称在苏联发明了蒙太奇照片", "第20章 L297"]
+      - ["institutions/vkhutemas.md", "associated_institution", "曾经在莫斯科高等艺术暨技术学院求学和任教的古斯塔夫·克鲁特西斯", "第20章 L297"]
+      - ["publications/molodaya-gvardya.md", "contributed_by", "两人也曾与罗德琴科在一个关于列宁的专题杂志《年轻警卫》", "第20章 L303"]
+    note: "「自称发明」——本章对这句自述照录不改，不作判定。"
+
+  - slug: "sergei-senkin"
+    type: "person"
+    title: "塞奇·森金"
+    en: "Sergei Senkin"
+    sub_type: "graphic_designer"
+    sec: "ch20.S11"
+    topic: "ch20-s11-photomontage"
+    role: "minor_person"
+    loc: "第20章 L303"
+    desc: "苏联设计师（1894—1963），Vkhutemas 学生，常与克鲁特西斯合作蒙太奇宣传作品，并与罗德琴科合作《年轻警卫》列宁特刊。"
+    trans: {name_original: "Sergei Senkin", name_zh: "塞奇·森金", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其合作网络。", "生卒": "1894—1963"}
+    tags: [ch20, person, russia, graphic_design]
+    rel:
+      - ["persons/gustav-klutsis.md", "associated_person", "并经常与塞奇·森金（Sergei", "第20章 L297"]
+      - ["institutions/vkhutemas.md", "associated_institution", "后者也曾是莫斯科高等艺术暨技术学院的学生", "第20章 L303"]
+    note: "姓名在 L297 与 L303 之间被图版切断，属解析缺陷。"
+
+  - slug: "molodaya-gvardya"
+    type: "publication"
+    title: "《年轻警卫》"
+    en: "Molodaya Gvardya"
+    sub_type: "periodical"
+    sec: "ch20.S11"
+    topic: "ch20-s11-photomontage"
+    role: "minor_publication"
+    loc: "第20章 L303"
+    desc: "关于列宁的专题杂志；克鲁特西斯、森金与罗德琴科曾为其特刊合作。"
+    trans: {name_original: "Molodaya Gvardya", name_zh: "年轻警卫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其一次合作。", "主题": "列宁特刊"}
+    tags: [ch20, publication, russia, periodical]
+    rel:
+      - ["persons/gustav-klutsis.md", "illustrator_of", "两人也曾与罗德琴科在一个关于列宁的专题杂志《年轻警卫》（Molodaya Gwardya）的特刊上进行过合作", "第20章 L303"]
+    note: "三个人同做一个特刊——本章唯一一次「蒙太奇三人组」。"
+
+  - slug: "dlia-golosa"
+    type: "work"
+    title: "《对于声音》"
+    en: "Dlia Golosa"
+    sub_type: "book_design"
+    sec: "ch20.S11"
+    topic: "ch20-s11-lissitzky-voice"
+    role: "key_work"
+    loc: "第20章 L308"
+    desc: "利西茨基 1923 年在柏林为马雅科夫斯基诗集所作的设计（图 20.18）：为每首诗设单独标签与图形标记，双页布局、排版元素构成的图形置于诗句之前；戈斯达特经理找到德国小型打印机，使俄式字体得以特殊印制。"
+    trans: {name_original: "Dlia Golosa", name_zh: "对于声音", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其版式与印制条件。", "年份": "1923", "地点": "柏林", "图版": "图 20.18"}
+    tags: [ch20, work, russia, book]
+    rel:
+      - ["persons/el-lissitzky.md", "created_by", "他为马雅科夫斯基的诗集——《对于声音》（Dlia Golosa）中的每首诗歌都设计了一个单独的标签和图形标记", "第20章 L305"]
+      - ["persons/vladimir-mayakovsky.md", "author_of", "他为马雅科夫斯基的诗集", "第20章 L305"]
+    note: "本章引利西茨基的话：「作品中的想法应该通过字母传达出来。」"
+
+  - slug: "poligraficheskoe-proizvodstvo"
+    type: "publication"
+    title: "《印刷生产》"
+    en: "Poligraficheskoe Proizvodstvo"
+    sub_type: "periodical"
+    sec: "ch20.S11"
+    topic: "ch20-s11-lissitzky-voice"
+    role: "minor_publication"
+    loc: "第20章 L311"
+    desc: "印刷工业杂志；1925—1927 年间由特林格特做设计。"
+    trans: {name_original: "Poligraficheskoe Proizvodstvo", name_zh: "印刷生产", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其设计者。", "时间": "1925—1927"}
+    tags: [ch20, publication, russia, periodical]
+    rel:
+      - ["persons/solomon-telingater.md", "illustrator_of", "1925年至1927年间，他为印刷工业杂志《印刷生产》（Polografcheskoe Proizvodstvo）做设计", "第20章 L311"]
+    note: "一本行业刊物的设计者，后来负责了全联盟印刷展览的目录。"
+
+  - slug: "semen-kirsanov"
+    type: "person"
+    title: "塞门·基尔萨诺夫"
+    en: "Semen Kirsanov"
+    sub_type: "poet"
+    sec: "ch20.S11"
+    topic: "ch20-s11-lissitzky-voice"
+    role: "minor_person"
+    loc: "第20章 L311"
+    desc: "苏联诗人；特林格特为其诗集《基尔萨诺夫拥有「话语权」》设计封面，混用大量字体，并把对诗人本人的诙谐刻画结合进去。"
+    trans: {name_original: "Semen Kirsanov", name_zh: "塞门·基尔萨诺夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其诗集封面。", "身份": "诗人"}
+    tags: [ch20, person, russia, literature]
+    rel:
+      - ["works/kirsanov-cover.md", "author_of", "他为塞门·基尔萨诺夫（Semen Kirsanov）的诗集", "第20章 L311"]
+    note: "封面把诗人画成漫画——这是本章唯一一件「作者肖像入封面」的作品。"
+
+  - slug: "kirsanov-cover"
+    type: "work"
+    title: "《基尔萨诺夫拥有「话语权」》封面"
+    en: "Kirsanov Has the Right of Word"
+    sub_type: "cover"
+    sec: "ch20.S11"
+    topic: "ch20-s11-lissitzky-voice"
+    role: "minor_work"
+    loc: "第20章 L311"
+    desc: "特林格特为基尔萨诺夫诗集设计的封面：混合使用大量不同字体，并与包括对诗人本人诙谐刻画在内的各种元素结合。"
+    trans: {name_original: "Kirsanov Has the \"Right of Word\"", name_zh: "基尔萨诺夫拥有话语权", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其字体策略。", "手法": "多字体混排＋漫画肖像"}
+    tags: [ch20, work, russia, cover]
+    rel:
+      - ["persons/solomon-telingater.md", "created_by", "特林格特在排版设计方面的才能在他为塞门·基尔萨诺夫（Semen Kirsanov）的诗集", "第20章 L311"]
+      - ["persons/semen-kirsanov.md", "author_of", "《基尔萨诺夫拥有“话语权”》（Kirsanov Has the \"Right of Word\")", "第20章 L311"]
+    note: "混排多字体是本章对特林格特唯一的技法描述。"
+
+  - slug: "kultur-lige"
+    type: "institution"
+    title: "库尔托·里格"
+    en: "Kultur Lige"
+    sub_type: "publisher"
+    sec: "ch20.S11"
+    topic: "ch20-s11-children"
+    role: "minor_institution"
+    loc: "第20章 L313"
+    desc: "出版宣扬现代犹太文化书籍的机构；其出版物是最早出版的儿童书籍之一，与利西茨基的犹太儿童书属同一潮流。"
+    trans: {name_original: "Kultur Lige", name_zh: "库尔托·里格", name_original_language: "Yiddish", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其出版方向。", "方向": "现代犹太文化"}
+    tags: [ch20, institution, russia, publishing]
+    rel:
+      - ["works/only-child.md", "publisher_of", "最早出版的儿童书籍之一是由库尔托·里格（Kultur Lige）出版的宣扬现代犹太文化的书", "第20章 L313"]
+    note: "犹太世俗文化运动在儿童书上留下了最具体的一批成品。"
+
+  - slug: "only-child"
+    type: "work"
+    title: "《唯一的孩子》"
+    en: "Chad Gadya (The Only Child)"
+    sub_type: "childrens_book"
+    sec: "ch20.S11"
+    topic: "ch20-s11-children"
+    role: "minor_work"
+    loc: "第20章 L313"
+    desc: "利西茨基第一批出版设计中的犹太儿童书之一；原文把它注为《Chad Gadya》，与他 1919 年作插图的逾越节故事同源，本章按各自出现处分别记录。"
+    trans: {name_original: "Chad Gadya", name_zh: "唯一的孩子", name_original_language: "Hebrew", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其书名与系列。", "系列": "利西茨基的犹太儿童书"}
+    tags: [ch20, work, russia, book]
+    rel:
+      - ["persons/el-lissitzky.md", "created_by", "在埃尔·利西茨基的第一批出版设计中也有许多犹太儿童书籍", "第20章 L313"]
+      - ["works/had-gadya.md", "variant_of", "例如《唯一的孩子》（Chad Gadya）", "第20章 L313"]
+    note: "与 L85 的《小山羊》同源异名，本章不作合并。"
+
+  - slug: "sparrow"
+    type: "publication"
+    title: "《麻雀》"
+    en: "Sparrow"
+    sub_type: "periodical"
+    sec: "ch20.S11"
+    topic: "ch20-s11-children"
+    role: "minor_publication"
+    loc: "第20章 L315"
+    desc: "1923 年由一群作家与视觉艺术家联合创立的儿童杂志；它促成了 1925 年州立出版社德特吉茨儿童出版部的设立。"
+    trans: {name_original: "Sparrow", name_zh: "麻雀", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其与德特吉茨的因果关系。", "创立": "1923"}
+    tags: [ch20, publication, russia, periodical]
+    rel:
+      - ["institutions/detgiz.md", "predecessor_of", "这本杂志促成了1925年州立出版社——德特吉茨（Detgiz）儿童出版部的设立", "第20章 L315"]
+    note: "一本杂志变成一个部门——本章里制度生长的典型路径。"
+
+  - slug: "detgiz"
+    type: "institution"
+    title: "德特吉茨"
+    en: "Detgiz"
+    sub_type: "state_publisher"
+    sec: "ch20.S11"
+    topic: "ch20-s11-children"
+    role: "minor_institution"
+    loc: "第20章 L315"
+    desc: "1925 年设立的州立出版社儿童出版部，主任为马尔沙克；他与勒布德夫及多位插图画家合作，形成苏联儿童书的插图范式。"
+    trans: {name_original: "Detgiz", name_zh: "德特吉茨", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其主任与合作者。", "设立": "1925", "主任": "马尔沙克"}
+    tags: [ch20, institution, russia, publishing]
+    rel:
+      - ["persons/samuil-marshak.md", "operated_by", "这个出版部的主任是作家兼翻译家塞缪尔·马尔沙克（Samuil Marshak, 1887—1964）", "第20章 L317"]
+      - ["persons/vladimir-lebedev.md", "member_of", "他与弗拉基米尔·勒布德夫（Vladimir Lebedev）以及多位插图画家进行了合作", "第20章 L317"]
+    note: "一个部门＋一位主任＋一位插图画家，就是一套儿童书范式。"
+
+  - slug: "samuil-marshak"
+    type: "person"
+    title: "塞缪尔·马尔沙克"
+    en: "Samuil Marshak"
+    sub_type: "writer"
+    sec: "ch20.S11"
+    topic: "ch20-s11-children"
+    role: "minor_person"
+    loc: "第20章 L317"
+    desc: "苏联作家与翻译家（1887—1964），德特吉茨儿童出版部主任；与勒布德夫合作《马戏团》《冰淇淋》《昨天和今天》等绘本。"
+    trans: {name_original: "Samuil Marshak", name_zh: "塞缪尔·马尔沙克", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其主任职务与三本书。", "生卒": "1887—1964"}
+    tags: [ch20, person, russia, literature]
+    rel:
+      - ["institutions/detgiz.md", "operated_by", "这个出版部的主任是作家兼翻译家塞缪尔·马尔沙克", "第20章 L317"]
+      - ["works/circus.md", "author_of", "他还为马尔沙克的故事如《马戏团》（The Circus）", "第20章 L319"]
+    note: "「短文＋生动插图」的儿童书模式，由他与勒布德夫定下。"
+
+  - slug: "vladimir-lebedev"
+    type: "person"
+    title: "弗拉基米尔·勒布德夫"
+    en: "Vladimir Lebedev"
+    sub_type: "illustrator"
+    sec: "ch20.S11"
+    topic: "ch20-s11-children"
+    role: "minor_person"
+    loc: "第20章 L317"
+    desc: "苏联插画家（1891—1967），内战期间为彼得格勒罗斯塔通讯社制作海报；为亚麻油毡版印海报创立简单风格，用于儿童书；《马戏团》插图成为苏联插画家的模板。"
+    trans: {name_original: "Vladimir Lebedev", name_zh: "弗拉基米尔·勒布德夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其海报出身与儿童书风格。", "生卒": "1891—1967", "特征": "白底、无层次色、几乎无细节"}
+    tags: [ch20, person, russia, illustration]
+    rel:
+      - ["institutions/rosta.md", "member_of", "弗拉基米尔·勒布德夫曾在内战期间为列宁格勒的罗斯塔通讯社制作海报", "第20章 L319"]
+      - ["works/circus.md", "illustrator_of", "他还为马尔沙克的故事如《马戏团》（The Circus）", "第20章 L319"]
+    note: "从罗斯塔之窗到儿童书，他只换了一个读者群。"
+
+  - slug: "circus"
+    type: "work"
+    title: "《马戏团》"
+    en: "The Circus"
+    sub_type: "childrens_book"
+    sec: "ch20.S11"
+    topic: "ch20-s11-children"
+    role: "key_work"
+    loc: "第20章 L319"
+    desc: "马尔沙克撰文、勒布德夫插图的儿童书；插图描绘小丑与其他演员的活动，成为苏联插画家创作的模板，部分原因是其简单易懂复制——白底、无层次色、几乎无细节。"
+    trans: {name_original: "The Circus", name_zh: "马戏团", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其插图特征与影响。", "特征": "白底、平涂、无细节"}
+    tags: [ch20, work, russia, book]
+    rel:
+      - ["persons/samuil-marshak.md", "author_of", "马尔沙克的故事如《马戏团》（The Circus）", "第20章 L319"]
+      - ["persons/vladimir-lebedev.md", "illustrated_by", "《马戏团》的插图描绘了小丑和其他演员们的活动，这成为苏联插画家们创作的模板", "第20章 L319"]
+      - ["terms/rosta-windows.md", "derived_from", "就像“罗斯塔之窗”一样，这些插画中只有白色的背景和无层次感的颜色", "第20章 L319"]
+    note: "「容易复制」被本章当作一种设计优点——这是苏联条件下的审美。"
+
+  - slug: "ice-cream"
+    type: "work"
+    title: "《冰淇淋》"
+    en: "Ice Cream"
+    sub_type: "childrens_book"
+    sec: "ch20.S11"
+    topic: "ch20-s11-children"
+    role: "minor_work"
+    loc: "第20章 L319"
+    desc: "马尔沙克撰文、勒布德夫插图的儿童书之一，与《马戏团》《昨天和今天》同属「短文配生动插图」的模式。"
+    trans: {name_original: "Ice Cream", name_zh: "冰淇淋", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入书单。", "模式": "短文＋插图"}
+    tags: [ch20, work, russia, book]
+    rel:
+      - ["persons/samuil-marshak.md", "author_of", "《冰淇淋》（Ice Cream）", "第20章 L319"]
+      - ["persons/vladimir-lebedev.md", "illustrated_by", "他还为马尔沙克的故事如《马戏团》（The Circus）、《冰淇淋》（Ice Cream）和《昨天和今天》", "第20章 L319"]
+    note: "名单式段落里的作品。"
+
+  - slug: "yesterday-and-today"
+    type: "work"
+    title: "《昨天和今天》"
+    en: "Yesterday and Today"
+    sub_type: "childrens_book"
+    sec: "ch20.S11"
+    topic: "ch20-s11-children"
+    role: "minor_work"
+    loc: "第20章 L319"
+    desc: "马尔沙克撰文、勒布德夫插图的儿童书之一；与《马戏团》《冰淇淋》同属德特吉茨的「短文＋插图」系列。"
+    trans: {name_original: "Yesterday and Today", name_zh: "昨天和今天", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其列入书单。", "模式": "短文＋插图"}
+    tags: [ch20, work, russia, book]
+    rel:
+      - ["persons/samuil-marshak.md", "author_of", "《昨天和今天》（Yesterday and Today）", "第20章 L319"]
+      - ["persons/vladimir-lebedev.md", "illustrated_by", "和《昨天和今天》（Yesterday and Today）等设计插图", "第20章 L319"]
+    note: "名单式段落里的作品。"
+
+  - slug: "galena-and-olga-sisters"
+    type: "person"
+    title: "格蕾娜与奥尔佳姐妹"
+    en: "Galena and Olga"
+    sub_type: "illustrator"
+    sec: "ch20.S11"
+    topic: "ch20-s11-children"
+    role: "minor_person"
+    loc: "第20章 L319"
+    desc: "曾在 Vkhutemas 求学的两姐妹（1891—1967、1892—1956）；1923—1929 年间出版近 20 本描述日常物体的科普书，让孩子理性客观地看待世界，偏好构成主义美学：粗体字、无立体轮廓、强色彩对比。"
+    trans: {name_original: "Galena / Olga", name_zh: "格蕾娜与奥尔佳", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章记其系列与美学。", "生卒": "1891—1967／1892—1956", "数量": "近 20 本"}
+    tags: [ch20, person, russia, illustration]
+    rel:
+      - ["institutions/vkhutemas.md", "associated_institution", "曾经在莫斯科高等艺术暨技术学院求学的格蕾娜（Galena, 1891—1967）和奥尔佳（Olga, 1892—1956）两姐妹出版", "第20章 L319"]
+      - ["works/otkuda-posuda.md", "creator_of", "这些特点在她们为N. G.斯米尔诺夫（N. G. Smirnov）的《盘子从哪来？》（Otkuda posuda？）设计的插图中表现得尤为明显", "第20章 L319"]
+    note: "两人合为一张卡：原文始终以「两姐妹」为单位叙述。"
+
+  - slug: "otkuda-posuda"
+    type: "work"
+    title: "《盘子从哪来？》"
+    en: "Otkuda posuda?"
+    sub_type: "childrens_book"
+    sec: "ch20.S11"
+    topic: "ch20-s11-children"
+    role: "minor_work"
+    loc: "第20章 L319"
+    desc: "斯米尔诺夫撰文、格蕾娜与奥尔佳姐妹插图的书，讲述陶瓷制作的故事；插图用粗体字排版、无立体感轮廓与强烈色彩对比，最能代表该系列的构成主义美学。"
+    trans: {name_original: "Otkuda posuda?", name_zh: "盘子从哪来？", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其题材与插图。", "题材": "陶瓷制作"}
+    tags: [ch20, work, russia, book]
+    rel:
+      - ["persons/galena-and-olga-sisters.md", "illustrated_by", "这些特点在她们为N. G.斯米尔诺夫（N. G. Smirnov）的《盘子从哪来？》（Otkuda posuda？）设计的插图中表现得尤为明显", "第20章 L319"]
+      - ["persons/n-g-smirnov.md", "author_of", "N. G.斯米尔诺夫（N. G. Smirnov）的《盘子从哪来？》", "第20章 L319"]
+    note: "一本讲陶瓷的书，本身就是一件构成主义版的科普。"
+
+  - slug: "n-g-smirnov"
+    type: "person"
+    title: "N. G. 斯米尔诺夫"
+    en: "N. G. Smirnov"
+    sub_type: "writer"
+    sec: "ch20.S11"
+    topic: "ch20-s11-children"
+    role: "minor_person"
+    loc: "第20章 L319"
+    desc: "苏联科普作家；《盘子从哪来？》的作者，该书由格蕾娜与奥尔佳姐妹插图。"
+    trans: {name_original: "N. G. Smirnov", name_zh: "N. G. 斯米尔诺夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其一本著作。", "领域": "科普"}
+    tags: [ch20, person, russia, literature]
+    rel:
+      - ["works/otkuda-posuda.md", "author_of", "N. G.斯米尔诺夫（N. G. Smirnov）的《盘子从哪来？》（Otkuda posuda？）", "第20章 L319"]
+    note: "本章只留姓名与一本书。"
+
+  - slug: "childrens-literature-decree"
+    type: "event"
+    title: "儿童文学法令"
+    en: "Children's Literature Decree"
+    sub_type: "policy"
+    sec: "ch20.S11"
+    topic: "ch20-s11-children"
+    role: "minor_event"
+    loc: "第20章 L315"
+    desc: "1924 年 2 月共产党颁布的法令，计划为儿童创立一种专门的文学形式：主题是当代世界，而非革命前的童话与民间故事。"
+    trans: {name_original: "Children's Literature Decree", name_zh: "儿童文学法令", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其主题转向。", "时间": "1924 年 2 月", "要求": "以当代世界为主题"}
+    tags: [ch20, event, russia, publishing]
+    rel:
+      - ["institutions/communist-party-central-committee.md", "created_by", "1924年2月，共产党颁布法令", "第20章 L315"]
+      - ["institutions/detgiz.md", "source_of", "这种儿童文学的主题是当代世界，而不再像革命前的儿童文学那样以童话故事和民间故事为主题", "第20章 L317"]
+    note: "一条法令改掉了儿童书的题材——这是本章「任务书」逻辑的极致。"
+
+  - slug: "russian-futurism"
+    type: "term"
+    title: "俄国未来主义"
+    en: "Russian Futurism"
+    sub_type: "art_movement"
+    sec: "ch20.S03"
+    topic: "ch20-s03-suprematism"
+    role: "minor_term"
+    loc: "第20章 L81"
+    desc: "战前的俄国先锋派团体（ch18 已详述）；本章注明列宁把所有先锋派艺术家统称为「未来主义者」，而不只是与这一团体有关的人。"
+    trans: {name_original: "Russian Futurism", name_zh: "俄国未来主义", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"scope_note": "本章只记其被泛化使用的一面。", "用法": "列宁以此统称所有先锋派"}
+    tags: [ch20, term, russia, art_movement]
+    rel:
+      - ["persons/vladimir-lenin.md", "name_authority_for", "列宁把所有先锋派艺术家统称为“未来主义者”（Futurist）", "第20章 L81"]
+      - ["terms/suprematism.md", "successor_of", "而不仅仅只是那些与战前俄国未来主义（Russian Futurist）团体有关的艺术家", "第20章 L81"]
+    note: "一个流派名在苏联变成了一个政治标签。"

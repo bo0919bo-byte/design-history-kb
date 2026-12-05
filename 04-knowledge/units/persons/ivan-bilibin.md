@@ -50,6 +50,16 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: terms/satirical-journals-1905.md
+    relation_type: contributor_to
+    evidence: "在“艺术世界”团体中为讽刺期刊创作漫画的画家有鲍里斯·安斯菲尔德（Boris Anisfeld, 1879—1973）、伊凡·比利平（Ivan Bilibin, 1876—1942）"
+    evidence_ref:
+      doc_id: world-design-history-ch20
+      source_file: 02-sources/world-design-history-ch20/full.md
+      location: "第20章 L19"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述

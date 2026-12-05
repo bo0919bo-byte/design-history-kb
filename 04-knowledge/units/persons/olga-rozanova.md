@@ -50,6 +50,26 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+  - target: institutions/izo.md
+    relation_type: member_of
+    evidence: "奥尔加·罗扎诺瓦（Olga Rozanova, 1886—1981）领导艺术与生产分部（Art and Production Subsection）"
+    evidence_ref:
+      doc_id: world-design-history-ch20
+      source_file: 02-sources/world-design-history-ch20/full.md
+      location: "第20章 L98"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: terms/russian-futurism.md
+    relation_type: associated_person
+    evidence: "她之前与俄国未来主义关系密切"
+    evidence_ref:
+      doc_id: world-design-history-ch20
+      source_file: 02-sources/world-design-history-ch20/full.md
+      location: "第20章 L98"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 ---
 
 ## 描述
@@ -78,4 +98,4 @@ relations:
 
 - **证据状态**: source_backed
 - **验证层级**: L0（仅本章主文本）
-- **存疑／待补**: 她是本章少数几位以「合作者」身份被写进书籍史的艺术家。
+- **存疑／待补**: 她是本章少数几位以「合作者」身份被写进书籍史的艺术家。第20章另记「奥尔加·罗扎诺瓦（Olga Rozanova, 1886—1981）领导艺术与生产分部」——生卒年与本章（1886—1918）冲突，且 1919 年主持艺术部科室与其卒年不合，疑为底本误记；暂按同一实体挂关系，待考。
