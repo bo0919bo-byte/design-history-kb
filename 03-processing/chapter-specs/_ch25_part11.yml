@@ -1,0 +1,181 @@
+  - slug: "austrian-pavilion-1925"
+    type: "work"
+    title: "1925 年巴黎博览会奥地利馆"
+    en: "Austrian Pavilion, Exposition des Arts Décoratifs, Paris 1925"
+    sub_type: "exhibition_pavilion"
+    sec: "ch25.S17"
+    topic: "ch25-s17-wiener-werkstatte"
+    role: "key_work"
+    loc: "第25章 L460"
+    desc: "1925 年巴黎国际装饰艺术博览会的奥地利展馆。政府没有选择中产阶级的房地产项目，而是回归维也纳的奢侈品生产以求声誉；霍夫曼以古典风格设计主馆，展品奢华但不符合法国公众的消费观，国内也批评它是一次巨大的失败。展品多由维也纳工作坊与应用艺术学院中霍夫曼的学生设计。"
+    trans: {name_original: "Austrian Pavilion, Paris 1925", name_zh: "1925 年巴黎博览会奥地利馆", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"博览会": "1925 巴黎", "设计": "约瑟夫·霍夫曼", "风格": "古典", "展品": "维也纳工作坊与霍夫曼学生", "评价": "法国不受落、国内批评为失败", "背景": "1914 年工作坊金融危机"}
+    tags: [ch25, work, austria, exhibition, luxury]
+    rel:
+      - ["persons/josef-hoffmann.md", "created_by", "他采用了古典风格对主馆进行设计", "第25章 L460"]
+      - ["institutions/wiener-werkstaette.md", "associated_institution", "展出的许多物品都是由维也纳工作室和应用艺术学院里霍夫曼的学生们设计的", "第25章 L460"]
+    note: "原文把 Wiener Werkstätte 译作「维也纳研讨会」，同段又称「维也纳工作室」，实为同一机构。"
+
+  - slug: "dagobert-peche"
+    type: "person"
+    title: "达戈贝特·贝奇"
+    en: "Dagobert Peche"
+    sub_type: "designer"
+    sec: "ch25.S17"
+    topic: "ch25-s17-peche"
+    role: "key_person"
+    loc: "第25章 L462"
+    desc: "奥地利设计师、工匠（1887—1923），霍夫曼 1915 年聘用。他塑造了维也纳工作坊战后的装饰风格：欣赏巴洛克与洛可可的华丽装饰，对实用物品兴趣不大，偏爱在每件物品上添加装饰元素；产品从茶具、灯具到陶瓷花瓶、玻璃器皿、家具、服装、珠宝和壁纸。1923 年早亡，被视为工作坊衰落的转折。"
+    trans: {name_original: "Dagobert Peche", name_zh: "达戈贝特·贝奇", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1923", "身份": "设计师、工匠", "受聘": "霍夫曼 1915", "风格": "巴洛克＋洛可可装饰", "产品": "茶具、灯具、陶瓷、玻璃、家具、服装、珠宝、壁纸", "著作": "《燃烧的树丛》1922"}
+    tags: [ch25, person, austria, decorative_arts, wiener_werkstaette]
+    rel:
+      - ["institutions/wiener-werkstaette.md", "member_of", "他是霍夫曼在1915年雇佣的一名多才多艺的工匠", "第25章 L462"]
+      - ["persons/josef-hoffmann.md", "associated_person", "新车间的装饰风格的塑造是由达戈贝特·贝奇（Dagobert Peche, 1887—1923）完成的，他是霍夫曼在1915年雇佣的一名多才多艺的工匠", "第25章 L462"]
+      - ["publications/burning-bush.md", "creator_of", "他将他的想法表达在一本名叫《燃烧的树丛》的书中，这是他在1922年末发表的手稿", "第25章 L464"]
+      - ["persons/julius-klinger.md", "associated_person", "海报艺术家朱利叶斯·克林格尔是工艺生产的关键性人物", "第25章 L462"]
+    note: "原文说克林格尔「讽刺地指出」工作坊产品是「维也纳妇女手工艺品」，并把克林格尔写作「她」——克林格尔实为男性，此处为原文错误。"
+
+  - slug: "burning-bush"
+    type: "publication"
+    title: "《燃烧的树丛》"
+    en: "Der brennende Dornbusch"
+    sub_type: "manuscript"
+    sec: "ch25.S17"
+    topic: "ch25-s17-peche"
+    role: "supporting_publication"
+    loc: "第25章 L464"
+    desc: "贝奇 1922 年末发表的手稿，书名《燃烧的树丛》。他在书中赞同那些有创新想法的艺术家，但同时也坚持维也纳工作坊必须作为一桩业务来经营——这句自我限定说明他清楚装饰与市场之间的距离。"
+    trans: {name_original: "Der brennende Dornbusch", name_zh: "燃烧的树丛", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"作者": "贝奇", "年代": "1922 年末", "类型": "手稿", "立场": "支持创新＋坚持商业运营"}
+    tags: [ch25, publication, austria, manuscript, wiener_werkstaette]
+    rel:
+      - ["persons/dagobert-peche.md", "authored_by", "他将他的想法表达在一本名叫《燃烧的树丛》的书中，这是他在1922年末发表的手稿", "第25章 L464"]
+      - ["institutions/wiener-werkstaette.md", "associated_institution", "即使他本人认为维也纳车间必须作为一个业务运行", "第25章 L464"]
+    note: "德文书名依通称补入；原文只给中译名。"
+
+  - slug: "maria-likarz"
+    type: "person"
+    title: "玛丽亚·利卡斯"
+    en: "Maria Likarz"
+    sub_type: "textile_designer"
+    sec: "ch25.S17"
+    topic: "ch25-s17-peche"
+    role: "supporting_person"
+    loc: "第25章 L466"
+    desc: "奥地利时尚与纺织设计师（1893—1956），霍夫曼在应用艺术学院的学生。她在维也纳工作坊设计出众多「可靠的产品」，但原文直言这些产品仍不能与贝奇丰富的想象力相匹敌。"
+    trans: {name_original: "Maria Likarz", name_zh: "玛丽亚·利卡斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1956", "身份": "时尚与纺织设计师", "师承": "霍夫曼", "机构": "维也纳工作坊", "评价": "可靠但不及贝奇"}
+    tags: [ch25, person, austria, textile, wiener_werkstaette]
+    rel:
+      - ["institutions/wiener-werkstaette.md", "member_of", "两位都是应用艺术学院里霍夫曼的学生，都设计出众多可靠的产品", "第25章 L466"]
+      - ["persons/dagobert-peche.md", "associated_person", "但仍不能与贝奇丰富的想象力相匹敌", "第25章 L466"]
+    note: "利卡斯与福格被并列评价，原文用「可靠」这一中性词，语气低于对贝奇的推崇。"
+
+  - slug: "mathilde-flogl"
+    type: "person"
+    title: "玛尔德·福格"
+    en: "Mathilde Flögl"
+    sub_type: "textile_designer"
+    sec: "ch25.S17"
+    topic: "ch25-s17-peche"
+    role: "supporting_person"
+    loc: "第25章 L466"
+    desc: "奥地利设计师（1893—1950），霍夫曼在应用艺术学院的学生，维也纳工作坊成员。她与利卡斯同为工作坊后期的主要产品设计者，产品可靠但缺乏贝奇式的想象力。"
+    trans: {name_original: "Mathilde Flögl", name_zh: "玛尔德·福格", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1950", "身份": "设计师", "师承": "霍夫曼", "机构": "维也纳工作坊", "评价": "可靠但不及贝奇"}
+    tags: [ch25, person, austria, textile, wiener_werkstaette]
+    rel:
+      - ["institutions/wiener-werkstaette.md", "member_of", "两位都是应用艺术学院里霍夫曼的学生，都设计出众多可靠的产品", "第25章 L466"]
+      - ["persons/dagobert-peche.md", "associated_person", "但仍不能与贝奇丰富的想象力相匹敌", "第25章 L466"]
+    note: "原文在 L472 又把「维也纳本土文化」括注为 Dagobert Peche，属于把一人当作风格代称的写法。"
+
+  - slug: "haus-und-garten-studio"
+    type: "institution"
+    title: "房子和花园工作室（Haus & Garten）"
+    en: "Haus & Garten"
+    sub_type: "design_studio"
+    sec: "ch25.S17"
+    topic: "ch25-s17-haus-und-garten"
+    role: "key_institution"
+    loc: "第25章 L468"
+    desc: "1925—1933 年间由弗兰克与乌拉奇经营的维也纳室内设计工作室，知名度不及维也纳工作坊。它提供椅子、桌子、床、地毯、灯的广泛选择，作品陈列于维也纳展厅但多为定制。弗兰克主设计，乌拉奇主业务。"
+    trans: {name_original: "Haus & Garten", name_zh: "房子和花园工作室", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"存续": "1925—1933", "创办": "弗兰克、乌拉奇", "分工": "弗兰克设计／乌拉奇业务", "产品": "椅子、桌子、床、地毯、灯", "销售": "展厅陈列＋定制", "客户": "中上阶层"}
+    tags: [ch25, institution, austria, interior_design, furniture]
+    rel:
+      - ["persons/josef-frank.md", "associated_person", "但也是一个由两位知名建筑师约瑟夫·弗兰克（Josef Frank, 1855—1967）和奥斯卡·乌拉奇（Oskar Wlach, 1881—1963）在1925年和1933年期间创造的", "第25章 L468"]
+      - ["persons/oskar-wlach.md", "associated_person", "但也是一个由两位知名建筑师约瑟夫·弗兰克（Josef Frank, 1855—1967）和奥斯卡·乌拉奇（Oskar Wlach, 1881—1963）在1925年和1933年期间创造的", "第25章 L468"]
+      - ["institutions/wiener-werkstaette.md", "associated_institution", "房子和花园工作室（Haus & Garten）与维也纳工作室相比，虽然不太知名", "第25章 L468"]
+    note: "工作室名以「&」连接，检索时亦作 Haus und Garten。"
+
+  - slug: "josef-frank"
+    type: "person"
+    title: "约瑟夫·弗兰克"
+    en: "Josef Frank"
+    sub_type: "architect"
+    sec: "ch25.S17"
+    topic: "ch25-s17-haus-und-garten"
+    role: "key_person"
+    loc: "第25章 L470"
+    desc: "奥地利建筑师与设计师（原文作 1855—1967，通作 1885—1967）。房子和花园工作室的主设计师，美学被称为「温柔的现代主义」：木椅减少支架而用织物表面支撑，几何橱柜里加一层布料，用昂贵木材、要求高工艺；纺织品偏爱从自然提取的色彩丰富的小图案。他不否认大规模生产的价值，却不愿完全放弃工艺，因此家具很贵，客户几乎都是中上阶层。"
+    trans: {name_original: "Josef Frank", name_zh: "约瑟夫·弗兰克", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1855—1967（原文，通作 1885—1967）", "身份": "建筑师、设计师", "工作室": "Haus & Garten 1925—1933", "美学": "温柔的现代主义", "手法": "减支架＋织物、几何橱柜夹布", "客户": "中上阶层", "他处": "Svenskt Tenn、索耐特、制造联盟"}
+    tags: [ch25, person, austria, furniture, soft_modernism]
+    rel:
+      - ["institutions/haus-und-garten-studio.md", "creator_of", "但也是一个由两位知名建筑师约瑟夫·弗兰克（Josef Frank, 1855—1967）和奥斯卡·乌拉奇（Oskar Wlach, 1881—1963）在1925年和1933年期间创造的", "第25章 L468"]
+      - ["institutions/thonet.md", "associated_institution", "其中大部分作品是由国外建筑师完成的，但约瑟夫·弗兰克也参与了设计", "第25章 L478"]
+    note: "生卒「1855—1967」显误（应为 1885—1967），卡片照录并在字段标注；同章 S18 还要以他为主角。"
+
+  - slug: "oskar-wlach"
+    type: "person"
+    title: "奥斯卡·乌拉奇"
+    en: "Oskar Wlach"
+    sub_type: "architect"
+    sec: "ch25.S17"
+    topic: "ch25-s17-haus-und-garten"
+    role: "supporting_person"
+    loc: "第25章 L468"
+    desc: "奥地利建筑师（1881—1963），1925—1933 年与弗兰克共同经营房子和花园工作室，主要负责业务管理，设计由弗兰克主导。"
+    trans: {name_original: "Oskar Wlach", name_zh: "奥斯卡·乌拉奇", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1881—1963", "身份": "建筑师", "工作室": "Haus & Garten", "分工": "业务管理"}
+    tags: [ch25, person, austria, architect, furniture]
+    rel:
+      - ["institutions/haus-und-garten-studio.md", "creator_of", "但也是一个由两位知名建筑师约瑟夫·弗兰克（Josef Frank, 1855—1967）和奥斯卡·乌拉奇（Oskar Wlach, 1881—1963）在1925年和1933年期间创造的", "第25章 L468"]
+      - ["persons/josef-frank.md", "associated_person", "弗兰克为主要设计师，而乌拉奇主要管理业务", "第25章 L468"]
+    note: "原文用「创造」而非「创办」描述两人与工作室的关系。"
+
+  - slug: "kohn-mundus"
+    type: "institution"
+    title: "科恩·慕达斯（Kohn-Mundus）"
+    en: "Kohn-Mundus"
+    sub_type: "corporate_group"
+    sec: "ch25.S17"
+    topic: "ch25-s17-thonet"
+    role: "supporting_institution"
+    loc: "第25章 L474"
+    desc: "总部位于苏黎世的世界最大家具企业集团。1922 年索耐特加入该集团，但继续独立运营；尽管在德国、美国设有生产设备，索耐特仍是奥地利最大的成品出口商之一。它代表了两次大战之间家具业「集团化＋本地品牌」的结构。"
+    trans: {name_original: "Kohn-Mundus", name_zh: "科恩·慕达斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"总部": "苏黎世", "地位": "世界最大家具企业集团", "成员": "索耐特（1922 加入）", "关系": "加入但独立运营"}
+    tags: [ch25, institution, switzerland, furniture, corporate_group]
+    rel:
+      - ["institutions/thonet.md", "associated_institution", "1922年，索耐特加入了世界最大的家具企业集团科恩·慕达斯(Kohn-Mundus)，其坐落于苏黎世", "第25章 L474"]
+    note: "原文把集团名写作 Kohn-Mundus，通行拼写为 Kohn-Mundus／Mundus A.G.，此处照录。"
+
+  - slug: "vienna-chair-competition-1929"
+    type: "event"
+    title: "索耐特维也纳椅子设计大赛（1929）"
+    en: "Thonet chair competition, Vienna 1929"
+    sub_type: "competition"
+    sec: "ch25.S17"
+    topic: "ch25-s17-thonet"
+    role: "supporting_event"
+    loc: "第25章 L480"
+    desc: "1929 年索耐特公司赞助的椅子设计大赛，目的是引出新的弯木设计。约在同期，公司开始生产管状钢家具与大量软垫椅、沙发——大赛标志着索耐特从弯木传统转向钢管现代主义的产品节点。"
+    trans: {name_original: "Thonet Stuhlwettbewerb", name_zh: "索耐特椅子设计大赛", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年代": "1929", "地点": "维也纳", "主办": "索耐特", "目的": "引出新弯木设计", "同时期": "转产管状钢与软垫家具"}
+    tags: [ch25, event, austria, competition, furniture]
+    rel:
+      - ["institutions/thonet.md", "hosted_by", "在 1929 年，索耐特公司赞助了维也纳的一场椅子设计大赛，以引出新的弯木制设计", "第25章 L480"]
+      - ["places/vienna.md", "occurred_at", "在 1929 年，索耐特公司赞助了维也纳的一场椅子设计大赛", "第25章 L480"]
+    note: "德文活动名依通称补入，原文只给中译。"

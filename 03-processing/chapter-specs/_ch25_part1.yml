@@ -1,0 +1,526 @@
+  - slug: "prague-school-of-applied-arts"
+    type: "institution"
+    title: "布拉格应用艺术学院"
+    en: "The School of Applied Arts, Prague"
+    sub_type: "applied_arts_school"
+    sec: "ch25.S02"
+    topic: "ch25-s02-kotera"
+    role: "key_institution"
+    loc: "第25章 L19"
+    desc: "19 世纪 90 年代布拉格的新艺术运动中心，学生与教授参加了 1900 年巴黎世界博览会奥地利馆的捷克展品设计。纺织部由朱利叶斯·安布罗斯领导，是「示实力最雄厚的部门之一」，学生以花卉与自然形式为母题，同时试验新的刺绣与编织技术。科特拉回国后在此任教授，普尔克尼克 1910 年接替他的教职，1919 年后约诺娃在此教陶瓷直到 1942 年，玻璃切割与陶瓷系分别由德雷霍诺夫斯基与约诺娃主持。"
+    trans: {name_original: "The School of Applied Arts", name_zh: "布拉格应用艺术学院", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"所在地": "布拉格", "1900 年": "参加巴黎世博会奥地利馆捷克展品", "纺织部": "朱利叶斯·安布罗斯领导", "教职更替": "科特拉→普尔克尼克 1910", "重要院系": "玻璃切割（德雷霍诺夫斯基）、陶瓷（约诺娃）"}
+    tags: [ch25, institution, czechoslovakia, design_education]
+    rel:
+      - ["institutions/artel.md", "associated_institution", "他们之中许多人并没有经过学校培训", "第25章 L19"]
+      - ["persons/joze-plecnik.md", "associated_person", "在杨·科特拉进入艺术学院（the Academy of Fine Arts）工作后，普尔克尼克于1910年取代了其在应用艺术学院的工作", "第25章 L48"]
+    note: "本节把「学校—展览—产业」连成一条线：学校出人，展览出奖项，产业出订单。"
+
+  - slug: "julius-ambrose"
+    type: "person"
+    title: "朱利叶斯·安布罗斯"
+    en: "Julius Ambrose"
+    sub_type: "textile_designer"
+    sec: "ch25.S02"
+    topic: "ch25-s02-kotera"
+    role: "supporting_person"
+    loc: "第25章 L19"
+    desc: "布拉格应用艺术学院纺织部负责人（1857—？），是学院中「示实力最雄厚的部门之一」的主持者。学生在他的部门里以花卉图案与其他自然形式为灵感来源，同时尝试新的刺绣和编织技术。"
+    trans: {name_original: "Julius Ambrose", name_zh: "朱利叶斯·安布罗斯", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1857—？", "职务": "布拉格应用艺术学院纺织部负责人", "教学": "花卉与自然母题、新刺绣与编织技术"}
+    tags: [ch25, person, czechoslovakia, textile]
+    rel:
+      - ["institutions/prague-school-of-applied-arts.md", "member_of", "应用艺术学院中示实力最雄厚的部门之一是由朱利叶斯·安布罗斯（Julius Ambrose, 1857—？）领导的纺织部", "第25章 L19"]
+    note: "生卒原文作「1857—？」。"
+
+  - slug: "artel"
+    type: "institution"
+    title: "艾泰尔"
+    en: "Artěl"
+    sub_type: "design_collective"
+    sec: "ch25.S02"
+    topic: "ch25-s02-artel"
+    role: "key_institution"
+    loc: "第25章 L25"
+    desc: "1908 年由一群年轻画家、应用艺术家与建筑师成立的捷克艺术家合作团体，成员包括格塞拉、本达与布鲁南。信条令人想起维也纳工作坊——提升手工艺水平，生产形式优美、质地优良的有用之物。它起初只做装饰玻璃链与彩绘盒，在布拉格市中心的小店销售，后来扩展到玻璃、木料、金属与陶瓷；舞台从 1914 年科隆制造联盟展、1923 年蒙扎装饰艺术展一直到 1925 年巴黎国际装饰艺术博览会。它依靠艺术家在自己的工作间创作、再与公司签生产合同，与 PUD 的作坊模式相反。1934 年破产、1935 年解散。"
+    trans: {name_original: "Artěl", name_zh: "艾泰尔", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"成立": "1908 年", "成员": "格塞拉、本达、布鲁南等", "信条": "提升手工艺、形式优美、质地优良", "早期产品": "装饰玻璃链、彩绘盒", "展览": "1914 科隆、1923 蒙扎、1925 巴黎", "刊物": "《小型艺术》", "结局": "1934 破产、1935 解散"}
+    tags: [ch25, institution, czechoslovakia, arts_and_crafts]
+    rel:
+      - ["persons/frantisek-kysela.md", "associated_person", "该团体成员包括平面设计艺术家弗兰迪谢克·格塞拉（František Kysela, 1881—1941）", "第25章 L25"]
+      - ["publications/artel-magazine.md", "published_by", "这个团体还出版了一本命名为《小型艺术》的杂志", "第25章 L27"]
+      - ["institutions/prague-art-workshops.md", "challenges_claim", "与布拉格艺术工作坊不同，艾泰尔依靠艺术家在其自己的工作间创作生产", "第25章 L33"]
+    note: "艾泰尔是捷克「团体＋生产＋零售」的三合一组织，与 PUD 的集中作坊形成对照。"
+
+  - slug: "artel-magazine"
+    type: "publication"
+    title: "《小型艺术》"
+    en: "Small Art (Artěl magazine)"
+    sub_type: "periodical"
+    sec: "ch25.S02"
+    topic: "ch25-s02-artel"
+    role: "supporting_publication"
+    loc: "第25章 L27"
+    desc: "艾泰尔出版的杂志，命名体现了团体对「小物件」的定位：玻璃链、彩绘盒、陶瓷与金属小件，而不是建筑或大型室内。原文只给出一句，未提刊期与主编。"
+    trans: {name_original: "Small Art", name_zh: "《小型艺术》", name_original_language: "Czech", translation_status: "inferred"}
+    fields: {"出版者": "艾泰尔", "定位": "小物件与装饰艺术", "刊期": "原文未载"}
+    tags: [ch25, publication, czechoslovakia, periodical]
+    rel:
+      - ["institutions/artel.md", "published_by", "这个团体还出版了一本命名为《小型艺术》的杂志", "第25章 L27"]
+    note: "英文名为意译，原文未给原名。"
+
+  - slug: "czech-cubism"
+    type: "term"
+    title: "捷克立体主义"
+    en: "Czech Cubism"
+    sub_type: "style"
+    sec: "ch25.S02"
+    topic: "ch25-s02-czech-cubism"
+    role: "key_term"
+    loc: "第25章 L29"
+    desc: "以帕维·亚那科为理论家的捷克本土前卫流派，相信具有动量的物体——不论是陶瓷咖啡饮具还是建筑物——都能由水平与垂直线条切割形成的多平面构成。成员包括戈恰尔、柯克尔与霍夫曼。亚那科 1911 年设计的黑白陶瓷盒「通过对棱角与多面黑边的复杂使用」展示了这一形式理论，并成为「刻意挑战科特拉对历史主义温和反叛态度的立体主义作品典范」。主要由戈恰尔与霍夫曼设计的立体主义椅子、桌子和沙发高度装饰化，为特定室内而非批量生产（图 25.01）。"
+    trans: {name_original: "Czech Cubism", name_zh: "捷克立体主义", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"理论家": "帕维·亚那科（结晶理论）", "成员": "戈恰尔、柯克尔、霍夫曼", "形式原则": "水平与垂直线条切割出的多平面", "代表作": "1911 黑白陶瓷盒、立体主义家具（图 25.01）", "生产方式": "单件定制，非批量"}
+    tags: [ch25, term, czechoslovakia, cubism]
+    rel:
+      - ["persons/josef-chochol.md", "associated_person", "亚那科和其他捷克立体派成员——约瑟夫·戈恰尔（Josef Gočár,1880—1945）、约瑟夫·柯克尔（Josef Chochol,1880—1956）和乌拉斯迪斯拉夫·霍夫曼（Vlastislav Hofman,1884—1964）", "第25章 L29"]
+      - ["institutions/prague-art-workshops.md", "operationalized_by", "大多数立体主题家具都是在戈恰尔和亚那科于1912年建立的布拉格艺术工作坊Prague Art Worshops（PUD）进行生产", "第25章 L31"]
+    note: "捷克立体主义是本章唯一有完整理论文本（结晶理论）的本土运动。"
+
+  - slug: "prague-art-workshops"
+    type: "institution"
+    title: "布拉格艺术工作坊"
+    en: "Prague Art Workshops (PUD)"
+    sub_type: "furniture_workshop"
+    sec: "ch25.S02"
+    topic: "ch25-s02-czech-cubism"
+    role: "key_institution"
+    loc: "第25章 L31"
+    desc: "1912 年由戈恰尔与亚那科建立的家具有限工坊，配有设备齐全的车间与技术娴熟的木匠。它把每件家具当艺术品、像创造雕塑一样生产，成品为「有识别力的收藏家或设计师本人」制作。1913 年增设壁毯编织室与陈列室；最大的委托是装饰戈恰尔在疗养小镇波丹尼奇设计的度假酒店，同时也做私人住宅的小型室内。一战后停止运作。"
+    trans: {name_original: "Prague Art Workshops", name_zh: "布拉格艺术工作坊", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"成立": "1912 年", "创立者": "戈恰尔、亚那科", "性质": "家具生产与室内设计", "1913 年": "增设壁毯编织室与陈列室", "最大委托": "波丹尼奇度假酒店", "结局": "一战停止运作"}
+    tags: [ch25, institution, czechoslovakia, furniture]
+    rel:
+      - ["works/bohdanec-hotel.md", "commissioned_by", "工作坊最大的委托项目或许是装饰郭卡（Gocár）在疗养小镇波丹尼奇（Bohdaneč）设计的度假酒店", "第25章 L31"]
+    note: "PUD 是捷克立体主义的生产组织，与艾泰尔的分布式生产相反。"
+
+  - slug: "bohdanec-hotel"
+    type: "work"
+    title: "波丹尼奇度假酒店"
+    en: "Hotel at Bohdaneč"
+    sub_type: "interior"
+    sec: "ch25.S02"
+    topic: "ch25-s02-czech-cubism"
+    role: "supporting_work"
+    loc: "第25章 L31"
+    desc: "戈恰尔在疗养小镇波丹尼奇设计的度假酒店，其室内装饰是布拉格艺术工作坊「最大的委托项目」。原文只给这一句，未描述具体家具。"
+    trans: {name_original: "Hotel at Bohdaneč", name_zh: "波丹尼奇度假酒店", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"设计者": "约瑟夫·戈恰尔", "地点": "波丹尼奇（Bohdaneč）", "装饰": "布拉格艺术工作坊", "类型": "度假酒店"}
+    tags: [ch25, work, czechoslovakia, interior]
+    rel:
+      - ["persons/josef-gocar.md", "created_by", "工作坊最大的委托项目或许是装饰郭卡（Gocár）在疗养小镇波丹尼奇（Bohdaneč）设计的度假酒店", "第25章 L31"]
+    note: "原文把 Gočár 写作「郭卡（Gocár）」，译名与拼写均不统一。"
+
+  - slug: "vlastislav-hofman"
+    type: "person"
+    title: "乌拉斯迪斯拉夫·霍夫曼"
+    en: "Vlastislav Hofman"
+    sub_type: "architect"
+    sec: "ch25.S02"
+    topic: "ch25-s02-czech-cubism"
+    role: "supporting_person"
+    loc: "第25章 L29"
+    desc: "捷克立体主义成员（1884—1964），与戈恰尔共同设计立体主义椅子、桌子和沙发。这些家具高度装饰化，主要为特定室内环境设计而非追求批量生产。"
+    trans: {name_original: "Vlastislav Hofman", name_zh: "乌拉斯迪斯拉夫·霍夫曼", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1964", "流派": "捷克立体主义", "作品": "立体主义椅子、桌、沙发（与戈恰尔）"}
+    tags: [ch25, person, czechoslovakia, cubism]
+    rel:
+      - ["terms/czech-cubism.md", "member_of", "乌拉斯迪斯拉夫·霍夫曼（Vlastislav Hofman,1884—1964）相信，具有动量的物体", "第25章 L29"]
+    note: "与维也纳工作坊的约瑟夫·霍夫曼同名不同人，检索时须区分。"
+
+  - slug: "josef-chochol"
+    type: "person"
+    title: "约瑟夫·柯克尔"
+    en: "Josef Chochol"
+    sub_type: "architect"
+    sec: "ch25.S02"
+    topic: "ch25-s02-czech-cubism"
+    role: "supporting_person"
+    loc: "第25章 L282"
+    desc: "捷克立体主义成员（1880—1956）。原文只把他列入成员名单，未给具体作品；他在 S11 又被提及为波兰 1925 年巴黎馆所模仿的捷克立体主义源头之一（原文作「约瑟夫·查沙尔」）。"
+    trans: {name_original: "Josef Chochol", name_zh: "约瑟夫·柯克尔", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1880—1956", "流派": "捷克立体主义", "另见译名": "约瑟夫·查沙尔（第25章 L287）"}
+    tags: [ch25, person, czechoslovakia, cubism]
+    rel:
+      - ["terms/czech-cubism.md", "member_of", "约瑟夫·柯克尔（Josef Chochol,1880—1956）", "第25章 L29"]
+    note: "原文 L287 又作「约瑟夫·查沙尔(Josef Chochol)」，同一人两种译名。"
+
+  - slug: "svaz-ceskeho-dila"
+    type: "institution"
+    title: "捷克工艺美术协会"
+    en: "Svaz Českého Díla / Svaz Ceskoslovenského Díla"
+    sub_type: "design_association"
+    sec: "ch25.S02"
+    topic: "ch25-s02-svaz"
+    role: "key_institution"
+    loc: "第25章 L42"
+    desc: "1914 年由科特拉创建，原名 Svaz Českého Díla，第一个重要项目是组织捷克参加 1914 年科隆德意志世界博览会。捷克独立后改名 Svaz Ceskoslovenského Díla，囊括了捷克大多数建筑师与艺术家领袖。与德意志制造联盟非常相似：在艺术家与工厂之间建立关系、组织国际展览、在布拉格应用艺术博物馆办展、出版自己的杂志。直到 1925 年它都支持民族装饰风格，苏特纳尔 1926—1930 年任其杂志《艺术尝试》主编。"
+    trans: {name_original: "Svaz Českého Díla", name_zh: "捷克工艺美术协会", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"成立": "1914 年", "创建者": "扬·科特拉", "原名": "Svaz Českého Díla", "改名": "Svaz Ceskoslovenského Díla（独立后）", "首要项目": "1914 科隆德意志世界博览会", "活动": "艺术家—工厂关系、国际展览、博物馆展览、机关刊物", "杂志": "《艺术尝试》"}
+    tags: [ch25, institution, czechoslovakia, design_reform]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "influenced_by", "与德意志制造联盟（Deutscher Werkbund）非常相似", "第25章 L42"]
+      - ["terms/rondo-cubism.md", "supports_claim", "直到 1925 年，捷克斯洛伐克工艺美术协会都在支持着民族性装饰风格的发展", "第25章 L44"]
+    note: "Svaz 是捷克设计制度的中枢，苏特纳尔即由此进入设计界。"
+
+  - slug: "rondo-cubism"
+    type: "term"
+    title: "回旋立体主义"
+    en: "Rondo-Cubism"
+    sub_type: "style"
+    sec: "ch25.S02"
+    topic: "ch25-s02-rondo-cubism"
+    role: "key_term"
+    loc: "第25章 L46"
+    desc: "一战后科特拉与其他捷克立体主义建筑师用曲线和圆代替战前的棱角设计，这种新方法与民族颜色红、白、蓝相混融并结合多种民俗元素，被认为是一种潜在的民族风格。它在 1925 年巴黎国际装饰艺术博览会的捷克展馆达到顶峰；随后在建筑与家具设计上衰落，很快被功能主义取代。"
+    trans: {name_original: "Rondo-Cubism", name_zh: "回旋立体主义", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"时期": "一战后至 1920 年代末", "形式": "曲线与圆代替棱角", "色彩": "红、白、蓝", "顶峰": "1925 巴黎捷克馆", "结局": "被功能主义取代"}
+    tags: [ch25, term, czechoslovakia, national_style]
+    rel:
+      - ["works/czech-pavilion-1925.md", "exemplified_by", "这种风格表达在1925年巴黎国际装饰艺术博览会的捷克展馆中达到了顶峰", "第25章 L46"]
+      - ["terms/czech-functionalism.md", "predecessor_of", "回旋立体主义在建筑和家具设计上出现衰落，并很快被更普遍的功能主义（Functionalism）所取代", "第25章 L46"]
+    note: "回旋立体主义是本章「发明的传统」的第一个完整案例。"
+
+  - slug: "czech-pavilion-1925"
+    type: "work"
+    title: "1925 年巴黎博览会捷克馆"
+    en: "Czechoslovak Pavilion, Exposition Internationale des Arts Décoratifs, Paris 1925"
+    sub_type: "exhibition_pavilion"
+    sec: "ch25.S02"
+    topic: "ch25-s02-rondo-cubism"
+    role: "key_work"
+    loc: "第25章 L46"
+    desc: "由约瑟夫·卡恰尔设计的 1925 年巴黎国际装饰艺术博览会捷克展馆，采用抽象的船型。一层豪华客厅由亚那科设计，「类似于中世纪的会议厅」：天花板彩绘，墙上挂格塞拉设计的精致挂毯（由艾泰尔创建人之一玛丽·戴茵尼采诺娃手工编织），家具是亚那科设计的重型橡木家具，拒绝此前的棱角立体主义而代之以带衬垫座椅的锯齿形结构。它既是回旋立体主义的顶峰，也是其终点。"
+    trans: {name_original: "Czechoslovak Pavilion, Paris 1925", name_zh: "1925 年巴黎博览会捷克馆", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"博览会": "1925 巴黎国际装饰艺术与现代工业博览会", "建筑师": "约瑟夫·卡恰尔", "外形": "抽象的船型", "客厅": "亚那科设计，中世纪会议厅式", "挂毯": "格塞拉设计、戴茵尼采诺娃编织", "家具": "亚那科的锯齿形橡木家具"}
+    tags: [ch25, work, czechoslovakia, exhibition, national_style]
+    rel:
+      - ["persons/josef-kacal.md", "created_by", "由约瑟夫·卡恰尔设计的展馆采用抽象的船型", "第25章 L46"]
+      - ["persons/marie-dajnicinova.md", "created_by", "壁毯由艾泰尔的创建人之一玛丽·戴茵尼采诺娃手工编织", "第25章 L46"]
+    note: "该馆与比利时馆（1925）、波兰馆（1925）同届，是本章三国「民族风格」的并列证据。"
+
+  - slug: "josef-kacal"
+    type: "person"
+    title: "约瑟夫·卡恰尔"
+    en: "Josef Kacal"
+    sub_type: "architect"
+    sec: "ch25.S02"
+    topic: "ch25-s02-rondo-cubism"
+    role: "supporting_person"
+    loc: "第25章 L46"
+    desc: "1925 年巴黎国际装饰艺术博览会捷克展馆的建筑师，采用抽象的船型平面。原文只提及姓名与这一件作品。"
+    trans: {name_original: "Josef Kacal", name_zh: "约瑟夫·卡恰尔", name_original_language: "Czech", translation_status: "inferred"}
+    fields: {"作品": "1925 巴黎捷克馆", "手法": "抽象船型"}
+    tags: [ch25, person, czechoslovakia, architect]
+    rel:
+      - ["works/czech-pavilion-1925.md", "creator_of", "由约瑟夫·卡恰尔设计的展馆采用抽象的船型", "第25章 L46"]
+    note: "原文只给中文译名，英文拼写按捷克语推定为 Kacal，未在源文件出现。"
+
+  - slug: "marie-dajnicinova"
+    type: "person"
+    title: "玛丽·戴茵尼采诺娃"
+    en: "Marie Dajnicinova"
+    sub_type: "textile_artist"
+    sec: "ch25.S02"
+    topic: "ch25-s02-rondo-cubism"
+    role: "supporting_person"
+    loc: "第25章 L46"
+    desc: "艾泰尔创建人之一，手工编织了 1925 年巴黎捷克馆客厅墙上由格塞拉设计的挂毯。原文只给这一句。"
+    trans: {name_original: "Marie Dajnicinova", name_zh: "玛丽·戴茵尼采诺娃", name_original_language: "Czech", translation_status: "inferred"}
+    fields: {"身份": "艾泰尔创建人之一", "工作": "1925 巴黎捷克馆挂毯手工编织"}
+    tags: [ch25, person, czechoslovakia, textile]
+    rel:
+      - ["institutions/artel.md", "member_of", "壁毯由艾泰尔的创建人之一玛丽·戴茵尼采诺娃手工编织", "第25章 L46"]
+      - ["works/czech-pavilion-1925.md", "contributor_to", "壁毯由艾泰尔的创建人之一玛丽·戴茵尼采诺娃手工编织", "第25章 L46"]
+    note: "原文译名可能对应 Marie Teinitzerová，卡片照录原文音译，英文拼写为推定。"
+
+  - slug: "joze-plecnik"
+    type: "person"
+    title: "乔泽·普尔克尼克"
+    en: "Jože Plečnik"
+    sub_type: "architect"
+    sec: "ch25.S02"
+    topic: "ch25-s02-plecnik-castle"
+    role: "key_person"
+    loc: "第25章 L48"
+    desc: "斯洛文尼亚建筑师（1872—1957），奥托·瓦格纳的学生、戈特弗里德·森佩尔思想的继承者。1910 年接替科特拉在布拉格应用艺术学院的教职；1920—1935 年受总统马萨里克任命，主持布拉格城堡的修复：去掉多余装饰、拆掉限制墙体、设计花园、兴修庞大的楼梯和大门，并把关于石材、陶瓷、金属的广博知识转换到城堡的木制家具上。他把古典主义转化为全新风格，「体现了马萨里克对捷克共和国的愿景」。S26 又记他在卢布尔雅那的国会大厦、大学图书馆（1936—1941）、普雷洛夫赛克别墅与城市工件。"
+    trans: {name_original: "Jože Plečnik", name_zh: "乔泽·普尔克尼克", name_original_language: "Slovene", translation_status: "confirmed"}
+    fields: {"生卒": "1872—1957", "国籍": "斯洛文尼亚", "师承": "奥托·瓦格纳；森佩尔的思想", "布拉格": "1920—1935 布拉格城堡修复", "卢布尔雅那": "国会大厦、大学图书馆 1936—1941、三桥售货亭", "定位": "既非现代主义者也非传统主义者"}
+    tags: [ch25, person, slovenia, architect, craft]
+    rel:
+      - ["places/prague-castle.md", "creator_of", "在1920到1935年的15年间致力于布拉格城堡项目", "第25章 L48"]
+      - ["works/plecnik-university-library.md", "creator_of", "但是在1936年至1941年间完成的大学图书馆才是他的主要成就", "第25章 L629"]
+    note: "原文 L41 与 L630 均作「普尔克尼克」，通译作「普列奇尼克」。"
+
+  - slug: "prague-castle"
+    type: "place"
+    title: "布拉格城堡"
+    en: "Prague Castle"
+    sub_type: "historic_monument"
+    sec: "ch25.S02"
+    topic: "ch25-s02-plecnik-castle"
+    role: "key_place"
+    loc: "第25章 L48"
+    desc: "捷克国家身份最突出的象征，也是慕夏 1918 年第一套邮票的主要元素。1920—1935 年由普尔克尼克主持修复，马萨里克希望把这一国家遗迹「从以往君主的住所转移至民主总统的住所」：去掉多余装饰、拆掉限制墙体、设计精美花园、兴修庞大楼梯与大门。"
+    trans: {name_original: "Prague Castle", name_zh: "布拉格城堡", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"性质": "国家象征与总统府", "修复": "普尔克尼克 1920—1935", "政治意图": "从君主住所转为民主总统住所", "邮票": "慕夏 1918 年第一套邮票的主题"}
+    tags: [ch25, place, czechoslovakia, heritage]
+    rel:
+      - ["persons/alphonse-mucha.md", "subject_of", "慕夏设计的第一个邮票系列以布拉格城堡（The Prague Castle）为主要元素", "第25章 L159"]
+    note: "同一地点在 S02 与 S07 两节出现，卡片只在 S02 建。"
+
+  - slug: "bohemian-glass"
+    type: "term"
+    title: "波希米亚玻璃"
+    en: "Bohemian Glass"
+    sub_type: "craft_tradition"
+    sec: "ch25.S02"
+    topic: "ch25-s02-glass-ceramics"
+    role: "key_term"
+    loc: "第25章 L52"
+    desc: "捷克斯洛伐克的玻璃制造业至少可追溯到中世纪，大部分企业位于波希米亚与摩拉维亚。到 20 世纪 20 年代有大量工厂生产玻璃与陶瓷制品，并有许多学校专门训练工匠。布拉格应用艺术学院设有玻璃切割与陶瓷的重要院系，1925 年巴黎展上包括德雷霍诺夫斯基教授及其学生设计的捷克玻璃制品「获得了无数奖项」。它是本章唯一实现连续化生产的传统行业。"
+    trans: {name_original: "Bohemian Glass", name_zh: "波希米亚玻璃", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"历史": "可追溯到中世纪", "产区": "波希米亚与摩拉维亚", "1920 年代": "大量工厂与专门学校", "1925 巴黎": "德雷霍诺夫斯基及其学生获无数奖项", "生产方式": "连续化生产"}
+    tags: [ch25, term, czechoslovakia, glass, industry]
+    rel:
+      - ["persons/josef-drahonovsky.md", "associated_person", "分别由玻璃雕刻专家约瑟夫·德雷霍诺夫斯基（Josef Drahoňovsky, 1877—1938）", "第25章 L52"]
+    note: "玻璃是本章唯一「传统手工业直接转为连续化生产」的行业。"
+
+  - slug: "josef-drahonovsky"
+    type: "person"
+    title: "约瑟夫·德雷霍诺夫斯基"
+    en: "Josef Drahoňovský"
+    sub_type: "glass_engraver"
+    sec: "ch25.S02"
+    topic: "ch25-s02-glass-ceramics"
+    role: "supporting_person"
+    loc: "第25章 L52"
+    desc: "玻璃雕刻专家（1877—1938），主持布拉格应用艺术学院的玻璃切割系。1925 年巴黎展上，包括他与学生设计的捷克玻璃制品获得无数奖项。"
+    trans: {name_original: "Josef Drahoňovský", name_zh: "约瑟夫·德雷霍诺夫斯基", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1877—1938", "职务": "布拉格应用艺术学院玻璃切割系", "1925 巴黎": "与学生共同获奖"}
+    tags: [ch25, person, czechoslovakia, glass]
+    rel:
+      - ["institutions/prague-school-of-applied-arts.md", "member_of", "分别由玻璃雕刻专家约瑟夫·德雷霍诺夫斯基（Josef Drahoňovsky, 1877—1938）和艾泰尔创始人之一海琳娜·约诺娃担任", "第25章 L52"]
+    note: "原文拼作 Drahoňovsky，通作 Drahoňovský。"
+
+  - slug: "helena-johnova"
+    type: "person"
+    title: "海琳娜·约诺娃"
+    en: "Helena Johnová"
+    sub_type: "ceramicist"
+    sec: "ch25.S02"
+    topic: "ch25-s02-glass-ceramics"
+    role: "supporting_person"
+    loc: "第25章 L52"
+    desc: "艾泰尔创始人之一，波希米亚现代陶瓷设计的先驱，1919—1942 年在布拉格应用艺术学院任陶瓷教师，主持陶瓷系。S04 又记她受苏特纳尔项目推动，在设计中采取更偏向功能主义的风格。"
+    trans: {name_original: "Helena Johnová", name_zh: "海琳娜·约诺娃", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"身份": "艾泰尔创始人之一", "职务": "布拉格应用艺术学院陶瓷教师 1919—1942", "定位": "波希米亚现代陶瓷设计先驱", "后期": "受苏特纳尔影响转向功能主义"}
+    tags: [ch25, person, czechoslovakia, ceramics]
+    rel:
+      - ["institutions/artel.md", "member_of", "艾泰尔创始人之一海琳娜·约诺娃", "第25章 L52"]
+      - ["institutions/prague-school-of-applied-arts.md", "member_of", "并于1919至1942年在应用艺术学院担任陶瓷教师", "第25章 L95"]
+    note: "跨 S02／S04 两节，卡片只在 S02 建。"
+
+  - slug: "karel-teige"
+    type: "person"
+    title: "卡雷尔·泰格"
+    en: "Karel Teige"
+    sub_type: "theorist"
+    sec: "ch25.S03"
+    topic: "ch25-s03-teige-devetsil"
+    role: "key_person"
+    loc: "第25章 L56"
+    desc: "捷克艺术家、排版家与理论家（1900—1951），德夫采勒的创始人。他推动成员发展美学理论并以宣言传播，第一个宣言鼓励艺术家更深入地观察普通物件中的诗性。1922 年参与《生活》，1923 年成为《建筑》编辑，1927 年创办《德夫采勒评论》，1925 年参访苏联并成为其坚定支持者，1929 年组织左翼文化工作者与知识分子阵线，1932 年出版《最小住宅》。他最大的贡献在于作为版面设计理论家与书籍期刊设计家——不仅为自己，也为其他作家撰写或编辑的书籍报刊进行版式设计。"
+    trans: {name_original: "Karel Teige", name_zh: "卡雷尔·泰格", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1951", "身份": "艺术家、排版家、理论家", "组织": "德夫采勒创始人", "刊物": "《生活》1922、《建筑》1923、《德夫采勒评论》1927", "理论": "诗学主义、图片诗、版饰图像", "著作": "《最小住宅》1932", "政治": "1925 访苏、1929 左翼阵线"}
+    tags: [ch25, person, czechoslovakia, typography, theory]
+    rel:
+      - ["institutions/devetsil.md", "creator_of", "其创始人是艺术家、排版家和理论家卡雷尔·泰格（Karel Teige, 1900—1951）", "第25章 L56"]
+      - ["publications/zivot-magazine.md", "associated_person", "泰格于1922年参与到《生活》（Život）杂志的出版", "第25章 L58"]
+      - ["publications/nejmensi-byt.md", "author_of", "他将自己的许多想法写进在1932年出版的书籍《最小住宅》（Nejmenši byt）里", "第25章 L64–L66"]
+    note: "泰格是本卷中欧部分的核心人物，S08 与 S09 分别展开其版面理论与六条要求。"
+
+  - slug: "devetsil"
+    type: "institution"
+    title: "德夫采勒"
+    en: "Devětsil"
+    sub_type: "avant_garde_group"
+    sec: "ch25.S03"
+    topic: "ch25-s03-teige-devetsil"
+    role: "key_institution"
+    loc: "第25章 L56"
+    desc: "战时捷克最有影响的先锋运动，由布拉格的先锋艺术家组成，创始人是泰格。多年没有统一的理论基础，在泰格促进下成员开始以宣言传播美学理论。第一个宣言鼓励艺术家更深入地观察普通物件中的诗性；一部分人用图片诗作为宣言媒介，其中一些发展为对电影的兴趣。它在布拉格与布尔诺设有分会，1931 年解散。"
+    trans: {name_original: "Devětsil", name_zh: "德夫采勒", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"性质": "先锋艺术家协会", "创始人": "卡雷尔·泰格", "分会": "布拉格、布尔诺", "媒介": "宣言、图片诗、电影", "解散": "1931 年"}
+    tags: [ch25, institution, czechoslovakia, avant_garde]
+    rel:
+      - ["terms/poetism.md", "operationalizes", "在泰格的促进下，成员们开始发展美学理论并以宣言形式进行传播", "第25章 L56"]
+      - ["terms/picture-poem.md", "associated_work", "作为宣言媒介，一部分人使用了图片诗的形式", "第25章 L56"]
+    note: "德夫采勒是本章捷克先锋的组织母体，其成员散见于 S03／S08 两节。"
+
+  - slug: "zivot-magazine"
+    type: "publication"
+    title: "《生活》"
+    en: "Život"
+    sub_type: "periodical"
+    sec: "ch25.S03"
+    topic: "ch25-s03-zivot-stavba"
+    role: "key_publication"
+    loc: "第25章 L58"
+    desc: "1922 年由泰格参与出版的杂志，是将国际前卫思想引入捷克斯洛伐克的首批出版物之一。受勒·柯布西耶与让纳雷的《新精神》启发，封面并列安放多立克立柱和汽车车轮，明显体现现代风格定位（图 25.02）。出版对象包括勒·柯布西耶、奥则范特的文章，曼·雷的实验摄影，以及当代电影、美国摩天楼与俄国构成主义。"
+    trans: {name_original: "Život", name_zh: "《生活》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"创刊": "1922 年", "参与者": "卡雷尔·泰格", "母本": "《新精神》L'Esprit Nouveau", "封面": "多立克立柱＋汽车车轮（图 25.02）", "内容": "柯布西耶、奥则范特、曼·雷、摩天楼、构成主义"}
+    tags: [ch25, publication, czechoslovakia, periodical, avant_garde]
+    rel:
+      - ["persons/le-corbusier.md", "cites", "受到勒·柯布西耶（Le Corbusier）和吉那瑞德（Jeanneret）的杂志《新精神》（L'Esprit Nouveau）启发", "第25章 L58"]
+    note: "《生活》是捷克第一本系统引入国际前卫的杂志。"
+
+  - slug: "stavba-magazine"
+    type: "publication"
+    title: "《建筑》"
+    en: "Stavba"
+    sub_type: "periodical"
+    sec: "ch25.S03"
+    topic: "ch25-s03-zivot-stavba"
+    role: "key_publication"
+    loc: "第25章 L60"
+    desc: "泰格在《生活》出现一年后接任编辑的建筑类杂志，通过经常刊登格罗皮乌斯、密斯·凡·德·罗及其他海外建筑师的文章，宣传纯粹主义与构成主义建筑。同年泰格结识格罗皮乌斯，开始熟悉正「远离约翰·伊登表现主义趋向」的魏玛包豪斯。"
+    trans: {name_original: "Stavba", name_zh: "《建筑》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"编辑": "卡雷尔·泰格（1923 年起）", "宣传": "纯粹主义、构成主义建筑", "作者": "格罗皮乌斯、密斯等", "作用": "引介魏玛包豪斯"}
+    tags: [ch25, publication, czechoslovakia, periodical, architecture]
+    rel:
+      - ["persons/walter-gropius.md", "cites", "通过经常刊登沃尔特·格罗皮乌斯(Walter Gropius)", "第25章 L60"]
+      - ["persons/mies-van-der-rohe.md", "cites", "密斯·凡·德·罗(Mies van der Rohe）及其他海外建筑师的文章", "第25章 L60"]
+    note: "《建筑》是捷克功能主义建筑的理论阵地。"
+
+  - slug: "revue-devetsil"
+    type: "publication"
+    title: "《德夫采勒评论》"
+    en: "Revue Devětsil"
+    sub_type: "periodical"
+    sec: "ch25.S03"
+    topic: "ch25-s03-teige-devetsil"
+    role: "supporting_publication"
+    loc: "第25章 L62"
+    desc: "泰格 1927 年创立、被他称为「全新文化时代的红色信号」的杂志，1930 年用一期专门介绍包豪斯（应汉斯·迈耶邀请到校开讲座后）。1927—1931 年间出版的封面上出现醒目的独立图像元素组合标题，搭配强烈色块，周围框绕额外字体或图像，明显受罗钦可为《左翼艺术》所作封面的宣言性字母启发。"
+    trans: {name_original: "Revue Devětsil", name_zh: "《德夫采勒评论》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"创刊": "1927 年", "创办者": "卡雷尔·泰格", "自评": "「全新文化时代的红色信号」", "1930 年": "包豪斯专号", "封面": "独立图像元素＋色块（受罗钦可启发）"}
+    tags: [ch25, publication, czechoslovakia, periodical, avant_garde]
+    rel:
+      - ["institutions/bauhaus.md", "commentator_on", "泰格于1930年在杂志《德夫采勒评论》（Revue Devêtsil）一期里专门介绍了包豪斯", "第25章 L62"]
+      - ["institutions/devetsil.md", "published_by", "该杂志由泰格于1927年创立", "第25章 L62"]
+    note: "同一刊名在 S09 作为封面设计案例再次出现，卡片只在此建。"
+
+  - slug: "left-front-cultural-workers"
+    type: "institution"
+    title: "左翼文化工作者与知识分子阵线"
+    en: "The Left Front of Cultural Workers and Intellectuals"
+    sub_type: "political_organisation"
+    sec: "ch25.S03"
+    topic: "ch25-s03-teige-devetsil"
+    role: "context_institution"
+    loc: "第25章 L62"
+    desc: "1929 年泰格作为主要组织者成立的组织，成员包括艺术家、电影制片人、摄影师、作家与建筑师。到 20 世纪 30 年代中期，该组织「受到共产党的严重影响，不再是能够表达前卫思想的开放空间」。"
+    trans: {name_original: "The Left Front of Cultural Workers and Intellectuals", name_zh: "左翼文化工作者与知识分子阵线", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"成立": "1929 年", "组织者": "卡雷尔·泰格", "成员": "艺术家、电影人、摄影师、作家、建筑师", "结局": "1930 年代中期受共产党影响而失去开放性"}
+    tags: [ch25, institution, czechoslovakia, politics]
+    rel:
+      - ["persons/karel-teige.md", "creator_of", "1929年，泰格成为包括一些艺术家、电影制片人、摄影师、作家和建筑师在内的左翼文化工作者和知识分子阵营（the Left Front of Cultural Workers and Intellectual）的主要组织者", "第25章 L62"]
+    note: "该组织是泰格从美学转向政治的标志。"
+
+  - slug: "nejmensi-byt"
+    type: "publication"
+    title: "《最小住宅》"
+    en: "Nejmenší byt"
+    sub_type: "book"
+    sec: "ch25.S03"
+    topic: "ch25-s03-minimal-dwelling"
+    role: "key_publication"
+    loc: "第25章 L66"
+    desc: "泰格 1932 年出版的著作，主张废除私有厨房与其他使妇女产生家庭劳动的事物，是妇女解放与婚姻废除论者的纲领性文本。它「促进了捷克斯洛伐克国内拉迪斯拉夫·扎克（Ladislav Žák）和其他设计师对钢管家具的设计」。"
+    trans: {name_original: "Nejmenší byt", name_zh: "《最小住宅》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"作者": "卡雷尔·泰格", "出版": "1932 年", "主张": "废除私有厨房、妇女解放、婚姻废除", "影响": "扎克等人的钢管家具设计"}
+    tags: [ch25, publication, czechoslovakia, housing, book]
+    rel:
+      - ["persons/ladislav-zak.md", "influenced", "这也促进了捷克斯洛伐克国内拉迪斯拉夫·扎克（Ladislav Žák）和其他设计师对钢管家具的设计", "第25章 L66"]
+      - ["terms/steel-tubular-furniture.md", "associated_work", "对钢管家具的设计", "第25章 L66"]
+    note: "书名把「最小住宅」从空间问题变成社会问题。"
+
+  - slug: "ladislav-zak"
+    type: "person"
+    title: "拉迪斯拉夫·扎克"
+    en: "Ladislav Žák"
+    sub_type: "architect"
+    sec: "ch25.S03"
+    topic: "ch25-s03-minimal-dwelling"
+    role: "supporting_person"
+    loc: "第25章 L84"
+    desc: "捷克建筑师与设计师（1900—1973），受泰格《最小住宅》影响设计钢管家具。S04 又记他「经常使用钢管材料」，以柯布西耶风格为私人别墅与家具制造商海因特·戈特沃尔德设计，参与最小住宅竞赛，并为教育部设计办公家具。"
+    trans: {name_original: "Ladislav Žák", name_zh: "拉迪斯拉夫·扎克", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1973", "材料": "钢管", "客户": "海因特·戈特沃尔德、教育部", "参照": "柯布西耶风格"}
+    tags: [ch25, person, czechoslovakia, furniture]
+    rel:
+      - ["terms/steel-tubular-furniture.md", "associated_person", "拉迪斯拉夫·扎克是一位经常使用钢管材料的多产的设计师", "第25章 L84"]
+    note: "原文 L63 作 Žák、L81 作 Zak，同一人。"
+
+  - slug: "bedrich-feuerstein"
+    type: "person"
+    title: "贝德里奇·费因斯坦"
+    en: "Bedřich Feuerstein"
+    sub_type: "architect"
+    sec: "ch25.S03"
+    topic: "ch25-s03-teige-devetsil"
+    role: "supporting_person"
+    loc: "第25章 L60"
+    desc: "捷克建筑师（1892—1936），德夫采勒团体中参与布拉格与布尔诺之间关于功能主义的辩论者之一，「这些辩论为捷克 20 年代中期的功能主义发展做好了铺垫」。"
+    trans: {name_original: "Bedřich Feuerstein", name_zh: "贝德里奇·费因斯坦", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1936", "身份": "德夫采勒建筑师", "作用": "为 1920 年代中期功能主义铺垫"}
+    tags: [ch25, person, czechoslovakia, architecture]
+    rel:
+      - ["institutions/devetsil.md", "member_of", "参与辩论的建筑师包括贝德里奇·费因斯坦（Bedrich Feuerstein, 1892—1936）", "第25章 L60"]
+    note: "原文拼作 Feuerstein／费因斯坦。"
+
+  - slug: "karel-honzik"
+    type: "person"
+    title: "卡尔·霍奇克"
+    en: "Karel Honzík"
+    sub_type: "architect"
+    sec: "ch25.S03"
+    topic: "ch25-s03-teige-devetsil"
+    role: "supporting_person"
+    loc: "第25章 L60"
+    desc: "捷克建筑师（1900—1966），德夫采勒功能主义辩论的参与者之一。原文只列入名单。"
+    trans: {name_original: "Karel Honzík", name_zh: "卡尔·霍奇克", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1966", "身份": "德夫采勒建筑师"}
+    tags: [ch25, person, czechoslovakia, architecture]
+    rel:
+      - ["institutions/devetsil.md", "member_of", "卡尔·霍奇克（Karel Honzik, 1900—1966）", "第25章 L60"]
+    note: "原文拼作 Honzik。"
+
+  - slug: "jaromir-krejar"
+    type: "person"
+    title: "贾罗米尔·克约特"
+    en: "Jaromír Krejcar"
+    sub_type: "architect"
+    sec: "ch25.S03"
+    topic: "ch25-s03-teige-devetsil"
+    role: "supporting_person"
+    loc: "第25章 L60"
+    desc: "科特拉以前的学生、戈恰尔的搭档（1895—1949），德夫采勒功能主义辩论的参与者。图 25.02 的《生活》1922 年封面即由他与赛弗尔特、西玛、泰格共同署名。"
+    trans: {name_original: "Jaromír Krejcar", name_zh: "贾罗米尔·克约特", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1949", "师承": "科特拉；与戈恰尔搭档", "作品": "《生活》1922 封面（图 25.02，与赛弗尔特、西玛、泰格）"}
+    tags: [ch25, person, czechoslovakia, architecture]
+    rel:
+      - ["institutions/devetsil.md", "member_of", "约瑟夫·戈恰尔的搭档贾罗米尔·克约特（Jaromir Krejar, 1895—1949）", "第25章 L60"]
+      - ["publications/zivot-magazine.md", "illustrator_of", "图 25.02: Jaromir Krejar, Jaroslav Seifert, Josef Sima, and Karel Teige, 《生活》，封面，1922 年", "第25章 L75"]
+    note: "原文拼作 Krejar，通作 Krejcar。"

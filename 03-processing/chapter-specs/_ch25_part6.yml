@@ -1,0 +1,463 @@
+  - slug: "teodor-axentowicz"
+    type: "person"
+    title: "特尔多拉·埃克森托维斯"
+    en: "Teodor Axentowicz"
+    sub_type: "painter"
+    sec: "ch25.S14"
+    topic: "ch25-s14-krakow-poster"
+    role: "key_person"
+    loc: "第25章 L339"
+    desc: "波兰画家（1859—1938），克拉科夫画坛的核心人物。他为克拉科夫艺术协会（Sztuka）设计的展览海报，是波兰第一幅艺术海报的代表：身着波兰民族服饰的漂亮女人，让人回想起巴黎的慕夏海报。这张海报说明，19 世纪末催生波兰应用艺术运动的文化氛围，同时也催生了波兰的艺术海报。"
+    trans: {name_original: "Teodor Axentowicz", name_zh: "特尔多拉·埃克森托维斯", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1859—1938", "身份": "画家", "归属": "克拉科夫艺术协会（Sztuka）", "代表作": "Sztuka 展览海报", "参照": "慕夏海报", "风格": "新艺术＋民族服饰"}
+    tags: [ch25, person, poland, poster, art_nouveau]
+    rel:
+      - ["institutions/sztuka-krakow.md", "creator_of", "如设计师特尔多拉·埃克森托维斯（Teodor Axentowicz, 1859—1938）为克拉科夫艺术协会（Sztuka）设计的海报所展示的那样，最初的新艺术风格影响力很强", "第25章 L339"]
+      - ["persons/alphonse-mucha.md", "influenced_by", "海报中身着波兰民族服饰的漂亮女人使人回想起巴黎的艾尔冯斯·慕恰（Alphonse Mucha）海报", "第25章 L339"]
+    note: "原文把 Axentowicz 译作「特尔多拉」，与波兰语原名 Teodor 的常规音译「特奥多尔」不同，卡片照录。"
+
+  - slug: "sztuka-krakow"
+    type: "institution"
+    title: "克拉科夫艺术协会（Sztuka）"
+    en: "Sztuka (Art), Kraków"
+    sub_type: "art_society"
+    sec: "ch25.S14"
+    topic: "ch25-s14-krakow-poster"
+    role: "key_institution"
+    loc: "第25章 L339"
+    desc: "克拉科夫艺术家协会，波兰第一幅艺术海报的委托方与展出方。原文以埃克森托维斯为它设计的海报为例，说明波兰海报起点处新艺术语法的强度；这类海报大多为艺术展而设计，还有一部分服务于文化运动。"
+    trans: {name_original: "Sztuka", name_zh: "克拉科夫艺术协会", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"名称": "Sztuka（艺术）", "类型": "艺术家协会", "地点": "克拉科夫", "相关海报": "埃克森托维斯设计的展览海报", "功能": "艺术展与文化运动的宣传载体"}
+    tags: [ch25, institution, poland, art_society, poster]
+    rel:
+      - ["persons/teodor-axentowicz.md", "associated_person", "如设计师特尔多拉·埃克森托维斯（Teodor Axentowicz, 1859—1938）为克拉科夫艺术协会（Sztuka）设计的海报所展示的那样，最初的新艺术风格影响力很强", "第25章 L339"]
+      - ["places/krakow.md", "located_at", "在19世纪末，在克拉科夫培养了应用艺术运动的这种文化氛围同时也催生了波兰第一幅艺术海报", "第25章 L339"]
+    note: "Sztuka 与后面出现的「波兰应用艺术协会」是两个不同组织，本节同时出现，勿混。"
+
+  - slug: "zycie-magazine"
+    type: "publication"
+    title: "《生活》"
+    en: "Życie"
+    sub_type: "periodical"
+    sec: "ch25.S14"
+    topic: "ch25-s14-krakow-poster"
+    role: "key_publication"
+    loc: "第25章 L341"
+    desc: "新波兰运动附属的文学杂志《生活》，波兰艺术家在这一时期设计书与期刊的主要阵地之一。它促进了现代风格的排版、插图和页面布局，被原文与慕尼黑《青年》（Jugend）、维也纳《神圣的春天》（Ver Sacrum）并置。"
+    trans: {name_original: "Życie", name_zh: "生活", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"名称": "Życie（生活）", "类型": "文学杂志", "归属": "新波兰运动", "贡献": "现代排版、插图、页面布局", "同类": "《青年》Jugend、《神圣的春天》Ver Sacrum"}
+    tags: [ch25, publication, poland, periodical, typography]
+    rel:
+      - ["terms/art-nouveau.md", "part_of", "如新波兰运动附属的文学杂志《生活》，其促进了现代风格的排版、插图和页面布局，与慕尼黑的《青年》（Jugend）和维也纳的《神圣的春天》（Ver Sacrum）杂志相似", "第25章 L341"]
+    note: "《生活》与维也纳分离派的《神圣的春天》被原文明确并列，是判断波兰新艺术版面来源的直接证据。"
+
+  - slug: "jozef-mehoffer"
+    type: "person"
+    title: "约瑟夫·墨赫夫尔"
+    en: "Józef Mehoffer"
+    sub_type: "painter"
+    sec: "ch25.S14"
+    topic: "ch25-s14-krakow-poster"
+    role: "supporting_person"
+    loc: "第25章 L343"
+    desc: "波兰画家（1869—1946），波兰应用艺术学会成员。他与柴可夫斯基、亚斯杰博斯基、维斯彼斯基、弗雷兹同批为学会的展览和其他文化活动设计海报，同时积极参与应用艺术或建筑活动。"
+    trans: {name_original: "Józef Mehoffer", name_zh: "约瑟夫·墨赫夫尔", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1869—1946", "身份": "画家", "归属": "波兰应用艺术学会", "工作": "学会展览海报", "同侪": "柴可夫斯基、亚斯杰博斯基、维斯彼斯基、弗雷兹"}
+    tags: [ch25, person, poland, poster, applied_arts]
+    rel:
+      - ["institutions/polish-applied-arts-society.md", "member_of", "一些波兰应用艺术学会的成员也设计海报，支持进学会的展览和其他文化活动", "第25章 L343"]
+      - ["persons/jozef-czajkowski.md", "associated_person", "这些人中有约瑟夫·柴可夫斯基、沃杰赫·亚斯杰博斯基、约瑟夫·墨赫夫尔（Józef Mehoffer, 1869—1946）、斯坦尼斯拉夫·维斯彼斯基和卡罗尔·弗雷兹（Karol Frycz, 1877—1963）", "第25章 L343"]
+    note: "原文「支持进学会的展览」多一个「进」字，引证照录。"
+
+  - slug: "karol-frycz"
+    type: "person"
+    title: "卡罗尔·弗雷兹"
+    en: "Karol Frycz"
+    sub_type: "graphic_designer"
+    sec: "ch25.S14"
+    topic: "ch25-s14-krakow-poster"
+    role: "supporting_person"
+    loc: "第25章 L343"
+    desc: "波兰设计师（1877—1963），波兰应用艺术学会成员。原文对这一时期波兰海报的整体评价是「没有打破任何新的基础」，但把弗雷兹单独挑出，说他的作品展示了不同的绘画风格以及字体。"
+    trans: {name_original: "Karol Frycz", name_zh: "卡罗尔·弗雷兹", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1877—1963", "身份": "设计师", "归属": "波兰应用艺术学会", "特长": "绘画风格与字体", "评价": "同期海报中唯一被点名者"}
+    tags: [ch25, person, poland, poster, typography]
+    rel:
+      - ["institutions/polish-applied-arts-society.md", "member_of", "一些波兰应用艺术学会的成员也设计海报，支持进学会的展览和其他文化活动", "第25章 L343"]
+      - ["persons/jozef-mehoffer.md", "associated_person", "这些人中有约瑟夫·柴可夫斯基、沃杰赫·亚斯杰博斯基、约瑟夫·墨赫夫尔（Józef Mehoffer, 1869—1946）、斯坦尼斯拉夫·维斯彼斯基和卡罗尔·弗雷兹（Karol Frycz, 1877—1963）", "第25章 L343"]
+    note: "弗雷兹是原文评价「波兰海报没有打破任何新的基础」时唯一的例外。"
+
+  - slug: "zygmunt-kaminski"
+    type: "person"
+    title: "瑟格蒙特·卡米斯基"
+    en: "Zygmunt Kamiński"
+    sub_type: "poster_designer"
+    sec: "ch25.S14"
+    topic: "ch25-s14-warsaw-poster-school"
+    role: "key_person"
+    loc: "第25章 L345"
+    desc: "波兰海报设计师与教师（1888—1969），曾在华沙理工学院建筑系教书。他把绘图当作可训练的手上功夫：举办徒手绘画活动，发展出一套四年制绘图课程，从几何形状开始，再转向大自然、石膏模型和实物模型，学生要练铅笔、钢笔、粉笔和油漆。他的海报采用描绘性风格，在媒介上没有开辟新天地。"
+    trans: {name_original: "Zygmunt Kamiński", name_zh: "瑟格蒙特·卡米斯基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1969", "身份": "海报设计师、教师", "任职": "华沙理工学院建筑系", "教学": "四年绘图课程", "媒介": "铅笔、钢笔、粉笔、油漆", "风格": "描绘性"}
+    tags: [ch25, person, poland, poster, design_education]
+    rel:
+      - ["institutions/warsaw-polytechnic.md", "member_of", "他们是瑟格蒙特·卡米斯基（Zygmunt Kamiński, 1888—1969）和埃德蒙德·巴特洛米切克（Edmund Bartłomiejczyk, 1885—1950）的前学生，二者曾在华沙理工学院建筑系教书", "第25章 L345"]
+      - ["procedures/kaminski-drawing-course.md", "creator_of", "卡米斯基举办了徒手绘画活动，并发展了一个紧密的四年绘图课程，从几何形状开始，然后转移到大自然、石膏模型和实物模型", "第25章 L345"]
+    note: "原文把卡米斯基与巴特洛米切克称作「前学生」而非「教授」，两人关系是同一师门的同辈。"
+
+  - slug: "edmund-bartlomiejczyk"
+    type: "person"
+    title: "埃德蒙德·巴特洛米切克"
+    en: "Edmund Bartłomiejczyk"
+    sub_type: "poster_designer"
+    sec: "ch25.S14"
+    topic: "ch25-s14-warsaw-poster-school"
+    role: "key_person"
+    loc: "第25章 L345"
+    desc: "波兰海报设计师、木刻家与教师（1885—1950），曾在华沙理工学院建筑系教书，1917 年起以「角度绘图」接手卡米斯基的绘图课程，教学生利用平面空间渲染三维形式。他同时是书籍插图、雕刻、邮票、纸币和广告传单的设计师。1926 年到华沙美术学院任新设立的应用平面设计学院院长。"
+    trans: {name_original: "Edmund Bartłomiejczyk", name_zh: "埃德蒙德·巴特洛米切克", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1950", "身份": "海报设计师、木刻家、教师", "任职": "华沙理工学院建筑系→华沙美术学院", "教学": "1917 年起角度绘图", "技能": "书籍插图、雕刻、邮票、纸币、传单", "风格": "描绘性"}
+    tags: [ch25, person, poland, poster, woodcut, design_education]
+    rel:
+      - ["institutions/warsaw-polytechnic.md", "member_of", "他们是瑟格蒙特·卡米斯基（Zygmunt Kamiński, 1888—1969）和埃德蒙德·巴特洛米切克（Edmund Bartłomiejczyk, 1885—1950）的前学生，二者曾在华沙理工学院建筑系教书", "第25章 L345"]
+      - ["procedures/kaminski-drawing-course.md", "contributor_to", "从1917年起，巴特洛米切克以角度绘图的方式领导该项目，学生被教导利用平面空间渲染三维形式", "第25章 L345"]
+      - ["institutions/warsaw-academy-of-fine-arts.md", "member_of", "1926年，巴特洛米切克（Bartłomiejcyzk）到华沙美术学院任职，为新成立的应用平面设计学院院长", "第25章 L357"]
+    note: "原文在 L345 拼作 Bartłomiejczyk，在 L357 拼作 Bartłomiejcyzk，同一人。"
+
+  - slug: "warsaw-polytechnic"
+    type: "institution"
+    title: "华沙理工学院"
+    en: "Warsaw Polytechnic"
+    sub_type: "technical_university"
+    sec: "ch25.S14"
+    topic: "ch25-s14-warsaw-poster-school"
+    role: "key_institution"
+    loc: "第25章 L345"
+    desc: "波兰建筑与技术教育的重镇。一战后波兰图形艺术的中心转移到华沙，第一批现代海报艺术家由它的建筑系培养：卡米斯基与巴特洛米切克在此教书，格诺夫斯基、欧切斯基等人在此受训。学生在这里学到的不是绘画，而是空间物体的定律表示，这成为波兰现代海报「简化形式」的来源。"
+    trans: {name_original: "Warsaw Polytechnic", name_zh: "华沙理工学院", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"名称": "华沙理工学院", "院系": "建筑系", "角色": "海报设计师的养成所", "教学内容": "空间物体的定律表示", "相关": "卡米斯基、巴特洛米切克、格诺夫斯基、欧切斯基"}
+    tags: [ch25, institution, poland, design_education, architecture]
+    rel:
+      - ["persons/zygmunt-kaminski.md", "associated_person", "他们是瑟格蒙特·卡米斯基（Zygmunt Kamiński, 1888—1969）和埃德蒙德·巴特洛米切克（Edmund Bartłomiejczyk, 1885—1950）的前学生，二者曾在华沙理工学院建筑系教书", "第25章 L345"]
+      - ["persons/tadeusz-gronowski.md", "associated_person", "然而，他能够灵活地使用他在理工学院学到的很多东西，特别是空间物体的定律表示，以及与早期战后年代的海报传统不同的简化形式", "第25章 L347"]
+    note: "原文没有给这所学校任何建制细节，只把它作为「训练场所」使用。"
+
+  - slug: "kaminski-drawing-course"
+    type: "procedure"
+    title: "卡米斯基四年绘图课程"
+    en: "Kamiński four-year drawing course"
+    sub_type: "curriculum"
+    sec: "ch25.S14"
+    topic: "ch25-s14-warsaw-poster-school"
+    role: "key_procedure"
+    loc: "第25章 L345"
+    desc: "华沙理工学院建筑系的绘图教学法：四年连贯训练，从几何形状起步，转到自然、石膏模型和实物模型；学生学会用铅笔、钢笔、粉笔和油漆等不同媒介工作。1917 年起由巴特洛米切克以「角度绘图」接手，要求学生用平面空间渲染三维形式。原文把这条教学法当作解释波兰现代海报为何能迅速成型的直接原因。"
+    trans: {name_original: "Kamiński four-year drawing course", name_zh: "卡米斯基四年绘图课程", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"类型": "绘图课程", "长度": "四年", "序列": "几何形状→自然→石膏模型→实物模型", "媒介": "铅笔、钢笔、粉笔、油漆", "第二阶段": "1917 年起角度绘图"}
+    tags: [ch25, procedure, poland, design_education, drawing]
+    rel:
+      - ["persons/zygmunt-kaminski.md", "created_by", "卡米斯基举办了徒手绘画活动，并发展了一个紧密的四年绘图课程，从几何形状开始，然后转移到大自然、石膏模型和实物模型", "第25章 L345"]
+      - ["persons/edmund-bartlomiejczyk.md", "operated_by", "从1917年起，巴特洛米切克以角度绘图的方式领导该项目，学生被教导利用平面空间渲染三维形式", "第25章 L345"]
+      - ["institutions/warsaw-polytechnic.md", "part_of", "二者曾在华沙理工学院建筑系教书", "第25章 L345"]
+    note: "这条课程是本章唯一被完整描述的教学序列，可作为「设计教育如何塑造风格」的样本。"
+
+  - slug: "tadeusz-gronowski"
+    type: "person"
+    title: "塔迪乌斯·格诺夫斯基"
+    en: "Tadeusz Gronowski"
+    sub_type: "poster_designer"
+    sec: "ch25.S14"
+    topic: "ch25-s14-gronowski"
+    role: "key_person"
+    loc: "第25章 L347"
+    desc: "波兰海报设计师（1894—1990），原文称他「可能是波兰第一位拥抱海报广告现代风格的艺术家」。他只有平面设计学位，从未实践过建筑，却把理工学院学到的空间物体定律与简化形式转用于海报。1923 年与格尔巴德等人创办波兰第一个广告工作室 Plakat；受卡桑德尔影响，掌握喷枪等技术，把波兰海报从说明风格推向概念性风格。"
+    trans: {name_original: "Tadeusz Gronowski", name_zh: "塔迪乌斯·格诺夫斯基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1990", "身份": "海报设计师", "学历": "平面设计（未执业建筑）", "创办": "Plakat 1923", "影响来源": "卡桑德尔、巴黎", "技术": "喷枪", "客户": "肥皂、巧克力、香烟、政府机构、LOT"}
+    tags: [ch25, person, poland, poster, advertising]
+    rel:
+      - ["institutions/plakat-studio.md", "creator_of", "在1923年，他与耶日·格尔巴德（Jerzy Gelbard, 1894—1944）等人共同创立了波兰第一个广告工作室", "第25章 L347"]
+      - ["works/radion-black-cat-poster.md", "creator_of", "那是一个洗涤复合物的广告，为描述其功效，格诺夫斯基描绘了一个黑猫跳进一个肥皂水桶，然后另一只白色的猫跳出来的画面（彩图28）", "第25章 L349"]
+      - ["works/lot-logo.md", "creator_of", "格诺夫斯基为航空公司设计了第一个标志，这是飞行中起重机的抽象图像", "第25章 L351"]
+      - ["persons/cassandre.md", "influenced_by", "卡桑德尔（Cassandre）对格诺夫斯基影响很大", "第25章 L349"]
+    note: "格诺夫斯基是本章波兰平面设计部分唯一拥有「现代广告风格」定语的艺术家。"
+
+  - slug: "plakat-studio"
+    type: "institution"
+    title: "「海报」工作室（Plakat）"
+    en: "Plakat Studio"
+    sub_type: "design_studio"
+    sec: "ch25.S14"
+    topic: "ch25-s14-gronowski"
+    role: "key_institution"
+    loc: "第25章 L347"
+    desc: "波兰第一个广告工作室，1923 年由格诺夫斯基、格尔巴德等人共同创立。它标志着波兰平面设计从个人接单转向有组织的工作室作业，比 1933 年的 KAGR 早了十年。"
+    trans: {name_original: "Plakat", name_zh: "海报工作室", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"名称": "Plakat（海报）", "成立": "1923", "创始人": "格诺夫斯基、格尔巴德等", "性质": "波兰第一个广告工作室", "意义": "工作室制的起点"}
+    tags: [ch25, institution, poland, advertising, design_studio]
+    rel:
+      - ["persons/tadeusz-gronowski.md", "associated_person", "在1923年，他与耶日·格尔巴德（Jerzy Gelbard, 1894—1944）等人共同创立了波兰第一个广告工作室", "第25章 L347"]
+      - ["persons/jerzy-gelbard.md", "associated_person", "在1923年，他与耶日·格尔巴德（Jerzy Gelbard, 1894—1944）等人共同创立了波兰第一个广告工作室", "第25章 L347"]
+    note: "Plakat 是工作室名，也是波兰语「海报」一词，检索时须与本节的「海报」概念区分。"
+
+  - slug: "jerzy-gelbard"
+    type: "person"
+    title: "耶日·格尔巴德"
+    en: "Jerzy Gelbard"
+    sub_type: "architect"
+    sec: "ch25.S14"
+    topic: "ch25-s14-gronowski"
+    role: "supporting_person"
+    loc: "第25章 L347"
+    desc: "波兰建筑师（1894—1944），1923 年与格诺夫斯基等人共同创立波兰第一个广告工作室 Plakat。原文只把他作为创办者之一列出，未展开其建筑作品。"
+    trans: {name_original: "Jerzy Gelbard", name_zh: "耶日·格尔巴德", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1944", "身份": "建筑师", "共同创办": "Plakat 1923", "原文信息量": "仅列名"}
+    tags: [ch25, person, poland, architect, advertising]
+    rel:
+      - ["institutions/plakat-studio.md", "member_of", "在1923年，他与耶日·格尔巴德（Jerzy Gelbard, 1894—1944）等人共同创立了波兰第一个广告工作室", "第25章 L347"]
+    note: "格尔巴德 1944 年卒，正值华沙起义之年，原文未作说明。"
+
+  - slug: "cassandre"
+    type: "person"
+    title: "卡桑德尔"
+    en: "Cassandre"
+    sub_type: "poster_designer"
+    sec: "ch25.S14"
+    topic: "ch25-s14-gronowski"
+    role: "supporting_person"
+    loc: "第25章 L349"
+    desc: "法国海报设计师（A. M. Cassandre）。原文只说格诺夫斯基常去巴黎、非常熟悉他的工作，且「卡桑德尔对格诺夫斯基影响很大」。他是波兰海报由说明转向概念的直接外部来源。本章未给出生卒。"
+    trans: {name_original: "Cassandre", name_zh: "卡桑德尔", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"国籍": "法国", "身份": "海报设计师", "影响对象": "格诺夫斯基", "影响路径": "巴黎、频繁访问", "本章信息": "无生卒"}
+    tags: [ch25, person, france, poster, art_deco]
+    rel:
+      - ["persons/tadeusz-gronowski.md", "influenced", "卡桑德尔（Cassandre）对格诺夫斯基影响很大", "第25章 L349"]
+    note: "卡桑德尔在其他章另有更完整的卡片时，应按「先建者拥有」合并；本章只记其影响关系。"
+
+  - slug: "radion-black-cat-poster"
+    type: "work"
+    title: "Radion 洗涤剂海报（黑猫与白猫）"
+    en: "Radion washing powder poster"
+    sub_type: "poster"
+    sec: "ch25.S14"
+    topic: "ch25-s14-gronowski"
+    role: "key_work"
+    loc: "第25章 L349"
+    desc: "格诺夫斯基早期为洗涤复合物 Radion 制作的广告，也是帮他建立声誉的作品（彩图 28）。为说明功效，画面是一只黑猫跳进肥皂水桶、另一只白猫跳出来；配一句简洁口号「Radion 为你清洁」。原文用它证明格诺夫斯基已能把图像当作概念而非插图使用。"
+    trans: {name_original: "Radion poster", name_zh: "Radion 洗涤剂海报", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"作者": "格诺夫斯基", "客户": "Radion 洗涤复合物", "画面": "黑猫跳进肥皂水桶、白猫跳出", "口号": "Radion 为你清洁", "图版": "彩图 28", "意义": "声誉之作"}
+    tags: [ch25, work, poland, poster, advertising]
+    rel:
+      - ["persons/tadeusz-gronowski.md", "created_by", "那是一个洗涤复合物的广告，为描述其功效，格诺夫斯基描绘了一个黑猫跳进一个肥皂水桶，然后另一只白色的猫跳出来的画面（彩图28）", "第25章 L349"]
+    note: "这张海报是本章「图像表达想法」这一命题的唯一具体例证。"
+
+  - slug: "lot-airlines"
+    type: "institution"
+    title: "波兰国家航空公司（LOT）"
+    en: "LOT Polish Airlines"
+    sub_type: "airline"
+    sec: "ch25.S14"
+    topic: "ch25-s14-gronowski"
+    role: "supporting_institution"
+    loc: "第25章 L351"
+    desc: "波兰国家航空公司，1928 年由民航运输部建立。格诺夫斯基参与其启用推广：设计第一个标志，并用一系列海报同时给航空公司和乘客塑造时尚体验，推动旅客商业活动。这是波兰平面设计最早进入国家交通形象系统的案例。"
+    trans: {name_original: "LOT", name_zh: "波兰国家航空公司", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"成立": "1928", "建立者": "民航运输部", "设计参与": "格诺夫斯基", "产出": "标志＋系列海报", "性质": "国家航空公司"}
+    tags: [ch25, institution, poland, aviation, corporate_identity]
+    rel:
+      - ["works/lot-logo.md", "associated_work", "格诺夫斯基为航空公司设计了第一个标志，这是飞行中起重机的抽象图像", "第25章 L351"]
+      - ["persons/tadeusz-gronowski.md", "associated_person", "他还帮助推进波兰国家航空公司LOT的启用，由民航运输部于1928年建立", "第25章 L351"]
+    note: "原文「飞行中起重机的抽象图像」是理解该标志的关键描述，也是译文的可疑处（起重机／鹳？），照录不改。"
+
+  - slug: "lot-logo"
+    type: "work"
+    title: "LOT 第一个标志"
+    en: "LOT first logo"
+    sub_type: "logo"
+    sec: "ch25.S14"
+    topic: "ch25-s14-gronowski"
+    role: "supporting_work"
+    loc: "第25章 L351"
+    desc: "格诺夫斯基为波兰国家航空公司设计的第一个标志，原文描述为「飞行中起重机的抽象图像」。它配合一系列海报使用，使航空公司在乘客眼中获得时尚体验，从而推动旅客商业活动。"
+    trans: {name_original: "LOT logo", name_zh: "LOT 第一个标志", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"作者": "格诺夫斯基", "客户": "LOT", "形象": "飞行中的起重机（抽象）", "配套": "系列海报", "功能": "企业形象＋客运推广"}
+    tags: [ch25, work, poland, logo, corporate_identity]
+    rel:
+      - ["persons/tadeusz-gronowski.md", "created_by", "格诺夫斯基为航空公司设计了第一个标志，这是飞行中起重机的抽象图像", "第25章 L351"]
+      - ["institutions/lot-airlines.md", "associated_institution", "他还帮助推进波兰国家航空公司LOT的启用，由民航运输部于1928年建立", "第25章 L351"]
+    note: "标志与海报被原文当作同一套形象工程，故卡片与 lot-airlines 双向挂接。"
+
+  - slug: "mewa-studio"
+    type: "institution"
+    title: "「海鸥」工作室（Mewa）"
+    en: "Mewa Studio"
+    sub_type: "design_studio"
+    sec: "ch25.S14"
+    topic: "ch25-s14-mewa"
+    role: "key_institution"
+    loc: "第25章 L357"
+    desc: "1933 年由曼提夫、瓦沃德、华德奇三人组成的平面工作室，合作至 1936 年。原文说「一些人认为这个工作室是波兰在两次世界大战期间最重要的工作室」：三人多才多艺，能同时做海报、邮票设计和大型彩绘壁画。"
+    trans: {name_original: "Mewa", name_zh: "海鸥工作室", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"名称": "Mewa（海鸥）", "存续": "1933—1936", "成员": "曼提夫、瓦沃德、华德奇", "业务": "海报、邮票、大型彩绘壁画", "评价": "被认为战间期波兰最重要工作室"}
+    tags: [ch25, institution, poland, design_studio, poster]
+    rel:
+      - ["persons/edward-manteuffel.md", "associated_person", "这三个人组成了一个工作室", "第25章 L357"]
+      - ["persons/antoni-wajwod.md", "associated_person", "这三个人组成了一个工作室", "第25章 L357"]
+      - ["persons/jadwiga-hladki.md", "associated_person", "这三个人组成了一个工作室", "第25章 L357"]
+    note: "「最重要工作室」是原文转述的他人评价（「一些人认为」），不是作者判断。"
+
+  - slug: "stefan-osiecki"
+    type: "person"
+    title: "斯蒂芬·欧切斯基"
+    en: "Stefan Osiecki"
+    sub_type: "poster_designer"
+    sec: "ch25.S14"
+    topic: "ch25-s14-mewa"
+    role: "supporting_person"
+    loc: "第25章 L353"
+    desc: "波兰海报设计师（1902—1939），在华沙理工学院受训为建筑师。原文把他列为这一代海报家之首：他们从法国现代海报吸取精简的视觉体验，专攻平面颜色，字体形式工整并与整体设计结合，很少使用摄影。他与斯哥里摩斯基合作，作品在 1937 年巴黎世博会获多项奖。"
+    trans: {name_original: "Stefan Osiecki", name_zh: "斯蒂芬·欧切斯基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1939", "身份": "海报设计师", "受训": "华沙理工学院建筑", "风格": "平面颜色、工整字体、少用摄影", "合作": "斯哥里摩斯基", "奖项": "1937 巴黎世博会"}
+    tags: [ch25, person, poland, poster, architecture]
+    rel:
+      - ["institutions/warsaw-polytechnic.md", "member_of", "在华沙理工学院作为建筑师受训的其他海报设计师，包括斯蒂芬·欧切斯基（Stefan Osiecki, 1902—1939）", "第25章 L353"]
+    note: "欧切斯基 1939 年卒，与战争爆发同年，原文未说明死因。"
+
+  - slug: "edward-manteuffel"
+    type: "person"
+    title: "爱德华德·曼提夫"
+    en: "Edward Manteuffel"
+    sub_type: "graphic_designer"
+    sec: "ch25.S14"
+    topic: "ch25-s14-mewa"
+    role: "supporting_person"
+    loc: "第25章 L357"
+    desc: "波兰平面设计师（1908—1941），在华沙美术学院随巴特洛米切克学平面设计——原文说这一路学生比华沙理工学院的更注重艺术方法。1933 年与瓦沃德、华德奇组成「海鸥」工作室，合作至 1936 年。"
+    trans: {name_original: "Edward Manteuffel", name_zh: "爱德华德·曼提夫", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1908—1941", "身份": "平面设计师", "师承": "巴特洛米切克（华沙美术学院）", "工作室": "Mewa 1933—1936", "取向": "艺术方法"}
+    tags: [ch25, person, poland, graphic_design, design_education]
+    rel:
+      - ["institutions/warsaw-academy-of-fine-arts.md", "member_of", "在美术学院跟随巴特洛米切克学习平面设计的学生通常比华沙理工学院更注重艺术方法", "第25章 L357"]
+      - ["institutions/mewa-studio.md", "member_of", "这三个人组成了一个工作室", "第25章 L357"]
+    note: "曼提夫 1941 年卒，正值德占时期，原文未说明。"
+
+  - slug: "antoni-wajwod"
+    type: "person"
+    title: "安托尼·瓦沃德"
+    en: "Antoni Wajwód"
+    sub_type: "graphic_designer"
+    sec: "ch25.S14"
+    topic: "ch25-s14-mewa"
+    role: "supporting_person"
+    loc: "第25章 L357"
+    desc: "波兰平面设计师（1905—1944），华沙美术学院巴特洛米切克门下，1933 年与曼提夫、华德奇组成「海鸥」工作室，合作至 1936 年。原文只把他作为三人组之一列出。"
+    trans: {name_original: "Antoni Wajwód", name_zh: "安托尼·瓦沃德", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1905—1944", "身份": "平面设计师", "师承": "巴特洛米切克", "工作室": "Mewa 1933—1936", "原文信息量": "仅列名"}
+    tags: [ch25, person, poland, graphic_design, design_education]
+    rel:
+      - ["institutions/warsaw-academy-of-fine-arts.md", "member_of", "在美术学院跟随巴特洛米切克学习平面设计的学生通常比华沙理工学院更注重艺术方法", "第25章 L357"]
+      - ["institutions/mewa-studio.md", "member_of", "这三个人组成了一个工作室", "第25章 L357"]
+    note: "瓦沃德 1944 年卒，与格尔巴德同年，原文未说明。"
+
+  - slug: "jadwiga-hladki"
+    type: "person"
+    title: "亚德维嘉·华德奇"
+    en: "Jadwiga Hładki"
+    sub_type: "graphic_designer"
+    sec: "ch25.S14"
+    topic: "ch25-s14-mewa"
+    role: "supporting_person"
+    loc: "第25章 L357"
+    desc: "波兰平面设计师（原文记作 1904—1044），华沙美术学院巴特洛米切克门下，1933 年与曼提夫、瓦沃德组成「海鸥」工作室，合作至 1936 年。她是这个三人组中唯一的女性。"
+    trans: {name_original: "Jadwiga Hładki", name_zh: "亚德维嘉·华德奇", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1044（原文，显误）", "身份": "平面设计师", "师承": "巴特洛米切克", "工作室": "Mewa 1933—1936", "性别": "女"}
+    tags: [ch25, person, poland, graphic_design, design_education]
+    rel:
+      - ["institutions/warsaw-academy-of-fine-arts.md", "member_of", "在美术学院跟随巴特洛米切克学习平面设计的学生通常比华沙理工学院更注重艺术方法", "第25章 L357"]
+      - ["institutions/mewa-studio.md", "member_of", "这三个人组成了一个工作室", "第25章 L357"]
+    note: "生卒年「1904—1044」显然是 1944 之误（OCR 把 9 识作 0），卡片照录原文并在字段中标注。"
+
+  - slug: "stefan-norblin"
+    type: "person"
+    title: "斯特凡·诺布林"
+    en: "Stefan Norblin"
+    sub_type: "painter"
+    sec: "ch25.S14"
+    topic: "ch25-s14-norblin-trepkowski"
+    role: "key_person"
+    loc: "第25章 L365"
+    desc: "波兰画家、插画家、图形艺术家（1892—1939），在德国和比利时学习时发展出写实主义风格。20 世纪 20 年代中期当局用一系列海报推动旅游，他刻画了大量「波兰式英雄形象」：西里西亚矿工、沃维奇穿民族服装的男女、扎科帕内穿传统服装的登山者。"
+    trans: {name_original: "Stefan Norblin", name_zh: "斯特凡·诺布林", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1939", "身份": "画家、插画家、图形艺术家", "学习地": "德国、比利时", "风格": "写实主义", "题材": "矿工、民族服装、登山者", "图版": "图 25.13"}
+    tags: [ch25, person, poland, poster, tourism]
+    rel:
+      - ["places/zakopane.md", "located_at", "以及来自扎科帕内身着传统服装的登山者（图25.13）", "第25章 L365"]
+    note: "诺布林是本章旅游海报的代表，其题材把民族志素材转成国家形象。"
+
+  - slug: "tadeusz-trepkowski"
+    type: "person"
+    title: "塔迪乌斯·特列克斯基"
+    en: "Tadeusz Trepkowski"
+    sub_type: "poster_designer"
+    sec: "ch25.S14"
+    topic: "ch25-s14-norblin-trepkowski"
+    role: "key_person"
+    loc: "第25章 L365"
+    desc: "波兰海报设计师（1914—1954），曾在华沙的图形工业学院和装饰艺术与绘画市立学校学习。20 世纪 30 年代后期，他在社会主题海报中引入新的戏剧元素：把简洁的复制线与强有力的图像结合，例如用绷紧的手套、撕裂的图片、紧握的拳头与锤子，主张关注工厂工作、避免事故。他是战后波兰海报学派的前身。"
+    trans: {name_original: "Tadeusz Trepkowski", name_zh: "塔迪乌斯·特列克斯基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1914—1954", "身份": "海报设计师", "学历": "图形工业学院、装饰艺术与绘画市立学校", "手法": "复制线＋强图像", "题材": "工厂安全", "影响": "战后波兰海报学派前身"}
+    tags: [ch25, person, poland, poster, social_poster]
+    rel:
+      - ["works/accident-prevention-poster.md", "creator_of", "他使用强烈的视觉语言，将简洁的复制线和强有力的图像结合起来，例如某海报上，画着绷紧的手套与一个撕裂的图片", "第25章 L365"]
+    note: "特列克斯基的职业生涯跨过二战，本章只覆盖其在 1930 年代的部分。"
+
+  - slug: "accident-prevention-poster"
+    type: "work"
+    title: "工厂安全海报（手套与锤子）"
+    en: "Factory safety poster"
+    sub_type: "poster"
+    sec: "ch25.S14"
+    topic: "ch25-s14-norblin-trepkowski"
+    role: "supporting_work"
+    loc: "第25章 L365"
+    desc: "特列克斯基 1930 年代后期的一件社会主题海报。画面是绷紧的手套与一张撕裂的图片，图片上画着紧握的拳头和锤子，主张更多关注工厂工作、避免事故。原文用它说明波兰海报已能用极简的视觉语言承担社会宣传。"
+    trans: {name_original: "Factory safety poster", name_zh: "工厂安全海报", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"作者": "特列克斯基", "年代": "1930 年代后期", "画面": "绷紧的手套、撕裂图片、拳头与锤子", "主题": "工厂安全", "手法": "拼贴式强图像"}
+    tags: [ch25, work, poland, poster, social_poster]
+    rel:
+      - ["persons/tadeusz-trepkowski.md", "created_by", "他使用强烈的视觉语言，将简洁的复制线和强有力的图像结合起来，例如某海报上，画着绷紧的手套与一个撕裂的图片", "第25章 L365"]
+    note: "原文没有给这张海报的标题与年份，卡片标题为编者拟题。"
+
+  - slug: "kagr"
+    type: "institution"
+    title: "平面广告艺术家圈（KAGR）"
+    en: "KAGR (Koło Artystów Grafików Reklamowych)"
+    sub_type: "design_association"
+    sec: "ch25.S14"
+    topic: "ch25-s14-kagr"
+    role: "key_institution"
+    loc: "第25章 L367"
+    desc: "波兰平面广告艺术家圈，1933 年由格诺夫斯基与另外十位设计师依巴特洛米切克的倡议组成，随即迅速壮大。它通过在波兰各地参加展览和竞赛推广成员作品，部分成员还参与月刊《广告》（Reklama）的编辑，讨论当时与设计有关的问题。这是波兰平面设计第一次行业组织化。"
+    trans: {name_original: "Koło Artystów Grafików Reklamowych", name_zh: "平面广告艺术家圈", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"成立": "1933", "发起": "巴特洛米切克倡议", "成员": "格诺夫斯基＋十位设计师", "活动": "展览、竞赛", "刊物": "《广告》Reklama", "意义": "行业组织化起点"}
+    tags: [ch25, institution, poland, advertising, design_association]
+    rel:
+      - ["persons/tadeusz-gronowski.md", "associated_person", "当时格诺夫斯基和另外十个设计师采用来自埃德蒙德·巴特洛米切克的倡议，组成了平面广告艺术家圈（KAGR）", "第25章 L367"]
+      - ["publications/reklama-monthly.md", "associated_work", "一些KAGR成员还参与了一个月刊《广告》（Reklama）的创作，讨论当前与设计有关的问题", "第25章 L367"]
+    note: "KAGR 的波兰语全称原文未给，卡片依通行拼写补入 name_original。"
+
+  - slug: "reklama-monthly"
+    type: "publication"
+    title: "《广告》月刊"
+    en: "Reklama"
+    sub_type: "periodical"
+    sec: "ch25.S14"
+    topic: "ch25-s14-kagr"
+    role: "supporting_publication"
+    loc: "第25章 L367"
+    desc: "波兰广告业月刊《广告》（Reklama），部分 KAGR 成员参与其创作，讨论当时与设计有关的问题。它是波兰第一份把广告当作专业议题来讨论的刊物，与《波兰图形》等设计杂志构成 1930 年代波兰平面设计的舆论场。"
+    trans: {name_original: "Reklama", name_zh: "广告", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"名称": "Reklama（广告）", "类型": "月刊", "主办": "KAGR 成员参与", "内容": "设计与广告议题", "同类": "《波兰图形》Grafika Polska"}
+    tags: [ch25, publication, poland, advertising, periodical]
+    rel:
+      - ["institutions/kagr.md", "published_by", "一些KAGR成员还参与了一个月刊《广告》（Reklama）的创作，讨论当前与设计有关的问题", "第25章 L367"]
+    note: "原文只说「参与创作」，未说明 KAGR 是否为出版方，故关系记为 published_by 需谨慎解读。"

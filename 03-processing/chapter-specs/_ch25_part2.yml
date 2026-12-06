@@ -1,0 +1,691 @@
+  - slug: "czech-functionalism"
+    type: "term"
+    title: "捷克功能主义"
+    en: "Functionalism in Czechoslovakia"
+    sub_type: "movement"
+    sec: "ch25.S04"
+    topic: "ch25-s04-functionalism-czech"
+    role: "key_term"
+    loc: "第25章 L72"
+    desc: "在很大程度上受法国与德国潮流推动的建筑与设计基础：勒·柯布西耶的建筑、德国白院聚落的极简设计、包豪斯与其他地方对家具和家用物品的简单方法，都强烈刺激了捷克建筑师与设计师。到 20 世纪 30 年代初，它作为「全新的运动」在捷克斯洛伐克被呼吁，又被受过良好教育且具国际思想的捷克中产阶级采纳为其独特风格。它主导了 20 年代末到二战开始期间的捷克设计。"
+    trans: {name_original: "Functionalism", name_zh: "捷克功能主义", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"外来影响": "勒·柯布西耶、白院聚落、包豪斯", "时间": "1930 年代初成为「全新的运动」", "社会基础": "受教育的国际思想中产", "统治期": "1920 年代末至 1939"}
+    tags: [ch25, term, czechoslovakia, functionalism]
+    rel:
+      - ["persons/le-corbusier.md", "influenced_by", "来自法国的勒·柯布西耶的建筑产生了一定的影响", "第25章 L72"]
+      - ["events/weissenhof-1927.md", "influenced_by", "德国新型社会住宅发展中的极简设计白院聚落（Weissenhof Siedlung）", "第25章 L72"]
+    note: "捷克功能主义是本章唯一成体系的现代主义运动，S04 全节为其展开。"
+
+  - slug: "jan-vanek"
+    type: "person"
+    title: "杨·瓦涅克"
+    en: "Jan Vaněk"
+    sub_type: "designer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-vanek-up"
+    role: "key_person"
+    loc: "第25章 L77"
+    desc: "捷克设计师（1891—1962），利用在标准化住房生产上的经验，早在 1924 年便创建了现代家具的连续生产系统，为此组建了一个面向大范围客户、生产标准化家具套装的家族性制造公司联盟，即工业化艺术工厂 UP。家具由可变单元组成，强调最大限度的灵活性。他在 1923 与 1924 年出版《房屋文化》来补充制造活动，泰格也在《建筑》上支持他推广工业生产的理念。"
+    trans: {name_original: "Jan Vaněk", name_zh: "杨·瓦涅克", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1962", "机构": "UP 工业化艺术工厂", "方法": "可变单元、标准化套装", "刊物": "《房屋文化》1923—1924", "支持者": "卡雷尔·泰格"}
+    tags: [ch25, person, czechoslovakia, furniture, industry]
+    rel:
+      - ["institutions/up-industrial-art-factory.md", "creator_of", "早在1924年便创建了现代家具的连续生产系统", "第25章 L77"]
+      - ["publications/bytova-kultura.md", "author_of", "瓦涅克在1923年和1924年出版了杂志《房屋文化》（Bytová kultura）", "第25章 L77"]
+    note: "瓦涅克是捷克「家具工业化」的关键人物，与艾泰尔的手工路线相反。"
+
+  - slug: "up-industrial-art-factory"
+    type: "institution"
+    title: "工业化艺术工厂（UP）"
+    en: "Uměleckoprůmyslové závody (UP)"
+    sub_type: "furniture_manufacturer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-vanek-up"
+    role: "key_institution"
+    loc: "第25章 L77"
+    desc: "瓦涅克 1924 年组建的家族性制造公司联盟，面向大范围客户生产标准化家具套装。家具由可变单元组成，强调最大限度的灵活性；合作者库切诺娃·亚维斯卡推出了一系列厨房家具，并在各种杂志上发表功能主义家居原则。它是捷克功能主义在家庭用品上的生产载体。"
+    trans: {name_original: "Uměleckoprůmyslové závody", name_zh: "工业化艺术工厂", name_original_language: "Czech", translation_status: "inferred"}
+    fields: {"成立": "1924 年前后", "创建者": "杨·瓦涅克", "性质": "家族性制造公司联盟", "产品": "标准化家具套装、可变单元", "合作者": "库切诺娃·亚维斯卡（厨房家具）"}
+    tags: [ch25, institution, czechoslovakia, furniture, manufacturer]
+    rel:
+      - ["persons/hana-kucerova-zaveska.md", "associated_person", "他的合作者之一哈那·库切诺娃·亚维斯卡（Hana Kučerová Záveská, 1885—1940）推出了一系列厨房家具", "第25章 L77"]
+    note: "原文只给缩写 UP 与「工业化艺术工厂」的中文名，捷克语全名按 Uměleckoprůmyslové závody 推定。"
+
+  - slug: "hana-kucerova-zaveska"
+    type: "person"
+    title: "哈那·库切诺娃·亚维斯卡"
+    en: "Hana Kučerová Záveská"
+    sub_type: "furniture_designer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-vanek-up"
+    role: "supporting_person"
+    loc: "第25章 L77"
+    desc: "瓦涅克的合作者之一（1885—1940），推出了一系列厨房家具，并在各种杂志上发表其功能主义家居原则。她是捷克功能主义厨房设计的主要作者。"
+    trans: {name_original: "Hana Kučerová Záveská", name_zh: "哈那·库切诺娃·亚维斯卡", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1940", "领域": "厨房家具", "身份": "UP 合作者"}
+    tags: [ch25, person, czechoslovakia, furniture, kitchen]
+    rel:
+      - ["institutions/up-industrial-art-factory.md", "associated_person", "他的合作者之一哈那·库切诺娃·亚维斯卡（Hana Kučerová Záveská, 1885—1940）推出了一系列厨房家具", "第25章 L77"]
+    note: "厨房是捷克功能主义与法兰克福厨房、Bruynzeel 厨房并列的三条线之一。"
+
+  - slug: "bytova-kultura"
+    type: "publication"
+    title: "《房屋文化》"
+    en: "Bytová kultura"
+    sub_type: "periodical"
+    sec: "ch25.S04"
+    topic: "ch25-s04-vanek-up"
+    role: "supporting_publication"
+    loc: "第25章 L77"
+    desc: "瓦涅克 1923 与 1924 年出版的杂志，用来补充其制造活动——即以刊物宣传标准化家具与工业生产方式。原文只给这一句。"
+    trans: {name_original: "Bytová kultura", name_zh: "《房屋文化》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"出版者": "杨·瓦涅克", "年份": "1923、1924", "功能": "配合 UP 的制造活动"}
+    tags: [ch25, publication, czechoslovakia, periodical, housing]
+    rel:
+      - ["persons/jan-vanek.md", "published_by", "瓦涅克在1923年和1924年出版了杂志《房屋文化》（Bytová kultura）来补充其制造活动", "第25章 L77"]
+    note: "《房屋文化》是捷克功能主义少见的「企业办刊」案例。"
+
+  - slug: "jindrich-halabala"
+    type: "person"
+    title: "亨利·哈拉巴拉"
+    en: "Jindřich Halabala"
+    sub_type: "furniture_designer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-functionalism-czech"
+    role: "supporting_person"
+    loc: "第25章 L79"
+    desc: "捷克功能主义家具设计师（1903—1978），采用木材与钢管设计的悬臂椅「或多或少地借鉴了布劳耶和其他人之前的例子」。"
+    trans: {name_original: "Jindřich Halabala", name_zh: "亨利·哈拉巴拉", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1978", "作品": "木与钢管悬臂椅", "参照": "布劳耶"}
+    tags: [ch25, person, czechoslovakia, furniture]
+    rel:
+      - ["persons/marcel-breuer.md", "influenced_by", "其采用木材与钢管设计的悬臂椅或多或少地借鉴了布劳耶（Breuer）和其他人之前的例子", "第25章 L79"]
+    note: "原文译作「亨利·哈拉巴拉」，通译「英德日赫·哈拉巴拉」。"
+
+  - slug: "antonin-heythum"
+    type: "person"
+    title: "安东尼·奈忍"
+    en: "Antonín Heythum"
+    sub_type: "designer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-functionalism-czech"
+    role: "supporting_person"
+    loc: "第25章 L84"
+    desc: "德夫采勒成员（1901—1956），设计室内装饰、展览与家具，也做剧场道具设计，并由此发展出关于室内设计的空间理念。1920 年代晚期设计带伸缩脚凳的可折叠扶手椅与可变两张床的折叠沙发。他为 1935 年布鲁塞尔世博会设计捷克馆，在 1939 年纽约世博会上负责捷克馆设施，因德国入侵滞留纽约，后来在帕萨迪纳加州理工学院成立工业设计系，随后在雪城大学任教。"
+    trans: {name_original: "Antonín Heythum", name_zh: "安东尼·奈忍", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1956", "身份": "德夫采勒成员、剧场道具设计师", "作品": "可折叠扶手椅、折叠沙发", "展馆": "1935 布鲁塞尔捷克馆、1939 纽约捷克馆", "流亡": "加州理工学院工业设计系、雪城大学"}
+    tags: [ch25, person, czechoslovakia, furniture, exhibition]
+    rel:
+      - ["institutions/devetsil.md", "member_of", "奈忍作为德夫采勒的成员", "第25章 L84"]
+      - ["works/czech-pavilion-brussels-1935.md", "creator_of", "奈忍还为1935年布鲁塞尔世博会设计了捷克馆", "第25章 L84"]
+    note: "奈忍的生卒在原文中被图 25.03 切断（L79→L81），卡片取完整括注。"
+
+  - slug: "villa-tugendhat"
+    type: "work"
+    title: "图跟哈特别墅"
+    en: "Villa Tugendhat"
+    sub_type: "house"
+    sec: "ch25.S04"
+    topic: "ch25-s04-tugendhat"
+    role: "key_work"
+    loc: "第25章 L89"
+    desc: "密斯·凡·德·罗 1932 年在布尔诺设计的别墅。书中判断：「最有生命力的功能主义家具并非由捷克人设计，而是密斯·凡·德·罗于1932年在布尔诺为图跟哈特别墅（Villa Tugendhat）设计的钢制皮革餐椅」（图 25.03）。密斯用钢条支撑皮质座椅与靠背构造悬臂椅，借鉴了几年前他为 1929 年巴塞罗那展馆设计的先例。"
+    trans: {name_original: "Villa Tugendhat", name_zh: "图跟哈特别墅", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"地点": "布尔诺", "设计": "密斯·凡·德·罗 1932", "家具": "钢制皮革餐椅（图 25.03）", "先例": "1929 巴塞罗那展馆"}
+    tags: [ch25, work, czechoslovakia, architecture, furniture]
+    rel:
+      - ["persons/mies-van-der-rohe.md", "creator_of", "密斯·凡·德·罗于1932年在布尔诺为图跟哈特别墅（Villa Tugendhat）设计的钢制皮革餐椅", "第25章 L89"]
+      - ["works/barcelona-pavilion.md", "derived_from", "这借鉴了几年前他为1929年巴塞罗那展馆设计的先例", "第25章 L89"]
+    note: "图跟哈特是本章少见的「外国建筑师在本地完成」的高水平案例。"
+
+  - slug: "krasna-jizba"
+    type: "institution"
+    title: "美丽家装"
+    en: "Krásná jizba"
+    sub_type: "retail_store"
+    sec: "ch25.S04"
+    topic: "ch25-s04-sutnar-krasna-jizba"
+    role: "key_institution"
+    loc: "第25章 L91"
+    desc: "隶属于布拉格出版社合作工坊（Družstevní práce）、专注于品质设计的零售商店。1929—1939 年艺术总监是苏特纳尔。作为现代家用品商场，它可以与苏黎世的 wohnbedarf、哥本哈根的 BO 和斯德哥尔摩的 Svenskt Tenn 相媲美，都以适中的价格向中产阶级提供设计精良的家用品。苏特纳尔与萨德克合作设计了商店全部广告与以抽象形式展示产品的宣传册（图 25.05）。"
+    trans: {name_original: "Krásná jizba", name_zh: "美丽家装", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"隶属": "Družstevní práce（出版社合作工坊）", "艺术总监": "苏特纳尔 1929—1939", "定位": "中价优质家用品零售", "比较对象": "wohnbedarf、BO、Svenskt Tenn", "广告": "与萨德克合作（图 25.05）"}
+    tags: [ch25, institution, czechoslovakia, retail, design_reform]
+    rel:
+      - ["persons/ladislav-sutnar.md", "associated_person", "在1929年到1939年间，美丽家装的艺术总监是曾就读于布拉格应用艺术学院的平面设计师拉迪斯拉夫·苏特纳尔", "第25章 L91"]
+      - ["institutions/druzstevni-prace.md", "part_of", "一个隶属于布拉格出版社合作工坊（Družstevní práce）且专注于品质设计的零售商店", "第25章 L91"]
+    note: "美丽家装是捷克功能主义「零售端」的唯一完整案例。"
+
+  - slug: "ladislav-sutnar"
+    type: "person"
+    title: "拉迪斯拉夫·苏特纳尔"
+    en: "Ladislav Sutnar"
+    sub_type: "graphic_designer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-sutnar-krasna-jizba"
+    role: "key_person"
+    loc: "第25章 L91"
+    desc: "捷克平面设计师（1897—1976），曾就读于布拉格应用艺术学院。1929—1939 年任美丽家装艺术总监，能够设计、委托与分配各种家具和家居用品；自己设计几何形式的茶具、咖啡用具、杯子与玻璃酒杯（图 25.04），以及敞口汤碗、陶瓷蛋糕托盘、餐具、镀铬蛋杯、烛台与点心托盘。他对极简形式的采用源于多次德国旅行，在那里熟悉了包豪斯理念与新客观性。1932 年成为国家平面艺术学院院长，同时是捷克工艺美术协会展览主任与合作社艺术总监；1931 年设计《最小的房子》封面（图 25.10）；1935 年与冯柯合著《看照片表面》。"
+    trans: {name_original: "Ladislav Sutnar", name_zh: "拉迪斯拉夫·苏特纳尔", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1976", "职务": "美丽家装艺术总监 1929—1939；国家平面艺术学院院长 1932；Svaz 展览主任", "产品": "几何形式茶具、玻璃、金属配件", "影响": "包豪斯、新客观性", "著作": "《最小的房子》1931、《看照片表面》1935"}
+    tags: [ch25, person, czechoslovakia, graphic_design, industrial_design]
+    rel:
+      - ["institutions/krasna-jizba.md", "associated_person", "在1929年到1939年间，美丽家装的艺术总监是曾就读于布拉格应用艺术学院的平面设计师拉迪斯拉夫·苏特纳尔（Ladislav Sutnar, 1897—1976）", "第25章 L91"]
+      - ["institutions/state-school-of-graphic-art.md", "associated_person", "1932年，苏特纳尔成为国家平面设计艺术学院（State School of Graphic Art）的院长", "第25章 L211"]
+      - ["works/nejmensi-dum.md", "creator_of", "苏特纳尔选择了红色正方形，同利西茨基的外形相近", "第25章 L223"]
+    note: "苏特纳尔跨 S04／S09，卡片建在此节，S09 建其机构与作品关系。原文三处译名不一致（见 parsing_notes）。"
+
+  - slug: "druzstevni-prace"
+    type: "institution"
+    title: "出版社合作工坊"
+    en: "Družstevní práce"
+    sub_type: "publisher_cooperative"
+    sec: "ch25.S04"
+    topic: "ch25-s04-sutnar-krasna-jizba"
+    role: "supporting_institution"
+    loc: "第25章 L227"
+    desc: "布拉格的出版社合作社，1922 年开始为合作社股东发表有质量的小说。成员多为中产阶级、主要是社会民主党人，因此热衷社会批评与左倾文学，「即使合作社的政治报复是广泛的社会主义而不是左派教条主义」。它下辖美丽家装商店与出版部门，苏特纳尔为其设计 DP 标识、《为了生活》《全景 DP》。"
+    trans: {name_original: "Družstevní práce", name_zh: "出版社合作工坊", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"成立": "1922 年开始出版", "性质": "出版合作社", "成员": "中产阶级、社会民主党人", "下辖": "美丽家装、出版部门", "刊物": "《为了生活》《全景 DP》"}
+    tags: [ch25, institution, czechoslovakia, publisher]
+    rel:
+      - ["works/dp-logo.md", "commissioned_by", "苏特纳尔为出版部门设计了新的DP标识", "第25章 L231"]
+    note: "DP 是捷克功能主义书籍设计的制度基础。"
+
+  - slug: "ludvika-smrckova"
+    type: "person"
+    title: "路德维卡·史密柯瓦"
+    en: "Ludvika Smrčková"
+    sub_type: "glass_designer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-sutnar-krasna-jizba"
+    role: "supporting_person"
+    loc: "第25章 L95"
+    desc: "捷克设计师（1903—1991），为美丽家装设计「一种以材料的光学性能为特征的实用水杯」。"
+    trans: {name_original: "Ludvika Smrčková", name_zh: "路德维卡·史密柯瓦", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1991", "作品": "以材料光学性能为特征的实用水杯"}
+    tags: [ch25, person, czechoslovakia, glass]
+    rel:
+      - ["institutions/krasna-jizba.md", "associated_person", "路德维卡·史密柯瓦（Ludvika Smrčková, 1903—1991）设计了一种以材料的光学性能为特征的实用水杯", "第25章 L95"]
+    note: "原文中文名「史密柯瓦」，捷克语 Smrčková。"
+
+  - slug: "bohumil-juznic"
+    type: "person"
+    title: "博米尔·胡斯尼克"
+    en: "Bohumil Južnič"
+    sub_type: "metal_designer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-sutnar-krasna-jizba"
+    role: "supporting_person"
+    loc: "第25章 L118"
+    desc: "捷克设计师（1895—1963），为美丽家装设计由不锈钢与银制成的日常金属配件；其小型物件（烟灰缸、书撑、长勺、短勺、黄油盘）后来由桑德里克公司生产、部分在美丽家装销售。"
+    trans: {name_original: "Bohumil Južnič", name_zh: "博米尔·胡斯尼克", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1963", "材料": "不锈钢、银", "产品": "烟灰缸、书撑、长勺、短勺、黄油盘", "生产": "桑德里克公司"}
+    tags: [ch25, person, czechoslovakia, metalwork]
+    rel:
+      - ["institutions/sandrik.md", "associated_person", "其中一些产品由桑德里克（Sandrik）公司销售", "第25章 L118"]
+    note: "胡斯尼克跨 S04／S04 两处（美丽家装与布拉迪斯拉发金属工作间），卡片只建一张。"
+
+  - slug: "antonin-kybal"
+    type: "person"
+    title: "安东尼·凯博尔"
+    en: "Antonín Kybal"
+    sub_type: "textile_designer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-sutnar-krasna-jizba"
+    role: "supporting_person"
+    loc: "第25章 L95"
+    desc: "捷克斯洛伐克纺织品与地毯设计师（1901—1971），为美丽家装设计「以色彩鲜亮和几何形式为特点的现代纺织品和地毯」。"
+    trans: {name_original: "Antonín Kybal", name_zh: "安东尼·凯博尔", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1971", "领域": "纺织品与地毯", "特点": "色彩鲜亮、几何形式"}
+    tags: [ch25, person, czechoslovakia, textile]
+    rel:
+      - ["institutions/krasna-jizba.md", "associated_person", "安东尼·凯博尔（Antonin Kybal, 1901—1971）设计了以色彩鲜亮和几何形式为特点的现代纺织品和地毯", "第25章 L95"]
+    note: "原文拼作 Kybal／凯博尔。"
+
+  - slug: "miloslav-prokop"
+    type: "person"
+    title: "米洛斯拉夫·普罗科普"
+    en: "Miloslav Prokop"
+    sub_type: "lighting_designer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-sutnar-krasna-jizba"
+    role: "supporting_person"
+    loc: "第25章 L97"
+    desc: "照明设计师（1896—1954），为玻璃公司因瓦乌德设计「模具」（Modul）系列现代灯具，由美丽家装销售。"
+    trans: {name_original: "Miloslav Prokop", name_zh: "米洛斯拉夫·普罗科普", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1954", "客户": "因瓦乌德（Inwald）", "产品": "「模具」Modul 系列灯具"}
+    tags: [ch25, person, czechoslovakia, lighting]
+    rel:
+      - ["institutions/inwald.md", "associated_person", "照明设计师米洛斯拉夫·普罗科普（Miloslav Prokop, 1896—1954）为玻璃公司因瓦乌德（Inwald）设计的“模具”（Modul）系列现代灯具", "第25章 L97"]
+    note: "Modul 是捷克功能主义照明的主要系列。"
+
+  - slug: "inwald"
+    type: "institution"
+    title: "因瓦乌德玻璃公司"
+    en: "Inwald"
+    sub_type: "glass_manufacturer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-sutnar-krasna-jizba"
+    role: "supporting_institution"
+    loc: "第25章 L97"
+    desc: "捷克玻璃公司，生产普罗科普设计的「模具」（Modul）系列现代灯具，产品通过美丽家装销售。原文只给这一句。"
+    trans: {name_original: "Inwald", name_zh: "因瓦乌德玻璃公司", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"国别": "捷克斯洛伐克", "产品": "Modul 系列灯具", "销售": "美丽家装"}
+    tags: [ch25, institution, czechoslovakia, glass, manufacturer]
+    note: "原文只出现一次，作为「企业与零售商合作」的例证。"
+
+  - slug: "bata-shoe-works"
+    type: "institution"
+    title: "巴塔鞋业"
+    en: "The Bata Shoe Works"
+    sub_type: "manufacturer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bata"
+    role: "key_institution"
+    loc: "第25章 L101"
+    desc: "1895 年由托马斯·巴塔创建，得益于第一次世界大战期间大量军用鞋订单，在 30 年内从小规模本土制造商发展为国际大企业。巴塔模仿亨利·福特的流水线装配技术，使公司成为世界上最大的鞋具制造商；他规范的不仅是生产流程，也包括员工管理（食堂、医疗服务、养老金）。连锁店遵循美式标准化定价，在中低端与下层市场获得有力立足点。它是捷克斯洛伐克在两次世界大战间期最大的企业之一，也是设计的重要消费者：从产品到广告再到大范围城镇规划与建筑。截至 1942 年拥有 105770 名员工、几千家商店与 60 多家子公司。"
+    trans: {name_original: "Bata Shoe Works", name_zh: "巴塔鞋业", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"成立": "1895 年", "创始人": "托马斯·巴塔", "方法": "福特式流水线、标准化定价、员工福利", "规模": "1942 年 105770 名员工", "子公司": "60 多家（轮胎、飞机、自行车、机械）", "设计": "产品、广告、兹林城镇规划"}
+    tags: [ch25, institution, czechoslovakia, manufacturer, corporate_design]
+    rel:
+      - ["persons/henry-ford.md", "influenced_by", "并通过模仿亨利·福特的工厂流水线装配技术", "第25章 L101"]
+      - ["places/zlin.md", "operates", "开始与巴塔公司合作推进关于建设巴塔自己的小镇兹林（Zlin）的计划", "第25章 L105"]
+      - ["institutions/bata-film-studio.md", "part_of", "1935年，公司成立了巴塔电影工作室以制作广告片", "第25章 L110"]
+    note: "巴塔是本章唯一进入国际规模、并把设计内部化的企业。"
+
+  - slug: "zlin"
+    type: "place"
+    title: "兹林"
+    en: "Zlín"
+    sub_type: "company_town"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bata"
+    role: "key_place"
+    loc: "第25章 L105"
+    desc: "摩拉维亚南部的巴塔公司城镇，公司在此建有鞋厂。1921 年科特拉在学生加赫拉协助下开始与巴塔合作推进建设计划。建筑基于标准化施工技术，使用钢筋混凝土、钢与玻璃等现代材料；工厂建筑的直线形式在学校、宿舍、甚至电影院和酒店中被重复使用。公司倾向把工人安置在单户家庭住宅而非宿舍或公寓楼。"
+    trans: {name_original: "Zlín", name_zh: "兹林", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"位置": "摩拉维亚南部", "业主": "巴塔公司", "规划": "科特拉与加赫拉 1921 起", "材料": "钢筋混凝土、钢、玻璃", "类型": "公司城镇"}
+    tags: [ch25, place, czechoslovakia, company_town, urbanism]
+    rel:
+      - ["persons/frantisek-gahura.md", "associated_person", "加赫拉与公司一同留在兹林小镇，并设计了大量建筑", "第25章 L105"]
+    note: "兹林是本章唯一完整的公司城镇规划案例。"
+
+  - slug: "ludvik-kysela"
+    type: "person"
+    title: "路德维克·凯斯拉"
+    en: "Ludvík Kysela"
+    sub_type: "architect"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bata"
+    role: "supporting_person"
+    loc: "第25章 L103"
+    desc: "建筑师（1893—1960），受托马斯·巴塔委托在布拉格市中心设计出售巴塔鞋的百货商店。这座 1929 年完工的建筑是捷克斯洛伐克第一座全部采用玻璃幕墙的建筑：条形白色玻璃嵌在每层带状窗户之间，夜晚会被广告照亮。"
+    trans: {name_original: "Ludvík Kysela", name_zh: "路德维克·凯斯拉", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1960", "作品": "布拉格巴塔百货 1929", "意义": "捷克斯洛伐克第一座全玻璃幕墙建筑"}
+    tags: [ch25, person, czechoslovakia, architecture, retail]
+    rel:
+      - ["works/bata-department-store-prague.md", "creator_of", "这座于1929年完工的建筑是捷克斯洛伐克第一座全部采用玻璃幕墙的建筑", "第25章 L103"]
+    note: "与弗兰迪谢克·格塞拉（Kysela）同名不同人，须区分。"
+
+  - slug: "bata-department-store-prague"
+    type: "work"
+    title: "布拉格巴塔百货商店"
+    en: "Bata Department Store, Prague"
+    sub_type: "retail_building"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bata"
+    role: "supporting_work"
+    loc: "第25章 L103"
+    desc: "凯斯拉设计、1929 年完工的布拉格巴塔鞋百货商店，是捷克斯洛伐克第一座全部采用玻璃幕墙的建筑。条形白色玻璃嵌在每层带状窗户之间，夜晚被广告照亮。它是巴塔把企业形象做到建筑尺度的证据。"
+    trans: {name_original: "Bata Department Store, Prague", name_zh: "布拉格巴塔百货商店", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"设计": "路德维克·凯斯拉", "完工": "1929 年", "地点": "布拉格市中心", "特征": "全玻璃幕墙、带状窗、夜间广告照明", "意义": "捷克第一座全玻璃幕墙建筑"}
+    tags: [ch25, work, czechoslovakia, architecture, retail]
+    rel:
+      - ["institutions/bata-shoe-works.md", "commissioned_by", "并委托他在布拉格市中心设计百货商店以出售巴塔鞋", "第25章 L103"]
+    note: "该建筑把「企业识别」从海报推到立面。"
+
+  - slug: "frantisek-gahura"
+    type: "person"
+    title: "弗兰迪塞克·利迪亚·加赫拉"
+    en: "František Lydie Gahura"
+    sub_type: "architect"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bata"
+    role: "supporting_person"
+    loc: "第25章 L105"
+    desc: "科特拉的学生（1891—1958），1921 年协助科特拉与巴塔公司合作推进兹林建设计划，此后与公司一同留在兹林，设计了大量建筑，「直到共产党于二战后将小镇占领」。"
+    trans: {name_original: "František Lydie Gahura", name_zh: "弗兰迪塞克·利迪亚·加赫拉", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1958", "师承": "科特拉", "工作地": "兹林", "任期": "1921 至二战后"}
+    tags: [ch25, person, czechoslovakia, architecture]
+    rel:
+      - ["persons/jan-kotera.md", "member_of", "杨·科特拉在他曾经的学生弗兰迪塞克·利迪亚·加赫拉（František Lydia Gahura, 1891—1958）的协助下", "第25章 L105"]
+    note: "原文拼作 Gahura／Lydia，通作 Lydie。"
+
+  - slug: "frantisek-smatek"
+    type: "person"
+    title: "弗兰那·斯马特克"
+    en: "Fráňa Smatek"
+    sub_type: "poster_artist"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bata"
+    role: "supporting_person"
+    loc: "第25章 L110"
+    desc: "艺术家（1899—1978），为巴塔公司画平版印刷海报，作品以「表现穿戴或展示巴塔鞋的诱人女性形象」为特色。"
+    trans: {name_original: "Fráňa Smatek", name_zh: "弗兰那·斯马特克", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1978", "客户": "巴塔", "媒介": "平版印刷海报", "母题": "穿戴或展示鞋的诱人女性"}
+    tags: [ch25, person, czechoslovakia, poster]
+    rel:
+      - ["institutions/bata-shoe-works.md", "associated_person", "其中包括艺术家弗兰那·斯马特克（Frána Smatek, 1899—1978）那些表现穿戴或展示巴塔鞋的诱人女性形象的作品", "第25章 L110"]
+    note: "原文拼作 Smatek，通作 Smatek／Smatek。"
+
+  - slug: "pavel-hrdlicka"
+    type: "person"
+    title: "帕威尔·海德里奇卡"
+    en: "Pavel Hrdlička"
+    sub_type: "advertising_photographer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bata"
+    role: "supporting_person"
+    loc: "第25章 L110"
+    desc: "专业广告摄影师（1911—1994），1933 年受巴塔公司聘请。他运用不同方式设计：摄影棚内拍摄鞋子、布置场景、拍摄走路与运动时鞋的自然快照、使用当时名人的照片。"
+    trans: {name_original: "Pavel Hrdlička", name_zh: "帕威尔·海德里奇卡", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1911—1994", "雇主": "巴塔 1933", "方法": "棚拍、场景、运动快照、名人照片"}
+    tags: [ch25, person, czechoslovakia, photography, advertising]
+    rel:
+      - ["institutions/bata-shoe-works.md", "associated_person", "之后公司于1933年聘请了专业的广告摄影师帕威尔·海德里奇卡（Pavel Hrdlička, 1911—1994）", "第25章 L110"]
+    note: "海德里奇卡把广告摄影从产品照推到生活方式照。"
+
+  - slug: "bata-film-studio"
+    type: "institution"
+    title: "巴塔电影工作室"
+    en: "Bata Film Studio"
+    sub_type: "film_studio"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bata"
+    role: "supporting_institution"
+    loc: "第25章 L110"
+    desc: "1935 年由巴塔公司成立，制作广告片，引进数名年轻制片人，包括哈桑（1910—1993）、派拉特（1910—1987）与因实验摄影闻名的哈肯史密德（1907—2004）。工作室制作了一些采用前卫技术的广告片，随后率先为学校制作教育电影。"
+    trans: {name_original: "Bata Film Studio", name_zh: "巴塔电影工作室", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"成立": "1935 年", "业主": "巴塔公司", "人员": "哈桑、派拉特、哈肯史密德", "业务": "广告片、教育电影"}
+    tags: [ch25, institution, czechoslovakia, film, advertising]
+    rel:
+      - ["persons/alexander-hackenschmied.md", "associated_person", "包括埃尔默·哈桑（Elmer Has, 1910—1993）、弗兰迪赛克·派拉特（František Pilát, 1910—1987）和因实验摄影而闻名的亚历山德·哈肯史密德（Alexander Hackenschmied, 1907—2004）", "第25章 L110"]
+    note: "原文把 Elmer Has 写作 Elmer Has，通作 Elmar Hás。"
+
+  - slug: "alexander-hackenschmied"
+    type: "person"
+    title: "亚历山德·哈肯史密德"
+    en: "Alexander Hackenschmied"
+    sub_type: "filmmaker"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bata"
+    role: "supporting_person"
+    loc: "第25章 L110"
+    desc: "捷克实验摄影与电影工作者（1907—2004），1935 年加入巴塔电影工作室。他后来以 Hammid 之名在美国工作，是玛雅·黛伦的合作伙伴。原文只说「因实验摄影而闻名」。"
+    trans: {name_original: "Alexander Hackenschmied", name_zh: "亚历山德·哈肯史密德", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1907—2004", "加入": "巴塔电影工作室 1935", "专长": "实验摄影"}
+    tags: [ch25, person, czechoslovakia, photography, film]
+    rel:
+      - ["institutions/bata-film-studio.md", "member_of", "因实验摄影而闻名的亚历山德·哈肯史密德（Alexander Hackenschmied, 1907—2004）", "第25章 L110"]
+    note: "哈肯史密德是捷克先锋摄影与巴塔商业影像之间的连接点。"
+
+  - slug: "bratislava-school-of-applied-arts"
+    type: "institution"
+    title: "布拉迪斯拉发应用艺术学院"
+    en: "School of Applied Arts, Bratislava"
+    sub_type: "applied_arts_school"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bratislava-school"
+    role: "key_institution"
+    loc: "第25章 L114"
+    desc: "画家与艺术史学家维德拉创办，被一名记者称为「布拉迪斯拉发的包豪斯」。课程包括绘画、色彩、构成等基础科目与其他院系专业的先修科目；院系按材料与功能划分为纺织、金属、木材、陶瓷、平面设计与广告、摄影、装饰画与橱窗设计。1928—1939 年只持续 11 年，因纳粹占领而关闭。它在不同院系间促成合作精神，「是捷克斯洛伐克最接近包豪斯教育理念的学院，也是在不同的艺术实践中最接近功能主义风格的学院」。"
+    trans: {name_original: "School of Applied Arts, Bratislava", name_zh: "布拉迪斯拉发应用艺术学院", name_original_language: "Slovak", translation_status: "confirmed"}
+    fields: {"创办": "约瑟夫·维德拉", "时间": "1928—1939", "称号": "「布拉迪斯拉发的包豪斯」", "院系": "纺织、金属、木材、陶瓷、平面与广告、摄影、装饰画、橱窗", "关闭": "1939 纳粹占领"}
+    tags: [ch25, institution, czechoslovakia, design_education, functionalism]
+    rel:
+      - ["persons/josef-vydra.md", "creator_of", "画家和艺术史学家约瑟夫·维德拉（Josef Vydra, 1884—1959年）创办了这所被一名记者称为“布拉迪斯拉发的包豪斯”的学校", "第25章 L114"]
+      - ["institutions/bauhaus.md", "influenced_by", "维德拉很有可能因为包豪斯学院教授约瑟夫·亚伯斯（Josef Albers）在布拉格艺术教育会议上的讲座而受其影响", "第25章 L114"]
+    note: "该校是本章「包豪斯在东欧的复制」最完整的案例。"
+
+  - slug: "josef-vydra"
+    type: "person"
+    title: "约瑟夫·维德拉"
+    en: "Josef Vydra"
+    sub_type: "painter"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bratislava-school"
+    role: "key_person"
+    loc: "第25章 L114"
+    desc: "画家与艺术史学家（1884—1959），创办布拉迪斯拉发应用艺术学院。他很可能因为包豪斯教授亚伯斯在布拉格艺术教育会议上的讲座而受影响。院系由他根据材料与功能划分。"
+    trans: {name_original: "Josef Vydra", name_zh: "约瑟夫·维德拉", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1959", "身份": "画家、艺术史学家", "创办": "布拉迪斯拉发应用艺术学院 1928", "影响来源": "亚伯斯的讲座"}
+    tags: [ch25, person, czechoslovakia, design_education]
+    rel:
+      - ["institutions/bratislava-school-of-applied-arts.md", "creator_of", "画家和艺术史学家约瑟夫·维德拉（Josef Vydra, 1884—1959年）创办了这所被一名记者称为“布拉迪斯拉发的包豪斯”的学校", "第25章 L114"]
+    note: "维德拉把包豪斯的「材料分系」直接搬进斯洛伐克。"
+
+  - slug: "ludovit-fulla"
+    type: "person"
+    title: "鲁铎维特·弗拉"
+    en: "Ľudovít Fulla"
+    sub_type: "painter"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bratislava-school"
+    role: "supporting_person"
+    loc: "第25章 L116"
+    desc: "斯洛伐克画家（1902—1980），在布拉迪斯拉发应用艺术学院任教，是「活跃在捷克设计前沿的先锋艺术家」之一。"
+    trans: {name_original: "Ľudovít Fulla", name_zh: "鲁铎维特·弗拉", name_original_language: "Slovak", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1980", "国籍": "斯洛伐克", "职务": "布拉迪斯拉发应用艺术学院教师"}
+    tags: [ch25, person, czechoslovakia, painting]
+    rel:
+      - ["institutions/bratislava-school-of-applied-arts.md", "member_of", "如画家鲁铎维特·弗拉（Ludovit Fulla, 1902—1980）和尼古拉斯·加兰达（Mikuláš Galanda, 1895—1938）", "第25章 L116"]
+    note: "弗拉与加兰达是斯洛伐克现代绘画的双人组。"
+
+  - slug: "mikulas-galanda"
+    type: "person"
+    title: "尼古拉斯·加兰达"
+    en: "Mikuláš Galanda"
+    sub_type: "painter"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bratislava-school"
+    role: "supporting_person"
+    loc: "第25章 L116"
+    desc: "斯洛伐克画家（1895—1938），与弗拉并列为布拉迪斯拉发应用艺术学院的先锋艺术家。"
+    trans: {name_original: "Mikuláš Galanda", name_zh: "尼古拉斯·加兰达", name_original_language: "Slovak", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1938", "国籍": "斯洛伐克", "职务": "布拉迪斯拉发应用艺术学院教师"}
+    tags: [ch25, person, czechoslovakia, painting]
+    rel:
+      - ["institutions/bratislava-school-of-applied-arts.md", "member_of", "尼古拉斯·加兰达（Mikuláš Galanda, 1895—1938）", "第25章 L116"]
+    note: "原文只列入名单。"
+
+  - slug: "julia-horova"
+    type: "person"
+    title: "茱莉亚·哈罗瓦"
+    en: "Júlia Horová"
+    sub_type: "ceramicist"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bratislava-school"
+    role: "supporting_person"
+    loc: "第25章 L116"
+    desc: "布尔诺德夫采勒协会成员、陶瓷艺术家（1906—1978），在布拉迪斯拉发应用艺术学院任教，与学生一起创造了一些适用于大批量生产的功能主义陶瓷制品。"
+    trans: {name_original: "Júlia Horová", name_zh: "茱莉亚·哈罗瓦", name_original_language: "Slovak", translation_status: "confirmed"}
+    fields: {"生卒": "1906—1978", "身份": "布尔诺德夫采勒成员、陶瓷艺术家", "成果": "可大批量生产的功能主义陶瓷"}
+    tags: [ch25, person, czechoslovakia, ceramics]
+    rel:
+      - ["institutions/bratislava-school-of-applied-arts.md", "member_of", "布尔诺德夫采勒协会成员、陶瓷艺术家茱莉亚·哈罗瓦（Júlia Horová, 1906—1978）", "第25章 L116"]
+      - ["institutions/devetsil.md", "member_of", "布尔诺德夫采勒协会成员", "第25章 L116"]
+    note: "哈罗瓦把德夫采勒的布尔诺分会与布拉迪斯拉发学校连起来。"
+
+  - slug: "zdenek-rossman"
+    type: "person"
+    title: "登涅克·罗斯曼"
+    en: "Zdeněk Rossmann"
+    sub_type: "graphic_designer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bratislava-school"
+    role: "key_person"
+    loc: "第25章 L116"
+    desc: "在德绍包豪斯学习过的平面设计师（1905—1984），德夫采勒布尔诺分会成员，1924—1926 年为该分会杂志《区域》设计布局，1927 年为文化选集《队列》设计大胆封面。他 1931 年从德国归来，成为布拉迪斯拉发应用艺术学院平面设计课程负责人，引进功能主义课程与施密特的平面设计方法。1938 年出版《广告中的文字与图片》，白色封面印有一只眼睛、用辐射指向标题。"
+    trans: {name_original: "Zdeněk Rossmann", name_zh: "登涅克·罗斯曼", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1905—1984", "学历": "德绍包豪斯", "刊物": "《区域》1924—1926、《队列》1927", "职务": "布拉迪斯拉发平面设计系负责人 1931", "著作": "《广告中的文字与图片》1938"}
+    tags: [ch25, person, czechoslovakia, graphic_design, typography]
+    rel:
+      - ["institutions/bauhaus.md", "member_of", "曾在位于德绍的包豪斯学院学习过的平面设计师登涅克·罗斯曼（Zdeněk Rossman, 1905—1984）", "第25章 L116"]
+      - ["publications/lettering-and-photography-in-advertising.md", "author_of", "在1938年，他出版了一本重要的书，《广告中的文字与图片》（Lettering and Photography in Advertising）", "第25章 L238"]
+    note: "罗斯曼是捷克功能主义平面设计在斯洛伐克的执行者。"
+
+  - slug: "jaromir-funke"
+    type: "person"
+    title: "加罗米·冯柯"
+    en: "Jaromír Funke"
+    sub_type: "photographer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bratislava-school"
+    role: "supporting_person"
+    loc: "第25章 L120"
+    desc: "捷克领头的前卫摄影师（1896—1945），布拉迪斯拉发应用艺术学院摄影系负责人，许多学生后来在广告业取得卓越成就。他后来在布拉格国立图形艺术学院教授广告摄影，并与苏特纳尔合作完成《看照片表面》（1935）及许多广告项目。"
+    trans: {name_original: "Jaromír Funke", name_zh: "加罗米·冯柯", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1945", "职务": "布拉迪斯拉发摄影系、布拉格国立图形艺术学院广告摄影", "合作": "苏特纳尔", "著作": "《看照片表面》1935"}
+    tags: [ch25, person, czechoslovakia, photography]
+    rel:
+      - ["institutions/bratislava-school-of-applied-arts.md", "member_of", "捷克领头的前卫摄影师加罗米·冯柯则领导着摄影系", "第25章 L120"]
+      - ["works/fotografie-vidi-povrch.md", "creator_of", "由苏特纳尔和摄影师杨罗米尔·冯科（Jaromir Funke）合作完成", "第25章 L215"]
+    note: "原文在 L113 作「加罗米·冯柯」、L219 作「杨罗米尔·冯科」、L247 作「罗米尔·冯科」，同一人三种译写。"
+
+  - slug: "sandrik"
+    type: "institution"
+    title: "桑德里克公司"
+    en: "Sandrik"
+    sub_type: "metalware_manufacturer"
+    sec: "ch25.S04"
+    topic: "ch25-s04-bratislava-school"
+    role: "supporting_institution"
+    loc: "第25章 L119"
+    desc: "斯洛伐克的金属制品公司，生产布拉迪斯拉发应用艺术学院金属工作间的小型物件（胡斯尼克设计的烟灰缸、书撑、长勺、短勺、黄油盘），另一部分产品由苏特纳尔在美丽家装销售。"
+    trans: {name_original: "Sandrik", name_zh: "桑德里克公司", name_original_language: "Slovak", translation_status: "confirmed"}
+    fields: {"国别": "斯洛伐克", "产品": "金属小件", "渠道": "桑德里克自销、美丽家装"}
+    tags: [ch25, institution, czechoslovakia, metalware, manufacturer]
+    note: "桑德里克是「学校设计—企业生产—商店销售」链条的最后一环。"
+
+  - slug: "laurin-and-klement"
+    type: "institution"
+    title: "劳林与克里门特公司"
+    en: "Laurin & Klement"
+    sub_type: "automaker"
+    sec: "ch25.S05"
+    topic: "ch25-s05-skoda"
+    role: "supporting_institution"
+    loc: "第25章 L124"
+    desc: "制造自行车起家的捷克公司（原文作「成立于1985年」，应为 1895 年），1905 年推出第一款汽车 Voiturette 并获得成功，扩大汽车生产并以自己公司的名号生产到 20 世纪 20 年代，1925 年与斯柯达工厂合并前就开始制造卡车。"
+    trans: {name_original: "Laurin & Klement", name_zh: "劳林与克里门特公司", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"成立": "1895 年（原文作 1985）", "起点": "自行车", "首款车": "Voiturette 1905", "合并": "1925 并入斯柯达"}
+    tags: [ch25, institution, czechoslovakia, automaker]
+    rel:
+      - ["institutions/skoda-works.md", "merged_into", "劳林与克里门特公司在1925年与斯柯达工厂合并之前就开始制造卡车", "第25章 L124"]
+    note: "原文「1985 年」为 1895 年之误，卡片照录并记。"
+
+  - slug: "skoda-popular"
+    type: "work"
+    title: "斯柯达大众与斯柯达迅捷"
+    en: "Škoda Popular / Škoda Rapid"
+    sub_type: "automobile"
+    sec: "ch25.S05"
+    topic: "ch25-s05-skoda"
+    role: "key_work"
+    loc: "第25章 L124"
+    desc: "1934 年推出的两款汽车，让斯柯达在 20 世纪 30 年代取得突破。两款车推出老爷车、敞篷车、折篷车等不同样式，拥有「在欧洲其他地方生产的相似车型中最好的设计特征」，包括后掠式车身、程式化挡风栅栏与圆形前挡泥板。"
+    trans: {name_original: "Škoda Popular / Škoda Rapid", name_zh: "斯柯达大众／斯柯达迅捷", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"推出": "1934 年", "车型": "老爷车、敞篷车、折篷车", "特征": "后掠式车身、程式化挡风栅栏、圆形前挡泥板"}
+    tags: [ch25, work, czechoslovakia, automobile, industrial_design]
+    rel:
+      - ["institutions/skoda-works.md", "created_by", "通过于1934年推出的两款汽车斯柯达大众（Škoda Popular）和斯柯达迅捷（Škoda Rapid），斯柯达在20世纪30年代取得了突破", "第25章 L124"]
+    note: "原文评价这两款车「拥有在欧洲其他地方生产的相似车型中最好的设计特征」。"
+
+  - slug: "tatra"
+    type: "institution"
+    title: "塔特拉"
+    en: "Tatra"
+    sub_type: "automaker"
+    sec: "ch25.S05"
+    topic: "ch25-s05-tatra"
+    role: "key_institution"
+    loc: "第25章 L126"
+    desc: "1919 年，中欧第一家汽车制造商内瑟尔斯铎·沃根博公司更名为塔特拉，名称来自塔特拉山脉。奥地利设计师莱德温卡重返塔特拉后设计了塔特拉 11，其后 12 到 57 均有重要提升；1933 年的塔特拉 77 是重大突破。塔特拉 97 在 1939 年德国占领后停产，因希特勒认为它与保时捷为大众汽车所作的设计太相似。塔特拉的其他专利也被占领者德国没收。"
+    trans: {name_original: "Tatra", name_zh: "塔特拉", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"前身": "Nesselsdorfer Wagenbau-Fabriksgesellschaft", "更名": "1919 年", "名称来源": "塔特拉山脉", "关键车系": "11、12—57、77、86、97、V570", "结局": "1939 年后停产、专利被没收"}
+    tags: [ch25, institution, czechoslovakia, automaker]
+    rel:
+      - ["persons/hans-ledwinka.md", "associated_person", "奥地利设计师汉斯·莱德温卡（Hans Ledwinka, 1878—1967）在为另一家汽车制造商工作后重返塔特拉", "第25章 L126"]
+      - ["works/tatra-77.md", "creator_of", "莱德温卡设计的并于1933年推出的塔特拉77是一个重大突破", "第25章 L131"]
+    note: "塔特拉是本章唯一进入空气动力学与专利纠纷的汽车企业。"
+
+  - slug: "tatra-11"
+    type: "work"
+    title: "塔特拉 11"
+    en: "Tatra 11"
+    sub_type: "automobile"
+    sec: "ch25.S05"
+    topic: "ch25-s05-tatra"
+    role: "supporting_work"
+    loc: "第25章 L126"
+    desc: "莱德温卡设计的塔特拉第一款具有标志性特征的车型，突出特征是后部具有独立悬架的管状骨架。该车型「还引领了现代小型车的许多基本特征的设计」。"
+    trans: {name_original: "Tatra 11", name_zh: "塔特拉 11", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"设计": "汉斯·莱德温卡", "特征": "后部独立悬架的管状骨架", "意义": "现代小型车基本特征的先驱"}
+    tags: [ch25, work, czechoslovakia, automobile]
+    rel:
+      - ["persons/hans-ledwinka.md", "created_by", "并设计了塔特拉11（Tarta 11）", "第25章 L126"]
+    note: "原文拼作 Tarta 11，应为 Tatra 11。"
+
+  - slug: "tatra-77"
+    type: "work"
+    title: "塔特拉 77"
+    en: "Tatra 77"
+    sub_type: "automobile"
+    sec: "ch25.S05"
+    topic: "ch25-s05-tatra"
+    role: "key_work"
+    loc: "第25章 L131"
+    desc: "莱德温卡设计、1933 年推出的重大突破：第一款根据空气动力学原理设计、采用流线型车身并装配后置空气冷却发动机的汽车（图 25.06）。车身由匈牙利工程师保罗·杰瑞设计，他把散热片外露在车身后部作为设计的一部分。虽然产量少，但收到极好的媒体评价，并为塔特拉 86、97 铺垫。"
+    trans: {name_original: "Tatra 77", name_zh: "塔特拉 77", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"推出": "1933 年", "设计": "莱德温卡（机械）、保罗·杰瑞（车身）", "特征": "空气动力学、流线型、后置风冷发动机、后部外露散热片", "图版": "图 25.06"}
+    tags: [ch25, work, czechoslovakia, automobile, aerodynamics]
+    rel:
+      - ["persons/hans-ledwinka.md", "created_by", "莱德温卡设计的并于1933年推出的塔特拉77是一个重大突破", "第25章 L131"]
+      - ["persons/paul-jaray.md", "created_by", "塔特拉77车身由匈牙利工程师保罗·杰瑞（Paul Jaray, 1889—1974）设计", "第25章 L131"]
+    note: "塔特拉 77 是本章唯一以空气动力学为设计原则的产品。"
+
+  - slug: "tatra-97"
+    type: "work"
+    title: "塔特拉 97"
+    en: "Tatra 97"
+    sub_type: "automobile"
+    sec: "ch25.S05"
+    topic: "ch25-s05-tatra"
+    role: "supporting_work"
+    loc: "第25章 L131"
+    desc: "塔特拉 77 之后的流线型车型，有了一些改进并被大量生产，但在 1939 年德国占领捷克斯洛伐克后停止生产——希特勒认为它与保时捷为大众汽车所作的设计太相似，而他正准备大量生产后者。"
+    trans: {name_original: "Tatra 97", name_zh: "塔特拉 97", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"类型": "流线型轿车", "量产": "有", "停产": "1939 年德国占领后", "原因": "与保时捷大众设计相似"}
+    tags: [ch25, work, czechoslovakia, automobile, politics]
+    rel:
+      - ["works/tatra-77.md", "successor_of", "为后续的几款车型塔特拉86、塔特拉97做好了铺垫", "第25章 L131"]
+      - ["persons/hans-ledwinka.md", "created_by", "流线型塔特拉97在1939年德国人占领捷克斯洛伐克之后便停止了生产", "第25章 L131"]
+    note: "塔特拉 97 的停产是本章「政治终止设计」的最直接案例。"
+
+  - slug: "tatra-v570"
+    type: "work"
+    title: "塔特拉 V570"
+    en: "Tatra V570"
+    sub_type: "automobile_prototype"
+    sec: "ch25.S05"
+    topic: "ch25-s05-tatra"
+    role: "supporting_work"
+    loc: "第25章 L131"
+    desc: "一张小型汽车的平面图，带后置空气冷却发动机，是塔特拉 77 及后续流线型车型的雏形。保时捷的设计「很可能基于莱德温卡曾经向希特勒展示过的图纸」，即这张 V570 的平面图。"
+    trans: {name_original: "Tatra V570", name_zh: "塔特拉 V570", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"类型": "小型车原型", "布局": "后置风冷发动机", "关系": "塔特拉 77 与后续流线型车的雏形", "争议": "保时捷甲壳虫设计的可能来源"}
+    tags: [ch25, work, czechoslovakia, automobile, prototype]
+    rel:
+      - ["works/tatra-77.md", "predecessor_of", "是塔特拉77及后续流线型车型的雏形", "第25章 L131"]
+    note: "V570 是本章唯一以「图纸」形态出现的设计对象。"

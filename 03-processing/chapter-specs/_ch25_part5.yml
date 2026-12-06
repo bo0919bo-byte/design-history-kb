@@ -1,0 +1,488 @@
+  - slug: "paris-1925-poland-pavilion"
+    type: "work"
+    title: "1925 年巴黎博览会波兰馆"
+    en: "Polish Pavilion, Exposition Internationale des Arts Décoratifs, Paris 1925"
+    sub_type: "exhibition_pavilion"
+    sec: "ch25.S11"
+    topic: "ch25-s11-krakow-workshops"
+    role: "key_work"
+    loc: "第25章 L282"
+    desc: "由克拉科夫工作坊创始人柴可夫斯基承建的 1925 年巴黎世博会波兰展馆，采用现代化的传统外观，顶部结合数排带角度的雕塑，后面是一个金属雪佛龙塔、夜间照明。虽然当时被认为代表新的民族风格，却拥有浓重的捷克立体主义痕迹。内部非常传统：斯特列斯基设计的重型木质乡村长椅仿照乍科帕内附近高山族家具，斯特列斯嘉设计 6 幅超大壁画描绘斯拉夫神话与农民节日。波兰在那次博览会上获得 172 个奖项，比其他任何国家都多。"
+    trans: {name_original: "Polish Pavilion, Paris 1925", name_zh: "1925 年巴黎博览会波兰馆", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"博览会": "1925 巴黎国际装饰艺术与现代工业博览会", "建筑师": "约瑟夫·柴可夫斯基", "外观": "现代传统外观＋角度雕塑＋金属雪佛龙塔", "内部": "斯特列斯基长椅、斯特列斯嘉 6 幅壁画", "奖项": "172 个，各国最多", "评价": "评论界视为失败"}
+    tags: [ch25, work, poland, exhibition, national_style]
+    rel:
+      - ["persons/jozef-czajkowski.md", "creator_of", "承建波兰展馆的任务落到了工作坊创始人约瑟夫·柴可夫斯基的身上", "第25章 L282"]
+      - ["persons/zofia-stryjenska.md", "creator_of", "展馆的另外一大特色由他的妻子，左菲亚·斯特列斯嘉（Zofia Stryjeńska, 1891—1976）设计，那是6幅超大描绘斯拉夫神话和农民节日的壁画", "第25章 L284"]
+      - ["persons/josef-chochol.md", "influenced_by", "但它却拥有浓重的约瑟夫·查沙尔(Josef Chochol)和约瑟夫·戈恰尔(Josef Gočár)早期的捷克立体主义风格", "第25章 L282"]
+    note: "「172 个奖项」与「评论界视为失败」并置，是本章最尖锐的反讽。"
+
+  - slug: "zofia-stryjenska"
+    type: "person"
+    title: "左菲亚·斯特列斯嘉"
+    en: "Zofia Stryjeńska"
+    sub_type: "painter"
+    sec: "ch25.S11"
+    topic: "ch25-s11-krakow-workshops"
+    role: "key_person"
+    loc: "第25章 L284"
+    desc: "波兰画家（1891—1976），卡罗尔·斯特列斯基之妻。她为 1925 年巴黎波兰馆设计 6 幅超大壁画，描绘斯拉夫神话与农民节日。作为一个年轻女子，她曾伪装成男子在著名的慕尼黑全男性艺术学院学习一年半；回到克拉科夫后，在进行巴黎展的面板设计之前，描绘了很多来自波兰民间传说书籍的图案。"
+    trans: {name_original: "Zofia Stryjeńska", name_zh: "左菲亚·斯特列斯嘉", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1976", "身份": "画家", "作品": "巴黎波兰馆 6 幅斯拉夫神话壁画", "经历": "女扮男装就读慕尼黑艺术学院一年半", "素材": "波兰民间传说书籍"}
+    tags: [ch25, person, poland, painting, national_style]
+    rel:
+      - ["works/paris-1925-poland-pavilion.md", "contributor_to", "展馆的另外一大特色由他的妻子，左菲亚·斯特列斯嘉（Zofia Stryjeńska, 1891—1976）设计", "第25章 L284"]
+    note: "斯特列斯嘉是本章少数以女性身份进入国家展馆的艺术家。"
+
+  - slug: "karol-stryjenski"
+    type: "person"
+    title: "卡罗尔·斯特列斯基"
+    en: "Karol Stryjeński"
+    sub_type: "architect"
+    sec: "ch25.S11"
+    topic: "ch25-s11-krakow-workshops"
+    role: "supporting_person"
+    loc: "第25章 L284"
+    desc: "建筑师（1887—1932），斯特里纳斯基之子、斯特列斯嘉之夫。他设计了 1925 年巴黎波兰馆内部的重型木质乡村长椅，仿照乍科帕内地区附近高山族的木质家具；后来任艺术促进学会主任，是扎科帕内风格的强烈倡导者。"
+    trans: {name_original: "Karol Stryjeński", name_zh: "卡罗尔·斯特列斯基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1932", "亲属": "斯特里纳斯基之子、斯特列斯嘉之夫", "作品": "巴黎波兰馆重型木长椅", "职务": "艺术促进学会主任", "立场": "扎科帕内风格倡导者"}
+    tags: [ch25, person, poland, architect, furniture]
+    rel:
+      - ["works/paris-1925-poland-pavilion.md", "contributor_to", "使用了由卡罗尔·斯特列斯基（Karol Stryjeński, 1887—1932）设计的重型木质乡村长椅", "第25章 L284"]
+      - ["persons/tadeusz-stryjenski.md", "associated_person", "该研究所的主任卡罗尔·斯特列斯基", "第25章 L296"]
+    note: "原文在同一段里把 Karol 的姓写作 Stryjeński／Stryeński 两种拼法。"
+
+  - slug: "lad-workshop"
+    type: "institution"
+    title: "「和谐」工坊"
+    en: "Ład (Lad) Workshops"
+    sub_type: "craft_workshop"
+    sec: "ch25.S11"
+    topic: "ch25-s11-lad"
+    role: "key_institution"
+    loc: "第25章 L288"
+    desc: "巴黎博览会后一年（1926），克拉科夫协会成员与华沙美术学院教授（柴可夫斯基、亚斯杰博斯基、斯特列斯基、蒂奇）成立的新合作工坊，名字意为「和谐」。它致力于家具、陶瓷、银器、内饰与纺织品；织工成为生产一次性地毯的专家，陶瓷师开发简单形式与家具，设计师创造具最基本结构的家具，金属制品则继续延续扎科帕内风格。作为克拉科夫学校理念的继承者，其成功很大程度上因为从政府（工业贸易部、国家经济银行）获得财政支持；但它与前身一样最终破产。1929 年在波兹南国际博览会设计十个房间。"
+    trans: {name_original: "Ład", name_zh: "「和谐」工坊", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"成立": "1926 年", "成员": "柴可夫斯基、亚斯杰博斯基、斯特列斯基、蒂奇", "产品": "家具、陶瓷、银器、内饰、纺织", "资助": "工业贸易部、国家经济银行", "展览": "1929 波兹南十间房", "结局": "破产"}
+    tags: [ch25, institution, poland, craft, workshop]
+    rel:
+      - ["institutions/warsaw-academy-of-fine-arts.md", "associated_institution", "这些教授连同其他人成立新的合作工作坊，命名为“和谐”（Lad）", "第25章 L288"]
+      - ["terms/zakopane-style.md", "influenced_by", "然而，它的金属制品继续延续扎科帕内风格", "第25章 L288"]
+    note: "「和谐」是克拉科夫理念的最后形态，也是政府资助最长的手工艺组织。"
+
+  - slug: "wojciech-jastrzebowski"
+    type: "person"
+    title: "沃杰赫·亚斯杰博斯基"
+    en: "Wojciech Jastrzębowski"
+    sub_type: "designer"
+    sec: "ch25.S11"
+    topic: "ch25-s11-govt-commissions"
+    role: "key_person"
+    loc: "第25章 L290"
+    desc: "设计师与教育家（1884—1963），「和谐」创始人之一，1928 年成为宗教与公共教育部的艺术系主任——这个职位给予他对艺术学校的主导权与分配各种委托的权利。他赢得宗教部内部设计，推出「仪式现代主义」：将几何形与传统的波兰标志和本土材料并置。"
+    trans: {name_original: "Wojciech Jastrzębowski", name_zh: "沃杰赫·亚斯杰博斯基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1963", "组织": "「和谐」创始人", "职务": "宗教与公共教育部艺术系主任 1928", "风格": "仪式现代主义（几何形＋传统标志＋本土材料）"}
+    tags: [ch25, person, poland, design_education, national_style]
+    rel:
+      - ["institutions/lad-workshop.md", "member_of", "沃杰赫·亚斯杰博斯基（Wojciech Jastrzębowski, 1884—1963）", "第25章 L288"]
+      - ["terms/ceremonial-modernism.md", "introduced_by", "他推出了仪式现代主义，即将几何形与传统的波兰标志和本土材料并置", "第25章 L290"]
+    note: "亚斯杰博斯基把「民族风格」变成官方审美。"
+
+  - slug: "ceremonial-modernism"
+    type: "term"
+    title: "仪式现代主义"
+    en: "Ceremonial modernism"
+    sub_type: "style"
+    sec: "ch25.S11"
+    topic: "ch25-s11-govt-commissions"
+    role: "supporting_term"
+    loc: "第25章 L290"
+    desc: "亚斯杰博斯基在宗教与公共教育部内部设计中推出的风格：将几何形与传统的波兰标志和本土材料并置。它既满足「现代」的官方期待，又保留民族符号，是波兰政府委托的标准语汇。"
+    trans: {name_original: "Ceremonial modernism", name_zh: "仪式现代主义", name_original_language: "English", translation_status: "inferred"}
+    fields: {"提出": "沃杰赫·亚斯杰博斯基", "构成": "几何形＋传统波兰标志＋本土材料", "场合": "政府建筑内部"}
+    tags: [ch25, term, poland, national_style, modernism]
+    rel:
+      - ["terms/zakopane-style.md", "derived_from", "即将几何形与传统的波兰标志和本土材料并置", "第25章 L290"]
+    note: "英文名为意译，原文未给英文。"
+
+  - slug: "adolf-szyszko-bohusz"
+    type: "person"
+    title: "阿道夫·瑟斯加夫·沃夫斯"
+    en: "Adolf Szyszko-Bohusz"
+    sub_type: "architect"
+    sec: "ch25.S11"
+    topic: "ch25-s11-govt-commissions"
+    role: "supporting_person"
+    loc: "第25章 L292–L294"
+    desc: "建筑师（1883—1948），克拉科夫学派成员。1929—1931 年设计国家总统莫希奇茨基的夏季宅邸：虽然在建筑上撒粗质砂岩引进传统元素，仍通过一系列几何形运用现代主义修饰；室内配镀铬钢管桌椅，由亚努斯凯维奇公司定制。为政府项目设计这样现代化的内外造型并不多见。"
+    trans: {name_original: "Adolf Szyszko-Bohusz", name_zh: "阿道夫·瑟斯加夫·沃夫斯", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1948", "流派": "克拉科夫学派", "作品": "莫希奇茨基夏邸 1929—1931", "手法": "粗砂岩＋几何形＋镀铬钢管家具"}
+    tags: [ch25, person, poland, architect, modernism]
+    rel:
+      - ["works/moscicki-summer-residence.md", "creator_of", "建筑师阿道夫·瑟斯加夫·沃夫斯（Adolf Szyszko-Bohusz, 1883—1948），也是克拉科夫学派的成员", "第25章 L292–L294"]
+      - ["institutions/konrad-jarnuszkiewicz.md", "associated_institution", "室内设计师为公寓装饰了镀铬钢管桌椅，由生产了一些这样的家具的卡拉德·亚努斯凯维奇公司（Konrad Jarnuszkiewicz）定制", "第25章 L294"]
+    note: "原文把 Bohusz 译作「沃夫斯」，与 Szyszko 拆开，易误读为两个人。"
+
+  - slug: "moscicki-summer-residence"
+    type: "work"
+    title: "莫希奇茨基夏季宅邸"
+    en: "President Mościcki's Summer Residence"
+    sub_type: "house"
+    sec: "ch25.S11"
+    topic: "ch25-s11-govt-commissions"
+    role: "supporting_work"
+    loc: "第25章 L292"
+    desc: "1929—1931 年一个不寻常的政府项目：把克拉科夫学校的方法与现代主义词汇结合起来，为国家总统伊格纳齐·莫希奇茨基设计夏季宅邸。沃夫斯用粗质砂岩引进传统元素，同时以一系列几何形运用现代主义修饰；室内为镀铬钢管桌椅，由亚努斯凯维奇公司定制。"
+    trans: {name_original: "President Mościcki's Summer Residence", name_zh: "莫希奇茨基夏季宅邸", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"年份": "1929—1931", "业主": "总统莫希奇茨基", "建筑师": "沃夫斯", "手法": "粗砂岩＋几何形＋镀铬钢管家具", "家具商": "亚努斯凯维奇公司"}
+    tags: [ch25, work, poland, architecture, furniture]
+    rel:
+      - ["institutions/lad-workshop.md", "associated_work", "在 1929 年至 1931 年的一个不寻常的政府项目中，克拉科夫学校的方法同一个现代主义词汇结合起来", "第25章 L292"]
+    note: "该宅邸是「仪式现代主义」在住宅尺度上的唯一实例。"
+
+  - slug: "konrad-jarnuszkiewicz"
+    type: "institution"
+    title: "亚努斯凯维奇公司"
+    en: "Konrad Jarnuszkiewicz"
+    sub_type: "furniture_manufacturer"
+    sec: "ch25.S11"
+    topic: "ch25-s11-govt-commissions"
+    role: "supporting_institution"
+    loc: "第25章 L321"
+    desc: "波兰家具制造商，生产镀铬钢管家具，为总统夏邸定制、也为 1930 年华沙最小单元展的每一套住房定制管状铁质家具。然而它没有把产品引入更广泛的国内市场。"
+    trans: {name_original: "Konrad Jarnuszkiewicz", name_zh: "亚努斯凯维奇公司", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"性质": "家具制造商", "产品": "镀铬钢管家具", "客户": "总统夏邸、华沙最小单元展", "局限": "未进入大众市场"}
+    tags: [ch25, institution, poland, furniture, manufacturer]
+    rel:
+      - ["events/warsaw-minimum-dwelling-exhibition-1930.md", "associated_institution", "西库斯夫妇为每一套住房都设计了定制的管状铁质家具，并由卡拉德·亚努斯凯维奇公司制造", "第25章 L321"]
+    note: "亚努斯凯维奇是波兰钢管家具的唯一量产方。"
+
+  - slug: "wladyslaw-skoczylas"
+    type: "person"
+    title: "瓦德斯拉夫·斯高切拉斯"
+    en: "Władysław Skoczylas"
+    sub_type: "woodcut_artist"
+    sec: "ch25.S11"
+    topic: "ch25-s11-govt-commissions"
+    role: "supporting_person"
+    loc: "第25章 L296"
+    desc: "木雕塑家（1883—1934），持续钻研扎科帕内地区文化；几年后成为华沙美术学校校长，进而成为艺术促进学会主席。"
+    trans: {name_original: "Władysław Skoczylas", name_zh: "瓦德斯拉夫·斯高切拉斯", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1934", "领域": "木雕塑", "立场": "扎科帕内文化", "职务": "华沙美术学校校长、艺术促进学会主席"}
+    tags: [ch25, person, poland, woodcut, national_style]
+    rel:
+      - ["persons/karol-stryjenski.md", "associated_person", "几年后，瓦德斯拉夫·斯高切拉斯（Władysław Skoczylas, 1883—1934）成为华沙美术学校的校长", "第25章 L296"]
+    note: "斯高切拉斯把扎科帕内风格带进华沙的最高教职。"
+
+  - slug: "blok-magazine"
+    type: "publication"
+    title: "《方块》"
+    en: "Blok"
+    sub_type: "periodical"
+    sec: "ch25.S12"
+    topic: "ch25-s12-blok"
+    role: "key_publication"
+    loc: "第25章 L311"
+    desc: "1924 年在华沙由一群艺术家成立的协会所出的杂志，用以在波兰推广建构主义。编辑斯杜卡与阿诺尔 1924 年 3 月以大胆的黑色字母设计崭露头角：厚重黑色着墨将文本分区，与图片交替出现（图 25.12）。除文章外还刊登建筑主义室内设计图纸，提供「相对于克拉科夫学校传统设计的一个现代主义的替代版本」。一年内集团分裂为斯塔泽夫斯基的联合（Unizm）与斯杜卡的功利理论两派，1926 年停刊。"
+    trans: {name_original: "Blok", name_zh: "《方块》", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"创办": "1924 年，华沙", "编辑": "斯杜卡、阿诺尔", "宗旨": "推广建构主义", "设计": "厚重黑字母、文本分区、图文交替（图 25.12）", "分裂": "1924 年内分 Unizm 与功利派", "停刊": "1926 年"}
+    tags: [ch25, publication, poland, periodical, constructivism]
+    rel:
+      - ["persons/mieczyslaw-szczuka.md", "associated_person", "《方块》的编辑斯杜卡和阿诺尔于1924年", "第25章 L306"]
+      - ["terms/constructivism.md", "operationalizes", "第二年他们在华沙组建了一个协会，并推出一本名叫《方块》（Blok）的杂志，以在波兰推广建构主义", "第25章 L304"]
+    note: "《方块》是波兰建构主义的起点，也是本章「两条现代主义」分岔的标记。"
+
+  - slug: "wladyslaw-strzeminski"
+    type: "person"
+    title: "瓦德斯拉夫·歇米斯基"
+    en: "Władysław Strzemiński"
+    sub_type: "painter"
+    sec: "ch25.S12"
+    topic: "ch25-s12-strzeminski-kobro"
+    role: "key_person"
+    loc: "第25章 L304"
+    desc: "波兰画家与理论家（1893—1952），生于俄罗斯并在此学习工程与艺术，曾在俄罗斯政府美术部 IZO 任职，也是马列维奇在斯摩棱斯克的 UNOVIS 集团代表。他是 1923 年维尔纽斯新艺术展的两个联合组织者之一，1929 年领导革命艺术家协会（a.r.），在罗兹建立现代艺术博物馆，1931 年组织活字印刷国际展，1933 年发表《波兰图形》理论文章，1938 年出版《排版设计》。他认为功能主义是空间设计的抽象品质，与马列维奇的建筑哲学相似。"
+    trans: {name_original: "Władysław Strzemiński", name_zh: "瓦德斯拉夫·歇米斯基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1952", "出生地": "俄罗斯", "师承": "马列维奇、UNOVIS", "组织": "a.r. 1929、罗兹美术馆", "著作": "《排版设计》1938、《广告设计的原则》1939", "立场": "功能主义＝空间抽象品质"}
+    tags: [ch25, person, poland, constructivism, typography]
+    rel:
+      - ["persons/kazimir-malevich.md", "member_of", "此外他还是卡济米尔·马列维奇（Kazimir Malevich）在斯摩棱斯克的UNOVIS集团代表", "第25章 L304"]
+      - ["institutions/ar-group.md", "creator_of", "在斯塔夫斯基的领导下，他们取得的主要成就是在罗兹建立了现代艺术博物馆", "第25章 L417"]
+    note: "原文把 Strzemiński 与 Stażewski 的译名互串（L307 作「歇米斯基」、L371 与 L389 又叫「斯塔夫斯基」），卡片按 slug 严格区分。"
+
+  - slug: "katarzyna-kobro"
+    type: "person"
+    title: "卡达热娜·卡波洛"
+    en: "Katarzyna Kobro"
+    sub_type: "sculptor"
+    sec: "ch25.S12"
+    topic: "ch25-s12-strzeminski-kobro"
+    role: "key_person"
+    loc: "第25章 L304"
+    desc: "雕塑家（1898—1951），生于俄罗斯，在斯摩棱斯克与歇米斯基一起工作，对维尔纽斯展览贡献颇大。1930—1931 年与歇米斯基在科卢什基镇的工业和商业女子高中开设新的前卫设计课程，教女孩设计与生产布料，课程从飞机轮廓到符合人体结构的衣服缝制。"
+    trans: {name_original: "Katarzyna Kobro", name_zh: "卡达热娜·卡波洛", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1951", "出生地": "俄罗斯", "领域": "雕塑", "合作": "歇米斯基", "教学": "科卢什基女子高中 1930—1931"}
+    tags: [ch25, person, poland, sculpture, constructivism]
+    rel:
+      - ["persons/wladyslaw-strzeminski.md", "associated_person", "他的妻子卡达热娜·卡波洛（Katarzyna Kobro, 1898—1951）是一名雕塑家", "第25章 L304"]
+    note: "卡波洛与歇米斯基是波兰建构主义的双人组。"
+
+  - slug: "mieczyslaw-szczuka"
+    type: "person"
+    title: "米谢斯拉夫·斯杜卡"
+    en: "Mieczysław Szczuka"
+    sub_type: "graphic_designer"
+    sec: "ch25.S12"
+    topic: "ch25-s12-strzeminski-kobro"
+    role: "key_person"
+    loc: "第25章 L311"
+    desc: "波兰建构主义艺术家与设计师（1898—1927），《方块》核心组织者兼联合编辑。他的功利理论认为艺术应由社会需求决定，工业设计、舞台设计、建筑与电影都是值得现代艺术家参与的活动；他在《方块》第 6—7 期发表「什么是建构主义？」宣言，摒弃克拉科夫学院派倡导的手工形式、推进机械化成为「形式的绝对客观主义」。他是波兰第一个照片蒙太奇的理论家，主张技术比绘画更能满足工业化大生产；1931 年死于登山事故。"
+    trans: {name_original: "Mieczysław Szczuka", name_zh: "米谢斯拉夫·斯杜卡", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1927", "组织": "《方块》核心组织者、编辑", "理论": "功利主义、机械化、「形式的绝对客观主义」", "技术": "照片蒙太奇理论家", "结局": "1931 年登山事故"}
+    tags: [ch25, person, poland, constructivism, photomontage]
+    rel:
+      - ["publications/blok-magazine.md", "associated_person", "《方块》的编辑斯杜卡和阿诺尔于1924年", "第25章 L306"]
+      - ["terms/photomontage.md", "introduced_by", "斯杜卡是波兰第一个照片蒙太奇的理论家", "第25章 L393"]
+    note: "斯杜卡是本章唯一把「技术效率」当作美学纲领的设计师。"
+
+  - slug: "praesens-magazine"
+    type: "publication"
+    title: "《现在》"
+    en: "Praesens"
+    sub_type: "periodical"
+    sec: "ch25.S12"
+    topic: "ch25-s12-praesens"
+    role: "key_publication"
+    loc: "第25章 L317"
+    desc: "与《方块》的灭亡几乎同时出现，由一群建筑师与画师组成的同名协会出版，最初由西库斯发起。它比《方块》更注重实效：西库斯与国外多位现代主义建筑师联系，希望把波兰住房与城镇规划问题与常规的欧洲讨论对接。斯塔泽夫斯基也是成员，协会出版过他的《联合》，但他最终与西库斯主张不同而离开。它谈的是最小住宅、房屋设计与建筑的大众问题。"
+    trans: {name_original: "Praesens", name_zh: "《现在》", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"创办": "1926 年", "发起": "西库斯", "组织": "同名协会", "取向": "实效、住房、城镇规划、CIAM", "成员": "斯塔泽夫斯基（后离开）"}
+    tags: [ch25, publication, poland, periodical, functionalism]
+    rel:
+      - ["persons/szymon-syrkus.md", "associated_person", "最开始由建筑师斯奇蒙·西库斯（Szymon Syrkus, 1893—1964）发起", "第25章 L317"]
+      - ["persons/wladyslaw-strzeminski.md", "associated_person", "虽然斯塔夫斯基也是《现在》杂志的成员", "第25章 L317"]
+    note: "《现在》是波兰功能主义从艺术转向住房的标志。"
+
+  - slug: "szymon-syrkus"
+    type: "person"
+    title: "斯奇蒙·西库斯"
+    en: "Szymon Syrkus"
+    sub_type: "architect"
+    sec: "ch25.S12"
+    topic: "ch25-s12-praesens"
+    role: "key_person"
+    loc: "第25章 L317"
+    desc: "波兰建筑师（1893—1964），《现在》的发起人，与国外多位现代主义建筑师联系，希望把波兰住房与城镇规划问题与常规的欧洲讨论对接。他在国内设计内饰的方法遭波兹南世界国家展览会政府规划师拒绝，《现在》基本被排除在官方展览之外，不得不为肥料厂与水泥厂设计商业大楼来实现理念。1930 年华沙最小单元展中，他与妻子为每一套住房设计定制管状铁质家具，其原始贡献之一是一个不使用时可以立在角落里的金属床。"
+    trans: {name_original: "Szymon Syrkus", name_zh: "斯奇蒙·西库斯", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1964", "组织": "《现在》发起人", "主张": "住房、城镇规划、CIAM", "困境": "被排除在官方展览外", "产品": "可立角落的金属床"}
+    tags: [ch25, person, poland, architect, functionalism]
+    rel:
+      - ["publications/praesens-magazine.md", "creator_of", "最开始由建筑师斯奇蒙·西库斯（Szymon Syrkus, 1893—1964）发起", "第25章 L317"]
+      - ["events/warsaw-minimum-dwelling-exhibition-1930.md", "creator_of", "西库斯夫妇为每一套住房都设计了定制的管状铁质家具", "第25章 L321"]
+    note: "西库斯是波兰功能主义最实务的组织者。"
+
+  - slug: "warsaw-minimum-dwelling-exhibition-1930"
+    type: "event"
+    title: "1930 年华沙最小单元展"
+    en: "Warsaw Minimum Dwelling Exhibition, 1930"
+    sub_type: "exhibition"
+    sec: "ch25.S12"
+    topic: "ch25-s12-praesens"
+    role: "key_event"
+    loc: "第25章 L321"
+    desc: "探讨当时正处于 CIAM 激烈辩论中的最小住宅空间问题的展览。华沙住房合作社分配 20 套住房供现代建筑师实行廉价的内部设计；西库斯夫妇为每一套设计定制管状铁质家具，由亚努斯凯维奇公司制造。据一位记者说，最佳内部装饰由布鲁卡尔斯基夫妇设计，他们采用层压胶合板制作简单的橱柜与扶手椅模型。"
+    trans: {name_original: "Warsaw Minimum Dwelling Exhibition", name_zh: "1930 年华沙最小单元展", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"年份": "1930 年", "主办": "华沙住房合作社", "规模": "20 套住房", "设计者": "西库斯夫妇、布鲁卡尔斯基夫妇", "家具": "亚努斯凯维奇公司制造的钢管家具"}
+    tags: [ch25, event, poland, exhibition, housing]
+    rel:
+      - ["institutions/ciam.md", "associated_event", "展览的前提是探讨当前正处于国际建筑师协会激烈辩论中的最小住宅空间问题", "第25章 L321"]
+      - ["persons/barbara-brukalska.md", "associated_person", "即建筑师斯坦尼斯洛·布鲁卡尔斯基（Stanisrabr Brukalski, 1894—1967）和他的妻子芭芭拉·布鲁卡尔斯卡（Barbara Brukalska, 1899—1980）", "第25章 L321"]
+    note: "原文把 CIAM 写作「国际建筑师协会」，实为国际现代建筑协会。"
+
+  - slug: "barbara-brukalska"
+    type: "person"
+    title: "芭芭拉·布鲁卡尔斯卡"
+    en: "Barbara Brukalska"
+    sub_type: "architect"
+    sec: "ch25.S12"
+    topic: "ch25-s12-praesens"
+    role: "supporting_person"
+    loc: "第25章 L321"
+    desc: "波兰建筑师（1899—1980），华沙理工学院毕业生，《现在》成员。她与丈夫在 1930 年最小单元展中设计出「最佳内部装饰」，采用层压胶合板制作简单橱柜与扶手椅模型。1930 年代初在设计中等价位住房时，在絮特-丽霍斯基的法兰克福厨房基础上引入更具工业化特征的「厨房实验室」，布置在房子入口处；这一设计在 1935 年住房建筑展中展出。"
+    trans: {name_original: "Barbara Brukalska", name_zh: "芭芭拉·布鲁卡尔斯卡", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1980", "学历": "华沙理工学院", "组织": "《现在》", "作品": "最小单元展室内、厨房实验室", "影响": "法兰克福厨房"}
+    tags: [ch25, person, poland, architect, housing]
+    rel:
+      - ["events/warsaw-minimum-dwelling-exhibition-1930.md", "contributor_to", "据一位记者说，最小住宅展的最佳内部装饰由两名其他《现在》成员设计", "第25章 L321"]
+      - ["persons/grete-schutte-lihotzky.md", "influenced_by", "在几年前格蕾塔·絮特·丽霍斯基（Greta Schütte-Lihotsky）的法兰克福厨房的基础上", "第25章 L325"]
+    note: "布鲁卡尔斯卡把法兰克福厨房改造成波兰版「厨房实验室」。"
+
+  - slug: "stanislaw-brukalski"
+    type: "person"
+    title: "斯坦尼斯洛·布鲁卡尔斯基"
+    en: "Stanisław Brukalski"
+    sub_type: "architect"
+    sec: "ch25.S12"
+    topic: "ch25-s12-praesens"
+    role: "supporting_person"
+    loc: "第25章 L321"
+    desc: "波兰建筑师（1894—1967），华沙理工学院毕业生，《现在》成员，与妻子芭芭拉共同设计 1930 年最小单元展的最佳室内。原文把名字拼作 Stanisrabr，显误。"
+    trans: {name_original: "Stanisław Brukalski", name_zh: "斯坦尼斯洛·布鲁卡尔斯基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1967", "学历": "华沙理工学院", "组织": "《现在》", "合作": "妻子芭芭拉"}
+    tags: [ch25, person, poland, architect, housing]
+    rel:
+      - ["persons/barbara-brukalska.md", "associated_person", "和他的妻子芭芭拉·布鲁卡尔斯卡（Barbara Brukalska, 1899—1980）", "第25章 L321"]
+    note: "原文拼作 Stanisrabr，应为 Stanisław。"
+
+  - slug: "stefan-sienicki"
+    type: "person"
+    title: "斯德凡·西尼基"
+    en: "Stefan Sienicki"
+    sub_type: "architect"
+    sec: "ch25.S12"
+    topic: "ch25-s12-praesens"
+    role: "supporting_person"
+    loc: "第25章 L325"
+    desc: "建筑师（1897—1970），曾是 Thonet Mundus 家具设计师，在华沙理工学院建筑学院成立室内设计与器具工作室，为波兰家具业创建原型。据大卫·克劳利，整个波兰家具业主要由小型制造商与车间组成，因此西尼基积极促进使用本地材料的项目，寄希望于保守的中产阶级，并决心用本国工厂与车间有限的能力为大众市场生产高端工业家具。"
+    trans: {name_original: "Stefan Sienicki", name_zh: "斯德凡·西尼基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1970", "经历": "Thonet Mundus 家具设计师", "职务": "华沙理工室内设计与器具工作室", "策略": "本地材料、为大众市场做高端工业家具"}
+    tags: [ch25, person, poland, furniture, design_education]
+    rel:
+      - ["persons/david-crowley.md", "cited_by", "正如大卫·克劳利（David Crowley）所指出的，整个波兰家具业主要由小型制造商和车间组成", "第25章 L325"]
+    note: "西尼基是波兰「小厂条件下做标准化」的实践者。"
+
+  - slug: "unizm"
+    type: "term"
+    title: "联合（Unizm）"
+    en: "Unizm"
+    sub_type: "theory"
+    sec: "ch25.S12"
+    topic: "ch25-s12-blok"
+    role: "supporting_term"
+    loc: "第25章 L311"
+    desc: "斯塔泽夫斯基提出的理论，把艺术定义为一个可以影响生活的自主实践活动——与斯杜卡的功利理论（艺术应由社会需求决定）相对。《方块》集团因此在一年内分裂为两派；协会也出版过斯塔泽夫斯基的《联合》一书。"
+    trans: {name_original: "Unizm", name_zh: "联合", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"提出": "亨瑞克·斯塔泽夫斯基", "主张": "艺术是影响生活的自主实践", "对立": "斯杜卡的功利理论", "后果": "《方块》分裂"}
+    tags: [ch25, term, poland, constructivism, theory]
+    rel:
+      - ["persons/wladyslaw-strzeminski.md", "introduced_by", "一个基于斯塔夫斯基的联合（Unizm）理论，它将艺术定义为一个可以影响生活的自主实践活动", "第25章 L311"]
+      - ["persons/mieczyslaw-szczuka.md", "challenges_claim", "另一个派生于斯杜卡的功利理论，认为艺术应该由社会需求决定", "第25章 L311"]
+    note: "Unizm 与功利理论之争是波兰先锋内部第一次路线分裂。"
+
+  - slug: "elektrit"
+    type: "institution"
+    title: "电力公司（Elektrit）"
+    en: "Elektrit"
+    sub_type: "radio_manufacturer"
+    sec: "ch25.S13"
+    topic: "ch25-s13-elektrit"
+    role: "key_institution"
+    loc: "第25章 L329"
+    desc: "波兰无线电制造商，1927 年生产第一台收音机，十年后其接收机销量占全国 90% 左右。公司雇用工程师与技术员以保持技术领先，收音机的木制外壳盒子与磨圆棱边大多由手工艺者制作。1938—1939 年出产的电力自动 Z 型有 12 个按钮，其上有广播电台名称，并补充一个旋钮以防所有者想手动找电台。"
+    trans: {name_original: "Elektrit", name_zh: "电力公司", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"首台收音机": "1927 年", "份额": "1937 年约 90%", "工艺": "工程师定技术、手工艺者做木壳", "产品": "自动 Z 型 1938—1939（12 按钮）"}
+    tags: [ch25, institution, poland, radio, manufacturer]
+    rel:
+      - ["works/elektrit-automatic-z.md", "creator_of", "1938—1939年出产的电力（Elektrit）自动Z型有12个按钮", "第25章 L329"]
+    note: "Elektrit 是本章「工程师主导、设计师缺席」的制度证据。"
+
+  - slug: "elektrit-automatic-z"
+    type: "work"
+    title: "Elektrit 自动 Z 型收音机"
+    en: "Elektrit Automatic Z"
+    sub_type: "radio"
+    sec: "ch25.S13"
+    topic: "ch25-s13-elektrit"
+    role: "supporting_work"
+    loc: "第25章 L329"
+    desc: "1938—1939 年出产的收音机，有 12 个按钮，其上有广播电台名称，并补充一个旋钮，以防所有者想手动找到电台。外壳为木制盒子、磨圆棱边，多由手工艺者制作。"
+    trans: {name_original: "Elektrit Automatic Z", name_zh: "Elektrit 自动 Z 型收音机", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"年份": "1938—1939", "按键": "12 个（标注电台名）", "补充": "手动旋钮", "外壳": "木盒、磨圆棱边"}
+    tags: [ch25, work, poland, radio, industrial_design]
+    rel:
+      - ["institutions/elektrit.md", "created_by", "1938—1939年出产的电力（Elektrit）自动Z型有12个按钮", "第25章 L329"]
+    note: "自动 Z 型是波兰极少数有「人机界面」意识的消费电子品。"
+
+  - slug: "cws-t-1"
+    type: "work"
+    title: "CWS T-1"
+    en: "CWS T-1"
+    sub_type: "automobile"
+    sec: "ch25.S13"
+    topic: "ch25-s13-cws-pm36"
+    role: "supporting_work"
+    loc: "第25章 L331"
+    desc: "波兰唯一量产过的汽车，1928 年首次生产，是专为波兰道路条件设计的四座椅跑车。然而好景不长，它于 1931 年被取消生产。"
+    trans: {name_original: "CWS T-1", name_zh: "CWS T-1", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"首产": "1928 年", "类型": "四座跑车", "设计前提": "波兰道路条件", "停产": "1931 年"}
+    tags: [ch25, work, poland, automobile]
+    note: "CWS T-1 是波兰唯一的国产车，三年即停产。原文未记设计者；史实上由塔德乌什·坦斯基（Tadeusz Tański, 1892—1941）设计，因源文件无名，本章不为他建人物卡，也不建关联。"
+
+  - slug: "pm36"
+    type: "work"
+    title: "Pm36 流线型机车"
+    en: "Pm36"
+    sub_type: "locomotive"
+    sec: "ch25.S13"
+    topic: "ch25-s13-cws-pm36"
+    role: "key_work"
+    loc: "第25章 L331"
+    desc: "为建设波兰国家铁路、于 1937 年设计的流线型铁路发动机，设计工程师来自华沙理工学院空气动力学研究所。壳体设计由泽布鲁斯基带领的团队完成，另一个团队处理结构问题；外壳与骨架相连，覆盖了除三个驱动轮之外的所有机械。它的回扫式外观与同一时期美、英、苏等地的流线型机车相似——有些由工程师设计，有些由工业设计师设计。"
+    trans: {name_original: "Pm36", name_zh: "Pm36 流线型机车", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"设计": "1937 年", "业主": "波兰国家铁路", "团队": "华沙理工空气动力学研究所（泽布鲁斯基）", "特征": "回扫式外壳、覆盖除三驱动轮外全部机械"}
+    tags: [ch25, work, poland, locomotive, aerodynamics]
+    rel:
+      - ["persons/kazimierz-zembrzuski.md", "created_by", "壳体设计由卡西米尔·泽布鲁斯基（Kazimierz Zembrzuski, 1905—1981）带领的团队完成", "第25章 L331"]
+      - ["terms/streamline-style.md", "exemplified_by", "Pm36的回扫式外观，与同一时间内设计于美国、英国、苏联和其他地方的流线型机车相似", "第25章 L331"]
+    note: "Pm36 是波兰唯一被明确讨论「工程师还是设计师做的」的产品。"
+
+  - slug: "kazimierz-zembrzuski"
+    type: "person"
+    title: "卡西米尔·泽布鲁斯基"
+    en: "Kazimierz Zembrzuski"
+    sub_type: "engineer"
+    sec: "ch25.S13"
+    topic: "ch25-s13-cws-pm36"
+    role: "supporting_person"
+    loc: "第25章 L331"
+    desc: "工程师（1905—1981），带领团队完成 Pm36 流线型机车的壳体设计。原文只给这一句。"
+    trans: {name_original: "Kazimierz Zembrzuski", name_zh: "卡西米尔·泽布鲁斯基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1905—1981", "作品": "Pm36 壳体设计", "机构": "华沙理工学院空气动力学研究所"}
+    tags: [ch25, person, poland, engineer, locomotive]
+    rel:
+      - ["works/pm36.md", "creator_of", "壳体设计由卡西米尔·泽布鲁斯基（Kazimierz Zembrzuski, 1905—1981）带领的团队完成", "第25章 L331"]
+    note: "泽布鲁斯基代表「工程师做造型」的波兰模式。"
+
+  - slug: "ms-pilsudski"
+    type: "work"
+    title: "M/S 毕苏斯基号"
+    en: "M/S Piłsudski"
+    sub_type: "ocean_liner"
+    sec: "ch25.S13"
+    topic: "ch25-s13-ships"
+    role: "supporting_work"
+    loc: "第25章 L333"
+    desc: "格丁尼亚美洲航线的远洋舰，1934 年完成，「不幸的是一德国油矿在 1939 年使毕苏斯基号沉没了」。它主要设计用于把波兰移民运到北美，并作为他们与波兰之间的联系；在意大利造船厂建造，但由波兰建筑师与设计师进行室内设计与家具添置，强调船舶的国家风格。"
+    trans: {name_original: "M/S Piłsudski", name_zh: "M/S 毕苏斯基号", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"完成": "1934 年", "航线": "格丁尼亚—美洲", "建造": "意大利船厂", "室内": "波兰建筑师与设计师", "结局": "1939 年沉没"}
+    tags: [ch25, work, poland, ship, interior]
+    rel:
+      - ["works/ms-batory.md", "associated_work", "20世纪30年代波兰一个雄心勃勃的项目是制造两艘远洋舰，M/S毕苏斯基和M/S巴托（Batory）", "第25章 L333"]
+    note: "原文「一德国油矿」应为「一枚德国水雷」，属 OCR 或译误。"
+
+  - slug: "ms-batory"
+    type: "work"
+    title: "M/S 巴托号"
+    en: "M/S Batory"
+    sub_type: "ocean_liner"
+    sec: "ch25.S13"
+    topic: "ch25-s13-ships"
+    role: "supporting_work"
+    loc: "第25章 L333"
+    desc: "格丁尼亚美洲航线的第二艘远洋舰，1936 年完成。与毕苏斯基号一样在意大利船厂建造，由波兰建筑师与设计师做室内设计与家具，强调国家风格。克拉科夫学校的建筑师并未主导这个项目，而是与现代主义艺术家和建筑师共同设计，「代表了波兰不同的建筑和设计学派思想间的新归宿」。"
+    trans: {name_original: "M/S Batory", name_zh: "M/S 巴托号", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"完成": "1936 年", "航线": "格丁尼亚—美洲", "建造": "意大利船厂", "室内": "克拉科夫派与现代主义者合作"}
+    tags: [ch25, work, poland, ship, interior]
+    rel:
+      - ["institutions/krakow-workshops.md", "associated_institution", "克拉科夫学校的建筑师和设计师并没有主导这个项目", "第25章 L333"]
+    note: "两艘船是本章唯一「两条现代主义合作」的案例。"

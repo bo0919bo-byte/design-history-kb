@@ -1,0 +1,285 @@
+  - slug: "budapest-fashion-house-1928"
+    type: "work"
+    title: "布达佩斯时装屋内部（1928）"
+    en: "Budapest Fashion House interior"
+    sub_type: "interior"
+    sec: "ch25.S22"
+    topic: "ch25-s22-kozma"
+    role: "supporting_work"
+    loc: "第25章 L554"
+    desc: "克兹玛 1928 年设计的布达佩斯时装屋内部与商店正面。原文把它与 1929 年的使徒药房并列，作为霍尔蒂政权保守文化政策下现代主义「偶尔可见」的例证：两处都采用装饰艺术风格。"
+    trans: {name_original: "Budapest Fashion House", name_zh: "布达佩斯时装屋", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"年代": "1928", "设计": "克兹玛", "范围": "室内＋商店正面", "风格": "装饰艺术"}
+    tags: [ch25, work, hungary, interior, art_deco]
+    rel:
+      - ["persons/lajos-kozma.md", "created_by", "比如拉齐斯·克兹玛于1928年的布达佩斯时装屋内部设计和1929年他的使徒药房（Apostol Pharmacy）设计", "第25章 L554"]
+      - ["terms/art-deco.md", "exemplified_by", "都采用了装饰艺术风格", "第25章 L554"]
+    note: "原文未给时装屋的业主与地址。"
+
+  - slug: "apostol-pharmacy"
+    type: "work"
+    title: "使徒药房（Apostol Pharmacy）"
+    en: "Apostol Pharmacy"
+    sub_type: "interior"
+    sec: "ch25.S22"
+    topic: "ch25-s22-kozma"
+    role: "supporting_work"
+    loc: "第25章 L554"
+    desc: "克兹玛 1929 年设计的布达佩斯药房，与 1928 年时装屋并列为他在商业室内中运用装饰艺术风格的代表作。原文用它说明：即使官方文化政策保守，现代主义仍从商业空间渗入城市。"
+    trans: {name_original: "Apostol Pharmacy", name_zh: "使徒药房", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"年代": "1929", "设计": "克兹玛", "类型": "商业室内", "风格": "装饰艺术", "城市": "布达佩斯"}
+    tags: [ch25, work, hungary, interior, art_deco]
+    rel:
+      - ["persons/lajos-kozma.md", "created_by", "比如拉齐斯·克兹玛于1928年的布达佩斯时装屋内部设计和1929年他的使徒药房（Apostol Pharmacy）设计", "第25章 L554"]
+      - ["terms/art-deco.md", "exemplified_by", "都采用了装饰艺术风格", "第25章 L554"]
+    note: "药房是本章少数「商业室内」被当作设计史证据的例子。"
+
+  - slug: "kozma-baroque"
+    type: "term"
+    title: "「克兹玛巴洛克」"
+    en: "Kozma Baroque"
+    sub_type: "style"
+    sec: "ch25.S22"
+    topic: "ch25-s22-kozma"
+    role: "key_term"
+    loc: "第25章 L554"
+    desc: "一位评论家给克兹玛风格起的名字：把曲线巴洛克元素与精致的民间艺术混合。它并非纯粹复古，而是 1920 年代匈牙利家具设计「华丽审美」的标签，也属于更广泛的工艺理念——同样的取向可见于当时的家具、陶瓷与纺织品。"
+    trans: {name_original: "Kozma Baroque", name_zh: "克兹玛巴洛克", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"命名者": "一位评论家（原文未具名）", "构成": "曲线巴洛克＋民间艺术", "时代": "1920 年代", "范围": "家具、陶瓷、纺织品"}
+    tags: [ch25, term, hungary, style, baroque_revival]
+    rel:
+      - ["persons/lajos-kozma.md", "associated_person", "一位评论家称他将曲线巴洛克元素和精致的民间艺术混合为", "第25章 L554"]
+    note: "原文把这一名称放在引号中并括注英文 Kozma Baroque，说明它是评论界用语而非设计师自称。"
+
+  - slug: "kato-lukats"
+    type: "person"
+    title: "凯托·鲁凯茨"
+    en: "Kató Lukáts"
+    sub_type: "textile_designer"
+    sec: "ch25.S22"
+    topic: "ch25-s22-kozma"
+    role: "supporting_person"
+    loc: "第25章 L554"
+    desc: "匈牙利设计师（1900—1990）。1930 年代中期，克兹玛那套「工艺理念」通过她的设计获得广泛传播，最典型的是她为 Frigyes Stühmer 公司创新设计的糖果包装和盒子。她把这套审美从家具、陶瓷带进了大规模生产的消费品包装。"
+    trans: {name_original: "Kató Lukáts", name_zh: "凯托·鲁凯茨", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1990", "身份": "设计师", "客户": "Frigyes Stühmer", "代表作": "糖果包装与盒子", "作用": "把工艺理念带入包装"}
+    tags: [ch25, person, hungary, packaging, craft]
+    rel:
+      - ["institutions/stuhmer.md", "associated_institution", "最典型的是她为Frigyes Stühmer公司创新设计的糖果包装和盒子", "第25章 L554"]
+      - ["persons/lajos-kozma.md", "influenced_by", "在20世纪30年代中期，这种理念通过凯托·鲁凯茨（Kató Lukáts, 1900—1990）的设计获得了广泛传播", "第25章 L554"]
+    note: "原文未说明鲁凯茨与克兹玛是否有直接师承，只说她传播了同一理念。"
+
+  - slug: "stuhmer"
+    type: "institution"
+    title: "Frigyes Stühmer 糖果公司"
+    en: "Frigyes Stühmer"
+    sub_type: "company"
+    sec: "ch25.S22"
+    topic: "ch25-s22-kozma"
+    role: "supporting_institution"
+    loc: "第25章 L554"
+    desc: "匈牙利糖果制造商，1930 年代中期委托鲁凯茨设计糖果包装与盒子。这批包装是「克兹玛巴洛克」式工艺理念进入大众消费品的关键案例。"
+    trans: {name_original: "Frigyes Stühmer", name_zh: "Frigyes Stühmer 糖果公司", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"行业": "糖果制造", "设计委托": "鲁凯茨", "产品": "糖果包装、盒子", "年代": "1930 年代中期"}
+    tags: [ch25, institution, hungary, company, packaging]
+    rel:
+      - ["persons/kato-lukats.md", "associated_person", "最典型的是她为Frigyes Stühmer公司创新设计的糖果包装和盒子", "第25章 L554"]
+    note: "原文把公司名写作 Frigyes Stühmer（创始人名），未给正式商号。"
+
+  - slug: "kozma-spring-chair-1931"
+    type: "work"
+    title: "克兹玛弹簧椅（1931）"
+    en: "Kozma spring chair"
+    sub_type: "furniture"
+    sec: "ch25.S22"
+    topic: "ch25-s22-kozma"
+    role: "key_work"
+    loc: "第25章 L560"
+    desc: "克兹玛在 1931 年布达佩斯家具博览会上推出的量产弹簧椅，可作多种变化。由海斯勒家具厂投产，提供木制或钢板框架等不同材料选择。不久后他又为另一家制造商设计了几件钢管家具——这件椅子是「克兹玛从巴洛克装饰家转为现代设计师」的转折点。"
+    trans: {name_original: "Kozma spring chair", name_zh: "克兹玛弹簧椅", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"年代": "1931", "场合": "布达佩斯家具博览会", "生产": "海斯勒家具厂", "材料": "木制或钢板框架", "意义": "转向现代设计的标志"}
+    tags: [ch25, work, hungary, furniture, mass_production]
+    rel:
+      - ["persons/lajos-kozma.md", "created_by", "拉齐斯·克兹玛推出了一种用于大规模生产的弹簧椅，可以有多样变化", "第25章 L560"]
+      - ["institutions/jozsef-heisler.md", "operated_by", "它由约瑟夫·海斯拉（Jószef Heisler）家具厂投入生产", "第25章 L560"]
+    note: "原文称它为「弹簧椅」（spring chair），并强调其「多样变化」，即模块化思路。"
+
+  - slug: "jozsef-heisler"
+    type: "institution"
+    title: "约瑟夫·海斯勒家具厂"
+    en: "József Heisler furniture factory"
+    sub_type: "furniture_manufacturer"
+    sec: "ch25.S22"
+    topic: "ch25-s22-kozma"
+    role: "supporting_institution"
+    loc: "第25章 L560"
+    desc: "匈牙利家具厂，1931 年投产克兹玛的弹簧椅，并提供木制或钢板框架等不同材料方案。它是本章少数被点名的「承接设计师方案的工厂」。"
+    trans: {name_original: "Heisler", name_zh: "海斯勒家具厂", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"行业": "家具制造", "年代": "1931", "产品": "克兹玛弹簧椅", "特点": "多材料方案"}
+    tags: [ch25, institution, hungary, furniture_manufacturer, mass_production]
+    rel:
+      - ["works/kozma-spring-chair-1931.md", "associated_work", "它由约瑟夫·海斯拉（Jószef Heisler）家具厂投入生产", "第25章 L560"]
+    note: "原文把 Heisler 译作「约瑟夫·海斯拉」，与前文「海斯勒」不一致，此处统一为「海斯勒」。"
+
+  - slug: "lingel-furniture"
+    type: "institution"
+    title: "林格尔家具厂"
+    en: "Lingel furniture factory"
+    sub_type: "furniture_manufacturer"
+    sec: "ch25.S22"
+    topic: "ch25-s22-lingel-varia"
+    role: "key_institution"
+    loc: "第25章 L556"
+    desc: "由卡洛琳·林格尔与亚诺斯·林格尔经营的匈牙利家具厂，以美式风格办公家具闻名。1927 年后转产以 Varia 为名的模块化家用家具，是匈牙利家具「走向功能性」这一转变的主要参与者。"
+    trans: {name_original: "Lingel", name_zh: "林格尔家具厂", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"经营者": "卡洛琳、亚诺斯·林格尔", "专长": "美式办公家具", "1927 后": "Varia 模块家用家具", "地位": "功能性转向的主要参与者"}
+    tags: [ch25, institution, hungary, furniture_manufacturer, modular]
+    rel:
+      - ["works/varia-modular-furniture.md", "associated_work", "1927年后开始生产一系列模块化家用家具", "第25章 L556"]
+    note: "原文只给两位经营者的名字，未给厂址与规模。"
+
+  - slug: "varia-modular-furniture"
+    type: "work"
+    title: "Varia 模块家具系列"
+    en: "Varia modular furniture"
+    sub_type: "furniture_system"
+    sec: "ch25.S22"
+    topic: "ch25-s22-lingel-varia"
+    role: "key_work"
+    loc: "第25章 L556"
+    desc: "林格尔家具厂 1927 年后生产的模块化家用家具系列，生产线包含 14 种模块单元，可以组合出大量排列。它是匈牙利最接近标准化的家具系统，也是本章「模块化」概念最清楚的实例。"
+    trans: {name_original: "Varia", name_zh: "Varia 模块家具", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"年代": "1927 后", "生产": "林格尔家具厂", "单元": "14 种模块", "特点": "大量排列组合", "意义": "匈牙利最接近标准化的家具系统"}
+    tags: [ch25, work, hungary, furniture, modular]
+    rel:
+      - ["institutions/lingel-furniture.md", "created_by", "以Varia为名，它们的生产线包括14种类型的模块化单元，可以产生大量的排列组合", "第25章 L556"]
+    note: "原文用「14 种类型的模块化单元」这一精确数字，是本章少见的量化描述。"
+
+  - slug: "ter-es-forma"
+    type: "publication"
+    title: "《空间与形式》（Tér és Forma）"
+    en: "Tér és Forma"
+    sub_type: "periodical"
+    sec: "ch25.S22"
+    topic: "ch25-s22-ter-es-forma"
+    role: "key_publication"
+    loc: "第25章 L558"
+    desc: "1928 年创刊、持续出版到 1945 年的匈牙利建筑与设计杂志，进步倾向，推动了家具向更功能性方向转变。它是匈牙利唯一长期讨论最低限度生活空间的刊物，也是 CIAM 匈牙利集团活动的舆论平台。"
+    trans: {name_original: "Tér és Forma", name_zh: "空间与形式", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"创刊": "1928", "停刊": "1945", "性质": "进步建筑与设计杂志", "议题": "功能性家具、最低限度生活空间", "关联": "CIAM 匈牙利集团"}
+    tags: [ch25, publication, hungary, periodical, modernism]
+    rel:
+      - ["works/varia-modular-furniture.md", "associated_work", "也促进了向更多功能性家具的转变", "第25章 L558"]
+      - ["institutions/ciam-hungarian-group.md", "associated_institution", "围绕最低限度生活空间的辩论发生在国际建筑师协会，其中包含有匈牙利参与者", "第25章 L558"]
+    note: "原文把刊名印作 Térés Forma（多一重音），正确写法为 Tér és Forma。"
+
+  - slug: "ciam-hungarian-group"
+    type: "institution"
+    title: "CIAM 匈牙利集团"
+    en: "CIAM Hungarian Group"
+    sub_type: "professional_group"
+    sec: "ch25.S22"
+    topic: "ch25-s22-ter-es-forma"
+    role: "supporting_institution"
+    loc: "第25章 L558"
+    desc: "国际建筑师协会（CIAM）的匈牙利分支，参与最低限度生活空间的辩论，并组织两次关于集体生活与公共廉租住房的展览。这两个议题直接挑战霍尔蒂政府政策，第二次展览被政府派警察关闭。"
+    trans: {name_original: "CIAM magyar csoport", name_zh: "CIAM 匈牙利集团", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"上级": "CIAM", "议题": "最低限度生活空间、集体生活、公共廉租住房", "活动": "两次展览", "遭遇": "第二次展览被警察关闭"}
+    tags: [ch25, institution, hungary, modernism, housing]
+    rel:
+      - ["events/ciam-hungary-exhibitions.md", "host_of", "匈牙利国际建筑师协会集团还组织了两次展览，探讨了关于集体生活和公共廉租住房方面的问题", "第25章 L558"]
+      - ["persons/farkas-molnar.md", "associated_person", "后来帮助组织了匈牙利国际建筑师协会代表团", "第25章 L562"]
+    note: "原文称 CIAM 为「国际建筑师协会」，是其通行简称的直译，与后来的 UIA 不是同一组织。"
+
+  - slug: "ciam-hungary-exhibitions"
+    type: "event"
+    title: "CIAM 匈牙利两次展览"
+    en: "CIAM Hungary exhibitions"
+    sub_type: "exhibition"
+    sec: "ch25.S22"
+    topic: "ch25-s22-ter-es-forma"
+    role: "supporting_event"
+    loc: "第25章 L558"
+    desc: "CIAM 匈牙利集团组织的两次展览，主题是集体生活与公共廉租住房。两个议题都挑战霍尔蒂政府的政策，第二次展览期间政府派警察将其关闭——本章唯一记录「展览被警察关停」的事件。"
+    trans: {name_original: "CIAM Hungary exhibitions", name_zh: "CIAM 匈牙利两次展览", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"主办": "CIAM 匈牙利集团", "主题": "集体生活、公共廉租住房", "次数": "两次", "结局": "第二次被警察关闭"}
+    tags: [ch25, event, hungary, exhibition, housing]
+    rel:
+      - ["institutions/ciam-hungarian-group.md", "hosted_by", "匈牙利国际建筑师协会集团还组织了两次展览，探讨了关于集体生活和公共廉租住房方面的问题", "第25章 L558"]
+    note: "原文未给两次展览的年份与地点。"
+
+  - slug: "magyar-muhely-szovetseg"
+    type: "institution"
+    title: "匈牙利制造联盟"
+    en: "Magyar Műhely-Szövetség"
+    sub_type: "design_association"
+    sec: "ch25.S22"
+    topic: "ch25-s22-kozma"
+    role: "key_institution"
+    loc: "第25章 L562"
+    desc: "1932 年由克兹玛协助建立的组织，正式名「匈牙利工人联盟」（Magyar Mühely-Szövetség），通称匈牙利制造联盟。它延续 1913 年质量工作协会的目标：提高工业产品质量；德意志制造联盟（1913 与 1932 两代匈牙利同行的典范）是其参照。活动被战争打断，历史学家认为它对匈牙利建筑与设计的影响远不及德国母体。"
+    trans: {name_original: "Magyar Műhely-Szövetség", name_zh: "匈牙利制造联盟", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"成立": "1932", "协助建立": "克兹玛", "前身": "质量工作协会 1913", "目标": "提高工业产品质量", "典范": "德意志制造联盟", "评价": "影响不及德国母体"}
+    tags: [ch25, institution, hungary, werkbund, design_association]
+    rel:
+      - ["persons/lajos-kozma.md", "associated_person", "1932年，克兹玛帮助建立了匈牙利工人联盟（Magyar Mühely-Szövetség）", "第25章 L562"]
+      - ["institutions/hungarian-quality-work-association.md", "successor_of", "像它的前身，匈牙利质量工作协会，成立于1913年", "第25章 L562"]
+      - ["institutions/deutscher-werkbund.md", "influenced_by", "这时，德意志制造联盟（1913年和1932年匈牙利同行的典范）也参与了现代生活空间和家具的改进", "第25章 L562"]
+      - ["persons/sandor-bortnyik.md", "associated_person", "桑德·波特尼克（Sándor Bortnyik）", "第25章 L562"]
+      - ["persons/farkas-molnar.md", "associated_person", "活跃于联盟成立的其他人包括建筑师法卡斯·莫奈尔（FarkasMolnár, 1897—1945）", "第25章 L562"]
+      - ["persons/geza-gorka.md", "associated_person", "陶瓷艺术家格萨·戈卡（Géza Gorka, 1894—1971）", "第25章 L562"]
+      - ["persons/anna-lesznai.md", "associated_person", "画家安娜·莱斯兹纳伊（Anna Lesznai, 1885—1956）", "第25章 L562"]
+    note: "原文把组织名写成 Magyar Mühely-Szövetség（ü 无长音），正确写法为 Műhely；同一句里「工人联盟」与「制造联盟」两名并用。"
+
+  - slug: "farkas-molnar"
+    type: "person"
+    title: "法卡斯·莫奈尔"
+    en: "Farkas Molnár"
+    sub_type: "architect"
+    sec: "ch25.S22"
+    topic: "ch25-s22-kozma"
+    role: "supporting_person"
+    loc: "第25章 L562"
+    desc: "匈牙利建筑师（1897—1945），曾参与包豪斯社区的部分建筑设计，后帮助组织 CIAM 匈牙利代表团，也是 1932 年匈牙利制造联盟成立时的活跃成员。他是匈牙利与包豪斯、CIAM 两条国际网络都有直接联系的人。"
+    trans: {name_original: "Farkas Molnár", name_zh: "法卡斯·莫奈尔", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1945", "身份": "建筑师", "包豪斯": "参与社区建筑设计", "CIAM": "组织匈牙利代表团", "1932": "制造联盟创始人之一"}
+    tags: [ch25, person, hungary, architect, bauhaus]
+    rel:
+      - ["institutions/magyar-muhely-szovetseg.md", "member_of", "活跃于联盟成立的其他人包括建筑师法卡斯·莫奈尔（FarkasMolnár, 1897—1945）", "第25章 L562"]
+      - ["institutions/bauhaus.md", "associated_institution", "其曾参与包豪斯社区的部分建筑设计", "第25章 L562"]
+      - ["institutions/ciam-hungarian-group.md", "associated_person", "后来帮助组织了匈牙利国际建筑师协会代表团", "第25章 L562"]
+    note: "原文把姓名连排为 FarkasMolnár，缺空格，说明来自排版紧凑的原始资料。"
+
+  - slug: "geza-gorka"
+    type: "person"
+    title: "格萨·戈卡"
+    en: "Géza Gorka"
+    sub_type: "ceramicist"
+    sec: "ch25.S22"
+    topic: "ch25-s22-kozma"
+    role: "supporting_person"
+    loc: "第25章 L562"
+    desc: "匈牙利陶瓷艺术家（1894—1971），1932 年匈牙利制造联盟成立时的活跃成员。原文只列名与专业，未给作品。"
+    trans: {name_original: "Géza Gorka", name_zh: "格萨·戈卡", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1971", "身份": "陶瓷艺术家", "1932": "制造联盟创始人之一"}
+    tags: [ch25, person, hungary, ceramics, design_association]
+    rel:
+      - ["institutions/magyar-muhely-szovetseg.md", "member_of", "陶瓷艺术家格萨·戈卡（Géza Gorka, 1894—1971）", "第25章 L562"]
+    note: "戈卡与莱斯兹纳伊在原文中并列，中间缺连接词，说明名单来自原始记录。"
+
+  - slug: "anna-lesznai"
+    type: "person"
+    title: "安娜·莱斯兹纳伊"
+    en: "Anna Lesznai"
+    sub_type: "painter"
+    sec: "ch25.S22"
+    topic: "ch25-s22-kozma"
+    role: "supporting_person"
+    loc: "第25章 L562"
+    desc: "匈牙利画家（1885—1956），1932 年匈牙利制造联盟成立时的活跃成员。她是该联盟创始人名单中的女性之一，其工作横跨绘画与装饰艺术。"
+    trans: {name_original: "Anna Lesznai", name_zh: "安娜·莱斯兹纳伊", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1956", "身份": "画家", "1932": "制造联盟创始人之一"}
+    tags: [ch25, person, hungary, painting, design_association]
+    rel:
+      - ["institutions/magyar-muhely-szovetseg.md", "member_of", "画家安娜·莱斯兹纳伊（Anna Lesznai, 1885—1956）", "第25章 L562"]
+    note: "原文未说明莱斯兹纳伊在联盟中的具体分工。"

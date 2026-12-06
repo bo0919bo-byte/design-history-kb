@@ -1,0 +1,658 @@
+  - slug: "beautiful-book-movement"
+    type: "term"
+    title: "美丽图书运动"
+    en: "The Book Beautiful movement"
+    sub_type: "movement"
+    sec: "ch25.S06"
+    topic: "ch25-s06-preissig"
+    role: "key_term"
+    loc: "第25章 L137"
+    desc: "19 世纪后期捷克对量产书籍设计的回应，与象征主义、艺术与工艺运动、新艺术运动同时影响装帧艺术与海报设计。它把书当作整体设计对象：字体、插图、装订、纸张一起考虑。派西是运动的领导者之一。"
+    trans: {name_original: "The Book Beautiful movement", name_zh: "美丽图书运动", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"时期": "19 世纪后期", "性质": "对量产书籍设计的回应", "主张": "书籍整体设计", "代表人物": "沃杰克·派西"}
+    tags: [ch25, term, czechoslovakia, book_design]
+    rel:
+      - ["persons/vojtech-preissig.md", "associated_person", "运动的领导者之一沃杰克·派西（Vojtěch Preissig, 1873—1944）", "第25章 L137"]
+    note: "该运动是捷克书籍设计的第一波自觉，S06 全节以其为轴。"
+
+  - slug: "vojtech-preissig"
+    type: "person"
+    title: "沃杰克·派西"
+    en: "Vojtěch Preissig"
+    sub_type: "type_designer"
+    sec: "ch25.S06"
+    topic: "ch25-s06-preissig"
+    role: "key_person"
+    loc: "第25章 L137"
+    desc: "捷克书籍设计师、插画师与字体设计师（1873—1944），美丽图书运动的领导者之一，对动植物形态学等自然学科有浓厚兴趣，曾在布拉格应用艺术学院就读，从 19 世纪 90 年代起活跃于书籍设计与插画。他偏爱装饰性细节，以变化丰富的交叉树枝为基础建立了一套精巧的装饰。作为字体与排版设计师，据说他曾从油布块中剪切出字母；1914 年左右设计的几个字母表体现出他钟情于粗糙的边角，以保留人的触感。1925 年捷克国家印刷局将其发布为派西古字体。"
+    trans: {name_original: "Vojtěch Preissig", name_zh: "沃杰克·派西", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1873—1944", "领域": "书籍设计、插画、字体", "母题": "交叉树枝、自然形态", "方法": "剪油布字母、保留粗糙边角", "成果": "派西古字体 1925"}
+    tags: [ch25, person, czechoslovakia, type_design, book_design]
+    rel:
+      - ["terms/beautiful-book-movement.md", "member_of", "运动的领导者之一沃杰克·派西（Vojtěch Preissig, 1873—1944）是一位对动植物形态学等自然学科有浓厚兴趣的艺术家", "第25章 L137"]
+      - ["works/preissig-antikva.md", "creator_of", "最终捷克国家印刷局（Czech Sate Printing Office）于1925年将其剪切并发布为派西古字体（Preissig Antikva）", "第25章 L147"]
+    note: "派西是本章捷克字体设计的起点，门哈特与博达夫斯基都以他为参照。"
+
+  - slug: "preissig-antikva"
+    type: "work"
+    title: "派西古字体"
+    en: "Preissig Antikva"
+    sub_type: "typeface"
+    sec: "ch25.S06"
+    topic: "ch25-s06-preissig"
+    role: "key_work"
+    loc: "第25章 L147"
+    desc: "派西多年改进古典书用字体的成果，1925 年由捷克国家印刷局剪切并发布（图 25.07）。它「成为捷克字体设计的里程碑和后来设计师的灵感源泉」。"
+    trans: {name_original: "Preissig Antikva", name_zh: "派西古字体", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"设计": "沃杰克·派西", "发布": "1925 年，捷克国家印刷局", "类型": "书籍正文用罗马体", "意义": "捷克字体设计的里程碑", "图版": "图 25.07"}
+    tags: [ch25, work, czechoslovakia, typeface]
+    rel:
+      - ["persons/oldrich-menhart.md", "influenced", "虽然受到帕西古字体的影响，但门哈特回避了派西具有强烈个人风格的特征", "第25章 L171"]
+    note: "派西古字体是本章两套「民族字体」中的第一套（另一套为门哈特）。"
+
+  - slug: "frantisek-kysela"
+    type: "person"
+    title: "弗兰迪谢克·格塞拉"
+    en: "František Kysela"
+    sub_type: "graphic_designer"
+    sec: "ch25.S06"
+    topic: "ch25-s06-artel-graphic"
+    role: "key_person"
+    loc: "第25章 L169"
+    desc: "捷克平面设计师（1881—1941），艾泰尔原始成员，既是书籍设计师与插画师，也设计海报、邮票与其他平面形式，1920 年代任布拉格应用艺术学院教授，为平面设计师授课。他是 20 世纪 20 年代捷克斯洛伐克主要的海报艺术家之一，在设计中运用多样的表现风格；在战时商业艺术家中「从事的设计门类最为广泛、风格最为多样」，从海报跨越到纺织品图案与挂毯，从高度具象跨越到概念性与功能性。1925 年巴黎捷克馆的挂毯即由他设计。"
+    trans: {name_original: "František Kysela", name_zh: "弗兰迪谢克·格塞拉", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1881—1941", "身份": "艾泰尔原始成员、应用艺术学院教授", "门类": "海报、书籍、插画、邮票、纺织品、挂毯", "风格": "从具象到概念性与功能性", "作品": "1925 巴黎捷克馆挂毯"}
+    tags: [ch25, person, czechoslovakia, graphic_design, poster]
+    rel:
+      - ["institutions/artel.md", "member_of", "该团体成员包括平面设计艺术家弗兰迪谢克·格塞拉（František Kysela, 1881—1941）", "第25章 L25"]
+      - ["works/czech-pavilion-1925.md", "creator_of", "墙上悬挂着由艺术家弗兰迪谢克·格塞拉设计的精致挂毯", "第25章 L46"]
+    note: "格塞拉是捷克战间期商业艺术中门类最广的一人。"
+
+  - slug: "jaroslav-benda"
+    type: "person"
+    title: "亚诺斯拉夫·本达"
+    en: "Jaroslav Benda"
+    sub_type: "graphic_designer"
+    sec: "ch25.S06"
+    topic: "ch25-s06-artel-graphic"
+    role: "supporting_person"
+    loc: "第25章 L25"
+    desc: "捷克书籍设计师与字体设计师（1882—1970），艾泰尔原始成员，1920 年代任布拉格应用艺术学院教授。他主要从事图书设计工作，重视字体，曾设计字体但未发表；1913—1914 年间的海报采用干净的无衬线大写字母。"
+    trans: {name_original: "Jaroslav Benda", name_zh: "亚诺斯拉夫·本达", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1970", "身份": "艾泰尔原始成员、应用艺术学院教授", "领域": "书籍设计、字体", "未发表": "自设计字体", "海报": "1913—1914 无衬线大写"}
+    tags: [ch25, person, czechoslovakia, book_design, typography]
+    rel:
+      - ["institutions/artel.md", "member_of", "亚诺斯拉夫·本达（Jaroslav Benda, 1882—1970）", "第25章 L25"]
+      - ["terms/czech-cubism.md", "associated_work", "本达在1913—1914年间设计的海报中采用干净的无衬线（san serif）大写字母", "第25章 L151"]
+    note: "本达的未发表字体说明捷克字体设计的制度化程度仍低。"
+
+  - slug: "montmartre-american-bar-poster"
+    type: "work"
+    title: "蒙马特美国酒吧海报"
+    en: "Montmartre American Bar poster"
+    sub_type: "poster"
+    sec: "ch25.S06"
+    topic: "ch25-s06-artel-graphic"
+    role: "supporting_work"
+    loc: "第25章 L151"
+    desc: "布鲁南 1914 年为布拉格前卫艺术聚集地蒙马特美国酒吧设计的海报。他选择捷克立体主义的尖锐形式作为其设计的尖角字母的背景。"
+    trans: {name_original: "Montmartre American Bar poster", name_zh: "蒙马特美国酒吧海报", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"设计": "乌拉基斯拉夫·胡戈·布鲁南", "年份": "1914 年", "客户": "蒙马特美国酒吧（布拉格）", "手法": "立体主义尖锐形式＋尖角字母"}
+    tags: [ch25, work, czechoslovakia, poster, cubism]
+    rel:
+      - ["persons/vratislav-hugo-brunner.md", "creator_of", "在于1914年为布拉格前卫艺术的聚集地蒙马特美国酒吧（Montmartre American Bar）设计的海报中，布鲁纳选择了捷克立体主义的尖锐形式作为他设计的尖角字母的", "第25章 L151"]
+    note: "该海报是捷克立体主义进入商业平面的直接证据。"
+
+  - slug: "frantisek-bilak"
+    type: "person"
+    title: "弗兰迪谢克·比拉克"
+    en: "František Bílak"
+    sub_type: "artist"
+    sec: "ch25.S06"
+    topic: "ch25-s06-bilak-vachal"
+    role: "supporting_person"
+    loc: "第25章 L155"
+    desc: "雕塑家、画家、建筑家与象征主义／新艺术相关的哲学思想家（1872—1941），把书视为精神生命的象征，在书中以作者、设计师、插画师、装订师的身份寻求文字与视觉的统一。1909 年出版的《道路》通过具有表现力的图画和哥特风格字体强化对人类未来的精神反思，「令人想起威廉·莫里斯的凯尔姆斯科特出版社的精致作品」。"
+    trans: {name_original: "František Bílak", name_zh: "弗兰迪谢克·比拉克", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1872—1941", "身份": "雕塑家、画家、思想家", "主张": "书是精神生命的象征", "作品": "《道路》1909", "参照": "凯尔姆斯科特出版社"}
+    tags: [ch25, person, czechoslovakia, book_design, symbolism]
+    rel:
+      - ["works/cesta-1909.md", "creator_of", "在1909年出版的《道路》（Cesta）一书中，比拉克通过具有表现力的图画和哥特风格的字体", "第25章 L155"]
+    note: "原文拼作 Bílak，通作 Bílek。"
+
+  - slug: "cesta-1909"
+    type: "work"
+    title: "《道路》"
+    en: "Cesta (1909)"
+    sub_type: "book"
+    sec: "ch25.S06"
+    topic: "ch25-s06-bilak-vachal"
+    role: "supporting_work"
+    loc: "第25章 L155"
+    desc: "比拉克 1909 年出版的著作，以表现力图画与哥特风格字体强化对人类未来的精神反思，「令人想起威廉·莫里斯的凯尔姆斯科特出版社（Kelmscott Press）的精致作品」。"
+    trans: {name_original: "Cesta", name_zh: "《道路》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"作者": "弗兰迪谢克·比拉克", "出版": "1909 年", "特征": "表现力图画＋哥特字体", "参照": "凯尔姆斯科特出版社"}
+    tags: [ch25, work, czechoslovakia, book_design]
+    rel:
+      - ["institutions/kelmscott-press.md", "influenced_by", "令人想起威廉·莫里斯的凯尔姆斯科特出版社（Kelmscott Press）的精致作品", "第25章 L155"]
+    note: "《道路》是捷克「作者自印书」传统的代表作。"
+
+  - slug: "josef-vachal"
+    type: "person"
+    title: "约瑟夫·瓦萨尔"
+    en: "Josef Váchal"
+    sub_type: "artist"
+    sec: "ch25.S06"
+    topic: "ch25-s06-bilak-vachal"
+    role: "supporting_person"
+    loc: "第25章 L155"
+    desc: "画家、雕塑家、木雕师、平面设计师与作家（原文生卒作 1884—1869，显为 1884—1969 之误），常为自己「表达作为艺术家苦恼的书」进行插图绘制、排版、打印与装订。他是捷克自印书传统中分工最彻底的一人。"
+    trans: {name_original: "Josef Váchal", name_zh: "约瑟夫·瓦萨尔", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1969（原文作 1884—1869）", "身份": "画家、雕塑家、木雕师、平面设计师、作家", "工作方式": "自作、自插、自排、自印、自装"}
+    tags: [ch25, person, czechoslovakia, book_design, printmaking]
+    rel:
+      - ["terms/beautiful-book-movement.md", "associated_person", "也常为自己表达作为艺术家苦恼的书进行插图绘制、排版、打印、装订", "第25章 L155"]
+    note: "原文生卒「1884—1869」倒置，卡片按 1884—1969 处理并记原文。"
+
+  - slug: "czechoslovak-stamps-1918"
+    type: "work"
+    title: "捷克斯洛伐克第一套邮票"
+    en: "First Czechoslovak postage stamps (1918)"
+    sub_type: "postage_stamp"
+    sec: "ch25.S07"
+    topic: "ch25-s07-mucha-state"
+    role: "key_work"
+    loc: "第25章 L159"
+    desc: "1918 年，在新宪法制定前两年，引领捷克斯洛伐克走向完全独立的国家委员会邀请慕夏设计新的邮票。第一个邮票系列以布拉格城堡为主要元素——布拉格城堡既是捷克国家身份最突出的象征，也体现了强烈的传统色彩。"
+    trans: {name_original: "First Czechoslovak postage stamps", name_zh: "捷克斯洛伐克第一套邮票", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"年份": "1918 年", "委托": "国家委员会", "设计": "阿尔丰斯·慕夏", "主题": "布拉格城堡", "意义": "国家象征的第一套视觉识别"}
+    tags: [ch25, work, czechoslovakia, postage_stamp, national_identity]
+    rel:
+      - ["persons/alphonse-mucha.md", "creator_of", "引领捷克斯洛伐克走向完全独立的国家委员会（The National Committee）邀请新艺术运动代表艺术家与捷克民族主义者艾尔冯斯·慕夏（Alphonse Mucha）设计新的邮票", "第25章 L159"]
+      - ["places/prague-castle.md", "visualizes", "慕夏设计的第一个邮票系列以布拉格城堡（The Prague Castle）为主要元素", "第25章 L159"]
+    note: "邮票是新国家最先需要的设计品，比商业海报更早。"
+
+  - slug: "czechoslovak-banknotes-1919"
+    type: "work"
+    title: "捷克斯洛伐克早期钞票"
+    en: "Early Czechoslovak banknotes"
+    sub_type: "banknote"
+    sec: "ch25.S07"
+    topic: "ch25-s07-mucha-state"
+    role: "supporting_work"
+    loc: "第25章 L159"
+    desc: "慕夏在邮票之后被邀请设计钞票，其中一些在 1919 与 1920 年流通。他大量使用新艺术运动中的装饰和字体，同时运用狮子、鹰、鸽子等具有捷克国家色彩的符号。"
+    trans: {name_original: "Early Czechoslovak banknotes", name_zh: "捷克斯洛伐克早期钞票", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"设计": "阿尔丰斯·慕夏", "流通": "1919、1920 年", "语汇": "新艺术装饰与字体", "符号": "狮子、鹰、鸽子"}
+    tags: [ch25, work, czechoslovakia, banknote, national_identity]
+    rel:
+      - ["persons/alphonse-mucha.md", "creator_of", "之后慕夏又被邀请设计钞票，其中的一些在1919年和1920年流通", "第25章 L159"]
+    note: "钞票与邮票构成新国家的「纸质视觉识别」。"
+
+  - slug: "slav-epic"
+    type: "work"
+    title: "斯拉夫史诗"
+    en: "The Slav Epic"
+    sub_type: "painting_cycle"
+    sec: "ch25.S07"
+    topic: "ch25-s07-mucha-state"
+    role: "supporting_work"
+    loc: "第25章 L161"
+    desc: "慕夏归国后主要的作品，由 20 幅大型油画构成的组画，1928 年推出。它收到大众不同的回应，「特别是相比于一套将他们带回国家战争历史的组画，许多人在这个时候对现代主义风格中的国际性更感兴趣」。"
+    trans: {name_original: "The Slav Epic", name_zh: "斯拉夫史诗", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"作者": "阿尔丰斯·慕夏", "规模": "20 幅大型油画", "推出": "1928 年", "反应": "评价分歧，被指不及「国家战争史」组画"}
+    tags: [ch25, work, czechoslovakia, painting, national_style]
+    rel:
+      - ["persons/alphonse-mucha.md", "creator_of", "他归国后主要的作品是一套由20幅大型油画构成的，被称为斯拉夫史诗（Slav Epic）的组画", "第25章 L161"]
+    note: "《斯拉夫史诗》的争议说明民族风格在 1920 年代末已不合时宜。"
+
+  - slug: "joseph-capek"
+    type: "person"
+    title: "约瑟夫·恰佩克"
+    en: "Josef Čapek"
+    sub_type: "painter"
+    sec: "ch25.S07"
+    topic: "ch25-s07-cubist-poster"
+    role: "key_person"
+    loc: "第25章 L163"
+    desc: "捷克画家、书籍插画师、封面设计师与作家（1887—1945），1918—1920 年间与德雷曼、克、斯帕拉把立体主义语汇引入海报设计。1918 年为小型文艺刊物《六月》设计的海报描绘以大楼局部为背景的叫卖报童的头与手，其重大意义在于「对用局部图像表现全部客体这一立体主义绘画和拼贴技术的运用」。他还为出版公司设计具有戏剧性的双色书皮。他是作家卡雷尔·恰佩克的兄弟，后者创作了《罗梭的万能工人》并造出「Robot」一词。"
+    trans: {name_original: "Josef Čapek", name_zh: "约瑟夫·恰佩克", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1945", "身份": "画家、插画师、封面设计师、作家", "海报": "《六月》1918", "手法": "局部图像表现全部客体", "亲属": "卡雷尔·恰佩克之弟"}
+    tags: [ch25, person, czechoslovakia, poster, cubism]
+    rel:
+      - ["works/cerven-1918-poster.md", "creator_of", "在于1918年为小型文艺刊物《六月》（Červen）设计的海报中，恰佩克描绘了以大楼局部为背景的叫卖报童的头与手", "第25章 L163"]
+      - ["persons/karel-capek.md", "associated_person", "他的兄弟卡雷尔·恰佩克（Karel Čapek）是话剧《罗梭的万能工人》（R.U.R）的作者", "第25章 L163"]
+    note: "恰佩克的海报把「局部代整体」的立体主义方法用于商业传播。"
+
+  - slug: "cerven-1918-poster"
+    type: "work"
+    title: "《六月》1918 年海报"
+    en: "Červen poster (1918)"
+    sub_type: "poster"
+    sec: "ch25.S07"
+    topic: "ch25-s07-cubist-poster"
+    role: "key_work"
+    loc: "第25章 L163"
+    desc: "约瑟夫·恰佩克 1918 年为小型文艺刊物《六月》设计的海报，描绘以大楼局部为背景的叫卖报童的头与手。它既以海报的视觉风格强化了刊物的现代性，又通过报童前的建筑展示时代城市背景；「这张海报的重大意义在于，恰佩克对用局部图像表现全部客体这一立体主义绘画和拼贴技术的运用」。"
+    trans: {name_original: "Červen poster", name_zh: "《六月》1918 年海报", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"设计": "约瑟夫·恰佩克", "年份": "1918 年", "客户": "《六月》Červen", "图像": "报童的头与手＋大楼局部", "意义": "立体主义「局部代整体」的运用"}
+    tags: [ch25, work, czechoslovakia, poster, cubism]
+    rel:
+      - ["terms/czech-cubist-poster.md", "exemplified_by", "这张海报的重大意义在于，恰佩克对用局部图像表现全部客体这一立体主义绘画和拼贴技术的运用", "第25章 L163"]
+    note: "该海报是捷克立体主义海报的教科书案例。"
+
+  - slug: "czech-cubist-poster"
+    type: "term"
+    title: "捷克立体主义海报"
+    en: "Czech Cubist poster"
+    sub_type: "style"
+    sec: "ch25.S07"
+    topic: "ch25-s07-cubist-poster"
+    role: "key_term"
+    loc: "第25章 L165"
+    desc: "1918—1920 年间由恰佩克、德雷曼、克、斯帕拉等人把立体主义语汇引入海报的短暂潮流，主要为艺术展览、小型刊物、歌舞厅与布拉格艺术社区支持的剧院设计。立体主义的视觉语汇「在捷克并没有像在法国一样被主流的广告海报设计师所采用」，但它伴随着更早的自然主义与分离主义方法实现突破，促进了对其他法国与德国现代风格的引入。"
+    trans: {name_original: "Czech Cubist poster", name_zh: "捷克立体主义海报", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"时期": "1918—1920", "作者": "恰佩克、德雷曼、克、斯帕拉", "客户": "艺术展览、小型刊物、歌舞厅、剧院", "局限": "未被主流广告采用", "作用": "为法德现代风格开路"}
+    tags: [ch25, term, czechoslovakia, poster, cubism]
+    rel:
+      - ["terms/czech-cubism.md", "derived_from", "在1918至1920年间将立体主义语汇引入海报设计中", "第25章 L163"]
+    note: "立体主义海报在捷克只维持三年，却是版面现代化的起点。"
+
+  - slug: "karel-capek"
+    type: "person"
+    title: "卡雷尔·恰佩克"
+    en: "Karel Čapek"
+    sub_type: "writer"
+    sec: "ch25.S07"
+    topic: "ch25-s07-cubist-poster"
+    role: "supporting_person"
+    loc: "第25章 L163"
+    desc: "捷克作家，话剧《罗梭的万能工人》（R.U.R）的作者，该剧是描绘具有人类特性的机器人的早期尝试，「事实上正是卡雷尔·恰佩克创造出了 Robot 一词」。"
+    trans: {name_original: "Karel Čapek", name_zh: "卡雷尔·恰佩克", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"身份": "作家", "作品": "《罗梭的万能工人》R.U.R", "贡献": "创造「Robot」一词"}
+    tags: [ch25, person, czechoslovakia, literature]
+    rel:
+      - ["persons/joseph-capek.md", "associated_person", "他的兄弟卡雷尔·恰佩克（Karel Čapek）是话剧《罗梭的万能工人》（R.U.R）的作者", "第25章 L163"]
+    note: "卡雷尔与约瑟夫是兄弟，两种艺术分工：文学与视觉。"
+
+  - slug: "hans-jakesch"
+    type: "person"
+    title: "汉斯·杰克什"
+    en: "Hans Jakesch"
+    sub_type: "poster_designer"
+    sec: "ch25.S07"
+    topic: "ch25-s07-poster-studios"
+    role: "supporting_person"
+    loc: "第25章 L165"
+    desc: "布尔诺的德语海报设计师（生卒不详）。布尔诺是摩拉维亚主要的工业城市、与德国联系紧密，因此很多布尔诺海报设计师是德国人或具有德国血统。"
+    trans: {name_original: "Hans Jakesch", name_zh: "汉斯·杰克什", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "城市": "布尔诺", "族裔": "德裔"}
+    tags: [ch25, person, czechoslovakia, poster]
+    rel:
+      - ["places/brno.md", "associated_person", "因此，很多布尔诺海报设计师是德国人或具有德国血统，如汉斯·杰克什（Hans Jakesch, 生卒不详）", "第25章 L165"]
+    note: "布尔诺的德裔设计师是捷克平面设计的第二条来源。"
+
+  - slug: "eduard-milen"
+    type: "person"
+    title: "爱德华·米伦"
+    en: "Eduard Milén"
+    sub_type: "poster_designer"
+    sec: "ch25.S07"
+    topic: "ch25-s07-poster-studios"
+    role: "supporting_person"
+    loc: "第25章 L165"
+    desc: "布尔诺海报设计师（1891—1976），为众多文化活动设计海报，并把大部分时间投入到文学杂志《流行报》——负责排版、插图，设计具有现代风格与淡色调的海报。"
+    trans: {name_original: "Eduard Milén", name_zh: "爱德华·米伦", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1976", "城市": "布尔诺", "职务": "《流行报》排版、插图、海报", "风格": "现代风格、淡色调"}
+    tags: [ch25, person, czechoslovakia, poster, editorial_design]
+    rel:
+      - ["publications/lidove-noviny.md", "associated_person", "米伦还将大部分时间一投入到文学杂志《流行报》（Lidové noviny）中", "第25章 L165"]
+      - ["places/brno.md", "associated_person", "爱德华·米伦（Eduard Milén, 1891—1976），后者为众多文化活动设计海报", "第25章 L165"]
+    note: "米伦是布尔诺编辑设计的代表。"
+
+  - slug: "lidove-noviny"
+    type: "publication"
+    title: "《流行报》"
+    en: "Lidové noviny"
+    sub_type: "newspaper"
+    sec: "ch25.S07"
+    topic: "ch25-s07-poster-studios"
+    role: "supporting_publication"
+    loc: "第25章 L167"
+    desc: "布尔诺的文学日报，米伦负责其排版、插图与具有现代风格和淡色调的海报。原文把它称作「文学杂志」，实为日报。"
+    trans: {name_original: "Lidové noviny", name_zh: "《流行报》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"城市": "布尔诺", "类型": "日报（原文作文学杂志）", "设计": "爱德华·米伦"}
+    tags: [ch25, publication, czechoslovakia, newspaper]
+    note: "原文称其为「文学杂志」，Lidové noviny 实为布尔诺日报。"
+
+  - slug: "czech-advertising-studios"
+    type: "institution"
+    title: "捷克广告工作室群"
+    en: "Czech advertising studios (Pacold, UR Praga, Decart, Weigelt, Rötter, Hofbauer-Pokorny, Heilbrun, Vodiaka)"
+    sub_type: "design_agency"
+    sec: "ch25.S07"
+    topic: "ch25-s07-poster-studios"
+    role: "supporting_institution"
+    loc: "第25章 L167"
+    desc: "战间期完成大部分捷克海报作品的一批广告公司：帕克德工作室、布拉格 UR、笛卡尔、魏格特、树根工作室、霍夫鲍尔-帕克尼、埃尔布伦与沃迪卡工作室。原文把它们并列为「广告公司」，说明捷克商业海报已进入代理制。"
+    trans: {name_original: "Studio Pacold / UR Praga / Decart / Weigelt / Studio Rötter / Hofbauer-Pokorny / Heilbrun / The Vodiaka Studios", name_zh: "捷克广告工作室群", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"组成": "Pacold、UR Praga、Decart、Weigelt、Rötter、Hofbauer-Pokorny、Heilbrun、Vodiaka", "功能": "承接大部分商业海报", "意义": "广告代理制的形成"}
+    tags: [ch25, institution, czechoslovakia, advertising, design_agency]
+    rel:
+      - ["persons/emil-weiss.md", "associated_person", "埃米尔·韦斯（Emil Weiss，1896—1964）是一位隶属于工作室的行业领先的海报设计师", "第25章 L167"]
+    note: "把八家工作室合成一张卡，避免碎片化；各家在原文只有名称。"
+
+  - slug: "emil-weiss"
+    type: "person"
+    title: "埃米尔·韦斯"
+    en: "Emil Weiss"
+    sub_type: "poster_designer"
+    sec: "ch25.S07"
+    topic: "ch25-s07-poster-studios"
+    role: "supporting_person"
+    loc: "第25章 L167"
+    desc: "隶属于广告工作室的行业领先海报设计师（1896—1964），为男士时尚、阿尔罕布拉与卢赛恩歌舞饭店等夜总会、少年沃尔特汽车设计，深受美国、德国与法国流行趋势影响。"
+    trans: {name_original: "Emil Weiss", name_zh: "埃米尔·韦斯", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1964", "客户": "男士时尚、Alhambra、Lucerne、Walter Junior 汽车", "影响": "美国、德国、法国流行趋势"}
+    tags: [ch25, person, czechoslovakia, poster, advertising]
+    rel:
+      - ["institutions/czech-advertising-studios.md", "member_of", "埃米尔·韦斯（Emil Weiss，1896—1964）是一位隶属于工作室的行业领先的海报设计师", "第25章 L167"]
+    note: "韦斯代表「代理制内的职业海报家」，与独立艺术家格塞拉相对。"
+
+  - slug: "zdenek-rykr"
+    type: "person"
+    title: "日登涅克·里克尔"
+    en: "Zdeněk Rykr"
+    sub_type: "painter"
+    sec: "ch25.S07"
+    topic: "ch25-s07-poster-studios"
+    role: "supporting_person"
+    loc: "第25章 L169"
+    desc: "捷克画家、书籍设计师与插画师（1900—1940），与格塞拉同属「独立设计师」一类——「从事着绘画、书籍设计和插图等其他活动」，与广告公司的职业海报家形成显著不同。"
+    trans: {name_original: "Zdeněk Rykr", name_zh: "日登涅克·里克尔", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1940", "身份": "画家、书籍设计师、插画师", "类型": "独立设计师"}
+    tags: [ch25, person, czechoslovakia, painting, poster]
+    rel:
+      - ["persons/frantisek-kysela.md", "associated_person", "而后者如弗兰迪谢克·格塞拉（František Kysela）和日登涅克·里克尔（Zdeněk Rykr, 1900—1940）", "第25章 L169"]
+    note: "原文把里克尔与格塞拉并列为「独立设计师」。"
+
+  - slug: "oldrich-menhart"
+    type: "person"
+    title: "奥尔德里奇·门哈特"
+    en: "Oldřich Menhart"
+    sub_type: "type_designer"
+    sec: "ch25.S07"
+    topic: "ch25-s07-menhart"
+    role: "key_person"
+    loc: "第25章 L173"
+    desc: "捷克字体设计师（1897—1962），1932 年为德国鲍尔铸造公司设计门哈特古体与门哈特花体。他回避派西的强烈个人风格，转从书法与更古老的版面设计中寻找灵感；不是靠民俗或装饰元素，而是考虑捷克语中大量变音符号的特性来解决「设计与民族精神相协调」的问题。他的字体「为捷克文字排版的特殊性提供了合理的解决方案，成为第一个获得国际认可的捷克面孔」，并为门哈特罗马、1936 年为蒙纳公司设计的斜体以及二战后许多字体铺垫。"
+    trans: {name_original: "Oldřich Menhart", name_zh: "奥尔德里奇·门哈特", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1962", "客户": "鲍尔铸造厂 1932、蒙纳 1936", "字体": "Menhart Antiqua、Menhart Cursive、Menhart Roman", "方法": "书法＋古版面＋变音符号", "意义": "第一个获国际认可的捷克字体"}
+    tags: [ch25, person, czechoslovakia, typeface, typography]
+    rel:
+      - ["works/menhart-antiqua.md", "creator_of", "直到1932年，奥尔德里奇·门哈特（Oldrich Menhart, 1897—1962）为德国鲍尔铸造公司（Bauer Foundry）设计了门哈特古体（Menhart Antiqua）和门哈特花体（Menhart Cursive）", "第25章 L171"]
+      - ["persons/vojtech-preissig.md", "influenced_by", "虽然受到帕西古字体的影响，但门哈特回避了派西具有强烈个人风格的特征", "第25章 L171"]
+    note: "门哈特把「民族字体」从装饰问题变成编码问题（变音符号）。"
+
+  - slug: "menhart-antiqua"
+    type: "work"
+    title: "门哈特古体与门哈特花体"
+    en: "Menhart Antiqua / Menhart Cursive"
+    sub_type: "typeface"
+    sec: "ch25.S07"
+    topic: "ch25-s07-menhart"
+    role: "key_work"
+    loc: "第25章 L171"
+    desc: "门哈特 1932 年为德国鲍尔铸造公司设计的两套字体。它们为捷克文字排版的特殊性（大量变音符号）提供了合理解决方案，成为第一个获国际认可的捷克字体（图 25.08 为门哈特罗马）。"
+    trans: {name_original: "Menhart Antiqua / Menhart Cursive", name_zh: "门哈特古体／门哈特花体", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"设计": "奥尔德里奇·门哈特", "年份": "1932 年", "客户": "鲍尔铸造厂", "解决的问题": "捷克语变音符号", "图版": "图 25.08（Menhart Roman）"}
+    tags: [ch25, work, czechoslovakia, typeface]
+    rel:
+      - ["institutions/bauer-foundry.md", "commissioned_by", "为德国鲍尔铸造公司（Bauer Foundry）设计了门哈特古体（Menhart Antiqua）和门哈特花体（Menhart Cursive）", "第25章 L171"]
+    note: "门哈特古体是本章两套「民族字体」中的第二套。"
+
+  - slug: "poetism"
+    type: "term"
+    title: "诗学主义"
+    en: "Poetism"
+    sub_type: "movement"
+    sec: "ch25.S08"
+    topic: "ch25-s08-teige-theory"
+    role: "key_term"
+    loc: "第25章 L177"
+    desc: "泰格 1924 年提出的理论，把社会与审美两个维度合在一起：作为社会理论，它呼吁通过革命斗争创造新社会，但不同于传统政治理念，它考虑到个人对世界情感体验的需求。泰格把构成主义中政治与思想的严谨性与诗学主义的自由和诗性并列：构成主义是生活的基础，诗学主义是「生命之冠」，代表诗性的崇高，目的是愉悦而非政治。"
+    trans: {name_original: "Poetism", name_zh: "诗学主义", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"提出": "卡雷尔·泰格 1924", "两个维度": "社会革命与个人情感体验", "构成主义": "生活的基础", "诗学主义": "「生命之冠」，愉悦而非政治"}
+    tags: [ch25, term, czechoslovakia, avant_garde, theory]
+    rel:
+      - ["persons/karel-teige.md", "introduced_by", "泰格于1924年将这种理念融入他包含社会与审美两个维度的诗学主义（Poetism）理论中", "第25章 L177"]
+      - ["terms/constructivism.md", "associated_work", "泰格为此将构成主义（Constructivism）中政治和思想的严谨性与诗学主义的自由和诗性并列而论", "第25章 L177"]
+    note: "诗学主义是捷克先锋区别于俄国构成主义的关键：它保留个人愉悦。"
+
+  - slug: "picture-poem"
+    type: "term"
+    title: "图片诗"
+    en: "Picture poem (obrazové básně)"
+    sub_type: "genre"
+    sec: "ch25.S08"
+    topic: "ch25-s08-teige-theory"
+    role: "key_term"
+    loc: "第25章 L177"
+    desc: "德夫采勒的宣言媒介，把摄影素材片段按一定方式重构，使其能传达信息。泰格认为图片诗是可以代替写作的视觉叙事工具，并把这种理念融入诗学主义。20 世纪 20 年代初他虽把图片诗视作自由的艺术品，但仍相信书面设计是图片诗与诗学主义的最佳应用形式——除去封面，文本也应该进行带有表达性的版式设计。"
+    trans: {name_original: "obrazové básně", name_zh: "图片诗", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"别名": "obrazové básně", "方法": "摄影片段重构", "主张": "可代替写作的视觉叙事", "最佳载体": "书籍与封面版式"}
+    tags: [ch25, term, czechoslovakia, avant_garde, typography]
+    rel:
+      - ["persons/karel-teige.md", "introduced_by", "他支持图片诗（obrazové básně）的发展，后者作为理想的表达媒介，将摄影素材片段按一定方式进行重构", "第25章 L177"]
+      - ["terms/typofoto.md", "predecessor_of", "泰格将这种装饰字和摄影图片相结合的形式称为“版饰图像”（typofoto）", "第25章 L190"]
+    note: "图片诗是捷克先锋的原创体裁，S08 全节以其为线。"
+
+  - slug: "typofoto"
+    type: "term"
+    title: "版饰图像"
+    en: "Typofoto"
+    sub_type: "technique"
+    sec: "ch25.S08"
+    topic: "ch25-s08-typofoto"
+    role: "key_term"
+    loc: "第25章 L190"
+    desc: "泰格对「装饰字与摄影图片相结合」这一形式的命名，在《字母表》1926 中最完整地实现：每一个字母用一页表现，舞者图像被安放在粗黑线条构成的框架内，表现或补充其作为版面设计本身的形式。它与拜尔的「字体图像」（Typophoto）、兹沃特的版面实验属同一族技术。"
+    trans: {name_original: "Typofoto", name_zh: "版饰图像", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"命名者": "卡雷尔·泰格", "构成": "装饰字＋摄影图片", "代表作": "《字母表》1926（图 25.09）", "同类": "拜尔 Typophoto、兹沃特版面"}
+    tags: [ch25, term, czechoslovakia, typography, photomontage]
+    rel:
+      - ["works/abeceda-1926.md", "exemplified_by", "泰格将这种装饰字和摄影图片相结合的形式称为“版饰图像”（typofoto）", "第25章 L190"]
+    note: "版饰图像是本章「版面＝叙事」的技术核心。"
+
+  - slug: "abeceda-1926"
+    type: "work"
+    title: "《字母表》"
+    en: "Abeceda"
+    sub_type: "book"
+    sec: "ch25.S08"
+    topic: "ch25-s08-typofoto"
+    role: "key_work"
+    loc: "第25章 L190"
+    desc: "勒斯瓦 1926 年的诗集，泰格通过展示舞者梅尔诺娃按照二十六个罗马字母摆出相应姿势的图片实现版面设计与舞蹈的结合（图 25.09）。在一场公开表演中，勒斯瓦朗诵诗句作为梅尔诺娃舞蹈的伴奏，泰格使用来源于此次演出的图片作为版面素材。每一个字母用一页表现，舞者图像被安放在粗黑线条构成的框架内。"
+    trans: {name_original: "Abeceda", name_zh: "《字母表》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"作者": "韦杰斯拉夫·勒斯瓦", "设计": "卡雷尔·泰格 1926", "舞者": "妙卡·梅尔诺娃", "结构": "26 个字母各占一页", "图版": "图 25.09"}
+    tags: [ch25, work, czechoslovakia, book_design, typography]
+    rel:
+      - ["persons/milca-mayerova.md", "associated_person", "泰格通过展示舞者妙卡·梅尔诺娃（Milča Mayerová）按照二十六个罗马字母摆出相应姿势的图片实现了版面设计与舞蹈的结合", "第25章 L190"]
+      - ["persons/vitezslav-nezval.md", "author_of", "在勒斯瓦1926年的诗集《字母表》（Abeceda）中", "第25章 L190"]
+    note: "《字母表》是本章最完整的「版面＝编舞」案例。"
+
+  - slug: "milca-mayerova"
+    type: "person"
+    title: "妙卡·梅尔诺娃"
+    en: "Milča Mayerová"
+    sub_type: "dancer"
+    sec: "ch25.S08"
+    topic: "ch25-s08-typofoto"
+    role: "supporting_person"
+    loc: "第25章 L190"
+    desc: "舞者，在《字母表》中以身体摆出二十六个罗马字母的姿势，其图像成为泰格版面设计的素材；她还在一场公开表演中为勒斯瓦的诗朗诵伴舞。"
+    trans: {name_original: "Milča Mayerová", name_zh: "妙卡·梅尔诺娃", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"身份": "舞者", "作品": "《字母表》26 个字母姿势", "表演": "勒斯瓦诗朗诵的伴舞"}
+    tags: [ch25, person, czechoslovakia, dance, typography]
+    rel:
+      - ["works/abeceda-1926.md", "contributor_to", "泰格通过展示舞者妙卡·梅尔诺娃（Milča Mayerová）按照二十六个罗马字母摆出相应姿势的图片", "第25章 L190"]
+    note: "梅尔诺娃把身体变成字体，是本章跨媒介设计的最极端案例。"
+
+  - slug: "vitezslav-nezval"
+    type: "person"
+    title: "韦杰斯拉夫·勒斯瓦"
+    en: "Vítězslav Nezval"
+    sub_type: "poet"
+    sec: "ch25.S08"
+    topic: "ch25-s08-typofoto"
+    role: "supporting_person"
+    loc: "第25章 L188"
+    desc: "捷克诗人（1900—1958），德夫采勒成员，泰格在书籍制作中最亲密的合作者与理论践行者之一。著有《纯爱》《哑剧》《无线电波》《字母表》，泰格为其多部诗集设计版式。"
+    trans: {name_original: "Vítězslav Nezval", name_zh: "韦杰斯拉夫·勒斯瓦", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1958", "身份": "诗人、德夫采勒成员", "作品": "《纯爱》《哑剧》《无线电波》《字母表》", "合作": "卡雷尔·泰格"}
+    tags: [ch25, person, czechoslovakia, poetry, avant_garde]
+    rel:
+      - ["institutions/devetsil.md", "member_of", "泰格在书籍制作中最亲密的合作者，同时也是他理论的践行者包括诗人韦杰斯拉夫·勒斯瓦（Vitěslav Nezval, 1900—1958）", "第25章 L188"]
+      - ["works/abeceda-1926.md", "author_of", "在勒斯瓦1926年的诗集《字母表》（Abeceda）中", "第25章 L190"]
+    note: "勒斯瓦的诗是泰格版面的内容来源。"
+
+  - slug: "jaroslav-seifert"
+    type: "person"
+    title: "扬诺斯拉夫·赛伊冯特"
+    en: "Jaroslav Seifert"
+    sub_type: "poet"
+    sec: "ch25.S08"
+    topic: "ch25-s08-typofoto"
+    role: "supporting_person"
+    loc: "第25章 L190"
+    desc: "捷克诗人（1901—1986），德夫采勒成员，泰格的合作者。1925 年与泰格合作出版诗集《无线电波》，泰格为其创作受达达主义影响的封面。"
+    trans: {name_original: "Jaroslav Seifert", name_zh: "扬诺斯拉夫·赛伊冯特", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1986", "身份": "诗人、德夫采勒成员", "合作": "《无线电波》1925"}
+    tags: [ch25, person, czechoslovakia, poetry]
+    rel:
+      - ["works/navjnach-tsf-1925.md", "author_of", "1925年，泰格与赛伊冯特合作出版了诗集《无线电波》（Navjnach TSF）", "第25章 L190"]
+    note: "赛伊冯特后来获诺贝尔文学奖（1984），本章只记其在德夫采勒时期的活动。"
+
+  - slug: "navjnach-tsf-1925"
+    type: "work"
+    title: "《无线电波》"
+    en: "Navjnach TSF"
+    sub_type: "book"
+    sec: "ch25.S08"
+    topic: "ch25-s08-typofoto"
+    role: "supporting_work"
+    loc: "第25章 L190"
+    desc: "泰格与赛伊冯特 1925 年合作出版的诗集，泰格为其创作受达达主义影响的封面：包含大号 19 世纪埃及字母、收音机扬声器与标志性的达达主义符号——相近的指向特定方向的手指，指向出版日期。泰格试图为每首诗设计独特视觉样式，使版式与诗的内容相对应。"
+    trans: {name_original: "Navjnach TSF", name_zh: "《无线电波》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"作者": "赛伊冯特", "设计": "卡雷尔·泰格 1925", "封面": "埃及字母、扬声器、指向手指", "方法": "每首诗一种视觉样式"}
+    tags: [ch25, work, czechoslovakia, book_design, dada]
+    rel:
+      - ["persons/jaroslav-seifert.md", "author_of", "1925年，泰格与赛伊冯特合作出版了诗集《无线电波》（Navjnach TSF）", "第25章 L190"]
+      - ["terms/dada.md", "influenced_by", "泰格为其创作了受达达主义影响的封面设计", "第25章 L190"]
+    note: "《无线电波》是泰格把达达手法用于书籍设计的第一件完整作品。"
+
+  - slug: "odeon-publishing"
+    type: "institution"
+    title: "欧德恩出版社"
+    en: "Odeon"
+    sub_type: "publisher"
+    sec: "ch25.S08"
+    topic: "ch25-s08-aventinum-odeon"
+    role: "key_institution"
+    loc: "第25章 L194"
+    desc: "德夫采勒主要的出版商，负责人为扬·弗洛米克。从 1925 年弗洛米克成立出版社开始，他就聘请泰格从事写作、排版、翻译与编辑工作。到 1931 年德夫采勒解散时，欧德恩已出版约 130 本设计前卫的书。原文把它与阿文迪诺、玛拉德奇、弗兰迪赛克·保罗韦并列为愿意为前卫作家出版现代书籍的出版社。"
+    trans: {name_original: "Odeon", name_zh: "欧德恩出版社", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"成立": "1925 年（弗洛米克）", "负责人": "扬·弗洛米克", "合作": "卡雷尔·泰格", "产量": "至 1931 年约 130 本前卫书"}
+    tags: [ch25, institution, czechoslovakia, publisher, avant_garde]
+    rel:
+      - ["persons/karel-teige.md", "associated_person", "他就聘请泰格从事写作、排版、翻译和编辑工作", "第25章 L194"]
+    note: "欧德恩是捷克前卫书籍的基础设施。"
+
+  - slug: "aventinum"
+    type: "institution"
+    title: "阿文迪诺出版社"
+    en: "Aventinum"
+    sub_type: "publisher"
+    sec: "ch25.S08"
+    topic: "ch25-s08-aventinum-odeon"
+    role: "supporting_institution"
+    loc: "第25章 L194"
+    desc: "捷克出版社，与玛拉德奇、欧德恩、弗兰迪赛克·保罗韦并列为「愿意为德夫采勒圈内或其他作家和设计师出版现代书籍」的出版商。慕思卡曾与泰格合作，并一度担任阿文迪诺的艺术编辑。"
+    trans: {name_original: "Aventinum", name_zh: "阿文迪诺出版社", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"国别": "捷克斯洛伐克", "定位": "前卫书籍出版社", "艺术编辑": "弗兰迪谢克·慕思卡"}
+    tags: [ch25, institution, czechoslovakia, publisher]
+    rel:
+      - ["persons/frantisek-muzika.md", "associated_person", "慕思卡曾与泰格合作，并一度担任阿文迪诺的艺术编辑", "第25章 L196"]
+    note: "阿文迪诺与欧德恩构成捷克前卫出版的双极。"
+
+  - slug: "jindrich-styrsky"
+    type: "person"
+    title: "因杰克·施德斯基"
+    en: "Jindřich Štyrský"
+    sub_type: "painter"
+    sec: "ch25.S08"
+    topic: "ch25-s08-aventinum-odeon"
+    role: "key_person"
+    loc: "第25章 L196"
+    desc: "捷克画家、摄影师与书籍设计师（1899—1942），德夫采勒成员。1923 年为勒斯瓦的诗与散文《哑剧》设计封面（彩图 26），带有诗意的封面包含安静的皮埃罗、地图、海上帆船、飞行中的飞机、棕榈树与精致花束，大量旅行形象表现德夫采勒成员对远游的兴趣。他与托恩 1925 年去巴黎，提出「人工主义」；1934 年成为布拉格超现实主义团体成员，为捷克版方托马斯侦探小说设计戏剧性封面。"
+    trans: {name_original: "Jindřich Štyrský", name_zh: "因杰克·施德斯基", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1942", "身份": "画家、摄影师、书籍设计师、德夫采勒成员", "作品": "《哑剧》封面 1923（彩图 26）", "理论": "人工主义 1925（与托恩）", "后期": "布拉格超现实主义 1934"}
+    tags: [ch25, person, czechoslovakia, book_design, surrealism]
+    rel:
+      - ["institutions/devetsil.md", "member_of", "德夫采勒其他的设计师如因杰克·施德斯基（Jindřich Styrsky, 1899—1942）", "第25章 L196"]
+      - ["terms/artificialism.md", "introduced_by", "施德斯基与托恩于1925年去到巴黎，并提出了一种新的美学理论——人工主义（Artificialism）", "第25章 L196"]
+    note: "原文在 L185 作「茵迪奇·德勒斯基」、L201 作「因杰克·施德斯基」，同一人两种译名。"
+
+  - slug: "toyen"
+    type: "person"
+    title: "托恩"
+    en: "Toyen (Marie Čermínová)"
+    sub_type: "painter"
+    sec: "ch25.S08"
+    topic: "ch25-s08-aventinum-odeon"
+    role: "key_person"
+    loc: "第25章 L196"
+    desc: "捷克画家（1902—1980），本名玛丽亚·切米诺娃，与施德斯基是搭档。两人 1925 年去巴黎并提出人工主义：保留诗学主义中诗意的部分，但希望放弃构成主义的基础，以此解放画作。1934 年成为布拉格超现实主义团体成员。"
+    trans: {name_original: "Toyen (Marie Čermínová)", name_zh: "托恩", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1980", "本名": "玛丽亚·切米诺娃", "搭档": "因杰克·施德斯基", "理论": "人工主义 1925", "后期": "超现实主义 1934"}
+    tags: [ch25, person, czechoslovakia, painting, surrealism]
+    rel:
+      - ["institutions/devetsil.md", "member_of", "他的搭档托恩（又名玛丽亚·切米诺娃）（Toyen，又名 Marie Čermínová, 1902—1980）", "第25章 L196"]
+      - ["terms/artificialism.md", "introduced_by", "施德斯基与托恩于1925年去到巴黎，并提出了一种新的美学理论——人工主义（Artificialism）", "第25章 L196"]
+    note: "原文在 L185 作「茵迪奇·德勒斯基」、L201 作「托恩」；托恩为化名，本名 Čermínová。"
+
+  - slug: "artificialism"
+    type: "term"
+    title: "人工主义"
+    en: "Artificialism"
+    sub_type: "movement"
+    sec: "ch25.S08"
+    topic: "ch25-s08-aventinum-odeon"
+    role: "supporting_term"
+    loc: "第25章 L196"
+    desc: "施德斯基与托恩 1925 年在巴黎提出的美学理论，保留诗学主义中诗意的部分，但希望放弃构成主义的基础，以此解放画作——「后者被泰格视为诗学主义中至关重要的部分」，因此人工主义与泰格的理论构成分歧。"
+    trans: {name_original: "Artificialism", name_zh: "人工主义", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"提出": "施德斯基与托恩 1925", "地点": "巴黎", "主张": "保留诗意、放弃构成主义基础", "分歧": "与泰格的诗学主义"}
+    tags: [ch25, term, czechoslovakia, avant_garde, theory]
+    rel:
+      - ["terms/poetism.md", "challenges_claim", "人工主义保留了诗学主义中诗意的部分，但希望放弃结构主义（Constructivisit）的基础", "第25章 L196"]
+    note: "人工主义是德夫采勒内部第一次理论分裂。"
+
+  - slug: "czech-surrealism"
+    type: "term"
+    title: "捷克超现实主义"
+    en: "Czech Surrealism"
+    sub_type: "movement"
+    sec: "ch25.S08"
+    topic: "ch25-s08-surrealism-czech"
+    role: "key_term"
+    loc: "第25章 L201"
+    desc: "1934 年成立的布拉格超现实主义团体，成员包括施德斯基、托恩与泰格，与法国超现实主义团体举办联合展览并展出翻译作品。它开始影响捷克先锋装帧设计：施德斯基在捷克版艾吕雅作品中用老式版画制作拼贴封面与四张插图；泰格创作带色情意味的拼贴，在裸体女性身体局部插入风景，并为勒斯瓦作品设计受超现实主义启发的蒙太奇封面。但泰格在 30 年代初出版的建筑与家居类书籍中仍保留严格的构成主义设计方法。"
+    trans: {name_original: "Czech Surrealism", name_zh: "捷克超现实主义", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"成立": "1934 年（布拉格）", "成员": "施德斯基、托恩、泰格", "活动": "与法国团体联展", "影响": "拼贴封面、蒙太奇插图", "例外": "泰格建筑书仍用构成主义"}
+    tags: [ch25, term, czechoslovakia, surrealism, book_design]
+    rel:
+      - ["terms/surrealism.md", "derived_from", "许多捷克艺术家对超现实主义（Surrealism）产生了兴趣", "第25章 L201"]
+      - ["persons/karel-teige.md", "member_of", "1934年，施德斯基、托恩和泰格成为新成立的布拉格超现实主义团体的成员", "第25章 L203"]
+    note: "捷克超现实主义是本章先锋叙事的终点，也是 S09 功能主义的分界。"

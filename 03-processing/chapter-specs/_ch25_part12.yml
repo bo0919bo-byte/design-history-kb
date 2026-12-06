@@ -1,0 +1,169 @@
+  - slug: "austrian-werkbund"
+    type: "institution"
+    title: "奥地利制造联盟"
+    en: "Österreichischer Werkbund"
+    sub_type: "design_association"
+    sec: "ch25.S18"
+    topic: "ch25-s18-werkbund-austria"
+    role: "key_institution"
+    loc: "第25章 L484"
+    desc: "德国制造联盟的奥地利分支，1912 年成立，活跃程度远不及德国。它在维也纳办过 1912 年德国工艺大会后一度瘫痪，直到 1920 年代末才恢复。奥德之间的核心差异在品位：奥地利不接受工业化，认为质量比数量更重要，而质量只能靠精细工艺达到。1928 年弗兰克领导复兴运动，1930 年决定建造模型住宅区，1933—1934 年在政治上分裂。"
+    trans: {name_original: "Österreichischer Werkbund", name_zh: "奥地利制造联盟", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1912", "母体": "德国制造联盟", "活动": "1912 维也纳德国工艺大会", "立场": "拒绝工业化、质量优于数量", "复兴": "1928 弗兰克", "结局": "1934 分裂"}
+    tags: [ch25, institution, austria, werkbund, craft]
+    rel:
+      - ["institutions/deutscher-werkbund.md", "part_of", "奥地利制造联盟是其在德国母公司的一个分支协会，成立于1912年", "第25章 L484"]
+      - ["persons/josef-frank.md", "associated_person", "1928年左右，约瑟夫·弗兰克领导了一项运动，使该协会重新振作起来，从而选出了新的领导班子", "第25章 L486"]
+      - ["works/werkbund-siedlung-1932.md", "associated_work", "1930年，奥地利制造联盟决定创建一个模型住宅区", "第25章 L486"]
+      - ["events/weissenhof-1927.md", "associated_event", "1930年，奥地利制造联盟决定创建一个模型住宅区，类似于1927年斯图加特白院聚落展览", "第25章 L486"]
+      - ["persons/josef-hoffmann.md", "associated_person", "也有许多人在约瑟夫·霍夫曼领导的一个新组织中重聚", "第25章 L492"]
+      - ["terms/old-craft-new-craft.md", "associated_work", "到1933年年底，奥地利工艺已经分成了两个阵营", "第25章 L492"]
+    note: "原文把「德国制造联盟」称为「母公司」，是组织比喻，不是企业从属关系。"
+
+  - slug: "werkbund-siedlung-1932"
+    type: "work"
+    title: "奥地利制造联盟 1932 模型住宅区"
+    en: "Werkbundsiedlung Wien 1932"
+    sub_type: "housing_estate"
+    sec: "ch25.S18"
+    topic: "ch25-s18-werkbund-siedlung"
+    role: "key_work"
+    loc: "第25章 L486"
+    desc: "奥地利制造联盟 1930 年决定、1932 年在弗兰克指导下完成的模型住宅区，做法仿照 1927 年斯图加特白院聚落。受邀者有奥地利的路斯与纽特拉、荷兰的里特费尔德、德国的哈林、法国的卢卡特。弗兰克把它当作高密度职工住房之外的替代方案：独栋住宅面向中产阶级，挑战在于「以最小的空间获得最大的舒适度」。"
+    trans: {name_original: "Werkbundsiedlung Wien", name_zh: "奥地利制造联盟模型住宅区", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"决定": "1930", "完成": "1932", "主持": "约瑟夫·弗兰克", "参照": "白院聚落 1927", "参与者": "路斯、纽特拉、里特费尔德、哈林、卢卡特", "命题": "最小空间最大舒适"}
+    tags: [ch25, work, austria, housing, werkbund]
+    rel:
+      - ["institutions/austrian-werkbund.md", "associated_institution", "1930年，奥地利制造联盟决定创建一个模型住宅区", "第25章 L486"]
+      - ["persons/josef-frank.md", "created_by", "在弗兰克的指导下，这个项目于1932年完成", "第25章 L488"]
+      - ["persons/adolf-loos.md", "contributor_to", "其中包括来自奥地利的阿道夫·路斯（Adolf Loos, 1870—1933）和理查德·纽特（Richard Neutra, 1892—1970）", "第25章 L488"]
+      - ["persons/richard-neutra.md", "contributor_to", "其中包括来自奥地利的阿道夫·路斯（Adolf Loos, 1870—1933）和理查德·纽特（Richard Neutra, 1892—1970）", "第25章 L488"]
+      - ["persons/gerrit-rietveld.md", "contributor_to", "来自荷兰的赫里特·里特费尔德（Gerrit Rietveld）", "第25章 L488"]
+      - ["persons/hugo-haring.md", "contributor_to", "来自德国的胡戈·哈林（Hugo Häring, 1882—1958）", "第25章 L488"]
+      - ["persons/andre-lurcat.md", "contributor_to", "以及来自法国的安德·卢卡特（André Lurçat, 1894—1970）", "第25章 L488"]
+      - ["events/weissenhof-1927.md", "derived_from", "1930年，奥地利制造联盟决定创建一个模型住宅区，类似于1927年斯图加特白院聚落展览", "第25章 L486"]
+    note: "原文在 L488 说「在斯图加特，奥地利以及一些国际设计师都被邀请参加」，句式串行，实际指维也纳的这处住宅区；卡片按上下文理解为维也纳项目。"
+
+  - slug: "richard-neutra"
+    type: "person"
+    title: "理查德·纽特"
+    en: "Richard Neutra"
+    sub_type: "architect"
+    sec: "ch25.S18"
+    topic: "ch25-s18-werkbund-siedlung"
+    role: "supporting_person"
+    loc: "第25章 L488"
+    desc: "奥地利裔建筑师（1892—1970），生于维也纳，后以美国现代主义住宅闻名。1932 年受邀参加奥地利制造联盟模型住宅区，是「来自奥地利的国际设计师」之一。"
+    trans: {name_original: "Richard Neutra", name_zh: "理查德·纽特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1970", "身份": "建筑师", "出身": "维也纳", "参与": "1932 模型住宅区", "去向": "美国"}
+    tags: [ch25, person, austria, architect, modernism]
+    rel:
+      - ["works/werkbund-siedlung-1932.md", "contributor_to", "其中包括来自奥地利的阿道夫·路斯（Adolf Loos, 1870—1933）和理查德·纽特（Richard Neutra, 1892—1970）", "第25章 L488"]
+    note: "原文把他与路斯并列为「来自奥地利」的两位，说明流散建筑师仍被算作本国代表。"
+
+  - slug: "hugo-haring"
+    type: "person"
+    title: "胡戈·哈林"
+    en: "Hugo Häring"
+    sub_type: "architect"
+    sec: "ch25.S18"
+    topic: "ch25-s18-werkbund-siedlung"
+    role: "supporting_person"
+    loc: "第25章 L488"
+    desc: "德国建筑师（1882—1958），1932 年受邀参加奥地利制造联盟模型住宅区。他是德国有机建筑路线的代表，与严格的几何现代主义有别。"
+    trans: {name_original: "Hugo Häring", name_zh: "胡戈·哈林", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1958", "身份": "建筑师", "国别": "德国", "参与": "1932 模型住宅区"}
+    tags: [ch25, person, germany, architect, modernism]
+    rel:
+      - ["works/werkbund-siedlung-1932.md", "contributor_to", "来自德国的胡戈·哈林（Hugo Häring, 1882—1958）", "第25章 L488"]
+    note: "原文对参展者只列姓名与国别，未描述各自方案。"
+
+  - slug: "andre-lurcat"
+    type: "person"
+    title: "安德·卢卡特"
+    en: "André Lurçat"
+    sub_type: "architect"
+    sec: "ch25.S18"
+    topic: "ch25-s18-werkbund-siedlung"
+    role: "supporting_person"
+    loc: "第25章 L488"
+    desc: "法国建筑师（1894—1970），1932 年受邀参加奥地利制造联盟模型住宅区，是受邀名单中唯一的法国人。"
+    trans: {name_original: "André Lurçat", name_zh: "安德·卢卡特", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1970", "身份": "建筑师", "国别": "法国", "参与": "1932 模型住宅区"}
+    tags: [ch25, person, france, architect, modernism]
+    rel:
+      - ["works/werkbund-siedlung-1932.md", "contributor_to", "以及来自法国的安德·卢卡特（André Lurçat, 1894—1970）", "第25章 L488"]
+    note: "原文译名「安德·卢卡特」缺「烈」音，通译「安德烈·吕尔萨」，卡片从原文。"
+
+  - slug: "old-craft-new-craft"
+    type: "term"
+    title: "「老工艺」与「新工艺」"
+    en: "old craft / new craft"
+    sub_type: "political_split"
+    sec: "ch25.S18"
+    topic: "ch25-s18-split-1934"
+    role: "key_term"
+    loc: "第25章 L492"
+    desc: "1933 年底奥地利工艺界分裂出的两个阵营：「老工艺」几乎包括所有社会主义者与犹太人；「新工艺」主要是跟随霍夫曼的保守派与罗马天主教成员。1934 年初「新工艺」成为奥地利官方工艺，两位副总裁是霍夫曼与贝伦斯。这不是风格之争，而是政治清洗在设计界的投影。"
+    trans: {name_original: "alte Kunst / neue Kunst", name_zh: "老工艺／新工艺", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"分野": "1933 年底", "老工艺": "社会主义者＋犹太人", "新工艺": "霍夫曼派＋天主教保守派", "1934": "新工艺成为官方", "副总裁": "霍夫曼、贝伦斯"}
+    tags: [ch25, term, austria, politics, craft]
+    rel:
+      - ["persons/josef-frank.md", "associated_person", "开始对犹太成员，如约瑟夫·弗兰克发起了抗议", "第25章 L492"]
+      - ["persons/josef-hoffmann.md", "associated_person", "也有许多人在约瑟夫·霍夫曼领导的一个新组织中重聚", "第25章 L492"]
+      - ["persons/peter-behrens.md", "associated_person", "其两位副总裁分别是著名建筑师约瑟夫·霍夫曼和彼得·贝伦斯（Peter Behrens）", "第25章 L492"]
+      - ["institutions/austrian-werkbund.md", "part_of", "到1933年年底，奥地利工艺已经分成了两个阵营", "第25章 L492"]
+    note: "原文用引号标出「老工艺」「新工艺」，是当时政治语汇，不是设计史分期术语。"
+
+  - slug: "fatherland-front"
+    type: "institution"
+    title: "祖国阵线"
+    en: "Vaterländische Front"
+    sub_type: "political_party"
+    sec: "ch25.S18"
+    topic: "ch25-s18-split-1934"
+    role: "supporting_institution"
+    loc: "第25章 L494"
+    desc: "1934 年初奥地利唯一被保留的政党，属保守阵营。原文用它标记奥地利政治空间的收缩：除它之外所有政党被废除，几个月后国家颁布独裁宪法，共和国变成联邦政府。"
+    trans: {name_original: "Vaterländische Front", name_zh: "祖国阵线", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "保守政党", "1934": "唯一合法政党", "后果": "独裁宪法、共和制终结"}
+    tags: [ch25, institution, austria, politics, authoritarianism]
+    rel:
+      - ["events/austrian-authoritarian-constitution-1934.md", "associated_event", "1934年年初，除了保守的祖国阵线党派，其他所有政党都被废除了", "第25章 L494"]
+    note: "原文只在句中出现一次，未给成立年份与领导人。"
+
+  - slug: "austrian-authoritarian-constitution-1934"
+    type: "event"
+    title: "奥地利 1934 独裁宪法"
+    en: "Austrian authoritarian constitution 1934"
+    sub_type: "political_event"
+    sec: "ch25.S18"
+    topic: "ch25-s18-split-1934"
+    role: "supporting_event"
+    loc: "第25章 L494"
+    desc: "1934 年初，在废除祖国阵线以外所有政党几个月后，奥地利颁布独裁宪法，由共和国改为联邦政府。原文把它作为制造联盟分裂的政治终点：设计界的两阵营，正好对应国家层面的两极。"
+    trans: {name_original: "Maiverfassung 1934", name_zh: "奥地利独裁宪法", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年代": "1934", "内容": "独裁宪法", "政体": "联邦政府取代共和国", "前因": "取缔所有非祖国阵线政党"}
+    tags: [ch25, event, austria, politics, authoritarianism]
+    rel:
+      - ["institutions/fatherland-front.md", "associated_institution", "1934年年初，除了保守的祖国阵线党派，其他所有政党都被废除了", "第25章 L494"]
+      - ["terms/old-craft-new-craft.md", "associated_event", "在制造联盟中的分裂反映了奥地利社会主义者和新兴右翼之间存在较大的分裂", "第25章 L494"]
+    note: "宪法正式名称原文未给，name_original 依史称 Maiverfassung（五月宪法）补入。"
+
+  - slug: "anschluss-1938"
+    type: "event"
+    title: "1938 年纳粹吞并奥地利"
+    en: "Anschluss 1938"
+    sub_type: "political_event"
+    sec: "ch25.S18"
+    topic: "ch25-s18-split-1934"
+    role: "supporting_event"
+    loc: "第25章 L494"
+    desc: "1938 年纳粹德国入侵奥地利，将其并入快速扩张的第三帝国。对本章而言，这一事件终止了奥地利独立的设计现代主义：索耐特的生产线随即转移，维也纳工作坊早已在 1932 年关闭。"
+    trans: {name_original: "Anschluss", name_zh: "德奥合并", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年代": "1938", "主体": "纳粹德国", "结果": "并入第三帝国", "设计后果": "索耐特生产线外移"}
+    tags: [ch25, event, austria, politics, annexation]
+    rel:
+      - ["persons/adolf-hitler.md", "associated_person", "1938年，纳粹入侵了这个国家，这个国家被并入了快速扩张的第三帝国", "第25章 L494"]
+      - ["terms/old-craft-new-craft.md", "associated_event", "1938年，纳粹入侵了这个国家，这个国家被并入了快速扩张的第三帝国", "第25章 L494"]
+    note: "本章把 1934 宪法与 1938 吞并连写，构成奥地利独立设计体制的终止线。"

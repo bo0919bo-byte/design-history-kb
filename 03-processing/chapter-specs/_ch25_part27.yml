@@ -1,0 +1,196 @@
+  - slug: "baltars"
+    type: "institution"
+    title: "Baltars 瓷器车间"
+    en: "Baltars"
+    sub_type: "ceramics_workshop"
+    sec: "ch25.S29"
+    topic: "ch25-s29-baltars"
+    role: "key_institution"
+    loc: "第25章 L691"
+    desc: "1924 年由苏塔、贝尔科娃、维贝格斯三位艺术家在拉脱维亚创建的瓷器车间，生产与销售日常使用的现代陶瓷。作品一部分受前卫至上主义设计启发，一部分受原住民文化启发：他们与其他艺术家制作现代主义风格、民俗主题的盘子。1928 年因经济困难关闭，是波罗的海地区唯一的现代设计实验。"
+    trans: {name_original: "Baltars", name_zh: "Baltars 瓷器车间", name_original_language: "Latvian", translation_status: "confirmed"}
+    fields: {"成立": "1924", "关闭": "1928", "创办": "苏塔、贝尔科娃、维贝格斯", "产品": "茶具、民俗主题盘子", "来源": "至上主义＋原住民文化", "结局": "经济困难关闭"}
+    tags: [ch25, institution, latvia, ceramics, avant_garde]
+    rel:
+      - ["persons/romans-suta.md", "creator_of", "三位艺术家罗斯·苏塔（Romans Suta, 1896—1944）、他的妻子亚历山大·贝尔科娃（Aleksandra Belcova, 1892—1981）和西吉斯蒙德·维贝格斯（Sigismunds Vidbergs, 1890—1970）创建了瓷器车间Baltars", "第25章 L691"]
+      - ["persons/aleksandra-belcova.md", "creator_of", "三位艺术家罗斯·苏塔（Romans Suta, 1896—1944）、他的妻子亚历山大·贝尔科娃（Aleksandra Belcova, 1892—1981）和西吉斯蒙德·维贝格斯（Sigismunds Vidbergs, 1890—1970）创建了瓷器车间Baltars", "第25章 L691"]
+      - ["persons/sigismunds-vidbergs.md", "creator_of", "三位艺术家罗斯·苏塔（Romans Suta, 1896—1944）、他的妻子亚历山大·贝尔科娃（Aleksandra Belcova, 1892—1981）和西吉斯蒙德·维贝格斯（Sigismunds Vidbergs, 1890—1970）创建了瓷器车间Baltars", "第25章 L691"]
+      - ["terms/suprematism.md", "influenced_by", "他们和苏联的茶具部分受前卫的至上主义设计启发，部分受原住民文化设计的启发", "第25章 L691"]
+    note: "原文说他们的茶具「部分受前卫的至上主义设计启发」，说明拉脱维亚与俄国的前卫网络并未因独立而中断。"
+
+  - slug: "romans-suta"
+    type: "person"
+    title: "罗斯·苏塔"
+    en: "Romans Suta"
+    sub_type: "painter"
+    sec: "ch25.S29"
+    topic: "ch25-s29-baltars"
+    role: "key_person"
+    loc: "第25章 L691"
+    desc: "拉脱维亚艺术家（1896—1944），1924 年与妻子贝尔科娃、维贝格斯创建瓷器车间 Baltars，生产现代陶瓷。他的创作把至上主义的几何与拉脱维亚民俗母题结合，是波罗的海现代设计最集中的一次尝试；车间 1928 年因经济困难关闭。"
+    trans: {name_original: "Romans Suta", name_zh: "罗斯·苏塔", name_original_language: "Latvian", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1944", "身份": "艺术家", "机构": "Baltars 1924", "合作": "贝尔科娃（妻）、维贝格斯", "风格": "至上主义＋民俗"}
+    tags: [ch25, person, latvia, ceramics, avant_garde]
+    rel:
+      - ["institutions/baltars.md", "creator_of", "三位艺术家罗斯·苏塔（Romans Suta, 1896—1944）、他的妻子亚历山大·贝尔科娃（Aleksandra Belcova, 1892—1981）和西吉斯蒙德·维贝格斯（Sigismunds Vidbergs, 1890—1970）创建了瓷器车间Baltars", "第25章 L691"]
+      - ["persons/aleksandra-belcova.md", "associated_person", "他的妻子亚历山大·贝尔科娃（Aleksandra Belcova, 1892—1981）", "第25章 L691"]
+    note: "苏塔 1944 年卒，正值苏联再次占领拉脱维亚之年，原文未说明。"
+
+  - slug: "aleksandra-belcova"
+    type: "person"
+    title: "亚历山大·贝尔科娃"
+    en: "Aleksandra Belcova"
+    sub_type: "painter"
+    sec: "ch25.S29"
+    topic: "ch25-s29-baltars"
+    role: "supporting_person"
+    loc: "第25章 L691"
+    desc: "拉脱维亚艺术家（1892—1981），苏塔之妻，Baltars 瓷器车间三位创办人之一。原文未单独描述她的作品，只把她列入创办者名单。"
+    trans: {name_original: "Aleksandra Belcova", name_zh: "亚历山大·贝尔科娃", name_original_language: "Latvian", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1981", "身份": "艺术家", "机构": "Baltars", "亲属": "苏塔之妻"}
+    tags: [ch25, person, latvia, ceramics, painting]
+    rel:
+      - ["institutions/baltars.md", "creator_of", "他的妻子亚历山大·贝尔科娃（Aleksandra Belcova, 1892—1981）", "第25章 L691"]
+      - ["persons/romans-suta.md", "associated_person", "他的妻子亚历山大·贝尔科娃（Aleksandra Belcova, 1892—1981）", "第25章 L691"]
+    note: "原文把 Aleksandra 译作「亚历山大」（男性名形式），实为女性名「亚历山德拉」。"
+
+  - slug: "sigismunds-vidbergs"
+    type: "person"
+    title: "西吉斯蒙德·维贝格斯"
+    en: "Sigismunds Vidbergs"
+    sub_type: "graphic_designer"
+    sec: "ch25.S29"
+    topic: "ch25-s29-baltars"
+    role: "supporting_person"
+    loc: "第25章 L691"
+    desc: "拉脱维亚艺术家（1890—1970），Baltars 瓷器车间三位创办人之一。原文只列名，未给分工与作品。"
+    trans: {name_original: "Sigismunds Vidbergs", name_zh: "西吉斯蒙德·维贝格斯", name_original_language: "Latvian", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1970", "身份": "艺术家", "机构": "Baltars"}
+    tags: [ch25, person, latvia, ceramics, graphic_design]
+    rel:
+      - ["institutions/baltars.md", "creator_of", "和西吉斯蒙德·维贝格斯（Sigismunds Vidbergs, 1890—1970）创建了瓷器车间Baltars", "第25章 L691"]
+    note: "维贝格斯是三人中唯一被原文标为「图形艺术家」倾向者，但正文未展开。"
+
+  - slug: "luther"
+    type: "institution"
+    title: "AM 路德机械木工公司"
+    en: "A. M. Luther"
+    sub_type: "furniture_manufacturer"
+    sec: "ch25.S29"
+    topic: "ch25-s29-luther-luterma"
+    role: "key_institution"
+    loc: "第25章 L697"
+    desc: "爱沙尼亚最强企业之一，1877 年成立，1883 年开始生产家具。它在胶合板座椅上取得初步成功，到 19 世纪末已开发出从弯曲胶合板家居家具到折叠扶手椅、办公家具的多样产品线，遵循美国的先例；另有一个单独工厂生产胶合板帽盒与手提箱。"
+    trans: {name_original: "A. M. Luther", name_zh: "AM 路德机械木工公司", name_original_language: "Estonian", translation_status: "confirmed"}
+    fields: {"成立": "1877", "家具生产": "1883 起", "技术": "胶合板座椅、弯曲胶合板", "产品": "家居家具、折叠扶手椅、办公家具", "参照": "美国先例", "另厂": "胶合板帽盒与手提箱"}
+    tags: [ch25, institution, estonia, furniture, plywood]
+    rel:
+      - ["institutions/luterma.md", "predecessor_of", "1897年，路德公司以鲁特马（Luterma）的名义销售其家具和胶合板", "第25章 L697"]
+      - ["institutions/venesta.md", "associated_institution", "成立了一家姊妹公司——维涅斯塔（Venesta）胶合板公司，在英国出售其胶合板", "第25章 L697"]
+    note: "原文说产品线「遵循了美国的先例」，指弯曲木家具的美国工业化路线（如 Thonet 的美国分支与芝加哥学派）。"
+
+  - slug: "luterma"
+    type: "institution"
+    title: "鲁特马（Luterma）"
+    en: "Luterma"
+    sub_type: "furniture_manufacturer"
+    sec: "ch25.S29"
+    topic: "ch25-s29-luther-luterma"
+    role: "key_institution"
+    loc: "第25章 L697"
+    desc: "1897 年路德公司用来销售家具与胶合板的品牌／名义，独立后与知名爱沙尼亚建筑师合作，为塔林新议会大楼等政府委托设计。它聘请一批设计师监督家具部门的新产品开发，重点是为不断扩大的工人阶级提供批量生产家具，同时也服务中产阶级市场（图 25.27）。该公司拥抱标准化类型，而非特殊装饰设计。"
+    trans: {name_original: "Luterma", name_zh: "鲁特马", name_original_language: "Estonian", translation_status: "confirmed"}
+    fields: {"起始": "1897", "前身": "路德公司", "客户": "塔林议会大楼等政府委托", "市场": "工人家庭为主＋中产", "方法": "标准化类型、可互换单位", "图版": "图 25.27"}
+    tags: [ch25, institution, estonia, furniture, standardisation]
+    rel:
+      - ["institutions/luther.md", "successor_of", "1897年，路德公司以鲁特马（Luterma）的名义销售其家具和胶合板", "第25章 L697"]
+      - ["persons/h-johanson.md", "associated_person", "两位建筑师之一，H.约翰逊（H.Johanson）为议会大会堂设计了几种不同的椅子", "第25章 L697"]
+      - ["institutions/deutscher-werkbund.md", "influenced_by", "该公司拥抱标准化类型的概念，如赫曼·玛斯西斯在1914年在科隆举行的Werkbund展览中所展示的", "第25章 L697"]
+    note: "原文把 Luterma 既作品牌又作公司叙述，卡片按「品牌／机构」处理。"
+
+  - slug: "venesta"
+    type: "institution"
+    title: "维涅斯塔（Venesta）胶合板公司"
+    en: "Venesta"
+    sub_type: "manufacturer"
+    sec: "ch25.S29"
+    topic: "ch25-s29-luther-luterma"
+    role: "supporting_institution"
+    loc: "第25章 L697"
+    desc: "1897 年由路德公司设立的姊妹公司，在英国出售其胶合板。到 1930 年代，维涅斯塔成为参与设计与生产英国最现代家具的合作伙伴——爱沙尼亚的胶合板由此进入英国现代家具供应链。"
+    trans: {name_original: "Venesta", name_zh: "维涅斯塔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1897", "性质": "胶合板公司", "市场": "英国", "1930 年代": "参与英国现代家具设计生产"}
+    tags: [ch25, institution, estonia, plywood, export]
+    rel:
+      - ["institutions/luther.md", "associated_institution", "成立了一家姊妹公司——维涅斯塔（Venesta）胶合板公司，在英国出售其胶合板", "第25章 L697"]
+    note: "维涅斯塔是本章唯一进入英国现代家具供应链的波罗的海企业。"
+
+  - slug: "h-johanson"
+    type: "person"
+    title: "H. 约翰逊"
+    en: "H. Johanson"
+    sub_type: "architect"
+    sec: "ch25.S29"
+    topic: "ch25-s29-luther-luterma"
+    role: "supporting_person"
+    loc: "第25章 L697"
+    desc: "爱沙尼亚建筑师，与另一位建筑师合作设计塔林新议会大楼；他为议会大会堂设计了几种不同的椅子，参考民间传统、做出多种形式。原文只给姓氏缩写 H.，未给全名。"
+    trans: {name_original: "H. Johanson", name_zh: "H. 约翰逊", name_original_language: "Estonian", translation_status: "confirmed"}
+    fields: {"身份": "建筑师", "作品": "塔林议会大楼（合作）", "家具": "大会堂椅子数种", "来源": "民间传统", "全名": "原文未给"}
+    tags: [ch25, person, estonia, architect, furniture]
+    rel:
+      - ["institutions/luterma.md", "associated_person", "两位建筑师之一，H.约翰逊（H.Johanson）为议会大会堂设计了几种不同的椅子", "第25章 L697"]
+      - ["places/tallinn.md", "located_at", "为重要的政府委员会，如爱沙尼亚首都塔林设计新议会大楼", "第25章 L697"]
+    note: "原文只给「H.约翰逊」这一缩写形式，名字不可考。"
+
+  - slug: "tallinn"
+    type: "place"
+    title: "塔林"
+    en: "Tallinn"
+    sub_type: "city"
+    sec: "ch25.S29"
+    topic: "ch25-s29-luther-luterma"
+    role: "supporting_place"
+    loc: "第25章 L697"
+    desc: "爱沙尼亚首都。独立后鲁特马为它设计新议会大楼；该公司的主要市场也是塔林新建的中等规模公寓与住宅——工人阶级家庭进入新居，构成爱沙尼亚家具标准化的需求端。"
+    trans: {name_original: "Tallinn", name_zh: "塔林", name_original_language: "Estonian", translation_status: "confirmed"}
+    fields: {"国家": "爱沙尼亚", "地位": "首都", "建筑": "新议会大楼", "需求": "新建中等公寓与住宅"}
+    tags: [ch25, place, estonia, city, housing]
+    rel:
+      - ["institutions/luterma.md", "location_of", "为重要的政府委员会，如爱沙尼亚首都塔林设计新议会大楼", "第25章 L697"]
+    note: "原文把「塔林新建的大小适中的公寓和房屋」直接写成家具需求来源，是本章少见的「住宅—家具」联动描述。"
+
+  - slug: "peet-aren"
+    type: "person"
+    title: "皮特·阿伦"
+    en: "Peet Aren"
+    sub_type: "painter"
+    sec: "ch25.S29"
+    topic: "ch25-s29-peet-aren"
+    role: "key_person"
+    loc: "第25章 L699"
+    desc: "爱沙尼亚画家与木刻家（1889—1970），这一时期最杰出的绘画艺术家之一。他从菜单到广告海报，创作了许多形式的商业艺术；色彩丰富的插图让人想起 19 世纪后期艺术家如帕里什。他还专门以几种不同风格刻字，这些刻字有时伴随他的绘画，也是他个人的特色（图 25.28）。"
+    trans: {name_original: "Peet Aren", name_zh: "皮特·阿伦", name_original_language: "Estonian", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1970", "身份": "画家、木刻家", "业务": "菜单、广告海报", "参照": "帕里什式彩色插图", "特长": "多种刻字风格", "图版": "图 25.28"}
+    tags: [ch25, person, estonia, illustration, lettering]
+    rel:
+      - ["persons/maxfield-parrish.md", "influenced_by", "他的丰富多彩的插图使人回忆起19世纪后期的艺术家，如梅斯菲尔德·帕里什（Maxfield Parrish）", "第25章 L699"]
+      - ["works/koit-poster.md", "creator_of", "他还专门以几种不同的风格进行刻字，这些风格有时伴随着他的绘画，但也是他自己的特色（图25.28）", "第25章 L699"]
+    note: "原文说波罗的海的商业艺术「没有分工」：同一个人做菜单、海报、刻字与木刻。"
+
+  - slug: "koit-poster"
+    type: "work"
+    title: "《黎明》海报（KOIT）"
+    en: "Koit poster"
+    sub_type: "poster"
+    sec: "ch25.S29"
+    topic: "ch25-s29-peet-aren"
+    role: "supporting_work"
+    loc: "第25章 L699"
+    desc: "皮特·阿伦为爱沙尼亚报纸《黎明》（KOIT）设计的广告海报（图 25.28，无年代）。画面主体是爱沙尼亚语的报纸征订文案，配合他标志性的刻字。原文用它说明阿伦把刻字当作独立的商业艺术手段。"
+    trans: {name_original: "KOIT", name_zh: "黎明", name_original_language: "Estonian", translation_status: "confirmed"}
+    fields: {"作者": "皮特·阿伦", "客户": "报纸《黎明》KOIT", "类型": "征订广告海报", "年代": "原文作 n.d.", "图版": "图 25.28"}
+    tags: [ch25, work, estonia, poster, lettering]
+    rel:
+      - ["persons/peet-aren.md", "created_by", "他还专门以几种不同的风格进行刻字", "第25章 L699"]
+    note: "图 25.28 的图说把年代记作 n.d.（无年代），并注明藏于爱沙尼亚艺术博物馆。"

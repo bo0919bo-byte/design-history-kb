@@ -1,0 +1,305 @@
+  - slug: "orion"
+    type: "institution"
+    title: "Orion 电气公司"
+    en: "Orion"
+    sub_type: "electronics_company"
+    sec: "ch25.S23"
+    topic: "ch25-s23-orion"
+    role: "key_institution"
+    loc: "第25章 L568"
+    desc: "匈牙利无线电领先制造商，前身是 1913 年成立的 Wolfram 灯具厂，1923 年更名。随着更名，波特利克为它设计了包含公司名称、形似无线电波的锯齿线与三个人头像的标志。收音机柜设计保守，每年只改尺寸与扬声器、表盘位置：抛光木盒、网格织物覆盖扬声器；大型机种做成独立家具件，把留声机与收音机组合在一起。"
+    trans: {name_original: "Orion", name_zh: "Orion 电气公司", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"前身": "Wolfram 灯具厂 1913", "更名": "1923", "行业": "无线电", "标志": "波特利克（锯齿线＋三个人头像）", "产品": "抛光木盒＋网格布；组合留声机的大型机", "竞争": "飞利浦"}
+    tags: [ch25, institution, hungary, electronics, corporate_identity]
+    rel:
+      - ["works/orion-logo.md", "associated_work", "为Orion设计了一个标志，包括公司名称，看起来像无线电波的锯齿线，以及三个人的头像", "第25章 L568"]
+      - ["persons/jozsef-bottlik.md", "associated_person", "约瑟夫·波特尼克（József Bottlik, 1897—1984），一个转向商业艺术的艺术家", "第25章 L568"]
+      - ["institutions/philips.md", "challenges_claim", "作为一家本土公司，Orion面临来自荷兰集团飞利浦的激烈竞争", "第25章 L568"]
+    note: "无线电台数从 1925 年的 1.7 万增至 1938 年的 42 万，是本章唯一给出的市场规模序列。"
+
+  - slug: "jozsef-bottlik"
+    type: "person"
+    title: "约瑟夫·波特利克"
+    en: "József Bottlik"
+    sub_type: "graphic_designer"
+    sec: "ch25.S23"
+    topic: "ch25-s23-orion"
+    role: "key_person"
+    loc: "第25章 L568"
+    desc: "匈牙利设计师（1897—1984），由艺术家转向商业艺术。他为更名后的 Orion 设计了完整标志（锯齿电波＋三个人头像），并意识到公司需要「体面的视觉识别」，此后整个职业生涯都投入企业形象工作。他是本章最早把 CI 当作长期任务的人。"
+    trans: {name_original: "József Bottlik", name_zh: "约瑟夫·波特利克", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1984", "身份": "设计师（艺术家转商业）", "作品": "Orion 标志", "主张": "企业需要体面的视觉识别", "生涯": "长期做形象工作"}
+    tags: [ch25, person, hungary, corporate_identity, graphic_design]
+    rel:
+      - ["works/orion-logo.md", "creator_of", "为Orion设计了一个标志，包括公司名称，看起来像无线电波的锯齿线，以及三个人的头像", "第25章 L568"]
+      - ["institutions/orion.md", "associated_institution", "波特尼克意识到公司需要有体面的视觉识别，并在整个职业生涯中致力于形象工作", "第25章 L568"]
+    note: "原文此处的「波特尼克」与 S22 的桑德·波特尼克（Bortnyik）是两个人，仅中译名相同，极易混淆。"
+
+  - slug: "orion-logo"
+    type: "work"
+    title: "Orion 标志"
+    en: "Orion logo"
+    sub_type: "logo"
+    sec: "ch25.S23"
+    topic: "ch25-s23-orion"
+    role: "key_work"
+    loc: "第25章 L568"
+    desc: "波特利克为 Orion 设计的标志：包含公司名称，用形似无线电波的锯齿线构成，另有三个人头像。它是本章最早的完整企业识别案例之一——把产品属性（电波）直接转成图形记号。"
+    trans: {name_original: "Orion logo", name_zh: "Orion 标志", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"设计者": "波特利克", "客户": "Orion", "构成": "公司名＋锯齿电波线＋三个人头像", "意义": "产品属性图形化"}
+    tags: [ch25, work, hungary, logo, corporate_identity]
+    rel:
+      - ["persons/jozsef-bottlik.md", "created_by", "为Orion设计了一个标志，包括公司名称，看起来像无线电波的锯齿线，以及三个人的头像", "第25章 L568"]
+      - ["institutions/orion.md", "associated_institution", "随着名字的改变，约瑟夫·波特尼克（József Bottlik, 1897—1984），一个转向商业艺术的艺术家，为Orion设计了一个标志", "第25章 L568"]
+    note: "原文未说明「三个人头像」的具体含义（可能指创始人或用户群）。"
+
+  - slug: "dezso-bozzay"
+    type: "person"
+    title: "笛兹索·博扎"
+    en: "Dezső Bozzay"
+    sub_type: "industrial_designer"
+    sec: "ch25.S23"
+    topic: "ch25-s23-orion"
+    role: "supporting_person"
+    loc: "第25章 L568"
+    desc: "飞利浦在匈牙利的首席设计师（1912—1974）。他设计的抛光木材收音机外壳外观简洁，代表作是 1936 年的「欧罗巴之星」。与 Orion 的保守木盒相比，他的产品代表了外资公司在本地实现的现代外观。"
+    trans: {name_original: "Dezső Bozzay", name_zh: "笛兹索·博扎", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1912—1974", "身份": "工业设计师", "雇主": "飞利浦（匈牙利首席设计师）", "代表作": "欧罗巴之星 1936", "风格": "抛光木材、简洁外观"}
+    tags: [ch25, person, hungary, industrial_design, electronics]
+    rel:
+      - ["institutions/philips.md", "member_of", "飞利浦在匈牙利的首席设计师是笛兹索·博扎（Dezsö Bozzay, 1912—1974）", "第25章 L568"]
+      - ["works/europa-star-radio-1936.md", "creator_of", "其抛光木材的收音机外壳具有简洁的外观，例如1936年的", "第25章 L568"]
+    note: "原文把他的名字写作 Dezsö（ö 无长音），正确写法为 Dezső。"
+
+  - slug: "europa-star-radio-1936"
+    type: "work"
+    title: "「欧罗巴之星」收音机（1936）"
+    en: "Europa Star radio"
+    sub_type: "radio"
+    sec: "ch25.S23"
+    topic: "ch25-s23-orion"
+    role: "supporting_work"
+    loc: "第25章 L568"
+    desc: "博扎 1936 年为飞利浦设计的收音机，抛光木材外壳、外观简洁。原文用它作为对照：当 Orion 的木盒逐年只改尺寸时，飞利浦的本地首席设计师已经把现代外观带进匈牙利市场。"
+    trans: {name_original: "Europa Star", name_zh: "欧罗巴之星", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"年代": "1936", "设计": "博扎", "品牌": "飞利浦", "材料": "抛光木材", "特征": "简洁外观"}
+    tags: [ch25, work, hungary, product_design, electronics]
+    rel:
+      - ["persons/dezso-bozzay.md", "created_by", "其抛光木材的收音机外壳具有简洁的外观，例如1936年的", "第25章 L568"]
+      - ["institutions/philips.md", "associated_institution", "例如1936年的", "第25章 L568"]
+    note: "原文把产品名放在引号中，实际是型号名而非书名。"
+
+  - slug: "mag"
+    type: "institution"
+    title: "MAG 汽车公司"
+    en: "MAG"
+    sub_type: "automaker"
+    sec: "ch25.S23"
+    topic: "ch25-s23-mag-fejes"
+    role: "supporting_institution"
+    loc: "第25章 L570"
+    desc: "1911—1934 年间生产的匈牙利汽车公司。它造的汽车倾向沉重，且有些落后于最新发展；与捷克斯柯达、塔特拉这类能进入重要市场的品牌相比，MAG 没有形成出口能力。"
+    trans: {name_original: "MAG", name_zh: "MAG 汽车公司", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"存续": "1911—1934", "产品": "汽车", "特征": "沉重、技术落后", "对照": "斯柯达、塔特拉"}
+    tags: [ch25, institution, hungary, automaker, industry]
+    rel:
+      - ["persons/jeno-fejes.md", "associated_person", "MAG工程师之一，耶鲁·费什（Jenő Fejes, 1877—1952），于1917年离开公司", "第25章 L570"]
+    note: "原文用「倾向于沉重」这一含糊说法，说明作者未掌握具体车型数据。"
+
+  - slug: "jeno-fejes"
+    type: "person"
+    title: "耶鲁·费什"
+    en: "Jenő Fejes"
+    sub_type: "engineer"
+    sec: "ch25.S23"
+    topic: "ch25-s23-mag-fejes"
+    role: "key_person"
+    loc: "第25章 L570"
+    desc: "匈牙利工程师（1877—1952），原 MAG 工程师，1917 年离职创办费什板式发动机制造公司。他要用自己发明的钢板发动机制造汽车，并用压制、焊接的铁板造出整个车身；成本远低于国内其他汽车，车身设计也体面，但资金不足，1931 年停业。"
+    trans: {name_original: "Jenő Fejes", name_zh: "耶鲁·费什", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1877—1952", "身份": "工程师", "原职": "MAG", "1917": "创办费什板式发动机制造公司", "技术": "钢板发动机＋压制焊接车身", "结局": "1931 停业"}
+    tags: [ch25, person, hungary, engineer, automobile]
+    rel:
+      - ["institutions/mag.md", "member_of", "MAG工程师之一，耶鲁·费什（Jenő Fejes, 1877—1952），于1917年离开公司", "第25章 L570"]
+      - ["institutions/fejes-plate-engine-company.md", "creator_of", "开始他自己的企业，费什板式发动机制造公司", "第25章 L570"]
+    note: "费什的方案是「整车冲压焊接」，在当时属于激进的低成本路线，失败原因是资本而非技术。"
+
+  - slug: "fejes-plate-engine-company"
+    type: "institution"
+    title: "费什板式发动机制造公司"
+    en: "Fejes plate engine company"
+    sub_type: "automaker"
+    sec: "ch25.S23"
+    topic: "ch25-s23-mag-fejes"
+    role: "supporting_institution"
+    loc: "第25章 L570"
+    desc: "费什 1917 年创办的汽车公司，用他发明的钢板发动机与压制焊接铁板车身造车。生产成本远低于国内其他汽车，车身设计也体面，但资金不足，1931 年停止运营——匈牙利「有发明、无产业」的典型。"
+    trans: {name_original: "Fejes plate engine company", name_zh: "费什板式发动机制造公司", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"创办": "1917", "创办人": "费什", "技术": "钢板发动机、压制焊接车身", "优势": "成本低、车身体面", "结局": "1931 停业（资金不足）"}
+    tags: [ch25, institution, hungary, automaker, industry]
+    rel:
+      - ["persons/jeno-fejes.md", "associated_person", "开始他自己的企业，费什板式发动机制造公司", "第25章 L570"]
+    note: "公司名原文为意译，匈牙利语原名未给出。"
+
+  - slug: "kalman-kando"
+    type: "person"
+    title: "卡曼·康多"
+    en: "Kálmán Kandó"
+    sub_type: "engineer"
+    sec: "ch25.S23"
+    topic: "ch25-s23-ganz-kando"
+    role: "key_person"
+    loc: "第25章 L572"
+    desc: "匈牙利电气工程师（1869—1931），在意大利工作几年后于 1917 年重回 Ganz 工厂。他的目标是建造第二代电气铁路，让匈牙利生产的交流电为国家铁路提供动力。1929 年 MÁV 电气化一条主线，他设计了快速与慢速两种电力机车：简素的盒式外观，与他自己设计的更传统的蒸汽机车形式不同。原文称他「在工程和审美方面同样擅长」。"
+    trans: {name_original: "Kálmán Kandó", name_zh: "卡曼·康多", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1869—1931", "身份": "电气工程师", "1917": "重回 Ganz", "目标": "交流电电气化铁路", "1929": "两种电力机车", "评价": "工程与审美兼擅"}
+    tags: [ch25, person, hungary, engineer, railway]
+    rel:
+      - ["institutions/ganz-and-company.md", "member_of", "卡曼·康多（Kálman Kandó, 1869—1931）在意大利工作几年后于1917年重新加入Ganz工厂成为工作人员", "第25章 L572"]
+      - ["works/kando-electric-locomotives.md", "creator_of", "卡曼·康多设计了两个新的电力机车，一个用于快速列车，一个用于慢速列车", "第25章 L572"]
+    note: "原文把 Kálmán 拼作 Kálman（缺长音），卡片照录。"
+
+  - slug: "kando-electric-locomotives"
+    type: "work"
+    title: "康多电力机车（1929）"
+    en: "Kandó electric locomotives"
+    sub_type: "locomotive"
+    sec: "ch25.S23"
+    topic: "ch25-s23-ganz-kando"
+    role: "key_work"
+    loc: "第25章 L572"
+    desc: "1929 年 MÁV 电气化主线时康多设计的两种电力机车，一快一慢。它们有简素的盒式外观，与康多本人设计的传统蒸汽机车形式不同——同一位工程师在两种动力形式上给出了两套审美。"
+    trans: {name_original: "Kandó electric locomotives", name_zh: "康多电力机车", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"年代": "1929", "设计": "康多", "数量": "两种（快车／慢车）", "外观": "简素盒式", "对照": "传统蒸汽机车"}
+    tags: [ch25, work, hungary, locomotive, railway]
+    rel:
+      - ["persons/kalman-kando.md", "created_by", "卡曼·康多设计了两个新的电力机车，一个用于快速列车，一个用于慢速列车", "第25章 L572"]
+      - ["institutions/mav.md", "associated_institution", "1929年，匈牙利国家铁路公司MÁV电气化了其中的一条主线", "第25章 L572"]
+    note: "「盒式外观」是原文对电力机车造型的关键判断，与流线型路线形成对照。"
+
+  - slug: "mav"
+    type: "institution"
+    title: "匈牙利国家铁路（MÁV）"
+    en: "MÁV"
+    sub_type: "railway_company"
+    sec: "ch25.S23"
+    topic: "ch25-s23-ganz-kando"
+    role: "key_institution"
+    loc: "第25章 L572"
+    disambiguation: "机构：匈牙利国家铁路公司（Magyar Államvasutak），本章的铁路客户；与作品卡 `mav-242`（该公司 1936 年的机车）同名不同层。"
+    desc: "匈牙利国家铁路公司，1929 年电气化一条主线，1936 年投入使用流线型蒸汽机车 MÁV 242，1934 年引入 Árpád 轨道车。它是本章匈牙利工业设计的主要客户：机车、轨道车与车站家具都由它下单。"
+    trans: {name_original: "MÁV", name_zh: "匈牙利国家铁路", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"性质": "国营铁路", "1929": "电气化主线", "1936": "MÁV 242 流线型蒸汽机车", "1934": "Árpád 轨道车"}
+    tags: [ch25, institution, hungary, railway, state_enterprise]
+    rel:
+      - ["works/mav-242.md", "associated_work", "MAV 在一个流线型蒸汽机车 MÁV 第 242 号上应用", "第25章 L574"]
+      - ["works/arpad-railcar.md", "associated_work", "20 世纪 30 年代 MAV 最独特的设计之一是 1934 年的 Árpád 轻型发动机", "第25章 L576"]
+      - ["works/kando-electric-locomotives.md", "associated_work", "1929年，匈牙利国家铁路公司MÁV电气化了其中的一条主线", "第25章 L572"]
+    note: "原文在 MÁV 与 MAV 两种写法间切换（重音符号有无）。"
+
+  - slug: "mav-242"
+    type: "work"
+    title: "MÁV 242 流线型蒸汽机车"
+    en: "MÁV 242 streamlined steam locomotive"
+    sub_type: "locomotive"
+    sec: "ch25.S23"
+    topic: "ch25-s23-ganz-kando"
+    role: "key_work"
+    loc: "第25章 L574"
+    disambiguation: "作品：MÁV 242 号流线型蒸汽机车（1936）；与机构卡 `mav`（匈牙利国家铁路公司）同名不同层。"
+    desc: "1936 年投入使用的匈牙利流线型蒸汽机车，外形「后面有点收起来」，与美国同行德雷弗斯、洛威那种圆弹头造型相比仍偏保守。但它是强大的工程，速度超过每小时 100 英里。它是本章唯一把匈牙利流线型设计直接放进国际比较的作品。"
+    trans: {name_original: "MÁV 242", name_zh: "MÁV 242 流线型蒸汽机车", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"投入使用": "1936", "类型": "流线型蒸汽机车", "外形": "后部收拢、偏保守", "对照": "德雷弗斯、洛威的圆弹头", "性能": "超过 100 英里／小时"}
+    tags: [ch25, work, hungary, locomotive, streamline]
+    rel:
+      - ["institutions/mav.md", "associated_institution", "MAV 在一个流线型蒸汽机车 MÁV 第 242 号上应用", "第25章 L574"]
+      - ["persons/henry-dreyfuss.md", "associated_person", "同美国同行亨利德·雷弗斯（Henry Dreyfuss）和雷蒙·德洛威（Raymond Loewy）类似圆弹头的形状相比", "第25章 L574"]
+      - ["persons/raymond-loewy.md", "associated_person", "同美国同行亨利德·雷弗斯（Henry Dreyfuss）和雷蒙·德洛威（Raymond Loewy）类似圆弹头的形状相比", "第25章 L574"]
+    note: "德雷弗斯与洛威在此只作国际造型比较的参照，不与本车发生创作关系。"
+
+  - slug: "arpad-railcar"
+    type: "work"
+    title: "Árpád 轨道车（1934）"
+    en: "Árpád railcar"
+    sub_type: "railcar"
+    sec: "ch25.S23"
+    topic: "ch25-s23-arpad"
+    role: "key_work"
+    loc: "第25章 L576"
+    desc: "1934 年由 Ganz 建造的轻型轨道车，载约 70 名乘客，一般单独行驶，需要时可拖挂额外车厢。轻钢结构，设计目标是最大舒适性与高速平稳。原文称它是「技术效率和高质量设计的完美结合」：外观简净和谐，内部宽敞雅致。国际成功后，Ganz 为埃及、阿根廷等国制造了一系列更长的轨道车。"
+    trans: {name_original: "Árpád", name_zh: "Árpád 轨道车", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"年代": "1934", "建造": "Ganz & Company", "载客": "约 70 人", "结构": "轻钢", "评价": "技术效率＋高质量设计的完美结合", "出口": "埃及、阿根廷"}
+    tags: [ch25, work, hungary, railcar, transport]
+    rel:
+      - ["institutions/ganz-and-company.md", "created_by", "它由 Ganz & Company 建造", "第25章 L576"]
+      - ["persons/ferenc-zamor.md", "contributor_to", "费伦斯·萨默尔（Ferenc Zámor, 1877—1960），一个机械工程师，他的内部团队设计的引擎", "第25章 L576"]
+      - ["persons/ferenc-szablya-frischauf.md", "contributor_to", "是同艺术家和室内设计师费伦斯·萨布里亚·费舍夫（Ferenc Szablya-Frischauf, 1867—1962）进行合作", "第25章 L576"]
+    note: "「Árpád」是匈牙利开国领袖之名，用作车名带有民族象征意味，原文未加说明。"
+
+  - slug: "ferenc-zamor"
+    type: "person"
+    title: "费伦斯·萨默尔"
+    en: "Ferenc Zámor"
+    sub_type: "engineer"
+    sec: "ch25.S23"
+    topic: "ch25-s23-arpad"
+    role: "supporting_person"
+    loc: "第25章 L576"
+    desc: "匈牙利机械工程师（1877—1960），Árpád 轨道车的发动机由其内部团队设计。原文把工程端归给他、审美端归给萨布里亚-费舍夫，形成「工程师＋艺术家」的分工。"
+    trans: {name_original: "Ferenc Zámor", name_zh: "费伦斯·萨默尔", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1877—1960", "身份": "机械工程师", "作品": "Árpád 发动机", "角色": "工程端"}
+    tags: [ch25, person, hungary, engineer, railcar]
+    rel:
+      - ["works/arpad-railcar.md", "contributor_to", "费伦斯·萨默尔（Ferenc Zámor, 1877—1960），一个机械工程师，他的内部团队设计的引擎", "第25章 L576"]
+    note: "原文把他与室内设计师的合作写作「是同……进行合作」，语序残缺但意思清楚。"
+
+  - slug: "ferenc-szablya-frischauf"
+    type: "person"
+    title: "费伦斯·萨布里亚·费舍夫"
+    en: "Ferenc Szablya-Frischauf"
+    sub_type: "interior_designer"
+    sec: "ch25.S23"
+    topic: "ch25-s23-arpad"
+    role: "supporting_person"
+    loc: "第25章 L576"
+    desc: "匈牙利艺术家与室内设计师（1867—1962），与萨默尔的工程团队合作完成 Árpád 轨道车的内部。原文说 Árpád「内部宽敞雅致」，这一部分归功于他——本章少数明确把「内饰」归给艺术家的案例。"
+    trans: {name_original: "Ferenc Szablya-Frischauf", name_zh: "费伦斯·萨布里亚·费舍夫", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1867—1962", "身份": "艺术家、室内设计师", "作品": "Árpád 内饰", "角色": "审美端"}
+    tags: [ch25, person, hungary, interior_design, railcar]
+    rel:
+      - ["works/arpad-railcar.md", "contributor_to", "是同艺术家和室内设计师费伦斯·萨布里亚·费舍夫（Ferenc Szablya-Frischauf, 1867—1962）进行合作", "第25章 L576"]
+    note: "原文未说明他具体负责座舱布置、材料还是色彩。"
+
+  - slug: "henry-dreyfuss"
+    type: "person"
+    title: "亨利·德雷弗斯"
+    en: "Henry Dreyfuss"
+    sub_type: "industrial_designer"
+    sec: "ch25.S23"
+    topic: "ch25-s23-ganz-kando"
+    role: "supporting_person"
+    loc: "第25章 L574"
+    desc: "美国工业设计师，以流线型蒸汽机车（圆弹头造型）闻名。原文把 MÁV 242 与他、洛威的设计并置，说明 1930 年代的流线型是一套跨国的造型语言，而匈牙利版本在其中偏保守。"
+    trans: {name_original: "Henry Dreyfuss", name_zh: "亨利·德雷弗斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"国别": "美国", "身份": "工业设计师", "造型": "圆弹头流线型", "本章作用": "国际比较对象"}
+    tags: [ch25, person, usa, industrial_design, streamline]
+    rel:
+      - ["works/mav-242.md", "associated_work", "同美国同行亨利德·雷弗斯（Henry Dreyfuss）和雷蒙·德洛威（Raymond Loewy）类似圆弹头的形状相比", "第25章 L574"]
+    note: "原文把 Henry 译作「亨利德」，是排版错误，实为「亨利」。"
+
+  - slug: "raymond-loewy"
+    type: "person"
+    title: "雷蒙·德洛威"
+    en: "Raymond Loewy"
+    sub_type: "industrial_designer"
+    sec: "ch25.S23"
+    topic: "ch25-s23-ganz-kando"
+    role: "supporting_person"
+    loc: "第25章 L574"
+    desc: "美国工业设计师，流线型风格的代表人物。原文以他与德雷弗斯的「圆弹头」造型作为参照，衡量 MÁV 242 的保守程度。"
+    trans: {name_original: "Raymond Loewy", name_zh: "雷蒙·德洛威", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"国别": "美国", "身份": "工业设计师", "风格": "流线型", "本章作用": "国际比较对象"}
+    tags: [ch25, person, usa, industrial_design, streamline]
+    rel:
+      - ["works/mav-242.md", "associated_work", "同美国同行亨利德·雷弗斯（Henry Dreyfuss）和雷蒙·德洛威（Raymond Loewy）类似圆弹头的形状相比", "第25章 L574"]
+    note: "洛威通译「雷蒙·罗维」，原文作「德洛威」，卡片从原文。"

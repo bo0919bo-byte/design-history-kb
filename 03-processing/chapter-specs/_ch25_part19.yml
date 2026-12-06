@@ -1,0 +1,253 @@
+  - slug: "total-stage"
+    type: "work"
+    title: "《完整的舞台》（Total Stage）"
+    en: "Total Stage"
+    sub_type: "book"
+    sec: "ch25.S24"
+    topic: "ch25-s24-kassak-functional"
+    role: "supporting_work"
+    loc: "第25章 L589"
+    desc: "《今天》杂志社在维也纳出版的一本书，作者是实验剧作家、前卫集合设计理论家亚诺斯·玛扎，封面由卡萨克设计（图 25.22，约 1924 年）。它是卡萨克把构成主义外观用于书籍封面的代表样本。"
+    trans: {name_original: "Total Stage", name_zh: "完整的舞台", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"作者": "玛扎", "出版": "《今天》／维也纳", "封面": "卡萨克", "年代": "约 1924", "图版": "图 25.22"}
+    tags: [ch25, work, hungary, book, constructivism]
+    rel:
+      - ["persons/janos-macza.md", "authored_by", "《完整的舞台》（Total Stage），由实验剧作家和前卫集合设计理论家亚诺斯·玛扎（János Mácza）撰写（图25.22）", "第25章 L589"]
+      - ["persons/lajos-kassak.md", "illustrated_by", "他把这个新的构成主义的外观引入《今天》的封面，以及他为《今天》和维也纳出版商设计的几本书籍的封面", "第25章 L589"]
+      - ["publications/ma-magazine.md", "published_by", "《今天》发表的一本书的例子是《完整的舞台》（Total Stage）", "第25章 L589"]
+    note: "图 25.22 的图说把作者写作「拉约斯·卡萨克」、年份记作「大约 1924 年」，与正文的《今天》时期一致。"
+
+  - slug: "janos-macza"
+    type: "person"
+    title: "亚诺斯·玛扎"
+    en: "János Mácza"
+    sub_type: "theorist"
+    sec: "ch25.S24"
+    topic: "ch25-s24-kassak-functional"
+    role: "supporting_person"
+    loc: "第25章 L589"
+    desc: "匈牙利实验剧作家、前卫「集合设计」理论家，《完整的舞台》的作者。原文用「前卫集合设计理论家」这一身份标签把他与卡萨克的版面实验联系起来——舞台与版面在他那里是同一个「集合」问题。"
+    trans: {name_original: "János Mácza", name_zh: "亚诺斯·玛扎", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"身份": "实验剧作家、前卫理论家", "著作": "《完整的舞台》", "关键词": "集合设计"}
+    tags: [ch25, person, hungary, theatre, avant_garde]
+    rel:
+      - ["works/total-stage.md", "author_of", "《完整的舞台》（Total Stage），由实验剧作家和前卫集合设计理论家亚诺斯·玛扎（János Mácza）撰写（图25.22）", "第25章 L589"]
+    note: "原文未给玛扎生卒，也未解释「集合设计」（collective design）的具体含义。"
+
+  - slug: "dokumentum"
+    type: "publication"
+    title: "《文件》（Dokumentum）"
+    en: "Dokumentum"
+    sub_type: "periodical"
+    sec: "ch25.S24"
+    topic: "ch25-s24-kassak-functional"
+    role: "supporting_publication"
+    loc: "第25章 L591"
+    desc: "卡萨克 1926 年回布达佩斯后创办的社会与政治杂志，很快被霍尔蒂政权压制。它的封面与《工作》一起代表了卡萨克「自己的功能主义版本」：无衬线字体、用彩色规则线分隔文本、倾向标准化格式。"
+    trans: {name_original: "Dokumentum", name_zh: "文件", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"创办": "1926", "创办人": "卡萨克", "性质": "社会政治杂志", "结局": "被霍尔蒂政权压制", "版面": "无衬线＋彩色分隔线"}
+    tags: [ch25, publication, hungary, periodical, functionalism]
+    rel:
+      - ["persons/lajos-kassak.md", "associated_person", "在那里他开始了另一个出版物，一本社会和政治杂志《文件》（Dokumentum）", "第25章 L591"]
+      - ["persons/miklos-horthy.md", "associated_event", "该杂志很快被霍尔蒂政权压制", "第25章 L591"]
+      - ["publications/munka.md", "associated_work", "《文件》和《工作》的封面设计代表卡萨克自己的功能主义版本", "第25章 L591"]
+    note: "刊名 Dokumentum 与「文献／档案」同义，卡萨克的用意是把社会事实当作材料呈现。"
+
+  - slug: "munka"
+    type: "publication"
+    title: "《工作》（Munka）"
+    en: "Munka"
+    sub_type: "periodical"
+    sec: "ch25.S24"
+    topic: "ch25-s24-kassak-functional"
+    role: "supporting_publication"
+    loc: "第25章 L591"
+    desc: "卡萨克在《文件》被压制后创办的杂志，转向更多地方性主题。它的封面是卡萨克功能主义版面的标准样本：无衬线字体、彩色规则线分隔文本、标准化格式——原文说这套格式也用于他自己的一系列书籍。"
+    trans: {name_original: "Munka", name_zh: "工作", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"创办人": "卡萨克", "主题": "地方性题材", "版面": "无衬线、彩色分隔线、标准格式", "性质": "功能主义版本"}
+    tags: [ch25, publication, hungary, periodical, functionalism]
+    rel:
+      - ["persons/lajos-kassak.md", "associated_person", "卡萨克在他的一个新的杂志《工作》（Munka）转向更多的地方主题", "第25章 L591"]
+      - ["publications/dokumentum.md", "successor_of", "卡萨克在他的一个新的杂志《工作》（Munka）转向更多的地方主题", "第25章 L591"]
+    note: "刊名 Munka 意为「劳动／工作」，与匈牙利工人运动语汇直接相关。"
+
+  - slug: "magyar-grafika"
+    type: "publication"
+    title: "《匈牙利图形》（Magyar Grafika）"
+    en: "Magyar Grafika"
+    sub_type: "periodical"
+    sec: "ch25.S24"
+    topic: "ch25-s24-kassak-functional"
+    role: "supporting_publication"
+    loc: "第25章 L593"
+    desc: "匈牙利印刷与平面设计杂志，1920 年代后期由卡萨克设计封面，1928 年他在此发表重要文章《朝向元素性字体》。它是匈牙利平面设计理论化的主要阵地，与波兰的《波兰图形》构成中东欧的对照。"
+    trans: {name_original: "Magyar Grafika", name_zh: "匈牙利图形", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"类型": "印刷与平面设计杂志", "封面": "卡萨克", "1928": "《朝向元素性字体》", "对照": "波兰《波兰图形》"}
+    tags: [ch25, publication, hungary, periodical, typography]
+    rel:
+      - ["persons/lajos-kassak.md", "associated_person", "以及为一本印刷和平面设计的杂志《匈牙利图形》（Magyar Grafika）设计封面", "第25章 L593"]
+      - ["works/towards-elementary-typography.md", "published_by", "在那里他在1928年还发表了重要的文章《朝向元素性字体》", "第25章 L593"]
+    note: "原文把刊名括注为 Magyar Grafika，是匈牙利语原题。"
+
+  - slug: "towards-elementary-typography"
+    type: "work"
+    title: "《朝向元素性字体》"
+    en: "Toward an elementary typography"
+    sub_type: "essay"
+    sec: "ch25.S24"
+    topic: "ch25-s24-kassak-functional"
+    role: "supporting_work"
+    loc: "第25章 L593"
+    desc: "卡萨克 1928 年发表于《匈牙利图形》的重要文章，主张排印应回到「元素」层面。它与波兰斯塔夫斯基的《排版设计》构成中东欧两国对「元素性排印」的平行表述。"
+    trans: {name_original: "Toward an elementary typography", name_zh: "朝向元素性字体", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"发表": "1928", "刊物": "《匈牙利图形》", "作者": "卡萨克", "主张": "排印回到元素"}
+    tags: [ch25, work, hungary, essay, typography]
+    rel:
+      - ["persons/lajos-kassak.md", "authored_by", "在那里他在1928年还发表了重要的文章《朝向元素性字体》", "第25章 L593"]
+      - ["publications/magyar-grafika.md", "published_by", "在那里他在1928年还发表了重要的文章《朝向元素性字体》", "第25章 L593"]
+    note: "原文只给中译标题，匈牙利语原题未出。"
+
+  - slug: "modiano"
+    type: "institution"
+    title: "Modiano 卷烟纸公司"
+    en: "Modiano"
+    sub_type: "company"
+    sec: "ch25.S24"
+    topic: "ch25-s24-modiano"
+    role: "key_institution"
+    loc: "第25章 L598"
+    desc: "意大利卷烟纸公司的匈牙利分公司，专营卷烟纸生产。它通过一系列比赛邀请海报艺术家，使波特尼克、贝尔尼、比罗、伊沙、拉伊等人为公司设计海报。多数 Modiano 海报的特征是：平面背景上的单一图像，文字只有公司名。它是本章「商业赞助先锋」的少数案例。"
+    trans: {name_original: "Modiano", name_zh: "Modiano 卷烟纸公司", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"国别": "意大利（匈牙利分公司）", "产品": "卷烟纸", "机制": "系列比赛征稿", "作者": "波特尼克、贝尔尼、比罗、伊沙、拉伊", "版面特征": "单一图像＋仅公司名"}
+    tags: [ch25, institution, hungary, company, poster]
+    rel:
+      - ["persons/robert-bereny.md", "associated_person", "使得一些匈牙利艺术家，包括博尔特尼克、贝里尼、米哈尔·比罗、后来在巴勒斯坦工作的斯特万·伊沙（István Irsai, 1896—1967），以及依米尔·拉伊（Imre Lányi）为公司设计了海报", "第25章 L598"]
+      - ["persons/istvan-irsai.md", "associated_person", "后来在巴勒斯坦工作的斯特万·伊沙（István Irsai, 1896—1967）", "第25章 L598"]
+      - ["persons/imre-lanyi.md", "associated_person", "以及依米尔·拉伊（Imre Lányi）为公司设计了海报", "第25章 L598"]
+      - ["persons/sandor-bortnyik.md", "associated_person", "博尔特尼克采用了赫伯特·拜耳的通用字母表", "第25章 L598"]
+    note: "原文说「这两个人与一家位于意大利的公司Modiano有密切关系」，主语被上一段切掉，只能由上下文补为波特尼克与贝尔尼。"
+
+  - slug: "istvan-irsai"
+    type: "person"
+    title: "斯特万·伊沙"
+    en: "István Irsai"
+    sub_type: "graphic_designer"
+    sec: "ch25.S24"
+    topic: "ch25-s24-modiano"
+    role: "supporting_person"
+    loc: "第25章 L598"
+    desc: "匈牙利设计师（1896—1967），为 Modiano 设计过海报，后来在巴勒斯坦工作。原文用「后来在巴勒斯坦工作的」这一从句标记他的迁移，是本章少数记录设计师跨国流动的细节。"
+    trans: {name_original: "István Irsai", name_zh: "斯特万·伊沙", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1967", "身份": "设计师", "客户": "Modiano", "去向": "巴勒斯坦"}
+    tags: [ch25, person, hungary, poster, migration]
+    rel:
+      - ["institutions/modiano.md", "associated_institution", "后来在巴勒斯坦工作的斯特万·伊沙（István Irsai, 1896—1967）", "第25章 L598"]
+    note: "「巴勒斯坦」指英国委任统治时期的巴勒斯坦，即后来的以色列地区，原文用当时地名。"
+
+  - slug: "imre-lanyi"
+    type: "person"
+    title: "依米尔·拉伊"
+    en: "Imre Lányi"
+    sub_type: "graphic_designer"
+    sec: "ch25.S24"
+    topic: "ch25-s24-modiano"
+    role: "supporting_person"
+    loc: "第25章 L598"
+    desc: "匈牙利设计师，Modiano 海报作者之一。原文只列名，未给生卒与作品细节。"
+    trans: {name_original: "Imre Lányi", name_zh: "依米尔·拉伊", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"身份": "设计师", "客户": "Modiano", "原文信息量": "仅列名"}
+    tags: [ch25, person, hungary, poster, advertising]
+    rel:
+      - ["institutions/modiano.md", "associated_institution", "以及依米尔·拉伊（Imre Lányi）为公司设计了海报", "第25章 L598"]
+    note: "拉伊与伊沙在原文中被并列列出，都是 Modiano 的参赛作者。"
+
+  - slug: "gyorgy-konecsni"
+    type: "person"
+    title: "吉乔治·柯内斯尼"
+    en: "György Konecsni"
+    sub_type: "poster_designer"
+    sec: "ch25.S24"
+    topic: "ch25-s24-modiano"
+    role: "supporting_person"
+    loc: "第25章 L598"
+    desc: "匈牙利海报设计师（1908—1970），为匈牙利旅游局设计官方海报：身着民间服饰的男女，喷枪绘制，形象理想化。原文把这些旅游海报与 Modiano 的现代商业海报对照：前者接近其他专制政权的宣传图像，后者才是「现代风格」。"
+    trans: {name_original: "György Konecsni", name_zh: "吉乔治·柯内斯尼", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1908—1970", "身份": "海报设计师", "客户": "匈牙利旅游局", "手法": "喷枪、民间服饰、理想化形象", "对照": "Modiano 现代海报"}
+    tags: [ch25, person, hungary, poster, tourism]
+    rel:
+      - ["institutions/hungarian-tourist-office.md", "associated_institution", "为匈牙利旅游局设计的官方海报", "第25章 L598"]
+      - ["persons/hans-wagula.md", "associated_person", "则描绘了身着民间服饰的男性和女性，他们的喷枪形式出现类似于其他专制政权的海报理想化形象的表示", "第25章 L598"]
+    note: "原文把柯内斯尼的旅游海报与奥地利瓦古拉的旅游海报并读，二者都用喷枪与「诱人景色／民间服饰」。"
+
+  - slug: "hungarian-tourist-office"
+    type: "institution"
+    title: "匈牙利旅游局"
+    en: "Hungarian Tourist Office"
+    sub_type: "government_agency"
+    sec: "ch25.S24"
+    topic: "ch25-s24-modiano"
+    role: "supporting_institution"
+    loc: "第25章 L598"
+    desc: "匈牙利官方旅游推广机构，委托柯内斯尼等艺术家设计官方海报。这些海报以民间服饰男女与喷枪绘制的理想化形象为特征，原文认为它们与同时期专制政权的宣传图像在视觉上相似。"
+    trans: {name_original: "Hungarian Tourist Office", name_zh: "匈牙利旅游局", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"性质": "官方旅游机构", "产出": "旅游海报", "风格": "民间服饰＋喷枪理想化", "评价": "近似专制政权宣传图像"}
+    tags: [ch25, institution, hungary, tourism, propaganda]
+    rel:
+      - ["persons/gyorgy-konecsni.md", "associated_person", "为匈牙利旅游局设计的官方海报", "第25章 L598"]
+    note: "机构名原文为意译，匈牙利语原名未给出。"
+
+  - slug: "imre-kner"
+    type: "person"
+    title: "依米尔·卡内尔"
+    en: "Imre Kner"
+    sub_type: "printer"
+    sec: "ch25.S24"
+    topic: "ch25-s24-kner"
+    role: "key_person"
+    loc: "第25章 L562"
+    desc: "匈牙利印刷商与出版商（原文作 1890—1944，另处作 1890—1945），卡内尔印刷厂的主人，负责匈牙利印刷复兴。因二战前没有出现现代匈牙利字体，他与克兹玛合作创作了大量边框、边线与取自历史（尤其巴洛克）的首字母；1920 年代后期博多尼字体在匈牙利可用后，他调整设计理念以适应其现代而古典的特征。他也是 1932 年匈牙利制造联盟的创始人之一。"
+    trans: {name_original: "Imre Kner", name_zh: "依米尔·卡内尔", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1944/1945（原文两处不一）", "身份": "印刷商、出版商", "机构": "卡内尔印刷厂", "合作": "克兹玛", "元素": "边框、边线、巴洛克首字母", "1932": "制造联盟创始人之一"}
+    tags: [ch25, person, hungary, printing, book_design]
+    rel:
+      - ["institutions/kner-printing-house.md", "associated_institution", "他的卡内尔印刷厂负责匈牙利印刷的复兴", "第25章 L600"]
+      - ["persons/lajos-kozma.md", "associated_person", "卡内尔与建筑师和设计师拉齐斯·克兹玛一起创作了一系列广泛的边界、边线以及他从历史来源得到的首字母", "第25章 L600"]
+      - ["works/three-goblins-book.md", "creator_of", "两人在几个小卷中表示了他们的印刷观点，其中一位评论家称之为", "第25章 L600"]
+      - ["institutions/magyar-muhely-szovetseg.md", "member_of", "以及出版商米尔·卡特（Imre Kner, 1890—1945）", "第25章 L562"]
+    note: "原文在 L562 记作 1890—1945、在 L600 记作 1890—1944，两处不一致；同段还把 Imre Kner 译作「米尔·卡特」，与前文「依米尔·卡内尔」同一人。"
+
+  - slug: "kner-printing-house"
+    type: "institution"
+    title: "卡内尔印刷厂"
+    en: "Kner Printing House"
+    sub_type: "printing_house"
+    sec: "ch25.S24"
+    topic: "ch25-s24-kner"
+    role: "key_institution"
+    loc: "第25章 L600"
+    desc: "卡内尔家族经营的匈牙利印刷厂，负责匈牙利印刷复兴。它在 1920 年代初与克兹玛最紧密地合作，出版数种匈牙利经典与世界文学名著系列，所有木刻首字母、版式与插图都据克兹玛的图纸制作，并用手工上色。"
+    trans: {name_original: "Kner", name_zh: "卡内尔印刷厂", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"主人": "依米尔·卡内尔", "地位": "匈牙利印刷复兴核心", "合作": "克兹玛", "产出": "经典系列、木刻首字母、手工上色插图", "转折": "1920 年代后期改用博多尼字体"}
+    tags: [ch25, institution, hungary, printing, book_design]
+    rel:
+      - ["persons/imre-kner.md", "associated_person", "他的卡内尔印刷厂负责匈牙利印刷的复兴", "第25章 L600"]
+      - ["persons/lajos-kozma.md", "associated_person", "卡内尔和克兹玛的合作在20世纪20年代初是最紧密的", "第25章 L600"]
+    note: "原文把印刷厂与厂主同名处理，卡片分建以便区分「人」与「机构」。"
+
+  - slug: "three-goblins-book"
+    type: "work"
+    title: "「三小精灵书」"
+    en: "Three Goblins book"
+    sub_type: "book"
+    sec: "ch25.S24"
+    topic: "ch25-s24-kner"
+    role: "supporting_work"
+    loc: "第25章 L600"
+    desc: "卡内尔与克兹玛合作的几个小卷，表达两人的印刷观点，被一位评论家称为「三小精灵书」。内容取材匈牙利民间传说与故事，由克兹玛设计，印成带装饰、手工彩色的木刻插图——是匈牙利「民间—巴洛克」书籍设计的集成样本。"
+    trans: {name_original: "Three Goblins book", name_zh: "三小精灵书", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"作者": "卡内尔＋克兹玛", "形式": "数个小卷", "内容": "匈牙利民间传说与故事", "插图": "木刻、手工彩色", "命名者": "一位评论家"}
+    tags: [ch25, work, hungary, book, folk_art]
+    rel:
+      - ["persons/imre-kner.md", "created_by", "两人在几个小卷中表示了他们的印刷观点，其中一位评论家称之为", "第25章 L600"]
+      - ["persons/lajos-kozma.md", "illustrated_by", "这些特色的匈牙利民间传说和故事，经克兹玛设计，被印成附有装饰和手工彩色的木刻插图", "第25章 L600"]
+    note: "「三小精灵书」是评论家的绰号而非正式书名，原文放在引号中。"

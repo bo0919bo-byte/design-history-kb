@@ -1,0 +1,52 @@
+  - slug: "successor-states-1919"
+    type: "event"
+    title: "1919 年后的中欧东欧继任国"
+    en: "Successor states of Central and Eastern Europe"
+    sub_type: "political_event"
+    sec: "ch25.S01"
+    topic: "ch25-s01-successor-states"
+    role: "key_event"
+    loc: "第25章 L9"
+    desc: "一战结束后奥匈、德意志、俄罗斯三个帝国破裂，在中东欧形成的一批新国家：波希米亚、摩拉维亚、斯洛伐克、罗塞尼亚与西里西亚的一部分合并为捷克斯洛伐克；匈牙利 1920 年恢复君主制并由摄政王统治；奥地利成为独立共和国；波兰在被瓜分一个多世纪后复国；南斯拉夫 1929 年建成王国；罗马尼亚靠战时外交扩张；波罗的海三国因布尔什维克革命短暂独立。"
+    trans: {name_original: "Successor states", name_zh: "继任国", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"起因": "三帝国解体", "国家": "捷克斯洛伐克、匈牙利、奥地利、波兰、南斯拉夫、罗马尼亚、爱沙尼亚、拉脱维亚、立陶宛、保加利亚", "共同任务": "先造国家认同", "结局": "二战被苏联与德国轮番侵占"}
+    tags: [ch25, event, central_eastern_europe, politics, interwar]
+    rel:
+      - ["terms/national-identity-priority.md", "associated_work", "对于每个国家而言，为了团结或统治不同的少数民族，创建国家认同需要放在首位", "第25章 L13"]
+      - ["terms/central-eastern-europe-industry.md", "associated_work", "除去战前就具有雄厚工业基础的捷克斯洛伐克，这些新国家均以农业为主导产业", "第25章 L9"]
+    note: "原文把立陶宛、保加利亚也列入，但立陶宛与保加利亚在本章无专节，卡片在 fields 中保留而不建节点。"
+
+  - slug: "central-eastern-europe-industry"
+    type: "term"
+    title: "中东欧的农业经济与 8% 工业份额"
+    en: "Central and Eastern European industrial share"
+    sub_type: "economic_condition"
+    sec: "ch25.S01"
+    topic: "ch25-s01-agrarian-economy"
+    role: "key_term"
+    loc: "第25章 L9"
+    desc: "除战前已有雄厚工业基础的捷克斯洛伐克外，这些新国家均以农业为主导，艰难地向工业化迈进。即使到 1938 年，中东欧工业总产量也只占欧洲的 8%，其中至少三分之一来自捷克斯洛伐克。这一数字是本章解释「为什么只有捷克长出了成体系的现代设计」的物质前提。"
+    trans: {name_original: "Central and Eastern European industrial share", name_zh: "中东欧工业份额", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1938", "占比": "欧洲 8%", "其中": "至少三分之一来自捷克斯洛伐克", "其余国家": "农业主导", "设计含义": "现代主义只能停在飞地"}
+    tags: [ch25, term, central_eastern_europe, economy, industry]
+    rel:
+      - ["events/successor-states-1919.md", "associated_event", "除去战前就具有雄厚工业基础的捷克斯洛伐克，这些新国家均以农业为主导产业", "第25章 L9"]
+    note: "原文该句末尾被空行误切（「…对城市生活大部分特征的怀」无下文），8% 这一数字所在句含 LaTeX 残留，卡片只在字段中引用数值。"
+
+  - slug: "national-identity-priority"
+    type: "term"
+    title: "民族认同优先于多元主义"
+    en: "National identity over pluralism"
+    sub_type: "political_doctrine"
+    sec: "ch25.S01"
+    topic: "ch25-s01-national-identity"
+    role: "key_term"
+    loc: "第25章 L13"
+    desc: "本章的核心判断：对每个新国家而言，为团结或统治不同少数民族，创建国家认同必须放在首位；民族主义比多元主义更重要，难以归入民族主义范畴的群体被边缘化或压迫。创建国家认同通常依托传统文化形式（建筑、装饰艺术、音乐、纯艺术、文学），而不是拥抱现代性的新文化形式——这是「民族风格先于现代主义」的直接表述。"
+    trans: {name_original: "National identity over pluralism", name_zh: "民族认同优先", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"主张": "国家认同优先于多元主义", "手段": "传统文化形式", "代价": "边缘化难以归类的群体", "例外": "前卫艺术家飞地、功能主义设计师", "外部来源": "德、法潮流与部分苏联先锋"}
+    tags: [ch25, term, central_eastern_europe, nationalism, design_politics]
+    rel:
+      - ["events/successor-states-1919.md", "part_of", "对于每个国家而言，为了团结或统治不同的少数民族，创建国家认同需要放在首位", "第25章 L13"]
+      - ["terms/art-nouveau.md", "associated_work", "创建国家认同通常意味着基于传统的文化形式", "第25章 L13"]
+    note: "这是本章 thesis 第一条的原文出处，也是解释「回旋立体主义／扎科帕内风格／克兹玛巴洛克」的总纲。"

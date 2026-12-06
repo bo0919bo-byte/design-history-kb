@@ -1,0 +1,286 @@
+  - slug: "dragisa-brasovan"
+    type: "person"
+    title: "德雷吉萨·布拉索文"
+    en: "Dragiša Brašovan"
+    sub_type: "architect"
+    sec: "ch25.S26"
+    topic: "ch25-s26-functionalist-yugoslav"
+    role: "key_person"
+    loc: "第25章 L633"
+    desc: "塞尔维亚建筑师（1887—1965），1928 年兴起的塞尔维亚现代建筑运动成员，被选中设计南斯拉夫的巴塞罗那世界博览会展馆。他那种「温和的装饰性现代主义」结构最初获得展馆设计一等奖，但奖项随后被撤回，改授予密斯·凡·德·罗。"
+    trans: {name_original: "Dragiša Brašovan", name_zh: "德雷吉萨·布拉索文", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1965", "身份": "建筑师", "运动": "塞尔维亚现代建筑（1928）", "作品": "巴塞罗那南斯拉夫馆", "风格": "温和的装饰性现代主义", "遭遇": "一等奖被撤回改授密斯"}
+    tags: [ch25, person, yugoslavia, architect, modernism]
+    rel:
+      - ["events/barcelona-pavilion-competition.md", "associated_event", "他温和的装饰性现代主义结构最初获得了一个展示馆设计的一等奖，但是这个奖品随后被撤回并授予了密斯·凡德罗", "第25章 L633"]
+      - ["persons/mies-van-der-rohe.md", "associated_person", "但是这个奖品随后被撤回并授予了密斯·凡德罗", "第25章 L633"]
+    note: "这是本卷少见的评奖丑闻：南斯拉夫馆方案获一等奖后被改授密斯的巴塞罗那德国馆。"
+
+  - slug: "barcelona-pavilion-competition"
+    type: "event"
+    title: "巴塞罗那世博南斯拉夫馆竞赛（1929）"
+    en: "Barcelona Pavilion competition"
+    sub_type: "competition"
+    sec: "ch25.S26"
+    topic: "ch25-s26-functionalist-yugoslav"
+    role: "supporting_event"
+    loc: "第25章 L633"
+    desc: "1929 年巴塞罗那世界博览会的展馆设计竞赛。布拉索文的南斯拉夫馆方案最初获一等奖，随后奖项被撤回并授予密斯·凡·德·罗的德国馆。原文以此说明南斯拉夫现代主义在国际评奖体系中的边缘位置。"
+    trans: {name_original: "Barcelona Pavilion competition", name_zh: "巴塞罗那世博展馆竞赛", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年代": "1929", "地点": "巴塞罗那", "获奖者（初）": "布拉索文", "获奖者（终）": "密斯·凡·德·罗", "意义": "评奖改授"}
+    tags: [ch25, event, spain, competition, modernism]
+    rel:
+      - ["persons/dragisa-brasovan.md", "associated_person", "被选中设计南斯拉夫的巴塞罗那世界博览会展馆", "第25章 L633"]
+      - ["persons/mies-van-der-rohe.md", "associated_person", "但是这个奖品随后被撤回并授予了密斯·凡德罗", "第25章 L633"]
+      - ["works/barcelona-pavilion.md", "associated_work", "但是这个奖品随后被撤回并授予了密斯·凡德罗", "第25章 L633"]
+    note: "原文称「世界博览会」，1929 年巴塞罗那为国际博览会（Exposición Internacional），非注册世博。"
+
+  - slug: "ivo-spincic"
+    type: "person"
+    title: "伊沃·斯宾切奇"
+    en: "Ivo Spinčič"
+    sub_type: "architect"
+    sec: "ch25.S26"
+    topic: "ch25-s26-functionalist-yugoslav"
+    role: "key_person"
+    loc: "第25章 L633"
+    desc: "卢布尔雅那建筑师（1903—1985），1925 年从维也纳随彼得·贝伦斯学习归来后成为功能主义倡导者。他的功能主义体现在几座家庭住宅，以及 1930 年代初设计的简朴几何家具与独特台灯上——是南斯拉夫少数把功能主义做到家具与灯具尺度的建筑师。"
+    trans: {name_original: "Ivo Spinčič", name_zh: "伊沃·斯宾切奇", name_original_language: "Slovenian", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1985", "身份": "建筑师", "师承": "贝伦斯（维也纳）", "1925": "归国", "作品": "住宅、几何家具、台灯"}
+    tags: [ch25, person, slovenia, architect, functionalism]
+    rel:
+      - ["persons/peter-behrens.md", "influenced_by", "1925年从维也纳与彼得·贝伦斯（Peter Behrens）一起学习归来后，成为功能主义的倡导者", "第25章 L633"]
+      - ["works/spincic-table-lamp.md", "creator_of", "这在他设计的几个家庭住宅以及他在20世纪30年代初设计的简朴几何家具和独特的台灯中得到了体现", "第25章 L633"]
+      - ["places/ljubljana.md", "located_at", "在卢布尔雅那，建筑师伊沃·斯宾切奇（Ivo Spinčič, 1903—1985）", "第25章 L633"]
+    note: "斯宾切奇是贝伦斯在维也纳时期的学生，说明贝伦斯的影响延伸到南斯拉夫。"
+
+  - slug: "spincic-table-lamp"
+    type: "work"
+    title: "斯宾切奇台灯"
+    en: "Spinčič table lamp"
+    sub_type: "lighting"
+    sec: "ch25.S26"
+    topic: "ch25-s26-functionalist-yugoslav"
+    role: "supporting_work"
+    loc: "第25章 L633"
+    desc: "斯宾切奇 1930 年代初设计的「独特的台灯」，与他的简朴几何家具同属一批作品。原文只给这一句描述，但它标志着南斯拉夫功能主义已进入灯具这类小尺度产品。"
+    trans: {name_original: "Spinčič table lamp", name_zh: "斯宾切奇台灯", name_original_language: "Slovenian", translation_status: "confirmed"}
+    fields: {"年代": "1930 年代初", "设计": "斯宾切奇", "类型": "台灯", "风格": "简朴几何"}
+    tags: [ch25, work, slovenia, lighting, functionalism]
+    rel:
+      - ["persons/ivo-spincic.md", "created_by", "这在他设计的几个家庭住宅以及他在20世纪30年代初设计的简朴几何家具和独特的台灯中得到了体现", "第25章 L633"]
+    note: "原文用「独特的」一词，未描述具体形制。"
+
+  - slug: "otto-antonini"
+    type: "person"
+    title: "奥托·安东尼尼"
+    en: "Otto Antonini"
+    sub_type: "graphic_designer"
+    sec: "ch25.S26"
+    topic: "ch25-s26-svijet"
+    role: "key_person"
+    loc: "第25章 L637–L639"
+    desc: "萨格勒布商业艺术家（1892—1959），《世界》（Svijet）杂志的编辑与封面设计师，1926 年就职。他每周为封面作画、连续七年，画中都是从事休闲活动的高级男女的优雅形象；他还在锡耶纳受过壁画训练，风格从漫画到严肃肖像都能胜任。除封面外，他为每期刊物排版、选择印刷格式、确定图文关系。"
+    trans: {name_original: "Otto Antonini", name_zh: "奥托·安东尼尼", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1959", "身份": "商业艺术家、编辑", "刊物": "《世界》1926", "工作量": "每周封面、连续七年", "训练": "锡耶纳壁画", "职责": "封面＋排版＋图文关系"}
+    tags: [ch25, person, croatia, graphic_design, magazine]
+    rel:
+      - ["publications/svijet.md", "creator_of", "是最著名的《世界》（Svijet）的编辑和封面设计师", "第25章 L637–L639"]
+      - ["terms/art-deco.md", "associated_work", "安东尼尼每周都为杂志封面绘画，画了7年", "第25章 L639"]
+    note: "安东尼尼是南斯拉夫商业平面设计的代表：一人同时承担编辑、封面、排版三职。"
+
+  - slug: "svijet"
+    type: "publication"
+    title: "《世界》（Svijet）"
+    en: "Svijet"
+    sub_type: "periodical"
+    sec: "ch25.S26"
+    topic: "ch25-s26-svijet"
+    role: "key_publication"
+    loc: "第25章 L637–L639"
+    desc: "1926 年创办的萨格勒布画报杂志，记录该市富裕阶层的生活方式，某种程度上遵循法国时尚方向，但处理的不仅是时尚。安东尼尼连续七年每周为其绘制封面，并负责排版与图文关系。原文说它的巨大成功清楚表明：人们对迷人生活方式的梦想，比对新社会的激进愿景更感兴趣。"
+    trans: {name_original: "Svijet", name_zh: "世界", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"创办": "1926", "城市": "萨格勒布", "定位": "富裕阶层生活方式画报", "参照": "法国时尚", "设计": "安东尼尼（封面＋排版）", "含义": "生活方式梦想胜过激进愿景"}
+    tags: [ch25, publication, croatia, magazine, bourgeois]
+    rel:
+      - ["persons/otto-antonini.md", "associated_person", "是最著名的《世界》（Svijet）的编辑和封面设计师", "第25章 L637–L639"]
+      - ["persons/pavao-gavranic.md", "associated_person", "《世界》在20世纪30年代的插画师之一是帕瓦·嘉弗雷尼克（Pavao Gavranic, 1905—1973）", "第25章 L641"]
+      - ["terms/zenithism.md", "challenges_claim", "清楚地表明人们对一个迷人的生活方式的梦想比对新社会的激进愿景更感兴趣", "第25章 L649"]
+    note: "原文用《世界》的成功解释萨格勒布为何不是前卫运动的沃土，这是本章少见的「读者偏好决定设计生态」判断。"
+
+  - slug: "pavao-gavranic"
+    type: "person"
+    title: "帕瓦·嘉弗雷尼克"
+    en: "Pavao Gavranić"
+    sub_type: "poster_designer"
+    sec: "ch25.S26"
+    topic: "ch25-s26-svijet"
+    role: "key_person"
+    loc: "第25章 L641"
+    desc: "克罗地亚海报设计师（1905—1973），《世界》1930 年代的插画师之一，与格鲁马斯并称萨格勒布杰出海报设计师。他是巴比奇在萨格勒布美术学院的学生，也为报纸杂志画插图。海报风格从浪漫现实主义到讽刺漫画都有：他会选不寻常的角度让广告人物更有趣，或用戏剧性光线填满旅游海报的景观。原文称他「会被认为是克罗地亚第一位专业平面设计师之一」。"
+    trans: {name_original: "Pavao Gavranić", name_zh: "帕瓦·嘉弗雷尼克", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1905—1973", "身份": "海报设计师、插画家", "师承": "巴比奇", "风格": "浪漫现实主义—讽刺漫画", "手法": "不寻常视角、戏剧性光线", "评价": "克罗地亚第一位专业平面设计师之一"}
+    tags: [ch25, person, croatia, poster, advertising]
+    rel:
+      - ["persons/ljubo-babic.md", "influenced_by", "作为萨格勒布美术学院胡博·巴比奇的学生，嘉弗雷尼克还为报纸和杂志画插图", "第25章 L641"]
+      - ["publications/svijet.md", "contributor_to", "《世界》在20世纪30年代的插画师之一是帕瓦·嘉弗雷尼克（Pavao Gavranic, 1905—1973）", "第25章 L641"]
+      - ["persons/sergije-glumac.md", "associated_person", "他和赛吉亚·格鲁马斯（Sergije Glumac, 1903—1964）是萨格勒布杰出的海报设计师", "第25章 L641"]
+    note: "原文把姓氏拼作 Gavranic（缺 ć），卡片照录。"
+
+  - slug: "sergije-glumac"
+    type: "person"
+    title: "赛吉亚·格鲁马斯"
+    en: "Sergije Glumac"
+    sub_type: "poster_designer"
+    sec: "ch25.S26"
+    topic: "ch25-s26-svijet"
+    role: "supporting_person"
+    loc: "第25章 L645"
+    desc: "萨格勒布海报设计师（1903—1964），与嘉弗雷尼克并称。他同时是三画室（Atelier Three）成员，并参与 Imago 研究所《广告》杂志的工作——把工作室、研究机构与行业刊物串在一起。"
+    trans: {name_original: "Sergije Glumac", name_zh: "赛吉亚·格鲁马斯", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1964", "身份": "海报设计师", "团体": "三画室", "刊物": "《广告》Reklama"}
+    tags: [ch25, person, croatia, poster, design_group]
+    rel:
+      - ["institutions/atelier-three.md", "member_of", "其中成员包括三画室的成员赛吉亚·格鲁马斯", "第25章 L645"]
+      - ["institutions/imago-institute.md", "associated_person", "其中成员包括三画室的成员赛吉亚·格鲁马斯", "第25章 L645"]
+    note: "格鲁马斯是本章少数同时在工作室、研究所与刊物三处出现的设计师。"
+
+  - slug: "atelier-three"
+    type: "institution"
+    title: "三画室（Atelier Three）"
+    en: "Atelier Three"
+    sub_type: "design_studio"
+    sec: "ch25.S26"
+    topic: "ch25-s26-svijet"
+    role: "supporting_institution"
+    loc: "第25章 L643"
+    desc: "活动于 1929—1941 年的平面设计工作室，原文称它「可能是第一个平面设计工作室」。成员为弗拉基米尔、兹沃尼米尔·米罗萨维奇与博奇达·科克莫特。它标志着南斯拉夫平面设计从个人接单转向工作室作业。"
+    trans: {name_original: "Atelier Three", name_zh: "三画室", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"存续": "1929—1941", "成员": "弗拉基米尔、米罗萨维奇、科克莫特", "地位": "可能是第一个平面设计工作室"}
+    tags: [ch25, institution, croatia, design_studio, graphic_design]
+    rel:
+      - ["persons/bozidar-kocmut.md", "associated_person", "其成员为弗拉基米尔（Vladimir）、斯沃尼密·米诺萨维奇（Zvonimir Miroavljević）以及博奇达·科克莫特（Božidar Kocmut, 1899—1977）", "第25章 L643"]
+      - ["persons/sergije-glumac.md", "associated_person", "其中成员包括三画室的成员赛吉亚·格鲁马斯", "第25章 L645"]
+    note: "原文对第一位成员只给名字「弗拉基米尔」，未给姓氏。"
+
+  - slug: "bozidar-kocmut"
+    type: "person"
+    title: "博奇达·科克莫特"
+    en: "Božidar Kocmut"
+    sub_type: "graphic_designer"
+    sec: "ch25.S26"
+    topic: "ch25-s26-svijet"
+    role: "supporting_person"
+    loc: "第25章 L643"
+    desc: "南斯拉夫平面设计师（1899—1977），三画室三位成员之一。原文只列名，未给作品。"
+    trans: {name_original: "Božidar Kocmut", name_zh: "博奇达·科克莫特", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1977", "身份": "平面设计师", "团体": "三画室"}
+    tags: [ch25, person, croatia, graphic_design, design_studio]
+    rel:
+      - ["institutions/atelier-three.md", "member_of", "以及博奇达·科克莫特（Božidar Kocmut, 1899—1977）", "第25章 L643"]
+    note: "科克莫特是三画室三人中唯一有生卒记录者。"
+
+  - slug: "imago-institute"
+    type: "institution"
+    title: "Imago 广告科学分析研究所"
+    en: "Imago"
+    sub_type: "research_institute"
+    sec: "ch25.S26"
+    topic: "ch25-s26-svijet"
+    role: "supporting_institution"
+    loc: "第25章 L645"
+    desc: "1930 年代初由哲学家、作家米罗斯拉夫·费勒创立的广告科学分析研究所，推动克罗地亚现代广告研究。活动包括发行杂志《广告》（Reklama），成员有三画室的格鲁马斯与画家安卡·科里玛尼克。它是南斯拉夫唯一把广告当作研究对象而非仅当作业务的机构。"
+    trans: {name_original: "Imago", name_zh: "Imago 广告科学分析研究所", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"成立": "1930 年代初", "创立": "米罗斯拉夫·费勒", "性质": "广告研究机构", "刊物": "《广告》Reklama", "成员": "格鲁马斯、科里玛尼克"}
+    tags: [ch25, institution, croatia, advertising, research]
+    rel:
+      - ["persons/miroslav-feller.md", "associated_person", "在20世纪30年代初哲学家作家米罗斯拉夫·费勒（Miroslav Feller, 1901—1961）创立了广告科学分析研究所", "第25章 L645"]
+      - ["publications/reklama-zagreb.md", "associated_work", "该研究会的活动包括发行一本名为《广告》（Reklama）的杂志", "第25章 L645"]
+    note: "Imago 与德国的 Imago 杂志无关，此处专指萨格勒布的广告研究机构。"
+
+  - slug: "miroslav-feller"
+    type: "person"
+    title: "米罗斯拉夫·费勒"
+    en: "Miroslav Feller"
+    sub_type: "theorist"
+    sec: "ch25.S26"
+    topic: "ch25-s26-svijet"
+    role: "supporting_person"
+    loc: "第25章 L645"
+    desc: "哲学家、作家（1901—1961），1930 年代初创立 Imago 广告科学分析研究所，推动克罗地亚现代广告研究。原文只给这一句，但他是本章唯一以「广告理论家」身份出现的人。"
+    trans: {name_original: "Miroslav Feller", name_zh: "米罗斯拉夫·费勒", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1961", "身份": "哲学家、作家", "1930 年代初": "创立 Imago"}
+    tags: [ch25, person, croatia, advertising, theory]
+    rel:
+      - ["institutions/imago-institute.md", "creator_of", "创立了广告科学分析研究所", "第25章 L645"]
+    note: "费勒的身份是哲学家而非设计师，说明广告研究在萨格勒布由人文学者发起。"
+
+  - slug: "reklama-zagreb"
+    type: "publication"
+    title: "《广告》（Reklama，萨格勒布）"
+    en: "Reklama (Zagreb)"
+    sub_type: "periodical"
+    sec: "ch25.S26"
+    topic: "ch25-s26-svijet"
+    role: "supporting_publication"
+    loc: "第25章 L645"
+    desc: "Imago 研究所发行的广告杂志，成员包括三画室的格鲁马斯与画家安卡·科里玛尼克。它与波兰 KAGR 的《广告》（Reklama）同名，但分属两国、两个组织，须以地名区分。"
+    trans: {name_original: "Reklama", name_zh: "广告", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"主办": "Imago 研究所", "城市": "萨格勒布", "成员": "格鲁马斯、科里玛尼克", "同名": "波兰《广告》Reklama"}
+    tags: [ch25, publication, croatia, periodical, advertising]
+    rel:
+      - ["institutions/imago-institute.md", "published_by", "该研究会的活动包括发行一本名为《广告》（Reklama）的杂志", "第25章 L645"]
+      - ["persons/anka-krizmanic.md", "associated_person", "以及画家和图形艺术家安卡·科里玛尼克（Anka Krizmanić, 1896—1987）", "第25章 L645"]
+    note: "与波兰 reklama-monthly 同名不同刊，slug 以 zagreb 区分。"
+
+  - slug: "anka-krizmanic"
+    type: "person"
+    title: "安卡·科里玛尼克"
+    en: "Anka Krizmanić"
+    sub_type: "painter"
+    sec: "ch25.S26"
+    topic: "ch25-s26-svijet"
+    role: "supporting_person"
+    loc: "第25章 L645"
+    desc: "克罗地亚画家与图形艺术家（1896—1987），Imago 研究所《广告》杂志成员。她是该刊名单中唯一的女性艺术家。"
+    trans: {name_original: "Anka Krizmanić", name_zh: "安卡·科里玛尼克", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1987", "身份": "画家、图形艺术家", "刊物": "《广告》Reklama"}
+    tags: [ch25, person, croatia, painting, advertising]
+    rel:
+      - ["publications/reklama-zagreb.md", "associated_person", "以及画家和图形艺术家安卡·科里玛尼克（Anka Krizmanić, 1896—1987）", "第25章 L645"]
+    note: "科里玛尼克与画家克里兹曼（Krizman）姓氏相近但不同人，勿混。"
+
+  - slug: "dusan-jankovic"
+    type: "person"
+    title: "杜珊·扬科维奇"
+    en: "Dušan Janković"
+    sub_type: "graphic_designer"
+    sec: "ch25.S26"
+    topic: "ch25-s26-svijet"
+    role: "supporting_person"
+    loc: "第25章 L645"
+    desc: "塞尔维亚艺术家，1920 年代初在贝尔格莱德为超现实主义演出做过一份临时海报，后来转向商业客户，用西里尔字符设计塞尔维亚语海报。原文用他说明贝尔格莱德的平面设计起点：从一次性演出海报到商业业务。"
+    trans: {name_original: "Dušan Janković", name_zh: "杜珊·扬科维奇", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"身份": "艺术家", "城市": "贝尔格莱德", "早期": "超现实主义演出海报", "后期": "商业海报、西里尔字母"}
+    tags: [ch25, person, serbia, poster, typography]
+    rel:
+      - ["places/belgrade.md", "located_at", "在贝尔格莱德，在20世纪20年代初，塞尔维亚艺术家杜珊·扬科维奇（Dušan Janković）给超现实主义演出只做了一份临时海报", "第25章 L645"]
+    note: "原文强调他用「西里尔字符」设计塞尔维亚语海报，说明南斯拉夫境内存在两套文字系统。"
+
+  - slug: "belgrade"
+    type: "place"
+    title: "贝尔格莱德"
+    en: "Belgrade"
+    sub_type: "city"
+    sec: "ch25.S26"
+    topic: "ch25-s26-svijet"
+    role: "supporting_place"
+    loc: "第25章 L645"
+    desc: "塞尔维亚的文化中心与南斯拉夫首都。1928 年起塞尔维亚现代建筑运动在此展开，1928 年出现宣传机构，1929 年《新文学》在此出版十二期。它是本章南斯拉夫部分的政治与出版中心，与萨格勒布的商业平面设计、卢布尔雅那的建筑形成分工。"
+    trans: {name_original: "Beograd", name_zh: "贝尔格莱德", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"国家": "塞尔维亚", "地位": "南斯拉夫首都、文化中心", "1928": "现代建筑运动、宣传机构", "1929": "《新文学》"}
+    tags: [ch25, place, serbia, city, interwar]
+    rel:
+      - ["persons/dusan-jankovic.md", "location_of", "在贝尔格莱德，在20世纪20年代初，塞尔维亚艺术家杜珊·扬科维奇（Dušan Janković）给超现实主义演出只做了一份临时海报", "第25章 L645"]
+      - ["publications/nova-literatura.md", "location_of", "一个更直白的政治杂志《新文学》（Nova Literatura）第二年在贝尔格莱德开始出版", "第25章 L661"]
+    note: "原文 L635 说「1928年出现在萨格勒布，同时出现在贝尔格莱德」，指宣传机构设立的时间。"

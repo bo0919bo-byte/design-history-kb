@@ -1,0 +1,128 @@
+  - slug: "nova-literatura"
+    type: "publication"
+    title: "《新文学》（Nova Literatura）"
+    en: "Nova Literatura"
+    sub_type: "periodical"
+    sec: "ch25.S27"
+    topic: "ch25-s27-nova-literatura"
+    role: "key_publication"
+    loc: "第25章 L661"
+    desc: "1929 年起在贝尔格莱德出版的左翼政治文学杂志，连发十二期后于 1930 年停刊，由诺力特出版社出版。撰稿人多为海外左派：布莱希特、图霍夫斯基、西格斯、高尔基、辛克莱，文章译成塞尔维亚语。插图多由外国艺术家绘制（毕加索、格罗兹、迪克斯），另有部分本地画家。"
+    trans: {name_original: "Nova Literatura", name_zh: "新文学", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"出版": "1929—1930", "期数": "十二期", "城市": "贝尔格莱德", "出版方": "诺力特出版社", "作者": "布莱希特、图霍夫斯基、西格斯、高尔基、辛克莱", "插图": "毕加索、格罗兹、迪克斯"}
+    tags: [ch25, publication, yugoslavia, periodical, left_wing]
+    rel:
+      - ["institutions/nolit.md", "published_by", "《新文学》由诺力特出版社（Nolitpublishing house）出版", "第25章 L661"]
+      - ["persons/george-grosz.md", "illustrated_by", "插图仍多由外国艺术家绘制，如毕加索、乔治·格罗兹（George Grosz）、奥托·迪克斯", "第25章 L661"]
+      - ["persons/pavle-bihalji.md", "associated_person", "然而使得《新文学》区别于其他社会导向杂志的是帕维勒·比哈耶的照片", "第25章 L666"]
+      - ["persons/john-heartfield.md", "influenced_by", "其照片受到约翰·赫特菲尔德的作品的强烈影响", "第25章 L666"]
+    note: "原文把 Nolit publishing house 连排成「Nolitpublishing house」；《新文学》的出版地在贝尔格莱德，与萨格勒布的《顶点》构成两条路线。"
+
+  - slug: "nolit"
+    type: "institution"
+    title: "诺力特出版社"
+    en: "Nolit"
+    sub_type: "publisher"
+    sec: "ch25.S27"
+    topic: "ch25-s27-nova-literatura"
+    role: "key_institution"
+    loc: "第25章 L661"
+    desc: "由帕维勒·比哈耶与其兄弟奥托创立的出版社，出版《新文学》以及本地与外国作家的左翼书籍。它还沿用赫特菲尔德为柏林马利克出版社设计的封面手法，为自己的书籍制作照片封面。"
+    trans: {name_original: "Nolit", name_zh: "诺力特出版社", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"创办": "比哈耶兄弟", "城市": "贝尔格莱德", "出版物": "《新文学》、左翼书籍", "手法": "照片封面（学马利克出版社）"}
+    tags: [ch25, institution, yugoslavia, publisher, left_wing]
+    rel:
+      - ["persons/pavle-bihalji.md", "creator_of", "该出版社由帕维勒·比哈耶（Pavle Bihalji, 1898—1941）和他的兄弟奥托（Oto）创立", "第25章 L661"]
+      - ["persons/oto-bihalji.md", "creator_of", "该出版社由帕维勒·比哈耶（Pavle Bihalji, 1898—1941）和他的兄弟奥托（Oto）创立", "第25章 L661"]
+      - ["institutions/malik-verlag.md", "influenced_by", "比哈耶还遵循哈特菲尔德（Heartfield）为柏林马利克出版社（Malik Verlag）设计的封面", "第25章 L666"]
+    note: "诺力特是南斯拉夫左翼出版的核心，其封面策略直接移植柏林马利克出版社。"
+
+  - slug: "pavle-bihalji"
+    type: "person"
+    title: "帕维勒·比哈耶"
+    en: "Pavle Bihalji"
+    sub_type: "photographer"
+    sec: "ch25.S27"
+    topic: "ch25-s27-nova-literatura"
+    role: "key_person"
+    loc: "第25章 L661"
+    desc: "塞尔维亚摄影家、出版人（1898—1941），与兄弟奥托创办诺力特出版社。他为《新文学》拍摄的照片使该刊区别于其他社会导向杂志，风格深受赫特菲尔德影响；他还按赫特菲尔德为马利克出版社设计的封面，为诺力特的书籍制作照片封面。原文指出南斯拉夫对集锦照片了解不多，他是少数可见的例子。"
+    trans: {name_original: "Pavle Bihalji", name_zh: "帕维勒·比哈耶", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1941", "身份": "摄影家、出版人", "机构": "诺力特出版社", "影响": "赫特菲尔德", "技术": "照片蒙太奇封面"}
+    tags: [ch25, person, yugoslavia, photomontage, publisher]
+    rel:
+      - ["institutions/nolit.md", "creator_of", "该出版社由帕维勒·比哈耶（Pavle Bihalji, 1898—1941）和他的兄弟奥托（Oto）创立", "第25章 L661"]
+      - ["persons/john-heartfield.md", "influenced_by", "其照片受到约翰·赫特菲尔德的作品的强烈影响", "第25章 L666"]
+      - ["publications/nova-literatura.md", "contributor_to", "然而使得《新文学》区别于其他社会导向杂志的是帕维勒·比哈耶的照片", "第25章 L666"]
+      - ["institutions/malik-verlag.md", "influenced_by", "比哈耶还遵循哈特菲尔德（Heartfield）为柏林马利克出版社（Malik Verlag）设计的封面", "第25章 L666"]
+    note: "原文在同一段把赫特菲尔德写作 Heartfield 与「哈特菲尔德」两种，均指同一人。"
+
+  - slug: "oto-bihalji"
+    type: "person"
+    title: "奥托·比哈耶"
+    en: "Oto Bihalji"
+    sub_type: "publisher"
+    sec: "ch25.S27"
+    topic: "ch25-s27-nova-literatura"
+    role: "supporting_person"
+    loc: "第25章 L661"
+    desc: "帕维勒·比哈耶的兄弟，诺力特出版社的共同创办人。原文只以「和他的兄弟奥托（Oto）」一句交代，未给生卒与分工。"
+    trans: {name_original: "Oto Bihalji", name_zh: "奥托·比哈耶", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"身份": "出版人", "机构": "诺力特出版社", "亲属": "帕维勒之弟"}
+    tags: [ch25, person, yugoslavia, publisher, left_wing]
+    rel:
+      - ["institutions/nolit.md", "creator_of", "该出版社由帕维勒·比哈耶（Pavle Bihalji, 1898—1941）和他的兄弟奥托（Oto）创立", "第25章 L661"]
+    note: "奥托在原文中只出现一次，属「列名型」人物。"
+
+  - slug: "minerva-publishing"
+    type: "institution"
+    title: "密涅瓦出版社（Minerva）"
+    en: "Minerva"
+    sub_type: "publisher"
+    sec: "ch25.S27"
+    topic: "ch25-s27-nova-literatura"
+    role: "supporting_institution"
+    loc: "第25章 L666"
+    desc: "萨格勒布的出版社，委托弗兰乔·布鲁克为克罗地亚著名作家克勒萨创作一系列书籍的照片封面。它与贝尔格莱德的诺力特并列，说明照片封面在南斯拉夫是两家出版社的竞争手段。"
+    trans: {name_original: "Minerva", name_zh: "密涅瓦出版社", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"城市": "萨格勒布", "设计委托": "布鲁克", "客户作家": "克勒萨", "手法": "照片封面"}
+    tags: [ch25, institution, croatia, publisher, photomontage]
+    rel:
+      - ["persons/franjo-bruck.md", "associated_person", "也通过委托弗兰乔·布鲁克（Franjo Bruck）为克罗地亚著名作家米洛斯拉瓦·克勒萨（Miroslav Krleža）创作了一系列书籍的照片封面", "第25章 L666"]
+      - ["persons/miroslav-krleza.md", "associated_person", "为克罗地亚著名作家米洛斯拉瓦·克勒萨（Miroslav Krleža）创作了一系列书籍的照片封面", "第25章 L666"]
+    note: "密涅瓦与诺力特分属萨格勒布与贝尔格莱德，构成两家出版社的对照。"
+
+  - slug: "franjo-bruck"
+    type: "person"
+    title: "弗兰乔·布鲁克"
+    en: "Franjo Bruck"
+    sub_type: "photographer"
+    sec: "ch25.S27"
+    topic: "ch25-s27-nova-literatura"
+    role: "supporting_person"
+    loc: "第25章 L666"
+    desc: "受密涅瓦出版社委托，为克勒萨的一系列书籍创作照片封面的设计者。原文只此一句，未给生卒与其他作品。"
+    trans: {name_original: "Franjo Bruck", name_zh: "弗兰乔·布鲁克", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"身份": "封面设计者", "委托方": "密涅瓦出版社", "客户": "克勒萨", "手法": "照片封面"}
+    tags: [ch25, person, croatia, book_design, photomontage]
+    rel:
+      - ["institutions/minerva-publishing.md", "associated_institution", "也通过委托弗兰乔·布鲁克（Franjo Bruck）为克罗地亚著名作家米洛斯拉瓦·克勒萨（Miroslav Krleža）创作了一系列书籍的照片封面", "第25章 L666"]
+      - ["persons/miroslav-krleza.md", "illustrator_of", "为克罗地亚著名作家米洛斯拉瓦·克勒萨（Miroslav Krleža）创作了一系列书籍的照片封面", "第25章 L666"]
+    note: "布鲁克与波兰的布鲁斯基（Brzeski）姓氏相近但不同人。"
+
+  - slug: "miroslav-krleza"
+    type: "person"
+    title: "米洛斯拉瓦·克勒萨"
+    en: "Miroslav Krleža"
+    sub_type: "writer"
+    sec: "ch25.S27"
+    topic: "ch25-s27-nova-literatura"
+    role: "supporting_person"
+    loc: "第25章 L666"
+    desc: "克罗地亚著名作家，密涅瓦出版社为其一系列书籍委托布鲁克设计照片封面。原文只把他作为封面设计的对象提及，未展开其文学地位。"
+    trans: {name_original: "Miroslav Krleža", name_zh: "米洛斯拉瓦·克勒萨", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"身份": "作家", "国别": "克罗地亚", "关联": "密涅瓦出版社照片封面"}
+    tags: [ch25, person, croatia, writer, book_design]
+    rel:
+      - ["institutions/minerva-publishing.md", "associated_person", "为克罗地亚著名作家米洛斯拉瓦·克勒萨（Miroslav Krleža）创作了一系列书籍的照片封面", "第25章 L666"]
+    note: "原文把 Krleža 译作「米洛斯拉瓦」（女性名形式），通译「米罗斯拉夫」。"

@@ -1,0 +1,177 @@
+  - slug: "nyugat"
+    type: "publication"
+    title: "《西方》（Nyugat）"
+    en: "Nyugat"
+    sub_type: "periodical"
+    sec: "ch25.S21"
+    topic: "ch25-s21-nyugat"
+    role: "key_publication"
+    loc: "第25章 L544"
+    desc: "1908 年创刊的匈牙利文学杂志，匈牙利现代文学的起点。它发表从象征主义、自然主义到印象主义的一系列诗歌与散文，并采用新的设计形式：法拉斯把新艺术的形式特征与匈牙利民间艺术元素结合，为它设计封面、部分内页，以及杂志社出版的书籍封面。"
+    trans: {name_original: "Nyugat", name_zh: "西方", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"创刊": "1908", "类型": "文学杂志", "文学范围": "象征主义、自然主义、印象主义", "设计": "法拉斯", "意义": "匈牙利现代文学起点"}
+    tags: [ch25, publication, hungary, periodical, art_nouveau]
+    rel:
+      - ["persons/elek-falus.md", "associated_person", "埃勒克·法拉斯（Elek Falus, 1884—1950）将新艺术风格的形式特征与匈牙利民间艺术的元素相结合，设计了书籍封面和一些内页", "第25章 L544"]
+      - ["terms/art-nouveau.md", "exemplified_by", "一个采用了一种新的设计形式的主要杂志是文学杂志《西方》（Nyugat），成立于1908年", "第25章 L544"]
+    note: "原文说匈牙利图书印刷的复兴始于 1880 年代，起因是中产阶级对印刷品质量的要求提高；《西方》是这一复兴在文学领域的结果。"
+
+  - slug: "elek-falus"
+    type: "person"
+    title: "埃勒克·法拉斯"
+    en: "Elek Falus"
+    sub_type: "graphic_designer"
+    sec: "ch25.S21"
+    topic: "ch25-s21-nyugat"
+    role: "supporting_person"
+    loc: "第25章 L544"
+    desc: "匈牙利书籍设计师（1884—1950），把新艺术风格的形式特征与匈牙利民间艺术元素结合，为《西方》杂志设计封面与部分内页，也设计该杂志社出版的书籍封面。他是匈牙利书籍设计从复刻历史样式转向「民族新艺术」的关键人物。"
+    trans: {name_original: "Elek Falus", name_zh: "埃勒克·法拉斯", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1950", "身份": "书籍设计师", "方法": "新艺术形式＋民间艺术元素", "作品": "《西方》封面、内页、书籍封面"}
+    tags: [ch25, person, hungary, book_design, art_nouveau]
+    rel:
+      - ["publications/nyugat.md", "illustrator_of", "埃勒克·法拉斯（Elek Falus, 1884—1950）将新艺术风格的形式特征与匈牙利民间艺术的元素相结合，设计了书籍封面和一些内页", "第25章 L544"]
+    note: "法拉斯的工作范围横跨期刊与图书，原文把两者写在同一句里。"
+
+  - slug: "arpad-basch"
+    type: "person"
+    title: "阿帕德·巴西"
+    en: "Árpád Basch"
+    sub_type: "poster_designer"
+    sec: "ch25.S21"
+    topic: "ch25-s21-farago"
+    role: "supporting_person"
+    loc: "第25章 L546"
+    desc: "匈牙利海报设计师（1873—1944），在慕尼黑和巴黎学习艺术。他把自然主义的感觉带入海报设计，但同时也非常关注文字与图像的关系——在匈牙利海报仍以插图为主的阶段，他是少数把版面当问题处理的人。"
+    trans: {name_original: "Árpád Basch", name_zh: "阿帕德·巴西", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1873—1944", "身份": "海报设计师", "学习": "慕尼黑、巴黎", "特征": "自然主义＋文字图像关系"}
+    tags: [ch25, person, hungary, poster, typography]
+    rel:
+      - ["terms/art-nouveau.md", "influenced_by", "新艺术风格在匈牙利海报的发展初期也有很大影响力", "第25章 L546"]
+    note: "原文未给巴西的具体作品，只描述其取向。"
+
+  - slug: "geza-farago"
+    type: "person"
+    title: "格萨·法拉格"
+    en: "Géza Faragó"
+    sub_type: "poster_designer"
+    sec: "ch25.S21"
+    topic: "ch25-s21-farago"
+    role: "key_person"
+    loc: "第25章 L546"
+    desc: "匈牙利海报设计师与插图画家（1877—1928），曾在巴黎与慕夏一起进行研究。他的海报以穿着时髦的男女享受中产阶级生活舒适为特征，最典型的是为 Törley 香槟设计的海报（彩图 29）：柔弱的年轻男子穿晚礼服抽雪茄，香槟杯、手套与一枝躺着的玫瑰摆在旁边桌上。原文认为他的作品最好地呈现了双君主制下匈牙利中产阶级的处境。"
+    trans: {name_original: "Géza Faragó", name_zh: "格萨·法拉格", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1877—1928", "身份": "海报设计师、插图画家", "巴黎": "与慕夏共事", "题材": "中产阶级生活舒适", "代表作": "Törley 香槟海报（彩图 29）", "本质": "插图画家＋文字"}
+    tags: [ch25, person, hungary, poster, bourgeois]
+    rel:
+      - ["persons/alphonse-mucha.md", "influenced_by", "格萨·法拉格（Géza Faragó, 1877—1928）曾在巴黎与艾尔冯斯·慕恰一起进行研究", "第25章 L546"]
+      - ["works/torley-champagne-poster.md", "creator_of", "如他为Törley香槟设计的著名海报，描绘了一名柔弱的年轻男子穿着晚礼服在抽一支雪茄", "第25章 L546"]
+    note: "原文说「法拉格本质上是一名插图画家，他的图像添加了文字」，这是对他版面能力的保留评价。"
+
+  - slug: "torley-champagne-poster"
+    type: "work"
+    title: "Törley 香槟海报"
+    en: "Törley champagne poster"
+    sub_type: "poster"
+    sec: "ch25.S21"
+    topic: "ch25-s21-farago"
+    role: "key_work"
+    loc: "第25章 L546"
+    desc: "法拉格为 Törley 香槟设计的著名海报（彩图 29）。画面是一名柔弱的年轻男子，穿晚礼服、抽雪茄，桌上摆着香槟杯、手套与一枝躺着的玫瑰。它把消费品广告变成中产阶级生活方式的肖像，是匈牙利商业海报中最常被引用的一件。"
+    trans: {name_original: "Törley poster", name_zh: "Törley 香槟海报", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"作者": "法拉格", "客户": "Törley 香槟", "画面": "晚礼服男子、雪茄、香槟杯、手套、玫瑰", "图版": "彩图 29", "意义": "中产阶级生活方式肖像"}
+    tags: [ch25, work, hungary, poster, advertising]
+    rel:
+      - ["persons/geza-farago.md", "created_by", "如他为Törley香槟设计的著名海报，描绘了一名柔弱的年轻男子穿着晚礼服在抽一支雪茄", "第25章 L546"]
+    note: "原文未给海报年份，只把它系于法拉格 1877—1928 的创作期内。"
+
+  - slug: "hungarian-bauhaus-circle"
+    type: "institution"
+    title: "匈牙利包豪斯学生圈（库里集团）"
+    en: "Hungarian Bauhaus circle"
+    sub_type: "student_group"
+    sec: "ch25.S22"
+    topic: "ch25-s22-hungarian-bauhaus"
+    role: "supporting_institution"
+    loc: "第25章 L550"
+    desc: "在莫霍利-纳吉进入包豪斯之前，已有许多匈牙利学生被吸引到包豪斯；其中一些人组成联盟，自称「库里集团」，游说校方在约翰·伊顿离开后让莫霍利-纳吉接任教师。这是外国学生群体直接影响包豪斯人事的唯一案例。"
+    trans: {name_original: "Kuri group", name_zh: "库里集团", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"性质": "匈牙利学生联盟", "地点": "魏玛包豪斯", "行动": "游说莫霍利-纳吉接替伊顿", "结果": "莫霍利-纳吉入主教职"}
+    tags: [ch25, institution, hungary, bauhaus, student_group]
+    rel:
+      - ["persons/moholy-nagy.md", "associated_person", "一些人组成了一个联盟，他们称为库里集团，游说莫霍利·纳吉当约翰·伊顿离开后任教师", "第25章 L550"]
+      - ["persons/johannes-itten.md", "associated_event", "游说莫霍利·纳吉当约翰·伊顿离开后任教师", "第25章 L550"]
+    note: "原文只给「库里集团」这一音译名，name_original 依通称补入，原文未说明其匈牙利语原名。"
+
+  - slug: "sandor-bortnyik"
+    type: "person"
+    title: "桑德·波特尼克"
+    en: "Sándor Bortnyik"
+    sub_type: "graphic_designer"
+    sec: "ch25.S22"
+    topic: "ch25-s22-bortnyik-muhely"
+    role: "key_person"
+    loc: "第25章 L552"
+    desc: "匈牙利平面设计师（1893—1976），在魏玛待过但没有加入包豪斯。1925 年回国后因早年的左翼活动无法获得任何国家职位，转而做独立设计师：海报、书籍封面、印刷品。1928 年创办小学校「慕黑」（Mühely），以包豪斯理念与各国前卫思想为课程基础，与兼职教师团队维持十年。学生中有卡佩斯与瓦萨雷里。1932 年参与创建匈牙利制造联盟。"
+    trans: {name_original: "Sándor Bortnyik", name_zh: "桑德·波特尼克", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1976", "身份": "平面设计师", "魏玛": "未入包豪斯", "1925": "回国、无公职", "1928": "创办慕黑", "1932": "匈牙利制造联盟", "学生": "卡佩斯、瓦萨雷里"}
+    tags: [ch25, person, hungary, graphic_design, bauhaus]
+    rel:
+      - ["institutions/muhely.md", "creator_of", "并在1928年创立了一所小学校", "第25章 L552"]
+      - ["persons/moholy-nagy.md", "associated_person", "在魏玛待过而没有加入包豪斯的匈牙利人之一是桑德·波特尼克（Sándor Bortnyik，1893—1976）", "第25章 L552"]
+      - ["persons/gyorgy-kepes.md", "associated_person", "在慕黑的学生是乔治·卡佩斯（Gyorgy Kepes，1906—2001）", "第25章 L552"]
+      - ["persons/victor-vasarely.md", "associated_person", "另一位杰出的校友是画家维克托·瓦萨雷里（Victor Vasarely）", "第25章 L552"]
+    note: "原文把人名在 Bortnyik 与「伯特尼克」两种译法间切换，同指一人。"
+
+  - slug: "muhely"
+    type: "institution"
+    title: "慕黑（Mühely）"
+    en: "Műhely"
+    sub_type: "design_school"
+    sec: "ch25.S22"
+    topic: "ch25-s22-bortnyik-muhely"
+    role: "key_institution"
+    loc: "第25章 L552"
+    desc: "波特尼克 1928 年在布达佩斯创办的小型设计学校，与兼职教师团队持续运作十年。课程基于包豪斯理念与各国前卫圈的最新思想，最明显的成果在平面设计领域——也就是波特尼克本人的专业。它是本章唯一由个人创办的现代设计学校，也是包豪斯方法在中东欧的落地样本。"
+    trans: {name_original: "Műhely", name_zh: "慕黑（工作室）", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"创办": "1928", "创办人": "波特尼克", "存续": "约十年", "课程基础": "包豪斯理念＋前卫思想", "强项": "平面设计", "学生": "卡佩斯、瓦萨雷里"}
+    tags: [ch25, institution, hungary, design_school, bauhaus]
+    rel:
+      - ["persons/sandor-bortnyik.md", "associated_person", "并在1928年创立了一所小学校", "第25章 L552"]
+      - ["institutions/bauhaus.md", "derived_from", "该项目基于包豪斯的理念和其他国家的前卫圈里最先进的思想", "第25章 L552"]
+    note: "Műhely 在匈牙利语中意为「工作室／工坊」，原文音译为「慕黑」并加引号。"
+
+  - slug: "gyorgy-kepes"
+    type: "person"
+    title: "乔治·卡佩斯"
+    en: "Gyorgy Kepes"
+    sub_type: "graphic_designer"
+    sec: "ch25.S22"
+    topic: "ch25-s22-bortnyik-muhely"
+    role: "supporting_person"
+    loc: "第25章 L552"
+    desc: "匈牙利设计师（1906—2001），慕黑的学生。离开后到柏林工作，任莫霍利-纳吉的助理，随后移居美国，成为有杰出职业生涯的视觉艺术教育家。他是慕黑—柏林—美国这条迁移链上最完整的一例。"
+    trans: {name_original: "Gyorgy Kepes", name_zh: "乔治·卡佩斯", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1906—2001", "身份": "设计师、视觉艺术教育家", "师承": "慕黑", "柏林": "莫霍利-纳吉助理", "去向": "美国"}
+    tags: [ch25, person, hungary, graphic_design, design_education]
+    rel:
+      - ["institutions/muhely.md", "member_of", "在慕黑的学生是乔治·卡佩斯（Gyorgy Kepes，1906—2001）", "第25章 L552"]
+      - ["persons/moholy-nagy.md", "associated_person", "后来在柏林工作，作为莫霍利·纳吉的助理", "第25章 L552"]
+    note: "原文把他的美国生涯概括为「杰出的职业生涯」，未给具体机构。"
+
+  - slug: "victor-vasarely"
+    type: "person"
+    title: "维克托·瓦萨雷里"
+    en: "Victor Vasarely"
+    sub_type: "painter"
+    sec: "ch25.S22"
+    topic: "ch25-s22-bortnyik-muhely"
+    role: "supporting_person"
+    loc: "第25章 L552"
+    desc: "匈牙利画家，慕黑的杰出校友，后来与国际视觉艺术运动（欧普艺术）联系密切。原文只用一句话交代他与慕黑的关系，把他作为这所学校影响力的旁证。"
+    trans: {name_original: "Victor Vasarely", name_zh: "维克托·瓦萨雷里", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"身份": "画家", "师承": "慕黑", "运动": "国际视觉艺术（欧普艺术）"}
+    tags: [ch25, person, hungary, painting, op_art]
+    rel:
+      - ["institutions/muhely.md", "member_of", "另一位杰出的校友是画家维克托·瓦萨雷里（Victor Vasarely）", "第25章 L552"]
+    note: "原文未给瓦萨雷里生卒，卡片不补。"

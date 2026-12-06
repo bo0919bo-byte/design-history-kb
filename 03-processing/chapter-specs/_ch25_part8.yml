@@ -1,0 +1,220 @@
+  - slug: "earth-to-the-left"
+    type: "work"
+    title: "《地球左边》"
+    en: "Ziemia na lewo"
+    sub_type: "book"
+    sec: "ch25.S14"
+    topic: "ch25-s14-szczuka-arno"
+    role: "key_work"
+    loc: "第25章 L391"
+    desc: "1924 年斯特恩与杰西斯基联合出版的诗集，是两人转向「更具社会责任」的诗歌方向后的第一件成果。封面使用斯杜卡的摄影作品（图 25.15）——照片被当作书籍封面本身，而不是插图。这是波兰第一本以摄影蒙太奇充当封面的诗集。"
+    trans: {name_original: "Ziemia na lewo", name_zh: "地球左边", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"出版": "1924", "作者": "斯特恩、杰西斯基", "封面": "斯杜卡摄影", "图版": "图 25.15", "意义": "摄影蒙太奇作封面"}
+    tags: [ch25, work, poland, book, photomontage]
+    rel:
+      - ["persons/anatol-stern.md", "authored_by", "斯特恩和杰西斯基转向更具社会责任的诗歌方向发展，1924年，他们联合出版诗集《地球左边》", "第25章 L391"]
+      - ["persons/bruno-jasinski.md", "authored_by", "斯特恩和杰西斯基转向更具社会责任的诗歌方向发展，1924年，他们联合出版诗集《地球左边》", "第25章 L391"]
+      - ["persons/mieczyslaw-szczuka.md", "illustrated_by", "采用米谢斯拉夫·斯杜卡的摄影封面", "第25章 L391"]
+    note: "图 25.15 的图说把书名写作英文 Earth to the Left，与正文中译《地球左边》同指一书。"
+
+  - slug: "teresa-zarnower"
+    type: "person"
+    title: "特蕾莎·阿诺尔"
+    en: "Teresa Żarnower"
+    sub_type: "graphic_designer"
+    sec: "ch25.S14"
+    topic: "ch25-s14-szczuka-arno"
+    role: "key_person"
+    loc: "第25章 L395"
+    desc: "波兰摄影师、艺术家、设计师与蒙太奇照片创作者，斯杜卡的亲密合作伙伴。1926 年设计《大赦政治犯》海报；1929 年为斯特恩诗集《欧洲》设计封面，字体大胆且具装饰性。1928 年波兰共产党竞选海报上，她把摄影与蒙太奇照片同功能主义排版结合。斯杜卡死后，她继续为《杠杆》《每月文学》《红旗》等左翼刊物做设计。"
+    trans: {name_original: "Teresa Żarnower", name_zh: "特蕾莎·阿诺尔", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"身份": "摄影师、艺术家、设计师", "伙伴": "斯杜卡", "作品": "《大赦政治犯》1926、《欧洲》封面 1929", "手法": "摄影＋蒙太奇＋功能主义排版", "刊物": "《杠杆》《每月文学》《红旗》"}
+    tags: [ch25, person, poland, photomontage, graphic_design]
+    rel:
+      - ["works/europa-1929.md", "creator_of", "他亲密的合作伙伴、艺术家特蕾莎·阿诺尔为诗集设计了封面", "第25章 L395"]
+      - ["works/amnesty-for-political-prisoners-poster.md", "creator_of", "正如他为1926年的海报《大赦政治犯》（Amnesty for Political Prisoners）所设计的那样", "第25章 L395"]
+      - ["publications/lever-magazine.md", "associated_person", "斯杜卡死后，她继续为左翼社会政治杂志《杠杆》（Lever）工作", "第25章 L395"]
+      - ["terms/photomontage.md", "uses_procedure", "阿诺尔是摄影师、艺术家、设计师和蒙太奇照片的创造者", "第25章 L397"]
+    note: "原文把 Żarnower 译作「阿诺尔」，与她后来的通行译名「扎尔诺维尔」不同；卡片从原文。"
+
+  - slug: "europa-1929"
+    type: "work"
+    title: "《欧洲》（Europa）"
+    en: "Europa"
+    sub_type: "book"
+    sec: "ch25.S14"
+    topic: "ch25-s14-szczuka-arno"
+    role: "supporting_work"
+    loc: "第25章 L395"
+    desc: "斯特恩的另一首诗作，1929 年出版成书。图片插图由斯杜卡制作，封面由阿诺尔设计——封面字体大胆且具装饰性。两年后斯杜卡死于登山事故，这本书因此成为两人合作后期的代表作。"
+    trans: {name_original: "Europa", name_zh: "欧洲", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"作者": "斯特恩", "出版": "1929", "插图": "斯杜卡", "封面": "阿诺尔", "后续": "两年后斯杜卡身亡"}
+    tags: [ch25, work, poland, book, photomontage]
+    rel:
+      - ["persons/anatol-stern.md", "authored_by", "斯杜卡为阿列克桑德·斯特恩的另一首诗《欧洲》（Europa）制作了图片插图", "第25章 L395"]
+      - ["persons/mieczyslaw-szczuka.md", "illustrated_by", "斯杜卡为阿列克桑德·斯特恩的另一首诗《欧洲》（Europa）制作了图片插图", "第25章 L395"]
+      - ["persons/teresa-zarnower.md", "created_by", "他亲密的合作伙伴、艺术家特蕾莎·阿诺尔为诗集设计了封面", "第25章 L395"]
+    note: "原文把斯特恩写作「阿列克桑德·斯特恩」，与沃特的名字混同，见 anatol-stern 卡注。"
+
+  - slug: "amnesty-for-political-prisoners-poster"
+    type: "work"
+    title: "《大赦政治犯》海报"
+    en: "Amnesty for Political Prisoners poster"
+    sub_type: "poster"
+    sec: "ch25.S14"
+    topic: "ch25-s14-szczuka-arno"
+    role: "supporting_work"
+    loc: "第25章 L395"
+    desc: "阿诺尔 1926 年设计的政治海报，原文用它作为她「字体大胆且具装饰性」的证据，并与她 1929 年为《欧洲》设计的封面并置。这是波兰左翼政治海报中少数被明确指名作者的作品。"
+    trans: {name_original: "Amnesty for Political Prisoners", name_zh: "大赦政治犯", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"作者": "阿诺尔", "年代": "1926", "主题": "大赦政治犯", "特征": "大胆、装饰性的字体", "类型": "政治海报"}
+    tags: [ch25, work, poland, poster, political]
+    rel:
+      - ["persons/teresa-zarnower.md", "created_by", "正如他为1926年的海报《大赦政治犯》（Amnesty for Political Prisoners）所设计的那样", "第25章 L395"]
+    note: "原文用英文括注海报名，说明作者参考的是英译资料。"
+
+  - slug: "lever-magazine"
+    type: "publication"
+    title: "《杠杆》（Lever）"
+    en: "Lever"
+    sub_type: "periodical"
+    sec: "ch25.S14"
+    topic: "ch25-s14-szczuka-arno"
+    role: "supporting_publication"
+    loc: "第25章 L395"
+    desc: "左翼社会政治杂志，1927 年创刊、1928 年停版，寿命只有一年。斯杜卡死后，阿诺尔继续为它工作。原文把它列为波兰先锋派设计师进入政治刊物设计的证据之一。"
+    trans: {name_original: "Lever", name_zh: "杠杆", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"名称": "Lever（杠杆）", "存续": "1927—1928", "性质": "左翼社会政治杂志", "设计": "阿诺尔"}
+    tags: [ch25, publication, poland, periodical, political]
+    rel:
+      - ["persons/teresa-zarnower.md", "associated_person", "斯杜卡死后，她继续为左翼社会政治杂志《杠杆》（Lever）工作", "第25章 L395"]
+    note: "《杠杆》1928 年停版，阿诺尔在此后的设计转到《每月文学》《红旗》。"
+
+  - slug: "mieczyslaw-berman"
+    type: "person"
+    title: "米切斯拉夫·博曼"
+    en: "Mieczysław Berman"
+    sub_type: "graphic_designer"
+    sec: "ch25.S14"
+    topic: "ch25-s14-szczuka-arno"
+    role: "key_person"
+    loc: "第25章 L397"
+    desc: "波兰平面设计师（1903—1975），毕业于华沙美术学院。他是波兰左翼政治蒙太奇最主要的实践者，大量借用约翰·赫特菲尔德的讽刺性摄影组合；同时也是一名地道的商业艺术家，海报中经常包含照片或摄影元素——政治与商业在他手里不是两套语言。"
+    trans: {name_original: "Mieczysław Berman", name_zh: "米切斯拉夫·博曼", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1975", "身份": "平面设计师", "学历": "华沙美术学院", "手法": "赫特菲尔德式讽刺蒙太奇", "双重身份": "政治＋商业"}
+    tags: [ch25, person, poland, photomontage, political]
+    rel:
+      - ["persons/john-heartfield.md", "influenced_by", "他大量使用约翰·赫特菲尔德的讽刺摄影组合", "第25章 L397"]
+      - ["institutions/warsaw-academy-of-fine-arts.md", "member_of", "毕业于华沙美术学院", "第25章 L397"]
+      - ["terms/photomontage.md", "uses_procedure", "另一位具左翼政治目的且喜爱使用蒙太奇照片的设计师米切斯拉夫·博曼（Mieczysław Berman, 1903—1975）", "第25章 L397"]
+    note: "博曼是本章唯一被明确说成「赫特菲尔德式」的波兰设计师，构成德波之间的直接影响链。"
+
+  - slug: "janusz-maria-brzeski"
+    type: "person"
+    title: "亚努斯·玛瑞安·布鲁斯基"
+    en: "Janusz Maria Brzeski"
+    sub_type: "photographer"
+    sec: "ch25.S14"
+    topic: "ch25-s14-szczuka-arno"
+    role: "key_person"
+    loc: "第25章 L402"
+    desc: "波兰摄影家、平面设计师与实验电影作者。他曾在巴黎为图解杂志《Vu》工作，回波兰后把《Vu》的图像观念带进每日快讯（Illustrowany Kurier Codzienny）集团商业周刊的照片插图。1931—1934 年任犯罪杂志《私人观点》的平面设计师，把蒙太奇照片与实际犯罪现场照片混用；1932 年与珀斯德奇创立克拉科夫工作室（SPAF），1933 年合拍蒙太奇电影《准确》。"
+    trans: {name_original: "Janusz Maria Brzeski", name_zh: "亚努斯·玛瑞安·布鲁斯基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"身份": "摄影家、平面设计师、电影作者", "巴黎": "《Vu》杂志", "雇主": "每日快讯 IKC", "代表作": "《私人观点》1931—1934", "合创": "SPAF 1932", "电影": "《准确》1933"}
+    tags: [ch25, person, poland, photomontage, film]
+    rel:
+      - ["publications/vu.md", "contributor_to", "他曾在巴黎为图解杂志 $Vu$ 工作过一段时间", "第25章 L402"]
+      - ["publications/tajny-detektyw.md", "associated_person", "从1931年到1934年，布鲁斯基是集团具有轰动性的犯罪杂志《私人观点》（Tajny Detektyw）的平面设计师", "第25章 L402"]
+      - ["institutions/spaf.md", "creator_of", "在1932年，他与卡斯米尔斯·珀斯德奇（Kasimierz Podsadecki, 1904—1970）一起创立了克拉科夫工作室（SPAF）", "第25章 L404"]
+      - ["works/beton-film.md", "creator_of", "在他和布鲁斯基于1933年合作的蒙太奇电影《准确》（Beton）中", "第25章 L404"]
+    note: "原文 L402 段首被图 25.16 切断，句子从「支持者之一」开始，主语「布鲁斯基」丢失，只能由图片说明补回。"
+
+  - slug: "vu-magazine"
+    type: "publication"
+    title: "《Vu》图解杂志"
+    en: "Vu"
+    sub_type: "periodical"
+    sec: "ch25.S14"
+    topic: "ch25-s14-szczuka-arno"
+    role: "supporting_publication"
+    loc: "第25章 L402"
+    desc: "巴黎的图解杂志，以摄影报道和图片编排著称。布鲁斯基曾在此工作，回波兰后把它的图像观念移植到每日快讯集团商业周刊的照片插图与《私人观点》的版面中——这是波兰画报式蒙太奇的直接外来来源。"
+    trans: {name_original: "Vu", name_zh: "Vu 图解杂志", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"地点": "巴黎", "类型": "图解杂志", "方法": "摄影报道、图片编排", "传播": "布鲁斯基带回波兰"}
+    tags: [ch25, publication, france, photojournalism, photomontage]
+    rel:
+      - ["persons/janusz-maria-brzeski.md", "associated_person", "他曾在巴黎为图解杂志 $Vu$ 工作过一段时间", "第25章 L402"]
+    note: "原文以 LaTeX 残留形式记作 $Vu$，实为杂志名 Vu。"
+
+  - slug: "tajny-detektyw"
+    type: "publication"
+    title: "《私人观点》（Tajny Detektyw）"
+    en: "Tajny Detektyw"
+    sub_type: "periodical"
+    sec: "ch25.S14"
+    topic: "ch25-s14-szczuka-arno"
+    role: "supporting_publication"
+    loc: "第25章 L402"
+    desc: "每日快讯（IKC）集团出版的犯罪杂志，以耸动报道为卖点。1931—1934 年由布鲁斯基担任平面设计（图 25.16）：他把蒙太奇照片与实际犯罪现场照片结合，也用暗示罪行原因与环境的照片。出版几年后因过于耸人听闻而被波兰公众抛弃，随即停刊。"
+    trans: {name_original: "Tajny Detektyw", name_zh: "私人观点", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"出版方": "每日快讯 IKC", "类型": "犯罪杂志", "设计": "布鲁斯基 1931—1934", "手法": "蒙太奇＋犯罪现场照片", "结局": "过于耸动而停刊", "图版": "图 25.16"}
+    tags: [ch25, publication, poland, periodical, photomontage]
+    rel:
+      - ["persons/janusz-maria-brzeski.md", "associated_person", "从1931年到1934年，布鲁斯基是集团具有轰动性的犯罪杂志《私人观点》（Tajny Detektyw）的平面设计师", "第25章 L402"]
+    note: "原文说它「便夭折了」，指因读者反感而停刊，不是被封。"
+
+  - slug: "kasimierz-podsadecki"
+    type: "person"
+    title: "卡斯米尔斯·珀斯德奇"
+    en: "Kasimierz Podsadecki"
+    sub_type: "graphic_designer"
+    sec: "ch25.S14"
+    topic: "ch25-s14-szczuka-arno"
+    role: "key_person"
+    loc: "第25章 L404"
+    desc: "波兰蒙太奇设计师（1904—1970），为每日快讯制作插图，其中不少「很是怪异」。1926—1927 年设计第二个前卫系列杂志《掌舵》的封面，把大小、粗细不同的字母排布在水平与垂直轴上，用单词重复制造节奏。1932 年与布鲁斯基创立 SPAF，1933 年合拍《准确》，影片对现代科技社会提出强烈批评。"
+    trans: {name_original: "Kasimierz Podsadecki", name_zh: "卡斯米尔斯·珀斯德奇", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1970", "身份": "蒙太奇设计师", "雇主": "每日快讯", "版面": "《掌舵》封面 1926—1927", "合创": "SPAF 1932", "电影": "《准确》1933"}
+    tags: [ch25, person, poland, photomontage, typography]
+    rel:
+      - ["publications/zwrotnica.md", "associated_work", "1926—1927年，他设计了第二个前卫系列杂志《掌舵》（Zwrotnica）", "第25章 L406"]
+      - ["institutions/spaf.md", "creator_of", "在1932年，他与卡斯米尔斯·珀斯德奇（Kasimierz Podsadecki, 1904—1970）一起创立了克拉科夫工作室（SPAF）", "第25章 L404"]
+      - ["works/beton-film.md", "creator_of", "在他和布鲁斯基于1933年合作的蒙太奇电影《准确》（Beton）中", "第25章 L404"]
+    note: "原文把 Kasimir 拼作 Kasimierz，与后文「卡斯米尔斯·珀斯德奇」同一人。"
+
+  - slug: "spaf"
+    type: "institution"
+    title: "克拉科夫工作室（SPAF）"
+    en: "SPAF (Studio Filmów Awangardowych)"
+    sub_type: "film_studio"
+    sec: "ch25.S14"
+    topic: "ch25-s14-szczuka-arno"
+    role: "supporting_institution"
+    loc: "第25章 L404"
+    desc: "1932 年布鲁斯基与珀斯德奇在克拉科夫创立的工作室，从事蒙太奇插图与实验电影。原文未展开其建制，只把它作为两人合作的组织形式；1933 年的《准确》是它的代表作。"
+    trans: {name_original: "SPAF", name_zh: "克拉科夫工作室", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"成立": "1932", "地点": "克拉科夫", "创办": "布鲁斯基、珀斯德奇", "业务": "蒙太奇插图、实验电影", "代表作": "《准确》1933"}
+    tags: [ch25, institution, poland, film, photomontage]
+    rel:
+      - ["persons/janusz-maria-brzeski.md", "associated_person", "在1932年，他与卡斯米尔斯·珀斯德奇（Kasimierz Podsadecki, 1904—1970）一起创立了克拉科夫工作室（SPAF）", "第25章 L404"]
+      - ["persons/kasimierz-podsadecki.md", "associated_person", "在1932年，他与卡斯米尔斯·珀斯德奇（Kasimierz Podsadecki, 1904—1970）一起创立了克拉科夫工作室（SPAF）", "第25章 L404"]
+      - ["places/krakow.md", "located_at", "一起创立了克拉科夫工作室（SPAF）", "第25章 L404"]
+    note: "原文只给出缩写 SPAF，全称未在本章出现，name_original 依通行写法补入 Studio Filmów Awangardowych。"
+
+  - slug: "beton-film"
+    type: "work"
+    title: "《准确》（Beton）"
+    en: "Beton"
+    sub_type: "film"
+    sec: "ch25.S14"
+    topic: "ch25-s14-szczuka-arno"
+    role: "supporting_work"
+    loc: "第25章 L404"
+    desc: "1933 年布鲁斯基与珀斯德奇合作的蒙太奇电影，片名 Beton 意为混凝土。原文说它「表明其对现代科技社会的强烈批评」——这是本章唯一一件被具体描述的实验电影，说明波兰先锋派的蒙太奇技术已从版面进入影像。"
+    trans: {name_original: "Beton", name_zh: "准确（混凝土）", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"年代": "1933", "作者": "布鲁斯基、珀斯德奇", "类型": "蒙太奇电影", "片名含义": "混凝土", "主题": "对现代科技社会的批评"}
+    tags: [ch25, work, poland, film, photomontage]
+    rel:
+      - ["persons/janusz-maria-brzeski.md", "created_by", "在他和布鲁斯基于1933年合作的蒙太奇电影《准确》（Beton）中", "第25章 L404"]
+      - ["persons/kasimierz-podsadecki.md", "created_by", "在他和布鲁斯基于1933年合作的蒙太奇电影《准确》（Beton）中", "第25章 L404"]
+    note: "中译「准确」与波兰语 Beton（混凝土）语义不符，疑为误译；卡片两名并置。"

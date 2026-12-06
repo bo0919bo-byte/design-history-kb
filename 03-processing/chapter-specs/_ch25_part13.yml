@@ -1,0 +1,267 @@
+  - slug: "vienna-group"
+    type: "institution"
+    title: "维也纳集团"
+    en: "Wiener Gruppe"
+    sub_type: "design_group"
+    sec: "ch25.S19"
+    topic: "ch25-s19-klinger"
+    role: "key_institution"
+    loc: "第25章 L506"
+    desc: "1923 年克林格尔在维也纳创立的设计师队伍，成员包括威拉布、科塞尔、弗雷。它支持现代化艺术，推崇卓别林、法国时装插画与本国作家卡尔·克劳斯。同年克林格尔在芝加哥找到出版商，出版《维也纳的海报艺术》——这是奥地利商业艺术第一次成组对外输出。"
+    trans: {name_original: "Wiener Gruppe", name_zh: "维也纳集团", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1923", "创立": "朱利叶斯·克林格尔", "成员": "威拉布、科塞尔、弗雷", "立场": "现代化艺术", "偶像": "卓别林、马丁、克劳斯", "对外": "芝加哥出版《维也纳的海报艺术》"}
+    tags: [ch25, institution, austria, design_group, poster]
+    rel:
+      - ["persons/julius-klinger.md", "creator_of", "1923年，他创立了一支名为维也纳集团的设计师队伍", "第25章 L506"]
+      - ["persons/willy-willrab.md", "associated_person", "其成员包括维利·威拉布（Willy Willrab）", "第25章 L506"]
+      - ["persons/herman-kosel.md", "associated_person", "后来搬到德国的赫尔曼·科塞尔（Herman Kosel, 1896—1983）和罗尔夫·弗雷（Rolf Frey）", "第25章 L506"]
+      - ["publications/vienna-poster-art.md", "associated_work", "同年，克林格尔建立了维也纳集团，他在芝加哥找到了一家出版商并，出版了他们的作品", "第25章 L508"]
+    note: "原文称其为「设计师队伍」，实际是团体而非工作室，成员各有独立业务。"
+
+  - slug: "willy-willrab"
+    type: "person"
+    title: "维利·威拉布"
+    en: "Willy Willrab"
+    sub_type: "poster_designer"
+    sec: "ch25.S19"
+    topic: "ch25-s19-klinger"
+    role: "supporting_person"
+    loc: "第25章 L506"
+    desc: "奥地利海报设计师，维也纳集团成员。他的风格与克林格尔相近但有微差：一些海报以大型三维字母的形状占据主导——字母本身成为画面主体，而不是配文。"
+    trans: {name_original: "Willy Willrab", name_zh: "维利·威拉布", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "海报设计师", "团体": "维也纳集团", "特征": "大型三维字母主导画面"}
+    tags: [ch25, person, austria, poster, typography]
+    rel:
+      - ["institutions/vienna-group.md", "member_of", "其成员包括维利·威拉布（Willy Willrab）", "第25章 L506"]
+      - ["persons/julius-klinger.md", "influenced_by", "维也纳的艺术家们的风格与克林格尔的风格很相似，尽管它们也存在微小差异", "第25章 L510"]
+    note: "原文未给威拉布的生卒，只以「大型三维字母」这一特征与克林格尔区分。"
+
+  - slug: "herman-kosel"
+    type: "person"
+    title: "赫尔曼·科塞尔"
+    en: "Herman Kosel"
+    sub_type: "poster_designer"
+    sec: "ch25.S19"
+    topic: "ch25-s19-klinger"
+    role: "supporting_person"
+    loc: "第25章 L506"
+    desc: "奥地利海报设计师（1896—1983），维也纳集团成员，后移居德国。1926 年前与弗雷共同经营一个联合工作室。风格接近克林格尔，但大量吸收德国漫画杂志《森普利希姆斯》与 Die Lustige Blätter 的笔法；1930 年代他有一张以忧郁风格表现维也纳的海报获奖。"
+    trans: {name_original: "Herman Kosel", name_zh: "赫尔曼·科塞尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1983", "身份": "海报设计师", "团体": "维也纳集团", "合作": "与弗雷联合工作室（至 1926）", "影响": "德国漫画杂志", "去向": "德国"}
+    tags: [ch25, person, austria, poster, caricature]
+    rel:
+      - ["institutions/vienna-group.md", "member_of", "后来搬到德国的赫尔曼·科塞尔（Herman Kosel, 1896—1983）和罗尔夫·弗雷（Rolf Frey）", "第25章 L506"]
+      - ["persons/rolf-frey.md", "associated_person", "在科塞尔和弗雷在1926年搬到德国之前，他们共同经营着一个联合工作室", "第25章 L506"]
+    note: "原文把 Kosel 拼作 Herman（单 n），通行拼写 Hermann，卡片照录。"
+
+  - slug: "rolf-frey"
+    type: "person"
+    title: "罗尔夫·弗雷"
+    en: "Rolf Frey"
+    sub_type: "poster_designer"
+    sec: "ch25.S19"
+    topic: "ch25-s19-klinger"
+    role: "supporting_person"
+    loc: "第25章 L506"
+    desc: "奥地利海报设计师，维也纳集团成员。1926 年与科塞尔一起移居德国，此前两人共用一个联合工作室。原文把他的风格与科塞尔并称，视为克林格尔路线在维也纳的延续。"
+    trans: {name_original: "Rolf Frey", name_zh: "罗尔夫·弗雷", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "海报设计师", "团体": "维也纳集团", "合作": "科塞尔联合工作室", "移居": "1926 德国"}
+    tags: [ch25, person, austria, poster, design_group]
+    rel:
+      - ["institutions/vienna-group.md", "member_of", "后来搬到德国的赫尔曼·科塞尔（Herman Kosel, 1896—1983）和罗尔夫·弗雷（Rolf Frey）", "第25章 L506"]
+      - ["persons/herman-kosel.md", "associated_person", "在科塞尔和弗雷在1926年搬到德国之前，他们共同经营着一个联合工作室", "第25章 L506"]
+    note: "原文未给弗雷生卒，信息量低于科塞尔。"
+
+  - slug: "vienna-poster-art"
+    type: "publication"
+    title: "《维也纳的海报艺术》"
+    en: "Poster Art of Vienna"
+    sub_type: "book"
+    sec: "ch25.S19"
+    topic: "ch25-s19-klinger"
+    role: "supporting_publication"
+    loc: "第25章 L508"
+    desc: "1923 年由芝加哥出版商出版的维也纳集团作品集。它的色彩再现有助于传播这一风格，但原文明确说它「似乎没有在数量上吸引到美国客户，也没有在美国的商业艺术家当中产生任何重大影响」——一次输出失败的自证。"
+    trans: {name_original: "Poster Art of Vienna", name_zh: "维也纳的海报艺术", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"出版": "1923", "出版地": "芝加哥", "内容": "维也纳集团作品", "作用": "传播色彩与风格", "效果": "美国市场与同行影响均有限"}
+    tags: [ch25, publication, austria, book, poster]
+    rel:
+      - ["institutions/vienna-group.md", "associated_institution", "同年，克林格尔建立了维也纳集团，他在芝加哥找到了一家出版商并，出版了他们的作品", "第25章 L508"]
+      - ["persons/julius-klinger.md", "compiler_of", "一本书名为《维也纳的海报艺术》，这本书的色彩再现有助于传播其流行趋势", "第25章 L508"]
+    note: "原文「找到了一家出版商并，出版了」有语序错乱，照录引证。"
+
+  - slug: "josef-binder"
+    type: "person"
+    title: "约瑟夫·宾德尔"
+    en: "Josef Binder"
+    sub_type: "graphic_designer"
+    sec: "ch25.S19"
+    topic: "ch25-s19-binder"
+    role: "key_person"
+    loc: "第25章 L520"
+    desc: "奥地利商业艺术家（1898—1972），克林格尔下一代中最重要的一位。战后在维也纳应用艺术学院短期学习印刷与出版，1922 年开办自己的工作室。他是第一个用喷枪生产广告画的商业艺术家——此前喷枪主要用于修饰照片。他擅长徒手绘图，作品从不带幽默风格，与克林格尔、科塞尔-弗雷一脉的机智形成对照。"
+    trans: {name_original: "Josef Binder", name_zh: "约瑟夫·宾德尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1972", "身份": "商业艺术家", "学历": "维也纳应用艺术学院（印刷与出版）", "工作室": "1922 自办", "技术": "喷枪（首创用于广告）", "风格": "徒手绘图、无幽默", "客户": "麦尔咖啡"}
+    tags: [ch25, person, austria, advertising, airbrush]
+    rel:
+      - ["persons/julius-klinger.md", "influenced_by", "和克林格尔一样，他设计了除了海报之外的商标和其他广告材料", "第25章 L520"]
+      - ["works/meinl-coffee-poster.md", "creator_of", "他令人难忘的作品之一是1924年的麦尔咖啡海报，描绘了一个棕色皮肤的小男孩喝着咖啡", "第25章 L522"]
+      - ["institutions/meinl.md", "associated_institution", "他令人难忘的作品之一是1924年的麦尔咖啡海报", "第25章 L522"]
+    note: "宾德尔「第一个用喷枪」的说法是原文的断言，本章未给比对材料。"
+
+  - slug: "meinl-coffee-poster"
+    type: "work"
+    title: "麦尔咖啡海报（Meinl moor）"
+    en: "Meinl moor poster"
+    sub_type: "poster"
+    sec: "ch25.S19"
+    topic: "ch25-s19-binder"
+    role: "key_work"
+    loc: "第25章 L522"
+    desc: "宾德尔 1924 年为麦尔咖啡设计的海报（图 25.20），画一个棕色皮肤的小男孩喝咖啡。海报名 Meinl moor（麦尔摩尔人），这个形象传达产品的异国情调，后来成为公司标志并多年反复更新——奥地利商业艺术中最长寿的品牌形象之一。"
+    trans: {name_original: "Meinl moor", name_zh: "麦尔摩尔人", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年代": "1924", "作者": "宾德尔", "客户": "麦尔咖啡", "形象": "棕肤色小男孩喝咖啡", "作用": "传递异国情调", "后续": "成为公司标志、多次更新", "图版": "图 25.20"}
+    tags: [ch25, work, austria, poster, brand]
+    rel:
+      - ["persons/jozef-binder.md", "created_by", "他令人难忘的作品之一是1924年的麦尔咖啡海报，描绘了一个棕色皮肤的小男孩喝着咖啡", "第25章 L522"]
+      - ["institutions/meinl.md", "associated_institution", "这个形象传达了产品的异国情调，成为该公司的标志，并且多年来一直进行多次更新（图25.20）", "第25章 L522"]
+    note: "图 25.20 的图说把画面标题写作「Mein1 Kaffee」（数字 1 混入），正文作 Meinl moor。"
+
+  - slug: "meinl"
+    type: "institution"
+    title: "麦尔咖啡（Meinl）"
+    en: "Meinl"
+    sub_type: "company"
+    sec: "ch25.S19"
+    topic: "ch25-s19-binder"
+    role: "supporting_institution"
+    loc: "第25章 L522"
+    desc: "维也纳咖啡公司，拥有自己的内部设计工作室。1924 年宾德尔为它设计「麦尔摩尔人」海报，1926 年厄克辛尔加入其内部工作室并补充宾德尔的作品，后来成为公司董事，一直监督广告到 1957 年去世。它是奥地利少数把广告当作长期资产经营的企业。"
+    trans: {name_original: "Meinl", name_zh: "麦尔咖啡", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"类型": "咖啡公司", "地点": "维也纳", "内部工作室": "有", "1924": "宾德尔海报", "1926": "厄克辛尔加入", "延续": "广告监督至 1957"}
+    tags: [ch25, institution, austria, company, advertising]
+    rel:
+      - ["works/meinl-coffee-poster.md", "associated_work", "这个形象传达了产品的异国情调，成为该公司的标志，并且多年来一直进行多次更新（图25.20）", "第25章 L522"]
+      - ["persons/otto-exinger.md", "associated_person", "于1926年加入Meinl的内部设计工作室", "第25章 L522"]
+    note: "原文只说「该公司的标志」，未说明标志是否即海报画面本身。"
+
+  - slug: "otto-exinger"
+    type: "person"
+    title: "奥托·厄克辛尔"
+    en: "Otto Exinger"
+    sub_type: "poster_designer"
+    sec: "ch25.S19"
+    topic: "ch25-s19-binder"
+    role: "supporting_person"
+    loc: "第25章 L522"
+    desc: "奥地利海报设计师（1897—1957），1926 年加入麦尔咖啡的内部设计工作室，对宾德尔的作品作了补充。后来成为该公司董事，继续监督广告直到 1957 年去世——从设计师转为广告主，是本章少见的职业路径。"
+    trans: {name_original: "Otto Exinger", name_zh: "奥托·厄克辛尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1957", "身份": "海报设计师", "1926": "加入 Meinl 内部工作室", "后来": "公司董事", "职责": "监督广告至 1957"}
+    tags: [ch25, person, austria, poster, advertising]
+    rel:
+      - ["institutions/meinl.md", "member_of", "于1926年加入Meinl的内部设计工作室", "第25章 L522"]
+      - ["persons/jozef-binder.md", "associated_person", "他后来对宾德尔的作品进行了补充", "第25章 L522"]
+    note: "原文未说明厄克辛尔的具体作品，只记其职位与作用。"
+
+  - slug: "heinrich-blechner"
+    type: "person"
+    title: "海因里希·布莱克纳"
+    en: "Heinrich Blechner"
+    sub_type: "poster_designer"
+    sec: "ch25.S19"
+    topic: "ch25-s19-binder"
+    role: "supporting_person"
+    loc: "第25章 L518"
+    desc: "奥地利商业艺术家（1895—1983），为奥多尔漱口水（Odol mouthwash）设计的海报被原文举为「受德国海报风格强烈影响」的佳例，与耶克萨斯的斯太尔滚珠轴承海报并列。"
+    trans: {name_original: "Heinrich Blechner", name_zh: "海因里希·布莱克纳", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1983", "身份": "商业艺术家", "代表作": "Odol 漱口水海报", "评价": "德国海报风格的佳例"}
+    tags: [ch25, person, austria, poster, advertising]
+    rel:
+      - ["terms/sachplakat.md", "influenced_by", "为奥多尔漱口水（Odol mouthwash）设计的海报、阿列克桑德·耶克萨斯（Alexander Exax, 1896—1994）为斯太尔滚珠轴承设计的海报（Steyr ball bearings）都是很好的例子", "第25章 L518"]
+    note: "原文在此处把 Odol 广告归给布莱克纳，未给年份。"
+
+  - slug: "alexander-exax"
+    type: "person"
+    title: "阿列克桑德·耶克萨斯"
+    en: "Alexander Exax"
+    sub_type: "poster_designer"
+    sec: "ch25.S19"
+    topic: "ch25-s19-binder"
+    role: "supporting_person"
+    loc: "第25章 L518"
+    desc: "奥地利商业艺术家（1896—1994），为斯太尔滚珠轴承（Steyr ball bearings）设计的海报与布莱克纳的 Odol 海报并列，被原文视为德国海报风格在奥地利生效的证据。"
+    trans: {name_original: "Alexander Exax", name_zh: "阿列克桑德·耶克萨斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1994", "身份": "商业艺术家", "代表作": "Steyr 滚珠轴承海报", "评价": "德国风格的佳例"}
+    tags: [ch25, person, austria, poster, industry]
+    rel:
+      - ["terms/sachplakat.md", "influenced_by", "阿列克桑德·耶克萨斯（Alexander Exax, 1896—1994）为斯太尔滚珠轴承设计的海报（Steyr ball bearings）都是很好的例子", "第25章 L518"]
+    note: "Exax 疑为化名或误拼，原文未给更多信息。"
+
+  - slug: "hans-wagula"
+    type: "person"
+    title: "汉斯·瓦古拉"
+    en: "Hans Wagula"
+    sub_type: "poster_designer"
+    sec: "ch25.S19"
+    topic: "ch25-s19-binder"
+    role: "supporting_person"
+    loc: "第25章 L518"
+    desc: "奥地利商业艺术家（1894—1964），做与布莱克纳、耶克萨斯类似的工作，但更以旅游海报知名：用强烈颜色描绘度假地的诱人景色。"
+    trans: {name_original: "Hans Wagula", name_zh: "汉斯·瓦古拉", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1964", "身份": "商业艺术家", "专长": "旅游海报", "手法": "强烈颜色、度假景色"}
+    tags: [ch25, person, austria, poster, tourism]
+    rel:
+      - ["terms/sachplakat.md", "influenced_by", "汉斯·瓦古拉（Hans Wagula, 1894—1964）也进行类似的工作，但更为出名的是他所创作的旅游海报", "第25章 L518"]
+    note: "瓦古拉是本节唯一以「旅游」为专门领域的奥地利海报家。"
+
+  - slug: "rudolf-von-larisch"
+    type: "person"
+    title: "儒道夫·凡·拉瑞奇"
+    en: "Rudolf von Larisch"
+    sub_type: "type_designer"
+    sec: "ch25.S19"
+    topic: "ch25-s19-binder"
+    role: "key_person"
+    loc: "第25章 L502"
+    desc: "奥地利刻字专家（1856—1934），在维也纳应用艺术学院与美术教育和研究机构（Graphische Lehr und Versuchsanstalt）同时任教，其海报作品强烈影响了一批独立艺术家。1900—1909 年间他陆续出版字体著作，到 1920 年代末仍是字体装饰风格的重要思想来源，尽管许多艺术家已转向平面海报。"
+    trans: {name_original: "Rudolf von Larisch", name_zh: "儒道夫·凡·拉瑞奇", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1856—1934", "身份": "刻字专家", "任教": "应用艺术学院、Graphische Lehr und Versuchsanstalt", "著作": "1900—1909 字体书", "影响": "独立艺术家、字体装饰风格"}
+    tags: [ch25, person, austria, lettering, typography]
+    rel:
+      - ["institutions/kunstgewerbeschule-vienna.md", "member_of", "他还在应用艺术学院、美术教育和研究机构（Graphische Lehr und Versuchsanstalt）同时任教", "第25章 L502"]
+    note: "原文把拉瑞奇称作「欧洲众多不起眼的艺术家之一」，却又承认他的字体书影响深远，评价自相矛盾。"
+
+  - slug: "vienna-applied-arts-school"
+    type: "institution"
+    title: "维也纳应用艺术学院"
+    en: "Kunstgewerbeschule Wien"
+    sub_type: "applied_arts_school"
+    sec: "ch25.S19"
+    topic: "ch25-s19-klinger"
+    role: "supporting_institution"
+    loc: "第25章 L502"
+    desc: "奥地利商业艺术的主要教学机构。一战后更多学生在这里学平面艺术，教师中有维也纳分离派的重要艺术家：罗拉任学校负责人，洛夫勒教艺术课，拉瑞奇教刻字。维也纳工作坊的许多设计者（利卡斯、福格、宾德尔）都出自这里。"
+    trans: {name_original: "Kunstgewerbeschule Wien", name_zh: "维也纳应用艺术学院", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "应用艺术学校", "负责人": "阿尔弗瑞德·罗拉", "教师": "洛夫勒、拉瑞奇", "学生": "利卡斯、福格、宾德尔", "背景": "维也纳分离派"}
+    tags: [ch25, institution, austria, design_education, applied_arts]
+    rel:
+      - ["persons/rudolf-von-larisch.md", "associated_person", "他还在应用艺术学院、美术教育和研究机构（Graphische Lehr und Versuchsanstalt）同时任教", "第25章 L502"]
+      - ["persons/jozef-binder.md", "associated_person", "战后他曾在维也纳应用艺术学院进行了短暂的学习", "第25章 L520"]
+    note: "原文在同段称教师为「维也纳分离主义的一些重要艺术家」，与「分离派」同指。"
+
+  - slug: "bund-osterreichischer-gebrauchsgraphiker"
+    type: "institution"
+    title: "奥地利平面设计师联盟"
+    en: "Bund Österreichischer Gebrauchsgraphiker"
+    sub_type: "professional_association"
+    sec: "ch25.S19"
+    topic: "ch25-s19-gebrauchsgraphiker"
+    role: "key_institution"
+    loc: "第25章 L526"
+    desc: "1927 年成立的奥地利平面设计师职业组织，致力于把平面设计从「植根于绘画的商业艺术」变成一个成熟行业。1936 年宾德尔离开维也纳后，许多艺术家加入该联盟——它标志着奥地利平面设计职业化的完成。"
+    trans: {name_original: "Bund Österreichischer Gebrauchsgraphiker", name_zh: "奥地利平面设计师联盟", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"成立": "1927", "性质": "职业组织", "目标": "从商业艺术走向成熟行业", "背景": "宾德尔 1936 离开维也纳"}
+    tags: [ch25, institution, austria, professionalisation, graphic_design]
+    rel:
+      - ["persons/jozef-binder.md", "associated_person", "1936年，宾德尔离开维也纳的时候，其他艺术家开始了一种现代风格的工作", "第25章 L526"]
+    note: "联盟的德语名称以 Gebrauchsgraphiker（实用平面设计师）为核心词，说明其自我定位是「实用」而非「艺术」。"

@@ -1,0 +1,38 @@
+  - slug: "czech-functionalist-typography-principles"
+    type: "term"
+    title: "捷克功能主义平面设计原则（奇肖尔德输入）"
+    en: "Czech functionalist graphic design principles"
+    sub_type: "design_doctrine"
+    sec: "ch25.S09"
+    topic: "ch25-s09-tschichold-czech"
+    role: "key_term"
+    loc: "第25章 L207"
+    desc: "20 世纪 30 年代，功能主义在捷克平面艺术领域像在建筑与家居设计领域一样流行，其原则直接来自奇肖尔德 1925 年《版式设计中的交流》与 1928 年《新版式设计》：版式应强调目的性而非装饰性，支持无衬线字体、不对称构图，提倡照片而非图画；适用范围既包括书籍、海报等文化形式，也包括标识、文具、宣传册等商业设计。泰格把这一原则与构成主义、达达等前卫先例并置，1932 年后的传播则由苏特纳尔在国家平面设计艺术学院完成。"
+    trans: {name_original: "Functionalism in Czech graphic design", name_zh: "捷克功能主义平面设计", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"理论来源": "奇肖尔德《版式设计中的交流》1925、《新版式设计》1928", "四条原则": "目的性、无衬线、不对称、照片优于图画", "适用对象": "书籍、海报、标识、文具、宣传册", "捷克转化": "泰格《现代版式设计》1927、构成主义与达达先例", "制度载体": "国家平面设计艺术学院（1932 年苏特纳尔任院长）"}
+    tags: [ch25, term, czechoslovakia, graphic_design, functionalism, new_typography]
+    rel:
+      - ["persons/jan-tschichold.md", "influenced_by", "其发展深受德国平面设计师扬·奇肖尔德（Jan Tschichold）设计原则的影响", "第25章 L207"]
+      - ["persons/ladislav-sutnar.md", "associated_person", "泰格开创了捷克斯洛伐克最早的功能主义平面设计，但拉迪斯拉夫·苏特纳尔（Ladislav Sutnar）为其在国内传播做出了最大的贡献", "第25章 L211"]
+      - ["terms/new-typography.md", "instantiates", "奇肖尔德认为版式设计应强调目的性而非装饰性，他支持无衬线字体（san serif type）、不对称构图，提倡使用照片而非图画", "第25章 L207"]
+    note: "奇肖尔德为跨章人物（建卡于 ch21），本节只建关系不建人物卡；原文「san serif type」为原书英文注的拼写，卡片照抄不改。"
+
+  - slug: "krakow-school-education-doctrine"
+    type: "term"
+    title: "克拉科夫学校的松散教育体系（手工优先）"
+    en: "Krakow School education doctrine"
+    sub_type: "design_doctrine"
+    sec: "ch25.S11"
+    topic: "ch25-s11-warsaw-academy"
+    role: "key_term"
+    loc: "第25章 L280"
+    desc: "独立后华沙成为新波兰的文化中心，克拉科夫的艺术家、设计师、建筑师移居于此并在华沙美术学校就职；该校 1922 年被政府接管，十年后获得学院地位，卡罗尔·蒂奇任院长，约瑟夫·柴可夫斯基开创了新的教育体系。克拉科夫学校并非严格的教学大纲，而是「由一些志趣相投的艺术家所组成的松散体系」：他们反对包豪斯等欧洲现代主义者提倡的工业产品，宁愿鼓励高质量的手工生产——这是自世纪之交以来一直坚持的目标，也解释了波兰正统设计教育为何「手工优先、工业次之」。"
+    trans: {name_original: "Krakow School", name_zh: "克拉科夫学校", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"组织形态": "志趣相投的艺术家组成的松散体系", "教学立场": "反对包豪斯式工业产品，鼓励高质量手工生产", "制度节点": "1922 年政府接管、1932 年获学院地位", "关键人物": "卡罗尔·蒂奇（院长）、约瑟夫·柴可夫斯基（教育体系）", "后果": "工业设计长期缺位，靠政府委托维持"}
+    tags: [ch25, term, poland, design_education, arts_and_crafts]
+    rel:
+      - ["institutions/warsaw-academy-of-fine-arts.md", "part_of", "有些人在华沙美术学校就职，该校于1922年被政府接管，并在十年后获得学院地位", "第25章 L280"]
+      - ["persons/karol-tichy.md", "associated_person", "卡罗尔·蒂奇任院长，约瑟夫·柴可夫斯基开创了新的教育体系", "第25章 L280"]
+      - ["persons/jozef-czajkowski.md", "associated_person", "约瑟夫·柴可夫斯基开创了新的教育体系", "第25章 L280"]
+      - ["institutions/bauhaus.md", "associated_institution", "他们都反对包豪斯等欧洲地方的现代主义者所提倡的工业产品", "第25章 L280"]
+    note: "本节 topic 名为「华沙美术学院与教育体系」，但机构卡已在 S10 建（warsaw-academy-of-fine-arts），故此处建「教育取向」术语卡，避免重复实体。"

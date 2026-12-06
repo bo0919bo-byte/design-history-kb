@@ -1,0 +1,203 @@
+  - slug: "contimporanul"
+    type: "publication"
+    title: "《现代》（Contimporanul）"
+    en: "Contimporanul"
+    sub_type: "periodical"
+    sec: "ch25.S28"
+    topic: "ch25-s28-contimporanul"
+    role: "key_publication"
+    loc: "第25章 L672"
+    desc: "詹科 1922 年在布加勒斯特创办的前卫杂志，他本人在其十年生命中同时担任作家与艺术家。各期封面的印刷格式都不相同，但不像后来的罗马尼亚期刊那样无礼或善变（图 25.25）。它是罗马尼亚前卫的主渠道，也是《75 HP》挑战的对象。"
+    trans: {name_original: "Contimporanul", name_zh: "现代", name_original_language: "Romanian", translation_status: "confirmed"}
+    fields: {"创办": "1922", "创办人": "詹科", "城市": "布加勒斯特", "存续": "约十年", "封面": "每期格式不同", "图版": "图 25.25"}
+    tags: [ch25, publication, romania, periodical, avant_garde]
+    rel:
+      - ["persons/marcel-janco.md", "associated_person", "他在1922年创立了先锋杂志《现代》（Contimporanul）", "第25章 L672"]
+      - ["publications/75-hp.md", "challenged_by", "两年后，《现代》对罗马尼亚前卫派的说法受到《75 HP》的挑战", "第25章 L674"]
+      - ["terms/dada.md", "associated_work", "他在1916年开始时就是第一个加入苏黎世新达达运动的人物", "第25章 L672"]
+    note: "刊名 Contimporanul 意为「同时代人」，原文译作《现代》。"
+
+  - slug: "75-hp"
+    type: "publication"
+    title: "《75 HP》"
+    en: "75 HP"
+    sub_type: "periodical"
+    sec: "ch25.S28"
+    topic: "ch25-s28-75hp"
+    role: "key_publication"
+    loc: "第25章 L674"
+    desc: "1924 年由沃罗卡与布劳纳创办的前卫杂志，只出一期，却是罗马尼亚前卫杂志中视觉格式最强的一本（图 25.26）。布劳纳的辩论性封面包含大写字母与数字、正面的抽象形式、背面沿水平／垂直／对角三个方向排印的文本。这一期包含两个宣言：沃罗卡的 Aviogram，以及与布劳纳合写的、主张以绘画融合诗歌与艺术差异的宣言。"
+    trans: {name_original: "75 HP", name_zh: "75 马力", name_original_language: "Romanian", translation_status: "confirmed"}
+    fields: {"出版": "1924", "创办": "沃罗卡、布劳纳", "期数": "仅一期", "封面": "大写字母＋数字＋三向排印", "宣言": "Aviogram＋诗画融合", "图版": "图 25.26"}
+    tags: [ch25, publication, romania, periodical, avant_garde]
+    rel:
+      - ["persons/ilarie-voronca.md", "associated_person", "《75 HP》是一个年轻的诗人伊拉·沃罗卡（Ilarie Voronca, 1903—1946）和他的朋友艺术家维克多·布劳纳", "第25章 L674"]
+      - ["persons/victor-brauner.md", "associated_person", "布劳纳的单本的辩论性封面包括大写字母和数字", "第25章 L679"]
+      - ["terms/aviogram.md", "associated_work", "第一个是沃罗卡提出的，他称之为Aviogram", "第25章 L679"]
+      - ["publications/contimporanul.md", "challenges_claim", "两年后，《现代》对罗马尼亚前卫派的说法受到《75 HP》的挑战", "第25章 L674"]
+    note: "「75 HP」即 75 马力，刊名借用机械功率单位，是前卫派对工业语汇的挪用。"
+
+  - slug: "ilarie-voronca"
+    type: "person"
+    title: "伊拉·沃罗卡"
+    en: "Ilarie Voronca"
+    sub_type: "poet"
+    sec: "ch25.S28"
+    topic: "ch25-s28-75hp"
+    role: "key_person"
+    loc: "第25章 L674"
+    desc: "罗马尼亚诗人（1903—1946），与布劳纳创办《75 HP》。他提出名为 Aviogram 的版面形式，其布局大量借鉴阿波利奈尔的图像诗与马里内蒂关于「自由」的论述。他后来还与马克西共同编辑《积分》。"
+    trans: {name_original: "Ilarie Voronca", name_zh: "伊拉·沃罗卡", name_original_language: "Romanian", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1946", "身份": "诗人", "刊物": "《75 HP》《积分》", "创造": "Aviogram", "来源": "阿波利奈尔、马里内蒂"}
+    tags: [ch25, person, romania, poet, avant_garde]
+    rel:
+      - ["publications/75-hp.md", "creator_of", "《75 HP》是一个年轻的诗人伊拉·沃罗卡（Ilarie Voronca, 1903—1946）和他的朋友艺术家维克多·布劳纳", "第25章 L674"]
+      - ["terms/aviogram.md", "creator_of", "第一个是沃罗卡提出的，他称之为Aviogram", "第25章 L679"]
+      - ["publications/integral.md", "associated_person", "其编辑是瓦洛卡（Voronca）和画家马克思·赫曼·马克西（Max Herman Maxy, 1895—1971）", "第25章 L681"]
+    note: "原文在 L681 又把 Voronca 写作「瓦洛卡」，与「沃罗卡」同一人。"
+
+  - slug: "victor-brauner"
+    type: "person"
+    title: "维克多·布劳纳"
+    en: "Victor Brauner"
+    sub_type: "painter"
+    sec: "ch25.S28"
+    topic: "ch25-s28-75hp"
+    role: "key_person"
+    loc: "第25章 L674"
+    desc: "罗马尼亚艺术家（1903—1966），与沃罗卡创办《75 HP》，并设计其唯一的封面（图 25.26）：大写字母与数字、正面的抽象形式、背面三向排印的文本。他还与沃罗卡合写第二个宣言，主张通过绘画融合诗歌与艺术，把词汇整合进作品——这是立体主义的实践，被前卫艺术家继续推进。"
+    trans: {name_original: "Victor Brauner", name_zh: "维克多·布劳纳", name_original_language: "Romanian", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1966", "身份": "艺术家", "刊物": "《75 HP》", "封面": "字母数字＋抽象形式＋三向排印", "宣言": "诗画融合"}
+    tags: [ch25, person, romania, painting, typography]
+    rel:
+      - ["publications/75-hp.md", "creator_of", "《75 HP》是一个年轻的诗人伊拉·沃罗卡（Ilarie Voronca, 1903—1946）和他的朋友艺术家维克多·布劳纳", "第25章 L674"]
+      - ["terms/collage.md", "derived_from", "这是立体主义者所开展的一个实践，并由其他前卫艺术家继续推进", "第25章 L679"]
+    note: "原文 P674 一句被图 25.25 切断，句子在 P679 以「Brauner, 1903—1966）」接续，引证须分两段取。"
+
+  - slug: "aviogram"
+    type: "term"
+    title: "Aviogram"
+    en: "Aviogram"
+    sub_type: "technique"
+    sec: "ch25.S28"
+    topic: "ch25-s28-75hp"
+    role: "supporting_term"
+    loc: "第25章 L679"
+    desc: "沃罗卡为自己在《75 HP》上的版面起的名字。它的布局大量借鉴阿波利奈尔的图像诗与马里内蒂关于自由的论述，把文字排成图形而非行列。原文用它是为了说明罗马尼亚前卫的版面实验并非凭空出现，而是明确接续法国与意大利两条来源。"
+    trans: {name_original: "Aviogram", name_zh: "飞行图诗", name_original_language: "Romanian", translation_status: "confirmed"}
+    fields: {"提出者": "沃罗卡", "载体": "《75 HP》", "来源": "阿波利奈尔图像诗、马里内蒂自由话语", "特征": "文字排成图形"}
+    tags: [ch25, term, romania, typography, avant_garde]
+    rel:
+      - ["persons/ilarie-voronca.md", "created_by", "第一个是沃罗卡提出的，他称之为Aviogram", "第25章 L679"]
+      - ["publications/75-hp.md", "exemplified_by", "第一个是沃罗卡提出的，他称之为Aviogram", "第25章 L679"]
+    note: "原文只给英文拼写 Aviogram，未说明其罗马尼亚语构词。"
+
+  - slug: "punkt"
+    type: "publication"
+    title: "《庞克特》（Punkt）"
+    en: "Punkt"
+    sub_type: "periodical"
+    sec: "ch25.S28"
+    topic: "ch25-s28-integral"
+    role: "supporting_publication"
+    loc: "第25章 L681"
+    desc: "1924 年出现的每周评论，只持续很短时间。经过实验性的开端后，格式变得更像一张报纸，视觉争议体现在大胆的标语、标题与期号上。它与《75 HP》《积分》同年出现，构成 1924 年罗马尼亚前卫刊物的爆发。"
+    trans: {name_original: "Punkt", name_zh: "点", name_original_language: "Romanian", translation_status: "confirmed"}
+    fields: {"出现": "1924", "类型": "每周评论", "存续": "短暂", "演变": "实验性→报纸式", "视觉": "大胆标语、标题、期号"}
+    tags: [ch25, publication, romania, periodical, avant_garde]
+    rel:
+      - ["publications/integral.md", "associated_work", "在《庞克特》创立的同一时间，又成立了另一本名为《积分》（Integral）的杂志", "第25章 L681"]
+    note: "刊名 Punkt 意为「点」，原文音译为「庞克特」。"
+
+  - slug: "integral"
+    type: "publication"
+    title: "《积分》（Integral）"
+    en: "Integral"
+    sub_type: "periodical"
+    sec: "ch25.S28"
+    topic: "ch25-s28-integral"
+    role: "key_publication"
+    loc: "第25章 L681"
+    desc: "与《庞克特》同时成立的杂志，编辑为沃罗卡与画家马克西。它以强烈的构成主义格式只出了 15 期，且每期都做浮雕封面，明显回顾罗钦可在莫斯科为《左翼艺术》所做的声明性设计。它对所有前卫运动开放，但因从未形成足够强的自身定位而削弱了影响。"
+    trans: {name_original: "Integral", name_zh: "积分", name_original_language: "Romanian", translation_status: "confirmed"}
+    fields: {"编辑": "沃罗卡、马克西", "期数": "15 期", "封面": "每期浮雕", "来源": "罗钦可《左翼艺术》", "问题": "定位不清、影响有限"}
+    tags: [ch25, publication, romania, periodical, constructivism]
+    rel:
+      - ["persons/max-herman-maxy.md", "associated_person", "其编辑是瓦洛卡（Voronca）和画家马克思·赫曼·马克西（Max Herman Maxy, 1895—1971）", "第25章 L681"]
+      - ["persons/ilarie-voronca.md", "associated_person", "其编辑是瓦洛卡（Voronca）和画家马克思·赫曼·马克西（Max Herman Maxy, 1895—1971）", "第25章 L681"]
+      - ["persons/alexander-rodchenko.md", "influenced_by", "回顾了罗钦可在莫斯科的《左翼艺术》封面的声明性设计", "第25章 L681"]
+    note: "原文说「只为15期做了浮雕封面」，指每期封面都是浮雕工艺，成本极高。"
+
+  - slug: "max-herman-maxy"
+    type: "person"
+    title: "马克思·赫曼·马克西"
+    en: "Max Herman Maxy"
+    sub_type: "painter"
+    sec: "ch25.S28"
+    topic: "ch25-s28-integral"
+    role: "key_person"
+    loc: "第25章 L681"
+    desc: "罗马尼亚画家（1895—1971），与沃罗卡共同编辑《积分》，为其 15 期设计浮雕封面。1924 年他参与创办布加勒斯特装饰艺术学院，以扩大包豪斯精神；1931 年前后设计过一批在国外展出的家具与照明设备。他是罗马尼亚前卫中唯一把刊物、学校与产品设计连起来的人。"
+    trans: {name_original: "Max Herman Maxy", name_zh: "马克思·赫曼·马克西", name_original_language: "Romanian", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1971", "身份": "画家", "刊物": "《积分》", "1924": "布加勒斯特装饰艺术学院", "1931": "家具与照明"}
+    tags: [ch25, person, romania, painting, design_education]
+    rel:
+      - ["publications/integral.md", "associated_person", "其编辑是瓦洛卡（Voronca）和画家马克思·赫曼·马克西（Max Herman Maxy, 1895—1971）", "第25章 L681"]
+      - ["institutions/bucharest-decorative-arts-school.md", "associated_person", "马克西还参加了1924年在布加勒斯特成立的装饰艺术学院，以进一步扩大包豪斯的精神", "第25章 L681"]
+    note: "原文说马克西「参加了」装饰艺术学院，未说明他是创办者还是任教者。"
+
+  - slug: "bucharest-decorative-arts-school"
+    type: "institution"
+    title: "布加勒斯特装饰艺术学院"
+    en: "Bucharest Decorative Arts School"
+    sub_type: "applied_arts_school"
+    sec: "ch25.S28"
+    topic: "ch25-s28-integral"
+    role: "supporting_institution"
+    loc: "第25章 L681"
+    desc: "1924 年在布加勒斯特成立的应用艺术学校，马克西参与其中，目的是「进一步扩大包豪斯的精神」。原文在结论处又提到「在布加勒斯特有一所前卫的应用艺术学校」，但对先锋艺术、政府与小制造商都不具中心地位。"
+    trans: {name_original: "Bucharest Decorative Arts School", name_zh: "布加勒斯特装饰艺术学院", name_original_language: "Romanian", translation_status: "confirmed"}
+    fields: {"成立": "1924", "城市": "布加勒斯特", "目标": "扩大包豪斯精神", "地位": "对艺术、政府、厂商均非中心"}
+    tags: [ch25, institution, romania, design_education, bauhaus]
+    rel:
+      - ["persons/max-herman-maxy.md", "associated_person", "马克西还参加了1924年在布加勒斯特成立的装饰艺术学院", "第25章 L681"]
+      - ["institutions/bauhaus.md", "influenced_by", "以进一步扩大包豪斯的精神", "第25章 L681"]
+    note: "原文两次提到这所学校，一次说它「扩大包豪斯精神」，一次说它「不具中心地位」，构成自我平衡的判断。"
+
+  - slug: "steven-mansbach"
+    type: "person"
+    title: "史蒂文·曼斯巴赫"
+    en: "Steven Mansbach"
+    sub_type: "historian"
+    sec: "ch25.S28"
+    topic: "ch25-s28-integral"
+    role: "supporting_person"
+    loc: "第25章 L659"
+    desc: "艺术史家，本章两次引用其判断：一是《坦克》曾短暂把卢布尔雅那变成欧洲前卫中心；二是罗马尼亚前卫对社会影响不大，因为精力集中在艺术事务的内部辩论上。他是本章最重要的二手权威。"
+    trans: {name_original: "Steven Mansbach", name_zh: "史蒂文·曼斯巴赫", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "艺术史家", "被引次数": "2", "观点一": "《坦克》与卢布尔雅那", "观点二": "罗马尼亚前卫影响有限"}
+    tags: [ch25, person, historian, eastern_europe, avant_garde]
+    rel:
+      - ["publications/tank-journal-1927.md", "cited_by", "历史学家史蒂文·曼斯巴克（Steven Mansbach）指出，《坦克》有助于在短暂的时间内将卢布尔雅那确定为欧洲前卫的中心", "第25章 L659"]
+      - ["terms/romanian-avant-garde.md", "cited_by", "正如历史学家史蒂文·曼斯巴赫（Steven Mansbach）所指出的那样，罗马尼亚前卫思潮对社会影响不大", "第25章 L683"]
+    note: "原文把同一人写作「曼斯巴克」与「曼斯巴赫」两种，均为 Mansbach 的音译。"
+
+  - slug: "romanian-avant-garde"
+    type: "term"
+    title: "罗马尼亚前卫"
+    en: "Romanian avant-garde"
+    sub_type: "movement"
+    sec: "ch25.S28"
+    topic: "ch25-s28-integral"
+    role: "key_term"
+    loc: "第25章 L672"
+    desc: "1920 年代布加勒斯特的前卫文学艺术运动，以詹科、沃罗卡、布劳纳、马克西为核心，刊物密度极高（《现代》《75 HP》《庞克特》《积分》）。但按曼斯巴赫的判断，它对社会影响不大，因为精力集中在艺术事务的内部辩论上；布加勒斯特虽有前卫应用艺术学校，对先锋艺术、政府与小制造商都不具中心地位。"
+    trans: {name_original: "avangarda românească", name_zh: "罗马尼亚前卫", name_original_language: "Romanian", translation_status: "confirmed"}
+    fields: {"时段": "1920 年代", "城市": "布加勒斯特", "核心": "詹科、沃罗卡、布劳纳、马克西", "刊物": "《现代》《75 HP》《庞克特》《积分》", "评价": "内部辩论多、社会影响小"}
+    tags: [ch25, term, romania, avant_garde, periodical]
+    rel:
+      - ["publications/contimporanul.md", "associated_work", "他在1922年创立了先锋杂志《现代》（Contimporanul）", "第25章 L672"]
+      - ["publications/75-hp.md", "associated_work", "《75 HP》是一个年轻的诗人伊拉·沃罗卡（Ilarie Voronca, 1903—1946）和他的朋友艺术家维克多·布劳纳", "第25章 L674"]
+      - ["publications/integral.md", "associated_work", "又成立了另一本名为《积分》（Integral）的杂志", "第25章 L681"]
+      - ["persons/steven-mansbach.md", "cited_by", "罗马尼亚前卫思潮对社会影响不大，因为它将精力集中在关于艺术事务的内部辩论上", "第25章 L683"]
+    note: "这是本章 thesis 第五条（刊物密度高、社会影响小）的直接例证。"

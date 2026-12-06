@@ -1,0 +1,671 @@
+  - slug: "teige-modern-typography"
+    type: "work"
+    title: "《现代版式设计》"
+    en: "Modern Typography (Moderní typografie)"
+    sub_type: "essay"
+    sec: "ch25.S09"
+    topic: "ch25-s09-teige-six-rules"
+    role: "key_work"
+    loc: "第25章 L207"
+    desc: "泰格 1927 年发表在捷克平面设计杂志《版式设计》上的文章，指出结构主义在过去几年已经扎根于捷克平面设计，并试图将其本质原则与浅层装饰性应用区分开来。文章提出现代版式设计的六条要求：清晰可读的字体、平衡的空间、符合视觉原理的字体、组合式的图像、将字体转化为「字体图像」。他也认可拜尔的通用字体，虽然后来对单个字母做了调整。"
+    trans: {name_original: "Moderní typografie", name_zh: "《现代版式设计》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"作者": "卡雷尔·泰格", "发表": "1927 年《版式设计》Typografia", "目的": "区分构成主义本质与装饰性应用", "六条要求": "可读字体、平衡空间、视觉原理、组合图像、字体图像", "参照": "拜尔通用字体"}
+    tags: [ch25, work, czechoslovakia, typography, theory]
+    rel:
+      - ["persons/karel-teige.md", "author_of", "泰格于1927年在捷克平面设计杂志《版式设计》（Typografia）上发表了文章《现代版式设计》", "第25章 L207"]
+      - ["terms/teige-six-requirements.md", "exemplified_by", "泰格提出现代印版式设计的六条要求", "第25章 L207"]
+    note: "这是本章唯一把版面原则写成条文的文本。"
+
+  - slug: "teige-six-requirements"
+    type: "term"
+    title: "泰格的六条要求"
+    en: "Teige's six requirements of modern typography"
+    sub_type: "design_method"
+    sec: "ch25.S09"
+    topic: "ch25-s09-teige-six-rules"
+    role: "key_term"
+    loc: "第25章 L207"
+    desc: "泰格在《现代版式设计》中提出的六条：清晰可读的字体、平衡的空间、符合视觉原理的字体、组合式的图像、将字体转化为「字体图像」（Typophoto），以及对拜尔通用字体的认可。原文表述为「六条要求」，实际列举以分号连写，第五、六条在句中合并。"
+    trans: {name_original: "Teige's six requirements", name_zh: "泰格的六条要求", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"提出者": "卡雷尔·泰格", "出处": "《现代版式设计》1927", "内容": "可读字体、平衡空间、视觉原理、组合图像、字体图像", "参照": "拜尔通用字体"}
+    tags: [ch25, term, czechoslovakia, typography, method]
+    rel:
+      - ["persons/herbert-bayer.md", "associated_person", "泰格也认可赫伯特·拜尔（Herbert Bayer）的通用字体", "第25章 L207"]
+    note: "原文说六条，实际只能数出五至六项，卡片按原文措辞记录，不强行补足。"
+
+  - slug: "czech-typografia"
+    type: "publication"
+    title: "《版式设计》"
+    en: "Typografia"
+    sub_type: "periodical"
+    sec: "ch25.S09"
+    topic: "ch25-s09-teige-six-rules"
+    role: "supporting_publication"
+    loc: "第25章 L207"
+    desc: "捷克平面设计杂志，1927 年刊出泰格的《现代版式设计》。它是捷克功能主义版面理论的第一发表平台。"
+    trans: {name_original: "Typografia", name_zh: "《版式设计》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"国别": "捷克斯洛伐克", "领域": "平面设计与排版", "重要文章": "泰格《现代版式设计》1927"}
+    tags: [ch25, publication, czechoslovakia, periodical, typography]
+    rel:
+      - ["persons/karel-teige.md", "published_by", "泰格于1927年在捷克平面设计杂志《版式设计》（Typografia）上发表了文章《现代版式设计》", "第25章 L207"]
+    note: "原文只出现一次，作为泰格文章的发表载体。"
+
+  - slug: "state-school-of-graphic-art"
+    type: "institution"
+    title: "国家平面艺术学院"
+    en: "State School of Graphic Art, Prague"
+    sub_type: "design_school"
+    sec: "ch25.S09"
+    topic: "ch25-s09-sutnar-state-school"
+    role: "key_institution"
+    loc: "第25章 L211"
+    desc: "1920 年在布拉格成立，旨在培养印刷、装订、平面设计与摄影等职业方向的学生，但「仅在 30 年代苏特纳尔领导时期彰显出一定特色」。1932 年苏特纳尔任院长，课程改革包括摄影、现代艺术与喷枪、胶印、轮转凹版印刷，并添设摄影与报纸设计课程；装订课程重心从昂贵皮革订装转向可大量生产的布料订装。他与绘画教授西克尔成立服务大众读者的教育部，以纽拉特的图式统计为特色；1935 年出版《看照片表面》，并推出西克尔的手册《符号、迷、字母》。"
+    trans: {name_original: "State School of Graphic Art", name_zh: "国家平面艺术学院", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"成立": "1920 年，布拉格", "院长": "拉迪斯拉夫·苏特纳尔 1932", "方向": "印刷、装订、平面设计、摄影", "课程改革": "摄影、现代艺术、喷枪、胶印、轮转凹印、报纸设计", "出版": "《看照片表面》1935、《符号、迷、字母》"}
+    tags: [ch25, institution, czechoslovakia, design_education, typography]
+    rel:
+      - ["persons/augustin-tschinkel.md", "associated_person", "他与绘画教授奥古斯丁·西克尔（Augustin Tschinkel, 1905—1983）一起成立了服务大众读者的教育部", "第25章 L213"]
+      - ["works/fotografie-vidi-povrch.md", "commissioned_by", "在 1935 年，国家平面艺术学院出版《看照片表面》（Fotografie vidi povrch）", "第25章 L215"]
+    note: "该校是捷克功能主义平面设计的制度核心，苏特纳尔在此完成课程现代化。"
+
+  - slug: "augustin-tschinkel"
+    type: "person"
+    title: "奥古斯丁·西克尔"
+    en: "Augustin Tschinkel"
+    sub_type: "graphic_designer"
+    sec: "ch25.S09"
+    topic: "ch25-s09-sutnar-state-school"
+    role: "supporting_person"
+    loc: "第25章 L213"
+    desc: "画家与绘画教授（1905—1983），曾在维也纳从事过一段纽拉特的工作，受德国艺术家安茨图形风格的强烈影响（他曾设计纽拉特的肖像）。他与苏特纳尔在国家平面艺术学院成立服务大众读者的教育部，以纽拉特的图式统计为特色，推出手册《符号、迷、字母》。"
+    trans: {name_original: "Augustin Tschinkel", name_zh: "奥古斯丁·西克尔", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1905—1983", "经历": "维也纳纽拉特团队", "影响": "安茨的图形风格", "职务": "国家平面艺术学院绘画教授", "作品": "《符号、迷、字母》"}
+    tags: [ch25, person, czechoslovakia, graphic_design, isotype]
+    rel:
+      - ["persons/gerd-arntz.md", "influenced_by", "受到德国艺术家杰德·安茨（Gerd Arntz）图形风格的强烈影响", "第25章 L213"]
+      - ["persons/otto-neurath.md", "member_of", "西克尔曾在维也纳从事过一段时间的纽拉特工作", "第25章 L213"]
+    note: "西克尔是纽拉特 ISOTYPE 进入捷克的中间人。"
+
+  - slug: "fotografie-vidi-povrch"
+    type: "work"
+    title: "《看照片表面》"
+    en: "Fotografie vidí povrch"
+    sub_type: "book"
+    sec: "ch25.S09"
+    topic: "ch25-s09-sutnar-state-school"
+    role: "key_work"
+    loc: "第25章 L215"
+    desc: "1935 年由国家平面艺术学院出版、苏特纳尔与摄影师冯柯合作完成的摄影书，「是战争期间在捷克斯洛伐克出版的最重要的摄影书之一」，通过各方面学者对在校生摄影作品的评论，探索视觉感觉方面的问题。"
+    trans: {name_original: "Fotografie vidí povrch", name_zh: "《看照片表面》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"出版": "1935 年，国家平面艺术学院", "作者": "苏特纳尔、冯柯", "内容": "学者对在校生摄影作品的评论", "地位": "战间期捷克最重要摄影书之一"}
+    tags: [ch25, work, czechoslovakia, photography, book_design]
+    rel:
+      - ["persons/ladislav-sutnar.md", "author_of", "由苏特纳尔和摄影师杨罗米尔·冯科（Jaromir Funke）合作完成", "第25章 L215"]
+      - ["persons/jaromir-funke.md", "author_of", "由苏特纳尔和摄影师杨罗米尔·冯科（Jaromir Funke）合作完成", "第25章 L215"]
+    note: "《看照片表面》把摄影教学成果变成出版成果。"
+
+  - slug: "symbol-rebus-pismeno"
+    type: "work"
+    title: "《符号、迷、字母》"
+    en: "Symbol, Rebus, Písmeno"
+    sub_type: "manual"
+    sec: "ch25.S09"
+    topic: "ch25-s09-sutnar-state-school"
+    role: "supporting_work"
+    loc: "第25章 L215"
+    desc: "西克尔为国家平面艺术学院设计师推出的手册。原文书名中「迷」应为「谜」，指 rebus（画谜）。它把纽拉特的图式统计方法做成教学材料。"
+    trans: {name_original: "Symbol, Rebus, Písmeno", name_zh: "《符号、迷、字母》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"作者": "奥古斯丁·西克尔", "出版": "国家平面艺术学院", "性质": "设计手册", "方法": "纽拉特图式统计"}
+    tags: [ch25, work, czechoslovakia, typography, isotype]
+    rel:
+      - ["persons/augustin-tschinkel.md", "creator_of", "学校还为设计师们推出了西克尔的手册，名为《符号、迷、字母》（Symbol, Rebus, Pismeno）", "第25章 L215"]
+    note: "原文「迷」应为「谜」，卡片照录书名并记。"
+
+  - slug: "vytrvarne-snahy"
+    type: "publication"
+    title: "《艺术尝试》"
+    en: "Výtvarné snahy"
+    sub_type: "periodical"
+    sec: "ch25.S09"
+    topic: "ch25-s09-sutnar-exhibitions"
+    role: "supporting_publication"
+    loc: "第25章 L217"
+    desc: "捷克工艺美术协会的杂志，苏特纳尔 1926—1930 年任主编。他把刊名改为《艺术尝试》并开始重视现代生活：杂志展示欧洲其他地方家具与室内设计案例，重新印刷欧洲重要前卫建筑师与设计师的文章，封面设计主要来源于荷兰、俄罗斯与德国的已有例子。"
+    trans: {name_original: "Výtvarné snahy", name_zh: "《艺术尝试》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"主办": "捷克工艺美术协会", "主编": "苏特纳尔 1926—1930", "内容": "欧洲家具与室内案例、前卫文章", "封面来源": "荷兰、俄罗斯、德国"}
+    tags: [ch25, publication, czechoslovakia, periodical, design_reform]
+    rel:
+      - ["institutions/svaz-ceskeho-dila.md", "published_by", "该组织将其杂志的名称改为《艺术尝试》(Vytvarnesnahy)", "第25章 L217"]
+    note: "原文拼作 Vytvarnesnahy，通作 Výtvarné snahy。"
+
+  - slug: "brno-1929-exhibition"
+    type: "event"
+    title: "1929 年布尔诺现代商业展览"
+    en: "Brno Exhibition of Modern Commerce, 1929"
+    sub_type: "exhibition"
+    sec: "ch25.S09"
+    topic: "ch25-s09-sutnar-exhibitions"
+    role: "supporting_event"
+    loc: "第25章 L219"
+    desc: "苏特纳尔为捷克作品参加 1929 年布尔诺现代商业展览创建了一个现代广告展，使用照片与新兴信息图形技术做具戏剧性的展示。原文把他与苏联的利西茨基和德国的拜尔并列为同样具有创新性的展览设计师。"
+    trans: {name_original: "Brno Exhibition of Modern Commerce", name_zh: "1929 年布尔诺现代商业展览", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"年份": "1929 年", "地点": "布尔诺", "设计": "苏特纳尔", "手法": "照片＋信息图形＋三维框架"}
+    tags: [ch25, event, czechoslovakia, exhibition, graphic_design]
+    rel:
+      - ["persons/ladislav-sutnar.md", "creator_of", "为了参加1929年举行的布尔诺的现代商业展览，他创建了一个现代广告展", "第25章 L219"]
+    note: "原文把这次展览当作苏特纳尔展览设计方法的第一个完整案例。"
+
+  - slug: "nejmensi-dum"
+    type: "work"
+    title: "《最小的房子》"
+    en: "Nejmenší dům"
+    sub_type: "book"
+    sec: "ch25.S09"
+    topic: "ch25-s09-sutnar-exhibitions"
+    role: "key_work"
+    loc: "第25章 L223"
+    desc: "1931 年艺术与工艺协会与教育部联合比赛中，苏特纳尔与人合作的书籍。封面布置一个红色正方形，下面是平行四边形网格，网格内外点缀人物图像——「这是捷克所有功能主义设计师手中最具概念性的封面之一」。红色正方形与利西茨基的外形相近，网格代表普通城市或社区；正方形位于白色背景之上，像马列维奇的画，是封面的标志性焦点，与斜放标题相连。它打破了书籍封面设计的每一个惯例，解释了利西茨基的术语「Proun」，定位自身于封面与抽象艺术作品之间（图 25.10）。"
+    trans: {name_original: "Nejmenší dům", name_zh: "《最小的房子》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"作者": "苏特纳尔等", "年份": "1931 年", "主办": "艺术与工艺协会＋教育部比赛", "封面": "红色正方形＋平行四边形网格（图 25.10）", "参照": "利西茨基 Proun、马列维奇"}
+    tags: [ch25, work, czechoslovakia, book_design, constructivism]
+    rel:
+      - ["persons/el-lissitzky.md", "influenced_by", "苏特纳尔选择了红色正方形，同利西茨基的外形相近", "第25章 L223"]
+      - ["terms/constructivism.md", "exemplified_by", "苏特纳尔的设计打破了书籍封面设计的每一个惯例，解释了利西茨基的术语“Proun”", "第25章 L225"]
+    note: "该封面是捷克功能主义书籍设计的概念顶点。"
+
+  - slug: "babovy-vzory"
+    type: "event"
+    title: "巴巴安居展"
+    en: "Baba Housing Estate Exhibition, 1932"
+    sub_type: "exhibition"
+    sec: "ch25.S09"
+    topic: "ch25-s09-sutnar-exhibitions"
+    role: "supporting_event"
+    loc: "第25章 L221"
+    desc: "艺术与工艺协会 1932 年组织建造功能主义住房的雄心项目，受德意志制造联盟启发，住宅建在布拉格中心外，很多方面可与斯图加特白院聚落相比，由苏特纳尔与建筑师亚那克共同主办。苏特纳尔亲自为展览设计标识、标志以及所有宣传材料与目录信笺，由此进入当代捷克关于现代住房的辩论中心，许多灵感来自捷克功能主义建筑师参与的 CIAM 会议。"
+    trans: {name_original: "Baba Housing Estate", name_zh: "巴巴安居展", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"年份": "1932 年", "地点": "布拉格中心外", "主办": "苏特纳尔、帕维尔·亚那克", "参照": "白院聚落、德意志制造联盟", "设计范围": "标识、标志、宣传材料、目录信笺"}
+    tags: [ch25, event, czechoslovakia, exhibition, housing]
+    rel:
+      - ["persons/ladislav-sutnar.md", "associated_person", "由苏特纳尔和建筑师帕维尔·亚那克(PavelJanák)共同主办", "第25章 L221"]
+      - ["institutions/ciam.md", "associated_event", "其许多灵感均来自捷克功能主义建筑师参与的国际建筑师协会会议（CIAM）", "第25章 L221"]
+    note: "原文把 CIAM 写作「国际建筑师协会会议」，实为国际现代建筑协会（CIAM）。"
+
+  - slug: "zijeme"
+    type: "publication"
+    title: "《为了生活》"
+    en: "Žijeme"
+    sub_type: "periodical"
+    sec: "ch25.S09"
+    topic: "ch25-s09-sutnar-exhibitions"
+    role: "supporting_publication"
+    loc: "第25章 L229"
+    desc: "合作社（Družstevní práce）的杂志之一，苏特纳尔通过摄影作为视觉媒介重新设计其封面，包括照片和部分照片集，采用具大量扭曲空间视角的白色背景。"
+    trans: {name_original: "Žijeme", name_zh: "《为了生活》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"主办": "Družstevní práce", "设计": "苏特纳尔", "手法": "摄影封面、扭曲空间视角"}
+    tags: [ch25, publication, czechoslovakia, periodical, photography]
+    rel:
+      - ["persons/ladislav-sutnar.md", "associated_person", "通过摄影作为视觉媒介，苏特纳尔又重新设计了《为了生活》的封面", "第25章 L229"]
+    note: "《为了生活》与《全景 DP》是 DP 合作社的两本刊物。"
+
+  - slug: "panorama-dp"
+    type: "publication"
+    title: "《全景 DP》"
+    en: "Panoráma DP"
+    sub_type: "periodical"
+    sec: "ch25.S09"
+    topic: "ch25-s09-sutnar-exhibitions"
+    role: "supporting_publication"
+    loc: "第25章 L229"
+    desc: "苏特纳尔为增强合作社形象，汇集几个早期出版物形成的刊物。他改变格式，并开始使用由萨德克为美丽家装制作的延展性摄影广告。"
+    trans: {name_original: "Panoráma DP", name_zh: "《全景 DP》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"主办": "Družstevní práce", "设计": "苏特纳尔", "图像": "萨德克的摄影广告"}
+    tags: [ch25, publication, czechoslovakia, periodical, photography]
+    rel:
+      - ["persons/ladislav-sutnar.md", "associated_person", "苏特纳尔汇集了几个早期的出版物以形成《全景DP》", "第25章 L229"]
+      - ["persons/josef-sudek.md", "illustrated_by", "开始使用由约瑟夫·萨德克为美丽的吉兹巴画廊制作的延展性摄影广告", "第25章 L229"]
+    note: "原文把 Krásná jizba 在 L243 译作「美丽的吉兹巴画廊」，与前文「美丽家装」不一致。"
+
+  - slug: "dp-logo"
+    type: "work"
+    title: "DP 合作社标识"
+    en: "Družstevní práce logo"
+    sub_type: "logo"
+    sec: "ch25.S09"
+    topic: "ch25-s09-sutnar-exhibitions"
+    role: "supporting_work"
+    loc: "第25章 L231"
+    desc: "苏特纳尔为合作社出版部门设计的新 DP 标识，并为合作社出版的多种系列书籍塑造独特外观。与泰格的个性图书封面不同，苏特纳尔致力于创建一套不同格式的标准，可依赖重复使用的设备：全页或半页照片、可置于顶部亦可置于直线框外侧的无限式字体标题。"
+    trans: {name_original: "Družstevní práce logo", name_zh: "DP 合作社标识", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"设计": "苏特纳尔", "客户": "Družstevní práce", "方法": "标准化版式设备（全页／半页照片、无限式标题）"}
+    tags: [ch25, work, czechoslovakia, corporate_identity, book_design]
+    rel:
+      - ["persons/ladislav-sutnar.md", "creator_of", "苏特纳尔为出版部门设计了新的DP标识", "第25章 L231"]
+    note: "DP 标识是本章少见的「企业识别＋出版标准化」合并案例。"
+
+  - slug: "jaroslav-rossler"
+    type: "person"
+    title: "雅罗斯拉夫·罗斯勒"
+    en: "Jaroslav Rössler"
+    sub_type: "photographer"
+    sec: "ch25.S09"
+    topic: "ch25-s09-photography-czech"
+    role: "key_person"
+    loc: "第25章 L246"
+    desc: "捷克最具实力的广告摄影师之一（1902—1990），也是德夫采勒唯一一位专攻摄影的成员。他把成果发表在捷克前卫杂志上，1927 年前往法国、1935 年离开；虽然很多高质量作品在国外完成，「但是这些作品风格却深深地影响着家乡的摄影师们」。"
+    trans: {name_original: "Jaroslav Rössler", name_zh: "雅罗斯拉夫·罗斯勒", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1990", "身份": "广告摄影师、德夫采勒唯一专攻摄影者", "旅居": "1927—1935 法国", "影响": "捷克摄影师"}
+    tags: [ch25, person, czechoslovakia, photography, advertising]
+    rel:
+      - ["institutions/devetsil.md", "member_of", "也是德夫采勒唯一一位专攻摄影的成员", "第25章 L246"]
+    note: "罗斯勒是捷克先锋摄影与商业摄影之间的桥梁。"
+
+  - slug: "emanuel-hrbek"
+    type: "person"
+    title: "伊曼纽尔·赫尔贝克"
+    en: "Emanuel Hrbek"
+    sub_type: "designer"
+    sec: "ch25.S09"
+    topic: "ch25-s09-photography-czech"
+    role: "supporting_person"
+    loc: "第25章 L240"
+    desc: "功能主义设计师（1897—1975），在布尔诺的应用艺术与工艺品学院促进现代广告摄影的发展，鼓励学生参加平面设计与广告课程，以取代现有传播媒介。"
+    trans: {name_original: "Emanuel Hrbek", name_zh: "伊曼纽尔·赫尔贝克", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1975", "职务": "布尔诺应用艺术与工艺品学院", "贡献": "推广现代广告摄影课程"}
+    tags: [ch25, person, czechoslovakia, photography, design_education]
+    rel:
+      - ["places/brno.md", "associated_person", "他在布尔诺的应用艺术与工艺品学院期间促进了现代广告摄影的发展", "第25章 L240"]
+    note: "赫尔贝克把广告摄影制度化到布尔诺的课程里。"
+
+  - slug: "karel-novak"
+    type: "person"
+    title: "卡雷尔·诺瓦克"
+    en: "Karel Novák"
+    sub_type: "photographer"
+    sec: "ch25.S09"
+    topic: "ch25-s09-photography-czech"
+    role: "supporting_person"
+    loc: "第25章 L246"
+    desc: "捷克摄影师（1875—1950），与冯柯先后在布拉格国立图形艺术学院教授广告摄影。"
+    trans: {name_original: "Karel Novák", name_zh: "卡雷尔·诺瓦克", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1875—1950", "职务": "国立图形艺术学院广告摄影教师"}
+    tags: [ch25, person, czechoslovakia, photography, design_education]
+    rel:
+      - ["institutions/state-school-of-graphic-art.md", "member_of", "卡雷尔·诺瓦克（Karel Novák, 1875—1950）和罗米尔·冯科先后在布拉格国立图形艺术学院教授过广告摄影", "第25章 L246"]
+    note: "原文把「国立图形艺术学院」与「国家平面艺术学院」混用，可能指同一校的两种译名。"
+
+  - slug: "bohumil-stastny"
+    type: "person"
+    title: "博米尔·斯塔斯特尼"
+    en: "Bohumil Šťastný"
+    sub_type: "photographer"
+    sec: "ch25.S09"
+    topic: "ch25-s09-photography-czech"
+    role: "supporting_person"
+    loc: "第25章 L246"
+    desc: "多才多艺的广告摄影师（1905—1991），长期为杂志《多彩周》作为摄影记者工作，并被聘为自由职业者。"
+    trans: {name_original: "Bohumil Šťastný", name_zh: "博米尔·斯塔斯特尼", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1905—1991", "身份": "广告摄影师、摄影记者", "雇主": "《多彩周》"}
+    tags: [ch25, person, czechoslovakia, photography, press]
+    rel:
+      - ["persons/jaroslav-rossler.md", "associated_person", "博米尔·斯塔斯特尼（Bohumil Št’astny, 1905—1991）也是一个多才多艺的广告摄影师", "第25章 L246"]
+    note: "原文拼作 Št’astny，通作 Šťastný。"
+
+  - slug: "vaclav-jiru"
+    type: "person"
+    title: "瓦克拉维·吉鲁"
+    en: "Václav Jírů"
+    sub_type: "photographer"
+    sec: "ch25.S09"
+    topic: "ch25-s09-photography-czech"
+    role: "supporting_person"
+    loc: "第25章 L249"
+    desc: "杂志摄影师（1910—1980），为众多插画式杂志供稿，也积极参与航空汽车公司的广告活动。"
+    trans: {name_original: "Václav Jírů", name_zh: "瓦克拉维·吉鲁", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1910—1980", "身份": "杂志摄影师", "商业": "航空汽车公司广告"}
+    tags: [ch25, person, czechoslovakia, photography, advertising]
+    note: "原文只给一句，作为「杂志摄影养活职业摄影师」的例证。"
+
+  - slug: "lettering-and-photography-in-advertising"
+    type: "publication"
+    title: "《广告中的文字与图片》"
+    en: "Lettering and Photography in Advertising"
+    sub_type: "book"
+    sec: "ch25.S09"
+    topic: "ch25-s09-photography-czech"
+    role: "supporting_publication"
+    loc: "第25章 L238"
+    desc: "罗斯曼 1938 年出版的重要著作，「代表着功能主义美学」。白色封面上印有一只眼睛，用辐射指向标题的重要文字，以表示视线的连接。"
+    trans: {name_original: "Lettering and Photography in Advertising", name_zh: "《广告中的文字与图片》", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"作者": "登涅克·罗斯曼", "出版": "1938 年", "封面": "白底＋眼睛＋辐射线", "意义": "功能主义美学的总结"}
+    tags: [ch25, publication, czechoslovakia, typography, advertising]
+    rel:
+      - ["persons/zdenek-rossman.md", "author_of", "在1938年，他出版了一本重要的书，《广告中的文字与图片》（Lettering and Photography in Advertising）", "第25章 L238"]
+    note: "该书的封面本身就是功能主义「视线引导」的示范。"
+
+  - slug: "tubular-steel-furniture"
+    type: "term"
+    title: "钢管家具"
+    en: "Tubular steel furniture"
+    sub_type: "material_technique"
+    sec: "ch25.S09"
+    topic: "ch25-s04-tugendhat"
+    role: "key_term"
+    loc: "第25章 L79"
+    desc: "以钢管为结构材料的现代家具类型，在捷克由泰格《最小住宅》推动、由扎克等人实践；密斯的图跟哈特钢制皮革餐椅是最著名的本地实例，其源头可追溯到布劳耶与 1929 年巴塞罗那展馆。在波兰则由西库斯与亚努斯凯维奇公司发展为工人阶级住宅的标准配置。"
+    trans: {name_original: "Tubular steel furniture", name_zh: "钢管家具", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"材料": "钢管", "捷克": "泰格《最小住宅》推动、扎克实践", "波兰": "西库斯、亚努斯凯维奇公司", "源头": "布劳耶、1929 巴塞罗那馆"}
+    tags: [ch25, term, czechoslovakia, furniture, material]
+    rel:
+      - ["persons/marcel-breuer.md", "derived_from", "其采用木材与钢管设计的悬臂椅或多或少地借鉴了布劳耶（Breuer）和其他人之前的例子", "第25章 L79"]
+      - ["persons/mart-stam.md", "associated_person", "而不在于原来马塞尔·布劳耶、马特·斯达姆（Mart Stam）或密斯·凡德罗已经取得的成就", "第25章 L321"]
+    note: "钢管家具是捷克与波兰功能主义共用的材料语言，卡片跨节建一张。"
+
+  - slug: "brno"
+    type: "place"
+    title: "布尔诺"
+    en: "Brno"
+    sub_type: "city"
+    sec: "ch25.S09"
+    topic: "ch25-s07-poster-studios"
+    role: "supporting_place"
+    loc: "第25章 L165"
+    desc: "摩拉维亚主要的工业城市，与德国联系紧密，因此很多布尔诺海报设计师是德国人或具有德国血统（杰克什、米伦）；它也是德夫采勒分会的所在地与图跟哈特别墅的所在城市。原文说它「不如布拉格那样在文化上具有国际性」。"
+    trans: {name_original: "Brno", name_zh: "布尔诺", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"位置": "摩拉维亚", "性质": "工业城市", "文化": "德裔设计师多、德夫采勒分会", "建筑": "图跟哈特别墅"}
+    tags: [ch25, place, czechoslovakia, city]
+    note: "布尔诺是捷克「工业化—德裔—地方前卫」三件事的交汇点。"
+
+  - slug: "paris-1937-czech-pavilion"
+    type: "work"
+    title: "1937 年巴黎世博会捷克展厅"
+    en: "Czechoslovak Pavilion, Paris 1937"
+    sub_type: "exhibition_pavilion"
+    sec: "ch25.S09"
+    topic: "ch25-s09-sutnar-exhibitions"
+    role: "supporting_work"
+    loc: "第25章 L219"
+    desc: "苏特纳尔 1937 年为巴黎世博会设计的捷克展厅，与 1929 年布尔诺展、1927 年莱比锡书展、1929 年纺织展、1933 年波兰卫生展并列为其展览设计案例。原文只列举，不描述细节。"
+    trans: {name_original: "Czechoslovak Pavilion, Paris 1937", name_zh: "1937 年巴黎世博会捷克展厅", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"年份": "1937 年", "博览会": "巴黎世界博览会", "设计": "苏特纳尔"}
+    tags: [ch25, work, czechoslovakia, exhibition, graphic_design]
+    rel:
+      - ["persons/ladislav-sutnar.md", "creator_of", "1933年波兰国际卫生展览的捷克部分，1937年巴黎世博会的捷克展厅", "第25章 L219"]
+    note: "与 ch22 的巴黎 1937 世博会条目相连。"
+
+  - slug: "krakow"
+    type: "place"
+    title: "克拉科夫"
+    en: "Kraków"
+    sub_type: "city"
+    sec: "ch25.S10"
+    topic: "ch25-s10-partition-poland"
+    role: "key_place"
+    loc: "第25章 L254"
+    desc: "19 世纪晚期与 20 世纪早期属奥匈帝国加利西亚省，是波兰人艺术活动的主要中心城市之一，「一部分原因是当局没有规范或者压制少数民族的文化活动，特别是它们涉及民族认同的表达」。独立后波兰文化中心转向华沙，但克拉科夫的设计师与建筑师仍有影响力。"
+    trans: {name_original: "Kraków", name_zh: "克拉科夫", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"帝国归属": "奥匈帝国加利西亚省", "角色": "波兰艺术活动中心", "原因": "当局未压制少数民族文化", "独立后": "文化中心转向华沙"}
+    tags: [ch25, place, poland, city]
+    rel:
+      - ["institutions/krakow-industrial-museum.md", "location_of", "于是在1868年，他决定用市长提供的资金建立工业博物馆，使克拉科夫市成为波兰艺术与工艺中心", "第25章 L258"]
+      - ["institutions/krakow-workshops.md", "location_of", "办公地点设在工业博物馆内", "第25章 L274"]
+    note: "克拉科夫是本章「两条现代主义」中手工艺一线的所在地。"
+
+  - slug: "krakow-industrial-museum"
+    type: "institution"
+    title: "克拉科夫工业博物馆"
+    en: "Museum of Industry, Kraków"
+    sub_type: "museum"
+    sec: "ch25.S10"
+    topic: "ch25-s10-baraniecki-museum"
+    role: "key_institution"
+    loc: "第25章 L258"
+    desc: "1868 年由巴拉涅茨基用市长提供的资金建立，目的是「展示工艺卓越的模型」，以应对来自奥匈帝国工业中心（波希米亚与摩拉维亚的捷克领土）廉价量产商品的涌入。它为加利西亚工匠与公众积累大量人工制品，从制造挂毯的工具到进阶教育课程。1907 年斯特里纳斯基任馆长，1913 年新楼建成前后成立书籍装订、金属、木工、印刷与摄影作坊；通过《手工艺品回顾》刊登穆特修斯等外国理论家的译本，并组织展览。"
+    trans: {name_original: "Museum of Industry", name_zh: "克拉科夫工业博物馆", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"成立": "1868 年", "创建者": "阿德里安·巴拉涅茨基", "目的": "展示工艺模型、对抗廉价量产", "馆长": "塔迪厄斯·斯特里纳斯基 1907", "新楼": "1913 年", "作坊": "装订、金属、木工、印刷、摄影", "刊物": "《手工艺品回顾》"}
+    tags: [ch25, institution, poland, museum, design_reform]
+    rel:
+      - ["persons/adrian-baraniecki.md", "creator_of", "于是在1868年，他决定用市长提供的资金建立工业博物馆", "第25章 L258"]
+      - ["persons/tadeusz-stryjenski.md", "associated_person", "1907年建筑师塔迪厄斯·斯特里纳斯基（Tadeusz Stryjeński, 1849—1943）成为该博物馆的馆长", "第25章 L260"]
+    note: "工业博物馆是克拉科夫一线的制度母体，工作坊、杂志、展览都由此长出。"
+
+  - slug: "adrian-baraniecki"
+    type: "person"
+    title: "阿德里安·巴拉涅茨基"
+    en: "Adrian Baraniecki"
+    sub_type: "physician"
+    sec: "ch25.S10"
+    topic: "ch25-s10-baraniecki-museum"
+    role: "key_person"
+    loc: "第25章 L258"
+    desc: "波兰医生与文化活动家（1828—1891），曾在伦敦与拉斯金相识，并被亨利·科尔的南肯辛顿博物馆所折服。1868 年用市长提供的资金建立克拉科夫工业博物馆，目标是展示工艺卓越的模型、应对奥匈帝国工业中心廉价量产商品的浪潮，为加利西亚工匠与公众积累大量人工制品。"
+    trans: {name_original: "Adrian Baraniecki", name_zh: "阿德里安·巴拉涅茨基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1828—1891", "影响来源": "拉斯金、南肯辛顿博物馆", "创建": "克拉科夫工业博物馆 1868", "目标": "以工艺模型对抗量产商品"}
+    tags: [ch25, person, poland, museum, design_reform]
+    rel:
+      - ["persons/john-ruskin.md", "influenced_by", "曾在伦敦与约翰·拉斯金（John Ruskin）相识", "第25章 L258"]
+      - ["institutions/krakow-industrial-museum.md", "creator_of", "于是在1868年，他决定用市长提供的资金建立工业博物馆", "第25章 L258"]
+    note: "原文拼作 Adrjan，应为 Adrian。"
+
+  - slug: "tadeusz-stryjenski"
+    type: "person"
+    title: "塔迪厄斯·斯特里纳斯基"
+    en: "Tadeusz Stryjeński"
+    sub_type: "architect"
+    sec: "ch25.S10"
+    topic: "ch25-s10-baraniecki-museum"
+    role: "supporting_person"
+    loc: "第25章 L260"
+    desc: "建筑师（1849—1943），1907 年成为克拉科夫工业博物馆馆长，在由他设计的新楼 1913 年建成前后成立书籍装订、金属制品、木工、印刷与摄影作坊。作坊与国家手工业和工业发展部邻近并分享空间，对提高加利西亚商品质量贡献突出。"
+    trans: {name_original: "Tadeusz Stryjeński", name_zh: "塔迪厄斯·斯特里纳斯基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1849—1943", "职务": "工业博物馆馆长 1907", "建筑": "博物馆新楼 1913", "作坊": "装订、金属、木工、印刷、摄影"}
+    tags: [ch25, person, poland, architect, museum]
+    rel:
+      - ["institutions/krakow-industrial-museum.md", "associated_person", "1907年建筑师塔迪厄斯·斯特里纳斯基（Tadeusz Stryjeński, 1849—1943）成为该博物馆的馆长", "第25章 L260"]
+    note: "与卡罗尔·斯特列斯基（Karol Stryjeński）同姓，两人是父子关系，须区分。"
+
+  - slug: "stanislaw-witkiewicz"
+    type: "person"
+    title: "斯坦尼斯拉夫·维特凯维奇"
+    en: "Stanisław Witkiewicz"
+    sub_type: "writer"
+    sec: "ch25.S10"
+    topic: "ch25-s10-zakopane"
+    role: "key_person"
+    loc: "第25章 L264"
+    desc: "作家、艺术家与艺术评论家（1851—1915），对探索波兰民族风格更感兴趣。他坚信塔特拉山脚下乍科帕内地区高山族的文化就是他要找的东西，着迷于他们的木制家具与家居用品，借鉴居民原木小屋的本土设计（特别是半山墙屋顶）。1897 年完成的自宅是「试图提高高山族建筑风格地位的一次尝试」，使其与莫里斯的红房子、凡·德·威尔德的花场地位相近；他用当地阳光、荆棘与花朵装饰门框、墙边与横梁，并设计陶瓷壶与碗，由法国赛夫尔公司生产并在旗下波兰风格售卖。"
+    trans: {name_original: "Stanisław Witkiewicz", name_zh: "斯坦尼斯拉夫·维特凯维奇", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1851—1915", "身份": "作家、艺术家、评论家", "主张": "高山族文化＝波兰民族风格", "自宅": "1897 年，乍科帕内", "参照": "莫里斯红房子、凡·德·威尔德花场", "产品": "陶瓷壶与碗（赛夫尔生产）"}
+    tags: [ch25, person, poland, national_style, architecture]
+    rel:
+      - ["terms/zakopane-style.md", "introduced_by", "维特凯维奇和她的设计师同事在他们自己建造的小屋里面开始诠释自己对乍科帕内风格的理解", "第25章 L264"]
+      - ["works/zakopane-house-1897.md", "creator_of", "维特凯维奇的房子位于冷杉树下，是为一个经济与历史学家设计的，于 1897 年完工", "第25章 L264"]
+    note: "维特凯维奇是本章「发明的传统」最清楚的作者。"
+
+  - slug: "zakopane-style"
+    type: "term"
+    title: "扎科帕内风格"
+    en: "Zakopane Style"
+    sub_type: "style"
+    sec: "ch25.S10"
+    topic: "ch25-s10-zakopane"
+    role: "key_term"
+    loc: "第25章 L262"
+    desc: "以塔特拉山脚下乍科帕内地区高山族的木制家具、家居用品与原木小屋为原型的民族风格。历史学家大卫·克劳利注意到高山族以农业与牧羊业为主、不受奥匈帝国官僚主义工业的限制；维特凯维奇把这种「不受工业污染的手工艺」认定为典型波兰风格。它后来成为克拉科夫一线与「和谐」工坊的官方语汇。"
+    trans: {name_original: "Zakopane Style", name_zh: "扎科帕内风格", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"原型": "高山族（Górale）木屋与家具", "提出": "维特凯维奇", "地点": "乍科帕内（Zakopane）", "特征": "原木、半山墙屋顶、阶梯窗、花草母题", "后续": "克拉科夫一线与「和谐」的官方语汇"}
+    tags: [ch25, term, poland, national_style, vernacular]
+    rel:
+      - ["terms/gorale.md", "derived_from", "他坚信居住在塔特拉山脚下乍科帕内（Zakopane）地区的高山族人（Górale）的文化便是他要寻找的东西", "第25章 L262"]
+      - ["institutions/lad-workshop.md", "influenced", "它的金属制品继续延续扎科帕内风格", "第25章 L288"]
+    note: "扎科帕内风格是本章「民族风格＝建构」的核心术语。"
+
+  - slug: "gorale"
+    type: "term"
+    title: "高山族（Górale）"
+    en: "Górale"
+    sub_type: "ethnic_group"
+    sec: "ch25.S10"
+    topic: "ch25-s10-zakopane"
+    role: "supporting_term"
+    loc: "第25章 L262"
+    desc: "居住在塔特拉山脚下乍科帕内地区的高地族群，以农业与牧羊业为主，「不受奥匈帝国君主制的官僚主义的工业的限制」。维特凯维奇着迷于他们的木制家具与家居用品，认为这是典型的波兰风格，并借鉴其原木小屋的本土设计。"
+    trans: {name_original: "Górale", name_zh: "高山族", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"居住地": "塔特拉山、乍科帕内", "生计": "农业与牧羊业", "特征": "不受工业化影响", "被引用": "维特凯维奇的民族风格原型"}
+    tags: [ch25, term, poland, ethnicity, vernacular]
+    note: "原文把 Górale 译作「高山族人」，卡片照录。"
+
+  - slug: "zakopane"
+    type: "place"
+    title: "乍科帕内"
+    en: "Zakopane"
+    sub_type: "town"
+    sec: "ch25.S10"
+    topic: "ch25-s10-zakopane"
+    role: "supporting_place"
+    loc: "第25章 L264"
+    desc: "塔特拉山脚下的疗养与艺术小镇，高山族文化的中心。维特凯维奇在此建自宅并诠释「乍科帕内风格」，后来成为波兰民族风格的代名词与旅游海报的常见母题（诺布林 1925 年海报即画此地的登山者）。"
+    trans: {name_original: "Zakopane", name_zh: "乍科帕内", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"位置": "塔特拉山脚", "性质": "疗养与艺术小镇", "关联": "高山族文化、维特凯维奇自宅", "图像": "诺布林旅游海报（图 25.13）"}
+    tags: [ch25, place, poland, town]
+    note: "乍科帕内是本章「地方性如何变成国家性」的地理证据。"
+
+  - slug: "zakopane-house-1897"
+    type: "work"
+    title: "维特凯维奇自宅（1897）"
+    en: "Witkiewicz House, Zakopane (1897)"
+    sub_type: "house"
+    sec: "ch25.S10"
+    topic: "ch25-s10-zakopane"
+    role: "key_work"
+    loc: "第25章 L264"
+    desc: "维特凯维奇为一位经济与历史学家设计、1897 年完工的住宅，「是试图提高高山族建筑风格地位的一次尝试」，使其在总体艺术工作中与莫里斯的红房子、凡·德·威尔德的花场地位相近。房子在一排冷杉树下，陡峭屋顶依靠装饰过的山墙，窗户呈阶梯状，石基上面是木质框架；他用当地阳光、荆棘与花朵装饰门框、墙边与横梁，当地工匠生产了盖房所需的一切，包括表层织料、窗帘与两个大型暖炉。"
+    trans: {name_original: "Witkiewicz House", name_zh: "维特凯维奇自宅", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"设计": "斯坦尼斯拉夫·维特凯维奇", "完工": "1897 年", "地点": "乍科帕内", "特征": "冷杉、陡屋顶、装饰山墙、阶梯窗、石基木架", "参照": "莫里斯红房子、凡·德·威尔德花场"}
+    tags: [ch25, work, poland, architecture, national_style]
+    rel:
+      - ["terms/zakopane-style.md", "exemplified_by", "对维特凯维奇而言，乍科帕内当地工艺与居住形式的结合清晰地表达了他在到达当地后所诉求的波兰民族风格", "第25章 L266"]
+      - ["persons/william-morris.md", "associated_work", "使其在总体艺术工作中与英国威廉·莫里斯的红房子、比利时亨利·范·德费尔·德(Henry van de Velde)的花场(Bloemenwerf)的地位相近", "第25章 L264"]
+    note: "该住宅是本章「总体艺术作品」在波兰的对应物。"
+
+  - slug: "polish-applied-arts-society"
+    type: "institution"
+    title: "波兰应用艺术学会"
+    en: "Towarzystwo Polska Sztuka Stosowana"
+    sub_type: "design_association"
+    sec: "ch25.S10"
+    topic: "ch25-s10-polish-applied-arts"
+    role: "key_institution"
+    loc: "第25章 L268"
+    desc: "1901 年由克拉科夫的艺术家、建筑师、评论家与设计师成立，支持扎科帕内风格是原因之一，另一个刺激是他们对艺术与工艺的支持「很好地在约翰·拉斯金和威廉·莫里斯的世纪之作波兰语译本中得到表达」。领导成员有蒂奇、维斯彼斯基、斯特普克斯基与柴可夫斯基。目的是保护传统波兰文化，通过数个恢复项目保护本土对象，把传统形式加入当代设计。成员也受维也纳影响（维也纳车间、分离派展览），设计语言随私人订单增加而更现代与国际。"
+    trans: {name_original: "Towarzystwo Polska Sztuka Stosowana", name_zh: "波兰应用艺术学会", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"成立": "1901 年，克拉科夫", "领导": "蒂奇、维斯彼斯基、斯特普克斯基、柴可夫斯基", "宗旨": "保护传统、把传统形式加入当代设计", "影响": "拉斯金、莫里斯、维也纳车间"}
+    tags: [ch25, institution, poland, design_association, national_style]
+    rel:
+      - ["persons/karol-tichy.md", "member_of", "协会的领导成员有艺术家卡罗尔·蒂奇（Karol Tichy, 1871—1939）", "第25章 L268"]
+      - ["persons/jozef-czajkowski.md", "member_of", "和建筑师约瑟夫·柴可夫斯基（Józef Czajkowski, 1872—1947）", "第25章 L268"]
+    note: "该学会是克拉科夫一线的组织核心。"
+
+  - slug: "karol-tichy"
+    type: "person"
+    title: "卡罗尔·蒂奇"
+    en: "Karol Tichy"
+    sub_type: "designer"
+    sec: "ch25.S10"
+    topic: "ch25-s10-polish-applied-arts"
+    role: "key_person"
+    loc: "第25章 L270"
+    desc: "艺术家（1871—1939），波兰应用艺术学会领导成员，深受维也纳约瑟夫·霍夫曼设计的替换式椅子与橱柜影响。他也是华沙美术学院 1904 年私立学校时期的学院成员，后来任院长。"
+    trans: {name_original: "Karol Tichy", name_zh: "卡罗尔·蒂奇", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1871—1939", "组织": "波兰应用艺术学会领导成员", "影响": "霍夫曼的椅子与橱柜", "职务": "华沙美术学院院长"}
+    tags: [ch25, person, poland, designer, furniture]
+    rel:
+      - ["persons/josef-hoffmann.md", "influenced_by", "蒂奇深受维也纳的约瑟夫·霍夫曼（Josef Hoffmann）设计的替换式椅子和橱柜的影响", "第25章 L270"]
+      - ["institutions/warsaw-academy-of-fine-arts.md", "associated_person", "卡罗尔·蒂奇任院长", "第25章 L280"]
+    note: "蒂奇是克拉科夫一线与华沙美术学院之间的连接人。"
+
+  - slug: "jan-szczepkowski"
+    type: "person"
+    title: "杨·斯特普克斯基"
+    en: "Jan Szczepkowski"
+    sub_type: "sculptor"
+    sec: "ch25.S10"
+    topic: "ch25-s10-polish-applied-arts"
+    role: "supporting_person"
+    loc: "第25章 L268"
+    desc: "雕塑家（1878—1963），波兰应用艺术学会领导成员。他制造的台灯之一由 M. 杰瑞工厂生产，具有标志性的青铜鸟基座与双层流苏灯罩。"
+    trans: {name_original: "Jan Szczepkowski", name_zh: "杨·斯特普克斯基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1878—1963", "组织": "波兰应用艺术学会领导成员", "作品": "青铜鸟基座台灯（M. 杰瑞工厂生产）"}
+    tags: [ch25, person, poland, sculpture, lighting]
+    rel:
+      - ["institutions/polish-applied-arts-society.md", "member_of", "雕塑家杨·斯特普克斯基（Jan Szczepkowski, 1878—1963）", "第25章 L268"]
+    note: "斯特普克斯基的台灯是学会「艺术家设计—工厂生产」模式的实例。"
+
+  - slug: "jozef-czajkowski"
+    type: "person"
+    title: "约瑟夫·柴可夫斯基"
+    en: "Józef Czajkowski"
+    sub_type: "architect"
+    sec: "ch25.S10"
+    topic: "ch25-s10-polish-applied-arts"
+    role: "key_person"
+    loc: "第25章 L268"
+    desc: "建筑师（1872—1947），波兰应用艺术学会领导成员与克拉科夫工作坊创始人。他为克拉科夫饭店设计的装饰椅子借鉴希腊曲状椅腿（klismos）与椅背。1925 年他承建巴黎世博会波兰馆，采用现代化的传统外观、顶部结合数排带角度的雕塑，后面是金属雪佛龙塔、夜间照明；虽然当时被认为代表新的民族风格，却拥有浓重的捷克立体主义痕迹。他也是华沙美术学院新教育体系的开创者。"
+    trans: {name_original: "Józef Czajkowski", name_zh: "约瑟夫·柴可夫斯基", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1872—1947", "组织": "应用艺术学会、克拉科夫工作坊创始人", "作品": "克拉科夫饭店椅、1925 巴黎波兰馆", "教育": "华沙美术学院教育体系"}
+    tags: [ch25, person, poland, architect, furniture]
+    rel:
+      - ["institutions/polish-applied-arts-society.md", "member_of", "和建筑师约瑟夫·柴可夫斯基（Józef Czajkowski, 1872—1947）", "第25章 L268"]
+      - ["works/paris-1925-poland-pavilion.md", "creator_of", "承建波兰展馆的任务落到了工作坊创始人约瑟夫·柴可夫斯基的身上", "第25章 L282"]
+    note: "柴可夫斯基是克拉科夫一线最重要的组织者与展馆设计者。"
+
+  - slug: "krakow-workshops"
+    type: "institution"
+    title: "克拉科夫工作坊"
+    en: "Warsztaty Krakowskie"
+    sub_type: "craft_workshop"
+    sec: "ch25.S10"
+    topic: "ch25-s10-polish-applied-arts"
+    role: "key_institution"
+    loc: "第25章 L274"
+    desc: "1913 年由部分学会成员与同事组成，办公地点设在工业博物馆内，意在把艺术家与手工艺者聚集起来实现手工化生产。它与英、德、奥、俄的工作坊相似，倡议提升手工艺产品水准以对抗批量商品对加利西亚市场的冲击，也希望为所有人带来优质产品。战前只完成一小部分，但在战后新波兰共和国早期发展装饰艺术方面发挥了突出作用。"
+    trans: {name_original: "Warsztaty Krakowskie", name_zh: "克拉科夫工作坊", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"成立": "1913 年", "地点": "工业博物馆内", "宗旨": "艺术家＋手工艺者、手工化生产", "参照": "英德奥俄工作坊", "战后": "1922 政府委托、1926 破产"}
+    tags: [ch25, institution, poland, craft, workshop]
+    rel:
+      - ["institutions/krakow-industrial-museum.md", "located_at", "办公地点设在工业博物馆内", "第25章 L274"]
+      - ["terms/arts-and-crafts.md", "derived_from", "同样，创始人希望为所有人都带来优质的产品，以呼应威廉·莫里斯和其他艺术和手工艺运动的创始人的理想", "第25章 L274"]
+    note: "克拉科夫工作坊是克拉科夫一线的生产组织，1926 年破产。"
+
+  - slug: "warsaw-academy-of-fine-arts"
+    type: "institution"
+    title: "华沙美术学院"
+    en: "Warsaw Academy of Fine Arts"
+    sub_type: "art_school"
+    sec: "ch25.S10"
+    topic: "ch25-s10-polish-applied-arts"
+    role: "key_institution"
+    loc: "第25章 L280"
+    desc: "前身为 1904 年正式成立的私立学校（当时华沙属俄属区），有一所由杰出艺术家组成的小学院，蒂奇是其中一位。它最初就承诺应用艺术与美术，到 1970 年（原文，应为 1907 或 1910 年代）两家应用艺术作坊开始设计灯具、地毯、陶瓷与平面广告；1920 年后开始接受女学生，很快一多半都是女生。1922 年被政府接管，十年后获学院地位，蒂奇任院长、柴可夫斯基开创新的教育体系。"
+    trans: {name_original: "Warsaw Academy of Fine Arts", name_zh: "华沙美术学院", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"前身": "1904 年私立学校", "接管": "1922 年政府接管", "学院地位": "1932 年", "院长": "卡罗尔·蒂奇", "教育体系": "约瑟夫·柴可夫斯基", "女学生": "1920 年后过半"}
+    tags: [ch25, institution, poland, design_education, art_school]
+    rel:
+      - ["persons/karol-tichy.md", "associated_person", "卡罗尔·蒂奇任院长", "第25章 L280"]
+      - ["persons/jozef-czajkowski.md", "associated_person", "约瑟夫·柴可夫斯基开创了新的教育体系", "第25章 L280"]
+    note: "原文「到1970年，两家应用艺术作坊开始设计灯具」年代明显有误，卡片照录并记。"
+
+  - slug: "warsaw"
+    type: "place"
+    title: "华沙"
+    en: "Warsaw"
+    sub_type: "city"
+    sec: "ch25.S10"
+    topic: "ch25-s10-partition-poland"
+    role: "supporting_place"
+    loc: "第25章 L254"
+    desc: "独立后成为新波兰政府的中心与国家文化中心，吸引很多克拉科夫的艺术家、设计师与建筑师来此定居。它也是华沙美术学院、华沙理工学院与后来海报学派、KAGR 的所在地。"
+    trans: {name_original: "Warsaw", name_zh: "华沙", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"角色": "政治与文化中心（1918 后）", "机构": "美术学院、理工学院", "迁移": "克拉科夫艺术家迁入"}
+    tags: [ch25, place, poland, city]
+    note: "华沙是本章「两条现代主义」中建构主义一线的所在地。"

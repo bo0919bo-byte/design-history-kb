@@ -1,0 +1,195 @@
+  - slug: "yugoslavia-kingdom"
+    type: "term"
+    title: "南斯拉夫王国"
+    en: "Kingdom of Yugoslavia"
+    sub_type: "state"
+    sec: "ch25.S25"
+    topic: "ch25-s25-yugoslavia-state"
+    role: "key_term"
+    loc: "第25章 L7"
+    desc: "1919 年巴黎和平会议把巴尔干分割重建的王国，由塞尔维亚人、克罗地亚人与斯洛文尼亚人组成。初步宪法建立高度集权国家，议会与塞尔维亚国王共享立法权；十年后亚历山大一世停止议会、实行皇家专政，并把国名改为「南斯拉夫王国」。它的多样性只靠巨大努力才得以维持，经济疲软，1934 年国王被克罗地亚民族主义者暗杀。"
+    trans: {name_original: "Kraljevina Jugoslavija", name_zh: "南斯拉夫王国", name_original_language: "Serbo-Croatian", translation_status: "confirmed"}
+    fields: {"建立": "1919", "构成": "塞尔维亚、克罗地亚、斯洛文尼亚", "政体": "集权王国", "1929": "皇家专政、改名", "1934": "国王被暗杀", "经济": "疲软、原材料出口"}
+    tags: [ch25, term, yugoslavia, politics, interwar]
+    rel:
+      - ["persons/alexander-i.md", "associated_person", "亚历山大一世（King Alexander I）停止议会宣布实行皇家专政", "第25章 L604"]
+      - ["persons/milan-stojadinovic.md", "associated_person", "由前财政部长米兰·斯托嘉迪诺维奇（Milan Stojadinović）担任新总理", "第25章 L604"]
+    note: "原文说国名「改成南斯拉夫王国」是在皇家专政期间，说明 1919—1929 的正式国名并非「南斯拉夫」。"
+
+  - slug: "alexander-i"
+    type: "person"
+    title: "亚历山大一世"
+    en: "King Alexander I"
+    sub_type: "politician"
+    sec: "ch25.S25"
+    topic: "ch25-s25-yugoslavia-state"
+    role: "supporting_person"
+    loc: "第25章 L604"
+    desc: "南斯拉夫国王。在十年议会政治的努力后，他停止议会、实行皇家专政，并把国名改为南斯拉夫王国。他承诺团结各种族，但事实上没有做到，也未改善疲软的经济；1934 年被一群克罗地亚民族主义者暗杀。"
+    trans: {name_original: "Aleksandar I Karađorđević", name_zh: "亚历山大一世", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"身份": "国王", "1929": "皇家专政、改国名", "承诺": "团结各种族（未实现）", "1934": "被暗杀"}
+    tags: [ch25, person, yugoslavia, politics, monarchy]
+    rel:
+      - ["terms/yugoslavia-kingdom.md", "associated_person", "亚历山大一世（King Alexander I）停止议会宣布实行皇家专政", "第25章 L604"]
+    note: "原文用英文括注 King Alexander I，说明资料来自英文研究。"
+
+  - slug: "milan-stojadinovic"
+    type: "person"
+    title: "米兰·斯托嘉迪诺维奇"
+    en: "Milan Stojadinović"
+    sub_type: "politician"
+    sec: "ch25.S25"
+    topic: "ch25-s25-yugoslavia-state"
+    role: "supporting_person"
+    loc: "第25章 L604"
+    desc: "南斯拉夫前财政部长，1934 年国王被刺后出任总理。他与国王的路线不同，放松审查制度以处理经济问题；因无法与克罗地亚谈判成功，且仿效墨索里尼把「黑衫」改称「绿衫」，1939 年被摄政王取代。"
+    trans: {name_original: "Milan Stojadinović", name_zh: "米兰·斯托嘉迪诺维奇", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"原职": "财政部长", "1934": "出任总理", "政策": "放松审查、解决经济", "失败": "对克罗地亚谈判", "1939": "被摄政王取代"}
+    tags: [ch25, person, yugoslavia, politics, interwar]
+    rel:
+      - ["terms/yugoslavia-kingdom.md", "associated_person", "由前财政部长米兰·斯托嘉迪诺维奇（Milan Stojadinović）担任新总理", "第25章 L604"]
+    note: "原文「将杜赛的黑衬衫组织称为绿衬衫组织」中「杜赛」疑为墨索里尼之名（Duce）的音译。"
+
+  - slug: "herman-boll"
+    type: "person"
+    title: "赫尔曼·鲍尔"
+    en: "Herman Boll"
+    sub_type: "architect"
+    sec: "ch25.S25"
+    topic: "ch25-s25-zagreb-school"
+    role: "key_person"
+    loc: "第25章 L612"
+    desc: "萨格勒布建筑师（1845—1926）。1879 年为「反对工业化入侵、保卫工艺品」设计了萨格勒布艺术博物馆；1882 年建立克罗地亚第一所应用艺术学校——皇家郡工艺学校。他设计了萨格勒布许多重要教堂与美乐高公墓（Mirogoj），并推动克罗地亚应用艺术参加 1900 年巴黎博览会。"
+    trans: {name_original: "Herman Boll", name_zh: "赫尔曼·鲍尔", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1845—1926", "身份": "建筑师", "1879": "艺术博物馆", "1882": "皇家郡工艺学校", "作品": "教堂、美乐高公墓", "推动": "1900 巴黎博览会"}
+    tags: [ch25, person, croatia, architect, applied_arts]
+    rel:
+      - ["institutions/zagreb-art-museum.md", "creator_of", "为反对工业化入侵保卫工艺品于1879年成立了一座艺术博物馆", "第25章 L612"]
+      - ["institutions/royal-crafts-school-zagreb.md", "creator_of", "他在1882年建立了克罗地亚的第一所应用艺术学校——皇家郡工艺学校", "第25章 L612"]
+      - ["works/mirogoj-cemetery.md", "creator_of", "他设计了在萨格勒布许多重要的教堂以及重要美乐高公墓（Mirogoj）", "第25章 L612"]
+    note: "原文把姓氏拼作 Boll，通行拼写为 Bolle（赫尔曼·博勒），卡片照录原文。"
+
+  - slug: "zagreb-art-museum"
+    type: "institution"
+    title: "萨格勒布艺术博物馆"
+    en: "Zagreb Art Museum"
+    sub_type: "museum"
+    sec: "ch25.S25"
+    topic: "ch25-s25-zagreb-school"
+    role: "supporting_institution"
+    loc: "第25章 L612"
+    desc: "1879 年成立的博物馆，成立目的是「反对工业化入侵、保卫工艺品」。原文把它与 1882 年的工艺学校并列为萨格勒布成为南斯拉夫装饰艺术中心的两块基石。"
+    trans: {name_original: "Zagreb Art Museum", name_zh: "萨格勒布艺术博物馆", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"成立": "1879", "设计": "鲍尔", "动机": "抵制工业化、保护工艺", "意义": "装饰艺术中心基石"}
+    tags: [ch25, institution, croatia, museum, applied_arts]
+    rel:
+      - ["persons/herman-boll.md", "associated_person", "为反对工业化入侵保卫工艺品于1879年成立了一座艺术博物馆", "第25章 L612"]
+      - ["institutions/royal-crafts-school-zagreb.md", "associated_institution", "为反对工业化入侵保卫工艺品于1879年成立了一座艺术博物馆", "第25章 L612"]
+    note: "原文未给博物馆正式馆名，卡片用通称。"
+
+  - slug: "royal-crafts-school-zagreb"
+    type: "institution"
+    title: "皇家郡工艺学校"
+    en: "Royal Crafts School, Zagreb"
+    sub_type: "applied_arts_school"
+    sec: "ch25.S25"
+    topic: "ch25-s25-zagreb-school"
+    role: "key_institution"
+    loc: "第25章 L612"
+    desc: "1882 年由鲍尔建立的克罗地亚第一所应用艺术学校。它的长期传统使萨格勒布在 1925 年巴黎南斯拉夫展上以克罗地亚参展者为主：展出的家具由该校教授萨布杰克设计。"
+    trans: {name_original: "Royal Crafts School", name_zh: "皇家郡工艺学校", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"成立": "1882", "建立者": "鲍尔", "地位": "克罗地亚第一所应用艺术学校", "影响": "1925 巴黎展克罗地亚为主"}
+    tags: [ch25, institution, croatia, design_education, applied_arts]
+    rel:
+      - ["persons/herman-boll.md", "associated_person", "他在1882年建立了克罗地亚的第一所应用艺术学校——皇家郡工艺学校", "第25章 L612"]
+      - ["institutions/zagreb-art-museum.md", "associated_institution", "为反对工业化入侵保卫工艺品于1879年成立了一座艺术博物馆", "第25章 L612"]
+    note: "原文称之为「皇家郡工艺学校」，是奥匈时期的地方工艺学校建制。"
+
+  - slug: "mirogoj-cemetery"
+    type: "work"
+    title: "美乐高公墓（Mirogoj）"
+    en: "Mirogoj Cemetery"
+    sub_type: "cemetery"
+    sec: "ch25.S25"
+    topic: "ch25-s25-zagreb-school"
+    role: "supporting_work"
+    loc: "第25章 L612"
+    desc: "鲍尔在萨格勒布设计的重要公墓，与他的教堂作品并列。原文用它说明这位建筑师的活动远不止博物馆与学校：他把纪念性建筑语言带进了城市公共空间。"
+    trans: {name_original: "Mirogoj", name_zh: "美乐高公墓", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"设计": "鲍尔", "城市": "萨格勒布", "类型": "公墓", "意义": "城市纪念性建筑"}
+    tags: [ch25, work, croatia, architecture, cemetery]
+    rel:
+      - ["persons/herman-boll.md", "created_by", "他设计了在萨格勒布许多重要的教堂以及重要美乐高公墓（Mirogoj）", "第25章 L612"]
+    note: "原文只以「重要美乐高公墓」一句带过，未描述其拱廊与建筑形制。"
+
+  - slug: "eduard-penkala"
+    type: "person"
+    title: "爱德华·潘卡拉"
+    en: "Eduard Penkala"
+    sub_type: "inventor"
+    sec: "ch25.S25"
+    topic: "ch25-s25-penkala"
+    role: "key_person"
+    loc: "第25章 L614"
+    desc: "萨格勒布的发明家（1871—1922），1906 年发明第一台机械铅笔，次年发明第一台固体墨水笔。他与一名助手迅速组建盆卡拉-莫斯特公司并设厂，先生产「自动铅笔」，再做钢笔。公司商标是一幅他的漫画：尖鼻子、大耳朵，身后插着一支机械铅笔——由发明家本人设计、由兄嫂绘制。"
+    trans: {name_original: "Eduard Penkala", name_zh: "爱德华·潘卡拉", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1871—1922", "身份": "发明家", "1906": "机械铅笔", "1907": "固体墨水笔", "公司": "Penkala-Moster", "商标": "本人漫画＋机械铅笔"}
+    tags: [ch25, person, croatia, inventor, product_design]
+    rel:
+      - ["works/penkala-trademark.md", "creator_of", "这个标志由发明家自己设计，由其兄长妻子嘉德维嘉·玛德福斯卡（Jadviga Matkovska）绘制（图25.23）", "第25章 L621"]
+      - ["institutions/penkala-moster.md", "creator_of", "他和一名助手迅速组建了盆卡拉-莫斯特公司（Penkala-Moster）", "第25章 L614"]
+    note: "潘卡拉是本章唯一以「产品发明」而非「造型」为核心的设计人物。"
+
+  - slug: "penkala-moster"
+    type: "institution"
+    title: "盆卡拉-莫斯特公司"
+    en: "Penkala-Moster"
+    sub_type: "company"
+    sec: "ch25.S25"
+    topic: "ch25-s25-penkala"
+    role: "supporting_institution"
+    loc: "第25章 L614"
+    desc: "潘卡拉与一名助手迅速组建的公司，并开设工厂，先生产「自动铅笔」，随后制作钢笔。它的商标后来被重新设计，广泛应用于公司广告与促销产品——南斯拉夫地区最早的品牌形象案例之一。"
+    trans: {name_original: "Penkala-Moster", name_zh: "盆卡拉-莫斯特公司", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"成立": "1906 后", "创办": "潘卡拉＋助手", "产品": "自动铅笔、钢笔", "商标": "潘卡拉漫画", "后续": "商标重设、广泛用于广告"}
+    tags: [ch25, institution, croatia, company, brand]
+    rel:
+      - ["persons/eduard-penkala.md", "associated_person", "他和一名助手迅速组建了盆卡拉-莫斯特公司（Penkala-Moster）", "第25章 L614"]
+      - ["works/penkala-trademark.md", "associated_work", "该商标后来被重新设计并广泛应用于公司的广告和促销产品中", "第25章 L621"]
+    note: "公司名由两位创办人姓氏合成，是典型的合伙品牌命名。"
+
+  - slug: "penkala-trademark"
+    type: "work"
+    title: "盆卡拉-莫斯特商标"
+    en: "Penkala-Moster trademark"
+    sub_type: "logo"
+    sec: "ch25.S25"
+    topic: "ch25-s25-penkala"
+    role: "key_work"
+    loc: "第25章 L621"
+    desc: "盆卡拉-莫斯特公司的商标：一幅潘卡拉的漫画，尖鼻子、大耳朵，身后插着一支机械铅笔（图 25.23）。由发明家本人设计、由其兄长的妻子玛德福斯卡绘制，后来被重新设计并广泛用于广告与促销品。它把「发明物」直接画进品牌形象。"
+    trans: {name_original: "Penkala-Moster trademark", name_zh: "盆卡拉-莫斯特商标", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"设计": "潘卡拉", "绘制": "玛德福斯卡", "形象": "尖鼻大耳漫画＋机械铅笔", "图版": "图 25.23", "后续": "重设并广泛使用"}
+    tags: [ch25, work, croatia, logo, brand]
+    rel:
+      - ["persons/eduard-penkala.md", "created_by", "这个标志由发明家自己设计", "第25章 L621"]
+      - ["persons/jadviga-matkovska.md", "illustrated_by", "由其兄长妻子嘉德维嘉·玛德福斯卡（Jadviga Matkovska）绘制（图25.23）", "第25章 L621"]
+      - ["institutions/penkala-moster.md", "associated_institution", "该商标后来被重新设计并广泛应用于公司的广告和促销产品中", "第25章 L621"]
+    note: "原文 L614 的句子在「它」处被图 25.23 切断，L621 才接上「后面有一个机械铅笔」，引证须分两段取。"
+
+  - slug: "jadviga-matkovska"
+    type: "person"
+    title: "嘉德维嘉·玛德福斯卡"
+    en: "Jadviga Matkovska"
+    sub_type: "illustrator"
+    sec: "ch25.S25"
+    topic: "ch25-s25-penkala"
+    role: "supporting_person"
+    loc: "第25章 L621"
+    desc: "潘卡拉兄长的妻子，绘制了盆卡拉-莫斯特公司的商标漫画（图 25.23）。原文只以「由其兄长妻子」这一亲属关系交代她的身份，未给生卒与其它作品。"
+    trans: {name_original: "Jadviga Matkovska", name_zh: "嘉德维嘉·玛德福斯卡", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"身份": "插画绘制者", "亲属": "潘卡拉的兄嫂", "作品": "盆卡拉-莫斯特商标", "图版": "图 25.23"}
+    tags: [ch25, person, croatia, illustration, brand]
+    rel:
+      - ["works/penkala-trademark.md", "illustrator_of", "由其兄长妻子嘉德维嘉·玛德福斯卡（Jadviga Matkovska）绘制（图25.23）", "第25章 L621"]
+    note: "图 25.23 的图说把她写作「嘉德维嘉·玛德福斯卡」，与正文一致；她是本章少数被点名的女性绘制者。"

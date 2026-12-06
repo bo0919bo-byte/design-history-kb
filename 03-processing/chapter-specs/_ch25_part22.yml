@@ -1,0 +1,124 @@
+  - slug: "yugoslav-pavilion-1925"
+    type: "work"
+    title: "1925 年巴黎博览会南斯拉夫馆"
+    en: "Yugoslav Pavilion, Paris 1925"
+    sub_type: "exhibition_pavilion"
+    sec: "ch25.S26"
+    topic: "ch25-s26-paris-1925-yugoslav"
+    role: "key_work"
+    loc: "第25章 L627"
+    desc: "1925 年巴黎国际艺术博览会的南斯拉夫展馆，展览组由克里兹曼主持。里巴尔设计的展馆把「不可避免的民间装饰」置于更古典的结构之下；萨布杰克设计的家具采用精致的分离主义模式，而非乡村民俗。展品从书籍、陶器延伸到玻璃、家具与纺织品，参展商以克罗地亚人为主，另有几位塞尔维亚建筑师为贝尔格莱德组做城市规划。"
+    trans: {name_original: "Yugoslav Pavilion, Paris 1925", name_zh: "1925 年巴黎博览会南斯拉夫馆", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"博览会": "1925 巴黎", "展馆设计": "里巴尔", "展览主任": "克里兹曼", "家具": "萨布杰克", "展品": "书籍、陶器、玻璃、家具、纺织品", "参展构成": "克罗地亚为主＋塞尔维亚城市规划"}
+    tags: [ch25, work, yugoslavia, exhibition, national_style]
+    rel:
+      - ["persons/tomislav-krizman.md", "creator_of", "展览组的主任是萨格勒布艺术家托米斯拉夫·克里茨曼（Tomislav Krizman），他与维也纳分离派密切相关", "第25章 L627"]
+      - ["persons/stjepan-ribar.md", "creator_of", "由斯奇攀·里巴尔（Stjepn Hribar 1889—1965）设计的展馆使不可避免的民间装饰从属于更古典的结构", "第25章 L627"]
+      - ["persons/srecko-sabljak.md", "contributor_to", "由萨列布勒工艺学院教授斯勒克·萨布杰克（Srečko Sabljak, 1892—1938）设计的家具，运用了精致的分离主义模式", "第25章 L627"]
+    note: "原文「这在南极参与1925年巴黎国际艺术博览会的展览中显而易见」中「南极」为「南斯拉夫」的误植。"
+
+  - slug: "stjepan-ribar"
+    type: "person"
+    title: "斯奇攀·里巴尔"
+    en: "Stjepan Hribar"
+    sub_type: "architect"
+    sec: "ch25.S26"
+    topic: "ch25-s26-paris-1925-yugoslav"
+    role: "supporting_person"
+    loc: "第25章 L627"
+    desc: "建筑师（1889—1965），1925 年巴黎南斯拉夫展馆的设计者。他的做法是让民间装饰「从属于」更古典的结构——即用学院派的体量承托民族纹样，这是中东欧国家展馆的通用策略。"
+    trans: {name_original: "Stjepan Hribar", name_zh: "斯奇攀·里巴尔", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1965", "身份": "建筑师", "作品": "1925 巴黎南斯拉夫馆", "策略": "古典结构承托民间装饰"}
+    tags: [ch25, person, yugoslavia, architect, exhibition]
+    rel:
+      - ["works/yugoslav-pavilion-1925.md", "creator_of", "由斯奇攀·里巴尔（Stjepn Hribar 1889—1965）设计的展馆使不可避免的民间装饰从属于更古典的结构", "第25章 L627"]
+    note: "原文把姓氏拼作 Hribar、名字拼作 Stjepn（缺 a），通行写法为 Stjepan Hribar。"
+
+  - slug: "srecko-sabljak"
+    type: "person"
+    title: "斯勒克·萨布杰克"
+    en: "Srečko Sabljak"
+    sub_type: "furniture_designer"
+    sec: "ch25.S26"
+    topic: "ch25-s26-paris-1925-yugoslav"
+    role: "supporting_person"
+    loc: "第25章 L627"
+    desc: "萨格勒布工艺学院教授（1892—1938），1925 年巴黎南斯拉夫展的家具设计者。他的家具运用精致的分离主义模式，而不是乡村民俗或农民设计——在「民族风格」的大旗下选择了一条更都市化的路线。"
+    trans: {name_original: "Srečko Sabljak", name_zh: "斯勒克·萨布杰克", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1938", "身份": "工艺学院教授", "作品": "1925 巴黎展家具", "风格": "精致分离主义（非民俗）"}
+    tags: [ch25, person, croatia, furniture, vienna_secession]
+    rel:
+      - ["works/yugoslav-pavilion-1925.md", "contributor_to", "由萨列布勒工艺学院教授斯勒克·萨布杰克（Srečko Sabljak, 1892—1938）设计的家具，运用了精致的分离主义模式", "第25章 L627"]
+      - ["institutions/royal-crafts-school-zagreb.md", "member_of", "由萨列布勒工艺学院教授斯勒克·萨布杰克（Srečko Sabljak, 1892—1938）设计的家具", "第25章 L627"]
+    note: "原文把 Zagreb 音译成「萨列布勒」，与全书通行的「萨格勒布」不一致。"
+
+  - slug: "plecnik-university-library"
+    type: "work"
+    title: "卢布尔雅那大学图书馆"
+    en: "University Library, Ljubljana"
+    sub_type: "library"
+    sec: "ch25.S26"
+    topic: "ch25-s26-plecnik-ljubljana"
+    role: "key_work"
+    loc: "第25章 L629"
+    desc: "普尔克尼克 1936—1941 年完成的卢布尔雅那大学图书馆，原文称这是他「主要成就」。他为阅览室建造了精心制作的金属吊灯，显示其对古代工艺风格与材料的百科全书式知识；吊灯配以放在大理石基座上的木凳与长凳。"
+    trans: {name_original: "University Library, Ljubljana", name_zh: "卢布尔雅那大学图书馆", name_original_language: "Slovenian", translation_status: "confirmed"}
+    fields: {"年代": "1936—1941", "设计": "普尔克尼克", "重点": "阅览室金属吊灯", "配套": "大理石基座木凳、长凳", "地位": "其主要成就"}
+    tags: [ch25, work, slovenia, architecture, library]
+    rel:
+      - ["persons/joze-plecnik.md", "created_by", "在1936年至1941年间完成的大学图书馆才是他的主要成就", "第25章 L629"]
+      - ["places/ljubljana.md", "located_at", "虽然他在国会大厦，卢布尔雅那设计了几座坚固的建筑及其内部设计", "第25章 L629"]
+    note: "本章把普尔克尼克最重要的作品放在卢布尔雅那而非布拉格，与他 S02 的布拉格城堡形成两段。"
+
+  - slug: "prelovsek-villa"
+    type: "work"
+    title: "普雷洛夫赛克别墅"
+    en: "Prelovšek Villa, Ljubljana"
+    sub_type: "villa"
+    sec: "ch25.S26"
+    topic: "ch25-s26-plecnik-ljubljana"
+    role: "supporting_work"
+    loc: "第25章 L629"
+    desc: "普尔克尼克为普雷洛夫赛克家族在卢布尔雅那设计的私人别墅。他在这里综合埃及与希腊风格，设计了一套优雅的客厅椅，表面覆黑漆；他还为餐厅与图书馆设计了更严谨的款式。它是普尔克尼克「历史折衷＋现代适应」方法最完整的室内样本。"
+    trans: {name_original: "Prelovšek Villa", name_zh: "普雷洛夫赛克别墅", name_original_language: "Slovenian", translation_status: "confirmed"}
+    fields: {"城市": "卢布尔雅那", "业主": "普雷洛夫赛克家族", "风格": "埃及＋希腊", "家具": "黑漆客厅椅、餐厅与图书馆椅", "设计": "普尔克尼克"}
+    tags: [ch25, work, slovenia, villa, furniture]
+    rel:
+      - ["persons/joze-plecnik.md", "created_by", "普尔克尼克对细节的关注在他为普雷洛夫赛克（Prelovšek）家族的卢布尔雅那私人别墅设计的家具中也是显而易见", "第25章 L629"]
+    note: "「综合了埃及和希腊风格」是原文对这套家具来源的唯一判断。"
+
+  - slug: "ljubljana-street-furniture"
+    type: "work"
+    title: "卢布尔雅那城市构件（路灯与售货亭）"
+    en: "Ljubljana street furniture"
+    sub_type: "street_furniture"
+    sec: "ch25.S26"
+    topic: "ch25-s26-plecnik-ljubljana"
+    role: "supporting_work"
+    loc: "第25章 L631"
+    desc: "普尔克尼克为卢布尔雅那设计的城市构件：为古典水泥柱设计的多种路灯，以及为城市三桥设计的售货亭。原文用它说明他对城市「所有细节」的兴趣——从建筑、室内一直到街道尺度。"
+    trans: {name_original: "Ljubljana street furniture", name_zh: "卢布尔雅那城市构件", name_original_language: "Slovenian", translation_status: "confirmed"}
+    fields: {"设计": "普尔克尼克", "内容": "路灯（多种）、三桥售货亭", "尺度": "街道", "意义": "城市细节的整体设计"}
+    tags: [ch25, work, slovenia, street_furniture, urban_design]
+    rel:
+      - ["persons/joze-plecnik.md", "created_by", "他为古典水泥柱设计的路灯有很多种，就和他为城市三桥设计的售货亭一样", "第25章 L631"]
+      - ["places/ljubljana.md", "located_at", "除了他的室内设计外，普尔克尼克还对卢布尔雅那市区的所有细节感兴趣", "第25章 L631"]
+    note: "「三桥」（Tromostovje）是卢布尔雅那的地标，原文未加解释。"
+
+  - slug: "ljubljana"
+    type: "place"
+    title: "卢布尔雅那"
+    en: "Ljubljana"
+    sub_type: "city"
+    sec: "ch25.S26"
+    topic: "ch25-s26-plecnik-ljubljana"
+    role: "supporting_place"
+    loc: "第25章 L610"
+    desc: "斯洛文尼亚的文化中心（原文在 L610 把「卢布尔雅那和贝尔格莱德的文化中心分别在斯洛文尼亚和塞尔维亚」这一句写乱了）。普尔克尼克在此完成国会大厦、大学图书馆、普雷洛夫赛克别墅与城市构件；1927 年《坦克》杂志也在此出版，使它一度成为欧洲前卫的中心之一。"
+    trans: {name_original: "Ljubljana", name_zh: "卢布尔雅那", name_original_language: "Slovenian", translation_status: "confirmed"}
+    fields: {"国家": "斯洛文尼亚", "地位": "文化中心", "代表建筑师": "普尔克尼克", "前卫刊物": "《坦克》1927", "地标": "三桥、大学图书馆"}
+    tags: [ch25, place, slovenia, city, avant_garde]
+    rel:
+      - ["works/plecnik-university-library.md", "location_of", "虽然他在国会大厦，卢布尔雅那设计了几座坚固的建筑及其内部设计", "第25章 L629"]
+      - ["works/ljubljana-street-furniture.md", "location_of", "他为古典水泥柱设计的路灯有很多种，就和他为城市三桥设计的售货亭一样", "第25章 L631"]
+    note: "原文 L610 的句子「卢布尔雅那和贝尔格莱德的文化中心分别在斯洛文尼亚和塞尔维亚」主宾错位，实指卢布尔雅那是斯洛文尼亚的文化中心。"

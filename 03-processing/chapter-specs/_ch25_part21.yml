@@ -1,0 +1,121 @@
+  - slug: "bela-cikos-sesia"
+    type: "person"
+    title: "贝拉·希克斯-赛西亚"
+    en: "Bela Čikoš-Sesia"
+    sub_type: "painter"
+    sec: "ch25.S25"
+    topic: "ch25-s25-early-posters"
+    role: "key_person"
+    loc: "第25章 L623"
+    desc: "克罗地亚画家（1864—1931），1898 年为萨格勒布文学杂志《青年人》设计海报：一个优雅的年轻女子，轮廓沉重，风格让人想起慕夏或普莱沃特-莱芙蒙特。他是南斯拉夫早期海报中新艺术一路的代表。"
+    trans: {name_original: "Bela Čikoš-Sesia", name_zh: "贝拉·希克斯-赛西亚", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1864—1931", "身份": "画家", "作品": "《青年人》海报 1898", "风格": "新艺术（近慕夏）"}
+    tags: [ch25, person, croatia, poster, art_nouveau]
+    rel:
+      - ["publications/mladost.md", "creator_of", "一个例子是1898年由艺术家贝拉·希克斯-赛西亚（Bela Čikoš-Sesia, 1864—1931）提供给萨格勒布文学杂志《青年人》（Mladost）的海报", "第25章 L623"]
+      - ["persons/alphonse-mucha.md", "influenced_by", "她的轮廓沉重，让人想起慕恰或普莱沃特-莱芙蒙特（Privat-Livemont）的风格", "第25章 L623"]
+    note: "原文「轮廓沉重」是对线条处理的描述，非贬义。"
+
+  - slug: "mladost"
+    type: "publication"
+    title: "《青年人》（Mladost）"
+    en: "Mladost"
+    sub_type: "periodical"
+    sec: "ch25.S25"
+    topic: "ch25-s25-early-posters"
+    role: "supporting_publication"
+    loc: "第25章 L623"
+    desc: "萨格勒布文学杂志，1898 年由希克斯-赛西亚提供海报。原文用它说明南斯拉夫早期海报的两条路：文化活动的知名艺术家海报，与无名的工业海报。"
+    trans: {name_original: "Mladost", name_zh: "青年人", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"类型": "文学杂志", "城市": "萨格勒布", "1898": "希克斯-赛西亚海报", "意义": "文化海报的代表"}
+    tags: [ch25, publication, croatia, periodical, art_nouveau]
+    rel:
+      - ["persons/bela-cikos-sesia.md", "associated_person", "提供给萨格勒布文学杂志《青年人》（Mladost）的海报", "第25章 L623"]
+    note: "《青年人》与慕尼黑《青年》（Jugend）同名不同刊，勿混。"
+
+  - slug: "tomislav-krizman"
+    type: "person"
+    title: "托米斯拉夫·克里兹曼"
+    en: "Tomislav Krizman"
+    sub_type: "painter"
+    sec: "ch25.S25"
+    topic: "ch25-s25-early-posters"
+    role: "key_person"
+    loc: "第25章 L623"
+    desc: "克罗地亚画家与海报设计师（1882—1955），与维也纳分离派关系密切。他为一场音乐会设计的海报（彩图 30）以更强烈的刻字与占主导的符号人物为特点，比希克斯-赛西亚更接近维也纳分离派。1925 年巴黎南斯拉夫展的展览组由他主持。"
+    trans: {name_original: "Tomislav Krizman", name_zh: "托米斯拉夫·克里兹曼", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1955", "身份": "画家、海报设计师", "归属": "维也纳分离派", "代表作": "音乐会海报（彩图 30）", "1925": "巴黎南斯拉夫展主任"}
+    tags: [ch25, person, croatia, poster, vienna_secession]
+    rel:
+      - ["works/krizman-concert-poster.md", "creator_of", "另一个例子是1961年由托米斯拉夫·克里兹曼（Tomislav Krizman, 1882—1955）为一场音乐会设计的", "第25章 L623"]
+      - ["institutions/vienna-secession.md", "member_of", "该海报以更强烈的刻字和占主导地位的符号人物（彩图30）为特点，更像是维也纳分离派", "第25章 L623"]
+    note: "原文把音乐会海报的年份写作 1961，显为 1901 之误（作者 1955 年已卒），见 parsing_notes。"
+
+  - slug: "krizman-concert-poster"
+    type: "work"
+    title: "克里兹曼音乐会海报"
+    en: "Krizman concert poster"
+    sub_type: "poster"
+    sec: "ch25.S25"
+    topic: "ch25-s25-early-posters"
+    role: "supporting_work"
+    loc: "第25章 L623"
+    desc: "克里兹曼为一场音乐会设计的海报（彩图 30），以强烈的刻字与占主导地位的符号人物为特点，风格更接近维也纳分离派。原文把年份写作 1961，与作者生卒（1882—1955）矛盾，应为 1901 之误。"
+    trans: {name_original: "Krizman concert poster", name_zh: "克里兹曼音乐会海报", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"作者": "克里兹曼", "年份": "原文作 1961（应为 1901）", "特征": "强刻字＋符号人物", "图版": "彩图 30", "风格": "维也纳分离派"}
+    tags: [ch25, work, croatia, poster, vienna_secession]
+    rel:
+      - ["persons/tomislav-krizman.md", "created_by", "另一个例子是1961年由托米斯拉夫·克里兹曼（Tomislav Krizman, 1882—1955）为一场音乐会设计的", "第25章 L623"]
+      - ["institutions/vienna-secession.md", "exemplified_by", "该海报以更强烈的刻字和占主导地位的符号人物（彩图30）为特点，更像是维也纳分离派", "第25章 L623"]
+    note: "年份矛盾是本章最明确的年代错误之一，卡片照录原文并在字段中标注校正。"
+
+  - slug: "menci-klement-crncic"
+    type: "person"
+    title: "蒙西·克勒蒙特·克里切特"
+    en: "Menci Klement Crnčić"
+    sub_type: "painter"
+    sec: "ch25.S25"
+    topic: "ch25-s25-early-posters"
+    role: "supporting_person"
+    loc: "第25章 L623"
+    desc: "克罗地亚画家（1865—1930），同时是图书插画家与漫画家，这一时期也设计海报。原文把他与巴比奇、梅斯特罗维奇并列为南斯拉夫早期海报的其他作者。"
+    trans: {name_original: "Menci Klement Crnčić", name_zh: "蒙西·克勒蒙特·克里切特", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1865—1930", "身份": "画家、插画家、漫画家", "活动": "海报设计"}
+    tags: [ch25, person, croatia, poster, illustration]
+    rel:
+      - ["persons/ljubo-babic.md", "associated_person", "在此期间设计海报的其他艺术家还有克罗地亚画家蒙西·克勒蒙特·克里切特（Menci Klement Crnčić, 1865—1930）", "第25章 L623"]
+    note: "原文把 Crnčić 译作「克里切特」，与姓氏读音（策尔恩契奇）差距较大。"
+
+  - slug: "ljubo-babic"
+    type: "person"
+    title: "胡博·巴比奇"
+    en: "Ljubo Babić"
+    sub_type: "painter"
+    sec: "ch25.S25"
+    topic: "ch25-s25-early-posters"
+    role: "supporting_person"
+    loc: "第25章 L641"
+    desc: "克罗地亚画家（1890—1974），除绘画外还为图书画插画、设计喜剧舞台，这一时期也设计海报。他后来在萨格勒布美术学院任教，是嘉弗雷尼克与格鲁马斯的老师。"
+    trans: {name_original: "Ljubo Babić", name_zh: "胡博·巴比奇", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1974", "身份": "画家、插画家、舞台设计师", "教学": "萨格勒布美术学院", "活动": "海报"}
+    tags: [ch25, person, croatia, painting, illustration]
+    rel:
+      - ["persons/pavao-gavranic.md", "associated_person", "作为萨格勒布美术学院胡博·巴比奇的学生，嘉弗雷尼克还为报纸和杂志画插图", "第25章 L641"]
+    note: "原文说巴比奇「设计喜剧舞台」，指戏剧舞台布景，非「喜剧」体裁。"
+
+  - slug: "ivan-mestrovic"
+    type: "person"
+    title: "伊万·梅斯特罗维奇"
+    en: "Ivan Meštrović"
+    sub_type: "sculptor"
+    sec: "ch25.S25"
+    topic: "ch25-s25-early-posters"
+    role: "supporting_person"
+    loc: "第25章 L623"
+    desc: "克罗地亚雕塑家（1883—1962），南斯拉夫最著名的艺术家之一。原文把他列为这一时期设计海报的艺术家中唯一的雕塑家，说明海报在当时仍被视为艺术家可跨界的公共媒介。"
+    trans: {name_original: "Ivan Meštrović", name_zh: "伊万·梅斯特罗维奇", name_original_language: "Croatian", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1962", "身份": "雕塑家", "活动": "海报（跨界）"}
+    tags: [ch25, person, croatia, sculpture, poster]
+    rel:
+      - ["persons/ljubo-babic.md", "associated_person", "还有雕塑家伊万·梅斯特罗维奇（Ivan Mestrović, 1883—1962）", "第25章 L623"]
+    note: "原文把 Meštrović 拼作 Mestrović（缺 š），卡片照录。"

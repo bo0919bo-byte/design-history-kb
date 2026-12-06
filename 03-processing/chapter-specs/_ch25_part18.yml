@@ -1,0 +1,217 @@
+  - slug: "lajos-kassak"
+    type: "person"
+    title: "拉霍斯·卡萨克"
+    en: "Lajos Kassák"
+    sub_type: "writer"
+    sec: "ch25.S24"
+    topic: "ch25-s24-kassak-a-tett"
+    role: "key_person"
+    loc: "第25章 L580"
+    desc: "匈牙利作家、评论家与设计师（1887—1967），与激进派关系密切。1916 年创办《死亡》（A Tett）发表自己与同人的作品，不到一年被当局查封；几周内又创办《今天》（Ma），使其成为匈牙利前卫的声音。他没有受过艺术家训练，却从几何线条与形状发展出构成主义，并把这种外观带进《今天》的封面与他设计的书籍。1926 年停刊回布达佩斯，创办《文件》《工作》，转向功能主义版本。"
+    trans: {name_original: "Lajos Kassák", name_zh: "拉霍斯·卡萨克", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1967", "身份": "作家、评论家、设计师", "1916": "《死亡》A Tett", "1916—1926": "《今天》Ma", "1926 后": "《文件》Dokumentum、《工作》Munka", "方法": "表现主义→构成主义→功能主义"}
+    tags: [ch25, person, hungary, avant_garde, typography]
+    rel:
+      - ["publications/a-tett.md", "creator_of", "1916年，他创立了一本杂志《死亡》（A Tett）来发表他自己的作品", "第25章 L580"]
+      - ["publications/ma-magazine.md", "creator_of", "在其消亡的几个星期内，卡萨克开始了另一个杂志《今天》（Ma），很快成为匈牙利前卫的声音", "第25章 L580"]
+      - ["works/poster-and-new-painting.md", "creator_of", "在《今天》的第一期，卡萨克发表了一篇题为《海报与新绘画》的文章", "第25章 L582"]
+      - ["publications/dokumentum.md", "creator_of", "在那里他开始了另一个出版物，一本社会和政治杂志《文件》（Dokumentum）", "第25章 L591"]
+      - ["publications/munka.md", "creator_of", "卡萨克在他的一个新的杂志《工作》（Munka）转向更多的地方主题", "第25章 L591"]
+    note: "卡萨克是本章唯一横跨文学、政治与平面设计三域的人物，且杂志几乎全由他一人主编。"
+
+  - slug: "a-tett"
+    type: "publication"
+    title: "《死亡》（A Tett）"
+    en: "A Tett"
+    sub_type: "periodical"
+    sec: "ch25.S24"
+    topic: "ch25-s24-kassak-a-tett"
+    role: "supporting_publication"
+    loc: "第25章 L580"
+    desc: "卡萨克 1916 年创办的杂志，发表他自己与意见相投者的写作和艺术。陈述性的封面本身就是挑衅内容的表现，政府当局在不到一年后将其查封。它是匈牙利前卫出版的第一份刊物。"
+    trans: {name_original: "A Tett", name_zh: "死亡", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"创刊": "1916", "创办人": "卡萨克", "存续": "不到一年", "封面": "陈述性", "结局": "被当局查封"}
+    tags: [ch25, publication, hungary, periodical, avant_garde]
+    rel:
+      - ["persons/lajos-kassak.md", "associated_person", "1916年，他创立了一本杂志《死亡》（A Tett）来发表他自己的作品", "第25章 L580"]
+      - ["publications/ma-magazine.md", "predecessor_of", "在其消亡的几个星期内，卡萨克开始了另一个杂志《今天》（Ma）", "第25章 L580"]
+    note: "刊名 A Tett 意为「行动／行为」，原文译作《死亡》属误译，卡片照录中译并保留原名。"
+
+  - slug: "ma-magazine"
+    type: "publication"
+    title: "《今天》（Ma）"
+    en: "Ma"
+    sub_type: "periodical"
+    sec: "ch25.S24"
+    topic: "ch25-s24-kassak-a-tett"
+    role: "key_publication"
+    loc: "第25章 L582"
+    desc: "卡萨克在《死亡》被查封后几周内创办的杂志，很快成为匈牙利前卫的声音。第一期发表他的《海报与新绘画》，把「激进主义的精神」与好海报联系起来。流亡维也纳期间他继续出版，封面多由自己设计，并把构成主义外观引入封面与书籍。1926 年停刊。"
+    trans: {name_original: "Ma", name_zh: "今天", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"创刊": "1916", "停刊": "1926", "创办人": "卡萨克", "地位": "匈牙利前卫的声音", "流亡": "维也纳时期继续出版", "封面": "卡萨克自设计、构成主义"}
+    tags: [ch25, publication, hungary, periodical, constructivism]
+    rel:
+      - ["persons/lajos-kassak.md", "associated_person", "卡萨克开始了另一个杂志《今天》（Ma），很快成为匈牙利前卫的声音", "第25章 L580"]
+      - ["works/poster-and-new-painting.md", "associated_work", "在《今天》的第一期，卡萨克发表了一篇题为《海报与新绘画》的文章", "第25章 L582"]
+      - ["works/total-stage.md", "associated_work", "《今天》发表的一本书的例子是《完整的舞台》（Total Stage）", "第25章 L589"]
+      - ["terms/constructivism.md", "exemplified_by", "他把这个新的构成主义的外观引入《今天》的封面", "第25章 L589"]
+    note: "刊名 Ma 在匈牙利语中即「今天」，原文用括注给出。"
+
+  - slug: "poster-and-new-painting"
+    type: "work"
+    title: "《海报与新绘画》"
+    en: "A plakát és az új festészet"
+    sub_type: "essay"
+    sec: "ch25.S24"
+    topic: "ch25-s24-kassak-a-tett"
+    role: "key_work"
+    loc: "第25章 L582"
+    desc: "卡萨克发表于《今天》第一期的文章，把「激进主义的精神」与好海报联系起来。他认为海报突破了低迷的大众或敌意的潮流，「作为一个自主的绝对的力量跳跃到舞台上」，并把 1919 年大量平版印刷标语视为这一判断的证明。这是匈牙利最早把海报当作独立艺术门类来理论化的文本。"
+    trans: {name_original: "A plakát és az új festészet", name_zh: "海报与新绘画", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"发表": "《今天》第一期", "作者": "卡萨克", "核心": "激进主义精神＋海报", "比喻": "自主的绝对的力量", "指涉": "1919 平版标语"}
+    tags: [ch25, work, hungary, essay, poster]
+    rel:
+      - ["persons/lajos-kassak.md", "authored_by", "在《今天》的第一期，卡萨克发表了一篇题为《海报与新绘画》的文章", "第25章 L582"]
+      - ["publications/ma-magazine.md", "published_by", "在《今天》的第一期，卡萨克发表了一篇题为《海报与新绘画》的文章", "第25章 L582"]
+    note: "原文把 article 的两处关键表述放在引号中，属于卡萨克本人的用语。"
+
+  - slug: "bela-uitz"
+    type: "person"
+    title: "贝拉·乌兹"
+    en: "Béla Uitz"
+    sub_type: "painter"
+    sec: "ch25.S24"
+    topic: "ch25-s24-1919-posters"
+    role: "key_person"
+    loc: "第25章 L584"
+    desc: "匈牙利画家，1919 年共产党政权的政治海报作者之一。《红军士兵，前进！》画几名肩扛步枪的男人向未来努力前进（图 25.21），是这批海报中最常被引用的一件。原文把他归入「许多是表现主义者」的激进艺术家群体。"
+    trans: {name_original: "Béla Uitz", name_zh: "贝拉·乌兹", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"身份": "画家", "风格": "表现主义", "代表作": "《红军士兵，前进！》1919", "图版": "图 25.21"}
+    tags: [ch25, person, hungary, poster, expressionism]
+    rel:
+      - ["works/red-soldiers-forward.md", "creator_of", "贝拉·乌兹（Béla Uitz）的《红军士兵，前进！》描绘了几位带肩部步枪的男人，努力前进至未来（图25.21）", "第25章 L584"]
+      - ["terms/hungarian-soviet-republic-1919.md", "associated_person", "为了支持理事会，激进的艺术家，其中许多是表现主义者，绘制了强大的图像", "第25章 L584"]
+    note: "原文把 1919 年政权称为「理事会」，与「共产党共和国」同指。"
+
+  - slug: "red-soldiers-forward"
+    type: "work"
+    title: "《红军士兵，前进！》"
+    en: "Red Soldiers, Forward!"
+    sub_type: "poster"
+    sec: "ch25.S24"
+    topic: "ch25-s24-1919-posters"
+    role: "key_work"
+    loc: "第25章 L584"
+    desc: "乌兹 1919 年的政治海报（图 25.21），画面是几名肩扛步枪的男人向未来努力前进。它是匈牙利苏维埃共和国宣传图像的代表：把共产党人描绘成坚强、有远见的干部，正准备粉碎旧文化并建立新文化。"
+    trans: {name_original: "Red Soldiers, Forward!", name_zh: "红军士兵，前进！", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"年代": "1919", "作者": "乌兹", "画面": "数名肩枪男子向前", "主题": "共产党干部的坚定形象", "图版": "图 25.21", "收藏": "匈牙利国家美术馆"}
+    tags: [ch25, work, hungary, poster, propaganda]
+    rel:
+      - ["persons/bela-uitz.md", "created_by", "贝拉·乌兹（Béla Uitz）的《红军士兵，前进！》描绘了几位带肩部步枪的男人，努力前进至未来（图25.21）", "第25章 L584"]
+      - ["terms/hungarian-soviet-republic-1919.md", "associated_event", "描绘了共产党人作为一个坚强和有远见的干部，正准备粉碎旧的匈牙利文化并建立一个新的文化", "第25章 L584"]
+    note: "图 25.21 的图说把作者写作「贝尔·劳伊茨」，与正文「贝拉·乌兹」同一人，属译名不统一。"
+
+  - slug: "bertalan-por"
+    type: "person"
+    title: "博塔尔兰·波"
+    en: "Bertalan Pór"
+    sub_type: "painter"
+    sec: "ch25.S24"
+    topic: "ch25-s24-1919-posters"
+    role: "supporting_person"
+    loc: "第25章 L584"
+    desc: "匈牙利画家，1919 年海报《世界无产者，联合起来！》的作者：几个风格化的裸体人物挥舞红旗。原文把他的作品与乌兹、贝尔尼并列，作为「热衷于共产党胜利」的一组图像。"
+    trans: {name_original: "Bertalan Pór", name_zh: "博塔尔兰·波", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"身份": "画家", "代表作": "《世界无产者，联合起来！》1919", "画面": "风格化裸体＋红旗"}
+    tags: [ch25, person, hungary, poster, propaganda]
+    rel:
+      - ["works/proletarians-unite-poster.md", "creator_of", "博塔尔兰·波（Bertalan Pór）的《世界无产者，联合起来！》是几个风格化的裸体人物挥舞着红旗的表现形象", "第25章 L584"]
+    note: "原文未给波的生卒。"
+
+  - slug: "proletarians-unite-poster"
+    type: "work"
+    title: "《世界无产者，联合起来！》"
+    en: "Proletarians of the World, Unite!"
+    sub_type: "poster"
+    sec: "ch25.S24"
+    topic: "ch25-s24-1919-posters"
+    role: "supporting_work"
+    loc: "第25章 L584"
+    desc: "波 1919 年的政治海报：几个风格化的裸体人物挥舞红旗，属于表现主义语汇。原文把它列为匈牙利苏维埃共和国宣传海报的代表之一。"
+    trans: {name_original: "Proletarians of the World, Unite!", name_zh: "世界无产者，联合起来！", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"年代": "1919", "作者": "波", "画面": "裸体人物挥舞红旗", "风格": "表现主义"}
+    tags: [ch25, work, hungary, poster, propaganda]
+    rel:
+      - ["persons/bertalan-por.md", "created_by", "博塔尔兰·波（Bertalan Pór）的《世界无产者，联合起来！》是几个风格化的裸体人物挥舞着红旗的表现形象", "第25章 L584"]
+    note: "标题取自《共产党宣言》名句，原文用中文书名号给出译文。"
+
+  - slug: "robert-bereny"
+    type: "person"
+    title: "罗伯特·贝尔尼"
+    en: "Robert Berény"
+    sub_type: "painter"
+    sec: "ch25.S24"
+    topic: "ch25-s24-1919-posters"
+    role: "supporting_person"
+    loc: "第25章 L584"
+    desc: "匈牙利画家，1919 年画了一个说「武器！武器」的革命人物，手中展开红色横幅。他后来也是 Modiano 卷烟纸海报的作者之一，并在其中试验平面形状——政治海报与商业海报在他身上是同一套语言。"
+    trans: {name_original: "Robert Berény", name_zh: "罗伯特·贝尔尼", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"身份": "画家", "1919": "「武器！武器」海报", "商业": "Modiano 海报", "手法": "平面形状实验"}
+    tags: [ch25, person, hungary, poster, propaganda]
+    rel:
+      - ["works/bereny-weapons-poster.md", "creator_of", "罗伯特·贝尔尼（Robert Berény）描绘了一个革命性的人物说着", "第25章 L584"]
+      - ["institutions/modiano.md", "associated_person", "贝里尼试验了平面形状，这在一张海报中产生了抽象的构成和抽香烟的时尚人物的形象之间的张力", "第25章 L598"]
+    note: "原文把 Berény 译作「贝尔尼」，与后文「贝里尼」两种写法并存，同指一人。"
+
+  - slug: "bereny-weapons-poster"
+    type: "work"
+    title: "「武器！武器」海报"
+    en: "Weapons! Weapons! poster"
+    sub_type: "poster"
+    sec: "ch25.S24"
+    topic: "ch25-s24-1919-posters"
+    role: "supporting_work"
+    loc: "第25章 L584"
+    desc: "贝尔尼 1919 年的政治海报：一个革命性的人物呼喊「武器！武器」，手中展开红色横幅。原文以它为例说明这批海报如何用最简单的构图承担动员功能。"
+    trans: {name_original: "Weapons! Weapons!", name_zh: "武器！武器！", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"年代": "1919", "作者": "贝尔尼", "画面": "人物＋红色横幅", "口号": "武器！武器！"}
+    tags: [ch25, work, hungary, poster, propaganda]
+    rel:
+      - ["persons/robert-bereny.md", "created_by", "罗伯特·贝尔尼（Robert Berény）描绘了一个革命性的人物说着", "第25章 L584"]
+    note: "原文把口号放在引号中，未给海报正式标题，卡片标题为编者拟题。"
+
+  - slug: "biro-hammer-poster"
+    type: "work"
+    title: "比罗大锤海报"
+    en: "Biro hammer poster"
+    sub_type: "poster"
+    sec: "ch25.S24"
+    topic: "ch25-s24-1919-posters"
+    role: "key_work"
+    loc: "第25章 L584"
+    desc: "米哈尔·比罗 1913 年为匈牙利社会民主党设计的政治海报：一个肌肉发达的裸体男子挥舞巨大铁锤，在布达佩斯报纸《人民之声》头版以红色印出。1919 年他把这张图的报纸背景换成简单日期「1919 年 5 月 1 日」，使其同时纪念五一节与共产党政权的存在。"
+    trans: {name_original: "Biro hammer poster", name_zh: "比罗大锤海报", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"原作者": "米哈尔·比罗", "1913": "社会民主党海报", "首发": "《人民之声》头版、红色", "画面": "裸体男子挥大锤", "1919 改版": "背景换成「1919 年 5 月 1 日」"}
+    tags: [ch25, work, hungary, poster, social_democracy]
+    rel:
+      - ["persons/mihaly-biro.md", "created_by", "因此，米哈尔·比罗在1913年为社会民主党做的强大的政治性海报，显示了一个肌肉发达的裸体男子挥舞着一个巨大的大锤", "第25章 L582"]
+      - ["publications/peoples-voice.md", "published_by", "米哈尔·比罗在布达佩斯报纸《人民之声》的头版上用红色描绘了这幅图像", "第25章 L582"]
+      - ["terms/hungarian-soviet-republic-1919.md", "associated_event", "比罗的有一个大锤的裸体形象也复活了用简单的日期取代了报纸的背景", "第25章 L584"]
+    note: "同一图像在 1913 与 1919 两次使用、只换背景，是本章唯一记录「海报再版改造」的案例。"
+
+  - slug: "peoples-voice"
+    type: "publication"
+    title: "《人民之声》"
+    en: "Népszava"
+    sub_type: "newspaper"
+    sec: "ch25.S24"
+    topic: "ch25-s24-1919-posters"
+    role: "supporting_publication"
+    loc: "第25章 L582"
+    desc: "布达佩斯的社会民主党报纸，比罗 1913 年的大锤海报在其头版以红色印出。它说明匈牙利政治海报的传播路径：不是街头招贴，而是党报头版。"
+    trans: {name_original: "Népszava", name_zh: "人民之声", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"类型": "社会民主党报纸", "城市": "布达佩斯", "用途": "政治海报头版发布"}
+    tags: [ch25, publication, hungary, newspaper, social_democracy]
+    rel:
+      - ["works/biro-hammer-poster.md", "associated_work", "米哈尔·比罗在布达佩斯报纸《人民之声》的头版上用红色描绘了这幅图像", "第25章 L582"]
+    note: "匈牙利语原名 Népszava 未在原文出现，依通称补入。"

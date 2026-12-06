@@ -1,0 +1,236 @@
+  - slug: "red-vienna"
+    type: "term"
+    title: "红色维也纳"
+    en: "Red Vienna"
+    sub_type: "political_program"
+    sec: "ch25.S15"
+    topic: "ch25-s15-red-vienna"
+    role: "key_term"
+    loc: "第25章 L432"
+    desc: "1919—1934 年间维也纳的市政社会主义时期。国家立法机关被稳健政党掌握，社会主义者仍控制维也纳市政府，这座奥匈帝国最大的城市因此被称为「红色维也纳」。社会党与执政的温和派都对苏联共产主义表示反感，并采取有力措施削弱奥地利共产党。它的设计遗产是社会住宅、市政家具公司与工人报刊。"
+    trans: {name_original: "Rotes Wien", name_zh: "红色维也纳", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"时段": "1919—1934", "主体": "奥地利社会民主党（SDAP）", "城市": "维也纳", "性质": "市政社会主义", "对苏态度": "反感并压制奥共", "遗产": "社会住宅、市政家具、工人报刊"}
+    tags: [ch25, term, austria, politics, social_housing]
+    rel:
+      - ["procedures/sdap-housing-program.md", "associated_work", "奥地利社会党中央计划（SDAP），也被称为奥地利-马克思主义计划（Austro-Marxists），是一个公益住房计划", "第25章 L436"]
+      - ["places/vienna.md", "located_at", "社会主义者仍然控制着维也纳政府，因此在奥地利有座最大的城市，这座城市被称为", "第25章 L432"]
+    note: "「红色维也纳」在原文中是以引号给出的绰号，卡片照录并作为术语处理。"
+
+  - slug: "vienna"
+    type: "place"
+    title: "维也纳"
+    en: "Vienna"
+    sub_type: "city"
+    sec: "ch25.S15"
+    topic: "ch25-s15-red-vienna"
+    role: "key_place"
+    loc: "第25章 L432"
+    desc: "奥匈帝国崩溃后新成立的奥地利共和国首都，本章奥地利部分全部发生在这里。它以维也纳分离派、阿道夫·路斯与弗洛伊德为代表的资产阶级文化闻名；一战后工人阶级成为创建新城市文化生活的主要力量，市政社会主义在此试验社会住宅、工人报刊与图形统计。"
+    trans: {name_original: "Wien", name_zh: "维也纳", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"国家": "奥地利", "战前文化": "分离派、路斯、弗洛伊德", "战后": "市政社会主义试验场", "机构": "社会经济博物馆、应用艺术学院、维也纳工作坊", "设计遗产": "卡尔·马克思大院、ISOTYPE"}
+    tags: [ch25, place, austria, city, social_housing]
+    rel:
+      - ["terms/red-vienna.md", "location_of", "社会主义者仍然控制着维也纳政府，因此在奥地利有座最大的城市，这座城市被称为", "第25章 L432"]
+    note: "维也纳是本章奥地利部分的唯一地点节点，S15–S19 各节都以它为舞台。"
+
+  - slug: "sdap-housing-program"
+    type: "procedure"
+    title: "SDAP 公益住房计划"
+    en: "SDAP social housing programme"
+    sub_type: "housing_program"
+    sec: "ch25.S15"
+    topic: "ch25-s15-red-vienna"
+    role: "key_procedure"
+    loc: "第25章 L436"
+    desc: "奥地利社会党中央计划（又称奥地利-马克思主义计划）推行的市政住房建设，1919—1934 年间建造近 70,000 套新住所，约 59,000 人入住。与德国把住宅项目与现代建筑结合不同，维也纳选择混合的过时风格，以此确认工人属于「典型的维也纳身份」，而非接入国际现代主义。"
+    trans: {name_original: "SDAP Wohnbauprogramm", name_zh: "SDAP 公益住房计划", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"时段": "1919—1934", "主体": "SDAP／Austro-Marxists", "建成": "近 70000 套", "入住": "约 59000 人", "风格选择": "混合的过时风格", "对照": "德国现代建筑路线"}
+    tags: [ch25, procedure, austria, social_housing, policy]
+    rel:
+      - ["terms/red-vienna.md", "part_of", "奥地利社会党中央计划（SDAP），也被称为奥地利-马克思主义计划（Austro-Marxists），是一个公益住房计划", "第25章 L436"]
+      - ["works/karl-marx-hof.md", "associated_work", "在1919年到1934年期间建造了近70000新住所、几乎有59000人都住在里面", "第25章 L436"]
+      - ["institutions/vienna-household-agency.md", "associated_institution", "市政府成立了维也纳家居用品公司，为这些新住宅提供家具", "第25章 L438"]
+    note: "原文对这套计划的评价是双面的：数量惊人，但风格选择被解释为「地方身份」而非现代性。"
+
+  - slug: "karl-marx-hof"
+    type: "work"
+    title: "卡尔·马克思大院"
+    en: "Karl Marx Hof"
+    sub_type: "housing_complex"
+    sec: "ch25.S15"
+    topic: "ch25-s15-karl-marx-hof"
+    role: "key_work"
+    loc: "第25章 L436"
+    desc: "红色维也纳最巨型、最像堡垒的「人民的宫殿」，原文称它由城市规划师卡尔恩以前的一个学生奥托·瓦格纳设计。纪念碑式的巨大外观与狭小的内部形成反差；配套公共设施包括洗衣店、澡堂、医疗诊所、图书馆、幼儿园和商店。"
+    trans: {name_original: "Karl Marx Hof", name_zh: "卡尔·马克思大院", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"城市": "维也纳", "类型": "市政住宅群", "外观": "纪念碑式、堡垒般", "内部": "狭小", "公共设施": "洗衣店、澡堂、诊所、图书馆、幼儿园、商店", "设计者": "原文归给奥托·瓦格纳（见注）"}
+    tags: [ch25, work, austria, housing, social_housing]
+    rel:
+      - ["procedures/sdap-housing-program.md", "part_of", "在1919年到1934年期间建造了近70000新住所、几乎有59000人都住在里面", "第25章 L436"]
+      - ["persons/karl-ehn.md", "created_by", "它是由城市规划师卡尔恩以前的一个学生奥托·瓦格纳（1884—1957）设计的", "第25章 L436"]
+      - ["places/vienna.md", "located_at", "其中一个最巨型最像堡垒般的", "第25章 L436"]
+    note: "原文这句话把设计者写成「卡尔恩以前的一个学生奥托·瓦格纳」并给出生卒 1884—1957，与建筑师奥托·瓦格纳（1841—1918）不符；通行的设计者是 Karl Ehn（1884—1959），即瓦格纳的学生。卡片按原文立 karl-ehn 节点并记此注。"
+
+  - slug: "karl-ehn"
+    type: "person"
+    title: "卡尔恩"
+    en: "Karl Ehn"
+    sub_type: "architect"
+    sec: "ch25.S15"
+    topic: "ch25-s15-karl-marx-hof"
+    role: "key_person"
+    loc: "第25章 L436"
+    desc: "维也纳城市规划师，卡尔·马克思大院的设计者。原文以「城市规划师卡尔恩以前的一个学生奥托·瓦格纳（1884—1957）」这一句式出现，把师生关系与设计者身份压在一句话里，导致姓名与生卒错位。"
+    trans: {name_original: "Karl Ehn", name_zh: "卡尔恩", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "城市规划师", "作品": "卡尔·马克思大院", "师承": "奥托·瓦格纳", "生卒": "原文系于 1884—1957（实为奥托·瓦格纳二世之误）"}
+    tags: [ch25, person, austria, architect, social_housing]
+    rel:
+      - ["works/karl-marx-hof.md", "creator_of", "它是由城市规划师卡尔恩以前的一个学生奥托·瓦格纳（1884—1957）设计的", "第25章 L436"]
+      - ["persons/otto-wagner.md", "influenced_by", "它是由城市规划师卡尔恩以前的一个学生奥托·瓦格纳（1884—1957）设计的", "第25章 L436"]
+    note: "本卡为「原文校正型」节点：原文只给出「卡尔恩」这一姓氏音译，名字与生卒由通行资料补入，卡片在 fields 中标注来源差异。"
+
+  - slug: "vienna-household-agency"
+    type: "institution"
+    title: "维也纳家居用品公司"
+    en: "Wiener Haushaltswaren"
+    sub_type: "municipal_company"
+    sec: "ch25.S15"
+    topic: "ch25-s15-vienna-household"
+    role: "key_institution"
+    loc: "第25章 L438"
+    desc: "维也纳市政府为新建住宅配套而成立的市营家具公司，出售自己设计的产品，也转售其他渠道的家具。社会党极力称赞其组装式家具，但新公寓租金对多数人仍太贵，住户不得不从旧公寓搬来大件家具——市政设计在这里第一次遇到支付能力的硬约束。"
+    trans: {name_original: "Wiener Haushaltswaren", name_zh: "维也纳家居用品公司", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "市营家具公司", "设立": "维也纳市政府", "产品": "自设计＋转售", "主张": "组装式家具单位", "困境": "新公寓太贵，住户搬旧家具"}
+    tags: [ch25, institution, austria, furniture, municipal]
+    rel:
+      - ["procedures/sdap-housing-program.md", "associated_institution", "市政府成立了维也纳家居用品公司，为这些新住宅提供家具", "第25章 L438"]
+      - ["works/karl-marx-hof.md", "associated_work", "该公司出售了自己设计的产品，以及一些来自其他渠道的家具", "第25章 L438"]
+    note: "公司名原文为中译，德文原称未给出，name_original 依通称补入，待考。"
+
+  - slug: "der-kuckuck"
+    type: "publication"
+    title: "《大杜鹃》（Der Kuckuck）"
+    en: "Der Kuckuck"
+    sub_type: "periodical"
+    sec: "ch25.S15"
+    topic: "ch25-s15-workers-press"
+    role: "key_publication"
+    loc: "第25章 L440"
+    desc: "奥地利社会党的画报杂志之一，编排上参考德国摄影周刊《工作者报纸》（AIZ），并经常鼓励工人摄影师参与奥地利的运动。原文把它作为社会党「用出版物塑造新型的人」这一文化工程的样本。"
+    trans: {name_original: "Der Kuckuck", name_zh: "大杜鹃", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"类型": "画报杂志", "主办": "奥地利社会党", "参照": "《工作者报纸》AIZ", "特征": "鼓励工人摄影师", "功能": "塑造新型的人"}
+    tags: [ch25, publication, austria, periodical, workers_movement]
+    rel:
+      - ["publications/aiz.md", "derived_from", "它参考德国摄影周刊《工作者报纸》（Arbeiter Illustrierter Zeitung）进行编排", "第25章 L440"]
+      - ["persons/john-heartfield.md", "associated_person", "如果没有约翰·赫特菲尔德的设计师，这些出版物往往千篇一律", "第25章 L440"]
+    note: "原文这句话语法残缺（「如果没有约翰·赫特菲尔德的设计师」），意思是这些出版物多由赫特菲尔德式设计师操刀，卡片按此理解并保留原文引证。"
+
+  - slug: "sozial-und-wirtschaftsmuseum"
+    type: "institution"
+    title: "社会经济博物馆"
+    en: "Gesellschafts- und Wirtschaftsmuseum"
+    sub_type: "museum"
+    sec: "ch25.S16"
+    topic: "ch25-s16-neurath-museum"
+    role: "key_institution"
+    loc: "第25章 L444"
+    desc: "维也纳市政府资助的博物馆，由奥托·纽拉特主持，建造目的不是收藏而是宣传：用图表和画报传播经济与社会现象的资讯。它是 ISOTYPE 的诞生地，也是「博物馆作为教育机构」的第一次系统实践。"
+    trans: {name_original: "Gesellschafts- und Wirtschaftsmuseum", name_zh: "社会经济博物馆", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"城市": "维也纳", "资助": "维也纳市政府", "主持": "奥托·纽拉特", "目的": "以图表与画报传播经济社会资讯", "地位": "ISOTYPE 诞生地"}
+    tags: [ch25, institution, austria, museum, isotype]
+    rel:
+      - ["persons/otto-neurath.md", "associated_person", "在20世纪20年代和30年代初，维也纳的奥地利人马克斯最重要的文化遗产是由奥托·纽拉特（Otto Neurath, 1892—1945）设计的图案统计系统", "第25章 L444"]
+      - ["works/society-and-economy-atlas.md", "associated_work", "为了制作出他在博物馆展出的大量图表，并为其他地方展览会做出贡献，纽拉特组建了一个具有特殊功能的团队", "第25章 L448"]
+      - ["terms/isotype.md", "associated_work", "博物馆由维也纳市政府资助，建造它的目的是通过图表和画报来宣传关于经济和社会现象的资讯", "第25章 L444"]
+    note: "原文括号里的「（社会经济博物馆）」紧接在纽拉特的身份之后，易被误读为其头衔，实为机构名。"
+
+  - slug: "marie-reidemeister"
+    type: "person"
+    title: "马里·瑞德麦斯特"
+    en: "Marie Reidemeister"
+    sub_type: "mathematician"
+    sec: "ch25.S16"
+    topic: "ch25-s16-isotype"
+    role: "key_person"
+    loc: "第25章 L448"
+    desc: "数学家和物理学家（1898—1986），社会经济博物馆的发起人之一。她的工作是在给定主题下收集统计数据，再整理归类，使数据能清楚阐释事实——ISOTYPE 的「数据端」由她负责，纽拉特负责规则，安茨负责图形。1934 年随纽拉特流亡荷兰。"
+    trans: {name_original: "Marie Reidemeister", name_zh: "马里·瑞德麦斯特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1986", "身份": "数学家、物理学家", "角色": "博物馆发起人", "职责": "收集与归类统计数据", "流亡": "1934 荷兰"}
+    tags: [ch25, person, austria, isotype, statistics]
+    rel:
+      - ["institutions/sozial-und-wirtschaftsmuseum.md", "member_of", "马里·瑞德麦斯特（Marie Reidemeister, 1898—1986）是一名数学家和物理学家，是博物馆的发起人", "第25章 L448"]
+      - ["terms/isotype.md", "contributor_to", "她的工作是在给定主题下收集统计数据，然后将其整理归类，使得这些数据能够很好地阐释事实", "第25章 L448"]
+    note: "原文用「发起人」，说明她在博物馆创立阶段的地位高于一般职员；她后来以 Marie Neurath 之名继续主持 ISOTYPE 工作。"
+
+  - slug: "gerd-arntz"
+    type: "person"
+    title: "吉尔德·安茨"
+    en: "Gerd Arntz"
+    sub_type: "graphic_designer"
+    sec: "ch25.S16"
+    topic: "ch25-s16-isotype"
+    role: "key_person"
+    loc: "第25章 L448"
+    desc: "德国艺术家（1902—1988），1929 年受纽拉特聘请，把绘画风格「数字化」。此后图形越来越抽象，但仍能区分不同的种族、宗教或职业；他还设计了代表工业与农产品的图符。ISOTYPE 的符号系统（那套小人、齿轮、麦穗）出自他手。"
+    trans: {name_original: "Gerd Arntz", name_zh: "吉尔德·安茨", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1988", "身份": "艺术家", "受聘": "1929 纽拉特", "贡献": "图形抽象化、区分种族宗教职业", "另作": "工业与农产品图符", "流亡": "1934 荷兰"}
+    tags: [ch25, person, germany, isotype, graphic_design]
+    rel:
+      - ["persons/otto-neurath.md", "associated_person", "最终，1929年，纽拉特聘请德国艺术家吉尔德·安茨（Gerd Arntz, 1902—1988），将绘画的风格数字化", "第25章 L448"]
+      - ["terms/isotype.md", "contributor_to", "自此，绘画逐渐变得更加抽象，但是不同的种族、宗教或职业有所区分", "第25章 L448"]
+      - ["works/society-and-economy-atlas.md", "illustrated_by", "安茨还设计了代表工业和农产品的图表", "第25章 L448"]
+    note: "安茨是德国人，在维也纳工作，1934 年随纽拉特迁往荷兰——ISOTYPE 的团队从一开始就是跨国组合。"
+
+  - slug: "society-and-economy-atlas"
+    type: "work"
+    title: "《社会与经济地图集》"
+    en: "Society and Economy Atlas"
+    sub_type: "atlas"
+    sec: "ch25.S16"
+    topic: "ch25-s16-isotype"
+    role: "key_work"
+    loc: "第25章 L448"
+    desc: "1930 年出版的图形统计图集（图 25.19），由 100 张图片图表与 30 张文本表组成，是一部关于人口、贸易、技术、劳动等社会现象的历史与当代事实的视觉百科全书。它的出版使「维也纳方法」获得广泛认可。"
+    trans: {name_original: "Gesellschaft und Wirtschaft", name_zh: "社会与经济地图集", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"出版": "1930", "作者": "纽拉特、安茨", "规模": "100 张图表＋30 张文本表", "内容": "人口、贸易、技术、劳动", "类型": "视觉百科全书", "图版": "图 25.19"}
+    tags: [ch25, work, austria, atlas, isotype]
+    rel:
+      - ["persons/otto-neurath.md", "created_by", "1930年出版了《阿特拉斯的社会与经济》（Society and Economy Atlas）", "第25章 L454"]
+      - ["persons/gerd-arntz.md", "illustrated_by", "安茨还设计了代表工业和农产品的图表", "第25章 L448"]
+      - ["terms/isotype.md", "exemplified_by", "它是一个与人口、贸易、技术、劳动和其他社会现象有关的历史和当代事实的视觉百科全书", "第25章 L454"]
+    note: "原文标题先给中译《阿特拉斯的社会与经济》，再给英文 Society and Economy Atlas，德文原题未出。"
+
+  - slug: "world-ambassador-association"
+    type: "institution"
+    title: "推进维也纳方法的世界馆"
+    en: "World Ambassador Association"
+    sub_type: "association"
+    sec: "ch25.S16"
+    topic: "ch25-s16-isotype"
+    role: "supporting_institution"
+    loc: "第25章 L456"
+    desc: "1934 年纽拉特与苏联合作建立同形像研究所后，与瑞德麦斯特、安茨等人移居荷兰，成立协会「推进维也纳方法的世界馆」，1935 年改名为「排版图或同形像教育国际体系」——即 ISOTYPE。它是维也纳方法在流亡中获得国际建制的转折点。"
+    trans: {name_original: "World Ambassador Association", name_zh: "推进维也纳方法的世界馆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1934", "地点": "荷兰", "成员": "纽拉特、瑞德麦斯特、安茨", "前身": "维也纳社会经济博物馆", "改名": "1935 年成为 ISOTYPE"}
+    tags: [ch25, institution, netherlands, isotype, exile]
+    rel:
+      - ["persons/otto-neurath.md", "associated_person", "他们建立了一个协会，称为推进维也纳方法的世界馆", "第25章 L456"]
+      - ["terms/isotype.md", "predecessor_of", "最后在1935年改名为排版图或同形像教育国际体系", "第25章 L456"]
+    note: "原文对 1935 年改名后的名称给了两种译法（排版图／同形像教育国际体系），实为 ISOTYPE 的展开式。"
+
+  - slug: "vienna-circle-positivism"
+    type: "term"
+    title: "维也纳新实证主义"
+    en: "Vienna Circle positivism"
+    sub_type: "philosophy"
+    sec: "ch25.S16"
+    topic: "ch25-s16-neurath-museum"
+    role: "supporting_term"
+    loc: "第25章 L446"
+    desc: "以理性为哲学核心的维也纳哲学运动。纽拉特作为哲学家参与其中，这解释了他为什么把「清晰地、有序地描述世界」当作设计任务：ISOTYPE 不只是统计工具，也是新实证主义的一次视觉实践。"
+    trans: {name_original: "Wiener Kreis", name_zh: "维也纳新实证主义", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"核心": "理性", "参与者": "纽拉特", "主张": "清晰有序地描述世界", "设计延伸": "ISOTYPE 的规则化图形"}
+    tags: [ch25, term, austria, philosophy, isotype]
+    rel:
+      - ["persons/otto-neurath.md", "associated_person", "作为一个哲学家，他参与了维也纳新实证主义运动，其认为理性是哲学的核心", "第25章 L446"]
+    note: "原文用「维也纳新实证主义」指维也纳学派，与建筑上的「维也纳分离派」不是一回事。"

@@ -1,0 +1,218 @@
+  - slug: "ljubomir-micic"
+    type: "person"
+    title: "胡波米·密西奇"
+    en: "Ljubomir Micić"
+    sub_type: "poet"
+    sec: "ch25.S27"
+    topic: "ch25-s27-zenith"
+    role: "key_person"
+    loc: "第25章 L649"
+    desc: "塞尔维亚诗人、评论家（1895—1971），1921 年在萨格勒布组建顶点团体并出版同名杂志《顶点》。他像匈牙利的卡萨克一样呼吁政治、社会与文化的革命，出版所有欧洲前卫作家的著作，同时是一个坚定的民族主义者。1922 年访德后从表现主义排版转向构成主义，并加入达达与未来主义元素。他还自办书籍、自己设计封面。"
+    trans: {name_original: "Ljubomir Micić", name_zh: "胡波米·密西奇", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1971", "身份": "诗人、评论家", "1921": "顶点团体与《顶点》", "立场": "革命＋民族主义", "1922": "访德后转构成主义", "自办": "书籍与封面"}
+    tags: [ch25, person, yugoslavia, avant_garde, typography]
+    rel:
+      - ["publications/zenith.md", "creator_of", "1921年，密西奇组建了由艺术家、诗人和评论家组成的顶点团体(Zenith)", "第25章 L649"]
+      - ["terms/zenithism.md", "creator_of", "第一个是一个辩论的顶点主义（Zenitism）宣言", "第25章 L655"]
+      - ["works/kola-za-spasavanje.md", "creator_of", "包括1922年的《应急车辆》（Kola za spasavanje）", "第25章 L655"]
+      - ["persons/lajos-kassak.md", "associated_person", "像匈牙利的拉若斯·卡萨克（Lajos", "第25章 L651"]
+    note: "原文把人名译作「胡波米」，通译「柳博米尔」；同段又称他「密西奇」，与后文「密西奇」一致。"
+
+  - slug: "zenith"
+    type: "publication"
+    title: "《顶点》（Zenith）"
+    en: "Zenit"
+    sub_type: "periodical"
+    sec: "ch25.S27"
+    topic: "ch25-s27-zenith"
+    role: "key_publication"
+    loc: "第25章 L649"
+    desc: "密西奇 1921 年在萨格勒布创办的前卫杂志，南斯拉夫战前前卫期刊中第一个也是最重要的。它 1921 年初开始月刊，到 1924 年因 40 多个问题被贝尔格莱德政府当局勒令关停。外观最初受表现主义出版物的手势与情感布局影响，1922 年密西奇访德后转为构成主义，并混入达达与未来主义元素。"
+    trans: {name_original: "Zenit", name_zh: "顶点", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"创办": "1921", "创办人": "密西奇", "城市": "萨格勒布", "期数": "40 多个问题", "停刊": "1924 被查禁", "版面": "表现主义→构成主义"}
+    tags: [ch25, publication, yugoslavia, periodical, avant_garde]
+    rel:
+      - ["persons/ljubomir-micic.md", "associated_person", "1921年，密西奇组建了由艺术家、诗人和评论家组成的顶点团体(Zenith)", "第25章 L649"]
+      - ["terms/constructivism.md", "exemplified_by", "但在1922年访问德国之后，他采用了建构主义的设计方式", "第25章 L653"]
+    note: "原文把杂志名译作《顶点》并括注 Zenith，与实际刊名 Zenit 拼写不同。"
+
+  - slug: "zenithism"
+    type: "term"
+    title: "顶点主义（Zenitism）"
+    en: "Zenitism"
+    sub_type: "movement"
+    sec: "ch25.S27"
+    topic: "ch25-s27-zenith"
+    role: "key_term"
+    loc: "第25章 L655"
+    desc: "密西奇在《顶点》上提出的前卫纲领，第一份出版物就是一份辩论性的顶点主义宣言。它主张以印刷方式改变文本、创造新的诗意，而不仅是制作现代布局——这与利西茨基「新书要求新的形式或阅读」的说法一致。"
+    trans: {name_original: "Zenitizam", name_zh: "顶点主义", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"提出者": "密西奇", "载体": "《顶点》", "主张": "印刷改变文本、创造新诗意", "同盟": "利西茨基的新书观"}
+    tags: [ch25, term, yugoslavia, avant_garde, typography]
+    rel:
+      - ["persons/ljubomir-micic.md", "associated_person", "第一个是一个辩论的顶点主义（Zenitism）宣言", "第25章 L655"]
+      - ["persons/el-lissitzky.md", "associated_person", "他支持利西茨基的说法，即新书要求新的形式或阅读", "第25章 L655"]
+      - ["publications/svijet.md", "challenges_claim", "清楚地表明人们对一个迷人的生活方式的梦想比对新社会的激进愿景更感兴趣", "第25章 L649"]
+    note: "顶点主义在原文中作为「辩论的宣言」出现，说明它首先是一场论战而非风格。"
+
+  - slug: "kola-za-spasavanje"
+    type: "work"
+    title: "《应急车辆》（Kola za spasavanje）"
+    en: "Kola za spasavanje"
+    sub_type: "book"
+    sec: "ch25.S27"
+    topic: "ch25-s27-zenith"
+    role: "supporting_work"
+    loc: "第25章 L655"
+    desc: "密西奇 1922 年的诗集，由他本人设计封面与版面。原文把它与《没有发动机的飞机》并列为《顶点》系列书籍的代表——诗人自己承担书籍的全部设计，是南斯拉夫前卫出版的特征。"
+    trans: {name_original: "Kola za spasavanje", name_zh: "应急车辆", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"年份": "1922", "作者": "密西奇", "设计": "密西奇本人", "类型": "诗集"}
+    tags: [ch25, work, yugoslavia, book, avant_garde]
+    rel:
+      - ["persons/ljubomir-micic.md", "creator_of", "包括1922年的《应急车辆》（Kola za spasavanje）", "第25章 L655"]
+    note: "书名直译「救生车／救护车」，原文译作「应急车辆」。"
+
+  - slug: "aeroplan-bez-motora"
+    type: "work"
+    title: "《没有发动机的飞机》（Aeroplan bez motora）"
+    en: "Aeroplan bez motora"
+    sub_type: "book"
+    sec: "ch25.S27"
+    topic: "ch25-s27-zenith"
+    role: "supporting_work"
+    loc: "第25章 L655"
+    desc: "密西奇 1925 年的作品，与《应急车辆》同属他自写、自编、自设计的书籍系列。书名本身是一个前卫式的悖论意象：没有发动机的飞机。"
+    trans: {name_original: "Aeroplan bez motora", name_zh: "没有发动机的飞机", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"年份": "1925", "作者": "密西奇", "设计": "密西奇本人", "书名意象": "无发动机的飞机"}
+    tags: [ch25, work, yugoslavia, book, avant_garde]
+    rel:
+      - ["persons/ljubomir-micic.md", "creator_of", "和1925年的《没有发动机的飞机》（Aeroplan bez motora）", "第25章 L655"]
+    note: "原文把书名译作《没有发动机的飞机》，与塞尔维亚语原题一致。"
+
+  - slug: "dragan-aleksic"
+    type: "person"
+    title: "德拉甘·阿列克西奇"
+    en: "Dragan Aleksić"
+    sub_type: "writer"
+    sec: "ch25.S27"
+    topic: "ch25-s27-dada-zagreb"
+    role: "key_person"
+    loc: "第25章 L657"
+    desc: "南斯拉夫达达主义者（1901—1958）。最初在《顶点》发表达达作品，与密西奇吵翻后自办《达达坦克》，按其他达达刊物的方式排版；因表达激进遭审查干预，又出第二版《达达爵士》，排版同样激进但去除淫秽言语。他的杂志引来密西奇之弟普兰詹斯基在《达达约克》上的攻击。"
+    trans: {name_original: "Dragan Aleksić", name_zh: "德拉甘·阿列克西奇", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1958", "身份": "达达主义者、作家", "刊物": "《达达坦克》《达达爵士》", "冲突": "与密西奇、普兰詹斯基"}
+    tags: [ch25, person, yugoslavia, dada, periodical]
+    rel:
+      - ["publications/dada-tank.md", "creator_of", "他创立了自己的杂志《达达坦克》（Dada Tank）", "第25章 L657"]
+      - ["publications/dada-jazz.md", "creator_of", "这使他出版了第二版杂志《达达爵士》（Dada Jazz）", "第25章 L657"]
+      - ["publications/zenith.md", "contributor_to", "最初在《顶点》出版了一些达达主义作品", "第25章 L657"]
+    note: "阿列克西奇的《达达坦克》《达达爵士》是同一刊物的两版，第二版为应付审查而删去淫秽语。"
+
+  - slug: "dada-tank"
+    type: "publication"
+    title: "《达达坦克》（Dada Tank）"
+    en: "Dada Tank"
+    sub_type: "periodical"
+    sec: "ch25.S27"
+    topic: "ch25-s27-dada-zagreb"
+    role: "supporting_publication"
+    loc: "第25章 L657"
+    desc: "阿列克西奇与密西奇决裂后自办的达达杂志，按其他达达刊物的方式排版。它因表达激进引来国家审查员干预，直接导致第二版《达达爵士》的出现。"
+    trans: {name_original: "Dada Tank", name_zh: "达达坦克", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"创办人": "阿列克西奇", "性质": "达达杂志", "版面": "达达式排版", "后果": "被审查、出第二版"}
+    tags: [ch25, publication, yugoslavia, dada, periodical]
+    rel:
+      - ["persons/dragan-aleksic.md", "associated_person", "他创立了自己的杂志《达达坦克》（Dada Tank）", "第25章 L657"]
+      - ["publications/dada-jazz.md", "predecessor_of", "这使他出版了第二版杂志《达达爵士》（Dada Jazz）", "第25章 L657"]
+    note: "《达达坦克》与 1927 年斯洛文尼亚的《坦克》（Tank）不是同一刊物，仅名近。"
+
+  - slug: "dada-jazz"
+    type: "publication"
+    title: "《达达爵士》（Dada Jazz）"
+    en: "Dada Jazz"
+    sub_type: "periodical"
+    sec: "ch25.S27"
+    topic: "ch25-s27-dada-zagreb"
+    role: "supporting_publication"
+    loc: "第25章 L657"
+    desc: "《达达坦克》的第二版：排版同样激进，但去除了淫秽言语，以应对国家审查。它反过来促使密西奇之弟普兰詹斯基办《达达约克》攻击阿列克西奇对达达的解读。"
+    trans: {name_original: "Dada Jazz", name_zh: "达达爵士", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"性质": "《达达坦克》第二版", "变化": "删去淫秽语", "排版": "同样激进", "引发": "《达达约克》的攻击"}
+    tags: [ch25, publication, yugoslavia, dada, periodical]
+    rel:
+      - ["persons/dragan-aleksic.md", "associated_person", "这使他出版了第二版杂志《达达爵士》（Dada Jazz）", "第25章 L657"]
+      - ["publications/dada-jok.md", "predecessor_of", "《达达爵士》促使布兰科·耶·普兰詹斯基（Branko Ve Poljanski），密西奇的兄弟，在另一本杂志《达达约克》（Dada-Jok）中对阿列克西奇对达达的解读进行了攻击", "第25章 L657"]
+    note: "同一刊物的两版被原文当作两个刊物叙述，卡片按两卡建并连 predecessor_of。"
+
+  - slug: "dada-jok"
+    type: "publication"
+    title: "《达达约克》（Dada-Jok）"
+    en: "Dada-Jok"
+    sub_type: "periodical"
+    sec: "ch25.S27"
+    topic: "ch25-s27-dada-zagreb"
+    role: "supporting_publication"
+    loc: "第25章 L657"
+    desc: "密西奇之弟布兰科·耶·普兰詹斯基办的杂志，专门攻击阿列克西奇对达达的解读。它与《达达坦克》《达达爵士》构成萨格勒布达达的「三刊互攻」。"
+    trans: {name_original: "Dada-Jok", name_zh: "达达约克", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"创办人": "普兰詹斯基（密西奇之弟）", "性质": "达达杂志", "功能": "攻击阿列克西奇"}
+    tags: [ch25, publication, yugoslavia, dada, periodical]
+    rel:
+      - ["persons/branko-ve-poljanski.md", "associated_person", "密西奇的兄弟，在另一本杂志《达达约克》（Dada-Jok）中对阿列克西奇对达达的解读进行了攻击", "第25章 L657"]
+      - ["publications/dada-jazz.md", "successor_of", "《达达爵士》促使布兰科·耶·普兰詹斯基（Branko Ve Poljanski），密西奇的兄弟，在另一本杂志《达达约克》（Dada-Jok）中对阿列克西奇对达达的解读进行了攻击", "第25章 L657"]
+    note: "「Dada-Jok」中的 Jok 在塞尔维亚语中意为「否决／抗议」，刊名即立场。"
+
+  - slug: "branko-ve-poljanski"
+    type: "person"
+    title: "布兰科·耶·普兰詹斯基"
+    en: "Branko Ve Poljanski"
+    sub_type: "writer"
+    sec: "ch25.S27"
+    topic: "ch25-s27-dada-zagreb"
+    role: "supporting_person"
+    loc: "第25章 L657"
+    desc: "密西奇的兄弟，办《达达约克》攻击阿列克西奇对达达的解读。原文把他作为萨格勒布达达内部派系斗争的第三位当事人。"
+    trans: {name_original: "Branko Ve Poljanski", name_zh: "布兰科·耶·普兰詹斯基", name_original_language: "Serbian", translation_status: "confirmed"}
+    fields: {"身份": "作家", "亲属": "密西奇之弟", "刊物": "《达达约克》"}
+    tags: [ch25, person, yugoslavia, dada, periodical]
+    rel:
+      - ["publications/dada-jok.md", "creator_of", "在另一本杂志《达达约克》（Dada-Jok）中对阿列克西奇对达达的解读进行了攻击", "第25章 L657"]
+      - ["persons/ljubomir-micic.md", "associated_person", "密西奇的兄弟", "第25章 L657"]
+    note: "原文未给普兰詹斯基生卒，「Ve」可能是其笔名的一部分。"
+
+  - slug: "august-cernigoj"
+    type: "person"
+    title: "奥古斯特·切尔尼格杰"
+    en: "August Černigoj"
+    sub_type: "painter"
+    sec: "ch25.S27"
+    topic: "ch25-s27-dada-zagreb"
+    role: "key_person"
+    loc: "第25章 L659"
+    desc: "斯洛文尼亚建构主义艺术家（1898—1985），在的里雅斯特的斯洛文尼亚艺术家集团中居中心位置，曾在包豪斯短期学习。他尝试按包豪斯理念在的里雅斯特办学校未成，转而办《坦克》杂志（1927）：以不同大小字体、黑体关键词与分离词句的排版强调文本重要性，并为第二期做浮雕封面。"
+    trans: {name_original: "August Černigoj", name_zh: "奥古斯特·切尔尼格杰", name_original_language: "Slovenian", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1985", "身份": "建构主义艺术家", "地点": "的里雅斯特", "包豪斯": "短期学习", "刊物": "《坦克》1927", "手法": "字体大小对比、黑体关键词、浮雕封面"}
+    tags: [ch25, person, slovenia, constructivism, typography]
+    rel:
+      - ["publications/tank-journal-1927.md", "creator_of", "该集团的中心人物是奥古斯特·切尔尼格杰（August Cernigoj, 1898—1985）", "第25章 L659"]
+      - ["institutions/bauhaus.md", "member_of", "他曾在包豪斯进行过简短的研究", "第25章 L659"]
+    note: "切尔尼格杰的活动地在意大利的里雅斯特，而非南斯拉夫境内，属跨境民族网络。"
+
+  - slug: "tank-journal-1927"
+    type: "publication"
+    title: "《坦克》（Tank）"
+    en: "Tank"
+    sub_type: "periodical"
+    sec: "ch25.S27"
+    topic: "ch25-s27-dada-zagreb"
+    role: "key_publication"
+    loc: "第25章 L659"
+    desc: "1927 年由的里雅斯特的斯洛文尼亚建构主义艺术家创办的杂志，中心人物是切尔尼格杰（图 25.24）。它像《顶点》一样向外国作者征稿，按建构主义原则设计：《坦克宣言》第一期用不同大小的字体、关键词黑体、分离关键词的排版强调文本重点；切尔尼格杰还为第二期做了浮雕封面。它不要求政治革命，而以强烈图形挑战斯洛文尼亚保守的艺术文化，出两期后第三期被当局压制。"
+    trans: {name_original: "Tank", name_zh: "坦克", name_original_language: "Slovenian", translation_status: "confirmed"}
+    fields: {"创办": "1927", "地点": "的里雅斯特", "中心人物": "切尔尼格杰", "期数": "两期（第三期被压制）", "手法": "字体对比、黑体关键词、浮雕封面", "图版": "图 25.24"}
+    tags: [ch25, publication, slovenia, periodical, constructivism]
+    rel:
+      - ["persons/august-cernigoj.md", "associated_person", "该集团的中心人物是奥古斯特·切尔尼格杰（August Cernigoj, 1898—1985）", "第25章 L659"]
+      - ["publications/zenith.md", "derived_from", "像《顶点》一样，《坦克》从许多外国贡献者那里征求作品", "第25章 L659"]
+      - ["terms/constructivism.md", "exemplified_by", "并根据建构主义原则设计（图25.24）", "第25章 L659"]
+    note: "原文说《坦克》「有助于在短暂的时间内将卢布尔雅那确定为欧洲前卫的中心」，但刊物实际在的里雅斯特出版，两地的关系原文未澄清。"

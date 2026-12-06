@@ -1,0 +1,255 @@
+  - slug: "tadeusz-peiper"
+    type: "person"
+    title: "塔迪乌斯·派佩尔"
+    en: "Tadeusz Peiper"
+    sub_type: "poet"
+    sec: "ch25.S14"
+    topic: "ch25-s14-stazewski-ar"
+    role: "key_person"
+    loc: "第25章 L406"
+    desc: "波兰诗人（1891—1969），1922 年创立前卫杂志《掌舵》（Zwrotnica），使其成为当代诗歌讨论的重要论坛。他的剧作《第六第六》（1926）由斯塔夫斯基用大小、粗细不同的字母排印；他也是波兰先锋派把「结构」概念引入诗歌的关键人物。"
+    trans: {name_original: "Tadeusz Peiper", name_zh: "塔迪乌斯·派佩尔", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1969", "身份": "诗人", "创办": "《掌舵》1922", "剧作": "《第六第六》1926", "地位": "诗歌讨论的组织者"}
+    tags: [ch25, person, poland, poet, avant_garde]
+    rel:
+      - ["publications/zwrotnica.md", "creator_of", "由诗人塔迪乌斯·派佩尔（Tadeusz Peiper, 1891—1969）创立，《掌舵》是当代诗歌讨论的重要论坛", "第25章 L406"]
+      - ["works/szosta-szosta.md", "author_of", "对于1926年派佩尔的新剧《第六第六》（Szósta!, Szósta!）以及普瑟博斯的诗集《用双手》（Oburacz），斯塔夫斯基选用大小及粗细不同的字母来表现", "第25章 L413"]
+    note: "原文说《掌舵》「由派佩尔创立」，又说 1926—1927 年的第二个系列由珀斯德奇设计，创办与设计分属两人。"
+
+  - slug: "zwrotnica"
+    type: "publication"
+    title: "《掌舵》（Zwrotnica）"
+    en: "Zwrotnica"
+    sub_type: "periodical"
+    sec: "ch25.S14"
+    topic: "ch25-s14-stazewski-ar"
+    role: "key_publication"
+    loc: "第25章 L406"
+    desc: "波兰前卫杂志，第一系列 1922 年开始出版，比《方块》早两年；1926—1927 年的第二系列由珀斯德奇设计封面与广告版面。由诗人派佩尔创立，是当代诗歌讨论的重要论坛。它的封面把大小、粗细不同的字母排布在水平与垂直轴上，用单词重复制造节奏。"
+    trans: {name_original: "Zwrotnica", name_zh: "掌舵", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"第一系列": "1922 起", "第二系列": "1926—1927", "创办": "派佩尔", "设计": "珀斯德奇（第二系列）", "版面": "字母大小粗细交替、横竖轴、单词重复", "对照": "比《方块》早两年"}
+    tags: [ch25, publication, poland, periodical, typography]
+    rel:
+      - ["persons/tadeusz-peiper.md", "associated_person", "由诗人塔迪乌斯·派佩尔（Tadeusz Peiper, 1891—1969）创立，《掌舵》是当代诗歌讨论的重要论坛", "第25章 L406"]
+      - ["persons/kasimierz-podsadecki.md", "associated_person", "1926—1927年，他设计了第二个前卫系列杂志《掌舵》（Zwrotnica）", "第25章 L406"]
+      - ["persons/wladyslaw-strzeminski.md", "associated_person", "珀斯德奇的灵感来自瓦拉迪斯拉夫·斯塔夫斯基在《方块》中的早期印刷设计以及《掌舵》的第一个系列", "第25章 L411"]
+      - ["publications/blok-magazine.md", "predecessor_of", "其第一个系列从1922年开始出版，早《方块》两年", "第25章 L406"]
+    note: "《掌舵》有两个系列，中间停刊再办，原文未说明停刊原因。"
+
+  - slug: "julian-przybos"
+    type: "person"
+    title: "尤利安·普瑟博斯"
+    en: "Julian Przyboś"
+    sub_type: "poet"
+    sec: "ch25.S14"
+    topic: "ch25-s14-stazewski-ar"
+    role: "supporting_person"
+    loc: "第25章 L413"
+    desc: "波兰诗人，斯塔夫斯基排印实验的主要作者之一。他的诗集《用双手》（Oburacz）与后期诗集《来自上方》（Z Ponad，1930）都由斯塔夫斯基设计版面：前者用大小、粗细不同的字母，后者用十分扭曲的字母与复杂颜色组合，使字母与抽象画互相渗透。"
+    trans: {name_original: "Julian Przyboś", name_zh: "尤利安·普瑟博斯", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"身份": "诗人", "诗集": "《用双手》Oburacz、《来自上方》Z Ponad 1930", "设计者": "斯塔夫斯基", "关系": "a.r. 圈内作者"}
+    tags: [ch25, person, poland, poet, typography]
+    rel:
+      - ["works/oburacz.md", "author_of", "对于1926年派佩尔的新剧《第六第六》（Szósta!, Szósta!）以及普瑟博斯的诗集《用双手》（Oburacz），斯塔夫斯基选用大小及粗细不同的字母来表现", "第25章 L413"]
+      - ["works/z-ponad.md", "author_of", "对于普瑟博斯的晚期诗集作品《来自上方》（Z Ponad），斯塔夫斯基使用十分扭曲的字母，并采用复杂的颜色组合，字母与抽象画相互渗透（图25.17）", "第25章 L413"]
+    note: "普瑟博斯在本章只以「被排印的对象」出现，原文未给他的生平。"
+
+  - slug: "szosta-szosta"
+    type: "work"
+    title: "《第六第六》"
+    en: "Szósta!, Szósta!"
+    sub_type: "play"
+    sec: "ch25.S14"
+    topic: "ch25-s14-stazewski-ar"
+    role: "supporting_work"
+    loc: "第25章 L413"
+    desc: "派佩尔 1926 年的新剧。斯塔夫斯基为它排印时，选用大小及粗细不同的字母来表现——这是他把版面当结构、而非逐行排列的第一次公开示范。"
+    trans: {name_original: "Szósta!, Szósta!", name_zh: "第六第六", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"作者": "派佩尔", "年代": "1926", "类型": "剧作", "排印": "斯塔夫斯基", "手法": "字母大小与粗细对比"}
+    tags: [ch25, work, poland, play, typography]
+    rel:
+      - ["persons/tadeusz-peiper.md", "authored_by", "对于1926年派佩尔的新剧《第六第六》（Szósta!, Szósta!）以及普瑟博斯的诗集《用双手》（Oburacz），斯塔夫斯基选用大小及粗细不同的字母来表现", "第25章 L413"]
+      - ["persons/wladyslaw-strzeminski.md", "created_by", "对于1926年派佩尔的新剧《第六第六》（Szósta!, Szósta!）以及普瑟博斯的诗集《用双手》（Oburacz），斯塔夫斯基选用大小及粗细不同的字母来表现", "第25章 L413"]
+    note: "剧名 Szósta! 意为「六点！」，原文译作「第六第六」，语义有偏差，卡片照录。"
+
+  - slug: "oburacz"
+    type: "work"
+    title: "《用双手》"
+    en: "Oburacz"
+    sub_type: "book"
+    sec: "ch25.S14"
+    topic: "ch25-s14-stazewski-ar"
+    role: "supporting_work"
+    loc: "第25章 L413"
+    desc: "普瑟博斯的诗集，斯塔夫斯基用大小及粗细不同的字母排印。原文把它与《第六第六》并列为同一批排印实验，说明斯塔夫斯基的手法在剧作与诗集之间是通用的。"
+    trans: {name_original: "Oburacz", name_zh: "用双手", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"作者": "普瑟博斯", "类型": "诗集", "排印": "斯塔夫斯基", "手法": "字母大小与粗细对比"}
+    tags: [ch25, work, poland, book, typography]
+    rel:
+      - ["persons/julian-przybos.md", "authored_by", "对于1926年派佩尔的新剧《第六第六》（Szósta!, Szósta!）以及普瑟博斯的诗集《用双手》（Oburacz），斯塔夫斯基选用大小及粗细不同的字母来表现", "第25章 L413"]
+      - ["persons/wladyslaw-strzeminski.md", "created_by", "对于1926年派佩尔的新剧《第六第六》（Szósta!, Szósta!）以及普瑟博斯的诗集《用双手》（Oburacz），斯塔夫斯基选用大小及粗细不同的字母来表现", "第25章 L413"]
+    note: "Oburacz 是 Przyboś 的早期诗集，原文未给出版年，只把它系于 1926 年前后的排印实验。"
+
+  - slug: "z-ponad"
+    type: "work"
+    title: "《来自上方》"
+    en: "Z Ponad"
+    sub_type: "book"
+    sec: "ch25.S14"
+    topic: "ch25-s14-stazewski-ar"
+    role: "key_work"
+    loc: "第25章 L413"
+    desc: "普瑟博斯的晚期诗集，1929—1936 年间由革命艺术家协会（a.r.）出版，封面由斯塔夫斯基设计（图 25.17，1930 年）。他使用十分扭曲的字母与复杂颜色组合，让字母与抽象画互相渗透；内页把每行打乱成单独的单词和短语，再与粗黑的水平、垂直规则线结合。"
+    trans: {name_original: "Z Ponad", name_zh: "来自上方", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"作者": "普瑟博斯", "出版方": "a.r.", "封面": "斯塔夫斯基 1930", "手法": "扭曲字母＋复杂颜色", "内页": "单词打散＋粗黑规则线", "图版": "图 25.17"}
+    tags: [ch25, work, poland, book, typography]
+    rel:
+      - ["persons/julian-przybos.md", "authored_by", "对于普瑟博斯的晚期诗集作品《来自上方》（Z Ponad），斯塔夫斯基使用十分扭曲的字母，并采用复杂的颜色组合，字母与抽象画相互渗透（图25.17）", "第25章 L413"]
+      - ["persons/wladyslaw-strzeminski.md", "created_by", "对于普瑟博斯的晚期诗集作品《来自上方》（Z Ponad），斯塔夫斯基使用十分扭曲的字母，并采用复杂的颜色组合，字母与抽象画相互渗透（图25.17）", "第25章 L413"]
+      - ["institutions/ar-group.md", "published_by", "《来自上方》由革命艺术家协会（a.r.）的一个前卫团体所出版", "第25章 L415"]
+    note: "图 25.17 记为 1930 年，正文只说它是普瑟博斯的「晚期」作品，两者不矛盾。"
+
+  - slug: "ar-group"
+    type: "institution"
+    title: "革命艺术家协会（a.r.）"
+    en: "a.r. (Grupa Artystów Revolutionistów)"
+    sub_type: "artist_group"
+    sec: "ch25.S14"
+    topic: "ch25-s14-stazewski-ar"
+    role: "key_institution"
+    loc: "第25章 L415"
+    desc: "波兰前卫艺术家团体，1929 年成立、1936 年结束，主要关注视觉艺术和诗歌，斯塔夫斯基在其中发挥领导作用。它出版《来自上方》等诗集与书籍系列，1931 年在罗兹组织活字印刷国际展览，最重要的成果是在罗兹建立现代艺术博物馆。"
+    trans: {name_original: "a.r.", name_zh: "革命艺术家协会", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"存续": "1929—1936", "领域": "视觉艺术、诗歌", "领导": "斯塔夫斯基", "出版": "《来自上方》等书籍系列", "成果": "罗兹现代艺术博物馆", "活动": "1931 罗兹活字印刷国际展"}
+    tags: [ch25, institution, poland, artist_group, avant_garde]
+    rel:
+      - ["persons/wladyslaw-strzeminski.md", "associated_person", "《来自上方》由革命艺术家协会（a.r.）的一个前卫团体所出版，斯塔夫斯基在其中发挥了领导作用", "第25章 L415"]
+      - ["institutions/muzeum-sztuki-lodz.md", "associated_institution", "在斯塔夫斯基的领导下，他们取得的主要成就是在罗兹建立了现代艺术博物馆", "第25章 L417"]
+      - ["events/lodz-typography-exhibition-1931.md", "host_of", "这一年，通过革命艺术家协会，他在罗兹组织了活字印刷术的国际展览会", "第25章 L419"]
+      - ["works/z-ponad.md", "associated_work", "《来自上方》由革命艺术家协会（a.r.）的一个前卫团体所出版", "第25章 L415"]
+    note: "a.r. 的全称原文未给，name_original 依通行写法补入，各组版本略有差异。"
+
+  - slug: "muzeum-sztuki-lodz"
+    type: "institution"
+    title: "罗兹现代艺术博物馆"
+    en: "Muzeum Sztuki, Łódź"
+    sub_type: "museum"
+    sec: "ch25.S14"
+    topic: "ch25-s14-stazewski-ar"
+    role: "key_institution"
+    loc: "第25章 L417"
+    desc: "a.r. 在斯塔夫斯基领导下建立于罗兹的现代艺术博物馆，原文称它「到现在仍然是波兰最好的建构主义绘画和雕塑的宝库」。它是波兰先锋派留下的唯一机构性遗产，也是本章图 25.15 封面的收藏方。"
+    trans: {name_original: "Muzeum Sztuki w Łodzi", name_zh: "罗兹现代艺术博物馆", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"地点": "罗兹", "建立": "a.r. 1930 年代", "收藏": "建构主义绘画与雕塑", "评价": "波兰最好", "关联": "图 25.15 封面收藏方"}
+    tags: [ch25, institution, poland, museum, constructivism]
+    rel:
+      - ["institutions/ar-group.md", "associated_institution", "在斯塔夫斯基的领导下，他们取得的主要成就是在罗兹建立了现代艺术博物馆", "第25章 L417"]
+      - ["places/lodz.md", "located_at", "在斯塔夫斯基的领导下，他们取得的主要成就是在罗兹建立了现代艺术博物馆", "第25章 L417"]
+    note: "图 25.15 的版权信息写作 Muzeum Sztuki, Łódź，与本卡同一机构。"
+
+  - slug: "lodz"
+    type: "place"
+    title: "罗兹"
+    en: "Łódź"
+    sub_type: "city"
+    sec: "ch25.S14"
+    topic: "ch25-s14-stazewski-ar"
+    role: "supporting_place"
+    loc: "第25章 L424"
+    desc: "波兰工业城市，本章中它是先锋派机构化的地点：a.r. 在此建立现代艺术博物馆，斯塔夫斯基在此任公立职业学校校长并教授排版与绘图，1931 年国际活字印刷展览也在此举办。原文强调斯塔夫斯基的重要贡献发生在「波兰的文化边缘」，罗兹正是这个边缘。"
+    trans: {name_original: "Łódź", name_zh: "罗兹", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"国家": "波兰", "性质": "工业城市", "机构": "现代艺术博物馆", "学校": "罗兹公立职业学校", "事件": "1931 活字印刷国际展", "地位": "文化边缘"}
+    tags: [ch25, place, poland, city, avant_garde]
+    rel:
+      - ["institutions/muzeum-sztuki-lodz.md", "location_of", "在斯塔夫斯基的领导下，他们取得的主要成就是在罗兹建立了现代艺术博物馆", "第25章 L417"]
+      - ["events/lodz-typography-exhibition-1931.md", "occurred_at", "他在罗兹组织了活字印刷术的国际展览会", "第25章 L419"]
+    note: "原文用「文化边缘」描述罗兹，与华沙、克拉科夫构成中心／边缘的对照。"
+
+  - slug: "strzeminski-alphabet-1932"
+    type: "work"
+    title: "斯塔夫斯基实验字母表"
+    en: "Strzemiński experimental alphabet"
+    sub_type: "typeface"
+    sec: "ch25.S14"
+    topic: "ch25-s14-stazewski-ar"
+    role: "key_work"
+    loc: "第25章 L419"
+    desc: "1932 年斯塔夫斯基在 a.r. 的一份新通讯中引进的字母表，完全由直线和曲线构成（图 25.18）。原文把这件事记为他对现代排印的重要贡献之一：字母先被还原为几何构件，再重新装配成字。"
+    trans: {name_original: "Strzemiński alphabet", name_zh: "斯塔夫斯基实验字母表", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"年代": "1932", "发表": "a.r. 新通讯", "构成": "直线＋曲线", "图版": "图 25.18", "意义": "字母几何化"}
+    tags: [ch25, work, poland, typeface, constructivism]
+    rel:
+      - ["persons/wladyslaw-strzeminski.md", "created_by", "歇米斯基在1932年一份革命艺术家协会的新通讯中引进新的字母表，由直线和曲线构成（图25.18）", "第25章 L419"]
+      - ["institutions/ar-group.md", "associated_institution", "歇米斯基在1932年一份革命艺术家协会的新通讯中引进新的字母表", "第25章 L419"]
+    note: "原文此处把 Strzemiński 写作「歇米斯基」，漏掉「斯塔夫」前缀，与前文译名不一致。"
+
+  - slug: "lodz-typography-exhibition-1931"
+    type: "event"
+    title: "罗兹活字印刷国际展览（1931）"
+    en: "International typography exhibition, Łódź 1931"
+    sub_type: "exhibition"
+    sec: "ch25.S14"
+    topic: "ch25-s14-stazewski-ar"
+    role: "supporting_event"
+    loc: "第25章 L419"
+    desc: "1931 年斯塔夫斯基通过 a.r. 在罗兹组织的活字印刷术国际展览，一些欧洲顶级的现代平面设计师参展。它是波兰先锋派第一次把国际排印现场搬到本国，也是罗兹成为排印中心的开端。"
+    trans: {name_original: "International typography exhibition, Łódź", name_zh: "罗兹活字印刷国际展览", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"年代": "1931", "地点": "罗兹", "组织": "斯塔夫斯基／a.r.", "参展": "欧洲顶级现代平面设计师", "意义": "排印国际化"}
+    tags: [ch25, event, poland, exhibition, typography]
+    rel:
+      - ["persons/wladyslaw-strzeminski.md", "associated_person", "这一年，通过革命艺术家协会，他在罗兹组织了活字印刷术的国际展览会，一些欧洲顶级的现代平面设计师也参展了", "第25章 L419"]
+      - ["institutions/ar-group.md", "hosted_by", "这一年，通过革命艺术家协会，他在罗兹组织了活字印刷术的国际展览会", "第25章 L419"]
+      - ["places/lodz.md", "occurred_at", "他在罗兹组织了活字印刷术的国际展览会", "第25章 L419"]
+    note: "原文未列参展者名单，「欧洲顶级」是作者的概括。"
+
+  - slug: "grafika-polska"
+    type: "publication"
+    title: "《波兰图形》（Grafika Polska）"
+    en: "Grafika Polska"
+    sub_type: "periodical"
+    sec: "ch25.S14"
+    topic: "ch25-s14-stazewski-ar"
+    role: "supporting_publication"
+    loc: "第25章 L419"
+    desc: "波兰设计杂志，1933 年斯塔夫斯基在上面发表了一篇关于印刷术的重大理论文章。原文把它与《广告》并列为 1930 年代波兰平面设计的理论阵地。"
+    trans: {name_original: "Grafika Polska", name_zh: "波兰图形", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"名称": "Grafika Polska", "类型": "设计杂志", "年份": "1933 刊文", "作者": "斯塔夫斯基", "内容": "印刷术理论"}
+    tags: [ch25, publication, poland, periodical, typography]
+    rel:
+      - ["persons/wladyslaw-strzeminski.md", "associated_person", "在1933年，他在一本设计杂志《波兰图形》（Grafika Polska）中发表了一篇关于印刷术的重大理论文章", "第25章 L419"]
+    note: "原文只提到这一篇文章，未说明杂志的出版方与存续时间。"
+
+  - slug: "typographische-gestaltung"
+    type: "publication"
+    title: "《排版设计》（Typographische Gestaltung）"
+    en: "Typographische Gestaltung"
+    sub_type: "book"
+    sec: "ch25.S14"
+    topic: "ch25-s14-stazewski-ar"
+    role: "key_publication"
+    loc: "第25章 L419"
+    desc: "斯塔夫斯基 1938 年出版的排印理论著作的波兰版，波兰书名作《现代字体设计》（Druk nowoczesny）。它与 1933 年《波兰图形》上的文章构成他对现代排印的完整表述，也是本章唯一被明确称为「理论著作」的波兰文本。"
+    trans: {name_original: "Typographische Gestaltung", name_zh: "排版设计", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"出版": "1938", "作者": "斯塔夫斯基", "波兰版书名": "Druk nowoczesny（现代字体设计）", "类型": "排印理论著作", "语言": "德文原题＋波兰版"}
+    tags: [ch25, publication, poland, book, typography]
+    rel:
+      - ["persons/wladyslaw-strzeminski.md", "creator_of", "在1938年，他又出版了波兰版的书，名叫《排版设计》（Typographische Gestaltung），其被当作《现代字体设计》（Druk nowoczesny）在波兰进行出版印刷", "第25章 L419"]
+    note: "德文题名 Typographische Gestaltung 说明此书面向德语读者，波兰版另用书名。"
+
+  - slug: "zasady-kompozycji-reklamowej"
+    type: "publication"
+    title: "《广告设计的原则》"
+    en: "Zasady Kompozycji Reklamowej"
+    sub_type: "book"
+    sec: "ch25.S14"
+    topic: "ch25-s14-stazewski-ar"
+    role: "supporting_publication"
+    loc: "第25章 L424"
+    desc: "斯塔夫斯基自己排版的书，1939 年作为 a.r. 书籍系列的最后一篇出版。同年纳粹占领波兰，整个版本被销毁——本章以这条记录收束波兰先锋派的线索：一本讲版面构成的书，最终只剩书目。"
+    trans: {name_original: "Zasady Kompozycji Reklamowej", name_zh: "广告设计的原则", name_original_language: "Polish", translation_status: "confirmed"}
+    fields: {"出版": "1939", "作者": "斯塔夫斯基", "排版": "本人", "系列": "a.r. 最后一篇", "命运": "纳粹占领时全版被毁"}
+    tags: [ch25, publication, poland, book, advertising]
+    rel:
+      - ["persons/wladyslaw-strzeminski.md", "creator_of", "斯塔夫斯基自己排版的书《广告设计的原则》（Zasady Kompozycji Reklamowej）于1939年作为革命艺术家协会系列的最后一篇文章出版", "第25章 L424"]
+      - ["institutions/ar-group.md", "part_of", "于1939年作为革命艺术家协会系列的最后一篇文章出版", "第25章 L424"]
+    note: "全书版本被毁，意味着这部著作在波兰本土几乎无存本，只能通过他国藏书与书目重建。"

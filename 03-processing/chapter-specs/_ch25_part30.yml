@@ -1,0 +1,70 @@
+  - slug: "frantisek-muzika"
+    type: "person"
+    title: "弗兰迪谢克·慕思卡"
+    en: "František Muzika"
+    sub_type: "graphic_designer"
+    sec: "ch25.S08"
+    topic: "ch25-s08-aventinum-odeon"
+    role: "supporting_person"
+    loc: "第25章 L196"
+    desc: "捷克书籍设计师与画家（1900—1974），德夫采勒成员之一，与施德斯基、托恩、西玛、欧博特一起为书籍设计前卫的封面和插图。他曾与泰格合作，并一度担任阿文迪诺出版社的艺术编辑——这是捷克先锋装帧从「画家画封面」走向「编辑设计」的关键岗位。"
+    trans: {name_original: "František Muzika", name_zh: "弗兰迪谢克·慕思卡", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1974", "身份": "书籍设计师、画家，德夫采勒成员", "合作": "与泰格合作", "职务": "阿文迪诺（Aventinum）艺术编辑", "同侪": "施德斯基、托恩、西玛、欧博特"}
+    tags: [ch25, person, czechoslovakia, graphic_design, book_design]
+    rel:
+      - ["persons/karel-teige.md", "associated_person", "慕思卡曾与泰格合作，并一度担任阿文迪诺的艺术编辑", "第25章 L196"]
+      - ["institutions/aventinum.md", "associated_person", "慕思卡曾与泰格合作，并一度担任阿文迪诺的艺术编辑", "第25章 L196"]
+    note: "原文「慕思卡」与「弗兰迪谢克·慕思卡（František Muzika, 1900—1974）」同段并见，为同一人；译名与慕夏（Mucha）不同人，勿混。"
+
+  - slug: "josef-sudek"
+    type: "person"
+    title: "约瑟夫·萨德克"
+    en: "Josef Sudek"
+    sub_type: "photographer"
+    sec: "ch25.S09"
+    topic: "ch25-s09-photography-czech"
+    role: "supporting_person"
+    loc: "第25章 L229"
+    desc: "捷克摄影师，苏特纳尔在《全景 DP》改版时使用的商业摄影作者。他为「美丽的吉兹巴画廊」制作延展性摄影广告，习惯从不寻常的角度拍摄玻璃、陶瓷和金属产品，以强调单件或组合的形式品质（图 25.05）——这正是捷克功能主义版面里「照片优于图画」原则的图片来源。"
+    trans: {name_original: "Josef Sudek", name_zh: "约瑟夫·萨德克", name_original_language: "Czech", translation_status: "confirmed"}
+    fields: {"身份": "摄影师", "服务对象": "美丽的吉兹巴画廊（Krásná Jizba）", "方法": "不寻常角度拍摄玻璃、陶瓷、金属产品", "用途": "《全景 DP》的延展性摄影广告", "图版": "图 25.05"}
+    tags: [ch25, person, czechoslovakia, photography, advertising]
+    rel:
+      - ["persons/ladislav-sutnar.md", "associated_person", "开始使用由约瑟夫·萨德克为美丽的吉兹巴画廊制作的延展性摄影广告", "第25章 L229"]
+      - ["publications/panorama-dp.md", "associated_work", "苏特纳尔汇集了几个早期的出版物以形成《全景DP》", "第25章 L229"]
+    note: "本章只把萨德克写作苏特纳尔的摄影供应者，未展开其艺术摄影；卡片只记版面功能，不越出原文。"
+
+  - slug: "david-crowley"
+    type: "person"
+    title: "大卫·克劳利"
+    en: "David Crowley"
+    sub_type: "design_historian"
+    sec: "ch25.S12"
+    topic: "ch25-s12-praesens"
+    role: "context_person"
+    loc: "第25章 L325"
+    desc: "设计史学者，作者在讨论波兰家具业结构时引用的判断来源：整个波兰家具业主要由小型制造商和车间组成。这一判断解释了西尼基为何要以华沙理工学院的工作室为全行业做原型——不是为某一家工厂设计，而是替一个由小作坊构成的产业做标准化。"
+    trans: {name_original: "David Crowley", name_zh: "大卫·克劳利", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "设计史学者", "被引判断": "波兰家具业由小型制造商和车间组成", "在本文中的作用": "解释西尼基工作室的「原型」路线"}
+    tags: [ch25, person, historiography, poland, furniture]
+    rel:
+      - ["persons/stefan-sienicki.md", "cited_by", "正如大卫·克劳利（David Crowley）所指出的，整个波兰家具业主要由小型制造商和车间组成", "第25章 L325"]
+    note: "原文只出现姓名与一句判断，无生卒、无著作；卡片按「被引学者」建，不作生平补写。"
+
+  - slug: "czech-pavilion-brussels-1935"
+    type: "work"
+    title: "1935 年布鲁塞尔世博会捷克馆"
+    en: "Czechoslovak Pavilion, Brussels 1935"
+    sub_type: "exhibition_pavilion"
+    sec: "ch25.S04"
+    topic: "ch25-s04-functionalism-czech"
+    role: "supporting_work"
+    loc: "第25章 L84"
+    desc: "安东宁·奈忍为 1935 年布鲁塞尔世界博览会设计的捷克斯洛伐克国家馆。原文只记这一句，未描述形式；它的意义在于把奈忍的室内—展览—家具一体的做法从德夫采勒的展览实践推到国家代表建筑，是 1925 巴黎捷克馆（图 25.01）之后的第二次国家出场。奈忍紧接着在 1939 年纽约世博会负责捷克馆设施，因德国入侵而滞留美国。"
+    trans: {name_original: "Czechoslovak Pavilion, Brussels 1935", name_zh: "1935 年布鲁塞尔世博会捷克馆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1935", "场合": "布鲁塞尔世界博览会", "设计者": "安东宁·奈忍", "前例": "1925 巴黎世博会捷克馆", "后续": "1939 纽约世博会捷克馆设施"}
+    tags: [ch25, work, czechoslovakia, exhibition, pavilion]
+    rel:
+      - ["persons/antonin-heythum.md", "created_by", "奈忍还为1935年布鲁塞尔世博会设计了捷克馆", "第25章 L84"]
+      - ["works/czech-pavilion-1925.md", "successor_of", "奈忍还为1935年布鲁塞尔世博会设计了捷克馆", "第25章 L84"]
+    note: "原文一句带过，无图版、无形式描述；「successor_of」指国家馆序列上的接续，不是同一建筑。"
