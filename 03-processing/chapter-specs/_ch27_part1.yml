@@ -1,0 +1,364 @@
+  - slug: "design-under-dictatorship"
+    type: "term"
+    title: "独裁政权下的设计"
+    en: "Design under dictatorship"
+    sub_type: "historiographical_concept"
+    sec: "ch27.S01"
+    topic: "ch27-s01-four-regimes"
+    role: "key_term"
+    loc: "第27章 L8"
+    desc: "本章用来统摄四国的分析概念：独裁政权并不发明统一风格，而是建立一套能征用风格的机构（宣传部、展览局、国家工厂）。四国的差别在于对现代主义的容忍度——意大利允许并存，德国按项目取舍，苏联先放后收，葡萄牙由现代主义者主持。"
+    trans: {name_original: "Design under dictatorship", name_zh: "独裁政权下的设计", name_original_language: "English", translation_status: "provisional"}
+    fields: {"四国": "意大利、德国、苏联、葡萄牙", "时间": "1922—1940", "共同点": "展览与海报成为国家媒介", "差别": "对现代主义的容忍度"}
+    tags: [ch27, term, comparative, politics]
+    rel:
+      - ["persons/mussolini.md", "associated_person", "贝尼托·墨索里尼1922年就任意大利总理，1943年下台", "第27章 L8"]
+      - ["persons/adolf-hitler.md", "associated_person", "在希特勒成为元首后受到纳粹迫害，几乎都陆续离开德国", "第27章 L10"]
+      - ["persons/stalin.md", "associated_person", "设定了一种“社会主义现实主义”的纪念式风格", "第27章 L12"]
+      - ["persons/salazar.md", "associated_person", "他提出建立所谓的“新国家”（Estado Novo）", "第27章 L14"]
+    note: "这是一个分析概念而非历史用语；本章没有给出统一名称，卡片按论点建，便于与 ch21、ch20 的同类条目对照。"
+
+  - slug: "mussolini"
+    type: "person"
+    title: "贝尼托·墨索里尼"
+    en: "Benito Mussolini"
+    sub_type: "politician"
+    sec: "ch27.S02"
+    topic: "ch27-s02-fascist-seizure"
+    role: "key_person"
+    loc: "第27章 L8"
+    desc: "前记者，1914 年创办《意大利人民》，1922 年率法西斯党进军罗马并就任总理，1943 年下台。他把束棒定为党徽、采用「领袖」头衔与罗马式仪式，但对设计「能如何服务于国家并没有明确的观念」——正因如此，现代主义建筑师与抽象艺术家在他的统治下仍有空间。"
+    trans: {name_original: "Benito Mussolini", name_zh: "贝尼托·墨索里尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1945", "身份": "政治家、前记者", "1922": "进军罗马、任总理", "1943": "下台", "报纸": "《意大利人民》1914", "头衔": "Il Duce"}
+    tags: [ch27, person, italy, politics, fascism]
+    rel:
+      - ["events/fascist-seizure-1922.md", "associated_event", "1922年10月，墨索里尼集结了25000名支持者在罗马游行", "第27章 L22"]
+      - ["terms/fasces.md", "associated_work", "1926年，他将法西斯束棒作为党徽，那是一束榆木或桦木杆和一把斧子", "第27章 L26"]
+      - ["publications/il-popolo-ditalia.md", "creator_of", "1914年他创建了自己的报纸《意大利人民》(Il Popolo d'Italia)", "第27章 L24"]
+      - ["institutions/minculpop.md", "creator_of", "直到1937年，他的政府才建立了一个职能全面的宣传部门，叫作“流行文化部”（Minculpop）", "第27章 L34"]
+      - ["institutions/opera-nazionale-balilla.md", "associated_institution", "他们是受法西斯政党控制的“法西斯青年志愿者”（Opera Nazionale Balilla）的成员", "第27章 L43"]
+      - ["persons/adolf-hitler.md", "associated_person", "和希特勒不一样，墨索里尼对于艺术和建筑的多样化形式抱有令人惊讶的开放态度", "第27章 L39"]
+    note: "生卒 1883—1945 为通行值，本章未记；原文只说他 1922 年就任、1943 年下台。"
+
+  - slug: "salazar"
+    type: "person"
+    title: "安东尼奥·德·奥利维拉·萨拉查"
+    en: "António de Oliveira Salazar"
+    sub_type: "politician"
+    sec: "ch27.S10"
+    topic: "ch27-s10-salazar-estado-novo"
+    role: "key_person"
+    loc: "第27章 L621"
+    desc: "经济学家，1928 年被军政府任命为财政部长，1932 年任首相并统治葡萄牙至 1968 年。1933 年新宪法建立「新国家体制」，他用审查、青年团体与大型展览塑造稳定帝国的形象；与墨索里尼、希特勒不同，他不推行一种生硬的视觉风格，而让现代主义者费罗主持宣传。"
+    trans: {name_original: "António de Oliveira Salazar", name_zh: "安东尼奥·德·奥利维拉·萨拉查", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1970", "身份": "经济学家、首相", "1928": "财政部长", "1932": "任首相", "1933": "新国家体制", "统治至": "1968"}
+    tags: [ch27, person, portugal, politics]
+    rel:
+      - ["terms/estado-novo.md", "associated_event", "1933年在新宪法获得批准后，继续将这些殖民地纳入一个更大的葡萄牙帝国版图中，建立了“新国家体制”", "第27章 L621"]
+      - ["persons/antonio-ferro.md", "associated_person", "1933年他建立了“国家宣传秘书处”，任命文化批评家安东尼奥·费罗（Antonio Ferro, 1895—1956）担任主管", "第27章 L625"]
+    note: "生卒 1889—1970 为通行值；原文记其 1932 年任首相、统治至 1968 年（L621）。译名在本章有「萨拉查」与「萨拉查尔」两种可能，统一取前者。"
+
+  - slug: "stalin"
+    type: "person"
+    title: "约瑟夫·斯大林"
+    en: "Joseph Stalin"
+    sub_type: "politician"
+    sec: "ch27.S09"
+    topic: "ch27-s09-five-year-plan"
+    role: "key_person"
+    loc: "第27章 L12"
+    desc: "1928 年成为苏联最高领导人，以五年计划推动农业集体化与重工业；1932 年取消独立艺术团体，1934 年确立社会主义现实主义，并用大清洗清除异己。他对先锋派「创造新建筑、平面和所有其他设计形式的现代主义理念怀有偏见」，但先锋派技术仍被收编进国家展览与出版物。"
+    trans: {name_original: "Joseph Stalin", name_zh: "约瑟夫·斯大林", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"生卒": "1878—1953", "1928": "第一个五年计划", "1932": "解散独立艺术团体", "1934": "社会主义现实主义", "1930s": "大清洗"}
+    tags: [ch27, person, ussr, politics]
+    rel:
+      - ["terms/five-year-plan.md", "associated_event", "1928 年第一个五年计划开始", "第27章 L503"]
+      - ["terms/socialist-realism.md", "associated_work", "1934年的作协会议上，社会主义现实主义被确定为文学和其他艺术的官方美学", "第27章 L505"]
+      - ["persons/el-lissitzky.md", "associated_person", "斯大林打开电力的按钮", "第27章 L550"]
+    note: "生卒 1878—1953 为通行值；原文只记其 1928 年掌权与政策。"
+
+  - slug: "fascist-seizure-1922"
+    type: "event"
+    title: "1922 年进军罗马"
+    en: "March on Rome 1922"
+    sub_type: "political_event"
+    sec: "ch27.S02"
+    topic: "ch27-s02-fascist-seizure"
+    role: "key_event"
+    loc: "第27章 L22"
+    desc: "1922 年 10 月，墨索里尼集结 25000 名支持者在罗马游行；国王维克多·艾曼纽三世为避免内战任命他为总理。此后法西斯党废除选举、控制报纸、解散反对党，为一切宣传设计提供了国家机器。"
+    trans: {name_original: "March on Rome", name_zh: "进军罗马", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"时间": "1922 年 10 月", "人数": "25000", "结果": "墨索里尼任总理", "后续": "1926 废除选举"}
+    tags: [ch27, event, italy, politics]
+    rel:
+      - ["persons/mussolini.md", "associated_person", "1922年10月，墨索里尼集结了25000名支持者在罗马游行", "第27章 L22"]
+    note: "本章把它写成宣传的起点：此后的展览与海报都以「罗马游行」为叙事原点（L52）。"
+
+  - slug: "fasces"
+    type: "term"
+    title: "法西斯束棒（fasces）"
+    en: "Fasces"
+    sub_type: "political_symbol"
+    sec: "ch27.S02"
+    topic: "ch27-s02-fasces-roman-symbols"
+    role: "key_term"
+    loc: "第27章 L26"
+    desc: "一束榆木或桦木杆加一把斧子，罗马士兵称携带着为扈从（lictors）。1926 年墨索里尼把它定为党徽，此后在建筑、珠宝、桌具、家具与壁灯上无处不在。它与「领袖」头衔、罗马式敬礼、罗马数字纪年、e.f.（法西斯历）共同构成一套罗马复兴符号系统。"
+    trans: {name_original: "Fasces", name_zh: "法西斯束棒", name_original_language: "Latin", translation_status: "confirmed"}
+    fields: {"构成": "木杆 + 斧", "罗马称": "lictors", "1926": "定为党徽", "配套": "Il Duce、罗马式敬礼、e.f. 纪年", "分布": "建筑、珠宝、家具、壁灯"}
+    tags: [ch27, term, italy, symbol, fascism]
+    rel:
+      - ["persons/mussolini.md", "associated_person", "1926年，他将法西斯束棒作为党徽，那是一束榆木或桦木杆和一把斧子", "第27章 L26"]
+      - ["events/fascist-revolution-exhibition-1932.md", "associated_event", "它以四个巨大的程式化的束棒为特点", "第27章 L58"]
+    note: "这是全章唯一被复制到日用品层面的政治符号；卡片按「符号—物件」建，而不是按政党建。"
+
+  - slug: "il-popolo-ditalia"
+    type: "publication"
+    title: "《意大利人民》（Il Popolo d'Italia）"
+    en: "Il Popolo d'Italia"
+    sub_type: "newspaper"
+    sec: "ch27.S02"
+    topic: "ch27-s02-fascist-seizure"
+    role: "key_work"
+    loc: "第27章 L24"
+    desc: "墨索里尼 1914 年创办的报纸，法西斯掌权后成为政权宣传的主要喉舌；报社同时出版一本法西斯年鉴与周刊《意大利人民画报》，封面由沙文斯基、德佩罗、普兰波利尼、西罗尼、莫那等设计师完成。"
+    trans: {name_original: "Il Popolo d'Italia", name_zh: "《意大利人民》", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"创办": "1914", "创办人": "墨索里尼", "性质": "政党机关报", "附属": "年鉴、《意大利人民画报》"}
+    tags: [ch27, publication, italy, newspaper, propaganda]
+    rel:
+      - ["persons/mussolini.md", "created_by", "1914年他创建了自己的报纸《意大利人民》(Il Popolo d'Italia)", "第27章 L24"]
+      - ["publications/la-rivista-illustrata.md", "contains", "报社也出版一本法西斯主义年鉴和一本周刊《意大利人民画报》（La Rivista Illustrata del Popolo d'Italia）", "第27章 L24"]
+    note: "「报社—画报—年鉴」三位一体，是意大利宣传设计得以雇用一流插画家的制度原因。"
+
+  - slug: "la-rivista-illustrata"
+    type: "publication"
+    title: "《意大利人民画报》"
+    en: "La Rivista Illustrata del Popolo d'Italia"
+    sub_type: "magazine"
+    sec: "ch27.S02"
+    topic: "ch27-s02-fascist-seizure"
+    role: "supporting_work"
+    loc: "第27章 L24"
+    desc: "《意大利人民》报社出版的周刊画报，封面由意大利最优秀的现代插画家与设计师创作，包括沙文斯基、德佩罗、普兰波利尼、西罗尼与莫那。它是意大利宣传设计里视觉质量最高的一份刊物。"
+    trans: {name_original: "La Rivista Illustrata del Popolo d'Italia", name_zh: "《意大利人民画报》", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"性质": "周刊画报", "主办": "《意大利人民》报社", "封面设计": "沙文斯基、德佩罗、普兰波利尼、西罗尼、莫那"}
+    tags: [ch27, publication, italy, magazine, propaganda]
+    rel:
+      - ["publications/il-popolo-ditalia.md", "part_of", "报社也出版一本法西斯主义年鉴和一本周刊《意大利人民画报》（La Rivista Illustrata del Popolo d'Italia）", "第27章 L24"]
+      - ["persons/xanti-schawinsky.md", "associated_person", "它的封面由意大利最优秀的现代插画家、设计师创作，其中包括桑迪·沙文斯基（Xanti Schawinsky）", "第27章 L24"]
+      - ["persons/fortunato-depero.md", "associated_person", "福尔图纳托·德佩罗（Fortunato Depero）、安里科·普兰波利尼（Enrico Prampolini）、马里奥·西罗尼（Mario Sironi）和布鲁诺·莫那（Bruno Munari）等大师", "第27章 L24"]
+    note: "封面作者名单是本章「先锋派为政权工作」最直接的证据。"
+
+  - slug: "minculpop"
+    type: "institution"
+    title: "流行文化部（Minculpop）"
+    en: "Ministero della Cultura Popolare"
+    sub_type: "propaganda_ministry"
+    sec: "ch27.S02"
+    topic: "ch27-s02-fascist-seizure"
+    role: "key_institution"
+    loc: "第27章 L34"
+    desc: "1937 年成立的宣传部级机构，合并此前分散的出版、电影、广播宣传办公室，首次从「负面审核」转向「积极宣传」法西斯理论。它比德国 1933 年的宣传部晚四年，也比法西斯执政晚十五年。"
+    trans: {name_original: "Ministero della Cultura Popolare", name_zh: "流行文化部", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1937", "简称": "Minculpop", "职能": "出版、电影、广播、宣传", "前身": "出版办公室"}
+    tags: [ch27, institution, italy, propaganda]
+    rel:
+      - ["persons/mussolini.md", "associated_person", "直到1937年，他的政府才建立了一个职能全面的宣传部门，叫作“流行文化部”（Minculpop）", "第27章 L34"]
+    note: "机构晚建说明意大利的宣传更依赖展览与报纸，而不是科层化的部委。"
+
+  - slug: "opera-nazionale-balilla"
+    type: "institution"
+    title: "法西斯青年志愿者（Opera Nazionale Balilla）"
+    en: "Opera Nazionale Balilla"
+    sub_type: "youth_organization"
+    sec: "ch27.S02"
+    topic: "ch27-s02-fascist-youth"
+    role: "supporting_institution"
+    loc: "第27章 L43"
+    desc: "法西斯政党控制的青年组织，成员穿短裤、黑衣与带流苏的黑帽。政权为它炮制了大量出版物：海报、手册、Quaderni 笔记本与《法西斯青年》，制服与出版物共同构成青年一代的视觉规训。"
+    trans: {name_original: "Opera Nazionale Balilla", name_zh: "法西斯青年志愿者", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"性质": "青年组织", "制服": "短裤、黑衣、流苏黑帽", "出版物": "Quaderni、《法西斯青年》"}
+    tags: [ch27, institution, italy, youth, propaganda]
+    rel:
+      - ["publications/fascist-youth-magazine.md", "associated_work", "政府还出版了《法西斯青年》，它的封面是由许多知名设计师设计的", "第27章 L43"]
+    note: "青年组织是意大利宣传设计最稳定的客户：受众固定、出版物周期短、允许实验性封面。"
+
+  - slug: "fascist-youth-magazine"
+    type: "publication"
+    title: "《法西斯青年》"
+    en: "Gioventù Fascista"
+    sub_type: "magazine"
+    sec: "ch27.S02"
+    topic: "ch27-s02-fascist-youth"
+    role: "supporting_work"
+    loc: "第27章 L43"
+    desc: "法西斯青年组织的刊物，封面由许多知名设计师设计，具有当代风格（图 27.01，1931 年）。它与 Quaderni 笔记本一起，构成意大利青年宣传出版物的两个层级。"
+    trans: {name_original: "Gioventù Fascista", name_zh: "《法西斯青年》", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1931", "性质": "青年组织刊物", "图版": "图 27.01", "特征": "知名设计师封面"}
+    tags: [ch27, publication, italy, youth, magazine]
+    rel:
+      - ["institutions/opera-nazionale-balilla.md", "published_by", "政府还出版了《法西斯青年》，它的封面是由许多知名设计师设计的", "第27章 L43"]
+    note: "原文没有给出刊名原文，Gioventù Fascista 为据意大利语复原；图 27.01 图注只记「封面，1931 年」。"
+
+  - slug: "cv-testi"
+    type: "person"
+    title: "C. V. 泰斯提"
+    en: "C. V. Testi"
+    sub_type: "poster_designer"
+    sec: "ch27.S02"
+    topic: "ch27-s02-fascist-youth"
+    role: "supporting_person"
+    loc: "第27章 L45"
+    desc: "生卒不详。1933 年宣传罗马法西斯革命展的海报以三名方下巴的「罗马军团战士」为主体，用强烈对角构图传达动态与献身感，是法西斯男性形象宣传的典型。"
+    trans: {name_original: "C. V. Testi", name_zh: "C. V. 泰斯提", name_original_language: "Italian", translation_status: "provisional"}
+    fields: {"生卒": "不详", "作品": "1933 年法西斯革命展海报", "构图": "强烈对角", "形象": "方下巴军团战士"}
+    tags: [ch27, person, italy, poster, fascism]
+    rel:
+      - ["events/fascist-revolution-exhibition-1932.md", "associated_event", "1933年的一张宣传罗马法西斯革命展的海报就是典型代表", "第27章 L45"]
+    note: "原文只给缩写与「生卒不详」；这张海报是本章「男性气概宣传」的例证。"
+
+  - slug: "attilio-calzavera"
+    type: "person"
+    title: "安提里奥·卡泽瓦若"
+    en: "Attilio Calzavera"
+    sub_type: "graphic_designer"
+    sec: "ch27.S02"
+    topic: "ch27-s02-calzavera-public-works"
+    role: "supporting_person"
+    loc: "第27章 L47"
+    desc: "1901—1952。1932 年起与意大利公共工程部合作，十余年间把先锋派元素与法西斯语言结合，设计出版物与展览。代表作《公共工程 1922—1932》用罗马数字 X 作建筑支撑年代数字，标题页与十个章节标题同样醒目。"
+    trans: {name_original: "Attilio Calzavera", name_zh: "安提里奥·卡泽瓦若", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1952", "合作": "公共工程部 1932 起", "代表作": "《公共工程 1922—1932》", "手法": "三维数字、强透视、粗黑体"}
+    tags: [ch27, person, italy, graphic_design, propaganda]
+    rel:
+      - ["works/public-works-1922-1932.md", "creator_of", "他在出版物设计中最重要的成就是一篇长篇报告《公共工程1922—1932》", "第27章 L47"]
+      - ["events/fascist-revolution-exhibition-1932.md", "associated_event", "卡泽瓦若还为公共工程部以及其他一些政府部门设计了一系列令人印象深刻的展览", "第27章 L47"]
+    note: "原文说他的展览设计「为这个领域建立了高标准」，这是意大利官僚出版物的最高评价。"
+
+  - slug: "public-works-1922-1932"
+    type: "work"
+    title: "《公共工程 1922—1932》"
+    en: "Public Works 1922–1932"
+    sub_type: "report_volume"
+    sec: "ch27.S02"
+    topic: "ch27-s02-calzavera-public-works"
+    role: "supporting_work"
+    loc: "第27章 L47"
+    desc: "卡泽瓦若为公共工程部设计的长篇报告（图 27.02，1933 年），记录法西斯执政十年完成的工程项目。封面以罗马数字 X 作建筑，支撑起年代数字；三维数字、巨幅透视与强明暗把统计报告变成宣传物。"
+    trans: {name_original: "Opere Pubbliche 1922–1932", name_zh: "《公共工程 1922—1932》", name_original_language: "Italian", translation_status: "provisional"}
+    fields: {"年代": "1933", "设计": "卡泽瓦若", "封面": "罗马数字 X 作建筑", "图版": "图 27.02"}
+    tags: [ch27, work, italy, publication, propaganda]
+    rel:
+      - ["persons/attilio-calzavera.md", "created_by", "他在出版物设计中最重要的成就是一篇长篇报告《公共工程1922—1932》", "第27章 L47"]
+      - ["institutions/minculpop.md", "published_by", "他在出版物设计中最重要的成就是一篇长篇报告《公共工程1922—1932》，其中记录了10年中法西斯政府完成的工程项目", "第27章 L47"]
+    note: "出版物由公共工程部而非宣传部出资，说明意大利的宣传是「部门自办」而非集中统筹。"
+
+  - slug: "fascist-revolution-exhibition-1932"
+    type: "event"
+    title: "1932 年法西斯革命展"
+    en: "Mostra della Rivoluzione Fascista 1932"
+    sub_type: "exhibition"
+    sec: "ch27.S02"
+    topic: "ch27-s02-mostra-1932"
+    role: "key_event"
+    loc: "第27章 L52"
+    desc: "1932 年在罗马举办，纪念法西斯执政第一个十年，为后来的政治展览定下规模与风格。主管与首席设计师是迪诺·阿尔菲里；展览不限定单一风格，让现代主义建筑师与传统艺术家共同工作，是「先锋派技术服务政治」的原型。"
+    trans: {name_original: "Mostra della Rivoluzione Fascista", name_zh: "法西斯革命展", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"时间": "1932", "地点": "罗马", "主持": "阿尔菲里", "规模": "十个展厅", "影响": "1934 航空展、1937 罗马奥古斯丁展、1942 种族展"}
+    tags: [ch27, event, italy, exhibition, propaganda]
+    rel:
+      - ["persons/dino-alfieri.md", "associated_person", "主管和首席设计师是迪诺·阿尔菲里（Dino Alfieri, 1886—1966）", "第27章 L52"]
+      - ["persons/giuseppe-terragni.md", "associated_person", "这些项目的建筑师中有朱赛普·特拉尼（Giuseppe Terragni，1904—1943）", "第27章 L54"]
+      - ["persons/mario-sironi.md", "associated_person", "“法斯克画廊”由保守的“20世纪艺术运动”（Novecento Art Movement）的领袖、画家马里奥·西罗尼（Mario Sironi, 1885—1961）创作", "第27章 L58"]
+      - ["terms/fasces.md", "associated_work", "它以四个巨大的程式化的束棒为特点", "第27章 L58"]
+    note: "本章没有给出闭幕时间与观众数；它的意义在于「为后来的展览制定基础」（L52）。"
+
+  - slug: "dino-alfieri"
+    type: "person"
+    title: "迪诺·阿尔菲里"
+    en: "Dino Alfieri"
+    sub_type: "politician"
+    sec: "ch27.S02"
+    topic: "ch27-s02-mostra-1932"
+    role: "context_person"
+    loc: "第27章 L52"
+    desc: "1886—1966。法西斯政治家，1932 年法西斯革命展的主管与首席设计师，后任新闻与宣传部副部长、人民文化部部长。他代表「政治家兼展览策划」的类型。"
+    trans: {name_original: "Dino Alfieri", name_zh: "迪诺·阿尔菲里", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1966", "身份": "法西斯政治家", "职务": "宣传副部长、人民文化部长", "项目": "1932 革命展"}
+    tags: [ch27, person, italy, politics, exhibition]
+    rel:
+      - ["events/fascist-revolution-exhibition-1932.md", "associated_event", "主管和首席设计师是迪诺·阿尔菲里（Dino Alfieri, 1886—1966）", "第27章 L52"]
+    note: "意大利的展览策展人常是政客而非建筑师，这是它与德国展览体制的差别。"
+
+  - slug: "giuseppe-terragni"
+    type: "person"
+    title: "朱赛普·特拉尼"
+    en: "Giuseppe Terragni"
+    sub_type: "architect"
+    sec: "ch27.S02"
+    topic: "ch27-s02-terragni-libera"
+    role: "key_person"
+    loc: "第27章 L54"
+    desc: "1904—1943。理性主义建筑师，七人组成员。1932 年为法西斯革命展设计 1922 年展厅：模型、戏剧灯光、蒙太奇与剪影并用，标志性作品是「大集会」三维墙——螺旋桨叶片覆集会照片，背景是数百只行法西斯礼的石膏手臂。1932—1936 年在科莫设计法西斯公寓，是理性主义与政权妥协的另一面。"
+    trans: {name_original: "Giuseppe Terragni", name_zh: "朱赛普·特拉尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1943", "身份": "建筑师", "团体": "七人组", "作品": "革命展 1922 展厅、法西斯公寓", "手法": "蒙太奇、剪影、网格立面"}
+    tags: [ch27, person, italy, architecture, rationalism]
+    rel:
+      - ["events/fascist-revolution-exhibition-1932.md", "associated_event", "这些项目的建筑师中有朱赛普·特拉尼（Giuseppe Terragni，1904—1943）", "第27章 L54"]
+      - ["works/fascist-apartment.md", "creator_of", "它是由七人组中的朱赛普·特拉尼1932年在科莫小城设计的，于1936年完工", "第27章 L164"]
+      - ["works/great-rally-wall.md", "creator_of", "他的标志性设计是一堵被命名为“大集会”的三维墙结构", "第27章 L56"]
+    note: "原文对他的评价是「可能已经意识到了法西斯建筑的未来会是纪念式造型」，这是全章最悲观的判断之一。"
+
+  - slug: "great-rally-wall"
+    type: "work"
+    title: "「大集会」墙"
+    en: "Great Rally wall"
+    sub_type: "exhibition_installation"
+    sec: "ch27.S02"
+    topic: "ch27-s02-terragni-libera"
+    role: "supporting_work"
+    loc: "第27章 L56"
+    desc: "特拉尼为 1932 年法西斯革命展设计的标志性装置：几个巨大的飞机螺旋桨，叶片上覆大众集会照片，背景是数百只摆出法西斯致敬手势的石膏手臂，全部指向天空——批评家称其代表「法西斯的崛起」。"
+    trans: {name_original: "Great Rally wall", name_zh: "「大集会」墙", name_original_language: "English", translation_status: "provisional"}
+    fields: {"年代": "1932", "设计": "特拉尼", "元素": "螺旋桨、集会照片、石膏手臂", "含义": "法西斯的崛起"}
+    tags: [ch27, work, italy, exhibition, installation]
+    rel:
+      - ["persons/giuseppe-terragni.md", "created_by", "他的标志性设计是一堵被命名为“大集会”的三维墙结构", "第27章 L56"]
+      - ["events/fascist-revolution-exhibition-1932.md", "associated_event", "它以几个巨大的飞机螺旋桨为特色，螺旋桨的叶片上覆盖着大众集会的照片", "第27章 L56"]
+    note: "这是全章最常被引用的展览装置，也是「蒙太奇进空间」的样本。"
+
+  - slug: "adalberto-libera"
+    type: "person"
+    title: "阿戴尔博托·里贝拉"
+    en: "Adalberto Libera"
+    sub_type: "architect"
+    sec: "ch27.S02"
+    topic: "ch27-s02-terragni-libera"
+    role: "supporting_person"
+    loc: "第27章 L58"
+    desc: "1903—1963。理性主义建筑师，七人组成员。与瓦伦特设计法西斯革命展的「烈士纪念堂」，又与德尔·瑞兹设计展馆的现代主义立面：四个巨型程式化束棒、古典立柱与巨大三维字母。他是把理性主义带入政权门面的关键人物。"
+    trans: {name_original: "Adalberto Libera", name_zh: "阿戴尔博托·里贝拉", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1963", "身份": "建筑师", "团体": "七人组", "作品": "烈士纪念堂、展馆立面"}
+    tags: [ch27, person, italy, architecture, rationalism]
+    rel:
+      - ["events/fascist-revolution-exhibition-1932.md", "associated_event", "“烈士纪念堂”则由理性主义建筑师阿戴尔博托·里贝拉（Adalberto Libera, 1903—1963）和剧院电影院设计师安东尼奥·瓦伦特（生卒不详）设计", "第27章 L58"]
+      - ["terms/fasces.md", "associated_work", "它以四个巨大的程式化的束棒为特点", "第27章 L58"]
+    note: "立面把束棒放大成建筑柱式，是「符号—结构」合一的最直接例子。"
+
+  - slug: "mario-sironi"
+    type: "person"
+    title: "马里奥·西罗尼"
+    en: "Mario Sironi"
+    sub_type: "painter"
+    sec: "ch27.S02"
+    topic: "ch27-s02-terragni-libera"
+    role: "supporting_person"
+    loc: "第27章 L58"
+    desc: "1885—1961。画家，20 世纪艺术运动的领袖之一。为法西斯革命展创作「法斯克画廊」，也为商业客户做插画与海报；本章判其设计「仍为绘画式」，宣传与商业都不算特别成功。"
+    trans: {name_original: "Mario Sironi", name_zh: "马里奥·西罗尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1961", "身份": "画家", "团体": "20 世纪艺术运动", "作品": "法斯克画廊"}
+    tags: [ch27, person, italy, painting, exhibition]
+    rel:
+      - ["events/fascist-revolution-exhibition-1932.md", "associated_event", "“法斯克画廊”由保守的“20世纪艺术运动”（Novecento Art Movement）的领袖、画家马里奥·西罗尼（Mario Sironi, 1885—1961）创作", "第27章 L58"]
+      - ["terms/novecento-movement.md", "influenced", "“20世纪艺术运动”（Novecento Art Movement）的领袖", "第27章 L58"]
+    note: "原文对他作为设计师的评价是负面的（L327），卡片保留这一判断。"

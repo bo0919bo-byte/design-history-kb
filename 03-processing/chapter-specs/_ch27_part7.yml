@@ -1,0 +1,500 @@
+  - slug: "leonetto-cappiello"
+    type: "person"
+    title: "雷奥纳多·卡皮耶罗"
+    en: "Leonetto Cappiello"
+    sub_type: "poster_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-poster-artists"
+    role: "key_person"
+    loc: "第27章 L304"
+    desc: "一战后的意大利顶级海报艺术家之一，1897 年移居巴黎，以漫画家起家。在谢雷主导的「巴黎人」社交圈发表第一张招贴，却脱离谢雷的叙事性场景，偏好实体色背景上的单一形象；注重把一两个人形与产品直接联系起来，画面充满奇思妙想，风格越趋怀旧。"
+    trans: {name_original: "Leonetto Cappiello", name_zh: "雷奥纳多·卡皮耶罗", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1875—1942", "移居巴黎": "1897", "出身": "漫画家", "手法": "实体色背景＋单一形象", "客户": "堪培利、甘恰特、沃玛"}
+    tags: [ch27, person, italy, poster, advertising]
+    rel:
+      - ["institutions/studio-maga.md", "member_of", "卡皮耶罗和毛赞在意大利都曾以马戈工作室（Studio Maga）为代理", "第27章 L309"]
+      - ["persons/jules-cheret.md", "influenced_by", "他在朱尔斯·谢雷（Jules Chéret）主导的“巴黎人”（Parisian）社交圈中发表了第一张招贴", "第27章 L304"]
+      - ["institutions/campari.md", "associated_institution", "在一张20世纪20年代早期为开胃酒和啤酒制造商堪培利（Campari）设计的海报中", "第27章 L304"]
+    note: "图27.17 为其 1921 年堪培利啤酒海报；本章把他与伯恩哈德的「产品＋大字」路线明确区分（L304）。"
+
+  - slug: "achille-mauzan"
+    type: "person"
+    title: "阿吉利·毛赞"
+    en: "Achille Mauzan"
+    sub_type: "poster_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-poster-artists"
+    role: "key_person"
+    loc: "第27章 L304"
+    desc: "生于法国、1905 年移居意大利的海报设计师，一战时期创作过最有力的意大利征兵海报之一，战后转向更肤浅的插画风格，大量使用法国时装画与漫画。在意大利以马戈工作室为代理。"
+    trans: {name_original: "Achille Mauzan", name_zh: "阿吉利·毛赞", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1952", "移居意大利": "1905", "代表作": "一战征兵海报", "战后": "时装画式插画"}
+    tags: [ch27, person, italy, poster, advertising]
+    rel:
+      - ["institutions/studio-maga.md", "member_of", "卡皮耶罗和毛赞在意大利都曾以马戈工作室（Studio Maga）为代理", "第27章 L309"]
+      - ["terms/second-futurism.md", "associated_work", "毛赞曾经在一战时期创作过一张海报，是最有力的意大利征兵海报之一", "第27章 L304"]
+    note: "原文两处作「阿吉利·毛赞」（L302）与「阿方斯·毛赞」（L333），同一人；卡片统一前称。"
+
+  - slug: "ricordi"
+    type: "institution"
+    title: "瑞考迪印刷厂"
+    en: "Officine Grafiche Ricordi"
+    sub_type: "printing_house"
+    sec: "ch27.S07"
+    topic: "ch27-s07-milan-studios"
+    role: "supporting_institution"
+    loc: "第27章 L304"
+    desc: "米兰大型平版印刷公司，20 世纪初创建，是米兰工作室中最老的一家，擅长海报与乐谱的设计与平版印刷。战前杜多维奇等著名海报设计师曾为其工作。"
+    trans: {name_original: "Officine Grafiche Ricordi", name_zh: "瑞考迪", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"创建": "20 世纪初", "地点": "米兰", "专长": "海报、乐谱、平版印刷", "地位": "最老的工作室"}
+    tags: [ch27, institution, italy, printing, poster]
+    rel:
+      - ["persons/marcello-dudovich.md", "associated_person", "杜多维奇是战前曾为米兰大型平版印刷公司瑞考迪（Ricordi）公司工作过的著名海报设计师之一", "第27章 L304"]
+    note: "原文把公司名意译为「印刷车间的回忆」（The Officine Grafiche Ricordi），属直译厂名；卡片保留通行名「瑞考迪」。"
+
+  - slug: "studio-maga"
+    type: "institution"
+    title: "马戈工作室"
+    en: "Studio Maga"
+    sub_type: "advertising_agency"
+    sec: "ch27.S07"
+    topic: "ch27-s07-maga-studio"
+    role: "key_institution"
+    loc: "第27章 L309"
+    desc: "1916 年由马戈诺利在博洛尼亚创办的广告代理公司，代理卡皮耶罗与毛赞，并聚集特尔奇、波查提兄弟、尼佐里等意大利最优秀的海报艺术家。一战后成为最大的广告海报制造商之一。其内刊《直击双眼》攻击「广告技师」的「神秘公式」。"
+    trans: {name_original: "Studio Maga", name_zh: "马戈工作室", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"创办": "1916", "创办人": "马戈诺利", "地点": "博洛尼亚", "代理": "卡皮耶罗、毛赞", "内刊": "《直击双眼》"}
+    tags: [ch27, institution, italy, advertising, agency]
+    rel:
+      - ["persons/giuseppe-magagnoli.md", "creator_of", "这是一家由吉尤斯皮·马戈诺利（Giuseppe Magagnoli, 1879—1933）于1916年在博洛尼亚创办的广告代理公司", "第27章 L309"]
+      - ["persons/leonetto-cappiello.md", "associated_person", "卡皮耶罗和毛赞在意大利都曾以马戈工作室（Studio Maga）为代理", "第27章 L309"]
+      - ["persons/achille-mauzan.md", "associated_person", "卡皮耶罗和毛赞在意大利都曾以马戈工作室（Studio Maga）为代理", "第27章 L309"]
+      - ["persons/aleardo-terzi.md", "associated_person", "其中包括阿里亚多·特尔奇（Aleardo Terzi, 1870—1943）", "第27章 L309"]
+      - ["persons/severo-pozzati.md", "associated_person", "最初，塞波在意大利通过马戈工作室接单", "第27章 L320"]
+      - ["publications/a-punch-in-the-eye.md", "creator_of", "马戈工作室的内刊《直击双眼》（A Punch in the Eye）", "第27章 L318"]
+    note: "马戈既是工作室名也是创办人姓氏的简称（Maga ← Magagnoli）。"
+
+  - slug: "giuseppe-magagnoli"
+    type: "person"
+    title: "吉尤斯皮·马戈诺利"
+    en: "Giuseppe Magagnoli"
+    sub_type: "advertising_manager"
+    sec: "ch27.S07"
+    topic: "ch27-s07-maga-studio"
+    role: "key_person"
+    loc: "第27章 L309"
+    desc: "马戈工作室创办人，「更像企业家，而不是艺术家」。在委托艺术家之前常先与客户讨论广告概念，相信这样能更有效地创造视觉冲击、让观众记住商品。对「广告技师」持怀疑态度。"
+    trans: {name_original: "Giuseppe Magagnoli", name_zh: "吉尤斯皮·马戈诺利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1879—1933", "1916": "创办马戈工作室", "身份": "广告总监、企业家", "方法": "先定概念再委托艺术家"}
+    tags: [ch27, person, italy, advertising, entrepreneur]
+    rel:
+      - ["institutions/studio-maga.md", "creator_of", "由吉尤斯皮·马戈诺利（Giuseppe Magagnoli, 1879—1933）于1916年在博洛尼亚创办", "第27章 L309"]
+      - ["terms/advertising-technician.md", "challenged_by", "马戈诺利对他们持怀疑态度", "第27章 L318"]
+    note: "「先定概念、再找艺术家」是他与「广告技师」路线的方法论分歧点。"
+
+  - slug: "aleardo-terzi"
+    type: "person"
+    title: "阿里亚多·特尔奇"
+    en: "Aleardo Terzi"
+    sub_type: "poster_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-maga-studio"
+    role: "supporting_person"
+    loc: "第27章 L309"
+    desc: "马戈工作室稳定团队中的海报艺术家之一，与波查提兄弟、尼佐里并列。本章仅列名。"
+    trans: {name_original: "Aleardo Terzi", name_zh: "阿里亚多·特尔奇", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1870—1943", "身份": "海报艺术家", "组织": "马戈工作室"}
+    tags: [ch27, person, italy, poster]
+    rel:
+      - ["institutions/studio-maga.md", "member_of", "其中包括阿里亚多·特尔奇（Aleardo Terzi, 1870—1943）", "第27章 L309"]
+    note: "原文「阿里亚多」，通行作「阿莱亚尔多」。"
+
+  - slug: "mario-pozzati"
+    type: "person"
+    title: "马里奥·波查提"
+    en: "Mario Pozzati"
+    sub_type: "poster_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-maga-studio"
+    role: "supporting_person"
+    loc: "第27章 L309"
+    desc: "马戈工作室稳定团队中的海报艺术家之一。本章仅列名；原文给他的括注（1888—1947）与塞韦罗·波查提的条目重复，属排印错误。"
+    trans: {name_original: "Mario Pozzati", name_zh: "马里奥·波查提", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "原文作 1888—1947（疑误）", "身份": "海报艺术家", "组织": "马戈工作室"}
+    tags: [ch27, person, italy, poster]
+    rel:
+      - ["institutions/studio-maga.md", "member_of", "马里奥·波查提（Mario Pozzati, 1888—1947）", "第27章 L309"]
+      - ["persons/severo-pozzati.md", "associated_person", "塞韦罗·波查提（Severo Pozzati, 1895—1983）", "第27章 L320"]
+    note: "原文对「塞韦罗·波查提」误写为「Mario Pozzati, 1888—1947」，与马里奥完全相同——两人为兄弟，L320 给出塞韦罗的正确生卒 1895—1983。"
+
+  - slug: "severo-pozzati"
+    type: "person"
+    title: "塞韦罗·波查提（塞波）"
+    en: "Severo Pozzati (Sepo)"
+    sub_type: "poster_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-advertising-technicians"
+    role: "key_person"
+    loc: "第27章 L320"
+    desc: "笔名「塞波」。擅长按目的塑造单一物品或人物形象。1920 年迁巴黎，吸收立体主义形式法则与纯粹主义的缩减构成技巧；先经马戈工作室接单，后入巴黎多兰德工作室，1932 年自创巴黎工作室 IDEA。作品接近卡桑德拉：字母作为构成的一部分，产品获得极端视觉效率。1928 年经多兰德与衬衫商诺文泰斯特合作，系列海报形式高度一致。"
+    trans: {name_original: "Severo Pozzati", name_zh: "塞韦罗·波查提", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1983", "笔名": "塞波（Sepo）", "1920": "迁巴黎", "1932": "创 IDEA 工作室", "手法": "单一形象＋字母入构成"}
+    tags: [ch27, person, italy, poster, advertising, modernism]
+    rel:
+      - ["institutions/studio-maga.md", "member_of", "最初，塞波在意大利通过马戈工作室接单", "第27章 L320"]
+      - ["institutions/noveltex.md", "associated_institution", "1928年，他通过多兰德工作室开始与一家衬衫制造商——诺文泰斯特（Noveltex）合作", "第27章 L320"]
+      - ["persons/cassandre.md", "influenced_by", "塞波的作品在使用现代形式技巧方面接近卡桑德拉", "第27章 L320"]
+      - ["persons/mario-pozzati.md", "associated_person", "塞韦罗·波查提（Severo Pozzati, 1895—1983）", "第27章 L320"]
+    note: "本章用「塞波」称其后半段，用「塞韦罗·波查提」称其前半段，同一人。"
+
+  - slug: "a-punch-in-the-eye"
+    type: "publication"
+    title: "《直击双眼》"
+    en: "A Punch in the Eye"
+    sub_type: "house_organ"
+    sec: "ch27.S07"
+    topic: "ch27-s07-advertising-technicians"
+    role: "supporting_work"
+    loc: "第27章 L318"
+    desc: "马戈工作室的内刊，攻击「广告技师」的「神秘的公式」，指责他们只能搞定「低能的观众」。是意大利广告业「艺术家路线 vs 科学说服路线」之争的文本现场。"
+    trans: {name_original: "A Punch in the Eye", name_zh: "直击双眼", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"性质": "工作室内刊", "立场": "反「广告技师」", "攻击对象": "神秘公式、低能观众"}
+    tags: [ch27, publication, italy, advertising, polemic]
+    rel:
+      - ["institutions/studio-maga.md", "published_by", "马戈工作室的内刊《直击双眼》（A Punch in the Eye）", "第27章 L318"]
+      - ["terms/advertising-technician.md", "challenged_by", "攻击他们的“神秘的公式”，指责他们只能搞定“低能的观众”", "第27章 L318"]
+    note: "刊名原文为英文，本章以英文给出并意译。"
+
+  - slug: "luciano-ramo"
+    type: "person"
+    title: "卢西亚诺·雷默"
+    en: "Luciano Ramo"
+    sub_type: "poster_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-advertising-technicians"
+    role: "context_person"
+    loc: "第27章 L318"
+    desc: "海报艺术家，1917 年即提出「现代广告要求艺术家的创意应该从属于科学的说服策略」——是意大利「广告技师」路线的早期倡导者。"
+    trans: {name_original: "Luciano Ramo", name_zh: "卢西亚诺·雷默", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1959", "身份": "海报艺术家", "1917": "提出创意服从科学说服"}
+    tags: [ch27, person, italy, poster, advertising]
+    rel:
+      - ["terms/advertising-technician.md", "influenced", "早在1917年，海报艺术家卢西亚诺·雷默（Luciano Ramo, 1886—1959）就提出现代广告要求艺术家的创意应该从属于科学的说服策略", "第27章 L318"]
+    note: "原文译名「雷默」，意大利语 Ramo 应作「拉莫」；照录原文。"
+
+  - slug: "advertising-technician"
+    type: "term"
+    title: "广告技师"
+    en: "Advertising technician"
+    sub_type: "profession"
+    sec: "ch27.S07"
+    topic: "ch27-s07-advertising-technicians"
+    role: "key_term"
+    loc: "第27章 L318"
+    desc: "1910 年代后期在意大利出现的新型职业：多无艺术背景，把广告当作销售问题而非艺术，主张以「科学的说服策略」取代艺术创意。马戈工作室的《直击双眼》视其为敌手。"
+    trans: {name_original: "Advertising technician", name_zh: "广告技师", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"出现": "1910 年代后期", "特征": "无艺术背景", "主张": "广告是销售问题", "对手": "马戈工作室"}
+    tags: [ch27, term, italy, advertising, profession]
+    rel:
+      - ["persons/luciano-ramo.md", "associated_person", "一种更应该称为“广告技师”（advertising technician）的新型职业出现了", "第27章 L318"]
+      - ["publications/a-punch-in-the-eye.md", "challenges_claim", "马戈工作室的内刊《直击双眼》（A Punch in the Eye）攻击他们的“神秘的公式”", "第27章 L318"]
+    note: "这是意大利广告业第一次「职业化」的分裂：艺术家 vs 技师，本章把它当作版面现代主义的前史。"
+
+  - slug: "federico-seneca"
+    type: "person"
+    title: "费德里克·塞涅卡"
+    en: "Federico Seneca"
+    sub_type: "poster_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-seneca-buitoni"
+    role: "key_person"
+    loc: "第27章 L325"
+    desc: "最初受杜多维奇影响，在与比托尼-佩鲁吉娜多年合作中形成个人风格。擅长以彩色背景衬托单一形象，但形象比卡皮耶罗更抽象：画得像商标、没有面部特征、强调身体圆润造型——佩鲁吉娜的非洲女人、拉马佐蒂的礼服男士、莫迪亚诺的头巾男人、比托尼的绿衣修女与端面碗的厨师。"
+    trans: {name_original: "Federico Seneca", name_zh: "费德里克·塞涅卡", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1976", "影响": "杜多维奇", "手法": "彩色背景＋商标化形象", "客户": "比托尼、佩鲁吉娜、拉马佐蒂、莫迪亚诺"}
+    tags: [ch27, person, italy, poster, advertising]
+    rel:
+      - ["persons/marcello-dudovich.md", "influenced_by", "费德里克·塞涅卡（Federico Seneca, 1891—1976）最初受到马塞洛·杜多维奇的影响", "第27章 L325"]
+      - ["institutions/buitoni.md", "associated_institution", "在与大型食品公司比托尼-佩鲁吉娜（Buitoni-Perugina）合作的多年中", "第27章 L325"]
+      - ["institutions/perugina.md", "associated_institution", "以佩鲁吉娜（Perugina）品牌销售巧克力", "第27章 L325"]
+    note: "图27.19 为其约 1928 年的比托尼海报。"
+
+  - slug: "campari"
+    type: "institution"
+    title: "堪培利公司"
+    en: "Campari"
+    sub_type: "beverage_company"
+    sec: "ch27.S07"
+    topic: "ch27-s07-poster-artists"
+    role: "supporting_institution"
+    loc: "第27章 L304"
+    desc: "开胃酒与啤酒制造商，意大利广告史上最重要的客户之一。以个人方式聘请平面艺术家而非设广告部，合作者更具创造力：卡皮耶罗的小丑与橙皮海报、德佩罗的黑白报纸广告、尼佐里 1926 年的酒瓶静物画皆为其所作。"
+    trans: {name_original: "Campari", name_zh: "堪培利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"产品": "开胃酒、啤酒", "委托方式": "个人聘请艺术家", "合作者": "卡皮耶罗、德佩罗、尼佐里"}
+    tags: [ch27, institution, italy, beverage, brand, advertising]
+    rel:
+      - ["persons/leonetto-cappiello.md", "associated_person", "在一张20世纪20年代早期为开胃酒和啤酒制造商堪培利（Campari）设计的海报中", "第27章 L304"]
+      - ["persons/fortunato-depero.md", "associated_person", "例如福尔图纳托·德佩罗的黑白报纸广告", "第27章 L313"]
+      - ["persons/marcello-nizzoli.md", "associated_person", "在1926年为堪培尔公司设计的几张画报中", "第27章 L329"]
+    note: "原文三处译名不一：「堪培利」（L304、L313）、「堪培尔」（L329）；卡片统一「堪培利」。"
+
+  - slug: "buitoni"
+    type: "institution"
+    title: "比托尼"
+    en: "Buitoni"
+    sub_type: "food_company"
+    sec: "ch27.S07"
+    topic: "ch27-s07-seneca-buitoni"
+    role: "supporting_institution"
+    loc: "第27章 L325"
+    desc: "以「比托尼」品牌销售意大利面的食品公司，与佩鲁吉娜同属比托尼-佩鲁吉娜集团。塞涅卡为其设计了著名的绿衣修女与端面碗厨师形象。亦设有广告部。"
+    trans: {name_original: "Buitoni", name_zh: "比托尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"产品": "意大利面", "集团": "Buitoni-Perugina", "广告": "绿衣修女、厨师"}
+    tags: [ch27, institution, italy, food, brand]
+    rel:
+      - ["persons/federico-seneca.md", "associated_person", "这家公司以比托尼（Buitoni）的品牌销售意大利面", "第27章 L325"]
+      - ["institutions/perugina.md", "associated_institution", "以佩鲁吉娜（Perugina）品牌销售巧克力", "第27章 L325"]
+    note: "本章把它列为「成立广告部」的公司之一（L313）。"
+
+  - slug: "perugina"
+    type: "institution"
+    title: "佩鲁吉娜"
+    en: "Perugina"
+    sub_type: "food_company"
+    sec: "ch27.S07"
+    topic: "ch27-s07-seneca-buitoni"
+    role: "supporting_institution"
+    loc: "第27章 L325"
+    desc: "以巧克力为主打的意大利食品品牌，与比托尼同属一个集团。塞涅卡为其画过「带着几篮可可豆的裸胸非洲女人」——本章以此说明其形象在种族与性别上的殖民式想象。"
+    trans: {name_original: "Perugina", name_zh: "佩鲁吉娜", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"产品": "巧克力", "集团": "Buitoni-Perugina", "形象": "持可可豆的非洲女人"}
+    tags: [ch27, institution, italy, food, brand]
+    rel:
+      - ["persons/federico-seneca.md", "associated_person", "无论是为佩鲁吉娜设计的带着几篮可可豆的裸胸的非洲女人", "第27章 L325"]
+      - ["institutions/buitoni.md", "associated_institution", "这家公司以比托尼（Buitoni）的品牌销售意大利面，以佩鲁吉娜（Perugina）品牌销售巧克力", "第27章 L325"]
+    note: "「裸胸非洲女人」是本章对殖民地想象进入商业图像的明确批评点。"
+
+  - slug: "noveltex"
+    type: "institution"
+    title: "诺文泰斯特"
+    en: "Noveltex"
+    sub_type: "clothing_manufacturer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-advertising-technicians"
+    role: "supporting_institution"
+    loc: "第27章 L320"
+    desc: "衬衫制造商，1928 年经多兰德工作室与塞波合作，产出系列海报：既有描绘一件衬衫的设计，也有在几何形状与有限颜色的平面上的衬衫领子。整体系列形式构成一致。"
+    trans: {name_original: "Noveltex", name_zh: "诺文泰斯特", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"产品": "衬衫", "1928": "与塞波合作系列海报", "特点": "形式构成一致"}
+    tags: [ch27, institution, italy, clothing, brand]
+    rel:
+      - ["persons/severo-pozzati.md", "associated_person", "开始与一家衬衫制造商——诺文泰斯特（Noveltex）合作，创造了一系列海报", "第27章 L320"]
+    note: "这是本章唯一具体描述「系列一致性」的商业广告案。"
+
+  - slug: "gino-boccasile"
+    type: "person"
+    title: "吉诺·布卡赛尔"
+    en: "Gino Boccasile"
+    sub_type: "poster_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-italian-ad-artists"
+    role: "key_person"
+    loc: "第27章 L331"
+    desc: "漫画与时尚插画出身的海报艺术家，对同代设计师影响深远。广告海报逐渐集中于裸女画：匀称丰满、眼睛常闭以表现狂喜。二战期间是法西斯首席海报宣传画家，把法西斯男性画成肌肉发达的英雄，并创作贬低犹太人与黑人的种族主义图像。战后回到广告海报。"
+    trans: {name_original: "Gino Boccasile", name_zh: "吉诺·布卡赛尔", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1952", "出身": "漫画家、时尚插画", "特征": "裸女画", "二战": "法西斯首席海报画家", "战后": "回商业广告"}
+    tags: [ch27, person, italy, poster, propaganda, advertising]
+    rel:
+      - ["institutions/acta-studio.md", "member_of", "布卡赛尔最初在阿方斯·毛赞（Alphonse Mauzan）的工作室工作，接着转去ACTA工作室", "第27章 L333"]
+      - ["persons/mussolini.md", "associated_person", "他将法西斯男性描绘为肌肉发达的英雄，正如墨索里尼希望看到的那样", "第27章 L331"]
+      - ["terms/propaganda.md", "instantiates", "他将法西斯男性描绘为肌肉发达的英雄", "第27章 L331"]
+    note: "本章对其战后「丰满妇女＋产品」的连续性不作褒贬，只记事实；译名原文作「布卡赛尔」。"
+
+  - slug: "mario-gros"
+    type: "person"
+    title: "马里奥·格罗斯"
+    en: "Mario Gros"
+    sub_type: "poster_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-italian-ad-artists"
+    role: "supporting_person"
+    loc: "第27章 L333"
+    desc: "1930 年代以国际插画体裁创作广告海报的意大利艺术家之一，并与格若斯-莫提联合创立 UPI 工作室。"
+    trans: {name_original: "Mario Gros", name_zh: "马里奥·格罗斯", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1977", "身份": "海报艺术家", "组织": "UPI（联合创立）"}
+    tags: [ch27, person, italy, poster, advertising]
+    rel:
+      - ["institutions/upi-studio.md", "creator_of", "由安吉西亚·格若斯-莫提和海报艺术家马里奥·格若斯（Mario Gros）联合创立的UPI", "第27章 L333"]
+    note: "本章把他列在「借鉴法、德、瑞士杂志插画风格」的一组人中。"
+
+  - slug: "paolo-garretto"
+    type: "person"
+    title: "保罗·嘉瑞图"
+    en: "Paolo Garretto"
+    sub_type: "poster_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-italian-ad-artists"
+    role: "supporting_person"
+    loc: "第27章 L327"
+    desc: "1930 年代广告海报艺术家之一，与格罗斯、明戈齐等并列，作品属借鉴法国时装画与漫画的「插画体裁」。"
+    trans: {name_original: "Paolo Garretto", name_zh: "保罗·嘉瑞图", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1989", "身份": "海报艺术家", "风格": "法国式插画"}
+    tags: [ch27, person, italy, poster, advertising]
+    rel:
+      - ["terms/art-deco.md", "associated_work", "有马里奥·格罗斯（Mario Gros, 1888—1977）、乔凡尼·明戈齐（Giovanni Mingozzi, 1891—?）、保罗·嘉瑞图（Paolo Garretto, 1903—1989）", "第27章 L327"]
+    note: "这一关联仅表示他属于该段列举的广告艺术家群体，非风格归属。"
+
+  - slug: "plinio-codognato"
+    type: "person"
+    title: "皮里尼奥·科多格纳托"
+    en: "Plinio Codognato"
+    sub_type: "poster_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-italian-ad-artists"
+    role: "supporting_person"
+    loc: "第27章 L327"
+    desc: "海报艺术家，在充满动感的汽车与赛车海报中保留了未来主义传统——是未来主义视觉语言进入商业广告的少数例子。"
+    trans: {name_original: "Plinio Codognato", name_zh: "皮里尼奥·科多格纳托", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1878—1940", "身份": "海报艺术家", "题材": "汽车与赛车", "风格": "未来主义"}
+    tags: [ch27, person, italy, poster, futurism]
+    rel:
+      - ["terms/second-futurism.md", "influenced_by", "皮里尼奥·科多格纳托（Plinio Codognato, 1878—1940）在他充满动感的汽车和赛车海报中保留了未来主义的传统", "第27章 L327"]
+    note: "这是本章唯一把未来主义与赛车广告直接挂钩的表述。"
+
+  - slug: "acta-studio"
+    type: "institution"
+    title: "ACTA 工作室"
+    en: "ACTA"
+    sub_type: "graphic_studio"
+    sec: "ch27.S07"
+    topic: "ch27-s07-milan-studios"
+    role: "supporting_institution"
+    loc: "第27章 L333"
+    desc: "米兰广告海报工作室之一，布卡赛尔离开毛赞工作室后转入此处。"
+    trans: {name_original: "ACTA", name_zh: "ACTA", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"地点": "米兰", "性质": "广告海报工作室", "关联": "布卡赛尔"}
+    tags: [ch27, institution, italy, advertising, studio]
+    rel:
+      - ["persons/gino-boccasile.md", "associated_person", "接着转去ACTA工作室", "第27章 L333"]
+    note: "本章只把它列为米兰众多工作室之一，未展开其作品。"
+
+  - slug: "upi-studio"
+    type: "institution"
+    title: "UPI 工作室"
+    en: "UPI"
+    sub_type: "graphic_studio"
+    sec: "ch27.S07"
+    topic: "ch27-s07-milan-studios"
+    role: "supporting_institution"
+    loc: "第27章 L333"
+    desc: "由安吉西亚·格若斯-莫提与海报艺术家马里奥·格罗斯联合创立的米兰工作室，属「设计并有时印刷」广告招贴的一类。"
+    trans: {name_original: "UPI", name_zh: "UPI", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"地点": "米兰", "创办": "格若斯-莫提、马里奥·格罗斯", "业务": "设计、印刷广告招贴"}
+    tags: [ch27, institution, italy, advertising, studio]
+    rel:
+      - ["persons/mario-gros.md", "creator_of", "由安吉西亚·格若斯-莫提和海报艺术家马里奥·格若斯（Mario Gros）联合创立的UPI", "第27章 L333"]
+    note: "联合创办人「安吉西亚·格若斯-莫提」本章未给生卒，未建独立卡。"
+
+  - slug: "acme-dalmonte"
+    type: "institution"
+    title: "ACME-戴尔蒙提广告公司"
+    en: "ACME-Dalmonte"
+    sub_type: "advertising_agency"
+    sec: "ch27.S07"
+    topic: "ch27-s07-milan-studios"
+    role: "key_institution"
+    loc: "第27章 L333"
+    desc: "1922 年由前插图画家、平面艺术家戴尔蒙提·卡索尼创建，是第一所也可能是最重要的意大利广告代理公司。以「代理公司」取代「平面工作室」，做整体策划而非单独平面设计。"
+    trans: {name_original: "ACME-Dalmonte", name_zh: "ACME-戴尔蒙提", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1922", "创办人": "戴尔蒙提·卡索尼", "地位": "第一所广告代理公司", "特征": "整体策划"}
+    tags: [ch27, institution, italy, advertising, agency]
+    rel:
+      - ["persons/luigi-dalmonte-casoni.md", "creator_of", "1922年由前插图画家、平面艺术家路易吉·戴尔蒙提·卡索尼（Luigi Dalmonte Casoni, 1881—1966）创建", "第27章 L333"]
+    note: "「代理公司 vs 平面工作室」的区分，是本章把美国广告模式引入意大利的关键判断。"
+
+  - slug: "luigi-dalmonte-casoni"
+    type: "person"
+    title: "路易吉·戴尔蒙提·卡索尼"
+    en: "Luigi Dalmonte Casoni"
+    sub_type: "advertising_manager"
+    sec: "ch27.S07"
+    topic: "ch27-s07-milan-studios"
+    role: "supporting_person"
+    loc: "第27章 L333"
+    desc: "前插图画家与平面艺术家，曾短暂在纽约广告公司工作，1922 年创建 ACME-戴尔蒙提广告公司——把美国代理制带回意大利的人。"
+    trans: {name_original: "Luigi Dalmonte Casoni", name_zh: "路易吉·戴尔蒙提·卡索尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1881—1966", "经历": "纽约广告公司短期工作", "1922": "创建 ACME-戴尔蒙提"}
+    tags: [ch27, person, italy, advertising, graphic_design]
+    rel:
+      - ["institutions/acme-dalmonte.md", "creator_of", "1922年由前插图画家、平面艺术家路易吉·戴尔蒙提·卡索尼（Luigi Dalmonte Casoni, 1881—1966）创建", "第27章 L333"]
+    note: "「曾在纽约广告公司短暂工作」是他引入代理制的直接经验来源。"
+
+  - slug: "balza-ricc"
+    type: "institution"
+    title: "巴尔扎-瑞斯"
+    en: "Balza-Ricc"
+    sub_type: "advertising_agency"
+    sec: "ch27.S07"
+    topic: "ch27-s07-milan-studios"
+    role: "supporting_institution"
+    loc: "第27章 L333"
+    desc: "1931 年由瑞斯阿迪与米兰「文艺复兴」商场广告部前领导巴尔扎雷蒂创建的广告代理公司，属意大利第二代代理机构。"
+    trans: {name_original: "Balza-Ricc", name_zh: "巴尔扎-瑞斯", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1931", "创办人": "瑞斯阿迪、巴尔扎雷蒂", "性质": "广告代理"}
+    tags: [ch27, institution, italy, advertising, agency]
+    rel:
+      - ["persons/giulio-ricciardi.md", "creator_of", "1931年由吉乌里奥·瑞斯阿迪（Giulio Ricciardi，生卒不详）", "第27章 L333"]
+      - ["persons/pier-luigi-balzaretti.md", "creator_of", "和米兰“文艺复兴”商场广告部的前领导皮埃尔·路易吉·巴尔扎雷蒂", "第27章 L333"]
+    note: "公司名由两位创办人姓氏缩合（Balza + Ricc）。"
+
+  - slug: "giulio-ricciardi"
+    type: "person"
+    title: "吉乌里奥·瑞斯阿迪"
+    en: "Giulio Ricciardi"
+    sub_type: "advertising_manager"
+    sec: "ch27.S07"
+    topic: "ch27-s07-milan-studios"
+    role: "context_person"
+    loc: "第27章 L333"
+    desc: "巴尔扎-瑞斯广告代理公司创办人之一。原文生卒不详。"
+    trans: {name_original: "Giulio Ricciardi", name_zh: "吉乌里奥·瑞斯阿迪", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "生卒不详", "1931": "创办巴尔扎-瑞斯"}
+    tags: [ch27, person, italy, advertising]
+    rel:
+      - ["institutions/balza-ricc.md", "creator_of", "1931年由吉乌里奥·瑞斯阿迪（Giulio Ricciardi，生卒不详）", "第27章 L333"]
+    note: "原文译名以「瑞斯」对应 Ricci，公司名 Ricc 亦由此。"
+
+  - slug: "pier-luigi-balzaretti"
+    type: "person"
+    title: "皮埃尔·路易吉·巴尔扎雷蒂"
+    en: "Pier Luigi Balzaretti"
+    sub_type: "advertising_manager"
+    sec: "ch27.S07"
+    topic: "ch27-s07-milan-studios"
+    role: "context_person"
+    loc: "第27章 L333"
+    desc: "米兰「文艺复兴」商场广告部前领导，1931 年与瑞斯阿迪合创巴尔扎-瑞斯。原文生卒不详。"
+    trans: {name_original: "Pier Luigi Balzaretti", name_zh: "皮埃尔·路易吉·巴尔扎雷蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "生卒不详", "曾任": "文艺复兴商场广告部领导", "1931": "创办巴尔扎-瑞斯"}
+    tags: [ch27, person, italy, advertising]
+    rel:
+      - ["institutions/balza-ricc.md", "creator_of", "皮埃尔·路易吉·巴尔扎雷蒂（Pier Luigi Balzaretti，生卒不详）创建", "第27章 L333"]
+      - ["institutions/rinascimento-store.md", "associated_institution", "米兰“文艺复兴”商场广告部的前领导", "第27章 L333"]
+    note: "百货公司广告部出身转办代理公司，是意大利广告业人才流动的典型路径。"
+
+  - slug: "modern-office"
+    type: "publication"
+    title: "《现代办公室》"
+    en: "The Modern Office"
+    sub_type: "trade_journal"
+    sec: "ch27.S07"
+    topic: "ch27-s07-milan-studios"
+    role: "supporting_work"
+    loc: "第27章 L335"
+    desc: "当时探讨广告代理理论与方法的重要出版物。本章仅一句提及，未展开其内容。"
+    trans: {name_original: "The Modern Office", name_zh: "现代办公室", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"性质": "行业出版物", "主题": "广告代理的理论与方法"}
+    tags: [ch27, publication, italy, advertising]
+    rel:
+      - ["institutions/acme-dalmonte.md", "associated_institution", "《现代办公室》（The Modern Office）是当时重要的探讨广告代理的理论和方法的出版物", "第27章 L335"]
+    note: "刊名原文为英文，本章以英文给出；其与 ACME 的关系本章未明说，此关联仅表同属代理制话题。"

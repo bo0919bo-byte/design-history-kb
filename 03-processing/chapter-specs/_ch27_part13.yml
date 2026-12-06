@@ -1,0 +1,94 @@
+  - slug: "modernism-under-dictatorship"
+    type: "term"
+    title: "独裁政权下的现代主义"
+    en: "Modernism under dictatorship"
+    sub_type: "historiographical_concept"
+    sec: "ch27.S01"
+    topic: "ch27-s01-modernism-under-dictatorship"
+    role: "key_term"
+    loc: "第27章 L12"
+    desc: "本章的总纲概念：1920—1940 年间意大利、德国、苏联、葡萄牙四个独裁政权都没有建立单一的「法西斯风格」，现代主义在四种不同的国家—设计关系下存续或中断。墨索里尼容忍现代主义与纪念式并存；希特勒以民族主义「国家」风格压制魏玛现代主义，却保留了工薪住宅与功能性家具的目标；斯大林关闭高等艺术暨技术学院、以「社会主义现实主义」收编先锋派；萨拉查的宣传机构反而由前现代主义者主持。"
+    trans: {name_original: "Modernism under dictatorship", name_zh: "独裁政权下的现代主义", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"时段": "1922—1940", "政权数": "4", "共同点": "国家把设计纳入宣传与建设", "差异": "对现代主义的容忍度"}
+    tags: [ch27, term, europe, dictatorship, modernism, comparative]
+    rel:
+      - ["persons/mussolini.md", "associated_person", "虽然他扶植一种宏大而浮夸的建筑和视觉风格，但在他统治时期，现代主义建筑、家具设计、平面设计也很繁荣", "第27章 L8"]
+      - ["persons/adolf-hitler.md", "associated_person", "纳粹试图建立一种与保守的民族主义传统相关的“国家”风格", "第27章 L10"]
+      - ["persons/stalin.md", "associated_person", "设定了一种“社会主义现实主义”的纪念式风格", "第27章 L12"]
+      - ["persons/salazar.md", "associated_person", "许多为“新国家”工作的艺术家来自之前的现代主义阵营", "第27章 L14"]
+      - ["institutions/vkhutemas.md", "associated_institution", "他关闭了莫斯科高等艺术暨技术学院（Vkhutemas）", "第27章 L12"]
+    note: "原文四段对照是本章的方法论声明：不以「独裁＝反现代」立论，而以「容忍度」分型。此卡是全书「设计与国家」主题在 1920—1940 段的枢纽。"
+
+  - slug: "futurism-fascism-entanglement"
+    type: "term"
+    title: "未来主义与法西斯的错综关系"
+    en: "Futurism and Fascism"
+    sub_type: "historiographical_concept"
+    sec: "ch27.S03"
+    topic: "ch27-s03-futurism-and-fascism"
+    role: "key_term"
+    loc: "第27章 L66"
+    desc: "本章对「未来主义＝法西斯艺术」这一等式的小心修正：「第二未来主义」参与者远多于开创者，趣味各不相同，很难说未来主义都倾向法西斯主义。一部分人（如普兰波利尼）通过国家项目深化艺术理念，未来主义的视觉与修辞经多种途径进入法西斯文化实践；马里内蒂 1930 年代仍与墨索里尼保持联系，但其他未来主义者与法西斯政党并无联系，作品也未过度服从党的目的。"
+    trans: {name_original: "Futurism and Fascism", name_zh: "未来主义与法西斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"判断": "关系错综复杂", "反例": "多数后期未来主义者与党无联系", "通道": "国家项目＋视觉修辞", "关键人物": "普兰波利尼、马里内蒂"}
+    tags: [ch27, term, italy, futurism, fascism, historiography]
+    rel:
+      - ["persons/enrico-prampolini.md", "associated_person", "其中一些人，如普兰波利尼，通过一些国家项目深化自己的艺术理念", "第27章 L111"]
+      - ["persons/filippo-marinetti.md", "associated_person", "虽然马里内蒂在整个20世纪30年代都与墨索里尼保持联系，但其他未来主义者与法西斯政党并无联系", "第27章 L111"]
+      - ["persons/mussolini.md", "associated_person", "未来主义的视觉和修辞风格通过多种途径，在法西斯政府的文化实践和产品中得到应用", "第27章 L111"]
+    note: "此卡与「第二未来主义」卡（L64–L66）互为正反：后者讲组织与人事，此卡讲史学判断。写作本书时不可把两者混为「法西斯未来主义」。"
+
+  - slug: "les-mots-en-liberte-futuriste"
+    type: "publication"
+    title: "《自由的未来主义的诗》"
+    en: "Les Mots en Liberté Futuriste"
+    sub_type: "book"
+    sec: "ch27.S03"
+    topic: "ch27-s03-second-futurism"
+    role: "supporting_publication"
+    loc: "第27章 L66"
+    desc: "马里内蒂 1919 年出版的著作，保持其富有戏剧性的版式；但大部分内容创作于一战前与一战期间，属战前未来主义排版实验的汇编而非战后新作。本章用它说明「第二未来主义」在出版物上的激进度其实来自旧作。"
+    trans: {name_original: "Les Mots en Liberté Futuriste", name_zh: "自由的未来主义的诗", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年代": "1919", "作者": "马里内蒂", "特征": "戏剧性版式", "内容": "多为一战前旧作"}
+    tags: [ch27, publication, italy, futurism, typography]
+    rel:
+      - ["persons/filippo-marinetti.md", "authored_by", "马里内蒂在1919年出版了他的著作《自由的未来主义的诗》（Les Mots en Liberté Futuriste）", "第27章 L66"]
+    note: "书名法文，本章以中文译名出现；`trans.lang` 记 French 依原书名。"
+
+  - slug: "futurist-exhibition-1919"
+    type: "event"
+    title: "1919 年第一届战后未来主义展"
+    en: "First postwar Futurist exhibition, 1919"
+    sub_type: "exhibition"
+    sec: "ch27.S03"
+    topic: "ch27-s03-second-futurism"
+    role: "key_event"
+    loc: "第27章 L64"
+    desc: "墨索里尼资助的第一届战后未来主义展览。它是「容忍而不授权」政策的具体证据：法西斯政权愿意出钱办展，却不让未来主义者进入政治或文化的权力位置。"
+    trans: {name_original: "First postwar Futurist exhibition", name_zh: "第一届战后未来主义展", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1919", "资助": "墨索里尼", "性质": "战后第一届", "政治含义": "容忍但不授权"}
+    tags: [ch27, event, italy, futurism, exhibition, fascism]
+    rel:
+      - ["persons/mussolini.md", "associated_person", "墨索里尼资助了1919年第一届战后未来主义展", "第27章 L64"]
+      - ["persons/filippo-marinetti.md", "associated_person", "马里内蒂战后一直为未来主义运动招募新成员", "第27章 L66"]
+      - ["terms/futurism-fascism-entanglement.md", "instantiates", "但让他们远离政治或文化上的权力位置", "第27章 L64"]
+    note: "原文未给展名与场馆，仅记「1919年第一届战后未来主义展」；`trans.status` 记 inferred。"
+
+  - slug: "italian-air-ministry"
+    type: "institution"
+    title: "意大利航空航天部"
+    en: "Italian Ministry of Aeronautics"
+    sub_type: "government_body"
+    sec: "ch27.S03"
+    topic: "ch27-s03-second-futurism"
+    role: "supporting_institution"
+    loc: "第27章 L290"
+    desc: "1923 年组建，将军事与民用航空合并，使意大利成为英国之后第二个设航空部的国家。它的成立把未来主义对飞行的迷恋与国家现代化叙事接上：1926 年任部长的巴尔博 1933 年率 24 架 S-55 往返芝加哥；萨沃亚-马尔凯蒂的 S-55 正是「响应了新成立的航空航天部的需求」而设计。"
+    trans: {name_original: "Ministero dell'Aeronautica", name_zh: "航空航天部", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"成立": "1923", "合并": "军事＋民用航空", "次序": "英国之后第二个", "部长": "巴尔博（1926 起）"}
+    tags: [ch27, institution, italy, aviation, state]
+    rel:
+      - ["persons/italo-balbo.md", "associated_person", "1926年担任航空部长的伊塔诺·巴尔博（Italo Balbo）", "第27章 L66"]
+      - ["works/savoia-marchetti-s55.md", "associated_work", "响应了新成立的航空航天部的需求", "第27章 L290"]
+      - ["terms/futurism-fascism-entanglement.md", "associated_institution", "未来主义对飞机和飞翔的兴趣与法西斯对飞行的兴趣如出一辙", "第27章 L66"]
+    note: "原文一处作「航空航天部」（L66），一处作「航天航空部」（L290），同指一部；意文名 `Ministero dell'Aeronautica` 为补，`trans.status` 记 inferred。"

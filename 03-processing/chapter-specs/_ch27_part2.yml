@@ -1,0 +1,376 @@
+  - slug: "filippo-marinetti"
+    type: "person"
+    title: "菲利波·托马索·马里内蒂"
+    en: "Filippo Tommaso Marinetti"
+    sub_type: "poet"
+    sec: "ch27.S03"
+    topic: "ch27-s03-second-futurism"
+    role: "key_person"
+    loc: "第27章 L66"
+    desc: "未来主义创始人。一战前与墨索里尼来往甚密，战后加入法西斯运动中央委员会、1919 年竞选国会，但被排除在权力位置之外。他持续招募「第二未来主义」成员，1919 年出版《自由的未来主义的诗》，1929 年办「飞行绘画」展（Aeropittura）。"
+    trans: {name_original: "Filippo Tommaso Marinetti", name_zh: "菲利波·托马索·马里内蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1876—1944", "身份": "诗人、未来主义创始人", "1919": "入法西斯中央委员会、竞选国会", "1929": "Aeropittura 展", "著作": "《自由的未来主义的诗》"}
+    tags: [ch27, person, italy, futurism, literature]
+    rel:
+      - ["terms/second-futurism.md", "influenced", "他们属于后来所称的“第二未来主义运动”", "第27章 L66"]
+      - ["events/aeropittura-1929.md", "associated_event", "马里内蒂在1929年确实举办了一场新的未来主义的宣言——“飞行绘画”展（Aeropittura）", "第27章 L66"]
+      - ["persons/mussolini.md", "associated_person", "战后，马里内蒂成为法西斯运动中央委员会的成员", "第27章 L64"]
+    note: "生卒 1876—1944 为通行值，本章未记；他与墨索里尼是「同路不同权」的关系（L64）。"
+
+  - slug: "second-futurism"
+    type: "term"
+    title: "第二未来主义"
+    en: "Second Futurism"
+    sub_type: "movement"
+    sec: "ch27.S03"
+    topic: "ch27-s03-second-futurism"
+    role: "key_term"
+    loc: "第27章 L66"
+    desc: "指一战后的未来主义阶段，用以区别于战前那场广受争议的先锋运动。人数远多于开创者，趣味各异，作品数量不多但仍有激进者；本章强调不能把他们都归为法西斯。"
+    trans: {name_original: "Second Futurism", name_zh: "第二未来主义", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"时间": "一战后", "特征": "人数多、趣味杂", "关系": "与法西斯部分重叠", "判断": "不能一概而论"}
+    tags: [ch27, term, italy, futurism]
+    rel:
+      - ["persons/filippo-marinetti.md", "associated_person", "马里内蒂战后一直为未来主义运动招募新成员", "第27章 L66"]
+    note: "「第二」是后世命名，不是当时自称；卡片按本章用法建。"
+
+  - slug: "aeropittura-1929"
+    type: "event"
+    title: "1929 年「飞行绘画」展"
+    en: "Aeropittura 1929"
+    sub_type: "exhibition"
+    sec: "ch27.S03"
+    topic: "ch27-s03-second-futurism"
+    role: "supporting_event"
+    loc: "第27章 L66"
+    desc: "马里内蒂 1929 年举办的未来主义新宣言展，展出与航空相关的绘画和雕塑。未来主义对飞行的兴趣与法西斯对航空的推崇同构：意大利 1923 年组建航空航天部，巴尔博 1933 年率 24 架 S-55 飞往芝加哥。"
+    trans: {name_original: "Aeropittura", name_zh: "飞行绘画", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"时间": "1929", "发起": "马里内蒂", "主题": "航空绘画与雕塑", "背景": "意大利航空部 1923"}
+    tags: [ch27, event, italy, futurism, aviation]
+    rel:
+      - ["persons/filippo-marinetti.md", "associated_person", "马里内蒂在1929年确实举办了一场新的未来主义的宣言——“飞行绘画”展（Aeropittura）", "第27章 L66"]
+    note: "这是未来主义与法西斯共享「飞行」意象的节点，也是 S06 航空段的前史。"
+
+  - slug: "world-futurist-reconstruction"
+    type: "publication"
+    title: "《世界的未来主义重建》"
+    en: "Futurist Reconstruction of the Universe"
+    sub_type: "manifesto"
+    sec: "ch27.S03"
+    topic: "ch27-s03-balla-depero-objects"
+    role: "key_work"
+    loc: "第27章 L68"
+    desc: "1915 年巴拉与德佩罗合写的宣言，号召创造适应动态世界的新物品：会变形的服装、塑料噪声喷泉、空中音乐会。本章判其「并不实际，但代表了一种适应新现代环境的可能性的视角」。"
+    trans: {name_original: "Ricostruzione futurista dell'universo", name_zh: "《世界的未来主义重建》", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1915", "作者": "巴拉、德佩罗", "主张": "新物品、可变形服装、噪声喷泉", "评价": "不实际但有视角"}
+    tags: [ch27, publication, italy, futurism, manifesto]
+    rel:
+      - ["persons/fortunato-depero.md", "created_by", "贾科莫·巴拉(Giacomo Balla, 1871—1958)和福尔图纳托·德佩罗（Fortunato Depero, 1892—1960）撰写了一份宣言《世界的未来主义重建》", "第27章 L68"]
+      - ["persons/giacomo-balla.md", "created_by", "贾科莫·巴拉(Giacomo Balla, 1871—1958)和福尔图纳托·德佩罗（Fortunato Depero, 1892—1960）撰写了一份宣言", "第27章 L68"]
+    note: "巴拉的战前绘画已在 ch18 建卡，本卡只记宣言本身，避免与其作品卡混同。"
+
+  - slug: "fortunato-depero"
+    type: "person"
+    title: "福尔图纳托·德佩罗"
+    en: "Fortunato Depero"
+    sub_type: "artist"
+    sec: "ch27.S03"
+    topic: "ch27-s03-balla-depero-objects"
+    role: "key_person"
+    loc: "第27章 L75"
+    desc: "1892—1960。未来主义艺术家、广告设计师。1919 年在罗韦雷托创办「德佩罗艺术之家」，做一次性家具、玩具、挂毯、枕头与衣服；做过「魔鬼酒店」的地狱／炼狱／天堂三间主题房；1927 年出版《德佩罗未来主义》，1932 年出版《未来主义公共艺术的宣言》，把广告定义为未来的艺术。"
+    trans: {name_original: "Fortunato Depero", name_zh: "福尔图纳托·德佩罗", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1960", "身份": "艺术家、广告设计师", "1919": "德佩罗艺术之家", "1927": "《德佩罗未来主义》", "1932": "《未来主义公共艺术的宣言》"}
+    tags: [ch27, person, italy, futurism, graphic_design]
+    rel:
+      - ["institutions/casa-darte-depero.md", "creator_of", "1919年在他的家乡——罗韦雷托，他创办了他的“德佩罗艺术之家”", "第27章 L75"]
+      - ["works/depero-futurista.md", "creator_of", "出版了一本他的广告平面设计的著作《德佩罗未来主义》", "第27章 L77"]
+      - ["works/bestetti-pavilion-1927.md", "creator_of", "德佩罗最耗费心力的广告项目是1927年为贝斯提尼、图米内利和特里尔（Bestetti, Tuminelli & Treves）出版社设计的展厅", "第27章 L82"]
+      - ["terms/typographic-architecture.md", "associated_work", "是德佩罗所称的“字体建筑”的典型例子", "第27章 L82"]
+    note: "他是第二未来主义中唯一以广告为主业的艺术家，本章称其「第一位专门担任广告艺术家的未来主义者」（L91）。"
+
+  - slug: "casa-darte-depero"
+    type: "institution"
+    title: "德佩罗艺术之家"
+    en: "Casa d'Arte Depero"
+    sub_type: "art_workshop"
+    sec: "ch27.S03"
+    topic: "ch27-s03-balla-depero-objects"
+    role: "supporting_institution"
+    loc: "第27章 L75"
+    desc: "德佩罗 1919 年在罗韦雷托创办的工作坊，仿巴拉的艺术之家。妻子带一队妇女织挂毯、缝衣枕并绣上他的设计，另一队男人做家具与木质玩具；他为工作坊设计的标志上，一名妇女在织机旁，更大的动态曲线形象可能是他自己。"
+    trans: {name_original: "Casa d'Arte Depero", name_zh: "德佩罗艺术之家", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1919", "地点": "罗韦雷托", "产品": "家具、玩具、挂毯、衣服", "组织": "妇女织造队 + 男工队"}
+    tags: [ch27, institution, italy, futurism, craft]
+    rel:
+      - ["persons/fortunato-depero.md", "associated_person", "1919年在他的家乡——罗韦雷托，他创办了他的“德佩罗艺术之家”", "第27章 L75"]
+    note: "这是「手工工坊 + 署名设计」的模式，与未来主义的机器崇拜相反。"
+
+  - slug: "depero-futurista"
+    type: "work"
+    title: "《德佩罗未来主义》"
+    en: "Depero futurista"
+    sub_type: "book"
+    sec: "ch27.S03"
+    topic: "ch27-s03-balla-depero-objects"
+    role: "supporting_work"
+    loc: "第27章 L77"
+    desc: "1927 年德佩罗与飞行员、未来主义者阿扎瑞合作的广告平面设计著作（图 27.03）。书不用普通装订，页面与封面用两颗螺钉和螺母固定，把未来主义理念做成实物。"
+    trans: {name_original: "Depero futurista", name_zh: "《德佩罗未来主义》", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1927", "合作": "阿扎瑞 1895—1930", "装订": "螺钉与螺母", "图版": "图 27.03"}
+    tags: [ch27, work, italy, futurism, book]
+    rel:
+      - ["persons/fortunato-depero.md", "created_by", "出版了一本他的广告平面设计的著作《德佩罗未来主义》", "第27章 L77"]
+    note: "「螺钉装订」是本书最著名的物质性设计，也是意大利未来主义书籍艺术的代表。"
+
+  - slug: "bestetti-pavilion-1927"
+    type: "work"
+    title: "贝斯提尼出版社展厅"
+    en: "Bestetti, Tuminelli & Treves pavilion"
+    sub_type: "exhibition_pavilion"
+    sec: "ch27.S03"
+    topic: "ch27-s03-depero-typographic-architecture"
+    role: "supporting_work"
+    loc: "第27章 L82"
+    desc: "德佩罗 1927 年为第 3 届蒙扎双年展设计的出版社展厅（图 27.04）：小建筑贴满巨大三维字母拼出社名，每侧有字母柱，室内展架也做成字母。它是「字体建筑」的典型，并影响了 1932 年法西斯革命展的巨型字母立面。"
+    trans: {name_original: "Padiglione Bestetti, Tuminelli & Treves", name_zh: "贝斯提尼出版社展厅", name_original_language: "Italian", translation_status: "provisional"}
+    fields: {"年代": "1927", "场合": "第 3 届蒙扎双年展", "手法": "三维字母、字母柱", "图版": "图 27.04"}
+    tags: [ch27, work, italy, exhibition, typography]
+    rel:
+      - ["persons/fortunato-depero.md", "created_by", "德佩罗最耗费心力的广告项目是1927年为贝斯提尼、图米内利和特里尔（Bestetti, Tuminelli & Treves）出版社设计的展厅", "第27章 L82"]
+      - ["terms/typographic-architecture.md", "instantiates", "是德佩罗所称的“字体建筑”的典型例子", "第27章 L82"]
+      - ["events/fascist-revolution-exhibition-1932.md", "associated_event", "蒙扎展厅却似乎影响了后来为法西斯政府设计的一些建筑，它们的立面上使用了巨大三维字母", "第27章 L82"]
+    note: "这是「字体从版面走向建筑」的关键作品，本章把它视为法西斯展馆立面的先例。"
+
+  - slug: "typographic-architecture"
+    type: "term"
+    title: "字体建筑"
+    en: "Typographic architecture"
+    sub_type: "design_method"
+    sec: "ch27.S03"
+    topic: "ch27-s03-depero-typographic-architecture"
+    role: "supporting_term"
+    loc: "第27章 L82"
+    desc: "德佩罗的用语：把三维字母当作建筑构件——柱、檐、展架都由字母构成，使建筑与广告牌合一。它源于 1915 年《世界的未来主义重建》中的「动态物体」，并被法西斯展馆立面广泛采用。"
+    trans: {name_original: "Typographic architecture", name_zh: "字体建筑", name_original_language: "English", translation_status: "provisional"}
+    fields: {"提出": "德佩罗", "年代": "1920 年代", "手法": "三维字母作构件", "影响": "法西斯展馆立面"}
+    tags: [ch27, term, italy, typography, exhibition]
+    rel:
+      - ["persons/fortunato-depero.md", "associated_person", "是德佩罗所称的“字体建筑”的典型例子", "第27章 L82"]
+      - ["works/bestetti-pavilion-1927.md", "exemplified_by", "这个小建筑上贴着巨大的三维字母，拼出出版社的名字", "第27章 L82"]
+    note: "这是本章唯一以「字体即结构」命名的术语，卡片按方法建。"
+
+  - slug: "tullio-dalbisola"
+    type: "person"
+    title: "图立诺·D. 奥比索拉"
+    en: "Tullio d'Albisola"
+    sub_type: "ceramic_designer"
+    sec: "ch27.S03"
+    topic: "ch27-s03-futurist-ceramics"
+    role: "key_person"
+    loc: "第27章 L86"
+    desc: "1899—1971。诗人、辩论家、陶艺家。在父亲创办的马佐蒂之家做未来主义陶瓷，1929 年起展出弧形花瓶、抛射体花瓶、电「糖果」等；他造「航空陶瓷」一词，1938 年与马里内蒂合写《未来主义陶瓷宣言》。"
+    trans: {name_original: "Tullio d'Albisola", name_zh: "图立诺·D. 奥比索拉", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1971", "身份": "诗人、陶艺家", "工厂": "马佐蒂之家", "1929": "未来主义陶瓷展", "1938": "《未来主义陶瓷宣言》"}
+    tags: [ch27, person, italy, futurism, ceramics]
+    rel:
+      - ["institutions/mazzotti-house.md", "associated_institution", "在他父亲创建的陶瓷厂“马佐蒂之家”设计和制造未来主义陶瓷作品", "第27章 L86"]
+      - ["terms/aeroceramics.md", "influenced", "他创造了“航空陶瓷”（aeroceramics）这个词语", "第27章 L86"]
+    note: "原文把名字写作「图立诺·D.奥比索拉」，姓氏 d'Albisola 即其出生地小镇名。"
+
+  - slug: "mazzotti-house"
+    type: "institution"
+    title: "马佐蒂之家"
+    en: "Casa Mazzotti"
+    sub_type: "ceramics_factory"
+    sec: "ch27.S03"
+    topic: "ch27-s03-futurist-ceramics"
+    role: "supporting_institution"
+    loc: "第27章 L86"
+    desc: "奥比索拉的父亲在奥比索拉小镇创办的陶瓷厂。1930 年代迁新址后，奥比索拉邀请罗索、莫那、法尔法、贝妮代塔等未来主义者为工厂设计可生产的陶瓷；部分产品装饰飞机图案，被称为「飞机未来主义者」。"
+    trans: {name_original: "Casa Mazzotti", name_zh: "马佐蒂之家", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"地点": "奥比索拉小镇", "性质": "家族陶瓷厂", "1930s": "邀未来主义者设计", "特征": "飞机图案、航空陶瓷"}
+    tags: [ch27, institution, italy, ceramics, futurism]
+    rel:
+      - ["persons/tullio-dalbisola.md", "associated_person", "在他父亲创建的陶瓷厂“马佐蒂之家”设计和制造未来主义陶瓷作品", "第27章 L86"]
+    note: "家族工厂 + 前卫艺术家，是意大利未来主义唯一进入「可生产」状态的模式。"
+
+  - slug: "aeroceramics"
+    type: "term"
+    title: "航空陶瓷"
+    en: "Aeroceramics"
+    sub_type: "product_category"
+    sec: "ch27.S03"
+    topic: "ch27-s03-futurist-ceramics"
+    role: "supporting_term"
+    loc: "第27章 L86"
+    desc: "奥比索拉造的术语，指装饰飞机图案的未来主义陶瓷，也指其「飞行」趣味的整套产品。它试图以陶瓷挑战塞夫尔、威尼斯的传统陶瓷，以及庞蒂为理查德-吉诺里设计的古典路线。"
+    trans: {name_original: "Aeroceramics", name_zh: "航空陶瓷", name_original_language: "English", translation_status: "provisional"}
+    fields: {"提出": "奥比索拉", "装饰": "飞机图案", "对手": "塞夫尔、威尼斯、理查德-吉诺里"}
+    tags: [ch27, term, italy, ceramics, futurism]
+    rel:
+      - ["persons/tullio-dalbisola.md", "associated_person", "他创造了“航空陶瓷”（aeroceramics）这个词语", "第27章 L86"]
+      - ["institutions/mazzotti-house.md", "associated_institution", "马佐蒂工厂制造的一些未来主义陶瓷制品装饰着飞机的图案", "第27章 L86"]
+    note: "「航空」既是题材也是立场：它把未来主义的飞行崇拜落在日用品上。"
+
+  - slug: "nicolai-diulgheroff"
+    type: "person"
+    title: "尼古拉·丢勒格若夫"
+    en: "Nicolai Diulgheroff"
+    sub_type: "designer"
+    sec: "ch27.S03"
+    topic: "ch27-s03-futurist-graphic-design"
+    role: "supporting_person"
+    loc: "第27章 L93"
+    desc: "1901—1982。比利时人，建筑师出身，曾为包豪斯学生，属「都灵未来主义者」。做广告招贴、出版物封面、展览，并为马佐蒂之家设计陶瓷；他发明「炮弹海报」——多方向对角运动的抽象物体、形态与字母。"
+    trans: {name_original: "Nicolai Diulgheroff", name_zh: "尼古拉·丢勒格若夫", name_original_language: "Bulgarian", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1982", "身份": "建筑师、设计师", "团体": "都灵未来主义者", "发明": "炮弹海报", "教育": "包豪斯"}
+    tags: [ch27, person, italy, futurism, graphic_design]
+    rel:
+      - ["terms/second-futurism.md", "influenced", "他是“都灵未来主义者”的成员", "第27章 L93"]
+      - ["institutions/mazzotti-house.md", "associated_institution", "并为奥比索拉的“马佐蒂之家”设计陶瓷品", "第27章 L93"]
+    note: "包豪斯出身却成为意大利未来主义海报家，是本章「技术跨国流动」的一例。"
+
+  - slug: "vinicio-paladini"
+    type: "person"
+    title: "维尼西奥·帕拉蒂尼"
+    en: "Vinicio Paladini"
+    sub_type: "architect"
+    sec: "ch27.S03"
+    topic: "ch27-s03-futurist-graphic-design"
+    role: "supporting_person"
+    loc: "第27章 L95"
+    desc: "1902—1971。政治上属左派的未来主义者，1920 年代初活跃。与帕纳吉一起把俄罗斯构成主义、达达与包豪斯带进意大利书籍封面，是最早使用蒙太奇的设计师之一。"
+    trans: {name_original: "Vinicio Paladini", name_zh: "维尼西奥·帕拉蒂尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1971", "身份": "建筑师", "政治": "左派", "手法": "蒙太奇、构成主义"}
+    tags: [ch27, person, italy, futurism, graphic_design]
+    rel:
+      - ["persons/ivo-pannaggi.md", "associated_person", "维尼西奥·帕拉蒂尼（Vinicio Paladini, 1902—1971）和伊沃·帕纳吉（Ivo Pannaggi, 1901—1981）都是政治上的左派", "第27章 L95"]
+      - ["terms/constructivism.md", "influenced_by", "他们的作品影响了俄罗斯构成主义、达达主义和包豪斯", "第27章 L95"]
+    note: "原文说他与帕纳吉「影响了俄罗斯构成主义」，方向与通常叙述相反，照录。"
+
+  - slug: "ivo-pannaggi"
+    type: "person"
+    title: "伊沃·帕纳吉"
+    en: "Ivo Pannaggi"
+    sub_type: "artist"
+    sec: "ch27.S03"
+    topic: "ch27-s03-futurist-graphic-design"
+    role: "supporting_person"
+    loc: "第27章 L95"
+    desc: "1901—1981。左派未来主义者，与帕拉蒂尼合作书籍封面，把构成主义与达达手法带入意大利平面设计，是最早使用蒙太奇的设计师之一。"
+    trans: {name_original: "Ivo Pannaggi", name_zh: "伊沃·帕纳吉", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1981", "身份": "艺术家", "政治": "左派", "手法": "蒙太奇"}
+    tags: [ch27, person, italy, futurism, graphic_design]
+    rel:
+      - ["persons/vinicio-paladini.md", "associated_person", "维尼西奥·帕拉蒂尼（Vinicio Paladini, 1902—1971）和伊沃·帕纳吉（Ivo Pannaggi, 1901—1981）都是政治上的左派", "第27章 L95"]
+    note: "左派未来主义者的存在，说明「未来主义＝法西斯」的等式在意大利并不成立。"
+
+  - slug: "bruno-munari"
+    type: "person"
+    title: "布鲁诺·莫那"
+    en: "Bruno Munari"
+    sub_type: "designer"
+    sec: "ch27.S03"
+    topic: "ch27-s03-munari-ricas"
+    role: "key_person"
+    loc: "第27章 L103"
+    desc: "1907—1998。意大利设计师。1929 年起自由接广告，1930 年代与瑞卡斯办意大利最早的平面设计工作室之一，为法西斯航空杂志《意大利之翼》做封面，尝试拼贴与蒙太奇；1937 年为马里内蒂《牛奶背心的诗》做封面，用照片与文字穿透，接近利西茨基。"
+    trans: {name_original: "Bruno Munari", name_zh: "布鲁诺·莫那", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1907—1998", "身份": "设计师", "工作室": "瑞卡斯-莫那", "作品": "《牛奶背心的诗》1937", "手法": "拼贴、蒙太奇、新版式"}
+    tags: [ch27, person, italy, graphic_design, futurism]
+    rel:
+      - ["persons/ricas.md", "associated_person", "布鲁诺·莫那（Bruno Munari, 1907—1998）和理查多·卡斯塔格尼迪（Riccardo Castagnedi, 1912—1999），笔名“瑞卡斯”（Ricas）", "第27章 L103"]
+      - ["works/milk-vest-poem.md", "creator_of", "1937年，莫那为马里内蒂名为《牛奶背心的诗》的长诗设计了封面和版式", "第27章 L105"]
+      - ["persons/el-lissitzky.md", "influenced_by", "和EL·李茨斯基一样，莫那通过照片和穿过文字的照片碎片，赋予书籍以一种电影的感觉", "第27章 L105"]
+    note: "原文把他写作「布鲁诺·莫那」，通译「布鲁诺·穆纳里」；卡片从原文。"
+
+  - slug: "ricas"
+    type: "person"
+    title: "瑞卡斯（理查多·卡斯塔格尼迪）"
+    en: "Ricas (Riccardo Castagnedi)"
+    sub_type: "graphic_designer"
+    sec: "ch27.S03"
+    topic: "ch27-s03-munari-ricas"
+    role: "supporting_person"
+    loc: "第27章 L105"
+    desc: "1912—1999。笔名瑞卡斯。与莫那合办意大利最早的平面设计工作室之一，为《意大利之翼》设计封面，是最早在意大利推动「新版式」的人之一。"
+    trans: {name_original: "Riccardo Castagnedi", name_zh: "瑞卡斯", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1912—1999", "笔名": "Ricas", "合作": "莫那", "刊物": "《意大利之翼》"}
+    tags: [ch27, person, italy, graphic_design, futurism]
+    rel:
+      - ["persons/bruno-munari.md", "associated_person", "莫那和瑞卡斯创办了他们自己的平面设计工作室", "第27章 L105"]
+      - ["institutions/studio-boggeri.md", "member_of", "理查多·卡斯塔格尼迪（瑞卡斯Ricas）", "第27章 L378"]
+      - ["events/triennale-1940-graphic-expo.md", "associated_event", "尼佐里、韦罗内西和瑞卡斯", "第27章 L382"]
+    note: "笔名比本名更常用，卡片标题两者并列以便检索。本章 L103（S03）与 L378（S07）两次出现，此处合并为一张卡以免重复建档。"
+
+  - slug: "milk-vest-poem"
+    type: "work"
+    title: "《牛奶背心的诗》"
+    en: "Poema del vestito di latte"
+    sub_type: "book"
+    sec: "ch27.S03"
+    topic: "ch27-s03-munari-ricas"
+    role: "supporting_work"
+    loc: "第27章 L105"
+    desc: "马里内蒂的长诗，1937 年由莫那设计封面与版式（图 27.06）。莫那没有模仿马里内蒂早期的喧闹版式，而采用「新版式」：照片与穿过文字的照片碎片赋予书籍电影感——意大利最早的新版式实践之一。"
+    trans: {name_original: "Poema del vestito di latte", name_zh: "《牛奶背心的诗》", name_original_language: "Italian", translation_status: "provisional"}
+    fields: {"年代": "1937", "作者": "马里内蒂", "设计": "莫那", "手法": "照片穿透文字", "图版": "图 27.06"}
+    tags: [ch27, work, italy, book, typography]
+    rel:
+      - ["persons/bruno-munari.md", "created_by", "1937年，莫那为马里内蒂名为《牛奶背心的诗》的长诗设计了封面和版式", "第27章 L105"]
+      - ["persons/filippo-marinetti.md", "created_by", "马里内蒂名为《牛奶背心的诗》的长诗", "第27章 L105"]
+    note: "这是莫那从未来主义转向新版式的标志作品，也是本章「利西茨基影响」的证据。"
+
+  - slug: "enrico-prampolini"
+    type: "person"
+    title: "安里科·普兰波利尼"
+    en: "Enrico Prampolini"
+    sub_type: "artist"
+    sec: "ch27.S03"
+    topic: "ch27-s03-prampolini-exhibitions"
+    role: "key_person"
+    loc: "第27章 L109"
+    desc: "1894—1956。未来主义早期成员，以抽象绘画与舞台设计闻名欧洲。为法西斯政权设计多个展览：1932 年与托里作法西斯革命展的一个房间，1936 年壁画展的三维墙，1938 年工余组织展、1938—1939 矿产展、1940 海外领土展的电子展台与锥形螺旋。"
+    trans: {name_original: "Enrico Prampolini", name_zh: "安里科·普兰波利尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1956", "身份": "艺术家、舞台设计师", "展览": "1932／1936／1938／1940", "手法": "抽象绘画转为空间"}
+    tags: [ch27, person, italy, futurism, exhibition]
+    rel:
+      - ["events/fascist-revolution-exhibition-1932.md", "associated_event", "1932年他和另一名未来主义者赫拉尔多·托里(Gerardo Dottori, 1884—1977)合作为“法西斯革命展”设计的一个房间", "第27章 L109"]
+      - ["events/overseas-territories-exhibition-1940.md", "associated_event", "1940年的“海外领土展”", "第27章 L109"]
+      - ["persons/gerardo-dottori.md", "associated_person", "1932年他和另一名未来主义者赫拉尔多·托里(Gerardo Dottori, 1884—1977)合作", "第27章 L109"]
+    note: "他是未来主义者在国家项目中最成功的一位，也是殖民宣传壁画的主要作者（L109）。"
+
+  - slug: "gerardo-dottori"
+    type: "person"
+    title: "赫拉尔多·托里"
+    en: "Gerardo Dottori"
+    sub_type: "painter"
+    sec: "ch27.S03"
+    topic: "ch27-s03-prampolini-exhibitions"
+    role: "supporting_person"
+    loc: "第27章 L109"
+    desc: "1884—1977。未来主义画家，1932 年与普兰波利尼合作设计法西斯革命展的一个房间，是「飞行绘画」的代表人物之一。"
+    trans: {name_original: "Gerardo Dottori", name_zh: "赫拉尔多·托里", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1977", "身份": "画家", "流派": "未来主义、飞行绘画"}
+    tags: [ch27, person, italy, futurism, painting]
+    rel:
+      - ["persons/enrico-prampolini.md", "associated_person", "1932年他和另一名未来主义者赫拉尔多·托里(Gerardo Dottori, 1884—1977)合作为“法西斯革命展”设计的一个房间", "第27章 L109"]
+    note: "原文把 Dottori 译作「托里」，与意大利姓氏 Dottori 对应，非「多托里」。"
+
+  - slug: "overseas-territories-exhibition-1940"
+    type: "event"
+    title: "1940 年海外领土展"
+    en: "Mostra delle Terre d'Oltremare 1940"
+    sub_type: "exhibition"
+    sec: "ch27.S03"
+    topic: "ch27-s03-prampolini-exhibitions"
+    role: "supporting_event"
+    loc: "第27章 L109"
+    desc: "普兰波利尼在其中的代表作：电子展台用巨大弧形金属结构组织空间，自上而下的锥形螺旋象征连接天空、天花板与地面的电能；展览餐厅的巨幅壁画以「慈祥的非洲妇女与原始猎人」强调殖民渴望。"
+    trans: {name_original: "Mostra delle Terre d'Oltremare", name_zh: "海外领土展", name_original_language: "Italian", translation_status: "provisional"}
+    fields: {"时间": "1940", "设计": "普兰波利尼", "装置": "弧形金属结构、锥形螺旋", "壁画": "殖民叙事"}
+    tags: [ch27, event, italy, exhibition, colonialism]
+    rel:
+      - ["persons/enrico-prampolini.md", "associated_person", "1940年的“海外领土展”", "第27章 L109"]
+    note: "这是本章对殖民宣传最直接的一段描述，卡片保留「慈祥的非洲妇女」这一原文措辞以示其宣传性质。"

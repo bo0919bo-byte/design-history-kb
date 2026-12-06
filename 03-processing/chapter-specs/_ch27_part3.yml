@@ -1,0 +1,539 @@
+  - slug: "lombardy-expo-1919"
+    type: "event"
+    title: "1919 年伦巴第地区装饰艺术博览会"
+    en: "Lombardy Decorative Arts Exhibition 1919"
+    sub_type: "exhibition"
+    sec: "ch27.S04"
+    topic: "ch27-s04-lombardy-1919"
+    role: "key_event"
+    loc: "第27章 L115"
+    desc: "一战后意大利首次装饰艺术的集中展示，1919 年在米兰召开，会场设于人道主义协会所在地。本章判其「显示出这个国家在应用艺术方面发展还较为落后」，是意大利设计制度史的起点。"
+    trans: {name_original: "Mostra Regionale d'Arte Decorativa", name_zh: "伦巴第地区装饰艺术博览会", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"时间": "1919", "地点": "米兰", "主办": "人道主义协会", "意义": "战后首次装饰艺术集中展示", "评价": "应用艺术发展落后"}
+    tags: [ch27, event, italy, exhibition, decorative_arts]
+    rel:
+      - ["persons/guido-marangoni.md", "associated_person", "组织者中有一位是艺术批评家和出版商吉都·马瑞高尼", "第27章 L117"]
+      - ["institutions/umanitaria-society.md", "hosted_by", "这场展会就在该组织所在处召开", "第27章 L117"]
+      - ["terms/novecento-movement.md", "predecessor_of", "这些都体现在“伦巴第地区装饰艺术博览会”上", "第27章 L115"]
+    note: "原文未给意大利语原名，`name_original` 为回译，`status` 记 `inferred`。"
+
+  - slug: "guido-marangoni"
+    type: "person"
+    title: "吉都·马瑞高尼"
+    en: "Guido Marangoni"
+    sub_type: "critic"
+    sec: "ch27.S04"
+    topic: "ch27-s04-lombardy-1919"
+    role: "key_person"
+    loc: "第27章 L117"
+    desc: "艺术批评家与出版商，人道主义协会成员。1919 年伦巴第展会组织者，1921 年促成蒙扎应用艺术学校（ISIA）、1923 年促成蒙扎国际装饰艺术展，并任该展总监至 1928 年第三届。1928 年创《La Casa Bella》，1929 年因编辑方向偏离自身信念而辞职。"
+    trans: {name_original: "Guido Marangoni", name_zh: "吉都·马瑞高尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "生卒不详", "身份": "艺术批评家、出版商", "1919": "伦巴第展会组织者", "1923—1928": "蒙扎展总监", "1928": "创《La Casa Bella》"}
+    tags: [ch27, person, italy, critic, publishing]
+    rel:
+      - ["institutions/umanitaria-society.md", "member_of", "他是社会主义组织“人道主义协会”的成员", "第27章 L117"]
+      - ["institutions/isia.md", "creator_of", "在几年间，这两件事都在蒙扎小镇得以实现，1921年开办了学校", "第27章 L119"]
+      - ["events/monza-triennale.md", "associated_event", "第3届双年展是吉都·马瑞高尼最后一次担任总监", "第27章 L147"]
+      - ["publications/casa-bella-magazine.md", "creator_of", "马瑞高尼创办La Casa Bella杂志", "第27章 L149"]
+    note: "原文两处写法不一（「吉都」L117、「吉度」L141 指另一人），此人取「吉都」。"
+
+  - slug: "umanitaria-society"
+    type: "institution"
+    title: "人道主义协会"
+    en: "Umanitaria"
+    sub_type: "philanthropic_society"
+    sec: "ch27.S04"
+    topic: "ch27-s04-umanitaria-isia"
+    role: "key_institution"
+    loc: "第27章 L117"
+    desc: "1893 年成立于米兰的社会主义组织，致力于改善工人阶级生活条件：办蒙台梭利主持的实验学校、员工办公室、剧院，1903 年开办应用工业艺术学校，理念取自莫里斯的艺术与手工艺思想。1919 年伦巴第展会即在其所在地召开。"
+    trans: {name_original: "Società Umanitaria", name_zh: "人道主义协会", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1893", "地点": "米兰", "性质": "社会主义慈善组织", "1903": "办应用工业艺术学校", "理念": "莫里斯艺术与工艺术"}
+    tags: [ch27, institution, italy, reform, education]
+    rel:
+      - ["persons/maria-montessori.md", "associated_person", "它的项目包括一所玛丽亚·蒙台梭利（Maria Montessori）管理的为孩子开办的实验学校", "第27章 L117"]
+      - ["events/lombardy-expo-1919.md", "host_of", "这场展会就在该组织所在处召开", "第27章 L117"]
+    note: "这是意大利设计教育的社会改革源头，与德国的应用艺术学校改革属同一类制度实践。"
+
+  - slug: "maria-montessori"
+    type: "person"
+    title: "玛丽亚·蒙台梭利"
+    en: "Maria Montessori"
+    sub_type: "educator"
+    sec: "ch27.S04"
+    topic: "ch27-s04-umanitaria-isia"
+    role: "context_person"
+    loc: "第27章 L117"
+    desc: "医师、教育家。在人文主义协会的项目中主持一所为孩子开办的实验学校。本章仅作为该协会社会改革项目的一环提及，未展开其教育方法。"
+    trans: {name_original: "Maria Montessori", name_zh: "玛丽亚·蒙台梭利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"身份": "医师、教育家", "关联": "人道主义协会实验学校", "本章": "仅一句提及"}
+    tags: [ch27, person, italy, education]
+    rel:
+      - ["institutions/umanitaria-society.md", "member_of", "它的项目包括一所玛丽亚·蒙台梭利（Maria Montessori）管理的为孩子开办的实验学校", "第27章 L117"]
+    note: "全章唯一提及，未涉及蒙台梭利教具与设计的关系——这是本书未展开的一条线。"
+
+  - slug: "isia"
+    type: "institution"
+    title: "ISIA 国家艺术工业学院"
+    en: "ISIA, Istituto Superiore di Industrie Artistiche"
+    sub_type: "design_school"
+    sec: "ch27.S04"
+    topic: "ch27-s04-umanitaria-isia"
+    role: "key_institution"
+    loc: "第27章 L119"
+    desc: "1921 年设于蒙扎的应用艺术学校，被史家潘塞拉比作「意大利的包豪斯」。课程从培养本地手工艺转向现代应用艺术；佩西科与帕加诺曾推动课程现代化，广告与招贴设计为其优势专业，教员含德佩罗、尼佐里、西罗尼。"
+    trans: {name_original: "Istituto Superiore di Industrie Artistiche", name_zh: "国家艺术工业学院", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1921", "地点": "蒙扎", "比拟": "意大利的包豪斯", "优势": "广告与招贴设计", "教员": "德佩罗、尼佐里、西罗尼"}
+    tags: [ch27, institution, italy, design_education]
+    rel:
+      - ["persons/guido-marangoni.md", "associated_person", "在几年间，这两件事都在蒙扎小镇得以实现，1921年开办了学校", "第27章 L119"]
+      - ["persons/edoardo-persico.md", "associated_person", "如批评家厄多纳多·佩西科（Edoardo Persico, 1900—1936）以及建筑师朱赛佩·帕加诺（Giuseppe Pagano, 1896—1945）试图使课程现代化", "第27章 L119"]
+      - ["persons/giuseppe-pagano.md", "associated_person", "建筑师朱赛佩·帕加诺（Giuseppe Pagano, 1896—1945）试图使课程现代化", "第27章 L119"]
+      - ["persons/fortunato-depero.md", "associated_person", "其教员包括福尔图纳托·德佩罗", "第27章 L119"]
+      - ["persons/marcello-nizzoli.md", "associated_person", "其教员包括福尔图纳托·德佩罗、马赛罗·尼佐里（Marcello Nizzoli, 1887—1969）", "第27章 L119"]
+      - ["persons/mario-sironi.md", "associated_person", "以及马里奥·西罗尼（Mario Sironi, 1885—1961）", "第27章 L119"]
+    note: "「意大利的包豪斯」是潘塞拉的判断，不是当时自称；ISIA 与包豪斯无组织关系。"
+
+  - slug: "enapi"
+    type: "institution"
+    title: "国家手工艺与小工业组织"
+    en: "ENAPI, National Organization for Craftsmanship and Small Industries"
+    sub_type: "state_organization"
+    sec: "ch27.S04"
+    topic: "ch27-s04-enapi-ond"
+    role: "key_institution"
+    loc: "第27章 L121"
+    desc: "法西斯政府为手工艺者设立的两个组织之一，推动竞赛、鼓励艺术家设计而工匠制作、再销售产品，并办装饰艺术展与贸易展会。1928 年起由建筑师盖里尼领导，其趣味为明确的新古典主义。"
+    trans: {name_original: "Ente Nazionale per l'Artigianato e le Piccole Industrie", name_zh: "国家手工艺与小工业组织", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"性质": "国家机构", "职能": "竞赛、设计—制作—销售", "领导": "盖里尼（1928 起）", "倾向": "新古典主义"}
+    tags: [ch27, institution, italy, craft, state]
+    rel:
+      - ["persons/giovanni-guerrini.md", "associated_person", "从 1928 年起，这个组织的领导是艺术家、建筑师乔瓦尼·盖里尼", "第27章 L121"]
+      - ["terms/novecento-movement.md", "influenced_by", "并且政府组建了两个组织为手工艺者提供课程", "第27章 L121"]
+    note: "ENAPI 是「艺术家设计、工匠制作」这一分工模式的国家化，与瑞典、芬兰的合作社模式可对照。"
+
+  - slug: "ond"
+    type: "institution"
+    title: "国家工余组织"
+    en: "OND, National Afterwork Organization"
+    sub_type: "state_organization"
+    sec: "ch27.S04"
+    topic: "ch27-s04-enapi-ond"
+    role: "supporting_institution"
+    loc: "第27章 L121"
+    desc: "法西斯政府为手工艺者提供课程的第二个组织，即「国家工余组织」。本章仅一句带过，未展开其「业余时间」管理的具体机制。"
+    trans: {name_original: "Opera Nazionale Dopolavoro", name_zh: "国家工余组织", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"性质": "国家机构", "职能": "为手工艺者提供课程", "本章": "仅一句提及"}
+    tags: [ch27, institution, italy, state, leisure]
+    rel:
+      - ["institutions/enapi.md", "associated_institution", "一个是国家手工艺与小工业组织，ENAPI（National Organization for Craftsmanship and Small Industries），另一个是国家工余组织，OND（National Afterwork Organization）", "第27章 L121"]
+    note: "OND 在本章只作为 ENAPI 的并列项出现，实际是法西斯「业余时间」体制的核心机构。"
+
+  - slug: "giovanni-guerrini"
+    type: "person"
+    title: "乔瓦尼·盖里尼"
+    en: "Giovanni Guerrini"
+    sub_type: "architect"
+    sec: "ch27.S04"
+    topic: "ch27-s04-enapi-ond"
+    role: "supporting_person"
+    loc: "第27章 L121"
+    desc: "艺术家、建筑师，1928 年起领导 ENAPI。为 1925 年蒙扎装饰艺术展设计海报，自身艺术趣味明确属新古典主义。"
+    trans: {name_original: "Giovanni Guerrini", name_zh: "乔瓦尼·盖里尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1972", "身份": "艺术家、建筑师", "1928": "任 ENAPI 领导", "1925": "蒙扎展海报"}
+    tags: [ch27, person, italy, architect, poster]
+    rel:
+      - ["institutions/enapi.md", "associated_institution", "从 1928 年起，这个组织的领导是艺术家、建筑师乔瓦尼·盖里尼", "第27章 L121"]
+      - ["events/monza-triennale.md", "associated_event", "他为 1925年蒙扎装饰艺术展设计了海报", "第27章 L121"]
+    note: "他与巴拉尔迪等合作的巴西利卡塔纪念碑是意大利纪念式现代主义的代表作，本章未提。"
+
+  - slug: "monza-triennale"
+    type: "event"
+    title: "蒙扎双年展与米兰三年展"
+    en: "Monza Biennale / Milan Triennale"
+    sub_type: "exhibition_series"
+    sec: "ch27.S04"
+    topic: "ch27-s04-monza-triennale"
+    role: "key_event"
+    loc: "第27章 L151"
+    desc: "马瑞高尼发起的国际装饰艺术展，在蒙扎皇家别墅开办，初为两年一届（1923、1925、1927），1930 年改三年一届并更名「国际装饰和现代工业艺术三年展」，1933 年第五届迁至米兰艺术宫。从此成为意大利现代建筑与设计最重要的展示场所，1930 年起资助与控制权归国家。"
+    trans: {name_original: "Biennale di Monza / Triennale di Milano", name_zh: "蒙扎双年展与米兰三年展", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"首届": "1923 蒙扎", "改三年展": "1930", "迁米兰": "1933 第五届", "更名": "国际装饰和现代工业艺术三年展", "总监": "马瑞高尼（1923—1928）"}
+    tags: [ch27, event, italy, exhibition, triennale]
+    rel:
+      - ["persons/guido-marangoni.md", "associated_person", "马瑞高尼发起的“国际装饰艺术展”在蒙扎的皇家别墅举办", "第27章 L123"]
+      - ["institutions/isia.md", "associated_institution", "在几年间，这两件事都在蒙扎小镇得以实现，1921年开办了学校，1923年举办了展览", "第27章 L119"]
+      - ["terms/novecento-movement.md", "influenced", "这次双年展使“20世纪艺术运动”的设计师赢得了公众的认可", "第27章 L139"]
+      - ["institutions/gruppo-7.md", "associated_institution", "展览上展出了“七人组”（Gruppo 7）设计的现代主义建筑的草图", "第27章 L145"]
+    note: "届次编号在本章有张力：L145 称 1927 年为「第三届双年展」，L175 称 1933 年为「第5届三年展」——按 1923 起两年一届、1930 改三年一届计，1933 应为第 5 届，与 1927 第 3 届自洽（1923/1925/1927/1930/1933）。"
+
+  - slug: "novecento-movement"
+    type: "term"
+    title: "20 世纪艺术运动"
+    en: "Novecento"
+    sub_type: "movement"
+    sec: "ch27.S04"
+    topic: "ch27-s04-novecento"
+    role: "key_term"
+    loc: "第27章 L123"
+    desc: "1922 年形成的画家、雕塑家与作家运动，由萨尔法季推动。寻求一种能保留强烈意大利传统元素——尤其新古典主义——的现代风格。本章把它与未来主义、理性主义并置为意大利战间期的三条路线。"
+    trans: {name_original: "Novecento Italiano", name_zh: "20 世纪艺术运动", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"形成": "1922", "推动者": "萨尔法季", "主张": "现代风格＋意大利传统", "核心": "新古典主义", "代表": "庞蒂"}
+    tags: [ch27, term, italy, movement, neoclassicism]
+    rel:
+      - ["persons/margherita-sarfatti.md", "associated_person", "从开始就受到墨索里尼的情妇艺术批评家玛格丽塔·萨尔法季", "第27章 L123"]
+      - ["persons/gio-ponti.md", "associated_person", "一马当先的是建筑师吉奥·庞帝（Gio Ponti, 1891—1979），他曾经与“20世纪艺术运动”联系在一起", "第27章 L123"]
+      - ["institutions/labyrinth-association.md", "associated_institution", "“20世纪艺术运动”的一些家具和装饰品由“迷宫”协会（The Labyrinth）制造", "第27章 L137"]
+      - ["terms/rationalism-italian.md", "challenged_by", "他们既反对“20世纪艺术运动”，也反对未来主义", "第27章 L145"]
+    note: "「Novecento」直译「九百」，指 1900 年代，中文通行译「20 世纪运动」；本章作「20 世纪艺术运动」。"
+
+  - slug: "margherita-sarfatti"
+    type: "person"
+    title: "玛格丽塔·萨尔法季"
+    en: "Margherita Sarfatti"
+    sub_type: "critic"
+    sec: "ch27.S04"
+    topic: "ch27-s04-novecento"
+    role: "supporting_person"
+    loc: "第27章 L58"
+    desc: "艺术批评家，墨索里尼的情妇，「20 世纪艺术运动」的推动者。本章仅以这一身份出现，未展开其写作与政治角色。"
+    trans: {name_original: "Margherita Sarfatti", name_zh: "玛格丽塔·萨尔法季", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1880—1961", "身份": "艺术批评家", "关系": "墨索里尼的情妇", "作用": "推动 20 世纪艺术运动"}
+    tags: [ch27, person, italy, critic, politics]
+    rel:
+      - ["terms/novecento-movement.md", "influenced_by", "从开始就受到墨索里尼的情妇艺术批评家玛格丽塔·萨尔法季（Margharita Sarfatti, 1880—1961）的推动", "第27章 L123"]
+      - ["persons/mussolini.md", "associated_person", "墨索里尼的情妇艺术批评家玛格丽塔·萨尔法季", "第27章 L123"]
+    note: "原文拼作「Margharita」（脱一处 h），通行拼法 Margherita；卡片取通行拼法，原样保留于 note。"
+
+  - slug: "gio-ponti"
+    type: "person"
+    title: "吉奥·庞蒂"
+    en: "Gio Ponti"
+    sub_type: "architect"
+    sec: "ch27.S04"
+    topic: "ch27-s04-ponti-richard-ginori"
+    role: "key_person"
+    loc: "第27章 L123"
+    desc: "本章出场频率最高的意大利设计师：米兰理工建筑出身，1923—1930 任理查德-吉诺里艺术总监，1926 年与蓝旗亚办工作室推出多姆斯·诺娃，1928 年创《多姆斯》，1930 年代助建冯特纳·爱德，并长期任三年展管理者。"
+    trans: {name_original: "Gio Ponti", name_zh: "吉奥·庞蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1979", "出身": "米兰理工建筑", "1923—1930": "理查德-吉诺里艺术总监", "1928": "创《多姆斯》", "身份": "建筑师、设计师、编辑"}
+    tags: [ch27, person, italy, architect, designer, editor]
+    rel:
+      - ["institutions/richard-ginori.md", "associated_institution", "1923年进入托斯卡纳陶瓷制造商理查德-吉诺里（Richard-Ginori）公司担任艺术总监", "第27章 L125"]
+      - ["institutions/domus-nova.md", "creator_of", "庞蒂还和建筑师埃米利奥·蓝旗亚（Emilio Lancia, 1890—1973）一起于1926年开办了一个工作室", "第27章 L131"]
+      - ["publications/domus-magazine.md", "creator_of", "他创办了一本杂志《多姆斯》", "第27章 L143"]
+      - ["institutions/fontana-arte.md", "creator_of", "20世纪30年代初期，庞蒂帮助创建了冯特纳·爱德（Fontana Arte）公司", "第27章 L139"]
+      - ["terms/novecento-movement.md", "associated_person", "他曾经与“20世纪艺术运动”联系在一起", "第27章 L123"]
+    note: "原文多作「庞帝」，L125 起改作「庞蒂」，两形并存；卡片统一「庞蒂」，保留原名 Gio Ponti。"
+
+  - slug: "richard-ginori"
+    type: "institution"
+    title: "理查德-吉诺里陶瓷公司"
+    en: "Richard-Ginori"
+    sub_type: "ceramics_factory"
+    sec: "ch27.S04"
+    topic: "ch27-s04-ponti-richard-ginori"
+    role: "key_institution"
+    loc: "第27章 L125"
+    desc: "托斯卡纳顶级陶瓷制造商，雇员逾 1000 人，意大利当时少数大厂之一。庞蒂 1923—1930 在此完成近千款设计，模具体系参考魏德伍德 18 世纪经典形式，装饰则由工匠手绘于器形之上。是意大利设计师与大工厂的第一次密切合作。"
+    trans: {name_original: "Richard-Ginori", name_zh: "理查德-吉诺里", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"类型": "陶瓷制造", "规模": "逾 1000 雇员", "艺术总监": "庞蒂（1923—1930）", "参照": "魏德伍德模具", "1925": "巴黎博览会金奖"}
+    tags: [ch27, institution, italy, ceramics, manufacturer]
+    rel:
+      - ["persons/gio-ponti.md", "associated_person", "1923年进入托斯卡纳陶瓷制造商理查德-吉诺里（Richard-Ginori）公司担任艺术总监", "第27章 L125"]
+      - ["persons/josiah-wedgwood.md", "influenced_by", "他适应模具生产的设计参考了约书亚·魏德伍德18世纪的经典形式", "第27章 L125"]
+    note: "「设计师＋大工厂」的第一次合作在意大利语境下极为罕见，直到二战前都很少见（L127）。"
+
+  - slug: "emilio-lancia"
+    type: "person"
+    title: "埃米利奥·蓝旗亚"
+    en: "Emilio Lancia"
+    sub_type: "architect"
+    sec: "ch27.S04"
+    topic: "ch27-s04-domus-nova"
+    role: "supporting_person"
+    loc: "第27章 L58"
+    desc: "建筑师，1926 年与庞蒂合办工作室，共同推出家具品牌多姆斯·诺娃。1933 年第四届三年展上，他与庞蒂设计的度假屋亦为新古典主义的「20 世纪艺术运动」风格。"
+    trans: {name_original: "Emilio Lancia", name_zh: "埃米利奥·蓝旗亚", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1973", "身份": "建筑师", "1926": "与庞蒂合办工作室", "1930 年代": "三年展度假屋"}
+    tags: [ch27, person, italy, architect]
+    rel:
+      - ["institutions/domus-nova.md", "creator_of", "庞蒂还和建筑师埃米利奥·蓝旗亚（Emilio Lancia, 1890—1973）一起于1926年开办了一个工作室", "第27章 L131"]
+      - ["persons/gio-ponti.md", "associated_person", "庞蒂还和建筑师埃米利奥·蓝旗亚（Emilio Lancia, 1890—1973）一起于1926年开办了一个工作室", "第27章 L131"]
+    note: "他与蓝旗亚汽车（Lancia）创始人无关，只是同姓；本章两处均指这位建筑师。"
+
+  - slug: "domus-nova"
+    type: "institution"
+    title: "多姆斯·诺娃"
+    en: "Domus Nova"
+    sub_type: "furniture_brand"
+    sec: "ch27.S04"
+    topic: "ch27-s04-domus-nova"
+    role: "key_institution"
+    loc: "第27章 L131"
+    desc: "1926 年庞蒂与蓝旗亚推出的家具品牌，由米兰文艺复兴商场委托，售客厅、餐厅、卧室用品。放弃表面装饰，明确现代风格，但仍借鉴新古典主义；试图在有限批量中运用大批量制造。"
+    trans: {name_original: "Domus Nova", name_zh: "多姆斯·诺娃", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"创办": "1926", "创办人": "庞蒂、蓝旗亚", "委托方": "文艺复兴商场", "定位": "精致而价格适中", "生产": "有限批量中的大批量"}
+    tags: [ch27, institution, italy, furniture, brand]
+    rel:
+      - ["persons/gio-ponti.md", "associated_person", "他们推出了一个精致但价格适中的家具品牌——多姆斯·诺娃（Domus Nova）", "第27章 L131"]
+      - ["persons/emilio-lancia.md", "associated_person", "庞蒂还和建筑师埃米利奥·蓝旗亚（Emilio Lancia, 1890—1973）一起于1926年开办了一个工作室", "第27章 L131"]
+      - ["institutions/rinascimento-store.md", "commissioned_by", "这个品牌是受到米兰“文艺复兴”商场的委托推出的", "第27章 L131"]
+    note: "「有限批量中的大批量」是本章对意大利式妥协生产的核心概括，与德国标准化路线不同。"
+
+  - slug: "rinascimento-store"
+    type: "institution"
+    title: "文艺复兴商场"
+    en: "La Rinascente"
+    sub_type: "department_store"
+    sec: "ch27.S04"
+    topic: "ch27-s04-domus-nova"
+    role: "supporting_institution"
+    loc: "第27章 L131"
+    desc: "1917 年成立于米兰，通常销售奢侈家具。由邓南遮取名并撰口号「新意大利的每一种风格都令人印象深刻」，标志由德·卡诺李斯初绘。多姆斯·诺娃即受其委托推出。"
+    trans: {name_original: "La Rinascente", name_zh: "文艺复兴商场", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1917", "地点": "米兰", "取名": "邓南遮", "口号": "新意大利的每一种风格都令人印象深刻", "标志": "德·卡诺李斯"}
+    tags: [ch27, institution, italy, retail]
+    rel:
+      - ["persons/gabriele-dannunzio.md", "associated_person", "意大利诗人加布里·德·埃纽佐（GabrieId'Annunzio）为其取名", "第27章 L131"]
+      - ["persons/adolfo-de-carolis.md", "associated_person", "阿道夫·德·卡诺李斯（Adolfo De Carolis, 1874—1928）最初创作的LOGO", "第27章 L131"]
+      - ["institutions/domus-nova.md", "associated_institution", "这个品牌是受到米兰“文艺复兴”商场的委托推出的", "第27章 L131"]
+    note: "La Rinascente 是意大利现代零售与设计推广的关键机构，本章只在多姆斯·诺娃处提及。"
+
+  - slug: "gabriele-dannunzio"
+    type: "person"
+    title: "加布里埃尔·邓南遮"
+    en: "Gabriele d'Annunzio"
+    sub_type: "poet"
+    sec: "ch27.S04"
+    topic: "ch27-s04-domus-nova"
+    role: "context_person"
+    loc: "第27章 L131"
+    desc: "意大利诗人，为文艺复兴商场取名并撰宣传口号。原文译名作「加布里·德·埃纽佐」，并出现截断拼写「GabrieId'Annunzio」。"
+    trans: {name_original: "Gabriele d'Annunzio", name_zh: "加布里埃尔·邓南遮", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"身份": "诗人", "关联": "为文艺复兴商场取名、撰口号", "本章": "两句提及"}
+    tags: [ch27, person, italy, literature]
+    rel:
+      - ["institutions/rinascimento-store.md", "associated_institution", "意大利诗人加布里·德·埃纽佐（GabrieId'Annunzio）为其取名", "第27章 L131"]
+    note: "原文 `GabrieId'Annunzio` 中的 `I` 为大写 i 而非小写 l，属 OCR 错误；邓南遮与未来主义、法西斯均有纠葛，本章未展开。"
+
+  - slug: "adolfo-de-carolis"
+    type: "person"
+    title: "阿道夫·德·卡诺李斯"
+    en: "Adolfo De Carolis"
+    sub_type: "illustrator"
+    sec: "ch27.S04"
+    topic: "ch27-s04-domus-nova"
+    role: "context_person"
+    loc: "第27章 L131"
+    desc: "艺术家，为文艺复兴商场初绘标志，亦曾为邓南遮的多种著作绘制插图。本章视其为该商场文化定位的注脚。"
+    trans: {name_original: "Adolfo De Carolis", name_zh: "阿道夫·德·卡诺李斯", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1874—1928", "身份": "画家、插图家", "作品": "文艺复兴商场标志", "关联": "邓南遮著作插图"}
+    tags: [ch27, person, italy, illustration]
+    rel:
+      - ["institutions/rinascimento-store.md", "associated_institution", "阿道夫·德·卡诺李斯（Adolfo De Carolis, 1874—1928）最初创作的LOGO", "第27章 L131"]
+      - ["persons/gabriele-dannunzio.md", "associated_person", "这位艺术家曾为许多德·埃纽佐（d'Annunzio）的书绘制插图", "第27章 L131"]
+    note: "译名「德·卡诺李斯」为原文音译，通行作「德·卡罗利斯」。"
+
+  - slug: "labyrinth-association"
+    type: "institution"
+    title: "「迷宫」协会"
+    en: "The Labyrinth"
+    sub_type: "designers_association"
+    sec: "ch27.S04"
+    topic: "ch27-s04-labyrinth-fontana-arte"
+    role: "key_institution"
+    loc: "第27章 L137"
+    desc: "1927 年由建筑师、设计师创办的协会，采用维也纳工业联盟模式：为挑剔的中产阶级设计家具与装饰品，生产与营销方式均仿效工业联盟。存在时间不长，但对 1927 年蒙扎双年展影响深远。"
+    trans: {name_original: "Il Labirinto", name_zh: "迷宫协会", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"创办": "1927", "模式": "维也纳工业联盟", "目标": "挑剔的中产阶级", "成员": "庞蒂、蓝旗亚、巴兹、维尼尼、基耶萨等", "影响": "1927 蒙扎双年展"}
+    tags: [ch27, institution, italy, association, decorative_arts]
+    rel:
+      - ["persons/gio-ponti.md", "member_of", "正如其他“20世纪艺术运动”的设计组织，庞蒂是中心成员", "第27章 L137"]
+      - ["persons/tomaso-buzzi.md", "member_of", "其他成员还有建筑师托马索·巴兹（Tomaso Buzzi, 1900—1981）", "第27章 L137"]
+      - ["persons/paolo-venini.md", "member_of", "鲍罗·维尼尼（Paolo Venini, 1895—1959），穆拉诺顶级玻璃工厂的创立人", "第27章 L137"]
+      - ["persons/pietro-chiesa.md", "member_of", "玻璃设计师彼得洛·基耶萨（Pietro Chiesa, 1892—1948）", "第27章 L137"]
+      - ["institutions/wiener-werkstaette.md", "influenced_by", "“迷宫”协会采用了维也纳工业联盟的模式", "第27章 L137"]
+      - ["terms/novecento-movement.md", "influenced", "“20世纪艺术运动”的一些家具和装饰品由“迷宫”协会（The Labyrinth）制造", "第27章 L137"]
+    note: "这是意大利唯一明确以 Wiener Werkstätte 为模板的组织，可视为意大利版的「生产共同体」。"
+
+  - slug: "tomaso-buzzi"
+    type: "person"
+    title: "托马索·巴兹"
+    en: "Tomaso Buzzi"
+    sub_type: "architect"
+    sec: "ch27.S04"
+    topic: "ch27-s04-labyrinth-fontana-arte"
+    role: "supporting_person"
+    loc: "第27章 L137"
+    desc: "建筑师，兼家具与玻璃设计师，迷宫协会成员。本章仅列名，未展开其作品。"
+    trans: {name_original: "Tomaso Buzzi", name_zh: "托马索·巴兹", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1981", "身份": "建筑师、家具与玻璃设计师"}
+    tags: [ch27, person, italy, architect, glass]
+    rel:
+      - ["institutions/labyrinth-association.md", "member_of", "其他成员还有建筑师托马索·巴兹（Tomaso Buzzi, 1900—1981），他也是家具和玻璃设计师", "第27章 L137"]
+    note: "Buzzi 生年 1900 在通行文献中多作 1901，本章取原文值。"
+
+  - slug: "paolo-venini"
+    type: "person"
+    title: "鲍罗·维尼尼"
+    en: "Paolo Venini"
+    sub_type: "glass_designer"
+    sec: "ch27.S04"
+    topic: "ch27-s04-labyrinth-fontana-arte"
+    role: "supporting_person"
+    loc: "第27章 L137"
+    desc: "穆拉诺顶级玻璃工厂的创立人，迷宫协会成员。本章仅此一句，未展开穆拉诺玻璃业与维尼尼公司的设计史。"
+    trans: {name_original: "Paolo Venini", name_zh: "鲍罗·维尼尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1959", "身份": "玻璃制造商、设计师", "企业": "穆拉诺玻璃厂", "组织": "迷宫协会"}
+    tags: [ch27, person, italy, glass, manufacturer]
+    rel:
+      - ["institutions/labyrinth-association.md", "member_of", "鲍罗·维尼尼（Paolo Venini, 1895—1959），穆拉诺顶级玻璃工厂的创立人", "第27章 L137"]
+    note: "「鲍罗」为原文音译，通行作「保罗·维尼尼」。"
+
+  - slug: "pietro-chiesa"
+    type: "person"
+    title: "彼得洛·基耶萨"
+    en: "Pietro Chiesa"
+    sub_type: "glass_designer"
+    sec: "ch27.S04"
+    topic: "ch27-s04-labyrinth-fontana-arte"
+    role: "supporting_person"
+    loc: "第27章 L137"
+    desc: "玻璃设计师，迷宫协会成员。1932 年设计以一块弯曲玻璃制成的餐桌；1933 年冯特纳·爱德成立后任其艺术总监，设计「发光体」落地灯——意大利第一件真正大批量生产的现代产品。"
+    trans: {name_original: "Pietro Chiesa", name_zh: "彼得洛·基耶萨", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1948", "身份": "玻璃设计师", "1932": "弯曲玻璃餐桌", "1933": "冯特纳·爱德艺术总监", "代表作": "发光体落地灯"}
+    tags: [ch27, person, italy, glass, lighting]
+    rel:
+      - ["institutions/labyrinth-association.md", "member_of", "玻璃设计师彼得洛·基耶萨（Pietro Chiesa, 1892—1948）", "第27章 L137"]
+      - ["institutions/fontana-arte.md", "associated_institution", "奇萨担任了冯特纳·爱德公司的艺术总监", "第27章 L139"]
+      - ["works/luminator.md", "creator_of", "1933年他设计的“发光体”（Luminator）落地灯", "第27章 L139"]
+    note: "原文前称「彼得洛·基耶萨」、后称「奇萨」，同一人；卡片统一「基耶萨」，简称处保留原样于 note。"
+
+  - slug: "fontana-arte"
+    type: "institution"
+    title: "冯特纳·爱德公司"
+    en: "Fontana Arte"
+    sub_type: "lighting_manufacturer"
+    sec: "ch27.S04"
+    topic: "ch27-s04-labyrinth-fontana-arte"
+    role: "key_institution"
+    loc: "第27章 L139"
+    desc: "1933 年由路易吉·冯特纳的玻璃工坊与基耶萨的工作室合并而成，庞蒂参与创建。初期生产家具与玻璃器皿，后专精灯具。基耶萨任艺术总监。"
+    trans: {name_original: "Fontana Arte", name_zh: "冯特纳·爱德", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1933", "来源": "冯特纳工坊＋基耶萨工作室", "参与创建": "庞蒂", "艺术总监": "基耶萨", "主业": "灯具"}
+    tags: [ch27, institution, italy, lighting, manufacturer]
+    rel:
+      - ["persons/gio-ponti.md", "associated_person", "20世纪30年代初期，庞蒂帮助创建了冯特纳·爱德（Fontana Arte）公司", "第27章 L139"]
+      - ["persons/pietro-chiesa.md", "associated_person", "奇萨担任了冯特纳·爱德公司的艺术总监", "第27章 L139"]
+      - ["works/luminator.md", "creator_of", "1933年他设计的“发光体”（Luminator）落地灯，是意大利第一件真正大批量生产的现代产品", "第27章 L139"]
+    note: "原文称合并一方为「路易杰·冯特纳（Luigi Fontana, 1827—1908）」——卒年 1908 早于 1933 年合并，此处年代与叙述冲突，照录不改。"
+
+  - slug: "luminator"
+    type: "work"
+    title: "「发光体」落地灯"
+    en: "Luminator"
+    sub_type: "lighting_fixture"
+    sec: "ch27.S04"
+    topic: "ch27-s04-labyrinth-fontana-arte"
+    role: "key_work"
+    loc: "第27章 L139"
+    desc: "基耶萨 1933 年设计，意大利第一件真正大批量生产的现代产品。光直接投向天花板，基座抛光金属管优雅地扩为漏斗形，把光源包在里面。"
+    trans: {name_original: "Luminator", name_zh: "发光体", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1933", "设计": "基耶萨", "厂商": "冯特纳·爱德", "结构": "抛光金属管＋漏斗形灯罩", "意义": "意大利首件大批量生产现代产品"}
+    tags: [ch27, work, italy, lighting, product]
+    rel:
+      - ["persons/pietro-chiesa.md", "created_by", "1933年他设计的“发光体”（Luminator）落地灯", "第27章 L139"]
+      - ["institutions/fontana-arte.md", "created_by", "奇萨担任了冯特纳·爱德公司的艺术总监，负责了许多灯具的设计", "第27章 L139"]
+    note: "「第一件真正大批量生产的现代产品」是本章的定性判断，非通史共识。"
+
+  - slug: "boutique-italiana"
+    type: "institution"
+    title: "「精品意大利」商行"
+    en: "Boutique Italiana"
+    sub_type: "fashion_house"
+    sec: "ch27.S04"
+    topic: "ch27-s04-labyrinth-fontana-arte"
+    role: "supporting_institution"
+    loc: "第27章 L139"
+    desc: "1928 年由厄巴伯爵夫人与皮东尼、服装设计师卡伦加在巴黎开办，直至 1934 年一直是意大利时尚之源。是迷宫协会成员向外延伸的商业实践。"
+    trans: {name_original: "Boutique Italiana", name_zh: "精品意大利", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"开办": "1928", "地点": "巴黎", "创办": "厄巴伯爵夫人、皮东尼、卡伦加", "存续": "至 1934"}
+    tags: [ch27, institution, italy, fashion, paris]
+    rel:
+      - ["institutions/labyrinth-association.md", "associated_institution", "斯考蒂·第·莫德尼·厄巴伯爵夫人和她的两名搭档", "第27章 L139"]
+    note: "原文未给外文原名，「Boutique Italiana」为回译，`status` 记 `inferred`。"
+
+  - slug: "italian-ceramics-association"
+    type: "institution"
+    title: "意大利陶瓷协会"
+    en: "Società Ceramica Italiana"
+    sub_type: "ceramics_factory"
+    sec: "ch27.S04"
+    topic: "ch27-s04-italian-ceramics"
+    role: "supporting_institution"
+    loc: "第27章 L58"
+    desc: "位于拉韦诺的陶瓷企业，「20 世纪艺术运动」风格体现在其茶具、咖啡具、汤盘与餐具上。艺术总监安德洛维特茨自 1923 年任职至 1942 年。"
+    trans: {name_original: "Società Ceramica Italiana", name_zh: "意大利陶瓷协会", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"地点": "拉韦诺", "产品": "茶具、咖啡具、汤盘、餐具", "艺术总监": "安德洛维特茨（1923—1942）"}
+    tags: [ch27, institution, italy, ceramics]
+    rel:
+      - ["persons/guido-andlovitz.md", "associated_person", "这家公司的艺术总监是吉度·安德洛维特茨（Guido Andlovitz, 1900—1965）", "第27章 L141"]
+      - ["terms/novecento-movement.md", "influenced", "“20世纪艺术运动”风格在拉韦诺的“意大利陶瓷协会”生产的茶具、咖啡具、汤盘和餐具上也有体现", "第27章 L141"]
+    note: "原文译作「协会」，实为企业（Società 在此为「公司」义）；卡片保留原译名，type 记 institution。"
+
+  - slug: "guido-andlovitz"
+    type: "person"
+    title: "吉度·安德洛维特茨"
+    en: "Guido Andlovitz"
+    sub_type: "ceramic_designer"
+    sec: "ch27.S04"
+    topic: "ch27-s04-italian-ceramics"
+    role: "supporting_person"
+    loc: "第27章 L141"
+    desc: "意大利陶瓷协会艺术总监（1923—1942），与庞蒂同为米兰理工建筑出身。改进工艺质量、开发新形式，擅长在陶瓷装饰上使用明亮优雅的洛可可风格绘画。"
+    trans: {name_original: "Guido Andlovitz", name_zh: "吉度·安德洛维特茨", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1965", "出身": "米兰理工建筑", "职务": "意大利陶瓷协会艺术总监", "任期": "1923—1942", "风格": "洛可可装饰"}
+    tags: [ch27, person, italy, ceramics, designer]
+    rel:
+      - ["institutions/italian-ceramics-association.md", "associated_institution", "这家公司的艺术总监是吉度·安德洛维特茨（Guido Andlovitz, 1900—1965）", "第27章 L141"]
+    note: "原文此处「吉度」与 L117 的「吉都·马瑞高尼」用字不同，非同一人。"
+
+  - slug: "domus-magazine"
+    type: "publication"
+    title: "《多姆斯》"
+    en: "Domus"
+    sub_type: "magazine"
+    sec: "ch27.S04"
+    topic: "ch27-s04-domus-magazine"
+    role: "key_work"
+    loc: "第27章 L58"
+    desc: "1927 年蒙扎双年展成功后庞蒂创办，把「20 世纪艺术运动」风格作为意大利中产阶级的现代主义精髓加以推广。内容广泛涉及建筑与家具装饰的新趋向。"
+    trans: {name_original: "Domus", name_zh: "多姆斯", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"创刊": "1928", "创办人": "庞蒂", "定位": "中产阶级的现代主义", "内容": "建筑与家具装饰新趋向"}
+    tags: [ch27, publication, italy, magazine, modernism]
+    rel:
+      - ["persons/gio-ponti.md", "associated_person", "他创办了一本杂志《多姆斯》", "第27章 L143"]
+      - ["terms/novecento-movement.md", "influenced_by", "将“20世纪艺术运动”风格作为意大利中产阶级的现代主义精髓发扬光大", "第27章 L143"]
+      - ["publications/casa-bella-magazine.md", "associated_work", "1928年，《多姆斯》杂志创刊的同年，马瑞高尼创办La Casa Bella杂志", "第27章 L149"]
+    note: "L143 称「1927年双年展成功举办后」创办，L149 称「1928年创刊」；两处并读，创刊年取 1928。"
+
+  - slug: "casa-bella-magazine"
+    type: "publication"
+    title: "《La Casa Bella》"
+    en: "La Casa Bella"
+    sub_type: "magazine"
+    sec: "ch27.S04"
+    topic: "ch27-s04-domus-magazine"
+    role: "supporting_work"
+    loc: "第27章 L149"
+    desc: "1928 年马瑞高尼创办，关注家居室内设计与装饰、工业艺术，编辑政策比《多姆斯》更折衷。马瑞高尼 1929 年辞职后，7 年后更名 Casa Bella，在帕加诺与佩西科主持下成为意大利现代主义的有力宣传媒介。"
+    trans: {name_original: "La Casa Bella", name_zh: "La Casa Bella", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"创刊": "1928", "创办人": "马瑞高尼", "更名": "Casa Bella（1935 前后）", "主持": "帕加诺、佩西科", "倾向": "折衷→现代主义"}
+    tags: [ch27, publication, italy, magazine, modernism]
+    rel:
+      - ["persons/guido-marangoni.md", "associated_person", "马瑞高尼创办La Casa Bella杂志", "第27章 L149"]
+      - ["persons/giuseppe-pagano.md", "associated_person", "在帕加诺和批评家厄多纳多·佩西科的主持下", "第27章 L149"]
+      - ["persons/edoardo-persico.md", "associated_person", "在帕加诺和批评家厄多纳多·佩西科的主持下", "第27章 L149"]
+      - ["publications/domus-magazine.md", "associated_work", "La Casa Bella比《多姆斯》采取更折衷主义的编辑政策", "第27章 L149"]
+    note: "「7 年后更名」按 1928 创刊计为 1935 年，原文未给具体年份。"

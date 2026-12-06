@@ -1,0 +1,669 @@
+  - slug: "lingotto"
+    type: "work"
+    title: "灵格托汽车厂"
+    en: "Lingotto"
+    sub_type: "factory"
+    sec: "ch27.S06"
+    topic: "ch27-s06-fiat-lingotto"
+    role: "key_work"
+    loc: "第27章 L255"
+    desc: "1920 年代初菲亚特开办的大型钢筋混凝土汽车厂，屋顶设测试轨道。由建筑师兼造船工程师迈特-图科设计，代表菲亚特成为「像亨利·福特在美国所做的那样」的现代工业公司的意愿。"
+    trans: {name_original: "Lingotto", name_zh: "灵格托", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1920 年代初", "地点": "都灵", "结构": "钢筋混凝土、屋顶试车道", "设计": "迈特-图科", "意义": "意大利的福特式工厂"}
+    tags: [ch27, work, italy, factory, automobile, concrete]
+    rel:
+      - ["persons/giacomo-matte-trucco.md", "created_by", "这座工厂是由建筑师和造船工程师吉亚卡莫·迈特-图科（Giacomo Matte-Trucco, 1869—1934）设计的", "第27章 L255"]
+      - ["institutions/fiat.md", "created_by", "20世纪20年代初，菲亚特公司开办灵格托（Lingotto）汽车厂", "第27章 L255"]
+      - ["persons/henry-ford.md", "influenced_by", "就像亨利·福特在美国所做的那样，能够大批量生产汽车", "第27章 L255"]
+    note: "屋顶试车道是本章唯一描述的建筑功能细节，也是它作为「工业建筑宣言」的标志。"
+
+  - slug: "giacomo-matte-trucco"
+    type: "person"
+    title: "吉亚卡莫·迈特-图科"
+    en: "Giacomo Matte-Trucco"
+    sub_type: "architect"
+    sec: "ch27.S06"
+    topic: "ch27-s06-fiat-lingotto"
+    role: "supporting_person"
+    loc: "第27章 L255"
+    desc: "建筑师兼造船工程师，灵格托汽车厂设计者。本章仅此一句，未展开其混凝土结构的技术细节。"
+    trans: {name_original: "Giacomo Matte-Trucco", name_zh: "吉亚卡莫·迈特-图科", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1869—1934", "身份": "建筑师、造船工程师", "作品": "灵格托"}
+    tags: [ch27, person, italy, architect, engineer]
+    rel:
+      - ["works/lingotto.md", "creator_of", "由建筑师和造船工程师吉亚卡莫·迈特-图科（Giacomo Matte-Trucco, 1869—1934）设计的", "第27章 L255"]
+    note: "原文拼作「Matte-Trucco」，通行作 Mattè-Trucco；「造船工程师」出身解释了他对混凝土大跨结构的把握。"
+
+  - slug: "giovanni-agnelli"
+    type: "person"
+    title: "乔瓦尼·阿涅利"
+    en: "Giovanni Agnelli"
+    sub_type: "industrialist"
+    sec: "ch27.S06"
+    topic: "ch27-s06-fiat-lingotto"
+    role: "supporting_person"
+    loc: "第27章 L260"
+    desc: "菲亚特创始人，墨索里尼的支持者，法西斯时期公司从政府获得大量帮助。为发动机与车身的设计制造建立不同部门，同时不断与车身制造公司合作。"
+    trans: {name_original: "Giovanni Agnelli", name_zh: "乔瓦尼·阿涅利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"身份": "菲亚特创始人", "政治": "墨索里尼支持者", "组织": "发动机与车身分设部门", "规模": "1920 年代 3 万工人"}
+    tags: [ch27, person, italy, industrialist, automobile]
+    rel:
+      - ["institutions/fiat.md", "creator_of", "菲亚特的创始人乔瓦尼·阿涅利（Giovanni Agnelli）", "第27章 L260"]
+      - ["persons/mussolini.md", "associated_person", "是墨索里尼的支持者，在法西斯时期，公司从意大利政府获得了大量帮助", "第27章 L260"]
+    note: "本章对他的叙述集中在政商关系与生产组织，未涉及其家族后续。"
+
+  - slug: "fiat-zero"
+    type: "work"
+    title: "「菲亚特零号」车"
+    en: "Fiat Zero"
+    sub_type: "automobile"
+    sec: "ch27.S06"
+    topic: "ch27-s06-fiat-lingotto"
+    role: "supporting_work"
+    loc: "第27章 L255"
+    desc: "1912 年菲亚特开始学习福特 T 型车后开发的车型，是意大利车企主动引入美国量产模式的第一个标志。"
+    trans: {name_original: "Fiat Zero", name_zh: "菲亚特零号", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1912 起", "参照": "福特 T 型车", "意义": "意大利学习美式量产的起点"}
+    tags: [ch27, work, italy, automobile]
+    rel:
+      - ["institutions/fiat.md", "created_by", "开始开发“菲亚特零号”车（Fiat Zero）", "第27章 L255"]
+      - ["persons/henry-ford.md", "influenced_by", "菲亚特公司就开始学习亨利·福特的T型车", "第27章 L255"]
+    note: "「零号」是车型名而非序号起点，本章用它证明学习福特早在一战前已开始。"
+
+  - slug: "fiat-508-balilla"
+    type: "work"
+    title: "菲亚特 508「巴利拉」"
+    en: "Fiat 508 Balilla"
+    sub_type: "automobile"
+    sec: "ch27.S06"
+    topic: "ch27-s06-fiat-500"
+    role: "key_work"
+    loc: "第27章 L225"
+    desc: "1932 年推出，取名「巴利拉」——一个爱国的名字（与法西斯青年组织、收音机同名）。意大利第一款低价车，到 1937 年售出 113000 辆。杜多维奇 1932 年的海报把它与时髦女郎并置，称其造型有「女性的优雅」。"
+    trans: {name_original: "Fiat 508 Balilla", name_zh: "菲亚特 508 巴利拉", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1932", "定位": "意大利第一款低价车", "销量": "113000（至 1937）", "海报": "杜多维奇 1932", "同名": "青年组织、收音机"}
+    tags: [ch27, work, italy, automobile, fiat]
+    rel:
+      - ["institutions/fiat.md", "created_by", "1932年，菲亚特推出了508型汽车", "第27章 L262"]
+      - ["persons/marcello-dudovich.md", "associated_person", "马塞洛·杜多维奇（Marcello Dudovich）1932年设计的海报突出了这款汽车的优雅", "第27章 L262"]
+      - ["works/radio-balilla.md", "associated_work", "巴利拉也是法西斯官方青年组织的名字和菲亚特的一款汽车的名字", "第27章 L225"]
+    note: "图27.14 为杜多维奇海报「为每个人设计的新款“巴利拉”汽车海报，1932 年」。"
+
+  - slug: "fiat-1500"
+    type: "work"
+    title: "菲亚特 1500"
+    en: "Fiat 1500"
+    sub_type: "automobile"
+    sec: "ch27.S06"
+    topic: "ch27-s06-fiat-500"
+    role: "supporting_work"
+    loc: "第27章 L264"
+    disambiguation: "菲亚特 1500：1935 年的六缸中型轿车，意大利第一辆风洞试验车；机构卡见 ch25 `institutions/fiat`。"
+    desc: "1934 年推出，受「克莱斯勒气流」流线型设计影响，由瑞维利·德·博蒙特负责设计。本章判其为「菲亚特在欧洲推出了流线型汽车」，是美国设计与制造方式影响公司策略的例证。"
+    trans: {name_original: "Fiat 1500", name_zh: "菲亚特 1500", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1934", "参照": "克莱斯勒气流", "设计": "瑞维利·德·博蒙特", "意义": "欧洲首推流线型"}
+    tags: [ch27, work, italy, automobile, streamlining]
+    rel:
+      - ["institutions/fiat.md", "created_by", "1934年当它推出菲亚特1500时", "第27章 L264"]
+      - ["persons/mario-revelli-de-beaumont.md", "created_by", "马里奥·瑞维利·德·博蒙特", "第27章 L264"]
+      - ["terms/streamlined-form.md", "instantiates", "受到了“克莱斯勒气流”流线型设计的影响", "第27章 L264"]
+    note: "「在欧洲推出了流线型汽车」是本章的排序判断，把菲亚特置于欧洲流线化前列。"
+
+  - slug: "mario-revelli-de-beaumont"
+    type: "person"
+    title: "马里奥·瑞维利·德·博蒙特"
+    en: "Mario Revelli de Beaumont"
+    sub_type: "automobile_designer"
+    sec: "ch27.S06"
+    topic: "ch27-s06-fiat-500"
+    role: "supporting_person"
+    loc: "第27章 L264"
+    desc: "与多家意大利车企合作过的设计师，负责菲亚特 1500 的流线型设计。"
+    trans: {name_original: "Mario Revelli de Beaumont", name_zh: "马里奥·瑞维利·德·博蒙特", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1907—1985", "身份": "汽车设计师", "作品": "菲亚特 1500"}
+    tags: [ch27, person, italy, automobile_designer]
+    rel:
+      - ["works/fiat-1500.md", "creator_of", "这位与许多意大利车企合作过的设计师，负责了这项设计", "第27章 L264"]
+    note: "他是意大利汽车设计职业化的代表人物之一（游走于多家车企）。"
+
+  - slug: "fiat-500-topolino"
+    type: "work"
+    title: "菲亚特 500「米老鼠」"
+    en: "Fiat 500 Topolino"
+    sub_type: "automobile"
+    sec: "ch27.S06"
+    topic: "ch27-s06-fiat-500"
+    role: "key_work"
+    loc: "第27章 L264"
+    desc: "1936 年投产的便宜大批量两座车，因尺寸被昵称「Topolino」（米老鼠的意大利昵称）。造型与发动机均由 1927 年加入菲亚特的机械工程师吉奥科萨设计；投产时是世界上最小的汽车之一，价格比「巴利拉」更易接受。弧线格栅与稍后倾的前窗亦受美国流线型影响，但不如 1500 明显。"
+    trans: {name_original: "Fiat 500 Topolino", name_zh: "菲亚特 500 米老鼠", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1936", "设计": "吉奥科萨", "定位": "两座低价车", "称号": "当时世界最小汽车之一", "特征": "弧线格栅、后倾前窗"}
+    tags: [ch27, work, italy, automobile, fiat, streamlining]
+    rel:
+      - ["institutions/fiat.md", "created_by", "1936年，菲亚特500开始生产的时候", "第27章 L264"]
+      - ["persons/dante-giacosa.md", "creator_of", "它的造型和发动机都由1927年加入菲亚特的机械工程师丹特·吉奥科萨（Dante Giacosa, 1905—1996）设计", "第27章 L264"]
+      - ["terms/streamlined-form.md", "influenced_by", "弧线型格栅和稍微向后倾斜的前窗也受到美国流线型设计的影响", "第27章 L264"]
+    note: "图27.15 标题把「丹特·吉奥科萨」误作「丹特·吉奥科萨」之外还写作「吉奥科萨」；卡片统一。"
+
+  - slug: "dante-giacosa"
+    type: "person"
+    title: "丹特·吉奥科萨"
+    en: "Dante Giacosa"
+    sub_type: "engineer"
+    sec: "ch27.S06"
+    topic: "ch27-s06-fiat-500"
+    role: "supporting_person"
+    loc: "第27章 L264"
+    desc: "机械工程师，1927 年加入菲亚特，整个职业生涯都在该公司。菲亚特 500 的造型与发动机设计者。"
+    trans: {name_original: "Dante Giacosa", name_zh: "丹特·吉奥科萨", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1905—1996", "身份": "机械工程师", "入职": "1927", "作品": "菲亚特 500"}
+    tags: [ch27, person, italy, engineer, automobile]
+    rel:
+      - ["works/fiat-500-topolino.md", "creator_of", "它的造型和发动机都由1927年加入菲亚特的机械工程师丹特·吉奥科萨（Dante Giacosa, 1905—1996）设计", "第27章 L264"]
+      - ["institutions/fiat.md", "associated_institution", "他的整个职业生涯都在为这家公司服务", "第27章 L264"]
+    note: "原文译名「吉奥科萨」与常见「贾科萨」不同，卡片从原文。"
+
+  - slug: "lancia"
+    type: "institution"
+    title: "兰吉雅"
+    en: "Lancia"
+    sub_type: "automobile_manufacturer"
+    sec: "ch27.S06"
+    topic: "ch27-s06-lancia-alfa-isotta"
+    role: "supporting_institution"
+    loc: "第27章 L269–L271"
+    desc: "1907 年由曾为菲亚特工作的文森佐·兰吉雅创立，1937 年推出阿普里利亚轿跑车，造型由平尼·法拉利的车身公司设计。"
+    trans: {name_original: "Lancia", name_zh: "兰吉雅", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1907", "创办人": "文森佐·兰吉雅", "1937": "阿普里利亚"}
+    tags: [ch27, institution, italy, automobile, manufacturer]
+    rel:
+      - ["persons/vincenzo-lancia.md", "associated_person", "这家1907年由曾为菲亚特工作的文森佐·兰吉雅(Vincenzo Lancia）创立的公司", "第27章 L269–L271"]
+      - ["works/lancia-aprilia.md", "creator_of", "推出了阿普里利亚（Aprilia）轿跑车", "第27章 L271"]
+    note: "与建筑师「埃米利奥·蓝旗亚」（Emilio Lancia）同姓不同人，须分辨；本章两者并存。"
+
+  - slug: "vincenzo-lancia"
+    type: "person"
+    title: "文森佐·兰吉雅"
+    en: "Vincenzo Lancia"
+    sub_type: "industrialist"
+    sec: "ch27.S06"
+    topic: "ch27-s06-lancia-alfa-isotta"
+    role: "context_person"
+    loc: "第27章 L269"
+    desc: "曾为菲亚特工作，1907 年创立兰吉雅公司。本章仅以创办人身份提及。"
+    trans: {name_original: "Vincenzo Lancia", name_zh: "文森佐·兰吉雅", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"身份": "工程师、企业家", "1907": "创立兰吉雅", "前职": "菲亚特"}
+    tags: [ch27, person, italy, industrialist, automobile]
+    rel:
+      - ["institutions/lancia.md", "creator_of", "这家1907年由曾为菲亚特工作的文森佐·兰吉雅(Vincenzo Lancia）创立的公司", "第27章 L269–L271"]
+      - ["institutions/fiat.md", "associated_institution", "由曾为菲亚特工作的文森佐·兰吉雅", "第27章 L269"]
+    note: "原文括注「(Vincenzo Lancia）」以中文右括号收尾，属标点混用，照录不改。"
+
+  - slug: "lancia-aprilia"
+    type: "work"
+    title: "阿普里利亚轿跑车"
+    en: "Lancia Aprilia"
+    sub_type: "automobile"
+    sec: "ch27.S06"
+    topic: "ch27-s06-lancia-alfa-isotta"
+    role: "key_work"
+    loc: "第27章 L271"
+    desc: "1937 年兰吉雅推出，造型由平尼·法拉利 1930 年创建的车身公司设计。圆润的空气动力学造型「更像是一件雕塑」，体现法拉利以极富诱惑力的车身设计著称。"
+    trans: {name_original: "Lancia Aprilia", name_zh: "阿普里利亚", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1937", "厂牌": "兰吉雅", "造型": "平尼·法拉利", "特征": "圆润、空气动力学、雕塑感"}
+    tags: [ch27, work, italy, automobile, coachbuilding]
+    rel:
+      - ["institutions/lancia.md", "created_by", "推出了阿普里利亚（Aprilia）轿跑车", "第27章 L271"]
+      - ["persons/pinin-farina.md", "creator_of", "它的造型是由巴蒂斯塔·平尼·法拉利（Battista Pinin Farina, 1893—1966）1930年创建的车身制造公司设计的", "第27章 L271"]
+      - ["terms/streamlined-form.md", "instantiates", "这款空气动力学风格的汽车更像是一件雕塑", "第27章 L271"]
+    note: "「更像是一件雕塑」是本章对意大利车身设计传统（以形胜于量产）的核心判断。"
+
+  - slug: "pinin-farina"
+    type: "person"
+    title: "巴蒂斯塔·平尼·法拉利"
+    en: "Battista Pinin Farina"
+    sub_type: "coachbuilder"
+    sec: "ch27.S06"
+    topic: "ch27-s06-lancia-alfa-isotta"
+    role: "key_person"
+    loc: "第27章 L271"
+    desc: "1930 年创建车身制造公司，后以「平尼法拉利」为姓。曾为传统车身制造商与菲亚特工作，懂得车身业现代化的需要，与对大批量生产感兴趣的汽车企业合作，以极富诱惑力的车身设计闻名。"
+    trans: {name_original: "Battista Pinin Farina", name_zh: "巴蒂斯塔·平尼·法拉利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1966", "1930": "创车身制造公司", "改名": "以「平尼法拉利」为姓", "特点": "车身设计诱惑力"}
+    tags: [ch27, person, italy, coachbuilder, automobile]
+    rel:
+      - ["works/lancia-aprilia.md", "creator_of", "1930年创建的车身制造公司设计的", "第27章 L271"]
+      - ["institutions/fiat.md", "associated_institution", "曾经为传统车身制造商工作，也为菲亚特工作过", "第27章 L271"]
+    note: "原文说「后来以“平尼法拉利”作为他的姓」，即把公司名并入姓氏，本章未给年份。"
+
+  - slug: "alfa-romeo"
+    type: "institution"
+    title: "阿尔法·罗密欧"
+    en: "Alfa Romeo"
+    sub_type: "automobile_manufacturer"
+    sec: "ch27.S06"
+    topic: "ch27-s06-lancia-alfa-isotta"
+    role: "supporting_institution"
+    loc: "第27章 L273"
+    desc: "意大利著名汽车制造商，主要设计师为维托里奥·亚诺（1923 年自菲亚特转入）。P2 赛车多次大奖赛夺冠，6C 1750 奠定其运动汽车市场地位。"
+    trans: {name_original: "Alfa Romeo", name_zh: "阿尔法·罗密欧", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"主设计师": "亚诺", "赛车": "P2", "1930": "6C 1750", "定位": "运动汽车"}
+    tags: [ch27, institution, italy, automobile, manufacturer]
+    rel:
+      - ["persons/vittorio-jano.md", "associated_person", "另一家著名汽车制造商阿尔法·罗密欧(Alfa Romeo)的主要设计师是维托里奥·亚诺", "第27章 L273"]
+      - ["works/alfa-romeo-p2.md", "creator_of", "在那里设计了阿尔法·罗密欧P2型车", "第27章 L273"]
+      - ["works/alfa-romeo-6c-1750.md", "creator_of", "1930年，亚诺还设计了6C 1750", "第27章 L273"]
+    note: "本章对阿尔法的叙述完全围绕亚诺个人，未涉及其国有化与赛车史。"
+
+  - slug: "vittorio-jano"
+    type: "person"
+    title: "维托里奥·亚诺"
+    en: "Vittorio Jano"
+    sub_type: "automobile_designer"
+    sec: "ch27.S06"
+    topic: "ch27-s06-lancia-alfa-isotta"
+    role: "supporting_person"
+    loc: "第27章 L273"
+    desc: "1911 年自菲亚特开始职业生涯，1923 年转入阿尔法·罗密欧。设计 P2 赛车（多次大奖赛第一）、1930 年 6C 1750（奠定运动汽车市场地位）、1933 年的 6C 2300（更大更贵的旅行车）。"
+    trans: {name_original: "Vittorio Jano", name_zh: "维托里奥·亚诺", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1965", "1911": "入菲亚特", "1923": "转阿尔法·罗密欧", "作品": "P2、6C 1750、6C 2300"}
+    tags: [ch27, person, italy, automobile_designer]
+    rel:
+      - ["institutions/alfa-romeo.md", "associated_institution", "1923年换到阿尔法·罗密欧公司", "第27章 L273"]
+      - ["works/alfa-romeo-p2.md", "creator_of", "在那里设计了阿尔法·罗密欧P2型车", "第27章 L273"]
+      - ["works/alfa-romeo-6c-1750.md", "creator_of", "1930年，亚诺还设计了6C 1750", "第27章 L273"]
+    note: "「亚诺」为原文音译，通行作「亚诺」或「亚诺」；原文拼 Jano。"
+
+  - slug: "alfa-romeo-p2"
+    type: "work"
+    title: "阿尔法·罗密欧 P2 赛车"
+    en: "Alfa Romeo P2"
+    sub_type: "automobile"
+    sec: "ch27.S06"
+    topic: "ch27-s06-lancia-alfa-isotta"
+    role: "supporting_work"
+    loc: "第27章 L273"
+    desc: "亚诺设计的成功赛车，多次大奖赛获第一名，帮助阿尔法·罗密欧在世界汽车竞赛中出类拔萃。"
+    trans: {name_original: "Alfa Romeo P2", name_zh: "阿尔法·罗密欧 P2", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"类型": "大奖赛赛车", "设计": "亚诺", "战绩": "多次第一"}
+    tags: [ch27, work, italy, automobile, racing]
+    rel:
+      - ["persons/vittorio-jano.md", "created_by", "在那里设计了阿尔法·罗密欧P2型车", "第27章 L273"]
+      - ["institutions/alfa-romeo.md", "created_by", "这款成功的赛车后来在多次大奖赛中获得第一名", "第27章 L273"]
+    note: "赛车成绩被本章用作「意大利技术声望」的例证，而非设计分析对象。"
+
+  - slug: "alfa-romeo-6c-1750"
+    type: "work"
+    title: "阿尔法·罗密欧 6C 1750"
+    en: "Alfa Romeo 6C 1750"
+    sub_type: "automobile"
+    sec: "ch27.S06"
+    topic: "ch27-s06-lancia-alfa-isotta"
+    role: "supporting_work"
+    loc: "第27章 L273"
+    desc: "1930 年由亚诺设计，奠定阿尔法·罗密欧在运动汽车市场中的地位。1933 年另有更大更贵的 6C 2300 旅行车。"
+    trans: {name_original: "Alfa Romeo 6C 1750", name_zh: "阿尔法·罗密欧 6C 1750", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1930", "设计": "亚诺", "意义": "奠定运动汽车市场地位", "衍生": "6C 2300（1933）"}
+    tags: [ch27, work, italy, automobile]
+    rel:
+      - ["persons/vittorio-jano.md", "created_by", "1930年，亚诺还设计了6C 1750", "第27章 L273"]
+      - ["institutions/alfa-romeo.md", "created_by", "奠定了阿尔法·罗密欧公司在运动汽车市场中的地位", "第27章 L273"]
+    note: "本章未描述 6C 1750 的造型，只给市场定位。"
+
+  - slug: "isotta-fraschini"
+    type: "institution"
+    title: "伊索塔-弗拉西尼"
+    en: "Isotta-Fraschini"
+    sub_type: "automobile_manufacturer"
+    sec: "ch27.S06"
+    topic: "ch27-s06-lancia-alfa-isotta"
+    role: "supporting_institution"
+    loc: "第27章 L275"
+    desc: "1905 年创建，初营进口、修理与销售汽车；起初造赛车，后擅长为美国上流社会生产豪华轿车。因 1930 年代经济危机与二战混乱，战后停产。"
+    trans: {name_original: "Isotta-Fraschini", name_zh: "伊索塔-弗拉西尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1905", "初期": "进口、修理、销售", "转向": "美国上流社会豪华轿车", "结局": "战后停产"}
+    tags: [ch27, institution, italy, automobile, luxury]
+    note: "「为美国上流社会生产豪华轿车」是本章唯一点出的出口型奢侈车路线。"
+
+  - slug: "moto-guzzi"
+    type: "institution"
+    title: "古奇摩托公司"
+    en: "Moto Guzzi"
+    sub_type: "motorcycle_manufacturer"
+    sec: "ch27.S06"
+    topic: "ch27-s06-moto-guzzi"
+    role: "supporting_institution"
+    loc: "第27章 L277"
+    desc: "1921 年成立于热那亚附近，规模不大但是意大利顶级摩托车制造商。其车型「并不创造有任何激进式创新，而是创造现有技术集成和造型的设计上最合理的摩托车」，后续型号直到 1950 年代变化也很小。"
+    trans: {name_original: "Moto Guzzi", name_zh: "古奇摩托", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1921", "地点": "热那亚附近", "定位": "顶级摩托车", "特征": "集成优于激进创新"}
+    tags: [ch27, institution, italy, motorcycle, manufacturer]
+    rel:
+      - ["persons/carlo-guzzi.md", "associated_person", "最初的摩托车由前飞机工程师卡罗·古奇（Carlo Guzzi, 1889—1964）设计", "第27章 L277"]
+    note: "「现有技术集成和造型的设计上最合理」是格里高蒂的评语，本章转引（L277）。"
+
+  - slug: "carlo-guzzi"
+    type: "person"
+    title: "卡罗·古奇"
+    en: "Carlo Guzzi"
+    sub_type: "engineer"
+    sec: "ch27.S06"
+    topic: "ch27-s06-moto-guzzi"
+    role: "supporting_person"
+    loc: "第27章 L277"
+    desc: "前飞机工程师，古奇摩托最初的摩托车设计者。据建筑师格里高蒂，他不创造激进创新的摩托车，而是做技术集成与造型上最合理的设计。"
+    trans: {name_original: "Carlo Guzzi", name_zh: "卡罗·古奇", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1964", "出身": "飞机工程师", "作品": "古奇首批摩托车", "评价": "集成而非激进创新"}
+    tags: [ch27, person, italy, engineer, motorcycle]
+    rel:
+      - ["institutions/moto-guzzi.md", "creator_of", "1921年成立于热那亚附近的古奇摩托公司（Moto Guzzi）", "第27章 L277"]
+    note: "飞机工程师转做摩托车，是意大利战间期航空技术外溢的一条渠道。"
+
+  - slug: "breda"
+    type: "institution"
+    title: "米兰布雷达公司"
+    en: "Breda"
+    sub_type: "rail_vehicle_manufacturer"
+    sec: "ch27.S06"
+    topic: "ch27-s06-railways"
+    role: "supporting_institution"
+    loc: "第27章 L279"
+    desc: "米兰机车制造企业，1930 年代推出流线型设计，其 ETR200 是意大利第一款电动机车（1936 年投入使用）。委托帕加诺与庞蒂设计机车内饰。"
+    trans: {name_original: "Breda", name_zh: "布雷达", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"地点": "米兰", "产品": "机车与列车", "1936": "ETR200", "委托": "帕加诺、庞蒂设计内饰"}
+    tags: [ch27, institution, italy, railway, manufacturer]
+    rel:
+      - ["works/etr200.md", "creator_of", "它的ETR200是意大利第一款电动机车，1936年投入使用", "第27章 L279"]
+      - ["persons/giuseppe-pagano.md", "associated_person", "布雷达公司委托建筑师朱赛佩·帕加诺和吉奥·庞蒂设计机车内饰", "第27章 L279"]
+      - ["persons/gio-ponti.md", "associated_person", "布雷达公司委托建筑师朱赛佩·帕加诺和吉奥·庞蒂设计机车内饰", "第27章 L279"]
+    note: "铁路是意大利少数真能实现「理性主义＋量产」的领域，因国家投资集中（L279）。"
+
+  - slug: "etr200"
+    type: "work"
+    title: "ETR200 电动机车"
+    en: "ETR 200"
+    sub_type: "rail_vehicle"
+    sec: "ch27.S06"
+    topic: "ch27-s06-railways"
+    role: "key_work"
+    loc: "第27章 L279"
+    desc: "布雷达 1936 年投入使用，意大利第一款电动机车。最初只是轻型列车，后被法西斯党用作政权标志。空气动力学造型在都灵理工大学做风道测试，时速可达 125 英里。内饰由帕加诺与庞蒂以理性主义风格设计，用新材料提升乘客舒适度。"
+    trans: {name_original: "ETR 200", name_zh: "ETR200", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1936", "制造商": "布雷达", "意义": "意大利首款电动机车", "测试": "都灵理工风道", "速度": "125 英里/时", "内饰": "帕加诺、庞蒂"}
+    tags: [ch27, work, italy, railway, rationalism, streamlining]
+    rel:
+      - ["institutions/breda.md", "created_by", "它的ETR200是意大利第一款电动机车", "第27章 L279"]
+      - ["persons/giuseppe-pagano.md", "creator_of", "布雷达公司委托建筑师朱赛佩·帕加诺和吉奥·庞蒂设计机车内饰", "第27章 L279"]
+      - ["persons/gio-ponti.md", "creator_of", "布雷达公司委托建筑师朱赛佩·帕加诺和吉奥·庞蒂设计机车内饰", "第27章 L279"]
+      - ["terms/streamlined-form.md", "instantiates", "它的空气动力学造型在都灵理工大学进行了风道测试", "第27章 L279"]
+    note: "「先为交通工具、后被征用为政权标志」是本章对法西斯时期技术物的典型叙述模式。"
+
+  - slug: "caproni"
+    type: "institution"
+    title: "意大利卡普罗尼公司"
+    en: "Caproni"
+    sub_type: "aircraft_manufacturer"
+    sec: "ch27.S06"
+    topic: "ch27-s06-aviation"
+    role: "supporting_institution"
+    loc: "第27章 L283"
+    desc: "1908 年由工程师詹尼·卡普罗尼创建（初用另一名称），至 1950 年代停运共造约 180 种飞机。一战大批量制造重型轰炸机；战后转向客货机原型，同时继续造轰炸机。"
+    trans: {name_original: "Caproni", name_zh: "卡普罗尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1908", "创办人": "詹尼·卡普罗尼", "机型数": "约 180 种", "停运": "1950 年代"}
+    tags: [ch27, institution, italy, aviation, manufacturer]
+    rel:
+      - ["persons/gianni-caproni.md", "associated_person", "意大利卡普罗尼公司由工程师詹尼·卡普罗尼（Gianni Caproni, 1886—1957）创建于1908年", "第27章 L283"]
+      - ["works/caproni-ca60.md", "creator_of", "设计了CA60运输机", "第27章 L285"]
+    note: "「约 180 种机型」是本章给出的唯一定量规模指标。"
+
+  - slug: "gianni-caproni"
+    type: "person"
+    title: "詹尼·卡普罗尼"
+    en: "Gianni Caproni"
+    sub_type: "engineer"
+    sec: "ch27.S06"
+    topic: "ch27-s06-aviation"
+    role: "supporting_person"
+    loc: "第27章 L283"
+    desc: "工程师，1908 年创建卡普罗尼公司。本章以公司与机型叙述为主，对他本人着墨极少。"
+    trans: {name_original: "Gianni Caproni", name_zh: "詹尼·卡普罗尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1957", "身份": "航空工程师", "1908": "创建公司"}
+    tags: [ch27, person, italy, engineer, aviation]
+    rel:
+      - ["institutions/caproni.md", "creator_of", "由工程师詹尼·卡普罗尼（Gianni Caproni, 1886—1957）创建于1908年", "第27章 L283"]
+    note: "原文「詹尼」为 Gianni 音译，通行作「吉安尼」。"
+
+  - slug: "caproni-ca60"
+    type: "work"
+    title: "CA60 跨大西洋运输机"
+    en: "Caproni Ca.60"
+    sub_type: "aircraft"
+    sec: "ch27.S06"
+    topic: "ch27-s06-aviation"
+    role: "supporting_work"
+    loc: "第27章 L285"
+    desc: "卡普罗尼早期跨大西洋客机尝试：三套三翼、八个引擎、每侧浮筒保证稳定性的飞艇式机体，设计载 100 名乘客。只生产一台，1921 年 3 月首航即在马久里湖坠毁，触水即碎沉底。"
+    trans: {name_original: "Caproni Ca.60", name_zh: "CA60", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1921 前", "构型": "三套三翼、八引擎、浮筒", "载客": "设计 100 人", "结局": "首航坠毁、仅造一台"}
+    tags: [ch27, work, italy, aviation, prototype]
+    rel:
+      - ["institutions/caproni.md", "created_by", "卡普罗尼公司早期尝试制造跨大西洋客机，设计了CA60运输机", "第27章 L285"]
+    note: "这是本章唯一描述的失败原型，与「原型设计期」的判断呼应。"
+
+  - slug: "caproni-ca73"
+    type: "work"
+    title: "CA73 轻型轰炸机"
+    en: "Caproni Ca.73"
+    sub_type: "aircraft"
+    sec: "ch27.S06"
+    topic: "ch27-s06-aviation"
+    role: "supporting_work"
+    loc: "第27章 L285"
+    desc: "1922—1924 年设计，比 CA60 成功。按可载 10 名乘客的民用机设计，也是第一架完全用金属制成的意大利飞机。"
+    trans: {name_original: "Caproni Ca.73", name_zh: "CA73", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1922—1924", "类型": "轻型轰炸机／民用 10 座", "首创": "全金属意大利飞机"}
+    tags: [ch27, work, italy, aviation, metal]
+    rel:
+      - ["institutions/caproni.md", "created_by", "这家公司的CA73型飞机更为成功", "第27章 L285"]
+    note: "「第一架完全用金属制成的意大利飞机」是本章给出的技术史第一。"
+
+  - slug: "caproni-ca90"
+    type: "work"
+    title: "CA90 轰炸机"
+    en: "Caproni Ca.90"
+    sub_type: "aircraft"
+    sec: "ch27.S06"
+    topic: "ch27-s06-aviation"
+    role: "supporting_work"
+    loc: "第27章 L285"
+    desc: "1930 年创造飞行高度与耐久性世界记录的重型轰炸机，尺度可观，被一些人认为是当时世界最大飞机，直到 1934 年被苏联图波列夫 ANT-20 超越。"
+    trans: {name_original: "Caproni Ca.90", name_zh: "CA90", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1930", "纪录": "飞行高度与耐久性", "地位": "世界最大飞机（至 1934）", "被超越": "图波列夫 ANT-20"}
+    tags: [ch27, work, italy, aviation, record]
+    rel:
+      - ["institutions/caproni.md", "created_by", "1930年，CA90创造了飞行高度和耐久性的世界记录", "第27章 L285"]
+      - ["persons/andrei-tupolev.md", "associated_person", "直到1934年才被俄国的图波列夫ANT-20所超越", "第27章 L285"]
+    note: "「被一些人认为」表明「世界最大」并非公认结论。"
+
+  - slug: "savoia-marchetti"
+    type: "institution"
+    title: "萨沃亚-马尔凯蒂公司"
+    en: "Savoia-Marchetti"
+    sub_type: "aircraft_manufacturer"
+    sec: "ch27.S06"
+    topic: "ch27-s06-aviation"
+    role: "supporting_institution"
+    loc: "第27章 L290"
+    desc: "1915 年创建（初名艾多沃兰蒂-奥塔萨沃亚「水上飞机」公司），1922 年马尔凯蒂加入后改用战后名。以飞艇与水上飞机闻名，创下多项速度与耐久记录。"
+    trans: {name_original: "Savoia-Marchetti", name_zh: "萨沃亚-马尔凯蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"创建": "1915", "改名": "1922", "专长": "飞艇、水上飞机", "代表作": "S-55"}
+    tags: [ch27, institution, italy, aviation, manufacturer]
+    rel:
+      - ["persons/alessandro-marchetti.md", "associated_person", "1922年工程师亚历山大·马尔凯蒂（Alessandro Marchetti, 1884—1966）加入这家公司后才使用了战后的名字", "第27章 L290"]
+      - ["works/savoia-marchetti-s55.md", "creator_of", "1924年，萨沃亚-马尔凯蒂开始制造S-55", "第27章 L290"]
+    note: "公司名随总设计师更名，是意大利航空业「以人带厂」的典型。"
+
+  - slug: "alessandro-marchetti"
+    type: "person"
+    title: "亚历山大·马尔凯蒂"
+    en: "Alessandro Marchetti"
+    sub_type: "engineer"
+    sec: "ch27.S06"
+    topic: "ch27-s06-aviation"
+    role: "supporting_person"
+    loc: "第27章 L290"
+    desc: "工程师，1922 年加入萨沃亚-马尔凯蒂并使其改用战后名。S-55 的设计者，该机响应新成立的航空航天部需求。"
+    trans: {name_original: "Alessandro Marchetti", name_zh: "亚历山大·马尔凯蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1966", "身份": "航空工程师", "1922": "入萨沃亚-马尔凯蒂", "作品": "S-55"}
+    tags: [ch27, person, italy, engineer, aviation]
+    rel:
+      - ["institutions/savoia-marchetti.md", "associated_institution", "1922年工程师亚历山大·马尔凯蒂（Alessandro Marchetti, 1884—1966）加入这家公司", "第27章 L290"]
+      - ["works/savoia-marchetti-s55.md", "creator_of", "它由马尔凯蒂设计，响应了新成立的航空航天部的需求", "第27章 L290"]
+    note: "图27.16 标注「亚历山大·马尔凯蒂，萨沃亚-马尔凯蒂 S-55 飞船，1925 年」，正文作 1924 年开始制造。"
+
+  - slug: "savoia-marchetti-s55"
+    type: "work"
+    title: "S-55 飞船"
+    en: "Savoia-Marchetti S.55"
+    sub_type: "aircraft"
+    sec: "ch27.S06"
+    topic: "ch27-s06-aviation"
+    role: "key_work"
+    loc: "第27章 L290"
+    desc: "1924 年起制造，马尔凯蒂设计，响应新成立的航空航天部需求：乘客与行李装在两浮筒的船体内，驾驶员与副驾驶在高高的机翼中间驾驶室工作，两台发动机前后排列于机翼顶部框架。巴尔博 1933 年率 24 架以 V 型编队飞越大西洋抵芝加哥。道丹指出它成为法西斯政权的标志性形象。"
+    trans: {name_original: "Savoia-Marchetti S.55", name_zh: "S-55 飞船", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1924", "设计": "马尔凯蒂", "构型": "双浮筒船体、机翼中驾驶室、串列双发", "事件": "1933 年 24 架编队飞越大西洋", "象征": "法西斯现代化形象"}
+    tags: [ch27, work, italy, aviation, propaganda]
+    rel:
+      - ["persons/alessandro-marchetti.md", "created_by", "它由马尔凯蒂设计，响应了新成立的航空航天部的需求", "第27章 L290"]
+      - ["institutions/savoia-marchetti.md", "created_by", "1924年，萨沃亚-马尔凯蒂开始制造S-55", "第27章 L290"]
+      - ["persons/italo-balbo.md", "operated_by", "航天航空部部长——伊塔诺·巴尔博指挥一个包括24架S-55的中队", "第27章 L290"]
+      - ["institutions/ala-littoria.md", "associated_institution", "主要还是使用德国和丹麦的飞机", "第27章 L290"]
+    note: "「宣传上的国家象征」与「国营航空公司实际用外国机」的落差，是本章对法西斯技术叙事的核心反讽。"
+
+  - slug: "ala-littoria"
+    type: "institution"
+    title: "艾拉·李托瑞亚"
+    en: "Ala Littoria"
+    sub_type: "airline"
+    sec: "ch27.S06"
+    topic: "ch27-s06-aviation"
+    role: "supporting_institution"
+    loc: "第27章 L290"
+    desc: "1934 年由 7 家小型航空公司合并而成的意大利国家航空公司。虽国家把 S-55 当作现代化象征，它却主要使用德国与丹麦的飞机，直到后来才启用意大利军用机改型（尤其萨沃亚-马尔凯蒂的三引擎单翼机）。"
+    trans: {name_original: "Ala Littoria", name_zh: "艾拉·李托瑞亚", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1934", "来源": "合并 7 家小公司", "机队": "多为德国、丹麦飞机", "后转": "意大利军用机改型"}
+    tags: [ch27, institution, italy, aviation, airline]
+    rel:
+      - ["works/savoia-marchetti-s55.md", "associated_work", "尽管法西斯政权将S-55作为现代化的象征", "第27章 L290"]
+    note: "「七家合并」是意大利航空业集中化的标志，但机队仍依赖进口。"
+
+  - slug: "italo-balbo"
+    type: "person"
+    title: "伊塔诺·巴尔博"
+    en: "Italo Balbo"
+    sub_type: "politician"
+    sec: "ch27.S06"
+    topic: "ch27-s06-aviation"
+    role: "supporting_person"
+    loc: "第27章 L292"
+    desc: "法西斯航空事务部长，1933 年率 24 架 S-55 以 V 型编队飞越大西洋抵芝加哥。本章把这次飞行与「萨沃亚伯爵」号获跨大西洋蓝带奖并列为「技术、实力的巨大胜利」。"
+    trans: {name_original: "Italo Balbo", name_zh: "伊塔诺·巴尔博", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"身份": "航空事务部长", "1933": "率 24 架 S-55 飞芝加哥", "意义": "法西斯技术宣传的高点"}
+    tags: [ch27, person, italy, aviation, fascism]
+    rel:
+      - ["works/savoia-marchetti-s55.md", "associated_work", "指挥一个包括24架S-55的中队，1933年以V型编队穿过大西洋到达芝加哥", "第27章 L290"]
+      - ["works/conte-di-savoia.md", "associated_work", "这与伊塔诺·巴尔博的S-55中队跨大西洋飞行一样，是技术、实力的巨大胜利", "第27章 L292"]
+    note: "原文译名「伊塔诺」，通行作「伊塔洛」；本章未涉及其在北非的政治生涯。"
+
+  - slug: "rex"
+    type: "work"
+    title: "「雷克斯」号邮轮"
+    en: "SS Rex"
+    sub_type: "ocean_liner"
+    sec: "ch27.S06"
+    topic: "ch27-s06-liners"
+    role: "supporting_work"
+    loc: "第27章 L292"
+    desc: "1932 年由热那亚的意大利公司（Compagnia Italia）制造、安萨尔多公司承建（热那亚与那不勒斯有船厂）的跨大西洋邮轮。与「萨沃亚伯爵」号一同标志意大利商业造船在 1930 年代初真正赶上欧洲水平。"
+    trans: {name_original: "Rex", name_zh: "雷克斯", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1932", "制造": "安萨尔多", "船东": "Compagnia Italia", "意义": "意大利造船赶超标志"}
+    tags: [ch27, work, italy, ship, liner]
+    rel:
+      - ["institutions/ansaldo.md", "created_by", "“雷克斯”号由实力雄厚的安萨尔多和C.公司（Ansaldo & C.）制造", "第27章 L292"]
+      - ["works/conte-di-savoia.md", "associated_work", "这两艘游轮分别是1932年热那亚的意大利公司（Compagnia Italia）制造的“雷克斯”号", "第27章 L292"]
+    note: "本章未提 Rex 1935 年获蓝带奖，只说两船「是意大利海军工程和造船实力的胜利」。"
+
+  - slug: "conte-di-savoia"
+    type: "work"
+    title: "「萨沃亚伯爵」号邮轮"
+    en: "SS Conte di Savoia"
+    sub_type: "ocean_liner"
+    sec: "ch27.S06"
+    topic: "ch27-s06-liners"
+    role: "key_work"
+    loc: "第27章 L58"
+    desc: "由劳埃德·亚得里亚在的里雅斯特制造，下水当年即获四日跨大西洋比赛奖项。室内由普利策·法纳利设计，其豪华的科隆纳沙龙介于「20 世纪艺术运动」与「维也纳分离派」之间；船内饰成为三年展主题，庞蒂在《多姆斯》上撰文赞扬。"
+    trans: {name_original: "Conte di Savoia", name_zh: "萨沃亚伯爵", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"船东": "劳埃德·亚得里亚", "建造地": "的里雅斯特", "奖": "四日跨大西洋比赛", "内饰": "普利策·法纳利", "沙龙": "科隆纳沙龙"}
+    tags: [ch27, work, italy, ship, liner, interior]
+    rel:
+      - ["institutions/lloyd-adriatico.md", "created_by", "之后劳埃德·亚得里亚（Lloyd Adriatico）所在的里雅斯特（Trieste）制造的“萨沃亚伯爵”号", "第27章 L292"]
+      - ["persons/gustavo-pulitzer-finali.md", "creator_of", "聘请了工程师古斯塔沃·普利策·法纳利（Gustavo Pulitzer Finali, 1887—1967）设计“萨沃亚伯爵”号的室内", "第27章 L294"]
+      - ["works/rex.md", "associated_work", "这两艘游轮分别是", "第27章 L292"]
+      - ["publications/domus-magazine.md", "associated_work", "吉奥·庞蒂在《多姆斯》中撰文对普利策·法纳利的设计大加赞扬", "第27章 L294"]
+    note: "原文船名作 Conte de Savoia，通行拼法 Conte di Savoia；照录原文于 trans 之外。"
+
+  - slug: "ansaldo"
+    type: "institution"
+    title: "安萨尔多公司"
+    en: "Ansaldo & C."
+    sub_type: "shipbuilder"
+    sec: "ch27.S06"
+    topic: "ch27-s06-liners"
+    role: "supporting_institution"
+    loc: "第27章 L292"
+    desc: "实力雄厚的意大利重工企业，在热那亚与那不勒斯拥有船厂，「雷克斯」号的建造方。"
+    trans: {name_original: "Ansaldo & C.", name_zh: "安萨尔多", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"性质": "重工与造船", "船厂": "热那亚、那不勒斯", "作品": "雷克斯号"}
+    tags: [ch27, institution, italy, shipbuilding, industry]
+    rel:
+      - ["works/rex.md", "creator_of", "“雷克斯”号由实力雄厚的安萨尔多和C.公司（Ansaldo & C.）制造", "第27章 L292"]
+    note: "本章只用它说明意大利造船的工业基础（多船厂、大资本）。"
+
+  - slug: "lloyd-adriatico"
+    type: "institution"
+    title: "劳埃德·亚得里亚"
+    en: "Lloyd Adriatico"
+    sub_type: "shipping_line"
+    sec: "ch27.S06"
+    topic: "ch27-s06-liners"
+    role: "supporting_institution"
+    loc: "第27章 L292"
+    desc: "总部在的里雅斯特的意大利航运公司，「萨沃亚伯爵」号的船东，也是第一家顺从法德客船现代内饰潮流的意大利公司——它聘请普利策·法纳利设计该船室内。"
+    trans: {name_original: "Lloyd Adriatico", name_zh: "劳埃德·亚得里亚", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"总部": "的里雅斯特", "性质": "航运公司", "首创": "首用现代内饰", "委托": "普利策·法纳利"}
+    tags: [ch27, institution, italy, shipping, interior]
+    rel:
+      - ["works/conte-di-savoia.md", "operates", "之后劳埃德·亚得里亚（Lloyd Adriatico）所在的里雅斯特（Trieste）制造的“萨沃亚伯爵”号", "第27章 L292"]
+      - ["persons/gustavo-pulitzer-finali.md", "associated_person", "它聘请了工程师古斯塔沃·普利策·法纳利", "第27章 L294"]
+    note: "「第一家顺从这一潮流的意大利公司」是本章对意大利船内饰现代化的起点判断（L294）。"
+
+  - slug: "gustavo-pulitzer-finali"
+    type: "person"
+    title: "古斯塔沃·普利策·法纳利"
+    en: "Gustavo Pulitzer Finali"
+    sub_type: "architect"
+    sec: "ch27.S06"
+    topic: "ch27-s06-liners"
+    role: "key_person"
+    loc: "第27章 L58"
+    desc: "工程师、室内设计师，「萨沃亚伯爵」号室内设计者。其豪华的科隆纳沙龙风格介于「20 世纪艺术运动」与「维也纳分离派」之间。船内饰成为三年展主题，庞蒂在《多姆斯》上大加赞扬。"
+    trans: {name_original: "Gustavo Pulitzer Finali", name_zh: "古斯塔沃·普利策·法纳利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1967", "身份": "工程师、室内设计师", "作品": "萨沃亚伯爵号室内", "风格": "20 世纪艺术运动—维也纳分离派之间"}
+    tags: [ch27, person, italy, interior, ship]
+    rel:
+      - ["works/conte-di-savoia.md", "creator_of", "设计“萨沃亚伯爵”号的室内", "第27章 L294"]
+      - ["publications/domus-magazine.md", "associated_work", "吉奥·庞蒂在《多姆斯》中撰文对普利策·法纳利的设计大加赞扬", "第27章 L294"]
+      - ["terms/novecento-movement.md", "influenced_by", "介于“20世纪艺术运动”风格和“维也纳分离派”之间", "第27章 L294"]
+    note: "「工程师」而非建筑师出身，说明船内饰仍属工程系统的委托范畴。"

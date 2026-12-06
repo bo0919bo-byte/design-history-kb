@@ -1,0 +1,546 @@
+  - slug: "raffaello-bertieri"
+    type: "person"
+    title: "拉斐尔·贝蒂瑞"
+    en: "Raffaello Bertieri"
+    sub_type: "typographer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "key_person"
+    loc: "第27章 L341"
+    desc: "印刷背景出身的出版商，世纪之交至二战意大利书籍装帧与版式设计最重要的人物。1902 年创《图形文艺复兴》，与凡斯蒂合伙办出版社；1918—1925 任「书籍学院」校长；民族主义者，呼吁把铸字厂、字体设计与平面设计学校联合成「意大利印刷局」，主张以文艺复兴字体作现代字体模板。"
+    trans: {name_original: "Raffaello Bertieri", name_zh: "拉斐尔·贝蒂瑞", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1875—1945", "出身": "印刷商、出版商", "1902": "创《图形文艺复兴》", "1918—1925": "书籍学院校长", "主张": "意大利文艺复兴字体"}
+    tags: [ch27, person, italy, typography, publishing, nationalism]
+    rel:
+      - ["publications/il-risorgimento-grafico.md", "creator_of", "他最重要的阵地是《图形文艺复兴》（The Graphic Renaissance），这是他在1902年创办的一本印刷杂志", "第27章 L339"]
+      - ["institutions/bertieri-vansetti.md", "creator_of", "而他担任合伙人的贝蒂瑞 & 凡斯蒂（Bertieri & Vansetti）出版社", "第27章 L339"]
+      - ["institutions/school-of-the-book.md", "associated_institution", "1918年，贝蒂瑞担任“书籍学院”（School of the Book）的校长", "第27章 L343"]
+      - ["institutions/nebiolo.md", "associated_institution", "贝蒂瑞也和都灵的内比奥罗铸字厂（Nebiolo foundry）联系密切", "第27章 L351"]
+      - ["works/paganini-typeface.md", "creator_of", "它是贝蒂瑞和比奥罗铸字厂艺术总监亚历山德罗·布蒂（Alessandro Butti, 1893—1959）合作设计的一种字体", "第27章 L351"]
+    note: "本章对他有一个尖锐判断：他倡易读性，自己主持的字体却大多不易读，只有「帕格尼尼」例外（L351）。"
+
+  - slug: "il-risorgimento-grafico"
+    type: "publication"
+    title: "《图形文艺复兴》"
+    en: "Il Risorgimento Grafico"
+    sub_type: "magazine"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "key_work"
+    loc: "第27章 L339"
+    desc: "贝蒂瑞 1902 年创办的印刷杂志，是意大利传统版式与字体论争的主阵地。他在这里专门撰写印刷艺术文章，倡导易读性与不同书籍用不同字体，同时让刊物随时代改变设计风格。"
+    trans: {name_original: "Il Risorgimento Grafico", name_zh: "图形文艺复兴", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"创刊": "1902", "创办人": "贝蒂瑞", "性质": "印刷杂志", "主张": "易读性、字体分级使用"}
+    tags: [ch27, publication, italy, typography, magazine]
+    rel:
+      - ["persons/raffaello-bertieri.md", "created_by", "这是他在1902年创办的一本印刷杂志", "第27章 L339"]
+      - ["works/inkunabula-typeface.md", "associated_work", "尽管Inkunabula体被用在了《复兴画报》（Il Risorgimento Grafico）上", "第27章 L351"]
+      - ["institutions/studio-boggeri.md", "challenged_by", "它也反对拉斐尔·贝蒂瑞和其他学者在《图形文艺复兴》的页面中所使用的传统版式和布局", "第27章 L363"]
+    note: "原文一处译「图形文艺复兴」（L339）、一处译「复兴画报」（L351），同一刊；卡片统一前译。"
+
+  - slug: "bertieri-vansetti"
+    type: "institution"
+    title: "贝蒂瑞 & 凡斯蒂出版社"
+    en: "Bertieri & Vansetti"
+    sub_type: "publisher"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "supporting_institution"
+    loc: "第27章 L339"
+    desc: "贝蒂瑞任合伙人的出版社，为书籍印刷制定了高标准。"
+    trans: {name_original: "Bertieri & Vansetti", name_zh: "贝蒂瑞 & 凡斯蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"性质": "出版社", "合伙人": "贝蒂瑞", "特点": "书籍印刷高标准"}
+    tags: [ch27, institution, italy, publishing, printing]
+    rel:
+      - ["persons/raffaello-bertieri.md", "associated_person", "他担任合伙人的贝蒂瑞 & 凡斯蒂（Bertieri & Vansetti）出版社则为书籍印刷制定了高标准", "第27章 L339"]
+    note: "本章只给一句评价，未列书目。"
+
+  - slug: "school-of-the-book"
+    type: "institution"
+    title: "书籍学院"
+    en: "School of the Book"
+    sub_type: "design_school"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "supporting_institution"
+    loc: "第27章 L343"
+    desc: "米兰的书籍装帧学校，本章称由人道主义协会于 1902 年创办，宗旨与人道主义协会一年后办的应用艺术学校相似，追随德国工艺美术运动，推动书籍装帧复兴。贝蒂瑞 1918—1925 任校长，使其更响应平面设计的技术需求；罗西、德莱迪为其 1920 年代最著名的学生。"
+    trans: {name_original: "Scuola del Libro", name_zh: "书籍学院", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"创办": "1902（本章说）", "地点": "米兰", "创办方": "人道主义协会", "校长": "贝蒂瑞（1918—1925）", "学生": "罗西、德莱迪"}
+    tags: [ch27, institution, italy, design_education, book_design]
+    rel:
+      - ["persons/raffaello-bertieri.md", "associated_person", "贝蒂瑞担任“书籍学院”（School of the Book）的校长", "第27章 L343"]
+      - ["institutions/umanitaria-society.md", "associated_institution", "这是1902年“人道主义协会”在米兰创办的学校", "第27章 L343"]
+      - ["persons/attilio-rossi.md", "associated_person", "他们两位曾在“书籍学院”跟随艺术家和插画家吉度·玛乌斯基", "第27章 L370"]
+      - ["persons/carlo-dradi.md", "associated_person", "他们两位曾在“书籍学院”跟随艺术家和插画家吉度·玛乌斯基", "第27章 L370"]
+    note: "年代冲突：L117 称人道主义协会成立于 1893 年、1903 年办应用艺术学校；L343 称书籍学院为 1902 年该协会创办。两处不一致，照录。"
+
+  - slug: "nebiolo"
+    type: "institution"
+    title: "内比奥罗铸字厂"
+    en: "Nebiolo"
+    sub_type: "type_foundry"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "key_institution"
+    loc: "第27章 L351"
+    desc: "都灵铸字厂，与贝蒂瑞合作生产多种印刷字体（Inkunabula、帕格尼尼、西尼巴尔迪、伊利亚特、鲁阿诺），也自行发布当代字体（1930 年「未来」体、1935 年「霓虹」体），其无衬线字体「宁静」体被佩西科选作 Casabella 正文字体。"
+    trans: {name_original: "Nebiolo", name_zh: "内比奥罗", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"地点": "都灵", "性质": "铸字厂", "合作": "贝蒂瑞、布蒂、达·米兰诺", "字体": "Inkunabula、帕格尼尼、霓虹、宁静"}
+    tags: [ch27, institution, italy, typography, type_foundry]
+    rel:
+      - ["persons/raffaello-bertieri.md", "associated_person", "贝蒂瑞也和都灵的内比奥罗铸字厂（Nebiolo foundry）联系密切", "第27章 L351"]
+      - ["persons/alessandro-butti.md", "associated_person", "比奥罗铸字厂艺术总监亚历山德罗·布蒂", "第27章 L351"]
+      - ["persons/giulio-da-milano.md", "associated_person", "那时，达·米兰诺（da Milano）是内比奥罗铸字厂的字体设计总监", "第27章 L353"]
+      - ["works/neon-typeface.md", "creator_of", "1935年由画家吉尤里奥·达·米兰诺（Giulio da Milano, 1895—1990）设计的“霓虹”体（Neon）", "第27章 L353"]
+    note: "「宁静」体标为 Nebiolo 的无衬线体（L361），本章未给其设计者。"
+
+  - slug: "alessandro-butti"
+    type: "person"
+    title: "亚历山德罗·布蒂"
+    en: "Alessandro Butti"
+    sub_type: "type_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "supporting_person"
+    loc: "第27章 L351"
+    desc: "内比奥罗铸字厂艺术总监，与贝蒂瑞合作设计「帕格尼尼」体（1928）。达·米兰诺之后接任字体设计总监。图27.20 将「布蒂」与贝蒂瑞并列为帕格尼尼的作者。"
+    trans: {name_original: "Alessandro Butti", name_zh: "亚历山德罗·布蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1959", "职务": "内比奥罗艺术总监", "作品": "帕格尼尼体"}
+    tags: [ch27, person, italy, typography, type_designer]
+    rel:
+      - ["institutions/nebiolo.md", "member_of", "比奥罗铸字厂艺术总监亚历山德罗·布蒂（Alessandro Butti, 1893—1959）", "第27章 L351"]
+      - ["works/paganini-typeface.md", "creator_of", "它是贝蒂瑞和比奥罗铸字厂艺术总监亚历山德罗·布蒂（Alessandro Butti, 1893—1959）合作设计的一种字体", "第27章 L351"]
+    note: "图27.20 署名「亚历山德罗·布蒂和拉斐尔·贝蒂瑞，“帕格尼尼”字体，1928年」。"
+
+  - slug: "paganini-typeface"
+    type: "work"
+    title: "「帕格尼尼」体"
+    en: "Paganini"
+    sub_type: "typeface"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "key_work"
+    loc: "第27章 L351"
+    desc: "贝蒂瑞与布蒂合作、内比奥罗铸造的罗马体，1928 年正式推出，与法国科钦体相似。使用时间长，最终因贝蒂瑞自己推动的「博多尼」体复兴而不再流行。是贝蒂瑞主持的字体中唯一被本章判为易读的例外。"
+    trans: {name_original: "Paganini", name_zh: "帕格尼尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"推出": "1928", "设计": "贝蒂瑞、布蒂", "铸造": "内比奥罗", "参照": "法国科钦体", "结局": "被博多尼复兴取代"}
+    tags: [ch27, work, italy, typeface, typography]
+    rel:
+      - ["persons/raffaello-bertieri.md", "created_by", "它是贝蒂瑞和比奥罗铸字厂艺术总监亚历山德罗·布蒂（Alessandro Butti, 1893—1959）合作设计的一种字体", "第27章 L351"]
+      - ["persons/alessandro-butti.md", "created_by", "亚历山德罗·布蒂（Alessandro Butti, 1893—1959）合作设计", "第27章 L351"]
+      - ["institutions/nebiolo.md", "created_by", "内比奥罗铸字厂铸造", "第27章 L351"]
+    note: "图27.20 即以该字体排印的字母表（A–Z，原文缺 W）。"
+
+  - slug: "inkunabula-typeface"
+    type: "work"
+    title: "「Inkunabula」体"
+    en: "Inkunabula"
+    sub_type: "typeface"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "supporting_work"
+    loc: "第27章 L351"
+    desc: "1911 年发行的字体，是 1476 年拉多特所创「威尼斯体」的复制体。虽用于《图形文艺复兴》，但因难以辨认而使用有限——是贝蒂瑞「复古即民族」路线的第一个代价。"
+    trans: {name_original: "Inkunabula", name_zh: "Inkunabula", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"发行": "1911", "原型": "拉多特 1476 威尼斯体", "问题": "难以辨认"}
+    tags: [ch27, work, italy, typeface, incunabula]
+    rel:
+      - ["persons/raffaello-bertieri.md", "created_by", "第一种是“Inkunabula”，这是1476年埃哈德·拉多特（Erhard Ratdolt）创造的“威尼斯体”（Venetian）的复制体", "第27章 L351"]
+      - ["persons/erhard-ratdolt.md", "derived_from", "这是1476年埃哈德·拉多特（Erhard Ratdolt）创造的“威尼斯体”（Venetian）的复制体", "第27章 L351"]
+    note: "「Inkunabula」指「摇篮本」（1500 年前活字印刷书），名字本身即复古宣言。"
+
+  - slug: "nebiolo-simplicta"
+    type: "work"
+    title: "内比奥罗「未来」体"
+    en: "Simplicta"
+    sub_type: "typeface"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "supporting_work"
+    loc: "第27章 L353"
+    desc: "1930 年由内比奥罗铸字厂发布，自称「简约」体（Simplicity）——即意大利版的 Futura 式几何无衬线。是铸字厂从复古转向当代的转折。"
+    trans: {name_original: "Simplicta", name_zh: "简约体", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"发布": "1930", "铸造": "内比奥罗", "类别": "几何无衬线", "别名": "简约体"}
+    tags: [ch27, work, italy, typeface, modernism]
+    rel:
+      - ["institutions/nebiolo.md", "created_by", "1930年，铸造厂发布了自己的“未来”体（Futura），称之为“简约”体（Simplicity）", "第27章 L353"]
+    note: "原文写「“未来”体（Futura）」，实为内比奥罗自名 Simplicta（避免与 Bauer 的 Futura 混淆）；`name_original` 依通行名，`status` 记 `inferred`。"
+
+  - slug: "neon-typeface"
+    type: "work"
+    title: "「霓虹」体"
+    en: "Neon"
+    sub_type: "typeface"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "supporting_work"
+    loc: "第27章 L353"
+    desc: "1935 年由画家达·米兰诺设计，被本章判为「更具原创性的现代字体」。当时达·米兰诺任内比奥罗字体设计总监。"
+    trans: {name_original: "Neon", name_zh: "霓虹", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1935", "设计": "达·米兰诺", "铸造": "内比奥罗", "评价": "更具原创性"}
+    tags: [ch27, work, italy, typeface, modernism]
+    rel:
+      - ["persons/giulio-da-milano.md", "created_by", "1935年由画家吉尤里奥·达·米兰诺（Giulio da Milano, 1895—1990）设计的“霓虹”体（Neon）", "第27章 L353"]
+      - ["institutions/nebiolo.md", "created_by", "那时，达·米兰诺（da Milano）是内比奥罗铸字厂的字体设计总监", "第27章 L353"]
+    note: "「霓虹」体是意大利字体中少见的、直接以现代都市光源命名的字体。"
+
+  - slug: "giulio-da-milano"
+    type: "person"
+    title: "吉尤里奥·达·米兰诺"
+    en: "Giulio da Milano"
+    sub_type: "type_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "supporting_person"
+    loc: "第27章 L353"
+    desc: "画家、字体设计师，1930 年代任内比奥罗铸字厂字体设计总监，设计「霓虹」体（1935），后由布蒂接任其职。"
+    trans: {name_original: "Giulio da Milano", name_zh: "吉尤里奥·达·米兰诺", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1990", "身份": "画家、字体设计师", "职务": "内比奥罗字体设计总监", "作品": "霓虹体"}
+    tags: [ch27, person, italy, typography, type_designer]
+    rel:
+      - ["institutions/nebiolo.md", "member_of", "那时，达·米兰诺（da Milano）是内比奥罗铸字厂的字体设计总监", "第27章 L353"]
+      - ["works/neon-typeface.md", "creator_of", "1935年由画家吉尤里奥·达·米兰诺（Giulio da Milano, 1895—1990）设计的“霓虹”体", "第27章 L353"]
+    note: "「da Milano」是姓氏的一部分（意为「来自米兰」），不是地名。"
+
+  - slug: "hans-mardersteig"
+    type: "person"
+    title: "汉斯·芒德斯提格"
+    en: "Hans Mardersteig"
+    sub_type: "printer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "key_person"
+    loc: "第27章 L355"
+    desc: "德国画家、字体设计师与印刷学者。1927 年把「博多尼工作室」从瑞士迁到维罗纳，改名乔凡尼，用十年完成 49 卷邓南遮全集，以博多尼体手工排版，达到当时最高设计与印刷水平。另设计「芝诺」体（马林 1935—1936 刻制）。二战后在维罗纳创办瓦德尼戈印刷厂。"
+    trans: {name_original: "Hans Mardersteig", name_zh: "汉斯·芒德斯提格", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1977", "1927": "迁维罗纳、改名乔凡尼", "成果": "49 卷邓南遮全集", "字体": "芝诺体", "战后": "瓦德尼戈印刷厂"}
+    tags: [ch27, person, italy, typography, printing, publishing]
+    rel:
+      - ["institutions/officina-bodoni.md", "creator_of", "将他的出版社“博多尼工作室”（Officina Rodoni）从瑞士搬到了意大利维罗纳", "第27章 L355"]
+      - ["institutions/stamperia-valdonega.md", "creator_of", "在维罗纳创办了一家商业出版社“瓦德尼戈印刷厂”（Stamperia Valdonega）", "第27章 L355"]
+      - ["terms/zeno-typeface.md", "creator_of", "比较著名的有“芝诺”体（Zeno）", "第27章 L355"]
+    note: "原文把出版社写作「Officina Rodoni」，应为 Officina Bodoni（博多尼）；「改名乔凡尼」即 Giovanni Mardersteig。"
+
+  - slug: "officina-bodoni"
+    type: "institution"
+    title: "博多尼工作室"
+    en: "Officina Bodoni"
+    sub_type: "private_press"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "supporting_institution"
+    loc: "第27章 L355"
+    desc: "芒德斯提格的私人出版社，原在瑞士，1927 年迁至维罗纳。以博多尼体手工排版，十年间印成 49 卷邓南遮全集，代表当时最高的书籍设计与印刷水准。"
+    trans: {name_original: "Officina Bodoni", name_zh: "博多尼工作室", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"性质": "私人出版社", "迁址": "1927 至维罗纳", "字体": "博多尼体（手工排版）", "成果": "49 卷邓南遮全集"}
+    tags: [ch27, institution, italy, printing, private_press]
+    rel:
+      - ["persons/hans-mardersteig.md", "associated_person", "将他的出版社“博多尼工作室”（Officina Rodoni）从瑞士搬到了意大利维罗纳", "第27章 L355"]
+      - ["persons/gabriele-dannunzio.md", "associated_person", "花了10年时间创作了49卷德·安诺兹奥（d'Annunzio）的著作", "第27章 L355"]
+      - ["terms/bodoni-typeface.md", "uses_procedure", "这些书用“博多尼”体（Bodoni）手工排版", "第27章 L355"]
+    note: "本章未给外文原名，`name_original` 依通行名补；原文误作 Rodoni。"
+
+  - slug: "stamperia-valdonega"
+    type: "institution"
+    title: "瓦德尼戈印刷厂"
+    en: "Stamperia Valdonega"
+    sub_type: "printer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "supporting_institution"
+    loc: "第27章 L355"
+    desc: "芒德斯提格二战后在维罗纳创办的商业出版社／印刷厂，使他在意大利出版界更为活跃。"
+    trans: {name_original: "Stamperia Valdonega", name_zh: "瓦德尼戈印刷厂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"创办": "二战后", "地点": "维罗纳", "创办人": "芒德斯提格"}
+    tags: [ch27, institution, italy, printing, publishing]
+    rel:
+      - ["persons/hans-mardersteig.md", "associated_person", "在维罗纳创办了一家商业出版社“瓦德尼戈印刷厂”（Stamperia Valdonega）", "第27章 L355"]
+    note: "「印刷厂」与「出版社」在本章混用，实为兼营印制与出版的机构。"
+
+  - slug: "campo-grafico"
+    type: "publication"
+    title: "《坎普画报》"
+    en: "Campo Grafico"
+    sub_type: "magazine"
+    sec: "ch27.S07"
+    topic: "ch27-s07-campo-grafico"
+    role: "key_work"
+    loc: "第27章 L349"
+    desc: "1933 年由罗西与德莱迪创办，意大利第一家致力于现代主义平面设计的杂志。每期更换封面、布局与字体，保持实验精神；把平面设计定义扩展到车票、优惠券、名片等日常物；1939 年因财务问题停刊，末期转向对未来主义的赞歌。"
+    trans: {name_original: "Campo Grafico", name_zh: "坎普画报", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"创刊": "1933", "创办": "罗西、德莱迪", "特征": "每期换版式", "停刊": "1939", "立场": "现代主义＋抽象艺术"}
+    tags: [ch27, publication, italy, graphic_design, modernism, magazine]
+    rel:
+      - ["persons/attilio-rossi.md", "creator_of", "两人于1933年创办了《坎普画报》（Campo Grafico）", "第27章 L349"]
+      - ["persons/carlo-dradi.md", "creator_of", "两人于1933年创办了《坎普画报》（Campo Grafico）", "第27章 L349"]
+      - ["persons/guido-modiano.md", "associated_person", "他们主要的合作者包括印刷商、编辑和版式设计师吉度·莫迪艾诺", "第27章 L370"]
+      - ["persons/bruno-munari.md", "associated_person", "和设计师布鲁诺·莫那", "第27章 L370"]
+      - ["persons/guido-marussig.md", "influenced_by", "他们两位曾在“书籍学院”跟随艺术家和插画家吉度·玛乌斯基", "第27章 L370"]
+    note: "图27.21 署名「德莱迪、罗西与帕拉卫拉」为封面作者。"
+
+  - slug: "attilio-rossi"
+    type: "person"
+    title: "阿蒂利奥·罗西"
+    en: "Attilio Rossi"
+    sub_type: "graphic_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-campo-grafico"
+    role: "key_person"
+    loc: "第27章 L349"
+    desc: "《坎普画报》创办人之一，书籍学院出身，师从玛乌斯基。据其自述，刊物的思想来源是包豪斯、柯布西耶与奥赞方的「新精神」以及卢斯的《装饰与罪恶》。1940 年第七届三年展的平面设计特展有其作品。"
+    trans: {name_original: "Attilio Rossi", name_zh: "阿蒂利奥·罗西", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1909—1994", "学历": "书籍学院", "1933": "创《坎普画报》", "思想来源": "包豪斯、新精神、卢斯"}
+    tags: [ch27, person, italy, graphic_design, editor, modernism]
+    rel:
+      - ["publications/campo-grafico.md", "creator_of", "两人于1933年创办了《坎普画报》", "第27章 L349"]
+      - ["institutions/school-of-the-book.md", "member_of", "他们两位曾在“书籍学院”跟随艺术家和插画家吉度·玛乌斯基（Guido Marussig, 1885—1971）学习", "第27章 L370"]
+      - ["persons/guido-marussig.md", "influenced_by", "跟随艺术家和插画家吉度·玛乌斯基（Guido Marussig, 1885—1971）学习", "第27章 L370"]
+      - ["persons/carlo-dradi.md", "associated_person", "《坎普画报》由阿蒂利奥·罗西（Attilio Rossi）和卡洛·德莱迪（Carlo Dradi）创办", "第27章 L370"]
+      - ["persons/adolf-loos.md", "influenced_by", "以及阿道夫·卢斯的《装饰和罪恶》", "第27章 L372"]
+    note: "原文 L370 把「罗西」写作「阿蒂利奥」，图27.21 同；卡片从之。"
+
+  - slug: "carlo-dradi"
+    type: "person"
+    title: "卡洛·德莱迪"
+    en: "Carlo Dradi"
+    sub_type: "graphic_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-campo-grafico"
+    role: "key_person"
+    loc: "第27章 L349"
+    desc: "《坎普画报》创办人之一，书籍学院出身，师从玛乌斯基。1940 年第七届三年展平面设计特展的参展者之一。"
+    trans: {name_original: "Carlo Dradi", name_zh: "卡洛·德莱迪", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1908—1982", "学历": "书籍学院", "1933": "创《坎普画报》"}
+    tags: [ch27, person, italy, graphic_design, modernism]
+    rel:
+      - ["publications/campo-grafico.md", "creator_of", "两人于1933年创办了《坎普画报》", "第27章 L349"]
+      - ["institutions/school-of-the-book.md", "member_of", "他们两位曾在“书籍学院”跟随艺术家和插画家吉度·玛乌斯基（Guido Marussig, 1885—1971）学习", "第27章 L370"]
+      - ["persons/attilio-rossi.md", "associated_person", "《坎普画报》由阿蒂利奥·罗西（Attilio Rossi）和卡洛·德莱迪（Carlo Dradi）创办", "第27章 L370"]
+    note: "原文译名「德莱迪」，意大利语 Dradi 通行译「德拉迪」。"
+
+  - slug: "guido-marussig"
+    type: "person"
+    title: "吉度·玛乌斯基"
+    en: "Guido Marussig"
+    sub_type: "illustrator"
+    sec: "ch27.S07"
+    topic: "ch27-s07-campo-grafico"
+    role: "supporting_person"
+    loc: "第27章 L370"
+    desc: "艺术家、插画家，书籍学院教师。他把课程从传统的书籍装饰改为一种结构式的书籍设计方法——这是罗西与德莱迪日后能做出《坎普画报》的直接教学前提。"
+    trans: {name_original: "Guido Marussig", name_zh: "吉度·玛乌斯基", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1971", "身份": "艺术家、插画家", "教职": "书籍学院", "改革": "装饰→结构式设计"}
+    tags: [ch27, person, italy, illustration, design_education]
+    rel:
+      - ["institutions/school-of-the-book.md", "member_of", "跟随艺术家和插画家吉度·玛乌斯基（Guido Marussig, 1885—1971）学习", "第27章 L370"]
+      - ["persons/attilio-rossi.md", "influenced", "他将他的课程从传统的书籍装饰改为一种结构式的书籍设计方法", "第27章 L370"]
+    note: "「从装饰到结构」一句是本章对意大利书籍设计教学转型的概括。"
+
+  - slug: "battista-pallavera"
+    type: "person"
+    title: "巴蒂斯塔·帕拉卫拉"
+    en: "Battista Pallavera"
+    sub_type: "graphic_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-campo-grafico"
+    role: "context_person"
+    loc: "第27章 L370"
+    desc: "《坎普画报》封面设计合作者之一，图27.21 署名为封面作者之一。原文生卒不详。"
+    trans: {name_original: "Battista Pallavera", name_zh: "巴蒂斯塔·帕拉卫拉", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "生卒不详", "身份": "设计师", "作品": "《坎普画报》封面（合作）"}
+    tags: [ch27, person, italy, graphic_design]
+    rel:
+      - ["publications/campo-grafico.md", "contributor_to", "也和巴蒂斯塔·帕拉卫拉（Battista Pallavera，生卒不详）等设计师合作", "第27章 L370"]
+    note: "图27.21 署名三人：德莱迪、罗西、帕拉卫拉。"
+
+  - slug: "guido-modiano"
+    type: "person"
+    title: "吉度·莫迪艾诺"
+    en: "Guido Modiano"
+    sub_type: "typographer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-campo-grafico"
+    role: "supporting_person"
+    loc: "第27章 L370"
+    desc: "印刷商、编辑、版式设计师，《坎普画报》主要合作者。1940 年第七届三年展的平面设计特展由他策划，并与《坎普画报》合作——这一认可被本章视为与法西斯政权的「默认妥协」。"
+    trans: {name_original: "Guido Modiano", name_zh: "吉度·莫迪艾诺", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1943", "身份": "印刷商、编辑、版式设计师", "1940": "三年展平面设计特展策划"}
+    tags: [ch27, person, italy, typography, editor, graphic_design]
+    rel:
+      - ["publications/campo-grafico.md", "contributor_to", "他们主要的合作者包括印刷商、编辑和版式设计师吉度·莫迪艾诺（Guido Modiano, 1899—1943）", "第27章 L370"]
+      - ["events/triennale-1940-graphic-expo.md", "associated_person", "由吉度·莫迪艾诺策划、与《坎普画报》合作策划的平面设计特展", "第27章 L382"]
+    note: "「默认的妥协」是本章对 1940 年那次官方认可的政治判断（L382）。"
+
+  - slug: "antonio-boggeri"
+    type: "person"
+    title: "安东尼奥·博格瑞"
+    en: "Antonio Boggeri"
+    sub_type: "graphic_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-boggeri-studio"
+    role: "key_person"
+    loc: "第27章 L374"
+    desc: "原为小提琴手，读莫霍利-纳吉《绘画、摄影和电影》后热衷抽象摄影，相信摄影可成为现代广告的重要组成，1933 年创建博格瑞工作室。受伦纳在第 5 届三年展的展览激励，专找与包豪斯有关或在国外工作的设计师。"
+    trans: {name_original: "Antonio Boggeri", name_zh: "安东尼奥·博格瑞", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1989", "前职": "小提琴手", "1933": "创建工作室", "信念": "摄影即广告"}
+    tags: [ch27, person, italy, graphic_design, photography, advertising]
+    rel:
+      - ["institutions/studio-boggeri.md", "creator_of", "因而1933年决定建立博格瑞工作室", "第27章 L374"]
+      - ["persons/moholy-nagy.md", "influenced_by", "后来在看到莫霍利·纳吉重要的著作《绘画、摄影和电影》后", "第27章 L374"]
+      - ["persons/xanti-schawinsky.md", "associated_person", "博格瑞招募了他", "第27章 L376"]
+    note: "「小提琴手转平面设计」是本章对他最具体的个人细节，也是意大利设计界跨行的例证。"
+
+  - slug: "studio-boggeri"
+    type: "institution"
+    title: "博格瑞工作室"
+    en: "Studio Boggeri"
+    sub_type: "graphic_studio"
+    sec: "ch27.S07"
+    topic: "ch27-s07-boggeri-studio"
+    role: "key_institution"
+    loc: "第27章 L374"
+    desc: "1933 年创建，意大利第一家专做德国与瑞士式理性主义平面设计的独立事务所。与瑞士「新版式」共通：偏爱照片、无衬线字体与黑／灰／白／红的有限色彩系统；也采用代理公司策略，做含标准字、展示、信头、产品目录的统一平面系统。"
+    trans: {name_original: "Studio Boggeri", name_zh: "博格瑞工作室", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"创建": "1933", "创办人": "博格瑞", "主力": "沙文斯基、雷赖纳", "风格": "瑞士新版式", "手法": "照片＋无衬线＋限色"}
+    tags: [ch27, institution, italy, graphic_design, studio, modernism]
+    rel:
+      - ["persons/antonio-boggeri.md", "associated_person", "因而1933年决定建立博格瑞工作室", "第27章 L374"]
+      - ["persons/xanti-schawinsky.md", "associated_person", "博格瑞招募了他", "第27章 L376"]
+      - ["persons/imre-reiner.md", "associated_person", "开始，沙文斯基和住在瑞士边境的匈牙利设计师伊姆·雷赖纳（Imre Reiner）是工作室的主力", "第27章 L376"]
+      - ["persons/max-huber.md", "associated_person", "瑞士设计师马克思·贺伯（Max Huber, 1919—1992）1940年加入工作室后", "第27章 L380"]
+      - ["persons/marcello-nizzoli.md", "associated_person", "包括马赛罗·尼佐里、艾尔贝尔托·卡尔波尼", "第27章 L378"]
+      - ["persons/erberto-carboni.md", "associated_person", "艾尔贝尔托·卡尔波尼、雷蒙·穆瑞托瑞", "第27章 L378"]
+      - ["persons/remo-muratore.md", "associated_person", "雷蒙·穆瑞托瑞（Remo Muratore, 1912—1983）", "第27章 L378"]
+      - ["persons/ricas.md", "associated_person", "理查多·卡斯塔格尼迪（瑞卡斯Ricas）", "第27章 L378"]
+      - ["terms/new-typography.md", "instantiates", "博格瑞工作室与瑞士“新版式”风格有许多共同之处", "第27章 L380"]
+    note: "原文一处作「博哥吉艾瑞工作室（Studio Boggieri）」（L365）、一处作「博格瑞工作室」（L374 起），同一机构；卡片统一「博格瑞」。"
+
+  - slug: "imre-reiner"
+    type: "person"
+    title: "伊姆·雷赖纳"
+    en: "Imre Reiner"
+    sub_type: "graphic_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-boggeri-studio"
+    role: "supporting_person"
+    loc: "第27章 L376"
+    desc: "住在瑞士边境的匈牙利设计师，博格瑞工作室早期主力之一。使用当时已在先进瑞士平面设计师中广泛流行的精致构成主义方法。"
+    trans: {name_original: "Imre Reiner", name_zh: "伊姆·雷赖纳", name_original_language: "Hungarian", translation_status: "confirmed"}
+    fields: {"国籍": "匈牙利", "居所": "瑞士边境", "角色": "工作室早期主力", "手法": "构成主义"}
+    tags: [ch27, person, italy, graphic_design, constructivism]
+    rel:
+      - ["institutions/studio-boggeri.md", "member_of", "沙文斯基和住在瑞士边境的匈牙利设计师伊姆·雷赖纳（Imre Reiner）是工作室的主力", "第27章 L376"]
+    note: "本章未给生卒。"
+
+  - slug: "remo-muratore"
+    type: "person"
+    title: "雷蒙·穆瑞托瑞"
+    en: "Remo Muratore"
+    sub_type: "graphic_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-boggeri-studio"
+    role: "supporting_person"
+    loc: "第27章 L378"
+    desc: "博格瑞工作室合作设计师，1940 年第七届三年展平面设计特展的参展者之一。"
+    trans: {name_original: "Remo Muratore", name_zh: "雷蒙·穆瑞托瑞", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1912—1983", "身份": "平面设计师", "组织": "博格瑞工作室"}
+    tags: [ch27, person, italy, graphic_design]
+    rel:
+      - ["institutions/studio-boggeri.md", "member_of", "包括马赛罗·尼佐里、艾尔贝尔托·卡尔波尼、雷蒙·穆瑞托瑞", "第27章 L378"]
+      - ["events/triennale-1940-graphic-expo.md", "associated_event", "被挑选出来展出作品的设计师有卡尔波尼、德莱迪、罗西、莫那、穆瑞托瑞、尼佐里、韦罗内西和瑞卡斯", "第27章 L382"]
+    note: "原文「雷蒙」，意大利语 Remo 通行译「雷莫」。"
+
+  - slug: "max-huber"
+    type: "person"
+    title: "马克思·贺伯"
+    en: "Max Huber"
+    sub_type: "graphic_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-boggeri-studio"
+    role: "supporting_person"
+    loc: "第27章 L380"
+    desc: "瑞士设计师，1940 年加入博格瑞工作室，使工作室的瑞士「新版式」特点进一步强化。"
+    trans: {name_original: "Max Huber", name_zh: "马克思·贺伯", name_original_language: "Swiss", translation_status: "confirmed"}
+    fields: {"生卒": "1919—1992", "国籍": "瑞士", "1940": "加入博格瑞工作室"}
+    tags: [ch27, person, italy, graphic_design, swiss]
+    rel:
+      - ["institutions/studio-boggeri.md", "member_of", "瑞士设计师马克思·贺伯（Max Huber, 1919—1992）1940年加入工作室后", "第27章 L380"]
+    note: "贺伯战后长期在米兰工作，是意大利战后平面设计的关键人物，本章只到 1940 年。"
+
+  - slug: "erberto-carboni"
+    type: "person"
+    title: "艾尔贝尔托·卡尔波尼"
+    en: "Erberto Carboni"
+    sub_type: "graphic_designer"
+    sec: "ch27.S07"
+    topic: "ch27-s07-boggeri-studio"
+    role: "supporting_person"
+    loc: "第27章 L249"
+    desc: "平面设计师，博格瑞工作室合作者，亦为奥利维蒂广告做出贡献，1940 年三年展平面设计特展参展者之一。"
+    trans: {name_original: "Erberto Carboni", name_zh: "艾尔贝尔托·卡尔波尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1984", "身份": "平面设计师", "组织": "博格瑞工作室、奥利维蒂"}
+    tags: [ch27, person, italy, graphic_design, advertising]
+    rel:
+      - ["institutions/studio-boggeri.md", "member_of", "包括马赛罗·尼佐里、艾尔贝尔托·卡尔波尼", "第27章 L378"]
+      - ["institutions/olivetti.md", "associated_institution", "设计师布鲁诺·莫那（Bruno Munari）和艾尔贝尔托·卡尔波尼（Erberto Carboni, 1899—1984）", "第27章 L249"]
+      - ["events/triennale-1940-graphic-expo.md", "associated_event", "被挑选出来展出作品的设计师有卡尔波尼、德莱迪、罗西", "第27章 L382"]
+    note: "原文两处译名一致；他与奥利维蒂的关系见 S05（L249）。"
+
+  - slug: "triennale-1940-graphic-expo"
+    type: "event"
+    title: "1940 年三年展平面设计特展"
+    en: "Mostra della grafica, VII Triennale 1940"
+    sub_type: "exhibition"
+    sec: "ch27.S07"
+    topic: "ch27-s07-boggeri-studio"
+    role: "supporting_event"
+    loc: "第27章 L382"
+    desc: "第七届三年展中由莫迪艾诺策划、与《坎普画报》合作的平面设计特展，展出卡尔波尼、德莱迪、罗西、莫那、穆瑞托瑞、尼佐里、韦罗内西、瑞卡斯等人的作品。本章判其标志「与法西斯政权的一种默认的妥协」，尽管作品形式与官方宣传画的宏大风格相去甚远。"
+    trans: {name_original: "Mostra della grafica", name_zh: "平面设计特展", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"年代": "1940", "场合": "第七届三年展", "策划": "莫迪艾诺", "合作": "《坎普画报》", "意义": "默认妥协"}
+    tags: [ch27, event, italy, exhibition, graphic_design]
+    rel:
+      - ["persons/guido-modiano.md", "associated_person", "由吉度·莫迪艾诺策划、与《坎普画报》合作策划的平面设计特展", "第27章 L382"]
+      - ["publications/campo-grafico.md", "associated_work", "与《坎普画报》合作策划的平面设计特展", "第27章 L382"]
+      - ["events/monza-triennale.md", "part_of", "1940年第7届三年展上", "第27章 L177"]
+      - ["persons/carlo-dradi.md", "associated_person", "被挑选出来展出作品的设计师有卡尔波尼、德莱迪、罗西", "第27章 L382"]
+    note: "这是本章对「现代主义如何在政权内获得合法性」的核心案例。"
+
+  - slug: "german-graphic-design-expo-1933"
+    type: "event"
+    title: "1933 年当代德国平面设计展"
+    en: "Contemporary German Graphic Design, V Triennale"
+    sub_type: "exhibition"
+    sec: "ch27.S07"
+    topic: "ch27-s07-boggeri-studio"
+    role: "supporting_event"
+    loc: "第27章 L365"
+    desc: "保罗·伦纳在第五届三年展上为德意志制造联盟策划的展览，与《坎普画报》创刊、博格瑞工作室创建同被视为 1933 年推动意大利现代主义平面设计的三件事之一。"
+    trans: {name_original: "Zeitgemäße deutsche Gebrauchsgrafik", name_zh: "当代德国平面设计展", name_original_language: "German", translation_status: "inferred"}
+    fields: {"年代": "1933", "策划": "保罗·伦纳", "主办": "德意志制造联盟", "场合": "第五届三年展"}
+    tags: [ch27, event, italy, exhibition, graphic_design, germany]
+    rel:
+      - ["persons/paul-renner.md", "associated_person", "保罗·伦纳（Paul Renner）在第5届三年展上为德意志制造联盟策划的“当代德国平面设计展”", "第27章 L365"]
+      - ["institutions/deutscher-werkbund.md", "associated_institution", "为德意志制造联盟策划的“当代德国平面设计展”", "第27章 L365"]
+      - ["events/monza-triennale.md", "part_of", "在第5届三年展上", "第27章 L365"]
+      - ["institutions/studio-boggeri.md", "influenced", "保罗·伦纳在第5届三年展上的展览激励了博格瑞", "第27章 L374"]
+    note: "原文未给德文原名，`name_original` 为回译，`status` 记 `inferred`。"
+
+  - slug: "zeno-typeface"
+    type: "term"
+    title: "「芝诺」体"
+    en: "Zeno"
+    sub_type: "typeface"
+    sec: "ch27.S07"
+    topic: "ch27-s07-bertieri-typography"
+    role: "supporting_term"
+    loc: "第27章 L355"
+    desc: "芒德斯提格在维罗纳期间设计的字体之一，由法国刻字师查尔斯·马林（Charles Malin）于 1935—1936 年制成。与「博多尼」体手工排版的德·安诺兹奥全集并置，代表博多尼工作室「用旧体排新书、另造新体」的双轨做法。"
+    trans: {name_original: "Zeno", name_zh: "芝诺体", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"设计": "芒德斯提格", "刻制": "Charles Malin", "年代": "1935—1936", "同类": "「博多尼」体"}
+    tags: [ch27, term, italy, typeface, printing]
+    rel:
+      - ["persons/hans-mardersteig.md", "created_by", "比较著名的有“芝诺”体（Zeno）", "第27章 L355"]
+      - ["terms/bodoni-typeface.md", "associated_work", "这些书用“博多尼”体（Bodoni）手工排版", "第27章 L355"]
+    note: "原文作「芝诺」体，今通用译名「泽诺体」；`name_zh` 从原文。"

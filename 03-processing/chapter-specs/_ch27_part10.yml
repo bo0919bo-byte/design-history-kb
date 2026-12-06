@@ -1,0 +1,483 @@
+  - slug: "gustav-krupp"
+    type: "person"
+    title: "古斯塔夫·克虏伯"
+    en: "Gustav Krupp"
+    sub_type: "industrialist"
+    sec: "ch27.S08"
+    topic: "ch27-s08-autobahn"
+    role: "supporting_person"
+    loc: "第27章 L454"
+    desc: "克虏伯公司主事者，纳粹早期资助者。其公司以「制造机械工具」为借口绕过协约国禁令，先在德国工厂设计大炮，继而开发坦克原型与其他武器，成为纳粹主要武器制造商。"
+    trans: {name_original: "Gustav Krupp", name_zh: "古斯塔夫·克虏伯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "工业家", "关系": "纳粹早期资助者", "手段": "以机械工具为名规避禁令", "产品": "大炮、坦克原型"}
+    tags: [ch27, person, germany, industry, armament]
+    rel:
+      - ["institutions/krupp.md", "associated_institution", "古斯塔夫·克虏伯（Gustav Krupp）是纳粹早期的资助者", "第27章 L454"]
+      - ["institutions/nsdap.md", "associated_institution", "古斯塔夫·克虏伯（Gustav Krupp）是纳粹早期的资助者", "第27章 L454"]
+    note: "「重整军备为国家最高工业优先权」是本章解释纳粹工业政策的第一句（L454），克虏伯是其人格化代表。"
+
+  - slug: "autobahn"
+    type: "work"
+    title: "德国高速公路系统"
+    en: "Autobahn"
+    sub_type: "infrastructure"
+    sec: "ch27.S08"
+    topic: "ch27-s08-autobahn"
+    role: "key_work"
+    loc: "第27章 L456"
+    desc: "纳粹最重要的国内工程之一，被宣传为政权成就。服务多重目的：便利城市间移动与大型集会、吸引外国游客驾车旅游、便于把武器装备运往东边。但学者指出选线并非以军事战略为最优先，故军事不应视为其首要目的。"
+    trans: {name_original: "Reichsautobahn", name_zh: "高速公路", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "国家级路网", "宣传": "政权首要成就", "目的": "交通、旅游、运兵", "学界": "军事非首要目的"}
+    tags: [ch27, work, germany, infrastructure, automobile]
+    rel:
+      - ["persons/robert-zinner.md", "visualized_in", "罗伯特·兹纳（Robert Zinner）的海报，采用了一种学院派的绘画风格", "第27章 L460"]
+      - ["persons/adolf-hitler.md", "associated_person", "德国高速公路常被宣传为纳粹政府最重要的国内成就之一", "第27章 L456"]
+    note: "「军事非首要目的」是本章明确引述学界修正意见的地方，用以抵制单一目的论。"
+
+  - slug: "robert-zinner"
+    type: "person"
+    title: "罗伯特·兹纳"
+    en: "Robert Zinner"
+    sub_type: "poster_designer"
+    sec: "ch27.S08"
+    topic: "ch27-s08-autobahn"
+    role: "supporting_person"
+    loc: "第27章 L460"
+    desc: "海报设计师，1936 年为德国高速公路创作海报（图27.27）：以学院派绘画风格向外国游客展现连绵不断的路面，让汽车从广袤森林与山脉直接驶向无限远方。"
+    trans: {name_original: "Robert Zinner", name_zh: "罗伯特·兹纳", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "海报设计师", "1936": "高速公路海报", "风格": "学院派绘画", "图版": "图27.27"}
+    tags: [ch27, person, germany, poster, propaganda]
+    rel:
+      - ["works/autobahn-poster-1936.md", "creator_of", "罗伯特·兹纳（Robert Zinner）的海报，采用了一种学院派的绘画风格", "第27章 L460"]
+    note: "图27.27 图注作「德国《“帝国”高速公路》，海报，1936年」。"
+
+  - slug: "autobahn-poster-1936"
+    type: "work"
+    title: "1936 年高速公路海报"
+    en: "Reichsautobahn poster 1936"
+    sub_type: "poster"
+    sec: "ch27.S08"
+    topic: "ch27-s08-autobahn"
+    role: "supporting_work"
+    loc: "第27章 L460"
+    desc: "兹纳 1936 年作，学院派绘画风格：向外国游客展示连绵不断的高速公路，汽车从森林与山脉直接驶向无限远方。是把基础设施转译为「无限」视觉修辞的典型。"
+    trans: {name_original: "Reichsautobahn", name_zh: "帝国高速公路", name_original_language: "German", translation_status: "inferred"}
+    fields: {"年代": "1936", "作者": "兹纳", "手法": "学院派绘画", "修辞": "通向无限的远方"}
+    tags: [ch27, work, germany, poster, infrastructure, propaganda]
+    rel:
+      - ["persons/robert-zinner.md", "created_by", "罗伯特·兹纳（Robert Zinner）的海报", "第27章 L460"]
+      - ["works/autobahn.md", "visualizes", "向外国游客展现连绵不断的高速公路可以让汽车从广袤的森林和山脉直接驶向无限的远方", "第27章 L460"]
+    note: "该海报被图版说明夹在正文中（L456），原文此处排版错乱。"
+
+  - slug: "ferdinand-porsche"
+    type: "person"
+    title: "费迪南·保时捷"
+    en: "Ferdinand Porsche"
+    sub_type: "engineer"
+    sec: "ch27.S08"
+    topic: "ch27-s08-volkswagen"
+    role: "key_person"
+    loc: "第27章 L462"
+    desc: "奥地利汽车工程师，长期有兴趣制造小型汽车。希特勒当选后与其签约，要求基于早期设计制造三款原型车；1936 年 VW3 通过严格检测。战后大众重建后其设计成为民用车型基础。"
+    trans: {name_original: "Ferdinand Porsche", name_zh: "费迪南·保时捷", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1875—1951", "国籍": "奥地利", "1934 前后": "与希特勒签约造三款原型", "1936": "VW3 通过检测"}
+    tags: [ch27, person, germany, engineer, automobile]
+    rel:
+      - ["works/vw3-prototype.md", "creator_of", "1936年，VW3型原型车通过了严格的检测程序", "第27章 L462"]
+      - ["persons/adolf-hitler.md", "commissioned_by", "希特勒与保时捷签订了合同，请他基于早期的设计制造三款原型车", "第27章 L462"]
+      - ["works/kdf-wagen.md", "creator_of", "费迪南·保时捷，KdF 轿车，原型，1938 年", "第27章 L467"]
+    note: "图27.28 署「费迪南·保时捷，KdF 轿车，原型，1938 年」。"
+
+  - slug: "vw3-prototype"
+    type: "work"
+    title: "VW3 型原型车"
+    en: "VW3 prototype"
+    sub_type: "automobile"
+    sec: "ch27.S08"
+    topic: "ch27-s08-volkswagen"
+    role: "supporting_work"
+    loc: "第27章 L462"
+    desc: "1936 年通过严格检测程序的大众汽车原型，为 1938 年建厂量产奠定技术前提。"
+    trans: {name_original: "VW3", name_zh: "VW3", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年代": "1936", "设计": "保时捷", "结果": "通过检测"}
+    tags: [ch27, work, germany, automobile, prototype]
+    rel:
+      - ["persons/ferdinand-porsche.md", "created_by", "1936年，VW3型原型车通过了严格的检测程序", "第27章 L462"]
+      - ["works/kdf-wagen.md", "predecessor_of", "1939年，经过进一步的测试和改进，大众汽车的一些原型被制造出来", "第27章 L464"]
+    note: "本章对 VW3 只有一句技术评价，未描述其形式。"
+
+  - slug: "kdf-wagen"
+    type: "work"
+    title: "KdF 轿车"
+    en: "KdF-Wagen"
+    sub_type: "automobile"
+    sec: "ch27.S08"
+    topic: "ch27-s08-volkswagen"
+    role: "key_work"
+    loc: "第27章 L464"
+    desc: "1939 年制成的原型车，希特勒突然改名，将其与莱伊的「通过快乐的力量」运动挂钩。配套一场精密策划的销售运动：公众每周投 5 马克，最终购买约 1000 马克（合 250 美元）的车。但随吞并奥地利、占领苏台德、入侵波兰，军需超过廉价车生产需要，工厂转产军用车，二战中被炸毁。"
+    trans: {name_original: "KdF-Wagen", name_zh: "KdF 轿车", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年代": "1939", "原名": "大众汽车原型", "改名": "KdF（通过快乐获得力量）", "售价": "约 1000 马克／250 美元", "分期": "每周 5 马克", "结局": "转产军用车、工厂被炸"}
+    tags: [ch27, work, germany, automobile, propaganda]
+    rel:
+      - ["persons/ferdinand-porsche.md", "created_by", "费迪南·保时捷，KdF 轿车，原型，1938 年", "第27章 L467"]
+      - ["persons/robert-ley.md", "associated_person", "将它与罗伯特·莱伊的“通过快乐的力量”运动联系起来", "第27章 L464"]
+      - ["persons/adolf-hitler.md", "associated_person", "希特勒突然将车的名字改为KdF轿车", "第27章 L464"]
+      - ["institutions/volkswagen.md", "associated_institution", "大众工厂开始从生产KdF轿车改为生产军用车", "第27章 L464"]
+    note: "「改名」发生在原型下线之后，说明车名本身就是宣传动作。"
+
+  - slug: "volkswagen"
+    type: "institution"
+    title: "大众汽车工厂"
+    en: "Volkswagen"
+    sub_type: "automobile_manufacturer"
+    sec: "ch27.S08"
+    topic: "ch27-s08-volkswagen"
+    role: "supporting_institution"
+    loc: "第27章 L462"
+    desc: "1938 年为生产「国民车」建厂，厂址同时建成一座城市沃尔夫斯堡。二战中先转产军用车，工厂被炸毁，德国投降后才彻底重建并恢复民用车生产。"
+    trans: {name_original: "Volkswagen", name_zh: "大众", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"建厂": "1938", "所在城市": "沃尔夫斯堡", "二战": "转产军车、被炸毁", "战后": "重建复产"}
+    tags: [ch27, institution, germany, automobile, manufacturer]
+    rel:
+      - ["places/wolfsburg.md", "located_at", "这家工厂所在地也建成了一座城市，称作沃尔夫堡", "第27章 L462"]
+      - ["works/kdf-wagen.md", "creator_of", "大众汽车的一些原型被制造出来，以测试工厂的生产能力", "第27章 L464"]
+      - ["persons/ferdinand-porsche.md", "associated_person", "请他基于早期的设计制造三款原型车", "第27章 L462"]
+    note: "原文译名在「沃尔夫堡」（L462）与「沃尔夫斯堡」之间不一致，通行作 Wolfsburg／沃尔夫斯堡。"
+
+  - slug: "wolfsburg"
+    type: "place"
+    title: "沃尔夫斯堡"
+    en: "Wolfsburg"
+    sub_type: "planned_town"
+    sec: "ch27.S08"
+    topic: "ch27-s08-volkswagen"
+    role: "supporting_place"
+    loc: "第27章 L462"
+    desc: "随大众工厂建成的城市。规划是 1920 年代社会主义者德国城镇规划的「纳粹版」，又混合了霍华德英国花园城市的原型；显著差异在于所有住宅采用斜屋顶，而非早期社会主义者的平屋顶。"
+    trans: {name_original: "Wolfsburg", name_zh: "沃尔夫斯堡", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "工厂新城", "规划来源": "社会主义城镇规划＋花园城市", "差异": "斜屋顶取代平屋顶"}
+    tags: [ch27, place, germany, urbanism, housing]
+    rel:
+      - ["institutions/volkswagen.md", "associated_institution", "这家工厂所在地也建成了一座城市，称作沃尔夫堡", "第27章 L462"]
+    note: "「斜屋顶取代平屋顶」是本章把建筑形式当作意识形态标记的最清楚一例（L462）。"
+
+  - slug: "lz-129-hindenburg"
+    type: "work"
+    title: "LZ 129 兴登堡号飞艇"
+    en: "LZ 129 Hindenburg"
+    sub_type: "airship"
+    sec: "ch27.S08"
+    topic: "ch27-s08-hindenburg"
+    role: "key_work"
+    loc: "第27章 L471"
+    desc: "1936 年完工，专为北大西洋航线设计，长度几乎与当时最大远洋客轮「玛丽皇后号」相当。腹部乘客区两侧甲板分布优雅餐厅、写作与吸烟公共区、25 对客舱、厨房与船员房。因需减重，家具主要用铝，包括金属构架覆黄皮革的钢琴；部分家具为钢管。室内由布罗豪斯·德·格鲁特设计。1936 年千余人乘其跨大西洋，1937 年首航在莱克赫斯特降落前起火。"
+    trans: {name_original: "LZ 129 Hindenburg", name_zh: "兴登堡号", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"完工": "1936", "航线": "北大西洋", "内饰": "布罗豪斯·德·格鲁特", "材料": "铝、钢管、黄皮革", "事故": "1937 莱克赫斯特起火"}
+    tags: [ch27, work, germany, airship, interior, aluminium]
+    rel:
+      - ["persons/breuhaus-de-groot.md", "created_by", "飞艇室内由建筑师弗里茨·奥古斯特·布罗豪斯·德·格鲁特（Fritz August Breuhaus de Groot, 1883—1960）设计", "第27章 L471"]
+      - ["institutions/thonet.md", "associated_institution", "曾为托内特设计钢管家具的布罗豪斯·德·格鲁特", "第27章 L471"]
+      - ["works/graf-zeppelin.md", "successor_of", "首先是常规航线前往南美洲的“齐柏林伯爵号”，接着是更大的“LZ 129兴登堡号”", "第27章 L471"]
+    note: "「为减重而用铝」把航空技术约束直接转成材料美学，是本章少见的物性论证。"
+
+  - slug: "graf-zeppelin"
+    type: "work"
+    title: "齐柏林伯爵号飞艇"
+    en: "Graf Zeppelin"
+    sub_type: "airship"
+    sec: "ch27.S08"
+    topic: "ch27-s08-hindenburg"
+    role: "supporting_work"
+    loc: "第27章 L471"
+    desc: "早于兴登堡号的商用飞艇，执飞前往南美洲的常规航线，是纳粹推动巨型飞艇商用飞行的第一步。"
+    trans: {name_original: "Graf Zeppelin", name_zh: "齐柏林伯爵号", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "商用飞艇", "航线": "南美洲常规航线", "后继": "LZ 129"}
+    tags: [ch27, work, germany, airship]
+    rel:
+      - ["works/lz-129-hindenburg.md", "successor_of", "首先是常规航线前往南美洲的“齐柏林伯爵号”", "第27章 L471"]
+    note: "本章未给其建造年份与尺寸，只作为兴登堡号的前史。"
+
+  - slug: "breuhaus-de-groot"
+    type: "person"
+    title: "弗里茨·奥古斯特·布罗豪斯·德·格鲁特"
+    en: "Fritz August Breuhaus de Groot"
+    sub_type: "architect"
+    sec: "ch27.S08"
+    topic: "ch27-s08-hindenburg"
+    role: "key_person"
+    loc: "第27章 L471"
+    desc: "建筑师，以设计豪华别墅与客轮、火车、飞机内饰闻名，曾为托内特设计钢管家具。为兴登堡号设计室内：按现有样式做钢管椅，以带衬垫的座面与靠背增加舒适性。"
+    trans: {name_original: "Fritz August Breuhaus de Groot", name_zh: "弗里茨·奥古斯特·布罗豪斯·德·格鲁特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1960", "身份": "建筑师、室内设计师", "专长": "别墅与交通工具内饰", "关联": "托内特钢管家具"}
+    tags: [ch27, person, germany, architect, interior, transport]
+    rel:
+      - ["works/lz-129-hindenburg.md", "creator_of", "飞艇室内由建筑师弗里茨·奥古斯特·布罗豪斯·德·格鲁特（Fritz August Breuhaus de Groot, 1883—1960）设计", "第27章 L471"]
+      - ["institutions/thonet.md", "associated_institution", "曾为托内特设计钢管家具的布罗豪斯·德·格鲁特", "第27章 L471"]
+    note: "他是「交通工具内饰设计师」这一职业类型的代表，与意大利的普利策·法纳利可对照。"
+
+  - slug: "ve301-volksempfaenger"
+    type: "work"
+    title: "VE301 国民收音机"
+    en: "VE301 Volksempfänger"
+    sub_type: "appliance"
+    sec: "ch27.S08"
+    topic: "ch27-s08-volksradio"
+    role: "key_work"
+    loc: "第27章 L485"
+    desc: "科斯汀 1928 年起设计的廉价收音机原型，1933 年希特勒上台后不久被定为「国民收音机」。由数家公司分别制造标准零件、低价售予公众，以确保人人能听到元首演讲。外壳为简约现代主义造型、胶木材质，纳粹标志与字符巧妙织在扬声器格布上。战时公民只能接收宣传部控制的电台。"
+    trans: {name_original: "VE301 Volksempfänger", name_zh: "国民收音机", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"设计": "1928 起（科斯汀）", "定名": "1933", "材料": "胶木", "造型": "简约现代主义", "细节": "格布织入卐字", "生产": "多家公司标准零件"}
+    tags: [ch27, work, germany, radio, bakelite, propaganda]
+    rel:
+      - ["persons/walter-maria-kersting.md", "creator_of", "德意志联盟的活跃分子沃尔特·玛丽亚·科斯汀（Walter Maria Kersting, 1889—1970）也是如此，1928年就开始设计便宜的大众收音机的原型", "第27章 L485"]
+      - ["institutions/propaganda-ministry.md", "associated_institution", "德国公民发现他们只能接收由德国宣传部控制的电台", "第27章 L485"]
+      - ["persons/adolf-hitler.md", "associated_person", "以确保每个人能听到元首的演讲", "第27章 L485"]
+    note: "图27.30 为「“国民收音机”旁的德国人收听元首演讲，海报，1936年」。"
+
+  - slug: "walter-maria-kersting"
+    type: "person"
+    title: "沃尔特·玛丽亚·科斯汀"
+    en: "Walter Maria Kersting"
+    sub_type: "designer"
+    sec: "ch27.S08"
+    topic: "ch27-s08-volksradio"
+    role: "supporting_person"
+    loc: "第27章 L485"
+    desc: "德意志制造联盟的活跃分子，1928 年起自行开发廉价大众收音机原型——与保时捷开发小型交通工具并置，是「国民」系列产品在纳粹之前的技术前史。"
+    trans: {name_original: "Walter Maria Kersting", name_zh: "沃尔特·玛丽亚·科斯汀", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1970", "身份": "设计师", "组织": "德意志制造联盟", "1928": "廉价收音机原型"}
+    tags: [ch27, person, germany, designer, radio, werkbund]
+    rel:
+      - ["works/ve301-volksempfaenger.md", "creator_of", "1928年就开始设计便宜的大众收音机的原型", "第27章 L485"]
+      - ["institutions/deutscher-werkbund.md", "member_of", "德意志联盟的活跃分子沃尔特·玛丽亚·科斯汀", "第27章 L485"]
+    note: "他的原型设计早于纳粹定名，说明「国民收音机」并非政权原创，而是被征用的既有成果。"
+
+  - slug: "fritz-spannagel"
+    type: "person"
+    title: "弗里茨·斯派耐格尔"
+    en: "Fritz Spannagel"
+    sub_type: "designer"
+    sec: "ch27.S08"
+    topic: "ch27-s08-nazi-furniture"
+    role: "supporting_person"
+    loc: "第27章 L487"
+    desc: "传统手工艺的倡导者，1937 年出版《我们的国产家具》，主张只有能生产出舒适、适合居家、制造精良的产品时，机器制造才可接受。与之相对，另一些人仍支持密斯为托内特设计的悬臂钢管椅。"
+    trans: {name_original: "Fritz Spannagel", name_zh: "弗里茨·斯派耐格尔", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "家具与手工艺理论家", "1937": "《我们的国产家具》", "主张": "机器制造须以居家适用为前提"}
+    tags: [ch27, person, germany, furniture, craft, theory]
+    rel:
+      - ["works/our-own-furniture-book.md", "creator_of", "弗里茨·斯派耐格尔（Fritz Spannagel）在1937年出版的著作《我们的国产家具》中提出", "第27章 L487"]
+      - ["institutions/thonet.md", "challenged_by", "而其他人仍旧支持如同米斯·凡·德·罗为托纳特公司设计的悬臂钢管椅那样的钢管家具", "第27章 L487"]
+    note: "「机器制造可接受的条件」是纳粹时期家具论争的核心命题，与德国制造联盟战前论战遥相呼应。"
+
+  - slug: "our-own-furniture-book"
+    type: "work"
+    title: "《我们的国产家具》"
+    en: "Unser heimisches Mobiliar"
+    sub_type: "book"
+    sec: "ch27.S08"
+    topic: "ch27-s08-nazi-furniture"
+    role: "supporting_work"
+    loc: "第27章 L487"
+    desc: "斯派耐格尔 1937 年的著作，提出机器制造唯有在能造出舒适、适合居家的精良产品时才可接受——是纳粹时期家具「传统 vs 现代」论争的理论文本。"
+    trans: {name_original: "Unser heimisches Mobiliar", name_zh: "我们的国产家具", name_original_language: "German", translation_status: "inferred"}
+    fields: {"年代": "1937", "作者": "斯派耐格尔", "主张": "机器制造有条件可接受"}
+    tags: [ch27, work, germany, furniture, theory, book]
+    rel:
+      - ["persons/fritz-spannagel.md", "created_by", "弗里茨·斯派耐格尔（Fritz Spannagel）在1937年出版的著作《我们的国产家具》", "第27章 L487"]
+    note: "原文未给德文原名，`name_original` 为回译，`status` 记 `inferred`。"
+
+  - slug: "deutsche-arbeitsfront"
+    type: "institution"
+    title: "德国劳工总会"
+    en: "Deutsche Arbeitsfront"
+    sub_type: "mass_organization"
+    sec: "ch27.S08"
+    topic: "ch27-s08-nazi-furniture"
+    role: "supporting_institution"
+    loc: "第27章 L489"
+    desc: "纳粹组织，为其制造的家具通常为木质但一般较简单。其「工作之美」办公室在主设计师诺瑟夫指导下设计与制作家具以及工作环境、家庭项目中的其他标准产品。"
+    trans: {name_original: "Deutsche Arbeitsfront", name_zh: "德国劳工总会", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "纳粹群众组织", "家具": "木质、简单", "下属": "工作之美办公室"}
+    tags: [ch27, institution, germany, organization, furniture]
+    rel:
+      - ["institutions/amt-schoenheit-der-arbeit.md", "creator_of", "这在德国劳工总会的“工作之美”办公室设计的家具上中可以看到", "第27章 L489"]
+      - ["institutions/nsdap.md", "associated_institution", "为“德国劳工总会”之类的纳粹组织制造的家具", "第27章 L489"]
+    note: "原文译「德国劳工总会」，通行译「德国劳工阵线」。"
+
+  - slug: "amt-schoenheit-der-arbeit"
+    type: "institution"
+    title: "「工作之美」办公室"
+    en: "Amt Schönheit der Arbeit"
+    sub_type: "design_office"
+    sec: "ch27.S08"
+    topic: "ch27-s08-nazi-furniture"
+    role: "supporting_institution"
+    loc: "第27章 L489"
+    desc: "德国劳工总会下属机构，在主设计师诺瑟夫指导下设计并制作家具及工作环境、家庭项目的其他标准产品。为吉斯勒的「党员教育中心」做了温莎椅式弧背木椅与长条木桌，办公家具则是基本款座椅与带干净平面板、充足储物的实用木桌。"
+    trans: {name_original: "Amt Schönheit der Arbeit", name_zh: "工作之美", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"上级": "德国劳工总会", "主设计师": "诺瑟夫", "产品": "标准家具、工作环境", "风格": "简洁木质"}
+    tags: [ch27, institution, germany, design_office, furniture]
+    rel:
+      - ["persons/karl-nothelfer.md", "associated_person", "在其主设计师卡尔·诺瑟夫（Karl Nothelfer，生卒不详）的指导下", "第27章 L489"]
+      - ["persons/hermann-giesler.md", "associated_person", "为建筑师赫尔曼·吉斯勒的“党员教育中心”，创作了像“温莎椅”那样，靠背稍带弧线的木质座椅", "第27章 L489"]
+      - ["institutions/deutsche-arbeitsfront.md", "associated_institution", "德国劳工总会的“工作之美”办公室", "第27章 L489"]
+    note: "本章只在此处给出「现代主义对德国家具的贡献＝取消装饰」的判断（L489）。"
+
+  - slug: "karl-nothelfer"
+    type: "person"
+    title: "卡尔·诺瑟夫"
+    en: "Karl Nothelfer"
+    sub_type: "designer"
+    sec: "ch27.S08"
+    topic: "ch27-s08-nazi-furniture"
+    role: "supporting_person"
+    loc: "第27章 L489"
+    desc: "「工作之美」办公室主设计师，主导设计并制作标准家具与工作环境产品。原文生卒不详。"
+    trans: {name_original: "Karl Nothelfer", name_zh: "卡尔·诺瑟夫", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "生卒不详", "职务": "工作之美办公室主设计师"}
+    tags: [ch27, person, germany, designer, furniture]
+    rel:
+      - ["institutions/amt-schoenheit-der-arbeit.md", "associated_institution", "在其主设计师卡尔·诺瑟夫（Karl Nothelfer，生卒不详）的指导下", "第27章 L489"]
+    note: "原文译「诺瑟夫」对应 Nothelfer，属音译简化。"
+
+  - slug: "hermann-giesler"
+    type: "person"
+    title: "赫尔曼·吉斯勒"
+    en: "Hermann Giesler"
+    sub_type: "architect"
+    sec: "ch27.S08"
+    topic: "ch27-s08-nazi-furniture"
+    role: "context_person"
+    loc: "第27章 L489"
+    desc: "建筑师，设计纳粹「党员教育中心」；「工作之美」办公室为其设计温莎椅式弧背木椅与长条木桌。"
+    trans: {name_original: "Hermann Giesler", name_zh: "赫尔曼·吉斯勒", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "建筑师", "作品": "党员教育中心"}
+    tags: [ch27, person, germany, architect, nazism]
+    rel:
+      - ["institutions/amt-schoenheit-der-arbeit.md", "associated_institution", "为建筑师赫尔曼·吉斯勒的“党员教育中心”", "第27章 L489"]
+    note: "本章未给生卒，也未涉及其与斯佩尔在柏林规划上的竞争。"
+
+  - slug: "munich-united-workshops"
+    type: "institution"
+    title: "慕尼黑联合工作室"
+    en: "Vereinigte Werkstätten München"
+    sub_type: "workshop"
+    sec: "ch27.S08"
+    topic: "ch27-s08-nazi-furniture"
+    role: "supporting_institution"
+    loc: "第27章 L491"
+    desc: "生产希特勒住所与元首府家具的工场，其中许多家具在戈地·图斯特指导下完成。"
+    trans: {name_original: "Vereinigte Werkstätten für Kunst im Handwerk", name_zh: "慕尼黑联合工作室", name_original_language: "German", translation_status: "inferred"}
+    fields: {"性质": "家具工场", "客户": "希特勒住所、元首府", "指导": "戈地·图斯特"}
+    tags: [ch27, institution, germany, furniture, workshop]
+    rel:
+      - ["persons/gerdy-troost.md", "associated_person", "其中许多家具都在建筑师戈地·图斯特（Gerdy Troost, 1904—2003）的指导下完成", "第27章 L491"]
+      - ["persons/adolf-hitler.md", "associated_person", "希特勒的住所和元首府的家具由“慕尼黑联合工作室”生产", "第27章 L491"]
+    note: "该工场前身是 1898 年慕尼黑的手工艺工场，本章未交代其战前历史。"
+
+  - slug: "gerdy-troost"
+    type: "person"
+    title: "戈地·图斯特"
+    en: "Gerdy Troost"
+    sub_type: "architect"
+    sec: "ch27.S08"
+    topic: "ch27-s08-nazi-furniture"
+    role: "supporting_person"
+    loc: "第27章 L491"
+    desc: "建筑师，主持希特勒住所与元首府多数家具的制作。她是设计纳粹党部大楼的建筑师鲍尔·路德维格·图斯特之妻。"
+    trans: {name_original: "Gerdy Troost", name_zh: "戈地·图斯特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1904—2003", "身份": "建筑师、室内设计师", "关系": "保罗·路德维希·图斯特之妻", "工作": "元首府家具"}
+    tags: [ch27, person, germany, architect, interior, nazism]
+    rel:
+      - ["persons/paul-ludwig-troost.md", "associated_person", "她是设计了纳粹党部大楼的建筑师鲍尔·路德维格·图斯特（Paul Ludwig Troost）的妻子", "第27章 L491"]
+      - ["institutions/munich-united-workshops.md", "associated_institution", "其中许多家具都在建筑师戈地·图斯特（Gerdy Troost, 1904—2003）的指导下完成", "第27章 L491"]
+    note: "原文「鲍尔·路德维格」为 Paul Ludwig 音译，通行作「保罗·路德维希」。"
+
+  - slug: "paul-ludwig-troost"
+    type: "person"
+    title: "保罗·路德维希·图斯特"
+    en: "Paul Ludwig Troost"
+    sub_type: "architect"
+    sec: "ch27.S08"
+    topic: "ch27-s08-nazi-furniture"
+    role: "context_person"
+    loc: "第27章 L491"
+    desc: "建筑师，设计纳粹党部大楼，希特勒早期最重要的建筑合作者。戈地·图斯特之夫。"
+    trans: {name_original: "Paul Ludwig Troost", name_zh: "保罗·路德维希·图斯特", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "建筑师", "作品": "纳粹党部大楼", "关系": "戈地·图斯特之夫"}
+    tags: [ch27, person, germany, architect, nazism]
+    rel:
+      - ["persons/gerdy-troost.md", "associated_person", "她是设计了纳粹党部大楼的建筑师鲍尔·路德维格·图斯特（Paul Ludwig Troost）的妻子", "第27章 L491"]
+    note: "本章未给其生卒（1880—1934）。"
+
+  - slug: "hugo-boss"
+    type: "person"
+    title: "雨果·波士"
+    en: "Hugo Boss"
+    sub_type: "industrialist"
+    sec: "ch27.S08"
+    topic: "ch27-s08-hugo-boss"
+    role: "key_person"
+    loc: "第27章 L493"
+    desc: "1924 年创建服装公司，因经济形势破产，1931 年重建并同年加入纳粹党。成为冲锋队、党卫军、希特勒青年团与「国家社会主义运动队」等纳粹组织制服的官方供应商；战争最后几年为满足制服需求使用战犯与强征劳工。"
+    trans: {name_original: "Hugo Boss", name_zh: "雨果·波士", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1948", "1924": "创办服装公司", "1931": "重建＋入党", "客户": "SA、SS、希特勒青年团", "战时": "使用战犯与强征劳工"}
+    tags: [ch27, person, germany, fashion, uniform, nazism]
+    rel:
+      - ["institutions/hugo-boss-company.md", "creator_of", "1924年创建了一家服装公司的雨果·波士（Hugo Boss, 1885—1948）", "第27章 L493"]
+      - ["institutions/nsdap.md", "member_of", "同年他加入了纳粹党", "第27章 L493"]
+      - ["institutions/sturmabteilung.md", "associated_institution", "其中包括冲锋队、党卫军、希特勒青年团和国家社会主义运动队", "第27章 L493"]
+    note: "本章把「破产—重建—入党—军服供应」写成一条连续因果链，是对企业史与政权关系的直陈。"
+
+  - slug: "hugo-boss-company"
+    type: "institution"
+    title: "雨果·波士服装公司"
+    en: "Hugo Boss AG"
+    sub_type: "clothing_manufacturer"
+    sec: "ch27.S08"
+    topic: "ch27-s08-hugo-boss"
+    role: "supporting_institution"
+    loc: "第27章 L493"
+    desc: "1924 年创建、1931 年重建的服装公司，纳粹制服的主要供应商。"
+    trans: {name_original: "Hugo Boss", name_zh: "雨果·波士", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创建": "1924", "重建": "1931", "主业": "制服生产"}
+    tags: [ch27, institution, germany, clothing, uniform]
+    rel:
+      - ["persons/hugo-boss.md", "associated_person", "1924年创建了一家服装公司的雨果·波士", "第27章 L493"]
+    note: "本章只述其纳粹时期，未涉战后转型。"
+
+  - slug: "robert-ley"
+    type: "person"
+    title: "罗伯特·莱伊"
+    en: "Robert Ley"
+    sub_type: "politician"
+    sec: "ch27.S08"
+    topic: "ch27-s08-volkswagen"
+    role: "supporting_person"
+    loc: "第27章 L464"
+    desc: "纳粹官员，「通过快乐的力量」运动的组织者。KdF 轿车之名即取自该运动的口号，使一款车与一套工人休闲体制绑定。"
+    trans: {name_original: "Robert Ley", name_zh: "罗伯特·莱伊", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "纳粹官员", "运动": "通过快乐获得力量（KdF）", "关联": "KdF 轿车命名"}
+    tags: [ch27, person, germany, politician, nazism]
+    rel:
+      - ["works/kdf-wagen.md", "associated_person", "将它与罗伯特·莱伊的“通过快乐的力量”运动联系起来", "第27章 L464"]
+    note: "本章未给其生卒（1890—1945）。"
+
+  - slug: "kitchen-exhibition"
+    type: "event"
+    title: "「厨房——妇女的领域」展"
+    en: "Die Küche"
+    sub_type: "exhibition"
+    sec: "ch27.S08"
+    topic: "ch27-s08-bayer-exhibitions"
+    role: "supporting_event"
+    loc: "第27章 L450"
+    desc: "纳粹举办的正面形象类展览之一，与「工作中的国家」展并列，把家务技术纳入政权的生活图景。"
+    trans: {name_original: "Die Küche", name_zh: "厨房——妇女的领域", name_original_language: "German", translation_status: "inferred"}
+    fields: {"性质": "生活类宣传展", "主题": "厨房与妇女角色"}
+    tags: [ch27, event, germany, exhibition, domestic, propaganda]
+    rel:
+      - ["terms/propaganda.md", "instantiates", "纳粹举办的其他展览还包括“厨房——妇女的领域”展和“工作中的国家”展", "第27章 L450"]
+    note: "本章只提展名，未描述展品；它把厨房设计与性别角色直接挂钩。"

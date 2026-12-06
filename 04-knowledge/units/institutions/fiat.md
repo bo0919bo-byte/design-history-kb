@@ -19,6 +19,7 @@ topic_memberships:
     primary: true
     scope_note: "本章只记其早期技术路线。"
 hierarchy_scope_note: "ch17.S02 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
+disambiguation: "菲亚特（Fabbrica Italiani Automobili Torino）：都灵的汽车制造商，ch17 建卡；同前缀的作品卡 `works/fiat-1500`（ch27）是其次级车型。"
 sub_type: manufactory
 tags: [ch17, institution, automobile, italy]
 sources:

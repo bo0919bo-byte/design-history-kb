@@ -1,0 +1,696 @@
+  - slug: "five-year-plan"
+    type: "term"
+    title: "五年计划"
+    en: "Five-Year Plan"
+    sub_type: "economic_policy"
+    sec: "ch27.S09"
+    topic: "ch27-s09-five-year-plan"
+    role: "key_term"
+    loc: "第27章 L501"
+    desc: "斯大林把「把苏联建成经济与政治领先政权」的目标编入的一系列计划，1928 年第一个五年计划开始，结束了「新经济政策」时期较开放的经济氛围。主要特点是以大型国家农业合作社取代私人农场、建立巨大工业单位。"
+    trans: {name_original: "Пятилетка", name_zh: "五年计划", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"首计划": "1928", "核心": "农业集体化＋重工业", "取代": "新经济政策", "后果": "1933 年大饥荒"}
+    tags: [ch27, term, ussr, economy, planning]
+    rel:
+      - ["persons/stalin.md", "associated_person", "这些目标被编入了一系列五年计划", "第27章 L501"]
+      - ["terms/new-economic-policy.md", "predecessor_of", "结束了实施“新经济政策”那些年更开放的经济氛围", "第27章 L501"]
+      - ["terms/collectivization.md", "includes_unit", "以大型国家农业合作社取代私人农场以及巨大的工业单位的建立", "第27章 L503"]
+    note: "本章把五年计划同时当作经济制度与视觉宣传的发动机：海报、展览、《建设中的苏联》皆由此而来。"
+
+  - slug: "new-economic-policy"
+    type: "term"
+    title: "新经济政策"
+    en: "New Economic Policy"
+    sub_type: "economic_policy"
+    sec: "ch27.S09"
+    topic: "ch27-s09-five-year-plan"
+    role: "supporting_term"
+    loc: "第27章 L501"
+    desc: "五年计划之前较开放的经济政策：农民允许耕作自己的土地并在市场销售产品。被斯大林的集体化终结。"
+    trans: {name_original: "Новая экономическая политика", name_zh: "新经济政策", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"特征": "允许私耕与市场销售", "终结": "1928 起五年计划"}
+    tags: [ch27, term, ussr, economy]
+    rel:
+      - ["terms/five-year-plan.md", "successor_of", "结束了实施“新经济政策”那些年更开放的经济氛围", "第27章 L501"]
+      - ["terms/collectivization.md", "predecessor_of", "斯大林将他们的私有土地并入大型国有合作农场", "第27章 L503"]
+    note: "NEP 时期海报中「工人、农民、红军士兵与资本家」的题材，也随政策转向而消退（L527）。"
+
+  - slug: "collectivization"
+    type: "term"
+    title: "农业集体化"
+    en: "Collectivization"
+    sub_type: "economic_policy"
+    sec: "ch27.S09"
+    topic: "ch27-s09-five-year-plan"
+    role: "supporting_term"
+    loc: "第27章 L503"
+    desc: "把农民私有土地并入大型国有合作农场、强迫农民先为国家工作的过程。本章判其「残酷」，导致农民巨大个人消耗，1933 年百万农民死于大饥荒。"
+    trans: {name_original: "Коллективизация", name_zh: "集体化", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"手段": "并私入公、强制作工", "后果": "1933 大饥荒（百万人死）", "评价": "残酷"}
+    tags: [ch27, term, ussr, agriculture, policy]
+    rel:
+      - ["terms/five-year-plan.md", "part_of", "以大型国家农业合作社取代私人农场", "第27章 L503"]
+      - ["terms/socialist-realism.md", "associated_work", "三联张海报中的斯大林形象与集体农场工人的正面形象联系在一起，掩盖了农业集中化的粗暴政策", "第27章 L529"]
+    note: "本章把「宣传图像掩盖政策暴力」作为苏联 1930 年代海报与内战海报的分野（L529）。"
+
+  - slug: "socialist-realism"
+    type: "term"
+    title: "社会主义现实主义"
+    en: "Socialist Realism"
+    sub_type: "aesthetic_doctrine"
+    sec: "ch27.S09"
+    topic: "ch27-s09-five-year-plan"
+    role: "key_term"
+    loc: "第27章 L505"
+    desc: "1934 年作协会议上被确定为文学与其他艺术的官方美学，通过塑造英雄主义行为与成就的神话故事歌颂国家及其领导者。在平面设计中并未确立同等地位——因此李茨斯基、罗德钦科、斯捷潘诺娃仍可在版面中使用先锋手法。"
+    trans: {name_original: "Социалистический реализм", name_zh: "社会主义现实主义", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"确立": "1934 作协会议", "功能": "英雄神话＋歌颂领袖", "边界": "平面设计未同等确立"}
+    tags: [ch27, term, ussr, aesthetics, politics]
+    rel:
+      - ["persons/stalin.md", "associated_person", "1934年的作协会议上，社会主义现实主义被确定为文学和其他艺术的官方美学", "第27章 L505"]
+      - ["terms/five-year-plan.md", "associated_event", "它的目的是通过塑造英雄主义行为和成就的神话故事，歌颂国家和它的领导者", "第27章 L505"]
+      - ["persons/el-lissitzky.md", "associated_work", "社会主义现实主义是苏联艺术家的官方风格，但它在平面设计中并没有明确确立同样的地位", "第27章 L554"]
+    note: "「官方风格在平面设计中缺席」是本章解释苏联 1930 年代书籍设计仍能前卫的关键论据（L554）。"
+
+  - slug: "great-purge"
+    type: "event"
+    title: "大清洗运动"
+    en: "Great Purge"
+    sub_type: "political_repression"
+    sec: "ch27.S09"
+    topic: "ch27-s09-five-year-plan"
+    role: "supporting_event"
+    loc: "第27章 L507"
+    desc: "1930 年代末开始，毁灭了许多苏联公民，迫害国家杰出工程师、艺术家、管理者甚至高级军官。制造恐怖氛围，直到 1941 年斯大林号召全国抵抗德国入侵才结束。"
+    trans: {name_original: "Большой террор", name_zh: "大清洗", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"时间": "1930 年代末", "对象": "工程师、艺术家、管理者、军官", "结束": "1941 抗德动员"}
+    tags: [ch27, event, ussr, repression, politics]
+    rel:
+      - ["persons/stalin.md", "associated_person", "他也是一个缺乏安全感的领导，通过处死了上百万怀疑不忠或破坏国家的无辜者", "第27章 L507"]
+    note: "本章把它写成设计人才流失的背景，但未举具体受害者姓名。"
+
+  - slug: "leon-trotsky"
+    type: "person"
+    title: "列夫·托洛茨基"
+    en: "Leon Trotsky"
+    sub_type: "politician"
+    sec: "ch27.S09"
+    topic: "ch27-s09-five-year-plan"
+    role: "supporting_person"
+    loc: "第27章 L501"
+    desc: "斯大林的竞争对手，主张共产党必须拓展苏联边界才能取胜；斯大林则以「单一国家的社会主义」相对。本章把他作为路线对照项，未展开其结局。"
+    trans: {name_original: "Лев Троцкий", name_zh: "列夫·托洛茨基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"身份": "革命家、理论家", "主张": "不断革命、拓展边界", "对手": "斯大林"}
+    tags: [ch27, person, ussr, politics]
+    rel:
+      - ["persons/stalin.md", "associated_person", "斯大林的竞争对手列夫·托洛茨基（Leon Trotsky）相信共产党必须拓展苏联的边界才能获得胜利", "第27章 L501"]
+    note: "「单一国家的社会主义」与「不断革命」的对立，是本章唯一提到的苏联党内理论分歧。"
+
+  - slug: "isogiz"
+    type: "institution"
+    title: "ISOGIZ 国家艺术出版社"
+    en: "IZOGIZ"
+    sub_type: "state_publisher"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-posters"
+    role: "supporting_institution"
+    loc: "第27章 L527"
+    desc: "海报的协调机构，负责各种主题的海报制作。随艺术家组织合并，海报制作也由此集中化。海报最初主要描绘苏联工人，1930 年代末斯大林形象开始更常出现，成为个人崇拜的一部分。"
+    trans: {name_original: "ИЗОГИЗ", name_zh: "国家艺术出版社", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"性质": "国家出版社", "职能": "统一协调海报生产", "变化": "1930 末斯大林形象增多"}
+    tags: [ch27, institution, ussr, publishing, poster, propaganda]
+    rel:
+      - ["persons/gustav-klucis.md", "associated_institution", "海报的协调机构是ISOGIZ，即“国家艺术出版社”", "第27章 L527"]
+      - ["terms/propaganda.md", "instantiates", "这些海报最初主要描绘苏联工人", "第27章 L527"]
+    note: "原文拼作 ISOGIZ，通行拼法 IZOGIZ；卡片从原文。"
+
+  - slug: "gustav-klucis"
+    type: "person"
+    title: "古斯塔夫·克卡西斯"
+    en: "Gustav Klutsis"
+    sub_type: "poster_designer"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-posters"
+    role: "key_person"
+    loc: "第27章 L525"
+    desc: "1930 年代初设计一系列照片拼贴海报，把苏联工人农民与劳动工具组合：三名矿工从年轻到年老，扛着钻头大锤排成方阵前行，如赴战场（图27.32）；亦以军旅手法画一队插红旗的集体农场拖拉机。"
+    trans: {name_original: "Gustav Klutsis", name_zh: "古斯塔夫·克卡西斯", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"身份": "海报艺术家", "手法": "照片拼贴", "代表作": "三名矿工、拖拉机队", "图版": "图27.32"}
+    tags: [ch27, person, ussr, poster, photomontage, propaganda]
+    rel:
+      - ["institutions/isogiz.md", "associated_institution", "20世纪30年代初期古斯塔夫·克卡西斯（Gustav Klucis）设计了一系列照片拼贴海报", "第27章 L529"]
+      - ["works/we-will-repay-coal-debt-poster.md", "creator_of", "《我们会为国家偿还煤炭债务》，海报，1930 年", "第27章 L525"]
+      - ["persons/valentina-kulagina.md", "associated_person", "他的妻子，瓦伦蒂娜·克卡西斯（Valentina Kulagina, 1902—1987）", "第27章 L529"]
+      - ["persons/natalia-pinus.md", "associated_person", "设计者是克卡西斯的学生娜塔莉亚·皮纽斯", "第27章 L529"]
+    note: "原文把 Klutsis 与 Kulagina 夫妻都译作「克卡西斯」，姓氏原文并不相同；卡片从原文译名，note 记差异。"
+
+  - slug: "valentina-kulagina"
+    type: "person"
+    title: "瓦伦蒂娜·克卡西斯"
+    en: "Valentina Kulagina"
+    sub_type: "poster_designer"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-posters"
+    role: "supporting_person"
+    loc: "第27章 L529"
+    desc: "克卡西斯之妻，擅长描绘劳动妇女的少数女性海报艺术家之一。五年计划海报中女性（尤其女农民）成为常见主题，与内战时期女性形象稀少形成对比。"
+    trans: {name_original: "Valentina Kulagina", name_zh: "瓦伦蒂娜·克卡西斯", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1987", "身份": "海报艺术家", "题材": "劳动妇女", "稀有性": "少数女性海报艺术家"}
+    tags: [ch27, person, ussr, poster, gender]
+    rel:
+      - ["persons/gustav-klucis.md", "associated_person", "他的妻子，瓦伦蒂娜·克卡西斯（Valentina Kulagina, 1902—1987）", "第27章 L529"]
+      - ["terms/propaganda.md", "associated_work", "是擅长描绘劳动妇女的少数女性海报艺术家之一", "第27章 L529"]
+    note: "原文以「克卡西斯」译 Kulagina，实际通行译「库拉吉娜」。"
+
+  - slug: "natalia-pinus"
+    type: "person"
+    title: "娜塔莉亚·皮纽斯"
+    en: "Natalia Pinus"
+    sub_type: "poster_designer"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-posters"
+    role: "supporting_person"
+    loc: "第27章 L529"
+    desc: "克卡西斯的学生，1933 年设计三联张海报《集体农场的妇女有力量》：斯大林两侧是两名妇女，一位开拖拉机，另一位正在给麦子脱粒（图27.33）。她的作品代表批评家所呼吁的「更个性化的工人形象」。"
+    trans: {name_original: "Natalia Pinus", name_zh: "娜塔莉亚·皮纽斯", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1980", "身份": "海报艺术家", "师承": "克卡西斯", "代表作": "《集体农场的妇女有力量》1933"}
+    tags: [ch27, person, ussr, poster, gender, propaganda]
+    rel:
+      - ["works/women-of-collective-farms-poster.md", "creator_of", "1933年一套的题为《集体农场的妇女有力量》的三联张海报，设计者是克卡西斯的学生娜塔莉亚·皮纽斯", "第27章 L529"]
+      - ["persons/gustav-klucis.md", "associated_person", "设计者是克卡西斯的学生娜塔莉亚·皮纽斯（Natalia Pinus, 1901—1980）", "第27章 L529"]
+    note: "「斯大林居中、妇女分列两侧」的构图把领袖与农业劳动接成一体，是个人崇拜的典型解法。"
+
+  - slug: "women-of-collective-farms-poster"
+    type: "work"
+    title: "《集体农场的妇女有力量》"
+    en: "Women of the Collective Farms"
+    sub_type: "poster"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-posters"
+    role: "supporting_work"
+    loc: "第27章 L529"
+    desc: "1933 年三联张海报，皮纽斯设计：斯大林在中央，两侧各一名妇女（开拖拉机者与脱粒者）。本章判其把斯大林与集体农场工人的正面形象绑定，「掩盖了农业集中化的粗暴政策」。"
+    trans: {name_original: "Женщины колхозов", name_zh: "集体农场的妇女有力量", name_original_language: "Russian", translation_status: "inferred"}
+    fields: {"年代": "1933", "形式": "三联张", "设计": "皮纽斯", "构图": "斯大林居中＋两名妇女", "图版": "图27.33"}
+    tags: [ch27, work, ussr, poster, propaganda, gender]
+    rel:
+      - ["persons/natalia-pinus.md", "created_by", "1933年一套的题为《集体农场的妇女有力量》的三联张海报", "第27章 L529"]
+      - ["persons/stalin.md", "visualizes", "画面上斯大林两侧是两名妇女", "第27章 L529"]
+      - ["terms/collectivization.md", "associated_work", "掩盖了农业集中化的粗暴政策", "第27章 L529"]
+    note: "本章对它的评价是批判性的：图像越正面，越掩盖政策后果（L529）。"
+
+  - slug: "we-will-repay-coal-debt-poster"
+    type: "work"
+    title: "《我们会为国家偿还煤炭债务》"
+    en: "We Will Repay the Coal Debt to the Country"
+    sub_type: "poster"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-posters"
+    role: "supporting_work"
+    loc: "第27章 L529"
+    desc: "克卡西斯 1930 年海报（图27.32）：三名矿工从年轻到年老，扛着钻头与大锤排成方阵向前，如奔赴战场。是照片拼贴把劳动军事化的典型。"
+    trans: {name_original: "Мы отдадим стране угольный долг", name_zh: "我们会为国家偿还煤炭债务", name_original_language: "Russian", translation_status: "inferred"}
+    fields: {"年代": "1930", "作者": "克卡西斯", "图像": "三名矿工方阵", "手法": "照片拼贴"}
+    tags: [ch27, work, ussr, poster, photomontage, labour]
+    rel:
+      - ["persons/gustav-klucis.md", "created_by", "他的海报上的三名矿工，年龄从年轻到年老，他们扛着钻头和大锤", "第27章 L529"]
+      - ["terms/propaganda.md", "instantiates", "排成方阵向前，就像奔赴战场", "第27章 L529"]
+    note: "图27.32 图注以此为题；正文未复述标题，卡片据图注命名。"
+
+  - slug: "ussr-in-construction"
+    type: "publication"
+    title: "《建设中的苏联》"
+    en: "USSR in Construction"
+    sub_type: "magazine"
+    sec: "ch27.S09"
+    topic: "ch27-s09-ussr-in-construction"
+    role: "key_work"
+    loc: "第27章 L538"
+    desc: "1930 年代最大胆的出版物，带插图的月刊，目的是「用图像展现苏联的全景和正在进行中的各种建设工作」，同时面向国内外：对内描绘各地人民生活与突击队员、幸福农民、新消费品；对外把苏联展现为崛起的工业强国与社会平等天堂。以俄、英、德、法四语发行，后增西班牙版；凹版印刷，采用模切、插页折叠等实验工艺；无固定艺术总监，每期分给不同自由设计师。"
+    trans: {name_original: "USSR in Construction", name_zh: "建设中的苏联", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年代": "1930 年代", "性质": "宣传月刊", "语言": "俄英德法＋西班牙", "印刷": "凹版、模切、折页", "编辑": "每期换设计师"}
+    tags: [ch27, publication, ussr, magazine, photomontage, propaganda]
+    rel:
+      - ["persons/nikolai-troshin.md", "associated_person", "尼古拉·特洛申（Nikolai Troshin, 1897—1990）和他的妻子奥尔加·戴尼卡", "第27章 L540"]
+      - ["persons/olga-deinika.md", "associated_person", "戴尼卡创作了最初的标题字体，并且在期刊发行中始终保留在封面上", "第27章 L540"]
+      - ["persons/el-lissitzky.md", "contributor_to", "特洛申建议邀请李茨斯基、罗德钦科和斯捷潘诺娃设计一些期刊", "第27章 L550"]
+      - ["persons/alexander-rodchenko.md", "contributor_to", "罗德钦科第一次设计该刊物是在1933年，主题是“白海运河”", "第27章 L552"]
+      - ["persons/varvara-stepanova.md", "contributor_to", "在其他几期，他和妻子斯捷潘诺娃一起工作", "第27章 L552"]
+    note: "原刊名即英文 USSR in Construction（俄文版为 СССР на стройке），本章以英文给出。"
+
+  - slug: "nikolai-troshin"
+    type: "person"
+    title: "尼古拉·特洛申"
+    en: "Nikolai Troshin"
+    sub_type: "graphic_designer"
+    sec: "ch27.S09"
+    topic: "ch27-s09-ussr-in-construction"
+    role: "supporting_person"
+    loc: "第27章 L540"
+    desc: "前莫斯科高等艺术暨技术学院学生、儿童书籍创作者。与妻子戴尼卡在《建设中的苏联》发行的 11 年中设计了许多期；并建议邀请李茨斯基、罗德钦科、斯捷潘诺娃参与设计。"
+    trans: {name_original: "Nikolai Troshin", name_zh: "尼古拉·特洛申", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1990", "学历": "莫斯科高等艺术暨技术学院", "领域": "儿童书、杂志版面", "贡献": "提议邀请先锋派设计师"}
+    tags: [ch27, person, ussr, graphic_design, editorial]
+    rel:
+      - ["publications/ussr-in-construction.md", "contributor_to", "在《建设中的苏联》出版发行的11年中设计了许多期", "第27章 L540"]
+      - ["persons/olga-deinika.md", "associated_person", "和他的妻子奥尔加·戴尼卡（Olga Deinika, 1897—1970）", "第27章 L540"]
+    note: "「无固定艺术总监、每期换设计师」的体制，是这本杂志版面实验性的制度前提。"
+
+  - slug: "olga-deinika"
+    type: "person"
+    title: "奥尔加·戴尼卡"
+    en: "Olga Deinika"
+    sub_type: "graphic_designer"
+    sec: "ch27.S09"
+    topic: "ch27-s09-ussr-in-construction"
+    role: "supporting_person"
+    loc: "第27章 L540"
+    desc: "特洛申之妻，参与《建设中的苏联》多期设计；创作最初的标准字，并在期刊发行期间一直保留在封面上。"
+    trans: {name_original: "Olga Deinika", name_zh: "奥尔加·戴尼卡", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1970", "身份": "书籍与杂志设计师", "贡献": "刊名标准字"}
+    tags: [ch27, person, ussr, graphic_design, typography]
+    rel:
+      - ["publications/ussr-in-construction.md", "contributor_to", "戴尼卡创作了最初的标题字体，并且在期刊发行中始终保留在封面上", "第27章 L540"]
+      - ["persons/nikolai-troshin.md", "associated_person", "和他的妻子奥尔加·戴尼卡", "第27章 L540"]
+    note: "「刊名字体 11 年不变」是这本每期换版面的杂志唯一的视觉常量。"
+
+  - slug: "pressa-1928"
+    type: "event"
+    title: "1928 年科隆出版国际展苏联馆"
+    en: "Pressa 1928"
+    sub_type: "exhibition"
+    sec: "ch27.S09"
+    topic: "ch27-s09-lissitzky-exhibitions"
+    role: "key_event"
+    loc: "第27章 L513"
+    desc: "德国政府在科隆组织的印刷、广告与出版「出版国际展」，苏联馆由李茨斯基领导团队创作：20 个展区、220 多个独立展位，规模超过他此前任何设计，为大型国家展览建立新标准。美学上「只能被称为空洞」，但正是他在个人美学与政府需求间的妥协使他成为「国家设计师」。"
+    trans: {name_original: "Pressa", name_zh: "出版国际展", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"年代": "1928", "地点": "科隆", "苏联馆": "李茨斯基", "规模": "20 展区、220 余展位"}
+    tags: [ch27, event, ussr, exhibition, graphic_design, propaganda]
+    rel:
+      - ["persons/el-lissitzky.md", "associated_person", "EI.李茨斯基成为了这些展览设计的领导人物", "第27章 L513"]
+      - ["persons/sergei-senkin.md", "associated_person", "李茨斯基与谢尔盖·森金（Sergei Senkin）一起创作的伸展的照片壁画墙", "第27章 L517"]
+      - ["institutions/deutscher-werkbund.md", "associated_institution", "为1928年德国政府在科隆组织的印刷、广告和出版方面的“出版国际展”上的苏联馆", "第27章 L513"]
+    note: "「空洞」是本章给出的负面美学评价，却与「国家设计师」的定位并置（L515），构成一个关键张力。"
+
+  - slug: "sergei-senkin"
+    type: "person"
+    title: "谢尔盖·森金"
+    en: "Sergei Senkin"
+    sub_type: "graphic_designer"
+    sec: "ch27.S09"
+    topic: "ch27-s09-lissitzky-exhibitions"
+    role: "supporting_person"
+    loc: "第27章 L517"
+    desc: "与李茨斯基合作科隆苏联馆的照片壁画墙：把大量照片拼贴在一起，描述苏联出版业如何为大众教育做出贡献。"
+    trans: {name_original: "Sergei Senkin", name_zh: "谢尔盖·森金", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"身份": "平面设计师", "合作": "李茨斯基", "作品": "科隆苏联馆照片壁画墙"}
+    tags: [ch27, person, ussr, graphic_design, photomontage]
+    rel:
+      - ["persons/el-lissitzky.md", "associated_person", "李茨斯基与谢尔盖·森金（Sergei Senkin）一起创作的伸展的照片壁画墙", "第27章 L517"]
+      - ["events/pressa-1928.md", "contributor_to", "这面照片拼", "第27章 L517"]
+    note: "原文在此句末被图版切断（L517 止于「这面照片拼」），下一段转到海报，句意未完。"
+
+  - slug: "isosta"
+    type: "institution"
+    title: "ISOSTA 协会"
+    en: "ISOSTA"
+    sub_type: "state_organization"
+    sec: "ch27.S09"
+    topic: "ch27-s09-ussr-in-construction"
+    role: "supporting_institution"
+    loc: "第27章 L560"
+    desc: "1930 年代早期由纽拉特与格尔德·阿提兹在莫斯科创办的协会，培训苏联设计师使用伊索体系方法，直接向共产党中央委员会汇报，并在全国各地设办公室。是《建设中的苏联》地图与统计图表的技术来源。"
+    trans: {name_original: "ИЗОСТАТ", name_zh: "ISOSTA", name_original_language: "Russian", translation_status: "inferred"}
+    fields: {"创办": "1930 年代初", "地点": "莫斯科", "创办人": "纽拉特、阿提兹", "职能": "培训伊索体系", "隶属": "联共中央"}
+    tags: [ch27, institution, ussr, isotype, information_design]
+    rel:
+      - ["persons/otto-neurath.md", "associated_person", "纽拉特以及实际设计了许多伊索图形的他聘请的德国设计师格尔德·阿提兹，被邀请到莫斯创办一个协会", "第27章 L560"]
+      - ["persons/gerd-arntz.md", "associated_person", "他聘请的德国设计师格尔德·阿提兹", "第27章 L560"]
+      - ["terms/isotype.md", "operationalizes", "这个称为ISOSTA的协会，直接向共产党中央委员会汇报", "第27章 L560"]
+      - ["publications/ussr-in-construction.md", "associated_institution", "这本杂志的一大特色是地图和统计图表的使用", "第27章 L560"]
+    note: "原文作「莫斯」（莫斯科之误），且把协会名写作 ISOSTA；照录。"
+
+  - slug: "abram-damski"
+    type: "person"
+    title: "亚伯兰·达姆斯基"
+    en: "Abram Damski"
+    sub_type: "industrial_designer"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-consumer-goods"
+    role: "supporting_person"
+    loc: "第27章 L564"
+    desc: "少数受过训练的苏联工业设计师之一，在莫斯科高等艺术暨技术学院随罗德钦科学习，后成为灯具设计专家。为《真理报》大楼设计吊灯：以伸展的曲线玻璃灯罩包裹灯泡；亦设计吊灯与金属台灯。其现代主义美学令人想到 AEG 台灯与勃兰特的坎登台灯。"
+    trans: {name_original: "Abram Damski", name_zh: "亚伯兰·达姆斯基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"生卒": "生卒不详", "师承": "罗德钦科", "专长": "灯具", "代表作": "《真理报》大楼吊灯"}
+    tags: [ch27, person, ussr, industrial_design, lighting]
+    rel:
+      - ["persons/alexander-rodchenko.md", "associated_person", "他在莫斯科高等艺术暨技术学院跟随罗德钦科学习", "第27章 L564"]
+      - ["works/pravda-building-chandelier.md", "creator_of", "他为《真理报》大楼设计了吊灯", "第27章 L564"]
+      - ["institutions/aeg.md", "influenced_by", "特别是柏林AEG公司制造的台灯和玛丽安·勃兰特在包豪斯设计的坎登台灯", "第27章 L564"]
+    note: "「苏联产品像西方产品」是本章对苏联工业设计的基本判断（L564）。"
+
+  - slug: "pravda-building-chandelier"
+    type: "work"
+    title: "《真理报》大楼吊灯"
+    en: "Pravda building chandelier"
+    sub_type: "lighting_fixture"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-consumer-goods"
+    role: "supporting_work"
+    loc: "第27章 L564"
+    desc: "达姆斯基设计，以伸展的曲线玻璃灯罩包裹灯泡。本章称其体现了当时苏联产品少有的现代主义美学，但令人想到 AEG 台灯与包豪斯坎登台灯。"
+    trans: {name_original: "Люстра для здания «Правды»", name_zh: "真理报大楼吊灯", name_original_language: "Russian", translation_status: "inferred"}
+    fields: {"设计": "达姆斯基", "材料": "曲线玻璃灯罩", "参照": "AEG 台灯、坎登台灯"}
+    tags: [ch27, work, ussr, lighting, modernism]
+    rel:
+      - ["persons/abram-damski.md", "created_by", "他为《真理报》大楼设计了吊灯", "第27章 L564"]
+      - ["institutions/aeg.md", "derived_from", "它们令人想到一些西方的产品，特别是柏林AEG公司制造的台灯", "第27章 L564"]
+    note: "本章用它证明苏联现代主义灯具是「西方样式的移植」而非独立发展。"
+
+  - slug: "moscow-metro"
+    type: "work"
+    title: "莫斯科地铁"
+    en: "Moscow Metro"
+    sub_type: "infrastructure"
+    sec: "ch27.S09"
+    topic: "ch27-s09-moscow-metro"
+    role: "key_work"
+    loc: "第27章 L566"
+    desc: "1935 年第一条线开通，数年后另开两条。五年计划的主要成就，涉及工程师、建筑师、艺术家、设计师多团队：从奢侈站内装饰到现代风格车辆、停车亭、售票柜台与职工制服。每站由不同建筑师团队设计，主流风格为纪念式古典主义（大理石地板、装饰外表面、艺术装置，如冬宫般庄严）；车辆内饰则由斯藤博格设计，带镀铬钢质扶手的现代风格。"
+    trans: {name_original: "Московский метрополитен", name_zh: "莫斯科地铁", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"首线": "1935", "风格": "纪念式古典主义", "例外": "斯藤博格车厢内饰", "意义": "1930 年代苏联最有影响的设计项目"}
+    tags: [ch27, work, ussr, infrastructure, interior, urbanism]
+    rel:
+      - ["persons/vladimir-stenberg.md", "contributor_to", "弗拉基米尔·斯藤博格（Vladimir Stenberg）设计的火车内饰", "第27章 L566"]
+      - ["terms/socialist-realism.md", "associated_work", "主流的风格是纪念式的古典主义", "第27章 L566"]
+    note: "地铁是本章唯一称赞其「整合多领域专家」的苏联项目（L571）。"
+
+  - slug: "vladimir-stenberg"
+    type: "person"
+    title: "弗拉基米尔·斯藤博格"
+    en: "Vladimir Stenberg"
+    sub_type: "graphic_designer"
+    sec: "ch27.S09"
+    topic: "ch27-s09-moscow-metro"
+    role: "supporting_person"
+    loc: "第27章 L566"
+    desc: "结构主义舞台设计师与海报艺术家，为莫斯科地铁设计车厢内饰，采用带镀铬钢质扶手的现代风格，与站台的纪念式古典主义形成鲜明对比。"
+    trans: {name_original: "Vladimir Stenberg", name_zh: "弗拉基米尔·斯藤博格", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"身份": "舞台设计师、海报艺术家", "流派": "结构主义", "作品": "地铁车厢内饰"}
+    tags: [ch27, person, ussr, graphic_design, constructivism, transport]
+    rel:
+      - ["works/moscow-metro.md", "contributor_to", "他的内饰设计采用了带镀铬钢质扶手的现代风格", "第27章 L566"]
+      - ["terms/constructivism.md", "associated_person", "结构主义舞台设计师和海报艺术家弗拉基米尔·斯藤博格", "第27章 L566"]
+    note: "车厢「现代」与站台「古典」的并置，是本章对苏联 1930 年代设计分裂的最直观例证。"
+
+  - slug: "zis"
+    type: "institution"
+    title: "斯大林工厂（ZIS）"
+    en: "ZIS"
+    sub_type: "automobile_manufacturer"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-cars"
+    role: "supporting_institution"
+    loc: "第27章 L573"
+    disambiguation: "斯大林工厂（ZIS，Zavod imeni Stalina）：1931 年由 AMO 改名的汽车厂；同前缀的作品卡 `works/zis-101` 是其 1936 年车型。"
+    desc: "以「斯大林工程」俄文首字母缩写命名的汽车厂，原属莫斯科汽车集团，1916 年革命前即产车。第一个五年计划开始时由美国 A. J. 布兰特公司重建；1933 年用别克直列 8 缸造小型车，最著名的是 ZIS101。后以工厂管理者利卡查瓦之名改为 ZIL。"
+    trans: {name_original: "ЗИС", name_zh: "斯大林工厂", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"前身": "莫斯科汽车集团（1916）", "重建": "A. J. 布兰特", "代表": "ZIS101", "改名": "ZIL"}
+    tags: [ch27, institution, ussr, automobile, manufacturer]
+    rel:
+      - ["works/zis-101.md", "creator_of", "它最著名的设计是ZIS101", "第27章 L575"]
+      - ["institutions/fiat.md", "associated_institution", "这些汽车来自几家工厂，其中最著名的是斯大林工厂", "第27章 L573"]
+    note: "与菲亚特的关联仅表示同属「国家汽车工业」语境，非技术合作。"
+
+  - slug: "zis-101"
+    type: "work"
+    title: "ZIS 101 豪华轿车"
+    en: "ZIS 101"
+    sub_type: "automobile"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-cars"
+    role: "key_work"
+    loc: "第27章 L575"
+    disambiguation: "ZIS 101：斯大林工厂 1936 年的七座豪华轿车，本章视为「苏联版美国豪华车」的样本；机构卡见 `institutions/zis`。"
+    desc: "1936 年下线，灵感来自当时的帕卡德设计，车身按空气动力学设计，追随美国流线型风格（图27.36），生产至 1940 年，后由改款取代。"
+    trans: {name_original: "ЗИС-101", name_zh: "ZIS 101", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"年代": "1936", "原型": "帕卡德", "风格": "美式流线型", "停产": "1940"}
+    tags: [ch27, work, ussr, automobile, streamlining]
+    rel:
+      - ["institutions/zis.md", "creator_of", "它最著名的设计是ZIS101，一款灵感来自当时帕卡德（Packard）设计的豪华轿车", "第27章 L575"]
+      - ["terms/streamlined-form.md", "instantiates", "这款汽车车身按照空气动力学设计，追随了美国的流线型风格", "第27章 L575"]
+    note: "图27.36 为「ZIS 101 汽车, 1936 年」。"
+
+  - slug: "gaz"
+    type: "institution"
+    title: "高尔基汽车厂（GAZ）"
+    en: "GAZ"
+    sub_type: "automobile_manufacturer"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-cars"
+    role: "supporting_institution"
+    loc: "第27章 L577"
+    desc: "1929 年 5 月福特与苏联政府协议、在下诺夫戈罗德创办的汽车厂，以作家高尔基命名。制造福特 A 型客车的苏联版 GAZ-A 与轻型卡车 GAZ-AA；1930 年第一辆下线，1930 年代末年产 8—9 万辆。"
+    trans: {name_original: "ГАЗ", name_zh: "高尔基汽车厂", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"协议": "1929 年 5 月（福特）", "地点": "下诺夫戈罗德", "首车": "1930", "产能": "8—9 万辆/年"}
+    tags: [ch27, institution, ussr, automobile, manufacturer]
+    rel:
+      - ["institutions/fiat.md", "associated_institution", "这家以著名苏联作家高尔基命名的工厂被设计为制造福特A型客车的苏联版", "第27章 L577"]
+      - ["persons/henry-ford.md", "associated_person", "福特汽车公司与苏联政府签订了一份协议", "第27章 L577"]
+      - ["works/gaz-a.md", "creator_of", "在苏联按照工厂的名字命名为GAZ-A型车", "第27章 L577"]
+      - ["works/gaz-aa.md", "creator_of", "它生产的轻型卡车称为GAZ-AA型", "第27章 L577"]
+    note: "福特协议是苏联汽车工业技术引进的最大单笔，本章把它与 ZIS 的别克发动机并列。"
+
+  - slug: "gaz-a"
+    type: "work"
+    title: "GAZ-A 客车"
+    en: "GAZ-A"
+    sub_type: "automobile"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-cars"
+    role: "supporting_work"
+    loc: "第27章 L577"
+    desc: "1930 年下线的福特 A 型苏联版，按工厂名命名。是苏联第一款大批量生产的乘用车。"
+    trans: {name_original: "ГАЗ-А", name_zh: "GAZ-A", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"年代": "1930", "原型": "福特 A 型", "意义": "首款量产乘用车"}
+    tags: [ch27, work, ussr, automobile]
+    rel:
+      - ["institutions/gaz.md", "creator_of", "1930年第一辆车下线。这是一辆A型车", "第27章 L577"]
+      - ["persons/henry-ford.md", "derived_from", "制造福特A型客车的苏联版", "第27章 L577"]
+    note: "「按工厂命名」说明车型名即厂牌名，是苏联汽车命名的通例。"
+
+  - slug: "gaz-aa"
+    type: "work"
+    title: "GAZ-AA 轻型卡车"
+    en: "GAZ-AA"
+    sub_type: "automobile"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-cars"
+    role: "supporting_work"
+    loc: "第27章 L577"
+    desc: "高尔基汽车厂生产的轻型卡车，直到 1950 年代一直是该类型的苏联顶级车型。"
+    trans: {name_original: "ГАЗ-АА", name_zh: "GAZ-AA", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"类型": "轻型卡车", "地位": "1950 年代前苏联顶级车型"}
+    tags: [ch27, work, ussr, automobile, truck]
+    rel:
+      - ["institutions/gaz.md", "creator_of", "它生产的轻型卡车称为GAZ-AA型", "第27章 L577"]
+    note: "本章未给其投产年份（1932）。"
+
+  - slug: "kharkov-tractor-plant"
+    type: "institution"
+    title: "哈尔科夫拖拉机工厂"
+    en: "Kharkov Tractor Plant"
+    sub_type: "tractor_manufacturer"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-cars"
+    role: "supporting_institution"
+    loc: "第27章 L579"
+    desc: "1930 年代初成为制造设计优良的苏联拖拉机的主要工厂。此前苏联依赖进口美国福格森拖拉机：1926 年已有 25000 多台投入使用，改变了原始传统耕作方式。"
+    trans: {name_original: "Харьковский тракторный завод", name_zh: "哈尔科夫拖拉机厂", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"地位": "苏联主要拖拉机厂", "前史": "进口福格森（1926 年逾 25000 台）"}
+    tags: [ch27, institution, ussr, agriculture, manufacturer]
+    rel:
+      - ["works/fordson-tractor.md", "predecessor_of", "苏联开始进口福特汽车公司生产的美国福格森拖拉机", "第27章 L579"]
+      - ["terms/collectivization.md", "associated_institution", "苏联规划者高度优先设计大型集体农场急需的大马力拖拉机", "第27章 L579"]
+    note: "拖拉机是集体农场的机械前提，本章把它与农业政策直接挂钩。"
+
+  - slug: "fordson-tractor"
+    type: "work"
+    title: "福格森拖拉机"
+    en: "Fordson tractor"
+    sub_type: "tractor"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-cars"
+    role: "supporting_work"
+    loc: "第27章 L579"
+    desc: "福特公司生产的美国拖拉机，革命后大量进口苏联；1926 年 25000 多台投入使用，改变了原始传统耕作方式。五年计划后为减少对外依赖而转向国产。"
+    trans: {name_original: "Fordson", name_zh: "福格森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"产地": "美国（福特）", "1926": "逾 25000 台在苏使用", "影响": "取代传统耕作"}
+    tags: [ch27, work, ussr, agriculture, tractor]
+    rel:
+      - ["persons/henry-ford.md", "created_by", "苏联开始进口福特汽车公司生产的美国福格森拖拉机", "第27章 L579"]
+      - ["institutions/kharkov-tractor-plant.md", "successor_of", "20世纪30年代初哈尔科夫拖拉机工厂成为制造设计优良的苏联拖拉机的主要工厂", "第27章 L579"]
+    note: "原文译「福格森」，实为 Fordson（福特森）；与英国 Ferguson 系统是不同的产品线。"
+
+  - slug: "kolomna-locomotive-works"
+    type: "institution"
+    title: "科洛姆纳火车厂"
+    en: "Kolomna Works"
+    sub_type: "locomotive_manufacturer"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-rail"
+    role: "supporting_institution"
+    loc: "第27章 L581"
+    desc: "俄国重要火车制造厂，为包括莫斯科-喀山铁路在内的大多数铁路提供机车；革命后继续作为主要机车厂。「红箭」火车第一辆样车 1937 年在此完成。"
+    trans: {name_original: "Коломенский завод", name_zh: "科洛姆纳", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"性质": "机车制造", "客户": "莫斯科-喀山等铁路", "1937": "红箭样车"}
+    tags: [ch27, institution, ussr, railway, manufacturer]
+    rel:
+      - ["works/red-arrow-train.md", "creator_of", "这款火车的第一辆样车1937年在科洛姆纳火车厂完成", "第27章 L589"]
+      - ["persons/l-lebedyansky.md", "associated_person", "著名苏联火车设计师L.力比将斯基", "第27章 L581"]
+    note: "革命前后连续生产，是少见的未被战争与政策打断的工业机构。"
+
+  - slug: "bryansk-works"
+    type: "institution"
+    title: "布良斯克工厂"
+    en: "Bryansk Works"
+    sub_type: "locomotive_manufacturer"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-rail"
+    role: "supporting_institution"
+    loc: "第27章 L581"
+    desc: "与科洛姆纳并列的俄国／苏联主要机车制造厂。"
+    trans: {name_original: "Брянский завод", name_zh: "布良斯克", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"性质": "机车制造", "地位": "与科洛姆纳并列"}
+    tags: [ch27, institution, ussr, railway]
+    rel:
+      - ["institutions/kolomna-locomotive-works.md", "associated_institution", "布良斯克工厂（Bryansk）也是如此", "第27章 L581"]
+    note: "本章仅一句提及。"
+
+  - slug: "l-lebedyansky"
+    type: "person"
+    title: "L. 力比将斯基"
+    en: "L. Lebedyansky"
+    sub_type: "engineer"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-rail"
+    role: "key_person"
+    loc: "第27章 L589"
+    desc: "著名苏联火车设计师，1920—30 年代负责多项货运与客运机车设计：圆润流线型 FD 机车是 1930 年代工业迅猛发展的标志，IS 机车显示美国流线型的早期影响；并把流线型用于「红箭」列车。原文生卒不详。"
+    trans: {name_original: "Л. Лебедянский", name_zh: "L. 力比将斯基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"生卒": "生卒不详", "身份": "机车设计师", "作品": "FD、IS、红箭"}
+    tags: [ch27, person, ussr, engineer, railway, streamlining]
+    rel:
+      - ["works/fd-locomotive.md", "creator_of", "他设计的圆润的流线型FD机车是20世纪30年代工业迅猛发展的标志", "第27章 L589"]
+      - ["works/is-locomotive.md", "creator_of", "而他的IS机车显示了美国流线型的早期影响", "第27章 L589"]
+      - ["works/red-arrow-train.md", "creator_of", "力比将斯基进一步将这种流线型设计用在了他的“红箭”火车上", "第27章 L589"]
+    note: "原文把姓名拦腰切断（L581「L.力比将斯基（L.」／L589「Lebedyansky」），拼合后为 L. Lebedyansky。"
+
+  - slug: "fd-locomotive"
+    type: "work"
+    title: "FD 流线型机车"
+    en: "FD locomotive"
+    sub_type: "locomotive"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-rail"
+    role: "supporting_work"
+    loc: "第27章 L589"
+    desc: "力比将斯基设计的圆润流线型货运机车，被视为 1930 年代苏联工业迅猛发展的标志。"
+    trans: {name_original: "ФД", name_zh: "FD", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"类型": "货运机车", "造型": "圆润流线型", "象征": "工业化速度"}
+    tags: [ch27, work, ussr, railway, streamlining]
+    rel:
+      - ["persons/l-lebedyansky.md", "created_by", "他设计的圆润的流线型FD机车", "第27章 L589"]
+    note: "FD 为「费利克斯·捷尔任斯基」缩写，本章未点明。"
+
+  - slug: "is-locomotive"
+    type: "work"
+    title: "IS 流线型机车"
+    en: "IS locomotive"
+    sub_type: "locomotive"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-rail"
+    role: "supporting_work"
+    loc: "第27章 L589"
+    desc: "力比将斯基设计的客运机车，显示美国流线型的早期影响。"
+    trans: {name_original: "ИС", name_zh: "IS", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"类型": "客运机车", "来源": "美式流线型"}
+    tags: [ch27, work, ussr, railway, streamlining]
+    rel:
+      - ["persons/l-lebedyansky.md", "created_by", "而他的IS机车显示了美国流线型的早期影响", "第27章 L589"]
+    note: "IS 为「斯大林」缩写，本章未点明。"
+
+  - slug: "red-arrow-train"
+    type: "work"
+    title: "「红箭」列车"
+    en: "Red Arrow"
+    sub_type: "train"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-rail"
+    role: "key_work"
+    loc: "第27章 L589"
+    desc: "力比将斯基设计，首辆样车 1937 年在科洛姆纳火车厂完成。行驶于莫斯科—斯大林格勒铁路，向后倾斜的外观与空气动力学外壳使其成为苏联现代化的醒目标志。"
+    trans: {name_original: "Красная стрела", name_zh: "红箭", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"样车": "1937", "制造": "科洛姆纳", "线路": "莫斯科—斯大林格勒", "特征": "后倾外观、空气动力学外壳"}
+    tags: [ch27, work, ussr, railway, streamlining]
+    rel:
+      - ["persons/l-lebedyansky.md", "created_by", "力比将斯基进一步将这种流线型设计用在了他的“红箭”火车上", "第27章 L589"]
+      - ["institutions/kolomna-locomotive-works.md", "creator_of", "这款火车的第一辆样车1937年在科洛姆纳火车厂完成", "第27章 L589"]
+      - ["terms/streamlined-form.md", "instantiates", "向后倾斜的外观以及空气动力学外壳使这款机车成为苏联现代化的醒目标志", "第27章 L589"]
+    note: "「红箭」本是 1931 年开行的夜车品牌，本章将其归于力比将斯基的流线型设计。"
+
+  - slug: "2-3-2v-train"
+    type: "work"
+    title: "2-3-2V 子弹头机车"
+    en: "2-3-2V"
+    sub_type: "locomotive"
+    sec: "ch27.S09"
+    topic: "ch27-s09-soviet-rail"
+    role: "supporting_work"
+    loc: "第27章 L589"
+    desc: "1938 年在伏罗希洛夫格勒工厂制造的子弹头车头，让人联想到 1936 年雷蒙德·罗维为宾夕法尼亚铁路所做的设计（图27.37）。"
+    trans: {name_original: "2-3-2В", name_zh: "2-3-2V", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"年代": "1938", "制造": "伏罗希洛夫格勒工厂", "参照": "罗维 1936 宾夕法尼亚铁路"}
+    tags: [ch27, work, ussr, railway, streamlining]
+    rel:
+      - ["persons/raymond-loewy.md", "derived_from", "让人联想起1936年雷蒙德·罗维为宾夕法尼亚铁路火车所做的设计", "第27章 L589"]
+      - ["terms/streamlined-form.md", "instantiates", "流线型在其他火车上也有所体现", "第27章 L589"]
+    note: "图27.37 作「2-3-2V火车，1938年」。本章明确把它与美国流线型设计并列。"
+
+  - slug: "maxim-gorky-aircraft"
+    type: "work"
+    title: "「马克西姆·高尔基」宣传飞机"
+    en: "Maxim Gorky"
+    sub_type: "aircraft"
+    sec: "ch27.S09"
+    topic: "ch27-s09-maxim-gorky"
+    role: "key_work"
+    loc: "第27章 L591"
+    desc: "图波列夫设计的 8 引擎宣传飞机，用于散发传单。为庆祝高尔基写作生涯 40 周年，由《建设中的苏联》编辑科利佐夫提议、以稿酬集资制造。机上设记者招待会沙龙、70 人客舱、印刷间、对地广播中心、摄影与电影实验室、放映机、独立电力与电话中心、厨房餐厅与床位。为实现构想，图波列夫用硬铝合金代替铸铁造轻型印刷机。多次成功展示飞行后，一名飞行员表演特技时与另一机相撞坠毁，未重建。"
+    trans: {name_original: "Максим Горький", name_zh: "马克西姆·高尔基", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"设计": "图波列夫", "引擎": "8 台", "用途": "散发传单、空中宣传", "载员": "70 人客舱", "结局": "特技表演撞机坠毁"}
+    tags: [ch27, work, ussr, aviation, propaganda, aluminium]
+    rel:
+      - ["persons/andrei-tupolev.md", "created_by", "安德烈·图波列夫（Andrei Tupolev）设计了“马克西姆·高尔基”（Maxim Gorky）", "第27章 L591"]
+      - ["persons/mikhail-koltsov.md", "associated_person", "杂志编辑米哈伊尔·科利佐夫（Mikhail Koltsov）提出以他的名义制造一架飞机", "第27章 L591"]
+      - ["publications/ussr-in-construction.md", "associated_institution", "杂志编辑米哈伊尔·科利佐夫", "第27章 L591"]
+      - ["terms/propaganda.md", "instantiates", "一款用于散布宣传单的8缸飞机", "第27章 L591"]
+    note: "原文称「8缸飞机」，实为 8 台发动机（8 引擎）；照录。"
+
+  - slug: "mikhail-koltsov"
+    type: "person"
+    title: "米哈伊尔·科利佐夫"
+    en: "Mikhail Koltsov"
+    sub_type: "journalist"
+    sec: "ch27.S09"
+    topic: "ch27-s09-maxim-gorky"
+    role: "supporting_person"
+    loc: "第27章 L591"
+    desc: "杂志编辑，为庆祝高尔基写作生涯 40 周年，提议以高尔基之名制造一架飞机，费用主要来自发行稿酬。"
+    trans: {name_original: "Михаил Кольцов", name_zh: "米哈伊尔·科利佐夫", name_original_language: "Russian", translation_status: "confirmed"}
+    fields: {"身份": "记者、杂志编辑", "提议": "高尔基号宣传飞机", "筹资": "稿酬"}
+    tags: [ch27, person, ussr, journalism, propaganda]
+    rel:
+      - ["works/maxim-gorky-aircraft.md", "associated_person", "杂志编辑米哈伊尔·科利佐夫（Mikhail Koltsov）提出以他的名义制造一架飞机", "第27章 L591"]
+    note: "以「稿酬集资」造宣传机，是苏联宣传体制把写作收入转为物质宣传的独特做法。"

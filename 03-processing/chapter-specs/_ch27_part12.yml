@@ -1,0 +1,856 @@
+  - slug: "raul-de-caldevilla"
+    type: "person"
+    title: "劳尔·德·卡德维拉"
+    en: "Raul de Caldevilla"
+    sub_type: "advertising_manager"
+    sec: "ch27.S10"
+    topic: "ch27-s10-first-republic"
+    role: "key_person"
+    loc: "第27章 L599"
+    desc: "曾在巴黎高级商业研究学院学广告设计，后获西班牙领事职位、在阿根廷任商务代理，1914 年创办葡萄牙第一家广告公司。深信海报是一切成功商业活动的中心，也是葡萄牙第一个制作广告电影的人。公司设于红酒产业中心波尔图，客户多为红酒与利口酒厂商。"
+    trans: {name_original: "Raul de Caldevilla", name_zh: "劳尔·德·卡德维拉", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1877—1951", "学历": "巴黎高级商业研究学院", "1914": "创办葡萄牙第一家广告公司", "信念": "海报是商业活动中心", "首创": "广告电影"}
+    tags: [ch27, person, portugal, advertising, poster]
+    rel:
+      - ["institutions/etp-porto.md", "creator_of", "1914年创办了葡萄牙第一家广告公司", "第27章 L599"]
+      - ["persons/diogo-de-macedo.md", "associated_person", "卡德维拉旗下的主要海报设计师之一是居住和工作在巴黎的雕塑家迪奥戈·德·马塞", "第27章 L599"]
+    note: "公司名三度变更（ETP→ETP-劳尔·德·卡德维拉有限公司→ETP-技术广告公司平面电影-卡德维拉公司），本章逐年列出（L599）。"
+
+  - slug: "etp-porto"
+    type: "institution"
+    title: "ETP 技术广告代理公司（波尔图）"
+    en: "ETP, Empreza Técnica de Publicidade"
+    sub_type: "advertising_agency"
+    sec: "ch27.S10"
+    topic: "ch27-s10-first-republic"
+    role: "key_institution"
+    loc: "第27章 L599"
+    desc: "卡德维拉 1914 年创办的葡萄牙第一家广告公司，位于红酒产业中心波尔图。1916 年更名 ETP-劳尔·德·卡德维拉有限公司，1919 年变为 ETP-技术广告公司平面电影-卡德维拉公司。客户多为红酒与利口酒厂商。"
+    trans: {name_original: "Empreza Técnica de Publicidade", name_zh: "技术广告代理公司", name_original_language: "Portuguese", translation_status: "inferred"}
+    fields: {"创办": "1914", "地点": "波尔图", "创办人": "卡德维拉", "客户": "红酒、利口酒厂商"}
+    tags: [ch27, institution, portugal, advertising, agency]
+    rel:
+      - ["persons/raul-de-caldevilla.md", "associated_person", "他领导的广告公司ETP（技术广告代理公司）位于波尔图", "第27章 L599"]
+      - ["institutions/empreza-do-bolhao.md", "associated_institution", "这家公司有能力印制平板海报和来自ETP公司的红酒标签", "第27章 L603"]
+    note: "与 1936 年罗恰在里斯本创办的 ETP 同缩写但不同公司，本章明确指出这一巧合（L634）。"
+
+  - slug: "diogo-de-macedo"
+    type: "person"
+    title: "迪奥戈·德·马塞"
+    en: "Diogo de Macedo"
+    sub_type: "sculptor"
+    sec: "ch27.S10"
+    topic: "ch27-s10-first-republic"
+    role: "supporting_person"
+    loc: "第27章 L599"
+    desc: "雕塑家，居巴黎，卡德维拉旗下主要海报设计师之一。部分海报深受法国时装画（尤其埃尔特）影响：一张 Bi-Cacao-Chauve 可可饮料海报画一名浓妆妇女穿 18 世纪裙子，一手持杯一手持瓶。"
+    trans: {name_original: "Diogo de Macedo", name_zh: "迪奥戈·德·马塞", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1889—195（原文残缺）", "身份": "雕塑家、海报设计师", "居所": "巴黎", "影响": "法国时装画、埃尔特"}
+    tags: [ch27, person, portugal, poster, sculpture]
+    rel:
+      - ["institutions/etp-porto.md", "associated_institution", "卡德维拉旗下的主要海报设计师之一", "第27章 L599"]
+      - ["persons/erte.md", "influenced_by", "特别是吉尔特（Erté）的画", "第27章 L599"]
+    note: "原文生卒作「1889—195」，末位缺失（应为 1959）；照录不改。"
+
+  - slug: "sandeman"
+    type: "institution"
+    title: "桑德曼之家"
+    en: "Sandeman"
+    sub_type: "wine_company"
+    sec: "ch27.S10"
+    topic: "ch27-s10-port-wine-advertising"
+    role: "supporting_institution"
+    loc: "第27章 L601"
+    desc: "1790 年创立于英国、1810 年建于波尔图的英国红酒公司（House of Sandeman）。1928 年委托马斯沃特-布朗创作「桑德曼·唐」形象，成为广为流传的商标。"
+    trans: {name_original: "Sandeman", name_zh: "桑德曼之家", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"创立": "1790（英国）", "波尔图建号": "1810", "1928": "桑德曼·唐形象"}
+    tags: [ch27, institution, portugal, wine, brand, advertising]
+    rel:
+      - ["works/sandeman-don.md", "associated_work", "为一家1790年创立于英国，1810年建于波尔图的英国红酒公司——“桑德曼之家”创作的", "第27章 L601"]
+      - ["persons/george-massiot-brown.md", "associated_person", "它是1928年由乔治·马斯沃特-布朗（George Massiot-Brown，生卒不详）为一家1790年创立于英国", "第27章 L601"]
+    note: "本章强调「最值得纪念的波尔图红酒广告并不来自葡萄牙艺术家」（L601）。"
+
+  - slug: "george-massiot-brown"
+    type: "person"
+    title: "乔治·马斯沃特-布朗"
+    en: "George Massiot-Brown"
+    sub_type: "poster_designer"
+    sec: "ch27.S10"
+    topic: "ch27-s10-port-wine-advertising"
+    role: "supporting_person"
+    loc: "第27章 L601"
+    desc: "海报设计师，1928 年为桑德曼之家创作「桑德曼·唐」：一名穿科英布拉黑色传统斗篷、戴宽檐西班牙帽的人物剪影（图27.39），成为流传极广的商标。原文生卒不详。"
+    trans: {name_original: "George Massiot-Brown", name_zh: "乔治·马斯沃特-布朗", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "生卒不详", "1928": "桑德曼·唐", "国籍": "疑为法国", "图版": "图27.39"}
+    tags: [ch27, person, portugal, poster, brand]
+    rel:
+      - ["works/sandeman-don.md", "creator_of", "1928年由乔治·马斯沃特-布朗（George Massiot-Brown，生卒不详）", "第27章 L601"]
+    note: "名字为法—英混合形式，本章未给国籍；`trans.lang` 记 French 为推测。"
+
+  - slug: "sandeman-don"
+    type: "work"
+    title: "「桑德曼·唐」形象"
+    en: "The Sandeman Don"
+    sub_type: "poster"
+    sec: "ch27.S10"
+    topic: "ch27-s10-port-wine-advertising"
+    role: "key_work"
+    loc: "第27章 L601"
+    desc: "1928 年马斯沃特-布朗为桑德曼之家创作的人物剪影：黑色传统斗篷（来自科英布拉）加宽檐西班牙帽。成为广为流传的商标——本章称其为最值得纪念的波尔图红酒广告，却是外国人所作。"
+    trans: {name_original: "The Sandeman Don", name_zh: "桑德曼·唐", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年代": "1928", "作者": "马斯沃特-布朗", "服饰": "科英布拉黑斗篷＋宽檐帽", "性质": "商标化形象"}
+    tags: [ch27, work, portugal, poster, wine, brand]
+    rel:
+      - ["persons/george-massiot-brown.md", "created_by", "它是1928年由乔治·马斯沃特-布朗", "第27章 L601"]
+      - ["institutions/sandeman.md", "associated_institution", "为一家1790年创立于英国，1810年建于波尔图的英国红酒公司", "第27章 L601"]
+    note: "图27.39 图注作《桑德曼的港口》，海报，1928 年「桑德曼·唐」。"
+
+  - slug: "empreza-do-bolhao"
+    type: "institution"
+    title: "恩普瑞扎·多·波尔豪有限公司"
+    en: "Empreza do Bolhão Limitada"
+    sub_type: "printing_company"
+    sec: "ch27.S10"
+    topic: "ch27-s10-port-wine-advertising"
+    role: "supporting_institution"
+    loc: "第27章 L603"
+    desc: "能印制平版海报与 ETP 红酒标签的波尔图公司，创造了另一个波尔图广告形象。其海报多模仿巴黎样品（受卡皮耶罗影响），红酒标签则多为原创，传统可追至 18 世纪末。"
+    trans: {name_original: "Empreza do Bolhão Limitada", name_zh: "恩普瑞扎·多·波尔豪", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"能力": "平版海报、标签印制", "来源": "ETP 红酒标签", "特征": "海报模仿巴黎、标签原创"}
+    tags: [ch27, institution, portugal, printing, wine]
+    rel:
+      - ["institutions/etp-porto.md", "associated_institution", "这家公司有能力印制平板海报和来自ETP公司的红酒标签", "第27章 L603"]
+      - ["persons/leonetto-cappiello.md", "influenced_by", "法国艺术家卡皮耶（Cappiello）的作品一直影响着这些海报", "第27章 L603"]
+    note: "本章以「标签原创、海报模仿」区分了波尔图印刷业的两条产品线。"
+
+  - slug: "emmerico-nunes"
+    type: "person"
+    title: "艾莫瑞考·哈特维奇·努内斯"
+    en: "Emmerico Hartwich Nunes"
+    sub_type: "illustrator"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "key_person"
+    loc: "第27章 L617"
+    desc: "葡萄牙现代画家、插画家、平面设计师的代表人物之一，在全页漫画这一媒介上有贡献（该形式为今日图像小说前身）。为 ABC 杂志作封面（图27.40），并为费罗的宣传团队工作。"
+    trans: {name_original: "Emmerico Hartwich Nunes", name_zh: "艾莫瑞考·哈特维奇·努内斯", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1968", "身份": "画家、插画家", "贡献": "全页漫画", "作品": "ABC 封面 1923"}
+    tags: [ch27, person, portugal, illustration, comics]
+    rel:
+      - ["publications/abc-portugal-magazine.md", "associated_work", "艾莫瑞科·H.努内斯，ABC杂志封面，1923年", "第27章 L617"]
+      - ["institutions/spn-1933.md", "associated_institution", "费罗的宣传团队还有何塞·罗恰和艺术家贝尔纳多·马克斯、托马斯·德·米勒、艾莫瑞考·努内斯", "第27章 L636"]
+    note: "图27.40 图注译名作「艾莫瑞科」，正文作「艾莫瑞考」；卡片统一后者的姓氏全称。"
+
+  - slug: "almada-negreiros"
+    type: "person"
+    title: "何塞·索布拉尔·德·阿尔马达·尼格瑞艾罗斯"
+    en: "José Sobral de Almada Negreiros"
+    sub_type: "artist"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "key_person"
+    loc: "第27章 L612"
+    desc: "葡萄牙现代画家、插画家、平面设计师的代表人物，杂志美术总监，1915 年创办的现代文学杂志《Orpheu》创始人之一。后与费罗的宣传秘书处有关联。"
+    trans: {name_original: "José Sobral de Almada Negreiros", name_zh: "何塞·索布拉尔·德·阿尔马达·尼格瑞艾罗斯", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1970", "身份": "画家、作家、美术总监", "1915": "创办《Orpheu》", "后期": "与宣传秘书处关联"}
+    tags: [ch27, person, portugal, illustration, modernism, editor]
+    rel:
+      - ["publications/orpheu-magazine.md", "creator_of", "也是1915年创办的葡萄牙现代文学杂志《Orpheu》的创始人之一", "第27章 L612"]
+      - ["institutions/spn-1933.md", "associated_institution", "其他与这个宣传秘书处有关联的设计师还有阿尔马达·尼格瑞艾罗斯", "第27章 L636"]
+    note: "原文简称「阿尔马达·尼格瑞若斯」（L612），全称见 L608；葡萄牙现代主义核心人物。"
+
+  - slug: "antonio-soares"
+    type: "person"
+    title: "安东尼奥·苏亚雷斯"
+    en: "António Soares"
+    sub_type: "illustrator"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_person"
+    loc: "第27章 L612"
+    desc: "葡萄牙现代画家与插画家，1915 年与巴拉达斯合办里斯本最早的商业艺术工作室之一，但不久因缺乏委托与客户而关闭。"
+    trans: {name_original: "António Soares", name_zh: "安东尼奥·苏亚雷斯", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1978", "身份": "画家、插画家", "1915": "合办商业艺术工作室"}
+    tags: [ch27, person, portugal, illustration, studio]
+    rel:
+      - ["persons/barradas.md", "associated_person", "安东尼奥·苏亚雷斯和乔治·巴拉达斯在1915年创办了里斯本的第一批商业艺术工作室中的一家", "第27章 L612"]
+    note: "工作室「因缺乏委托和客户」关闭，说明第一共和国商业设计市场的薄弱（L612）。"
+
+  - slug: "barradas"
+    type: "person"
+    title: "乔治·尼科尔森·摩斯·巴拉达斯"
+    en: "Jorge Nicholson Moore Barradas"
+    sub_type: "illustrator"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_person"
+    loc: "第27章 L612"
+    desc: "葡萄牙现代画家、插画家、平面设计师代表人物，1915 年与苏亚雷斯合办里斯本的商业艺术工作室。"
+    trans: {name_original: "Jorge Nicholson Moore Barradas", name_zh: "乔治·尼科尔森·摩斯·巴拉达斯", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1971", "身份": "画家、插画家", "1915": "合办工作室"}
+    tags: [ch27, person, portugal, illustration, modernism]
+    rel:
+      - ["persons/antonio-soares.md", "associated_person", "安东尼奥·苏亚雷斯和乔治·巴拉达斯在1915年创办了", "第27章 L612"]
+    note: "其名含英姓 Nicholson Moore，反映葡英商业社会的家族背景。"
+
+  - slug: "stuart-carvalhais"
+    type: "person"
+    title: "何塞·斯图尔特·卡瓦海斯"
+    en: "José Stuart Carvalhais"
+    sub_type: "illustrator"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_person"
+    loc: "第27章 L610"
+    desc: "全页漫画的葡萄牙创始人（该形式为今日图像小说前身），亦是著名的杂志、书籍与音乐唱片封面插画家。"
+    trans: {name_original: "José Stuart Carvalhais", name_zh: "何塞·斯图尔特·卡瓦海斯", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1961", "身份": "插画家、漫画家", "首创": "葡萄牙全页漫画", "领域": "杂志、书籍、唱片封面"}
+    tags: [ch27, person, portugal, illustration, comics]
+    rel:
+      - ["terms/comic-strip.md", "creator_of", "斯图尔特·卡瓦海斯是全页漫画的葡萄牙创始人", "第27章 L610"]
+    note: "「全页漫画是今日漫画小说的前身」是本章给出的谱系判断（L610）。"
+
+  - slug: "orpheu-magazine"
+    type: "publication"
+    title: "《Orpheu》"
+    en: "Orpheu"
+    sub_type: "magazine"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "key_work"
+    loc: "第27章 L612"
+    desc: "1915 年创办的葡萄牙现代文学杂志，阿尔马达·尼格瑞艾罗斯为创办人之一。其第一期封面由建筑师帕切科设计，后者后来创办《同期》作为接替刊物。"
+    trans: {name_original: "Orpheu", name_zh: "Orpheu", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"创刊": "1915", "性质": "现代文学杂志", "创办人": "阿尔马达·尼格瑞艾罗斯等", "封面": "帕切科（第一期）"}
+    tags: [ch27, publication, portugal, magazine, modernism]
+    rel:
+      - ["persons/almada-negreiros.md", "associated_person", "也是1915年创办的葡萄牙现代文学杂志《Orpheu》的创始人之一", "第27章 L612"]
+      - ["persons/jose-pacheco.md", "associated_person", "他曾经为Orpheu设计过第一期封面", "第27章 L614"]
+    note: "刊名为葡萄牙现代主义运动的标志，本章未展开其文学史意义。"
+
+  - slug: "fernando-correia-dias"
+    type: "person"
+    title: "费尔南多·科雷亚·迪亚斯"
+    en: "Fernando Correia Dias"
+    sub_type: "illustrator"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_person"
+    loc: "第27章 L612"
+    desc: "早期杂志美术总监，为《阵风》与《艺术与字体》等许多杂志工作，亦绘制讽刺插画。"
+    trans: {name_original: "Fernando Correia Dias", name_zh: "费尔南多·科雷亚·迪亚斯", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1935", "身份": "美术总监、插画家", "刊物": "《阵风》《艺术与字体》"}
+    tags: [ch27, person, portugal, illustration, editor]
+    rel:
+      - ["publications/a-rajada.md", "associated_work", "其中包括《阵风》（A Rajada）和《艺术与字体》（Arte e Letras）", "第27章 L612"]
+      - ["publications/arte-e-letras.md", "associated_work", "其中包括《阵风》（A Rajada）和《艺术与字体》（Arte e Letras）", "第27章 L612"]
+    note: "他后与美籍雕塑家玛丽安·科雷亚·迪亚斯（Malvina Hoffman 之门生）结婚，本章未及。"
+
+  - slug: "a-rajada"
+    type: "publication"
+    title: "《阵风》"
+    en: "A Rajada"
+    sub_type: "magazine"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_work"
+    loc: "第27章 L612"
+    desc: "科雷亚·迪亚斯为其工作的杂志之一。本章仅列名。"
+    trans: {name_original: "A Rajada", name_zh: "阵风", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"类型": "杂志", "美术总监": "科雷亚·迪亚斯"}
+    tags: [ch27, publication, portugal, magazine]
+    rel:
+      - ["persons/fernando-correia-dias.md", "associated_person", "他为许多杂志工作过，其中包括《阵风》（A Rajada）", "第27章 L612"]
+    note: "本章未给创刊年与政治倾向。"
+
+  - slug: "arte-e-letras"
+    type: "publication"
+    title: "《艺术与字体》"
+    en: "Arte e Letras"
+    sub_type: "magazine"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_work"
+    loc: "第27章 L612"
+    desc: "科雷亚·迪亚斯为其工作的杂志之一。本章仅列名。"
+    trans: {name_original: "Arte e Letras", name_zh: "艺术与字体", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"类型": "杂志", "美术总监": "科雷亚·迪亚斯"}
+    tags: [ch27, publication, portugal, magazine]
+    rel:
+      - ["persons/fernando-correia-dias.md", "associated_person", "《艺术与字体》（Arte e Letras）", "第27章 L612"]
+    note: "刊名中的 Letras 兼指「文学」与「字体」，中文译「字体」易生歧义。"
+
+  - slug: "abc-portugal-magazine"
+    type: "publication"
+    title: "《ABC》杂志"
+    en: "ABC"
+    sub_type: "magazine"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_work"
+    loc: "第27章 L614"
+    desc: "第一共和国时期出版的普通杂志，1923 年封面由努内斯绘制（图27.40）。同系另有儿童杂志《ABC-Zinho》。"
+    trans: {name_original: "ABC", name_zh: "ABC", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"类型": "普通杂志", "封面": "努内斯 1923", "图版": "图27.40"}
+    tags: [ch27, publication, portugal, magazine, illustration]
+    rel:
+      - ["persons/emmerico-nunes.md", "associated_person", "艾莫瑞科·H.努内斯，ABC杂志封面，1923年", "第27章 L617"]
+      - ["publications/abc-zinho.md", "associated_work", "以及两名建筑师考提奈力·太摩（Cottinelli Telmo, 1897—1948）和曼努埃尔·奥利维拉·拉莫斯（Manuel Oliveira Ramos，生卒不详）管理的儿童杂志ABC-Zinho", "第27章 L614"]
+    note: "本章把 ABC 与 ABC-Zinho 并列为同一时期出版物，二者为成人／儿童两个版本。与 ch24 的瑞士建筑杂志《ABC：为建筑做出贡献》同名异指，故 slug 加 portugal 限定。"
+
+  - slug: "abc-zinho"
+    type: "publication"
+    title: "《ABC-Zinho》儿童杂志"
+    en: "ABC-Zinho"
+    sub_type: "magazine"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_work"
+    loc: "第27章 L614"
+    desc: "儿童杂志，由建筑师太摩与拉莫斯管理。"
+    trans: {name_original: "ABC-Zinho", name_zh: "ABC-Zinho", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"类型": "儿童杂志", "管理者": "太摩、拉莫斯"}
+    tags: [ch27, publication, portugal, magazine, children]
+    rel:
+      - ["persons/cottinelli-telmo.md", "associated_person", "两名建筑师考提奈力·太摩（Cottinelli Telmo, 1897—1948）", "第27章 L614"]
+      - ["persons/manuel-oliveira-ramos.md", "associated_person", "和曼努埃尔·奥利维拉·拉莫斯（Manuel Oliveira Ramos，生卒不详）管理的儿童杂志ABC-Zinho", "第27章 L614"]
+    note: "后缀 -zinho 为葡语指小词，即「小 ABC」。"
+
+  - slug: "cottinelli-telmo"
+    type: "person"
+    title: "考提奈力·太摩"
+    en: "Cottinelli Telmo"
+    sub_type: "architect"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_person"
+    loc: "第27章 L614"
+    desc: "建筑师，管理儿童杂志《ABC-Zinho》。1933 年执导葡萄牙第一部有声电影《里斯本之歌》，并协助 1940 年世博会：其展厅囊括除巴西外的所有葡萄牙展位，建筑纪念式、充满英雄主义形象（入口四根大柱上的骑士浮雕，图27.43）。"
+    trans: {name_original: "Cottinelli Telmo", name_zh: "考提奈力·太摩", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1897—1948", "身份": "建筑师、电影导演", "1933": "《里斯本之歌》", "1940": "世博会葡萄牙馆"}
+    tags: [ch27, person, portugal, architect, film, exhibition]
+    rel:
+      - ["publications/abc-zinho.md", "associated_person", "两名建筑师考提奈力·太摩（Cottinelli Telmo, 1897—1948）", "第27章 L614"]
+      - ["events/portuguese-world-exposition-1940.md", "associated_person", "在执导过葡萄牙第一部有声电影《里斯本之歌》的建筑师考提尼力·特尔莫（Cotinelli Telmo）的协助下", "第27章 L645"]
+    note: "原文三种拼写：「考提奈力·太摩（Cottinelli Telmo）」「考提尼力·特尔莫（Cotinelli Telmo）」；卡片统一为首见形式。"
+
+  - slug: "manuel-oliveira-ramos"
+    type: "person"
+    title: "曼努埃尔·奥利维拉·拉莫斯"
+    en: "Manuel Oliveira Ramos"
+    sub_type: "architect"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "context_person"
+    loc: "第27章 L614"
+    desc: "建筑师，与太摩共同管理儿童杂志《ABC-Zinho》。原文生卒不详。"
+    trans: {name_original: "Manuel Oliveira Ramos", name_zh: "曼努埃尔·奥利维拉·拉莫斯", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "生卒不详", "身份": "建筑师", "刊物": "《ABC-Zinho》"}
+    tags: [ch27, person, portugal, architect, editor]
+    rel:
+      - ["publications/abc-zinho.md", "associated_person", "和曼努埃尔·奥利维拉·拉莫斯（Manuel Oliveira Ramos，生卒不详）管理的儿童杂志ABC-Zinho", "第27章 L614"]
+    note: "本章仅此一处。"
+
+  - slug: "ilustracao-magazine"
+    type: "publication"
+    title: "《插图》杂志"
+    en: "Ilustração"
+    sub_type: "magazine"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_work"
+    loc: "第27章 L614"
+    desc: "第一共和国时期出版的杂志之一，与 ABC、《始终安全》《同期》并列。本章仅列名。"
+    trans: {name_original: "Ilustração", name_zh: "插图", name_original_language: "Portuguese", translation_status: "inferred"}
+    fields: {"类型": "插图杂志"}
+    tags: [ch27, publication, portugal, magazine, illustration]
+    rel:
+      - ["terms/comic-strip.md", "includes_unit", "《插图》杂志", "第27章 L614"]
+    note: "原文只给中文名「《插图》杂志」，未给外文原名；`name_original` 为回译。"
+
+  - slug: "sempre-fixe"
+    type: "publication"
+    title: "《始终安全》"
+    en: "Sempre Fixe"
+    sub_type: "magazine"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_work"
+    loc: "第27章 L614"
+    desc: "讽刺周刊，以特谢拉·科埃略的连环画为特色。"
+    trans: {name_original: "Sempre Fixe", name_zh: "始终安全", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"类型": "讽刺周刊", "特色": "特谢拉·科埃略连环画"}
+    tags: [ch27, publication, portugal, magazine, satire, comics]
+    rel:
+      - ["persons/eduardo-teixeira-coelho.md", "associated_person", "以爱德华多·特谢拉·科埃略（Eduardo Teixera Coelho, 1919—2005）的连环画为特色的讽刺周刊《始终安全》", "第27章 L614"]
+    note: "Sempre Fixe 在葡语中意为「永远可靠」，本章译「始终安全」。"
+
+  - slug: "eduardo-teixeira-coelho"
+    type: "person"
+    title: "爱德华多·特谢拉·科埃略"
+    en: "Eduardo Teixeira Coelho"
+    sub_type: "illustrator"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_person"
+    loc: "第27章 L614"
+    desc: "连环画家，为讽刺周刊《始终安全》创作连环画。原文生卒作 1919—2005。"
+    trans: {name_original: "Eduardo Teixeira Coelho", name_zh: "爱德华多·特谢拉·科埃略", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1919—2005", "身份": "连环画家", "刊物": "《始终安全》"}
+    tags: [ch27, person, portugal, comics, illustration]
+    rel:
+      - ["publications/sempre-fixe.md", "contributor_to", "以爱德华多·特谢拉·科埃略（Eduardo Teixera Coelho, 1919—2005）的连环画为特色", "第27章 L614"]
+    note: "原文拼作 Teixera（应为 Teixeira）；照录 note。"
+
+  - slug: "contemporanea-magazine"
+    type: "publication"
+    title: "《同期》"
+    en: "Contemporânea"
+    sub_type: "magazine"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_work"
+    loc: "第27章 L614"
+    desc: "由建筑师帕切科任文学与艺术总监的杂志，帕切科曾为《Orpheu》设计第一期封面，后创办《同期》作为其接替刊物。"
+    trans: {name_original: "Contemporânea", name_zh: "同期", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"类型": "文学艺术杂志", "总监": "帕切科", "前身关系": "接替《Orpheu》"}
+    tags: [ch27, publication, portugal, magazine, modernism]
+    rel:
+      - ["persons/jose-pacheco.md", "associated_person", "建筑师何塞·帕切科（José Pacheco, 1885—1934）担任文学和艺术总监的《同期》（Contemporaneous）杂志", "第27章 L614"]
+      - ["publications/orpheu-magazine.md", "successor_of", "后来创办了《同期》作为接替的杂志", "第27章 L614"]
+    note: "原文以外文名 Contemporaneous（英文形）标注，实为葡文 Contemporânea。"
+
+  - slug: "jose-pacheco"
+    type: "person"
+    title: "何塞·帕切科"
+    en: "José Pacheco"
+    sub_type: "architect"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_person"
+    loc: "第27章 L614"
+    desc: "建筑师，《同期》杂志文学与艺术总监；曾为《Orpheu》设计第一期封面。"
+    trans: {name_original: "José Pacheco", name_zh: "何塞·帕切科", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1934", "身份": "建筑师、美术总监", "封面": "《Orpheu》第一期"}
+    tags: [ch27, person, portugal, architect, editor]
+    rel:
+      - ["publications/contemporanea-magazine.md", "associated_person", "担任文学和艺术总监的《同期》（Contemporaneous）杂志", "第27章 L614"]
+      - ["publications/orpheu-magazine.md", "contributor_to", "他曾经为Orpheu设计过第一期封面", "第27章 L614"]
+    note: "建筑师兼刊物总监，是葡萄牙现代主义「跨界」组织方式的例证。"
+
+  - slug: "bernardo-loureiro-marques"
+    type: "person"
+    title: "贝尔纳多·马克斯"
+    en: "Bernardo Loureiro Marques"
+    sub_type: "illustrator"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_person"
+    loc: "第27章 L636"
+    desc: "较年轻的插画家之一，为杂志作插图、设计书籍封面与商业海报。属费罗宣传团队成员；1944 年《葡萄牙》一书封面由其设计（图27.42）。"
+    trans: {name_original: "Bernardo Loureiro Marques", name_zh: "贝尔纳多·马克斯", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1962", "身份": "插画家", "1944": "《葡萄牙》封面"}
+    tags: [ch27, person, portugal, illustration, poster]
+    rel:
+      - ["institutions/spn-1933.md", "associated_institution", "费罗的宣传团队还有何塞·罗恰和艺术家贝尔纳多·马克斯", "第27章 L636"]
+      - ["works/portugal-book-1944.md", "creator_of", "它的封面由贝尔纳多·马克斯设计", "第27章 L636"]
+    note: "原文先作「贝尔纳多·雷罗·马克斯洛（Bernardo Loureiro Marques）」（L614），后简称「贝尔纳多·马克斯」（L636）；卡片统一简称。"
+
+  - slug: "carlos-botelho"
+    type: "person"
+    title: "卡洛斯·博特略"
+    en: "Carlos Botelho"
+    sub_type: "illustrator"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "context_person"
+    loc: "第27章 L614"
+    desc: "较年轻的插画家之一，属第一代葡萄牙现代主义画家。"
+    trans: {name_original: "Carlos Botelho", name_zh: "卡洛斯·博特略", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1982", "身份": "画家、插画家"}
+    tags: [ch27, person, portugal, illustration, modernism]
+    rel:
+      - ["terms/comic-strip.md", "contributor_to", "如贝尔纳多·雷罗·马克斯洛（Bernardo Loureiro Marques, 1898—1962），卡洛斯·博特略（Carlos Botelho, 1899—1982）", "第27章 L614"]
+    note: "此关联仅表示他同属该插画家群，非漫画作者。"
+
+  - slug: "jaime-martins-barata"
+    type: "person"
+    title: "詹姆·马丁斯·巴拉塔"
+    en: "Jaime Martins Barata"
+    sub_type: "illustrator"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "context_person"
+    loc: "第27章 L614"
+    desc: "较年轻的插画家之一，第一代葡萄牙现代主义画家。"
+    trans: {name_original: "Jaime Martins Barata", name_zh: "詹姆·马丁斯·巴拉塔", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1899—1970", "身份": "画家、插画家"}
+    tags: [ch27, person, portugal, illustration]
+    rel:
+      - ["terms/comic-strip.md", "contributor_to", "和詹姆·马丁斯·巴拉塔（Jaime Martins Barata, 1899—1970）", "第27章 L614"]
+    note: "此关联仅表示他同属该插画家群。"
+
+  - slug: "thomaz-de-mello"
+    type: "person"
+    title: "托马斯·德·梅洛（汤姆）"
+    en: "Thomaz de Mello (Tom)"
+    sub_type: "illustrator"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_person"
+    loc: "第27章 L636"
+    desc: "以笔名「汤姆」出版漫画的插画家，属费罗宣传团队。"
+    trans: {name_original: "Thomaz de Mello", name_zh: "托马斯·德·梅洛", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1906—1990", "笔名": "汤姆（Tom）", "领域": "漫画、插图"}
+    tags: [ch27, person, portugal, comics, illustration]
+    rel:
+      - ["institutions/spn-1933.md", "associated_institution", "费罗的宣传团队还有何塞·罗恰和艺术家贝尔纳多·马克斯、托马斯·德·米勒", "第27章 L636"]
+    note: "原文其后简称作「托马斯·德·米勒」（L636），同一人；卡片统一「梅洛」。"
+
+  - slug: "spn-1933"
+    type: "institution"
+    title: "国家宣传秘书处"
+    en: "SPN, Secretariado de Propaganda Nacional"
+    sub_type: "propaganda_ministry"
+    sec: "ch27.S10"
+    topic: "ch27-s10-ferro-spn"
+    role: "key_institution"
+    loc: "第27章 L625"
+    desc: "1933 年萨拉查建立，费罗任主管。在近 20 年中组织作家与艺术家推广现代文化；1944 年改名为 SNI（信息、流行文化与旅游秘书处）。出版《葡萄牙流行艺术图像》（1937，在法国发行），并推动频繁的大型展会。"
+    trans: {name_original: "Secretariado de Propaganda Nacional", name_zh: "国家宣传秘书处", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"成立": "1933", "主管": "费罗", "改名": "1944 SNI", "工具": "展览、海报、出版物"}
+    tags: [ch27, institution, portugal, propaganda, state]
+    rel:
+      - ["persons/antonio-ferro.md", "associated_person", "1933年他建立了“国家宣传秘书处”，任命文化批评家安东尼奥·费罗（Antonio Ferro, 1895—1956）担任主管", "第27章 L625"]
+      - ["persons/salazar.md", "creator_of", "1933年他建立了“国家宣传秘书处”", "第27章 L625"]
+      - ["institutions/sni-1944.md", "successor_of", "这个组织被重新命名为SNI（信息、流行文化和旅游秘书处）", "第27章 L625"]
+      - ["works/portuguese-popular-art-images.md", "creator_of", "1937年，“宣传秘书处”出版《葡萄牙流行艺术图像》并在法国发行", "第27章 L636"]
+    note: "「SPN → SNI」的更名是葡国宣传体制从「宣传」转向「信息＋旅游」的标志（L625）。"
+
+  - slug: "antonio-ferro"
+    type: "person"
+    title: "安东尼奥·费罗"
+    en: "António Ferro"
+    sub_type: "critic"
+    sec: "ch27.S10"
+    topic: "ch27-s10-ferro-spn"
+    role: "key_person"
+    loc: "第27章 L625"
+    desc: "文化批评家、作家、文化书籍编辑，SPN 主管（1933 起），1944 年任更名后的 SNI 领导。起初是文化现代主义者，也是坚定的国家主义者；崇拜墨索里尼，学意大利把大型展览作为宣传工具，深信海报对旅游、展览与特别事件有效。他是葡萄牙现代设计的主要提倡者，把法国设计师科林的作品作为榜样，并从第一共和国的现代主义者中挑选团队。"
+    trans: {name_original: "António Ferro", name_zh: "安东尼奥·费罗", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1895—1956", "职务": "SPN／SNI 主管", "立场": "现代主义＋国家主义", "榜样": "墨索里尼、保罗·科林", "主张": "海报促旅游"}
+    tags: [ch27, person, portugal, propaganda, critic, modernism]
+    rel:
+      - ["institutions/spn-1933.md", "associated_institution", "任命文化批评家安东尼奥·费罗（Antonio Ferro, 1895—1956）担任主管", "第27章 L625"]
+      - ["persons/salazar.md", "associated_person", "萨拉查任用他的理由之一是相信费罗能与艺术圈建立良好关系", "第27章 L629"]
+      - ["persons/mussolini.md", "influenced_by", "费罗崇拜墨索里尼，向意大利法西斯学习", "第27章 L627"]
+      - ["persons/fred-kradolfer.md", "associated_person", "然而，他们其中有刚移民到葡萄牙的瑞士海报艺术家弗雷德·克罗多尔夫", "第27章 L629"]
+    note: "本章对费罗的判断是「赋予艺术家虚伪的自由」（L650）——这是全章的政治结论。"
+
+  - slug: "sni-1944"
+    type: "institution"
+    title: "SNI 信息、流行文化与旅游秘书处"
+    en: "SNI, Secretariado Nacional de Informação"
+    sub_type: "propaganda_ministry"
+    sec: "ch27.S10"
+    topic: "ch27-s10-ferro-spn"
+    role: "supporting_institution"
+    loc: "第27章 L625"
+    desc: "1944 年由 SPN 更名而来，费罗任领导。名称中加入「信息」「流行文化」「旅游」，反映职能从宣传扩展到文化与旅游管理。"
+    trans: {name_original: "Secretariado Nacional de Informação", name_zh: "信息、流行文化和旅游秘书处", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"成立": "1944（更名）", "前身": "SPN", "领导": "费罗"}
+    tags: [ch27, institution, portugal, propaganda, tourism]
+    rel:
+      - ["institutions/spn-1933.md", "predecessor_of", "这个组织被重新命名为SNI（信息、流行文化和旅游秘书处）", "第27章 L625"]
+      - ["persons/antonio-ferro.md", "associated_person", "1944年他担任了“国家宣传秘书处”的领导", "第27章 L625"]
+    note: "本章把更名年份写作 1944，并同时说「近 20 年中」，未给 SNI 的终止年份。"
+
+  - slug: "fred-kradolfer"
+    type: "person"
+    title: "弗雷德·克罗多尔夫"
+    en: "Fred Kradolfer"
+    sub_type: "poster_designer"
+    sec: "ch27.S10"
+    topic: "ch27-s10-kradolfer"
+    role: "key_person"
+    loc: "第27章 L629"
+    desc: "瑞士海报艺术家，曾在苏黎世、慕尼黑、巴黎等地学习工作，1924 年来到里斯本。把复杂的欧洲海报设计方法带入葡萄牙（当地传统主要源自插图与纯艺术）。作品参考法国现代主义者卡桑德尔、科林与卡卢；既擅图像也擅字体。1937 年巴黎国际展葡萄牙馆海报以一名非洲妇女头像＋下方方形字体（方形兼作脖子）表现帝国形象（图27.41）。"
+    trans: {name_original: "Fred Kradolfer", name_zh: "弗雷德·克罗多尔夫", name_original_language: "Swiss", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1968", "1924": "抵里斯本", "参照": "卡桑德尔、科林、卡卢", "代表作": "1937 巴黎葡馆海报"}
+    tags: [ch27, person, portugal, poster, typography, propaganda]
+    rel:
+      - ["works/portuguese-pavilion-paris-1937.md", "creator_of", "这些技巧在他为1937年巴黎国际展览上的葡萄牙展厅创作的海报设计上表现了出来", "第27章 L629"]
+      - ["persons/cassandre.md", "influenced_by", "可能更直接地参考了法国现代主义者卡桑德尔、科林和卡卢", "第27章 L629"]
+      - ["institutions/arta-studio.md", "member_of", "克罗多尔夫加入了“ARTA工作室”", "第27章 L634"]
+      - ["institutions/etp-lisboa.md", "associated_institution", "克罗多尔夫为ETP广告公司工作期间，创作了从海报到包装的大量广告", "第27章 L634"]
+    note: "原文把「瑞士」写作 Swiss 而中文作「瑞士」，无歧义；他是葡萄牙现代海报的技术来源。"
+
+  - slug: "portuguese-pavilion-paris-1937"
+    type: "work"
+    title: "1937 年巴黎葡国馆海报"
+    en: "Portuguese Pavilion poster, Paris 1937"
+    sub_type: "poster"
+    sec: "ch27.S10"
+    topic: "ch27-s10-kradolfer"
+    role: "supporting_work"
+    loc: "第27章 L629"
+    desc: "克罗多尔夫为 1937 年巴黎国际展葡萄牙展厅所作海报：一名非洲妇女头像，标识鲜明的大嘴唇、巨大环形耳环、极短头发；头像与其下方方形字体相连，方形同时充当脖子（图27.41）。以殖民图像建构帝国形象。"
+    trans: {name_original: "Affiche du Pavillon portugais", name_zh: "葡萄牙殖民展海报", name_original_language: "French", translation_status: "inferred"}
+    fields: {"年代": "1937", "作者": "克罗多尔夫", "图像": "非洲妇女头像＋方形字体", "意图": "帝国形象"}
+    tags: [ch27, work, portugal, poster, colonialism, typography]
+    rel:
+      - ["persons/fred-kradolfer.md", "created_by", "他为1937年巴黎国际展览上的葡萄牙展厅创作的海报设计", "第27章 L629"]
+      - ["terms/colonial-imagery.md", "instantiates", "为了显示葡萄牙的帝国形象，克罗多尔夫选择了一名非洲妇女的头像", "第27章 L629"]
+    note: "图27.41 图注作「在巴黎举办的葡萄牙殖民展海报，1937 年」。"
+
+  - slug: "arta-studio"
+    type: "institution"
+    title: "ARTA 工作室"
+    en: "ARTA"
+    sub_type: "design_studio"
+    sec: "ch27.S10"
+    topic: "ch27-s10-kradolfer"
+    role: "supporting_institution"
+    loc: "第27章 L634"
+    desc: "克罗多尔夫加入的里斯本设计工作室。本章仅一句提及，未展开其组织与作品。"
+    trans: {name_original: "ARTA", name_zh: "ARTA", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"地点": "里斯本", "性质": "设计工作室", "成员": "克罗多尔夫"}
+    tags: [ch27, institution, portugal, design_studio]
+    rel:
+      - ["persons/fred-kradolfer.md", "associated_person", "克罗多尔夫加入了“ARTA工作室”", "第27章 L634"]
+    note: "本章只把 ARTA 当作克罗多尔夫进入葡国设计圈的跳板。"
+
+  - slug: "jose-rocha"
+    type: "person"
+    title: "何塞·罗恰"
+    en: "José Rocha"
+    sub_type: "graphic_designer"
+    sec: "ch27.S10"
+    topic: "ch27-s10-kradolfer"
+    role: "key_person"
+    loc: "第27章 L634"
+    desc: "海报艺术家与展示设计师，1936 年建立里斯本第一家广告公司，并同样命名为 ETP（「技术广告工作室」）——与卡德维拉早年在波尔图的公司同缩写。属费罗宣传团队，其工作室与玛丽亚·凯尔有联系。"
+    trans: {name_original: "José Rocha", name_zh: "何塞·罗恰", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1907—1982", "1936": "创办里斯本第一家广告公司", "公司": "ETP（里斯本）", "团队": "费罗宣传团队"}
+    tags: [ch27, person, portugal, graphic_design, advertising]
+    rel:
+      - ["institutions/etp-lisboa.md", "creator_of", "1936年建立了里斯本第一家广告公司的海报艺术家和展示设计师何塞·罗恰", "第27章 L634"]
+      - ["institutions/spn-1933.md", "associated_institution", "费罗的宣传团队还有何塞·罗恰", "第27章 L636"]
+      - ["persons/maria-keil.md", "associated_person", "与何塞·罗恰的工作室也有联系的玛丽亚·凯尔", "第27章 L636"]
+    note: "两家 ETP 的巧合是本章特意点出的细节（L634）。"
+
+  - slug: "etp-lisboa"
+    type: "institution"
+    title: "ETP 技术广告工作室（里斯本）"
+    en: "ETP, Estúdio Técnico de Publicidade"
+    sub_type: "advertising_agency"
+    sec: "ch27.S10"
+    topic: "ch27-s10-kradolfer"
+    role: "supporting_institution"
+    loc: "第27章 L634"
+    desc: "罗恰 1936 年创办的里斯本第一家广告公司，名称缩写与波尔图的 ETP 相同但并非同一机构。克罗多尔夫在此工作期间创作了从海报到包装的大量广告。"
+    trans: {name_original: "Estúdio Técnico de Publicidade", name_zh: "技术广告工作室", name_original_language: "Portuguese", translation_status: "inferred"}
+    fields: {"创办": "1936", "创办人": "罗恰", "地点": "里斯本", "成员": "克罗多尔夫"}
+    tags: [ch27, institution, portugal, advertising, agency]
+    rel:
+      - ["persons/jose-rocha.md", "associated_person", "罗恰将这家广告公司起名为ETP（“技术广告工作室”）", "第27章 L634"]
+      - ["persons/fred-kradolfer.md", "associated_person", "克罗多尔夫为ETP广告公司工作期间", "第27章 L634"]
+    note: "原文明确说与波尔图 ETP「有相同的缩写」，故不合并两个机构。"
+
+  - slug: "paulo-ferreira"
+    type: "person"
+    title: "保罗·费雷拉"
+    en: "Paulo Ferreira"
+    sub_type: "illustrator"
+    sec: "ch27.S10"
+    topic: "ch27-s10-ferro-spn"
+    role: "supporting_person"
+    loc: "第27章 L636"
+    desc: "艺术家，费罗宣传团队成员。为《葡萄牙流行艺术图像》绘制插图并设计版式。"
+    trans: {name_original: "Paulo Ferreira", name_zh: "保罗·费雷拉", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1911—1999", "身份": "艺术家、插图家", "作品": "《葡萄牙流行艺术图像》插图与版式"}
+    tags: [ch27, person, portugal, illustration, book_design]
+    rel:
+      - ["institutions/spn-1933.md", "associated_institution", "费罗的宣传团队还有", "第27章 L636"]
+      - ["works/portuguese-popular-art-images.md", "contributor_to", "这本书中的插图由保罗·费雷拉绘制，他还设计了版式", "第27章 L636"]
+    note: "本章未说明他与费罗团队其他成员的分工差异。"
+
+  - slug: "maria-keil"
+    type: "person"
+    title: "玛丽亚·凯尔"
+    en: "Maria Keil"
+    sub_type: "illustrator"
+    sec: "ch27.S10"
+    topic: "ch27-s10-ferro-spn"
+    role: "supporting_person"
+    loc: "第27章 L636"
+    desc: "艺术家、插画家，与罗恰工作室有联系，属与宣传秘书处有关联的设计师之一。"
+    trans: {name_original: "Maria Keil", name_zh: "玛丽亚·凯尔", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1914—2012", "身份": "画家、插画家", "关联": "罗恰工作室、宣传秘书处"}
+    tags: [ch27, person, portugal, illustration, ceramics]
+    rel:
+      - ["persons/jose-rocha.md", "associated_person", "与何塞·罗恰的工作室也有联系的玛丽亚·凯尔（Maria Keil, 1914—2012）", "第27章 L636"]
+      - ["institutions/spn-1933.md", "associated_institution", "其他与这个宣传秘书处有关联的设计师还有", "第27章 L636"]
+    note: "她战后以里斯本地铁瓷砖装饰闻名，本章未及。"
+
+  - slug: "roberto-araujo"
+    type: "person"
+    title: "罗伯托·阿劳霍"
+    en: "Roberto Araújo"
+    sub_type: "graphic_designer"
+    sec: "ch27.S10"
+    topic: "ch27-s10-ferro-spn"
+    role: "context_person"
+    loc: "第27章 L636"
+    desc: "与宣传秘书处有关联的设计师之一。本章仅列名。"
+    trans: {name_original: "Roberto Araújo", name_zh: "罗伯托·阿劳霍", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"生卒": "1908—1969", "身份": "设计师"}
+    tags: [ch27, person, portugal, graphic_design]
+    rel:
+      - ["institutions/spn-1933.md", "associated_institution", "其他与这个宣传秘书处有关联的设计师还有阿尔马达·尼格瑞艾罗斯（Almada Negreiros）、罗伯托·阿劳霍", "第27章 L636"]
+    note: "本章未说明其具体作品。"
+
+  - slug: "portuguese-popular-art-images"
+    type: "work"
+    title: "《葡萄牙流行艺术图像》"
+    en: "Imagens da Arte Popular Portuguesa"
+    sub_type: "book"
+    sec: "ch27.S10"
+    topic: "ch27-s10-ferro-spn"
+    role: "supporting_work"
+    loc: "第27章 L636"
+    desc: "1937 年由宣传秘书处出版、在法国发行的图册。费罗在导论中提出「葡萄牙民俗的大型生活博物馆」；插图由保罗·费雷拉绘制，版式亦由其设计。是费罗从图形现代主义转向「地方传统与历史符号」宣传的文本证据。"
+    trans: {name_original: "Imagens da Arte Popular Portuguesa", name_zh: "葡萄牙流行艺术图像", name_original_language: "Portuguese", translation_status: "inferred"}
+    fields: {"年代": "1937", "出版": "宣传秘书处", "发行地": "法国", "插图与版式": "保罗·费雷拉", "概念": "民俗的大型生活博物馆"}
+    tags: [ch27, work, portugal, book, folklore, propaganda]
+    rel:
+      - ["institutions/spn-1933.md", "associated_institution", "1937年，“宣传秘书处”出版《葡萄牙流行艺术图像》并在法国发行", "第27章 L636"]
+      - ["persons/paulo-ferreira.md", "contributor_to", "这本书中的插图由保罗·费雷拉绘制，他还设计了版式", "第27章 L636"]
+      - ["persons/antonio-ferro.md", "associated_person", "在介绍中，费罗提到了“葡萄牙民俗的大型生活博物馆”", "第27章 L636"]
+    note: "原文未给外文原名，`name_original` 为回译，`status` 记 `inferred`。"
+
+  - slug: "portugal-book-1944"
+    type: "work"
+    title: "《葡萄牙》"
+    en: "Portugal"
+    sub_type: "book"
+    sec: "ch27.S10"
+    topic: "ch27-s10-ferro-spn"
+    role: "supporting_work"
+    loc: "第27章 L636"
+    desc: "以民间艺术为主题的另一本书，1944 年版封面由贝尔纳多·马克斯设计（图27.42）。"
+    trans: {name_original: "Portugal", name_zh: "葡萄牙", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"主题": "民间艺术", "封面": "马克斯（1944）", "图版": "图27.42"}
+    tags: [ch27, work, portugal, book, folklore]
+    rel:
+      - ["persons/bernardo-loureiro-marques.md", "created_by", "它的封面由贝尔纳多·马克斯设计", "第27章 L636"]
+      - ["works/portuguese-popular-art-images.md", "associated_work", "民间艺术的主题还被用于另一本书《葡萄牙》", "第27章 L636"]
+    note: "图27.42 图注作「贝尔纳多·马克斯，《葡萄牙》，封面，1944 年」。"
+
+  - slug: "portuguese-colonial-exhibition-1934"
+    type: "event"
+    title: "1934 年葡萄牙殖民展"
+    en: "Exposição Colonial Portuguesa"
+    sub_type: "exhibition"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-exhibitions"
+    role: "supporting_event"
+    loc: "第27章 L641"
+    desc: "费罗推动的一系列大型展会中最早的一场，1934 年在波尔图举办——**1937 年巴黎葡国馆海报的殖民图像母题在此已成形**。"
+    trans: {name_original: "Exposição Colonial Portuguesa", name_zh: "葡萄牙殖民展", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"年代": "1934", "地点": "波尔图", "性质": "殖民宣传展"}
+    tags: [ch27, event, portugal, exhibition, colonialism, propaganda]
+    rel:
+      - ["persons/antonio-ferro.md", "associated_person", "最先开始的展会是1934年在波尔图举办的“葡萄牙殖民展”", "第27章 L641"]
+      - ["institutions/spn-1933.md", "associated_institution", "费罗对萨拉查政权宣传的最重要的贡献是推动了频繁举办的大型展会", "第27章 L641"]
+    note: "本章把它列为四场系列展之首（1934→1936→1937→1940）。"
+
+  - slug: "national-revolution-exhibition-1936"
+    type: "event"
+    title: "1936 年庆祝国家革命展"
+    en: "Exposição da Revolução Nacional"
+    sub_type: "exhibition"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-exhibitions"
+    role: "supporting_event"
+    loc: "第27章 L641"
+    desc: "费罗系列展会第二场，1936 年。本章仅列名。"
+    trans: {name_original: "Exposição da Revolução Nacional", name_zh: "庆祝国家革命展", name_original_language: "Portuguese", translation_status: "inferred"}
+    fields: {"年代": "1936", "性质": "政权纪念展"}
+    tags: [ch27, event, portugal, exhibition, propaganda]
+    rel:
+      - ["persons/antonio-ferro.md", "associated_person", "接着是1936年的“庆祝国家革命展”", "第27章 L641"]
+    note: "本章未给地点（里斯本）。"
+
+  - slug: "portuguese-world-expansion-congress-1937"
+    type: "event"
+    title: "1937 年葡萄牙世界扩张大会展"
+    en: "Congresso do Mundo Português"
+    sub_type: "exhibition"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-exhibitions"
+    role: "supporting_event"
+    loc: "第27章 L641"
+    desc: "费罗系列展会第三场，1937 年。本章仅列名，未展开其内容。"
+    trans: {name_original: "Congresso do Mundo Português", name_zh: "葡萄牙世界扩张大会", name_original_language: "Portuguese", translation_status: "inferred"}
+    fields: {"年代": "1937", "主题": "葡萄牙世界扩张"}
+    tags: [ch27, event, portugal, exhibition, colonialism]
+    rel:
+      - ["persons/antonio-ferro.md", "associated_person", "以及1937年的“葡萄牙世界扩张大会”展", "第27章 L641"]
+    note: "本章把 1937 年同时用于巴黎国际展葡国馆与国内扩张大会展，两件事易混。"
+
+  - slug: "portuguese-world-exposition-1940"
+    type: "event"
+    title: "1940 年葡萄牙世界博览会"
+    en: "Exposição do Mundo Português"
+    sub_type: "exhibition"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-exhibitions"
+    role: "key_event"
+    loc: "第27章 L45"
+    desc: "费罗团队最耗费心力的项目，纪念从 1140 年建国到 500 年后从西班牙独立的全程。与几年前的纽约世博会葡国馆不同，里斯本展更重历史而非未来，目的是在历史成就（含殖民帝国的建立）与现在之间造出「无间隙的连续性」。灵感来自 1932 年罗马「法西斯革命展」，但更重国家历史而非「新国家体制」的成就。太摩协助下，其展厅囊括除巴西外所有葡国展位；建筑纪念式，入口四根大柱上有骑士浮雕（图27.43）。"
+    trans: {name_original: "Exposição do Mundo Português", name_zh: "葡萄牙世界博览会", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"年代": "1940", "纪念": "1140 建国＋1640 复国", "倾向": "历史而非未来", "建筑": "纪念式＋骑士浮雕", "排除": "巴西"}
+    tags: [ch27, event, portugal, exhibition, propaganda, colonialism]
+    rel:
+      - ["persons/antonio-ferro.md", "associated_person", "宣传秘书处最耗费心力的项目是1940年的“葡萄牙世界博览会”", "第27章 L643"]
+      - ["persons/cottinelli-telmo.md", "associated_person", "在执导过葡萄牙第一部有声电影《里斯本之歌》的建筑师考提尼力·特尔莫（Cotinelli Telmo）的协助下", "第27章 L645"]
+      - ["events/fascist-revolution-exhibition-1932.md", "derived_from", "虽然，1932年罗马的“法西斯革命展”也试图为法西斯政党构建一种历史性的叙事", "第27章 L643"]
+      - ["terms/propaganda.md", "instantiates", "它的目的是在国家的历史成就和它的现在之间创造一种无间隙的连续性", "第27章 L643"]
+    note: "「无间隙的连续性」是本章对世博会叙事策略的核心概括（L643）。"
+
+  - slug: "estado-novo"
+    type: "term"
+    title: "新国家体制"
+    en: "Estado Novo"
+    sub_type: "political_system"
+    sec: "ch27.S10"
+    topic: "ch27-s10-salazar-estado-novo"
+    role: "key_term"
+    loc: "第27章 L623"
+    desc: "萨拉查 1933 年新宪法批准后建立的威权体制，把殖民地纳入一个更大的葡萄牙帝国版图。它以审查与镇压维持秩序，用青年团体、教育改革与大量庆典塑造「稳定、富饶的帝国」形象；宣传事务交由 1933 年设立的国家宣传秘书处（后为 SNI）。"
+    trans: {name_original: "Estado Novo", name_zh: "新国家体制", name_original_language: "Portuguese", translation_status: "confirmed"}
+    fields: {"建立": "1933（新宪法）", "领袖": "萨拉查", "持续": "1933—1968", "手段": "审查＋庆典＋殖民叙事", "宣传机构": "SPN 1933／SNI 1944"}
+    tags: [ch27, term, portugal, politics, dictatorship]
+    rel:
+      - ["persons/salazar.md", "associated_person", "1933年在新宪法获得批准后，继续将这些殖民地纳入一个更大的葡萄牙帝国版图中，建立了“新国家体制”", "第27章 L621"]
+      - ["institutions/spn-1933.md", "associated_institution", "1933年他建立了“国家宣传秘书处”", "第27章 L625"]
+    note: "原文「新国家」与「新国家体制」并用，指同一体制；本章判断是：它不推行沉闷生硬的视觉形式，而让前现代主义者主持宣传（L11、L650）。"
+
+  - slug: "comic-strip"
+    type: "term"
+    title: "全页漫画"
+    en: "Comic strip (full page)"
+    sub_type: "medium"
+    sec: "ch27.S10"
+    topic: "ch27-s10-portuguese-illustrators"
+    role: "supporting_term"
+    loc: "第27章 L610"
+    desc: "葡萄牙第一共和国时期的报纸连载形式：整版由一位画家完成，是今日「漫画小说」的前身。斯图尔特·卡瓦海斯被本章称为葡萄牙全页漫画的创始人，努内斯亦对这种媒介有贡献；《始终安全》以特谢拉·科埃略的连环画为特色。"
+    trans: {name_original: "Comic strip", name_zh: "全页漫画", name_original_language: "English", translation_status: "inferred"}
+    fields: {"葡萄牙创始人": "斯图尔特·卡瓦海斯", "前身": "漫画小说", "载体": "《插图》《始终安全》等期刊"}
+    tags: [ch27, term, portugal, comics, illustration]
+    rel:
+      - ["persons/stuart-carvalhais.md", "created_by", "斯图尔特·卡瓦海斯是全页漫画的葡萄牙创始人，全页漫画也就是今天的漫画小说的前身", "第27章 L610"]
+      - ["persons/emmerico-nunes.md", "contributor_to", "艾莫瑞考·努内斯也对这种媒介做出了贡献", "第27章 L610"]
+    note: "原文用「全页漫画」「连环画」「漫画」三个词指同一媒介（L610、L614），卡片以「全页漫画」立目。"

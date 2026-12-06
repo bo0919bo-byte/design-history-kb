@@ -1,0 +1,727 @@
+  - slug: "corporatism"
+    type: "term"
+    title: "社团主义"
+    en: "Corporativism"
+    sub_type: "economic_doctrine"
+    sec: "ch27.S05"
+    topic: "ch27-s05-corporatism-iri"
+    role: "key_term"
+    loc: "第27章 L204"
+    desc: "法西斯政府 1920 年代后期至 1930 年代初企图在共产主义与资本主义之间建立的「第三种经济方式」：把公司与劳动者结合进由国家掌握的大组织或集团。本章判其到 1930 年代初已「明显无法像最初预期的那样发展」。"
+    trans: {name_original: "Corporativismo", name_zh: "社团主义", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"时间": "1920 末—1930 初", "目标": "介于共产主义与资本主义之间", "手段": "国家掌握的行会/集团", "结局": "未如预期运转"}
+    tags: [ch27, term, italy, economy, fascism]
+    rel:
+      - ["institutions/confindustria.md", "associated_institution", "政府试图在共产主义和资本主义之间建立第三种经济方式——社团主义", "第27章 L204"]
+      - ["terms/autarky.md", "predecessor_of", "到了20世纪30年代初期，这套系统便已明显无法像最初预期的那样发展了", "第27章 L204"]
+    note: "本章对社团主义的叙述只有两句，其失败是后文 IRI 与自给自足政策的直接前因。"
+
+  - slug: "confindustria"
+    type: "institution"
+    title: "意大利工业总联合会"
+    en: "Confindustria"
+    sub_type: "industry_federation"
+    sec: "ch27.S05"
+    topic: "ch27-s05-corporatism-iri"
+    role: "supporting_institution"
+    loc: "第27章 L204"
+    desc: "1920 年代后期至 1930 年代前期代表意大利私人企业的主要力量，会员既含大公司，也含仅 5 名雇员的小企业——本章以此说明意大利工业结构的极端不均。"
+    trans: {name_original: "Confindustria", name_zh: "意大利工业总联合会", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"性质": "工业界联合会", "成员": "大公司至 5 人小企业", "时期": "1920 末—1930 初"}
+    tags: [ch27, institution, italy, industry, organization]
+    rel:
+      - ["terms/corporatism.md", "influenced", "“意大利工业总联合会”代表了私人企业的主要力量", "第27章 L204"]
+    note: "「会员既包括大公司，也包括小到只有5个雇员的小企业」是本章对意大利工业结构最凝练的判断。"
+
+  - slug: "iri"
+    type: "institution"
+    title: "工业重建委员会"
+    en: "IRI, Istituto per la Ricostruzione Industriale"
+    sub_type: "state_holding"
+    sec: "ch27.S05"
+    topic: "ch27-s05-corporatism-iri"
+    role: "key_institution"
+    loc: "第27章 L206"
+    desc: "1933 年为大萧条应对而设，接管众多工业融资项目，把工业从银行整合进政治系统，严重削弱其自主性。结果 IRI 控制意大利最大企业的绝大部分股份——国家成为最大股东，却更重视重工业而非消费类公司。"
+    trans: {name_original: "Istituto per la Ricostruzione Industriale", name_zh: "工业重建委员会", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1933", "动因": "大萧条", "职能": "工业融资与国家持股", "后果": "控制最大企业多数股份", "偏向": "重工业优先"}
+    tags: [ch27, institution, italy, state, economy]
+    rel:
+      - ["terms/corporatism.md", "predecessor_of", "为了抵御大萧条带来的负面影响，政权采用了大规模的经济干预政策", "第27章 L206"]
+      - ["institutions/fiat.md", "associated_institution", "少数成功实现大批量生产的工业企业中有汽车和交通工具制造商菲亚特公司", "第27章 L206"]
+      - ["institutions/olivetti.md", "associated_institution", "以及办公机器制造商奥利维蒂公司", "第27章 L206"]
+    note: "IRI 是理解「为何意大利设计停在原型阶段」的制度关键：原材料分配不均＋海外市场无政府支持（L206）。"
+
+  - slug: "autarky"
+    type: "term"
+    title: "自给自足"
+    en: "Autarky"
+    sub_type: "economic_policy"
+    sec: "ch27.S05"
+    topic: "ch27-s05-autarky-aluminium"
+    role: "key_term"
+    loc: "第27章 L208"
+    desc: "1936 年 3 月墨索里尼用以描述政府经济控制与自给的词。起因是 1935 年入侵埃塞俄比亚后国联制裁，海外原材料进口与出口市场同时收缩。其设计后果是转向家居市场与国内原料（尤其铝）。"
+    trans: {name_original: "Autarchia", name_zh: "自给自足", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"提出": "1936 年 3 月", "提出者": "墨索里尼", "起因": "国联制裁", "设计后果": "铝材广泛使用"}
+    tags: [ch27, term, italy, economy, policy, aluminium]
+    rel:
+      - ["persons/mussolini.md", "associated_person", "1936年3月，墨索里尼用“自给自足”（autarky）这个词描述政府对经济的控制", "第27章 L208"]
+      - ["institutions/montecatini.md", "influenced_by", "某些国内原料，如铝，在家具和工业产品中广泛使用", "第27章 L208"]
+      - ["events/autarchy-metals-expo-1939.md", "associated_event", "为了促进铝材更广泛的使用，政府还资助了1939年的“意大利自给自足金属展”", "第27章 L208"]
+    note: "制裁—自给—铝材—家具，是本章把政治事件与材料史接起来的一条因果链。"
+
+  - slug: "montecatini"
+    type: "institution"
+    title: "蒙特卡蒂尼"
+    en: "Montecatini"
+    sub_type: "chemical_company"
+    sec: "ch27.S05"
+    topic: "ch27-s05-autarky-aluminium"
+    role: "supporting_institution"
+    loc: "第27章 L208"
+    desc: "意大利最大的矿产与化学公司、最主要的金属制造商。庞蒂为其总部设计屋顶、大门与全部办公家具，是铝材潜力的早期示范。"
+    trans: {name_original: "Montecatini", name_zh: "蒙特卡蒂尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"性质": "矿产化学与金属制造", "地位": "意大利最大", "委托": "庞蒂设计总部"}
+    tags: [ch27, institution, italy, industry, aluminium]
+    rel:
+      - ["persons/gio-ponti.md", "associated_person", "吉奥·庞蒂为意大利最大的矿产和化学公司和最主要的金属制造商——蒙特卡蒂尼总部所做的设计", "第27章 L208"]
+      - ["works/montecatini-interior.md", "associated_work", "庞蒂选用铝材制作蒙特卡蒂尼办公楼的屋顶和大门，还用它制作了所有办公家具", "第27章 L208"]
+    note: "这是意大利「企业整体设计」的少数案例之一，可与奥利维蒂并读。"
+
+  - slug: "montecatini-interior"
+    type: "work"
+    title: "蒙特卡蒂尼总部铝制办公系列"
+    en: "Montecatini headquarters furnishing"
+    sub_type: "furniture_series"
+    sec: "ch27.S05"
+    topic: "ch27-s05-autarky-aluminium"
+    role: "key_work"
+    loc: "第27章 L208"
+    desc: "庞蒂为蒙特卡蒂尼总部设计的屋顶、大门与全套办公家具，材料统一用铝。含多款书桌、打字员办公桌与椅子，多数投入生产。铝质打字员座椅沿用上一代钢管家具的设计元素，但基座更重，并以旋钮调节高度与靠背。"
+    trans: {name_original: "Arredi Montecatini", name_zh: "蒙特卡蒂尼总部铝制办公系列", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"设计": "庞蒂", "材料": "铝", "内容": "屋顶、大门、书桌、打字员桌、椅", "量产": "多数投入生产"}
+    tags: [ch27, work, italy, furniture, office, aluminium]
+    rel:
+      - ["persons/gio-ponti.md", "created_by", "还用它制作了所有办公家具。他设计了许多款书桌、打字员办公桌和椅子", "第27章 L208"]
+      - ["institutions/montecatini.md", "associated_institution", "蒙特卡蒂尼总部所做的设计较早地说明了铝材的潜力", "第27章 L208"]
+      - ["terms/autarky.md", "instantiates", "某些国内原料，如铝，在家具和工业产品中广泛使用", "第27章 L208"]
+    note: "「用铝做建筑构件也做家具」是自给自足政策下材料—产品一体的典型做法。"
+
+  - slug: "ponti-aluminium-chair"
+    type: "work"
+    title: "庞蒂铝质打字员座椅"
+    en: "Ponti aluminium typist chair"
+    sub_type: "furniture"
+    sec: "ch27.S05"
+    topic: "ch27-s05-autarky-aluminium"
+    role: "supporting_work"
+    loc: "第27章 L208"
+    desc: "庞蒂为蒙特卡蒂尼设计的铝质打字员座椅：沿用上一代钢管家具的设计元素，但基座更重，并以旋钮调节座椅高度与靠背。本章把它作为铝材进入办公家具的例证。"
+    trans: {name_original: "Sedia per dattilografe", name_zh: "铝质打字员座椅", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"设计": "庞蒂", "材料": "铝", "特征": "重基座、旋钮调节高度与靠背", "前身": "钢管家具"}
+    tags: [ch27, work, italy, furniture, office, aluminium]
+    rel:
+      - ["persons/gio-ponti.md", "created_by", "他设计的铝质打字员座椅采用了上一代钢管家具的设计元素", "第27章 L208"]
+      - ["works/montecatini-interior.md", "part_of", "还用旋钮调节座椅的高度和靠背", "第27章 L208"]
+    note: "「调节机构」是本章唯一具体描述的办公椅功能设计。"
+
+  - slug: "autarchy-metals-expo-1939"
+    type: "event"
+    title: "1939 年意大利自给自足金属展"
+    en: "Mostra dell'Autarchia Metallica, 1939"
+    sub_type: "exhibition"
+    sec: "ch27.S05"
+    topic: "ch27-s05-autarky-aluminium"
+    role: "supporting_event"
+    loc: "第27章 L208"
+    desc: "政府资助、在罗马举办的展览，意图推广铝一类金属，减少武器制造所需的铁的消耗。是自给自足政策在展览层面的直接产物。"
+    trans: {name_original: "Mostra dell'Autarchia Metallica", name_zh: "意大利自给自足金属展", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"年代": "1939", "地点": "罗马", "资助": "政府", "目的": "推广铝、省铁用于军备"}
+    tags: [ch27, event, italy, exhibition, aluminium]
+    rel:
+      - ["terms/autarky.md", "influenced_by", "政府还资助了1939年的“意大利自给自足金属展”", "第27章 L208"]
+    note: "展览目的直接是军备节流，设计史意义在于把「材料替代」变成公共叙事。"
+
+  - slug: "scaem"
+    type: "institution"
+    title: "SCAEM"
+    en: "SCAEM"
+    sub_type: "appliance_manufacturer"
+    sec: "ch27.S05"
+    topic: "ch27-s05-appliances"
+    role: "supporting_institution"
+    loc: "第27章 L212"
+    desc: "1928 年采用马瑞利电机、基于瑞典伊莱克斯产品（水平卧式、带滑道）生产真空吸尘器的意大利本地电器商。其配组刷子的木把手仍由手工艺人制作——是意大利「半工业化」的典型细节。"
+    trans: {name_original: "SCAEM", name_zh: "SCAEM", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1928 前后", "产品": "真空吸尘器", "技术来源": "马瑞利电机、伊莱克斯原型", "细节": "刷子木把手手工制作"}
+    tags: [ch27, institution, italy, appliance, manufacturer]
+    rel:
+      - ["institutions/electrolux.md", "influenced_by", "基于国外，主要是瑞典的伊莱克斯的产品生产了一款真空吸尘器", "第27章 L212"]
+      - ["institutions/magneti-marelli.md", "associated_institution", "采用一种马瑞利电机", "第27章 L212"]
+      - ["works/scaem-vacuum.md", "creator_of", "生产了一款真空吸尘器", "第27章 L212"]
+    note: "「木把手由手工艺人制作」一句，是本章对意大利电器业工艺混合状态最具体的物证。"
+
+  - slug: "scaem-vacuum"
+    type: "work"
+    title: "SCAEM 卧式真空吸尘器"
+    en: "SCAEM vacuum cleaner"
+    sub_type: "appliance"
+    sec: "ch27.S05"
+    topic: "ch27-s05-appliances"
+    role: "supporting_work"
+    loc: "第27章 L212"
+    desc: "1928 年 SCAEM 生产，水平卧式、带滑道，形制与瑞典前辈（伊莱克斯）一致；配组刷子的木把手为手工制作。"
+    trans: {name_original: "Aspirapolvere SCAEM", name_zh: "SCAEM 吸尘器", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"年代": "1928", "形式": "水平卧式带滑道", "原型": "伊莱克斯", "混合": "木把手手工"}
+    tags: [ch27, work, italy, appliance]
+    rel:
+      - ["institutions/scaem.md", "created_by", "生产了一款真空吸尘器", "第27章 L212"]
+    note: "「和它的瑞典前辈一样设有滑道」说明形式完全照搬，创新仅在配组刷子。"
+
+  - slug: "zerowatt"
+    type: "institution"
+    title: "安诺尼玛·泽若瓦特"
+    en: "Anonima Zerowatt"
+    sub_type: "appliance_manufacturer"
+    sec: "ch27.S05"
+    topic: "ch27-s05-appliances"
+    role: "supporting_institution"
+    loc: "第27章 L212"
+    desc: "生产电扇、熨斗、咖啡机等的意大利电器公司，其许多部件来自柏林 AEG 这样的外国公司——本章以此说明意大利电器的「组装型」工业化。"
+    trans: {name_original: "Anonima Zerowatt", name_zh: "安诺尼玛·泽若瓦特", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"产品": "电扇、熨斗、咖啡机", "部件": "多来自 AEG 等外国公司"}
+    tags: [ch27, institution, italy, appliance]
+    rel:
+      - ["institutions/aeg.md", "associated_institution", "这些产品的许多部件来自柏林AEG公司这样的外国公司", "第27章 L212"]
+    note: "「Anonima」意为「匿名（公司）」，是意大利企业命名的常见前缀。"
+
+  - slug: "necchi"
+    type: "institution"
+    title: "耐奇"
+    en: "Necchi"
+    sub_type: "sewing_machine_manufacturer"
+    sec: "ch27.S05"
+    topic: "ch27-s05-appliances"
+    role: "supporting_institution"
+    loc: "第27章 L212"
+    desc: "意大利缝纫机制造商，产品最初模仿美国胜家，1934 年开发出更原创的 BDA 并成为成功的大批量制造产品——是本章少数「从模仿到原创」的案例。"
+    trans: {name_original: "Necchi", name_zh: "耐奇", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"产品": "缝纫机", "起点": "模仿胜家", "1934": "BDA 型", "评价": "成功的大批量制造"}
+    tags: [ch27, institution, italy, appliance, manufacturer]
+    rel:
+      - ["institutions/singer-sewing-machine-company.md", "influenced_by", "这款产品最初模仿了美国胜家缝纫机（Singer）", "第27章 L212"]
+      - ["works/necchi-bda.md", "creator_of", "1934年耐奇开发了更原创的产品BDA", "第27章 L212"]
+    note: "BDA 是本章唯一点名的「成功大批量制造」的意大利消费产品型号。"
+
+  - slug: "necchi-bda"
+    type: "work"
+    title: "耐奇 BDA 缝纫机"
+    en: "Necchi BDA"
+    sub_type: "appliance"
+    sec: "ch27.S05"
+    topic: "ch27-s05-appliances"
+    role: "supporting_work"
+    loc: "第27章 L212"
+    desc: "1934 年耐奇开发，比其模仿胜家的前代更原创，成为成功的大批量制造产品。"
+    trans: {name_original: "Necchi BDA", name_zh: "耐奇 BDA", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1934", "类型": "缝纫机", "评价": "原创、大批量制造成功"}
+    tags: [ch27, work, italy, appliance, sewing]
+    rel:
+      - ["institutions/necchi.md", "created_by", "1934年耐奇开发了更原创的产品BDA", "第27章 L212"]
+    note: "本章未描述 BDA 的具体形式，只给出「更原创」的判语。"
+
+  - slug: "la-pavoni"
+    type: "institution"
+    title: "帕沃尼"
+    en: "La Pavoni"
+    sub_type: "coffee_machine_manufacturer"
+    sec: "ch27.S05"
+    topic: "ch27-s05-coffee-makers"
+    role: "supporting_institution"
+    loc: "第27章 L216–L218"
+    desc: "最可能于 1905 年制造第一台意大利蒸馏咖啡机的厂商。20 世纪 20—30 年代转而生产供酒吧与餐厅使用的更大型机器。"
+    trans: {name_original: "La Pavoni", name_zh: "帕沃尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"1905": "首台蒸馏咖啡机", "1920—1930": "大型商用机"}
+    tags: [ch27, institution, italy, coffee, manufacturer]
+    rel:
+      - ["works/la-pavoni-espresso-machine.md", "creator_of", "第一台意大利蒸馏咖啡机最可能是1905年由帕沃尼（La Pavoni）制造的", "第27章 L216–L218"]
+    note: "原文此处被图版切断（L216 止于「帕沃尼（La」，L218 起于「Pavoni）」），拼合后为 La Pavoni。"
+
+  - slug: "la-pavoni-espresso-machine"
+    type: "work"
+    title: "帕沃尼蒸馏咖啡机"
+    en: "La Pavoni espresso machine"
+    sub_type: "appliance"
+    sec: "ch27.S05"
+    topic: "ch27-s05-coffee-makers"
+    role: "supporting_work"
+    loc: "第27章 L216–L218"
+    desc: "1905 年（最可能）由帕沃尼制造的第一台意大利蒸馏咖啡机：将水加热为蒸汽、通过精磨咖啡制作蒸馏咖啡。20—30 年代衍出供酒吧餐厅使用的大型机。"
+    trans: {name_original: "Macchina per caffè espresso", name_zh: "蒸馏咖啡机", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"年代": "1905（最可能）", "制造": "帕沃尼", "原理": "蒸汽过精磨咖啡", "衍生": "商用大型机"}
+    tags: [ch27, work, italy, coffee, appliance]
+    rel:
+      - ["institutions/la-pavoni.md", "created_by", "第一台意大利蒸馏咖啡机最可能是1905年由帕沃尼（La Pavoni）制造的", "第27章 L216–L218"]
+      - ["works/moka-express.md", "predecessor_of", "接着在20世纪20到30年代，开始为酒吧和餐厅生产更大型的产品", "第27章 L218"]
+    note: "本章用「最可能」限定，说明首台归属在史料上并不确定。"
+
+  - slug: "bialetti"
+    type: "institution"
+    title: "比亚乐堤公司"
+    en: "Bialetti"
+    sub_type: "housewares_manufacturer"
+    sec: "ch27.S05"
+    topic: "ch27-s05-coffee-makers"
+    role: "supporting_institution"
+    loc: "第27章 L218"
+    desc: "阿方索·比亚乐堤创办的金属制品企业，1933 年起销售摩卡壶。摩卡壶长期以手工方式制造，直到二战后由其子雷纳托以大批量生产拓展市场。"
+    trans: {name_original: "Bialetti", name_zh: "比亚乐堤", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"创办人": "阿方索·比亚乐堤", "1933": "摩卡壶上市", "战后": "雷纳托推动量产"}
+    tags: [ch27, institution, italy, housewares, manufacturer]
+    rel:
+      - ["persons/alfonso-bialetti.md", "associated_person", "1933年，阿方索·比亚乐堤（Alfonso Bialetti, 1888—1970）开始销售摩卡壶", "第27章 L218"]
+      - ["works/moka-express.md", "creator_of", "1933年，阿方索·比亚乐堤（Alfonso Bialetti, 1888—1970）开始销售摩卡壶（Moka Express）", "第27章 L218"]
+    note: "摩卡壶的「手工制造—战后量产」两段式，是意大利消费产品普遍轨迹的缩影。"
+
+  - slug: "alfonso-bialetti"
+    type: "person"
+    title: "阿方索·比亚乐堤"
+    en: "Alfonso Bialetti"
+    sub_type: "metalworker"
+    sec: "ch27.S05"
+    topic: "ch27-s05-coffee-makers"
+    role: "key_person"
+    loc: "第27章 L58"
+    desc: "金属工艺师与发明家，1933 年开始销售摩卡壶。本章强调他「并非装饰艺术家」，正因为是金属工艺师，才可能把当时昂贵的银质「20 世纪艺术运动」茶具咖啡具的设计语言下移到铝质家用器物上。"
+    trans: {name_original: "Alfonso Bialetti", name_zh: "阿方索·比亚乐堤", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1970", "身份": "金属工艺师、发明家", "1933": "摩卡壶上市", "关键": "非装饰艺术家"}
+    tags: [ch27, person, italy, metalwork, inventor]
+    rel:
+      - ["institutions/bialetti.md", "creator_of", "1933年，阿方索·比亚乐堤（Alfonso Bialetti, 1888—1970）开始销售摩卡壶", "第27章 L218"]
+      - ["works/moka-express.md", "creator_of", "这是一种小型家用铝质炉面蒸馏咖啡机", "第27章 L218"]
+    note: "「金属工艺师而非装饰艺术家」是本章解释摩卡壶形式来源的关键论据（L218）。"
+
+  - slug: "moka-express"
+    type: "work"
+    title: "摩卡壶"
+    en: "Moka Express"
+    sub_type: "houseware"
+    sec: "ch27.S05"
+    topic: "ch27-s05-coffee-makers"
+    role: "key_work"
+    loc: "第27章 L218"
+    desc: "1933 年上市的意大利小型家用铝质炉面蒸馏咖啡机。多面体造型暗示与装饰艺术运动的关系；30 年代成为意大利最先进的咖啡壶，但一直以手工方式制造，二战后才量产。"
+    trans: {name_original: "Moka Express", name_zh: "摩卡壶", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1933", "设计": "阿方索·比亚乐堤", "材料": "铝", "形式": "多面体", "生产": "手工至战后"}
+    tags: [ch27, work, italy, coffee, houseware, aluminium]
+    rel:
+      - ["persons/alfonso-bialetti.md", "created_by", "1933年，阿方索·比亚乐堤（Alfonso Bialetti, 1888—1970）开始销售摩卡壶（Moka Express）", "第27章 L218"]
+      - ["institutions/bialetti.md", "created_by", "但它一直采用手工艺的方式制造", "第27章 L218"]
+      - ["terms/art-deco.md", "influenced_by", "它的多面体造型暗示了与装饰艺术运动的关系", "第27章 L218"]
+    note: "图27.11 标注「阿方索·比亚乐堤，摩卡壶，1933年」，是本章唯一以设计者署名的家用器物。"
+
+  - slug: "radiomarelli"
+    type: "institution"
+    title: "马瑞利收音机公司"
+    en: "Radiomarelli"
+    sub_type: "radio_manufacturer"
+    sec: "ch27.S05"
+    topic: "ch27-s05-radio"
+    role: "supporting_institution"
+    loc: "第27章 L220"
+    desc: "1930 年由汽车电池制造商马瑞利电力公司创办，开始生产大批量制造的收音机以满足增长的大众需求——是意大利收音机从「工匠木壳家具」转向工业产品的起点。"
+    trans: {name_original: "Radiomarelli", name_zh: "马瑞利收音机公司", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1930", "母体": "马瑞利电力公司", "主业": "大批量收音机"}
+    tags: [ch27, institution, italy, radio, manufacturer]
+    rel:
+      - ["institutions/magneti-marelli.md", "derived_from", "一家由汽车电池制造商马瑞利电力公司（Magneti Marelli factory）创办的公司", "第27章 L220"]
+      - ["works/radio-balilla.md", "predecessor_of", "开始生产大批量制造的收音机来满足日益增长的大众需求", "第27章 L220"]
+    note: "汽车电气企业跨入家电，是意大利电器业常见的来源路径。"
+
+  - slug: "magneti-marelli"
+    type: "institution"
+    title: "马瑞利电力公司"
+    en: "Magneti Marelli"
+    sub_type: "electrical_manufacturer"
+    sec: "ch27.S05"
+    topic: "ch27-s05-radio"
+    role: "supporting_institution"
+    loc: "第27章 L212"
+    desc: "汽车电池与电气制造商，为 SCAEM 提供吸尘器电机，1930 年又衍生出 Radiomarelli 生产收音机。"
+    trans: {name_original: "Magneti Marelli", name_zh: "马瑞利电力公司", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"主业": "汽车电池与电气", "供件": "SCAEM 电机", "衍生": "Radiomarelli"}
+    tags: [ch27, institution, italy, electrical, manufacturer]
+    rel:
+      - ["institutions/scaem.md", "associated_institution", "采用一种马瑞利电机", "第27章 L212"]
+      - ["institutions/radiomarelli.md", "associated_institution", "一家由汽车电池制造商马瑞利电力公司（Magneti Marelli factory）创办的公司", "第27章 L220"]
+      - ["institutions/fiat.md", "associated_institution", "马瑞利电力公司", "第27章 L220"]
+    note: "马瑞利为菲亚特供应电气件，本章未明言隶属关系，只作「汽车电池制造商」。"
+
+  - slug: "radio-balilla"
+    type: "work"
+    title: "巴利拉收音机"
+    en: "Radio Balilla"
+    sub_type: "appliance"
+    sec: "ch27.S05"
+    topic: "ch27-s05-radio"
+    role: "key_work"
+    loc: "第27章 L225"
+    desc: "1937 年法西斯政权为宣传目的推出的受补贴廉价收音机，以 18 世纪热那亚反抗哈布斯堡的年轻人命名。「巴利拉」同时是法西斯官方青年组织与一款菲亚特汽车的名字——一个名字三重占用。"
+    trans: {name_original: "Radio Balilla", name_zh: "巴利拉收音机", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1937", "性质": "受补贴的廉价机", "命名": "18 世纪热那亚少年", "同名": "青年组织、菲亚特 508"}
+    tags: [ch27, work, italy, radio, propaganda]
+    rel:
+      - ["persons/mussolini.md", "associated_person", "法西斯政权为了达到宣传目的，大力促进人民购买收音机", "第27章 L225"]
+      - ["works/fiat-508-balilla.md", "associated_work", "巴利拉也是法西斯官方青年组织的名字和菲亚特的一款汽车的名字", "第27章 L225"]
+      - ["institutions/opera-nazionale-balilla.md", "associated_institution", "巴利拉也是法西斯官方青年组织的名字", "第27章 L225"]
+    note: "图27.12 作「巴利拉 650 收音机，1937 年」，型号 650 未在正文出现。"
+
+  - slug: "phonola"
+    type: "institution"
+    title: "弗诺拉公司"
+    en: "Phonola"
+    sub_type: "radio_manufacturer"
+    sec: "ch27.S05"
+    topic: "ch27-s05-radio"
+    role: "supporting_institution"
+    loc: "第27章 L227"
+    desc: "委托卡恰·多米尼奥尼与卡斯蒂格利奥尼兄弟设计 1939 年「弗诺拉」收音机的厂商。公司名很可能源自美国留声机「维克多」（Victrola）。"
+    trans: {name_original: "Phonola", name_zh: "弗诺拉", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"主业": "收音机", "1939": "弗诺拉收音机", "命名来源": "Victrola"}
+    tags: [ch27, institution, italy, radio, manufacturer]
+    rel:
+      - ["works/phonola-radio.md", "creator_of", "为弗诺拉公司设计的", "第27章 L227"]
+    note: "「名字很可能来自维克多」是本章的推测，用「很可能」保留不确定性。"
+
+  - slug: "phonola-radio"
+    type: "work"
+    title: "「弗诺拉」收音机"
+    en: "Phonola radio"
+    sub_type: "appliance"
+    sec: "ch27.S05"
+    topic: "ch27-s05-radio"
+    role: "key_work"
+    loc: "第27章 L227"
+    desc: "1939 年由卡恰·多米尼奥尼与利维奥、皮埃尔·加科莫·卡斯蒂格利奥尼为弗诺拉公司设计。第一款以合成树脂（胶）替代木壳的意大利收音机；多种颜色，倾斜控制面板与高出的扬声器使它像一台电话，便于公众认作机器。学者认为它是意大利第一款真正的工业设计产品。"
+    trans: {name_original: "Phonola", name_zh: "弗诺拉收音机", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1939", "设计": "卡恰·多米尼奥尼、卡斯蒂格利奥尼兄弟", "材料": "合成树脂", "特征": "倾斜面板、高扬声器、多色", "评价": "意大利首款真正工业设计产品"}
+    tags: [ch27, work, italy, radio, industrial_design, plastics]
+    rel:
+      - ["persons/luigi-caccia-dominioni.md", "created_by", "由建筑师卢吉·卡恰·多米尼奥尼（1913—？）、利维奥（1911—1979）和皮埃尔·加科莫·卡斯蒂格利奥尼", "第27章 L227"]
+      - ["persons/livio-castiglioni.md", "created_by", "利维奥（1911—1979）", "第27章 L227"]
+      - ["persons/pier-giacomo-castiglioni.md", "created_by", "皮埃尔·加科莫·卡斯蒂格利奥尼（Pier Giacomo Castiglioni, 1913—1968）", "第27章 L227"]
+      - ["institutions/phonola.md", "created_by", "为弗诺拉公司设计的", "第27章 L227"]
+    note: "「意大利第一款真正的工业设计产品」是「几位学者」的判断，本章以引述方式呈现，非作者定论。"
+
+  - slug: "luigi-caccia-dominioni"
+    type: "person"
+    title: "卢吉·卡恰·多米尼奥尼"
+    en: "Luigi Caccia Dominioni"
+    sub_type: "architect"
+    sec: "ch27.S05"
+    topic: "ch27-s05-radio"
+    role: "supporting_person"
+    loc: "第27章 L227"
+    desc: "建筑师，弗诺拉收音机三位设计者之一。原文生卒作「1913—？」，卒年空缺。"
+    trans: {name_original: "Luigi Caccia Dominioni", name_zh: "卢吉·卡恰·多米尼奥尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1913—？", "身份": "建筑师", "作品": "弗诺拉收音机"}
+    tags: [ch27, person, italy, architect, industrial_design]
+    rel:
+      - ["works/phonola-radio.md", "creator_of", "由建筑师卢吉·卡恰·多米尼奥尼（1913—？）", "第27章 L227"]
+    note: "原文卒年空缺，卡片照录「1913—？」，不补。"
+
+  - slug: "livio-castiglioni"
+    type: "person"
+    title: "利维奥·卡斯蒂格利奥尼"
+    en: "Livio Castiglioni"
+    sub_type: "designer"
+    sec: "ch27.S05"
+    topic: "ch27-s05-radio"
+    role: "supporting_person"
+    loc: "第27章 L227"
+    desc: "设计师，卡斯蒂格利奥尼三兄弟之长，弗诺拉收音机设计者之一。原文只称「利维奥（1911—1979）」，姓氏承后文兄弟名省略。"
+    trans: {name_original: "Livio Castiglioni", name_zh: "利维奥·卡斯蒂格利奥尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1911—1979", "身份": "设计师", "作品": "弗诺拉收音机"}
+    tags: [ch27, person, italy, designer, lighting]
+    rel:
+      - ["works/phonola-radio.md", "creator_of", "利维奥（1911—1979）", "第27章 L227"]
+      - ["persons/pier-giacomo-castiglioni.md", "associated_person", "利维奥（1911—1979）和皮埃尔·加科莫·卡斯蒂格利奥尼", "第27章 L227"]
+    note: "原文仅写名不写姓，姓氏按兄弟同姓补全；他是三兄弟中的长子。"
+
+  - slug: "pier-giacomo-castiglioni"
+    type: "person"
+    title: "皮埃尔·加科莫·卡斯蒂格利奥尼"
+    en: "Pier Giacomo Castiglioni"
+    sub_type: "designer"
+    sec: "ch27.S05"
+    topic: "ch27-s05-radio"
+    role: "supporting_person"
+    loc: "第27章 L227"
+    desc: "设计师、建筑师，弗诺拉收音机设计者之一。本章仅此一处，未涉及其战后与阿希尔·卡斯蒂格利奥尼的著名合作。"
+    trans: {name_original: "Pier Giacomo Castiglioni", name_zh: "皮埃尔·加科莫·卡斯蒂格利奥尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1913—1968", "身份": "设计师、建筑师", "作品": "弗诺拉收音机"}
+    tags: [ch27, person, italy, designer]
+    rel:
+      - ["works/phonola-radio.md", "creator_of", "皮埃尔·加科莫·卡斯蒂格利奥尼（Pier Giacomo Castiglioni, 1913—1968）", "第27章 L227"]
+      - ["persons/livio-castiglioni.md", "associated_person", "利维奥（1911—1979）和皮埃尔·加科莫·卡斯蒂格利奥尼", "第27章 L227"]
+    note: "三兄弟中第三人阿希尔（Achille）本章未提，战后才成为主角。"
+
+  - slug: "securit-radio"
+    type: "work"
+    title: "「安全」无线收音机"
+    en: "Securit radio"
+    sub_type: "appliance"
+    sec: "ch27.S05"
+    topic: "ch27-s05-radio"
+    role: "supporting_work"
+    loc: "第27章 L227"
+    desc: "阿比尼为 1940 年第七届三年展设计，被本章评为该展最精彩的收音机设计：把调谐器筒与话筒置于透明材料平板之下，平板由后面另一块板支撑。"
+    trans: {name_original: "Securit", name_zh: "安全", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1940", "设计": "阿比尼", "场合": "第七届三年展", "结构": "透明平板覆盖调谐筒与话筒"}
+    tags: [ch27, work, italy, radio, exhibition]
+    rel:
+      - ["persons/franco-albini.md", "created_by", "弗兰克·阿比尼设计的“安全”（Securit）无线收音机", "第27章 L227"]
+      - ["events/monza-triennale.md", "associated_event", "并在1940年第7届三年展上达到了高潮", "第27章 L227"]
+    note: "阿比尼在三年展上连做「单人公寓」与「安全」收音机，均以透明材料与框架语法取胜。"
+
+  - slug: "adriano-olivetti"
+    type: "person"
+    title: "阿德里亚诺·奥利维蒂"
+    en: "Adriano Olivetti"
+    sub_type: "industrialist"
+    sec: "ch27.S05"
+    topic: "ch27-s05-olivetti"
+    role: "key_person"
+    loc: "第27章 L239"
+    desc: "奥利维蒂创始人之子，1929 年任总经理，主导公司设计转向。赴美考察企业组织与生产的新理性主义方法：单件作业改流水作业，打字机制造时间由 12 小时降至 4 小时、产量增 30%。1931 年设「开发与公共实务部」，聘艺术家、设计师、诗人；把伊夫雷亚设想为理想工厂小镇。"
+    trans: {name_original: "Adriano Olivetti", name_zh: "阿德里亚诺·奥利维蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1960", "1929": "任总经理", "管理": "12 小时→4 小时、产量 +30%", "1931": "开发与公共实务部", "愿景": "伊夫雷亚理想工厂小镇"}
+    tags: [ch27, person, italy, industrialist, olivetti]
+    rel:
+      - ["institutions/olivetti.md", "associated_institution", "1929年担任奥利维蒂的总经理，主导了公司设计的转变", "第27章 L234"]
+      - ["persons/renato-zveteremich.md", "associated_person", "他任命与米兰艺术和设计圈联系紧密的雷纳托·泽维特瑞米奇", "第27章 L239"]
+      - ["persons/luigi-figini.md", "associated_person", "他任命“七人建筑师组织”成员菲吉尼和波里尼扩建奥利维蒂的伊夫雷亚（Ivrea）工厂", "第27章 L239"]
+      - ["persons/gino-pollini.md", "associated_person", "他任命“七人建筑师组织”成员菲吉尼和波里尼扩建奥利维蒂的伊夫雷亚（Ivrea）工厂", "第27章 L239"]
+      - ["works/olivetti-mpi.md", "associated_work", "阿德里亚诺管理下的第一款新产品是MPI", "第27章 L241"]
+    note: "本章把奥利维蒂视为「由顶级艺术家与管理层社会愿景共同引导」的公司典型（L251）。"
+
+  - slug: "renato-zveteremich"
+    type: "person"
+    title: "雷纳托·泽维特瑞米奇"
+    en: "Renato Zveteremich"
+    sub_type: "design_manager"
+    sec: "ch27.S05"
+    topic: "ch27-s05-olivetti"
+    role: "supporting_person"
+    loc: "第27章 L239"
+    desc: "与米兰艺术与设计圈联系紧密，1931 年被任命为奥利维蒂「开发与公共实务部」领导。"
+    trans: {name_original: "Renato Zveteremich", name_zh: "雷纳托·泽维特瑞米奇", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "生卒不详", "1931": "任开发与公共实务部领导", "背景": "米兰艺术设计圈"}
+    tags: [ch27, person, italy, design_manager, olivetti]
+    rel:
+      - ["institutions/olivetti.md", "associated_institution", "担任部门领导", "第27章 L239"]
+      - ["persons/adriano-olivetti.md", "associated_person", "他任命与米兰艺术和设计圈联系紧密的雷纳托·泽维特瑞米奇（Renato Zveteremich，生卒不详）担任部门领导", "第27章 L239"]
+    note: "「开发与公共实务部」是意大利最早的企业设计部门之一，早于多数欧美公司。"
+
+  - slug: "olivetti-mpi"
+    type: "work"
+    title: "MPI 便携打字机"
+    en: "Olivetti MPI"
+    sub_type: "typewriter"
+    sec: "ch27.S05"
+    topic: "ch27-s05-olivetti"
+    role: "key_work"
+    loc: "第27章 L241"
+    desc: "1932 年生产，奥利维蒂最早的便携打字机，由工程师阿尔多·马涅利设计（很可能得其兄、抽象艺术家阿尔伯托·马涅利协助）。首次将外壳从机械结构上分离；因减少部件而比上一代扁平许多，为后续便携机奠定基础。1935 年沙文斯基的海报把它呈现为面向新女性职员的打字机。"
+    trans: {name_original: "Olivetti MPI", name_zh: "MPI 便携打字机", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1932", "设计": "阿尔多·马涅利", "创新": "外壳与机械结构分离", "意义": "便携机原型", "海报": "沙文斯基 1935"}
+    tags: [ch27, work, italy, typewriter, office, olivetti]
+    rel:
+      - ["institutions/olivetti.md", "created_by", "阿德里亚诺管理下的第一款新产品是MPI", "第27章 L241"]
+      - ["persons/aldo-magnelli.md", "created_by", "由工程师阿尔多·马涅利（Aldo Magnelli，生卒不详）设计", "第27章 L243"]
+      - ["persons/alberto-magnelli.md", "contributor_to", "很可能得到了他的兄弟、抽象艺术家阿尔伯托·马涅利（Alberto Magnelli, 1888—1971）的帮助", "第27章 L243"]
+      - ["persons/xanti-schawinsky.md", "associated_person", "1935年艺术家桑迪·沙文斯基（Xanti Schawinsky）设计的海报上", "第27章 L243"]
+    note: "「外壳第一次从机械结构上分离」是本章对奥利维蒂设计史的核心判断（L243）。"
+
+  - slug: "aldo-magnelli"
+    type: "person"
+    title: "阿尔多·马涅利"
+    en: "Aldo Magnelli"
+    sub_type: "engineer"
+    sec: "ch27.S05"
+    topic: "ch27-s05-olivetti"
+    role: "supporting_person"
+    loc: "第27章 L243"
+    desc: "工程师，MPI 打字机设计者，可能得到其兄、抽象艺术家阿尔伯托·马涅利的协助。原文生卒不详。"
+    trans: {name_original: "Aldo Magnelli", name_zh: "阿尔多·马涅利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "生卒不详", "身份": "工程师", "作品": "MPI 打字机"}
+    tags: [ch27, person, italy, engineer, olivetti]
+    rel:
+      - ["works/olivetti-mpi.md", "creator_of", "由工程师阿尔多·马涅利（Aldo Magnelli，生卒不详）设计", "第27章 L243"]
+      - ["persons/alberto-magnelli.md", "associated_person", "很可能得到了他的兄弟、抽象艺术家阿尔伯托·马涅利", "第27章 L243"]
+    note: "工程师与艺术家兄弟合作，是奥利维蒂「技术＋艺术」组织方式的家庭版缩影。"
+
+  - slug: "alberto-magnelli"
+    type: "person"
+    title: "阿尔伯托·马涅利"
+    en: "Alberto Magnelli"
+    sub_type: "painter"
+    sec: "ch27.S05"
+    topic: "ch27-s05-olivetti"
+    role: "context_person"
+    loc: "第27章 L243"
+    desc: "抽象艺术家，MPI 打字机设计者阿尔多·马涅利之兄，可能参与该机的造型工作。本章以「很可能」限定这一参与。"
+    trans: {name_original: "Alberto Magnelli", name_zh: "阿尔伯托·马涅利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1971", "身份": "抽象艺术家", "关联": "MPI 造型（可能）"}
+    tags: [ch27, person, italy, painter, abstract]
+    rel:
+      - ["works/olivetti-mpi.md", "contributor_to", "很可能得到了他的兄弟、抽象艺术家阿尔伯托·马涅利（Alberto Magnelli, 1888—1971）的帮助", "第27章 L243"]
+    note: "「很可能」为原文措辞，说明史料仅有间接证据。"
+
+  - slug: "xanti-schawinsky"
+    type: "person"
+    title: "桑迪·沙文斯基"
+    en: "Xanti Schawinsky"
+    sub_type: "graphic_designer"
+    sec: "ch27.S05"
+    topic: "ch27-s05-olivetti"
+    role: "key_person"
+    loc: "第27章 L245"
+    desc: "艺术家，有包豪斯经历。为奥利维蒂设计 MPI 海报（1935，着色拼贴照片）与新的小写字母标志；参与「工作室42号」设计；一度管理公司广告部门，1936 年离往美国。其海报强化了奥利维蒂的时尚感（彩图38）。"
+    trans: {name_original: "Xanti Schawinsky", name_zh: "桑迪·沙文斯基", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"身份": "艺术家、平面设计师", "背景": "包豪斯", "1935": "MPI 海报", "标志": "小写字母 Logo", "1936": "赴美"}
+    tags: [ch27, person, italy, graphic_design, bauhaus, olivetti]
+    rel:
+      - ["works/olivetti-mpi.md", "influenced_by", "1935年艺术家桑迪·沙文斯基（Xanti Schawinsky）设计的海报上", "第27章 L243"]
+      - ["institutions/olivetti.md", "associated_institution", "阿德里亚诺最初聘请他管理公司广告部门", "第27章 L249"]
+      - ["works/olivetti-studio-42.md", "creator_of", "因而聘请了桑迪·沙文斯基和两位建筑师", "第27章 L245"]
+    note: "沙文斯基的奥利维蒂标志「采用大的小写字母」并「代表打字机键盘上的字符」（L243）。"
+
+  - slug: "olivetti-studio-42"
+    type: "work"
+    title: "「工作室42号」打字机"
+    en: "Olivetti Studio 42"
+    sub_type: "typewriter"
+    sec: "ch27.S05"
+    topic: "ch27-s05-olivetti"
+    role: "supporting_work"
+    loc: "第27章 L245"
+    desc: "1935 年开始销售的第二台打字机，由沙文斯基与菲吉尼、波里尼、工程师勒扎提合作设计。家庭与办公室两用；外壳比 MPI 大，但打破早期方正垂直的造型，且色彩多样而非清一色黑。"
+    trans: {name_original: "Olivetti Studio 42", name_zh: "工作室42号", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1935", "设计": "沙文斯基、菲吉尼、波里尼、勒扎提", "用途": "家用＋办公", "特征": "非方正、多色"}
+    tags: [ch27, work, italy, typewriter, olivetti]
+    rel:
+      - ["institutions/olivetti.md", "created_by", "阿德里亚诺领导下开发的第二台打字机是公司1935年开始销售的“工作室42号”打字机", "第27章 L245"]
+      - ["persons/xanti-schawinsky.md", "created_by", "聘请了桑迪·沙文斯基和两位建筑师", "第27章 L245"]
+      - ["persons/luigi-figini.md", "created_by", "两位建筑师——菲吉尼、波里尼", "第27章 L245"]
+      - ["persons/gino-pollini.md", "created_by", "两位建筑师——菲吉尼、波里尼", "第27章 L245"]
+      - ["persons/ottavio-luzzati.md", "created_by", "与工程师奥塔维奥·勒扎提（Ottavio Luzzati，生卒不详）合作设计这款产品", "第27章 L245"]
+    note: "「不是为了更易于搭配家居环境而使用的黑色」——多色化是它从家具转为产品的关键一步。"
+
+  - slug: "ottavio-luzzati"
+    type: "person"
+    title: "奥塔维奥·勒扎提"
+    en: "Ottavio Luzzati"
+    sub_type: "engineer"
+    sec: "ch27.S05"
+    topic: "ch27-s05-olivetti"
+    role: "supporting_person"
+    loc: "第27章 L245"
+    desc: "工程师，「工作室42号」设计团队成员之一。原文生卒不详。"
+    trans: {name_original: "Ottavio Luzzati", name_zh: "奥塔维奥·勒扎提", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "生卒不详", "身份": "工程师", "作品": "工作室42号"}
+    tags: [ch27, person, italy, engineer, olivetti]
+    rel:
+      - ["works/olivetti-studio-42.md", "creator_of", "工程师奥塔维奥·勒扎提（Ottavio Luzzati，生卒不详）", "第27章 L245"]
+    note: "本章只列名，未述其具体贡献。"
+
+  - slug: "olivetti-summa"
+    type: "work"
+    title: "「大全」计算器"
+    en: "Olivetti Summa"
+    sub_type: "calculator"
+    sec: "ch27.S05"
+    topic: "ch27-s05-olivetti"
+    role: "supporting_work"
+    loc: "第27章 L247"
+    desc: "1940 年尼佐里为奥利维蒂设计的第一款产品，圆润造型成为战后尼佐里打字机的主要特点。"
+    trans: {name_original: "Summa", name_zh: "大全", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1940", "设计": "尼佐里", "类型": "计算器", "特征": "圆润造型"}
+    tags: [ch27, work, italy, calculator, olivetti]
+    rel:
+      - ["persons/marcello-nizzoli.md", "creator_of", "他为这家公司设计的第一款产品是1940年的“大全”（Summa）计算器", "第27章 L247"]
+      - ["institutions/olivetti.md", "created_by", "为这家公司设计的第一款产品", "第27章 L247"]
+    note: "原文 L247 开头「到阿德里亚诺，对方邀请他设计公司产品」为主语缺失的残句，从上下文推知主语为尼佐里。"
+
+  - slug: "leonardo-sinisgalli"
+    type: "person"
+    title: "列奥纳多·斯尼斯戈利"
+    en: "Leonardo Sinisgalli"
+    sub_type: "poet"
+    sec: "ch27.S05"
+    topic: "ch27-s05-olivetti"
+    role: "supporting_person"
+    loc: "第27章 L249"
+    desc: "诗人、数学家、艺术家。1936 年沙文斯基赴美后继任奥利维蒂广告部领导。战后奥利维蒂广告世界闻名，他与平托里起了重要作用。"
+    trans: {name_original: "Leonardo Sinisgalli", name_zh: "列奥纳多·斯尼斯戈利", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1908—1981", "身份": "诗人、数学家", "1936": "广告部领导", "影响": "战后奥利维蒂广告"}
+    tags: [ch27, person, italy, poet, advertising, olivetti]
+    rel:
+      - ["institutions/olivetti.md", "associated_institution", "成为了广告部的领导", "第27章 L249"]
+      - ["persons/giovanni-pintori.md", "associated_person", "接着诗人、数学家、艺术家列奥纳多·斯尼斯戈利（Leonardo Sinisgalli, 1908—1981）和乔凡尼·平托里", "第27章 L249"]
+    note: "诗人兼数学家主持企业广告，是奥利维蒂「技术—人文」并置的典型人事安排。"
+
+  - slug: "giovanni-pintori"
+    type: "person"
+    title: "乔瓦尼·平托里"
+    en: "Giovanni Pintori"
+    sub_type: "graphic_designer"
+    sec: "ch27.S05"
+    topic: "ch27-s05-olivetti"
+    role: "key_person"
+    loc: "第27章 L249"
+    desc: "平面设计师，曾在佩西科、帕加诺、尼佐里执教的蒙扎 ISIA 学艺术。1936 年起与斯尼斯戈利共同领导奥利维蒂广告部，战后使奥利维蒂广告世界闻名。"
+    trans: {name_original: "Giovanni Pintori", name_zh: "乔瓦尼·平托里", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"身份": "平面设计师", "学历": "蒙扎 ISIA", "1936": "奥利维蒂广告部领导", "影响": "战后广告"}
+    tags: [ch27, person, italy, graphic_design, olivetti]
+    rel:
+      - ["institutions/olivetti.md", "associated_institution", "成为了广告部的领导", "第27章 L249"]
+      - ["institutions/isia.md", "associated_institution", "平托里曾经在佩西科、帕加诺和尼佐里执教的蒙扎ISIA学习艺术", "第27章 L249"]
+      - ["persons/leonardo-sinisgalli.md", "associated_person", "和乔凡尼·平托里（Giovanni Pintori）成为了广告部的领导", "第27章 L249"]
+    note: "ISIA 出身的平面设计师由此进入企业，形成意大利企业形象设计的师承链。"
+
+  - slug: "constantino-nivola"
+    type: "person"
+    title: "康斯坦丁诺·尼沃拉"
+    en: "Constantino Nivola"
+    sub_type: "artist"
+    sec: "ch27.S05"
+    topic: "ch27-s05-olivetti"
+    role: "context_person"
+    loc: "第27章 L249"
+    desc: "艺术家，曾在蒙扎 ISIA 与平托里同学，后为奥利维蒂广告做出贡献。本章仅列名。"
+    trans: {name_original: "Constantino Nivola", name_zh: "康斯坦丁诺·尼沃拉", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1911—1988", "身份": "艺术家", "学历": "蒙扎 ISIA", "关联": "奥利维蒂广告"}
+    tags: [ch27, person, italy, artist, olivetti]
+    rel:
+      - ["institutions/olivetti.md", "associated_institution", "如同样在蒙扎的ISIA和平托里一起学习过的康斯坦丁诺·尼沃拉", "第27章 L249"]
+      - ["persons/giovanni-pintori.md", "associated_person", "同样在蒙扎的ISIA和平托里一起学习过的", "第27章 L249"]
+    note: "尼沃拉后赴美，与泽村等合作，本章未涉。"
+
+  - slug: "luigi-veronesi"
+    type: "person"
+    title: "路易吉·韦罗内西"
+    en: "Luigi Veronesi"
+    sub_type: "artist"
+    sec: "ch27.S05"
+    topic: "ch27-s05-olivetti"
+    role: "context_person"
+    loc: "第27章 L249"
+    desc: "抽象画家、摄影师，为奥利维蒂广告做出贡献。本章仅列名。"
+    trans: {name_original: "Luigi Veronesi", name_zh: "路易吉·韦罗内西", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1908—1998", "身份": "抽象画家、摄影师", "关联": "奥利维蒂广告"}
+    tags: [ch27, person, italy, artist, photography, olivetti]
+    rel:
+      - ["institutions/olivetti.md", "associated_institution", "抽象派画家和摄影师路易吉·韦罗内西（Luigi Veronesi, 1908—1998）", "第27章 L249"]
+    note: "他的抽象—摄影实践是意大利企业广告视觉语言的重要来源，本章未展开。"

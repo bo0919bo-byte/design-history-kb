@@ -1,0 +1,646 @@
+  - slug: "gruppo-7"
+    type: "institution"
+    title: "七人组"
+    en: "Gruppo 7"
+    sub_type: "architects_collective"
+    sec: "ch27.S04"
+    topic: "ch27-s04-gruppo-7"
+    role: "key_institution"
+    loc: "第27章 L58"
+    desc: "1926 年末起发表文章、1927 年第三届蒙扎双年展展出建筑草图的一小群米兰理工毕业生。自称「新精神的代言人」，既反「20 世纪艺术运动」也反未来主义，推崇勒·柯布西耶、风格派与俄国先锋派。成员七人：菲吉尼、波里尼、特拉尼、里贝拉、弗列特、拉科、拉瓦。"
+    trans: {name_original: "Gruppo 7", name_zh: "七人组", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"成立": "1926 年末", "成员": "菲吉尼、波里尼、特拉尼、里贝拉、弗列特、拉科、拉瓦", "立场": "反 20 世纪艺术运动、反未来主义", "推崇": "柯布西耶、风格派、俄国先锋派", "别称": "理性主义者"}
+    tags: [ch27, institution, italy, architecture, rationalism]
+    rel:
+      - ["terms/rationalism-italian.md", "influenced_by", "他们逐渐被称为“理性主义者”，因为他们支持欧洲现代主义运动中严格设计的建筑", "第27章 L145"]
+      - ["persons/luigi-figini.md", "member_of", "七人组的成员包括卢吉·菲吉尼（Luigi Figini, 1904—1943）", "第27章 L145"]
+      - ["persons/gino-pollini.md", "member_of", "基诺·波里尼（Gino Pollini, 1903—1991）", "第27章 L145"]
+      - ["persons/giuseppe-terragni.md", "member_of", "居赛皮·特拉尼（Giuseppe Terragni, 1904—1943）", "第27章 L145"]
+      - ["persons/adalberto-libera.md", "member_of", "阿戴尔博托·里贝拉（Adalberto Libera, 1903—1963）", "第27章 L58"]
+      - ["persons/le-corbusier.md", "influenced_by", "他们最推崇的外国建筑师和设计运动是勒·柯布西耶、风格派以及俄国的先锋派运动", "第27章 L145"]
+      - ["terms/de-stijl-movement.md", "influenced_by", "他们最推崇的外国建筑师和设计运动是勒·柯布西耶、风格派以及俄国的先锋派运动", "第27章 L145"]
+      - ["events/monza-triennale.md", "associated_event", "展览上展出了“七人组”（Gruppo 7）设计的现代主义建筑的草图", "第27章 L145"]
+      - ["terms/novecento-movement.md", "challenged_by", "他们既反对“20世纪艺术运动”，也反对未来主义", "第27章 L145"]
+    note: "「七人组」是自称，「理性主义者」是他称（L145）；本章两名并用，指同一批人。"
+
+  - slug: "rationalism-italian"
+    type: "term"
+    title: "意大利理性主义"
+    en: "Italian Rationalism"
+    sub_type: "movement"
+    sec: "ch27.S04"
+    topic: "ch27-s04-gruppo-7"
+    role: "key_term"
+    loc: "第27章 L58"
+    desc: "七人组所代表的建筑路线，主张欧洲现代主义式的严格设计。本章把它与未来主义（以手工艺为创意来源）、「20 世纪艺术运动」（倡导舒适生活却拒绝技术潜力）并置，判其「最适合来创作电屋」。1930 年代中期后因纪念式古典主义的排挤而被排除于所有重要政府项目之外。"
+    trans: {name_original: "Razionalismo italiano", name_zh: "意大利理性主义", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"代表": "七人组", "主张": "严格设计的现代建筑", "对手": "纪念式古典主义", "判断": "最适合工业时代住宅"}
+    tags: [ch27, term, italy, architecture, rationalism]
+    rel:
+      - ["institutions/gruppo-7.md", "associated_institution", "他们逐渐被称为“理性主义者”", "第27章 L145"]
+      - ["terms/novecento-movement.md", "challenged_by", "他们既反对“20世纪艺术运动”，也反对未来主义", "第27章 L145"]
+      - ["terms/second-futurism.md", "challenged_by", "他们既反对“20世纪艺术运动”，也反对未来主义", "第27章 L145"]
+      - ["works/electric-house.md", "associated_work", "都不如理性主义者适合来创作“电屋”", "第27章 L155"]
+    note: "本章不把理性主义当作统一学派，而当作在三年展上求生存的一条路线（L157）。"
+
+  - slug: "luigi-figini"
+    type: "person"
+    title: "卢吉·菲吉尼"
+    en: "Luigi Figini"
+    sub_type: "architect"
+    sec: "ch27.S04"
+    topic: "ch27-s04-figini-pollini"
+    role: "key_person"
+    loc: "第27章 L145"
+    desc: "七人组成员，米兰理工毕业。与波里尼长期合作：1933 年第五届三年展设计「电屋」（受爱迪生公司资助），1932 年在佩西科主持的百万画廊展出家具，次年赢得国家留声机公司的无线留声机设计比赛，第六届三年展以迷你书桌再获家具设计奖。始终未接受法西斯党委托。"
+    trans: {name_original: "Luigi Figini", name_zh: "卢吉·菲吉尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1943", "身份": "建筑师", "组织": "七人组", "1933": "电屋", "1934": "留声机原型", "立场": "未受法西斯委托"}
+    tags: [ch27, person, italy, architect, rationalism]
+    rel:
+      - ["institutions/gruppo-7.md", "member_of", "七人组的成员包括卢吉·菲吉尼（Luigi Figini, 1904—1943）", "第27章 L145"]
+      - ["persons/gino-pollini.md", "associated_person", "菲吉尼和波里尼接受了这个委托", "第27章 L153"]
+      - ["works/electric-house.md", "creator_of", "菲吉尼和波里尼接受了这个委托，并邀请了", "第27章 L153"]
+      - ["institutions/million-gallery.md", "associated_institution", "1932年，他们在厄多纳多·佩西科担任总监的米兰“百万画廊”展出了他们设计的家具", "第27章 L173"]
+      - ["works/wireless-gramophone-prototype.md", "creator_of", "第二年，他们赢得了国家留声机公司资助的无线留声机设计比赛", "第27章 L173"]
+    note: "菲吉尼与波里尼在本章几乎总以「菲吉尼和波里尼」并称，是意大利理性主义最稳定的双人组合。"
+
+  - slug: "gino-pollini"
+    type: "person"
+    title: "基诺·波里尼"
+    en: "Gino Pollini"
+    sub_type: "architect"
+    sec: "ch27.S04"
+    topic: "ch27-s04-figini-pollini"
+    role: "key_person"
+    loc: "第27章 L173"
+    desc: "七人组成员，与菲吉尼合作完成电屋、无线留声机原型、迷你书桌与小别墅。其立场为「家具不得不服从建筑的风格，从属于建筑物同样的规则」。"
+    trans: {name_original: "Gino Pollini", name_zh: "基诺·波里尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1991", "身份": "建筑师", "组织": "七人组", "合作者": "菲吉尼", "主张": "家具服从建筑"}
+    tags: [ch27, person, italy, architect, rationalism]
+    rel:
+      - ["institutions/gruppo-7.md", "member_of", "基诺·波里尼（Gino Pollini, 1903—1991）", "第27章 L145"]
+      - ["persons/luigi-figini.md", "associated_person", "菲吉尼和波里尼接受了这个委托", "第27章 L153"]
+      - ["works/electric-house.md", "creator_of", "菲吉尼和波里尼接受了这个委托，并邀请了", "第27章 L153"]
+    note: "「家具服从建筑」是 1932 年百万画廊展的宣言式主张，为意大利理性主义家具定调（L173）。"
+
+  - slug: "electric-house"
+    type: "work"
+    title: "「电屋」"
+    en: "Casa Elettrica"
+    sub_type: "demonstration_house"
+    sec: "ch27.S04"
+    topic: "ch27-s04-electric-house"
+    role: "key_work"
+    loc: "第27章 L153"
+    desc: "1933 年第五届米兰三年展上的电气化示范住宅，爱迪生公司资助，菲吉尼与波里尼主持、多位建筑师参与。玻璃立面与平屋顶的直线型体量；两层起居室与勃通尼设计的厨房按泰勒制效率组织，并吸收法兰克福厨房的特点。与三年前斯图加特威森霍夫相比并不更出众，但在意大利语境下是「向新的生活方式吹响的号角」。"
+    trans: {name_original: "Casa Elettrica", name_zh: "电屋", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"年代": "1933", "场合": "第五届米兰三年展", "资助": "爱迪生公司", "主持": "菲吉尼、波里尼", "特征": "玻璃立面、平屋顶、电气化厨房", "参照": "法兰克福厨房、泰勒制"}
+    tags: [ch27, work, italy, architecture, housing, electricity]
+    rel:
+      - ["persons/luigi-figini.md", "created_by", "菲吉尼和波里尼接受了这个委托", "第27章 L153"]
+      - ["persons/gino-pollini.md", "created_by", "菲吉尼和波里尼接受了这个委托", "第27章 L153"]
+      - ["persons/piero-bottoni.md", "contributor_to", "两层的起居室以及皮耶罗·勃通尼（Piero Bottoni）设计的厨房", "第27章 L155"]
+      - ["persons/frederick-winslow-taylor.md", "influenced_by", "都基于弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的提高效率的方法", "第27章 L155"]
+      - ["works/frankfurt-kitchen.md", "influenced_by", "它也加入了法国的法兰克福厨房的特点", "第27章 L155"]
+      - ["events/monza-triennale.md", "associated_event", "1933年才永久搬迁到米兰，在那次三年展上", "第27章 L153"]
+      - ["terms/rationalism-italian.md", "influenced", "都不如理性主义者适合来创作“电屋”", "第27章 L155"]
+    note: "图注作「“供电的卡萨”别墅」（图27.08），正文作「电屋」，同一建筑；原文另称法兰克福厨房为「法国的」，属误植。"
+
+  - slug: "piero-bottoni"
+    type: "person"
+    title: "皮耶罗·勃通尼"
+    en: "Piero Bottoni"
+    sub_type: "architect"
+    sec: "ch27.S04"
+    topic: "ch27-s04-electric-house"
+    role: "supporting_person"
+    loc: "第27章 L155"
+    desc: "建筑师，参与电屋厨房设计。1929 年设计了一款意大利最具原创性的钢管椅，当时多家意大利公司拒绝生产，后被国际家具制造商索尼特-穆图斯选中。"
+    trans: {name_original: "Piero Bottoni", name_zh: "皮耶罗·勃通尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1973", "身份": "建筑师", "1933": "电屋厨房", "1929": "钢管椅", "遭遇": "国内拒产、被 Thonet-Mundus 选中"}
+    tags: [ch27, person, italy, architect, steel_furniture]
+    rel:
+      - ["works/electric-house.md", "contributor_to", "两层的起居室以及皮耶罗·勃通尼（Piero Bottoni）设计的厨房", "第27章 L155"]
+      - ["works/bottoni-steel-chair.md", "creator_of", "最具有原创性的钢管座椅之一出自建筑师皮耶罗·勃通尼(Piero Bottoni, 1903—1973)之手", "第27章 L198"]
+      - ["institutions/thonet-mundus.md", "associated_institution", "直到后来它被国际家具制造商索尼特-穆图斯（Thonet-Mundus）选中", "第27章 L198"]
+    note: "原文两处写法「勃通尼」（L155、L198 与图27.08 注），通行作「博托尼」。"
+
+  - slug: "fascist-apartment"
+    type: "work"
+    title: "「法西斯公寓」"
+    en: "Casa del Fascio, Como"
+    sub_type: "public_building"
+    sec: "ch27.S04"
+    topic: "ch27-s04-fascist-apartment"
+    role: "key_work"
+    loc: "第27章 L164"
+    desc: "特拉尼 1932 年设计于科莫、1936 年完工，受其兄（科莫市长）委托。基于几何比例，在网格化立面上运用正负空间。室内延续同一理性秩序：主会议室的弯管椅介于德国直线形与「鲜花样式」的柔和之间，墙面壁画由拉迪斯绘制，以程式化的墨索里尼肖像作为抽象构成中唯一的图像元素。"
+    trans: {name_original: "Casa del Fascio", name_zh: "法西斯宫", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"设计": "1932", "完工": "1936", "地点": "科莫", "建筑师": "特拉尼", "壁画": "拉迪斯", "委托": "科莫市长（特拉尼之兄）"}
+    tags: [ch27, work, italy, architecture, rationalism, fascism]
+    rel:
+      - ["persons/giuseppe-terragni.md", "created_by", "它是由七人组中的朱赛普·特拉尼1932年在科莫小城设计的，于1936年完工", "第27章 L164"]
+      - ["persons/mario-radice.md", "contributor_to", "它是由一名科莫艺术家马里奥·拉迪斯（Mario Radice, 1898—1987）绘制的", "第27章 L164"]
+      - ["persons/mussolini.md", "visualized_in", "拉迪斯放上了一幅程式化的墨索里尼的肖像", "第27章 L164"]
+      - ["terms/rationalism-italian.md", "instantiates", "他在“法西斯公寓”中采用的冷静的理性主义", "第27章 L164"]
+    note: "本章译作「法西斯公寓」，通行译「法西斯宫」（科莫）；它是理性主义者唯一重要的法西斯党项目（L164）。"
+
+  - slug: "mario-radice"
+    type: "person"
+    title: "马里奥·拉迪斯"
+    en: "Mario Radice"
+    sub_type: "painter"
+    sec: "ch27.S04"
+    topic: "ch27-s04-fascist-apartment"
+    role: "supporting_person"
+    loc: "第27章 L164"
+    desc: "科莫画家，为法西斯公寓主会议室绘制几何壁画，深受莱热、凡·杜斯堡与蒙德里安影响；在整体抽象构成中只放入一幅程式化的墨索里尼肖像作为唯一的图像元素。"
+    trans: {name_original: "Mario Radice", name_zh: "马里奥·拉迪斯", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1987", "身份": "画家", "地点": "科莫", "影响": "莱热、凡·杜斯堡、蒙德里安", "作品": "法西斯公寓壁画"}
+    tags: [ch27, person, italy, painter, abstract]
+    rel:
+      - ["works/fascist-apartment.md", "contributor_to", "它是由一名科莫艺术家马里奥·拉迪斯（Mario Radice, 1898—1987）绘制的", "第27章 L164"]
+    note: "拉迪斯是意大利抽象艺术的关键人物，本章只以壁画作者身份出现。"
+
+  - slug: "edoardo-persico"
+    type: "person"
+    title: "埃多阿尔多·佩西科"
+    en: "Edoardo Persico"
+    sub_type: "critic"
+    sec: "ch27.S04"
+    topic: "ch27-s04-persico-nizzoli"
+    role: "key_person"
+    loc: "第27章 L162"
+    desc: "批评家、编辑、设计师、组织者，反法西斯者。推动 ISIA 课程现代化；主持米兰百万画廊；与尼佐里合作金质奖章大厅与派克笔商店；主编 Casabella，把德意志制造联盟展区读作「一种道德体系，一种社会秩序」；1936 年第六届三年展开幕时去世。"
+    trans: {name_original: "Edoardo Persico", name_zh: "埃多阿尔多·佩西科", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1936", "身份": "批评家、编辑、设计师", "立场": "反法西斯", "主编": "Casabella", "1936": "三年展开幕时去世"}
+    tags: [ch27, person, italy, critic, editor, rationalism]
+    rel:
+      - ["institutions/isia.md", "associated_institution", "如批评家厄多纳多·佩西科（Edoardo Persico, 1900—1936）以及建筑师朱赛佩·帕加诺", "第27章 L119"]
+      - ["works/gold-medal-hall.md", "creator_of", "它由现代主义批评家厄多纳多·佩西科（Edoardo Persico）和画家及海报艺术家", "第27章 L166"]
+      - ["works/parker-pen-shop.md", "creator_of", "同年，佩西科和尼佐里合作为米兰的“派克笔”公司设计了两项商业空间设计", "第27章 L168"]
+      - ["institutions/million-gallery.md", "associated_institution", "在厄多纳多·佩西科担任总监的米兰“百万画廊”", "第27章 L173"]
+      - ["publications/casa-bella-magazine.md", "associated_work", "在帕加诺和批评家厄多纳多·佩西科的主持下", "第27章 L149"]
+      - ["terms/rationalism-italian.md", "influenced_by", "由于厄多纳多·佩西科很快成为了理性主义设计的首要倡导者", "第27章 L162"]
+    note: "原文译名三形：「厄多纳多·佩西科」（L119、L149、L162、L173）、「埃多阿尔多」无出现；卡片统一「埃多阿尔多」，note 记原文。"
+
+  - slug: "gold-medal-hall"
+    type: "work"
+    title: "「金质奖章大厅」"
+    en: "Hall of Gold Medals"
+    sub_type: "exhibition_installation"
+    sec: "ch27.S04"
+    topic: "ch27-s04-persico-nizzoli"
+    role: "key_work"
+    loc: "第27章 L45"
+    desc: "1934 年「意大利航空展」中的展区，佩西科与尼佐里设计。以网格直线型框架悬挂照片板与文字，叙述 26 名一战意大利飞行员的授勋事迹。佩西科可能把它当作以理性结构与信息型平面设计破坏「法西斯革命展」情感宣传的方式。"
+    trans: {name_original: "Salone delle Medaglie d'Oro", name_zh: "金质奖章大厅", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"年代": "1934", "场合": "意大利航空展", "设计": "佩西科、尼佐里", "内容": "26 名飞行员授勋", "手法": "网格框架＋照片板＋文字"}
+    tags: [ch27, work, italy, exhibition, graphic_design]
+    rel:
+      - ["persons/edoardo-persico.md", "created_by", "与罗马展览形成对比的另一个夸张的设计是1934年“意大利航空展”中的“金质奖章大厅”", "第27章 L166"]
+      - ["persons/marcello-nizzoli.md", "created_by", "和画家及海报艺术家，后担任奥利维蒂公司首席设计师的马赛罗·尼佐里（Marcello Nizzoli, 1887—1969）共同设计", "第27章 L166"]
+    note: "这套「照片板＋网格」装置在 1936 年三年展被广泛复用（L183），是意大利展览设计的方法转折点。"
+
+  - slug: "parker-pen-shop"
+    type: "work"
+    title: "派克笔米兰商店"
+    en: "Parker Pen shop, Milan"
+    sub_type: "interior"
+    sec: "ch27.S04"
+    topic: "ch27-s04-persico-nizzoli"
+    role: "key_work"
+    loc: "第27章 L168"
+    desc: "1934 年佩西科与尼佐里为派克笔公司设计的两项商业空间。以玻璃为主要材料：玻璃充当巨大无衬线字母的背景，字母在橱窗上拼出公司名；玻璃组成透明方盒，钢笔垂直挂在其中，框于窄黑金属条。李特认为严格的几何规则可能被当作「脱离国家命令之外设计的可能性」。"
+    trans: {name_original: "Parker Pen shop", name_zh: "派克笔商店", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1934", "设计": "佩西科、尼佐里", "地点": "米兰", "材料": "玻璃、窄黑金属条", "手法": "无衬线字母＋透明方盒陈列"}
+    tags: [ch27, work, italy, interior, retail, graphic_design]
+    rel:
+      - ["persons/edoardo-persico.md", "created_by", "同年，佩西科和尼佐里合作为米兰的“派克笔”公司设计了两项商业空间设计", "第27章 L168"]
+      - ["persons/marcello-nizzoli.md", "created_by", "同年，佩西科和尼佐里合作为米兰的“派克笔”公司设计了两项商业空间设计", "第27章 L168"]
+      - ["works/room-for-a-man.md", "predecessor_of", "实际上它等于佩西科和尼佐里的派克钢笔商店的国内版", "第27章 L188"]
+    note: "派克为美国公司，本章强调正是这一点使理性主义设计得以被采用而非「20 世纪艺术风格」（L168）。"
+
+  - slug: "giovanni-muzio"
+    type: "person"
+    title: "乔瓦尼·穆齐奥"
+    en: "Giovanni Muzio"
+    sub_type: "architect"
+    sec: "ch27.S04"
+    topic: "ch27-s04-monza-triennale"
+    role: "supporting_person"
+    loc: "第27章 L58"
+    desc: "米兰建筑师，「20 世纪艺术运动」风格的代表，设计米兰新「艺术宫」——1933 年第五届起三年展的永久场址。本章把他列为传统主义一方，与佩西科、尼佐里所支持的适度现代主义相对。"
+    trans: {name_original: "Giovanni Muzio", name_zh: "乔瓦尼·穆齐奥", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1982", "身份": "建筑师", "作品": "米兰艺术宫", "立场": "20 世纪艺术运动传统主义"}
+    tags: [ch27, person, italy, architect, novecento]
+    rel:
+      - ["places/palazzo-dellarte.md", "creator_of", "地址变更为“20世纪艺术运动”风格的米兰建筑师乔瓦尼·穆齐奥（Giovanni Muzio, 1893—1982）设计的新“艺术宫”", "第27章 L175"]
+      - ["terms/novecento-movement.md", "associated_person", "乔凡尼·穆齐奥（Giovanni Muzio, 1893—1982）之类的“20世纪艺术风格”建筑师的传统主义", "第27章 L168"]
+    note: "原文 L168 作「乔凡尼·穆齐奥」、L175 作「乔瓦尼·穆齐奥」；卡片统一「乔瓦尼」。"
+
+  - slug: "palazzo-dellarte"
+    type: "place"
+    title: "米兰艺术宫"
+    en: "Palazzo dell'Arte, Milan"
+    sub_type: "exhibition_building"
+    sec: "ch27.S04"
+    topic: "ch27-s04-monza-triennale"
+    role: "supporting_place"
+    loc: "第27章 L58"
+    desc: "穆齐奥设计，1933 年第五届起成为三年展永久场址，取代蒙扎皇家别墅。建筑本身属「20 世纪艺术运动」风格，此后却成为理性主义展示新建筑与家具的主要场所。"
+    trans: {name_original: "Palazzo dell'Arte", name_zh: "艺术宫", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"地点": "米兰", "建筑师": "穆齐奥", "启用": "1933 第五届三年展", "前身场址": "蒙扎皇家别墅"}
+    tags: [ch27, place, italy, milan, exhibition]
+    rel:
+      - ["persons/giovanni-muzio.md", "created_by", "米兰建筑师乔瓦尼·穆齐奥（Giovanni Muzio, 1893—1982）设计的新“艺术宫”", "第27章 L175"]
+      - ["events/monza-triennale.md", "host_of", "1933年，第5届三年展首次在米兰召开", "第27章 L175"]
+    note: "场址从蒙扎迁至米兰，是三年展从地方手工艺展转为国际现代主义展的空间标志。"
+
+  - slug: "million-gallery"
+    type: "institution"
+    title: "百万画廊"
+    en: "Galleria del Milione"
+    sub_type: "gallery"
+    sec: "ch27.S04"
+    topic: "ch27-s04-figini-pollini"
+    role: "supporting_institution"
+    loc: "第27章 L173"
+    desc: "米兰画廊，在佩西科担任总监期间成为现代艺术与设计的重要展示场所。1932 年菲吉尼与波里尼在此展出家具，提出家具必须服从建筑的主张。"
+    trans: {name_original: "Galleria del Milione", name_zh: "百万画廊", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"地点": "米兰", "总监": "佩西科", "职能": "现代艺术与设计展示", "1932": "菲吉尼、波里尼家具展"}
+    tags: [ch27, institution, italy, gallery, modernism]
+    rel:
+      - ["persons/edoardo-persico.md", "associated_person", "在厄多纳多·佩西科担任总监的米兰“百万画廊”", "第27章 L173"]
+      - ["persons/luigi-figini.md", "associated_person", "1932年，他们在厄多纳多·佩西科担任总监的米兰“百万画廊”展出了他们设计的家具", "第27章 L173"]
+    note: "「百万」（Milione）是画廊名，非指金额；它是意大利抽象艺术与理性主义设计的交汇点。"
+
+  - slug: "wireless-gramophone-prototype"
+    type: "work"
+    title: "无线留声机原型"
+    en: "Wireless gramophone prototype"
+    sub_type: "appliance"
+    sec: "ch27.S04"
+    topic: "ch27-s04-figini-pollini"
+    role: "supporting_work"
+    loc: "第27章 L173"
+    desc: "菲吉尼与波里尼 1934 年为国家留声机公司设计竞赛所作的原型：四个金属腿支撑的朴素方盒，把电器当作家具，挑战传统留声机精致外壳上的装饰传统。"
+    trans: {name_original: "Radiofonografo", name_zh: "无线留声机", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"年代": "1934", "设计": "菲吉尼、波里尼", "资助": "国家留声机公司", "形式": "四金属腿＋方盒", "意义": "电器作为现代家具"}
+    tags: [ch27, work, italy, appliance, audio]
+    rel:
+      - ["persons/luigi-figini.md", "created_by", "第二年，他们赢得了国家留声机公司资助的无线留声机设计比赛", "第27章 L173"]
+      - ["persons/gino-pollini.md", "created_by", "第二年，他们赢得了国家留声机公司资助的无线留声机设计比赛", "第27章 L173"]
+    note: "这是意大利「电器家具化」的最早原型之一，与德国 RAD 收音机、美国流线型家电构成同期三条路线。"
+
+  - slug: "room-for-a-man"
+    type: "work"
+    title: "「单人公寓」"
+    en: "Room for a Man"
+    sub_type: "interior"
+    sec: "ch27.S04"
+    topic: "ch27-s04-albini"
+    role: "supporting_work"
+    loc: "第27章 L188"
+    desc: "阿比尼在 1936 年第六届三年展上的展项：在极狭小空间内以水平与垂直隔板、柱子实现储物、书桌与床的功能。本章判其「等于派克钢笔商店的国内版」，证明理性主义设计可以既有效又优雅；公寓内还设有带靠垫的悬臂钢管椅。"
+    trans: {name_original: "Room for a Man", name_zh: "单人公寓", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年代": "1936", "场合": "第六届三年展", "设计": "阿比尼", "手法": "隔板与立柱复合功能", "家具": "悬臂钢管椅"}
+    tags: [ch27, work, italy, interior, rationalism]
+    rel:
+      - ["persons/franco-albini.md", "created_by", "在第6届三年展上他展出了“单人公寓”（Room for a Man）", "第27章 L188"]
+      - ["works/parker-pen-shop.md", "derived_from", "实际上它等于佩西科和尼佐里的派克钢笔商店的国内版", "第27章 L188"]
+      - ["events/triennale-1936.md", "associated_event", "在第6届三年展上他展出了“单人公寓”", "第27章 L188"]
+    note: "「国内版」是本章的类比，指把商业陈列的理性语法移植到居住最小单元。"
+
+  - slug: "triennale-1936"
+    type: "event"
+    title: "1936 年第六届米兰三年展"
+    en: "VI Triennale di Milano, 1936"
+    sub_type: "exhibition"
+    sec: "ch27.S04"
+    topic: "ch27-s04-triennale-1936"
+    role: "key_event"
+    loc: "第27章 L181"
+    desc: "由帕加诺与佩西科组织，专注理性主义建筑与设计。以三个主要展区替代无数小展台，大量采用网格状展台，把佩西科与尼佐里 1934 年的展示系统推广开来。本章判其为「理性主义者胜利的一刻」，此后随之而来的是对现代主义的抗拒。佩西科在开幕时去世。"
+    trans: {name_original: "VI Triennale di Milano", name_zh: "第六届米兰三年展", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1936", "组织": "帕加诺、佩西科", "主张": "理性主义建筑与设计", "手法": "三大展区＋网格展台", "意义": "理性主义者的胜利"}
+    tags: [ch27, event, italy, exhibition, rationalism]
+    rel:
+      - ["persons/giuseppe-pagano.md", "associated_person", "1936年第6届三年展由朱赛佩·帕加诺(Giuseppe Pagano)和厄多纳多·佩西科(Edoardo Persico）负责组织", "第27章 L181"]
+      - ["persons/edoardo-persico.md", "associated_person", "1936年第6届三年展由朱赛佩·帕加诺(Giuseppe Pagano)和厄多纳多·佩西科(Edoardo Persico）负责组织", "第27章 L181"]
+      - ["works/room-for-a-man.md", "associated_work", "在第6届三年展上他展出了“单人公寓”", "第27章 L188"]
+      - ["works/hall-of-honor.md", "associated_work", "第6届三年展中，让步于法西斯宣传风格的是", "第27章 L192"]
+      - ["persons/max-bill.md", "associated_person", "例如马克斯·比尔（Max Bill）的一个设计项目被瑞士政府送到了1936年第6届三年展", "第27章 L177"]
+      - ["persons/alvar-aalto.md", "associated_person", "来自芬兰的阿尔瓦·阿尔托的桦木家具也被展出并获得金奖", "第27章 L177"]
+    note: "这是意大利理性主义与法西斯宣传同处一室的临界点：荣誉大厅与单人公寓在同一届展出（L188、L192）。"
+
+  - slug: "giuseppe-pagano"
+    type: "person"
+    title: "朱塞佩·帕加诺"
+    en: "Giuseppe Pagano"
+    sub_type: "architect"
+    sec: "ch27.S04"
+    topic: "ch27-s04-triennale-1936"
+    role: "key_person"
+    loc: "第27章 L196"
+    desc: "建筑师、编辑、组织者。推动 ISIA 课程现代化；与佩西科共同主编 Casabella、组织 1936 年第六届三年展；1940 年组织「国际系列产品博览会」，以「制造不精良则样式无用」提倡大批量产品。法西斯党员，1942 年彻底失望并退党。"
+    trans: {name_original: "Giuseppe Pagano", name_zh: "朱塞佩·帕加诺", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1945", "身份": "建筑师、编辑", "组织": "第六届三年展", "主编": "Casabella", "1940": "国际系列产品博览会", "政治": "法西斯党员，1942 退党"}
+    tags: [ch27, person, italy, architect, editor, rationalism]
+    rel:
+      - ["institutions/isia.md", "associated_institution", "建筑师朱赛佩·帕加诺（Giuseppe Pagano, 1896—1945）试图使课程现代化", "第27章 L119"]
+      - ["events/triennale-1936.md", "associated_event", "1936年第6届三年展由朱赛佩·帕加诺(Giuseppe Pagano)和厄多纳多·佩西科(Edoardo Persico）负责组织", "第27章 L181"]
+      - ["publications/casa-bella-magazine.md", "associated_work", "在帕加诺和批评家厄多纳多·佩西科的主持下", "第27章 L149"]
+      - ["events/serial-products-expo-1940.md", "associated_event", "帕加诺组织了一次“国际系列产品博览会”", "第27章 L196"]
+      - ["persons/hermann-muthesius.md", "associated_person", "帕加诺所提倡的与赫尔曼·穆特修斯（Hermann Muthesius）25年前曾在1914年科隆德意志制造联盟展览上提倡的“标准”或“统一”的产品相似", "第27章 L196"]
+    note: "原文译名三形：「朱赛佩」（L119、L145、L181）、「朱塞佩」（L194 后）、「帕加诺」；卡片统一「朱塞佩·帕加诺」。"
+
+  - slug: "franco-albini"
+    type: "person"
+    title: "弗兰克·阿比尼"
+    en: "Franco Albini"
+    sub_type: "architect"
+    sec: "ch27.S04"
+    topic: "ch27-s04-albini"
+    role: "key_person"
+    loc: "第27章 L188"
+    desc: "米兰理工建筑毕业，先在庞蒂工作室工作数年，后转向功能主义。加入帕加诺团队为第五届三年展设计柯布西埃式钢架住宅；第六届三年展展出「单人公寓」；1938—1940 设计概念可伸缩书架「魏立艾洛」。另与低成本住宅建筑师团队合作。"
+    trans: {name_original: "Franco Albini", name_zh: "弗兰克·阿比尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1905—1977", "出身": "米兰理工建筑", "师承": "庞蒂工作室", "1936": "单人公寓", "1938—1940": "魏立艾洛书架", "取向": "功能主义"}
+    tags: [ch27, person, italy, architect, designer, furniture]
+    rel:
+      - ["persons/gio-ponti.md", "associated_institution", "在吉奥·庞蒂的工作室工作了几年", "第27章 L188"]
+      - ["persons/giuseppe-pagano.md", "associated_person", "他加入了由帕加诺领导的一个团队", "第27章 L188"]
+      - ["works/room-for-a-man.md", "creator_of", "在第6届三年展上他展出了“单人公寓”（Room for a Man）", "第27章 L188"]
+      - ["works/veliero.md", "creator_of", "“魏立艾洛”（Veliero）是他在1938年至1940年间设计的一款概念可伸缩书架", "第27章 L190"]
+    note: "原文 L183 先以「弗兰克·阿比尼」出现（设计小型金器展），L188 起展开其履历；同一人。"
+
+  - slug: "veliero"
+    type: "work"
+    title: "「魏立艾洛」可伸缩书架"
+    en: "Veliero"
+    sub_type: "furniture"
+    sec: "ch27.S04"
+    topic: "ch27-s04-albini"
+    role: "key_work"
+    loc: "第27章 L190"
+    desc: "阿比尼 1938—1940 设计的概念书架，兼作空间隔断：隔板用坚固的安全玻璃制作，悬于以钢索固定的 V 型木压杆框架中。是对家具结构的创新实验。"
+    trans: {name_original: "Veliero", name_zh: "魏立艾洛", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1938—1940", "设计": "阿比尼", "材料": "安全玻璃、木压杆、钢索", "功能": "书架兼隔断", "性质": "概念原型"}
+    tags: [ch27, work, italy, furniture, structure]
+    rel:
+      - ["persons/franco-albini.md", "created_by", "“魏立艾洛”（Veliero）是他在1938年至1940年间设计的一款概念可伸缩书架", "第27章 L190"]
+    note: "原文图注作「“魏立艾洛”可伸缩书架，1938年」，正文作 1938—1940；取区间。（图27.10）"
+
+  - slug: "hall-of-honor"
+    type: "work"
+    title: "「荣誉大厅」"
+    en: "Hall of Honor"
+    sub_type: "exhibition_installation"
+    sec: "ch27.S04"
+    topic: "ch27-s04-triennale-1936"
+    role: "supporting_work"
+    loc: "第27章 L192"
+    desc: "1936 年第六届三年展中由佩西科、尼佐里与帕兰蒂设计，是向法西斯宣传风格让步的作品。古典主义与现代主义在空间组织下共存，但回溯罗马领袖的照片柱明显强调帝国野心——佩西科参与时或希望被读作对欧洲和平的向往。"
+    trans: {name_original: "Salone d'Onore", name_zh: "荣誉大厅", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"年代": "1936", "设计": "佩西科、尼佐里、帕兰蒂", "特征": "古典与现代共存", "政治": "照片柱强调帝国野心"}
+    tags: [ch27, work, italy, exhibition, propaganda]
+    rel:
+      - ["persons/edoardo-persico.md", "created_by", "让步于法西斯宣传风格的是佩西科、尼佐里和吉安卡洛·帕兰蒂", "第27章 L192"]
+      - ["persons/marcello-nizzoli.md", "created_by", "让步于法西斯宣传风格的是佩西科、尼佐里和吉安卡洛·帕兰蒂", "第27章 L192"]
+      - ["persons/giancarlo-palanti.md", "created_by", "（Giancarlo Palanti, 1906—1977）设计的“荣誉大厅”（Hall of Honor）", "第27章 L192"]
+      - ["events/triennale-1936.md", "associated_event", "第6届三年展中，让步于法西斯宣传风格的是", "第27章 L192"]
+    note: "同一设计师（佩西科）既做反宣传的金质奖章大厅，也做让步的荣誉大厅——本章以「可能是希望被解读为」保留其含混。"
+
+  - slug: "giancarlo-palanti"
+    type: "person"
+    title: "吉安卡洛·帕兰蒂"
+    en: "Giancarlo Palanti"
+    sub_type: "architect"
+    sec: "ch27.S04"
+    topic: "ch27-s04-triennale-1936"
+    role: "supporting_person"
+    loc: "第27章 L192"
+    desc: "建筑师，与佩西科、尼佐里合设计 1936 年第六届三年展荣誉大厅。本章仅此一处提及。"
+    trans: {name_original: "Giancarlo Palanti", name_zh: "吉安卡洛·帕兰蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1906—1977", "身份": "建筑师", "作品": "荣誉大厅（合设计）"}
+    tags: [ch27, person, italy, architect]
+    rel:
+      - ["works/hall-of-honor.md", "creator_of", "佩西科、尼佐里和吉安卡洛·帕兰蒂（Giancarlo Palanti, 1906—1977）设计的“荣誉大厅”", "第27章 L192"]
+    note: "帕兰蒂后移居巴西，参与圣保罗现代建筑，本章未涉。"
+
+  - slug: "eugenio-quarti"
+    type: "person"
+    title: "欧格尼奥·夸蒂"
+    en: "Eugenio Quarti"
+    sub_type: "furniture_maker"
+    sec: "ch27.S04"
+    topic: "ch27-s04-triennale-1936"
+    role: "supporting_person"
+    loc: "第27章 L179"
+    desc: "「自由风格」家具制造商，擅长手工制作奢侈家具。与儿子马里奥为皮亚森蒂尼设计的司法部与国家法西斯社会保障部两栋建筑做家具，是获得官方委托较多的一类设计师。"
+    trans: {name_original: "Eugenio Quarti", name_zh: "欧格尼奥·夸蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1867—1929", "身份": "家具制造商", "风格": "自由风格（Stile Liberty）", "委托": "司法部、社会保障部"}
+    tags: [ch27, person, italy, furniture, craft]
+    rel:
+      - ["persons/mario-quarti.md", "associated_person", "和他的儿子马里奥（Mario, 1901—1974）", "第27章 L179"]
+      - ["persons/marcello-piacentini.md", "associated_institution", "为皮亚森蒂尼设计的司法部和国家法西斯社会保障部的两栋建筑设计了家具", "第27章 L179"]
+    note: "夸蒂父子代表「官方委托—手工奢侈家具」一极，与理性主义者的原型设计构成意大利设计的两端。"
+
+  - slug: "mario-quarti"
+    type: "person"
+    title: "马里奥·夸蒂"
+    en: "Mario Quarti"
+    sub_type: "furniture_maker"
+    sec: "ch27.S04"
+    topic: "ch27-s04-triennale-1936"
+    role: "supporting_person"
+    loc: "第27章 L58"
+    desc: "欧格尼奥·夸蒂之子，与父共同经营手工奢侈家具，采用更古典的「20 世纪艺术运动」风格承接政府委托。"
+    trans: {name_original: "Mario Quarti", name_zh: "马里奥·夸蒂", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1974", "身份": "家具制造商", "父": "欧格尼奥·夸蒂", "风格": "20 世纪艺术运动"}
+    tags: [ch27, person, italy, furniture]
+    rel:
+      - ["persons/eugenio-quarti.md", "associated_person", "和他的儿子马里奥（Mario, 1901—1974）", "第27章 L179"]
+    note: "原文只写「马里奥（Mario, 1901—1974）」，姓氏承前省略；卡片补全为 Mario Quarti。"
+
+  - slug: "marcello-piacentini"
+    type: "person"
+    title: "马尔切罗·皮亚森蒂尼"
+    en: "Marcello Piacentini"
+    sub_type: "architect"
+    sec: "ch27.S04"
+    topic: "ch27-s04-triennale-1936"
+    role: "supporting_person"
+    loc: "第27章 L129"
+    desc: "罗马建筑师，20 世纪 30 年代与巴拉斯尼共同定义了法西斯建筑的纪念式风格。作为三年展管理者对理性主义项目较为宽容，但自己承接政府委托时仍坚持纪念式古典主义。1933—1944 年邀庞蒂为公司管理部设计接待台家具。"
+    trans: {name_original: "Marcello Piacentini", name_zh: "马尔切罗·皮亚森蒂尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1881—1960", "身份": "建筑师", "风格": "纪念式古典主义", "职务": "三年展管理者", "委托": "司法部、公司管理部"}
+    tags: [ch27, person, italy, architect, fascism]
+    rel:
+      - ["persons/armando-brassini.md", "associated_person", "他和马尔切罗·皮亚森蒂尼（Marcello Piacentini, 1881—1960）在20世纪30年代定义了法西斯建筑的纪念式风格", "第27章 L129"]
+      - ["persons/eugenio-quarti.md", "associated_person", "为皮亚森蒂尼设计的司法部和国家法西斯社会保障部的两栋建筑设计了家具", "第27章 L179"]
+      - ["terms/rationalism-italian.md", "challenged_by", "那些围绕在马尔切罗·皮亚森蒂尼和阿曼多·巴拉斯尼周围的建筑师，顽固追随纪念式的古典主义风格", "第27章 L157"]
+    note: "原文 L129 译「马尔切罗」、L157 译「马尔切罗」、L179 作「皮亚森蒂尼」——同一人，卡片统一「马尔切罗」。"
+
+  - slug: "armando-brassini"
+    type: "person"
+    title: "阿曼多·巴拉斯尼"
+    en: "Armando Brasini"
+    sub_type: "architect"
+    sec: "ch27.S04"
+    topic: "ch27-s04-novecento"
+    role: "context_person"
+    loc: "第27章 L129"
+    desc: "罗马建筑师，设计 1925 年巴黎博览会意大利展区的宏伟古典建筑，与皮亚森蒂尼共同定义法西斯建筑的纪念式风格。"
+    trans: {name_original: "Armando Brasini", name_zh: "阿曼多·巴拉斯尼", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1875—1965", "身份": "建筑师", "作品": "1925 巴黎博览会意大利展区", "风格": "纪念式古典主义"}
+    tags: [ch27, person, italy, architect, fascism]
+    rel:
+      - ["events/exposition-1925.md", "associated_event", "意大利展区本身为罗马建筑师阿曼多·巴拉斯尼（Armando Brassini, 1875—1965）设计的宏伟的古典建筑", "第27章 L129"]
+      - ["persons/marcello-piacentini.md", "associated_person", "他和马尔切罗·皮亚森蒂尼（Marcello Piacentini, 1881—1960）在20世纪30年代定义了法西斯建筑的纪念式风格", "第27章 L129"]
+    note: "原文拼作「Brassini」，通行拼法 Brasini；卡片取通行拼法。"
+
+  - slug: "gabriele-mucchi"
+    type: "person"
+    title: "加布里埃尔·穆齐"
+    en: "Gabriele Mucchi"
+    sub_type: "architect"
+    sec: "ch27.S04"
+    topic: "ch27-s04-italian-steel-furniture"
+    role: "supporting_person"
+    loc: "第27章 L198"
+    desc: "市政工程师兼画家，与米兰小厂主皮纳合作，20 世纪 30 年代中期制造钢管家具。最成功的作品是 1934 年 S5 座椅：镀铬框架、柳条编织坐垫与靠背、可堆叠。另设计一款躺椅，亦由皮纳制造。"
+    trans: {name_original: "Gabriele Mucchi", name_zh: "加布里埃尔·穆齐", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"生卒": "1899—2002", "身份": "市政工程师、画家", "合作": "皮纳", "代表作": "S5 座椅（1934）", "材料": "钢管、柳条"}
+    tags: [ch27, person, italy, architect, steel_furniture]
+    rel:
+      - ["persons/emilio-pina.md", "associated_person", "与一家小工厂主埃米利奥·皮纳（Emilio Pina）合作，在20世纪30年代中期制造钢管家具", "第27章 L198"]
+      - ["works/s5-chair.md", "creator_of", "可能他们最成功的椅子是1934年生产的S5座椅", "第27章 L198"]
+    note: "与乔瓦尼·穆齐奥（Muzio）同姓不同人，原文一作「穆齐」一作「穆齐奥」，须分辨。"
+
+  - slug: "emilio-pina"
+    type: "person"
+    title: "埃米利奥·皮纳"
+    en: "Emilio Pina"
+    sub_type: "manufacturer"
+    sec: "ch27.S04"
+    topic: "ch27-s04-italian-steel-furniture"
+    role: "supporting_person"
+    loc: "第27章 L198"
+    desc: "米兰小工厂主，与穆齐合作制造钢管家具（S5 座椅与一款躺椅），是意大利少见的、真能卖出机器制造家具的小厂之一。"
+    trans: {name_original: "Emilio Pina", name_zh: "埃米利奥·皮纳", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"身份": "小工厂主", "地点": "米兰", "产品": "钢管家具", "合作": "穆齐"}
+    tags: [ch27, person, italy, manufacturer, steel_furniture]
+    rel:
+      - ["persons/gabriele-mucchi.md", "associated_person", "与一家小工厂主埃米利奥·皮纳（Emilio Pina）合作", "第27章 L198"]
+      - ["works/s5-chair.md", "creator_of", "可能他们最成功的椅子是1934年生产的S5座椅", "第27章 L198"]
+    note: "意大利钢管家具不是大厂产物而是小厂产物，本章以此说明其工业化的薄弱（L198）。"
+
+  - slug: "s5-chair"
+    type: "work"
+    title: "S5 座椅"
+    en: "S5 chair"
+    sub_type: "furniture"
+    sec: "ch27.S04"
+    topic: "ch27-s04-italian-steel-furniture"
+    role: "supporting_work"
+    loc: "第27章 L198"
+    desc: "1934 年由穆齐设计、皮纳制造，镀铬框架配柳条编织坐垫与靠背，可堆叠。本章判其为两人最成功的作品。"
+    trans: {name_original: "S5", name_zh: "S5 座椅", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"年代": "1934", "设计": "穆齐", "制造": "皮纳", "材料": "镀铬钢管、柳条", "特征": "可堆叠"}
+    tags: [ch27, work, italy, furniture, steel]
+    rel:
+      - ["persons/gabriele-mucchi.md", "created_by", "可能他们最成功的椅子是1934年生产的S5座椅", "第27章 L198"]
+      - ["persons/emilio-pina.md", "created_by", "这是一款带有镀铬框架和柳条编织坐垫和靠背的可堆叠座椅", "第27章 L198"]
+    note: "柳条坐面＋镀铬钢管是意大利对包豪斯钢管家具的本地化改写（软化材料）。"
+
+  - slug: "bottoni-steel-chair"
+    type: "work"
+    title: "勃通尼钢管椅"
+    en: "Bottoni tubular steel chair"
+    sub_type: "furniture"
+    sec: "ch27.S04"
+    topic: "ch27-s04-italian-steel-furniture"
+    role: "supporting_work"
+    loc: "第27章 L198"
+    desc: "勃通尼 1929 年设计的钢管椅，本章判其为意大利最具原创性的钢管座椅之一。设计完成时多家意大利公司拒绝生产，后由国际家具制造商索尼特-穆图斯选中。"
+    trans: {name_original: "Poltrona in tubolare d'acciaio", name_zh: "勃通尼钢管椅", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"年代": "1929", "设计": "勃通尼", "遭遇": "国内拒产", "投产": "Thonet-Mundus"}
+    tags: [ch27, work, italy, furniture, steel]
+    rel:
+      - ["persons/piero-bottoni.md", "created_by", "最具有原创性的钢管座椅之一出自建筑师皮耶罗·勃通尼(Piero Bottoni, 1903—1973)之手", "第27章 L198"]
+      - ["institutions/thonet-mundus.md", "created_by", "直到后来它被国际家具制造商索尼特-穆图斯（Thonet-Mundus）选中", "第27章 L198"]
+    note: "「原创性」是本章的比较判断：对照 A. L. Colombo 的产品「主要源自其他设计」。"
+
+  - slug: "al-colombo"
+    type: "institution"
+    title: "A. L. 科伦坡公司"
+    en: "A. L. Colombo"
+    sub_type: "furniture_manufacturer"
+    sec: "ch27.S04"
+    topic: "ch27-s04-italian-steel-furniture"
+    role: "supporting_institution"
+    loc: "第27章 L198"
+    desc: "生产一系列钢管家具的意大利厂商，但其中部分产品主要源自其他设计——本章以此反衬勃通尼作品的原创性。"
+    trans: {name_original: "A. L. Colombo", name_zh: "A. L. 科伦坡", name_original_language: "Italian", translation_status: "confirmed"}
+    fields: {"类型": "钢管家具制造", "产品": "系列钢管家具", "评价": "部分源自其他设计"}
+    tags: [ch27, institution, italy, furniture, manufacturer]
+    rel:
+      - ["works/bottoni-steel-chair.md", "associated_work", "A. L. 科伦坡（A. L. Colombo）也生产了一系列钢管家具", "第27章 L198"]
+    note: "Colombo 是意大利钢管家具的主要工业生产者，本章只给了一句带贬意的评语。"
+
+  - slug: "thonet-mundus"
+    type: "institution"
+    title: "索尼特-穆图斯"
+    en: "Thonet-Mundus"
+    sub_type: "furniture_manufacturer"
+    sec: "ch27.S04"
+    topic: "ch27-s04-italian-steel-furniture"
+    role: "supporting_institution"
+    loc: "第27章 L198"
+    desc: "国际家具制造商，1920 年代由 Thonet 与 Mundus 合并而成。勃通尼 1929 年的钢管椅在意遭拒产后由其选中投产——意大利的原创设计须由跨国企业实现。"
+    trans: {name_original: "Thonet-Mundus", name_zh: "索尼特-穆图斯", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"性质": "跨国家具制造", "来源": "Thonet 与 Mundus 合并", "作用": "投产勃通尼钢管椅"}
+    tags: [ch27, institution, italy, furniture, multinational]
+    rel:
+      - ["institutions/thonet.md", "merged_into", "国际家具制造商索尼特-穆图斯（Thonet-Mundus）", "第27章 L198"]
+      - ["works/bottoni-steel-chair.md", "creator_of", "直到后来它被国际家具制造商索尼特-穆图斯（Thonet-Mundus）选中", "第27章 L198"]
+    note: "本章把 Thonet-Mundus 称为「国际家具制造商」，未交代其为 Thonet 与 Mundus 的 1922 年合并体。"
+
+  - slug: "serial-products-expo-1940"
+    type: "event"
+    title: "1940 年国际系列产品博览会"
+    en: "Mostra Internazionale della Produzione Seriale, 1940"
+    sub_type: "exhibition"
+    sec: "ch27.S04"
+    topic: "ch27-s04-prototype-design"
+    role: "key_event"
+    loc: "第27章 L196"
+    desc: "第七届三年展期间由帕加诺组织，展出从家具、陶瓷到住宅的一系列大批量制造商品，目的是让大批量产品脱离「一次性物品」的成见，主张「产品如果不能正确和精良地被制造出来，即便有美丽的样式也是无用的」。本章判其与穆特修斯 1914 年科隆所倡「标准」相似，并以此说明意大利工业化之慢。"
+    trans: {name_original: "Mostra Internazionale della Produzione Seriale", name_zh: "国际系列产品博览会", name_original_language: "Italian", translation_status: "inferred"}
+    fields: {"年代": "1940", "组织": "帕加诺", "场合": "第七届三年展", "主张": "制造精度高于样式", "对照": "穆特修斯 1914 科隆"}
+    tags: [ch27, event, italy, exhibition, mass_production]
+    rel:
+      - ["persons/giuseppe-pagano.md", "associated_person", "帕加诺组织了一次“国际系列产品博览会”", "第27章 L196"]
+      - ["persons/hermann-muthesius.md", "associated_person", "帕加诺所提倡的与赫尔曼·穆特修斯（Hermann Muthesius）25年前曾在1914年科隆德意志制造联盟展览上提倡的“标准”或“统一”的产品相似", "第27章 L196"]
+      - ["events/monza-triennale.md", "associated_event", "直到1940年举办第7届三年展", "第27章 L196"]
+    note: "这是意大利设计史上「质量」话语的正式提出，比德国标准化论战晚了 26 年（本章计算）。"
+
+  - slug: "prototype-design-period"
+    type: "term"
+    title: "「原型设计」期"
+    en: "Prototype design"
+    sub_type: "historiographical_concept"
+    sec: "ch27.S04"
+    topic: "ch27-s04-prototype-design"
+    role: "key_term"
+    loc: "第27章 L58"
+    desc: "史家潘塞拉对 1930 年代意大利设计的命名：理性主义者留下的最精彩一笔是原型与模型，而非量产商品。它不只指理性主义者，也包括庞蒂等「20 世纪艺术运动」设计师，是他们为战后设计与工业的紧密结合所做的准备。"
+    trans: {name_original: "Prototype design", name_zh: "原型设计", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"提出者": "安提·潘塞拉", "所指": "1930 年代", "特征": "原型多于商品", "意义": "战后设计—工业结合的准备"}
+    tags: [ch27, term, italy, historiography, design]
+    rel:
+      - ["terms/rationalism-italian.md", "part_of", "理性主义者制作的原型和模型留下了最精彩的一笔", "第27章 L200"]
+      - ["persons/gio-ponti.md", "associated_person", "也包括如庞蒂这样的“20世纪艺术运动”的设计师", "第27章 L200"]
+    note: "这是本章对意大利战间期设计的总结性判断：影响在展览，成果在原型（L200）。"
