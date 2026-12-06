@@ -1,0 +1,426 @@
+  - slug: "swedish-pavilion-1925"
+    type: "work"
+    title: "1925 年巴黎瑞典馆"
+    en: "Swedish Pavilion, Paris 1925"
+    sub_type: "exhibition_pavilion"
+    sec: "ch26.S01"
+    topic: "ch26-s01-swedish-pavilion-1925"
+    role: "key_work"
+    loc: "第26章 L32"
+    desc: "1925 年法国国际装饰艺术博览会的瑞典馆。瑞典政府希望强调出口导向的家具与装饰艺术，因此要求展馆风格与瑞典传统更契合，最终做成新古典主义式以展现「国家最丰厚的设计底蕴」。内部陈列玛姆斯登设计的传统椅子与阿斯普朗德设计的昂贵成套家具。原文还把波尔森写作「瑞士馆的负责人」，显为瑞典馆之误。"
+    trans: {name_original: "Swedish Pavilion, Paris 1925", name_zh: "1925 年巴黎瑞典馆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1925", "场合": "巴黎国际装饰艺术博览会", "风格": "新古典主义", "动因": "出口导向的家具与装饰艺术", "陈列": "玛姆斯登传统椅、阿斯普朗德成套家具", "原文之误": "「瑞士馆的负责人」应为瑞典馆"}
+    tags: [ch26, work, sweden, exhibition, pavilion]
+    rel:
+      - ["persons/gunnar-asplund.md", "creator_of", "以及由建筑师冈纳·阿斯普朗德（1885—1940）设计的昂贵的成套家具", "第26章 L32"]
+      - ["works/senna-chair.md", "contains", "赛纳椅（Senna）是其中的典型，其由红木、皮革、象牙制成（图26.02）", "第26章 L32"]
+      - ["institutions/svenska-slojdforeningen.md", "associated_institution", "瑞典政府尤其希望强调出口导向的家具与装饰艺术", "第26章 L32"]
+    note: "瑞典馆的策略是「以传统展示国家」：这一点与 1930 年展的功能主义转向构成同一条线上的两端。"
+
+  - slug: "senna-chair"
+    type: "work"
+    title: "赛纳椅（Senna）"
+    en: "Senna chair"
+    sub_type: "chair"
+    sec: "ch26.S01"
+    topic: "ch26-s01-senna-chair"
+    role: "key_work"
+    loc: "第26章 L32"
+    desc: "阿斯普朗德为 1925 年巴黎瑞典馆设计的椅子，用红木、皮革与象牙制成（图 26.02）。原文判断它「看起来更像是民族浪漫主义运动而不是先前的法国装饰设计或德国的钢制家具」——这是「瑞典恩典」这一术语的实物注脚。"
+    trans: {name_original: "Senna chair", name_zh: "赛纳椅", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"年份": "1925", "设计者": "阿斯普朗德", "材料": "红木、皮革、象牙", "图版": "图 26.02", "风格判断": "民族浪漫主义多于法国装饰或德国钢家具"}
+    tags: [ch26, work, sweden, furniture, chair]
+    rel:
+      - ["persons/gunnar-asplund.md", "created_by", "赛纳椅（Senna）是其中的典型，其由红木、皮革、象牙制成（图26.02）", "第26章 L32"]
+      - ["works/swedish-pavilion-1925.md", "part_of", "赛纳椅（Senna）是其中的典型", "第26章 L32"]
+    note: "尚德后来把 1930 年展的瑞典风格称为「瑞典恩典」（L253），赛纳椅是这一判断的最早实物。"
+
+  - slug: "uno-ahren"
+    type: "person"
+    title: "乌诺·阿伦"
+    en: "Uno Åhrén"
+    sub_type: "architect"
+    sec: "ch26.S01"
+    topic: "ch26-s01-uno-ahren"
+    role: "key_person"
+    loc: "第26章 L34"
+    desc: "瑞典最早的现代建筑师之一（1897—199，原文卒年残缺），跟从阿斯普朗德，在 1930 年斯德哥尔摩博览会中扮演主要角色。他模仿勒·柯布西耶的新精神亭子，1930—1931 为福特汽车公司设计瑞典式厂房，1934 年与瑞典社会学家贡纳尔·默达尔合作社会公共住宅设计，由此成为瑞典社会民主化计划中有影响力的人物。"
+    trans: {name_original: "Uno Åhrén", name_zh: "乌诺·阿伦", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1897—199（原文残缺）", "师承": "阿斯普朗德", "1930": "斯德哥尔摩博览会主要角色", "1930—1931": "福特瑞典厂房", "1934": "与默达尔的公共住宅", "参照": "柯布西耶新精神馆"}
+    tags: [ch26, person, sweden, architect, housing]
+    rel:
+      - ["events/stockholm-1930-exhibition.md", "associated_event", "乌诺·阿伦是一名瑞典的最早的现代建筑师之一，跟从阿斯普朗德，在1930年的斯德哥尔摩展览会中扮演主要角色", "第26章 L34"]
+      - ["persons/le-corbusier.md", "influenced_by", "他如乌诺·阿伦（Uno Åhrén, 1897—199）同样模仿了勒·柯布西耶设计的新精神亭子", "第26章 L34"]
+      - ["works/service-house.md", "associated_person", "他还在一个1934年社会公共住宅设计中与瑞典社会学家和社会改革者贡纳尔·默达尔进行合作", "第26章 L34"]
+    note: "生卒原文作「1897—199」，卡片照录并在 `fields` 记「原文残缺」。"
+
+  - slug: "volvo-ov4"
+    type: "work"
+    title: "沃尔沃 ÖV4"
+    en: "Volvo ÖV4"
+    sub_type: "automobile"
+    sec: "ch26.S01"
+    topic: "ch26-s01-volvo-ov4"
+    role: "key_work"
+    loc: "第26章 L36"
+    desc: "瑞典肖像画家埃尔默·马斯·奥尔为沃尔沃设计的十种原型之一，1927 年开始出售（图 26.03）。目标是造一款更适合北欧气候而不是美国进口的汽车；但公司随后转变设计功能，工程师改用美国汽车作模范，走更安全的路线。"
+    trans: {name_original: "Volvo ÖV4", name_zh: "沃尔沃 ÖV4", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"年份": "1927", "设计者": "马斯·奥尔 1884—1969", "原型数": "十种", "目标": "适应北欧气候", "结局": "工程师转向美国车型", "图版": "图 26.03"}
+    tags: [ch26, work, sweden, automobile]
+    rel:
+      - ["persons/helmer-mas-olle.md", "created_by", "马斯·奥尔为ÖV4设计了十种原型体，其中一款沃尔沃在1927年开始出售（图26.03）", "第26章 L36"]
+      - ["persons/sigurd-lewerentz.md", "associated_person", "招聘了功能主义建筑师埃斯基尔·森达尔（Eskil Sundahl, 1890—1974）和西格德·莱韦伦兹（Sigurd Lewerentz, 1885—1975）为设计人员", "第26章 L36"]
+    note: "这是本章唯一「艺术家主导汽车造型」的案例，也是最早失败的一次。"
+
+  - slug: "helmer-mas-olle"
+    type: "person"
+    title: "埃尔默·马斯·奥尔"
+    en: "Helmer Mas Olle"
+    sub_type: "painter"
+    sec: "ch26.S01"
+    topic: "ch26-s01-volvo-ov4"
+    role: "supporting_person"
+    loc: "第26章 L36"
+    desc: "瑞典肖像画家（1884—1969），与刚起步的沃尔沃形成不寻常的合作关系：为 ÖV4 设计了十种原型，其中一款 1927 年上市。他代表了「艺术家进入工业」的瑞典路径，但这条路径在汽车上很快被工程逻辑取代。"
+    trans: {name_original: "Helmer Mas Olle", name_zh: "埃尔默·马斯·奥尔", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1969", "身份": "肖像画家", "合作": "沃尔沃", "产出": "ÖV4 十种原型", "结局": "工程师转向美国模范"}
+    tags: [ch26, person, sweden, painter, automobile]
+    rel:
+      - ["works/volvo-ov4.md", "creator_of", "马斯·奥尔为ÖV4设计了十种原型体，其中一款沃尔沃在1927年开始出售（图26.03）", "第26章 L36"]
+    note: "原文姓名作「埃尔默·马斯·奥尔（Helmer Mas Olle）」，Olle 疑为姓、Mas 疑为中名，卡片照录。"
+
+  - slug: "ericsson-dhb-1001"
+    type: "work"
+    title: "爱立信 DHB 1001 电话"
+    en: "Ericsson DHB 1001 telephone"
+    sub_type: "telephone"
+    sec: "ch26.S01"
+    topic: "ch26-s01-ericsson-dhb-1001"
+    role: "key_work"
+    loc: "第26章 L42"
+    desc: "挪威艺术家海博格与工程师布赫克利斯在挪威爱立信子公司合作设计的雕塑式手摇电话，1932 年投产（图 26.04）：胶木外壳代替金属，弯曲底座内藏拨号机构，上面放一个圆形手提话筒。它成为瑞典电话公司的标准机型，英国邮政局也稍作改造后采用。更早的爱立信 88 型（1908 年）已把扬声器与接收器合在一起。"
+    trans: {name_original: "Ericsson DHB 1001", name_zh: "爱立信 DHB 1001 电话", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"投产": "1932", "设计": "海博格、布赫克利斯", "材料": "胶木代替金属", "结构": "弯底座 + 圆话筒", "采用": "瑞典电话公司标准、英国邮政局改造", "前身": "88 型 1908", "图版": "图 26.04"}
+    tags: [ch26, work, norway, telephone, industrial_design]
+    rel:
+      - ["persons/jean-heiberg.md", "created_by", "为听筒电话创造了一个成功的设计，此设计被瑞典的爱立信电话公司所采纳", "第26章 L42"]
+      - ["institutions/lm-ericsson.md", "created_by", "他们共同设计了一个现代雕塑手摇电话，并于1932年开始投产", "第26章 L52"]
+    note: "L42 到 L52 之间被图 26.03／26.04 两个图版块切断，姓名后半在 L52，引证跨过图版。"
+
+  - slug: "jean-heiberg"
+    type: "person"
+    title: "让·海尔伯格"
+    en: "Jean Heiberg"
+    sub_type: "painter"
+    sec: "ch26.S01"
+    topic: "ch26-s01-ericsson-dhb-1001"
+    role: "supporting_person"
+    loc: "第26章 L42"
+    desc: "挪威艺术家兼画家（1884—1976），为听筒电话创造了一个成功的设计并被瑞典爱立信采纳；后来与工程师布赫克利斯（1889—1983）在挪威爱立信子公司合作，做出 1932 年投产的 DHB 1001。"
+    trans: {name_original: "Jean Heiberg", name_zh: "让·海尔伯格", name_original_language: "Norwegian", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1976", "身份": "艺术家、画家", "合作者": "布赫克利斯 1889—1983", "成果": "DHB 1001"}
+    tags: [ch26, person, norway, painter, telephone]
+    rel:
+      - ["works/ericsson-dhb-1001.md", "creator_of", "为听筒电话创造了一个成功的设计，此设计被瑞典的爱立信电话公司所采纳", "第26章 L42"]
+    note: "原文同一人在 L42 作「让·海尔伯格」、L42 末作「海博格（Heiberg）」，卡片只建一张。"
+
+  - slug: "svenskt-tenn"
+    type: "institution"
+    title: "瑞典锡（Svenskt Tenn）"
+    en: "Svenskt Tenn"
+    sub_type: "interior_design_company"
+    sec: "ch26.S01"
+    topic: "ch26-s01-svenskt-tenn"
+    role: "key_institution"
+    loc: "第26章 L56"
+    desc: "埃里克森 1924 年在斯德哥尔摩成立的室内设计公司，同时制作家具与纺织品并开店销售。1933 年奥地利建筑师弗兰克移民瑞典，两年后成为首席设计师：他偏好植物与动物的复杂纺织图案（彩图 32），家具品位是简化的新古典主义，即「没有严格功能限制的现代主义」。"
+    trans: {name_original: "Svenskt Tenn", name_zh: "瑞典锡", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"成立": "1924", "创办人": "埃里克森 1894—1981", "业务": "室内、家具、纺织品、零售", "1933": "弗兰克移民瑞典", "1935": "弗兰克任首席设计师", "图版": "彩图 32"}
+    tags: [ch26, institution, sweden, interior_design, textile]
+    rel:
+      - ["persons/estrid-ericson.md", "creator_of", "艾斯特里德·埃里克森（Estrid Ericson, 1894—1981）于1924成立了一家名为“瑞典锡”（Svenskt Tenn）的室内设计公司", "第26章 L56"]
+      - ["persons/josef-frank.md", "associated_person", "两年后成为Svenskt Tenn的首席设计师", "第26章 L56"]
+    note: "弗兰克在 ch25 已建卡（奥地利），本章只建关系；他的生卒在此作 1885—1967（ch25 原文作 1855—1967）。"
+
+  - slug: "estrid-ericson"
+    type: "person"
+    title: "艾斯特里德·埃里克森"
+    en: "Estrid Ericson"
+    sub_type: "designer"
+    sec: "ch26.S01"
+    topic: "ch26-s01-svenskt-tenn"
+    role: "supporting_person"
+    loc: "第26章 L56"
+    desc: "瑞典设计师与企业家（1894—1981），1924 年创办瑞典锡。因为偏爱现代锡器，她把「锡」写进公司名字。她为弗兰克提供了把奥地利装饰传统转成瑞典现代主义的平台。"
+    trans: {name_original: "Estrid Ericson", name_zh: "艾斯特里德·埃里克森", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1981", "1924": "创办瑞典锡", "命名由来": "对现代锡的偏好", "合作": "弗兰克 1933 年加入"}
+    tags: [ch26, person, sweden, designer, entrepreneur]
+    rel:
+      - ["institutions/svenskt-tenn.md", "creator_of", "艾斯特里德·埃里克森（Estrid Ericson, 1894—1981）于1924成立了一家名为“瑞典锡”（Svenskt Tenn）的室内设计公司", "第26章 L56"]
+    note: "原文「由于埃里克森对现代锡的青睐，所以他将其融入公司的名字中去」用「他」，性别代词与人物不符，照录不改。"
+
+  - slug: "aga-stove"
+    type: "work"
+    title: "AGA 炉"
+    en: "AGA cooker"
+    sub_type: "stove"
+    sec: "ch26.S01"
+    topic: "ch26-s01-aga-stove"
+    role: "key_work"
+    loc: "第26章 L58"
+    desc: "瑞典气体蓄能器公司首席工程师古斯塔夫·达伦 1922 年设计的革命性炉具（彩图 33）：两个电炉与热源距离不同，可保持不同温度，恒温器控制热量，因此不需要旋钮或刻度盘。1929 年进入英国并大获成功，推动了 20 世纪 30 年代瑞典的经济复苏。"
+    trans: {name_original: "AGA cooker", name_zh: "AGA 炉", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"年份": "1922", "设计者": "达伦 1869—1937", "结构": "双炉、热源距离不同", "控制": "恒温器，无旋钮", "1929": "进入英国", "图版": "彩图 33"}
+    tags: [ch26, work, sweden, appliance, industrial_design]
+    rel:
+      - ["persons/gustav-dalen.md", "created_by", "古斯塔夫·达伦（Gustav Dalén, 1869—1937）是Svenska AB气体蓄能器公司的首席工程师，于1922设计了革命AGA炉（彩图33）", "第26章 L58"]
+    note: "AGA 是本章「工程师设计」的代表作，与家具线的「艺术家设计」形成对照。"
+
+  - slug: "gustav-dalen"
+    type: "person"
+    title: "古斯塔夫·达伦"
+    en: "Gustav Dalén"
+    sub_type: "engineer"
+    sec: "ch26.S01"
+    topic: "ch26-s01-aga-stove"
+    role: "supporting_person"
+    loc: "第26章 L58"
+    desc: "瑞典工程师（1869—1937），Svenska AB 气体蓄能器公司首席工程师，1922 年设计 AGA 炉。他的案例被用来说明北欧的分工：设计工业产品的工程师与设计家具、陶瓷、纺织品的艺术家、工匠、建筑师是两批人。"
+    trans: {name_original: "Gustav Dalén", name_zh: "古斯塔夫·达伦", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1869—1937", "职务": "首席工程师", "成果": "AGA 炉 1922", "意义": "工程师设计一线的代表"}
+    tags: [ch26, person, sweden, engineer]
+    rel:
+      - ["works/aga-stove.md", "creator_of", "古斯塔夫·达伦（Gustav Dalén, 1869—1937）是Svenska AB气体蓄能器公司的首席工程师，于1922设计了革命AGA炉（彩图33）", "第26章 L58"]
+    note: "达伦的生平在原文只有一句，卡片不补外部资料。"
+
+  - slug: "elektrolux-v"
+    type: "work"
+    title: "伊莱克斯 V 型真空吸尘器"
+    en: "Elektrolux Model V vacuum cleaner"
+    sub_type: "appliance"
+    sec: "ch26.S01"
+    topic: "ch26-s01-elektrolux-v"
+    role: "key_work"
+    loc: "第26章 L63"
+    desc: "勒克斯吸尘器公司与另一家斯德哥尔摩公司 1919 年合并成立伊莱克斯，1921 年推出 V 型（图 26.05）：滑动圆筒加延长软管，借鉴格伦发明的第一台真空吸尘器原理，多年来一直是其他吸尘器的原型。1925 年公司买下两名瑞典工程学生的制冷机器产权，1931—1937 年产 L1 冰箱；1930 年代末请洛威做流线型设计，L3000 冰箱销量可观。"
+    trans: {name_original: "Elektrolux Model V", name_zh: "伊莱克斯 V 型", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"1919": "合并成立伊莱克斯", "1921": "V 型上市", "结构": "滑动圆筒 + 软管", "1925": "购入制冷机产权", "1931—1937": "L1 冰箱", "1930 年代末": "洛威流线型设计", "图版": "图 26.05"}
+    tags: [ch26, work, sweden, appliance, vacuum_cleaner]
+    rel:
+      - ["institutions/electrolux.md", "created_by", "勒克斯吸尘器（Lux vacuum）公司和另一家斯德哥尔摩公司在1919年共同创立了伊莱克斯（Elektrolux），并于1921年推出了V型真空吸尘器", "第26章 L63"]
+      - ["persons/raymond-loewy.md", "associated_person", "莱克斯委任美国工业设计师 Raymond Loewy 进行流线型风格产品的设计", "第26章 L70"]
+    note: "伊莱克斯在 ch17 已建机构卡，本章只建关系；洛威在 ch25 已建卡。"
+
+  - slug: "husqvarna"
+    type: "institution"
+    title: "富世华（Husqvarna）"
+    en: "Husqvarna"
+    sub_type: "manufacturer"
+    sec: "ch26.S01"
+    topic: "ch26-s01-husqvarna"
+    role: "key_institution"
+    loc: "第26章 L72"
+    desc: "1689 年成立，是瑞典最古老的工业公司之一：先做步枪桶，1872 年建铸造厂后转做木材炉、缝纫机与家用电器，1896 年生产第一辆自行车，1903 年起生产摩托，1920 年才有自产发动机。1922 年起在大型四冲程市场与哈雷、BMW 竞争；1929 年工程师兼设计师曼纳斯特（1901—1987）加入，用轻质合金提升竞争力，1930 年代中期放弃大型发动机转向二冲程小循环机。"
+    trans: {name_original: "Husqvarna", name_zh: "富世华", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"成立": "1689", "1872": "铸造厂", "1896": "自行车", "1903": "摩托", "1920": "自产发动机", "1929": "曼纳斯特加入", "1930 年代中期": "转二冲程", "图版": "图 26.06"}
+    tags: [ch26, institution, sweden, manufacturer, motorcycle]
+    rel:
+      - ["persons/folke-mannerstedt.md", "associated_person", "大约在1929年，工程师兼设计师福克·曼纳斯特（Folke Mannerstedt, 1901—1987）加入该公司", "第26章 L72"]
+      - ["terms/scandinavian-export-economy.md", "associated_work", "在两次世界大战期间，瑞典的摩托车制造也非常活跃，其中大多摩托车都是由富世华公司制造的", "第26章 L72"]
+    note: "图 26.06 的图注被 OCR 嵌进 L65 句末（「伊图26.06：富世华摩托车，1938年。」），卡片只按正文记。"
+
+  - slug: "funkis-tradis"
+    type: "term"
+    title: "功能主义与传统主义之争（funkis／tradis）"
+    en: "Funkis vs Tradis"
+    sub_type: "design_debate"
+    sec: "ch26.S01"
+    topic: "ch26-s01-funkis-tradis"
+    role: "key_term"
+    loc: "第26章 L78"
+    desc: "1920 年代后期瑞典手工艺与设计协会内部的路线冲突：波尔森、阿伦等人推动功能性家居用品与建筑美学，玛姆斯登领导的「传统主义者」捍卫个体工匠的地位。功能主义者最终占上风，1930 年波尔森组织斯德哥尔摩展览，功能主义设计在瑞典取得主导。"
+    trans: {name_original: "Funkis vs Tradis", name_zh: "功能主义与传统主义之争", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"时间": "1920 年代后期", "功能主义方": "波尔森、阿伦", "传统主义方": "玛姆斯登与工匠", "结果": "1930 年展后功能主义主导"}
+    tags: [ch26, term, sweden, debate, functionalism]
+    rel:
+      - ["events/stockholm-1930-exhibition.md", "associated_event", "功能主义（funkis）与传统主义（tradis）之间的争论加剧", "第26章 L78"]
+      - ["persons/carl-malmsten.md", "associated_person", "在家具设计师卡尔·玛姆斯登的领导下，“传统主义者”纷纷站出来捍卫个体工匠的地位", "第26章 L78"]
+    note: "这是本章唯一把「风格争论」写成协会内部政治的段落：争论的主体是组织，不是刊物。"
+
+  - slug: "carl-malmsten"
+    type: "person"
+    title: "卡尔·玛姆斯登"
+    en: "Carl Malmsten"
+    sub_type: "furniture_designer"
+    sec: "ch26.S01"
+    topic: "ch26-s01-funkis-tradis"
+    role: "supporting_person"
+    loc: "第26章 L17"
+    desc: "瑞典家具设计师（1888—1972），1917 年与阿斯普朗德一起为斯德哥尔摩展设计样板间，1925 年巴黎瑞典馆陈列他的传统椅子；1920 年代后期成为「传统主义者」的领导者，捍卫个体工匠的地位，反对功能主义者的标准化主张。"
+    trans: {name_original: "Carl Malmsten", name_zh: "卡尔·玛姆斯登", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1972", "1917": "样板间", "1925": "瑞典馆传统椅", "立场": "传统主义者领袖"}
+    tags: [ch26, person, sweden, furniture]
+    rel:
+      - ["terms/funkis-tradis.md", "associated_person", "在家具设计师卡尔·玛姆斯登的领导下，“传统主义者”纷纷站出来捍卫个体工匠的地位", "第26章 L78"]
+      - ["events/stockholm-1917-exhibition.md", "associated_event", "阿斯普朗德（Gunar Asplund, 1885—1940）和卡尔·玛姆斯登（Carl Malmsten, 1888—1972）设计的样板间", "第26章 L17"]
+    note: "玛姆斯登是本章唯一「站错边但有作品」的人物：他的传统椅子进了 1925 年国家馆。"
+
+  - slug: "stockholm-1930-exhibition"
+    type: "event"
+    title: "1930 年斯德哥尔摩博览会"
+    en: "Stockholm Exhibition 1930"
+    sub_type: "exhibition"
+    sec: "ch26.S01"
+    topic: "ch26-s01-stockholm-1930"
+    role: "key_event"
+    loc: "第26章 L80"
+    desc: "波尔森组织、阿斯普朗德设计主体结构（玻璃墙壁、屋顶花园、平坦的展览大厅）。展出全系列家居用品——家具、纺织品、杯具、陶瓷、金属制品——游客还能看到工业化社会工作间、医院与酒店的廉价结构。展览为「共享美丽事物」的社会注入活力，推动家具朝低成本与大规模生产发展；会后五位建筑师与波尔森发表《接受》宣言。"
+    trans: {name_original: "Stockholm Exhibition 1930", name_zh: "1930 年斯德哥尔摩博览会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1930", "组织": "波尔森", "建筑": "阿斯普朗德", "内容": "全系列家居用品、社会工作间、医院、酒店", "口号": "共享美丽事物", "后果": "《接受》宣言"}
+    tags: [ch26, event, sweden, exhibition, functionalism]
+    rel:
+      - ["institutions/svenska-slojdforeningen.md", "hosted_by", "在1930年，波尔森带领组织了斯德哥尔摩展览", "第26章 L78"]
+      - ["persons/gunnar-asplund.md", "associated_person", "建筑师冈纳·阿斯普朗德设计了其主体结构，包括玻璃墙壁、屋顶花园和平坦的展览大厅", "第26章 L80"]
+      - ["works/praktika.md", "associated_work", "在这次展览以及之后那几年此类商品的翘楚要数威廉·科格在1933年为古斯塔夫斯贝里地区设计的布拉格提卡（Praktika）陶器制品", "第26章 L80"]
+    note: "1930 年展是北欧功能主义的分水岭：展览之后才有宣言，宣言之后才有市场。"
+
+  - slug: "praktika"
+    type: "work"
+    title: "布拉格提卡（Praktika）餐具"
+    en: "Praktika tableware"
+    sub_type: "tableware"
+    sec: "ch26.S01"
+    topic: "ch26-s01-praktika"
+    role: "key_work"
+    loc: "第26章 L80"
+    desc: "科格 1933 年为古斯塔夫斯贝里设计的餐具：每个碗碟上只有一个简易绿色圆环，从而刻意避免参照任何民族传统；盘子可彼此嵌套以便经济存储，尤其适合更小的隔间。虽然饱受好评，却没有像马森的 Eva 椅那样打开瑞典大众市场。"
+    trans: {name_original: "Praktika", name_zh: "布拉格提卡", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"年份": "1933", "设计者": "科格", "特征": "绿色圆环、无民族参照", "结构": "可嵌套", "结局": "好评但未打开大众市场"}
+    tags: [ch26, work, sweden, ceramics, tableware]
+    rel:
+      - ["persons/wilhelm-kage.md", "created_by", "威廉·科格在1933年为古斯塔夫斯贝里地区设计的布拉格提卡（Praktika）陶器制品", "第26章 L80"]
+      - ["events/stockholm-1930-exhibition.md", "associated_event", "在这次展览以及之后那几年此类商品的翘楚", "第26章 L80"]
+    note: "原文 L203 把 Praktika 的年份写作「1993 系列」，卡片按 1933 记并在 `note` 注原文之误。"
+
+  - slug: "eva-chair"
+    type: "work"
+    title: "Eva 椅"
+    en: "Eva chair"
+    sub_type: "chair"
+    sec: "ch26.S01"
+    topic: "ch26-s01-eva-chair"
+    role: "key_work"
+    loc: "第26章 L82"
+    desc: "马森 1934 年的弯木与网状织物椅（图 26.07）：弯曲压层木的曲线形式加网状织物的弹性，提供当时最舒适的坐姿，但两项都打破了瑞典家具业的技术与传统。找不到现成制造商，马森只能在自己的工作车间加工。木材与织物的选择是「北欧偏爱自然材料」的典范，也是瑞典现代特征的一部分。"
+    trans: {name_original: "Eva chair", name_zh: "Eva 椅", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"年份": "1934", "设计者": "马森 1907—1988", "材料": "弯曲压层木 + 网状织物", "技术突破": "曲线形式、织物弹性", "生产": "自作坊加工", "图版": "图 26.07（缺图注）"}
+    tags: [ch26, work, sweden, furniture, chair]
+    rel:
+      - ["persons/bruno-mathsson.md", "created_by", "以及木匠布鲁诺·马森（Bruno Mathsson, 1907—1988）创作的 Eva 椅", "第26章 L80–L82"]
+      - ["events/stockholm-1930-exhibition.md", "associated_event", "马森设计于 1934 年的 Eva 椅", "第26章 L82"]
+    note: "图 26.07 只有正文回指、无图注行，卡片不补图注文字。"
+
+  - slug: "bruno-mathsson"
+    type: "person"
+    title: "布鲁诺·马森"
+    en: "Bruno Mathsson"
+    sub_type: "furniture_designer"
+    sec: "ch26.S01"
+    topic: "ch26-s01-eva-chair"
+    role: "supporting_person"
+    loc: "第26章 L80–L82"
+    desc: "瑞典木匠与家具设计师（1907—1988），1934 年做出 Eva 椅：研究弯木曲线与网状织物的弹性，认为这是最舒适的坐姿。因为瑞典家具业没有相应技术，他只能自己作坊生产。他的选材成为北欧自然材料风格的典范。"
+    trans: {name_original: "Bruno Mathsson", name_zh: "布鲁诺·马森", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1907—1988", "身份": "木匠、设计师", "1934": "Eva 椅", "方法": "弯木 + 网状织物", "意义": "自然材料的瑞典现代性"}
+    tags: [ch26, person, sweden, furniture, wood]
+    rel:
+      - ["works/eva-chair.md", "creator_of", "以及木匠布鲁诺·马森（Bruno Mathsson, 1907—1988）创作的 Eva 椅", "第26章 L80–L82"]
+    note: "马森与库奇的 MK 椅都是「太先进而无法投产」的例子（L104 对比）。"
+
+  - slug: "accept-1931"
+    type: "publication"
+    title: "《接受》宣言（1931）"
+    en: "Acceptera (Accept)"
+    sub_type: "manifesto"
+    sec: "ch26.S01"
+    topic: "ch26-s01-accept-1931"
+    role: "key_work"
+    loc: "第26章 L86"
+    desc: "1931 年，五位建筑师——阿伦、阿斯普朗德、甘、马克利乌斯、森达尔——联合波尔森发行宣言书支持功能主义。辩论议题为「接受」，呼吁大众意识到功能主义、标准化、大批量生产是新文化价值体系的重要组成部分。"
+    trans: {name_original: "Acceptera", name_zh: "接受", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"年份": "1931", "作者": "阿伦、阿斯普朗德、甘、马克利乌斯、森达尔、波尔森", "议题": "接受", "主张": "功能主义、标准化、大批量生产是新文化价值"}
+    tags: [ch26, publication, sweden, manifesto, functionalism]
+    rel:
+      - ["persons/sven-markelius.md", "author_of", "五位建筑师——乌诺·阿伦、冈纳·阿斯普朗德、沃尔特·甘（Wolter Gahn, 1890—1985）、斯文·马克利乌斯（Sven Markelius, 1889—1972）和斯基尔·森达尔联合瑞典设计大师雷格尔·波尔森发行了一本宣言书来支持功能主义", "第26章 L86"]
+      - ["persons/gregor-paulsson.md", "author_of", "五位建筑师——乌诺·阿伦、冈纳·阿斯普朗德、沃尔特·甘（Wolter Gahn, 1890—1985）、斯文·马克利乌斯（Sven Markelius, 1889—1972）和斯基尔·森达尔联合瑞典设计大师雷格尔·波尔森发行了一本宣言书来支持功能主义", "第26章 L86"]
+    note: "宣言是本章唯一以「文本」形式出现的功能主义纲领，卡片按出版物建。"
+
+  - slug: "service-house"
+    type: "work"
+    title: "服务舱住宅"
+    en: "Service house"
+    sub_type: "housing"
+    sec: "ch26.S01"
+    topic: "ch26-s01-service-house"
+    role: "supporting_work"
+    loc: "第26章 L88"
+    desc: "马克利乌斯与社会学家阿尔瓦·麦达尔合作设计的住宅区：为已生育的职业女性缓解照顾小孩、洗衣做饭的压力，通过日托等基础设施把家庭功能社会化。原文把它与 1930 年代金兹堡在俄国的构成主义实验相比。"
+    trans: {name_original: "Service house", name_zh: "服务舱住宅", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"设计": "马克利乌斯 1889—1972", "合作": "麦达尔 1902—1986", "对象": "职业女性", "内容": "日托、洗衣、做饭", "对照": "金兹堡的构成主义实验"}
+    tags: [ch26, work, sweden, housing, welfare]
+    rel:
+      - ["persons/sven-markelius.md", "creator_of", "马克利乌斯与社会学家阿尔瓦·麦达尔（Alva Myrdal, 1902—1986）合作设计的服务舱住宅区", "第26章 L88"]
+      - ["persons/alva-myrdal.md", "associated_person", "马克利乌斯与社会学家阿尔瓦·麦达尔（Alva Myrdal, 1902—1986）合作设计的服务舱住宅区", "第26章 L88"]
+    note: "这是北欧「设计即社会基础设施」的最清晰案例，与瑞典的住宅政策同属一条线。"
+
+  - slug: "sven-markelius"
+    type: "person"
+    title: "斯文·马克利乌斯"
+    en: "Sven Markelius"
+    sub_type: "architect"
+    sec: "ch26.S01"
+    topic: "ch26-s01-service-house"
+    role: "supporting_person"
+    loc: "第26章 L86"
+    desc: "瑞典建筑师（1889—1972），《接受》宣言五位署名者之一，与阿尔瓦·麦达尔合作设计服务舱住宅区，把日托、洗衣与做饭变成住宅的基础设施。"
+    trans: {name_original: "Sven Markelius", name_zh: "斯文·马克利乌斯", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1972", "身份": "建筑师", "1931": "《接受》署名", "作品": "服务舱住宅"}
+    tags: [ch26, person, sweden, architect]
+    rel:
+      - ["works/service-house.md", "creator_of", "马克利乌斯与社会学家阿尔瓦·麦达尔（Alva Myrdal, 1902—1986）合作设计的服务舱住宅区", "第26章 L88"]
+      - ["publications/accept-1931.md", "author_of", "五位建筑师——乌诺·阿伦、冈纳·阿斯普朗德、沃尔特·甘（Wolter Gahn, 1890—1985）、斯文·马克利乌斯（Sven Markelius, 1889—1972）和斯基尔·森达尔", "第26章 L86"]
+    note: "马克利乌斯在原文中出现两次（L86、L88），卡片合并为一张。"
+
+  - slug: "alva-myrdal"
+    type: "person"
+    title: "阿尔瓦·麦达尔"
+    en: "Alva Myrdal"
+    sub_type: "sociologist"
+    sec: "ch26.S01"
+    topic: "ch26-s01-service-house"
+    role: "context_person"
+    loc: "第26章 L88"
+    desc: "瑞典社会学家（1902—1986），与马克利乌斯合作设计服务舱住宅区。她的加入说明北欧的住宅设计从「建筑问题」变成「社会政策问题」：日托、洗衣、做饭被当作基础设施来配置。"
+    trans: {name_original: "Alva Myrdal", name_zh: "阿尔瓦·麦达尔", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1986", "身份": "社会学家", "合作": "马克利乌斯", "贡献": "把家庭功能社会化"}
+    tags: [ch26, person, sweden, sociology, welfare]
+    rel:
+      - ["works/service-house.md", "associated_person", "马克利乌斯与社会学家阿尔瓦·麦达尔（Alva Myrdal, 1902—1986）合作设计的服务舱住宅区", "第26章 L88"]
+    note: "原文只给姓名、生卒与「社会学家」身份，卡片不补其政治生涯。"
+
+  - slug: "folke-mannerstedt"
+    type: "person"
+    title: "福克·曼纳斯特"
+    en: "Folke Mannerstedt"
+    sub_type: "engineer"
+    sec: "ch26.S01"
+    topic: "ch26-s01-husqvarna"
+    role: "supporting_person"
+    loc: "第26章 L72–L74"
+    desc: "1901—1987。工程师兼设计师，约 1929 年加入富世华，任务是提高其摩托车在欧洲的竞争力。他善于在发动机与车身设计上使用轻质合金，帮助公司成长为市场佼佼者；1930 年代中期公司退出大型四冲程竞赛、转向二冲程小型机后，他的路线也随之终止。"
+    trans: {name_original: "Folke Mannerstedt", name_zh: "福克·曼纳斯特", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1987", "身份": "工程师、设计师", "入职": "1929 前后", "方法": "轻质合金", "成果": "摩托车竞争力"}
+    tags: [ch26, person, sweden, engineering, motorcycle]
+    rel:
+      - ["institutions/husqvarna.md", "associated_person", "大约在1929年，工程师兼设计师福克·曼纳斯特（Folke Mannerstedt, 1901—1987）加入该公司以提高该公司摩托车在欧洲的竞争力", "第26章 L72–L74"]
+    note: "原文姓名「曼纳斯特」为音译省略尾音，通译「曼纳斯特德」；此处从原文。"

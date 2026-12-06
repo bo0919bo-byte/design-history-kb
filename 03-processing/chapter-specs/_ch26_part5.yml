@@ -1,0 +1,394 @@
+  - slug: "karhula-iittala"
+    type: "institution"
+    title: "卡尔胡拉-伊塔拉（Karhula-Iittala）"
+    en: "Karhula-Iittala"
+    sub_type: "glassworks"
+    sec: "ch26.S07"
+    topic: "ch26-s07-finnish-glassworks"
+    role: "key_institution"
+    loc: "第26章 L185"
+    desc: "芬兰三大玻璃厂中最古老的两家（伊塔拉 1881、卡尔胡拉 1889）在 1917 年合并：卡尔胡拉收购伊塔拉，新公司以「卡尔胡拉-伊塔拉」名义销售，直到 1959 年。合并后卡尔胡拉集中做瓶子与压制玻璃，伊塔拉专做吹制玻璃。1920 年代晚期起，公司用设计竞赛代替驻厂艺术家发掘新产品，1932 年聘洪格尔为兼职艺术顾问。"
+    trans: {name_original: "Karhula-Iittala", name_zh: "卡尔胡拉-伊塔拉", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"伊塔拉": "1881", "卡尔胡拉": "1889", "合并": "1917", "名号用到": "1959", "分工": "卡尔胡拉做瓶与压制、伊塔拉做吹制", "1932": "聘洪格尔"}
+    tags: [ch26, institution, finland, glass]
+    rel:
+      - ["persons/goran-hongell.md", "associated_person", "于1932年被卡尔胡拉公司聘用为兼职艺术顾问", "第26章 L187"]
+      - ["events/karhula-glass-competition-1932.md", "host_of", "在洪格尔加入卡尔胡拉同一年，玻璃厂举办了另一场比赛", "第26章 L189"]
+    note: "竞赛制是芬兰与瑞典制度上的关键差异：谁能参赛、谁得奖、谁投产。"
+
+  - slug: "riihimaki"
+    type: "institution"
+    title: "德利玛基玻璃厂（Riihimäki）"
+    en: "Riihimäki"
+    sub_type: "glassworks"
+    sec: "ch26.S07"
+    topic: "ch26-s07-finnish-glassworks"
+    role: "supporting_institution"
+    loc: "第26章 L191"
+    desc: "1910 年建立的芬兰第三家玻璃厂，是三家中规模最大也可能最多样化的：从 1927 年起为塔伊托·奥伊公司制造照明玻璃，也做容器与家用玻璃。1933 年它赞助的竞赛产生了阿尔托夫妇的「德利玛基花朵」系列。"
+    trans: {name_original: "Riihimäki", name_zh: "德利玛基", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"建立": "1910", "特点": "规模最大、最多样", "1927": "为塔伊托做照明玻璃", "1933": "赞助阿尔托夫妇竞赛"}
+    tags: [ch26, institution, finland, glass]
+    rel:
+      - ["institutions/taito-oy.md", "associated_institution", "从1927年起为塔伊托·奥伊公司（Taito Oy）制造照明玻璃以及用作容器和家用的玻璃", "第26章 L185"]
+      - ["works/riihimaki-flower-series.md", "associated_work", "1933年艾诺和她的丈夫，建筑师阿尔瓦·阿尔托（1898—1976）赢得了一个由德利玛基赞助的奖项", "第26章 L191"]
+    note: "德利玛基的花朵系列直到 1953 年才投产，因最小号器皿「过于极端」（L191）。"
+
+  - slug: "riihimaki-flower-series"
+    type: "work"
+    title: "德利玛基花朵系列"
+    en: "Riihimäki flower series"
+    sub_type: "glassware"
+    sec: "ch26.S07"
+    topic: "ch26-s07-finnish-glassworks"
+    role: "supporting_work"
+    loc: "第26章 L191"
+    desc: "艾诺与阿尔瓦·阿尔托 1933 年在德利玛基赞助的竞赛中获奖的作品：许多大小各异、带喇叭口的玻璃杯、碗和盘子，可以堆叠。由于当时最小号器皿过于极端，整套直到 1953 年才投入生产。"
+    trans: {name_original: "Riihimäki flower series", name_zh: "德利玛基花朵系列", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"年份": "1933", "设计": "艾诺与阿尔瓦·阿尔托", "结构": "喇叭口、可堆叠", "投产": "1953"}
+    tags: [ch26, work, finland, glass]
+    rel:
+      - ["institutions/riihimaki.md", "commissioned_by", "1933年艾诺和她的丈夫，建筑师阿尔瓦·阿尔托（1898—1976）赢得了一个由德利玛基赞助的奖项", "第26章 L191"]
+      - ["persons/aino-aalto.md", "creator_of", "他们设计的被人熟知的德利玛基花朵系列，由许多大小各异带喇叭口的玻璃杯、碗和盘子组成", "第26章 L191"]
+    note: "花朵系列与萨沃伊花瓶同年份不同厂，卡片分建以保留「竞赛—投产」的时间差。"
+
+  - slug: "goran-hongell"
+    type: "person"
+    title: "格伦·洪格尔"
+    en: "Göran Hongell"
+    sub_type: "glass_designer"
+    sec: "ch26.S07"
+    topic: "ch26-s07-finnish-glassworks"
+    role: "supporting_person"
+    loc: "第26章 L187"
+    desc: "芬兰装饰艺术家（1902—1973），工业艺术中心学校出身，1932 年被卡尔胡拉聘为兼职艺术顾问；加入后仍为卡尔胡拉与伊塔拉执行多年设计任务。1938 年公司推出他的压制玻璃「丝绸」（Silko）系列，显然是艾诺·阿尔托波纹容器成功的回应。"
+    trans: {name_original: "Göran Hongell", name_zh: "格伦·洪格尔", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1973", "1932": "卡尔胡拉兼职艺术顾问", "1938": "Silko 压制玻璃", "服务": "卡尔胡拉、伊塔拉"}
+    tags: [ch26, person, finland, glass]
+    rel:
+      - ["institutions/karhula-iittala.md", "member_of", "于1932年被卡尔胡拉公司聘用为兼职艺术顾问", "第26章 L187"]
+      - ["works/silko.md", "creator_of", "卡尔胡拉-伊塔拉公司在1938年推出了格伦·洪格尔的压制玻璃丝绸（Silko）", "第26章 L191"]
+    note: "洪格尔在 S09 还以「洪格尔及其团队」出现在海报段落（L312），人物卡合并。"
+
+  - slug: "silko"
+    type: "work"
+    title: "丝绸（Silko）压制玻璃"
+    en: "Silko"
+    sub_type: "glassware"
+    sec: "ch26.S07"
+    topic: "ch26-s07-finnish-glassworks"
+    role: "supporting_work"
+    loc: "第26章 L191"
+    desc: "卡尔胡拉-伊塔拉 1938 年推出的压制玻璃系列，包括玻璃杯、瓶樽、盘子和碗，由洪格尔设计。原文判断它的成功「肯定是由 4 年前投入市场的艾诺·阿尔托波纹状玻璃器皿的成功产生的」。"
+    trans: {name_original: "Silko", name_zh: "丝绸", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"年份": "1938", "设计者": "洪格尔", "品类": "杯、瓶、盘、碗", "动因": "波纹容器的成功"}
+    tags: [ch26, work, finland, glass, pressware]
+    rel:
+      - ["persons/goran-hongell.md", "created_by", "卡尔胡拉-伊塔拉公司在1938年推出了格伦·洪格尔的压制玻璃丝绸（Silko）", "第26章 L191"]
+      - ["works/bolgeblick.md", "successor_of", "这一成果肯定是由4年前投入市场的艾诺·阿尔托的波纹状玻璃器皿的成功产生的", "第26章 L191"]
+    note: "Silko 是「竞赛—获奖—四年后跟进」的产品链证据，卡片按作品建。"
+
+  - slug: "aino-aalto"
+    type: "person"
+    title: "艾诺·阿尔托"
+    en: "Aino Aalto"
+    sub_type: "designer"
+    sec: "ch26.S07"
+    topic: "ch26-s07-bolgeblick"
+    role: "key_person"
+    loc: "第26章 L189"
+    desc: "芬兰设计师与建筑师（1894—1949），阿尔瓦·阿尔托的妻子与合伙人。1924 年到阿尔瓦设计室工作、同年结婚；早期试验弯曲平板木材，为儿童乐园设计儿童床、嵌套桌与带管状钢腿的弯曲木椅。1932 年以波纹容器获卡尔胡拉竞赛奖；1933 年与阿尔瓦获德利玛基奖项；拜米欧疗养院的病床、三角凳、床头柜由她设计；1935 年阿尔泰克成立后是首批管理者之一，哈赫勒死后独自掌管公司。"
+    trans: {name_original: "Aino Aalto", name_zh: "艾诺·阿尔托", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1949", "1924": "入阿尔瓦设计室、结婚", "1932": "波纹容器获奖", "拜米欧": "病床、三角凳、床头柜", "1935": "阿尔泰克首批管理者"}
+    tags: [ch26, person, finland, glass, furniture]
+    rel:
+      - ["works/bolgeblick.md", "creator_of", "那一类别的一个奖项被设计师艾诺·阿尔托（Aino Aalto, 1894—1949）获得", "第26章 L189"]
+      - ["institutions/artek.md", "member_of", "尼尔斯-古斯塔夫·哈赫勒和艾诺·阿尔托是首批管理者，艾诺在二战时哈赫勒死后仍独自掌管公司", "第26章 L255"]
+      - ["works/paimio-sanatorium.md", "associated_work", "她设计的油漆钢管病床和带平板胶合座的三角凳均廉价且耐用", "第26章 L245"]
+    note: "原文对她的贡献有明确判断：「她的成就经常被忽视」（L227）。阿尔瓦在 ch23 已建卡，本章只建艾诺卡。"
+
+  - slug: "bolgeblick"
+    type: "work"
+    title: "波纹状容器（Bölgeblick）"
+    en: "Bölgeblick"
+    sub_type: "glassware"
+    sec: "ch26.S07"
+    topic: "ch26-s07-bolgeblick"
+    role: "key_work"
+    loc: "第26章 L189"
+    desc: "艾诺·阿尔托 1932 年在卡尔胡拉竞赛中获奖的压制玻璃系列：喝水杯、瓶樽、小碗、糖罐与奶油浅盘，表面由阶状螺纹构成（图 26.12）。它造型简单耐用，体现「为所有人设计良品」，与北欧功能主义相呼应，并为其他朴素的功能主义器皿铺路。"
+    trans: {name_original: "Bölgeblick", name_zh: "波纹状容器", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"年份": "1932", "设计者": "艾诺·阿尔托", "工艺": "压制玻璃（当时唯一可批量）", "结构": "阶状螺纹", "单品": "杯、瓶、碗、糖罐、奶油盘", "图版": "图 26.12（缺图注）"}
+    tags: [ch26, work, finland, glass, functionalism]
+    rel:
+      - ["persons/aino-aalto.md", "creator_of", "那一类别的一个奖项被设计师艾诺·阿尔托（Aino Aalto, 1894—1949）获得", "第26章 L189"]
+      - ["events/karhula-glass-competition-1932.md", "created_by", "那一类别的一个奖项被设计师艾诺·阿尔托（Aino Aalto, 1894—1949）获得", "第26章 L189"]
+    note: "图 26.12 只有正文回指、无图注行，卡片不补图注。"
+
+  - slug: "karhula-glass-competition-1932"
+    type: "event"
+    title: "1932 年卡尔胡拉玻璃竞赛"
+    en: "Karhula glass competition 1932"
+    sub_type: "design_competition"
+    sec: "ch26.S07"
+    topic: "ch26-s07-bolgeblick"
+    role: "supporting_event"
+    loc: "第26章 L189"
+    desc: "卡尔胡拉玻璃厂在洪格尔加入同年举办的竞赛，设有压制玻璃类别——那是当时唯一可以批量生产的类别。艾诺·阿尔托在该类别获奖，作品即波纹状容器。原文称之为「功能主义对芬兰玻璃行业的第一个影响」。"
+    trans: {name_original: "Karhula glass competition", name_zh: "卡尔胡拉玻璃竞赛", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1932", "主办": "卡尔胡拉", "类别": "压制玻璃", "获奖": "艾诺·阿尔托", "意义": "功能主义进入芬兰玻璃"}
+    tags: [ch26, event, finland, competition, glass]
+    rel:
+      - ["institutions/karhula-iittala.md", "hosted_by", "在洪格尔加入卡尔胡拉同一年，玻璃厂举办了另一场比赛", "第26章 L189"]
+      - ["works/bolgeblick.md", "associated_work", "那一类别的一个奖项被设计师艾诺·阿尔托（Aino Aalto, 1894—1949）获得", "第26章 L189"]
+    note: "竞赛是芬兰的「准驻厂艺术家」制度：厂方出题，设计师自由投稿。"
+
+  - slug: "savoy-vase"
+    type: "work"
+    title: "萨沃伊花瓶"
+    en: "Savoy vase"
+    sub_type: "glassware"
+    sec: "ch26.S07"
+    topic: "ch26-s07-savoy-vase"
+    role: "key_work"
+    loc: "第26章 L193"
+    desc: "阿尔托 1936 年在卡尔胡拉-伊塔拉竞赛中获奖的花瓶：波形轮廓灵感来自芬兰海岸线，非对称形式不常见、生产起来较复杂。因为被放在赫尔辛基饭店的每张餐桌上而得名「萨沃伊」，阿尔瓦与艾诺随后据同一名称设计家具与装置物件。"
+    trans: {name_original: "Savoy vase", name_zh: "萨沃伊花瓶", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"年份": "1936", "设计": "阿尔瓦·阿尔托", "灵感": "芬兰海岸线", "特征": "非对称、难生产", "命名": "赫尔辛基萨沃伊饭店", "延伸": "家具与装置"}
+    tags: [ch26, work, finland, glass, icon]
+    rel:
+      - ["persons/alvar-aalto.md", "creator_of", "1936年阿尔瓦·阿尔托凭借一个花瓶的设计赢得了另一个卡尔胡拉-伊塔拉竞赛", "第26章 L193"]
+      - ["institutions/karhula-iittala.md", "created_by", "1936年阿尔瓦·阿尔托凭借一个花瓶的设计赢得了另一个卡尔胡拉-伊塔拉竞赛", "第26章 L193"]
+    note: "阿尔托在 ch23 已建卡，本章只建关系；萨沃伊是本章最著名的单品，但原文强调它难生产。"
+
+  - slug: "arabia"
+    type: "institution"
+    title: "阿拉伯公司（Arabia）"
+    en: "Arabia"
+    sub_type: "porcelain_factory"
+    sec: "ch26.S07"
+    topic: "ch26-s07-arabia"
+    role: "key_institution"
+    loc: "第26章 L195"
+    desc: "1873 年建立的芬兰最大陶瓷厂，原是瑞典罗斯特兰公司的子单位、主要做对俄出口；1916 年芬兰投资商从罗斯特兰手中买下。在赫利茨（1882—1961）领导下扩张：电力入厂、增设实验室、1929 年安装世界最长隧道，并用更有效的方法生产卫生洁具、使餐具成本降低三分之一。1930 年代成为欧洲最大瓷器厂，产品达 3 万种，1929 年设出口部门，业务扩展到 30 多个国家。"
+    trans: {name_original: "Arabia", name_zh: "阿拉伯公司", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"建立": "1873", "原属": "罗斯特兰子单位", "1916": "芬兰资本买下", "赫利茨": "1882—1961", "1929": "最长隧道、出口部门", "规模": "3 万种产品、欧洲最大", "出口": "30 多国"}
+    tags: [ch26, institution, finland, ceramics, manufacturer]
+    rel:
+      - ["persons/kurt-ekholm.md", "associated_person", "1932年公司聘请库尔特·耶克霍姆（Kurt Ekholm, 1907—1975）作为艺术总监", "第26章 L201"]
+      - ["persons/carl-gustav-herlitz.md", "associated_person", "在子承父位的卡尔·古斯塔夫·赫利茨（Carl Gustav Herlitz, 1882—1961）的领导下，阿拉伯公司开始了一项雄心勃勃的扩张计划", "第26章 L195"]
+    note: "阿拉伯的规模是本章唯一的「大批量」样本，与瑞典丹麦的中等规模形成对照。"
+
+  - slug: "carl-gustav-herlitz"
+    type: "person"
+    title: "卡尔·古斯塔夫·赫利茨"
+    en: "Carl Gustav Herlitz"
+    sub_type: "industrial_manager"
+    sec: "ch26.S07"
+    topic: "ch26-s07-arabia"
+    role: "supporting_person"
+    loc: "第26章 L195"
+    desc: "芬兰实业家（1882—1961），子承父业掌管阿拉伯公司，推行激进扩张：向工厂输电、增设实验室、1929 年安装世界最长隧道，并引入更有效的卫生洁具生产方法，使餐具成本降低三分之一。他是「设计管理」意义上的管理者，而不是设计师。"
+    trans: {name_original: "Carl Gustav Herlitz", name_zh: "卡尔·古斯塔夫·赫利茨", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1882—1961", "职务": "阿拉伯公司主管", "措施": "电力、实验室、隧道、卫生洁具", "结果": "餐具成本降三分之一"}
+    tags: [ch26, person, finland, industry, management]
+    rel:
+      - ["institutions/arabia.md", "associated_person", "在子承父位的卡尔·古斯塔夫·赫利茨（Carl Gustav Herlitz, 1882—1961）的领导下", "第26章 L195"]
+    note: "赫利茨代表「效率优先」的一路，与耶克霍姆的「艺术工作室」形成同一厂内的两种逻辑。"
+
+  - slug: "kurt-ekholm"
+    type: "person"
+    title: "库尔特·耶克霍姆"
+    en: "Kurt Ekholm"
+    sub_type: "art_director"
+    sec: "ch26.S07"
+    topic: "ch26-s07-kurt-ekholm"
+    role: "key_person"
+    loc: "第26章 L189"
+    desc: "芬兰艺术总监（1907—1975），曾在瑞典皇家技术学院学习，接触波尔森的「为所有人设计良品」哲学与功能主义。1932 年受聘为阿拉伯公司艺术总监，设立艺术工作室，给艺术家很大空间开发新产品；1949 年离开时已留下许多难忘作品。1935 年推出简化 AH 晚餐具，1936 年推出 AR 系列。"
+    trans: {name_original: "Kurt Ekholm", name_zh: "库尔特·耶克霍姆", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1907—1975", "1932": "阿拉伯艺术总监", "来源": "瑞典皇家技术学院、波尔森与功能主义", "1935": "AH 餐具", "1936": "AR 餐具", "1949": "离开"}
+    tags: [ch26, person, finland, ceramics, art_director]
+    rel:
+      - ["institutions/arabia.md", "member_of", "1932年公司聘请库尔特·耶克霍姆（Kurt Ekholm, 1907—1975）作为艺术总监", "第26章 L201"]
+      - ["works/ah-ar-tableware.md", "creator_of", "在1935年，阿拉伯公司开始营销耶克霍姆的简化AH晚餐具", "第26章 L201"]
+      - ["persons/gregor-paulsson.md", "influenced_by", "在那里他同时接触到了雷格尔·波尔森的“为所有人设计良品”的哲学和功能主义运动", "第26章 L201"]
+    note: "耶克霍姆是「设计管理」的北欧早期案例：制度而非个人风格决定产出。"
+
+  - slug: "ah-ar-tableware"
+    type: "work"
+    title: "AH 与 AR（蓝白色）餐具"
+    en: "AH and AR tableware"
+    sub_type: "tableware"
+    sec: "ch26.S07"
+    topic: "ch26-s07-ah-ar-tableware"
+    role: "key_work"
+    loc: "第26章 L201"
+    desc: "耶克霍姆的两套简化餐具：AH（1935）由许多无装饰、不同尺寸的盘子、托盘和碗组成，含暖橘色在内的几种彩色金属釉；AR（1936，又称 Sinivalko「蓝白色」）每件环绕厚蓝釉带，可高效堆叠以节省存贮，比 AH 多出酱船、沙拉碗与水壶，奥索尔另设计了汤匙与盖子。AR 生产到 1940 年。"
+    trans: {name_original: "AH and AR tableware", name_zh: "AH 与 AR 餐具", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"AH": "1935，暖橘色金属釉", "AR": "1936，蓝釉带、可堆叠", "别名": "Sinivalko（蓝白色）", "增件": "酱船、沙拉碗、水壶、汤匙与盖", "生产到": "1940"}
+    tags: [ch26, work, finland, ceramics, tableware]
+    rel:
+      - ["persons/kurt-ekholm.md", "created_by", "在1935年，阿拉伯公司开始营销耶克霍姆的简化AH晚餐具", "第26章 L201"]
+      - ["works/praktika.md", "associated_work", "同威廉·科格为瑞典古斯塔夫斯贝里设计的1993系列一样，AR盘同样可以有效率地堆叠起来以节省存贮空间", "第26章 L203"]
+    note: "原文把科格的 Praktika 写作「1993 系列」，卡片按 1933 处理并在关系 evidence 中照录原文。"
+
+  - slug: "taito-oy"
+    type: "institution"
+    title: "塔伊托·奥伊（Taito Oy）"
+    en: "Taito Oy"
+    sub_type: "metalworks"
+    sec: "ch26.S07"
+    topic: "ch26-s07-taito-oy"
+    role: "key_institution"
+    loc: "第26章 L211"
+    desc: "1918 年由许多工匠、艺术家、工厂主共同创办的芬兰金属制造商，产品从圣保罗教堂的教会银器到国会大厦的大铜门。1930 年代初期主要经营照明灯具，二战后灯具成为独家产品；泰内尔是总设计师与灵魂人物，尼曼也承担部分设计。拜米欧疗养院的灯具由它生产，这可能是它转向大规模照明的关键。"
+    trans: {name_original: "Taito Oy", name_zh: "塔伊托·奥伊", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"成立": "1918", "创办": "工匠、艺术家、厂主", "产品": "教会银器、国会铜门、照明", "总设计师": "泰内尔", "转折": "拜米欧灯具"}
+    tags: [ch26, institution, finland, metalwork, lighting]
+    rel:
+      - ["persons/paavo-tynell.md", "associated_person", "它的总设计师和灵魂人物，艺术家和金属匠帕沃·泰内尔（Paavo Tynell, 1890—1973）", "第26章 L211"]
+      - ["works/paimio-sanatorium.md", "associated_work", "塔伊托·奥伊，其为疗养院生产多种阿尔瓦的灯具", "第26章 L251"]
+    note: "塔伊托是芬兰「工艺—工业」过渡的典型：先做 unique，再做批量照明。"
+
+  - slug: "paavo-tynell"
+    type: "person"
+    title: "帕沃·泰内尔"
+    en: "Paavo Tynell"
+    sub_type: "metal_designer"
+    sec: "ch26.S07"
+    topic: "ch26-s07-taito-oy"
+    role: "supporting_person"
+    loc: "第26章 L211"
+    desc: "芬兰艺术家与金属匠（1890—1973），塔伊托·奥伊的总设计师与灵魂人物，曾在工业艺术中心学校教金属艺术并为公司招募设计师；1930 年代参与大量照明设计。"
+    trans: {name_original: "Paavo Tynell", name_zh: "帕沃·泰内尔", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1973", "职务": "塔伊托总设计师", "教学": "工业艺术中心学校金属艺术", "领域": "照明"}
+    tags: [ch26, person, finland, metalwork, lighting]
+    rel:
+      - ["institutions/taito-oy.md", "member_of", "它的总设计师和灵魂人物，艺术家和金属匠帕沃·泰内尔（Paavo Tynell, 1890—1973）", "第26章 L211"]
+    note: "泰内尔的生平在原文只有两句，卡片不补外部资料。"
+
+  - slug: "stockmann"
+    type: "institution"
+    title: "斯多克曼百货公司设计室"
+    en: "Stockmann design studio"
+    sub_type: "department_store"
+    sec: "ch26.S07"
+    topic: "ch26-s07-stockmann"
+    role: "key_institution"
+    loc: "第26章 L213"
+    desc: "赫尔辛基主要百货公司 1919 年收购凯拉瓦家具工厂并建立自己的设计工作室，以斯德哥尔摩 Nordisk Kompaniet 的设计室为模型。除了生产商店销售的家具，还为赫尔辛基咖啡馆尼森、芬兰国家博物馆、保险公司与托尼酒店提供室内用品；1929—1930 年新大楼内部由韦斯特主持，家具全在凯拉瓦生产。"
+    trans: {name_original: "Stockmann", name_zh: "斯多克曼", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"1919": "收购凯拉瓦工厂", "模型": "Nordisk Kompaniet 设计室", "主任": "韦斯特 1924—", "工程": "咖啡馆尼森、国家博物馆、托尼酒店", "1929—1930": "新大楼内部"}
+    tags: [ch26, institution, finland, department_store, furniture]
+    rel:
+      - ["persons/werner-west.md", "associated_person", "韦斯特于1924年开始担任设计室主任", "第26章 L213"]
+      - ["institutions/bo-dessau.md", "associated_institution", "斯多克曼百货公司的设计室以一家以斯德哥尔摩的百货商店诺迪斯科·科帕尼特（Nordisk Kompaniet）的设计室为模型而建立", "第26章 L215"]
+    note: "百货公司自设设计室是北欧特有的制度，与丹麦 BO 的零售路线互补。"
+
+  - slug: "werner-west"
+    type: "person"
+    title: "沃纳·韦斯特"
+    en: "Werner West"
+    sub_type: "furniture_designer"
+    sec: "ch26.S07"
+    topic: "ch26-s07-stockmann"
+    role: "supporting_person"
+    loc: "第26章 L213"
+    desc: "芬兰家具设计师（1890—1959），工业艺术中心学校的重要人物，芬兰第一批强调设计要为批量化生产服务的设计师之一。1924 年起任斯多克曼设计室主任，1929—1930 年主持新大楼内部；他自己的家具「都很简陋」，用简单桦木框架与紧密编织柳条座椅，原文称他「不是严格的功能主义者但一位早期的现实主义者」。"
+    trans: {name_original: "Werner West", name_zh: "沃纳·韦斯特", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1959", "1924": "斯多克曼设计室主任", "立场": "批量化生产", "风格": "简单桦木框架 + 柳条"}
+    tags: [ch26, person, finland, furniture, design_education]
+    rel:
+      - ["institutions/stockmann.md", "member_of", "韦斯特于1924年开始担任设计室主任", "第26章 L213"]
+      - ["institutions/asko.md", "associated_institution", "好几个韦斯特在工业艺术中心学校的学生后来都成为斯多克曼百货公司设计室优秀的设计师", "第26章 L215"]
+    note: "原文用「简陋」形容韦斯特自己的家具，是褒义的现实主义判断，卡片照录。"
+
+  - slug: "asko"
+    type: "institution"
+    title: "阿斯克（Asko）"
+    en: "Asko"
+    sub_type: "furniture_manufacturer"
+    sec: "ch26.S07"
+    topic: "ch26-s07-asko"
+    role: "key_institution"
+    loc: "第26章 L217"
+    desc: "芬兰第一家大规模生产家具的工厂。它生产传统家具组合；海金海默与后来的塔皮瓦拉主张引入现代功能主义生产线。塔皮瓦拉在工业艺术中心学校毕业后，先后在阿尔泰克伦敦办公室与巴黎勒·柯布西耶建筑室工作，1937—1940 年回芬兰任阿斯克艺术总监。"
+    trans: {name_original: "Asko", name_zh: "阿斯克", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"地位": "芬兰第一家大规模家具厂", "产品": "传统组合 → 功能主义生产线", "艺术总监": "塔皮瓦拉 1937—1940", "雇员": "海金海默为第一位永久雇员"}
+    tags: [ch26, institution, finland, furniture, manufacturer]
+    rel:
+      - ["persons/ilmari-tapiovaara.md", "associated_person", "他回到芬兰从1937年到1940年担任阿斯克的艺术总监", "第26章 L219"]
+      - ["persons/maija-heikinheimo.md", "associated_person", "恩格博姆和另一韦斯特的学生玛雅·海金海默（Maija Heikinheimo, 1908—1963）同时为阿斯克家具公司（Asko）工作", "第26章 L217"]
+    note: "阿斯克与阿尔泰克构成芬兰家具的两条产业路线：批量 vs 高端。"
+
+  - slug: "ilmari-tapiovaara"
+    type: "person"
+    title: "尔玛利·塔皮瓦拉"
+    en: "Ilmari Tapiovaara"
+    sub_type: "furniture_designer"
+    sec: "ch26.S07"
+    topic: "ch26-s07-asko"
+    role: "supporting_person"
+    loc: "第26章 L219"
+    desc: "芬兰家具设计师（1914—1999），工业艺术中心学校毕业后在阿尔泰克伦敦办公室工作，又在巴黎勒·柯布西耶建筑室当学徒，1937—1940 年任阿斯克艺术总监，主张引入现代功能主义生产线。"
+    trans: {name_original: "Ilmari Tapiovaara", name_zh: "尔玛利·塔皮瓦拉", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1914—1999", "经历": "阿尔泰克伦敦、柯布西耶建筑室", "1937—1940": "阿斯克艺术总监", "主张": "功能主义生产线"}
+    tags: [ch26, person, finland, furniture]
+    rel:
+      - ["institutions/asko.md", "member_of", "他回到芬兰从1937年到1940年担任阿斯克的艺术总监", "第26章 L219"]
+      - ["persons/le-corbusier.md", "influenced_by", "之后又在巴黎的勒·柯布西耶建筑室当学徒", "第26章 L219"]
+    note: "塔皮瓦拉的履历把芬兰、英国、法国三条线连在一起，是本章少见的国际流动样本。"
+
+  - slug: "maija-heikinheimo"
+    type: "person"
+    title: "玛雅·海金海默"
+    en: "Maija Heikinheimo"
+    sub_type: "furniture_designer"
+    sec: "ch26.S07"
+    topic: "ch26-s07-asko"
+    role: "supporting_person"
+    loc: "第26章 L217"
+    desc: "芬兰家具与室内设计师（1908—1963），韦斯特的学生，阿斯克第一位永久雇员；1932—1935 年加盟艺术公司（Arte），该公司成立以生产销售阿尔托夫妇设计的家具。后来加入阿尔泰克并工作 30 年，参与多栋阿尔托建筑的室内设计，还为阿尔托的草图绘制工作图纸。"
+    trans: {name_original: "Maija Heikinheimo", name_zh: "玛雅·海金海默", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1908—1963", "师承": "韦斯特", "阿斯克": "第一位永久雇员", "1932—1935": "艺术公司", "阿尔泰克": "30 年"}
+    tags: [ch26, person, finland, furniture, interior]
+    rel:
+      - ["institutions/asko.md", "member_of", "同时为阿斯克家具公司（Asko）工作。恩格博姆担任自由设计师，海金海默成为该公司第一位永久雇员", "第26章 L217"]
+      - ["institutions/artek.md", "member_of", "玛雅·海金海默离开阿斯克家具有限公司后加入阿尔泰克，后为其工作了30年", "第26章 L255"]
+    note: "原文把她与恩格博姆并置，两人代表阿尔泰克—阿斯克之间的人才流动。"
+
+  - slug: "pauli-blomstedt"
+    type: "person"
+    title: "保利·布罗姆斯特德"
+    en: "Pauli Blomstedt"
+    sub_type: "architect"
+    sec: "ch26.S07"
+    topic: "ch26-s07-pauli-blomstedt"
+    role: "supporting_person"
+    loc: "第26章 L221"
+    desc: "芬兰功能主义建筑师（1900—1935），以设计钢管家具知名：与医院家具生产商迈瑞维尔合作，做出带轮子的钢管床、简易桌椅、小嵌套桌以及垫长毛绒靠背的安乐椅，医院与酒店通用。原文用他说明芬兰建筑师比应用艺术家更开放地接受功能主义。"
+    trans: {name_original: "Pauli Blomstedt", name_zh: "保利·布罗姆斯特德", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1935", "合作": "迈瑞维尔", "产品": "钢管床、嵌套桌、安乐椅", "意义": "建筑师的接受度高于应用艺术家"}
+    tags: [ch26, person, finland, architect, steel_furniture]
+    rel:
+      - ["institutions/merivaara.md", "associated_institution", "在与领头医院家具生产商迈瑞维尔（Merivaara）合作过程中", "第26章 L221"]
+      - ["terms/funkis-tradis.md", "associated_work", "芬兰建筑师对新兴的功能主义艺术态度及其对国际风格的影响比应用主义艺术家群体更开放", "第26章 L221"]
+    note: "本节最后一句给出芬兰的接受差异：建筑师开放，应用艺术家守民族形式。"
+
+  - slug: "merivaara"
+    type: "institution"
+    title: "迈瑞维尔（Merivaara）"
+    en: "Merivaara"
+    sub_type: "furniture_manufacturer"
+    sec: "ch26.S07"
+    topic: "ch26-s07-pauli-blomstedt"
+    role: "supporting_institution"
+    loc: "第26章 L221"
+    desc: "芬兰领头的医院家具生产商，与建筑师布罗姆斯特德合作生产钢管床、桌椅与嵌套桌。它代表芬兰功能主义进入公共机构（医院、酒店）的路径，而不是进入家庭。"
+    trans: {name_original: "Merivaara", name_zh: "迈瑞维尔", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"领域": "医院家具", "合作": "布罗姆斯特德", "产品": "钢管床、桌椅、嵌套桌", "市场": "医院与酒店"}
+    tags: [ch26, institution, finland, furniture, hospital]
+    rel:
+      - ["persons/pauli-blomstedt.md", "associated_person", "在与领头医院家具生产商迈瑞维尔（Merivaara）合作过程中", "第26章 L221"]
+    note: "钢管家具在北欧家庭不受欢迎，却在医院与酒店落地——这是本章对「接受度」的关键区分。"

@@ -1,0 +1,286 @@
+  - slug: "scandinavian-neutrality-1914"
+    type: "event"
+    title: "一战中立与北欧的四条起点"
+    en: "Scandinavian neutrality in the First World War"
+    sub_type: "political_event"
+    sec: "ch26.S01"
+    topic: "ch26-s01-neutrality-1914"
+    role: "key_event"
+    loc: "第26章 L7"
+    desc: "1914 年一战爆发时瑞典、丹麦、挪威宣布中立；芬兰作为俄罗斯的一部分，在 1917 年俄国革命中获得独立。战时的贸易中断让四国一度陷入困境：1920 年代瑞典随贸易条件改善而繁荣，丹麦与挪威仍有失业问题，芬兰因依附俄国时期缺少工业基础而仍以农业为主。1930 年代大萧条波及所有北欧国家，瑞典到 30 年代末已近乎完全复苏。"
+    trans: {name_original: "Scandinavian neutrality", name_zh: "斯堪的纳维亚中立", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"1914": "瑞典、丹麦、挪威宣布中立", "1917": "芬兰独立", "1920 年代": "瑞典繁荣、丹麦挪威失业", "芬兰经济": "农业为主", "1930 年代": "大萧条，瑞典率先复苏"}
+    tags: [ch26, event, scandinavia, politics, interwar]
+    rel:
+      - ["events/finnish-independence-1917.md", "associated_event", "一战爆发时，瑞典、丹麦和挪威宣布中立，而曾作为俄罗斯一部分的芬兰，在1917年俄国革命中也获得了独立", "第26章 L7"]
+      - ["terms/scandinavian-export-economy.md", "associated_work", "一些斯堪的纳维亚国家有在国际上成功的产业，但没有一个参与到大规模批量化生产中", "第26章 L11"]
+    note: "本章的政治框架全在 L7 一段，卡片只记四国的起点差异，不展开战争史。"
+
+  - slug: "finnish-independence-1917"
+    type: "event"
+    title: "芬兰独立（1917）"
+    en: "Finnish independence, 1917"
+    sub_type: "political_event"
+    sec: "ch26.S01"
+    topic: "ch26-s01-neutrality-1914"
+    role: "supporting_event"
+    loc: "第26章 L7"
+    desc: "芬兰原为俄罗斯的一部分，1917 年俄国革命中独立，1919 年颁布第一部宪法。独立时芬兰是农业为主的国家，工业基础薄弱——这决定了此后二十年芬兰设计以工艺而非工业为主轴。"
+    trans: {name_original: "Finnish independence", name_zh: "芬兰独立", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1917", "前宗主": "俄罗斯", "宪法": "1919", "经济": "农业为主", "后果": "工艺意识形态长期占主导"}
+    tags: [ch26, event, finland, politics]
+    rel:
+      - ["terms/scandinavian-export-economy.md", "associated_work", "由于芬兰作为新建立的国家，在依附于俄国时期极少有机会促进工业基础的建立，其经济结构相较于其他斯堪的纳维亚国家而言仍以农业为主", "第26章 L7"]
+    note: "1919 年宪法出自 L171，与独立同属芬兰建国的两步。"
+
+  - slug: "folkhemmet"
+    type: "term"
+    title: "「人民之家」（Folkhemmet）"
+    en: "Folkhemmet (the People's Home)"
+    sub_type: "political_doctrine"
+    sec: "ch26.S01"
+    topic: "ch26-s01-folkhemmet"
+    role: "key_term"
+    loc: "第26章 L189"
+    desc: "瑞典 1930 年代改革项目的总称，由当时的总理佩尔·阿尔宾·汉森提出：把瑞典社会定义为一个可以照顾民众需求的人民之家。同期改革包括女性投票权、增加社会服务与规范工作周。本章所有「为所有人设计良品」的表述，都是这一术语在设计领域的分支。"
+    trans: {name_original: "Folkhemmet", name_zh: "人民之家", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"提出者": "佩尔·阿尔宾·汉森", "年代": "1930 年代", "含义": "社会即照顾民众需求的家", "配套改革": "女性投票权、社会服务、工作周", "设计含义": "设计是福利的一部分"}
+    tags: [ch26, term, sweden, social_democracy, welfare]
+    rel:
+      - ["works/vackrare-vardagsvara.md", "associated_work", "瑞典30年代的改革项目可以用“人民之家”（Folkhemmet）这一术语进行阐述，它把瑞典社会定义为一个可以照顾民众需求的人民之家", "第26章 L9"]
+    note: "这是本章的总纲术语：S02 的克林特、S04 的 BO、S07 的「为所有人设计良品」都是它的派生。"
+
+  - slug: "scandinavian-export-economy"
+    type: "term"
+    title: "原材料出口与小规模生产"
+    en: "Scandinavian export economy"
+    sub_type: "economic_condition"
+    sec: "ch26.S01"
+    topic: "ch26-s01-export-economy"
+    role: "key_term"
+    loc: "第26章 L11"
+    desc: "北欧国家有在国际上成功的产业，但没有一个参与大规模批量化生产；总体而言，它们出口的原材料与农产品多于工业产品。这一经济结构决定了北欧设计的形态：中等价位、面向出口、以材料（木、玻璃、瓷）取胜，而不是以规模取胜。"
+    trans: {name_original: "Scandinavian export economy", name_zh: "北欧出口型经济", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"出口结构": "原材料与农产品多于工业品", "生产规模": "无大规模批量化", "设计后果": "中等价位、材料导向", "对照": "德美的大批量生产"}
+    tags: [ch26, term, scandinavia, economy]
+    rel:
+      - ["events/scandinavian-neutrality-1914.md", "associated_event", "一些斯堪的纳维亚国家有在国际上成功的产业，但没有一个参与到大规模批量化生产中", "第26章 L11"]
+    note: "L11 段末「且都会少量地生产一些」后断句、无下文，引证只取完整分句。"
+
+  - slug: "svenska-slojdforeningen"
+    type: "institution"
+    title: "瑞典手工艺与设计协会"
+    en: "Svenska Slöjdföreningen"
+    sub_type: "design_association"
+    sec: "ch26.S01"
+    topic: "ch26-s01-svenska-slojdforeningen"
+    role: "key_institution"
+    loc: "第26章 L13"
+    desc: "瑞典设计制度化的核心机构：在德意志制造联盟的影响下重新定位，致力于促进瑞典工业与「试图创造适应规模化生产的现代审美的年轻设计师」之间的合作。秘书是批评家韦特格伦，核心人物是艺术史家波尔森（1916 年入会，1920—1933 年任会长，1920—1934 年编辑会刊）。协会 1915 年建立机构替艺术家在工厂找工作，1917 年办斯德哥尔摩展，1930 年组织斯德哥尔摩博览会。"
+    trans: {name_original: "Svenska Slöjdföreningen", name_zh: "瑞典手工艺与设计协会", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"秘书": "艾瑞克·韦特格伦 1883—1961", "会长": "波尔森 1920—1933", "会刊": "1920—1934 由波尔森编辑", "1915": "艺术家就业机构", "1917": "斯德哥尔摩展", "1930": "斯德哥尔摩博览会"}
+    tags: [ch26, institution, sweden, design_association]
+    rel:
+      - ["persons/gregor-paulsson.md", "associated_person", "波尔森在1920至1933年间任协会会长并在1920至1934年编辑其期刊", "第26章 L13"]
+      - ["events/stockholm-1917-exhibition.md", "host_of", "1917年，瑞典手工艺与设计协会在斯德哥尔摩举办的当地的展览会中，发起了一场将良好的设计带给工人阶级的讨论", "第26章 L17"]
+      - ["institutions/deutscher-werkbund.md", "influenced_by", "在瑞典，德意志制造联盟（the Deutscher Werkbund）对瑞典手工艺与设计协会（Svenska Slojdföreningen）的重新定位产生了显著的影响", "第26章 L13"]
+    note: "协会是本章最重要的一条制度线，S02、S07、S09 都回指它。"
+
+  - slug: "gregor-paulsson"
+    type: "person"
+    title: "格雷格尔·波尔森"
+    en: "Gregor Paulsson"
+    sub_type: "design_critic"
+    sec: "ch26.S01"
+    topic: "ch26-s01-gregor-paulsson"
+    role: "key_person"
+    loc: "第26章 L13"
+    desc: "瑞典艺术史家与设计改革者（1889—1977），一战前住在德国，吸收了德意志制造联盟尤其是穆特修斯的思想，也受艾伦·凯影响。1916 年加入瑞典手工艺与设计协会，1920—1933 年任会长，1919 年出版《更多美好的日用物品》，主张艺术家先创造美的形式、再由批量生产让人人共享，反对凯的乡村风格与莫里斯的工艺美术理念。"
+    trans: {name_original: "Gregor Paulsson", name_zh: "格雷格尔·波尔森", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1977", "职务": "协会会长 1920—1933", "著作": "《更多美好的日用物品》1919", "思想来源": "穆特修斯、艾伦·凯", "主张": "艺术家造形式、工业分发给所有人"}
+    tags: [ch26, person, sweden, design_theory]
+    rel:
+      - ["institutions/svenska-slojdforeningen.md", "member_of", "波尔森在1920至1933年间任协会会长并在1920至1934年编辑其期刊", "第26章 L13"]
+      - ["works/vackrare-vardagsvara.md", "author_of", "格雷格尔·波尔森于1919年出版的重要的著作《更多美好的日用物品》（Vackrare vardagsvara）", "第26章 L15"]
+      - ["persons/hermann-muthesius.md", "influenced_by", "波尔森在德国吸收了德意志制造联盟的观念，特别是该联盟重要推动者赫蒙·穆特修斯（Hermann Muthesius）的思想", "第26章 L13"]
+    note: "原文对他的译名有四种写法（格雷格尔／格雷戈尔／雷格尔·波尔森／保罗森），卡片统一用「格雷格尔·波尔森」。"
+
+  - slug: "ellen-key"
+    type: "person"
+    title: "艾伦·凯"
+    en: "Ellen Key"
+    sub_type: "writer"
+    sec: "ch26.S01"
+    topic: "ch26-s01-ellen-key"
+    role: "supporting_person"
+    loc: "第26章 L13"
+    desc: "瑞典作家与教育改革者（1849—1926），1899 年出版小册子《每个人的美丽》（Skönhet at alla），论证道德与美学密切相关，认为提高大众品位与大众设计标准可以带来社会变革。她的乡村风格趣味是波尔森后来明确反对的对象。"
+    trans: {name_original: "Ellen Key", name_zh: "艾伦·凯", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1849—1926", "小册子": "《每个人的美丽》1899", "主张": "道德与美学相关", "影响": "波尔森的思想来源之一", "被反对": "乡村风格"}
+    tags: [ch26, person, sweden, design_theory]
+    rel:
+      - ["works/vackrare-vardagsvara.md", "influenced", "艾伦在她1899年出版的小册子《每个人的美丽》（Skönhet at alla）中论证了道德和美学是密切相关的", "第26章 L13"]
+      - ["persons/gregor-paulsson.md", "influenced", "但他也深受到早期瑞典设计改革者艾伦·凯（Ellen Kay, 1849—1926）著作的影响", "第26章 L13"]
+    note: "原文把姓写作 Kay（Ellen Kay），通作 Key；卡片 slug 用 `ellen-key`，`fields` 不改原文拼写。"
+
+  - slug: "vackrare-vardagsvara"
+    type: "work"
+    title: "《更多美好的日用物品》"
+    en: "Vackrare vardagsvara (More Beautiful Everyday Goods)"
+    sub_type: "manifesto"
+    sec: "ch26.S01"
+    topic: "ch26-s01-vackrare-vardagsvara"
+    role: "key_work"
+    loc: "第26章 L15"
+    desc: "波尔森 1919 年出版的著作，是「为大众提供外表有吸引力的物品」的号召。它支持工业同盟式的工业化美学与批量产品，反对艾伦·凯喜欢的质朴乡村风格与莫里斯在工艺美术运动中的理念；核心论点是艺术家先创造美的形式，这种形式通过批量生产可以人人共享。"
+    trans: {name_original: "Vackrare vardagsvara", name_zh: "更多美好的日用物品", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"年份": "1919", "作者": "波尔森", "主张": "工业化美学与批量化", "反对": "乡村风格、莫里斯理念", "核心句": "艺术家造形式，工业让人人共享"}
+    tags: [ch26, work, sweden, manifesto, design_theory]
+    rel:
+      - ["persons/gregor-paulsson.md", "created_by", "格雷格尔·波尔森于1919年出版的重要的著作《更多美好的日用物品》（Vackrare vardagsvara）", "第26章 L15"]
+      - ["terms/folkhemmet.md", "associated_work", "他支持工业同盟呼吁一种工业化的美学和大批量化产品", "第26章 L15"]
+    note: "这是本章引用率最高的文本：S07 芬兰的「为所有人设计良品」是它的回声。"
+
+  - slug: "stockholm-1917-exhibition"
+    type: "event"
+    title: "1917 年斯德哥尔摩展"
+    en: "Stockholm Exhibition 1917"
+    sub_type: "exhibition"
+    sec: "ch26.S01"
+    topic: "ch26-s01-stockholm-1917"
+    role: "key_event"
+    loc: "第26章 L17"
+    desc: "瑞典手工艺与设计协会 1917 年在斯德哥尔摩举办的本地展览，发起「将良好的设计带给工人阶级」的讨论。阿斯普朗德与玛姆斯登设计样板间，内有朴实无华的家具、玻璃器皿与瓷器；家具保留历史风格样式，但部件更简化，更适合标准化与大规模生产。组织者准备 23 例小公寓样板间，并要求所有设计师向消费者标明产品花费。"
+    trans: {name_original: "Stockholm Exhibition 1917", name_zh: "1917 年斯德哥尔摩展", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1917", "主办": "瑞典手工艺与设计协会", "样板间": "阿斯普朗德、玛姆斯登", "规模": "23 例小公寓样板间", "要求": "标明价格", "判断": "维巴赫：多数物品源自 19 世纪乡村或 18 世纪朴素形式"}
+    tags: [ch26, event, sweden, exhibition]
+    rel:
+      - ["institutions/svenska-slojdforeningen.md", "hosted_by", "1917年，瑞典手工艺与设计协会在斯德哥尔摩举办的当地的展览会中，发起了一场将良好的设计带给工人阶级的讨论", "第26章 L17"]
+      - ["persons/gunnar-asplund.md", "associated_person", "著名的瑞典建筑师和设计师冈纳·阿斯普朗德（Gunar Asplund, 1885—1940）和卡尔·玛姆斯登（Carl Malmsten, 1888—1972）设计的样板间", "第26章 L17"]
+    note: "这是「协会 + 展览 + 样板间 + 明码标价」四件事第一次同时出现，S01 的制度链由它定型。"
+
+  - slug: "gunnar-asplund"
+    type: "person"
+    title: "冈纳·阿斯普朗德"
+    en: "Gunnar Asplund"
+    sub_type: "architect"
+    sec: "ch26.S01"
+    topic: "ch26-s01-swedish-pavilion-1925"
+    role: "key_person"
+    loc: "第26章 L17"
+    desc: "瑞典建筑师（1885—1940），1917 年与玛姆斯登一起为斯德哥尔摩展设计样板间，1925 年巴黎展设计昂贵的成套家具与赛纳椅，1930 年斯德哥尔摩博览会任首席建筑师并设计主体结构（玻璃墙壁、屋顶花园、平展览厅）。他的家具理念介于民族浪漫主义与新兴功能主义之间。"
+    trans: {name_original: "Gunnar Asplund", name_zh: "冈纳·阿斯普朗德", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1940", "1917": "样板间", "1925": "赛纳椅与成套家具", "1930": "斯德哥尔摩博览会首席建筑师", "风格": "民族浪漫向功能主义过渡"}
+    tags: [ch26, person, sweden, architect, furniture]
+    rel:
+      - ["events/stockholm-1917-exhibition.md", "associated_event", "著名的瑞典建筑师和设计师冈纳·阿斯普朗德（Gunar Asplund, 1885—1940）和卡尔·玛姆斯登（Carl Malmsten, 1888—1972）设计的样板间", "第26章 L17"]
+      - ["works/senna-chair.md", "creator_of", "赛纳椅（Senna）是其中的典型，其由红木、皮革、象牙制成（图26.02）", "第26章 L32"]
+      - ["events/stockholm-1930-exhibition.md", "associated_event", "建筑师冈纳·阿斯普朗德设计了其主体结构，包括玻璃墙壁、屋顶花园和平坦的展览大厅", "第26章 L80"]
+    note: "原文把名写作 Gunar（少一个 n），卡片照录并在 `fields` 用通行拼写。"
+
+  - slug: "gustavsberg-blue-lily"
+    type: "work"
+    title: "「蓝色百合」餐具"
+    en: "Blue Lily tableware"
+    sub_type: "tableware"
+    sec: "ch26.S01"
+    topic: "ch26-s01-gustavsberg-blue-lily"
+    role: "key_work"
+    loc: "第26章 L19"
+    desc: "科格 1917 年加入古斯塔夫斯贝里陶瓷厂当年设计的平民价成套餐具，带三种不同类型的装饰，以蓝色花朵与花边画在白色素地上（彩图 31），让人想起 19 世纪早期设计。价格足够低，本意是让工人阶级人人可用，但实际买主主要是进步知识分子；生产持续到 1940 年代。"
+    trans: {name_original: "Blue Lily", name_zh: "蓝色百合", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1917", "设计者": "科格", "装饰": "三种类型，蓝花白底", "图版": "彩图 31", "价格定位": "工人阶级可负担", "实际买主": "进步知识分子", "生产到": "1940 年代"}
+    tags: [ch26, work, sweden, ceramics, tableware]
+    rel:
+      - ["persons/wilhelm-kage.md", "created_by", "威廉·科格（Wilhelm Käge, 1889—1960），前海报设计师，1917年加入古斯塔夫斯贝里陶瓷厂，在这一年设计了平民价格的成套餐具", "第26章 L19"]
+      - ["institutions/gustavsberg.md", "created_by", "它的价格足够低以使之成为工人阶级人人皆知的产品", "第26章 L19"]
+    note: "「价格够低但买主错位」是本章对福利设计最尖锐的一次观察，卡片保留这一矛盾。"
+
+  - slug: "wilhelm-kage"
+    type: "person"
+    title: "威廉·科格"
+    en: "Wilhelm Käge"
+    sub_type: "ceramic_designer"
+    sec: "ch26.S01"
+    topic: "ch26-s01-gustavsberg-blue-lily"
+    role: "supporting_person"
+    loc: "第26章 L19"
+    desc: "瑞典陶瓷设计师与前海报设计师（1889—1960），1917 年加入古斯塔夫斯贝里陶瓷厂，设计「蓝色百合」餐具；1933 年设计布拉格提卡（Praktika）餐具，用每件一个绿环刻意避开民族传统，并可嵌套存放。他也是瑞典第一个成为艺术家的海报设计师，在慕尼黑接触霍尔温的海报风格，1917 年转做陶瓷后放弃平面设计。"
+    trans: {name_original: "Wilhelm Käge", name_zh: "威廉·科格", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1960", "1917": "入古斯塔夫斯贝里，设计蓝色百合", "1933": "布拉格提卡", "前史": "海报设计师，受霍尔温影响", "转向": "1917 年放弃平面设计"}
+    tags: [ch26, person, sweden, ceramics, poster]
+    rel:
+      - ["works/gustavsberg-blue-lily.md", "creator_of", "威廉·科格（Wilhelm Käge, 1889—1960），前海报设计师，1917年加入古斯塔夫斯贝里陶瓷厂", "第26章 L19"]
+      - ["works/praktika.md", "creator_of", "威廉·科格在1933年为古斯塔夫斯贝里地区设计的布拉格提卡（Praktika）陶器制品", "第26章 L80"]
+      - ["persons/ludwig-hohlwein.md", "influenced_by", "他接触到了很多路德维希·霍尔温（Ludwig Hohlwein）的海报以及相似风格的作品", "第26章 L275"]
+    note: "科格在 S09 再次出现（L275），本章只建一张人物卡，两处关系都指向它。"
+
+  - slug: "orrefors-graal"
+    type: "work"
+    title: "奥列佛的 Graal 玻璃"
+    en: "Graal glass"
+    sub_type: "glassware"
+    sec: "ch26.S01"
+    topic: "ch26-s01-orrefors-graal"
+    role: "key_work"
+    loc: "第26章 L23"
+    desc: "奥列佛玻璃厂 1916 年聘戈特、1917 年聘哈尔德，把重点放在为流动客户做高价玻璃。戈特形成「圣杯」（Graal）法：在有光洁表面的彩色玻璃上切割形状，加热后再覆一层透明水晶；哈尔德做同类工作，两人都把绘画加工进热熔玻璃层。戈特偏好新古典深浮雕，哈尔德描绘手持火炬的男女形象（图 26.01）；1920 年代后期加入雕塑家林德斯特兰，转向器皿形状与玻璃反射特性。"
+    trans: {name_original: "Graal glass", name_zh: "Graal 玻璃", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"1916": "聘戈特", "1917": "聘哈尔德", "技法": "彩色玻璃切割 + 透明水晶覆层", "题材": "新古典浮雕、火炬人物", "荣誉": "1925 巴黎展金牌", "图版": "图 26.01"}
+    tags: [ch26, work, sweden, glass]
+    rel:
+      - ["institutions/orrefors.md", "created_by", "奥列佛玻璃厂在1916年聘请了西蒙·戈特（Simon Gate, 1883—1945），在1917年聘请了爱德华·哈尔德（Edward Hald, 1883—1980）", "第26章 L23"]
+      - ["persons/simon-gate.md", "creator_of", "戈特形成了一种被称作“圣杯”（Graal）类型的方法", "第26章 L23"]
+      - ["persons/edward-hald.md", "creator_of", "哈尔德也是在做同类型的工作，并且两人都创新了绘画，然后把绘画加工在热熔玻璃层里面", "第26章 L23"]
+    note: "L23 末「维克·林德斯特兰」被图版切断，卒年在 L30，引证跨过图版取全句。"
+
+  - slug: "simon-gate"
+    type: "person"
+    title: "西蒙·戈特"
+    en: "Simon Gate"
+    sub_type: "glass_designer"
+    sec: "ch26.S01"
+    topic: "ch26-s01-orrefors-graal"
+    role: "supporting_person"
+    loc: "第26章 L23"
+    desc: "瑞典画家与玻璃设计师（1883—1945），1916 年受聘于奥列佛玻璃厂，此前对玻璃没有任何设计经验。在手工艺人帮助下形成 Graal 法，偏好新古典风格、多做深浮雕形式。"
+    trans: {name_original: "Simon Gate", name_zh: "西蒙·戈特", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1945", "受聘": "1916", "技法": "Graal", "风格": "新古典、深浮雕"}
+    tags: [ch26, person, sweden, glass]
+    rel:
+      - ["works/orrefors-graal.md", "creator_of", "戈特形成了一种被称作“圣杯”（Graal）类型的方法", "第26章 L23"]
+    note: "戈特与哈尔德都是画家出身、无玻璃经验，这是驻厂艺术家制度的关键事实。"
+
+  - slug: "edward-hald"
+    type: "person"
+    title: "爱德华·哈尔德"
+    en: "Edward Hald"
+    sub_type: "glass_designer"
+    sec: "ch26.S01"
+    topic: "ch26-s01-orrefors-graal"
+    role: "supporting_person"
+    loc: "第26章 L23"
+    desc: "瑞典画家与玻璃设计师（1883—1980），曾在巴黎跟亨利·马蒂斯学习，1917 年受聘于奥列佛玻璃厂。与戈特一样把绘画加工进热熔玻璃层，题材是手持火炬的男女形象（图 26.01）。"
+    trans: {name_original: "Edward Hald", name_zh: "爱德华·哈尔德", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1980", "受聘": "1917", "师承": "巴黎，亨利·马蒂斯", "题材": "手持火炬的男女形象"}
+    tags: [ch26, person, sweden, glass]
+    rel:
+      - ["works/orrefors-graal.md", "creator_of", "哈尔德也是在做同类型的工作，并且两人都创新了绘画，然后把绘画加工在热熔玻璃层里面", "第26章 L23"]
+    note: "原文在 L23 与 L275 都写「爱德华德·哈尔德」，卡片统一用「爱德华·哈尔德」。"
+
+  - slug: "vicke-lindstrand"
+    type: "person"
+    title: "维克·林德斯特兰"
+    en: "Vicke Lindstrand"
+    sub_type: "glass_designer"
+    sec: "ch26.S01"
+    topic: "ch26-s01-orrefors-graal"
+    role: "supporting_person"
+    loc: "第26章 L30"
+    desc: "瑞典雕塑家与玻璃设计师（1904—1983），1920 年代后期加入奥列佛玻璃厂，是第三位驻厂艺术家。他把重点从装饰转到器皿形状与玻璃材料的反射特性上，同时继续戈特与哈尔德开创的切割技艺。"
+    trans: {name_original: "Vicke Lindstrand", name_zh: "维克·林德斯特兰", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1983", "入厂": "1920 年代后期", "重点": "器皿形状与反射特性", "技艺": "延续切割"}
+    tags: [ch26, person, sweden, glass]
+    rel:
+      - ["works/orrefors-graal.md", "associated_work", "（Vicke Lindstrand, 1904—1983），他把更多的重点放在器皿的形状和玻璃材料的反射特性上", "第26章 L30"]
+    note: "姓名被图 26.01 的图版块切成两半（L23／L30），卡片按 L30 取完整生卒。"

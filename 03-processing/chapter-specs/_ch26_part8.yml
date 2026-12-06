@@ -1,0 +1,295 @@
+  - slug: "valdemar-andersen"
+    type: "person"
+    title: "瓦尔德玛尔·安德森"
+    en: "Valdemar Andersen"
+    sub_type: "poster_designer"
+    sec: "ch26.S09"
+    topic: "ch26-s09-valdemar-andersen"
+    role: "key_person"
+    loc: "第26章 L303"
+    desc: "1875—1978。1900 年前后活跃的丹麦海报设计师，被视为丹麦第一的海报设计师——本章把他比作法国的朱勒斯·切。最初受图卢兹-劳特累克影响，发展出相近的叙事体系：减少描绘、增加说明；同一套说明性技术也用于图书封面。丹麦海报因此走「漫画—说明」路线，对新排版不感兴趣。"
+    trans: {name_original: "Valdemar Andersen", name_zh: "瓦尔德玛尔·安德森", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1875—1978", "身份": "海报设计师", "影响": "图卢兹-劳特累克", "方法": "减少描绘、增加说明", "类比": "朱勒斯·切"}
+    tags: [ch26, person, denmark, graphic_design, poster]
+    rel:
+      - ["persons/tor-boglund.md", "associated_person", "与他志同道合的人有托·博隆德（Tor Bøglund, 1890—1959）和斯温·博拉西（Sven Brasch, 1886—1970）", "第26章 L303"]
+      - ["persons/sven-brasch.md", "associated_person", "与他志同道合的人有托·博隆德（Tor Bøglund, 1890—1959）和斯温·博拉西（Sven Brasch, 1886—1970）", "第26章 L303"]
+    note: "生卒 1875—1978 逾百岁，原文如此；他与博拉西、博隆德构成丹麦海报的「说明性」一系。"
+
+  - slug: "tor-boglund"
+    type: "person"
+    title: "托·博隆德"
+    en: "Tor Bøglund"
+    sub_type: "poster_designer"
+    sec: "ch26.S09"
+    topic: "ch26-s09-valdemar-andersen"
+    role: "supporting_person"
+    loc: "第26章 L303"
+    desc: "1890—1959。丹麦海报设计师，与安德森同道。对字体设计尤其感兴趣，深受伯恩哈德与霍尔温影响——丹麦海报的「德国来源」由他这一支承担。"
+    trans: {name_original: "Tor Bøglund", name_zh: "托·博隆德", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1959", "身份": "海报设计师", "专长": "字体设计", "影响": "伯恩哈德、霍尔温"}
+    tags: [ch26, person, denmark, graphic_design, typography]
+    rel:
+      - ["persons/lucian-bernhard.md", "influenced_by", "其中博隆德对字体设计尤其感兴趣，并深受路西恩·伯恩哈德（Lucian Bernhard）和路德维希·霍尔温的影响", "第26章 L303"]
+      - ["persons/ludwig-hohlwein.md", "influenced_by", "并深受路西恩·伯恩哈德（Lucian Bernhard）和路德维希·霍尔温的影响", "第26章 L303"]
+    note: "原文把姓氏写作 Bøglund，通行为 Bøghlund/Bøglund；此处照录原文拼写。"
+
+  - slug: "sven-brasch"
+    type: "person"
+    title: "斯温·博拉西"
+    en: "Sven Brasch"
+    sub_type: "poster_designer"
+    sec: "ch26.S09"
+    topic: "ch26-s09-sven-brasch"
+    role: "key_person"
+    loc: "第26章 L303"
+    desc: "1886—1970。两次大战之间丹麦最多产的海报设计师与插画家：一战到 1930 年代间制作约 500 张电影海报，常把明星置于不同风格中，如为格丽泰·嘉宝所作肖像——分明线条、轻微纹理的发丝与领边。为 Tik Tak、Pressens、Vore Damer 等流行杂志设计封面，也画商业广告。本章判其「灵活的商业艺术方法可能放缓个人风格的形成」。"
+    trans: {name_original: "Sven Brasch", name_zh: "斯温·博拉西", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1970", "身份": "海报设计师、插画家", "产量": "约 500 张电影海报", "刊物": "Tik Tak、Pressens、Vore Damer", "题材": "中产阶级日常、明星肖像"}
+    tags: [ch26, person, denmark, graphic_design, poster, film]
+    rel:
+      - ["persons/valdemar-andersen.md", "associated_person", "与他志同道合的人有托·博隆德（Tor Bøglund, 1890—1959）和斯温·博拉西（Sven Brasch, 1886—1970）", "第26章 L303"]
+    note: "图 26.19 图注把《神秘女人》归给挪威的比特森，与正文讲博拉西矛盾；两卡分记并各自注明，不强行合并。"
+
+  - slug: "sverre-pettersen"
+    type: "person"
+    title: "司福尔·比特森"
+    en: "Sverre Pettersen"
+    sub_type: "book_designer"
+    sec: "ch26.S09"
+    topic: "ch26-s09-per-lasson-krogh"
+    role: "supporting_person"
+    loc: "第26章 L308"
+    desc: "1884—1959。挪威装饰艺术家、有影响力的书籍设计师。挪威设计师做了很多豪华书籍，但对推动机器印刷的普及版帮助不大——这是本章对挪威书籍设计的判语。图 26.19 的图注把《神秘女人》海报（1929）归在他名下，与正文讲博拉西的段落冲突。"
+    trans: {name_original: "Sverre Pettersen", name_zh: "司福尔·比特森", name_original_language: "Norwegian", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1959", "身份": "装饰艺术家、书籍设计师", "国别": "挪威", "图版": "图 26.19（图注）"}
+    tags: [ch26, person, norway, graphic_design, book]
+    rel:
+      - ["works/mysterious-woman-poster.md", "creator_of", "图 26.19：司福尔·比特森，《神秘女人》，海报，1929 年", "第26章 L308"]
+    note: "生卒在 L158 曾误作「1994—1958」，正文 L305 作 1884—1959，取后者；译名「比特森」与丹麦的「彼得森」易混。"
+
+  - slug: "mysterious-woman-poster"
+    type: "work"
+    title: "《神秘女人》海报"
+    en: "Mysterious Woman poster"
+    sub_type: "poster"
+    sec: "ch26.S09"
+    topic: "ch26-s09-per-lasson-krogh"
+    role: "supporting_work"
+    loc: "第26章 L158"
+    desc: "1929 年海报，图 26.19，藏丹麦设计博物馆。图注署「司福尔·比特森」，但同一页正文讲的是丹麦的博拉西与嘉宝肖像——图注与正文的实际作者归属存在冲突，本卡按图注建，并在 note 记冲突。"
+    trans: {name_original: "Mysterious Woman", name_zh: "《神秘女人》", name_original_language: "Danish", translation_status: "provisional"}
+    fields: {"年代": "1929", "类型": "海报", "图版": "图 26.19", "收藏": "丹麦设计博物馆", "署名人": "司福尔·比特森（图注）"}
+    tags: [ch26, work, denmark, poster]
+    rel:
+      - ["persons/sverre-pettersen.md", "created_by", "图 26.19：司福尔·比特森，《神秘女人》，海报，1929 年", "第26章 L308"]
+    note: "归属存疑：图注归挪威人比特森，正文语境却是丹麦海报；卡片保留图注说法，不据推测改署。"
+
+  - slug: "per-lasson-krogh"
+    type: "person"
+    title: "佩·拉森·克隆格"
+    en: "Per Lasson Krogh"
+    sub_type: "painter"
+    sec: "ch26.S09"
+    topic: "ch26-s09-per-lasson-krogh"
+    role: "key_person"
+    loc: "第26章 L305"
+    desc: "1889—1965。挪威画家、海报设计师。在挪威同行普遍模仿外国样本时，他拥有独特的描绘风格，1920 年代在国际上非常知名；客户包括啤酒商与报纸《Dag Bladet》。他是挪威平面设计中「不模仿」的例外。"
+    trans: {name_original: "Per Lasson Krogh", name_zh: "佩·拉森·克隆格", name_original_language: "Norwegian", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1965", "身份": "画家、海报设计师", "活跃": "1920 年代", "客户": "啤酒商、Dag Bladet"}
+    tags: [ch26, person, norway, graphic_design, poster]
+    rel:
+      - ["persons/olaf-krohn.md", "associated_person", "奥拉夫·克罗恩（Olaf Krohn, 1863—1933）和其他艺术家与Fabritius广告机构合作生产海报", "第26章 L305"]
+    note: "原文说挪威广告与书籍设计「青睐模仿外国的例子」，克隆格是唯一的反例，故本卡承担该节的论点。"
+
+  - slug: "olaf-krohn"
+    type: "person"
+    title: "奥拉夫·克罗恩"
+    en: "Olaf Krohn"
+    sub_type: "illustrator"
+    sec: "ch26.S09"
+    topic: "ch26-s09-per-lasson-krogh"
+    role: "supporting_person"
+    loc: "第26章 L305"
+    desc: "1863—1933。挪威艺术家，与 Fabritius 广告机构合作生产海报。他代表挪威海报的「机构生产」模式：艺术家不独立接案，而是挂在广告公司里出稿。"
+    trans: {name_original: "Olaf Krohn", name_zh: "奥拉夫·克罗恩", name_original_language: "Norwegian", translation_status: "confirmed"}
+    fields: {"生卒": "1863—1933", "身份": "艺术家", "机构": "Fabritius 广告机构"}
+    tags: [ch26, person, norway, graphic_design, advertising]
+    rel:
+      - ["institutions/fabritius.md", "associated_institution", "奥拉夫·克罗恩（Olaf Krohn, 1863—1933）和其他艺术家与Fabritius广告机构合作生产海报", "第26章 L305"]
+    note: "原文只用一句把他与机构并置，未给作品名。"
+
+  - slug: "fabritius"
+    type: "institution"
+    title: "Fabritius 广告机构"
+    en: "Fabritius"
+    sub_type: "advertising_agency"
+    sec: "ch26.S09"
+    topic: "ch26-s09-per-lasson-krogh"
+    role: "supporting_institution"
+    loc: "第26章 L305"
+    desc: "挪威广告机构，与克罗恩等艺术家合作生产海报。它是挪威海报的机构载体：与瑞典的 Esselte Reklam 同类，但规模与国际化程度更低。"
+    trans: {name_original: "Fabritius", name_zh: "Fabritius 广告机构", name_original_language: "Norwegian", translation_status: "provisional"}
+    fields: {"国别": "挪威", "性质": "广告机构", "合作": "克罗恩等艺术家"}
+    tags: [ch26, institution, norway, advertising]
+    rel:
+      - ["persons/olaf-krohn.md", "associated_person", "奥拉夫·克罗恩（Olaf Krohn, 1863—1933）和其他艺术家与Fabritius广告机构合作生产海报", "第26章 L305"]
+    note: "原文只称「Fabritius广告机构」，未给全名与年代。"
+
+  - slug: "de-tre"
+    type: "institution"
+    title: "「三」（De Tre）"
+    en: "De Tre"
+    sub_type: "advertising_agency"
+    sec: "ch26.S09"
+    topic: "ch26-s09-de-tre"
+    role: "key_institution"
+    loc: "第26章 L310"
+    desc: "1913 年左右成立的芬兰早期本地广告与海报设计公司，创始人为维克斯特、塔克坎内与诺纳霍姆。两年后三人理念分歧，公司解体；维克斯特转做插画与出版社设计。它是芬兰广告业从「进口版面」转向本地专业公司的起点。"
+    trans: {name_original: "De Tre", name_zh: "「三」", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"成立": "1913 前后", "国别": "芬兰", "创始人": "维克斯特、塔克坎内、诺纳霍姆", "结局": "两年后分歧解体", "名意": "瑞典语「三」"}
+    tags: [ch26, institution, finland, advertising]
+    rel:
+      - ["persons/toivo-vikstedt.md", "associated_person", "创始人有托伊沃·维克斯特（Toivo Vikstedt, 1891—1930）、布鲁诺·塔克坎内（Bruno Tuukkanen, 1891—1979）和哈瑞·诺纳霍姆（Harry Röneholm, 1892—1951）", "第26章 L310"]
+    note: "公司名是瑞典语「三」，说明芬兰平面设计的组织语言仍以瑞典语为主，尽管 1917 年已独立。"
+
+  - slug: "toivo-vikstedt"
+    type: "person"
+    title: "托伊沃·维克斯特"
+    en: "Toivo Vikstedt"
+    sub_type: "illustrator"
+    sec: "ch26.S09"
+    topic: "ch26-s09-de-tre"
+    role: "key_person"
+    loc: "第26章 L310"
+    desc: "1891—1930。芬兰插画家、出版社设计师。「三」的创始人之一，公司解体后与妻子卡瑞恩开设商业插画工作室；为奥塔瓦出版社设计大量封面，1923 年成为该社常驻图书设计师（图 26.20，1929 年《上帝来了》封面）。他从未完全放弃古典风格，但也在封面引入立体派手法；1926 年创办艺术与工艺中心学校的平面设计学院，正式开启芬兰平面设计教育。"
+    trans: {name_original: "Toivo Vikstedt", name_zh: "托伊沃·维克斯特", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1930", "身份": "插画家、出版社设计师", "任职": "奥塔瓦 1923 起", "教育": "1926 创办平面设计学院", "图版": "图 26.20"}
+    tags: [ch26, person, finland, graphic_design, book]
+    rel:
+      - ["institutions/de-tre.md", "creator_of", "创始人有托伊沃·维克斯特（Toivo Vikstedt, 1891—1930）", "第26章 L310"]
+      - ["institutions/otava.md", "associated_institution", "并于1923年加盟奥塔瓦出版社，成为常驻图书设计师", "第26章 L310"]
+    note: "图 26.20 图注把名字写作「托皮·维克斯特」，正文作「托伊沃」，同一人两种译名，卡片取正文。"
+
+  - slug: "jorma-suhonen"
+    type: "person"
+    title: "乔尔玛·萨霍勒"
+    en: "Jorma Suhonen"
+    sub_type: "poster_designer"
+    sec: "ch26.S09"
+    topic: "ch26-s09-suhonen"
+    role: "key_person"
+    loc: "第26章 L314"
+    desc: "1911—1987。芬兰海报设计师。1930 年代芬兰广告「选择性现代化」的一员：与威玛斯、洪格尔、弗斯特罗姆一样使用浓厚色彩与无衬线字。为竞争 1940 年奥运会主办权设计海报《参观芬兰赫尔辛基》（彩图 35），但二战使赛事落空。"
+    trans: {name_original: "Jorma Suhonen", name_zh: "乔尔玛·萨霍勒", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1911—1987", "身份": "海报设计师", "风格": "浓彩 + 无衬线", "作品": "《参观芬兰赫尔辛基》", "图版": "彩图 35"}
+    tags: [ch26, person, finland, graphic_design, poster, olympics]
+    rel:
+      - ["works/visit-helsinki-poster.md", "creator_of", "为了竞争1940年奥运会的举办权，萨霍勒设计了海报“参观芬兰赫尔辛基”", "第26章 L314"]
+      - ["persons/goran-hongell.md", "associated_person", "从威玛斯的立体派作品到萨霍勒、洪格尔和弗斯特罗姆的海报作品都选用浓厚的色彩和无衬线字体", "第26章 L314"]
+    note: "本章以这张「未能兑现」的奥运海报收尾：设计先行、赛事取消，芬兰平面设计的国际化被战争截断。"
+
+  - slug: "visit-helsinki-poster"
+    type: "work"
+    title: "《参观芬兰赫尔辛基》海报"
+    en: "Visit Helsinki poster"
+    sub_type: "poster"
+    sec: "ch26.S09"
+    topic: "ch26-s09-suhonen"
+    role: "supporting_work"
+    loc: "第26章 L314"
+    desc: "萨霍勒为芬兰申办 1940 年奥运会设计的海报（彩图 35）。赛事因二战取消，海报成为「设计先行于事件」的遗存；它与本章其他商业海报不同，承担的是国家形象任务。"
+    trans: {name_original: "Visit Helsinki", name_zh: "《参观芬兰赫尔辛基》", name_original_language: "Finnish", translation_status: "provisional"}
+    fields: {"年代": "1930 年代末", "目的": "申办 1940 奥运会", "设计": "萨霍勒", "图版": "彩图 35", "结局": "赛事取消"}
+    tags: [ch26, work, finland, poster, olympics]
+    rel:
+      - ["persons/jorma-suhonen.md", "created_by", "为了竞争1940年奥运会的举办权，萨霍勒设计了海报“参观芬兰赫尔辛基”", "第26章 L314"]
+    note: "彩图 35 无图注文字，只能据正文定位；这是本章唯一一件以国家申办为内容的设计品。"
+
+  - slug: "eric-gardberg"
+    type: "person"
+    title: "艾瑞克·卡德伯格"
+    en: "Eric Gardberg"
+    sub_type: "illustrator"
+    sec: "ch26.S09"
+    topic: "ch26-s09-suhonen"
+    role: "supporting_person"
+    loc: "第26章 L312"
+    desc: "1905—1969。芬兰插画家，为斯多克曼百货公司设计喷绘海报，风格呼应同时期法国时尚插画。他代表芬兰广告「选择性现代化」中的巴黎路线，与萨霍勒等人的浓彩无衬线形成两种现代性。"
+    trans: {name_original: "Eric Gardberg", name_zh: "艾瑞克·卡德伯格", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1905—1969", "身份": "插画家", "客户": "斯多克曼百货", "风格": "喷绘、法国时尚插画"}
+    tags: [ch26, person, finland, graphic_design, fashion]
+    rel:
+      - ["institutions/stockmann.md", "associated_institution", "艾瑞克·卡德伯格（EricGardberg）为斯多克曼百货公司设计的喷绘海报（1905—1969）呼应同时期法国时尚插画", "第26章 L312"]
+    note: "原文姓名与生卒被 OCR 粘成「EricGardberg」与「（1905—1969）」分置，卡片按语义归位。"
+
+  - slug: "einari-wehmas"
+    type: "person"
+    title: "纳尔·威玛斯"
+    en: "Einari Wehmas"
+    sub_type: "painter"
+    sec: "ch26.S09"
+    topic: "ch26-s09-suhonen"
+    role: "supporting_person"
+    loc: "第26章 L314"
+    desc: "1898—1955。芬兰艺术家，以立体派风格的海报参与 1930 年代芬兰广告的现代化。他与萨霍勒、洪格尔、弗斯特罗姆并列，构成本章所说的「不同风格的海报」光谱。"
+    trans: {name_original: "Einari Wehmas", name_zh: "纳尔·威玛斯", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1955", "身份": "艺术家", "风格": "立体派海报"}
+    tags: [ch26, person, finland, graphic_design, poster]
+    rel:
+      - ["persons/jorma-suhonen.md", "associated_person", "从威玛斯的立体派作品到萨霍勒、洪格尔和弗斯特罗姆的海报作品都选用浓厚的色彩和无衬线字体", "第26章 L314"]
+    note: "原文把名字写作「纳尔·威玛斯」，名 Einari 通常译「埃纳里」，此处从原文。"
+
+  - slug: "otava"
+    type: "institution"
+    title: "奥塔瓦出版社"
+    en: "Otava"
+    sub_type: "publisher"
+    sec: "ch26.S09"
+    topic: "ch26-s09-de-tre"
+    role: "supporting_institution"
+    loc: "第26章 L310"
+    desc: "芬兰出版社。维克斯特为其设计大量图书封面，1923 年成为常驻图书设计师，并在其封面引入立体派手法（图 26.20）。它是芬兰「出版社内设设计师」制度的落点，与瑞典的 Norstedt 同构。"
+    trans: {name_original: "Otava", name_zh: "奥塔瓦出版社", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"国别": "芬兰", "性质": "出版社", "任职": "维克斯特 1923 起", "图版": "图 26.20"}
+    tags: [ch26, institution, finland, publishing]
+    rel:
+      - ["persons/toivo-vikstedt.md", "associated_person", "并于1923年加盟奥塔瓦出版社，成为常驻图书设计师", "第26章 L310"]
+    note: "本章没有交代社史，只把它作为维克斯特的雇主。"
+
+  - slug: "ab-aero"
+    type: "institution"
+    title: "AB Aero 航空"
+    en: "AB Aero"
+    sub_type: "airline"
+    sec: "ch26.S09"
+    topic: "ch26-s09-anders-beckman"
+    role: "supporting_institution"
+    loc: "第26章 L285"
+    desc: "北欧航空 SAS 的前身，贝克曼的主要客户之一，他为其设计了一系列简明风格的海报，包括 1934 年《与 Aero 航空一起飞》（图 26.17）。航空业是 1930 年代海报最现代的委托方：速度、距离、国家形象同时被要求。"
+    trans: {name_original: "AB Aero", name_zh: "AB Aero 航空", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"国别": "瑞典", "性质": "航空公司", "关系": "SAS 前身", "设计": "贝克曼海报系列"}
+    tags: [ch26, institution, sweden, aviation, advertising]
+    rel:
+      - ["persons/anders-beckman.md", "associated_person", "贝克曼的一个主要客户是北欧航空SAS的前身AB Aero航空", "第26章 L285"]
+      - ["works/fly-with-aero-poster.md", "commissioned_by", "一张题为“与Aero航空一起飞”的海报使人回想起瑞士赫伯特·马特（Herbert Matter）旅行海报", "第26章 L285"]
+    note: "SAS 由瑞典/丹麦/挪威三国航空合并而成，AB Aero 是瑞典一侧的前身；本章只用它给贝克曼定位。"
+
+  - slug: "fly-with-aero-poster"
+    type: "work"
+    title: "《与 Aero 航空一起飞》海报"
+    en: "Fly with Aero poster"
+    sub_type: "poster"
+    sec: "ch26.S09"
+    topic: "ch26-s09-anders-beckman"
+    role: "key_work"
+    loc: "第26章 L285"
+    desc: "贝克曼 1934 年海报（图 26.17，藏瑞典国家图书馆）：画一架飞机，用喷漆线表示速度，前景是等待登机的乘客，两者都服务于压住整幅的大字母「flyg」。构图让人想起赫伯特·马特的瑞士旅行海报——摄影感的手绘 + 字体即图像。"
+    trans: {name_original: "Fly with Aero", name_zh: "《与 Aero 航空一起飞》", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"年代": "1934", "设计": "贝克曼", "客户": "AB Aero", "手法": "喷枪速度线 + 大字母", "图版": "图 26.17", "收藏": "瑞典国家图书馆"}
+    tags: [ch26, work, sweden, poster, aviation]
+    rel:
+      - ["persons/anders-beckman.md", "created_by", "一张题为“与Aero航空一起飞”的海报使人回想起瑞士赫伯特·马特（Herbert Matter）旅行海报", "第26章 L285"]
+      - ["institutions/ab-aero.md", "commissioned_by", "贝克曼的一个主要客户是北欧航空SAS的前身AB Aero航空", "第26章 L285"]
+      - ["persons/herbert-matter.md", "derived_from", "一张题为“与Aero航空一起飞”的海报使人回想起瑞士赫伯特·马特（Herbert Matter）旅行海报", "第26章 L285"]
+    note: "图 26.17 图注只给「海报，1934 年」，画中「flyg」为瑞典语「飞」，是本章少数以文字为主图的商业海报。"

@@ -1,0 +1,298 @@
+  - slug: "dansk-kunsthaandvaerk"
+    type: "institution"
+    title: "丹麦工艺与设计协会"
+    en: "Landsforeningen Dansk Kunsthaandværk"
+    sub_type: "design_association"
+    sec: "ch26.S02"
+    topic: "ch26-s02-dansk-kunsthaandvaerk"
+    role: "key_institution"
+    loc: "第26章 L96"
+    desc: "1907 年成立的丹麦全国协会。与瑞典不同，它没有促进丹麦发展新的设计方向：装饰艺术博物馆、皇家美术学院的家具与室内艺术部门、哥本哈根橱柜制造商协会各自沿着普通生产线工作。为对抗美术学院，装饰艺术博物馆另建自己的工艺品学校（Haandvaerkerskole）。"
+    trans: {name_original: "Landsforeningen Dansk Kunsthaandværk", name_zh: "丹麦工艺与设计协会", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"成立": "1907", "对照": "瑞典协会影响强、丹麦协会弱", "并行机构": "装饰艺术博物馆、皇家美术学院、橱柜制造商协会", "自办学校": "Haandvaerkerskole"}
+    tags: [ch26, institution, denmark, design_association]
+    rel:
+      - ["institutions/svenska-slojdforeningen.md", "associated_institution", "但是不似其对瑞典产生的强烈影响，这个协会并没有促进丹麦发展新的设计方向", "第26章 L96"]
+      - ["persons/hans-tegner.md", "associated_person", "装饰与艺术博物馆建立了它自己的工艺品学校（Haandvaerkerskole），第一任校长为艺术家、插画师", "第26章 L96"]
+    note: "丹麦协会的弱势是本章的一条对照线：制度相同、效果不同。"
+
+  - slug: "hans-tegner"
+    type: "person"
+    title: "汉斯·泰格纳"
+    en: "Hans Tegner"
+    sub_type: "illustrator"
+    sec: "ch26.S02"
+    topic: "ch26-s02-hans-tegner"
+    role: "supporting_person"
+    loc: "第26章 L96"
+    desc: "丹麦艺术家与插画师（1853—1952），邮票与钞票的设计者，装饰艺术博物馆所办工艺品学校的第一任校长；1907—1932 年间同时担任 Bing & Grøndahl 陶瓷公司的设计总监。他代表丹麦「博物馆办学」的路线。"
+    trans: {name_original: "Hans Tegner", name_zh: "汉斯·泰格纳", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1853—1952", "职务": "工艺品学校首任校长", "兼职": "Bing & Grøndahl 设计总监 1907—1932", "作品": "邮票、钞票"}
+    tags: [ch26, person, denmark, illustrator, design_education]
+    rel:
+      - ["institutions/dansk-kunsthaandvaerk.md", "member_of", "第一任校长为艺术家、插画师、邮票和钞票的设计者汉斯·泰格纳（Hans Tegner, 1853—1952）先生", "第26章 L96"]
+    note: "泰格纳与丹麦「博物馆自办学校」的制度一起出现，卡片不拆。"
+
+  - slug: "kaare-klint"
+    type: "person"
+    title: "卡雷·克林特"
+    en: "Kaare Klint"
+    sub_type: "furniture_designer"
+    sec: "ch26.S02"
+    topic: "ch26-s02-kaare-klint"
+    role: "key_person"
+    loc: "第26章 L98"
+    desc: "丹麦建筑师与家具设计师（1888—1954），1924 年在皇家美术学院建立家具与室内装饰部门。他深受新古典主义影响，但通过研究早期风格与材料探索当代设计的原理：他的椅子建立在英国军队拆卸椅与客轮甲板折叠椅的研究上。他与学生收集人体数据用于家具，是人体工程学的早期案例；他重视工艺，以此描绘丹麦家具设计的方法，代替德国现代运动的工业基础美学。"
+    trans: {name_original: "Kaare Klint", name_zh: "卡雷·克林特", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1954", "1924": "建立家具与室内装饰部门", "方法": "研究旧家具 + 收集人体数据", "代表作": "折叠躺椅 1933", "立场": "以工艺代替德国工业美学"}
+    tags: [ch26, person, denmark, furniture, design_education]
+    rel:
+      - ["institutions/copenhagen-cabinet-makers.md", "member_of", "20 世纪 20 年代协会的主要人物是卡雷·克林特（Kaare Klint, 1888—1954）", "第26章 L98"]
+      - ["works/klint-deck-chair.md", "creator_of", "克林特于1933年为家具制造商Rudolph Rasmussen设计的折叠躺椅具有木制框架和藤条表面", "第26章 L102"]
+      - ["procedures/human-factors-data.md", "associated_work", "克林特和他的学生们一起在丹麦皇家美术学院收集和人体相关的数据来促进家具的发展", "第26章 L100"]
+    note: "克林特是本章唯一有「方法论」的设计师，S02 的三张卡都围着他。"
+
+  - slug: "human-factors-data"
+    type: "procedure"
+    title: "人体数据与家具比例研究"
+    en: "Anthropometric data for furniture design"
+    sub_type: "design_method"
+    sec: "ch26.S02"
+    topic: "ch26-s02-kaare-klint"
+    role: "key_procedure"
+    loc: "第26章 L100"
+    desc: "克林特与学生一起在丹麦皇家美术学院收集与人体相关的数据来改进家具，使其更符合人体特点。原文称之为「收集人体数据以用于设计的早期案例，后来发展成为人体工程学」；同一方法也用于碗橱与橱柜的合理尺寸。"
+    trans: {name_original: "Anthropometric data", name_zh: "人体数据", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"地点": "丹麦皇家美术学院", "方法": "收集人体尺寸", "目的": "家具符合人体", "地位": "人体工程学前史", "延伸": "碗橱与橱柜"}
+    tags: [ch26, procedure, denmark, ergonomics, furniture]
+    rel:
+      - ["persons/kaare-klint.md", "associated_person", "克林特和他的学生们一起在丹麦皇家美术学院收集和人体相关的数据来促进家具的发展以使其更符合人体特点", "第26章 L100"]
+    note: "这是本章唯一以「方法」为对象的卡片，按程序建；它与 S08 的「弯曲的膝盖」构成两种技术路线。"
+
+  - slug: "klint-deck-chair"
+    type: "work"
+    title: "克林特折叠躺椅（甲板椅）"
+    en: "Klint deck chair"
+    sub_type: "chair"
+    sec: "ch26.S02"
+    topic: "ch26-s02-klint-deck-chair"
+    role: "key_work"
+    loc: "第26章 L107"
+    desc: "克林特 1933 年为家具制造商 Rudolph Rasmussen 设计的折叠躺椅：木制框架、藤条表面，是「工艺技能与合理比例」的完美组合（图 26.08）。图注把年份写作「1993 年」，与正文 1933 矛盾。"
+    trans: {name_original: "Klint deck chair", name_zh: "克林特折叠躺椅", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"年份": "1933（图注作 1993，误）", "制造商": "Rudolph Rasmussen", "材料": "木框、藤面", "图版": "图 26.08"}
+    tags: [ch26, work, denmark, furniture, chair]
+    rel:
+      - ["persons/kaare-klint.md", "created_by", "克林特于1933年为家具制造商Rudolph Rasmussen设计的折叠躺椅具有木制框架和藤条表面", "第26章 L102"]
+    note: "图注作「1993 年」，正文作 1933，卡片按正文并注图注之误。"
+
+  - slug: "copenhagen-cabinet-makers"
+    type: "institution"
+    title: "哥本哈根橱柜制造商协会"
+    en: "Københavns Snedkerlaug"
+    sub_type: "craft_guild"
+    sec: "ch26.S02"
+    topic: "ch26-s02-cabinet-makers"
+    role: "key_institution"
+    loc: "第26章 L98"
+    desc: "丹麦家具展的真正主办者：从 1927 年起发起一年一度的展览盛会，在装饰艺术博物馆展开的竞争促进了新式家具设计。丹麦的展览主体是匠人协会而不是国家，这一点与瑞典相反。"
+    trans: {name_original: "Københavns Snedkerlaug", name_zh: "哥本哈根橱柜制造商协会", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"1927": "起办年度展", "场地": "装饰艺术博物馆", "机制": "竞争促进设计", "对照": "瑞典以协会 + 国家展为主"}
+    tags: [ch26, institution, denmark, craft, furniture]
+    rel:
+      - ["persons/kaare-klint.md", "associated_person", "20 世纪 20 年代协会的主要人物是卡雷·克林特（Kaare Klint, 1888—1954）", "第26章 L98"]
+      - ["institutions/fritz-hansen.md", "associated_institution", "这些制造商们同哥本哈根橱柜制造商协会合作密切", "第26章 L110"]
+    note: "丹麦的「匠人协会办展」是本章制度对照的关键：展览的主办权在行会手里。"
+
+  - slug: "mogens-koch"
+    type: "person"
+    title: "摩根斯·库奇"
+    en: "Mogens Koch"
+    sub_type: "furniture_designer"
+    sec: "ch26.S02"
+    topic: "ch26-s02-koch-wanscher"
+    role: "supporting_person"
+    loc: "第26章 L104"
+    desc: "丹麦家具设计师（1898—1992），克林特的前助手。1932 年设计 MK 旅行椅：保留克林特对合理风格的追求，但完全摒弃其制作方法，改用紧密针织物做椅背。它接近哈森非格 1928 年在包豪斯设计的折叠椅；与 Eva 椅一样，两年后仍因太激进无人投产，直到 1960 年才生产。"
+    trans: {name_original: "Mogens Koch", name_zh: "摩根斯·库奇", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1898—1992", "师承": "克林特助手", "1932": "MK 旅行椅", "材料": "紧密针织物椅背", "对照": "哈森非格 1928 折叠椅", "投产": "1960"}
+    tags: [ch26, person, denmark, furniture]
+    rel:
+      - ["persons/kaare-klint.md", "associated_person", "摩根斯·库奇（Mogens Koch, 1898—1992）是克林特的一名前助手", "第26章 L104"]
+    note: "库奇的 MK 椅与马森的 Eva 椅同属「太先进而无法投产」，原文在 L104 明确并列。"
+
+  - slug: "ole-wanscher"
+    type: "person"
+    title: "奥莱·万斯特"
+    en: "Ole Wanscher"
+    sub_type: "furniture_designer"
+    sec: "ch26.S02"
+    topic: "ch26-s02-koch-wanscher"
+    role: "supporting_person"
+    loc: "第26章 L104"
+    desc: "丹麦家具设计师（1903—1985），克林特的学生，把设计建立在早期历史成果上，尤其是 18 世纪作品；他 1960 年生产的更知名作品直接来自埃及早期的一把折叠凳。"
+    trans: {name_original: "Ole Wanscher", name_zh: "奥莱·万斯特", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1903—1985", "师承": "克林特", "来源": "18 世纪家具、埃及折叠凳", "代表年份": "1960"}
+    tags: [ch26, person, denmark, furniture, history]
+    rel:
+      - ["persons/kaare-klint.md", "associated_person", "克林特的学生奥莱·万斯特（Ole Wanscher, 1903—1985）也将他的设计基于早期的历史成果", "第26章 L104"]
+    note: "万斯特与库奇合为一个专题：同一师门、两种「历史来源」的用法。"
+
+  - slug: "fritz-hansen"
+    type: "institution"
+    title: "Fritz Hansen 与丹麦中等价位家具厂"
+    en: "Fritz Hansen"
+    sub_type: "furniture_manufacturer"
+    sec: "ch26.S02"
+    topic: "ch26-s02-fritz-hansen"
+    role: "key_institution"
+    loc: "第26章 L110"
+    desc: "与大多数丹麦家具公司不同，Jacob Kjaer、Rudolph Rasmussen、A. J. Iversen 与 Fritz Hansen 致力于生产面向大众的高质量中等价位产品，并与哥本哈根橱柜制造商协会密切合作。Fritz Hansen 是第一家销售模块化分区家具的公司——模块可以不同方式组合。"
+    trans: {name_original: "Fritz Hansen", name_zh: "Fritz Hansen", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"同类厂": "Jacob Kjaer、Rudolph Rasmussen、A. J. Iversen", "定位": "高质量、中等价位、面向大众", "首创": "模块化分区家具", "合作": "橱柜制造商协会"}
+    tags: [ch26, institution, denmark, furniture, manufacturer]
+    rel:
+      - ["institutions/copenhagen-cabinet-makers.md", "member_of", "这些制造商们同哥本哈根橱柜制造商协会合作密切", "第26章 L110"]
+      - ["terms/funkis-tradis.md", "associated_work", "Fritz Hansen 是第一家销售模块化分区家具的公司", "第26章 L110"]
+    note: "丹麦现代家具的质量被归功于「开明制造商」，卡片按机构建，不拆分四家厂。"
+
+  - slug: "poul-henningsen"
+    type: "person"
+    title: "波尔·亨明森"
+    en: "Poul Henningsen"
+    sub_type: "designer"
+    sec: "ch26.S02"
+    topic: "ch26-s02-poul-henningsen"
+    role: "key_person"
+    loc: "第26章 L112"
+    desc: "丹麦建筑师与设计师（1894—1967）。1926 年与同行建筑师发起激进呼吁，要求一种新的社会设计方法，创办《批评评论》宣传到 1928 年；这群人对美学缺乏兴趣、把重点放在社会需求上。他认为设计师应关注单一有用对象并发展其各种可能性；自己专注照明，1924 年起为 Louis Poulson 设计吊灯与台灯，也做钢管家具与钢结构台灯。"
+    trans: {name_original: "Poul Henningsen", name_zh: "波尔·亨明森", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1967", "1926": "《批评评论》", "立场": "社会需求优先于美学", "1924 起": "为 Louis Poulson 设计灯具", "延伸": "钢管家具、钢结构台灯"}
+    tags: [ch26, person, denmark, lighting, design_theory]
+    rel:
+      - ["publications/kritisk-revue.md", "creator_of", "他们创办杂志《批评评论》以宣传这一呼吁，并出版到1928年", "第26章 L112"]
+      - ["works/ph-lamp.md", "creator_of", "他自己则注重照明，并在1924年开始为照明制造商Louis Poulson设计吊灯和台灯", "第26章 L112"]
+    note: "亨明森是丹麦「工业美学」一端的代表，与克林特的工艺一端并置。"
+
+  - slug: "kritisk-revue"
+    type: "publication"
+    title: "《批评评论》"
+    en: "Kritisk Revy"
+    sub_type: "magazine"
+    sec: "ch26.S02"
+    topic: "ch26-s02-poul-henningsen"
+    role: "supporting_work"
+    loc: "第26章 L112"
+    desc: "亨明森与一群同行建筑师 1926 年创办的杂志，用来宣传「新的社会设计方法」，出版到 1928 年。这群人对美学缺乏兴趣，把重点放在社会需求上——它是丹麦功能主义辩论的刊物载体。"
+    trans: {name_original: "Kritisk Revy", name_zh: "批评评论", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"创办": "1926", "终刊": "1928", "创办人": "亨明森与同行建筑师", "主张": "社会需求优先"}
+    tags: [ch26, publication, denmark, magazine, functionalism]
+    rel:
+      - ["persons/poul-henningsen.md", "created_by", "他们创办杂志《批评评论》以宣传这一呼吁，并出版到1928年", "第26章 L112"]
+    note: "这是本章丹麦部分唯一的刊物，与 S09 的商业海报形成两种公共表达。"
+
+  - slug: "ph-lamp"
+    type: "work"
+    title: "PH 系列灯具"
+    en: "PH lamp"
+    sub_type: "lighting"
+    sec: "ch26.S02"
+    topic: "ch26-s02-ph-lamp"
+    role: "key_work"
+    loc: "第26章 L112"
+    desc: "亨明森 1924 年起为 Louis Poulson 设计的吊灯与台灯系列。漫射光线要通过数层金属罩片，罩片曲率经严格调试以最大限度过滤灯泡眩光；他年复一年加罩层完善设计，反对工艺品崇拜，致力于可批量生产的灯具。其现代工业美学在德国大受欢迎，尤其被德意志制造联盟与新法兰克福计划的设计者推崇（图 26.09）。"
+    trans: {name_original: "PH lamp", name_zh: "PH 系列灯具", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"起始": "1924", "制造商": "Louis Poulson", "结构": "多层金属罩片、曲率滤眩光", "方法": "逐年加层", "接受": "德国制造联盟、新法兰克福", "图版": "图 26.09"}
+    tags: [ch26, work, denmark, lighting, industrial_design]
+    rel:
+      - ["persons/poul-henningsen.md", "created_by", "他自己则注重照明，并在1924年开始为照明制造商Louis Poulson设计吊灯和台灯", "第26章 L112"]
+      - ["institutions/deutscher-werkbund.md", "associated_institution", "尤其是在德国的德意志制造联盟和新法兰克福计划（Neue Frankfurt）的设计者们极力推动发展这些灯具", "第26章 L112"]
+    note: "PH 灯是本章唯一进入德国现代运动话语的北欧产品，卡片保留「眩光」这一技术动因。"
+
+  - slug: "kaj-bojesen"
+    type: "person"
+    title: "卡耶·博乔森"
+    en: "Kaj Bojesen"
+    sub_type: "silversmith"
+    sec: "ch26.S02"
+    topic: "ch26-s02-kay-fisker"
+    role: "supporting_person"
+    loc: "第26章 L114"
+    desc: "丹麦银匠（1886—1958），在乔治·詹森工作坊受训；1931 年开办自己的作坊，开始设计适于大批量生产的平板式餐具，最终不锈钢产品赢得更大市场。原文把他写作「不那么激进但也具有社会意识」的一路。"
+    trans: {name_original: "Kaj Bojesen", name_zh: "卡耶·博乔森", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1886—1958", "师承": "乔治·詹森工作坊", "1931": "自办作坊", "转向": "平板餐具、不锈钢批量生产"}
+    tags: [ch26, person, denmark, silver, tableware]
+    rel:
+      - ["persons/georg-jensen.md", "associated_person", "曾在乔治·詹森（Georg Jensen）工作坊接受培训", "第26章 L114"]
+      - ["terms/scandinavian-export-economy.md", "associated_work", "最终他设计生产的不锈钢产品赢得了更加广阔的市场", "第26章 L114"]
+    note: "博乔森在 S04 还会以登·普尔莫特创办者身份出现，人物卡合并为一张。"
+
+  - slug: "kay-fisker"
+    type: "person"
+    title: "凯·费舍尔"
+    en: "Kay Fisker"
+    sub_type: "architect"
+    sec: "ch26.S02"
+    topic: "ch26-s02-kay-fisker"
+    role: "supporting_person"
+    loc: "第26章 L120"
+    desc: "丹麦建筑师与银器设计师（1893—1965）。他作为 1919—1927 年出版的建筑杂志《建筑》（Arkitekten）的作家，通过论战推动现代设计；同时为制造商 A. 米克尔森设计银质茶具、鸡尾酒瓶与纯雕刻式瓶樽。作为家具设计师则不太成功：他试图用弯曲木扶手替换装饰性扶手，使 18—19 世纪模型现代化。生卒被图 26.09 切成两半（L114／L120）。"
+    trans: {name_original: "Kay Fisker", name_zh: "凯·费舍尔", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1965", "论战": "《建筑》1919—1927", "银器": "A. 米克尔森", "家具": "改用弯曲木扶手，成效有限"}
+    tags: [ch26, person, denmark, architect, silver]
+    rel:
+      - ["publications/arkitekten.md", "contributor_to", "他作为1919到1927年出版的建筑类杂志《建筑》（Arkitekten）的作家，通过论战推动了现代设计的发展", "第26章 L120"]
+      - ["persons/georg-jensen.md", "associated_person", "同时作为制造商A.米克尔森（A.Michelsen）的设计师，费舍尔还生产银质茶具", "第26章 L120"]
+    note: "生卒被图版切断，卡片按 L120 取完整卒年；他把 Arkitekten 译作《建筑》，S09 的阿斯穆森改版同一杂志时译作《建筑师》。"
+
+  - slug: "harald-nielsen"
+    type: "person"
+    title: "哈拉尔德·尼尔森"
+    en: "Harald Nielsen"
+    sub_type: "silversmith"
+    sec: "ch26.S02"
+    topic: "ch26-s02-kay-fisker"
+    role: "supporting_person"
+    loc: "第26章 L122"
+    desc: "乔治·詹森公司在一战期间的主要设计师（1892—1977）：设计简单未加装饰的银茶壶、空心器皿与餐具样式。1927 年的金字塔餐具成为公司最畅销产品之一，特点是在每件基座处使用台阶状设计，唤起对装饰艺术的回忆。"
+    trans: {name_original: "Harald Nielsen", name_zh: "哈拉尔德·尼尔森", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1892—1977", "公司": "乔治·詹森", "1927": "金字塔餐具", "特征": "基座台阶状装饰"}
+    tags: [ch26, person, denmark, silver, tableware]
+    rel:
+      - ["persons/georg-jensen.md", "associated_person", "哈拉尔德·尼尔森（Harald Nielsen, 1892—1977）是在那期间詹森公司一位主要设计师", "第26章 L122"]
+    note: "尼尔森与博乔森、费舍尔同属丹麦银器一线，卡片分别建以保留产品差。"
+
+  - slug: "jens-bang"
+    type: "person"
+    title: "詹森·邦"
+    en: "Jens Bang"
+    sub_type: "glass_designer"
+    sec: "ch26.S02"
+    topic: "ch26-s02-jens-bang"
+    role: "supporting_person"
+    loc: "第26章 L124"
+    desc: "丹麦玻璃设计师（1890—1965），1924 年加入霍姆加德玻璃工厂设计室，1928 年成为设计总监。20 世纪 20 年代为霍姆加德设计的干净纯粹风格，与同年代瑞典奥列佛的精细装饰形成鲜明对比；1928 年的霍格拉啤酒杯以厚重透明支撑与基座的雕塑造型标志霍姆加德转向大批量生产，1930 年的 Primula 更多用曲线与不同杯干。"
+    trans: {name_original: "Jens Bang", name_zh: "詹森·邦", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1965", "1924": "入霍姆加德", "1928": "设计总监、Hogla 啤酒杯", "1930": "Primula", "1942": "离开", "对照": "瑞典奥列佛的装饰风格"}
+    tags: [ch26, person, denmark, glass]
+    rel:
+      - ["institutions/holmegaard.md", "member_of", "邦于1924年加入霍姆加德的设计室并在1928年成为设计总监", "第26章 L124"]
+      - ["works/orrefors-graal.md", "associated_work", "后者由西蒙·戈特和爱德华德·哈尔德于同年代在瑞典为奥列佛设计", "第26章 L124"]
+    note: "丹麦玻璃走「形」而不是「饰」，这是与瑞典分道的关键一句。"
+
+  - slug: "holmegaard"
+    type: "institution"
+    title: "霍姆加德玻璃工厂"
+    en: "Holmegaard"
+    sub_type: "glassworks"
+    sec: "ch26.S02"
+    topic: "ch26-s02-jens-bang"
+    role: "supporting_institution"
+    loc: "第26章 L124"
+    desc: "丹麦玻璃厂，1924 年设设计室、1928 年由邦任设计总监。它在 1920 年代后期从精细装饰转向干净纯粹的造型，并于 1928 年以霍格拉啤酒杯完成向大批量生产的转变。"
+    trans: {name_original: "Holmegaard", name_zh: "霍姆加德", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"1924": "设设计室", "1928": "邦任设计总监", "转向": "大批量生产", "代表": "Hogla、Primula"}
+    tags: [ch26, institution, denmark, glass]
+    rel:
+      - ["persons/jens-bang.md", "associated_person", "邦于1924年加入霍姆加德的设计室并在1928年成为设计总监", "第26章 L124"]
+    note: "霍姆加德与瑞典奥列佛构成北欧玻璃的两条路线：形 vs 饰。"

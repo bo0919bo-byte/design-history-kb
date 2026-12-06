@@ -1,0 +1,455 @@
+  - slug: "nilfisk"
+    type: "institution"
+    title: "Nilfisk 与菲斯克-尼尔森公司"
+    en: "Nilfisk"
+    sub_type: "manufacturer"
+    sec: "ch26.S03"
+    topic: "ch26-s03-nilfisk"
+    role: "key_institution"
+    loc: "第26章 L128"
+    desc: "佩德·A. 菲斯克（1875—1975）与 H.M. 尼尔森（1870—1954）四年前创办公司生产小型电动马达，1910 年为真空吸尘器申请专利；Nilfisk 是第一款便携式吸尘器，名字来自公司创始人。设计师把需要大量清洁劳力的工作凝缩进一台小机器，被视为当时的技术突破；1930 年代采用更优雅的外观以吸引家庭主妇用户。"
+    trans: {name_original: "Nilfisk", name_zh: "Nilfisk", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"创办": "1906（四年前）", "菲斯克": "1875—1975", "尼尔森": "1870—1954", "1910": "吸尘器专利", "特征": "第一款便携式", "1930 年代": "外观改良"}
+    tags: [ch26, institution, denmark, appliance, vacuum_cleaner]
+    rel:
+      - ["persons/peder-fisker.md", "creator_of", "同年两位丹麦企业家佩德·A.菲斯克（Peder A. Fisker, 1875—1975）和H.M.尼尔森（H.M. Nielsen, 1870—1954）为其产品真空吸尘器申请了专利", "第26章 L128"]
+      - ["works/elektrolux-v.md", "associated_work", "阿克塞尔·温纳·格伦于1910年在瑞典引入他设计的真空罐", "第26章 L128"]
+    note: "原文把公司名写作 Nilfsk（L134），品牌通作 Nilfisk；卡片 slug 用通名，`fields` 不改原文。"
+
+  - slug: "peder-fisker"
+    type: "person"
+    title: "佩德·A. 菲斯克"
+    en: "Peder A. Fisker"
+    sub_type: "engineer"
+    sec: "ch26.S03"
+    topic: "ch26-s03-nilfisk"
+    role: "supporting_person"
+    loc: "第26章 L128"
+    desc: "丹麦工程师与企业家（1875—1975），与 H.M. 尼尔森共同创办马达公司，1910 年申请吸尘器专利，做出第一款便携式吸尘器 Nilfisk；他还设计了尼巴斯（Nimbus）摩托的 A 型（1919—1923）。"
+    trans: {name_original: "Peder A. Fisker", name_zh: "佩德·A. 菲斯克", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1875—1975", "公司": "菲斯克 & 尼尔森", "1910": "吸尘器专利", "摩托": "尼巴斯 A 型"}
+    tags: [ch26, person, denmark, engineer]
+    rel:
+      - ["institutions/nilfisk.md", "creator_of", "同年两位丹麦企业家佩德·A.菲斯克（Peder A. Fisker, 1875—1975）和H.M.尼尔森（H.M. Nielsen, 1870—1954）为其产品真空吸尘器申请了专利", "第26章 L128"]
+      - ["works/nimbus.md", "creator_of", "由佩德·A. 菲斯克设计的尼巴斯（Nimbus）", "第26章 L136"]
+    note: "同一设计师跨吸尘器与摩托，说明丹麦工业设计的分工尚未形成。"
+
+  - slug: "nimbus"
+    type: "work"
+    title: "尼巴斯（Nimbus）摩托"
+    en: "Nimbus motorcycle"
+    sub_type: "motorcycle"
+    sec: "ch26.S03"
+    topic: "ch26-s03-nimbus"
+    role: "key_work"
+    loc: "第26章 L136"
+    desc: "菲斯克 & 尼尔森公司生产的流行摩托。菲斯克设计的第一款 A 型 1919—1923 年生产，因用巨大圆形框架作气缸而被称为「火炉管」；B 型只改前叉；早期版本主要供国内消费、未成大卖家，因为价格和福特 T 型轿车一样贵。1934 年菲斯克之子设计更流线耐用的 C 型，因排气声大被称「大黄蜂」。"
+    trans: {name_original: "Nimbus", name_zh: "尼巴斯", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"A 型": "1919—1923，「火炉管」", "B 型": "改进前叉", "C 型": "1934，「大黄蜂」", "价格": "与福特 T 型相当"}
+    tags: [ch26, work, denmark, motorcycle]
+    rel:
+      - ["persons/peder-fisker.md", "created_by", "由佩德·A. 菲斯克设计的尼巴斯（Nimbus）", "第26章 L136"]
+    note: "「和福特 T 型一样贵」是原文对尼巴斯失败的唯一解释，卡片保留。"
+
+  - slug: "bang-olufsen"
+    type: "institution"
+    title: "邦 & 奥拉夫森（Bang & Olufsen）"
+    en: "Bang & Olufsen"
+    sub_type: "manufacturer"
+    sec: "ch26.S03"
+    topic: "ch26-s03-bang-olufsen"
+    role: "key_institution"
+    loc: "第26章 L138"
+    desc: "1925 年由两位工程师彼得·博阿斯·邦（1900—1957）与安德烈安斯·格林·奥拉夫森（1897—1949）创办，后来成为高端音响设备的首要制造商。早期按钮式收音机从一开始就展现创新性，把复杂技术与优雅外观结合；1939 年的流线型胶木（Bakelite）收音机是这一路线的显著例子（图 26.10）。"
+    trans: {name_original: "Bang & Olufsen", name_zh: "邦 & 奥拉夫森", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"创办": "1925", "邦": "1900—1957", "奥拉夫森": "1897—1949", "产品": "按钮式收音机", "1939": "流线型胶木收音机", "图版": "图 26.10"}
+    tags: [ch26, institution, denmark, electronics, radio]
+    rel:
+      - ["works/beolit-39.md", "creator_of", "这点在他们1939年产的流线型Bakelite收音机中非常显著（图26.10）", "第26章 L140"]
+      - ["terms/scandinavian-export-economy.md", "associated_work", "邦&奥拉夫森公司在后来几年内成为高端音响设备的首要制造商", "第26章 L138"]
+    note: "B&O 是本章唯一「技术复杂 + 外观优雅」的消费电子案例。"
+
+  - slug: "beolit-39"
+    type: "work"
+    title: "Beolit 39 收音机"
+    en: "Beolit 39"
+    sub_type: "radio"
+    sec: "ch26.S03"
+    topic: "ch26-s03-bang-olufsen"
+    role: "supporting_work"
+    loc: "第26章 L140"
+    desc: "B&O 1939 年生产的流线型胶木收音机（图 26.10），是公司「把复杂技术与优雅视觉效果结合」的最显著例子。它属于 1930 年代欧洲流线型消费电子的一支，但保留了北欧的克制尺度。"
+    trans: {name_original: "Beolit 39", name_zh: "Beolit 39", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"年份": "1939", "材料": "胶木（Bakelite）", "造型": "流线型", "图版": "图 26.10"}
+    tags: [ch26, work, denmark, radio, streamline]
+    rel:
+      - ["institutions/bang-olufsen.md", "created_by", "这点在他们1939年产的流线型Bakelite收音机中非常显著（图26.10）", "第26章 L140"]
+    note: "图 26.10 的图注只写「邦 & 奥拉夫森设计」，未提设计者姓名，卡片照录。"
+
+  - slug: "den-permanente"
+    type: "institution"
+    title: "登·普尔莫特（Den Permanente）"
+    en: "Den Permanente"
+    sub_type: "retail_cooperative"
+    sec: "ch26.S04"
+    topic: "ch26-s04-den-permanente"
+    role: "key_institution"
+    loc: "第26章 L144"
+    desc: "博乔森参与建立的哥本哈根合作协会，拥有大规模展览厅，设计师在那里展示并售卖作品。它作为一种分销工具让每个设计师直接进入市场，因此绕开了丹麦制造商的喜好与品位。"
+    trans: {name_original: "Den Permanente", name_zh: "登·普尔莫特", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"地点": "哥本哈根", "性质": "合作协会 + 展厅", "机制": "设计师直接面向市场", "效果": "绕开制造商品位"}
+    tags: [ch26, institution, denmark, retail, distribution]
+    rel:
+      - ["persons/kaj-bojesen.md", "creator_of", "除了设计餐具外，卡耶·博乔森也致力于建立合作协会登·普尔莫特（Den Permanente）", "第26章 L144"]
+    note: "这是本章唯一以「销售组织」为设计制度对象的条目，与 BO 构成两条渠道。"
+
+  - slug: "bo-dessau"
+    type: "institution"
+    title: "BO（生活）与卡耶·德绍"
+    en: "BO (Living)"
+    sub_type: "retail_store"
+    sec: "ch26.S04"
+    topic: "ch26-s04-bo-dessau"
+    role: "key_institution"
+    loc: "第26章 L144"
+    desc: "德绍在哥本哈根创建的零售店，贩卖室内家具与家居用品，对丹麦接受现代设计影响强烈：家具、织物、陶瓷、玻璃、照明一站买齐。德绍基于对包豪斯、德意志制造联盟与英国设计与工业协会的了解，以吸引人的价格销售精心设计的商品；早期强烈推荐瑞典商品（含 1930 年展的小型展品），1935 年起推广丹麦商品。1940 年德国入侵后关闭，1943 年他移居瑞典。"
+    trans: {name_original: "BO", name_zh: "BO（生活）", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"创办": "卡耶·德绍", "方法": "包豪斯 + 德意志制造联盟 + 英国 DIA", "1935": "转向丹麦商品", "1941": "丹麦现代设计的重要推动者", "1940": "占领后关闭", "1943": "移居瑞典"}
+    tags: [ch26, institution, denmark, retail, modernism]
+    rel:
+      - ["persons/kaj-dessau.md", "creator_of", "卡耶·德绍（Kaj Dessau）在哥本哈根创建了BO（生活）", "第26章 L144"]
+      - ["institutions/deutscher-werkbund.md", "influenced_by", "德绍基于他对包豪斯、德意志协会和英国设计与工业协会的了解", "第26章 L144"]
+    note: "BO 把「好设计」变成零售技术，是本章北欧版的「渠道即设计」。"
+
+  - slug: "kaj-dessau"
+    type: "person"
+    title: "卡耶·德绍"
+    en: "Kaj Dessau"
+    sub_type: "retailer"
+    sec: "ch26.S04"
+    topic: "ch26-s04-bo-dessau"
+    role: "key_person"
+    loc: "第26章 L144"
+    desc: "丹麦商家，1928 年在哥本哈根创办 BO。他把包豪斯、德意志制造联盟与英国 DIA 的方法搬进零售，用「吸引人的价格 + 精心设计的商品」推动丹麦接受现代设计；同时通过销售别人的产品促成新作坊成立（如萨克斯博）。1940 年占领后关闭商店，1943 年移居瑞典，最终定居瑞士。"
+    trans: {name_original: "Kaj Dessau", name_zh: "卡耶·德绍", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"1928": "创办 BO", "方法": "包豪斯、德意志制造联盟、DIA", "1935": "推丹麦货", "1940": "关闭", "1943": "移居瑞典"}
+    tags: [ch26, person, denmark, retail, modernism]
+    rel:
+      - ["institutions/bo-dessau.md", "creator_of", "卡耶·德绍（Kaj Dessau）在哥本哈根创建了BO（生活）", "第26章 L144"]
+      - ["persons/marianne-strengell.md", "associated_person", "他的织造车间主任是玛丽安·加维尔（Marianne Strengell, 1909—1988）", "第26章 L146"]
+    note: "原文只在 L144 给姓名、未给生卒；卡片不补外部资料。"
+
+  - slug: "marianne-strengell"
+    type: "person"
+    title: "玛丽安·斯特伦格尔"
+    en: "Marianne Strengell"
+    sub_type: "textile_designer"
+    sec: "ch26.S04"
+    topic: "ch26-s04-bo-dessau"
+    role: "supporting_person"
+    loc: "第26章 L146"
+    desc: "芬兰出身的纺织设计师（1909—1988），任 BO 的织造车间主任；1937 年离开美国前往克兰布鲁克艺术学院的织造部门学习。原文把她的姓写作「加维尔」（Strengell 的音译之一），是本章译名混乱的一例。"
+    trans: {name_original: "Marianne Strengell", name_zh: "玛丽安·斯特伦格尔", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1909—1988", "职务": "BO 织造车间主任", "1937": "赴克兰布鲁克艺术学院"}
+    tags: [ch26, person, denmark, textile]
+    rel:
+      - ["institutions/bo-dessau.md", "member_of", "他的织造车间主任是玛丽安·加维尔（Marianne Strengell, 1909—1988）", "第26章 L146"]
+    note: "原文译作「玛丽安·加维尔」，与 Strengell 音不符；卡片用「斯特伦格尔」并记原文。"
+
+  - slug: "saxbo"
+    type: "institution"
+    title: "萨克斯博（Saxbo）石器"
+    en: "Saxbo"
+    sub_type: "ceramics_workshop"
+    sec: "ch26.S04"
+    topic: "ch26-s04-saxbo"
+    role: "supporting_institution"
+    loc: "第26章 L146"
+    desc: "德绍销售别人产品所促成的作坊之一：以娜塔莉·科雷布斯（1895—1978）的彩釉著称，低价出售大规模生产的高质量石器，与德绍的价值观念相符。它同时是阿克塞尔·索尔托（1889—1961）表现性容器的典范——索尔托曾在皇家瓷器厂工作，其石器件显示战后对有机形式的兴趣。"
+    trans: {name_original: "Saxbo", name_zh: "萨克斯博", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"彩釉": "科雷布斯 1895—1978", "定位": "低价量产高质量石器", "另类作品": "索尔托 1889—1961 的表现性容器"}
+    tags: [ch26, institution, denmark, ceramics]
+    rel:
+      - ["institutions/bo-dessau.md", "associated_institution", "德绍还通过销售别人的产品促进了其他工作间的成立。这其中就包括有浓厚娜塔莉·科雷布斯（Natalie Krebs, 1895—1978）彩釉著称的萨克斯博石器（Saxbo）", "第26章 L146"]
+    note: "萨克斯博说明「渠道」能反向塑造生产，卡片按机构建、不拆人物。"
+
+  - slug: "marie-gudme-leth"
+    type: "person"
+    title: "玛丽·古德梅·莱斯"
+    en: "Marie Gudme Leth"
+    sub_type: "textile_designer"
+    sec: "ch26.S04"
+    topic: "ch26-s04-gudme-leth"
+    role: "supporting_person"
+    loc: "第26章 L148"
+    desc: "丹麦面料设计师（1910—1997），因德绍承诺销售自织布料而成立丹麦花布印刷厂（Dansk Kattuntrykkeri）。她的布料以绘制民俗风格而非抽象图案著称，但并不怀旧：1935 年 I、II 期图案既画农村住宅与风车，也画工厂以显示工业化。德绍还与哈泽斯莱乌织布厂合作生产 Hadersbo 抽象图案地毯。"
+    trans: {name_original: "Marie Gudme Leth", name_zh: "玛丽·古德梅·莱斯", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1910—1997", "作坊": "丹麦花布印刷厂", "风格": "民俗风格、不怀旧", "1935": "I、II 期图案：农村住宅、风车、工厂", "相关": "哈泽斯莱乌与 Hadersbo 地毯"}
+    tags: [ch26, person, denmark, textile, printing]
+    rel:
+      - ["institutions/bo-dessau.md", "associated_institution", "面料设计师玛丽·古德梅·莱斯（Marie Gudme Leth, 1910—1997）成立了自己的纺织品车间——丹麦花布印刷厂（Dansk Kattuntrykkeri）", "第26章 L148"]
+    note: "「不怀旧」是本节对莱斯的关键判断：民俗图案里画进工厂。"
+
+  - slug: "norsk-brukskunst"
+    type: "institution"
+    title: "挪威工艺和设计协会"
+    en: "Landsforbundet Norsk Brukskunst"
+    sub_type: "design_association"
+    sec: "ch26.S05"
+    topic: "ch26-s05-norsk-brukskunst"
+    role: "key_institution"
+    loc: "第26章 L154"
+    desc: "挪威 1918 年成立的全国设计组织——在此之前挪威没有自己的设计组织。通过展览、出版物与工业并行，成为战时设计辩论的重要论坛。首任主席是建筑师哈拉尔德·阿尔斯（1875—1945），副主席是雅各布·托斯特普·普莱茨（1886—1962，经营家居用品与金银首饰公司，并为协会工作约 30 年）；成员还有民俗博物馆创建者汉斯·奥尔（1869—1946）与装饰艺术博物馆馆长基勒兰德（1894—1963）。1920 年组织「新家」展。"
+    trans: {name_original: "Landsforbundet Norsk Brukskunst", name_zh: "挪威工艺和设计协会", name_original_language: "Norwegian", translation_status: "confirmed"}
+    fields: {"成立": "1918", "主席": "阿尔斯 1875—1945", "副主席": "普莱茨 1886—1962", "成员": "汉斯·奥尔、基勒兰德", "1920": "「新家」展", "议题": "如何为每个人做有吸引力的产品"}
+    tags: [ch26, institution, norway, design_association]
+    rel:
+      - ["events/new-home-exhibition-1920.md", "host_of", "1920年，协会组织名为“新家”展览以呈现低花费的家庭环境", "第26章 L154"]
+      - ["institutions/svenska-slojdforeningen.md", "associated_institution", "最初，挪威应用艺术协会支持类似于瑞典雷格尔·波尔森的项目", "第26章 L154"]
+    note: "协会晚于瑞典十四年，是挪威设计制度化的起点；原文三种写法（工艺和设计协会／应用艺术协会／Nandsk 变体）在此统一。"
+
+  - slug: "new-home-exhibition-1920"
+    type: "event"
+    title: "1920 年「新家」展"
+    en: "New Home exhibition 1920"
+    sub_type: "exhibition"
+    sec: "ch26.S05"
+    topic: "ch26-s05-norsk-brukskunst"
+    role: "supporting_event"
+    loc: "第26章 L154"
+    desc: "挪威工艺和设计协会 1920 年组织的展览，呈现低花费的家庭环境，「不禁使人想起瑞典在几年前也曾办过类似的展览」。它是挪威版的 1917 年斯德哥尔摩展，但规模与影响都更小。"
+    trans: {name_original: "New Home exhibition", name_zh: "新家展", name_original_language: "Norwegian", translation_status: "confirmed"}
+    fields: {"年份": "1920", "主办": "挪威工艺和设计协会", "主题": "低花费家庭环境", "参照": "瑞典 1917 年展"}
+    tags: [ch26, event, norway, exhibition, housing]
+    rel:
+      - ["institutions/norsk-brukskunst.md", "hosted_by", "1920年，协会组织名为“新家”展览以呈现低花费的家庭环境", "第26章 L154"]
+      - ["events/stockholm-1917-exhibition.md", "predecessor_of", "不禁使人想起瑞典在几年前也曾办过类似的展览", "第26章 L154"]
+    note: "「新家」是挪威唯一的福利设计展，此后协会的讨论转向机器美学。"
+
+  - slug: "prydkunstnerlaget"
+    type: "institution"
+    title: "装饰艺术家联合协会"
+    en: "Prydkunstnerlaget"
+    sub_type: "artist_association"
+    sec: "ch26.S05"
+    topic: "ch26-s05-prydkunstnerlaget"
+    role: "supporting_institution"
+    loc: "第26章 L154"
+    desc: "1929 年一批以工艺为导向的艺术家脱离挪威应用艺术协会后创办，希望用挪威本土传统取代新出现的新古典主义；他们批判批量产品的匿名质量，试图把设计重置回工艺品。1931 年起改名应用艺术家协会（Brukskunstnerlaget），同年成为挪威应用艺术协会的下属单位。"
+    trans: {name_original: "Prydkunstnerlaget", name_zh: "装饰艺术家联合协会", name_original_language: "Norwegian", translation_status: "confirmed"}
+    fields: {"1929": "脱离总会后成立", "主张": "本土传统取代新古典主义", "批判": "批量产品的匿名质量", "1931": "改名应用艺术家协会并成为下属单位"}
+    tags: [ch26, institution, norway, craft, association]
+    rel:
+      - ["institutions/norsk-brukskunst.md", "derived_from", "1929年，一群以工艺为向导的艺术家脱离挪威应用艺术协会并创办新的团体——装饰艺术家联合协会（Prydkunstnerlaget）", "第26章 L154"]
+    note: "挪威的分裂方向与瑞典相反：不是走向功能主义，而是回到工艺。"
+
+  - slug: "herman-munthe-kaas"
+    type: "person"
+    title: "赫曼·蒙西-卡斯"
+    en: "Herman Munthe-Kaas"
+    sub_type: "furniture_designer"
+    sec: "ch26.S05"
+    topic: "ch26-s05-munthe-kaas"
+    role: "supporting_person"
+    loc: "第26章 L156"
+    desc: "挪威家具设计师（1890—1977），是「选择以现代风格设计生产家用器具」的少数例外。1929 年的 F-17 悬臂式管状钢扶手椅沿用布鲁尔 1928 年切斯卡椅的基本框架，加了更柔软的座椅与织物包裹的背部支撑，并保留布鲁尔的木扶手。"
+    trans: {name_original: "Herman Munthe-Kaas", name_zh: "赫曼·蒙西-卡斯", name_original_language: "Norwegian", translation_status: "confirmed"}
+    fields: {"生卒": "1890—1977", "1929": "F-17 悬臂椅", "原型": "布鲁尔切斯卡椅 1928", "改动": "软垫、织物背托、木扶手"}
+    tags: [ch26, person, norway, furniture, steel]
+    rel:
+      - ["persons/marcel-breuer.md", "influenced_by", "沿用马塞尔·布鲁尔（Marcel Breuer）设计的切斯卡椅（Cesca, 1928）的基本框架", "第26章 L156"]
+    note: "挪威家具现代主义的孤例：借用德国原型，只改舒适度。"
+
+  - slug: "nora-gulbrandsen"
+    type: "person"
+    title: "诺拉·古尔布兰森"
+    en: "Nora Gulbrandsen"
+    sub_type: "ceramic_designer"
+    sec: "ch26.S05"
+    topic: "ch26-s05-gulbrandsen"
+    role: "supporting_person"
+    loc: "第26章 L158"
+    desc: "挪威陶瓷设计师（1894—1978），由挪威应用艺术协会推荐给波斯格伦德瓷器厂，1928—1945 年任艺术总监。她深入研究俄国构成主义与包豪斯的语言：1929—1931 年的一系列彩色咖啡壶让人想起德国量产陶瓷，重视浓郁红条纹与壶盖上的红圆把手（彩图 34）；另一套 1848 型在浅色底上画棕纹蓝白条。"
+    trans: {name_original: "Nora Gulbrandsen", name_zh: "诺拉·古尔布兰森", name_original_language: "Norwegian", translation_status: "confirmed"}
+    fields: {"生卒": "1894—1978", "任期": "1928—1945 波斯格伦德艺术总监", "1929—1931": "彩色咖啡壶", "特征": "红条纹、红圆把手", "图版": "彩图 34", "另作": "1848 型"}
+    tags: [ch26, person, norway, ceramics, constructivism]
+    rel:
+      - ["institutions/porsgrund.md", "member_of", "被挪威应用艺术协会推荐给波斯格伦德瓷器厂（Porsgrund），在1928年至1945年间担任艺术总监", "第26章 L158"]
+      - ["terms/constructivism.md", "influenced_by", "古尔布兰森深入研究俄国构成主义和包豪斯的前卫设计语言", "第26章 L158"]
+    note: "这是北欧唯一明确以构成主义为来源的陶瓷设计。"
+
+  - slug: "porsgrund"
+    type: "institution"
+    title: "波斯格伦德瓷器厂"
+    en: "Porsgrund"
+    sub_type: "porcelain_factory"
+    sec: "ch26.S05"
+    topic: "ch26-s05-gulbrandsen"
+    role: "supporting_institution"
+    loc: "第26章 L158"
+    desc: "挪威瓷器厂，1928 年起由古尔布兰森任艺术总监至 1945 年。它通过协会推荐获得设计师，是挪威陶瓷现代化的唯一机构载体。"
+    trans: {name_original: "Porsgrund", name_zh: "波斯格伦德", name_original_language: "Norwegian", translation_status: "confirmed"}
+    fields: {"艺术总监": "古尔布兰森 1928—1945", "引荐": "挪威应用艺术协会", "产品": "彩色咖啡壶、1848 型"}
+    tags: [ch26, institution, norway, ceramics]
+    rel:
+      - ["persons/nora-gulbrandsen.md", "associated_person", "在1928年至1945年间担任艺术总监", "第26章 L158"]
+    note: "波斯格伦德与芬兰阿拉伯公司同属「协会推荐设计师」模式，规模小得多。"
+
+  - slug: "luxo-l1"
+    type: "work"
+    title: "Luxo L-1 台灯"
+    en: "Luxo L-1 lamp"
+    sub_type: "lighting"
+    sec: "ch26.S05"
+    topic: "ch26-s05-luxo-l1"
+    role: "key_work"
+    loc: "第26章 L165"
+    desc: "挪威工程师兼照明设计师雅各布·雅各布森（1901—1996）根据卡沃丁 1934 年的 Anglepoise 灯改造而成：同样的平衡系统，但灯罩与基座更精致、更吸引人。1937 年进入市场；因使用卡沃丁的弹性张力原理，雅各布森最终获得美国生产权，1940 年代垄断美欧可调工作灯销售（图 26.11）。"
+    trans: {name_original: "Luxo L-1", name_zh: "Luxo L-1 台灯", name_original_language: "Norwegian", translation_status: "confirmed"}
+    fields: {"设计者": "雅各布森 1901—1996", "来源": "卡沃丁 Anglepoise 1934", "上市": "1937", "原理": "弹性张力", "结果": "美国生产权、1940 年代垄断", "图版": "图 26.11"}
+    tags: [ch26, work, norway, lighting, industrial_design]
+    rel:
+      - ["persons/jacob-jacobsen.md", "created_by", "由工程师兼照明设计师雅各布·雅各布森（Jacob Jacobsen, 1901—1996）根据1934年乔治·卡沃丁（George Carwardine）设计的Anglepoise灯改造而成", "第26章 L165"]
+      - ["persons/george-carwardine.md", "derived_from", "根据1934年乔治·卡沃丁（George Carwardine）设计的Anglepoise灯改造而成", "第26章 L165"]
+    note: "挪威唯一国际成功的工业设计，且是「改良」而非原创。"
+
+  - slug: "jacob-jacobsen"
+    type: "person"
+    title: "雅各布·雅各布森"
+    en: "Jacob Jacobsen"
+    sub_type: "lighting_designer"
+    sec: "ch26.S05"
+    topic: "ch26-s05-luxo-l1"
+    role: "supporting_person"
+    loc: "第26章 L165"
+    desc: "挪威工程师与照明设计师（1901—1996），1934 年把卡沃丁的 Anglepoise 改造成 Luxo L-1，1937 年上市，并在 1940 年代垄断可调工作灯市场。他的成功说明挪威工业设计的路径是「改良外国原型 + 取得生产权」。"
+    trans: {name_original: "Jacob Jacobsen", name_zh: "雅各布·雅各布森", name_original_language: "Norwegian", translation_status: "confirmed"}
+    fields: {"生卒": "1901—1996", "1934": "改造 Anglepoise", "1937": "Luxo L-1 上市", "1940 年代": "垄断美欧市场"}
+    tags: [ch26, person, norway, engineer, lighting]
+    rel:
+      - ["works/luxo-l1.md", "creator_of", "由工程师兼照明设计师雅各布·雅各布森（Jacob Jacobsen, 1901—1996）根据1934年乔治·卡沃丁（George Carwardine）设计的Anglepoise灯改造而成", "第26章 L165"]
+    note: "原文未给其公司与职务，卡片只记与 Luxo 的关系。"
+
+  - slug: "george-carwardine"
+    type: "person"
+    title: "乔治·卡沃丁"
+    en: "George Carwardine"
+    sub_type: "engineer"
+    sec: "ch26.S05"
+    topic: "ch26-s05-luxo-l1"
+    role: "context_person"
+    loc: "第26章 L165"
+    desc: "英国工程师，1934 年设计 Anglepoise 灯，提出弹性张力平衡原理。雅各布森据此改造出 Luxo L-1；卡沃丁在本章只作为技术来源出现，无生卒与生平。"
+    trans: {name_original: "George Carwardine", name_zh: "乔治·卡沃丁", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"1934": "Anglepoise 灯", "贡献": "弹性张力平衡原理", "在本章的角色": "技术来源"}
+    tags: [ch26, person, britain, engineer, lighting]
+    rel:
+      - ["works/luxo-l1.md", "creator_of", "根据1934年乔治·卡沃丁（George Carwardine）设计的Anglepoise灯改造而成", "第26章 L165"]
+    note: "卡沃丁属英国脉络，本章只建关系性人物卡，不展开其专利史。"
+
+  - slug: "estlander-school"
+    type: "institution"
+    title: "1871 年艺术与工艺品学校"
+    en: "School of Arts and Crafts (1871)"
+    sub_type: "design_school"
+    sec: "ch26.S06"
+    topic: "ch26-s06-estlander-school"
+    role: "key_institution"
+    loc: "第26章 L173"
+    desc: "教育家耶斯特兰达（1834—1910）1871 年为芬兰手工制品行业的年轻人建立的学校；四年后他帮助创立芬兰工艺品和设计协会接手管理，十五年后发展为国立工业艺术中心学校。1902—1912 年由民族浪漫主义建筑师林格伦主持。芬兰的制度顺序是「学校—协会—国家学校」。"
+    trans: {name_original: "School of Arts and Crafts", name_zh: "艺术与工艺品学校", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"1871": "建校", "创办人": "耶斯特兰达 1834—1910", "1875": "协会接手", "十五年后": "国家工业艺术中心学校", "1902—1912": "林格伦"}
+    tags: [ch26, institution, finland, design_education]
+    rel:
+      - ["persons/carl-gustaf-estlander.md", "creator_of", "1871年，教育家卡尔·古斯塔夫·耶斯特兰达（Carl Gustaf Estlander, 1834—1910）建立了一所新的艺术和工艺品学校", "第26章 L173"]
+      - ["institutions/konstflitforeningen.md", "operated_by", "4年后，耶斯特兰达又帮助创立了芬兰工艺品和设计协会（Konstfitföreningen i Finland）来接手管理学校", "第26章 L173"]
+    note: "L173 末「由阿玛斯·林格伦（Armas」后断行，姓名与任期在 L175 之前缺失，卡片按 1902—1912 记。"
+
+  - slug: "konstflitforeningen"
+    type: "institution"
+    title: "芬兰工艺品和设计协会"
+    en: "Konstflitföreningen i Finland"
+    sub_type: "design_association"
+    sec: "ch26.S06"
+    topic: "ch26-s06-estlander-school"
+    role: "supporting_institution"
+    loc: "第26章 L173"
+    desc: "耶斯特兰达 1875 年帮助创立、用来接手管理艺术与工艺品学校的协会。原文写作 Konstfitföreningen（缺 l），通行拼作 Konstflitföreningen。协会与学校共同构成芬兰设计制度的第一层。"
+    trans: {name_original: "Konstflitföreningen i Finland", name_zh: "芬兰工艺品和设计协会", name_original_language: "Swedish", translation_status: "confirmed"}
+    fields: {"成立": "1875", "创办人": "耶斯特兰达", "职能": "管理学校", "原文拼写": "Konstfitföreningen（缺 l）"}
+    tags: [ch26, institution, finland, design_association]
+    rel:
+      - ["institutions/estlander-school.md", "operates", "4年后，耶斯特兰达又帮助创立了芬兰工艺品和设计协会（Konstfitföreningen i Finland）来接手管理学校", "第26章 L173"]
+    note: "协会名原文拼写有误（Konstfit-），卡片 slug 用通行拼写并在 `fields` 记原文。"
+
+  - slug: "arttu-brummer"
+    type: "person"
+    title: "阿尔图·布鲁默"
+    en: "Arttu Brummer"
+    sub_type: "designer"
+    sec: "ch26.S06"
+    topic: "ch26-s06-arttu-brummer"
+    role: "key_person"
+    loc: "第26章 L177"
+    desc: "芬兰最强有力的工艺品生产提倡者（1891—1951），阿多诺的合作伙伴。作为工业艺术中心学校出身的家具设计师，他 1919 年起在此任教，影响几代学生。他认为手工制品比机器生产更人性化，把手工制品看作「活着的人」、机械制品都是僵硬冰冷的；他在 1923 年论文中把芬兰人的特征与种族纯净混杂，表现出当时欧洲殖民话语中常见的优越感。"
+    trans: {name_original: "Arttu Brummer", name_zh: "阿尔图·布鲁默", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1891—1951", "1919": "起任教", "立场": "手工是「活着的人」", "1923": "论文中的种族论", "影响": "几代学生，遍布玻璃、陶瓷、金属、纺织、家具业"}
+    tags: [ch26, person, finland, craft, design_education]
+    rel:
+      - ["institutions/estlander-school.md", "member_of", "作为工业艺术中心学校一名训练有素的家具设计师，布鲁诺于1919年开始在那儿教学", "第26章 L177"]
+      - ["works/finnish-pavilion-1925.md", "creator_of", "布鲁诺为好几个国家项目设计家具，如1925年用于国际艺术博览会（Exposition Internationale des Arts Décoratifs）的芬兰馆", "第26章 L179"]
+    note: "原文把 Arttu Brummer 译作「奥托·布鲁诺」，与阿尔瓦·阿尔托的中译撞车；卡片用「布鲁默」并记原文。"
+
+  - slug: "ornamo"
+    type: "institution"
+    title: "阿多诺（Ornamo）"
+    en: "Ornamo"
+    sub_type: "designer_association"
+    sec: "ch26.S06"
+    topic: "ch26-s06-ornamo"
+    role: "supporting_institution"
+    loc: "第26章 L175"
+    desc: "1911 年由一群在林格伦门下受训的学生创建的设计师协会，旨在提高应用艺术领域建筑师与艺术家的社会地位；它制定竞赛规则并从政府获得资金，筹办 1925 年巴黎国际艺术博览会的芬兰馆。"
+    trans: {name_original: "Ornamo", name_zh: "阿多诺", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"成立": "1911", "创建者": "林格伦的学生", "目标": "提高应用艺术家的社会地位", "职能": "竞赛规则、政府资金", "1925": "筹办巴黎芬兰馆"}
+    tags: [ch26, institution, finland, designer_association]
+    rel:
+      - ["works/finnish-pavilion-1925.md", "host_of", "阿多诺还制定了竞争规则并从政府获得资金支持，以筹办1925年在巴黎举行的国际艺术博览会（Exposition Internationale des Arts Décoratifs）的芬兰馆", "第26章 L175"]
+    note: "阿多诺是芬兰设计师的行业组织，不是制造商协会，与瑞典协会性质不同。"
+
+  - slug: "finnish-pavilion-1925"
+    type: "work"
+    title: "1925 年巴黎芬兰馆"
+    en: "Finnish Pavilion, Paris 1925"
+    sub_type: "exhibition_pavilion"
+    sec: "ch26.S06"
+    topic: "ch26-s06-finnish-pavilion-1925"
+    role: "supporting_work"
+    loc: "第26章 L175"
+    disambiguation: "1925 年巴黎国际艺术博览会芬兰馆（阿多诺筹办、布鲁默设计家具），与 1900 年巴黎馆、1939 年纽约馆不同。"
+    desc: "1925 年巴黎国际装饰艺术博览会的芬兰馆，由阿多诺筹办、布鲁默设计家具。它属于芬兰的「民族浪漫」国家委托序列，与同年瑞典馆的新古典主义并列，是芬兰第一次以设计形式出现的国家形象。"
+    trans: {name_original: "Finnish Pavilion, Paris 1925", name_zh: "1925 年巴黎芬兰馆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1925", "场合": "巴黎国际装饰艺术博览会", "筹办": "阿多诺", "家具": "布鲁默"}
+    tags: [ch26, work, finland, exhibition, pavilion]
+    rel:
+      - ["persons/arttu-brummer.md", "created_by", "布鲁诺为好几个国家项目设计家具，如1925年用于国际艺术博览会（Exposition Internationale des Arts Décoratifs）的芬兰馆", "第26章 L179"]
+      - ["institutions/ornamo.md", "commissioned_by", "阿多诺还制定了竞争规则并从政府获得资金支持，以筹办1925年在巴黎举行的国际艺术博览会", "第26章 L175"]
+    note: "芬兰馆与瑞典馆同年同场：一个民族浪漫、一个新古典，都是「以传统做国家」。"
+
+  - slug: "carl-gustaf-estlander"
+    type: "person"
+    title: "卡尔·古斯塔夫·耶斯特兰达"
+    en: "Carl Gustaf Estlander"
+    sub_type: "educator"
+    sec: "ch26.S06"
+    topic: "ch26-s06-estlander-school"
+    role: "key_person"
+    loc: "第26章 L173"
+    desc: "1834—1910。教育家。1871 年建立一所新的艺术与工艺品学校，为芬兰手工行业的年轻人提供训练；4 年后又协助创立芬兰工艺品与设计协会（Konstflitföreningen i Finland）接管学校，15 年后发展为国立工业艺术中心学校。芬兰工艺教育制度的起点人物。"
+    trans: {name_original: "Carl Gustaf Estlander", name_zh: "卡尔·古斯塔夫·耶斯特兰达", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1834—1910", "身份": "教育家", "1871": "创办艺术与工艺品学校", "1875": "协助创立 Konstflitföreningen", "后续": "国立工业艺术中心学校"}
+    tags: [ch26, person, finland, education, craft]
+    rel:
+      - ["institutions/estlander-school.md", "creator_of", "1871年，教育家卡尔·古斯塔夫·耶斯特兰达（Carl Gustaf Estlander, 1834—1910）建立了一所新的艺术和工艺品学校", "第26章 L173"]
+      - ["institutions/konstflitforeningen.md", "creator_of", "4年后，耶斯特兰达又帮助创立了芬兰工艺品和设计协会（Konstfitföreningen i Finland）来接手管理学校", "第26章 L173"]
+    note: "校名在本章有多种译法（艺术和工艺品学校／工业艺术中心学校／国立工业艺术中心学校），是同一机构在不同阶段的名称。"

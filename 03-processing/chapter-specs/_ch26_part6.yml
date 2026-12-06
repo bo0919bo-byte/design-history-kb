@@ -1,0 +1,283 @@
+  - slug: "paimio-sanatorium"
+    type: "work"
+    title: "拜米欧疗养院"
+    en: "Paimio Sanatorium"
+    sub_type: "building"
+    sec: "ch26.S08"
+    topic: "ch26-s08-aalto-paimio"
+    role: "key_work"
+    loc: "第26章 L237"
+    desc: "阿尔瓦·阿尔托 1929—1933 年在芬兰图尔库附近设计的结核病疗养院，本章称它「或许是建在芬兰的第一栋新国际风格建筑」：建筑由轮廓分明、互相连接的几部分组成，室内家具、灯具与瓷盥洗盆一并设计。它是 S08 全部技术卡（弯木、三腿凳、51/41 号椅、塔伊托灯具）的母体，也是「总体设计」的北欧样本。"
+    trans: {name_original: "Paimio Sanatorium", name_zh: "拜米欧疗养院", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"年代": "1929—1933", "地点": "芬兰拜米欧", "类型": "结核病疗养院", "建筑": "阿尔瓦·阿尔托", "配套": "家具、灯具、瓷盥洗盆", "先例": "普科斯多夫疗养院"}
+    tags: [ch26, work, finland, architecture, health]
+    rel:
+      - ["persons/alvar-aalto.md", "created_by", "疗养院建筑本身因其由轮廓分明互相连接的几部分组成，或许是建在芬兰的第一栋新国际风格建筑", "第26章 L237"]
+      - ["works/purkersdorf-sanatorium.md", "derived_from", "作为一种建筑类型是一个可行的先例", "第26章 L239"]
+      - ["persons/otto-korhonen.md", "associated_person", "阿尔瓦与奥托·柯霍勒合作为拜米欧疗养院制作了几把使用弯曲桦木和模压胶合板的椅子", "第26章 L239"]
+      - ["works/three-leg-stool.md", "associated_work", "维普瑞凳子是1931—1932年阿尔瓦和艾诺为拜米欧疗养院设计的全系列家具和装置的序曲", "第26章 L237"]
+      - ["institutions/arabia.md", "associated_institution", "特别是阿拉伯公司工厂，它生产基于阿尔瓦设计的瓷盥洗盆", "第26章 L251"]
+      - ["institutions/taito-oy.md", "associated_institution", "还有塔伊托·奥伊，其为疗养院生产多种阿尔瓦的灯具", "第26章 L251"]
+    note: "委托早于木家具的定型：阿尔托在拜米欧与维普瑞之前的委托里仍选托内式与布鲁尔的瓦西里椅（L229），木家具是委托过程中被「逼」出来的方案。"
+
+  - slug: "viipuri-library"
+    type: "work"
+    title: "维普瑞图书馆"
+    en: "Viipuri Library"
+    sub_type: "building"
+    sec: "ch26.S08"
+    topic: "ch26-s08-three-leg-stool"
+    role: "supporting_work"
+    loc: "第26章 L229"
+    desc: "阿尔瓦·阿尔托 1930—1935 年设计的图书馆，原文作「维普瑞·莱布瑞（Viipuri Library）」。它是三腿堆叠凳的委托来源：为这座图书馆，阿尔托第一次放弃钢管、改用弯曲桦木。维普里今属俄罗斯（维堡），故中译名在「维普里／维普瑞」之间摇摆。"
+    trans: {name_original: "Viipuri Library", name_zh: "维普瑞图书馆", name_original_language: "Finnish", translation_status: "provisional"}
+    fields: {"年代": "1930—1935", "地点": "芬兰维普里（今俄罗斯维堡）", "设计者": "阿尔瓦·阿尔托", "关联家具": "三腿堆叠凳"}
+    tags: [ch26, work, finland, architecture, library]
+    rel:
+      - ["persons/alvar-aalto.md", "created_by", "在结核病疗养院拜米欧（Paimio, 1929—1933）和维普瑞·莱布瑞（Viipuri Library, 1930—1935）之前的建筑委托中", "第26章 L229"]
+      - ["works/three-leg-stool.md", "associated_work", "他为维普瑞·莱布瑞设计了一个三腿堆叠凳", "第26章 L235"]
+    note: "原文把图书馆名音译成「莱布瑞」，与 today 通行的「维堡图书馆」不同名，检索时需并查。"
+
+  - slug: "three-leg-stool"
+    type: "work"
+    title: "三腿堆叠凳"
+    en: "Three-legged stacking stool"
+    sub_type: "furniture"
+    sec: "ch26.S08"
+    topic: "ch26-s08-three-leg-stool"
+    role: "key_work"
+    loc: "第26章 L235"
+    desc: "为维普瑞图书馆设计的堆叠凳（图 26.14，1932—1933 年）：弯曲的 L 形桦木腿支撑一个可更换的圆顶。柯霍勒协助研究如何使凳腿弯曲，图尔库的家具与建筑工厂承担制造。它是「木代替钢」这一决定的第一个产物，比拜米欧全套家具更早。"
+    trans: {name_original: "Three-legged stacking stool", name_zh: "三腿堆叠凳", name_original_language: "English", translation_status: "provisional"}
+    fields: {"年代": "1932—1933", "材料": "弯曲桦木", "结构": "L 形腿 + 可更换圆顶", "为谁设计": "维普瑞图书馆", "制造": "图尔库家具与建筑工厂", "图版": "图 26.14"}
+    tags: [ch26, work, finland, furniture]
+    rel:
+      - ["persons/alvar-aalto.md", "created_by", "他为维普瑞·莱布瑞设计了一个三腿堆叠凳，采用弯曲的L形桦木腿支撑可更换的圆顶", "第26章 L235"]
+      - ["persons/otto-korhonen.md", "associated_person", "奥托·柯霍勒（Otto Korhonen 1884—1935）协助他完成如何使凳腿弯曲的研究", "第26章 L235"]
+      - ["works/viipuri-library.md", "associated_work", "他为维普瑞·莱布瑞设计了一个三腿堆叠凳", "第26章 L235"]
+    note: "「可更换圆顶」是原文说法，指坐面可换；这是疗养院家具与图书馆家具共用的维护逻辑。"
+
+  - slug: "bent-knee"
+    type: "procedure"
+    title: "「弯曲的膝盖」弯木技术"
+    en: "Bent knee"
+    sub_type: "wood_bending"
+    sec: "ch26.S08"
+    topic: "ch26-s08-bent-knee"
+    role: "key_procedure"
+    loc: "第26章 L241"
+    desc: "阿尔托与柯霍勒开发的木材弯曲法：在实木一端锯槽，把薄木条粘进槽里，再把木材弯到合适角度，使原本僵硬的木材变成有弹性的有机曲面。本章判定这「可能是他们对家具设计最重要的贡献」——技术而非样式，才是芬兰家具的支点。"
+    trans: {name_original: "Bent knee", name_zh: "「弯曲的膝盖」", name_original_language: "English", translation_status: "provisional"}
+    fields: {"别名": "弯曲的膝盖", "工序": "锯槽→粘薄木条→弯曲到角度", "效果": "弹性有机曲面", "应用": "51 号、41 号扶手椅", "开发者": "阿尔托与柯霍勒"}
+    tags: [ch26, procedure, finland, furniture, technique]
+    rel:
+      - ["persons/otto-korhonen.md", "associated_person", "他们开发的用于将桦木或其他木材弯曲成曲面形状的技术可能是他们对家具设计最重要的贡献", "第26章 L241"]
+      - ["works/armchair-51.md", "associated_work", "这种技术在奥托的拜米欧椅子上很明显，最简单的51号扶手椅，坐垫和靠背只由一片弯曲压合木组成", "第26章 L243"]
+      - ["works/armchair-41.md", "associated_work", "更为人熟知的41号扶手椅基于相似的想法，坐垫和靠背采取更多弯曲的单张压合木板", "第26章 L243"]
+    note: "「膝盖」指弯折处像关节：锯槽 + 薄木条是让硬木在弯折处不断裂的补偿结构，与蒸汽弯曲、层压胶合是三条不同路线。"
+
+  - slug: "armchair-51"
+    type: "work"
+    title: "拜米欧 51 号扶手椅"
+    en: "Paimio armchair No. 51"
+    sub_type: "furniture"
+    sec: "ch26.S08"
+    topic: "ch26-s08-armchair-41"
+    role: "supporting_work"
+    loc: "第26章 L243"
+    desc: "拜米欧系列里结构最简单的一把：坐垫与靠背由同一片弯曲压合木构成，由弯曲的层压桦木框架支撑。它是 41 号的原型——一片材解决坐与靠，省掉软包与弹簧。"
+    trans: {name_original: "Paimio armchair No. 51", name_zh: "拜米欧 51 号扶手椅", name_original_language: "English", translation_status: "provisional"}
+    fields: {"年代": "1931—1932", "材料": "弯曲压合木 + 层压桦木框架", "结构": "一片材做坐垫与靠背", "序列": "拜米欧家具", "后继": "41 号"}
+    tags: [ch26, work, finland, furniture]
+    rel:
+      - ["persons/alvar-aalto.md", "created_by", "最简单的51号扶手椅，坐垫和靠背只由一片弯曲压合木组成，并由弯曲的层压桦木框架做支撑", "第26章 L243"]
+      - ["works/paimio-sanatorium.md", "associated_work", "这种技术在奥托的拜米欧椅子上很明显，最简单的51号扶手椅", "第26章 L243"]
+    note: "51 号与 41 号在原文同一段并置，51 号是「最少材料」的解法，41 号是「最舒适」的解法。"
+
+  - slug: "armchair-41"
+    type: "work"
+    title: "拜米欧 41 号扶手椅"
+    en: "Paimio armchair No. 41"
+    sub_type: "furniture"
+    sec: "ch26.S08"
+    topic: "ch26-s08-armchair-41"
+    role: "key_work"
+    loc: "第26章 L243"
+    desc: "51 号的进阶版（图 26.15，1932 年）：坐垫与靠背取更多弯曲的单张压合板，椅背放低以增加舒适；不用四条腿，改由闭合弯曲榉木做框架，有机曲线与胶合板互为完美。它是阿尔托家具最广为人知的一件，也是「弯木—胶合板」体系的定型作。"
+    trans: {name_original: "Paimio armchair No. 41", name_zh: "拜米欧 41 号扶手椅", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年代": "1932", "材料": "单张压合板 + 闭合弯曲榉木", "结构": "无四条腿、闭合框架", "椅背": "更低", "图版": "图 26.15", "收藏": "圣路易斯艺术博物馆"}
+    tags: [ch26, work, finland, furniture]
+    rel:
+      - ["persons/alvar-aalto.md", "created_by", "更为人熟知的41号扶手椅基于相似的想法，坐垫和靠背采取更多弯曲的单张压合木板，而且椅背放得更低", "第26章 L243"]
+      - ["works/paimio-sanatorium.md", "associated_work", "图 26.15：阿尔瓦·奥托，拜米欧 41 号扶手椅，1932 年", "第26章 L248"]
+      - ["works/armchair-51.md", "derived_from", "更为人熟知的41号扶手椅基于相似的想法", "第26章 L243"]
+    note: "图注把 Aalto 写作「奥托」——与本章另一位批评者「奥托·布鲁诺」同形，是本批最易误指的译名冲突。"
+
+  - slug: "cantilever-chair-aalto"
+    type: "work"
+    title: "阿尔托的悬臂椅试验"
+    en: "Aalto cantilever chair experiment"
+    sub_type: "furniture"
+    sec: "ch26.S08"
+    topic: "ch26-s08-armchair-41"
+    role: "supporting_work"
+    loc: "第26章 L243"
+    desc: "阿尔托与柯霍勒的第三把椅子：用弯曲层压桦木代替弹性钢管，做悬臂结构。第一版（弯曲胶合板椅座与靠背）今天不太知名，但悬臂原理被移植到更优雅的版本上——黑色编织条织带代替原始网胶合板。工厂还据此生产了艾诺儿童椅的木腿版。"
+    trans: {name_original: "Aalto cantilever chair", name_zh: "阿尔托悬臂椅", name_original_language: "English", translation_status: "provisional"}
+    fields: {"材料": "弯曲层压桦木", "原理": "悬臂（无后腿）", "改进": "黑色编织条织带", "衍生": "艾诺儿童椅木腿版"}
+    tags: [ch26, work, finland, furniture]
+    rel:
+      - ["persons/alvar-aalto.md", "created_by", "第三把椅子是奥托和柯霍勒的第一个悬臂扶手椅试验，他们用弯曲的层压桦木代替弹性钢管", "第26章 L243"]
+      - ["persons/otto-korhonen.md", "associated_person", "第三把椅子是奥托和柯霍勒的第一个悬臂扶手椅试验", "第26章 L243"]
+      - ["persons/aino-aalto.md", "associated_work", "工厂也生产了艾诺·阿尔托儿童椅的一个版本，其原始的钢管被曲形的木板代替", "第26章 L243"]
+    note: "这是「用木头做钢管才能做的事」：悬臂是钢管家具的标志性结构，改用桦木意味着材料力学上的正面挑战。"
+
+  - slug: "artek"
+    type: "institution"
+    title: "阿尔泰克（Artek）"
+    en: "Artek"
+    sub_type: "design_company"
+    sec: "ch26.S08"
+    topic: "ch26-s08-artek"
+    role: "key_institution"
+    loc: "第26章 L255"
+    desc: "阿尔托夫妇与古利齐森、卡尔胡拉-伊塔拉玻璃厂、艺术史学家哈赫勒共同成立的公司，销售阿尔托家具、玻璃与纺织品。名意「艺术与技术」，设画廊展毕加索、雷捷、卡尔德，承接从军事医院到萨沃伊饭店的室内委托；哈赫勒与艾诺是首批管理者，艾诺在哈赫勒战死后独掌公司。玛雅·海金海默离开阿斯克后在此工作三十年。"
+    trans: {name_original: "Artek", name_zh: "阿尔泰克", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"成立": "1935 前后", "命名": "艺术与技术的缩小差距", "创始人": "阿尔托夫妇、古利齐森、哈赫勒、卡尔胡拉-伊塔拉", "业务": "家具、玻璃、纺织品、画廊、室内委托", "首任管理者": "哈赫勒与艾诺·阿尔托"}
+    tags: [ch26, institution, finland, design, company]
+    rel:
+      - ["persons/alvar-aalto.md", "associated_person", "其目的是销售奥托家具，玻璃和纺织品", "第26章 L255"]
+      - ["persons/aino-aalto.md", "associated_person", "尼尔斯-古斯塔夫·哈赫勒和艾诺·阿尔托是首批管理者", "第26章 L255"]
+      - ["persons/maire-gullichsen.md", "associated_person", "奥托夫妇与享有大量木料收益的奥尔斯特罗姆（Ahlström）家族的梅尔·古利齐森（Maire Gullichsen, 1907—1990）", "第26章 L255"]
+      - ["persons/nils-gustav-hahl.md", "associated_person", "以及艺术史学家尼尔斯-古斯塔夫·哈赫勒（Nils-Gustav Hahl, 1904—1941）一起成立阿尔泰克公司", "第26章 L255"]
+      - ["institutions/karhula-iittala.md", "associated_institution", "卡尔胡拉-伊塔拉玻璃厂以及艺术史学家尼尔斯-古斯塔夫·哈赫勒（Nils-Gustav Hahl, 1904—1941）一起成立阿尔泰克公司", "第26章 L255"]
+      - ["persons/maija-heikinheimo.md", "associated_person", "玛雅·海金海默离开阿斯克家具有限公司后加入阿尔泰克，后为其工作了30年", "第26章 L255"]
+    note: "阿尔泰克把「画廊 + 生产 + 室内工程」合成一个机构，是北欧设计出口的组织发明；原文未给确切成立年份，只把它系在 1935 年前后的国际推广之后。"
+
+  - slug: "swedish-grace"
+    type: "term"
+    title: "「瑞典恩典」（Swedish Grace）"
+    en: "Swedish Grace"
+    sub_type: "style_label"
+    sec: "ch26.S08"
+    topic: "ch26-s08-finmar"
+    role: "key_term"
+    loc: "第26章 L253"
+    desc: "英国评论家莫顿·尚德在访问 1930 年斯德哥尔摩展览之后创造的「持久主题」，用来概括瑞典现代设计那种温和、装饰性的面貌。他在伦敦 Fortnum & Mason 办阿尔托家具展，随后创办 Finmar 进口北欧家具——一个评论术语就此变成贸易标签。"
+    trans: {name_original: "Swedish Grace", name_zh: "「瑞典恩典」", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"提出者": "莫顿·尚德", "时间": "1933", "语境": "1930 斯德哥尔摩展览", "功能": "英国市场的北欧设计标签"}
+    tags: [ch26, term, sweden, britain, style]
+    rel:
+      - ["persons/philip-morton-shand.md", "associated_person", "英国评论家莫顿·尚德（Morton Shand）在访问1930年的斯德哥尔摩展览后创造了持久主题“瑞典恩典”", "第26章 L253"]
+      - ["events/stockholm-1930-exhibition.md", "derived_from", "在访问1930年的斯德哥尔摩展览后创造了持久主题“瑞典恩典”", "第26章 L253"]
+      - ["institutions/finmar.md", "associated_institution", "使得尚德和几个合伙人创办Finmar公司，以在英国本土进口和销售商品", "第26章 L253"]
+    note: "「恩典」是后来设计史对 Swedish Grace 的固定译法；它指的是 1920 年代瑞典的古典—装饰路线，与本章的功能主义主线构成对照。"
+
+  - slug: "wohlbedarf"
+    type: "institution"
+    title: "Wohnbedarf"
+    en: "Wohnbedarf"
+    sub_type: "furniture_retailer"
+    sec: "ch26.S08"
+    topic: "ch26-s08-finmar"
+    role: "supporting_institution"
+    loc: "第26章 L253"
+    desc: "吉迪恩在瑞士伯尔尼创办的现代家具连锁店。他邀请阿尔托在瑞士分销家具，为阿尔托打开了除英国之外的第二个出口渠道；原文把它记作「现代家具连锁店」，是瑞士现代主义把展览、评论与零售打通的一环。"
+    trans: {name_original: "Wohnbedarf", name_zh: "Wohnbedarf（住居需求）", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"创办人": "西格弗里德·吉迪恩", "地点": "瑞士伯尔尼", "性质": "现代家具连锁店", "作用": "阿尔托家具的瑞士分销"}
+    tags: [ch26, institution, switzerland, furniture, retail]
+    rel:
+      - ["persons/siegfried-giedion.md", "associated_person", "瑞士建筑评论家兼瑞士伯尔尼现代家具连锁店 Wohnbedarf 的创始人西格弗里德·吉迪恩（Siegfried Giedion）邀请奥托在瑞士分销他的家具", "第26章 L253"]
+      - ["persons/alvar-aalto.md", "associated_person", "邀请奥托在瑞士分销他的家具，从而产生了几件有助于在国外扩张利润的作品", "第26章 L253"]
+    note: "原文把 Giedion 写作「瑞士建筑评论家」；他同时是 CIAM 的核心人物，本卡只按本章语境记其零售身份。"
+
+  - slug: "finnish-pavilion-1939"
+    type: "work"
+    title: "1939 年纽约世博会芬兰馆"
+    en: "Finnish Pavilion, New York World's Fair 1939"
+    sub_type: "exhibition_pavilion"
+    sec: "ch26.S08"
+    topic: "ch26-s08-finnish-pavilion-1939"
+    role: "key_work"
+    loc: "第26章 L267"
+    disambiguation: "1939 年纽约世界博览会芬兰馆（阿尔托设计建筑、艾诺设计室内），与 1900、1925 两届巴黎馆不同。"
+    desc: "阿尔托设计建筑、艾诺设计室内展区的芬兰国家馆（图 26.16）。主视觉是一面木板波纹墙，嵌入芬兰生活的巨幅摄影；展品有螺旋桨、滑雪板、斧柄，连统计表和奶酪都是木制品——把森林做成「灵感、身份、财富资源」的民族神话。原文同时提到他 1937 年巴黎世博会的展馆委托。"
+    trans: {name_original: "Finnish Pavilion, New York World's Fair 1939", name_zh: "1939 年纽约世博会芬兰馆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1939", "场合": "纽约世界博览会", "建筑": "阿尔瓦·阿尔托", "室内": "艾诺·阿尔托", "主墙": "木板波纹墙 + 巨幅摄影", "展品": "螺旋桨、滑雪板、斧柄、统计表、奶酪", "图版": "图 26.16"}
+    tags: [ch26, work, finland, exhibition, pavilion]
+    rel:
+      - ["persons/alvar-aalto.md", "created_by", "芬兰政府委托奥托为1937年巴黎世界博览会和1939年纽约世界博览会设计展馆", "第26章 L267"]
+      - ["persons/aino-aalto.md", "associated_person", "阿尔瓦设计了纽约展馆，并同艾诺合作设计其室内展区", "第26章 L267"]
+      - ["persons/el-lissitzky.md", "influenced_by", "展馆的规模和紧凑的物品使人回想起上世纪20年代末30年代初期间的埃尔·利西茨基（El Lissitzky）的苏维埃展览", "第26章 L267"]
+    note: "原文的对照很明确：利西茨基的 Pressa 与莱比锡毛皮展是「宣传的展览」，芬兰馆是「民族的展览」；手法相似，政治语境相反（芬兰 1917 年刚脱离苏联）。"
+
+  - slug: "armas-lindgren"
+    type: "person"
+    title: "阿玛斯·林格伦"
+    en: "Armas Lindgren"
+    sub_type: "architect"
+    sec: "ch26.S08"
+    topic: "ch26-s08-aalto-paimio"
+    role: "context_person"
+    loc: "第26章 L229"
+    desc: "芬兰民族浪漫主义建筑师，阿尔托的老师之一。原文说阿尔托「家具是一栋建筑组成部分」的信念可能取自林格伦的民族浪漫信仰，并记他与萨里宁等合作伙伴共同设计维特拉斯科（Hvitträsk）工作室住宅。"
+    trans: {name_original: "Armas Lindgren", name_zh: "阿玛斯·林格伦", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"身份": "建筑师", "流派": "民族浪漫主义", "关系": "阿尔托的老师", "作品": "维特拉斯科"}
+    tags: [ch26, person, finland, architecture]
+    rel:
+      - ["persons/alvar-aalto.md", "associated_person", "这一信念他可能取自他的一个老师阿玛斯·林格伦的民族浪漫信仰", "第26章 L229"]
+      - ["works/hvittraesk.md", "associated_work", "他和埃列尔·萨里勒的一个合作伙伴共同为威特里斯克（Hvittråsk）设计家具", "第26章 L229"]
+    note: "原文把 Hvitträsk 写作「威特里斯克」，与 ch12 卡的「维特拉斯科」是同一建筑，故只建关系、不重复建卡。"
+
+  - slug: "otto-korhonen"
+    type: "person"
+    title: "奥托·柯霍勒"
+    en: "Otto Korhonen"
+    sub_type: "manufacturer"
+    sec: "ch26.S08"
+    topic: "ch26-s08-three-leg-stool"
+    role: "key_person"
+    loc: "第26章 L235"
+    desc: "1884—1935。图尔库家具与建筑工厂的联合创始人与总经理，该厂承担阿尔托全部家具的制造；他与阿尔托一起研究凳腿弯曲，并合作完成拜米欧的弯桦木与模压胶合板椅子。弯木技术的共同开发者。"
+    trans: {name_original: "Otto Korhonen", name_zh: "奥托·柯霍勒", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1884—1935", "身份": "工厂主", "工厂": "图尔库家具与建筑工厂", "合作": "弯木技术、拜米欧家具"}
+    tags: [ch26, person, finland, furniture, manufacturing]
+    rel:
+      - ["persons/alvar-aalto.md", "associated_person", "奥托·柯霍勒（Otto Korhonen 1884—1935）协助他完成如何使凳腿弯曲的研究", "第26章 L235"]
+      - ["works/three-leg-stool.md", "associated_work", "柯霍勒是在图尔库的家具和建筑工厂的联合创始人和总经理，这家工厂从事制造凳子和所有奥托的其他家具的任务", "第26章 L235"]
+    note: "姓名「奥托」与 Aalto 的中译「奥托」同形，原文同一段里两个「奥托」指不同人，是本批最需要小心的读法问题。"
+
+  - slug: "maire-gullichsen"
+    type: "person"
+    title: "梅尔·古利齐森"
+    en: "Maire Gullichsen"
+    sub_type: "patron"
+    sec: "ch26.S08"
+    topic: "ch26-s08-artek"
+    role: "supporting_person"
+    loc: "第26章 L255"
+    desc: "1907—1990。奥尔斯特罗姆（Ahlström）家族成员，该家族「享有大量木料收益」。她与阿尔托夫妇、哈赫勒、卡尔胡拉-伊塔拉共同成立阿尔泰克，是把木材资本转成设计资本的 patron。"
+    trans: {name_original: "Maire Gullichsen", name_zh: "梅尔·古利齐森", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1907—1990", "家族": "Ahlström", "身份": "赞助人", "机构": "阿尔泰克"}
+    tags: [ch26, person, finland, patronage]
+    rel:
+      - ["institutions/artek.md", "creator_of", "梅尔·古利齐森（Maire Gullichsen, 1907—1990）、卡尔胡拉-伊塔拉玻璃厂以及艺术史学家尼尔斯-古斯塔夫·哈赫勒（Nils-Gustav Hahl, 1904—1941）一起成立阿尔泰克公司", "第26章 L255"]
+    note: "她是阿尔泰克背后真正的资金方：木材出口家族的收益通过她进入现代设计，这与瑞典的协会—合作社路径不同。"
+
+  - slug: "nils-gustav-hahl"
+    type: "person"
+    title: "尼尔斯-古斯塔夫·哈赫勒"
+    en: "Nils-Gustav Hahl"
+    sub_type: "art_historian"
+    sec: "ch26.S08"
+    topic: "ch26-s08-artek"
+    role: "supporting_person"
+    loc: "第26章 L255"
+    desc: "1904—1941。艺术史学家，阿尔泰克共同创始人兼首任管理者之一，与艾诺·阿尔托共同主持；二战中去世后，公司由艾诺独自掌管。"
+    trans: {name_original: "Nils-Gustav Hahl", name_zh: "尼尔斯-古斯塔夫·哈赫勒", name_original_language: "Finnish", translation_status: "confirmed"}
+    fields: {"生卒": "1904—1941", "身份": "艺术史学家", "机构": "阿尔泰克", "职务": "首任管理者"}
+    tags: [ch26, person, finland, art_history]
+    rel:
+      - ["institutions/artek.md", "creator_of", "以及艺术史学家尼尔斯-古斯塔夫·哈赫勒（Nils-Gustav Hahl, 1904—1941）一起成立阿尔泰克公司", "第26章 L255"]
+      - ["persons/aino-aalto.md", "associated_person", "尼尔斯-古斯塔夫·哈赫勒和艾诺·阿尔托是首批管理者", "第26章 L255"]
+    note: "原文「艾诺在二战时哈赫勒死后仍独自掌管公司」，是阿尔泰克从合伙人公司转为艾诺主导的关键节点。"

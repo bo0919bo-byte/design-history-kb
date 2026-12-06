@@ -80,6 +80,7 @@ relations:
     confidence: medium
     relation_source: explicit
     review_status: evidence_backed_relation
+disambiguation: "1900 年巴黎博览会芬兰馆（格塞利乌斯、林格伦、沙里宁设计，中央大厅有卡伦-卡勒拉的爱国壁画），与 1925、1939 两馆不同。"
 ---
 
 ## 描述
