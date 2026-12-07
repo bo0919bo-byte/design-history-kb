@@ -1,0 +1,624 @@
+  - slug: "cockshutt-plow"
+    type: "institution"
+    title: "特克舒特犁公司"
+    en: "Cockshutt Plow Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-agriculture"
+    role: "key_institution"
+    loc: "第31章 L111"
+    desc: "加拿大犁具制造商，通过合作与收购扩展加拿大西部和海外市场，改进组合耕耘机，但未及时形成燃气动力产品体系。"
+    trans: {name_original: "Cockshutt Plow Company", name_zh: "特克舒特犁公司", name_original_language: "English", translation_status: "inferred"}
+    fields: {"产品": "犁、组合耕耘机"}
+    tags: [ch31, institution]
+    rel:
+      - ["works/cockshutt-tiller-combine.md", "creator_of", "特克舒特犁公司的规模很小，最初其大部分的犁是出售给马西-哈里斯的，直到马西-哈里斯公司收购了维里蒂犁公司（Verity Plow Company），特克舒特犁公司才开始生产属于自己的犁。特克舒特扩大了它的产品线，并与一家生产收割设备的美国公司达成协议：在加拿大销售该公司产品。随后，特克舒特收购了两家加拿大车辆公司，这使得它能向加拿大西部农民销售其各系列的产品。也正是在加拿大西部，公司业务大大增长，其扩大到国外的业务也成为了其销量的有力补充。虽然特克舒特是耕作设备的生产和改进中的中坚力量，由其生产的组合耕耘机（Tiller Combine），仅用一个简单操作就可以解决破土和播种的工作，但是，该公司还是未能生产出一系列追随农业机械化发展趋势的产品，特别是在燃气动力设备方面。", "第31章 L111"]
+    note: ""
+
+  - slug: "cockshutt-tiller-combine"
+    type: "work"
+    title: "特克舒特组合耕耘机"
+    en: "Tiller Combine"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-agriculture"
+    role: "key_work"
+    loc: "第31章 L111"
+    desc: "将破土和播种合为一次操作的农具，体现加拿大传统耕作设备改良。"
+    trans: {name_original: "Tiller Combine", name_zh: "特克舒特组合耕耘机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"功能": "破土、播种"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/cockshutt-plow.md", "created_by", "特克舒特犁公司的规模很小，最初其大部分的犁是出售给马西-哈里斯的，直到马西-哈里斯公司收购了维里蒂犁公司（Verity Plow Company），特克舒特犁公司才开始生产属于自己的犁。特克舒特扩大了它的产品线，并与一家生产收割设备的美国公司达成协议：在加拿大销售该公司产品。随后，特克舒特收购了两家加拿大车辆公司，这使得它能向加拿大西部农民销售其各系列的产品。也正是在加拿大西部，公司业务大大增长，其扩大到国外的业务也成为了其销量的有力补充。虽然特克舒特是耕作设备的生产和改进中的中坚力量，由其生产的组合耕耘机（Tiller Combine），仅用一个简单操作就可以解决破土和播种的工作，但是，该公司还是未能生产出一系列追随农业机械化发展趋势的产品，特别是在燃气动力设备方面。", "第31章 L111"]
+    note: ""
+
+  - slug: "verity-plow"
+    type: "institution"
+    title: "维里蒂犁公司"
+    en: "Verity Plow Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-agriculture"
+    role: "key_institution"
+    loc: "第31章 L111"
+    desc: "被马西-哈里斯收购的加拿大犁具企业，该收购促使原供应商特克舒特转向自有品牌生产。"
+    trans: {name_original: "Verity Plow Company", name_zh: "维里蒂犁公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["institutions/massey-harris.md", "part_of", "特克舒特犁公司的规模很小，最初其大部分的犁是出售给马西-哈里斯的，直到马西-哈里斯公司收购了维里蒂犁公司（Verity Plow Company），特克舒特犁公司才开始生产属于自己的犁。特克舒特扩大了它的产品线，并与一家生产收割设备的美国公司达成协议：在加拿大销售该公司产品。随后，特克舒特收购了两家加拿大车辆公司，这使得它能向加拿大西部农民销售其各系列的产品。也正是在加拿大西部，公司业务大大增长，其扩大到国外的业务也成为了其销量的有力补充。虽然特克舒特是耕作设备的生产和改进中的中坚力量，由其生产的组合耕耘机（Tiller Combine），仅用一个简单操作就可以解决破土和播种的工作，但是，该公司还是未能生产出一系列追随农业机械化发展趋势的产品，特别是在燃气动力设备方面。", "第31章 L111"]
+    note: ""
+
+  - slug: "clatham-wagon-plant"
+    type: "institution"
+    title: "克兰桑货车厂"
+    en: "Clatham Wagon Plant"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-agriculture"
+    role: "key_institution"
+    loc: "第31章 L109"
+    desc: "国际收割机1911年收购的加拿大工厂，先制货车，约十年后转为卡车制造。"
+    trans: {name_original: "Clatham Wagon Plant", name_zh: "克兰桑货车厂", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"收购": "1911", "源拼写": "Clatham"}
+    tags: [ch31, institution]
+    rel:
+      - ["institutions/international-harvester.md", "part_of", "在二战之前，主导农具市场的是三家公司：马西-哈里斯（Massey-Harris）、国际收割机（International Harvester）和特克舒特犁公司（Cockshutt Plow Company）。1903年，随着美国领先农具公司国际收割机的加拿大子公司的成立，它成为马西-哈里斯最强劲的竞争对手。1911年，国际收割机收购了克兰桑货车厂（Clatham Wagon Plant），并开始在该厂制造货车，作为其农具系列产品的补充。不过十年后，该厂转向卡车制造，卡车成为其主要产品之一。", "第31章 L109"]
+    note: ""
+
+  - slug: "canadian-tractor-transition"
+    type: "term"
+    title: "加拿大农机的拖拉机转型"
+    en: "Canadian tractor transition"
+    sub_type: "design_concept"
+    sec: "ch31.S02"
+    topic: "ch31-s02-agriculture"
+    role: "key_term"
+    loc: "第31章 L113"
+    desc: "福特装配线与经济规模使汽油拖拉机替代动物和蒸汽动力，加拿大厂商先依赖进口授权，后在联合收割机上形成自主创新。"
+    trans: {name_original: "Canadian tractor transition", name_zh: "加拿大农机的拖拉机转型", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, term]
+    rel:
+      - ["works/fordson-tractor.md", "exemplified_by", "加拿大的农具公司对亨利·福特（Henry Ford）在1917年推出的福斯顿（Fordson）拖拉机所创造的革命毫无防备。福斯顿拖拉机可以像福特T型车一样在装配线上批量生产，这使之拥有了与福特汽车相同的经济规模。福斯顿是农业从动物及蒸汽动力向汽油发动机——这种更为有效的动力设备发展的重大转型的核心所在。美国公司引领着拖拉机的制造，促使加拿大公司不得不安排从美国进口拖拉机或引进美国设计制造的机器。马西-哈里斯也曾尝试制造四轮驱动的多功能拖拉机，但销量不佳导致车辆停产。", "第31章 L113"]
+      - ["persons/henry-ford.md", "associated_person", "加拿大的农具公司对亨利·福特（Henry Ford）在1917年推出的福斯顿（Fordson）拖拉机所创造的革命毫无防备。福斯顿拖拉机可以像福特T型车一样在装配线上批量生产，这使之拥有了与福特汽车相同的经济规模。福斯顿是农业从动物及蒸汽动力向汽油发动机——这种更为有效的动力设备发展的重大转型的核心所在。美国公司引领着拖拉机的制造，促使加拿大公司不得不安排从美国进口拖拉机或引进美国设计制造的机器。马西-哈里斯也曾尝试制造四轮驱动的多功能拖拉机，但销量不佳导致车辆停产。", "第31章 L113"]
+    note: ""
+
+  - slug: "massey-harris-number-1"
+    type: "work"
+    title: "马西-哈里斯第1号收割机"
+    en: "Massey-Harris Number 1"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-agriculture"
+    role: "key_work"
+    loc: "第31章 L115"
+    desc: "1910年开始的收割脱粒结合产品，代表加拿大企业持续研发的起点。"
+    trans: {name_original: "Massey-Harris Number 1", name_zh: "马西-哈里斯第1号收割机", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/massey-harris.md", "created_by", "20世纪30年代，马西-哈里斯公司还是取得了成功，不过，主要依靠的是另两个产品——一个是带升级版收割脱粒机的拖拉机，该机型的重量比之前型号减少了约3000磅，另一个拖拉机则结合了自走式驱动。从1910年的第1号（Number 1）收割机起，该公司一直引领加拿大制造商开发收割和脱粒功能相结合的产品。虽然第5号（Number 5）收割机仍需一群马来拉动前行，但它已经带有汽油发动机提供动力。之后的版本是由马西-哈里斯工程部（Massey Harris Engineering Department）设计的，并使用了牵引机。1936年，一直以功能为主进行设计的马西-哈里斯很可能受到了美国流线型风格的影响，赋予了产品以一种现代美学。", "第31章 L115"]
+    note: ""
+
+  - slug: "massey-harris-number-5"
+    type: "work"
+    title: "马西-哈里斯第5号收割机"
+    en: "Massey-Harris Number 5"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-agriculture"
+    role: "key_work"
+    loc: "第31章 L115"
+    desc: "仍由马牵引但以汽油机提供工作动力的收割机。"
+    trans: {name_original: "Massey-Harris Number 5", name_zh: "马西-哈里斯第5号收割机", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/massey-harris.md", "created_by", "20世纪30年代，马西-哈里斯公司还是取得了成功，不过，主要依靠的是另两个产品——一个是带升级版收割脱粒机的拖拉机，该机型的重量比之前型号减少了约3000磅，另一个拖拉机则结合了自走式驱动。从1910年的第1号（Number 1）收割机起，该公司一直引领加拿大制造商开发收割和脱粒功能相结合的产品。虽然第5号（Number 5）收割机仍需一群马来拉动前行，但它已经带有汽油发动机提供动力。之后的版本是由马西-哈里斯工程部（Massey Harris Engineering Department）设计的，并使用了牵引机。1936年，一直以功能为主进行设计的马西-哈里斯很可能受到了美国流线型风格的影响，赋予了产品以一种现代美学。", "第31章 L115"]
+    note: ""
+
+  - slug: "massey-harris-number-20"
+    type: "work"
+    title: "马西-哈里斯第20号联合收割机"
+    en: "Massey-Harris Number 20"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-agriculture"
+    role: "key_work"
+    loc: "第31章 L117"
+    desc: "1937年卡罗尔团队设计，把动力与收割脱粒输送整合为单人连续操作的自走式联合收割机。"
+    trans: {name_original: "Massey-Harris Number 20", name_zh: "马西-哈里斯第20号联合收割机", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/massey-harris.md", "created_by", "1937年，由一名早年加入公司的澳大利亚机械工程师汤姆·卡罗尔（Tom Carroll, 1888—1968）领导的团队创造了马西-哈里斯自走式联合收割机，被称为第20号（Number 20）。尽管此类型机器并非首创，但马西-哈里斯版的收割机凭借它的创新设计点，最终赢得了联合市场的青睐。由于其电机和所有性能功能都被整合在一台机器中，只需要一名操作者，便可在连续的自动化操作中通过其向上的输送喷嘴收割、打谷并喷射出谷粒流，从而大大减少了整个过程所需要的时间。在最初联合收割机的基础上，通过减少重量和降低成本，该公司又研发出了第21号（Number 21）收割机，并于1940年投入大批量生产，及时解决了因二战带来的农村劳动力紧缺的问题。到此时，加拿大农具公司不再严重依赖美国的设计和专利。它们也一直在开发自己的产品，其中一些已处于世界领先地位，如第21号机动式联合收割机。", "第31章 L117"]
+    note: ""
+
+  - slug: "massey-harris-number-21"
+    type: "work"
+    title: "马西-哈里斯第21号联合收割机"
+    en: "Massey-Harris Number 21"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-agriculture"
+    role: "key_work"
+    loc: "第31章 L117"
+    desc: "在第20号基础上减重降本，1940年批产以回应战时农村劳动力短缺。"
+    trans: {name_original: "Massey-Harris Number 21", name_zh: "马西-哈里斯第21号联合收割机", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/massey-harris.md", "created_by", "1937年，由一名早年加入公司的澳大利亚机械工程师汤姆·卡罗尔（Tom Carroll, 1888—1968）领导的团队创造了马西-哈里斯自走式联合收割机，被称为第20号（Number 20）。尽管此类型机器并非首创，但马西-哈里斯版的收割机凭借它的创新设计点，最终赢得了联合市场的青睐。由于其电机和所有性能功能都被整合在一台机器中，只需要一名操作者，便可在连续的自动化操作中通过其向上的输送喷嘴收割、打谷并喷射出谷粒流，从而大大减少了整个过程所需要的时间。在最初联合收割机的基础上，通过减少重量和降低成本，该公司又研发出了第21号（Number 21）收割机，并于1940年投入大批量生产，及时解决了因二战带来的农村劳动力紧缺的问题。到此时，加拿大农具公司不再严重依赖美国的设计和专利。它们也一直在开发自己的产品，其中一些已处于世界领先地位，如第21号机动式联合收割机。", "第31章 L117"]
+    note: ""
+
+  - slug: "tom-carroll"
+    type: "person"
+    title: "汤姆·卡罗尔"
+    en: "Tom Carroll"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-agriculture"
+    role: "key_person"
+    loc: "第31章 L117"
+    desc: "澳大利亚机械工程师，领导马西-哈里斯团队开发第20号自走式联合收割机，为后续低成本批产奠基。"
+    trans: {name_original: "Tom Carroll", name_zh: "汤姆·卡罗尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1888–1968"}
+    tags: [ch31, person]
+    rel:
+      - ["works/massey-harris-number-20.md", "creator_of", "1937年，由一名早年加入公司的澳大利亚机械工程师汤姆·卡罗尔（Tom Carroll, 1888—1968）领导的团队创造了马西-哈里斯自走式联合收割机，被称为第20号（Number 20）。尽管此类型机器并非首创，但马西-哈里斯版的收割机凭借它的创新设计点，最终赢得了联合市场的青睐。由于其电机和所有性能功能都被整合在一台机器中，只需要一名操作者，便可在连续的自动化操作中通过其向上的输送喷嘴收割、打谷并喷射出谷粒流，从而大大减少了整个过程所需要的时间。在最初联合收割机的基础上，通过减少重量和降低成本，该公司又研发出了第21号（Number 21）收割机，并于1940年投入大批量生产，及时解决了因二战带来的农村劳动力紧缺的问题。到此时，加拿大农具公司不再严重依赖美国的设计和专利。它们也一直在开发自己的产品，其中一些已处于世界领先地位，如第21号机动式联合收割机。", "第31章 L117"]
+      - ["institutions/massey-harris.md", "associated_institution", "1937年，由一名早年加入公司的澳大利亚机械工程师汤姆·卡罗尔（Tom Carroll, 1888—1968）领导的团队创造了马西-哈里斯自走式联合收割机，被称为第20号（Number 20）。尽管此类型机器并非首创，但马西-哈里斯版的收割机凭借它的创新设计点，最终赢得了联合市场的青睐。由于其电机和所有性能功能都被整合在一台机器中，只需要一名操作者，便可在连续的自动化操作中通过其向上的输送喷嘴收割、打谷并喷射出谷粒流，从而大大减少了整个过程所需要的时间。在最初联合收割机的基础上，通过减少重量和降低成本，该公司又研发出了第21号（Number 21）收割机，并于1940年投入大批量生产，及时解决了因二战带来的农村劳动力紧缺的问题。到此时，加拿大农具公司不再严重依赖美国的设计和专利。它们也一直在开发自己的产品，其中一些已处于世界领先地位，如第21号机动式联合收割机。", "第31章 L117"]
+    note: ""
+
+  - slug: "canadian-national-railways"
+    type: "institution"
+    title: "加拿大国家铁路"
+    en: "Canadian National Railways"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-railway"
+    role: "key_institution"
+    loc: "第31章 L123"
+    desc: "与加拿大太平洋共同构成跨大陆运输网，研发6100、9000系列机车，但大萧条限制柴油机批量及出口机会。"
+    trans: {name_original: "Canadian National Railways", name_zh: "加拿大国家铁路", name_original_language: "English", translation_status: "inferred"}
+    fields: {"缩写": "CNR", "异写": "Canadian National Railroad"}
+    tags: [ch31, institution]
+    rel:
+      - ["works/cnr-6100.md", "creator_of", "在此背景下，加拿大国家铁路公司于1927年创造设计了6100系列的机车。这是最后一批烧煤的发动机。1928年，CNR制造了第一台内燃机车9000系，随后又生产了9001系（图31.01）。", "第31章 L125"]
+      - ["works/cnr-9000-9001.md", "creator_of", "在此背景下，加拿大国家铁路公司于1927年创造设计了6100系列的机车。这是最后一批烧煤的发动机。1928年，CNR制造了第一台内燃机车9000系，随后又生产了9001系（图31.01）。", "第31章 L125"]
+    note: ""
+
+  - slug: "cnr-6100"
+    type: "work"
+    title: "CNR 6100系列机车"
+    en: "CNR 6100 series"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-railway"
+    role: "key_work"
+    loc: "第31章 L125"
+    desc: "1927年加拿大国家铁路设计的燃煤机车系列，原文称最后一批燃煤发动机。"
+    trans: {name_original: "CNR 6100 series", name_zh: "CNR 6100系列机车", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年份": "1927"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/canadian-national-railways.md", "created_by", "在此背景下，加拿大国家铁路公司于1927年创造设计了6100系列的机车。这是最后一批烧煤的发动机。1928年，CNR制造了第一台内燃机车9000系，随后又生产了9001系（图31.01）。", "第31章 L125"]
+    note: "最后一批说法限定底本，未据此断言整个加拿大蒸汽机时代结束。"
+
+  - slug: "cnr-9000-9001"
+    type: "work"
+    title: "CNR 9000与9001柴油电力机车"
+    en: "CNR 9000 and 9001"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-railway"
+    role: "key_work"
+    loc: "第31章 L127"
+    desc: "1928年起联合多家企业研发的柴油电力车头，车体、电气与机车工程协作，大萧条使产量有限。"
+    trans: {name_original: "CNR 9000 and 9001", name_zh: "CNR 9000与9001柴油电力机车", name_original_language: "English", translation_status: "inferred"}
+    fields: {"首台": "1928", "动力": "柴油电力"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/canadian-locomotive-company.md", "created_by", "这些柴油机车车头是由安大略省金斯顿的加拿大机车公司（Canadian Locomotive Company）（负责机身制作）、英联邦钢铁公司（Commonwealth Steel Company）、加拿大西屋（Canadian Westinghouse）和美国鲍德温机车厂（American Baldwin Locomotive Works）联合设计的。当时，9000系是世界上最大的内燃机电力机车，它也是北美第一台柴油客运火车车头。加拿大太平洋铁路（Canadian Pacific Railroad）也于1937年引进了柴油机车。受大萧条影响，CNR仅制造了几台柴油机车，这导致其失去了在20世纪30年代发展成一种富于创新的出口产品的机会。", "第31章 L127"]
+      - ["institutions/commonwealth-steel.md", "created_by", "这些柴油机车车头是由安大略省金斯顿的加拿大机车公司（Canadian Locomotive Company）（负责机身制作）、英联邦钢铁公司（Commonwealth Steel Company）、加拿大西屋（Canadian Westinghouse）和美国鲍德温机车厂（American Baldwin Locomotive Works）联合设计的。当时，9000系是世界上最大的内燃机电力机车，它也是北美第一台柴油客运火车车头。加拿大太平洋铁路（Canadian Pacific Railroad）也于1937年引进了柴油机车。受大萧条影响，CNR仅制造了几台柴油机车，这导致其失去了在20世纪30年代发展成一种富于创新的出口产品的机会。", "第31章 L127"]
+      - ["institutions/canadian-westinghouse.md", "created_by", "这些柴油机车车头是由安大略省金斯顿的加拿大机车公司（Canadian Locomotive Company）（负责机身制作）、英联邦钢铁公司（Commonwealth Steel Company）、加拿大西屋（Canadian Westinghouse）和美国鲍德温机车厂（American Baldwin Locomotive Works）联合设计的。当时，9000系是世界上最大的内燃机电力机车，它也是北美第一台柴油客运火车车头。加拿大太平洋铁路（Canadian Pacific Railroad）也于1937年引进了柴油机车。受大萧条影响，CNR仅制造了几台柴油机车，这导致其失去了在20世纪30年代发展成一种富于创新的出口产品的机会。", "第31章 L127"]
+      - ["institutions/baldwin-locomotive-works.md", "created_by", "这些柴油机车车头是由安大略省金斯顿的加拿大机车公司（Canadian Locomotive Company）（负责机身制作）、英联邦钢铁公司（Commonwealth Steel Company）、加拿大西屋（Canadian Westinghouse）和美国鲍德温机车厂（American Baldwin Locomotive Works）联合设计的。当时，9000系是世界上最大的内燃机电力机车，它也是北美第一台柴油客运火车车头。加拿大太平洋铁路（Canadian Pacific Railroad）也于1937年引进了柴油机车。受大萧条影响，CNR仅制造了几台柴油机车，这导致其失去了在20世纪30年代发展成一种富于创新的出口产品的机会。", "第31章 L127"]
+    note: ""
+
+  - slug: "canadian-locomotive-company"
+    type: "institution"
+    title: "加拿大机车公司"
+    en: "Canadian Locomotive Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-railway"
+    role: "key_institution"
+    loc: "第31章 L127"
+    desc: "位于金斯顿，负责CNR柴油电力机车车体制作的联合设计企业。"
+    trans: {name_original: "Canadian Locomotive Company", name_zh: "加拿大机车公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["works/cnr-9000-9001.md", "creator_of", "这些柴油机车车头是由安大略省金斯顿的加拿大机车公司（Canadian Locomotive Company）（负责机身制作）、英联邦钢铁公司（Commonwealth Steel Company）、加拿大西屋（Canadian Westinghouse）和美国鲍德温机车厂（American Baldwin Locomotive Works）联合设计的。当时，9000系是世界上最大的内燃机电力机车，它也是北美第一台柴油客运火车车头。加拿大太平洋铁路（Canadian Pacific Railroad）也于1937年引进了柴油机车。受大萧条影响，CNR仅制造了几台柴油机车，这导致其失去了在20世纪30年代发展成一种富于创新的出口产品的机会。", "第31章 L127"]
+    note: ""
+
+  - slug: "commonwealth-steel"
+    type: "institution"
+    title: "英联邦钢铁公司"
+    en: "Commonwealth Steel Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-railway"
+    role: "key_institution"
+    loc: "第31章 L127"
+    desc: "参与CNR 9000系列柴油电力机车联合设计。"
+    trans: {name_original: "Commonwealth Steel Company", name_zh: "英联邦钢铁公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["works/cnr-9000-9001.md", "creator_of", "这些柴油机车车头是由安大略省金斯顿的加拿大机车公司（Canadian Locomotive Company）（负责机身制作）、英联邦钢铁公司（Commonwealth Steel Company）、加拿大西屋（Canadian Westinghouse）和美国鲍德温机车厂（American Baldwin Locomotive Works）联合设计的。当时，9000系是世界上最大的内燃机电力机车，它也是北美第一台柴油客运火车车头。加拿大太平洋铁路（Canadian Pacific Railroad）也于1937年引进了柴油机车。受大萧条影响，CNR仅制造了几台柴油机车，这导致其失去了在20世纪30年代发展成一种富于创新的出口产品的机会。", "第31章 L127"]
+    note: ""
+
+  - slug: "canadian-westinghouse"
+    type: "institution"
+    title: "加拿大西屋公司"
+    en: "Canadian Westinghouse"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-railway"
+    role: "key_institution"
+    loc: "第31章 L127"
+    desc: "参与加拿大早期柴油电力机车电气及整体联合设计。"
+    trans: {name_original: "Canadian Westinghouse", name_zh: "加拿大西屋公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["works/cnr-9000-9001.md", "creator_of", "这些柴油机车车头是由安大略省金斯顿的加拿大机车公司（Canadian Locomotive Company）（负责机身制作）、英联邦钢铁公司（Commonwealth Steel Company）、加拿大西屋（Canadian Westinghouse）和美国鲍德温机车厂（American Baldwin Locomotive Works）联合设计的。当时，9000系是世界上最大的内燃机电力机车，它也是北美第一台柴油客运火车车头。加拿大太平洋铁路（Canadian Pacific Railroad）也于1937年引进了柴油机车。受大萧条影响，CNR仅制造了几台柴油机车，这导致其失去了在20世纪30年代发展成一种富于创新的出口产品的机会。", "第31章 L127"]
+    note: ""
+
+  - slug: "cd-howe"
+    type: "person"
+    title: "C.D.豪"
+    en: "C. D. Howe"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grain-handling"
+    role: "key_person"
+    loc: "第31章 L131"
+    desc: "移民加拿大的美国工程师与谷物运输系统企业家，和纽维尔设计高效卸粮机，后以政府部长身份支持环加拿大航空。"
+    trans: {name_original: "C. D. Howe", name_zh: "C.D.豪", name_original_language: "English", translation_status: "inferred"}
+    fields: {"生卒": "1886–1960"}
+    tags: [ch31, person]
+    rel:
+      - ["works/dominion-howe-unloader.md", "creator_of", "或许加拿大对铁道机车车辆设计的主要贡献在于加拿大人为搬运粮食发明了众多类型的货车和卸货设备。这些农用设备大多是在20世纪设计的，以应对加拿大西部巨大的粮食生产。其中最突出的是多米宁-豪（Dominion-Howe）的粮食卸货机。该机型的基本想法源自一位青年时期移民加拿大的美国工程师C.D.豪（C.D. Howe, 1886—1960）。他与另一位年轻的加拿大工程师弗雷德·纽维尔（Fred Newell，生卒不详）共同合作发明了这项专利。豪是C.D.豪公司的合伙人，该公司专门从事谷物升降机（grain elevator）建造并在加拿大西部占据了行业主导地位。比起其他公司的产品，该公司升降机的设计更好、效率更高且成本更低。相对于其他用一个小时卸粮的机器，它的粮食卸货机只需8分钟就能清空粮车，不仅如此，该机器仅需两名操作人员，而非之前的20名。而上述现象并非偶然，一切都源于豪对谷物有效运输和储存系统的兴趣。", "第31章 L131"]
+      - ["institutions/cd-howe-company.md", "associated_institution", "或许加拿大对铁道机车车辆设计的主要贡献在于加拿大人为搬运粮食发明了众多类型的货车和卸货设备。这些农用设备大多是在20世纪设计的，以应对加拿大西部巨大的粮食生产。其中最突出的是多米宁-豪（Dominion-Howe）的粮食卸货机。该机型的基本想法源自一位青年时期移民加拿大的美国工程师C.D.豪（C.D. Howe, 1886—1960）。他与另一位年轻的加拿大工程师弗雷德·纽维尔（Fred Newell，生卒不详）共同合作发明了这项专利。豪是C.D.豪公司的合伙人，该公司专门从事谷物升降机（grain elevator）建造并在加拿大西部占据了行业主导地位。比起其他公司的产品，该公司升降机的设计更好、效率更高且成本更低。相对于其他用一个小时卸粮的机器，它的粮食卸货机只需8分钟就能清空粮车，不仅如此，该机器仅需两名操作人员，而非之前的20名。而上述现象并非偶然，一切都源于豪对谷物有效运输和储存系统的兴趣。", "第31章 L131"]
+    note: ""
+
+  - slug: "fred-newell"
+    type: "person"
+    title: "弗雷德·纽维尔"
+    en: "Fred Newell"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grain-handling"
+    role: "key_person"
+    loc: "第31章 L131"
+    desc: "与豪合作发明粮食卸载专利的加拿大工程师。"
+    trans: {name_original: "Fred Newell", name_zh: "弗雷德·纽维尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["works/dominion-howe-unloader.md", "creator_of", "或许加拿大对铁道机车车辆设计的主要贡献在于加拿大人为搬运粮食发明了众多类型的货车和卸货设备。这些农用设备大多是在20世纪设计的，以应对加拿大西部巨大的粮食生产。其中最突出的是多米宁-豪（Dominion-Howe）的粮食卸货机。该机型的基本想法源自一位青年时期移民加拿大的美国工程师C.D.豪（C.D. Howe, 1886—1960）。他与另一位年轻的加拿大工程师弗雷德·纽维尔（Fred Newell，生卒不详）共同合作发明了这项专利。豪是C.D.豪公司的合伙人，该公司专门从事谷物升降机（grain elevator）建造并在加拿大西部占据了行业主导地位。比起其他公司的产品，该公司升降机的设计更好、效率更高且成本更低。相对于其他用一个小时卸粮的机器，它的粮食卸货机只需8分钟就能清空粮车，不仅如此，该机器仅需两名操作人员，而非之前的20名。而上述现象并非偶然，一切都源于豪对谷物有效运输和储存系统的兴趣。", "第31章 L131"]
+    note: ""
+
+  - slug: "cd-howe-company"
+    type: "institution"
+    title: "C.D.豪公司"
+    en: "C. D. Howe Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grain-handling"
+    role: "key_institution"
+    loc: "第31章 L131"
+    desc: "主导加拿大西部谷物升降机建设，以更高效率和较低成本改进运输储存系统。"
+    trans: {name_original: "C. D. Howe Company", name_zh: "C.D.豪公司", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/cd-howe.md", "associated_person", "或许加拿大对铁道机车车辆设计的主要贡献在于加拿大人为搬运粮食发明了众多类型的货车和卸货设备。这些农用设备大多是在20世纪设计的，以应对加拿大西部巨大的粮食生产。其中最突出的是多米宁-豪（Dominion-Howe）的粮食卸货机。该机型的基本想法源自一位青年时期移民加拿大的美国工程师C.D.豪（C.D. Howe, 1886—1960）。他与另一位年轻的加拿大工程师弗雷德·纽维尔（Fred Newell，生卒不详）共同合作发明了这项专利。豪是C.D.豪公司的合伙人，该公司专门从事谷物升降机（grain elevator）建造并在加拿大西部占据了行业主导地位。比起其他公司的产品，该公司升降机的设计更好、效率更高且成本更低。相对于其他用一个小时卸粮的机器，它的粮食卸货机只需8分钟就能清空粮车，不仅如此，该机器仅需两名操作人员，而非之前的20名。而上述现象并非偶然，一切都源于豪对谷物有效运输和储存系统的兴趣。", "第31章 L131"]
+    note: ""
+
+  - slug: "dominion-howe-unloader"
+    type: "work"
+    title: "多米宁-豪粮食卸货机"
+    en: "Dominion-Howe grain unloader"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grain-handling"
+    role: "key_work"
+    loc: "第31章 L131"
+    desc: "豪与纽维尔的专利设备，原文以8分钟、2人对照旧式1小时、20人，说明系统效率提升。"
+    trans: {name_original: "Dominion-Howe grain unloader", name_zh: "多米宁-豪粮食卸货机", name_original_language: "English", translation_status: "inferred"}
+    fields: {"原文性能": "8分钟清空粮车、2人操作"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/cd-howe.md", "created_by", "或许加拿大对铁道机车车辆设计的主要贡献在于加拿大人为搬运粮食发明了众多类型的货车和卸货设备。这些农用设备大多是在20世纪设计的，以应对加拿大西部巨大的粮食生产。其中最突出的是多米宁-豪（Dominion-Howe）的粮食卸货机。该机型的基本想法源自一位青年时期移民加拿大的美国工程师C.D.豪（C.D. Howe, 1886—1960）。他与另一位年轻的加拿大工程师弗雷德·纽维尔（Fred Newell，生卒不详）共同合作发明了这项专利。豪是C.D.豪公司的合伙人，该公司专门从事谷物升降机（grain elevator）建造并在加拿大西部占据了行业主导地位。比起其他公司的产品，该公司升降机的设计更好、效率更高且成本更低。相对于其他用一个小时卸粮的机器，它的粮食卸货机只需8分钟就能清空粮车，不仅如此，该机器仅需两名操作人员，而非之前的20名。而上述现象并非偶然，一切都源于豪对谷物有效运输和储存系统的兴趣。", "第31章 L131"]
+      - ["persons/fred-newell.md", "created_by", "或许加拿大对铁道机车车辆设计的主要贡献在于加拿大人为搬运粮食发明了众多类型的货车和卸货设备。这些农用设备大多是在20世纪设计的，以应对加拿大西部巨大的粮食生产。其中最突出的是多米宁-豪（Dominion-Howe）的粮食卸货机。该机型的基本想法源自一位青年时期移民加拿大的美国工程师C.D.豪（C.D. Howe, 1886—1960）。他与另一位年轻的加拿大工程师弗雷德·纽维尔（Fred Newell，生卒不详）共同合作发明了这项专利。豪是C.D.豪公司的合伙人，该公司专门从事谷物升降机（grain elevator）建造并在加拿大西部占据了行业主导地位。比起其他公司的产品，该公司升降机的设计更好、效率更高且成本更低。相对于其他用一个小时卸粮的机器，它的粮食卸货机只需8分钟就能清空粮车，不仅如此，该机器仅需两名操作人员，而非之前的20名。而上述现象并非偶然，一切都源于豪对谷物有效运输和储存系统的兴趣。", "第31章 L131"]
+    note: ""
+
+  - slug: "tom-montgomery"
+    type: "person"
+    title: "汤姆·蒙哥马利"
+    en: "Tom Montgomery"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-automobile"
+    role: "key_person"
+    loc: "第31章 L133"
+    desc: "1895年设计巨型发条驱动三轮车的加拿大独立发明者，续航不足一街区。"
+    trans: {name_original: "Tom Montgomery", name_zh: "汤姆·蒙哥马利", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["works/montgomery-spring-tricycle.md", "creator_of", "与美国和欧洲一样，独立发明家们在加拿大打造了第一款汽车设计。1895年，汤姆·蒙哥马利（Tom Montgomery，生卒不详）设计了一辆三轮车，由一个必须手动上发条的巨大弹簧推动，行驶距离不超过一个城市街区。乔治·福德·福斯（George Foote Foss, 1876—1968），一名机械师、铁匠和自行车修理工，据说就是他于", "第31章 L133"]
+    note: ""
+
+  - slug: "montgomery-spring-tricycle"
+    type: "work"
+    title: "蒙哥马利发条三轮车"
+    en: "Montgomery spring-driven tricycle"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-automobile"
+    role: "key_work"
+    loc: "第31章 L133"
+    desc: "1895年由手动上发条的大弹簧推动的三轮机动车，展示早期独立汽车探索的局限。"
+    trans: {name_original: "Montgomery spring-driven tricycle", name_zh: "蒙哥马利发条三轮车", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年份": "1895"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/tom-montgomery.md", "created_by", "与美国和欧洲一样，独立发明家们在加拿大打造了第一款汽车设计。1895年，汤姆·蒙哥马利（Tom Montgomery，生卒不详）设计了一辆三轮车，由一个必须手动上发条的巨大弹簧推动，行驶距离不超过一个城市街区。乔治·福德·福斯（George Foote Foss, 1876—1968），一名机械师、铁匠和自行车修理工，据说就是他于", "第31章 L133"]
+    note: ""
+
+  - slug: "george-foote-foss"
+    type: "person"
+    title: "乔治·福德·福斯"
+    en: "George Foote Foss"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-automobile"
+    role: "key_person"
+    loc: "第31章 L133"
+    desc: "机械师、铁匠与自行车修理工，以前置引擎和转向柱变速器改进早期加拿大汽油车，但未推进装配线量产。"
+    trans: {name_original: "George Foote Foss", name_zh: "乔治·福德·福斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1876–1968"}
+    tags: [ch31, person]
+    rel:
+      - ["works/fossmobile.md", "creator_of", "1897年发明了第一辆加拿大汽油车，即后来的福斯汽车（Fossmobile）。与其他设计师不同，福斯将引擎装在了车的前方而非座位下方，从而使汽车更易维护。他还将变速器直接安装在转向柱上，这是一个超前的设计。尽管福斯有机会在装配线上生产汽车，但是他并没有这样做。除福斯汽车外，还有其他一些早期的加拿大车，例如由米尔顿（Milton，生卒不详）和尼尔森·古德（Nelson Good，生卒不详）设计于1899年的莱罗伊（LeRoy）汽车。莱罗伊汽车的确也曾一度投产，但没有持续下去。许多其他制造商也尝试进行汽车制造，如1906年至1915年间在多伦多制造的罗素（Russel）汽车、1916年至1923年间查塔姆生产的灰色多特（Gray-Dort）、在圣凯瑟琳生产的雷奥（Reo）、1924年于斯特拉特福（Stratford）生产的布鲁克斯蒸汽机（Brooks Steamer）等。虽然加拿大汽车公司十分积极，但它们的失败率非常高，与此同时，美国汽车逐渐开始主导加拿大汽车产业。", "第31章 L135"]
+    note: "姓名与1897叙述在L133–L135断开；首创说法限定原文据说。"
+
+  - slug: "fossmobile"
+    type: "work"
+    title: "福斯汽车"
+    en: "Fossmobile"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-automobile"
+    role: "key_work"
+    loc: "第31章 L135"
+    desc: "1897年早期加拿大汽油车，前置发动机便于维护，变速器装转向柱，最终未批量制造。"
+    trans: {name_original: "Fossmobile", name_zh: "福斯汽车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1897"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/george-foote-foss.md", "created_by", "1897年发明了第一辆加拿大汽油车，即后来的福斯汽车（Fossmobile）。与其他设计师不同，福斯将引擎装在了车的前方而非座位下方，从而使汽车更易维护。他还将变速器直接安装在转向柱上，这是一个超前的设计。尽管福斯有机会在装配线上生产汽车，但是他并没有这样做。除福斯汽车外，还有其他一些早期的加拿大车，例如由米尔顿（Milton，生卒不详）和尼尔森·古德（Nelson Good，生卒不详）设计于1899年的莱罗伊（LeRoy）汽车。莱罗伊汽车的确也曾一度投产，但没有持续下去。许多其他制造商也尝试进行汽车制造，如1906年至1915年间在多伦多制造的罗素（Russel）汽车、1916年至1923年间查塔姆生产的灰色多特（Gray-Dort）、在圣凯瑟琳生产的雷奥（Reo）、1924年于斯特拉特福（Stratford）生产的布鲁克斯蒸汽机（Brooks Steamer）等。虽然加拿大汽车公司十分积极，但它们的失败率非常高，与此同时，美国汽车逐渐开始主导加拿大汽车产业。", "第31章 L135"]
+    note: ""
+
+  - slug: "leroy-canadian-car"
+    type: "work"
+    title: "莱罗伊汽车"
+    en: "LeRoy"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-automobile"
+    role: "key_work"
+    loc: "第31章 L135"
+    desc: "1899年设计并曾短暂投产的加拿大早期汽车。"
+    trans: {name_original: "LeRoy", name_zh: "莱罗伊汽车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"语境": "本土汽车高失败率与美国车企扩张"}
+    tags: [ch31, work]
+    note: ""
+
+  - slug: "russel-canadian-car"
+    type: "work"
+    title: "罗素汽车（加拿大）"
+    en: "Russel"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-automobile"
+    role: "key_work"
+    loc: "第31章 L135"
+    desc: "1906—1915年多伦多生产的加拿大早期汽车。"
+    trans: {name_original: "Russel", name_zh: "罗素汽车（加拿大）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"语境": "本土汽车高失败率与美国车企扩张"}
+    tags: [ch31, work]
+    note: ""
+
+  - slug: "gray-dort-car"
+    type: "work"
+    title: "灰色多特汽车"
+    en: "Gray-Dort"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-automobile"
+    role: "key_work"
+    loc: "第31章 L135"
+    desc: "1916—1923年查塔姆生产的加拿大汽车。"
+    trans: {name_original: "Gray-Dort", name_zh: "灰色多特汽车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"语境": "本土汽车高失败率与美国车企扩张"}
+    tags: [ch31, work]
+    note: ""
+
+  - slug: "brooks-steamer"
+    type: "work"
+    title: "布鲁克斯蒸汽汽车"
+    en: "Brooks Steamer"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-automobile"
+    role: "key_work"
+    loc: "第31章 L135"
+    desc: "1924年斯特拉特福生产的蒸汽汽车。"
+    trans: {name_original: "Brooks Steamer", name_zh: "布鲁克斯蒸汽汽车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"语境": "本土汽车高失败率与美国车企扩张"}
+    tags: [ch31, work]
+    note: ""
+
+  - slug: "ford-canada"
+    type: "institution"
+    title: "加拿大福特公司"
+    en: "Ford of Canada"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-automobile"
+    role: "key_institution"
+    loc: "第31章 L137"
+    desc: "1904年成立，以加拿大部件和车身变体复制美国车型，在本地高效组装，1936年另推Special Deluxe。"
+    trans: {name_original: "Ford of Canada", name_zh: "加拿大福特公司", name_original_language: "English", translation_status: "inferred"}
+    fields: {"成立": "1904", "首年产量": "原文117辆C型"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "ford-canada-special-deluxe"
+    type: "work"
+    title: "加拿大福特至尊豪华轿车"
+    en: "Special Deluxe"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-automobile"
+    role: "key_work"
+    loc: "第31章 L137"
+    desc: "1936年加拿大福特推出的轿车，体现美国标准车型框架内的本地车身差异。"
+    trans: {name_original: "Special Deluxe", name_zh: "加拿大福特至尊豪华轿车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1936"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/ford-canada.md", "created_by", "在加拿大成立的第一家美国汽车公司是1904年的加拿大福特公司。当年，新公司生产了117辆C型车。1907年，福特制造了四款不同的汽车：B型、C型、R型和S型。而到1908年，T型车取而代之，并因使用了部分加拿大原件而与美国设计有一些差异。在二战前几十年里，福特生产了许多复制美国福特的加拿大车型，不过比美国的产量要低很多。两者之间也存在不少差异，例如，加拿大福特的无蓬座椅的样式要更加多样化，而且加拿大福特还于1936年生产了至尊豪华（Special Deluxe）轿车。", "第31章 L137"]
+    note: ""
+
+  - slug: "mclaughlin-buick"
+    type: "institution"
+    title: "麦克劳克林-别克公司"
+    en: "McLaughlin-Buick"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-automobile"
+    role: "key_institution"
+    loc: "第31章 L139"
+    desc: "1908年从马车企业与美国别克技术协议起步，后制造多种定制和通用车型，进入通用加拿大体系。"
+    trans: {name_original: "McLaughlin-Buick", name_zh: "麦克劳克林-别克公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"起点": "1908", "技术来源": "美国别克"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "general-motors-canada"
+    type: "institution"
+    title: "加拿大通用汽车公司"
+    en: "General Motors of Canada"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-automobile"
+    role: "key_institution"
+    loc: "第31章 L139"
+    desc: "由麦克劳克林汽车业务转入美国通用管理后形成的加拿大大型汽车企业。"
+    trans: {name_original: "General Motors of Canada", name_zh: "加拿大通用汽车公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"原文组建年": "1938", "原文累计产量": "300多万辆"}
+    tags: [ch31, institution]
+    rel:
+      - ["institutions/general-motors.md", "part_of", "麦克劳克林-别克公司（McLaughlin-Buick）于1908年在加拿大起步。当时，曾经营麦克劳克林运输公司（McLaughlin Carriage Company）的麦克劳克林家族的成员与美国别克公司（American Buick Company）签订了协议：生产一辆运用别克公司技术的麦克劳克林汽车。之后，将其重命名为麦克劳克林别克汽车。在别克成为新通用汽车公司的一部分之后，加拿大公司开始生产雪佛兰，不过，它是为麦克劳克林兄弟设计的一款量身定制的产品。到1938年，加拿大通用汽车公司（General Motors of Canada）从麦克劳林出售给美国通用汽车管理公司（American GM management）的公司中成立，并生产了300多万辆汽车。加拿大史蒂倍克公司（Studebaker）建立于1910年。1925年，加拿大克莱斯勒（Chrysler Canada）成为加拿大麦克斯韦-查尔默斯汽车公司（Maxwell-Chalmers Motor Company）的继承者。由于产量很高，在20世纪20年代，加拿大汽车购买量仅次于美国。", "第31章 L139"]
+    note: "组建年和累计量依底本记录，不外推为校定公司沿革。"
+
+  - slug: "chrysler-canada"
+    type: "institution"
+    title: "加拿大克莱斯勒"
+    en: "Chrysler Canada"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-automobile"
+    role: "key_institution"
+    loc: "第31章 L139"
+    desc: "1925年成为加拿大麦克斯韦-查尔默斯业务继承者的汽车企业。"
+    trans: {name_original: "Chrysler Canada", name_zh: "加拿大克莱斯勒", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"继承": "1925"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "joseph-armand-bombardier"
+    type: "person"
+    title: "约瑟夫-阿曼德·庞巴迪"
+    en: "Joseph-Armand Bombardier"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-snowmobile"
+    role: "key_person"
+    loc: "第31章 L141"
+    desc: "从修车经验出发研发雪地机动车的魁北克工程师，以前滑板后履带的封闭车适应地形，战时扩展军用改型。"
+    trans: {name_original: "Joseph-Armand Bombardier", name_zh: "约瑟夫-阿曼德·庞巴迪", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1907–1964"}
+    tags: [ch31, person]
+    rel:
+      - ["works/bombardier-b7.md", "creator_of", "由于加拿大部分地区有大量的积雪，所以需要一种越野汽车，能在积雪路面或地形崎岖路段移动自如。1937年，一位自学成才的魁北克机械工程师约瑟夫-阿曼德·庞巴迪（Joseph-Armand Bombardier, 1907—1964）成功研发出了这种车。庞巴迪最初从事汽车修理厂的运营，并由此获得了维修汽车的经验。多年来，他一直尝试着完成一辆能在雪地上行驶的机动车。1937年，庞巴迪制造了一辆机械化雪地车，并称之为“B-7”（图31.02）。它有一个封闭的车身，前方带有可操作的滑雪板，后方为链轮履带式的轨道。1941年，庞巴迪出售了少量该产品，并于同年推出了更大的车型“B12”，它可以轻松容纳12名乘客。1942年，庞巴迪创办了庞巴迪雪地车公司（l'Auto-Neige Bombardier Limitée），以制造更多的车辆。由于战争需要，庞巴迪无法生产大量民用B12。因此，他为军队改装了该车，并生产了大量能在像挪威那样多雪的气候下运送军队的车辆。同时，他还设计了一辆军用的装甲半轨车。", "第31章 L141"]
+      - ["works/bombardier-b12.md", "creator_of", "由于加拿大部分地区有大量的积雪，所以需要一种越野汽车，能在积雪路面或地形崎岖路段移动自如。1937年，一位自学成才的魁北克机械工程师约瑟夫-阿曼德·庞巴迪（Joseph-Armand Bombardier, 1907—1964）成功研发出了这种车。庞巴迪最初从事汽车修理厂的运营，并由此获得了维修汽车的经验。多年来，他一直尝试着完成一辆能在雪地上行驶的机动车。1937年，庞巴迪制造了一辆机械化雪地车，并称之为“B-7”（图31.02）。它有一个封闭的车身，前方带有可操作的滑雪板，后方为链轮履带式的轨道。1941年，庞巴迪出售了少量该产品，并于同年推出了更大的车型“B12”，它可以轻松容纳12名乘客。1942年，庞巴迪创办了庞巴迪雪地车公司（l'Auto-Neige Bombardier Limitée），以制造更多的车辆。由于战争需要，庞巴迪无法生产大量民用B12。因此，他为军队改装了该车，并生产了大量能在像挪威那样多雪的气候下运送军队的车辆。同时，他还设计了一辆军用的装甲半轨车。", "第31章 L141"]
+      - ["institutions/auto-neige-bombardier.md", "creator_of", "由于加拿大部分地区有大量的积雪，所以需要一种越野汽车，能在积雪路面或地形崎岖路段移动自如。1937年，一位自学成才的魁北克机械工程师约瑟夫-阿曼德·庞巴迪（Joseph-Armand Bombardier, 1907—1964）成功研发出了这种车。庞巴迪最初从事汽车修理厂的运营，并由此获得了维修汽车的经验。多年来，他一直尝试着完成一辆能在雪地上行驶的机动车。1937年，庞巴迪制造了一辆机械化雪地车，并称之为“B-7”（图31.02）。它有一个封闭的车身，前方带有可操作的滑雪板，后方为链轮履带式的轨道。1941年，庞巴迪出售了少量该产品，并于同年推出了更大的车型“B12”，它可以轻松容纳12名乘客。1942年，庞巴迪创办了庞巴迪雪地车公司（l'Auto-Neige Bombardier Limitée），以制造更多的车辆。由于战争需要，庞巴迪无法生产大量民用B12。因此，他为军队改装了该车，并生产了大量能在像挪威那样多雪的气候下运送军队的车辆。同时，他还设计了一辆军用的装甲半轨车。", "第31章 L141"]
+    note: ""
+
+  - slug: "bombardier-b7"
+    type: "work"
+    title: "庞巴迪B-7雪地车"
+    en: "B-7"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-snowmobile"
+    role: "key_work"
+    loc: "第31章 L141"
+    desc: "1937年机械化雪地车，以封闭车身、可转向前滑板和后链轮履带运行。"
+    trans: {name_original: "B-7", name_zh: "庞巴迪B-7雪地车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1937"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/joseph-armand-bombardier.md", "created_by", "由于加拿大部分地区有大量的积雪，所以需要一种越野汽车，能在积雪路面或地形崎岖路段移动自如。1937年，一位自学成才的魁北克机械工程师约瑟夫-阿曼德·庞巴迪（Joseph-Armand Bombardier, 1907—1964）成功研发出了这种车。庞巴迪最初从事汽车修理厂的运营，并由此获得了维修汽车的经验。多年来，他一直尝试着完成一辆能在雪地上行驶的机动车。1937年，庞巴迪制造了一辆机械化雪地车，并称之为“B-7”（图31.02）。它有一个封闭的车身，前方带有可操作的滑雪板，后方为链轮履带式的轨道。1941年，庞巴迪出售了少量该产品，并于同年推出了更大的车型“B12”，它可以轻松容纳12名乘客。1942年，庞巴迪创办了庞巴迪雪地车公司（l'Auto-Neige Bombardier Limitée），以制造更多的车辆。由于战争需要，庞巴迪无法生产大量民用B12。因此，他为军队改装了该车，并生产了大量能在像挪威那样多雪的气候下运送军队的车辆。同时，他还设计了一辆军用的装甲半轨车。", "第31章 L141"]
+    note: ""
+
+  - slug: "bombardier-b12"
+    type: "work"
+    title: "庞巴迪B12雪地车"
+    en: "B12"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-snowmobile"
+    role: "key_work"
+    loc: "第31章 L141"
+    desc: "1941年推出的12人雪地车，战时无法大量民用生产，遂改装以运输军队。"
+    trans: {name_original: "B12", name_zh: "庞巴迪B12雪地车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1941", "容量": "12人"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/joseph-armand-bombardier.md", "created_by", "由于加拿大部分地区有大量的积雪，所以需要一种越野汽车，能在积雪路面或地形崎岖路段移动自如。1937年，一位自学成才的魁北克机械工程师约瑟夫-阿曼德·庞巴迪（Joseph-Armand Bombardier, 1907—1964）成功研发出了这种车。庞巴迪最初从事汽车修理厂的运营，并由此获得了维修汽车的经验。多年来，他一直尝试着完成一辆能在雪地上行驶的机动车。1937年，庞巴迪制造了一辆机械化雪地车，并称之为“B-7”（图31.02）。它有一个封闭的车身，前方带有可操作的滑雪板，后方为链轮履带式的轨道。1941年，庞巴迪出售了少量该产品，并于同年推出了更大的车型“B12”，它可以轻松容纳12名乘客。1942年，庞巴迪创办了庞巴迪雪地车公司（l'Auto-Neige Bombardier Limitée），以制造更多的车辆。由于战争需要，庞巴迪无法生产大量民用B12。因此，他为军队改装了该车，并生产了大量能在像挪威那样多雪的气候下运送军队的车辆。同时，他还设计了一辆军用的装甲半轨车。", "第31章 L141"]
+    note: ""
+
+  - slug: "auto-neige-bombardier"
+    type: "institution"
+    title: "庞巴迪雪地车公司"
+    en: "l'Auto-Neige Bombardier Limitée"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-snowmobile"
+    role: "key_institution"
+    loc: "第31章 L141"
+    desc: "1942年成立以扩大雪地车生产的企业，军需推动车辆与装甲半履带设计。"
+    trans: {name_original: "l'Auto-Neige Bombardier Limitée", name_zh: "庞巴迪雪地车公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1942"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/joseph-armand-bombardier.md", "created_by", "由于加拿大部分地区有大量的积雪，所以需要一种越野汽车，能在积雪路面或地形崎岖路段移动自如。1937年，一位自学成才的魁北克机械工程师约瑟夫-阿曼德·庞巴迪（Joseph-Armand Bombardier, 1907—1964）成功研发出了这种车。庞巴迪最初从事汽车修理厂的运营，并由此获得了维修汽车的经验。多年来，他一直尝试着完成一辆能在雪地上行驶的机动车。1937年，庞巴迪制造了一辆机械化雪地车，并称之为“B-7”（图31.02）。它有一个封闭的车身，前方带有可操作的滑雪板，后方为链轮履带式的轨道。1941年，庞巴迪出售了少量该产品，并于同年推出了更大的车型“B12”，它可以轻松容纳12名乘客。1942年，庞巴迪创办了庞巴迪雪地车公司（l'Auto-Neige Bombardier Limitée），以制造更多的车辆。由于战争需要，庞巴迪无法生产大量民用B12。因此，他为军队改装了该车，并生产了大量能在像挪威那样多雪的气候下运送军队的车辆。同时，他还设计了一辆军用的装甲半轨车。", "第31章 L141"]
+    note: ""

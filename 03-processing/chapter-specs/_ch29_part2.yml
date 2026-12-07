@@ -1,0 +1,651 @@
+  - slug: "mccann-erikson"
+    type: "institution"
+    title: "麦卡恩-埃里克森"
+    en: "McCann-Erikson"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-advertising-agencies"
+    role: "key_institution"
+    loc: "第29章 L86"
+    desc: "美国广告代理，古巴独立后在哈瓦那设点，1935年又在巴西开展业务。"
+    trans: {name_original: "McCann-Erikson", name_zh: "麦卡恩-埃里克森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章市场": "古巴"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "west-indies-advertising"
+    type: "institution"
+    title: "西印度群岛广告公司"
+    en: "West Indies Advertising Company"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-advertising-agencies"
+    role: "key_institution"
+    loc: "第29章 L86"
+    desc: "在古巴兴起的广告代理公司之一。"
+    trans: {name_original: "West Indies Advertising Company", name_zh: "西印度群岛广告公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章市场": "古巴"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "havana-advertising-company"
+    type: "institution"
+    title: "哈瓦那广告公司"
+    en: "Havana Advertising Company"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-advertising-agencies"
+    role: "key_institution"
+    loc: "第29章 L86"
+    desc: "在美国商品高度普及的古巴市场提供广告服务。"
+    trans: {name_original: "Havana Advertising Company", name_zh: "哈瓦那广告公司", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章市场": "古巴"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "wb-elliott"
+    type: "institution"
+    title: "W.B.艾略特公司"
+    en: "W. B. Elliott Company"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-advertising-agencies"
+    role: "key_institution"
+    loc: "第29章 L86"
+    desc: "专门从事古巴广告牌广告。"
+    trans: {name_original: "W. B. Elliott Company", name_zh: "W.B.艾略特公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章市场": "古巴"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "cuban-advertising-localization"
+    type: "procedure"
+    title: "古巴广告的西班牙语本地化"
+    en: "Cuban advertising localization"
+    sub_type: "design_procedure"
+    sec: "ch29.S02"
+    topic: "ch29-s02-advertising-agencies"
+    role: "key_procedure"
+    loc: "第29章 L88"
+    desc: "纽约设计原稿经修改与西语翻译进入古巴，平版海报及新广告技术塑造熟悉美国时尚的消费者。"
+    trans: {name_original: "Cuban advertising localization", name_zh: "古巴广告的西班牙语本地化", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"流程": "纽约原稿→适配古巴→西语刊发", "媒介": "平版海报、出版广告、电子符号宣传"}
+    tags: [ch29, procedure]
+    note: ""
+
+  - slug: "bohemia-cuba"
+    type: "publication"
+    title: "《波希米亚》"
+    en: "Bohemia"
+    sub_type: "publication"
+    sec: "ch29.S02"
+    topic: "ch29-s02-bohemia"
+    role: "key_publication"
+    loc: "第29章 L90"
+    desc: "1908年创刊的古巴画报，新闻、艺术、诗与小说并行，视觉由学院派及新艺术转入多元现代封面，并成为反巴蒂斯塔的重要平台。"
+    trans: {name_original: "Bohemia", name_zh: "波希米亚", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1908 年", "异写": "波希米亚／波西米亚", "主办": "米格尔·安赫尔·克韦多·佩雷斯"}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/miguel-angel-quevedo-perez.md", "published_by", "许多美国广告公司依赖纽约的艺术总监和艺术家，但古巴本土也有一支极富天分的艺术家、艺术总监和漫画家队伍，他们创造出了一种内涵丰富的视觉文化，包括广告、海报、杂志封面和排版、插图以及漫画。该视觉文化的核心是三本由古巴人创办的杂志：《波希米亚》（Bohemia）、《社交》（Social）和《海报》（Carteles）。1908年，米格尔·安赫尔·克韦多·佩雷斯（Miguel Angel Quevedo Pérez，生卒不详）出版了第一期周刊插画杂志《波西米亚》。以《伦敦新闻画报》（The Illustrated London News）之类的欧洲刊物为模板，该杂志就像其他画报杂志一样以广泛的新闻覆盖面而著称，但克韦多·佩雷斯还在杂志上刊发了不少关于各类艺术的文章，甚至还有诗歌和小说故事。在整个拉丁美洲具有很高传阅度的《波希米亚》杂志，则成为了表达反对富尔亨西奥·巴蒂斯塔政权声音的主要平台。", "第29章 L90"]
+    note: ""
+
+  - slug: "miguel-angel-quevedo-perez"
+    type: "person"
+    title: "米格尔·安赫尔·克韦多·佩雷斯"
+    en: "Miguel Angel Quevedo Pérez"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-bohemia"
+    role: "key_person"
+    loc: "第29章 L90"
+    desc: "1908年出版波希米亚，以欧洲画报为模板并加入文学艺术内容，扩大古巴公共文化传播。"
+    trans: {name_original: "Miguel Angel Quevedo Pérez", name_zh: "米格尔·安赫尔·克韦多·佩雷斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "刊物": "波希米亚"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/bohemia-cuba.md", "publisher_of", "许多美国广告公司依赖纽约的艺术总监和艺术家，但古巴本土也有一支极富天分的艺术家、艺术总监和漫画家队伍，他们创造出了一种内涵丰富的视觉文化，包括广告、海报、杂志封面和排版、插图以及漫画。该视觉文化的核心是三本由古巴人创办的杂志：《波希米亚》（Bohemia）、《社交》（Social）和《海报》（Carteles）。1908年，米格尔·安赫尔·克韦多·佩雷斯（Miguel Angel Quevedo Pérez，生卒不详）出版了第一期周刊插画杂志《波西米亚》。以《伦敦新闻画报》（The Illustrated London News）之类的欧洲刊物为模板，该杂志就像其他画报杂志一样以广泛的新闻覆盖面而著称，但克韦多·佩雷斯还在杂志上刊发了不少关于各类艺术的文章，甚至还有诗歌和小说故事。在整个拉丁美洲具有很高传阅度的《波希米亚》杂志，则成为了表达反对富尔亨西奥·巴蒂斯塔政权声音的主要平台。", "第29章 L90"]
+    note: ""
+
+  - slug: "conrado-massaguer"
+    type: "person"
+    title: "康纳德·马萨格尔"
+    en: "Conrado Massaguer"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-massaguer-social"
+    role: "key_person"
+    loc: "第29章 L94"
+    desc: "广告、漫画与杂志艺术多面手，创办社交并参与海报等刊物，以封面、版块标题、商标和讽刺漫画组织现代生活图像，跨哈瓦那欧美经营。"
+    trans: {name_original: "Conrado Massaguer", name_zh: "康纳德·马萨格尔", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1889—1965", "1910": "合办Mercurio", "1916": "创社交与Keseven", "国际": "纽约、巴黎、日内瓦"}
+    tags: [ch29, person]
+    rel:
+      - ["institutions/mercurio-cuba.md", "creator_of", "《社交》杂志由康纳德·马萨格尔（Conrado Massaguer, 1889—1965）创刊，他是一名才华横溢的多面手，并以其设计的各种尖锐的政治漫画、杂志封面插画和广告而著称。1910年，他与劳雷亚诺·罗德里格斯·卡斯特（Laureano Rodríguez Castells，生卒不详）合伙成立了一家名为墨丘利奥（Mercurio）的广告公司。第二年，马萨格尔举办了自己的第一个讽刺漫画个展。随后的1913年，他与自己的兄弟奥斯卡（Oscar）一起，创办了自己的第一本杂志，《图像》（Gráfico），并直到1918年都一直参与该杂志的运营与设计。1915年，出于与合伙人的分歧，马萨格尔离开墨丘利奥公司，并于第二年成立了一家新广告公司，肯萨文广告（Anuncios Keseven）。在那里，马萨格尔绘制了大量广告设计，这些设计都刊登在哈瓦那最受欢迎的周刊和月刊杂志上。", "第29章 L94"]
+      - ["institutions/anuncios-keseven.md", "creator_of", "《社交》杂志由康纳德·马萨格尔（Conrado Massaguer, 1889—1965）创刊，他是一名才华横溢的多面手，并以其设计的各种尖锐的政治漫画、杂志封面插画和广告而著称。1910年，他与劳雷亚诺·罗德里格斯·卡斯特（Laureano Rodríguez Castells，生卒不详）合伙成立了一家名为墨丘利奥（Mercurio）的广告公司。第二年，马萨格尔举办了自己的第一个讽刺漫画个展。随后的1913年，他与自己的兄弟奥斯卡（Oscar）一起，创办了自己的第一本杂志，《图像》（Gráfico），并直到1918年都一直参与该杂志的运营与设计。1915年，出于与合伙人的分歧，马萨格尔离开墨丘利奥公司，并于第二年成立了一家新广告公司，肯萨文广告（Anuncios Keseven）。在那里，马萨格尔绘制了大量广告设计，这些设计都刊登在哈瓦那最受欢迎的周刊和月刊杂志上。", "第29章 L94"]
+      - ["publications/social-cuba.md", "creator_of", "1916年，马萨格尔出版了第一期《社交》杂志，这是一本持续发行至1938年的月刊。它的目标受众是中产和上层阶级富裕的古巴人。它印刷精美，其内容涵盖从艺术与建筑，到运动、卫生、时尚以及政治（图29.01）。除了亲自绘制绝大多数封面，马萨格尔还创作了商标，以及部分版块的标题、插图和讽刺漫画。其中，他塑造的马萨女孩（Massa-Girl）颇具特色，这是一个充满活力的年轻女性形象，也是马萨格尔版本的美国贝蒂女孩（American Petty girl）。", "第29章 L96"]
+      - ["publications/carteles-cuba.md", "creator_of", "由于反对巴蒂斯塔政权，面对当局制造的艰难政局，《社交》杂志不得不于1937年停刊。马萨格尔还与其兄弟一起合办了《海报》，于1919年创刊。同年马萨格尔又创办了一个儿童杂志——《大拇指汤姆》（Pulgarcito）。《海报》成为了一本很受欢迎的周刊，而且像《社交》一样覆盖了当代生活的方方面面。与之最常合作的封面艺术家是安德烈斯·加西亚·贝尼特斯（Andrés García Benítez, 1916—1981），他的时装设计与剧院产品也闻名遐迩。安德烈斯的绘画技艺精湛，就像他通常在自己作品上的署名一样，从一个精致的装饰线到轻松的喜剧风格和更忧郁的戏剧性的渲染技术自由变化。", "第29章 L107"]
+      - ["works/massaguer-orange-crush-poster.md", "creator_of", "图 29.02：康纳德·马萨格尔，橘子汁，海报。创作日期不详。沃尔夫索尼安那-佛罗里达国际大学，迈阿密海滩，佛罗里达，维姬黄金利维收藏（The Vicki Gold Levi Collection）XC2002.11.4.263。摄影：大卫·阿尔梅达（David Almeida）。", "第29章 L119"]
+    note: ""
+
+  - slug: "mercurio-cuba"
+    type: "institution"
+    title: "墨丘利奥广告公司"
+    en: "Mercurio"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-massaguer-social"
+    role: "key_institution"
+    loc: "第29章 L94"
+    desc: "马萨格尔与卡斯特1910年合创的古巴广告公司，1915年马萨格尔因分歧离开。"
+    trans: {name_original: "Mercurio", name_zh: "墨丘利奥广告公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1910 年", "合伙": "马萨格尔、劳雷亚诺·罗德里格斯·卡斯特"}
+    tags: [ch29, institution]
+    rel:
+      - ["persons/conrado-massaguer.md", "created_by", "《社交》杂志由康纳德·马萨格尔（Conrado Massaguer, 1889—1965）创刊，他是一名才华横溢的多面手，并以其设计的各种尖锐的政治漫画、杂志封面插画和广告而著称。1910年，他与劳雷亚诺·罗德里格斯·卡斯特（Laureano Rodríguez Castells，生卒不详）合伙成立了一家名为墨丘利奥（Mercurio）的广告公司。第二年，马萨格尔举办了自己的第一个讽刺漫画个展。随后的1913年，他与自己的兄弟奥斯卡（Oscar）一起，创办了自己的第一本杂志，《图像》（Gráfico），并直到1918年都一直参与该杂志的运营与设计。1915年，出于与合伙人的分歧，马萨格尔离开墨丘利奥公司，并于第二年成立了一家新广告公司，肯萨文广告（Anuncios Keseven）。在那里，马萨格尔绘制了大量广告设计，这些设计都刊登在哈瓦那最受欢迎的周刊和月刊杂志上。", "第29章 L94"]
+    note: ""
+
+  - slug: "anuncios-keseven"
+    type: "institution"
+    title: "肯萨文广告公司"
+    en: "Anuncios Keseven"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-massaguer-social"
+    role: "key_institution"
+    loc: "第29章 L94"
+    desc: "马萨格尔1916年新创广告企业，作品发表于哈瓦那流行周刊月刊。"
+    trans: {name_original: "Anuncios Keseven", name_zh: "肯萨文广告公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1916 年"}
+    tags: [ch29, institution]
+    rel:
+      - ["persons/conrado-massaguer.md", "created_by", "《社交》杂志由康纳德·马萨格尔（Conrado Massaguer, 1889—1965）创刊，他是一名才华横溢的多面手，并以其设计的各种尖锐的政治漫画、杂志封面插画和广告而著称。1910年，他与劳雷亚诺·罗德里格斯·卡斯特（Laureano Rodríguez Castells，生卒不详）合伙成立了一家名为墨丘利奥（Mercurio）的广告公司。第二年，马萨格尔举办了自己的第一个讽刺漫画个展。随后的1913年，他与自己的兄弟奥斯卡（Oscar）一起，创办了自己的第一本杂志，《图像》（Gráfico），并直到1918年都一直参与该杂志的运营与设计。1915年，出于与合伙人的分歧，马萨格尔离开墨丘利奥公司，并于第二年成立了一家新广告公司，肯萨文广告（Anuncios Keseven）。在那里，马萨格尔绘制了大量广告设计，这些设计都刊登在哈瓦那最受欢迎的周刊和月刊杂志上。", "第29章 L94"]
+    note: ""
+
+  - slug: "grafico-cuba"
+    type: "publication"
+    title: "《图像》"
+    en: "Gráfico"
+    sub_type: "publication"
+    sec: "ch29.S02"
+    topic: "ch29-s02-massaguer-social"
+    role: "key_publication"
+    loc: "第29章 L94"
+    desc: "1913年马萨格尔与兄弟奥斯卡创办，至1918年由其参与运营与设计。"
+    trans: {name_original: "Gráfico", name_zh: "图像", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创办": "1913 年", "马萨格尔参与至": "1918 年"}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/conrado-massaguer.md", "created_by", "《社交》杂志由康纳德·马萨格尔（Conrado Massaguer, 1889—1965）创刊，他是一名才华横溢的多面手，并以其设计的各种尖锐的政治漫画、杂志封面插画和广告而著称。1910年，他与劳雷亚诺·罗德里格斯·卡斯特（Laureano Rodríguez Castells，生卒不详）合伙成立了一家名为墨丘利奥（Mercurio）的广告公司。第二年，马萨格尔举办了自己的第一个讽刺漫画个展。随后的1913年，他与自己的兄弟奥斯卡（Oscar）一起，创办了自己的第一本杂志，《图像》（Gráfico），并直到1918年都一直参与该杂志的运营与设计。1915年，出于与合伙人的分歧，马萨格尔离开墨丘利奥公司，并于第二年成立了一家新广告公司，肯萨文广告（Anuncios Keseven）。在那里，马萨格尔绘制了大量广告设计，这些设计都刊登在哈瓦那最受欢迎的周刊和月刊杂志上。", "第29章 L94"]
+    note: ""
+
+  - slug: "social-cuba"
+    type: "publication"
+    title: "《社交》"
+    en: "Social"
+    sub_type: "publication"
+    sec: "ch29.S02"
+    topic: "ch29-s02-massaguer-social"
+    role: "key_publication"
+    loc: "第29章 L96"
+    desc: "1916年创刊的精印月刊，面向中上层富裕古巴人，覆盖艺术建筑、体育时尚和政治，马萨格尔主导封面与图形系统。"
+    trans: {name_original: "Social", name_zh: "社交", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"创刊": "1916 年", "停刊冲突": "L96记发行至1938；L107记1937被迫停刊", "读者": "中产与上层阶级"}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/conrado-massaguer.md", "created_by", "1916年，马萨格尔出版了第一期《社交》杂志，这是一本持续发行至1938年的月刊。它的目标受众是中产和上层阶级富裕的古巴人。它印刷精美，其内容涵盖从艺术与建筑，到运动、卫生、时尚以及政治（图29.01）。除了亲自绘制绝大多数封面，马萨格尔还创作了商标，以及部分版块的标题、插图和讽刺漫画。其中，他塑造的马萨女孩（Massa-Girl）颇具特色，这是一个充满活力的年轻女性形象，也是马萨格尔版本的美国贝蒂女孩（American Petty girl）。", "第29章 L96"]
+      - ["persons/rafael-angel-suris.md", "associated_person", "1921年，马萨格尔聘请画家兼作家拉斐尔·安吉尔·萨里斯（Rafael Angel Suris，生卒不详）担任《社交》杂志的助理艺术总监，并负责版面设计。萨里斯的诸多创新设计之一便是为目录设计了各种主题。在以十二星座为主题的系列设计中，他增加了一些小幅钢笔画，画中裸女飘动的长发触及页边空白处，暗示了与新艺术运动的内在联系。在《社交》任职几年后，萨里斯移居纽约，成为了《时尚芭莎》（Harper's Bazaar）和其他出版物的设计师。", "第29章 L98"]
+    note: "停刊年份保留源内冲突；不与其他国家同名Social合并。"
+
+  - slug: "rafael-angel-suris"
+    type: "person"
+    title: "拉斐尔·安吉尔·萨里斯"
+    en: "Rafael Angel Suris"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-massaguer-social"
+    role: "key_person"
+    loc: "第29章 L98"
+    desc: "1921年起任社交助理艺术总监，设计主题目录和星座女性钢笔画，后赴纽约为时尚芭莎等工作。"
+    trans: {name_original: "Rafael Angel Suris", name_zh: "拉斐尔·安吉尔·萨里斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "方法": "主题目录、页边延伸图形"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/social-cuba.md", "associated_work", "1921年，马萨格尔聘请画家兼作家拉斐尔·安吉尔·萨里斯（Rafael Angel Suris，生卒不详）担任《社交》杂志的助理艺术总监，并负责版面设计。萨里斯的诸多创新设计之一便是为目录设计了各种主题。在以十二星座为主题的系列设计中，他增加了一些小幅钢笔画，画中裸女飘动的长发触及页边空白处，暗示了与新艺术运动的内在联系。在《社交》任职几年后，萨里斯移居纽约，成为了《时尚芭莎》（Harper's Bazaar）和其他出版物的设计师。", "第29章 L98"]
+      - ["publications/harpers-bazar.md", "associated_work", "1921年，马萨格尔聘请画家兼作家拉斐尔·安吉尔·萨里斯（Rafael Angel Suris，生卒不详）担任《社交》杂志的助理艺术总监，并负责版面设计。萨里斯的诸多创新设计之一便是为目录设计了各种主题。在以十二星座为主题的系列设计中，他增加了一些小幅钢笔画，画中裸女飘动的长发触及页边空白处，暗示了与新艺术运动的内在联系。在《社交》任职几年后，萨里斯移居纽约，成为了《时尚芭莎》（Harper's Bazaar）和其他出版物的设计师。", "第29章 L98"]
+    note: ""
+
+  - slug: "jose-manuel-acosta"
+    type: "person"
+    title: "若泽·曼努埃尔·阿科斯塔"
+    en: "José Manuel Acosta"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-social-contributors"
+    role: "key_person"
+    loc: "第29章 L103"
+    desc: "现代主义画家与摄影师，为社交设计封面及插画，也参与少数派集团。"
+    trans: {name_original: "José Manuel Acosta", name_zh: "若泽·曼努埃尔·阿科斯塔", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1895—？"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/social-cuba.md", "illustrator_of", "马萨格尔委托哈瓦那最有才华的艺术家、插画家和漫画家进行封面和插图设计。其中包括现代主义画家兼摄影师若泽·曼努埃尔·阿科斯塔（José Manuel Acosta, 1895—?）；古巴第一批商业艺术家之一，也为公共建筑和私人住宅设计金属装饰板的恩里克·加西亚·卡布雷拉；漫画家兼插画家拉斐尔·布兰科（Rafael Blanco, 1885—1955）；古巴第一批抽象画家和拼贴艺术家之一，恩里克·里弗龙（Enrique Riverón, 1902—1998），他也曾在《纽约客》上发表过卡通漫画，也是一些智利杂志的撰稿人，也曾经在沃特·迪斯尼公司做过短期的动画师；以讽刺漫画、广告海报、以及与合伙人一起创立于1913年的画报杂志《佩-佩》（Pay-Pay）而闻名的西班牙流亡艺术家拉斐尔·利洛·波提特（Rafael Lillo Botet, 生卒不详）；以及杰米·瓦尔斯（Jaime Valls, 1883—1955），一位出色的商业艺术家、插画家、讽刺漫画家兼油画家。瓦尔斯出生于西班牙的加泰罗尼亚地区，1901年他18岁时来到哈瓦那。他曾在巴塞罗那学习雕塑，在那里他汲取了现代主义和西班牙新艺术风格的文化。在哈瓦那，瓦尔斯很快成长为一名成功的漫画家、插画家和海报设计师，并迅速发展成古巴最为杰出的广告艺术家，创造各类杂志广告和海报。与此同时，瓦尔斯也受聘为杂志《讨论》（La Discussion）的政治讽刺漫画家，并任职多年。作为一名海报艺术家，他既熟谙法国设计师的精细的绘画技巧，也熟悉德国人的率直。在古巴艺术家中，他最了解最新的各类欧洲海报运动，因此，在哈瓦那举办的各类海报竞赛中，回回都能独占鳌头。", "第29章 L103"]
+    note: ""
+
+  - slug: "rafael-blanco"
+    type: "person"
+    title: "拉斐尔·布兰科"
+    en: "Rafael Blanco"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-social-contributors"
+    role: "key_person"
+    loc: "第29章 L103"
+    desc: "为社交工作的漫画家兼插画家。"
+    trans: {name_original: "Rafael Blanco", name_zh: "拉斐尔·布兰科", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1885—1955"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/social-cuba.md", "illustrator_of", "马萨格尔委托哈瓦那最有才华的艺术家、插画家和漫画家进行封面和插图设计。其中包括现代主义画家兼摄影师若泽·曼努埃尔·阿科斯塔（José Manuel Acosta, 1895—?）；古巴第一批商业艺术家之一，也为公共建筑和私人住宅设计金属装饰板的恩里克·加西亚·卡布雷拉；漫画家兼插画家拉斐尔·布兰科（Rafael Blanco, 1885—1955）；古巴第一批抽象画家和拼贴艺术家之一，恩里克·里弗龙（Enrique Riverón, 1902—1998），他也曾在《纽约客》上发表过卡通漫画，也是一些智利杂志的撰稿人，也曾经在沃特·迪斯尼公司做过短期的动画师；以讽刺漫画、广告海报、以及与合伙人一起创立于1913年的画报杂志《佩-佩》（Pay-Pay）而闻名的西班牙流亡艺术家拉斐尔·利洛·波提特（Rafael Lillo Botet, 生卒不详）；以及杰米·瓦尔斯（Jaime Valls, 1883—1955），一位出色的商业艺术家、插画家、讽刺漫画家兼油画家。瓦尔斯出生于西班牙的加泰罗尼亚地区，1901年他18岁时来到哈瓦那。他曾在巴塞罗那学习雕塑，在那里他汲取了现代主义和西班牙新艺术风格的文化。在哈瓦那，瓦尔斯很快成长为一名成功的漫画家、插画家和海报设计师，并迅速发展成古巴最为杰出的广告艺术家，创造各类杂志广告和海报。与此同时，瓦尔斯也受聘为杂志《讨论》（La Discussion）的政治讽刺漫画家，并任职多年。作为一名海报艺术家，他既熟谙法国设计师的精细的绘画技巧，也熟悉德国人的率直。在古巴艺术家中，他最了解最新的各类欧洲海报运动，因此，在哈瓦那举办的各类海报竞赛中，回回都能独占鳌头。", "第29章 L103"]
+    note: ""
+
+  - slug: "enrique-riveron"
+    type: "person"
+    title: "恩里克·里弗龙"
+    en: "Enrique Riverón"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-social-contributors"
+    role: "key_person"
+    loc: "第29章 L103"
+    desc: "古巴早期抽象画与拼贴艺术家，兼纽约客漫画、智利刊物和迪士尼动画工作。"
+    trans: {name_original: "Enrique Riverón", name_zh: "恩里克·里弗龙", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1902—1998"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/social-cuba.md", "illustrator_of", "马萨格尔委托哈瓦那最有才华的艺术家、插画家和漫画家进行封面和插图设计。其中包括现代主义画家兼摄影师若泽·曼努埃尔·阿科斯塔（José Manuel Acosta, 1895—?）；古巴第一批商业艺术家之一，也为公共建筑和私人住宅设计金属装饰板的恩里克·加西亚·卡布雷拉；漫画家兼插画家拉斐尔·布兰科（Rafael Blanco, 1885—1955）；古巴第一批抽象画家和拼贴艺术家之一，恩里克·里弗龙（Enrique Riverón, 1902—1998），他也曾在《纽约客》上发表过卡通漫画，也是一些智利杂志的撰稿人，也曾经在沃特·迪斯尼公司做过短期的动画师；以讽刺漫画、广告海报、以及与合伙人一起创立于1913年的画报杂志《佩-佩》（Pay-Pay）而闻名的西班牙流亡艺术家拉斐尔·利洛·波提特（Rafael Lillo Botet, 生卒不详）；以及杰米·瓦尔斯（Jaime Valls, 1883—1955），一位出色的商业艺术家、插画家、讽刺漫画家兼油画家。瓦尔斯出生于西班牙的加泰罗尼亚地区，1901年他18岁时来到哈瓦那。他曾在巴塞罗那学习雕塑，在那里他汲取了现代主义和西班牙新艺术风格的文化。在哈瓦那，瓦尔斯很快成长为一名成功的漫画家、插画家和海报设计师，并迅速发展成古巴最为杰出的广告艺术家，创造各类杂志广告和海报。与此同时，瓦尔斯也受聘为杂志《讨论》（La Discussion）的政治讽刺漫画家，并任职多年。作为一名海报艺术家，他既熟谙法国设计师的精细的绘画技巧，也熟悉德国人的率直。在古巴艺术家中，他最了解最新的各类欧洲海报运动，因此，在哈瓦那举办的各类海报竞赛中，回回都能独占鳌头。", "第29章 L103"]
+    note: ""
+
+  - slug: "rafael-lillo-botet"
+    type: "person"
+    title: "拉斐尔·利洛·波提特"
+    en: "Rafael Lillo Botet"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-social-contributors"
+    role: "key_person"
+    loc: "第29章 L103"
+    desc: "西班牙流亡艺术家，以漫画、广告海报和1913年Pay-Pay刊物闻名。"
+    trans: {name_original: "Rafael Lillo Botet", name_zh: "拉斐尔·利洛·波提特", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/social-cuba.md", "illustrator_of", "马萨格尔委托哈瓦那最有才华的艺术家、插画家和漫画家进行封面和插图设计。其中包括现代主义画家兼摄影师若泽·曼努埃尔·阿科斯塔（José Manuel Acosta, 1895—?）；古巴第一批商业艺术家之一，也为公共建筑和私人住宅设计金属装饰板的恩里克·加西亚·卡布雷拉；漫画家兼插画家拉斐尔·布兰科（Rafael Blanco, 1885—1955）；古巴第一批抽象画家和拼贴艺术家之一，恩里克·里弗龙（Enrique Riverón, 1902—1998），他也曾在《纽约客》上发表过卡通漫画，也是一些智利杂志的撰稿人，也曾经在沃特·迪斯尼公司做过短期的动画师；以讽刺漫画、广告海报、以及与合伙人一起创立于1913年的画报杂志《佩-佩》（Pay-Pay）而闻名的西班牙流亡艺术家拉斐尔·利洛·波提特（Rafael Lillo Botet, 生卒不详）；以及杰米·瓦尔斯（Jaime Valls, 1883—1955），一位出色的商业艺术家、插画家、讽刺漫画家兼油画家。瓦尔斯出生于西班牙的加泰罗尼亚地区，1901年他18岁时来到哈瓦那。他曾在巴塞罗那学习雕塑，在那里他汲取了现代主义和西班牙新艺术风格的文化。在哈瓦那，瓦尔斯很快成长为一名成功的漫画家、插画家和海报设计师，并迅速发展成古巴最为杰出的广告艺术家，创造各类杂志广告和海报。与此同时，瓦尔斯也受聘为杂志《讨论》（La Discussion）的政治讽刺漫画家，并任职多年。作为一名海报艺术家，他既熟谙法国设计师的精细的绘画技巧，也熟悉德国人的率直。在古巴艺术家中，他最了解最新的各类欧洲海报运动，因此，在哈瓦那举办的各类海报竞赛中，回回都能独占鳌头。", "第29章 L103"]
+    note: ""
+
+  - slug: "jaime-valls"
+    type: "person"
+    title: "杰米·瓦尔斯"
+    en: "Jaime Valls"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-social-contributors"
+    role: "key_person"
+    loc: "第29章 L103"
+    desc: "1901年赴哈瓦那的加泰罗尼亚艺术家，融欧洲海报与精细绘画，经营广告宣传并转向古巴黑人主题。"
+    trans: {name_original: "Jaime Valls", name_zh: "杰米·瓦尔斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1883—1955"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/social-cuba.md", "illustrator_of", "马萨格尔委托哈瓦那最有才华的艺术家、插画家和漫画家进行封面和插图设计。其中包括现代主义画家兼摄影师若泽·曼努埃尔·阿科斯塔（José Manuel Acosta, 1895—?）；古巴第一批商业艺术家之一，也为公共建筑和私人住宅设计金属装饰板的恩里克·加西亚·卡布雷拉；漫画家兼插画家拉斐尔·布兰科（Rafael Blanco, 1885—1955）；古巴第一批抽象画家和拼贴艺术家之一，恩里克·里弗龙（Enrique Riverón, 1902—1998），他也曾在《纽约客》上发表过卡通漫画，也是一些智利杂志的撰稿人，也曾经在沃特·迪斯尼公司做过短期的动画师；以讽刺漫画、广告海报、以及与合伙人一起创立于1913年的画报杂志《佩-佩》（Pay-Pay）而闻名的西班牙流亡艺术家拉斐尔·利洛·波提特（Rafael Lillo Botet, 生卒不详）；以及杰米·瓦尔斯（Jaime Valls, 1883—1955），一位出色的商业艺术家、插画家、讽刺漫画家兼油画家。瓦尔斯出生于西班牙的加泰罗尼亚地区，1901年他18岁时来到哈瓦那。他曾在巴塞罗那学习雕塑，在那里他汲取了现代主义和西班牙新艺术风格的文化。在哈瓦那，瓦尔斯很快成长为一名成功的漫画家、插画家和海报设计师，并迅速发展成古巴最为杰出的广告艺术家，创造各类杂志广告和海报。与此同时，瓦尔斯也受聘为杂志《讨论》（La Discussion）的政治讽刺漫画家，并任职多年。作为一名海报艺术家，他既熟谙法国设计师的精细的绘画技巧，也熟悉德国人的率直。在古巴艺术家中，他最了解最新的各类欧洲海报运动，因此，在哈瓦那举办的各类海报竞赛中，回回都能独占鳌头。", "第29章 L103"]
+    note: ""
+
+  - slug: "rogelio-dalmau"
+    type: "person"
+    title: "罗杰奥·达尔梅"
+    en: "Rogelio Dalmau"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-social-contributors"
+    role: "key_person"
+    loc: "第29章 L105"
+    desc: "居巴黎的古巴时尚插画家，为社交绘制时装和家具插图，连接海外时尚与本土杂志。"
+    trans: {name_original: "Rogelio Dalmau", name_zh: "罗杰奥·达尔梅", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1900—1954"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/social-cuba.md", "illustrator_of", "马萨格尔也与古巴时尚插画家罗杰奥·达尔梅（Rogelio Dalmau, 1900—1954）合作。达尔梅虽然住在巴黎，却为《社交》绘制了许多时装和家具插图。这些艺术家还定期为包括《波希米亚》和《海报》在内的其他刊物工作，部分艺术家还活跃于广告设计和插画领域。", "第29章 L105"]
+    note: ""
+
+  - slug: "carteles-cuba"
+    type: "publication"
+    title: "《海报》"
+    en: "Carteles"
+    sub_type: "publication"
+    sec: "ch29.S02"
+    topic: "ch29-s02-carteles"
+    role: "key_publication"
+    loc: "第29章 L107"
+    desc: "1919年创办的流行周刊，覆盖现代生活各面向，安德烈斯封面风格多变，并在1930年代吸收古巴黑人乡村形象。"
+    trans: {name_original: "Carteles", name_zh: "海报", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"创刊": "1919 年", "封面": "安德烈斯·加西亚·贝尼特斯", "文化转向": "Afro-Cuban主题"}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/conrado-massaguer.md", "created_by", "由于反对巴蒂斯塔政权，面对当局制造的艰难政局，《社交》杂志不得不于1937年停刊。马萨格尔还与其兄弟一起合办了《海报》，于1919年创刊。同年马萨格尔又创办了一个儿童杂志——《大拇指汤姆》（Pulgarcito）。《海报》成为了一本很受欢迎的周刊，而且像《社交》一样覆盖了当代生活的方方面面。与之最常合作的封面艺术家是安德烈斯·加西亚·贝尼特斯（Andrés García Benítez, 1916—1981），他的时装设计与剧院产品也闻名遐迩。安德烈斯的绘画技艺精湛，就像他通常在自己作品上的署名一样，从一个精致的装饰线到轻松的喜剧风格和更忧郁的戏剧性的渲染技术自由变化。", "第29章 L107"]
+      - ["persons/andres-garcia-benitez.md", "illustrated_by", "由于反对巴蒂斯塔政权，面对当局制造的艰难政局，《社交》杂志不得不于1937年停刊。马萨格尔还与其兄弟一起合办了《海报》，于1919年创刊。同年马萨格尔又创办了一个儿童杂志——《大拇指汤姆》（Pulgarcito）。《海报》成为了一本很受欢迎的周刊，而且像《社交》一样覆盖了当代生活的方方面面。与之最常合作的封面艺术家是安德烈斯·加西亚·贝尼特斯（Andrés García Benítez, 1916—1981），他的时装设计与剧院产品也闻名遐迩。安德烈斯的绘画技艺精湛，就像他通常在自己作品上的署名一样，从一个精致的装饰线到轻松的喜剧风格和更忧郁的戏剧性的渲染技术自由变化。", "第29章 L107"]
+    note: ""
+
+  - slug: "pulgarcito-cuba"
+    type: "publication"
+    title: "《大拇指汤姆》"
+    en: "Pulgarcito"
+    sub_type: "publication"
+    sec: "ch29.S02"
+    topic: "ch29-s02-carteles"
+    role: "key_publication"
+    loc: "第29章 L107"
+    desc: "马萨格尔1919年创办的儿童杂志。"
+    trans: {name_original: "Pulgarcito", name_zh: "大拇指汤姆", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创办": "1919 年"}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/conrado-massaguer.md", "created_by", "由于反对巴蒂斯塔政权，面对当局制造的艰难政局，《社交》杂志不得不于1937年停刊。马萨格尔还与其兄弟一起合办了《海报》，于1919年创刊。同年马萨格尔又创办了一个儿童杂志——《大拇指汤姆》（Pulgarcito）。《海报》成为了一本很受欢迎的周刊，而且像《社交》一样覆盖了当代生活的方方面面。与之最常合作的封面艺术家是安德烈斯·加西亚·贝尼特斯（Andrés García Benítez, 1916—1981），他的时装设计与剧院产品也闻名遐迩。安德烈斯的绘画技艺精湛，就像他通常在自己作品上的署名一样，从一个精致的装饰线到轻松的喜剧风格和更忧郁的戏剧性的渲染技术自由变化。", "第29章 L107"]
+    note: ""
+
+  - slug: "andres-garcia-benitez"
+    type: "person"
+    title: "安德烈斯·加西亚·贝尼特斯"
+    en: "Andrés García Benítez"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-carteles"
+    role: "key_person"
+    loc: "第29章 L107"
+    desc: "海报周刊的重要封面艺术家，亦以时装和剧场设计知名，可从精细装饰线转为喜剧或忧郁的戏剧渲染。"
+    trans: {name_original: "Andrés García Benítez", name_zh: "安德烈斯·加西亚·贝尼特斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1916—1981", "签名": "安德烈斯", "题材": "现代女性与古巴黑人生活"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/carteles-cuba.md", "illustrator_of", "由于反对巴蒂斯塔政权，面对当局制造的艰难政局，《社交》杂志不得不于1937年停刊。马萨格尔还与其兄弟一起合办了《海报》，于1919年创刊。同年马萨格尔又创办了一个儿童杂志——《大拇指汤姆》（Pulgarcito）。《海报》成为了一本很受欢迎的周刊，而且像《社交》一样覆盖了当代生活的方方面面。与之最常合作的封面艺术家是安德烈斯·加西亚·贝尼特斯（Andrés García Benítez, 1916—1981），他的时装设计与剧院产品也闻名遐迩。安德烈斯的绘画技艺精湛，就像他通常在自己作品上的署名一样，从一个精致的装饰线到轻松的喜剧风格和更忧郁的戏剧性的渲染技术自由变化。", "第29章 L107"]
+    note: ""
+
+  - slug: "afro-cuban-commercial-art"
+    type: "term"
+    title: "古巴黑人主题进入商业图形"
+    en: "Afro-Cuban themes in commercial art"
+    sub_type: "design_concept"
+    sec: "ch29.S02"
+    topic: "ch29-s02-carteles"
+    role: "key_term"
+    loc: "第29章 L109"
+    desc: "1930年代中期现代画家对黑人舞者与乡村生活的关注被商业封面吸收，替代单一都市欧美时装女性图像。"
+    trans: {name_original: "Afro-Cuban themes in commercial art", name_zh: "古巴黑人主题进入商业图形", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"时间": "1930 年代中期", "主题": "黑人舞者、乡村生活", "对照": "旅游宣传中的白化古巴"}
+    tags: [ch29, term]
+    note: ""
+
+  - slug: "havana-advertising-club"
+    type: "institution"
+    title: "哈瓦那广告俱乐部"
+    en: "Havana Advertising Club"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-minorista"
+    role: "key_institution"
+    loc: "第29章 L111"
+    desc: "1919年由马萨格尔任主席的行业组织，显示商业艺术家对职业公共网络的经营。"
+    trans: {name_original: "Havana Advertising Club", name_zh: "哈瓦那广告俱乐部", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"1919主席": "马萨格尔"}
+    tags: [ch29, institution]
+    rel:
+      - ["persons/conrado-massaguer.md", "associated_person", "除了艺术和编辑工作，在许多组织机构中也能看到马萨格尔活跃的身影，其中有不少组织是他自己创办的。1919年，马萨格尔是哈瓦那广告俱乐部（Havana Advertising Club）的主席。他又是画家和雕塑家协会（de Pintores y Escultores）的创始人，该协会赞助了1921年的首届幽默展（Primer Salon de Humoristas）。他还是零售集团（Grupo Minorista）的创始成员之一。该组织成员曾在《社交》杂志上发表了大量与文学和政治相关的文章。1927年，零售集团的成员创办了一本名为《前进杂志》（Revista De Avance）的先锋刊物，直至1930年停刊。同年他们还在《海报》上发表了一份宣言，表达了成员们对于格拉多·马查多独裁政权的强烈反对，并呼吁艺术、科学和教育领域的改革。其他零售集团的成员的成员还包括爱德华多·阿贝拉（Eduardo Abela, 1889—1965）、杰米·瓦尔斯和乔斯·曼努埃尔·阿科斯塔（José Manuel Acosta）等，他们也都是活跃的商业艺术家。", "第29章 L111"]
+    note: ""
+
+  - slug: "painters-sculptors-association-cuba"
+    type: "institution"
+    title: "古巴画家和雕塑家协会"
+    en: "Asociación de Pintores y Escultores"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-minorista"
+    role: "key_institution"
+    loc: "第29章 L111"
+    desc: "马萨格尔参与创办，赞助1921年首届幽默展。"
+    trans: {name_original: "Asociación de Pintores y Escultores", name_zh: "古巴画家和雕塑家协会", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"活动": "1921 首届幽默展"}
+    tags: [ch29, institution]
+    rel:
+      - ["persons/conrado-massaguer.md", "created_by", "除了艺术和编辑工作，在许多组织机构中也能看到马萨格尔活跃的身影，其中有不少组织是他自己创办的。1919年，马萨格尔是哈瓦那广告俱乐部（Havana Advertising Club）的主席。他又是画家和雕塑家协会（de Pintores y Escultores）的创始人，该协会赞助了1921年的首届幽默展（Primer Salon de Humoristas）。他还是零售集团（Grupo Minorista）的创始成员之一。该组织成员曾在《社交》杂志上发表了大量与文学和政治相关的文章。1927年，零售集团的成员创办了一本名为《前进杂志》（Revista De Avance）的先锋刊物，直至1930年停刊。同年他们还在《海报》上发表了一份宣言，表达了成员们对于格拉多·马查多独裁政权的强烈反对，并呼吁艺术、科学和教育领域的改革。其他零售集团的成员的成员还包括爱德华多·阿贝拉（Eduardo Abela, 1889—1965）、杰米·瓦尔斯和乔斯·曼努埃尔·阿科斯塔（José Manuel Acosta）等，他们也都是活跃的商业艺术家。", "第29章 L111"]
+    note: "英文栏以西语检索补全，原文只载de Pintores y Escultores。"
+
+  - slug: "revista-avance"
+    type: "publication"
+    title: "《前进杂志》"
+    en: "Revista De Avance"
+    sub_type: "publication"
+    sec: "ch29.S02"
+    topic: "ch29-s02-minorista"
+    role: "key_publication"
+    loc: "第29章 L111"
+    desc: "1927年少数派集团成员创办、1930年停刊的先锋刊物，将文学文化革新与反马查多政治连接。"
+    trans: {name_original: "Revista De Avance", name_zh: "前进杂志", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"时期": "1927—1930 年", "主张": "艺术、科学、教育改革"}
+    tags: [ch29, publication]
+    rel:
+      - ["institutions/grupo-minorista.md", "published_by", "除了艺术和编辑工作，在许多组织机构中也能看到马萨格尔活跃的身影，其中有不少组织是他自己创办的。1919年，马萨格尔是哈瓦那广告俱乐部（Havana Advertising Club）的主席。他又是画家和雕塑家协会（de Pintores y Escultores）的创始人，该协会赞助了1921年的首届幽默展（Primer Salon de Humoristas）。他还是零售集团（Grupo Minorista）的创始成员之一。该组织成员曾在《社交》杂志上发表了大量与文学和政治相关的文章。1927年，零售集团的成员创办了一本名为《前进杂志》（Revista De Avance）的先锋刊物，直至1930年停刊。同年他们还在《海报》上发表了一份宣言，表达了成员们对于格拉多·马查多独裁政权的强烈反对，并呼吁艺术、科学和教育领域的改革。其他零售集团的成员的成员还包括爱德华多·阿贝拉（Eduardo Abela, 1889—1965）、杰米·瓦尔斯和乔斯·曼努埃尔·阿科斯塔（José Manuel Acosta）等，他们也都是活跃的商业艺术家。", "第29章 L111"]
+    note: ""
+
+  - slug: "la-casa-valls"
+    type: "institution"
+    title: "瓦尔斯之家"
+    en: "La Casa Valls"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-valls-abela"
+    role: "key_institution"
+    loc: "第29章 L121"
+    desc: "瓦尔斯成立的工作室与宣传局，受美国代理模式影响，以精细绘画和装饰字体提供图形宣传。"
+    trans: {name_original: "La Casa Valls", name_zh: "瓦尔斯之家", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"自称": "graphic propaganda", "组织": "publicity bureau"}
+    tags: [ch29, institution]
+    rel:
+      - ["persons/jaime-valls.md", "created_by", "刚开始，瓦尔斯是与很多哈瓦那的广告公司合作，但最终他建立了自己的工作室：瓦尔斯之家（La Casa Valls）。他把自己的广告称为“图形宣传”（graphic propaganda），并受美国模式的影响，成立了自己的“宣传局”（publicity bureau）。不像马萨格尔速写形式的绘画那样能迅速完成，瓦尔斯的广告画往往极其细致，其中还包括着通常采用美国或欧洲的装饰艺术风格、精致描绘的字体。", "第29章 L121"]
+    note: ""
+
+  - slug: "eduardo-abela"
+    type: "person"
+    title: "爱德华多·阿贝拉"
+    en: "Eduardo Abela"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-valls-abela"
+    role: "key_person"
+    loc: "第29章 L123"
+    desc: "少数派集团画家，与瓦尔斯赴巴黎后发展古巴黑人农村主题；回国又以傻瓜漫画成为反马查多批评者。"
+    trans: {name_original: "Eduardo Abela", name_zh: "爱德华多·阿贝拉", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"生卒": "1889—1965", "巴黎": "1927 年与瓦尔斯同访", "漫画": "El Bobo（1930—1934）"}
+    tags: [ch29, person]
+    rel:
+      - ["persons/jaime-valls.md", "associated_person", "作为零售集团的一员，瓦尔斯响应了该组织寻求新的现代艺术形式的号召。在1927年，他和另一位零售集团的成员爱德华多·阿贝拉一起前往巴黎。在巴黎，他们偶遇了一个由古巴人组成的创意圈子，其中包括小说家兼音乐学者阿列霍·卡彭蒂尔（Alejo Catpentier）。卡彭蒂尔鼓励他们采用古巴黑人的主题。回到哈瓦那后，瓦尔斯着手绘制了一系列表现古巴黑人和混血人的日常生活的作品。他对这些主题的描绘，形成了古巴“新艺术”（new art）的一部分，这些画作也不时出现在为《波西米亚》和《海报》设计的杂志封面上，在20世纪30年代，这样的主题对两本杂志而言都是乐于接受的。", "第29章 L123"]
+      - ["works/el-bobo.md", "creator_of", "还在巴黎的时候，爱德华多·阿贝拉就开始在他的素描和油画里描绘古巴黑人和农村题材了。但回到哈瓦那后，他却成了一名漫画家，还创造了一个名为“傻瓜”（El Bobo）的人物。在1930年到1934年间，这个人物一直出现在《海洋日报》（El Diario de la Marina）的漫画版面上。在此期间，这一形象也被人们普遍视为反对马查多政权的一种批评的声音。", "第29章 L125"]
+    note: ""
+
+  - slug: "el-bobo"
+    type: "work"
+    title: "「傻瓜」漫画人物"
+    en: "El Bobo"
+    sub_type: "design_work"
+    sec: "ch29.S02"
+    topic: "ch29-s02-valls-abela"
+    role: "key_work"
+    loc: "第29章 L125"
+    desc: "1930—1934年出现在海洋日报的阿贝拉人物，被读者视为反马查多政权的声音。"
+    trans: {name_original: "El Bobo", name_zh: "「傻瓜」漫画人物", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"刊载": "海洋日报", "时期": "1930—1934 年", "功能": "政治批评"}
+    tags: [ch29, work]
+    rel:
+      - ["persons/eduardo-abela.md", "created_by", "还在巴黎的时候，爱德华多·阿贝拉就开始在他的素描和油画里描绘古巴黑人和农村题材了。但回到哈瓦那后，他却成了一名漫画家，还创造了一个名为“傻瓜”（El Bobo）的人物。在1930年到1934年间，这个人物一直出现在《海洋日报》（El Diario de la Marina）的漫画版面上。在此期间，这一形象也被人们普遍视为反对马查多政权的一种批评的声音。", "第29章 L125"]
+    note: ""
+
+  - slug: "massaguer-orange-crush-poster"
+    type: "work"
+    title: "马萨格尔橘子汁海报"
+    en: "Orange Crush poster by Massaguer"
+    sub_type: "design_work"
+    sec: "ch29.S02"
+    topic: "ch29-s02-minorista"
+    role: "key_work"
+    loc: "第29章 L119"
+    desc: "为美国软饮料设计的海报，作为马萨格尔跨国商业委托案例。"
+    trans: {name_original: "Orange Crush poster by Massaguer", name_zh: "马萨格尔橘子汁海报", name_original_language: "English", translation_status: "inferred"}
+    fields: {"日期": "不详（图注）"}
+    tags: [ch29, work]
+    rel:
+      - ["persons/conrado-massaguer.md", "created_by", "图 29.02：康纳德·马萨格尔，橘子汁，海报。创作日期不详。沃尔夫索尼安那-佛罗里达国际大学，迈阿密海滩，佛罗里达，维姬黄金利维收藏（The Vicki Gold Levi Collection）XC2002.11.4.263。摄影：大卫·阿尔梅达（David Almeida）。", "第29章 L119"]
+    note: ""
+
+  - slug: "cabrera-tivoli-poster"
+    type: "work"
+    title: "卡布雷拉蒂沃利啤酒海报"
+    en: "Tivoli Beer poster"
+    sub_type: "design_work"
+    sec: "ch29.S02"
+    topic: "ch29-s02-minorista"
+    role: "key_work"
+    loc: "第29章 L131"
+    desc: "卡布雷拉1920年代为商业客户创作的古巴广告海报。"
+    trans: {name_original: "Tivoli Beer poster", name_zh: "卡布雷拉蒂沃利啤酒海报", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1920 年代"}
+    tags: [ch29, work]
+    rel:
+      - ["persons/enrique-garcia-cabrera.md", "created_by", "图 29.04：恩里克·加西亚·卡布雷拉，蒂沃利啤酒，海报，20世纪20年代。私人收藏。", "第29章 L131"]
+    note: ""
+
+  - slug: "life-pre1936"
+    type: "publication"
+    title: "《生活》（1936年前画报）"
+    en: "Life (pre-1936 illustrated magazine)"
+    sub_type: "publication"
+    sec: "ch29.S02"
+    topic: "ch29-s02-minorista"
+    role: "key_publication"
+    loc: "第29章 L113"
+    desc: "马萨格尔1928年为其哈瓦那号设计封面的美国刊物；本卡只保留该时期书目身份。"
+    trans: {name_original: "Life (pre-1936 illustrated magazine)", name_zh: "生活》（1936年前画报）", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章证据": "1928 年哈瓦那号"}
+    tags: [ch29, publication]
+    note: "区别于ch28 life-magazine的卢斯1936年照片杂志；本段不足以确认完整刊史，不以同译名合并。"
+
+  - slug: "massaguer-life-havana-1928"
+    type: "work"
+    title: "马萨格尔《生活》哈瓦那号封面"
+    en: "Life Havana issue cover 1928"
+    sub_type: "design_work"
+    sec: "ch29.S02"
+    topic: "ch29-s02-minorista"
+    role: "key_work"
+    loc: "第29章 L128"
+    desc: "1928年为既有生活画报设计的哈瓦那号封面，体现古巴艺术家在美国出版界的活动。"
+    trans: {name_original: "Life Havana issue cover 1928", name_zh: "马萨格尔《生活》哈瓦那号封面", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年份": "1928 年"}
+    tags: [ch29, work]
+    rel:
+      - ["persons/conrado-massaguer.md", "created_by", "图 29.03：康纳德·马萨格尔，《生活》杂志哈瓦那号，封面，1928年。沃尔夫索尼安那-佛罗里达国际大学，迈阿密海滩，佛罗里达，维姬黄金利维收藏（The Vicki Gold Levi Collection）XC2002.11.4.384. 摄影：大卫·阿尔梅达（David Almeida）。", "第29章 L128"]
+      - ["publications/life-pre1936.md", "part_of", "图 29.03：康纳德·马萨格尔，《生活》杂志哈瓦那号，封面，1928年。沃尔夫索尼安那-佛罗里达国际大学，迈阿密海滩，佛罗里达，维姬黄金利维收藏（The Vicki Gold Levi Collection）XC2002.11.4.384. 摄影：大卫·阿尔梅达（David Almeida）。", "第29章 L128"]
+    note: ""
+
+  - slug: "cuban-film-publicity-network"
+    type: "term"
+    title: "古巴电影宣传与本地设计的松散联系"
+    en: "Cuban film publicity before 1940"
+    sub_type: "design_concept"
+    sec: "ch29.S02"
+    topic: "ch29-s02-film-posters"
+    role: "key_term"
+    loc: "第29章 L137"
+    desc: "早期进口海报和照片随影片分销，少量本地设计经纽约或哈瓦那印刷，画室参与场景绘画却未与电影产业紧密结成职业体系。"
+    trans: {name_original: "Cuban film publicity before 1940", name_zh: "古巴电影宣传与本地设计的松散联系", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"制作": "进口、本地绘画、跨境印刷", "转折": "1940年代低成本丝印"}
+    tags: [ch29, term]
+    note: ""
+
+  - slug: "eladio-rivadulla"
+    type: "person"
+    title: "埃拉迪奥·里瓦达拉"
+    en: "Eladio Rivadulla"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-film-posters"
+    role: "key_person"
+    loc: "第29章 L139"
+    desc: "1940年代初以低成本丝印设计印刷电影海报，与分销商商议创意和预算，熟练技工制作完成，成为革命后古巴海报的重要先例。"
+    trans: {name_original: "Eladio Rivadulla", name_zh: "埃拉迪奥·里瓦达拉", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"方法": "丝印、发行商协商、技工制作", "代表": "1942泰山与神秘宝藏"}
+    tags: [ch29, person]
+    rel:
+      - ["works/rivadulla-tarzan-1942.md", "creator_of", "里瓦达拉为美国和墨西哥电影设计了自己的第一张海报。1942年他为《人猿泰山与神秘宝藏》（Tarzan y el Tesoro Oculto）设计的海报让观众兴奋不已。用大胆的颜色，海报以漫画风格绘制，刻画了一位肌肉健硕、在丛林中蹿上跃下的泰山——海报中还结合了跳跃的老虎和一群横冲直撞的大象的形象。在其他几个同期制作的海报里，里瓦达拉有意突出主演的视觉形象，就像他在墨西哥电影《昨日之路》（Caminos de Ayer）的海报中对演员豪尔赫·尼格列夫（Jorge Negrete）的头部表现或是像在威廉·惠尔曼（William Wellman）导演的电影《博格斯特》（Beau Geste）里对于加里·库珀（Gary Cooper）的处理那样。第二次世界大战后，里瓦达拉继续制作电影海报，而其开创性的丝网印刷技术成为古巴海报艺术家的一个重要先例，古巴电影业也在革命后开始活跃起来。", "第29章 L143"]
+    note: "姓名被L139—L141断开，关系只用L143完整段。"
+
+  - slug: "cuban-film-screenprint"
+    type: "procedure"
+    title: "古巴电影海报丝印协作"
+    en: "Cuban film-poster screenprinting"
+    sub_type: "design_procedure"
+    sec: "ch29.S02"
+    topic: "ch29-s02-film-posters"
+    role: "key_procedure"
+    loc: "第29章 L141"
+    desc: "设计者与发行商确定观念预算后，由熟练技工制印并交付，以低成本支撑电影宣传。"
+    trans: {name_original: "Cuban film-poster screenprinting", name_zh: "古巴电影海报丝印协作", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"步骤": "创意预算协商→设计→技工制印→分销商", "媒介": "丝网印刷"}
+    tags: [ch29, procedure]
+    rel:
+      - ["persons/eladio-rivadulla.md", "procedure_used_by", "里瓦达拉为美国和墨西哥电影设计了自己的第一张海报。1942年他为《人猿泰山与神秘宝藏》（Tarzan y el Tesoro Oculto）设计的海报让观众兴奋不已。用大胆的颜色，海报以漫画风格绘制，刻画了一位肌肉健硕、在丛林中蹿上跃下的泰山——海报中还结合了跳跃的老虎和一群横冲直撞的大象的形象。在其他几个同期制作的海报里，里瓦达拉有意突出主演的视觉形象，就像他在墨西哥电影《昨日之路》（Caminos de Ayer）的海报中对演员豪尔赫·尼格列夫（Jorge Negrete）的头部表现或是像在威廉·惠尔曼（William Wellman）导演的电影《博格斯特》（Beau Geste）里对于加里·库珀（Gary Cooper）的处理那样。第二次世界大战后，里瓦达拉继续制作电影海报，而其开创性的丝网印刷技术成为古巴海报艺术家的一个重要先例，古巴电影业也在革命后开始活跃起来。", "第29章 L143"]
+    note: ""
+
+  - slug: "rivadulla-tarzan-1942"
+    type: "work"
+    title: "《人猿泰山与神秘宝藏》海报"
+    en: "Tarzan y el Tesoro Oculto poster"
+    sub_type: "design_work"
+    sec: "ch29.S02"
+    topic: "ch29-s02-film-posters"
+    role: "key_work"
+    loc: "第29章 L143"
+    desc: "1942年漫画式海报以强色、泰山及虎象的动态吸引观众，代表里瓦达拉早期电影海报。"
+    trans: {name_original: "Tarzan y el Tesoro Oculto poster", name_zh: "人猿泰山与神秘宝藏》海报", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"年份": "1942 年", "图像": "泰山、跳虎、象群"}
+    tags: [ch29, work]
+    rel:
+      - ["persons/eladio-rivadulla.md", "created_by", "里瓦达拉为美国和墨西哥电影设计了自己的第一张海报。1942年他为《人猿泰山与神秘宝藏》（Tarzan y el Tesoro Oculto）设计的海报让观众兴奋不已。用大胆的颜色，海报以漫画风格绘制，刻画了一位肌肉健硕、在丛林中蹿上跃下的泰山——海报中还结合了跳跃的老虎和一群横冲直撞的大象的形象。在其他几个同期制作的海报里，里瓦达拉有意突出主演的视觉形象，就像他在墨西哥电影《昨日之路》（Caminos de Ayer）的海报中对演员豪尔赫·尼格列夫（Jorge Negrete）的头部表现或是像在威廉·惠尔曼（William Wellman）导演的电影《博格斯特》（Beau Geste）里对于加里·库珀（Gary Cooper）的处理那样。第二次世界大战后，里瓦达拉继续制作电影海报，而其开创性的丝网印刷技术成为古巴海报艺术家的一个重要先例，古巴电影业也在革命后开始活跃起来。", "第29章 L143"]
+    note: ""
+
+  - slug: "cuba-national-tourism-corporation"
+    type: "institution"
+    title: "古巴国家旅游公司"
+    en: "Corporacion Nacional de Turismo"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-tourist-graphics"
+    role: "key_institution"
+    loc: "第29章 L149"
+    desc: "1934年成立，接替1919年旅游推介委员会协调旅游相关行业并印发官方宣传材料。"
+    trans: {name_original: "Corporacion Nacional de Turismo", name_zh: "古巴国家旅游公司", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"成立": "1934 年", "前身": "全国旅游推介委员会（1919）"}
+    tags: [ch29, institution]
+    note: "名称在L149—L151断行，书目检索名由阅读恢复，关系不跨段拼引文。"
+
+  - slug: "cuban-tourism-racial-selection"
+    type: "term"
+    title: "旅游平面中的古巴形象白化"
+    en: "Racial selection in Cuban tourist graphics"
+    sub_type: "design_concept"
+    sec: "ch29.S02"
+    topic: "ch29-s02-tourist-graphics"
+    role: "key_term"
+    loc: "第29章 L151"
+    desc: "英语旅游宣传表现优雅北美游客及为其服务的浅肤本地人，与现代艺术中黑人和混血古巴人的文化可见性形成反差。"
+    trans: {name_original: "Racial selection in Cuban tourist graphics", name_zh: "旅游平面中的古巴形象白化", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"语言": "英文面向北美游客", "图像": "游客、表演者、传统民俗，多白人或浅肤", "反差": "Afro-Cuban现代绘画和商业封面"}
+    tags: [ch29, term]
+    note: "原文呈现两种形象的对照，未断言直接影响或对抗。"

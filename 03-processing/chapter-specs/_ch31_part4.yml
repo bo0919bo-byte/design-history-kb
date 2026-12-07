@@ -1,0 +1,596 @@
+  - slug: "wallace-rupert-turnbull"
+    type: "person"
+    title: "华莱士·鲁珀特·特恩布尔"
+    en: "Wallace Rupert Turnbull"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-aviation-pioneers"
+    role: "key_person"
+    loc: "第31章 L146"
+    desc: "美国机械工程教育出身的加拿大航空先驱，独立研发可变桨距螺旋桨，1927年测试后授权柯蒂斯-莱特。"
+    trans: {name_original: "Wallace Rupert Turnbull", name_zh: "华莱士·鲁珀特·特恩布尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1870–1954"}
+    tags: [ch31, person]
+    rel:
+      - ["works/turnbull-variable-pitch-propeller.md", "creator_of", "特恩布尔被认为是变距螺旋桨的发明者，这种螺旋桨可以通过调整桨距使叶片适应不同的推力水平和空气速度。这使得飞机能够承受更大的有效载荷。1927年，特恩布尔测试成功，随后授权给美国公司柯蒂斯-莱特（Curtiss-Wright），这种螺旋桨最终由这家公司运用到为美国海军和陆军空军生产的飞机上。", "第31章 L148"]
+    note: ""
+
+  - slug: "turnbull-variable-pitch-propeller"
+    type: "work"
+    title: "特恩布尔变距螺旋桨"
+    en: "Turnbull variable-pitch propeller"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-aviation-pioneers"
+    role: "key_work"
+    loc: "第31章 L148"
+    desc: "通过调整桨距适应不同推力和空速、增加有效载荷的航空部件，1927年测试后由美国公司推广。"
+    trans: {name_original: "Turnbull variable-pitch propeller", name_zh: "特恩布尔变距螺旋桨", name_original_language: "English", translation_status: "inferred"}
+    fields: {"测试": "1927"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/wallace-rupert-turnbull.md", "created_by", "特恩布尔被认为是变距螺旋桨的发明者，这种螺旋桨可以通过调整桨距使叶片适应不同的推力水平和空气速度。这使得飞机能够承受更大的有效载荷。1927年，特恩布尔测试成功，随后授权给美国公司柯蒂斯-莱特（Curtiss-Wright），这种螺旋桨最终由这家公司运用到为美国海军和陆军空军生产的飞机上。", "第31章 L148"]
+      - ["institutions/curtiss-wright.md", "associated_institution", "特恩布尔被认为是变距螺旋桨的发明者，这种螺旋桨可以通过调整桨距使叶片适应不同的推力水平和空气速度。这使得飞机能够承受更大的有效载荷。1927年，特恩布尔测试成功，随后授权给美国公司柯蒂斯-莱特（Curtiss-Wright），这种螺旋桨最终由这家公司运用到为美国海军和陆军空军生产的飞机上。", "第31章 L148"]
+    note: ""
+
+  - slug: "curtiss-wright"
+    type: "institution"
+    title: "柯蒂斯-莱特公司"
+    en: "Curtiss-Wright"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-aviation-pioneers"
+    role: "key_institution"
+    loc: "第31章 L148"
+    desc: "取得特恩布尔螺旋桨授权并用于美国军用飞机的航空企业，亦接纳柯蒂斯早期公司。"
+    trans: {name_original: "Curtiss-Wright", name_zh: "柯蒂斯-莱特公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章作用": "螺旋桨制造与航空企业整合"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "aerial-experiment-association"
+    type: "institution"
+    title: "空中实验协会"
+    en: "Aerial Experiment Association"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-aviation-pioneers"
+    role: "key_institution"
+    loc: "第31章 L146"
+    desc: "贝尔在加拿大聚集互补航空专家建立的实验组织，柯蒂斯参与并为银箭提供发动机。"
+    trans: {name_original: "Aerial Experiment Association", name_zh: "空中实验协会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"缩写": "AEA"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/alexander-graham-bell.md", "created_by", "加拿大飞机行业的两位先驱是华莱士·鲁珀特·特恩布尔（Wallace Rupert Turnbull, 1870—1954），一名于美国就读机械工程的加拿大人；亚历山大·格雷厄姆·贝尔（Alexander Graham Bell, 1847—1922），美国电话发明家，他曾在布雷顿角岛（Cape Breton Island）设立了一个研究实验室，来研究载人战斗机。特恩布尔是一名孤独的发明家，而贝尔则聚集了一组可以进行航空知识互补的专家，并称之为空中实验协会（Aerial Experiment Association，简称 AEA）。", "第31章 L146"]
+      - ["persons/glenn-curtiss.md", "associated_person", "在 AEA 依靠 “银箭”（the Silver Dart）取得巨大成功之前，曾进行过一些飞机实验。“银箭”是第一架在加拿大，或许也是第一架在英帝国飞行的此类飞机。该飞机的名字源于覆盖在其羽翼的银色日本丝绸。飞机的框架和结构均由钢管制成，同时结合了竹、金属丝和木材。美国人格伦·柯蒂斯（Glenn Curtiss）则为之提供电机。柯蒂斯在回美国之前，曾是 AEA 的一名成员。他在美国创办了柯蒂斯飞机和汽车公司（Curtiss Airplane and Motor Company），随后该公司成为柯蒂斯·赖特公司（见第 28 章）的一部分。", "第31章 L150"]
+    note: ""
+
+  - slug: "silver-dart"
+    type: "work"
+    title: "银箭飞机"
+    en: "Silver Dart"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-aviation-pioneers"
+    role: "key_work"
+    loc: "第31章 L150"
+    desc: "AEA以银色日本丝绸翼面、钢管结合竹木金属丝构造的早期飞机，柯蒂斯提供动力。"
+    trans: {name_original: "Silver Dart", name_zh: "银箭飞机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"材料": "丝绸、钢管、竹、木、金属丝"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/aerial-experiment-association.md", "created_by", "在 AEA 依靠 “银箭”（the Silver Dart）取得巨大成功之前，曾进行过一些飞机实验。“银箭”是第一架在加拿大，或许也是第一架在英帝国飞行的此类飞机。该飞机的名字源于覆盖在其羽翼的银色日本丝绸。飞机的框架和结构均由钢管制成，同时结合了竹、金属丝和木材。美国人格伦·柯蒂斯（Glenn Curtiss）则为之提供电机。柯蒂斯在回美国之前，曾是 AEA 的一名成员。他在美国创办了柯蒂斯飞机和汽车公司（Curtiss Airplane and Motor Company），随后该公司成为柯蒂斯·赖特公司（见第 28 章）的一部分。", "第31章 L150"]
+      - ["persons/glenn-curtiss.md", "associated_person", "在 AEA 依靠 “银箭”（the Silver Dart）取得巨大成功之前，曾进行过一些飞机实验。“银箭”是第一架在加拿大，或许也是第一架在英帝国飞行的此类飞机。该飞机的名字源于覆盖在其羽翼的银色日本丝绸。飞机的框架和结构均由钢管制成，同时结合了竹、金属丝和木材。美国人格伦·柯蒂斯（Glenn Curtiss）则为之提供电机。柯蒂斯在回美国之前，曾是 AEA 的一名成员。他在美国创办了柯蒂斯飞机和汽车公司（Curtiss Airplane and Motor Company），随后该公司成为柯蒂斯·赖特公司（见第 28 章）的一部分。", "第31章 L150"]
+    note: "首架在加拿大及或许英帝国飞行的说法限定底本。"
+
+  - slug: "canadian-aerodrome-company"
+    type: "institution"
+    title: "加拿大机场公司"
+    en: "Canadian Aerodrome Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-aviation-pioneers"
+    role: "key_institution"
+    loc: "第31章 L152"
+    desc: "AEA部分成员在贝尔支持下成立，改良银箭为巴德克飞机，但未实现批量生产。"
+    trans: {name_original: "Canadian Aerodrome Company", name_zh: "加拿大机场公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["institutions/aerial-experiment-association.md", "associated_institution", "追随“银箭”开创性飞行的脚步，为了创建本土的加拿大飞机工业，几位AEA的成员在亚历山大·格雷厄姆·贝尔的支持下，创办了加拿大机场公司（Canadian Aerodrome Company）。他们制造的第一架飞机是巴德克1号（Baddeck 1），这是一架改进版的“银箭”。他们还制定了生产第二架飞机巴德克2号（Baddeck 2）的计划。虽然，在“银箭”的基础上，该公司进行了大量改进，但两版巴德克飞机都没有投入批量化生产。", "第31章 L152"]
+      - ["persons/alexander-graham-bell.md", "associated_person", "追随“银箭”开创性飞行的脚步，为了创建本土的加拿大飞机工业，几位AEA的成员在亚历山大·格雷厄姆·贝尔的支持下，创办了加拿大机场公司（Canadian Aerodrome Company）。他们制造的第一架飞机是巴德克1号（Baddeck 1），这是一架改进版的“银箭”。他们还制定了生产第二架飞机巴德克2号（Baddeck 2）的计划。虽然，在“银箭”的基础上，该公司进行了大量改进，但两版巴德克飞机都没有投入批量化生产。", "第31章 L152"]
+      - ["works/baddeck-1.md", "creator_of", "追随“银箭”开创性飞行的脚步，为了创建本土的加拿大飞机工业，几位AEA的成员在亚历山大·格雷厄姆·贝尔的支持下，创办了加拿大机场公司（Canadian Aerodrome Company）。他们制造的第一架飞机是巴德克1号（Baddeck 1），这是一架改进版的“银箭”。他们还制定了生产第二架飞机巴德克2号（Baddeck 2）的计划。虽然，在“银箭”的基础上，该公司进行了大量改进，但两版巴德克飞机都没有投入批量化生产。", "第31章 L152"]
+      - ["works/baddeck-2.md", "creator_of", "追随“银箭”开创性飞行的脚步，为了创建本土的加拿大飞机工业，几位AEA的成员在亚历山大·格雷厄姆·贝尔的支持下，创办了加拿大机场公司（Canadian Aerodrome Company）。他们制造的第一架飞机是巴德克1号（Baddeck 1），这是一架改进版的“银箭”。他们还制定了生产第二架飞机巴德克2号（Baddeck 2）的计划。虽然，在“银箭”的基础上，该公司进行了大量改进，但两版巴德克飞机都没有投入批量化生产。", "第31章 L152"]
+    note: ""
+
+  - slug: "baddeck-1"
+    type: "work"
+    title: "巴德克1号飞机"
+    en: "Baddeck 1"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-aviation-pioneers"
+    role: "key_work"
+    loc: "第31章 L152"
+    desc: "加拿大机场公司首架飞机，为银箭改良型，没有批量生产。"
+    trans: {name_original: "Baddeck 1", name_zh: "巴德克1号飞机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/canadian-aerodrome-company.md", "created_by", "追随“银箭”开创性飞行的脚步，为了创建本土的加拿大飞机工业，几位AEA的成员在亚历山大·格雷厄姆·贝尔的支持下，创办了加拿大机场公司（Canadian Aerodrome Company）。他们制造的第一架飞机是巴德克1号（Baddeck 1），这是一架改进版的“银箭”。他们还制定了生产第二架飞机巴德克2号（Baddeck 2）的计划。虽然，在“银箭”的基础上，该公司进行了大量改进，但两版巴德克飞机都没有投入批量化生产。", "第31章 L152"]
+      - ["works/silver-dart.md", "derived_from", "追随“银箭”开创性飞行的脚步，为了创建本土的加拿大飞机工业，几位AEA的成员在亚历山大·格雷厄姆·贝尔的支持下，创办了加拿大机场公司（Canadian Aerodrome Company）。他们制造的第一架飞机是巴德克1号（Baddeck 1），这是一架改进版的“银箭”。他们还制定了生产第二架飞机巴德克2号（Baddeck 2）的计划。虽然，在“银箭”的基础上，该公司进行了大量改进，但两版巴德克飞机都没有投入批量化生产。", "第31章 L152"]
+    note: ""
+
+  - slug: "baddeck-2"
+    type: "work"
+    title: "巴德克2号飞机"
+    en: "Baddeck 2"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-aviation-pioneers"
+    role: "key_work"
+    loc: "第31章 L152"
+    desc: "加拿大机场公司计划并改良的后续巴德克机型，同样未批产。"
+    trans: {name_original: "Baddeck 2", name_zh: "巴德克2号飞机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"状态": "未批产"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/canadian-aerodrome-company.md", "created_by", "追随“银箭”开创性飞行的脚步，为了创建本土的加拿大飞机工业，几位AEA的成员在亚历山大·格雷厄姆·贝尔的支持下，创办了加拿大机场公司（Canadian Aerodrome Company）。他们制造的第一架飞机是巴德克1号（Baddeck 1），这是一架改进版的“银箭”。他们还制定了生产第二架飞机巴德克2号（Baddeck 2）的计划。虽然，在“银箭”的基础上，该公司进行了大量改进，但两版巴德克飞机都没有投入批量化生产。", "第31章 L152"]
+      - ["works/silver-dart.md", "derived_from", "追随“银箭”开创性飞行的脚步，为了创建本土的加拿大飞机工业，几位AEA的成员在亚历山大·格雷厄姆·贝尔的支持下，创办了加拿大机场公司（Canadian Aerodrome Company）。他们制造的第一架飞机是巴德克1号（Baddeck 1），这是一架改进版的“银箭”。他们还制定了生产第二架飞机巴德克2号（Baddeck 2）的计划。虽然，在“银箭”的基础上，该公司进行了大量改进，但两版巴德克飞机都没有投入批量化生产。", "第31章 L152"]
+    note: ""
+
+  - slug: "curtiss-canada"
+    type: "institution"
+    title: "加拿大柯蒂斯公司"
+    en: "Curtiss-Canada"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-aviation-pioneers"
+    role: "key_institution"
+    loc: "第31章 L154"
+    desc: "柯蒂斯建立的加拿大航空子公司，生产H-4并把H型飞船改为陆用C-1。"
+    trans: {name_original: "Curtiss-Canada", name_zh: "加拿大柯蒂斯公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/glenn-curtiss.md", "created_by", "一战之前，加拿大几乎没有其他的飞机设计活动。而格伦·柯蒂斯早已建立了柯蒂斯加拿大子公司，后来该公司改名为加拿大柯蒂斯（Curtiss-Canada）。该公司生产了柯蒂斯H-4（Curtiss H-4），首架在美国建造和飞行的双引擎飞机。柯蒂斯加拿大子公司还将柯蒂斯H型飞船（Curtiss Model H flying boat）改良为陆用飞机C-1，并于1915年试飞成功。", "第31章 L154"]
+    note: ""
+
+  - slug: "curtiss-h4-canada"
+    type: "work"
+    title: "加拿大制造柯蒂斯H-4"
+    en: "Curtiss H-4"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-aviation-pioneers"
+    role: "key_work"
+    loc: "第31章 L154"
+    desc: "加拿大柯蒂斯生产的双引擎飞机。"
+    trans: {name_original: "Curtiss H-4", name_zh: "加拿大制造柯蒂斯H-4", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/curtiss-canada.md", "created_by", "一战之前，加拿大几乎没有其他的飞机设计活动。而格伦·柯蒂斯早已建立了柯蒂斯加拿大子公司，后来该公司改名为加拿大柯蒂斯（Curtiss-Canada）。该公司生产了柯蒂斯H-4（Curtiss H-4），首架在美国建造和飞行的双引擎飞机。柯蒂斯加拿大子公司还将柯蒂斯H型飞船（Curtiss Model H flying boat）改良为陆用飞机C-1，并于1915年试飞成功。", "第31章 L154"]
+    note: ""
+
+  - slug: "curtiss-c1-canada"
+    type: "work"
+    title: "柯蒂斯C-1陆用飞机"
+    en: "Curtiss C-1"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-aviation-pioneers"
+    role: "key_work"
+    loc: "第31章 L154"
+    desc: "以H型飞船改良为陆用机，1915年试飞成功。"
+    trans: {name_original: "Curtiss C-1", name_zh: "柯蒂斯C-1陆用飞机", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/curtiss-canada.md", "created_by", "一战之前，加拿大几乎没有其他的飞机设计活动。而格伦·柯蒂斯早已建立了柯蒂斯加拿大子公司，后来该公司改名为加拿大柯蒂斯（Curtiss-Canada）。该公司生产了柯蒂斯H-4（Curtiss H-4），首架在美国建造和飞行的双引擎飞机。柯蒂斯加拿大子公司还将柯蒂斯H型飞船（Curtiss Model H flying boat）改良为陆用飞机C-1，并于1915年试飞成功。", "第31章 L154"]
+    note: ""
+
+  - slug: "canadian-aeroplanes-ltd"
+    type: "institution"
+    title: "加拿大飞机有限公司"
+    en: "Canadian Aeroplanes Ltd"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-war-aviation"
+    role: "key_institution"
+    loc: "第31章 L156"
+    desc: "1917年政府整合小型航空工程成立的企业，研发克纳克训练机并实现加拿大飞机批量生产。"
+    trans: {name_original: "Canadian Aeroplanes Ltd", name_zh: "加拿大飞机有限公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1917"}
+    tags: [ch31, institution]
+    rel:
+      - ["works/canuck-trainer.md", "creator_of", "飞机产业的一个重大突破发生在1917年。当时，加拿大政府接管了几家小型飞机工程，成立了加拿大飞机有限公司（Canadian Aeroplanes Ltd）。该公司受到美国训练机柯蒂斯JN-3的启发，在一战结束前为加拿大空军自主研发了一架军用训练机克纳克（Canuck）。它带有金属舵和再设计的尾鳍，同时，它成为美国或加拿大第一个带有控制杆的飞机。先后至少完成了1260架克纳克飞机的生产，这也使之成为加拿大第一架批量生产的飞机。", "第31章 L156"]
+    note: ""
+
+  - slug: "canuck-trainer"
+    type: "work"
+    title: "克纳克训练飞机"
+    en: "Canuck"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-war-aviation"
+    role: "key_work"
+    loc: "第31章 L156"
+    desc: "受JN-3启发改良金属舵、尾鳍及控制杆的训练机，一战末前生产至少1260架，体现批产能力形成。"
+    trans: {name_original: "Canuck", name_zh: "克纳克训练飞机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"原文数量": "至少1260"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/canadian-aeroplanes-ltd.md", "created_by", "飞机产业的一个重大突破发生在1917年。当时，加拿大政府接管了几家小型飞机工程，成立了加拿大飞机有限公司（Canadian Aeroplanes Ltd）。该公司受到美国训练机柯蒂斯JN-3的启发，在一战结束前为加拿大空军自主研发了一架军用训练机克纳克（Canuck）。它带有金属舵和再设计的尾鳍，同时，它成为美国或加拿大第一个带有控制杆的飞机。先后至少完成了1260架克纳克飞机的生产，这也使之成为加拿大第一架批量生产的飞机。", "第31章 L156"]
+    note: ""
+
+  - slug: "canadian-vickers"
+    type: "institution"
+    title: "加拿大维克斯公司"
+    en: "Canadian Vickers"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-war-aviation"
+    role: "key_institution"
+    loc: "第31章 L158"
+    desc: "英国维克斯设立的加拿大企业，结合自主设计和授权制造，生产维京飞船及小型越野飞机。"
+    trans: {name_original: "Canadian Vickers", name_zh: "加拿大维克斯公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"1923": "取得空军维京飞船合约"}
+    tags: [ch31, institution]
+    rel:
+      - ["institutions/vickers.md", "part_of", "20世纪20年代，英国航空公司维克斯（Vickers）成立了加拿大维克斯公司（Canadian Vickers），负责在第二次世界大战前生产大量的飞机。1923年，这家加拿大公司赢得了一份合约，向加拿大空军提供维克斯维京飞船（Vickers Viking flying boat）。该公司生产了部分自主设计的飞机，还合法制造了其他非自主研发的飞机。加拿大维克斯公司也对小型越野飞机感兴趣，并生产了一架“维克斯之星”（Vickers Vedette），于1926年投入生产。", "第31章 L158"]
+      - ["works/vickers-vedette.md", "creator_of", "20世纪20年代，英国航空公司维克斯（Vickers）成立了加拿大维克斯公司（Canadian Vickers），负责在第二次世界大战前生产大量的飞机。1923年，这家加拿大公司赢得了一份合约，向加拿大空军提供维克斯维京飞船（Vickers Viking flying boat）。该公司生产了部分自主设计的飞机，还合法制造了其他非自主研发的飞机。加拿大维克斯公司也对小型越野飞机感兴趣，并生产了一架“维克斯之星”（Vickers Vedette），于1926年投入生产。", "第31章 L158"]
+    note: ""
+
+  - slug: "vickers-vedette"
+    type: "work"
+    title: "维克斯之星飞机"
+    en: "Vickers Vedette"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-war-aviation"
+    role: "key_work"
+    loc: "第31章 L158"
+    desc: "加拿大维克斯1926年投产的小型越野用途飞机，属于公司本土产品探索。"
+    trans: {name_original: "Vickers Vedette", name_zh: "维克斯之星飞机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"投产": "1926"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/canadian-vickers.md", "created_by", "20世纪20年代，英国航空公司维克斯（Vickers）成立了加拿大维克斯公司（Canadian Vickers），负责在第二次世界大战前生产大量的飞机。1923年，这家加拿大公司赢得了一份合约，向加拿大空军提供维克斯维京飞船（Vickers Viking flying boat）。该公司生产了部分自主设计的飞机，还合法制造了其他非自主研发的飞机。加拿大维克斯公司也对小型越野飞机感兴趣，并生产了一架“维克斯之星”（Vickers Vedette），于1926年投入生产。", "第31章 L158"]
+    note: ""
+
+  - slug: "canada-car-foundry"
+    type: "institution"
+    title: "加拿大汽车铸造厂"
+    en: "Canada Car and Foundry"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-war-aviation"
+    role: "key_institution"
+    loc: "第31章 L160"
+    desc: "1938年聘麦吉尔为首席航空工程师的制造企业，研发高空性能良好的枫叶II训练机。"
+    trans: {name_original: "Canada Car and Foundry", name_zh: "加拿大汽车铸造厂", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/elsie-mcgill.md", "associated_person", "1938年，加拿大汽车铸造厂（Canada Car and Foundry）聘请了埃尔西·麦吉尔（Elsie McGill, 1905—1980）为其首席航空工程师，她是首位拥有该职位的女性。她的主要项目是枫叶II（Maple Leaf II），一种在高海拔地区性能优异的新型的训练飞机。麦吉尔仅仅改造了公司早期生产的训练飞机上的几个部件，却创造出了一个全新的设计。虽然，由于该飞机对更高素质的训练师提出了要求，因此并没有被加拿大空军采用，却在墨西哥得到了大量生产。它的特殊性能特别适用于许多情况各异的小型机场。", "第31章 L160"]
+      - ["works/maple-leaf-ii.md", "creator_of", "1938年，加拿大汽车铸造厂（Canada Car and Foundry）聘请了埃尔西·麦吉尔（Elsie McGill, 1905—1980）为其首席航空工程师，她是首位拥有该职位的女性。她的主要项目是枫叶II（Maple Leaf II），一种在高海拔地区性能优异的新型的训练飞机。麦吉尔仅仅改造了公司早期生产的训练飞机上的几个部件，却创造出了一个全新的设计。虽然，由于该飞机对更高素质的训练师提出了要求，因此并没有被加拿大空军采用，却在墨西哥得到了大量生产。它的特殊性能特别适用于许多情况各异的小型机场。", "第31章 L160"]
+    note: ""
+
+  - slug: "elsie-mcgill"
+    type: "person"
+    title: "埃尔西·麦吉尔"
+    en: "Elsie McGill"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-war-aviation"
+    role: "key_person"
+    loc: "第31章 L160"
+    desc: "1938年受聘首席航空工程师的女性，以少量部件改造提升枫叶II高空性能，作品未被加拿大空军采用却在墨西哥发展生产。"
+    trans: {name_original: "Elsie McGill", name_zh: "埃尔西·麦吉尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1905–1980", "源拼写": "Elsie McGill"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/canada-car-foundry.md", "associated_institution", "1938年，加拿大汽车铸造厂（Canada Car and Foundry）聘请了埃尔西·麦吉尔（Elsie McGill, 1905—1980）为其首席航空工程师，她是首位拥有该职位的女性。她的主要项目是枫叶II（Maple Leaf II），一种在高海拔地区性能优异的新型的训练飞机。麦吉尔仅仅改造了公司早期生产的训练飞机上的几个部件，却创造出了一个全新的设计。虽然，由于该飞机对更高素质的训练师提出了要求，因此并没有被加拿大空军采用，却在墨西哥得到了大量生产。它的特殊性能特别适用于许多情况各异的小型机场。", "第31章 L160"]
+      - ["works/maple-leaf-ii.md", "creator_of", "1938年，加拿大汽车铸造厂（Canada Car and Foundry）聘请了埃尔西·麦吉尔（Elsie McGill, 1905—1980）为其首席航空工程师，她是首位拥有该职位的女性。她的主要项目是枫叶II（Maple Leaf II），一种在高海拔地区性能优异的新型的训练飞机。麦吉尔仅仅改造了公司早期生产的训练飞机上的几个部件，却创造出了一个全新的设计。虽然，由于该飞机对更高素质的训练师提出了要求，因此并没有被加拿大空军采用，却在墨西哥得到了大量生产。它的特殊性能特别适用于许多情况各异的小型机场。", "第31章 L160"]
+    note: "首位女性职衔与墨西哥批产说法限定为源记述。"
+
+  - slug: "maple-leaf-ii"
+    type: "work"
+    title: "枫叶II训练飞机"
+    en: "Maple Leaf II"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-war-aviation"
+    role: "key_work"
+    loc: "第31章 L160"
+    desc: "以早期训练机改若干部件取得优良高空性能，但训练要求更高，原文记在墨西哥得以生产。"
+    trans: {name_original: "Maple Leaf II", name_zh: "枫叶II训练飞机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["persons/elsie-mcgill.md", "created_by", "1938年，加拿大汽车铸造厂（Canada Car and Foundry）聘请了埃尔西·麦吉尔（Elsie McGill, 1905—1980）为其首席航空工程师，她是首位拥有该职位的女性。她的主要项目是枫叶II（Maple Leaf II），一种在高海拔地区性能优异的新型的训练飞机。麦吉尔仅仅改造了公司早期生产的训练飞机上的几个部件，却创造出了一个全新的设计。虽然，由于该飞机对更高素质的训练师提出了要求，因此并没有被加拿大空军采用，却在墨西哥得到了大量生产。它的特殊性能特别适用于许多情况各异的小型机场。", "第31章 L160"]
+      - ["institutions/canada-car-foundry.md", "created_by", "1938年，加拿大汽车铸造厂（Canada Car and Foundry）聘请了埃尔西·麦吉尔（Elsie McGill, 1905—1980）为其首席航空工程师，她是首位拥有该职位的女性。她的主要项目是枫叶II（Maple Leaf II），一种在高海拔地区性能优异的新型的训练飞机。麦吉尔仅仅改造了公司早期生产的训练飞机上的几个部件，却创造出了一个全新的设计。虽然，由于该飞机对更高素质的训练师提出了要求，因此并没有被加拿大空军采用，却在墨西哥得到了大量生产。它的特殊性能特别适用于许多情况各异的小型机场。", "第31章 L160"]
+    note: ""
+
+  - slug: "trans-canada-airlines"
+    type: "institution"
+    title: "环加拿大航空"
+    en: "Trans-Canada Airlines"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-commercial-air"
+    role: "key_institution"
+    loc: "第31章 L162"
+    desc: "1937年议会成立的加拿大国家铁路子公司，初有两架客机，获豪在部长任内及战后的持续支持。"
+    trans: {name_original: "Trans-Canada Airlines", name_zh: "环加拿大航空", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1937"}
+    tags: [ch31, institution]
+    rel:
+      - ["institutions/canadian-national-railways.md", "part_of", "1937年，加拿大议会成立了第一家客运航空公司环加拿大航空（Trans-Canada Airlines）。它是加拿大国家铁路的一个子公司，成立之初，仅有两架客机。1935年，总理威廉·麦肯齐·金（Prime Minister William Mackenzie King）任命谷物升降机巨头C.D.豪为铁路和运河部部长，豪也是这家航空公司坚定的支持者。在担任部长期间，豪一直支持着该航空公司的业务，并持续到战后年代里该公司的扩张。", "第31章 L162"]
+      - ["persons/cd-howe.md", "associated_person", "1937年，加拿大议会成立了第一家客运航空公司环加拿大航空（Trans-Canada Airlines）。它是加拿大国家铁路的一个子公司，成立之初，仅有两架客机。1935年，总理威廉·麦肯齐·金（Prime Minister William Mackenzie King）任命谷物升降机巨头C.D.豪为铁路和运河部部长，豪也是这家航空公司坚定的支持者。在担任部长期间，豪一直支持着该航空公司的业务，并持续到战后年代里该公司的扩张。", "第31章 L162"]
+    note: "首家客运航空公司是底本概括，不扩大为排除此前全部航司的绝对事实。"
+
+  - slug: "canada-pavilion-paris-1937"
+    type: "work"
+    title: "1937年巴黎加拿大馆"
+    en: "Canadian Pavilion, Paris 1937"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-exhibitions"
+    role: "key_work"
+    loc: "第31章 L168"
+    desc: "由政府展览委员会在伦敦设计，似缩小混凝土谷仓并依附英国馆，现代家具展品与依附性国家形象并存。"
+    trans: {name_original: "Canadian Pavilion, Paris 1937", name_zh: "1937年巴黎加拿大馆", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年份": "1937"}
+    tags: [ch31, work]
+    note: ""
+
+  - slug: "canada-pavilion-new-york-1939"
+    type: "work"
+    title: "1939年纽约加拿大馆"
+    en: "Canadian Pavilion, New York 1939"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-exhibitions"
+    role: "key_work"
+    loc: "第31章 L170"
+    desc: "威廉姆斯建筑、克罗卡特展陈，以全景、动画地图、立体景观和蒙太奇吸引旅游商业，仍以资源而非制造产品为重点。"
+    trans: {name_original: "Canadian Pavilion, New York 1939", name_zh: "1939年纽约加拿大馆", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年份": "1939"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/wf-williams.md", "created_by", "而在1939年的纽约世界博览会上，加拿大馆看起来体面多了，它是独立式的，其内部设计更具有企图性，充分展示了加拿大人的日常生活和丰富的资源。威廉姆斯（W.F.Williams，生卒不详）设计了一个暂可称为现代主义风格的展馆，这种风格体现在入口处的四根柱子和整个建筑所呈现的直线的厚重体量上。内部展品是由詹姆斯·克罗卡特（James Crockart, 1885—1974）指导的，他是一名蒙特利尔的商业艺术家、画家和蚀刻师。展览将重点放在对全景图、动画地图、立体景观和蒙太奇照片的展示上，以期吸引更多美国游客和商人造访加拿大。其中有一幅大型彩色地图，或许反映了克罗卡特的蚀刻师背景，他用锃亮的铜金属描绘出航空路线、皇家骑警前哨所、田野和矿区。但在展览上几乎没有展示工业产品。", "第31章 L170"]
+      - ["persons/james-crockart.md", "created_by", "而在1939年的纽约世界博览会上，加拿大馆看起来体面多了，它是独立式的，其内部设计更具有企图性，充分展示了加拿大人的日常生活和丰富的资源。威廉姆斯（W.F.Williams，生卒不详）设计了一个暂可称为现代主义风格的展馆，这种风格体现在入口处的四根柱子和整个建筑所呈现的直线的厚重体量上。内部展品是由詹姆斯·克罗卡特（James Crockart, 1885—1974）指导的，他是一名蒙特利尔的商业艺术家、画家和蚀刻师。展览将重点放在对全景图、动画地图、立体景观和蒙太奇照片的展示上，以期吸引更多美国游客和商人造访加拿大。其中有一幅大型彩色地图，或许反映了克罗卡特的蚀刻师背景，他用锃亮的铜金属描绘出航空路线、皇家骑警前哨所、田野和矿区。但在展览上几乎没有展示工业产品。", "第31章 L170"]
+    note: ""
+
+  - slug: "wf-williams"
+    type: "person"
+    title: "W.F.威廉姆斯"
+    en: "W. F. Williams"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-exhibitions"
+    role: "key_person"
+    loc: "第31章 L170"
+    desc: "设计1939年纽约加拿大独立展馆的建筑师，以入口四柱与直线厚重体量作现代主义表达。"
+    trans: {name_original: "W. F. Williams", name_zh: "W.F.威廉姆斯", name_original_language: "English", translation_status: "inferred"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["works/canada-pavilion-new-york-1939.md", "creator_of", "而在1939年的纽约世界博览会上，加拿大馆看起来体面多了，它是独立式的，其内部设计更具有企图性，充分展示了加拿大人的日常生活和丰富的资源。威廉姆斯（W.F.Williams，生卒不详）设计了一个暂可称为现代主义风格的展馆，这种风格体现在入口处的四根柱子和整个建筑所呈现的直线的厚重体量上。内部展品是由詹姆斯·克罗卡特（James Crockart, 1885—1974）指导的，他是一名蒙特利尔的商业艺术家、画家和蚀刻师。展览将重点放在对全景图、动画地图、立体景观和蒙太奇照片的展示上，以期吸引更多美国游客和商人造访加拿大。其中有一幅大型彩色地图，或许反映了克罗卡特的蚀刻师背景，他用锃亮的铜金属描绘出航空路线、皇家骑警前哨所、田野和矿区。但在展览上几乎没有展示工业产品。", "第31章 L170"]
+    note: ""
+
+  - slug: "james-crockart"
+    type: "person"
+    title: "詹姆斯·克罗卡特"
+    en: "James Crockart"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-exhibitions"
+    role: "key_person"
+    loc: "第31章 L170"
+    desc: "蒙特利尔商业艺术家、画家与蚀刻师，主持纽约加拿大馆陈列，以铜制彩色地图及多种视觉媒介呈现国家资源。"
+    trans: {name_original: "James Crockart", name_zh: "詹姆斯·克罗卡特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1885–1974"}
+    tags: [ch31, person]
+    rel:
+      - ["works/canada-pavilion-new-york-1939.md", "creator_of", "而在1939年的纽约世界博览会上，加拿大馆看起来体面多了，它是独立式的，其内部设计更具有企图性，充分展示了加拿大人的日常生活和丰富的资源。威廉姆斯（W.F.Williams，生卒不详）设计了一个暂可称为现代主义风格的展馆，这种风格体现在入口处的四根柱子和整个建筑所呈现的直线的厚重体量上。内部展品是由詹姆斯·克罗卡特（James Crockart, 1885—1974）指导的，他是一名蒙特利尔的商业艺术家、画家和蚀刻师。展览将重点放在对全景图、动画地图、立体景观和蒙太奇照片的展示上，以期吸引更多美国游客和商人造访加拿大。其中有一幅大型彩色地图，或许反映了克罗卡特的蚀刻师背景，他用锃亮的铜金属描绘出航空路线、皇家骑警前哨所、田野和矿区。但在展览上几乎没有展示工业产品。", "第31章 L170"]
+    note: ""
+
+  - slug: "canada-resource-exhibition-gap"
+    type: "term"
+    title: "加拿大资源展示与制造能力落差"
+    en: "Canadian resource-display manufacturing gap"
+    sub_type: "design_concept"
+    sec: "ch31.S02"
+    topic: "ch31-s02-exhibitions"
+    role: "key_term"
+    loc: "第31章 L172"
+    desc: "纽约展览集中矿业农业林业，评论者认为不足以呈现农机、铁路、无线电与航空设计突破及制造潜力。"
+    trans: {name_original: "Canadian resource-display manufacturing gap", name_zh: "加拿大资源展示与制造能力落差", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, term]
+    rel:
+      - ["works/canada-pavilion-new-york-1939.md", "has_subject", "第二展厅主要展出了加拿大的自然资源和主要产业，如矿业、农业、林业等。评论家抱怨道：这些展品已经过时，没能足够代表当代的加拿大。最重要的事实是，尽管日益活跃的制造业在农具、铁路发动机、无线电和飞机设计上取得了重大突破，但加拿大在纽约的展品却没有强调本国并非只是一个资源国，而是作为制造业大国的潜在竞争力。", "第31章 L172"]
+    note: ""
+
+  - slug: "anson-mckim"
+    type: "person"
+    title: "安·麦基姆"
+    en: "Anson McKim"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-advertising"
+    role: "key_person"
+    loc: "第31章 L176"
+    desc: "1889年在蒙特利尔建立加拿大早期广告公司的经营者。"
+    trans: {name_original: "Anson McKim", name_zh: "安·麦基姆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1855–1917"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/a-mckim-company.md", "creator_of", "列。虽然海报和广告牌在一定程度上也被广告商所使用，但报刊和杂志仍是广告传播的主要渠道。那些来自国外的产品，如口香糖和家电也得到广泛宣传，其中有些广告是美国广告公司出品的。1889年，安·麦基姆（Anson McKim, 1855—1917）创立了加拿大首家广告公司。起初，这家位于蒙特利尔的公司被称为麦肯公司（A. McKim and Company）。20多年后，在同一座城市中，弗朗索瓦-埃米尔·丰丹（François-Émile Fontaine，生卒不详）创办了加拿大广告有限公司（Canadian Advertising Agency Ltd）。", "第31章 L176"]
+    note: ""
+
+  - slug: "a-mckim-company"
+    type: "institution"
+    title: "麦基姆广告公司"
+    en: "A. McKim and Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-advertising"
+    role: "key_institution"
+    loc: "第31章 L176"
+    desc: "1889年蒙特利尔创办的广告机构，原文称加拿大首家，参与报刊主导的商业传播。"
+    trans: {name_original: "A. McKim and Company", name_zh: "麦基姆广告公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1889"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/anson-mckim.md", "created_by", "列。虽然海报和广告牌在一定程度上也被广告商所使用，但报刊和杂志仍是广告传播的主要渠道。那些来自国外的产品，如口香糖和家电也得到广泛宣传，其中有些广告是美国广告公司出品的。1889年，安·麦基姆（Anson McKim, 1855—1917）创立了加拿大首家广告公司。起初，这家位于蒙特利尔的公司被称为麦肯公司（A. McKim and Company）。20多年后，在同一座城市中，弗朗索瓦-埃米尔·丰丹（François-Émile Fontaine，生卒不详）创办了加拿大广告有限公司（Canadian Advertising Agency Ltd）。", "第31章 L176"]
+    note: ""
+
+  - slug: "francois-emile-fontaine"
+    type: "person"
+    title: "弗朗索瓦-埃米尔·丰丹"
+    en: "François-Émile Fontaine"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-advertising"
+    role: "key_person"
+    loc: "第31章 L176"
+    desc: "麦基姆创业二十余年后在蒙特利尔创加拿大广告有限公司的经营者。"
+    trans: {name_original: "François-Émile Fontaine", name_zh: "弗朗索瓦-埃米尔·丰丹", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/canadian-advertising-agency.md", "creator_of", "列。虽然海报和广告牌在一定程度上也被广告商所使用，但报刊和杂志仍是广告传播的主要渠道。那些来自国外的产品，如口香糖和家电也得到广泛宣传，其中有些广告是美国广告公司出品的。1889年，安·麦基姆（Anson McKim, 1855—1917）创立了加拿大首家广告公司。起初，这家位于蒙特利尔的公司被称为麦肯公司（A. McKim and Company）。20多年后，在同一座城市中，弗朗索瓦-埃米尔·丰丹（François-Émile Fontaine，生卒不详）创办了加拿大广告有限公司（Canadian Advertising Agency Ltd）。", "第31章 L176"]
+    note: ""
+
+  - slug: "canadian-advertising-agency"
+    type: "institution"
+    title: "加拿大广告有限公司"
+    en: "Canadian Advertising Agency Ltd"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-advertising"
+    role: "key_institution"
+    loc: "第31章 L176"
+    desc: "丰丹在蒙特利尔创办的广告机构，承接全国商品与报刊传播市场。"
+    trans: {name_original: "Canadian Advertising Agency Ltd", name_zh: "加拿大广告有限公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/francois-emile-fontaine.md", "created_by", "列。虽然海报和广告牌在一定程度上也被广告商所使用，但报刊和杂志仍是广告传播的主要渠道。那些来自国外的产品，如口香糖和家电也得到广泛宣传，其中有些广告是美国广告公司出品的。1889年，安·麦基姆（Anson McKim, 1855—1917）创立了加拿大首家广告公司。起初，这家位于蒙特利尔的公司被称为麦肯公司（A. McKim and Company）。20多年后，在同一座城市中，弗朗索瓦-埃米尔·丰丹（François-Émile Fontaine，生卒不详）创办了加拿大广告有限公司（Canadian Advertising Agency Ltd）。", "第31章 L176"]
+    note: ""
+
+  - slug: "canada-standard-advertising-plates"
+    type: "procedure"
+    title: "加拿大广告整版印模标准化"
+    en: "Canadian advertising plate standardization"
+    sub_type: "design_procedure"
+    sec: "ch31.S02"
+    topic: "ch31-s02-advertising"
+    role: "key_procedure"
+    loc: "第31章 L178"
+    desc: "广告公司自行编排整版，以电铸版后继纸浆模铅版分发，保证各地媒体呈现一致，减少当地排字造成的杂乱。"
+    trans: {name_original: "Canadian advertising plate standardization", name_zh: "加拿大广告整版印模标准化", name_original_language: "English", translation_status: "inferred"}
+    fields: {"技术": "electrotype、stereotype"}
+    tags: [ch31, procedure]
+    note: ""
+
+  - slug: "war-poster-service-canada"
+    type: "institution"
+    title: "加拿大战争海报服务部门"
+    en: "War Poster Service"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-advertising"
+    role: "key_institution"
+    loc: "第31章 L180"
+    desc: "一战期间为协调参差不齐的战争海报质量而建立的政府服务，招兵、债券、生产与公民支持构成传播需求。"
+    trans: {name_original: "War Poster Service", name_zh: "加拿大战争海报服务部门", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"背景": "第一次世界大战"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "arthur-hider"
+    type: "person"
+    title: "亚瑟·黑德"
+    en: "Arthur Hider"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-advertising"
+    role: "key_person"
+    loc: "第31章 L182"
+    desc: "现实主义画家、战争海报艺术家，后为黑马啤酒作叙事广告牌插画。"
+    trans: {name_original: "Arthur Hider", name_zh: "亚瑟·黑德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"源列生卒": "1879–1952", "源内矛盾": "称1870年代随父母移民，早于列示生年"}
+    tags: [ch31, person]
+    rel:
+      - ["works/hider-black-horse-ad.md", "creator_of", "一战过后，海报在产品广告领域运用不多，并被广告牌所取代，这也标志着汽车的日益增长。在两次世界大战期间，无论是产品海报还是广告牌都没有任何新的突破。烟草、饼干和啤酒的广告牌通常以产品加包装或瓶身的方式展示。这些物品被植入到人们吸烟、就餐或饮酒的传统故事场景中。就此而言，这些广告深受美国广告公司影响，而美国广告牌通常是成排安置在国家高速公路上的。亚瑟·黑德为黑马啤酒（Black Horse Ale）设计的广告牌插图描绘了几位“鉴赏家”正在欣赏一幅黑马画作的场景，显然，黑马画作成为了同名啤酒的替代品。最具标志性的广告牌插画是由美国插画家詹姆斯·C.莱恩德克（James C. Leyendecker）绘制的：他将箭领人（Arrow Collar men）画成了加拿大人。美式插画风格的一个罕见例外是拉乌尔·博宁（Raoul Bonin, 1904—1949）的一些设计，他是一名法裔加拿大设计师，曾在20世纪30年代初与卡桑德尔（A.M.Cassandre）在巴黎合作过一段时间。博宁或许是加拿大首位采取概念方法来设计海报的平面设计师。", "第31章 L184"]
+    note: "保留生卒与移民年代冲突，不校定唯一年。"
+
+  - slug: "arthur-keelor"
+    type: "person"
+    title: "亚瑟·基龙"
+    en: "Arthur Keelor"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-advertising"
+    role: "key_person"
+    loc: "第31章 L182"
+    desc: "原文列举的一战加拿大海报艺术家。"
+    trans: {name_original: "Arthur Keelor", name_zh: "亚瑟·基龙", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    note: ""
+
+  - slug: "malcom-gibson"
+    type: "person"
+    title: "马尔科姆·吉布森"
+    en: "Malcom Gibson"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-advertising"
+    role: "key_person"
+    loc: "第31章 L182"
+    desc: "原文列举的一战加拿大海报艺术家。"
+    trans: {name_original: "Malcom Gibson", name_zh: "马尔科姆·吉布森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    note: ""
+
+  - slug: "hider-black-horse-ad"
+    type: "work"
+    title: "黑德黑马啤酒鉴赏家广告"
+    en: "Black Horse Ale connoisseurs advertisement"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-advertising"
+    role: "key_work"
+    loc: "第31章 L184"
+    desc: "以几位鉴赏家观看黑马画作的叙事情境，将黑马图像替代同名啤酒来宣传。"
+    trans: {name_original: "Black Horse Ale connoisseurs advertisement", name_zh: "黑德黑马啤酒鉴赏家广告", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["persons/arthur-hider.md", "created_by", "一战过后，海报在产品广告领域运用不多，并被广告牌所取代，这也标志着汽车的日益增长。在两次世界大战期间，无论是产品海报还是广告牌都没有任何新的突破。烟草、饼干和啤酒的广告牌通常以产品加包装或瓶身的方式展示。这些物品被植入到人们吸烟、就餐或饮酒的传统故事场景中。就此而言，这些广告深受美国广告公司影响，而美国广告牌通常是成排安置在国家高速公路上的。亚瑟·黑德为黑马啤酒（Black Horse Ale）设计的广告牌插图描绘了几位“鉴赏家”正在欣赏一幅黑马画作的场景，显然，黑马画作成为了同名啤酒的替代品。最具标志性的广告牌插画是由美国插画家詹姆斯·C.莱恩德克（James C. Leyendecker）绘制的：他将箭领人（Arrow Collar men）画成了加拿大人。美式插画风格的一个罕见例外是拉乌尔·博宁（Raoul Bonin, 1904—1949）的一些设计，他是一名法裔加拿大设计师，曾在20世纪30年代初与卡桑德尔（A.M.Cassandre）在巴黎合作过一段时间。博宁或许是加拿大首位采取概念方法来设计海报的平面设计师。", "第31章 L184"]
+    note: ""
+
+  - slug: "raoul-bonin"
+    type: "person"
+    title: "拉乌尔·博宁"
+    en: "Raoul Bonin"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-advertising"
+    role: "key_person"
+    loc: "第31章 L184"
+    desc: "1930年代初与卡桑德尔在巴黎合作的法裔加拿大设计师，较早采用概念方法设计海报。"
+    trans: {name_original: "Raoul Bonin", name_zh: "拉乌尔·博宁", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1904–1949", "异译": "劳昂·博宁"}
+    tags: [ch31, person]
+    rel:
+      - ["persons/a-m-cassandre.md", "associated_person", "一战过后，海报在产品广告领域运用不多，并被广告牌所取代，这也标志着汽车的日益增长。在两次世界大战期间，无论是产品海报还是广告牌都没有任何新的突破。烟草、饼干和啤酒的广告牌通常以产品加包装或瓶身的方式展示。这些物品被植入到人们吸烟、就餐或饮酒的传统故事场景中。就此而言，这些广告深受美国广告公司影响，而美国广告牌通常是成排安置在国家高速公路上的。亚瑟·黑德为黑马啤酒（Black Horse Ale）设计的广告牌插图描绘了几位“鉴赏家”正在欣赏一幅黑马画作的场景，显然，黑马画作成为了同名啤酒的替代品。最具标志性的广告牌插画是由美国插画家詹姆斯·C.莱恩德克（James C. Leyendecker）绘制的：他将箭领人（Arrow Collar men）画成了加拿大人。美式插画风格的一个罕见例外是拉乌尔·博宁（Raoul Bonin, 1904—1949）的一些设计，他是一名法裔加拿大设计师，曾在20世纪30年代初与卡桑德尔（A.M.Cassandre）在巴黎合作过一段时间。博宁或许是加拿大首位采取概念方法来设计海报的平面设计师。", "第31章 L184"]
+    note: "可能首位的措辞保留，不写成无条件第一。"

@@ -1,0 +1,419 @@
+  - slug: "eliezer-ben-yehuda"
+    type: "person"
+    title: "埃利泽·本·耶胡达"
+    en: "Eliezer Ben Yehuda"
+    sub_type: "historical_person"
+    sec: "ch32.S14"
+    topic: "ch32-s14-language"
+    role: "key_person"
+    loc: "第32章 L629"
+    desc: "1858—1922，立陶宛移民，推动希伯来语成为日常沟通与世俗书写语言。"
+    trans: {name_original: "Eliezer Ben Yehuda", name_zh: "埃利泽·本·耶胡达", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1858—1922，立陶宛移民，推动希伯来语成为日常沟通与世俗书写语言。"}
+    tags: [ch32, person]
+    note: ""
+
+  - slug: "hebrew-typewriters"
+    type: "work"
+    title: "早期希伯来语打字机"
+    en: "Early Hebrew typewriters"
+    sub_type: "design_work"
+    sec: "ch32.S14"
+    topic: "ch32-s14-language"
+    role: "key_work"
+    loc: "第32章 L629"
+    desc: "德国Wanderer-Werke1914年及美国Remington30年代市场产品，连接语言使用和机械书写。"
+    trans: {name_original: "Early Hebrew typewriters", name_zh: "早期希伯来语打字机", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "德国Wanderer-Werke1914年及美国Remington30年代市场产品，连接语言使用和机械书写。"}
+    tags: [ch32, work]
+    note: ""
+
+  - slug: "raphael-frank"
+    type: "person"
+    title: "拉斐尔·弗兰克"
+    en: "Raphael Frank"
+    sub_type: "historical_person"
+    sec: "ch32.S14"
+    topic: "ch32-s14-frank"
+    role: "key_person"
+    loc: "第32章 L639"
+    desc: "为莱比锡Rühl铸字厂设计Frank-Rühl，调整19世纪字形笔画对比，源亦归其设计Miryam。"
+    trans: {name_original: "Raphael Frank", name_zh: "拉斐尔·弗兰克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "为莱比锡Rühl铸字厂设计Frank-Rühl，调整19世纪字形笔画对比，源亦归其设计Miryam。"}
+    tags: [ch32, person]
+    rel:
+      - ["works/frank-ruhl-typeface.md", "creator_of", "Frank-Rühl 是早期对印刷字体进行的改革，这是 1908 年由拉斐尔·弗兰克（Raphael Frank，生卒不详）为莱比锡城的 Rühl Schriftgiesserei 设计的字体，1918 年被贝特霍尔铸造厂（Berthold Foundry）收购（图 32.39）。Frank-Rühl 字体改正了 19 世纪希伯来字体横竖笔画的极大反差，创造出了带有圆形衬线的更加流畅的字体。一些人认为这一字体受到了新艺术字体的流线型设计影响，然而 Frank-Rühl 摆脱了格式化的因袭，并成为在德国、巴勒斯坦和以色列多年来广泛使用的希伯来字体。", "第32章 L639"]
+    note: ""
+
+  - slug: "ruhl-schriftgiesserei"
+    type: "institution"
+    title: "Rühl铸字厂"
+    en: "Rühl Schriftgiesserei"
+    sub_type: "organization"
+    sec: "ch32.S14"
+    topic: "ch32-s14-frank"
+    role: "key_institution"
+    loc: "第32章 L639"
+    desc: "莱比锡铸字厂，1908年Frank-Rühl客户，原稿称1918年被贝特霍尔收购。"
+    trans: {name_original: "Rühl Schriftgiesserei", name_zh: "Rühl铸字厂", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "莱比锡铸字厂，1908年Frank-Rühl客户，原稿称1918年被贝特霍尔收购。"}
+    tags: [ch32, institution]
+    rel:
+      - ["institutions/berthold-foundry.md", "merged_into", "Frank-Rühl 是早期对印刷字体进行的改革，这是 1908 年由拉斐尔·弗兰克（Raphael Frank，生卒不详）为莱比锡城的 Rühl Schriftgiesserei 设计的字体，1918 年被贝特霍尔铸造厂（Berthold Foundry）收购（图 32.39）。Frank-Rühl 字体改正了 19 世纪希伯来字体横竖笔画的极大反差，创造出了带有圆形衬线的更加流畅的字体。一些人认为这一字体受到了新艺术字体的流线型设计影响，然而 Frank-Rühl 摆脱了格式化的因袭，并成为在德国、巴勒斯坦和以色列多年来广泛使用的希伯来字体。", "第32章 L639"]
+    note: ""
+
+  - slug: "frank-ruhl-typeface"
+    type: "work"
+    title: "Frank-Rühl字体"
+    en: "Frank-Rühl"
+    sub_type: "design_work"
+    sec: "ch32.S14"
+    topic: "ch32-s14-frank"
+    role: "key_work"
+    loc: "第32章 L639"
+    desc: "1908年设计，减少横竖笔画极端反差、采用圆润衬线，在德国、巴勒斯坦与以色列长期使用。"
+    trans: {name_original: "Frank-Rühl", name_zh: "Frank-Rühl字体", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1908年设计，减少横竖笔画极端反差、采用圆润衬线，在德国、巴勒斯坦与以色列长期使用。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/raphael-frank.md", "created_by", "Frank-Rühl 是早期对印刷字体进行的改革，这是 1908 年由拉斐尔·弗兰克（Raphael Frank，生卒不详）为莱比锡城的 Rühl Schriftgiesserei 设计的字体，1918 年被贝特霍尔铸造厂（Berthold Foundry）收购（图 32.39）。Frank-Rühl 字体改正了 19 世纪希伯来字体横竖笔画的极大反差，创造出了带有圆形衬线的更加流畅的字体。一些人认为这一字体受到了新艺术字体的流线型设计影响，然而 Frank-Rühl 摆脱了格式化的因袭，并成为在德国、巴勒斯坦和以色列多年来广泛使用的希伯来字体。", "第32章 L639"]
+      - ["institutions/ruhl-schriftgiesserei.md", "commissioned_by", "Frank-Rühl 是早期对印刷字体进行的改革，这是 1908 年由拉斐尔·弗兰克（Raphael Frank，生卒不详）为莱比锡城的 Rühl Schriftgiesserei 设计的字体，1918 年被贝特霍尔铸造厂（Berthold Foundry）收购（图 32.39）。Frank-Rühl 字体改正了 19 世纪希伯来字体横竖笔画的极大反差，创造出了带有圆形衬线的更加流畅的字体。一些人认为这一字体受到了新艺术字体的流线型设计影响，然而 Frank-Rühl 摆脱了格式化的因袭，并成为在德国、巴勒斯坦和以色列多年来广泛使用的希伯来字体。", "第32章 L639"]
+    note: ""
+
+  - slug: "francesca-baruch"
+    type: "person"
+    title: "弗朗西斯卡·巴鲁克"
+    en: "Francesca Baruch"
+    sub_type: "historical_person"
+    sec: "ch32.S14"
+    topic: "ch32-s14-baruch"
+    role: "key_person"
+    loc: "第32章 L641"
+    desc: "1901—1989，柏林图形刻字训练、1933年移居，设计Stam和Schocken-Baruch，分别参照不同犹太字形传统。"
+    trans: {name_original: "Francesca Baruch", name_zh: "弗朗西斯卡·巴鲁克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1901—1989，柏林图形刻字训练、1933年移居，设计Stam和Schocken-Baruch，分别参照不同犹太字形传统。"}
+    tags: [ch32, person]
+    rel:
+      - ["works/stam-typeface.md", "creator_of", "贝特霍尔铸造厂（Berthold Foundry）推出了许多希伯来字体，其中包括斯塔姆（Stam），这种字体是对早期德系犹太风格的回归，设计者弗朗西斯卡·巴鲁克（Francesca Baruch, 1901—1989）在柏林的艺术学院（Kunstgewerbeschule）学习图形设计和刻字，1933年移民巴勒斯坦。20世纪20年代期间，巴鲁克在德国的出版社（Schocken Verlag）工作，出版社是一位犹太人开设的，出版了一些希伯来文本，以及使用德语和希伯来语写成的双语文本。为出版社工作时，她在早期意大利画家们的西班牙系犹太人字母的基础上设计了 Schocken-Baruch 字体，而并不是基于阿什肯纳兹犹太人（Ashkenazic）字母的斯塔姆字体。弗兰克（Frank）和巴鲁克（Baruch）的字体代表现代希伯来字体设计的两个趋势，即保留衬线字体（serifs）和借鉴传统希伯来字母。然而，Frank-Rühl 字体与斯坦利·莫里森（Stanley Morison）设计的罗马字体（Times Roman）相比，也具有重要意义。Frank-Rühl 字体并不是直接从历史起源发展来的，弗朗西斯卡·巴鲁克设计的字体也是如此。", "第32章 L641"]
+      - ["works/schocken-baruch-typeface.md", "creator_of", "贝特霍尔铸造厂（Berthold Foundry）推出了许多希伯来字体，其中包括斯塔姆（Stam），这种字体是对早期德系犹太风格的回归，设计者弗朗西斯卡·巴鲁克（Francesca Baruch, 1901—1989）在柏林的艺术学院（Kunstgewerbeschule）学习图形设计和刻字，1933年移民巴勒斯坦。20世纪20年代期间，巴鲁克在德国的出版社（Schocken Verlag）工作，出版社是一位犹太人开设的，出版了一些希伯来文本，以及使用德语和希伯来语写成的双语文本。为出版社工作时，她在早期意大利画家们的西班牙系犹太人字母的基础上设计了 Schocken-Baruch 字体，而并不是基于阿什肯纳兹犹太人（Ashkenazic）字母的斯塔姆字体。弗兰克（Frank）和巴鲁克（Baruch）的字体代表现代希伯来字体设计的两个趋势，即保留衬线字体（serifs）和借鉴传统希伯来字母。然而，Frank-Rühl 字体与斯坦利·莫里森（Stanley Morison）设计的罗马字体（Times Roman）相比，也具有重要意义。Frank-Rühl 字体并不是直接从历史起源发展来的，弗朗西斯卡·巴鲁克设计的字体也是如此。", "第32章 L641"]
+      - ["institutions/schocken-verlag.md", "associated_institution", "贝特霍尔铸造厂（Berthold Foundry）推出了许多希伯来字体，其中包括斯塔姆（Stam），这种字体是对早期德系犹太风格的回归，设计者弗朗西斯卡·巴鲁克（Francesca Baruch, 1901—1989）在柏林的艺术学院（Kunstgewerbeschule）学习图形设计和刻字，1933年移民巴勒斯坦。20世纪20年代期间，巴鲁克在德国的出版社（Schocken Verlag）工作，出版社是一位犹太人开设的，出版了一些希伯来文本，以及使用德语和希伯来语写成的双语文本。为出版社工作时，她在早期意大利画家们的西班牙系犹太人字母的基础上设计了 Schocken-Baruch 字体，而并不是基于阿什肯纳兹犹太人（Ashkenazic）字母的斯塔姆字体。弗兰克（Frank）和巴鲁克（Baruch）的字体代表现代希伯来字体设计的两个趋势，即保留衬线字体（serifs）和借鉴传统希伯来字母。然而，Frank-Rühl 字体与斯坦利·莫里森（Stanley Morison）设计的罗马字体（Times Roman）相比，也具有重要意义。Frank-Rühl 字体并不是直接从历史起源发展来的，弗朗西斯卡·巴鲁克设计的字体也是如此。", "第32章 L641"]
+    note: ""
+
+  - slug: "stam-typeface"
+    type: "work"
+    title: "Stam字体"
+    en: "Stam"
+    sub_type: "design_work"
+    sec: "ch32.S14"
+    topic: "ch32-s14-baruch"
+    role: "key_work"
+    loc: "第32章 L641"
+    desc: "贝特霍尔推出、巴鲁克设计，回归早期德系犹太字形。"
+    trans: {name_original: "Stam", name_zh: "Stam字体", name_original_language: "Hebrew", translation_status: "confirmed"}
+    fields: {"本章范围": "贝特霍尔推出、巴鲁克设计，回归早期德系犹太字形。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/francesca-baruch.md", "created_by", "贝特霍尔铸造厂（Berthold Foundry）推出了许多希伯来字体，其中包括斯塔姆（Stam），这种字体是对早期德系犹太风格的回归，设计者弗朗西斯卡·巴鲁克（Francesca Baruch, 1901—1989）在柏林的艺术学院（Kunstgewerbeschule）学习图形设计和刻字，1933年移民巴勒斯坦。20世纪20年代期间，巴鲁克在德国的出版社（Schocken Verlag）工作，出版社是一位犹太人开设的，出版了一些希伯来文本，以及使用德语和希伯来语写成的双语文本。为出版社工作时，她在早期意大利画家们的西班牙系犹太人字母的基础上设计了 Schocken-Baruch 字体，而并不是基于阿什肯纳兹犹太人（Ashkenazic）字母的斯塔姆字体。弗兰克（Frank）和巴鲁克（Baruch）的字体代表现代希伯来字体设计的两个趋势，即保留衬线字体（serifs）和借鉴传统希伯来字母。然而，Frank-Rühl 字体与斯坦利·莫里森（Stanley Morison）设计的罗马字体（Times Roman）相比，也具有重要意义。Frank-Rühl 字体并不是直接从历史起源发展来的，弗朗西斯卡·巴鲁克设计的字体也是如此。", "第32章 L641"]
+      - ["institutions/berthold-foundry.md", "published_by", "贝特霍尔铸造厂（Berthold Foundry）推出了许多希伯来字体，其中包括斯塔姆（Stam），这种字体是对早期德系犹太风格的回归，设计者弗朗西斯卡·巴鲁克（Francesca Baruch, 1901—1989）在柏林的艺术学院（Kunstgewerbeschule）学习图形设计和刻字，1933年移民巴勒斯坦。20世纪20年代期间，巴鲁克在德国的出版社（Schocken Verlag）工作，出版社是一位犹太人开设的，出版了一些希伯来文本，以及使用德语和希伯来语写成的双语文本。为出版社工作时，她在早期意大利画家们的西班牙系犹太人字母的基础上设计了 Schocken-Baruch 字体，而并不是基于阿什肯纳兹犹太人（Ashkenazic）字母的斯塔姆字体。弗兰克（Frank）和巴鲁克（Baruch）的字体代表现代希伯来字体设计的两个趋势，即保留衬线字体（serifs）和借鉴传统希伯来字母。然而，Frank-Rühl 字体与斯坦利·莫里森（Stanley Morison）设计的罗马字体（Times Roman）相比，也具有重要意义。Frank-Rühl 字体并不是直接从历史起源发展来的，弗朗西斯卡·巴鲁克设计的字体也是如此。", "第32章 L641"]
+    note: ""
+
+  - slug: "schocken-verlag"
+    type: "institution"
+    title: "朔肯出版社"
+    en: "Schocken Verlag"
+    sub_type: "organization"
+    sec: "ch32.S14"
+    topic: "ch32-s14-baruch"
+    role: "key_institution"
+    loc: "第32章 L641"
+    desc: "德国犹太出版社，出版希伯来及德希双语文本，巴鲁克为其开发字体。"
+    trans: {name_original: "Schocken Verlag", name_zh: "朔肯出版社", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "德国犹太出版社，出版希伯来及德希双语文本，巴鲁克为其开发字体。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "schocken-baruch-typeface"
+    type: "work"
+    title: "Schocken-Baruch字体"
+    en: "Schocken-Baruch"
+    sub_type: "design_work"
+    sec: "ch32.S14"
+    topic: "ch32-s14-baruch"
+    role: "key_work"
+    loc: "第32章 L641"
+    desc: "巴鲁克从意大利早期西班牙系犹太字母传统发展，区别于Stam的德系来源。"
+    trans: {name_original: "Schocken-Baruch", name_zh: "Schocken-Baruch字体", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "巴鲁克从意大利早期西班牙系犹太字母传统发展，区别于Stam的德系来源。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/francesca-baruch.md", "created_by", "贝特霍尔铸造厂（Berthold Foundry）推出了许多希伯来字体，其中包括斯塔姆（Stam），这种字体是对早期德系犹太风格的回归，设计者弗朗西斯卡·巴鲁克（Francesca Baruch, 1901—1989）在柏林的艺术学院（Kunstgewerbeschule）学习图形设计和刻字，1933年移民巴勒斯坦。20世纪20年代期间，巴鲁克在德国的出版社（Schocken Verlag）工作，出版社是一位犹太人开设的，出版了一些希伯来文本，以及使用德语和希伯来语写成的双语文本。为出版社工作时，她在早期意大利画家们的西班牙系犹太人字母的基础上设计了 Schocken-Baruch 字体，而并不是基于阿什肯纳兹犹太人（Ashkenazic）字母的斯塔姆字体。弗兰克（Frank）和巴鲁克（Baruch）的字体代表现代希伯来字体设计的两个趋势，即保留衬线字体（serifs）和借鉴传统希伯来字母。然而，Frank-Rühl 字体与斯坦利·莫里森（Stanley Morison）设计的罗马字体（Times Roman）相比，也具有重要意义。Frank-Rühl 字体并不是直接从历史起源发展来的，弗朗西斯卡·巴鲁克设计的字体也是如此。", "第32章 L641"]
+      - ["institutions/schocken-verlag.md", "commissioned_by", "贝特霍尔铸造厂（Berthold Foundry）推出了许多希伯来字体，其中包括斯塔姆（Stam），这种字体是对早期德系犹太风格的回归，设计者弗朗西斯卡·巴鲁克（Francesca Baruch, 1901—1989）在柏林的艺术学院（Kunstgewerbeschule）学习图形设计和刻字，1933年移民巴勒斯坦。20世纪20年代期间，巴鲁克在德国的出版社（Schocken Verlag）工作，出版社是一位犹太人开设的，出版了一些希伯来文本，以及使用德语和希伯来语写成的双语文本。为出版社工作时，她在早期意大利画家们的西班牙系犹太人字母的基础上设计了 Schocken-Baruch 字体，而并不是基于阿什肯纳兹犹太人（Ashkenazic）字母的斯塔姆字体。弗兰克（Frank）和巴鲁克（Baruch）的字体代表现代希伯来字体设计的两个趋势，即保留衬线字体（serifs）和借鉴传统希伯来字母。然而，Frank-Rühl 字体与斯坦利·莫里森（Stanley Morison）设计的罗马字体（Times Roman）相比，也具有重要意义。Frank-Rühl 字体并不是直接从历史起源发展来的，弗朗西斯卡·巴鲁克设计的字体也是如此。", "第32章 L641"]
+    note: ""
+
+  - slug: "hebrew-avant-garde-sans-serif"
+    type: "term"
+    title: "希伯来先锋无衬线字形"
+    en: "Hebrew avant-garde sans serif"
+    sub_type: "design_concept"
+    sec: "ch32.S14"
+    topic: "ch32-s14-haim"
+    role: "key_term"
+    loc: "第32章 L643"
+    desc: "粗细均匀与几何构字受到欧洲先锋字母实验推动，商业印刷扩大了其世俗应用。"
+    trans: {name_original: "Hebrew avant-garde sans serif", name_zh: "希伯来先锋无衬线字形", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "粗细均匀与几何构字受到欧洲先锋字母实验推动，商业印刷扩大了其世俗应用。"}
+    tags: [ch32, term]
+    note: "不是断言所有无衬线字体都源自同一学校或设计者。"
+
+  - slug: "ha-mahar"
+    type: "publication"
+    title: "《明天》（哈梅瑞）"
+    en: "Ha Mahar"
+    sub_type: "publication"
+    sec: "ch32.S14"
+    topic: "ch32-s14-haim"
+    role: "key_publication"
+    loc: "第32章 L645"
+    desc: "约1927年文学杂志标题采用埃沙的方形无衬线字形。"
+    trans: {name_original: "Ha Mahar", name_zh: "明天》（哈梅瑞）", name_original_language: "Hebrew", translation_status: "confirmed"}
+    fields: {"本章范围": "约1927年文学杂志标题采用埃沙的方形无衬线字形。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/pesach-irshay.md", "contributed_by", "犹太先锋派艺术家尝试使用20世纪20年代早期出现的手绘无衬线体(san serif)希伯来字母，作为东欧犹太文艺复兴的一部分，但是他们设计的出版物使用的都是意第绪语。在巴勒斯坦，潘沙耶·埃沙依（Pesach Irshay）于1927年左右为阿维格多·哈梅瑞（Avigdor Hameiri）的文学杂志《明天》（Ha Mahar）的标题设计了方形无衬线字体（san serif）。这种字体也被他用在了其他项目中。尽管一些宗教领袖和《以色列国土报》（Haaretz）抨击他背离了传统的书法风格，潘沙耶·埃沙依仍然勇往直前地继续创作无衬线体的希伯来字体。他还为无衬线体（san serif）希伯来字母表设计了一些新的字母，并用诗人哈伊姆·克罗克马尔·比亚利克（Haim Nachman Bialik）的名字将新的字母命名为哈伊姆（Haim），但是这些设计从来没有成为一种字体。", "第32章 L645"]
+      - ["persons/avigdor-hameiri.md", "associated_person", "犹太先锋派艺术家尝试使用20世纪20年代早期出现的手绘无衬线体(san serif)希伯来字母，作为东欧犹太文艺复兴的一部分，但是他们设计的出版物使用的都是意第绪语。在巴勒斯坦，潘沙耶·埃沙依（Pesach Irshay）于1927年左右为阿维格多·哈梅瑞（Avigdor Hameiri）的文学杂志《明天》（Ha Mahar）的标题设计了方形无衬线字体（san serif）。这种字体也被他用在了其他项目中。尽管一些宗教领袖和《以色列国土报》（Haaretz）抨击他背离了传统的书法风格，潘沙耶·埃沙依仍然勇往直前地继续创作无衬线体的希伯来字体。他还为无衬线体（san serif）希伯来字母表设计了一些新的字母，并用诗人哈伊姆·克罗克马尔·比亚利克（Haim Nachman Bialik）的名字将新的字母命名为哈伊姆（Haim），但是这些设计从来没有成为一种字体。", "第32章 L645"]
+    note: ""
+
+  - slug: "haim-irshay-lettering"
+    type: "work"
+    title: "Haim字母方案（埃沙）"
+    en: "Haim lettering by Irshay"
+    sub_type: "design_work"
+    sec: "ch32.S14"
+    topic: "ch32-s14-haim"
+    role: "key_work"
+    loc: "第32章 L645"
+    desc: "埃沙以比亚利克名字命名的希伯来无衬线字母设计，原稿明确说未成为发行字体。"
+    trans: {name_original: "Haim lettering by Irshay", name_zh: "Haim字母方案（埃沙）", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "埃沙以比亚利克名字命名的希伯来无衬线字母设计，原稿明确说未成为发行字体。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/pesach-irshay.md", "created_by", "犹太先锋派艺术家尝试使用20世纪20年代早期出现的手绘无衬线体(san serif)希伯来字母，作为东欧犹太文艺复兴的一部分，但是他们设计的出版物使用的都是意第绪语。在巴勒斯坦，潘沙耶·埃沙依（Pesach Irshay）于1927年左右为阿维格多·哈梅瑞（Avigdor Hameiri）的文学杂志《明天》（Ha Mahar）的标题设计了方形无衬线字体（san serif）。这种字体也被他用在了其他项目中。尽管一些宗教领袖和《以色列国土报》（Haaretz）抨击他背离了传统的书法风格，潘沙耶·埃沙依仍然勇往直前地继续创作无衬线体的希伯来字体。他还为无衬线体（san serif）希伯来字母表设计了一些新的字母，并用诗人哈伊姆·克罗克马尔·比亚利克（Haim Nachman Bialik）的名字将新的字母命名为哈伊姆（Haim），但是这些设计从来没有成为一种字体。", "第32章 L645"]
+    note: "与扬·勒维特1929年同名发行字体分开。"
+
+  - slug: "haim-lewitt-typeface"
+    type: "work"
+    title: "Haim字体（勒维特）"
+    en: "Haim typeface by LeWitt"
+    sub_type: "design_work"
+    sec: "ch32.S14"
+    topic: "ch32-s14-haim"
+    role: "key_work"
+    loc: "第32章 L647"
+    desc: "1929年由扬·勒维特设计，以横竖线与角度组成字形，后成为商业艺术常用希伯来无衬线体。"
+    trans: {name_original: "Haim typeface by LeWitt", name_zh: "Haim字体（勒维特）", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "1929年由扬·勒维特设计，以横竖线与角度组成字形，后成为商业艺术常用希伯来无衬线体。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/jan-le-witt.md", "created_by", "1929年，波兰图形艺术家扬·勒维特（Jan LeWitt, 1907—1991）设计了一种与无衬线字体（san serif）相仿的字体，并同样命名为哈伊姆。勒维特曾在1927年来到特拉维夫，停留大约一年半的时间，之后回到华沙。所以，他也许熟知潘沙耶·埃沙依（Irshay），而且很可能也同样熟悉埃沙依为《明天》杂志所设计的字体，以及他为其他项目所设计的字体。勒维特设计的字体由横线和竖线的笔画结合一定的角度构成所有", "第32章 L647"]
+    note: "沿用既有Jan Le Witt人物卡；与埃沙未发行同名方案区分，二人直接影响仅可能，不建influenced_by。"
+
+  - slug: "tuvia-aharoni"
+    type: "person"
+    title: "图维亚·阿哈若尼"
+    en: "Tuvia Aharoni"
+    sub_type: "historical_person"
+    sec: "ch32.S14"
+    topic: "ch32-s14-other-types"
+    role: "key_person"
+    loc: "第32章 L666"
+    desc: "波兰艺术家，1932年设计Aharoni，以柔和曲线回应Haim的锐角。"
+    trans: {name_original: "Tuvia Aharoni", name_zh: "图维亚·阿哈若尼", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "波兰艺术家，1932年设计Aharoni，以柔和曲线回应Haim的锐角。"}
+    tags: [ch32, person]
+    rel:
+      - ["works/aharoni-typeface.md", "creator_of", "另一种较为流行的无衬线字体是 Aharoni，它是由波兰艺术家图维亚·阿哈若尼（Tuvia Aharoni，生卒不详）在 1932 年创作完成的。Aharoni 同样在广告中被广泛使用，比较著名的是弗朗茨·克劳兹（Franz Krausz）在 1938 年的小册子《巴勒斯坦商业艺术》封面上使用了该字体。Aharoni 是哈伊姆的回应。Aharoni 保留了哈伊姆的横竖线均匀度，用柔和的曲线代替了哈伊姆的锋利角度。最终，Aharoni 的混合并不成功，其匀称的粗线和柔和曲线看起来并不匹配。", "第32章 L666"]
+    note: ""
+
+  - slug: "aharoni-typeface"
+    type: "work"
+    title: "Aharoni字体"
+    en: "Aharoni"
+    sub_type: "design_work"
+    sec: "ch32.S14"
+    topic: "ch32-s14-other-types"
+    role: "key_work"
+    loc: "第32章 L666"
+    desc: "保留Haim均匀横竖笔画而使用曲线，在广告中常见，克劳兹1938年册封使用；混合成效的负评为原稿意见。"
+    trans: {name_original: "Aharoni", name_zh: "Aharoni字体", name_original_language: "Hebrew", translation_status: "confirmed"}
+    fields: {"本章范围": "保留Haim均匀横竖笔画而使用曲线，在广告中常见，克劳兹1938年册封使用；混合成效的负评为原稿意见。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/tuvia-aharoni.md", "created_by", "另一种较为流行的无衬线字体是 Aharoni，它是由波兰艺术家图维亚·阿哈若尼（Tuvia Aharoni，生卒不详）在 1932 年创作完成的。Aharoni 同样在广告中被广泛使用，比较著名的是弗朗茨·克劳兹（Franz Krausz）在 1938 年的小册子《巴勒斯坦商业艺术》封面上使用了该字体。Aharoni 是哈伊姆的回应。Aharoni 保留了哈伊姆的横竖线均匀度，用柔和的曲线代替了哈伊姆的锋利角度。最终，Aharoni 的混合并不成功，其匀称的粗线和柔和曲线看起来并不匹配。", "第32章 L666"]
+      - ["publications/commercial-art-palestine-1938.md", "visualized_in", "另一种较为流行的无衬线字体是 Aharoni，它是由波兰艺术家图维亚·阿哈若尼（Tuvia Aharoni，生卒不详）在 1932 年创作完成的。Aharoni 同样在广告中被广泛使用，比较著名的是弗朗茨·克劳兹（Franz Krausz）在 1938 年的小册子《巴勒斯坦商业艺术》封面上使用了该字体。Aharoni 是哈伊姆的回应。Aharoni 保留了哈伊姆的横竖线均匀度，用柔和的曲线代替了哈伊姆的锋利角度。最终，Aharoni 的混合并不成功，其匀称的粗线和柔和曲线看起来并不匹配。", "第32章 L666"]
+    note: ""
+
+  - slug: "miryam-typeface"
+    type: "work"
+    title: "Miryam字体"
+    en: "Miryam"
+    sub_type: "design_work"
+    sec: "ch32.S14"
+    topic: "ch32-s14-other-types"
+    role: "key_work"
+    loc: "第32章 L668"
+    desc: "原稿归于拉斐尔·弗兰克的30年代现代希伯来无衬线设计。"
+    trans: {name_original: "Miryam", name_zh: "Miryam字体", name_original_language: "Hebrew", translation_status: "confirmed"}
+    fields: {"本章范围": "原稿归于拉斐尔·弗兰克的30年代现代希伯来无衬线设计。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/raphael-frank.md", "created_by", "其他现代的有衬线（serif）和无衬线（san serif）希伯来字体在20世纪30年代被设计出来，但是没有一个像哈伊姆那样成功。这些无衬线（san serif）字体包括Miryam字体（拉斐尔·弗兰克Raphael Frank设计）、Sapir（匿名设计师设计）——这是一种有缺陷的字体，使用的是均匀的细线条，对最初的希伯来字母进行了明显的变形，使其符合基于希腊字母先锋派实验的形式主义推动下的现代设计风格。埃里克·希尔（Eric Gill）在耶路撒冷期间也曾设计过现代风格的希伯来衬线体，但是仅在1950年由耶路撒冷铸造局（the Jerusalem Type Foundry）发行过。", "第32章 L668"]
+    note: "本卡保留源归属，不补设计年份。"
+
+  - slug: "sapir-typeface"
+    type: "work"
+    title: "Sapir字体"
+    en: "Sapir"
+    sub_type: "design_work"
+    sec: "ch32.S14"
+    topic: "ch32-s14-other-types"
+    role: "key_work"
+    loc: "第32章 L668"
+    desc: "匿名设计者的均匀细线字，源批评其为迁就形式而明显变形希伯来字母。"
+    trans: {name_original: "Sapir", name_zh: "Sapir字体", name_original_language: "Hebrew", translation_status: "confirmed"}
+    fields: {"本章范围": "匿名设计者的均匀细线字，源批评其为迁就形式而明显变形希伯来字母。"}
+    tags: [ch32, work]
+    note: ""
+
+  - slug: "gill-hebrew-typeface"
+    type: "work"
+    title: "吉尔希伯来字体"
+    en: "Gill Hebrew typeface"
+    sub_type: "design_work"
+    sec: "ch32.S14"
+    topic: "ch32-s14-other-types"
+    role: "key_work"
+    loc: "第32章 L668"
+    desc: "吉尔在耶路撒冷设计的现代衬线体，1950年由耶路撒冷铸字机构发行，区别于未雕成的阿拉伯方案。"
+    trans: {name_original: "Gill Hebrew typeface", name_zh: "吉尔希伯来字体", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "吉尔在耶路撒冷设计的现代衬线体，1950年由耶路撒冷铸字机构发行，区别于未雕成的阿拉伯方案。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/eric-gill.md", "created_by", "其他现代的有衬线（serif）和无衬线（san serif）希伯来字体在20世纪30年代被设计出来，但是没有一个像哈伊姆那样成功。这些无衬线（san serif）字体包括Miryam字体（拉斐尔·弗兰克Raphael Frank设计）、Sapir（匿名设计师设计）——这是一种有缺陷的字体，使用的是均匀的细线条，对最初的希伯来字母进行了明显的变形，使其符合基于希腊字母先锋派实验的形式主义推动下的现代设计风格。埃里克·希尔（Eric Gill）在耶路撒冷期间也曾设计过现代风格的希伯来衬线体，但是仅在1950年由耶路撒冷铸造局（the Jerusalem Type Foundry）发行过。", "第32章 L668"]
+      - ["institutions/jerusalem-type-foundry.md", "published_by", "其他现代的有衬线（serif）和无衬线（san serif）希伯来字体在20世纪30年代被设计出来，但是没有一个像哈伊姆那样成功。这些无衬线（san serif）字体包括Miryam字体（拉斐尔·弗兰克Raphael Frank设计）、Sapir（匿名设计师设计）——这是一种有缺陷的字体，使用的是均匀的细线条，对最初的希伯来字母进行了明显的变形，使其符合基于希腊字母先锋派实验的形式主义推动下的现代设计风格。埃里克·希尔（Eric Gill）在耶路撒冷期间也曾设计过现代风格的希伯来衬线体，但是仅在1950年由耶路撒冷铸造局（the Jerusalem Type Foundry）发行过。", "第32章 L668"]
+    note: ""
+
+  - slug: "jerusalem-type-foundry"
+    type: "institution"
+    title: "耶路撒冷铸字局"
+    en: "the Jerusalem Type Foundry"
+    sub_type: "organization"
+    sec: "ch32.S14"
+    topic: "ch32-s14-other-types"
+    role: "key_institution"
+    loc: "第32章 L668"
+    desc: "原稿所列1950年吉尔希伯来字体发行机构。"
+    trans: {name_original: "the Jerusalem Type Foundry", name_zh: "耶路撒冷铸字局", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "原稿所列1950年吉尔希伯来字体发行机构。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "ittamar-ben-avi"
+    type: "person"
+    title: "耶塔马·本-艾维"
+    en: "Ittamar Ben-Avi"
+    sub_type: "historical_person"
+    sec: "ch32.S14"
+    topic: "ch32-s14-romanization"
+    role: "key_person"
+    loc: "第32章 L672"
+    desc: "1882—1943，推动希伯来语拉丁字母转写，出版《我的父亲》并参与短命新闻实验。"
+    trans: {name_original: "Ittamar Ben-Avi", name_zh: "耶塔马·本-艾维", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1882—1943，推动希伯来语拉丁字母转写，出版《我的父亲》并参与短命新闻实验。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/avi-ben-avi.md", "author_of", "在希伯来语的现代化过程中，最彻底的一次改革是用拉丁字母代替希伯来字母的提议。希伯来口语的支持者艾利泽·本-耶胡达（Eliezer Ben-Yehuda）的儿子耶塔马·本-艾维（Ittamar Ben-Avi, 1882—1943）是这一提议的强烈拥护者。1927年，本-艾维发行了一本用拉丁语写的希伯来语书籍《我的父亲》（Avi），这本书包括了一个希伯来字母列表以及各个字母对应的拉丁字母写法。宗教艺术界对于本-艾维用拉丁文字改写希伯来语的做法非常抵制，但是并没有妨碍到他做进一步的试验。其中最著名的一次试验是为英语的巴勒斯坦周报加入了每周新闻，不久后该报纸停办。5年后，报纸《自由》（Deror）将希伯来文字直译成拉丁语。《自由》的希伯来语部分共4页，本-艾维的拉丁语版本也有4页。和之前的试验一样，《自由》同样只持续了很短的时间即以失败告终，这件事点燃了将希伯来字母拉丁化的运动。除了强大的外部阻力，希伯来语拉丁化内部的一大阻碍，是很难在不同的支持者之间就样式和直译内容达成一致。", "第32章 L672"]
+      - ["publications/deror.md", "contributor_to", "在希伯来语的现代化过程中，最彻底的一次改革是用拉丁字母代替希伯来字母的提议。希伯来口语的支持者艾利泽·本-耶胡达（Eliezer Ben-Yehuda）的儿子耶塔马·本-艾维（Ittamar Ben-Avi, 1882—1943）是这一提议的强烈拥护者。1927年，本-艾维发行了一本用拉丁语写的希伯来语书籍《我的父亲》（Avi），这本书包括了一个希伯来字母列表以及各个字母对应的拉丁字母写法。宗教艺术界对于本-艾维用拉丁文字改写希伯来语的做法非常抵制，但是并没有妨碍到他做进一步的试验。其中最著名的一次试验是为英语的巴勒斯坦周报加入了每周新闻，不久后该报纸停办。5年后，报纸《自由》（Deror）将希伯来文字直译成拉丁语。《自由》的希伯来语部分共4页，本-艾维的拉丁语版本也有4页。和之前的试验一样，《自由》同样只持续了很短的时间即以失败告终，这件事点燃了将希伯来字母拉丁化的运动。除了强大的外部阻力，希伯来语拉丁化内部的一大阻碍，是很难在不同的支持者之间就样式和直译内容达成一致。", "第32章 L672"]
+    note: "不把使用拉丁字母书写希伯来语误作拉丁语翻译。"
+
+  - slug: "avi-ben-avi"
+    type: "publication"
+    title: "《我的父亲》"
+    en: "Avi"
+    sub_type: "publication"
+    sec: "ch32.S14"
+    topic: "ch32-s14-romanization"
+    role: "key_publication"
+    loc: "第32章 L672"
+    desc: "1927年拉丁字母转写希伯来语书籍，附字母对应表。"
+    trans: {name_original: "Avi", name_zh: "我的父亲", name_original_language: "Hebrew", translation_status: "confirmed"}
+    fields: {"本章范围": "1927年拉丁字母转写希伯来语书籍，附字母对应表。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/ittamar-ben-avi.md", "authored_by", "在希伯来语的现代化过程中，最彻底的一次改革是用拉丁字母代替希伯来字母的提议。希伯来口语的支持者艾利泽·本-耶胡达（Eliezer Ben-Yehuda）的儿子耶塔马·本-艾维（Ittamar Ben-Avi, 1882—1943）是这一提议的强烈拥护者。1927年，本-艾维发行了一本用拉丁语写的希伯来语书籍《我的父亲》（Avi），这本书包括了一个希伯来字母列表以及各个字母对应的拉丁字母写法。宗教艺术界对于本-艾维用拉丁文字改写希伯来语的做法非常抵制，但是并没有妨碍到他做进一步的试验。其中最著名的一次试验是为英语的巴勒斯坦周报加入了每周新闻，不久后该报纸停办。5年后，报纸《自由》（Deror）将希伯来文字直译成拉丁语。《自由》的希伯来语部分共4页，本-艾维的拉丁语版本也有4页。和之前的试验一样，《自由》同样只持续了很短的时间即以失败告终，这件事点燃了将希伯来字母拉丁化的运动。除了强大的外部阻力，希伯来语拉丁化内部的一大阻碍，是很难在不同的支持者之间就样式和直译内容达成一致。", "第32章 L672"]
+    note: ""
+
+  - slug: "deror"
+    type: "publication"
+    title: "《自由》（希伯来拉丁化实验）"
+    en: "Deror"
+    sub_type: "publication"
+    sec: "ch32.S14"
+    topic: "ch32-s14-romanization"
+    role: "key_publication"
+    loc: "第32章 L672"
+    desc: "希伯来字母与拉丁转写各四页的短期报纸实验，遭外部抵制及内部方案不一致。"
+    trans: {name_original: "Deror", name_zh: "自由》（希伯来拉丁化实验）", name_original_language: "Hebrew", translation_status: "confirmed"}
+    fields: {"本章范围": "希伯来字母与拉丁转写各四页的短期报纸实验，遭外部抵制及内部方案不一致。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/ittamar-ben-avi.md", "contributed_by", "在希伯来语的现代化过程中，最彻底的一次改革是用拉丁字母代替希伯来字母的提议。希伯来口语的支持者艾利泽·本-耶胡达（Eliezer Ben-Yehuda）的儿子耶塔马·本-艾维（Ittamar Ben-Avi, 1882—1943）是这一提议的强烈拥护者。1927年，本-艾维发行了一本用拉丁语写的希伯来语书籍《我的父亲》（Avi），这本书包括了一个希伯来字母列表以及各个字母对应的拉丁字母写法。宗教艺术界对于本-艾维用拉丁文字改写希伯来语的做法非常抵制，但是并没有妨碍到他做进一步的试验。其中最著名的一次试验是为英语的巴勒斯坦周报加入了每周新闻，不久后该报纸停办。5年后，报纸《自由》（Deror）将希伯来文字直译成拉丁语。《自由》的希伯来语部分共4页，本-艾维的拉丁语版本也有4页。和之前的试验一样，《自由》同样只持续了很短的时间即以失败告终，这件事点燃了将希伯来字母拉丁化的运动。除了强大的外部阻力，希伯来语拉丁化内部的一大阻碍，是很难在不同的支持者之间就样式和直译内容达成一致。", "第32章 L672"]
+    note: ""
+
+  - slug: "hugh-j-schonfield"
+    type: "person"
+    title: "休·J.斯科菲尔德"
+    en: "Hugh J. Schonfield"
+    sub_type: "historical_person"
+    sec: "ch32.S14"
+    topic: "ch32-s14-romanization"
+    role: "key_person"
+    loc: "第32章 L674"
+    desc: "1932年提出重新设计希伯来字母，使其获得类似拉丁字母大小写、斜体及多种变形的能力。"
+    trans: {name_original: "Hugh J. Schonfield", name_zh: "休·J.斯科菲尔德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1932年提出重新设计希伯来字母，使其获得类似拉丁字母大小写、斜体及多种变形的能力。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/new-hebrew-typography.md", "author_of", "1932年，休·科恩菲尔德（J. Hugh J. Schonfield）在伦敦出版的《新的希伯来印刷》（The New Hebrew Typography）一书中还提出了另一个关键的提议。科恩菲尔德声称传统的希伯来语无法纳入拉丁字母中的特有的大小写字母、斜体字和其他变形，因此他重新设计了希伯来字母，设计了一些新的字母图形来代替之前的字母，认为重新设计的字母表拥有同拉丁字母类似的灵活度。他设想了一些字母，如Caslon Hebrew、Kabel Hebrew和Ultra Bodoni Hebrew。", "第32章 L674"]
+    note: "源J.Hugh J.Schonfield/科恩菲尔德等异写同指。"
+
+  - slug: "new-hebrew-typography"
+    type: "publication"
+    title: "《新的希伯来印刷术》"
+    en: "The New Hebrew Typography"
+    sub_type: "publication"
+    sec: "ch32.S14"
+    topic: "ch32-s14-romanization"
+    role: "key_publication"
+    loc: "第32章 L674"
+    desc: "1932年伦敦出版，提出Caslon Hebrew、Kabel Hebrew、Ultra Bodoni Hebrew等再设计设想。"
+    trans: {name_original: "The New Hebrew Typography", name_zh: "新的希伯来印刷术", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1932年伦敦出版，提出Caslon Hebrew、Kabel Hebrew、Ultra Bodoni Hebrew等再设计设想。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/hugh-j-schonfield.md", "authored_by", "1932年，休·科恩菲尔德（J. Hugh J. Schonfield）在伦敦出版的《新的希伯来印刷》（The New Hebrew Typography）一书中还提出了另一个关键的提议。科恩菲尔德声称传统的希伯来语无法纳入拉丁字母中的特有的大小写字母、斜体字和其他变形，因此他重新设计了希伯来字母，设计了一些新的字母图形来代替之前的字母，认为重新设计的字母表拥有同拉丁字母类似的灵活度。他设想了一些字母，如Caslon Hebrew、Kabel Hebrew和Ultra Bodoni Hebrew。", "第32章 L674"]
+    note: "设想字母不冒充已发行字体；莫里森赞同意见见L676。"
+
+  - slug: "latin-typographic-superiority-claim"
+    type: "term"
+    title: "拉丁印刷优越论的争议"
+    en: "Latin typographic superiority claim"
+    sub_type: "design_concept"
+    sec: "ch32.S14"
+    topic: "ch32-s14-romanization"
+    role: "key_term"
+    loc: "第32章 L676"
+    desc: "莫里森为拉丁字母的灵活和理性辩护，并贬低传统希伯来符号的未来；记录为历史观点而非技术事实。"
+    trans: {name_original: "Latin typographic superiority claim", name_zh: "拉丁印刷优越论的争议", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "莫里森为拉丁字母的灵活和理性辩护，并贬低传统希伯来符号的未来；记录为历史观点而非技术事实。"}
+    tags: [ch32, term]
+    note: "体现印刷改革中的文化权力判断，不将征服权话语作为本知识库立场。"

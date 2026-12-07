@@ -1,0 +1,748 @@
+  - slug: "cipriano-castro"
+    type: "person"
+    title: "西普里亚诺·卡斯特罗"
+    en: "Cipriano Castro"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-oil-state"
+    role: "key_person"
+    loc: "第30章 L361"
+    desc: "1899年接管委内瑞拉政府的军阀，为塔奇拉州军事强人的长期统治建立基础。"
+    trans: {name_original: "Cipriano Castro", name_zh: "西普里亚诺·卡斯特罗", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, person]
+    note: ""
+
+  - slug: "juan-vicente-gomez"
+    type: "person"
+    title: "胡安·维森特·戈麦斯"
+    en: "Juan Vicente Gómez"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-oil-state"
+    role: "key_person"
+    loc: "第30章 L361"
+    desc: "承接卡斯特罗政权、以铁腕统治至1935年的军阀，石油开发促进进口消费并伴随私人获利和新闻压制。"
+    trans: {name_original: "Juan Vicente Gómez", name_zh: "胡安·维森特·戈麦斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, person]
+    note: "L361记1909年继任而L369以1908起算相关统治，未强行统一。"
+
+  - slug: "venezuela-oil-import-dependence"
+    type: "term"
+    title: "委内瑞拉石油财富与进口依赖"
+    en: "Venezuelan oil wealth and import dependence"
+    sub_type: "design_concept"
+    sec: "ch30.S04"
+    topic: "ch30-s04-oil-state"
+    role: "key_term"
+    loc: "第30章 L365"
+    desc: "石油收入扩大消费却削弱本土工业动力，移民创新少、收入公私界限混淆与政治审查共同限制国家发展。"
+    trans: {name_original: "Venezuelan oil wealth and import dependence", name_zh: "委内瑞拉石油财富与进口依赖", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"原文产业": "食品、饮料、香烟与相关小物", "外资": "石油业集中"}
+    tags: [ch30, term]
+    note: ""
+
+  - slug: "eleazar-lopez-contreras"
+    type: "person"
+    title: "埃拉泽尔·洛佩斯·孔特雷拉斯"
+    en: "Eleazar López Contreras"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-education-pavilion"
+    role: "key_person"
+    loc: "第30章 L367"
+    desc: "戈麦斯之后的总统，短暂开放后趋向独裁，通过社会经济机构、艺术学院改革和1938年三年计划寻求发展多元经济。"
+    trans: {name_original: "Eleazar López Contreras", name_zh: "埃拉泽尔·洛佩斯·孔特雷拉斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"计划": "1938年三年计划"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/caracas-plastic-applied-arts.md", "associated_institution", "戈麦斯去世后，来自塔奇拉州的另外一位军阀埃拉泽尔·洛佩斯·孔特雷拉斯（Eleazar López Contreras）成为总统。在其更为独裁的统治之前，他允许进行一年自由主义改革，尽管新闻自由和公开辩论仍然只是相对开放。洛佩斯·孔特雷拉斯创立了一批新的经济和社会机构，其中包括对传统艺术学院的改革。在教育部的支持下，美术学院（Academia de Bellas Artes）得以重组，并更名为加拉加斯造型艺术与应用艺术学院（Escuela de Artes Plásticas y Artes Applicadas de Caracas）。该校的新校长是安东尼奥·埃多蒙·孟山都（Antonio Edmundo Monsanto, 1890—1948），他认为艺术不能独立于社会，必须与社会相联系。因此，他创办了应用艺术科，成立了平面艺术、彩色玻璃、技术绘画、纺织品、壁画、陶瓷和石雕、木雕的各类工作室。艺术学院的重组是因为国家认识到委内瑞拉亟需应用艺术家来推动工业发展。因此，这所学校成为战后国家培养最重要的设计师的主要场所。", "第30章 L367"]
+    note: ""
+
+  - slug: "caracas-plastic-applied-arts"
+    type: "institution"
+    title: "加拉加斯造型艺术与应用艺术学院"
+    en: "Escuela de Artes Plásticas y Artes Aplicadas de Caracas"
+    sub_type: "organization"
+    sec: "ch30.S04"
+    topic: "ch30-s04-education-pavilion"
+    role: "key_institution"
+    loc: "第30章 L367"
+    desc: "美术学院重组更名后，在孟山都主持下成立图形、彩窗、技术绘画、纺织、壁画、陶瓷与雕刻工作室，为战后设计教育奠基。"
+    trans: {name_original: "Escuela de Artes Plásticas y Artes Aplicadas de Caracas", name_zh: "加拉加斯造型艺术与应用艺术学院", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"前身": "Academia de Bellas Artes"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/antonio-edmundo-monsanto.md", "operated_by", "戈麦斯去世后，来自塔奇拉州的另外一位军阀埃拉泽尔·洛佩斯·孔特雷拉斯（Eleazar López Contreras）成为总统。在其更为独裁的统治之前，他允许进行一年自由主义改革，尽管新闻自由和公开辩论仍然只是相对开放。洛佩斯·孔特雷拉斯创立了一批新的经济和社会机构，其中包括对传统艺术学院的改革。在教育部的支持下，美术学院（Academia de Bellas Artes）得以重组，并更名为加拉加斯造型艺术与应用艺术学院（Escuela de Artes Plásticas y Artes Applicadas de Caracas）。该校的新校长是安东尼奥·埃多蒙·孟山都（Antonio Edmundo Monsanto, 1890—1948），他认为艺术不能独立于社会，必须与社会相联系。因此，他创办了应用艺术科，成立了平面艺术、彩色玻璃、技术绘画、纺织品、壁画、陶瓷和石雕、木雕的各类工作室。艺术学院的重组是因为国家认识到委内瑞拉亟需应用艺术家来推动工业发展。因此，这所学校成为战后国家培养最重要的设计师的主要场所。", "第30章 L367"]
+    note: ""
+
+  - slug: "antonio-edmundo-monsanto"
+    type: "person"
+    title: "安东尼奥·埃多蒙·孟山都"
+    en: "Antonio Edmundo Monsanto"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-education-pavilion"
+    role: "key_person"
+    loc: "第30章 L367"
+    desc: "艺术学院改革后的校长，坚持艺术与社会联系，开应用艺术科和多材料工作室以响应工业发展需求。"
+    trans: {name_original: "Antonio Edmundo Monsanto", name_zh: "安东尼奥·埃多蒙·孟山都", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1890–1948"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/caracas-plastic-applied-arts.md", "operates", "戈麦斯去世后，来自塔奇拉州的另外一位军阀埃拉泽尔·洛佩斯·孔特雷拉斯（Eleazar López Contreras）成为总统。在其更为独裁的统治之前，他允许进行一年自由主义改革，尽管新闻自由和公开辩论仍然只是相对开放。洛佩斯·孔特雷拉斯创立了一批新的经济和社会机构，其中包括对传统艺术学院的改革。在教育部的支持下，美术学院（Academia de Bellas Artes）得以重组，并更名为加拉加斯造型艺术与应用艺术学院（Escuela de Artes Plásticas y Artes Applicadas de Caracas）。该校的新校长是安东尼奥·埃多蒙·孟山都（Antonio Edmundo Monsanto, 1890—1948），他认为艺术不能独立于社会，必须与社会相联系。因此，他创办了应用艺术科，成立了平面艺术、彩色玻璃、技术绘画、纺织品、壁画、陶瓷和石雕、木雕的各类工作室。艺术学院的重组是因为国家认识到委内瑞拉亟需应用艺术家来推动工业发展。因此，这所学校成为战后国家培养最重要的设计师的主要场所。", "第30章 L367"]
+    note: ""
+
+  - slug: "venezuela-pavilion-new-york-1939"
+    type: "work"
+    title: "1939年纽约世博会委内瑞拉馆"
+    en: "Venezuelan Pavilion, New York 1939"
+    sub_type: "design_work"
+    sec: "ch30.S04"
+    topic: "ch30-s04-education-pavilion"
+    role: "key_work"
+    loc: "第30章 L369"
+    desc: "美国建筑师采用玻璃幕墙与悬臂屋顶，梅德兹以壁画和产品雕塑装饰；现代外观与国家进口依赖、强制政治形成张力。"
+    trans: {name_original: "Venezuelan Pavilion, New York 1939", name_zh: "1939年纽约世博会委内瑞拉馆", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"年份": "1939"}
+    tags: [ch30, work]
+    rel:
+      - ["institutions/skidmore-owings.md", "created_by", "另一个迹象也表明，洛佩斯·孔特雷拉斯认识到了发展多元化经济的重要性，即他于1938年启动的三年计划，其中包括政府支持工业发展。他还为1939年的纽约世博会主办了一个展馆。虽然除油田经济发展兴盛外，委内瑞拉经济仍不发达，但政府依旧委托美国建筑师斯基德莫尔 & 奥因斯（Skidmore & Owings）和约翰·莫尔斯（John Morse）设计一个展馆，以展示委内瑞拉作为一个具有多样化繁荣经济的现代化国家的形象。在这座展馆中，玻璃幕墙和悬臂式屋顶等最先进的现代建筑技术被建筑师们融合在一起。作为一个建筑物，展馆令人印象深刻，但正如该国的石油财富鼓励外国货物的不断进口一样，展馆也是进口商品的另一个佐例；这种情况下，展馆所展示的现代主义的感受性，在很多方面均有别于戈麦斯和洛佩斯·孔特雷拉斯自1908年以来统治委内瑞拉的强制性方式。在展馆内部，固定装饰是几幅大型壁画以及一组代表着委内瑞拉产品的大型雕塑形象，这些室内装饰是由多年旅居国外的风景画家路易斯·阿尔弗雷多·洛佩斯·梅德兹（Luis Alfredo López Méndez, 1901—1996）设计的。显然，洛佩斯·孔特雷拉斯有着想让委内瑞拉跻身于具有合理经济和社会制度的现代化国家的野心，这一目标正是戈麦斯所缺乏的。从某些方面看，洛佩斯·孔特雷拉斯的愿景可能与同期热图利奥·瓦加斯试图在巴西取得的成就类似。然而，瓦加斯培育的工业发展远远超过了洛佩斯·孔特雷拉斯在委内瑞拉所能企及的地步。此外，瓦加斯还可以依靠现代主义文化的基础，使巴西能够利用自己的文化资源向世界展示其现代化形象。", "第30章 L369"]
+      - ["persons/john-morse-architect.md", "created_by", "另一个迹象也表明，洛佩斯·孔特雷拉斯认识到了发展多元化经济的重要性，即他于1938年启动的三年计划，其中包括政府支持工业发展。他还为1939年的纽约世博会主办了一个展馆。虽然除油田经济发展兴盛外，委内瑞拉经济仍不发达，但政府依旧委托美国建筑师斯基德莫尔 & 奥因斯（Skidmore & Owings）和约翰·莫尔斯（John Morse）设计一个展馆，以展示委内瑞拉作为一个具有多样化繁荣经济的现代化国家的形象。在这座展馆中，玻璃幕墙和悬臂式屋顶等最先进的现代建筑技术被建筑师们融合在一起。作为一个建筑物，展馆令人印象深刻，但正如该国的石油财富鼓励外国货物的不断进口一样，展馆也是进口商品的另一个佐例；这种情况下，展馆所展示的现代主义的感受性，在很多方面均有别于戈麦斯和洛佩斯·孔特雷拉斯自1908年以来统治委内瑞拉的强制性方式。在展馆内部，固定装饰是几幅大型壁画以及一组代表着委内瑞拉产品的大型雕塑形象，这些室内装饰是由多年旅居国外的风景画家路易斯·阿尔弗雷多·洛佩斯·梅德兹（Luis Alfredo López Méndez, 1901—1996）设计的。显然，洛佩斯·孔特雷拉斯有着想让委内瑞拉跻身于具有合理经济和社会制度的现代化国家的野心，这一目标正是戈麦斯所缺乏的。从某些方面看，洛佩斯·孔特雷拉斯的愿景可能与同期热图利奥·瓦加斯试图在巴西取得的成就类似。然而，瓦加斯培育的工业发展远远超过了洛佩斯·孔特雷拉斯在委内瑞拉所能企及的地步。此外，瓦加斯还可以依靠现代主义文化的基础，使巴西能够利用自己的文化资源向世界展示其现代化形象。", "第30章 L369"]
+      - ["persons/luis-alfredo-lopez-mendez.md", "created_by", "另一个迹象也表明，洛佩斯·孔特雷拉斯认识到了发展多元化经济的重要性，即他于1938年启动的三年计划，其中包括政府支持工业发展。他还为1939年的纽约世博会主办了一个展馆。虽然除油田经济发展兴盛外，委内瑞拉经济仍不发达，但政府依旧委托美国建筑师斯基德莫尔 & 奥因斯（Skidmore & Owings）和约翰·莫尔斯（John Morse）设计一个展馆，以展示委内瑞拉作为一个具有多样化繁荣经济的现代化国家的形象。在这座展馆中，玻璃幕墙和悬臂式屋顶等最先进的现代建筑技术被建筑师们融合在一起。作为一个建筑物，展馆令人印象深刻，但正如该国的石油财富鼓励外国货物的不断进口一样，展馆也是进口商品的另一个佐例；这种情况下，展馆所展示的现代主义的感受性，在很多方面均有别于戈麦斯和洛佩斯·孔特雷拉斯自1908年以来统治委内瑞拉的强制性方式。在展馆内部，固定装饰是几幅大型壁画以及一组代表着委内瑞拉产品的大型雕塑形象，这些室内装饰是由多年旅居国外的风景画家路易斯·阿尔弗雷多·洛佩斯·梅德兹（Luis Alfredo López Méndez, 1901—1996）设计的。显然，洛佩斯·孔特雷拉斯有着想让委内瑞拉跻身于具有合理经济和社会制度的现代化国家的野心，这一目标正是戈麦斯所缺乏的。从某些方面看，洛佩斯·孔特雷拉斯的愿景可能与同期热图利奥·瓦加斯试图在巴西取得的成就类似。然而，瓦加斯培育的工业发展远远超过了洛佩斯·孔特雷拉斯在委内瑞拉所能企及的地步。此外，瓦加斯还可以依靠现代主义文化的基础，使巴西能够利用自己的文化资源向世界展示其现代化形象。", "第30章 L369"]
+    note: ""
+
+  - slug: "skidmore-owings"
+    type: "institution"
+    title: "斯基德莫尔与奥因斯建筑事务所"
+    en: "Skidmore & Owings"
+    sub_type: "organization"
+    sec: "ch30.S04"
+    topic: "ch30-s04-education-pavilion"
+    role: "key_institution"
+    loc: "第30章 L369"
+    desc: "受委托与莫尔斯合作设计纽约委内瑞拉馆的美国建筑事务所。"
+    trans: {name_original: "Skidmore & Owings", name_zh: "斯基德莫尔与奥因斯建筑事务所", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"本章项目": "1939纽约馆"}
+    tags: [ch30, institution]
+    rel:
+      - ["works/venezuela-pavilion-new-york-1939.md", "creator_of", "另一个迹象也表明，洛佩斯·孔特雷拉斯认识到了发展多元化经济的重要性，即他于1938年启动的三年计划，其中包括政府支持工业发展。他还为1939年的纽约世博会主办了一个展馆。虽然除油田经济发展兴盛外，委内瑞拉经济仍不发达，但政府依旧委托美国建筑师斯基德莫尔 & 奥因斯（Skidmore & Owings）和约翰·莫尔斯（John Morse）设计一个展馆，以展示委内瑞拉作为一个具有多样化繁荣经济的现代化国家的形象。在这座展馆中，玻璃幕墙和悬臂式屋顶等最先进的现代建筑技术被建筑师们融合在一起。作为一个建筑物，展馆令人印象深刻，但正如该国的石油财富鼓励外国货物的不断进口一样，展馆也是进口商品的另一个佐例；这种情况下，展馆所展示的现代主义的感受性，在很多方面均有别于戈麦斯和洛佩斯·孔特雷拉斯自1908年以来统治委内瑞拉的强制性方式。在展馆内部，固定装饰是几幅大型壁画以及一组代表着委内瑞拉产品的大型雕塑形象，这些室内装饰是由多年旅居国外的风景画家路易斯·阿尔弗雷多·洛佩斯·梅德兹（Luis Alfredo López Méndez, 1901—1996）设计的。显然，洛佩斯·孔特雷拉斯有着想让委内瑞拉跻身于具有合理经济和社会制度的现代化国家的野心，这一目标正是戈麦斯所缺乏的。从某些方面看，洛佩斯·孔特雷拉斯的愿景可能与同期热图利奥·瓦加斯试图在巴西取得的成就类似。然而，瓦加斯培育的工业发展远远超过了洛佩斯·孔特雷拉斯在委内瑞拉所能企及的地步。此外，瓦加斯还可以依靠现代主义文化的基础，使巴西能够利用自己的文化资源向世界展示其现代化形象。", "第30章 L369"]
+    note: ""
+
+  - slug: "john-morse-architect"
+    type: "person"
+    title: "约翰·莫尔斯（建筑师）"
+    en: "John Morse"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-education-pavilion"
+    role: "key_person"
+    loc: "第30章 L369"
+    desc: "参与1939年纽约委内瑞拉馆设计的美国建筑师。"
+    trans: {name_original: "John Morse", name_zh: "约翰·莫尔斯（建筑师）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, person]
+    rel:
+      - ["works/venezuela-pavilion-new-york-1939.md", "creator_of", "另一个迹象也表明，洛佩斯·孔特雷拉斯认识到了发展多元化经济的重要性，即他于1938年启动的三年计划，其中包括政府支持工业发展。他还为1939年的纽约世博会主办了一个展馆。虽然除油田经济发展兴盛外，委内瑞拉经济仍不发达，但政府依旧委托美国建筑师斯基德莫尔 & 奥因斯（Skidmore & Owings）和约翰·莫尔斯（John Morse）设计一个展馆，以展示委内瑞拉作为一个具有多样化繁荣经济的现代化国家的形象。在这座展馆中，玻璃幕墙和悬臂式屋顶等最先进的现代建筑技术被建筑师们融合在一起。作为一个建筑物，展馆令人印象深刻，但正如该国的石油财富鼓励外国货物的不断进口一样，展馆也是进口商品的另一个佐例；这种情况下，展馆所展示的现代主义的感受性，在很多方面均有别于戈麦斯和洛佩斯·孔特雷拉斯自1908年以来统治委内瑞拉的强制性方式。在展馆内部，固定装饰是几幅大型壁画以及一组代表着委内瑞拉产品的大型雕塑形象，这些室内装饰是由多年旅居国外的风景画家路易斯·阿尔弗雷多·洛佩斯·梅德兹（Luis Alfredo López Méndez, 1901—1996）设计的。显然，洛佩斯·孔特雷拉斯有着想让委内瑞拉跻身于具有合理经济和社会制度的现代化国家的野心，这一目标正是戈麦斯所缺乏的。从某些方面看，洛佩斯·孔特雷拉斯的愿景可能与同期热图利奥·瓦加斯试图在巴西取得的成就类似。然而，瓦加斯培育的工业发展远远超过了洛佩斯·孔特雷拉斯在委内瑞拉所能企及的地步。此外，瓦加斯还可以依靠现代主义文化的基础，使巴西能够利用自己的文化资源向世界展示其现代化形象。", "第30章 L369"]
+    note: ""
+
+  - slug: "luis-alfredo-lopez-mendez"
+    type: "person"
+    title: "路易斯·阿尔弗雷多·洛佩斯·梅德兹"
+    en: "Luis Alfredo López Méndez"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-education-pavilion"
+    role: "key_person"
+    loc: "第30章 L369"
+    desc: "长期旅居国外的风景画家，负责纽约委内瑞拉馆壁画和代表国家产品的大型雕塑室内装饰。"
+    trans: {name_original: "Luis Alfredo López Méndez", name_zh: "路易斯·阿尔弗雷多·洛佩斯·梅德兹", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1901–1996"}
+    tags: [ch30, person]
+    rel:
+      - ["works/venezuela-pavilion-new-york-1939.md", "creator_of", "另一个迹象也表明，洛佩斯·孔特雷拉斯认识到了发展多元化经济的重要性，即他于1938年启动的三年计划，其中包括政府支持工业发展。他还为1939年的纽约世博会主办了一个展馆。虽然除油田经济发展兴盛外，委内瑞拉经济仍不发达，但政府依旧委托美国建筑师斯基德莫尔 & 奥因斯（Skidmore & Owings）和约翰·莫尔斯（John Morse）设计一个展馆，以展示委内瑞拉作为一个具有多样化繁荣经济的现代化国家的形象。在这座展馆中，玻璃幕墙和悬臂式屋顶等最先进的现代建筑技术被建筑师们融合在一起。作为一个建筑物，展馆令人印象深刻，但正如该国的石油财富鼓励外国货物的不断进口一样，展馆也是进口商品的另一个佐例；这种情况下，展馆所展示的现代主义的感受性，在很多方面均有别于戈麦斯和洛佩斯·孔特雷拉斯自1908年以来统治委内瑞拉的强制性方式。在展馆内部，固定装饰是几幅大型壁画以及一组代表着委内瑞拉产品的大型雕塑形象，这些室内装饰是由多年旅居国外的风景画家路易斯·阿尔弗雷多·洛佩斯·梅德兹（Luis Alfredo López Méndez, 1901—1996）设计的。显然，洛佩斯·孔特雷拉斯有着想让委内瑞拉跻身于具有合理经济和社会制度的现代化国家的野心，这一目标正是戈麦斯所缺乏的。从某些方面看，洛佩斯·孔特雷拉斯的愿景可能与同期热图利奥·瓦加斯试图在巴西取得的成就类似。然而，瓦加斯培育的工业发展远远超过了洛佩斯·孔特雷拉斯在委内瑞拉所能企及的地步。此外，瓦加斯还可以依靠现代主义文化的基础，使巴西能够利用自己的文化资源向世界展示其现代化形象。", "第30章 L369"]
+    note: ""
+
+  - slug: "el-cojo-ilustrado"
+    type: "publication"
+    title: "《插图跛子》"
+    en: "El Cojo Ilustrado"
+    sub_type: "publication"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_publication"
+    loc: "第30章 L377"
+    desc: "1892—1915年加拉加斯画报，原是烟草厂促销刊物，以高质量印刷、三栏版面、艺术复制与优秀文学扩大文化影响。"
+    trans: {name_original: "El Cojo Ilustrado", name_zh: "插图跛子", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"发行": "1892–1915"}
+    tags: [ch30, publication]
+    rel:
+      - ["institutions/fabrica-tabacos-cojo.md", "associated_institution", "虽然19世纪末期，委内瑞拉大部分人口还是文盲，但如同其他拉美国家一样，该国见多识广的阶级支持着各种报纸和插画杂志。领军杂志就是在加拉加斯出版的《插图跛子》（El Cojo Ilustrado）。它实际上是跛脚烟草厂（Fábrica de Tabacos “El Cojo”）的促销刊物。从1892年开始出版直到1915年停刊，《插图跛子》刊登着委内瑞拉最优秀的作家作品，并且展现了非常高的印刷质量。它采用了三栏式的排版，其封面是精美艺术的复制品以及进口插图。除了加拉加斯，祖利亚州州府马拉开波市也有着悠久的出版历史，该市曾发行过杂志《祖利亚插图》（El Zulia Ilustrado, 1888—1891）以及在1879年至1917年之间行销的日报《留声机》（El Fonógrafo）等。", "第30章 L377"]
+    note: ""
+
+  - slug: "fabrica-tabacos-cojo"
+    type: "institution"
+    title: "跛脚烟草厂"
+    en: "Fábrica de Tabacos El Cojo"
+    sub_type: "organization"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_institution"
+    loc: "第30章 L377"
+    desc: "以插图跛子作为促销出版物的委内瑞拉烟草制造企业。"
+    trans: {name_original: "Fábrica de Tabacos El Cojo", name_zh: "跛脚烟草厂", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {}
+    tags: [ch30, institution]
+    rel:
+      - ["publications/el-cojo-ilustrado.md", "associated_work", "虽然19世纪末期，委内瑞拉大部分人口还是文盲，但如同其他拉美国家一样，该国见多识广的阶级支持着各种报纸和插画杂志。领军杂志就是在加拉加斯出版的《插图跛子》（El Cojo Ilustrado）。它实际上是跛脚烟草厂（Fábrica de Tabacos “El Cojo”）的促销刊物。从1892年开始出版直到1915年停刊，《插图跛子》刊登着委内瑞拉最优秀的作家作品，并且展现了非常高的印刷质量。它采用了三栏式的排版，其封面是精美艺术的复制品以及进口插图。除了加拉加斯，祖利亚州州府马拉开波市也有着悠久的出版历史，该市曾发行过杂志《祖利亚插图》（El Zulia Ilustrado, 1888—1891）以及在1879年至1917年之间行销的日报《留声机》（El Fonógrafo）等。", "第30章 L377"]
+    note: ""
+
+  - slug: "el-zulia-ilustrado"
+    type: "publication"
+    title: "《祖利亚插图》"
+    en: "El Zulia Ilustrado"
+    sub_type: "publication"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_publication"
+    loc: "第30章 L377"
+    desc: "马拉开波出版物，反映加拉加斯以外的委内瑞拉地方出版传统。"
+    trans: {name_original: "El Zulia Ilustrado", name_zh: "祖利亚插图", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"发行": "1888–1891"}
+    tags: [ch30, publication]
+    note: ""
+
+  - slug: "el-fonografo"
+    type: "publication"
+    title: "《留声机》"
+    en: "El Fonógrafo"
+    sub_type: "publication"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_publication"
+    loc: "第30章 L377"
+    desc: "马拉开波出版物，反映加拉加斯以外的委内瑞拉地方出版传统。"
+    trans: {name_original: "El Fonógrafo", name_zh: "留声机", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"发行": "1879–1917"}
+    tags: [ch30, publication]
+    note: ""
+
+  - slug: "litografia-comercio-venezuela"
+    type: "institution"
+    title: "商业平版与活板印刷公司"
+    en: "Litografía y Tipografía del Comercio"
+    sub_type: "organization"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_institution"
+    loc: "第30章 L379"
+    desc: "德国移民施莱格特创办，引入先进德国平版技术并印制首个四色杂志封面，长期为路灯印封面。"
+    trans: {name_original: "Litografía y Tipografía del Comercio", name_zh: "商业平版与活板印刷公司", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"技术": "德国平版、四色印刷"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/pius-schlageter.md", "created_by", "这个时期的主要印刷机构是商业平版印刷和活板印刷（Litografia y Tipografia del Comercio）。其创立人是德国移民皮乌斯·施莱格特（Pius Schlageter，生卒不详），他的儿子爱德华多（Eduardo, 1893—1974）是一名画家也是一位商人，并在20世纪30年代成为委内瑞拉最具代表性的海报艺术家之一。在引进德国开发的先进平版印刷技术后，商业平版印刷和活板印刷成功印制完成了委内瑞拉的第一个四色杂志封面。其客户包括《路灯》（El Farol）杂志，该公司多年为其印刷封面。", "第30章 L379"]
+      - ["publications/el-farol.md", "associated_work", "这个时期的主要印刷机构是商业平版印刷和活板印刷（Litografia y Tipografia del Comercio）。其创立人是德国移民皮乌斯·施莱格特（Pius Schlageter，生卒不详），他的儿子爱德华多（Eduardo, 1893—1974）是一名画家也是一位商人，并在20世纪30年代成为委内瑞拉最具代表性的海报艺术家之一。在引进德国开发的先进平版印刷技术后，商业平版印刷和活板印刷成功印制完成了委内瑞拉的第一个四色杂志封面。其客户包括《路灯》（El Farol）杂志，该公司多年为其印刷封面。", "第30章 L379"]
+    note: ""
+
+  - slug: "pius-schlageter"
+    type: "person"
+    title: "皮乌斯·施莱格特"
+    en: "Pius Schlageter"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_person"
+    loc: "第30章 L379"
+    desc: "创办商业平版与活板印刷公司的德国移民，推动委内瑞拉彩色杂志生产。"
+    trans: {name_original: "Pius Schlageter", name_zh: "皮乌斯·施莱格特", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/litografia-comercio-venezuela.md", "creator_of", "这个时期的主要印刷机构是商业平版印刷和活板印刷（Litografia y Tipografia del Comercio）。其创立人是德国移民皮乌斯·施莱格特（Pius Schlageter，生卒不详），他的儿子爱德华多（Eduardo, 1893—1974）是一名画家也是一位商人，并在20世纪30年代成为委内瑞拉最具代表性的海报艺术家之一。在引进德国开发的先进平版印刷技术后，商业平版印刷和活板印刷成功印制完成了委内瑞拉的第一个四色杂志封面。其客户包括《路灯》（El Farol）杂志，该公司多年为其印刷封面。", "第30章 L379"]
+    note: ""
+
+  - slug: "eduardo-schlageter"
+    type: "person"
+    title: "爱德华多·施莱格特"
+    en: "Eduardo Schlageter"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_person"
+    loc: "第30章 L379"
+    desc: "印刷商皮乌斯之子，画家与商人，1930年代成为委内瑞拉重要海报艺术家。"
+    trans: {name_original: "Eduardo Schlageter", name_zh: "爱德华多·施莱格特", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"生卒": "1893–1974"}
+    tags: [ch30, person]
+    rel:
+      - ["persons/pius-schlageter.md", "associated_person", "这个时期的主要印刷机构是商业平版印刷和活板印刷（Litografia y Tipografia del Comercio）。其创立人是德国移民皮乌斯·施莱格特（Pius Schlageter，生卒不详），他的儿子爱德华多（Eduardo, 1893—1974）是一名画家也是一位商人，并在20世纪30年代成为委内瑞拉最具代表性的海报艺术家之一。在引进德国开发的先进平版印刷技术后，商业平版印刷和活板印刷成功印制完成了委内瑞拉的第一个四色杂志封面。其客户包括《路灯》（El Farol）杂志，该公司多年为其印刷封面。", "第30章 L379"]
+    note: ""
+
+  - slug: "el-farol"
+    type: "publication"
+    title: "《路灯》"
+    en: "El Farol"
+    sub_type: "publication"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_publication"
+    loc: "第30章 L379"
+    desc: "长期由商业平版与活板公司印制封面的委内瑞拉杂志。"
+    trans: {name_original: "El Farol", name_zh: "路灯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, publication]
+    rel:
+      - ["institutions/litografia-comercio-venezuela.md", "created_by", "这个时期的主要印刷机构是商业平版印刷和活板印刷（Litografia y Tipografia del Comercio）。其创立人是德国移民皮乌斯·施莱格特（Pius Schlageter，生卒不详），他的儿子爱德华多（Eduardo, 1893—1974）是一名画家也是一位商人，并在20世纪30年代成为委内瑞拉最具代表性的海报艺术家之一。在引进德国开发的先进平版印刷技术后，商业平版印刷和活板印刷成功印制完成了委内瑞拉的第一个四色杂志封面。其客户包括《路灯》（El Farol）杂志，该公司多年为其印刷封面。", "第30章 L379"]
+    note: ""
+
+  - slug: "tipografia-vargas"
+    type: "institution"
+    title: "瓦加斯活版印刷集团"
+    en: "Tipografía Vargas"
+    sub_type: "organization"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_institution"
+    loc: "第30章 L383"
+    desc: "1919年建立的印刷出版集团，包括印刷厂、精英出版社及主流报刊，是现代插画、摄影和批判写作的重要网络。"
+    trans: {name_original: "Tipografía Vargas", name_zh: "瓦加斯活版印刷集团", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"成立": "1919"}
+    tags: [ch30, institution]
+    rel:
+      - ["institutions/editorial-elite.md", "contains", "Guruceaga, 1897—1974）于1919年成立，这是一个很全面的集团，包括一家印刷厂、一个名为编辑精英（Editorial Elite）的出版社以及出版于20世纪二三十年代委内瑞拉的一些主流报纸和杂志。1925年，德·古鲁萨加推出了《精英》（Elite），这本插图周刊成为了当时的主要文化杂志。加拉加斯最好的作家和插画家为其服务，摄影也是该杂志的一大特色。", "第30章 L383"]
+    note: ""
+
+  - slug: "juan-guruceaga"
+    type: "person"
+    title: "胡安·德·古鲁萨加"
+    en: "Juan de Guruceaga"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_person"
+    loc: "第30章 L383"
+    desc: "印刷出版经营者，建立瓦加斯集团并推出精英及多种日报、儿童刊物。"
+    trans: {name_original: "Juan de Guruceaga", name_zh: "胡安·德·古鲁萨加", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"生卒": "1897–1974"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/elite-venezuela.md", "publisher_of", "Guruceaga, 1897—1974）于1919年成立，这是一个很全面的集团，包括一家印刷厂、一个名为编辑精英（Editorial Elite）的出版社以及出版于20世纪二三十年代委内瑞拉的一些主流报纸和杂志。1925年，德·古鲁萨加推出了《精英》（Elite），这本插图周刊成为了当时的主要文化杂志。加拉加斯最好的作家和插画家为其服务，摄影也是该杂志的一大特色。", "第30章 L383"]
+      - ["publications/mundial-venezuela.md", "publisher_of", "两年后，德·古鲁萨加发行了日报《世界》（Mundial），1930年则刊发了仅存在两年的儿童杂志《鹦鹉》（Kakadu）。1940年，另一本儿童杂志《胡安·比姆巴特》（Juan Bimbita）紧随《鹦鹉》出现了。1935年，瓦加斯活版印刷开始出版第二份日报《现在》（Ahora）。得益于胡安·维森特·戈麦斯（Juan Vicente Gómez）逝世后更加开放的出版氛围，《现在》通过对新民主文化的推广从而成为哥伦比亚的喉舌。主要建设者之一是被称为“恐惧”（Medo）的漫画家马里亚诺·麦地那·（Mariano Medina Febres, 1912—?），其尖锐的政治漫画燃起了建立更开放的政治制度的希望。“恐惧”还为精英出版社偶尔创作书籍封面，另外还塑造了一位来自乡村的年轻男孩形象，即漫画人物胡安·比姆巴特，这在当时成了风靡全国的委内瑞拉标志。", "第30章 L385"]
+    note: "完整姓名前半L381与后半L383断开；创办集团的证据不跨段拼接。"
+
+  - slug: "editorial-elite"
+    type: "institution"
+    title: "精英出版社"
+    en: "Editorial Elite"
+    sub_type: "organization"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_institution"
+    loc: "第30章 L383"
+    desc: "瓦加斯集团内的出版机构，出版委内瑞拉主要作家的书并委托现代封面设计。"
+    trans: {name_original: "Editorial Elite", name_zh: "精英出版社", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, institution]
+    rel:
+      - ["institutions/tipografia-vargas.md", "part_of", "Guruceaga, 1897—1974）于1919年成立，这是一个很全面的集团，包括一家印刷厂、一个名为编辑精英（Editorial Elite）的出版社以及出版于20世纪二三十年代委内瑞拉的一些主流报纸和杂志。1925年，德·古鲁萨加推出了《精英》（Elite），这本插图周刊成为了当时的主要文化杂志。加拉加斯最好的作家和插画家为其服务，摄影也是该杂志的一大特色。", "第30章 L383"]
+    note: ""
+
+  - slug: "elite-venezuela"
+    type: "publication"
+    title: "《精英》"
+    en: "Elite"
+    sub_type: "publication"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_publication"
+    loc: "第30章 L383"
+    desc: "1925年推出的文化插图周刊，结合加拉加斯作家、插画家与摄影，里奥罗参与封面、字体和版式。"
+    trans: {name_original: "Elite", name_zh: "精英", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1925"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/juan-guruceaga.md", "published_by", "Guruceaga, 1897—1974）于1919年成立，这是一个很全面的集团，包括一家印刷厂、一个名为编辑精英（Editorial Elite）的出版社以及出版于20世纪二三十年代委内瑞拉的一些主流报纸和杂志。1925年，德·古鲁萨加推出了《精英》（Elite），这本插图周刊成为了当时的主要文化杂志。加拉加斯最好的作家和插画家为其服务，摄影也是该杂志的一大特色。", "第30章 L383"]
+      - ["persons/rafael-rivero-oramas.md", "created_by", "拉斐尔·里奥罗·奥拉马斯和胡安·德·古鲁萨加一样，是《鹦鹉》的合伙人，并曾担任该杂志的编辑、插画家和设计师。后来，他编辑、设计了其他两本由教育部出版的儿童杂志并为之创作插画，即1938年创刊的《雪豹、老虎、狮子》（Onza, Tigre, Leon）和之后发刊的《三色》（Tricolor）。里奥罗·奥拉马斯还为《精英》做过平面设计，包括设计封面，提供插图，设计迭代的多种标题字母，绘制首字母和排列文章。", "第30章 L393"]
+    note: ""
+
+  - slug: "mundial-venezuela"
+    type: "publication"
+    title: "《世界》（委内瑞拉日报）"
+    en: "Mundial"
+    sub_type: "publication"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_publication"
+    loc: "第30章 L385"
+    desc: "瓦加斯印刷出版网络中的委内瑞拉报刊，参与戈麦斯前后变化的公众文化。"
+    trans: {name_original: "Mundial", name_zh: "世界》（委内瑞拉日报）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1927"}
+    tags: [ch30, publication]
+    note: ""
+
+  - slug: "kakadu"
+    type: "publication"
+    title: "《鹦鹉》"
+    en: "Kakadu"
+    sub_type: "publication"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_publication"
+    loc: "第30章 L385"
+    desc: "瓦加斯印刷出版网络中的委内瑞拉报刊，参与戈麦斯前后变化的公众文化。"
+    trans: {name_original: "Kakadu", name_zh: "鹦鹉", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1930"}
+    tags: [ch30, publication]
+    note: ""
+
+  - slug: "juan-bimbita-magazine"
+    type: "publication"
+    title: "《胡安·比姆巴特》杂志"
+    en: "Juan Bimbita"
+    sub_type: "publication"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_publication"
+    loc: "第30章 L385"
+    disambiguation: "胡安·比姆巴特漫画人物与1940年同名儿童杂志为不同类型实体，分别建卡。"
+    desc: "瓦加斯印刷出版网络中的委内瑞拉报刊，参与戈麦斯前后变化的公众文化。"
+    trans: {name_original: "Juan Bimbita", name_zh: "胡安·比姆巴特》杂志", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1940"}
+    tags: [ch30, publication]
+    note: ""
+
+  - slug: "ahora-venezuela"
+    type: "publication"
+    title: "《现在》"
+    en: "Ahora"
+    sub_type: "publication"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_publication"
+    loc: "第30章 L385"
+    desc: "瓦加斯印刷出版网络中的委内瑞拉报刊，参与戈麦斯前后变化的公众文化。"
+    trans: {name_original: "Ahora", name_zh: "现在", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1935"}
+    tags: [ch30, publication]
+    note: "原文误把现在称为哥伦比亚喉舌，按本节出版地点归委内瑞拉并保留地名误写。"
+
+  - slug: "mariano-medina-febres"
+    type: "person"
+    title: "马里亚诺·麦地那"
+    en: "Mariano Medina Febres"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_person"
+    loc: "第30章 L385"
+    desc: "署名恐惧的政治漫画家，为现在和精英出版作画，塑造乡村男孩胡安·比姆巴特成为全国性形象。"
+    trans: {name_original: "Mariano Medina Febres", name_zh: "马里亚诺·麦地那", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1912–？", "署名": "Medo"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/ahora-venezuela.md", "illustrator_of", "两年后，德·古鲁萨加发行了日报《世界》（Mundial），1930年则刊发了仅存在两年的儿童杂志《鹦鹉》（Kakadu）。1940年，另一本儿童杂志《胡安·比姆巴特》（Juan Bimbita）紧随《鹦鹉》出现了。1935年，瓦加斯活版印刷开始出版第二份日报《现在》（Ahora）。得益于胡安·维森特·戈麦斯（Juan Vicente Gómez）逝世后更加开放的出版氛围，《现在》通过对新民主文化的推广从而成为哥伦比亚的喉舌。主要建设者之一是被称为“恐惧”（Medo）的漫画家马里亚诺·麦地那·（Mariano Medina Febres, 1912—?），其尖锐的政治漫画燃起了建立更开放的政治制度的希望。“恐惧”还为精英出版社偶尔创作书籍封面，另外还塑造了一位来自乡村的年轻男孩形象，即漫画人物胡安·比姆巴特，这在当时成了风靡全国的委内瑞拉标志。", "第30章 L385"]
+      - ["works/juan-bimbita-character.md", "creator_of", "两年后，德·古鲁萨加发行了日报《世界》（Mundial），1930年则刊发了仅存在两年的儿童杂志《鹦鹉》（Kakadu）。1940年，另一本儿童杂志《胡安·比姆巴特》（Juan Bimbita）紧随《鹦鹉》出现了。1935年，瓦加斯活版印刷开始出版第二份日报《现在》（Ahora）。得益于胡安·维森特·戈麦斯（Juan Vicente Gómez）逝世后更加开放的出版氛围，《现在》通过对新民主文化的推广从而成为哥伦比亚的喉舌。主要建设者之一是被称为“恐惧”（Medo）的漫画家马里亚诺·麦地那·（Mariano Medina Febres, 1912—?），其尖锐的政治漫画燃起了建立更开放的政治制度的希望。“恐惧”还为精英出版社偶尔创作书籍封面，另外还塑造了一位来自乡村的年轻男孩形象，即漫画人物胡安·比姆巴特，这在当时成了风靡全国的委内瑞拉标志。", "第30章 L385"]
+    note: ""
+
+  - slug: "juan-bimbita-character"
+    type: "work"
+    title: "胡安·比姆巴特漫画人物"
+    en: "Juan Bimbita"
+    sub_type: "design_work"
+    sec: "ch30.S04"
+    topic: "ch30-s04-press-printing"
+    role: "key_work"
+    loc: "第30章 L385"
+    disambiguation: "胡安·比姆巴特漫画人物与1940年同名儿童杂志为不同类型实体，分别建卡。"
+    desc: "麦地那创造的乡村男孩角色，在委内瑞拉形成广泛识别，区别同名儿童杂志。"
+    trans: {name_original: "Juan Bimbita", name_zh: "胡安·比姆巴特漫画人物", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, work]
+    rel:
+      - ["persons/mariano-medina-febres.md", "created_by", "两年后，德·古鲁萨加发行了日报《世界》（Mundial），1930年则刊发了仅存在两年的儿童杂志《鹦鹉》（Kakadu）。1940年，另一本儿童杂志《胡安·比姆巴特》（Juan Bimbita）紧随《鹦鹉》出现了。1935年，瓦加斯活版印刷开始出版第二份日报《现在》（Ahora）。得益于胡安·维森特·戈麦斯（Juan Vicente Gómez）逝世后更加开放的出版氛围，《现在》通过对新民主文化的推广从而成为哥伦比亚的喉舌。主要建设者之一是被称为“恐惧”（Medo）的漫画家马里亚诺·麦地那·（Mariano Medina Febres, 1912—?），其尖锐的政治漫画燃起了建立更开放的政治制度的希望。“恐惧”还为精英出版社偶尔创作书籍封面，另外还塑造了一位来自乡村的年轻男孩形象，即漫画人物胡安·比姆巴特，这在当时成了风靡全国的委内瑞拉标志。", "第30章 L385"]
+    note: ""
+
+  - slug: "leoncio-martinez"
+    type: "person"
+    title: "莱昂西奥·马丁内斯"
+    en: "Leoncio Martínez"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-martinez"
+    role: "key_person"
+    loc: "第30章 L387"
+    desc: "署名莱昂的记者、商业艺术家与漫画家，倡艺术复兴并以面具周刊批评独裁，两届政权均将其监禁。"
+    trans: {name_original: "Leoncio Martínez", name_zh: "莱昂西奥·马丁内斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1888–1941", "署名": "Leo"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/fantoches-venezuela.md", "creator_of", "1923年，马丁内斯和幽默诗诗人弗朗西斯科·皮门特尔（Francisco Pimentel, 1889—1942）（笔名乔布·皮姆，Job Pim），共同创办了周刊《面具》（Fantoches）。马丁内斯为其编辑内容、绘制封面并提供内页插图。《面具》成为莱昂大肆批评胡安·维森特·戈麦斯和埃拉泽尔·洛佩斯·孔特雷拉斯的平台。结果，莱昂给自己招来了牢狱之灾，两位被批评的独裁者在各自执政期都将其投入监狱。马丁内斯也是加拉加斯代表性的商业艺术家，他为许多客户提供广告插图，同时也作为记者和插画师与人合作出版各种刊物。", "第30章 L391"]
+    note: ""
+
+  - slug: "circulo-bellas-artes-caracas"
+    type: "institution"
+    title: "加拉加斯美术圈"
+    en: "Círculo de Bellas Artes, Caracas"
+    sub_type: "organization"
+    sec: "ch30.S04"
+    topic: "ch30-s04-martinez"
+    role: "key_institution"
+    loc: "第30章 L389"
+    desc: "1912年受马丁内斯艺术复兴文章推动成立，反对学院保守政策，以印象派及欧洲趋势展开画家与作家交流。"
+    trans: {name_original: "Círculo de Bellas Artes, Caracas", name_zh: "加拉加斯美术圈", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"成立": "1912", "区别": "非蒙得维的亚同名团体"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/leoncio-martinez.md", "introduced_by", "1912年，马丁内斯出版了一篇敦促艺术复兴的报纸文章。以这篇文章为号角，一批艺术家和作家创立了旨在反对美术学院保守政策的“美术圈”（Circulo de Bellas Artes）。艺术家成员们探索欧洲的艺术趋势，尽管最吸引他们的是印象派而不是之后任何前卫和先进的运动。组织内的作家涵盖散文家、小说家和诗人，其中许多人在随后几年中成为委内瑞拉最著名的文学和新闻人物。", "第30章 L389"]
+    note: ""
+
+  - slug: "francisco-pimentel"
+    type: "person"
+    title: "弗朗西斯科·皮门特尔"
+    en: "Francisco Pimentel"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-martinez"
+    role: "key_person"
+    loc: "第30章 L391"
+    desc: "署名乔布·皮姆的幽默诗人，与马丁内斯1923年创办面具，也为本土幽默广告写文字。"
+    trans: {name_original: "Francisco Pimentel", name_zh: "弗朗西斯科·皮门特尔", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1889–1942", "笔名": "Job Pim"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/fantoches-venezuela.md", "creator_of", "1923年，马丁内斯和幽默诗诗人弗朗西斯科·皮门特尔（Francisco Pimentel, 1889—1942）（笔名乔布·皮姆，Job Pim），共同创办了周刊《面具》（Fantoches）。马丁内斯为其编辑内容、绘制封面并提供内页插图。《面具》成为莱昂大肆批评胡安·维森特·戈麦斯和埃拉泽尔·洛佩斯·孔特雷拉斯的平台。结果，莱昂给自己招来了牢狱之灾，两位被批评的独裁者在各自执政期都将其投入监狱。马丁内斯也是加拉加斯代表性的商业艺术家，他为许多客户提供广告插图，同时也作为记者和插画师与人合作出版各种刊物。", "第30章 L391"]
+    note: ""
+
+  - slug: "fantoches-venezuela"
+    type: "publication"
+    title: "《面具》（委内瑞拉）"
+    en: "Fantoches"
+    sub_type: "publication"
+    sec: "ch30.S04"
+    topic: "ch30-s04-martinez"
+    role: "key_publication"
+    loc: "第30章 L391"
+    desc: "1923年马丁内斯和皮门特尔合办的政治讽刺周刊，以封面和插图批评戈麦斯及孔特雷拉斯。"
+    trans: {name_original: "Fantoches", name_zh: "面具》（委内瑞拉）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1923"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/leoncio-martinez.md", "created_by", "1923年，马丁内斯和幽默诗诗人弗朗西斯科·皮门特尔（Francisco Pimentel, 1889—1942）（笔名乔布·皮姆，Job Pim），共同创办了周刊《面具》（Fantoches）。马丁内斯为其编辑内容、绘制封面并提供内页插图。《面具》成为莱昂大肆批评胡安·维森特·戈麦斯和埃拉泽尔·洛佩斯·孔特雷拉斯的平台。结果，莱昂给自己招来了牢狱之灾，两位被批评的独裁者在各自执政期都将其投入监狱。马丁内斯也是加拉加斯代表性的商业艺术家，他为许多客户提供广告插图，同时也作为记者和插画师与人合作出版各种刊物。", "第30章 L391"]
+      - ["persons/francisco-pimentel.md", "created_by", "1923年，马丁内斯和幽默诗诗人弗朗西斯科·皮门特尔（Francisco Pimentel, 1889—1942）（笔名乔布·皮姆，Job Pim），共同创办了周刊《面具》（Fantoches）。马丁内斯为其编辑内容、绘制封面并提供内页插图。《面具》成为莱昂大肆批评胡安·维森特·戈麦斯和埃拉泽尔·洛佩斯·孔特雷拉斯的平台。结果，莱昂给自己招来了牢狱之灾，两位被批评的独裁者在各自执政期都将其投入监狱。马丁内斯也是加拉加斯代表性的商业艺术家，他为许多客户提供广告插图，同时也作为记者和插画师与人合作出版各种刊物。", "第30章 L391"]
+    note: ""
+
+  - slug: "rafael-rivero-oramas"
+    type: "person"
+    title: "拉斐尔·里奥罗·奥拉马斯"
+    en: "Rafael Rivero Oramas"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-rivero"
+    role: "key_person"
+    loc: "第30章 L393"
+    desc: "兼具艺术指导、插画、电影与写作的设计者，为儿童杂志、精英和小说封面整合字体、版式及抽象意象。"
+    trans: {name_original: "Rafael Rivero Oramas", name_zh: "拉斐尔·里奥罗·奥拉马斯", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"生卒": "1904–1992"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/kakadu.md", "associated_work", "拉斐尔·里奥罗·奥拉马斯和胡安·德·古鲁萨加一样，是《鹦鹉》的合伙人，并曾担任该杂志的编辑、插画家和设计师。后来，他编辑、设计了其他两本由教育部出版的儿童杂志并为之创作插画，即1938年创刊的《雪豹、老虎、狮子》（Onza, Tigre, Leon）和之后发刊的《三色》（Tricolor）。里奥罗·奥拉马斯还为《精英》做过平面设计，包括设计封面，提供插图，设计迭代的多种标题字母，绘制首字母和排列文章。", "第30章 L393"]
+      - ["publications/onza-tigre-leon.md", "contributor_to", "拉斐尔·里奥罗·奥拉马斯和胡安·德·古鲁萨加一样，是《鹦鹉》的合伙人，并曾担任该杂志的编辑、插画家和设计师。后来，他编辑、设计了其他两本由教育部出版的儿童杂志并为之创作插画，即1938年创刊的《雪豹、老虎、狮子》（Onza, Tigre, Leon）和之后发刊的《三色》（Tricolor）。里奥罗·奥拉马斯还为《精英》做过平面设计，包括设计封面，提供插图，设计迭代的多种标题字母，绘制首字母和排列文章。", "第30章 L393"]
+      - ["publications/tricolor-venezuela.md", "contributor_to", "拉斐尔·里奥罗·奥拉马斯和胡安·德·古鲁萨加一样，是《鹦鹉》的合伙人，并曾担任该杂志的编辑、插画家和设计师。后来，他编辑、设计了其他两本由教育部出版的儿童杂志并为之创作插画，即1938年创刊的《雪豹、老虎、狮子》（Onza, Tigre, Leon）和之后发刊的《三色》（Tricolor）。里奥罗·奥拉马斯还为《精英》做过平面设计，包括设计封面，提供插图，设计迭代的多种标题字母，绘制首字母和排列文章。", "第30章 L393"]
+      - ["publications/dona-barbara.md", "creator_of", "此外，他还为编辑精英出版社的书籍设计了许多封面，其中不乏亚瑟·乌斯拉尔·佩特里（Arturo Uslar Pietri）、朱莉安·帕德龙（Julián Padron）和罗慕洛·加列戈斯（Rómulo Gallegos）等主要作家的作品。里奥罗·奥拉马斯为加列戈斯经典小说《芭芭拉夫人》（Doña Bárbara, 1929）设计的封面，通过各种抽象元素的碰撞，来表现现代文明与严酷环境中委内瑞拉农村平原之间的冲突。他为编辑精英出版社创作的其他书籍封面也避免了描述性的常规设计，更偏向于抽象或半抽象的设计。多年后，当艺术家和平面设计师卡洛斯·克鲁兹-迭斯（Carlos Cruz-Diez）在著作中提及里奥罗·奥拉马斯时，认为他是委内瑞拉第一位平面设计师。克鲁兹-迭斯这样写道，里奥罗·奥拉马斯讨论的是排版而不是设计，他也是个多面手，从字体设计到绘制插图、雕刻甚至打印，无所不能。", "第30章 L395"]
+    note: ""
+
+  - slug: "onza-tigre-leon"
+    type: "publication"
+    title: "《雪豹、老虎、狮子》"
+    en: "Onza, Tigre, León"
+    sub_type: "publication"
+    sec: "ch30.S04"
+    topic: "ch30-s04-rivero"
+    role: "key_publication"
+    loc: "第30章 L393"
+    desc: "教育部儿童刊物，由里奥罗编辑、设计并绘插图。"
+    trans: {name_original: "Onza, Tigre, León", name_zh: "雪豹、老虎、狮子", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"创刊": "1938"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/rafael-rivero-oramas.md", "contributed_by", "拉斐尔·里奥罗·奥拉马斯和胡安·德·古鲁萨加一样，是《鹦鹉》的合伙人，并曾担任该杂志的编辑、插画家和设计师。后来，他编辑、设计了其他两本由教育部出版的儿童杂志并为之创作插画，即1938年创刊的《雪豹、老虎、狮子》（Onza, Tigre, Leon）和之后发刊的《三色》（Tricolor）。里奥罗·奥拉马斯还为《精英》做过平面设计，包括设计封面，提供插图，设计迭代的多种标题字母，绘制首字母和排列文章。", "第30章 L393"]
+      - ["persons/rafael-rivero-oramas.md", "illustrated_by", "拉斐尔·里奥罗·奥拉马斯和胡安·德·古鲁萨加一样，是《鹦鹉》的合伙人，并曾担任该杂志的编辑、插画家和设计师。后来，他编辑、设计了其他两本由教育部出版的儿童杂志并为之创作插画，即1938年创刊的《雪豹、老虎、狮子》（Onza, Tigre, Leon）和之后发刊的《三色》（Tricolor）。里奥罗·奥拉马斯还为《精英》做过平面设计，包括设计封面，提供插图，设计迭代的多种标题字母，绘制首字母和排列文章。", "第30章 L393"]
+    note: ""
+
+  - slug: "tricolor-venezuela"
+    type: "publication"
+    title: "《三色》（委内瑞拉）"
+    en: "Tricolor"
+    sub_type: "publication"
+    sec: "ch30.S04"
+    topic: "ch30-s04-rivero"
+    role: "key_publication"
+    loc: "第30章 L393"
+    desc: "教育部儿童刊物，由里奥罗编辑、设计并绘插图。"
+    trans: {name_original: "Tricolor", name_zh: "三色》（委内瑞拉）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "其后"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/rafael-rivero-oramas.md", "contributed_by", "拉斐尔·里奥罗·奥拉马斯和胡安·德·古鲁萨加一样，是《鹦鹉》的合伙人，并曾担任该杂志的编辑、插画家和设计师。后来，他编辑、设计了其他两本由教育部出版的儿童杂志并为之创作插画，即1938年创刊的《雪豹、老虎、狮子》（Onza, Tigre, Leon）和之后发刊的《三色》（Tricolor）。里奥罗·奥拉马斯还为《精英》做过平面设计，包括设计封面，提供插图，设计迭代的多种标题字母，绘制首字母和排列文章。", "第30章 L393"]
+      - ["persons/rafael-rivero-oramas.md", "illustrated_by", "拉斐尔·里奥罗·奥拉马斯和胡安·德·古鲁萨加一样，是《鹦鹉》的合伙人，并曾担任该杂志的编辑、插画家和设计师。后来，他编辑、设计了其他两本由教育部出版的儿童杂志并为之创作插画，即1938年创刊的《雪豹、老虎、狮子》（Onza, Tigre, Leon）和之后发刊的《三色》（Tricolor）。里奥罗·奥拉马斯还为《精英》做过平面设计，包括设计封面，提供插图，设计迭代的多种标题字母，绘制首字母和排列文章。", "第30章 L393"]
+    note: ""
+
+  - slug: "dona-barbara"
+    type: "publication"
+    title: "《芭芭拉夫人》"
+    en: "Doña Bárbara"
+    sub_type: "publication"
+    sec: "ch30.S04"
+    topic: "ch30-s04-rivero"
+    role: "key_publication"
+    loc: "第30章 L395"
+    desc: "加列戈斯1929年经典小说，里奥罗用抽象元素碰撞设计封面，表现现代文明与严酷农村平原的冲突。"
+    trans: {name_original: "Doña Bárbara", name_zh: "芭芭拉夫人", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"作品年": "1929"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/rafael-rivero-oramas.md", "created_by", "此外，他还为编辑精英出版社的书籍设计了许多封面，其中不乏亚瑟·乌斯拉尔·佩特里（Arturo Uslar Pietri）、朱莉安·帕德龙（Julián Padron）和罗慕洛·加列戈斯（Rómulo Gallegos）等主要作家的作品。里奥罗·奥拉马斯为加列戈斯经典小说《芭芭拉夫人》（Doña Bárbara, 1929）设计的封面，通过各种抽象元素的碰撞，来表现现代文明与严酷环境中委内瑞拉农村平原之间的冲突。他为编辑精英出版社创作的其他书籍封面也避免了描述性的常规设计，更偏向于抽象或半抽象的设计。多年后，当艺术家和平面设计师卡洛斯·克鲁兹-迭斯（Carlos Cruz-Diez）在著作中提及里奥罗·奥拉马斯时，认为他是委内瑞拉第一位平面设计师。克鲁兹-迭斯这样写道，里奥罗·奥拉马斯讨论的是排版而不是设计，他也是个多面手，从字体设计到绘制插图、雕刻甚至打印，无所不能。", "第30章 L395"]
+    note: ""
+
+  - slug: "raul-santana"
+    type: "person"
+    title: "劳尔·桑塔纳"
+    en: "Raúl Santana"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-advertising"
+    role: "key_person"
+    loc: "第30章 L403"
+    desc: "美国学习归来的画家，1921年开广告工作室，提升时尚香水广告设计，1930年代以桑蒂科在精英发表漫画。"
+    trans: {name_original: "Raúl Santana", name_zh: "劳尔·桑塔纳", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1883–1966", "笔名": "Santico"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/elite-venezuela.md", "illustrator_of", "绘制第一批广告插图的艺术家大多是匿名的。到20世纪20年代，许多被认可的艺术家和漫画家开始从事广告工作。1921年，曾在美国学习的画家劳尔·桑塔纳（Raúl Santana, 1883—1966）在委内瑞拉开办了第一家广告工作室。在他的帮助下，广告设计的水平有所提高，特别是如巴黎的品牌娇兰（Guerlain）等时尚产品和香水领域的广告。除了他的广告作品之外，桑塔纳还在20世纪30年代以笔名“桑蒂科”（Santico）在《精英》上发表漫画。", "第30章 L403"]
+    note: ""
+
+  - slug: "alejandro-alfonzo-larrain"
+    type: "person"
+    title: "亚历山大·阿方索·拉林"
+    en: "Alejandro Alfonzo Larrain"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-advertising"
+    role: "key_person"
+    loc: "第30章 L405"
+    desc: "署名阿尔法的广告艺术家，1924年与里奥罗合办图形总和，倒闭后创阿尔法广告公司。"
+    trans: {name_original: "Alejandro Alfonzo Larrain", name_zh: "亚历山大·阿方索·拉林", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1908–？", "笔名": "Alfa"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/grafica-sum.md", "creator_of", "莱昂西奥·马丁内斯创作了更具本土感和幽默感的广告，诗人乔布·皮姆的文字则填充了广告画面。20世纪20年代，被称为阿尔法的亚历山大·阿方索·拉林（Alejandro Alfonzo Larrain, 1908—?）也在从事广告插图。1924年，与劳尔·桑塔纳均有合作的阿尔法和里奥罗·奥拉马斯创建了广告插画工作室“图形总和”（Gráfica Sum）。不幸的是，由于缺乏愿意购买插图的客户，工作室很快倒闭了。随后，拉林成立了另一家公司，即阿尔法广告公司（Publicidad Alfa），并成为了此后委内瑞纳广告公司的先驱。", "第30章 L405"]
+      - ["institutions/publicidad-alfa.md", "creator_of", "莱昂西奥·马丁内斯创作了更具本土感和幽默感的广告，诗人乔布·皮姆的文字则填充了广告画面。20世纪20年代，被称为阿尔法的亚历山大·阿方索·拉林（Alejandro Alfonzo Larrain, 1908—?）也在从事广告插图。1924年，与劳尔·桑塔纳均有合作的阿尔法和里奥罗·奥拉马斯创建了广告插画工作室“图形总和”（Gráfica Sum）。不幸的是，由于缺乏愿意购买插图的客户，工作室很快倒闭了。随后，拉林成立了另一家公司，即阿尔法广告公司（Publicidad Alfa），并成为了此后委内瑞纳广告公司的先驱。", "第30章 L405"]
+    note: ""
+
+  - slug: "grafica-sum"
+    type: "institution"
+    title: "图形总和广告插画工作室"
+    en: "Gráfica Sum"
+    sub_type: "organization"
+    sec: "ch30.S04"
+    topic: "ch30-s04-advertising"
+    role: "key_institution"
+    loc: "第30章 L405"
+    desc: "1924年阿尔法与里奥罗创办，因缺乏购买插图的客户迅速倒闭，显示专业能力与市场需求的距离。"
+    trans: {name_original: "Gráfica Sum", name_zh: "图形总和广告插画工作室", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1924"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/alejandro-alfonzo-larrain.md", "created_by", "莱昂西奥·马丁内斯创作了更具本土感和幽默感的广告，诗人乔布·皮姆的文字则填充了广告画面。20世纪20年代，被称为阿尔法的亚历山大·阿方索·拉林（Alejandro Alfonzo Larrain, 1908—?）也在从事广告插图。1924年，与劳尔·桑塔纳均有合作的阿尔法和里奥罗·奥拉马斯创建了广告插画工作室“图形总和”（Gráfica Sum）。不幸的是，由于缺乏愿意购买插图的客户，工作室很快倒闭了。随后，拉林成立了另一家公司，即阿尔法广告公司（Publicidad Alfa），并成为了此后委内瑞纳广告公司的先驱。", "第30章 L405"]
+      - ["persons/rafael-rivero-oramas.md", "created_by", "莱昂西奥·马丁内斯创作了更具本土感和幽默感的广告，诗人乔布·皮姆的文字则填充了广告画面。20世纪20年代，被称为阿尔法的亚历山大·阿方索·拉林（Alejandro Alfonzo Larrain, 1908—?）也在从事广告插图。1924年，与劳尔·桑塔纳均有合作的阿尔法和里奥罗·奥拉马斯创建了广告插画工作室“图形总和”（Gráfica Sum）。不幸的是，由于缺乏愿意购买插图的客户，工作室很快倒闭了。随后，拉林成立了另一家公司，即阿尔法广告公司（Publicidad Alfa），并成为了此后委内瑞纳广告公司的先驱。", "第30章 L405"]
+    note: ""
+
+  - slug: "publicidad-alfa"
+    type: "institution"
+    title: "阿尔法广告公司"
+    en: "Publicidad Alfa"
+    sub_type: "organization"
+    sec: "ch30.S04"
+    topic: "ch30-s04-advertising"
+    role: "key_institution"
+    loc: "第30章 L405"
+    desc: "拉林在图形总和失败后另创的广告公司，成为后续委内瑞拉广告机构的先驱。"
+    trans: {name_original: "Publicidad Alfa", name_zh: "阿尔法广告公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/alejandro-alfonzo-larrain.md", "created_by", "莱昂西奥·马丁内斯创作了更具本土感和幽默感的广告，诗人乔布·皮姆的文字则填充了广告画面。20世纪20年代，被称为阿尔法的亚历山大·阿方索·拉林（Alejandro Alfonzo Larrain, 1908—?）也在从事广告插图。1924年，与劳尔·桑塔纳均有合作的阿尔法和里奥罗·奥拉马斯创建了广告插画工作室“图形总和”（Gráfica Sum）。不幸的是，由于缺乏愿意购买插图的客户，工作室很快倒闭了。随后，拉林成立了另一家公司，即阿尔法广告公司（Publicidad Alfa），并成为了此后委内瑞纳广告公司的先驱。", "第30章 L405"]
+    note: ""
+
+  - slug: "vepaco"
+    type: "institution"
+    title: "委内瑞拉公共广告公司"
+    en: "Vepaco"
+    sub_type: "organization"
+    sec: "ch30.S04"
+    topic: "ch30-s04-advertising"
+    role: "key_institution"
+    loc: "第30章 L407"
+    desc: "1925年起在城市及公路边以广告牌开拓户外广告，采用里奥罗的临时插图服务企业客户。"
+    trans: {name_original: "Vepaco", name_zh: "委内瑞拉公共广告公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"起步": "1925"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/rafael-rivero-oramas.md", "associated_person", "从 1925 年开始，委内瑞拉公共广告公司（Vepaco）率先推出户外广告。他们利用在城市以及路边建造的广告牌宣传新型企业客户的产品，例如壳牌石油公司和红旗香烟（Bandera Roja）的产品。其活动特色是拉斐尔·里奥罗·奥拉马斯设计的临时插图。除了桑塔纳工作室和委内瑞拉公共广告公司之外，第二次世界大战之前最重要的广告机构是 ARS 广告（ARS Publicidad），由卡洛斯·爱德华多·弗里亚斯（Carlos Eduardo Frías, 1906—1986）于 1938 年创立。爱德华多·弗里亚斯是一位作家和记者，也是报纸《现在》的联合创始人之一。《现在》即为上文提过的由瓦加斯活版印刷出版的报纸。最初，弗里亚斯与来自广播界的埃德加·安佐拉（Edgar Anzola）合作，成立了名为“安佐拉&弗里亚斯”（Anzola & Frías）的公司。很快，公司名字变成了“出版”（Publicitas），最后定为“ARS广告”。创始人将广告视为一种现代实践，并仿照美国模式发展了公司整合运动的能力。他们创建了不同的部门分别负责广播、电影、海报和新闻界。弗里亚斯认为广告是一种文化活动，邀请了一些委内瑞拉甚至拉丁美洲的著名作家参与了这一运动。", "第30章 L407"]
+    note: ""
+
+  - slug: "carlos-eduardo-frias"
+    type: "person"
+    title: "卡洛斯·爱德华多·弗里亚斯"
+    en: "Carlos Eduardo Frías"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-advertising"
+    role: "key_person"
+    loc: "第30章 L407"
+    desc: "作家、记者与现在联合创办者，1938年创ARS广告，把广告视作文化活动，邀请作家并按美式模式组织跨媒体部门。"
+    trans: {name_original: "Carlos Eduardo Frías", name_zh: "卡洛斯·爱德华多·弗里亚斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1906–1986"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/ars-publicidad.md", "creator_of", "从 1925 年开始，委内瑞拉公共广告公司（Vepaco）率先推出户外广告。他们利用在城市以及路边建造的广告牌宣传新型企业客户的产品，例如壳牌石油公司和红旗香烟（Bandera Roja）的产品。其活动特色是拉斐尔·里奥罗·奥拉马斯设计的临时插图。除了桑塔纳工作室和委内瑞拉公共广告公司之外，第二次世界大战之前最重要的广告机构是 ARS 广告（ARS Publicidad），由卡洛斯·爱德华多·弗里亚斯（Carlos Eduardo Frías, 1906—1986）于 1938 年创立。爱德华多·弗里亚斯是一位作家和记者，也是报纸《现在》的联合创始人之一。《现在》即为上文提过的由瓦加斯活版印刷出版的报纸。最初，弗里亚斯与来自广播界的埃德加·安佐拉（Edgar Anzola）合作，成立了名为“安佐拉&弗里亚斯”（Anzola & Frías）的公司。很快，公司名字变成了“出版”（Publicitas），最后定为“ARS广告”。创始人将广告视为一种现代实践，并仿照美国模式发展了公司整合运动的能力。他们创建了不同的部门分别负责广播、电影、海报和新闻界。弗里亚斯认为广告是一种文化活动，邀请了一些委内瑞拉甚至拉丁美洲的著名作家参与了这一运动。", "第30章 L407"]
+      - ["publications/ahora-venezuela.md", "creator_of", "从 1925 年开始，委内瑞拉公共广告公司（Vepaco）率先推出户外广告。他们利用在城市以及路边建造的广告牌宣传新型企业客户的产品，例如壳牌石油公司和红旗香烟（Bandera Roja）的产品。其活动特色是拉斐尔·里奥罗·奥拉马斯设计的临时插图。除了桑塔纳工作室和委内瑞拉公共广告公司之外，第二次世界大战之前最重要的广告机构是 ARS 广告（ARS Publicidad），由卡洛斯·爱德华多·弗里亚斯（Carlos Eduardo Frías, 1906—1986）于 1938 年创立。爱德华多·弗里亚斯是一位作家和记者，也是报纸《现在》的联合创始人之一。《现在》即为上文提过的由瓦加斯活版印刷出版的报纸。最初，弗里亚斯与来自广播界的埃德加·安佐拉（Edgar Anzola）合作，成立了名为“安佐拉&弗里亚斯”（Anzola & Frías）的公司。很快，公司名字变成了“出版”（Publicitas），最后定为“ARS广告”。创始人将广告视为一种现代实践，并仿照美国模式发展了公司整合运动的能力。他们创建了不同的部门分别负责广播、电影、海报和新闻界。弗里亚斯认为广告是一种文化活动，邀请了一些委内瑞拉甚至拉丁美洲的著名作家参与了这一运动。", "第30章 L407"]
+      - ["persons/edgar-anzola.md", "associated_person", "从 1925 年开始，委内瑞拉公共广告公司（Vepaco）率先推出户外广告。他们利用在城市以及路边建造的广告牌宣传新型企业客户的产品，例如壳牌石油公司和红旗香烟（Bandera Roja）的产品。其活动特色是拉斐尔·里奥罗·奥拉马斯设计的临时插图。除了桑塔纳工作室和委内瑞拉公共广告公司之外，第二次世界大战之前最重要的广告机构是 ARS 广告（ARS Publicidad），由卡洛斯·爱德华多·弗里亚斯（Carlos Eduardo Frías, 1906—1986）于 1938 年创立。爱德华多·弗里亚斯是一位作家和记者，也是报纸《现在》的联合创始人之一。《现在》即为上文提过的由瓦加斯活版印刷出版的报纸。最初，弗里亚斯与来自广播界的埃德加·安佐拉（Edgar Anzola）合作，成立了名为“安佐拉&弗里亚斯”（Anzola & Frías）的公司。很快，公司名字变成了“出版”（Publicitas），最后定为“ARS广告”。创始人将广告视为一种现代实践，并仿照美国模式发展了公司整合运动的能力。他们创建了不同的部门分别负责广播、电影、海报和新闻界。弗里亚斯认为广告是一种文化活动，邀请了一些委内瑞拉甚至拉丁美洲的著名作家参与了这一运动。", "第30章 L407"]
+    note: ""
+
+  - slug: "edgar-anzola"
+    type: "person"
+    title: "埃德加·安佐拉"
+    en: "Edgar Anzola"
+    sub_type: "historical_person"
+    sec: "ch30.S04"
+    topic: "ch30-s04-advertising"
+    role: "key_person"
+    loc: "第30章 L407"
+    desc: "广播界人士，与弗里亚斯合作创业，企业经安佐拉与弗里亚斯、Publicitas改名成为ARS。"
+    trans: {name_original: "Edgar Anzola", name_zh: "埃德加·安佐拉", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/ars-publicidad.md", "creator_of", "从 1925 年开始，委内瑞拉公共广告公司（Vepaco）率先推出户外广告。他们利用在城市以及路边建造的广告牌宣传新型企业客户的产品，例如壳牌石油公司和红旗香烟（Bandera Roja）的产品。其活动特色是拉斐尔·里奥罗·奥拉马斯设计的临时插图。除了桑塔纳工作室和委内瑞拉公共广告公司之外，第二次世界大战之前最重要的广告机构是 ARS 广告（ARS Publicidad），由卡洛斯·爱德华多·弗里亚斯（Carlos Eduardo Frías, 1906—1986）于 1938 年创立。爱德华多·弗里亚斯是一位作家和记者，也是报纸《现在》的联合创始人之一。《现在》即为上文提过的由瓦加斯活版印刷出版的报纸。最初，弗里亚斯与来自广播界的埃德加·安佐拉（Edgar Anzola）合作，成立了名为“安佐拉&弗里亚斯”（Anzola & Frías）的公司。很快，公司名字变成了“出版”（Publicitas），最后定为“ARS广告”。创始人将广告视为一种现代实践，并仿照美国模式发展了公司整合运动的能力。他们创建了不同的部门分别负责广播、电影、海报和新闻界。弗里亚斯认为广告是一种文化活动，邀请了一些委内瑞拉甚至拉丁美洲的著名作家参与了这一运动。", "第30章 L407"]
+    note: ""
+
+  - slug: "ars-publicidad"
+    type: "institution"
+    title: "ARS广告公司"
+    en: "ARS Publicidad"
+    sub_type: "organization"
+    sec: "ch30.S04"
+    topic: "ch30-s04-advertising"
+    role: "key_institution"
+    loc: "第30章 L407"
+    desc: "1938年创立的综合广告机构，前身名安佐拉与弗里亚斯及Publicitas，分广播、电影、海报与新闻部门，组织跨媒体整合活动。"
+    trans: {name_original: "ARS Publicidad", name_zh: "ARS广告公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1938", "曾名": "Anzola & Frías、Publicitas"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/carlos-eduardo-frias.md", "created_by", "从 1925 年开始，委内瑞拉公共广告公司（Vepaco）率先推出户外广告。他们利用在城市以及路边建造的广告牌宣传新型企业客户的产品，例如壳牌石油公司和红旗香烟（Bandera Roja）的产品。其活动特色是拉斐尔·里奥罗·奥拉马斯设计的临时插图。除了桑塔纳工作室和委内瑞拉公共广告公司之外，第二次世界大战之前最重要的广告机构是 ARS 广告（ARS Publicidad），由卡洛斯·爱德华多·弗里亚斯（Carlos Eduardo Frías, 1906—1986）于 1938 年创立。爱德华多·弗里亚斯是一位作家和记者，也是报纸《现在》的联合创始人之一。《现在》即为上文提过的由瓦加斯活版印刷出版的报纸。最初，弗里亚斯与来自广播界的埃德加·安佐拉（Edgar Anzola）合作，成立了名为“安佐拉&弗里亚斯”（Anzola & Frías）的公司。很快，公司名字变成了“出版”（Publicitas），最后定为“ARS广告”。创始人将广告视为一种现代实践，并仿照美国模式发展了公司整合运动的能力。他们创建了不同的部门分别负责广播、电影、海报和新闻界。弗里亚斯认为广告是一种文化活动，邀请了一些委内瑞拉甚至拉丁美洲的著名作家参与了这一运动。", "第30章 L407"]
+      - ["persons/edgar-anzola.md", "created_by", "从 1925 年开始，委内瑞拉公共广告公司（Vepaco）率先推出户外广告。他们利用在城市以及路边建造的广告牌宣传新型企业客户的产品，例如壳牌石油公司和红旗香烟（Bandera Roja）的产品。其活动特色是拉斐尔·里奥罗·奥拉马斯设计的临时插图。除了桑塔纳工作室和委内瑞拉公共广告公司之外，第二次世界大战之前最重要的广告机构是 ARS 广告（ARS Publicidad），由卡洛斯·爱德华多·弗里亚斯（Carlos Eduardo Frías, 1906—1986）于 1938 年创立。爱德华多·弗里亚斯是一位作家和记者，也是报纸《现在》的联合创始人之一。《现在》即为上文提过的由瓦加斯活版印刷出版的报纸。最初，弗里亚斯与来自广播界的埃德加·安佐拉（Edgar Anzola）合作，成立了名为“安佐拉&弗里亚斯”（Anzola & Frías）的公司。很快，公司名字变成了“出版”（Publicitas），最后定为“ARS广告”。创始人将广告视为一种现代实践，并仿照美国模式发展了公司整合运动的能力。他们创建了不同的部门分别负责广播、电影、海报和新闻界。弗里亚斯认为广告是一种文化活动，邀请了一些委内瑞拉甚至拉丁美洲的著名作家参与了这一运动。", "第30章 L407"]
+    note: ""

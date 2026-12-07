@@ -1,0 +1,623 @@
+  - slug: "edmund-anscombe"
+    type: "person"
+    title: "埃德蒙·安斯科姆"
+    en: "Edmund Anscombe"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-interwar-expositions"
+    role: "key_person"
+    loc: "第31章 L585"
+    desc: "建筑师与工业发展倡导者，设计但尼丁及惠灵顿展览，以公共住房、工业园区、平顶商业建筑和可再利用展馆构思工业未来。"
+    trans: {name_original: "Edmund Anscombe", name_zh: "埃德蒙·安斯科姆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, person]
+    rel:
+      - ["events/new-zealand-and-south-seas-exhibition-1925.md", "associated_event", "由于支持新兴制造文化的刺激或机会不多，新西兰在一战后所举办的两次主要展览中，几乎没有展示本国产品。第一次展览是1925年至1926年间在但尼丁举办的新西兰和南海国际展览会（New Zealand and South Seas International Exhibition），第二次是于1939年至1940年间在惠灵顿举办的新西兰百年纪念展览会。但尼丁展览会的主要发起人是埃德蒙·安斯科姆（Edmund Anscombe），他接受了委托来设计展会建筑。安斯科姆在海外游历甚广，曾于1919年出版过一本名为《现代工业的发展》（Modern Industrial Development）的小册子，在书中他大力倡导公共住房和工业园区的建设，并提供了发展平屋顶的多功能商业建筑的展望。为了表达自己对工业建筑的支持，他在1920年发明了一套多孔水泥砌块系统，并将其命名为OK干墙系统（OK Dry Wall System）出售。", "第31章 L585"]
+      - ["publications/modern-industrial-development-1919.md", "author_of", "由于支持新兴制造文化的刺激或机会不多，新西兰在一战后所举办的两次主要展览中，几乎没有展示本国产品。第一次展览是1925年至1926年间在但尼丁举办的新西兰和南海国际展览会（New Zealand and South Seas International Exhibition），第二次是于1939年至1940年间在惠灵顿举办的新西兰百年纪念展览会。但尼丁展览会的主要发起人是埃德蒙·安斯科姆（Edmund Anscombe），他接受了委托来设计展会建筑。安斯科姆在海外游历甚广，曾于1919年出版过一本名为《现代工业的发展》（Modern Industrial Development）的小册子，在书中他大力倡导公共住房和工业园区的建设，并提供了发展平屋顶的多功能商业建筑的展望。为了表达自己对工业建筑的支持，他在1920年发明了一套多孔水泥砌块系统，并将其命名为OK干墙系统（OK Dry Wall System）出售。", "第31章 L585"]
+      - ["works/ok-dry-wall-system.md", "creator_of", "由于支持新兴制造文化的刺激或机会不多，新西兰在一战后所举办的两次主要展览中，几乎没有展示本国产品。第一次展览是1925年至1926年间在但尼丁举办的新西兰和南海国际展览会（New Zealand and South Seas International Exhibition），第二次是于1939年至1940年间在惠灵顿举办的新西兰百年纪念展览会。但尼丁展览会的主要发起人是埃德蒙·安斯科姆（Edmund Anscombe），他接受了委托来设计展会建筑。安斯科姆在海外游历甚广，曾于1919年出版过一本名为《现代工业的发展》（Modern Industrial Development）的小册子，在书中他大力倡导公共住房和工业园区的建设，并提供了发展平屋顶的多功能商业建筑的展望。为了表达自己对工业建筑的支持，他在1920年发明了一套多孔水泥砌块系统，并将其命名为OK干墙系统（OK Dry Wall System）出售。", "第31章 L585"]
+      - ["events/new-zealand-centennial-exhibition-1939.md", "associated_event", "新西兰于1939年对德宣战，但工党政府还是在1940年举办了一场大规模的展览，以纪念新西兰成立一百周年。百年纪念展览在惠灵顿举行，其建筑和之前的但尼丁展览一样，是由埃德蒙·安斯科姆设计的。整个设计的中心是一座象征着新西兰进步和雄心的大型塔楼。安斯科姆的建筑呈现出一种现代化的美感，较之但尼丁展馆更甚，在夜晚大范围的灯光还可以照亮整个展会。根据安斯科姆1919年首次提出的建筑物的高效再利用原则，展会结束后，在二战期间该建筑被交付给新西兰皇家空军使用，而战后则成为了储存羊毛的仓库。", "第31章 L603"]
+    note: ""
+
+  - slug: "new-zealand-and-south-seas-exhibition-1925"
+    type: "event"
+    title: "新西兰和南海国际展览（1925—1926）"
+    en: "New Zealand and South Seas International Exhibition"
+    sub_type: "historical_event"
+    sec: "ch31.S04"
+    topic: "ch31-s04-interwar-expositions"
+    role: "key_event"
+    loc: "第31章 L585"
+    disambiguation: "1889—1890年新西兰和南部海域博览会与1925—1926年但尼丁国际展览为不同事件，按日期分别建卡。"
+    desc: "1925—1926年但尼丁展览，由安斯科姆推动及设计建筑，本国产品有限而英国展品仍主导消费形象。"
+    trans: {name_original: "New Zealand and South Seas International Exhibition", name_zh: "新西兰和南海国际展览（1925—1926）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"举办": "1925–1926", "区别": "非1889–1890同名展"}
+    tags: [ch31, event]
+    rel:
+      - ["persons/edmund-anscombe.md", "associated_person", "由于支持新兴制造文化的刺激或机会不多，新西兰在一战后所举办的两次主要展览中，几乎没有展示本国产品。第一次展览是1925年至1926年间在但尼丁举办的新西兰和南海国际展览会（New Zealand and South Seas International Exhibition），第二次是于1939年至1940年间在惠灵顿举办的新西兰百年纪念展览会。但尼丁展览会的主要发起人是埃德蒙·安斯科姆（Edmund Anscombe），他接受了委托来设计展会建筑。安斯科姆在海外游历甚广，曾于1919年出版过一本名为《现代工业的发展》（Modern Industrial Development）的小册子，在书中他大力倡导公共住房和工业园区的建设，并提供了发展平屋顶的多功能商业建筑的展望。为了表达自己对工业建筑的支持，他在1920年发明了一套多孔水泥砌块系统，并将其命名为OK干墙系统（OK Dry Wall System）出售。", "第31章 L585"]
+    note: "与第14章1889—1890年展览为不同届次。"
+
+  - slug: "modern-industrial-development-1919"
+    type: "publication"
+    title: "《现代工业的发展》"
+    en: "Modern Industrial Development"
+    sub_type: "publication"
+    sec: "ch31.S04"
+    topic: "ch31-s04-interwar-expositions"
+    role: "key_publication"
+    loc: "第31章 L585"
+    desc: "安斯科姆1919年小册子，倡公共住房与工业园区，并提出平屋顶多功能商业建筑的愿景。"
+    trans: {name_original: "Modern Industrial Development", name_zh: "现代工业的发展", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1919"}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/edmund-anscombe.md", "authored_by", "由于支持新兴制造文化的刺激或机会不多，新西兰在一战后所举办的两次主要展览中，几乎没有展示本国产品。第一次展览是1925年至1926年间在但尼丁举办的新西兰和南海国际展览会（New Zealand and South Seas International Exhibition），第二次是于1939年至1940年间在惠灵顿举办的新西兰百年纪念展览会。但尼丁展览会的主要发起人是埃德蒙·安斯科姆（Edmund Anscombe），他接受了委托来设计展会建筑。安斯科姆在海外游历甚广，曾于1919年出版过一本名为《现代工业的发展》（Modern Industrial Development）的小册子，在书中他大力倡导公共住房和工业园区的建设，并提供了发展平屋顶的多功能商业建筑的展望。为了表达自己对工业建筑的支持，他在1920年发明了一套多孔水泥砌块系统，并将其命名为OK干墙系统（OK Dry Wall System）出售。", "第31章 L585"]
+    note: ""
+
+  - slug: "ok-dry-wall-system"
+    type: "work"
+    title: "OK干墙砌块系统"
+    en: "OK Dry Wall System"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-interwar-expositions"
+    role: "key_work"
+    loc: "第31章 L585"
+    desc: "安斯科姆1920年发明并出售的多孔水泥砌块系统，体现其工业建筑推广实践。"
+    trans: {name_original: "OK Dry Wall System", name_zh: "OK干墙砌块系统", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1920"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/edmund-anscombe.md", "created_by", "由于支持新兴制造文化的刺激或机会不多，新西兰在一战后所举办的两次主要展览中，几乎没有展示本国产品。第一次展览是1925年至1926年间在但尼丁举办的新西兰和南海国际展览会（New Zealand and South Seas International Exhibition），第二次是于1939年至1940年间在惠灵顿举办的新西兰百年纪念展览会。但尼丁展览会的主要发起人是埃德蒙·安斯科姆（Edmund Anscombe），他接受了委托来设计展会建筑。安斯科姆在海外游历甚广，曾于1919年出版过一本名为《现代工业的发展》（Modern Industrial Development）的小册子，在书中他大力倡导公共住房和工业园区的建设，并提供了发展平屋顶的多功能商业建筑的展望。为了表达自己对工业建筑的支持，他在1920年发明了一套多孔水泥砌块系统，并将其命名为OK干墙系统（OK Dry Wall System）出售。", "第31章 L585"]
+    note: ""
+
+  - slug: "dunedin-festival-hall-1925"
+    type: "work"
+    title: "但尼丁展览节日大厅"
+    en: "Festival Hall, Dunedin exhibition"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-interwar-expositions"
+    role: "key_work"
+    loc: "第31章 L587"
+    desc: "安斯科姆规划的穹顶中心大厅，七个展馆经柱廊通道连接，形成轴线式展览布局。"
+    trans: {name_original: "Festival Hall, Dunedin exhibition", name_zh: "但尼丁展览节日大厅", name_original_language: "English", translation_status: "inferred"}
+    fields: {"时期": "1925–1926"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/edmund-anscombe.md", "created_by", "安斯科姆为但尼丁展览设计的前瞻性规划是一个有着穹顶的“节日大厅”（Festival Hall）。大厅位于轴平面的中心，有7个展馆通过有廊柱的通道与之连接。虽然新西兰政府举办了这次颇具野心的展览来展示不同政府部门的风采，但展出展品最多的国家仍是英国，其出口产品依旧主导着新西兰的消费经济。", "第31章 L587"]
+      - ["events/new-zealand-and-south-seas-exhibition-1925.md", "part_of", "安斯科姆为但尼丁展览设计的前瞻性规划是一个有着穹顶的“节日大厅”（Festival Hall）。大厅位于轴平面的中心，有7个展馆通过有廊柱的通道与之连接。虽然新西兰政府举办了这次颇具野心的展览来展示不同政府部门的风采，但展出展品最多的国家仍是英国，其出口产品依旧主导着新西兰的消费经济。", "第31章 L587"]
+    note: ""
+
+  - slug: "industrial-efficiency-act-nz-1936"
+    type: "publication"
+    title: "1936年新西兰工业效率法"
+    en: "Industrial Efficiency Act"
+    sub_type: "publication"
+    sec: "ch31.S04"
+    topic: "ch31-s04-industrial-policy"
+    role: "key_publication"
+    loc: "第31章 L589"
+    desc: "工党政府工业政策法规，旨在推广新兴工业并提高效率，设工业局咨询与组织产业部门。"
+    trans: {name_original: "Industrial Efficiency Act", name_zh: "1936年新西兰工业效率法", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"颁布": "1936"}
+    tags: [ch31, publication]
+    note: ""
+
+  - slug: "bureau-industry-new-zealand"
+    type: "institution"
+    title: "新西兰工业局"
+    en: "Bureau of Industry, New Zealand"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-industrial-policy"
+    role: "key_institution"
+    loc: "第31章 L589"
+    desc: "依工业效率法设立，为部长提供咨询、组织产业，并在进口替代与战时支持国内企业。"
+    trans: {name_original: "Bureau of Industry, New Zealand", name_zh: "新西兰工业局", name_original_language: "English", translation_status: "inferred"}
+    fields: {"法律基础": "1936工业效率法"}
+    tags: [ch31, institution]
+    rel:
+      - ["publications/industrial-efficiency-act-nz-1936.md", "operationalizes", "1935 年，工党（Labor Party）上台后不久，便意识到需要制定国家工业政策来管理经济的方方面面。1936 年，政府出台了《工业效率法》（Industrial Efficiency Act），旨在推广新兴工业，并确保生产效率得到提高。根据该法规，工业局得以成立，它不仅可以为工商部长提供咨询，而且在其协助下完成了对一个工业部门的组织。", "第31章 L589"]
+    note: ""
+
+  - slug: "nz-agricultural-mechanization"
+    type: "term"
+    title: "新西兰农业机械化"
+    en: "New Zealand agricultural mechanization"
+    sub_type: "design_concept"
+    sec: "ch31.S04"
+    topic: "ch31-s04-industrial-policy"
+    role: "key_term"
+    loc: "第31章 L591"
+    desc: "农业较制造业更早吸收剪羊毛、奶油分离、冷冻及挤奶技术，电机可靠性和橡胶部件质量影响推广。"
+    trans: {name_original: "New Zealand agricultural mechanization", name_zh: "新西兰农业机械化", name_original_language: "English", translation_status: "inferred"}
+    fields: {"原文挤奶比例": "一战末约50%；1942年86%", "1941电机": "超过60000"}
+    tags: [ch31, term]
+    note: ""
+
+  - slug: "ambrico-nzr-mug"
+    type: "work"
+    title: "阿波利克NZR铁路马克杯"
+    en: "Ambrico NZR railway mug"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-ambrico"
+    role: "key_work"
+    loc: "第31章 L595"
+    desc: "战时为铁路制造的麦色杯从无柄款转为1943年带粗体NZR字及把手款，成为国家日常符号。"
+    trans: {name_original: "Ambrico NZR railway mug", name_zh: "阿波利克NZR铁路马克杯", name_original_language: "English", translation_status: "inferred"}
+    fields: {"改型": "1943", "变化": "加把手、NZR字"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/ambrico.md", "created_by", "阿波利克公司为美国士兵制造了简洁的马克杯和谷物碗，并为铁路部门制造了陶杯和陶碟。这些马克杯、杯子和碟子都成为了国家的符号。最初，公司生产了一种无手柄的麦色杯子，该设计希望尽可能地与英国同类产品拉开距离。1943年，马克杯上印上了以粗体字显示的新西兰铁道部的首字母，NZR，并且给杯子加上了一个把手。", "第31章 L595"]
+    note: ""
+
+  - slug: "ambrico-utility-dinner-set"
+    type: "work"
+    title: "阿波利克36件实用陶餐具"
+    en: "Ambrico 36-piece utility dinner set"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-ambrico"
+    role: "key_work"
+    loc: "第31章 L597"
+    desc: "英国出口与国内进口受限时扩产的家用系列，战时多无纹饰，战后再用英国彩釉转印装饰。"
+    trans: {name_original: "Ambrico 36-piece utility dinner set", name_zh: "阿波利克36件实用陶餐具", name_original_language: "English", translation_status: "inferred"}
+    fields: {"件数": "36", "扩产支持": "1942补贴、劳工规章豁免、担保合同"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/ambrico.md", "created_by", "由于英国的出口限制和政府严格的进口限制，导致进口陶瓷餐具非常匮乏，于是政府在1942年通过补贴、免除人力规章制度和提供担保合同等方式鼓励阿波利克公司扩大生产线，其产品包括家用的盘子、杯子和碟子以及水壶、砂锅和其他各类陶瓷容器。在新产品线中，有一套模仿了英国实用陶瓷外观的36件陶制餐具特别突出。战争期间，这套餐具主要销售的是无纹饰版本。该系列餐具的制造也延续到战后，但用上了来自英国的彩釉和转印图案进行装饰。", "第31章 L597"]
+    note: ""
+
+  - slug: "collier-beale"
+    type: "institution"
+    title: "科利尔与比尔公司"
+    en: "Collier & Beale"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-wartime-radio"
+    role: "key_institution"
+    loc: "第31章 L599"
+    desc: "1926年惠灵顿成立的无线电设计制造企业，从1939年木盒Pacemaker发展到政府支持的ZC1军用野外设备。"
+    trans: {name_original: "Collier & Beale", name_zh: "科利尔与比尔公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1926"}
+    tags: [ch31, institution]
+    rel:
+      - ["works/pacemaker-radio-nz.md", "creator_of", "政府还推动了新兴的无线电产业，雇佣了科利尔和比尔（Collier & Beale）——一家当时为数不多的设计制造无线电设备的新西兰公司，设计了军用野外收音机。1926年，科利尔和比尔公司成立于惠灵顿，并于1939年推出了一系列木盒式收音机，并命名为“领跑者”（Pacemaker）。在政府供应部的支持下，科利尔和比尔公司获得了零件方面的优势，并制造了一款非常成功的野外收音机，被称为ZC1。基于英国的无线电装置，第三代产品取得了成功，大约有15000台被生产出来。它的设计非常简单，在常规使用或者拨号装置的人机工学方面都没有什么特别之处。尽管如此，这款收音机仍然优于加拿大的其他同类产品，因为它信号范围广、耗电量低、安装和使用方便、重量轻以及易于安装在军用车辆上。", "第31章 L599"]
+      - ["works/zc1-radio.md", "creator_of", "政府还推动了新兴的无线电产业，雇佣了科利尔和比尔（Collier & Beale）——一家当时为数不多的设计制造无线电设备的新西兰公司，设计了军用野外收音机。1926年，科利尔和比尔公司成立于惠灵顿，并于1939年推出了一系列木盒式收音机，并命名为“领跑者”（Pacemaker）。在政府供应部的支持下，科利尔和比尔公司获得了零件方面的优势，并制造了一款非常成功的野外收音机，被称为ZC1。基于英国的无线电装置，第三代产品取得了成功，大约有15000台被生产出来。它的设计非常简单，在常规使用或者拨号装置的人机工学方面都没有什么特别之处。尽管如此，这款收音机仍然优于加拿大的其他同类产品，因为它信号范围广、耗电量低、安装和使用方便、重量轻以及易于安装在军用车辆上。", "第31章 L599"]
+    note: ""
+
+  - slug: "pacemaker-radio-nz"
+    type: "work"
+    title: "新西兰领跑者收音机"
+    en: "Pacemaker"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-wartime-radio"
+    role: "key_work"
+    loc: "第31章 L599"
+    desc: "1939年科利尔与比尔推出的木盒式收音机系列。"
+    trans: {name_original: "Pacemaker", name_zh: "新西兰领跑者收音机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1939"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/collier-beale.md", "created_by", "政府还推动了新兴的无线电产业，雇佣了科利尔和比尔（Collier & Beale）——一家当时为数不多的设计制造无线电设备的新西兰公司，设计了军用野外收音机。1926年，科利尔和比尔公司成立于惠灵顿，并于1939年推出了一系列木盒式收音机，并命名为“领跑者”（Pacemaker）。在政府供应部的支持下，科利尔和比尔公司获得了零件方面的优势，并制造了一款非常成功的野外收音机，被称为ZC1。基于英国的无线电装置，第三代产品取得了成功，大约有15000台被生产出来。它的设计非常简单，在常规使用或者拨号装置的人机工学方面都没有什么特别之处。尽管如此，这款收音机仍然优于加拿大的其他同类产品，因为它信号范围广、耗电量低、安装和使用方便、重量轻以及易于安装在军用车辆上。", "第31章 L599"]
+    note: ""
+
+  - slug: "zc1-radio"
+    type: "work"
+    title: "ZC1野外收音机"
+    en: "ZC1"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-wartime-radio"
+    role: "key_work"
+    loc: "第31章 L599"
+    desc: "在政府供应支持下设计的军用设备，参考英国装置，第三代原文产约15000台，以轻、低耗电、范围广和易装车获得评价。"
+    trans: {name_original: "ZC1", name_zh: "ZC1野外收音机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"原文数量": "约15000", "性能来源": "底本比较"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/collier-beale.md", "created_by", "政府还推动了新兴的无线电产业，雇佣了科利尔和比尔（Collier & Beale）——一家当时为数不多的设计制造无线电设备的新西兰公司，设计了军用野外收音机。1926年，科利尔和比尔公司成立于惠灵顿，并于1939年推出了一系列木盒式收音机，并命名为“领跑者”（Pacemaker）。在政府供应部的支持下，科利尔和比尔公司获得了零件方面的优势，并制造了一款非常成功的野外收音机，被称为ZC1。基于英国的无线电装置，第三代产品取得了成功，大约有15000台被生产出来。它的设计非常简单，在常规使用或者拨号装置的人机工学方面都没有什么特别之处。尽管如此，这款收音机仍然优于加拿大的其他同类产品，因为它信号范围广、耗电量低、安装和使用方便、重量轻以及易于安装在军用车辆上。", "第31章 L599"]
+    note: "比较性能限源文，不作为独立测量结论。"
+
+  - slug: "akrad-radio"
+    type: "institution"
+    title: "阿克拉德无线电公司"
+    en: "Akrad Radio Corporation"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-wartime-radio"
+    role: "key_institution"
+    loc: "第31章 L601"
+    desc: "1932年由收音机销售维修店起步，战时制造通讯无线电、蜂鸣器、信号灯与警笛，为战后电子工业积累能力。"
+    trans: {name_original: "Akrad Radio Corporation", name_zh: "阿克拉德无线电公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1932", "地点": "Waihi"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/keith-marsden.md", "created_by", "阿克拉德无线电公司（Akrad Radio Corporation）是另一家为军队生产无线电设备的公司，是基思·马斯登（Keith Marsden, 1913—1946）于1932年创办的。刚开始时，只不过是位于怀希（Waihi）金矿镇的一家销售和维修收音机的小店。这家公司制造通信无线电、蜂鸣器、信号灯以及地方防御警笛。与科利尔和比尔公司一样，阿克拉德公司在战时的制造工作为其在战后新西兰电子工业中发挥积极的作用打下了坚实的基础。", "第31章 L601"]
+    note: ""
+
+  - slug: "keith-marsden"
+    type: "person"
+    title: "基思·马斯登"
+    en: "Keith Marsden"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-wartime-radio"
+    role: "key_person"
+    loc: "第31章 L601"
+    desc: "1932年创阿克拉德公司的无线电经营与制造者。"
+    trans: {name_original: "Keith Marsden", name_zh: "基思·马斯登", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1913–1946"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/akrad-radio.md", "creator_of", "阿克拉德无线电公司（Akrad Radio Corporation）是另一家为军队生产无线电设备的公司，是基思·马斯登（Keith Marsden, 1913—1946）于1932年创办的。刚开始时，只不过是位于怀希（Waihi）金矿镇的一家销售和维修收音机的小店。这家公司制造通信无线电、蜂鸣器、信号灯以及地方防御警笛。与科利尔和比尔公司一样，阿克拉德公司在战时的制造工作为其在战后新西兰电子工业中发挥积极的作用打下了坚实的基础。", "第31章 L601"]
+    note: ""
+
+  - slug: "new-zealand-centennial-exhibition-1939"
+    type: "event"
+    title: "新西兰百年纪念展览（1939—1940）"
+    en: "New Zealand Centennial Exhibition"
+    sub_type: "historical_event"
+    sec: "ch31.S04"
+    topic: "ch31-s04-centennial"
+    role: "key_event"
+    loc: "第31章 L603"
+    desc: "惠灵顿展览，以现代塔楼与照明表现进步，建筑战时再利用；叙事仍以英国和欧洲拓荒者为中心，毛利人与妇女处于有限角色。"
+    trans: {name_original: "New Zealand Centennial Exhibition", name_zh: "新西兰百年纪念展览（1939—1940）", name_original_language: "English", translation_status: "inferred"}
+    fields: {"举办": "1939–1940", "异名": "New Zealand Centenary International Exhibition"}
+    tags: [ch31, event]
+    rel:
+      - ["persons/edmund-anscombe.md", "associated_person", "新西兰于1939年对德宣战，但工党政府还是在1940年举办了一场大规模的展览，以纪念新西兰成立一百周年。百年纪念展览在惠灵顿举行，其建筑和之前的但尼丁展览一样，是由埃德蒙·安斯科姆设计的。整个设计的中心是一座象征着新西兰进步和雄心的大型塔楼。安斯科姆的建筑呈现出一种现代化的美感，较之但尼丁展馆更甚，在夜晚大范围的灯光还可以照亮整个展会。根据安斯科姆1919年首次提出的建筑物的高效再利用原则，展会结束后，在二战期间该建筑被交付给新西兰皇家空军使用，而战后则成为了储存羊毛的仓库。", "第31章 L603"]
+      - ["works/australia-pavilion-wellington-1939.md", "contains", "安南德在1939年惠灵顿的新西兰百年国际展览（New Zealand Centenary International Exhibition）中作为澳大利亚馆文化部分的设计总监，延续了自己的展览设计理念。在布展中，他继续了与史蒂芬森和特纳建筑公司及各位老同事的合作，其中包括设计师阿德里安·费特、达尔和杰夫·柯林斯，以及摄影师罗塞尔·罗伯茨等，这些人大都曾与安南德一起，在纽约世界博览会中合作设计了具有突破意义的澳大利亚展馆。", "第31章 L536"]
+    note: ""
+
+  - slug: "anscombe-exhibition-building-reuse"
+    type: "procedure"
+    title: "安斯科姆展览建筑再利用"
+    en: "Anscombe exhibition building reuse"
+    sub_type: "design_procedure"
+    sec: "ch31.S04"
+    topic: "ch31-s04-centennial"
+    role: "key_procedure"
+    loc: "第31章 L603"
+    desc: "按1919年提出的高效再利用观，百年展建筑先交空军使用，战后用作羊毛仓库，延长临时展览建筑生命周期。"
+    trans: {name_original: "Anscombe exhibition building reuse", name_zh: "安斯科姆展览建筑再利用", name_original_language: "English", translation_status: "inferred"}
+    fields: {"后续": "空军、羊毛仓储"}
+    tags: [ch31, procedure]
+    rel:
+      - ["persons/edmund-anscombe.md", "introduced_by", "新西兰于1939年对德宣战，但工党政府还是在1940年举办了一场大规模的展览，以纪念新西兰成立一百周年。百年纪念展览在惠灵顿举行，其建筑和之前的但尼丁展览一样，是由埃德蒙·安斯科姆设计的。整个设计的中心是一座象征着新西兰进步和雄心的大型塔楼。安斯科姆的建筑呈现出一种现代化的美感，较之但尼丁展馆更甚，在夜晚大范围的灯光还可以照亮整个展会。根据安斯科姆1919年首次提出的建筑物的高效再利用原则，展会结束后，在二战期间该建筑被交付给新西兰皇家空军使用，而战后则成为了储存羊毛的仓库。", "第31章 L603"]
+      - ["events/new-zealand-centennial-exhibition-1939.md", "procedure_used_by", "新西兰于1939年对德宣战，但工党政府还是在1940年举办了一场大规模的展览，以纪念新西兰成立一百周年。百年纪念展览在惠灵顿举行，其建筑和之前的但尼丁展览一样，是由埃德蒙·安斯科姆设计的。整个设计的中心是一座象征着新西兰进步和雄心的大型塔楼。安斯科姆的建筑呈现出一种现代化的美感，较之但尼丁展馆更甚，在夜晚大范围的灯光还可以照亮整个展会。根据安斯科姆1919年首次提出的建筑物的高效再利用原则，展会结束后，在二战期间该建筑被交付给新西兰皇家空军使用，而战后则成为了储存羊毛的仓库。", "第31章 L603"]
+    note: ""
+
+  - slug: "nz-centennial-traditional-narrative"
+    type: "term"
+    title: "新西兰百年展的传统国家叙事"
+    en: "Traditional national narrative in the NZ centennial"
+    sub_type: "design_concept"
+    sec: "ch31.S04"
+    topic: "ch31-s04-centennial"
+    role: "key_term"
+    loc: "第31章 L605"
+    desc: "现代展览表面下仍由英国与男女欧洲拓荒者主导，毛利人被排除精英建设角色，妇女活动主要限于工艺和家庭管理。"
+    trans: {name_original: "Traditional national narrative in the NZ centennial", name_zh: "新西兰百年展的传统国家叙事", name_original_language: "English", translation_status: "inferred"}
+    fields: {"核心": "现代外表与传统等级并存"}
+    tags: [ch31, term]
+    rel:
+      - ["events/new-zealand-centennial-exhibition-1939.md", "has_subject", "在百年纪念展现代化外表的背后，传统价值观仍然占据了主导。展览主题强调的是早期欧洲拓荒者的勇气和辛勤劳动，并用两尊巨大的雕像分别代表男性和女性拓荒者，并摆放在百年纪念塔两侧。与1936年约翰内斯堡大英帝国展览中南非黑人被描绘成屈从的形象相比，毛利人的情况要好多了，尽管如此，他们仍被排除国家建设的精英之外。同样，妇女通过艺术品和手工艺品来自我展示，特别是用刺绣和编织。但专注妇女问题的演讲也仅仅只停留在女性如何最好地管理家庭这一阶段。最终，在新西兰民族主义叙事中发挥核心作用依然是英国，在展览规划中把最醒目的位置留给了英国法院（United Kingdom Court）也证明了这一点。", "第31章 L605"]
+    note: "United Kingdom Court指英国展区，未将源译英国法院建立为司法机构。"
+
+  - slug: "new-zealand-illustrated-magazine"
+    type: "publication"
+    title: "《新西兰画刊》"
+    en: "The New Zealand Illustrated Magazine"
+    sub_type: "publication"
+    sec: "ch31.S04"
+    topic: "ch31-s04-early-press"
+    role: "key_publication"
+    loc: "第31章 L611"
+    desc: "1899—1905年月刊，结合本地文学、艺术家插图与文化文章。"
+    trans: {name_original: "The New Zealand Illustrated Magazine", name_zh: "新西兰画刊", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"发行": "1899–1905"}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/trevor-lloyd.md", "illustrated_by", "1900年左右的印刷品大多数是一些报纸和杂志，如《新西兰平面和女性期刊》（New Zealand Graphic and Ladies Journal）以及《新西兰画刊》（The New Zealand Illustrated Magazine），该杂志从1899年开始以月刊的形式出版，仅维持到1905年。《画刊》的特色在于诗歌、短篇小说以及由一些新西兰著名作家写的文章，还有由著名艺术家和插画师所创作的绘画。该杂志的代表性插画师是艺术家特雷弗·劳埃德（Trevor Lloyd, 1863—1937），他的插画和漫画作品也经常出现在《新西兰图形》（New Zealand Graphic）、《新西兰先驱报》（New Zealand Herald）和《奥克兰周报》（The Auckland Weekly News）上。劳埃德也为《每周新闻》（Weekly News）工作，作为该报的插画师、平面艺术家和漫画家。据说他是第一个绘制鹬鸵的卡通形象，并以该形象代表新西兰的人。尽管后来曾为《新西兰先驱报》的周六增刊创作了不少钢笔和水笔速写，但劳埃德的早期作品大多都还是线描和淡彩画。劳埃德对毛利文化特别感兴趣，经常使用毛利的图案以及新西兰的动植物图形进行《每周新闻》页面中的边框装饰。", "第31章 L611"]
+      - ["persons/frances-hodgkins.md", "illustrated_by", "其他为《新西兰画刊》撰稿的插画师还包括新西兰第一批现代画家之一弗朗西斯·霍奇金斯（Frances Hodgkins, 1869—1947）以及安德鲁·肯纳威·亨德森（Andrew Kennaway Henderson, 1879—1960），他于1904年开始担任《周刊》（The Weekly Press）的商业与平版印刷画家。在此之前，亨德森还曾撰写、绘制并出版了两期插画幽默杂志《乐趣》（Fun），并持续出版了两年。1936年在工党赢得全国大选后不久，他开始编辑和经营一本激进的政治与文学杂志《明天》（Tomorrow），于1940年被关停，成为了审查制度的受害者。杂志每期都会刊登亨德森的一幅漫画作品，每张画作都会批评一个不同的机构，无论是新闻界、军队、教会还是商界。", "第31章 L613"]
+      - ["persons/andrew-kennaway-henderson.md", "illustrated_by", "其他为《新西兰画刊》撰稿的插画师还包括新西兰第一批现代画家之一弗朗西斯·霍奇金斯（Frances Hodgkins, 1869—1947）以及安德鲁·肯纳威·亨德森（Andrew Kennaway Henderson, 1879—1960），他于1904年开始担任《周刊》（The Weekly Press）的商业与平版印刷画家。在此之前，亨德森还曾撰写、绘制并出版了两期插画幽默杂志《乐趣》（Fun），并持续出版了两年。1936年在工党赢得全国大选后不久，他开始编辑和经营一本激进的政治与文学杂志《明天》（Tomorrow），于1940年被关停，成为了审查制度的受害者。杂志每期都会刊登亨德森的一幅漫画作品，每张画作都会批评一个不同的机构，无论是新闻界、军队、教会还是商界。", "第31章 L613"]
+    note: ""
+
+  - slug: "trevor-lloyd"
+    type: "person"
+    title: "特雷弗·劳埃德"
+    en: "Trevor Lloyd"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-early-press"
+    role: "key_person"
+    loc: "第31章 L611"
+    desc: "插画漫画家，以鹬鸵国家形象、毛利纹样和本土动植物边框服务画报与新闻周刊。"
+    trans: {name_original: "Trevor Lloyd", name_zh: "特雷弗·劳埃德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1863–1937"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/new-zealand-illustrated-magazine.md", "illustrator_of", "1900年左右的印刷品大多数是一些报纸和杂志，如《新西兰平面和女性期刊》（New Zealand Graphic and Ladies Journal）以及《新西兰画刊》（The New Zealand Illustrated Magazine），该杂志从1899年开始以月刊的形式出版，仅维持到1905年。《画刊》的特色在于诗歌、短篇小说以及由一些新西兰著名作家写的文章，还有由著名艺术家和插画师所创作的绘画。该杂志的代表性插画师是艺术家特雷弗·劳埃德（Trevor Lloyd, 1863—1937），他的插画和漫画作品也经常出现在《新西兰图形》（New Zealand Graphic）、《新西兰先驱报》（New Zealand Herald）和《奥克兰周报》（The Auckland Weekly News）上。劳埃德也为《每周新闻》（Weekly News）工作，作为该报的插画师、平面艺术家和漫画家。据说他是第一个绘制鹬鸵的卡通形象，并以该形象代表新西兰的人。尽管后来曾为《新西兰先驱报》的周六增刊创作了不少钢笔和水笔速写，但劳埃德的早期作品大多都还是线描和淡彩画。劳埃德对毛利文化特别感兴趣，经常使用毛利的图案以及新西兰的动植物图形进行《每周新闻》页面中的边框装饰。", "第31章 L611"]
+      - ["publications/new-zealand-graphic.md", "associated_work", "1900年左右的印刷品大多数是一些报纸和杂志，如《新西兰平面和女性期刊》（New Zealand Graphic and Ladies Journal）以及《新西兰画刊》（The New Zealand Illustrated Magazine），该杂志从1899年开始以月刊的形式出版，仅维持到1905年。《画刊》的特色在于诗歌、短篇小说以及由一些新西兰著名作家写的文章，还有由著名艺术家和插画师所创作的绘画。该杂志的代表性插画师是艺术家特雷弗·劳埃德（Trevor Lloyd, 1863—1937），他的插画和漫画作品也经常出现在《新西兰图形》（New Zealand Graphic）、《新西兰先驱报》（New Zealand Herald）和《奥克兰周报》（The Auckland Weekly News）上。劳埃德也为《每周新闻》（Weekly News）工作，作为该报的插画师、平面艺术家和漫画家。据说他是第一个绘制鹬鸵的卡通形象，并以该形象代表新西兰的人。尽管后来曾为《新西兰先驱报》的周六增刊创作了不少钢笔和水笔速写，但劳埃德的早期作品大多都还是线描和淡彩画。劳埃德对毛利文化特别感兴趣，经常使用毛利的图案以及新西兰的动植物图形进行《每周新闻》页面中的边框装饰。", "第31章 L611"]
+      - ["publications/new-zealand-herald.md", "associated_work", "1900年左右的印刷品大多数是一些报纸和杂志，如《新西兰平面和女性期刊》（New Zealand Graphic and Ladies Journal）以及《新西兰画刊》（The New Zealand Illustrated Magazine），该杂志从1899年开始以月刊的形式出版，仅维持到1905年。《画刊》的特色在于诗歌、短篇小说以及由一些新西兰著名作家写的文章，还有由著名艺术家和插画师所创作的绘画。该杂志的代表性插画师是艺术家特雷弗·劳埃德（Trevor Lloyd, 1863—1937），他的插画和漫画作品也经常出现在《新西兰图形》（New Zealand Graphic）、《新西兰先驱报》（New Zealand Herald）和《奥克兰周报》（The Auckland Weekly News）上。劳埃德也为《每周新闻》（Weekly News）工作，作为该报的插画师、平面艺术家和漫画家。据说他是第一个绘制鹬鸵的卡通形象，并以该形象代表新西兰的人。尽管后来曾为《新西兰先驱报》的周六增刊创作了不少钢笔和水笔速写，但劳埃德的早期作品大多都还是线描和淡彩画。劳埃德对毛利文化特别感兴趣，经常使用毛利的图案以及新西兰的动植物图形进行《每周新闻》页面中的边框装饰。", "第31章 L611"]
+    note: ""
+
+  - slug: "frances-hodgkins"
+    type: "person"
+    title: "弗朗西斯·霍奇金斯"
+    en: "Frances Hodgkins"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-early-press"
+    role: "key_person"
+    loc: "第31章 L613"
+    desc: "新西兰早期现代画家，也是新西兰画刊插画作者。"
+    trans: {name_original: "Frances Hodgkins", name_zh: "弗朗西斯·霍奇金斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1869–1947"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/new-zealand-illustrated-magazine.md", "illustrator_of", "其他为《新西兰画刊》撰稿的插画师还包括新西兰第一批现代画家之一弗朗西斯·霍奇金斯（Frances Hodgkins, 1869—1947）以及安德鲁·肯纳威·亨德森（Andrew Kennaway Henderson, 1879—1960），他于1904年开始担任《周刊》（The Weekly Press）的商业与平版印刷画家。在此之前，亨德森还曾撰写、绘制并出版了两期插画幽默杂志《乐趣》（Fun），并持续出版了两年。1936年在工党赢得全国大选后不久，他开始编辑和经营一本激进的政治与文学杂志《明天》（Tomorrow），于1940年被关停，成为了审查制度的受害者。杂志每期都会刊登亨德森的一幅漫画作品，每张画作都会批评一个不同的机构，无论是新闻界、军队、教会还是商界。", "第31章 L613"]
+    note: ""
+
+  - slug: "andrew-kennaway-henderson"
+    type: "person"
+    title: "安德鲁·肯纳威·亨德森"
+    en: "Andrew Kennaway Henderson"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-early-press"
+    role: "key_person"
+    loc: "第31章 L613"
+    desc: "商业与平版画家、幽默刊物作者，后编辑激进政治文学杂志明天，用漫画批评新闻、军队、教会与商界。"
+    trans: {name_original: "Andrew Kennaway Henderson", name_zh: "安德鲁·肯纳威·亨德森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1879–1960"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/fun-new-zealand.md", "creator_of", "其他为《新西兰画刊》撰稿的插画师还包括新西兰第一批现代画家之一弗朗西斯·霍奇金斯（Frances Hodgkins, 1869—1947）以及安德鲁·肯纳威·亨德森（Andrew Kennaway Henderson, 1879—1960），他于1904年开始担任《周刊》（The Weekly Press）的商业与平版印刷画家。在此之前，亨德森还曾撰写、绘制并出版了两期插画幽默杂志《乐趣》（Fun），并持续出版了两年。1936年在工党赢得全国大选后不久，他开始编辑和经营一本激进的政治与文学杂志《明天》（Tomorrow），于1940年被关停，成为了审查制度的受害者。杂志每期都会刊登亨德森的一幅漫画作品，每张画作都会批评一个不同的机构，无论是新闻界、军队、教会还是商界。", "第31章 L613"]
+      - ["publications/tomorrow-new-zealand.md", "operates", "其他为《新西兰画刊》撰稿的插画师还包括新西兰第一批现代画家之一弗朗西斯·霍奇金斯（Frances Hodgkins, 1869—1947）以及安德鲁·肯纳威·亨德森（Andrew Kennaway Henderson, 1879—1960），他于1904年开始担任《周刊》（The Weekly Press）的商业与平版印刷画家。在此之前，亨德森还曾撰写、绘制并出版了两期插画幽默杂志《乐趣》（Fun），并持续出版了两年。1936年在工党赢得全国大选后不久，他开始编辑和经营一本激进的政治与文学杂志《明天》（Tomorrow），于1940年被关停，成为了审查制度的受害者。杂志每期都会刊登亨德森的一幅漫画作品，每张画作都会批评一个不同的机构，无论是新闻界、军队、教会还是商界。", "第31章 L613"]
+    note: ""
+
+  - slug: "fun-new-zealand"
+    type: "publication"
+    title: "《乐趣》（新西兰）"
+    en: "Fun"
+    sub_type: "publication"
+    sec: "ch31.S04"
+    topic: "ch31-s04-early-press"
+    role: "key_publication"
+    loc: "第31章 L613"
+    desc: "亨德森自写自画并出版的插画幽默杂志，原文记两期、历时两年。"
+    trans: {name_original: "Fun", name_zh: "乐趣》（新西兰）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"原文数量": "两期／两年"}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/andrew-kennaway-henderson.md", "created_by", "其他为《新西兰画刊》撰稿的插画师还包括新西兰第一批现代画家之一弗朗西斯·霍奇金斯（Frances Hodgkins, 1869—1947）以及安德鲁·肯纳威·亨德森（Andrew Kennaway Henderson, 1879—1960），他于1904年开始担任《周刊》（The Weekly Press）的商业与平版印刷画家。在此之前，亨德森还曾撰写、绘制并出版了两期插画幽默杂志《乐趣》（Fun），并持续出版了两年。1936年在工党赢得全国大选后不久，他开始编辑和经营一本激进的政治与文学杂志《明天》（Tomorrow），于1940年被关停，成为了审查制度的受害者。杂志每期都会刊登亨德森的一幅漫画作品，每张画作都会批评一个不同的机构，无论是新闻界、军队、教会还是商界。", "第31章 L613"]
+    note: ""
+
+  - slug: "tomorrow-new-zealand"
+    type: "publication"
+    title: "《明天》（新西兰）"
+    en: "Tomorrow"
+    sub_type: "publication"
+    sec: "ch31.S04"
+    topic: "ch31-s04-early-press"
+    role: "key_publication"
+    loc: "第31章 L613"
+    desc: "亨德森1936年起编辑经营的激进政治文学刊物，每期刊其制度批评漫画，1940年遭审查关闭。"
+    trans: {name_original: "Tomorrow", name_zh: "明天》（新西兰）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"编辑起点": "1936", "关闭": "1940"}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/andrew-kennaway-henderson.md", "operated_by", "其他为《新西兰画刊》撰稿的插画师还包括新西兰第一批现代画家之一弗朗西斯·霍奇金斯（Frances Hodgkins, 1869—1947）以及安德鲁·肯纳威·亨德森（Andrew Kennaway Henderson, 1879—1960），他于1904年开始担任《周刊》（The Weekly Press）的商业与平版印刷画家。在此之前，亨德森还曾撰写、绘制并出版了两期插画幽默杂志《乐趣》（Fun），并持续出版了两年。1936年在工党赢得全国大选后不久，他开始编辑和经营一本激进的政治与文学杂志《明天》（Tomorrow），于1940年被关停，成为了审查制度的受害者。杂志每期都会刊登亨德森的一幅漫画作品，每张画作都会批评一个不同的机构，无论是新闻界、军队、教会还是商界。", "第31章 L613"]
+    note: ""
+
+  - slug: "ah-aw-reed"
+    type: "institution"
+    title: "A.H.与A.W.里德出版社"
+    en: "A. H. and A. W. Reed"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-private-press"
+    role: "key_institution"
+    loc: "第31章 L615"
+    desc: "1932年成立、打破惠特康姆汤姆斯独大的新西兰商业出版社。"
+    trans: {name_original: "A. H. and A. W. Reed", name_zh: "A.H.与A.W.里德出版社", name_original_language: "English", translation_status: "inferred"}
+    fields: {"成立": "1932"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "robert-lowry"
+    type: "person"
+    title: "罗伯特·罗瑞"
+    en: "Robert Lowry"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-private-press"
+    role: "key_person"
+    loc: "第31章 L615"
+    desc: "从奥克兰大学凤凰杂志印刷进入精细出版，与霍洛维合作，后以实验排印、线图和文字游戏设计书籍。"
+    trans: {name_original: "Robert Lowry", name_zh: "罗伯特·罗瑞", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1912–1963"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/phoenix-auckland.md", "contributor_to", "在商业书籍出版商中，惠特康姆和汤姆斯（Whitcombe and Tombs）一直一家独大，直到1932年A.H.里德（A.H.Reed）和A.W.里德（A.W.Reed）成立了一家用自己名字命名的公司才改变了这一局面。不过，在精细印刷取得的进步并非来自商业出版商，而是来自一些小型的私人出版社，其书籍展示了印刷厂极高的印刷水平。这些印刷业的核心人物是罗伯特·罗瑞（Robert Lowry, 1912—1963）。他首次表现出对于精细印刷的兴趣，是在他还是四期《凤凰》（Phoenix）杂志的印刷员时，该杂志是1932年至1933年在奥克兰大学（Auckland University）出版的一本文学杂志。在罗恩·霍洛维（Ron Holloway, 1909—2003）的推荐下，罗瑞加入了这所大学，并在其帮助下提高了学校的印刷标准。", "第31章 L615"]
+      - ["institutions/unicorn-press-nz.md", "associated_institution", "随后，他俩离开了这所大学，成为了独角兽出版社（Unicorn Press）的合伙人。这家出版社开始出版由新西兰著名作家，如 R.A.K. 梅森（R.A.K.Mason）、弗兰克·萨格森（Frank Sargeson）和罗德里克·芬利森（Roderick Finlayson）等创作的诗歌、小说以及散文。1938年，他们结束了与独角兽出版社的合作关系。霍洛维和妻子建立了一家新企业格里芬出版社（Griffin Press），主要出版背景相同的作家的作品。而罗瑞则开始出版一系列的实验印刷书籍，其中最著名的是 A.R.D. 费尔本（A.R.D. Fairburn）写的《天空是一个帽贝》（The sky is a limpet）。该书的设计与各种超现实主义和达达主义的出版物类似。罗瑞将字体、散布的小幅线描插图和文字混排在一起，这种文字游戏让人不由联想起了詹姆斯·乔伊斯（James Joyce）的《芬尼根守灵夜》（Finnegan's Wake）。", "第31章 L619"]
+      - ["publications/sky-is-limpet.md", "creator_of", "随后，他俩离开了这所大学，成为了独角兽出版社（Unicorn Press）的合伙人。这家出版社开始出版由新西兰著名作家，如 R.A.K. 梅森（R.A.K.Mason）、弗兰克·萨格森（Frank Sargeson）和罗德里克·芬利森（Roderick Finlayson）等创作的诗歌、小说以及散文。1938年，他们结束了与独角兽出版社的合作关系。霍洛维和妻子建立了一家新企业格里芬出版社（Griffin Press），主要出版背景相同的作家的作品。而罗瑞则开始出版一系列的实验印刷书籍，其中最著名的是 A.R.D. 费尔本（A.R.D. Fairburn）写的《天空是一个帽贝》（The sky is a limpet）。该书的设计与各种超现实主义和达达主义的出版物类似。罗瑞将字体、散布的小幅线描插图和文字混排在一起，这种文字游戏让人不由联想起了詹姆斯·乔伊斯（James Joyce）的《芬尼根守灵夜》（Finnegan's Wake）。", "第31章 L619"]
+    note: ""
+
+  - slug: "ron-holloway"
+    type: "person"
+    title: "罗恩·霍洛维"
+    en: "Ron Holloway"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-private-press"
+    role: "key_person"
+    loc: "第31章 L615"
+    desc: "帮助提升大学杂志印刷标准的设计印刷者，先与罗瑞在独角兽合作，1938年后与妻子另建格里芬出版社。"
+    trans: {name_original: "Ron Holloway", name_zh: "罗恩·霍洛维", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1909–2003"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/unicorn-press-nz.md", "associated_institution", "随后，他俩离开了这所大学，成为了独角兽出版社（Unicorn Press）的合伙人。这家出版社开始出版由新西兰著名作家，如 R.A.K. 梅森（R.A.K.Mason）、弗兰克·萨格森（Frank Sargeson）和罗德里克·芬利森（Roderick Finlayson）等创作的诗歌、小说以及散文。1938年，他们结束了与独角兽出版社的合作关系。霍洛维和妻子建立了一家新企业格里芬出版社（Griffin Press），主要出版背景相同的作家的作品。而罗瑞则开始出版一系列的实验印刷书籍，其中最著名的是 A.R.D. 费尔本（A.R.D. Fairburn）写的《天空是一个帽贝》（The sky is a limpet）。该书的设计与各种超现实主义和达达主义的出版物类似。罗瑞将字体、散布的小幅线描插图和文字混排在一起，这种文字游戏让人不由联想起了詹姆斯·乔伊斯（James Joyce）的《芬尼根守灵夜》（Finnegan's Wake）。", "第31章 L619"]
+      - ["institutions/griffin-press-nz.md", "creator_of", "随后，他俩离开了这所大学，成为了独角兽出版社（Unicorn Press）的合伙人。这家出版社开始出版由新西兰著名作家，如 R.A.K. 梅森（R.A.K.Mason）、弗兰克·萨格森（Frank Sargeson）和罗德里克·芬利森（Roderick Finlayson）等创作的诗歌、小说以及散文。1938年，他们结束了与独角兽出版社的合作关系。霍洛维和妻子建立了一家新企业格里芬出版社（Griffin Press），主要出版背景相同的作家的作品。而罗瑞则开始出版一系列的实验印刷书籍，其中最著名的是 A.R.D. 费尔本（A.R.D. Fairburn）写的《天空是一个帽贝》（The sky is a limpet）。该书的设计与各种超现实主义和达达主义的出版物类似。罗瑞将字体、散布的小幅线描插图和文字混排在一起，这种文字游戏让人不由联想起了詹姆斯·乔伊斯（James Joyce）的《芬尼根守灵夜》（Finnegan's Wake）。", "第31章 L619"]
+    note: ""
+
+  - slug: "phoenix-auckland"
+    type: "publication"
+    title: "《凤凰》（奥克兰大学）"
+    en: "Phoenix"
+    sub_type: "publication"
+    sec: "ch31.S04"
+    topic: "ch31-s04-private-press"
+    role: "key_publication"
+    loc: "第31章 L615"
+    desc: "1932—1933年大学文学杂志，共四期，罗瑞担任印刷并在霍洛维帮助下提高质量。"
+    trans: {name_original: "Phoenix", name_zh: "凤凰》（奥克兰大学）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"发行": "1932–1933", "期数": "4"}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/robert-lowry.md", "contributed_by", "在商业书籍出版商中，惠特康姆和汤姆斯（Whitcombe and Tombs）一直一家独大，直到1932年A.H.里德（A.H.Reed）和A.W.里德（A.W.Reed）成立了一家用自己名字命名的公司才改变了这一局面。不过，在精细印刷取得的进步并非来自商业出版商，而是来自一些小型的私人出版社，其书籍展示了印刷厂极高的印刷水平。这些印刷业的核心人物是罗伯特·罗瑞（Robert Lowry, 1912—1963）。他首次表现出对于精细印刷的兴趣，是在他还是四期《凤凰》（Phoenix）杂志的印刷员时，该杂志是1932年至1933年在奥克兰大学（Auckland University）出版的一本文学杂志。在罗恩·霍洛维（Ron Holloway, 1909—2003）的推荐下，罗瑞加入了这所大学，并在其帮助下提高了学校的印刷标准。", "第31章 L615"]
+    note: ""
+
+  - slug: "unicorn-press-nz"
+    type: "institution"
+    title: "新西兰独角兽出版社"
+    en: "Unicorn Press"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-private-press"
+    role: "key_institution"
+    loc: "第31章 L619"
+    desc: "罗瑞与霍洛维作为合伙人经营的出版社，出版新西兰诗歌小说散文，两人1938年结束合作关系。"
+    trans: {name_original: "Unicorn Press", name_zh: "新西兰独角兽出版社", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"合伙结束": "1938"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/robert-lowry.md", "associated_person", "随后，他俩离开了这所大学，成为了独角兽出版社（Unicorn Press）的合伙人。这家出版社开始出版由新西兰著名作家，如 R.A.K. 梅森（R.A.K.Mason）、弗兰克·萨格森（Frank Sargeson）和罗德里克·芬利森（Roderick Finlayson）等创作的诗歌、小说以及散文。1938年，他们结束了与独角兽出版社的合作关系。霍洛维和妻子建立了一家新企业格里芬出版社（Griffin Press），主要出版背景相同的作家的作品。而罗瑞则开始出版一系列的实验印刷书籍，其中最著名的是 A.R.D. 费尔本（A.R.D. Fairburn）写的《天空是一个帽贝》（The sky is a limpet）。该书的设计与各种超现实主义和达达主义的出版物类似。罗瑞将字体、散布的小幅线描插图和文字混排在一起，这种文字游戏让人不由联想起了詹姆斯·乔伊斯（James Joyce）的《芬尼根守灵夜》（Finnegan's Wake）。", "第31章 L619"]
+      - ["persons/ron-holloway.md", "associated_person", "随后，他俩离开了这所大学，成为了独角兽出版社（Unicorn Press）的合伙人。这家出版社开始出版由新西兰著名作家，如 R.A.K. 梅森（R.A.K.Mason）、弗兰克·萨格森（Frank Sargeson）和罗德里克·芬利森（Roderick Finlayson）等创作的诗歌、小说以及散文。1938年，他们结束了与独角兽出版社的合作关系。霍洛维和妻子建立了一家新企业格里芬出版社（Griffin Press），主要出版背景相同的作家的作品。而罗瑞则开始出版一系列的实验印刷书籍，其中最著名的是 A.R.D. 费尔本（A.R.D. Fairburn）写的《天空是一个帽贝》（The sky is a limpet）。该书的设计与各种超现实主义和达达主义的出版物类似。罗瑞将字体、散布的小幅线描插图和文字混排在一起，这种文字游戏让人不由联想起了詹姆斯·乔伊斯（James Joyce）的《芬尼根守灵夜》（Finnegan's Wake）。", "第31章 L619"]
+    note: ""
+
+  - slug: "griffin-press-nz"
+    type: "institution"
+    title: "新西兰格里芬出版社"
+    en: "Griffin Press"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-private-press"
+    role: "key_institution"
+    loc: "第31章 L619"
+    desc: "霍洛维与妻子在独角兽合伙结束后设立，继续出版本国作家作品。"
+    trans: {name_original: "Griffin Press", name_zh: "新西兰格里芬出版社", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/ron-holloway.md", "created_by", "随后，他俩离开了这所大学，成为了独角兽出版社（Unicorn Press）的合伙人。这家出版社开始出版由新西兰著名作家，如 R.A.K. 梅森（R.A.K.Mason）、弗兰克·萨格森（Frank Sargeson）和罗德里克·芬利森（Roderick Finlayson）等创作的诗歌、小说以及散文。1938年，他们结束了与独角兽出版社的合作关系。霍洛维和妻子建立了一家新企业格里芬出版社（Griffin Press），主要出版背景相同的作家的作品。而罗瑞则开始出版一系列的实验印刷书籍，其中最著名的是 A.R.D. 费尔本（A.R.D. Fairburn）写的《天空是一个帽贝》（The sky is a limpet）。该书的设计与各种超现实主义和达达主义的出版物类似。罗瑞将字体、散布的小幅线描插图和文字混排在一起，这种文字游戏让人不由联想起了詹姆斯·乔伊斯（James Joyce）的《芬尼根守灵夜》（Finnegan's Wake）。", "第31章 L619"]
+    note: ""
+
+  - slug: "sky-is-limpet"
+    type: "publication"
+    title: "《天空是一个帽贝》"
+    en: "The sky is a limpet"
+    sub_type: "publication"
+    sec: "ch31.S04"
+    topic: "ch31-s04-private-press"
+    role: "key_publication"
+    loc: "第31章 L619"
+    desc: "费尔本著作，由罗瑞以混合字体、散置线描和文字游戏进行实验印刷，原文作超现实主义、达达和乔伊斯类比。"
+    trans: {name_original: "The sky is a limpet", name_zh: "天空是一个帽贝", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"作者": "A. R. D. Fairburn"}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/robert-lowry.md", "created_by", "随后，他俩离开了这所大学，成为了独角兽出版社（Unicorn Press）的合伙人。这家出版社开始出版由新西兰著名作家，如 R.A.K. 梅森（R.A.K.Mason）、弗兰克·萨格森（Frank Sargeson）和罗德里克·芬利森（Roderick Finlayson）等创作的诗歌、小说以及散文。1938年，他们结束了与独角兽出版社的合作关系。霍洛维和妻子建立了一家新企业格里芬出版社（Griffin Press），主要出版背景相同的作家的作品。而罗瑞则开始出版一系列的实验印刷书籍，其中最著名的是 A.R.D. 费尔本（A.R.D. Fairburn）写的《天空是一个帽贝》（The sky is a limpet）。该书的设计与各种超现实主义和达达主义的出版物类似。罗瑞将字体、散布的小幅线描插图和文字混排在一起，这种文字游戏让人不由联想起了詹姆斯·乔伊斯（James Joyce）的《芬尼根守灵夜》（Finnegan's Wake）。", "第31章 L619"]
+    note: "形式类比未当作确定的直接影响链。"
+
+  - slug: "denis-glover"
+    type: "person"
+    title: "丹尼斯·格洛弗"
+    en: "Denis Glover"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-private-press"
+    role: "key_person"
+    loc: "第31章 L621"
+    desc: "诗人与印刷者，从大学印刷俱乐部发展卡克斯顿出版社，兼作零散商业印刷和新西兰文学。"
+    trans: {name_original: "Denis Glover", name_zh: "丹尼斯·格洛弗", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1912–1980"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/caxton-press-nz.md", "creator_of", "在克莱斯特彻奇也有类似的小型出版活动，诗人丹尼斯·格洛弗（Denis Glover, 1912—1980）曾在这里创办了卡克斯顿出版社。20世纪30年代格洛弗在坎特伯雷大学上学时组织了一个印刷俱乐部，并命名为卡克斯顿俱乐部出版社（Caxton Club Press）。后来由于和校方产生矛盾，出版社搬离校园并改名为卡克斯顿出版社（Caxton Press）。格洛弗和另一个合作伙伴一起运营这家出版社。格洛弗负责做一些零散的印刷工作，与此同时也出版一些新西兰作家著作，既包括一些刚刚崭露头角的新人，也有一些业已成名的作家。", "第31章 L621"]
+    note: ""
+
+  - slug: "caxton-press-nz"
+    type: "institution"
+    title: "卡克斯顿出版社（克赖斯特彻奇）"
+    en: "Caxton Press, Christchurch"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-private-press"
+    role: "key_institution"
+    loc: "第31章 L621"
+    desc: "由大学Caxton Club Press迁出校园改名而来，格洛弗与本斯曼合作设计制作图书，区别但尼丁卡克斯顿印刷公司。"
+    trans: {name_original: "Caxton Press, Christchurch", name_zh: "卡克斯顿出版社（克赖斯特彻奇）", name_original_language: "English", translation_status: "inferred"}
+    fields: {"前名": "Caxton Club Press"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/denis-glover.md", "created_by", "在克莱斯特彻奇也有类似的小型出版活动，诗人丹尼斯·格洛弗（Denis Glover, 1912—1980）曾在这里创办了卡克斯顿出版社。20世纪30年代格洛弗在坎特伯雷大学上学时组织了一个印刷俱乐部，并命名为卡克斯顿俱乐部出版社（Caxton Club Press）。后来由于和校方产生矛盾，出版社搬离校园并改名为卡克斯顿出版社（Caxton Press）。格洛弗和另一个合作伙伴一起运营这家出版社。格洛弗负责做一些零散的印刷工作，与此同时也出版一些新西兰作家著作，既包括一些刚刚崭露头角的新人，也有一些业已成名的作家。", "第31章 L621"]
+      - ["persons/leo-bensemann.md", "associated_person", "与格洛弗合作的是艺术家利奥·本斯曼（Leo Bensemann, 1912—1986），俩人共同负责卡克斯顿出版社书籍的印刷和制作。作为一位平面艺术家，本斯曼设计了大量的装饰元素，例如首字母、章节标题和装饰结尾，同时他也设计了精美的插图，反映出他对神话、民间传说以及怪诞风格的浓厚兴趣。另一家在20世纪30年代成立的私人出版社是诺埃尔·霍格（Noel Hoggard）的手工出版社（Handcraft Press），和同行一样，这家出版社也用优良的设计以及手持式的印刷来与高质量的文学作品相匹配。", "第31章 L623"]
+    note: ""
+
+  - slug: "leo-bensemann"
+    type: "person"
+    title: "利奥·本斯曼"
+    en: "Leo Bensemann"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-private-press"
+    role: "key_person"
+    loc: "第31章 L623"
+    desc: "卡克斯顿平面艺术家，制作首字母、章节标题、末饰及神话民俗怪诞插图，与格洛弗合作印制书籍。"
+    trans: {name_original: "Leo Bensemann", name_zh: "利奥·本斯曼", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1912–1986"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/caxton-press-nz.md", "associated_institution", "与格洛弗合作的是艺术家利奥·本斯曼（Leo Bensemann, 1912—1986），俩人共同负责卡克斯顿出版社书籍的印刷和制作。作为一位平面艺术家，本斯曼设计了大量的装饰元素，例如首字母、章节标题和装饰结尾，同时他也设计了精美的插图，反映出他对神话、民间传说以及怪诞风格的浓厚兴趣。另一家在20世纪30年代成立的私人出版社是诺埃尔·霍格（Noel Hoggard）的手工出版社（Handcraft Press），和同行一样，这家出版社也用优良的设计以及手持式的印刷来与高质量的文学作品相匹配。", "第31章 L623"]
+    note: ""
+
+  - slug: "handcraft-press-nz"
+    type: "institution"
+    title: "新西兰手工出版社"
+    en: "Handcraft Press"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-private-press"
+    role: "key_institution"
+    loc: "第31章 L623"
+    desc: "1930年代成立，以优良设计和手压印刷匹配文学质量的私人出版社。"
+    trans: {name_original: "Handcraft Press", name_zh: "新西兰手工出版社", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/noel-hoggard.md", "created_by", "与格洛弗合作的是艺术家利奥·本斯曼（Leo Bensemann, 1912—1986），俩人共同负责卡克斯顿出版社书籍的印刷和制作。作为一位平面艺术家，本斯曼设计了大量的装饰元素，例如首字母、章节标题和装饰结尾，同时他也设计了精美的插图，反映出他对神话、民间传说以及怪诞风格的浓厚兴趣。另一家在20世纪30年代成立的私人出版社是诺埃尔·霍格（Noel Hoggard）的手工出版社（Handcraft Press），和同行一样，这家出版社也用优良的设计以及手持式的印刷来与高质量的文学作品相匹配。", "第31章 L623"]
+    note: ""
+
+  - slug: "noel-hoggard"
+    type: "person"
+    title: "诺埃尔·霍格"
+    en: "Noel Hoggard"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-private-press"
+    role: "key_person"
+    loc: "第31章 L623"
+    desc: "创办手工出版社的新西兰私人印刷者，重视文学与书籍物质质量的结合。"
+    trans: {name_original: "Noel Hoggard", name_zh: "诺埃尔·霍格", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/handcraft-press-nz.md", "creator_of", "与格洛弗合作的是艺术家利奥·本斯曼（Leo Bensemann, 1912—1986），俩人共同负责卡克斯顿出版社书籍的印刷和制作。作为一位平面艺术家，本斯曼设计了大量的装饰元素，例如首字母、章节标题和装饰结尾，同时他也设计了精美的插图，反映出他对神话、民间传说以及怪诞风格的浓厚兴趣。另一家在20世纪30年代成立的私人出版社是诺埃尔·霍格（Noel Hoggard）的手工出版社（Handcraft Press），和同行一样，这家出版社也用优良的设计以及手持式的印刷来与高质量的文学作品相匹配。", "第31章 L623"]
+    note: ""

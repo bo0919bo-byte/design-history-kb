@@ -1,0 +1,920 @@
+  - slug: "dupont"
+    type: "institution"
+    title: "杜邦公司"
+    en: "DuPont"
+    sub_type: "chemical_manufacturer"
+    sec: "ch28.S01"
+    topic: "ch28-s01-industrial-labs"
+    role: "key_institution"
+    loc: "第28章 L11"
+    desc: "一战前的军备制造商，战后转向化学品与合成材料；20 世纪 20 年代雇 1000 名科学家、工程师与技术人员在实验室工作，1938 年推出尼龙丝袜。本章把它当作「研发实验室取代独立发明家」的样本。"
+    trans: {name_original: "E. I. du Pont de Nemours and Company", name_zh: "杜邦公司", name_original_language: "English", translation_status: "inferred"}
+    fields: {"转型": "军备→化学品", "实验室人员": "1000 名（1920s）", "代表材料": "人造丝、玻璃纸、尼龙", "1938": "尼龙丝袜"}
+    tags: [ch28, institution, usa, industry, materials]
+    rel:
+      - ["terms/nylon.md", "creator_of", "这家公司的一个重要的突破是发明了尼龙", "第28章 L11"]
+      - ["institutions/general-electric.md", "associated_institution", "在柯达、通用电气和西屋等公司早期的示范下，许多大公司陆续开展研发活动", "第28章 L11"]
+    note: "原文只作「杜邦公司」，英文全名为补，`trans.status` 记 inferred。"
+
+  - slug: "industrial-research-labs"
+    type: "term"
+    title: "工业研发实验室"
+    en: "Industrial research laboratory"
+    sub_type: "institution_form"
+    sec: "ch28.S01"
+    topic: "ch28-s01-industrial-labs"
+    role: "key_term"
+    loc: "第28章 L11"
+    desc: "一战后美国大公司把发明活动制度化的组织形态：实验室数量从战前约 100 家增至 1929 年逾 1000 家。历史学家休斯指出它方法上更保守，飞机发动机、直升机、磁记录与空调等激进突破仍来自外围的独立发明家。"
+    trans: {name_original: "Industrial research laboratory", name_zh: "工业研发实验室", name_original_language: "English", translation_status: "inferred"}
+    fields: {"战前": "约 100 家", "1929": "超过 1000 家", "评价": "生产力高、方法保守", "外围突破": "飞机发动机、直升机、磁记录、空调"}
+    tags: [ch28, term, usa, industry, research]
+    rel:
+      - ["persons/thomas-hughes.md", "associated_person", "历史学家托马斯·休斯（Thomas Hughes）提到，大公司研发实验室的崛起逐渐替代了像托马斯·爱迪生那样的独立发明家", "第28章 L17"]
+      - ["institutions/dupont.md", "associated_institution", "20世纪20年代，杜邦公司聘请了1000名科学家、工程师和技术人员在实验室工作", "第28章 L11"]
+    note: "本章的枢纽概念：设计所依赖的新材料与新产品，都由这类组织而非个人发明家提供。"
+
+  - slug: "nylon"
+    type: "term"
+    title: "尼龙"
+    en: "Nylon"
+    sub_type: "synthetic_material"
+    sec: "ch28.S01"
+    topic: "ch28-s01-industrial-labs"
+    role: "key_term"
+    loc: "第28章 L11"
+    desc: "杜邦实验室发明、常被认为是第一种人工合成纤维的材料，1938 年以尼龙丝袜上市，作为蚕丝的便宜替代品。本章把它列为实验室化学突破转化为大众消费品的代表。"
+    trans: {name_original: "Nylon", name_zh: "尼龙", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"发明方": "杜邦实验室", "商业化": "1938 尼龙丝袜", "替代": "蚕丝", "定位": "常被认为第一种人工合成纤维"}
+    tags: [ch28, term, usa, materials, synthetic]
+    rel:
+      - ["institutions/dupont.md", "created_by", "它常常被认为是第一种人工合成纤维，1938年杜邦公司又成功地推出了尼龙丝袜", "第28章 L11"]
+    note: "L347 记 1933 年「空中国王」收音机用「尼龙」，与 1938 商业化时间不合，原文如此，见 parsing_notes。"
+
+  - slug: "synthetic-materials-1920s"
+    type: "term"
+    title: "两次大战之间的合成材料群"
+    en: "Interwar synthetic materials"
+    sub_type: "material_group"
+    sec: "ch28.S01"
+    topic: "ch28-s01-industrial-labs"
+    role: "key_term"
+    loc: "第28章 L15"
+    desc: "赛璐珞、蒙乃尔合金、胶木、富美家、有机玻璃与玻璃纤维构成的材料群，从电器绝缘转向厨房家具、台面、汽车乃至冲浪板，制造商迅速把它们铺进梳子、浴室配件、钟表与收音机。"
+    trans: {name_original: "Synthetic materials", name_zh: "合成材料", name_original_language: "English", translation_status: "inferred"}
+    fields: {"早期": "赛璐珞（19 世纪中期热塑性塑料）", "1901": "蒙乃尔合金（镍铜不锈钢）", "1909": "胶木", "1912": "富美家（西屋两名研究者）", "1933": "有机玻璃", "1938": "玻璃纤维"}
+    tags: [ch28, term, usa, materials, plastics]
+    rel:
+      - ["terms/plexiglass.md", "includes_unit", "两次大战之间发明出来的最重要的两种材料分别是有机玻璃和玻璃纤维", "第28章 L15"]
+      - ["terms/fiberglass.md", "includes_unit", "玻璃纤维最初用于绝缘，后来被用于家具、汽车，甚至冲浪板的制造", "第28章 L15"]
+    note: "原文把富美家写作「1912年西屋公司两名研究者发明的合成材料」，未给姓名，卡片不补。"
+
+  - slug: "plexiglass"
+    type: "term"
+    title: "有机玻璃"
+    en: "Plexiglas"
+    sub_type: "synthetic_material"
+    sec: "ch28.S01"
+    topic: "ch28-s01-industrial-labs"
+    role: "supporting_term"
+    loc: "第28章 L15"
+    desc: "1933 年发明的丙烯酸树脂塑料，本章与玻璃纤维并列为两次大战间最重要的两种新材料。"
+    trans: {name_original: "Plexiglas", name_zh: "有机玻璃", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1933", "类别": "丙烯酸树脂塑料"}
+    tags: [ch28, term, usa, materials, plastics]
+    rel:
+      - ["terms/synthetic-materials-1920s.md", "part_of", "有机玻璃是1933年发明的一种丙烯酸树脂塑料", "第28章 L15"]
+    note: "英文商品名为补，`trans.status` 记 inferred。"
+
+  - slug: "fiberglass"
+    type: "term"
+    title: "玻璃纤维"
+    en: "Fiberglass"
+    sub_type: "synthetic_material"
+    sec: "ch28.S01"
+    topic: "ch28-s01-industrial-labs"
+    role: "supporting_term"
+    loc: "第28章 L15"
+    desc: "1938 年欧文斯-康宁公司研究员罗素·斯拉伊特发明的成束玻璃纤维耐用材料，最初用于绝缘，后用于家具、汽车与冲浪板。"
+    trans: {name_original: "Fiberglass", name_zh: "玻璃纤维", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年代": "1938", "发明者": "罗素·斯拉伊特", "初始用途": "绝缘", "扩展": "家具、汽车、冲浪板"}
+    tags: [ch28, term, usa, materials]
+    rel:
+      - ["persons/russell-slayter.md", "created_by", "玻璃纤维是1938年由欧文斯-康宁公司（Owens-Corning）的研究员罗素·斯拉伊特（Russell Slayter, 1896—1964）发明的一种用成束玻璃纤维制成的耐用材料", "第28章 L15"]
+      - ["institutions/owens-corning.md", "associated_institution", "玻璃纤维是1938年由欧文斯-康宁公司（Owens-Corning）的研究员罗素·斯拉伊特", "第28章 L15"]
+    note: "原文「耐用材料」指成束玻璃纤维制品，非后来的复合材料工艺。"
+
+  - slug: "owens-corning"
+    type: "institution"
+    title: "欧文斯-康宁公司"
+    en: "Owens-Corning"
+    sub_type: "materials_manufacturer"
+    sec: "ch28.S01"
+    topic: "ch28-s01-industrial-labs"
+    role: "supporting_institution"
+    loc: "第28章 L15"
+    desc: "玻璃纤维的发明单位，1938 年由研究员罗素·斯拉伊特完成。本章把它作为实验室—公司—新产品链条的末环。"
+    trans: {name_original: "Owens-Corning", name_zh: "欧文斯-康宁公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"1938": "玻璃纤维", "研究员": "罗素·斯拉伊特"}
+    tags: [ch28, institution, usa, materials]
+    rel:
+      - ["terms/fiberglass.md", "creator_of", "玻璃纤维是1938年由欧文斯-康宁公司（Owens-Corning）的研究员罗素·斯拉伊特", "第28章 L15"]
+    note: "本章仅此一处。"
+
+  - slug: "russell-slayter"
+    type: "person"
+    title: "罗素·斯拉伊特"
+    en: "Russell Slayter"
+    sub_type: "materials_researcher"
+    sec: "ch28.S01"
+    topic: "ch28-s01-industrial-labs"
+    role: "supporting_person"
+    loc: "第28章 L15"
+    desc: "1896—1964。欧文斯-康宁公司研究员，1938 年发明玻璃纤维。"
+    trans: {name_original: "Russell Slayter", name_zh: "罗素·斯拉伊特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1964", "1938": "玻璃纤维", "任职": "欧文斯-康宁公司"}
+    tags: [ch28, person, usa, materials, inventor]
+    rel:
+      - ["terms/fiberglass.md", "creator_of", "研究员罗素·斯拉伊特（Russell Slayter, 1896—1964）发明的一种用成束玻璃纤维制成的耐用材料", "第28章 L15"]
+    note: "本章仅此一处。"
+
+  - slug: "thomas-hughes"
+    type: "person"
+    title: "托马斯·休斯"
+    en: "Thomas Hughes"
+    sub_type: "historian"
+    sec: "ch28.S01"
+    topic: "ch28-s01-industrial-labs"
+    role: "context_person"
+    loc: "第28章 L17"
+    desc: "历史学家。本章引其判断：大公司研发实验室替代了爱迪生式独立发明家，但方法更保守，激进突破仍来自国家研发力量外围。"
+    trans: {name_original: "Thomas Hughes", name_zh: "托马斯·休斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "历史学家", "论点": "实验室保守、外围突破"}
+    tags: [ch28, person, usa, historiography]
+    rel:
+      - ["terms/industrial-research-labs.md", "commentator_on", "历史学家托马斯·休斯（Thomas Hughes）提到，大公司研发实验室的崛起逐渐替代了像托马斯·爱迪生那样的独立发明家", "第28章 L17"]
+    note: "原文未给生卒与著作名。"
+
+  - slug: "us-retail-techniques-export"
+    type: "term"
+    title: "美国零售技术的海外输出"
+    en: "Export of American retail techniques"
+    sub_type: "business_practice"
+    sec: "ch28.S01"
+    topic: "ch28-s01-corporate-expansion"
+    role: "key_term"
+    loc: "第28章 L19"
+    desc: "邮寄订购目录、诱人的包装、退款保障与高压销售策略随伍尔沃斯、蒙哥马利·沃德、A&P 的海外分店进入新市场；通用电气、福特与标准石油则以组装厂与投资控制全球市场。"
+    trans: {name_original: "American retail techniques", name_zh: "美国零售技术", name_original_language: "English", translation_status: "inferred"}
+    fields: {"载体": "邮购目录、包装、退款保障", "代表": "伍尔沃斯、蒙哥马利·沃德、A&P", "制造业": "通用电气、福特、标准石油", "地区": "欧洲、拉美、日本、土耳其、澳大利亚、苏联"}
+    tags: [ch28, term, usa, retail, export]
+    rel:
+      - ["institutions/montgomery-ward.md", "associated_institution", "大型美国零售商，如伍尔沃斯、蒙哥马利·沃德和A&P在国外开设商店", "第28章 L19"]
+      - ["institutions/general-electric.md", "associated_institution", "到1930年，通用电气控制或影响了全球大多数主要的电器公司", "第28章 L21"]
+    note: "本章把包装与目录视为设计活动，而非单纯商业手段。"
+
+  - slug: "woolworth"
+    type: "institution"
+    title: "伍尔沃斯"
+    en: "F. W. Woolworth"
+    sub_type: "retailer"
+    sec: "ch28.S01"
+    topic: "ch28-s01-corporate-expansion"
+    role: "supporting_institution"
+    loc: "第28章 L19"
+    desc: "一战后在国外开设商店的美国大型零售商之一，与蒙哥马利·沃德、A&P 一起把美国零售技术带进新环境。"
+    trans: {name_original: "F. W. Woolworth Company", name_zh: "伍尔沃斯", name_original_language: "English", translation_status: "inferred"}
+    fields: {"身份": "连锁零售", "时期": "两次大战之间", "输出": "邮购目录、包装、退款保障"}
+    tags: [ch28, institution, usa, retail]
+    rel:
+      - ["terms/us-retail-techniques-export.md", "instantiates", "大型美国零售商，如伍尔沃斯、蒙哥马利·沃德和A&P在国外开设商店", "第28章 L19"]
+    note: "原文仅作「伍尔沃斯」，英文全名为补。"
+
+  - slug: "us-resource-policy"
+    type: "term"
+    title: "资源国际化与高关税政策"
+    en: "Resource internationalization and high tariffs"
+    sub_type: "economic_policy"
+    sec: "ch28.S01"
+    topic: "ch28-s01-resources-tariff"
+    role: "key_term"
+    loc: "第28章 L27"
+    desc: "一战显示海外资源的重要性，美国实业家在政府外交帮助下获取中东与拉美石油、利比里亚橡胶、古巴糖厂与中美洲香蕉园；到 1929 年与英国共同控制镍、铝、石棉、铜、铁、锡、锰，并以高关税与严格贷款条例维持优势。"
+    trans: {name_original: "Resource internationalization", name_zh: "资源国际化", name_original_language: "English", translation_status: "inferred"}
+    fields: {"转折": "从消耗国内原料到海外获取", "四条原因": "政府支持／管理效率／企业视角／苛刻贸易货币政策", "控制": "镍、铝、石棉、铜、铁、锡、锰"}
+    tags: [ch28, term, usa, policy, resources]
+    rel:
+      - ["persons/herbert-hoover.md", "associated_person", "强烈支持美国公司无需政府许可的海外扩张", "第28章 L27"]
+    note: "本章强调这些公司「从企业的角度而不是殖民的角度」看世界，是与欧洲帝国不同的扩张逻辑。"
+
+  - slug: "herbert-hoover"
+    type: "person"
+    title: "赫伯特·胡佛"
+    en: "Herbert Hoover"
+    sub_type: "engineer_politician"
+    sec: "ch28.S01"
+    topic: "ch28-s01-hoover-standardization"
+    role: "key_person"
+    loc: "第28章 L27"
+    desc: "采矿工程师出身，1921—1929 年任商务部长、1929 年就任总统。推动标准化与简化制造以减少工业废物，发起削减商品尺寸规格的新部门；同时支持企业无需政府许可的海外扩张。任内因工程师的设计观而错过 1925 巴黎博览会的战略价值。"
+    trans: {name_original: "Herbert Hoover", name_zh: "赫伯特·胡佛", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"任期": "商务部长 1921—1929；总统 1929 起", "出身": "采矿工程师", "关键文件": "《1921年工业废物报告》", "立场": "工业美术是妇女的工作"}
+    tags: [ch28, person, usa, policy, standardization]
+    rel:
+      - ["publications/waste-in-industry-report.md", "contributor_to", "在《1921年工业废物报告》的制定中起到重要作用", "第28章 L27"]
+      - ["events/paris-exposition-1925.md", "associated_event", "胡佛并没有立刻认识到参加博览会的战略价值", "第28章 L51"]
+    note: "原文 L29 与 L51 两处记其职务；本章将其「效率至上」立场视为美国政府长期不理解设计的原因。"
+
+  - slug: "waste-in-industry-report"
+    type: "publication"
+    title: "《1921年工业废物报告》"
+    en: "Waste in Industry"
+    sub_type: "government_report"
+    sec: "ch28.S01"
+    topic: "ch28-s01-hoover-standardization"
+    role: "key_publication"
+    loc: "第28章 L27"
+    desc: "胡佛参与制定的报告，主张以标准化与简化的制造方式减少工业废物；其后商务部发起简化操作新部门，推动制造商与消费者达成削减商品尺寸规格的协议。"
+    trans: {name_original: "Waste in Industry", name_zh: "工业废物报告", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1921", "主张": "标准化＋简化制造", "后续": "简化操作新部门"}
+    tags: [ch28, publication, usa, policy, standardization]
+    rel:
+      - ["persons/herbert-hoover.md", "associated_person", "在《1921年工业废物报告》的制定中起到重要作用", "第28章 L27"]
+    note: "英文名为回译，`trans.status` 记 inferred；原文未给英文题名。"
+
+  - slug: "stuart-chase"
+    type: "person"
+    title: "斯图尔特·蔡斯"
+    en: "Stuart Chase"
+    sub_type: "statistician_writer"
+    sec: "ch28.S01"
+    topic: "ch28-s01-chase-consumer-movement"
+    role: "key_person"
+    loc: "第28章 L29"
+    desc: "统计学家，1920 年代撰写《垃圾的悲剧》《你的金钱的价值》《人和机器》等书，反对滥用资源与「破烂、垃圾和废物」；1930 年代初活跃于消费者运动，主张由独立机构评价产品。"
+    trans: {name_original: "Stuart Chase", name_zh: "斯图尔特·蔡斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "统计学家", "著作": "《垃圾的悲剧》1925、《你的金钱的价值》1927、《人和机器》1929", "主张": "经济使用资源、机构评价产品", "1932 预言": "后代将依靠经济收入生活"}
+    tags: [ch28, person, usa, consumerism, critic]
+    rel:
+      - ["publications/your-moneys-worth.md", "author_of", "与F.J.肖林克合作的（F.J.Shlink）《你的金钱的价值》（1927年）", "第28章 L29"]
+      - ["institutions/consumers-union.md", "associated_institution", "蔡斯也呼吁关注缺乏机构评价新产品这一现象。在《你的金钱的价值》中，他和他的合作者将赫伯特·胡佛管理了8年的商务部下属的一个联邦实验室——“标准局”，作为评价产品和辨别劣质产品的常规监管机构的典范。蔡斯在20世纪30年代初期的消费者运动中非常活跃，这场运动最终导致了1936年“消费者协会”的成立，作为一家独立的产品—测试和信息发布组织。", "第28章 L31"]
+      - ["terms/consumer-engineering.md", "challenged_by", "蔡斯提出经济地使用资源，减少废弃物的观点遭到广告业的代言人的反对", "第28章 L33"]
+    note: "本章把蔡斯与谢尔顿／阿伦斯的对立写成设计伦理的起源。"
+
+  - slug: "fj-schlink"
+    type: "person"
+    title: "F. J. 肖林克"
+    en: "F. J. Schlink"
+    sub_type: "consumer_advocate"
+    sec: "ch28.S01"
+    topic: "ch28-s01-chase-consumer-movement"
+    role: "supporting_person"
+    loc: "第28章 L29"
+    desc: "与蔡斯合著《你的金钱的价值》（1927）的合作者；两人主张以联邦标准局为范例建立常规的产品评价机构。"
+    trans: {name_original: "F. J. Shlink", name_zh: "F. J. 肖林克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"1927": "《你的金钱的价值》合著", "主张": "产品测试与劣质品辨别"}
+    tags: [ch28, person, usa, consumerism]
+    rel:
+      - ["publications/your-moneys-worth.md", "author_of", "与F.J.肖林克合作的（F.J.Shlink）《你的金钱的价值》（1927年）", "第28章 L29"]
+    note: "原文作「F.J.肖林克合作的（F.J.Shlink）」，括注缺末字母 e（通行 Schlink），卡片照录原文拼写。"
+
+  - slug: "tragedy-of-waste"
+    type: "publication"
+    title: "《垃圾的悲剧》"
+    en: "The Tragedy of Waste"
+    sub_type: "book"
+    sec: "ch28.S01"
+    topic: "ch28-s01-chase-consumer-movement"
+    role: "supporting_publication"
+    loc: "第28章 L29"
+    desc: "蔡斯 1925 年著作，反对美国工业过度生产与资源滥用，是消费者运动的先声之一。"
+    trans: {name_original: "The Tragedy of Waste", name_zh: "垃圾的悲剧", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1925", "作者": "斯图尔特·蔡斯"}
+    tags: [ch28, publication, usa, consumerism]
+    rel:
+      - ["persons/stuart-chase.md", "authored_by", "曾在20世纪20年代撰写了一系列著作，包括《垃圾的悲剧》（1925年）", "第28章 L29"]
+    note: "英文题名为回译。"
+
+  - slug: "your-moneys-worth"
+    type: "publication"
+    title: "《你的金钱的价值》"
+    en: "Your Money's Worth"
+    sub_type: "book"
+    sec: "ch28.S01"
+    topic: "ch28-s01-chase-consumer-movement"
+    role: "key_publication"
+    loc: "第28章 L29"
+    desc: "蔡斯与肖林克 1927 年合著，指出缺乏机构评价新产品，并把商务部下属的标准局作为常规监管机构的典范。"
+    trans: {name_original: "Your Money's Worth", name_zh: "你的金钱的价值", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1927", "作者": "蔡斯、F.J.肖林克", "主张": "以标准局为范例做产品评价"}
+    tags: [ch28, publication, usa, consumerism, testing]
+    rel:
+      - ["institutions/national-bureau-of-standards.md", "cites", "将赫伯特·胡佛管理了8年的商务部下属的一个联邦实验室——“标准局”，作为评价产品和辨别劣质产品的常规监管机构的典范", "第28章 L31"]
+      - ["persons/fj-schlink.md", "authored_by", "与F.J.肖林克合作的（F.J.Shlink）《你的金钱的价值》（1927年）", "第28章 L29"]
+    note: "原文括注作 F.J.Shlink，见 `fj-schlink` 注。"
+
+  - slug: "men-and-machines"
+    type: "publication"
+    title: "《人和机器》"
+    en: "Men and Machines"
+    sub_type: "book"
+    sec: "ch28.S01"
+    topic: "ch28-s01-chase-consumer-movement"
+    role: "supporting_publication"
+    loc: "第28章 L29"
+    desc: "蔡斯 1929 年著作，与《垃圾的悲剧》《你的金钱的价值》并列为 1920 年代消费批判三部曲。"
+    trans: {name_original: "Men and Machines", name_zh: "人和机器", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1929", "作者": "斯图尔特·蔡斯"}
+    tags: [ch28, publication, usa, consumerism]
+    rel:
+      - ["persons/stuart-chase.md", "authored_by", "和《人和机器》（1929年）", "第28章 L29"]
+    note: "英文题名为回译。"
+
+  - slug: "national-bureau-of-standards"
+    type: "institution"
+    title: "标准局"
+    en: "National Bureau of Standards"
+    sub_type: "government_laboratory"
+    sec: "ch28.S01"
+    topic: "ch28-s01-chase-consumer-movement"
+    role: "supporting_institution"
+    loc: "第28章 L31"
+    desc: "商务部下属的联邦实验室，胡佛管理 8 年；蔡斯与肖林克把它当作评价产品、辨别劣质品的常规监管机构典范。"
+    trans: {name_original: "National Bureau of Standards", name_zh: "标准局", name_original_language: "English", translation_status: "inferred"}
+    fields: {"隶属": "商务部", "性质": "联邦实验室", "被引用": "《你的金钱的价值》"}
+    tags: [ch28, institution, usa, testing, government]
+    rel:
+      - ["publications/your-moneys-worth.md", "cited_by", "作为评价产品和辨别劣质产品的常规监管机构的典范", "第28章 L31"]
+    note: "中文「标准局」为原文写法，英文名为补。"
+
+  - slug: "consumers-union"
+    type: "institution"
+    title: "消费者协会"
+    en: "Consumers Union"
+    sub_type: "consumer_organization"
+    sec: "ch28.S01"
+    topic: "ch28-s01-chase-consumer-movement"
+    role: "key_institution"
+    loc: "第28章 L31"
+    desc: "1936 年成立的独立产品测试与信息发布组织，是 1930 年代初消费者运动的制度成果。"
+    trans: {name_original: "Consumers Union", name_zh: "消费者协会", name_original_language: "English", translation_status: "inferred"}
+    fields: {"成立": "1936", "性质": "独立产品—测试与信息发布", "来源": "消费者运动"}
+    tags: [ch28, institution, usa, consumerism, testing]
+    rel:
+      - ["persons/stuart-chase.md", "associated_person", "蔡斯也呼吁关注缺乏机构评价新产品这一现象。在《你的金钱的价值》中，他和他的合作者将赫伯特·胡佛管理了8年的商务部下属的一个联邦实验室——“标准局”，作为评价产品和辨别劣质产品的常规监管机构的典范。蔡斯在20世纪30年代初期的消费者运动中非常活跃，这场运动最终导致了1936年“消费者协会”的成立，作为一家独立的产品—测试和信息发布组织。", "第28章 L31"]
+    note: "原文只给中文名，英文为通行名补记。"
+
+  - slug: "consumer-engineering"
+    type: "term"
+    title: "消费者工程"
+    en: "Consumer engineering"
+    sub_type: "business_doctrine"
+    sec: "ch28.S01"
+    topic: "ch28-s01-consumer-engineering"
+    role: "key_term"
+    loc: "第28章 L35"
+    desc: "谢尔顿与阿伦斯在《消费者工程》（1932）中提出的「新的商业科学」：美国经济的真问题是消费不足，广告代理应让消费者相信仍可用的产品也该经常更换；设计只是提升消费吸引力的技巧。词源可追到卡尔金斯 1932 年前对广告职业规则的论述。"
+    trans: {name_original: "Consumer engineering", name_zh: "消费者工程", name_original_language: "English", translation_status: "inferred"}
+    fields: {"提出": "谢尔顿、阿伦斯《消费者工程》1932", "词源": "恩斯特·埃尔莫·卡尔金斯", "反面": "蔡斯的有计划废止制批评", "性别预设": "妇女为主要消费者"}
+    tags: [ch28, term, usa, advertising, consumerism, ethics]
+    rel:
+      - ["publications/consumer-engineering-book.md", "derived_from", "谢尔顿和阿伦斯在其著作中进一步发展了这个概念，称“消费者工程”为新的商业科学", "第28章 L35"]
+      - ["persons/earnest-elmo-calkins.md", "introduced_by", "“消费者工程”这个词最初来自广告经理人尼斯特·埃尔莫·卡尔金斯", "第28章 L35"]
+      - ["terms/planned-obsolescence.md", "challenged_by", "完全无视蔡斯和其他人所称的“有计划废止制”将带来大量废物", "第28章 L35"]
+    note: "本章最重要的方法论概念：设计与「让产品过时」被明确绑定，成为此后设计伦理争论的原型。"
+
+  - slug: "consumer-engineering-book"
+    type: "publication"
+    title: "《消费者工程》"
+    en: "Consumer Engineering"
+    sub_type: "book"
+    sec: "ch28.S01"
+    topic: "ch28-s01-consumer-engineering"
+    role: "key_publication"
+    loc: "第28章 L33"
+    desc: "罗伊·谢尔顿与埃格蒙特·阿伦斯 1932 年著作，主张以广告促成持续替换，把「消费者工程」写成新的商业科学。"
+    trans: {name_original: "Consumer Engineering", name_zh: "消费者工程", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1932", "作者": "罗伊·谢尔顿、埃格蒙特·阿伦斯", "论点": "消费不足而非生产过剩"}
+    tags: [ch28, publication, usa, advertising, consumerism]
+    rel:
+      - ["persons/roy-sheldon.md", "authored_by", "最著名的有罗伊·谢尔顿（Roy Sheldon）和埃格蒙特·阿伦斯（Egmont Arens），他们在其著作《消费者工程》（1932）中指出美国经济的真正问题是消费不足", "第28章 L33"]
+      - ["persons/egmont-arens.md", "authored_by", "和埃格蒙特·阿伦斯（Egmont Arens），他们在其著作《消费者工程》（1932）中", "第28章 L33"]
+    note: "英文题名为回译。"
+
+  - slug: "roy-sheldon"
+    type: "person"
+    title: "罗伊·谢尔顿"
+    en: "Roy Sheldon"
+    sub_type: "advertising_writer"
+    sec: "ch28.S01"
+    topic: "ch28-s01-consumer-engineering"
+    role: "key_person"
+    loc: "第28章 L33"
+    desc: "广告业代言人，与阿伦斯合著《消费者工程》（1932），反对蔡斯的资源节约论，主张广告代理的功能是使消费者经常替换新产品。"
+    trans: {name_original: "Roy Sheldon", name_zh: "罗伊·谢尔顿", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"1932": "《消费者工程》", "立场": "消费不足论"}
+    tags: [ch28, person, usa, advertising, consumerism]
+    rel:
+      - ["publications/consumer-engineering-book.md", "author_of", "最著名的有罗伊·谢尔顿（Roy Sheldon）和埃格蒙特·阿伦斯（Egmont Arens）", "第28章 L33"]
+    note: "原文未给生卒。"
+
+  - slug: "egmont-arens"
+    type: "person"
+    title: "埃格蒙特·阿伦斯"
+    en: "Egmont Arens"
+    sub_type: "advertising_designer"
+    sec: "ch28.S01"
+    topic: "ch28-s01-consumer-engineering"
+    role: "key_person"
+    loc: "第28章 L33"
+    desc: "与谢尔顿合著《消费者工程》（1932）的广告人兼设计师，主张改进产品质量以提升吸引力；本章 S09 又记其擅长包装设计，是跨节出现的少数人之一。"
+    trans: {name_original: "Egmont Arens", name_zh: "埃格蒙特·阿伦斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"1932": "《消费者工程》", "另见": "L323 包装设计"}
+    tags: [ch28, person, usa, advertising, packaging]
+    rel:
+      - ["publications/consumer-engineering-book.md", "author_of", "和埃格蒙特·阿伦斯（Egmont Arens），他们在其著作《消费者工程》（1932）中", "第28章 L33"]
+    note: "原文未给生卒。"
+
+  - slug: "earnest-elmo-calkins"
+    type: "person"
+    title: "恩斯特·艾莫·卡尔金斯"
+    en: "Earnest Elmo Calkins"
+    sub_type: "advertising_executive"
+    sec: "ch28.S01"
+    topic: "ch28-s01-consumer-engineering"
+    role: "key_person"
+    loc: "第28章 L35"
+    desc: "1868—1964。广告经理人、卡尔金斯 & 霍尔登广告公司联合创始人。「消费者工程」一词的最初来源；1927 年发表《美丽，新商业工具》，主张把好品位从广告传到包装再传到产品。"
+    trans: {name_original: "Ernest Elmo Calkins", name_zh: "恩斯特·艾莫·卡尔金斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1868—1964", "公司": "卡尔金斯 & 霍尔登 1902", "造词": "消费者工程（1932 前）", "著作": "《现代广告》1905、《美丽，新商业工具》1927"}
+    tags: [ch28, person, usa, advertising, consumerism]
+    rel:
+      - ["terms/consumer-engineering.md", "introducer_of", "“消费者工程”这个词最初来自广告经理人尼斯特·埃尔莫·卡尔金斯", "第28章 L35"]
+      - ["publications/modern-advertising.md", "author_of", "在 1905 年出版的教科书《现代广告》中，卡尔金斯提出", "第28章 L251"]
+    note: "原文 L37 作「尼斯特·埃尔莫·卡尔金斯」、L249 作「恩斯特·艾莫·卡尔金斯」，同一人；英文括注作 Ernest Elmo Calkins，卡片按 L249 立目。"
+
+  - slug: "modern-advertising"
+    type: "publication"
+    title: "《现代广告》"
+    en: "Modern Advertising"
+    sub_type: "textbook"
+    sec: "ch28.S08"
+    topic: "ch28-s08-calkins"
+    role: "key_publication"
+    loc: "第28章 L251"
+    desc: "卡尔金斯 1905 年出版的广告教科书，提出广告不应只是预告与描述产品，而应唤起消费者对它的需求；为此他聘请艺术家、插画师与雕塑师。"
+    trans: {name_original: "Modern Advertising", name_zh: "现代广告", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1905", "作者": "恩斯特·艾莫·卡尔金斯", "主张": "唤起需求"}
+    tags: [ch28, publication, usa, advertising]
+    rel:
+      - ["persons/earnest-elmo-calkins.md", "authored_by", "在 1905 年出版的教科书《现代广告》中，卡尔金斯提出", "第28章 L251"]
+    note: "此卡虽归 S08 的卡尔金斯专题，但与 S01 的「消费者工程」卡互为前史。"
+
+  - slug: "planned-obsolescence"
+    type: "term"
+    title: "有计划废止制"
+    en: "Planned obsolescence"
+    sub_type: "critical_concept"
+    sec: "ch28.S01"
+    topic: "ch28-s01-consumer-engineering"
+    role: "key_term"
+    loc: "第28章 L35"
+    desc: "蔡斯等人对「让仍可使用的产品被不断替换」的批评性命名：它将带来大量废物，并给后代留下不得不偿还的债务。谢尔顿与阿伦斯在《消费者工程》中完全无视这一批评。"
+    trans: {name_original: "Planned obsolescence", name_zh: "有计划废止制", name_original_language: "English", translation_status: "inferred"}
+    fields: {"提出方": "蔡斯等消费者运动", "后果": "废物＋后代债务", "被无视": "《消费者工程》", "反面人物": "富勒（L357）"}
+    tags: [ch28, term, usa, consumerism, ethics]
+    rel:
+      - ["persons/stuart-chase.md", "introduced_by", "蔡斯和其他人所称的“有计划废止制”", "第28章 L35"]
+    note: "本章 S11 富勒明确反对这一制度（L357），构成贯穿全章的伦理对线。"
+
+  - slug: "womens-suffrage-1920"
+    type: "event"
+    title: "1920 年美国妇女获得投票权"
+    en: "Women's suffrage, 1920"
+    sub_type: "political_event"
+    sec: "ch28.S01"
+    topic: "ch28-s01-women-electrification"
+    role: "context_event"
+    loc: "第28章 L39"
+    desc: "本章把 1920 年妇女获得投票权、进入「粉领」职场与大量已婚妇女留在家中并置，解释为何广告把妇女定位为国家主要消费者。"
+    trans: {name_original: "Women's suffrage", name_zh: "妇女获得投票权", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1920", "后果": "粉领工作、家庭主妇消费群"}
+    tags: [ch28, event, usa, gender, consumerism]
+    note: "原文一句带过，卡片只保留与设计史相关的因果。"
+
+  - slug: "home-electrification"
+    type: "term"
+    title: "家庭电气化"
+    en: "Home electrification"
+    sub_type: "market_condition"
+    sec: "ch28.S01"
+    topic: "ch28-s01-women-electrification"
+    role: "key_term"
+    loc: "第28章 L39"
+    desc: "美国家庭电气化由 1917 年 24% 升至 1940 年 90%，为电器创造巨大市场；电话从 1900 年 100 万部到 1930 年 2000 万部以上，收音机普及带来全国广播网络与广告的国内听众市场，汽车则重塑道路、加油站与郊区。"
+    trans: {name_original: "Home electrification", name_zh: "家庭电气化", name_original_language: "English", translation_status: "inferred"}
+    fields: {"1917": "24%", "1940": "90%", "电话": "1900 年 100 万→1930 年 2000 万＋", "汽车": "1900 年不足 50 万→1940 年 3200 万＋"}
+    tags: [ch28, term, usa, market, appliances]
+    rel:
+      - ["terms/us-mass-consumption.md", "influenced", "这为各种电器产品创造了巨大的市场", "第28章 L39"]
+    note: "原文用 LaTeX 残留 `$24\\%$`／`$90\\%$`，卡片写 24%／90%，见 parsing_notes。"
+
+  - slug: "us-mass-consumption"
+    type: "term"
+    title: "两次大战之间的大众消费市场"
+    en: "Interwar mass-consumption market"
+    sub_type: "market_condition"
+    sec: "ch28.S01"
+    topic: "ch28-s01-women-electrification"
+    role: "key_term"
+    loc: "第28章 L39"
+    desc: "电话、收音机与汽车是 1920 年代销售最快的新产品；国家广播网络让广告商把听众当作主要国内市场，汽车的快速增长又造就道路建设、加油站与郊区住宅。本章以此作为设计职业出现的市场前提。"
+    trans: {name_original: "Mass-consumption market", name_zh: "大众消费市场", name_original_language: "English", translation_status: "inferred"}
+    fields: {"三大新品": "电话、收音机、汽车", "媒介": "现场转播的国家广播网络", "景观": "道路、加油站、郊区住宅"}
+    tags: [ch28, term, usa, market, advertising]
+    rel:
+      - ["terms/home-electrification.md", "influenced_by", "美国家庭的电气化从1917年的 $24\\%$ 上升到1940年的 $90\\%$ 。这为各种电器产品创造了巨大的市场。20世纪20年代销售最快的新产品是电话、收音机和汽车。电话数量从1900年的1百万跃升到1930年的2千万以上。收音机迅速普及，超过了人均汽车拥有量，造就了能使人民分享文化和新闻事件的现场转播的国家广播网络，同时也使广告商有可能将听众作为主要的国内市场。", "第28章 L39"]
+    note: "本章的因果链：市场→广告→外观→职业。"
+
+  - slug: "stock-market-crash-1929"
+    type: "event"
+    title: "1929 年股市崩盘"
+    en: "Wall Street Crash of 1929"
+    sub_type: "economic_event"
+    sec: "ch28.S02"
+    topic: "ch28-s02-crash-new-deal"
+    role: "key_event"
+    loc: "第28章 L45"
+    desc: "1929 年 10 月崩盘终结 1920 年代繁荣，导致 1930 年代大萧条；1932 年罗斯福当选时约 25% 劳动力失业、家庭收入降低约 40%。"
+    trans: {name_original: "Wall Street Crash of 1929", name_zh: "1929 年股市崩盘", name_original_language: "English", translation_status: "inferred"}
+    fields: {"时间": "1929 年 10 月", "失业": "约 25%", "家庭收入": "降约 40%"}
+    tags: [ch28, event, usa, economy, depression]
+    note: "原文数字带 LaTeX 残留，卡片改写成百分数。"
+
+  - slug: "new-deal"
+    type: "event"
+    title: "新政"
+    en: "New Deal"
+    sub_type: "policy_program"
+    sec: "ch28.S02"
+    topic: "ch28-s02-crash-new-deal"
+    role: "key_event"
+    loc: "第28章 L45"
+    desc: "罗斯福政策的统称：前一百天推出稳定银行系统的条例、扩大政府监管权并建田纳西河谷管理局；国会另设国家重建委员会，1935 年被最高法院判无效。目标之一是创造成千上万的工作机会。"
+    trans: {name_original: "New Deal", name_zh: "新政", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"起点": "1933 前一百天", "机构": "田纳西河谷管理局、国家重建委员会、平民保育团、WPA、社会保障局", "1935": "NRA 被判无效"}
+    tags: [ch28, event, usa, policy, depression]
+    rel:
+      - ["persons/franklin-d-roosevelt.md", "associated_person", "富兰克林·D.罗斯福1932年当选总统时", "第28章 L45"]
+      - ["institutions/tennessee-valley-authority.md", "associated_institution", "并且建立了田纳西河谷管理局，通过这个浩大的工程在农村的贫困地区建造水坝和发电厂", "第28章 L45"]
+    note: "本章关心的是新政把艺术家与设计师编入国家就业计划，而非经济政策本身。"
+
+  - slug: "franklin-d-roosevelt"
+    type: "person"
+    title: "富兰克林·D. 罗斯福"
+    en: "Franklin D. Roosevelt"
+    sub_type: "politician"
+    sec: "ch28.S02"
+    topic: "ch28-s02-crash-new-deal"
+    role: "context_person"
+    loc: "第28章 L47"
+    desc: "1932 年当选总统，推行新政；1932—1937 年间把失业率降到 9%，直到 1942 年美国产业转入战时生产。"
+    trans: {name_original: "Franklin D. Roosevelt", name_zh: "富兰克林·D.罗斯福", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"当选": "1932", "政策": "新政", "失业率": "1937 年降至 9%"}
+    tags: [ch28, person, usa, policy, depression]
+    rel:
+      - ["events/new-deal.md", "associated_event", "罗斯福的政策统称为“新政”", "第28章 L47"]
+    note: "本章仅从设计就业角度记述。"
+
+  - slug: "tennessee-valley-authority"
+    type: "institution"
+    title: "田纳西河谷管理局"
+    en: "Tennessee Valley Authority"
+    sub_type: "government_agency"
+    sec: "ch28.S02"
+    topic: "ch28-s02-crash-new-deal"
+    role: "supporting_institution"
+    loc: "第28章 L45"
+    desc: "新政百日设立的浩大工程机构，在农村贫困地区建水坝与发电厂，是联邦政府首次把大规模工程与区域改造当作就业手段。"
+    trans: {name_original: "Tennessee Valley Authority", name_zh: "田纳西河谷管理局", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"设立": "1933 前一百天", "工程": "水坝、发电厂", "地区": "农村贫困地区"}
+    tags: [ch28, institution, usa, policy, infrastructure]
+    rel:
+      - ["events/new-deal.md", "part_of", "并且建立了田纳西河谷管理局", "第28章 L45"]
+    note: "本章仅此一处。"
+
+  - slug: "wpa"
+    type: "institution"
+    title: "公共事业振兴署"
+    en: "Works Progress Administration"
+    sub_type: "government_agency"
+    sec: "ch28.S02"
+    topic: "ch28-s02-federal-work-programs"
+    role: "key_institution"
+    loc: "第28章 L47"
+    desc: "新政的工作项目机构，每年雇佣含艺术家、作家、音乐家、演员与设计师在内的 200 多万员工，画壁画、写戏剧、创作海报并改善学校、医院、机场等公共设施；其下属联邦艺术项目后来又办设计实验室、社区艺术中心与海报部。"
+    trans: {name_original: "Works Progress Administration", name_zh: "公共事业振兴署", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年雇佣": "200 多万", "含": "艺术家、作家、音乐家、演员、设计师", "产出": "壁画、戏剧、海报、公共设施改造", "下属": "联邦艺术项目 FAP"}
+    tags: [ch28, institution, usa, policy, employment]
+    rel:
+      - ["institutions/federal-art-project.md", "contains", "“新包豪斯”学校创办两年前的1937年，德国包豪斯成为了另一所美国学校的榜样，这所学校叫作“设计实验室”，1935年到1940年开办于纽约。最初，作为富兰克林·德拉诺·罗斯福新政的一部分，工作项目总署（WPA）建立了“联邦艺术项目”，它资助了这所学校，并对学生免学费。这所学校的校长吉尔伯特·罗德已经是一位知名的工业设计师。他说，学校的使命是综合教授美学、产品设计、机器制造和销售的知识。学校创立时，包括一所提供工业设计、纺织品和陶瓷设计课程的设计学院，一所平面艺术学院和一所纯艺术学院。其中几位教师，如希尔达·赖斯（Hilda Reiss）和莱拉·乌尔里希（LeilaUlrich，生卒不详），曾在德绍和柏林包豪斯，师从米斯·凡·德罗学习过几年。第三位教师，威廉姆·普莱斯利（William Priestley，生卒不详）在学校关闭之前，曾短暂在这里工作过。1937年6月由于WPA经费削减，设计实验室失去政府支持，主要教师和学生将它作为一家私人公司继续运营直到1940年。", "第28章 L649"]
+      - ["events/new-deal.md", "part_of", "还有“公共事业振兴署”，每年雇佣包括许多艺术家、作家、音乐家、演员和设计师在内的200多万员工", "第28章 L47"]
+    note: "原文 L45 只写「公共事业振兴署」，L649／L976 写作「联邦艺术项目（FAP）」；本章视为同一体系。"
+
+  - slug: "civilian-conservation-corps"
+    type: "institution"
+    title: "平民保育团"
+    en: "Civilian Conservation Corps"
+    sub_type: "government_agency"
+    sec: "ch28.S02"
+    topic: "ch28-s02-federal-work-programs"
+    role: "supporting_institution"
+    loc: "第28章 L47"
+    desc: "新政就业机构之一，雇 250 万名年轻人通过植树等方式改造大片林地。"
+    trans: {name_original: "Civilian Conservation Corps", name_zh: "平民保育团", name_original_language: "English", translation_status: "inferred"}
+    fields: {"雇佣": "250 万年轻人", "工作": "植树、林地改造"}
+    tags: [ch28, institution, usa, policy, employment]
+    rel:
+      - ["events/new-deal.md", "part_of", "设置了“平民保育团”，它雇佣了250万名年轻人", "第28章 L47"]
+    note: "英文名为通行名补记。"
+
+  - slug: "federal-art-project"
+    type: "institution"
+    title: "联邦艺术项目"
+    en: "Federal Art Project"
+    sub_type: "government_program"
+    sec: "ch28.S02"
+    topic: "ch28-s02-federal-work-programs"
+    role: "key_institution"
+    loc: "第28章 L649"
+    desc: "WPA 下属艺术项目，资助纽约「设计实验室」、社区艺术中心与海报部；1935—1943 年海报部制作约 35000 张海报，以丝印宣传文化、健康、安全与旅游。"
+    trans: {name_original: "Federal Art Project", name_zh: "联邦艺术项目", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"缩写": "FAP", "上级": "公共事业振兴署 WPA", "下属": "设计实验室、社区艺术中心、海报部", "海报": "约 35000 张（1935—1943）"}
+    tags: [ch28, institution, usa, policy, posters]
+    rel:
+      - ["institutions/wpa.md", "part_of", "最初，作为富兰克林·德拉诺·罗斯福新政的一部分，工作项目总署（WPA）建立了“联邦艺术项目”", "第28章 L649"]
+      - ["institutions/design-laboratory-new-york.md", "associated_institution", "“新包豪斯”学校创办两年前的1937年，德国包豪斯成为了另一所美国学校的榜样，这所学校叫作“设计实验室”，1935年到1940年开办于纽约。最初，作为富兰克林·德拉诺·罗斯福新政的一部分，工作项目总署（WPA）建立了“联邦艺术项目”，它资助了这所学校，并对学生免学费。这所学校的校长吉尔伯特·罗德已经是一位知名的工业设计师。他说，学校的使命是综合教授美学、产品设计、机器制造和销售的知识。学校创立时，包括一所提供工业设计、纺织品和陶瓷设计课程的设计学院，一所平面艺术学院和一所纯艺术学院。其中几位教师，如希尔达·赖斯（Hilda Reiss）和莱拉·乌尔里希（LeilaUlrich，生卒不详），曾在德绍和柏林包豪斯，师从米斯·凡·德罗学习过几年。第三位教师，威廉姆·普莱斯利（William Priestley，生卒不详）在学校关闭之前，曾短暂在这里工作过。1937年6月由于WPA经费削减，设计实验室失去政府支持，主要教师和学生将它作为一家私人公司继续运营直到1940年。", "第28章 L649"]
+    note: "L649、L657、L976 三处出现，卡片合并为一张，避免重复建档。"
+
+  - slug: "paris-exposition-1925"
+    type: "event"
+    title: "1925 年巴黎国际装饰艺术博览会"
+    en: "Exposition Internationale des Arts Décoratifs, 1925"
+    sub_type: "exhibition"
+    sec: "ch28.S03"
+    topic: "ch28-s03-paris-delegation"
+    role: "key_event"
+    loc: "第28章 L51"
+    desc: "法国邀请美国设计并建造美国展厅，胡佛听信制造商意见认为美国无可展出、放弃建馆，只派代表团赴会并写长篇报告；此后它成为美国现代设计的持续刺激来源。"
+    trans: {name_original: "Exposition Internationale des Arts Décoratifs et Industriels Modernes", name_zh: "国际装饰艺术博览会", name_original_language: "French", translation_status: "inferred"}
+    fields: {"年代": "1925", "美国": "未建馆、派代表团", "后果": "巡展 400 件、百货商场现代展、代表团报告"}
+    tags: [ch28, event, france, usa, exhibition]
+    rel:
+      - ["persons/herbert-hoover.md", "associated_person", "当法国巴黎“国际装饰艺术博览会”向美国发出邀请，请其设计和建造博览会的美国展厅的时候，胡佛并没有立刻认识到参加博览会的战略价值", "第28章 L51"]
+      - ["persons/charles-r-richards.md", "associated_person", "领导之一是查尔斯·R.理查兹（Charles R. Richards, 1865—1936），也是他促使胡佛组织这个代表团", "第28章 L55"]
+    note: "与 ch22 法国章的同一博览会为跨章共享事件；本章只记美国方面的反应。"
+
+  - slug: "hoover-paris-report"
+    type: "publication"
+    title: "胡佛代表团巴黎报告"
+    en: "Report of the Hoover commission to Paris"
+    sub_type: "government_report"
+    sec: "ch28.S03"
+    topic: "ch28-s03-paris-delegation"
+    role: "key_publication"
+    loc: "第28章 L51"
+    desc: "胡佛派往 1925 巴黎展的代表团所写长篇报告，正面评价现代设计，批评美国抄袭旧样式，敦促创造现代美国风格、改进设计教育并扩展版权法规；但联邦政府未据此把设计当作贸易战略。"
+    trans: {name_original: "Report of the American delegation", name_zh: "巴黎博览会代表团报告", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1925 后", "主张": "现代主义用于大批量生产、减少依赖古董样式、设计教育、版权", "1930": "版权项目写入法律"}
+    tags: [ch28, publication, usa, policy, exhibition]
+    rel:
+      - ["events/paris-exposition-1925.md", "associated_event", "并准备了一份很长的报告阐述他们对美国工业的重要意义", "第28章 L51"]
+      - ["publications/art-in-industry-survey.md", "successor_of", "许多以上观点理查兹在其1920年的报告《工业中的艺术》中已经提过，这份新文件中的建议从商务部获得的回应，比起理查兹完成其早期的文件后从政府获得的回应，也并没有多多少。", "第28章 L71"]
+    note: "原文未给报告正式题名，卡片按内容拟名。"
+
+  - slug: "charles-r-richards"
+    type: "person"
+    title: "查尔斯·R. 理查兹"
+    en: "Charles R. Richards"
+    sub_type: "museum_administrator"
+    sec: "ch28.S03"
+    topic: "ch28-s03-art-in-industry-survey"
+    role: "key_person"
+    loc: "第28章 L55"
+    desc: "1865—1936。促使胡佛组织巴黎代表团的领队之一，1920 年主持《工业中的艺术》调查；巴黎展后任美国博物馆协会理事，从博览会选 400 件产品在多地博物馆巡展。"
+    trans: {name_original: "Charles R. Richards", name_zh: "查尔斯·R.理查兹", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1865—1936", "1920": "《工业中的艺术》调查", "1925": "率代表团", "展后": "400 件巡展"}
+    tags: [ch28, person, usa, museum, applied-arts]
+    rel:
+      - ["publications/art-in-industry-survey.md", "author_of", "许多以上观点理查兹在其1920年的报告《工业中的艺术》中已经提过，这份新文件中的建议从商务部获得的回应，比起理查兹完成其早期的文件后从政府获得的回应，也并没有多多少。", "第28章 L71"]
+      - ["events/paris-exposition-1925.md", "associated_event", "也是他促使胡佛组织这个代表团", "第28章 L55"]
+    note: "本章把理查兹写成「政府不投资、个人来补位」的典型。"
+
+  - slug: "art-in-industry-survey"
+    type: "publication"
+    title: "《工业中的艺术》调查"
+    en: "Art in Industry survey"
+    sub_type: "survey_report"
+    sec: "ch28.S03"
+    topic: "ch28-s03-art-in-industry-survey"
+    role: "key_publication"
+    loc: "第28章 L71"
+    desc: "1920 年覆盖家具、灯具、印刷、时装、纺织品、壁纸与陶瓷的美国应用艺术调查，并广泛讨论欧洲应用艺术教育与美国学校；虽提供大量文献，却未能说服联邦政府投资工业艺术教育。"
+    trans: {name_original: "Art in Industry", name_zh: "工业中的艺术", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1920", "覆盖": "家具、灯具、印刷、时装、纺织、壁纸、陶瓷", "结果": "资助未落地，留给州与私人"}
+    tags: [ch28, publication, usa, survey, education]
+    rel:
+      - ["persons/charles-r-richards.md", "authored_by", "许多以上观点理查兹在其1920年的报告《工业中的艺术》中已经提过，这份新文件中的建议从商务部获得的回应，比起理查兹完成其早期的文件后从政府获得的回应，也并没有多多少。", "第28章 L71"]
+      - ["publications/hoover-paris-report.md", "predecessor_of", "许多以上观点理查兹在其1920年的报告《工业中的艺术》中已经提过，这份新文件中的建议从商务部获得的回应，比起理查兹完成其早期的文件后从政府获得的回应，也并没有多多少。", "第28章 L71"]
+    note: "英文题名为回译。"
+
+  - slug: "american-association-of-museums-tour"
+    type: "event"
+    title: "巴黎博览会 400 件产品美国巡展"
+    en: "Touring exhibition of 400 Paris exposition objects"
+    sub_type: "exhibition"
+    sec: "ch28.S03"
+    topic: "ch28-s03-art-in-industry-survey"
+    role: "supporting_event"
+    loc: "第28章 L57"
+    desc: "理查兹任美国博物馆协会理事后，从 1925 巴黎博览会选取 400 件产品，在东海岸至中西部多个博物馆巡回展出，把欧洲现代设计带给美国公众。"
+    trans: {name_original: "Touring exhibition", name_zh: "400 件产品巡展", name_original_language: "English", translation_status: "inferred"}
+    fields: {"数量": "400 件", "范围": "美国东海岸至中西部", "主办": "美国博物馆协会"}
+    tags: [ch28, event, usa, museum, exhibition]
+    rel:
+      - ["persons/charles-r-richards.md", "associated_person", "从这次博览会选取了400件产品，在从美国东海岸到中西部的多个博物馆举办了展览", "第28章 L57"]
+      - ["events/paris-exposition-1925.md", "derived_from", "巴黎展会结束后，他成为了美国博物馆协会理事", "第28章 L57"]
+    note: "本章未给巡展正式名称。"
+
+  - slug: "richard-bach"
+    type: "person"
+    title: "理查德·巴赫"
+    en: "Richard Bach"
+    sub_type: "museum_curator"
+    sec: "ch28.S03"
+    topic: "ch28-s03-museums-applied-art"
+    role: "key_person"
+    loc: "第28章 L59"
+    desc: "1887—1968。1918 年起领导大都会博物馆新设的产业关系部，鼓励产业利用馆藏刺激新产品设计；1920—30 年代以系列年展推广应用艺术，但其设计观仍停留在把历史风格套到当代商品上。"
+    trans: {name_original: "Richard Bach", name_zh: "理查德·巴赫", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1968", "1918": "大都会产业关系部", "手段": "年展、馆藏作为设计刺激", "局限": "历史风格的应用"}
+    tags: [ch28, person, usa, museum, applied-arts]
+    rel:
+      - ["institutions/metropolitan-museum-industrial-relations.md", "operates", "1918年，他被委任为大都会博物馆新设的“产业关系部”的领导", "第28章 L59"]
+      - ["events/met-american-industrial-art-exhibitions.md", "host_of", "20世纪二三十年代，巴赫通过组织一系列年展，在促进应用艺术发展中起到了重要作用", "第28章 L59"]
+    note: "L313 记柯达从巴赫处得到提革的名字，说明博物馆也充当设计师中介。"
+
+  - slug: "metropolitan-museum-industrial-relations"
+    type: "institution"
+    title: "大都会博物馆产业关系部"
+    en: "Metropolitan Museum, Department of Industrial Relations"
+    sub_type: "museum_department"
+    sec: "ch28.S03"
+    topic: "ch28-s03-museums-applied-art"
+    role: "key_institution"
+    loc: "第28章 L59"
+    desc: "1918 年大都会博物馆新设部门，由巴赫领导，负责鼓励产业利用博物馆收藏作为刺激设计新产品，拓展博物馆在提升日常生活美学方面的影响力。"
+    trans: {name_original: "Department of Industrial Relations", name_zh: "产业关系部", name_original_language: "English", translation_status: "inferred"}
+    fields: {"设立": "1918", "领导": "理查德·巴赫", "职能": "馆藏→产业设计刺激"}
+    tags: [ch28, institution, usa, museum, applied-arts]
+    rel:
+      - ["persons/richard-bach.md", "operated_by", "1918年，他被委任为大都会博物馆新设的“产业关系部”的领导", "第28章 L59"]
+    note: "原文只给中文部门名。"
+
+  - slug: "met-american-industrial-art-exhibitions"
+    type: "event"
+    title: "大都会博物馆美国工业艺术年展"
+    en: "Met annual exhibitions of American industrial art"
+    sub_type: "exhibition_series"
+    sec: "ch28.S03"
+    topic: "ch28-s03-museums-applied-art"
+    role: "key_event"
+    loc: "第28章 L63"
+    desc: "巴赫组织的系列年展：1924 年前以「基于博物馆藏品的产品展览」推广，之后更广泛地宣传为「美国工业艺术展」，成为百货商场现代展的制度先例。"
+    trans: {name_original: "American Industrial Art annual exhibitions", name_zh: "美国工业艺术年展", name_original_language: "English", translation_status: "inferred"}
+    fields: {"转折": "1924", "前期": "基于馆藏的产品展", "后期": "美国工业艺术展", "组织者": "理查德·巴赫"}
+    tags: [ch28, event, usa, museum, exhibition]
+    rel:
+      - ["persons/richard-bach.md", "hosted_by", "1924年前，巴赫在大都会博物馆组织的展览被推广为基于博物馆藏品的产品展览", "第28章 L63"]
+    note: "本章把博物馆与百货商场写成趣味仲裁权的竞争者。"
+
+  - slug: "herman-rosse"
+    type: "person"
+    title: "赫尔曼·罗斯"
+    en: "Herman Rosse"
+    sub_type: "architect_designer"
+    sec: "ch28.S03"
+    topic: "ch28-s03-museums-applied-art"
+    role: "supporting_person"
+    loc: "第28章 L127"
+    desc: "1887—1965。建筑与室内设计师出身，1920 年代初任芝加哥艺术学院装饰设计系系主任，后进入电影业做美术总监与道具、服装设计；本章 S04 又记他在 1928 美国设计师画廊设计全金属餐厅。"
+    trans: {name_original: "Herman Rosse", name_zh: "赫尔曼·罗斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1887—1965", "任职": "芝加哥艺术学院装饰设计系", "后期": "电影美术总监", "1928": "金属餐厅"}
+    tags: [ch28, person, usa, museum, exhibition, film]
+    rel:
+      - ["events/american-designers-gallery-1928.md", "associated_event", "赫尔曼·罗斯设计了一个餐厅，餐厅的天花板、墙壁、家具甚至餐盘都用金属制成", "第28章 L127"]
+    note: "L61 与 L127 两处出现，合并为一张卡。"
+
+  - slug: "wendy-kaplan"
+    type: "person"
+    title: "温迪·卡普兰"
+    en: "Wendy Kaplan"
+    sub_type: "historian"
+    sec: "ch28.S03"
+    topic: "ch28-s03-department-store-exhibitions"
+    role: "context_person"
+    loc: "第28章 L63"
+    desc: "历史学家。本章引其判断：百货商场在刺激公众趣味上的作用甚至超过博物馆，因为商场不致力于过去的物品而提倡新的现代风格。"
+    trans: {name_original: "Wendy Kaplan", name_zh: "温迪·卡普兰", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"身份": "历史学家", "论点": "百货商场趣味影响力超过博物馆"}
+    tags: [ch28, person, usa, historiography, retail]
+    note: "原文未给生卒与著作名。"
+
+  - slug: "art-in-trade-exhibition-1927"
+    type: "event"
+    title: "1927 年梅西「贸易中的艺术展」"
+    en: "Art in Trade exhibition, Macy's, 1927"
+    sub_type: "exhibition"
+    sec: "ch28.S03"
+    topic: "ch28-s03-department-store-exhibitions"
+    role: "key_event"
+    loc: "第28章 L65"
+    desc: "美国百货商场的第一次现代设计展，由前剧场道具设计师李·西蒙森设计，把舞台的魔幻视觉效果带进商场，开启全国百货公司办现代家具与装饰艺术展的风潮。"
+    trans: {name_original: "Art in Trade", name_zh: "贸易中的艺术展", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1927", "场所": "梅西百货", "设计": "李·西蒙森", "意义": "第一家百货商场展览"}
+    tags: [ch28, event, usa, retail, exhibition]
+    rel:
+      - ["persons/lee-simonson.md", "created_by", "李·西蒙森（Lee Simonson, 1888—1967）设计了这次展览", "第28章 L65"]
+      - ["events/art-in-industry-exhibition-1928.md", "predecessor_of", "梅西百货一年后又举办了另一场规模更大的展览——“工业中的艺术展”", "第28章 L65"]
+    note: "英文展名为回译。"
+
+  - slug: "art-in-industry-exhibition-1928"
+    type: "event"
+    title: "1928 年梅西「工业中的艺术展」"
+    en: "Art in Industry exhibition, Macy's, 1928"
+    sub_type: "exhibition"
+    sec: "ch28.S03"
+    topic: "ch28-s03-department-store-exhibitions"
+    role: "key_event"
+    loc: "第28章 L65"
+    desc: "梅西百货新的设计部领导、画家奥斯汀·珀维斯组织、西蒙森担纲设计，约瑟夫·霍夫曼、莫里斯·杜佛尼、布鲁诺·保罗与吉奥·庞蒂参与；一周吸引 10 万名观众，仍被洛德 & 泰勒的法国装饰艺术展（20 多万）超过。"
+    trans: {name_original: "Art in Industry", name_zh: "工业中的艺术展", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1928", "组织": "奥斯汀·珀维斯", "设计": "李·西蒙森", "观众": "一周 10 万", "对照": "洛德 & 泰勒 20 多万"}
+    tags: [ch28, event, usa, retail, exhibition]
+    rel:
+      - ["persons/austin-purvis.md", "associated_person", "这场展览由梅西百货的新的设计部的领导、画家奥斯汀·珀维斯（Austin Purvis, 生卒不详）组织", "第28章 L65"]
+      - ["persons/gio-ponti.md", "associated_person", "著名欧洲设计师约瑟夫·霍夫曼、莫里斯·杜佛尼、布鲁诺·保罗和吉奥·庞蒂参与了这次展览", "第28章 L65"]
+      - ["events/art-in-trade-exhibition-1927.md", "successor_of", "梅西百货一年后又举办了另一场规模更大的展览", "第28章 L65"]
+    note: "与 1920 年理查兹调查《工业中的艺术》同名，非同一事物；卡片以年份区分。"
+
+  - slug: "lee-simonson"
+    type: "person"
+    title: "李·西蒙森"
+    en: "Lee Simonson"
+    sub_type: "stage_designer"
+    sec: "ch28.S03"
+    topic: "ch28-s03-department-store-exhibitions"
+    role: "key_person"
+    loc: "第28章 L65"
+    desc: "1888—1967。原为纽约著名剧场道具设计师，为梅西 1927「贸易中的艺术展」与 1928「工业中的艺术展」做展陈设计，把舞台的魔幻视觉效果带进百货商场；后又与罗维合作 1934 年大都会「当代美国工业艺术展」的事务所展区。"
+    trans: {name_original: "Lee Simonson", name_zh: "李·西蒙森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1888—1967", "出身": "剧场道具／舞台设计", "1927/1928": "梅西两展", "1934": "与罗维合作大都会展区"}
+    tags: [ch28, person, usa, stage, exhibition, retail]
+    rel:
+      - ["events/art-in-trade-exhibition-1927.md", "creator_of", "李·西蒙森（Lee Simonson, 1888—1967）设计了这次展览", "第28章 L65"]
+      - ["events/art-in-industry-exhibition-1928.md", "creator_of", "由西蒙森担纲设计", "第28章 L65"]
+    note: "L65 与 L298 两处出现，合并为一张卡。"
+
+  - slug: "austin-purvis"
+    type: "person"
+    title: "奥斯汀·珀维斯"
+    en: "Austin Purvis"
+    sub_type: "painter_design_manager"
+    sec: "ch28.S03"
+    topic: "ch28-s03-department-store-exhibitions"
+    role: "supporting_person"
+    loc: "第28章 L65"
+    desc: "画家，梅西百货新设计部领导，组织 1928 年规模更大的「工业中的艺术展」。原文生卒不详。"
+    trans: {name_original: "Austin Purvis", name_zh: "奥斯汀·珀维斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "生卒不详", "身份": "画家、设计部领导", "1928": "工业中的艺术展"}
+    tags: [ch28, person, usa, retail, exhibition]
+    rel:
+      - ["events/art-in-industry-exhibition-1928.md", "associated_event", "画家奥斯汀·珀维斯（Austin Purvis, 生卒不详）组织", "第28章 L65"]
+    note: "本章仅此一处。"
+
+  - slug: "lord-taylor-french-exhibition-1928"
+    type: "event"
+    title: "1928 年洛德 & 泰勒现代法国装饰艺术展"
+    en: "Lord & Taylor French decorative arts exhibition, 1928"
+    sub_type: "exhibition"
+    sec: "ch28.S03"
+    topic: "ch28-s03-department-store-exhibitions"
+    role: "supporting_event"
+    loc: "第28章 L65"
+    desc: "梅西百货的竞争对手同年举办的法国现代装饰艺术展，吸引 20 多万观众，超过梅西「工业中的艺术展」的一周 10 万，带动全国百货公司办现代设计展。"
+    trans: {name_original: "Modern French Decorative Art exhibition", name_zh: "现代法国装饰艺术展", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年代": "1928", "场所": "洛德 & 泰勒", "观众": "20 多万", "后果": "全国百货展风潮"}
+    tags: [ch28, event, usa, retail, exhibition]
+    rel:
+      - ["events/art-in-industry-exhibition-1928.md", "associated_event", "这个数字只被梅西百货的竞争对手洛德 & 泰勒公司超越过，它同年举办的现代法国装饰艺术展吸引了 20 多万名观众", "第28章 L65"]
+    note: "英文展名为回译。"

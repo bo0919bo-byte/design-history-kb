@@ -1,0 +1,683 @@
+  - slug: "palestine-farm-mechanization-adaptation"
+    type: "term"
+    title: "巴勒斯坦农机引进与适应问题"
+    en: "Palestinian farm mechanization adaptation"
+    sub_type: "design_concept"
+    sec: "ch32.S11"
+    topic: "ch32-s11-agriculture"
+    role: "key_term"
+    loc: "第32章 L397"
+    desc: "海外收割、打谷与耕作工具进入后，价格、地方适应和维修技工短缺限制使用。"
+    trans: {name_original: "Palestinian farm mechanization adaptation", name_zh: "巴勒斯坦农机引进与适应问题", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "海外收割、打谷与耕作工具进入后，价格、地方适应和维修技工短缺限制使用。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "miqwe-ysrael-school"
+    type: "institution"
+    title: "米克维以色列农业学校"
+    en: "Miqwe Ysrael"
+    sub_type: "organization"
+    sec: "ch32.S11"
+    topic: "ch32-s11-agriculture"
+    role: "key_institution"
+    loc: "第32章 L397"
+    desc: "本章提及以现代机器发展农业科技的犹太学校；不将地名误建为当时国家。"
+    trans: {name_original: "Miqwe Ysrael", name_zh: "米克维以色列农业学校", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "本章提及以现代机器发展农业科技的犹太学校；不将地名误建为当时国家。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "wagner-brothers-jaffa"
+    type: "institution"
+    title: "瓦格纳兄弟公司（雅法）"
+    en: "Wagner Brothers"
+    sub_type: "organization"
+    sec: "ch32.S11"
+    topic: "ch32-s11-stein"
+    role: "key_institution"
+    loc: "第32章 L401"
+    desc: "圣殿派家庭企业，引进灌溉设备、组装改造及维修配件，是地方工业中心的早期组成。"
+    trans: {name_original: "Wagner Brothers", name_zh: "瓦格纳兄弟公司（雅法）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "圣殿派家庭企业，引进灌溉设备、组装改造及维修配件，是地方工业中心的早期组成。"}
+    tags: [ch32, institution]
+    note: "源雅法门/Jaffa Gate与雅法城市混用，本卡按雅法工业语境，地点疑点保留。"
+
+  - slug: "leo-stein"
+    type: "person"
+    title: "利奥·斯泰因"
+    en: "Leo Stein"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-stein"
+    role: "key_person"
+    loc: "第32章 L401"
+    desc: "创办雅法斯泰因公司，从进口设备维修扩展到机械部件、水泵及工厂设备制造；1926年去世。"
+    trans: {name_original: "Leo Stein", name_zh: "利奥·斯泰因", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "创办雅法斯泰因公司，从进口设备维修扩展到机械部件、水泵及工厂设备制造；1926年去世。"}
+    tags: [ch32, person]
+    rel:
+      - ["institutions/l-stein-company.md", "creator_of", "提高灌溉最为重要的就是钻井取水系统。最初，主要由蓄力带动抽水轮子，不过很快被从欧洲引进的石油和煤炭天然气发动机取代。19世纪80年代，当地成立了两家公司从事引进必要的灌溉系统装备，对其进行组装和改造后在当地使用，同时囤积必要配件，承担维修工作。这两家公司中，一个是由圣殿骑士家庭建立的瓦格纳兄弟公司（Wagner Brothers），另一个是犹太人斯泰因（Leo Stein，生卒不详）的斯泰因公司（L. Stein and Company）。两家公司均位于雅法门，靠近特拉维夫市的未来城市，都在将该地区建设成为工业发展中心的过程中起到了重要作用。", "第32章 L401"]
+    note: "人物与同姓艺术收藏者不据姓名归并。"
+
+  - slug: "l-stein-company"
+    type: "institution"
+    title: "斯泰因公司（雅法）"
+    en: "L. Stein and Company"
+    sub_type: "organization"
+    sec: "ch32.S11"
+    topic: "ch32-s11-stein"
+    role: "key_institution"
+    loc: "第32章 L401"
+    desc: "19世纪80年代建立，从灌溉配件维修改造向制造发展，经历竞争、财务、战争征用后1935年关闭。"
+    trans: {name_original: "L. Stein and Company", name_zh: "斯泰因公司（雅法）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "19世纪80年代建立，从灌溉配件维修改造向制造发展，经历竞争、财务、战争征用后1935年关闭。"}
+    tags: [ch32, institution]
+    rel:
+      - ["persons/leo-stein.md", "created_by", "提高灌溉最为重要的就是钻井取水系统。最初，主要由蓄力带动抽水轮子，不过很快被从欧洲引进的石油和煤炭天然气发动机取代。19世纪80年代，当地成立了两家公司从事引进必要的灌溉系统装备，对其进行组装和改造后在当地使用，同时囤积必要配件，承担维修工作。这两家公司中，一个是由圣殿骑士家庭建立的瓦格纳兄弟公司（Wagner Brothers），另一个是犹太人斯泰因（Leo Stein，生卒不详）的斯泰因公司（L. Stein and Company）。两家公司均位于雅法门，靠近特拉维夫市的未来城市，都在将该地区建设成为工业发展中心的过程中起到了重要作用。", "第32章 L401"]
+    note: ""
+
+  - slug: "stein-repair-to-manufacture"
+    type: "term"
+    title: "斯泰因的维修转制造路径"
+    en: "Stein repair-to-manufacture development"
+    sub_type: "design_concept"
+    sec: "ch32.S11"
+    topic: "ch32-s11-stein"
+    role: "key_term"
+    loc: "第32章 L403"
+    desc: "金属灌溉桶、铁压榨机、磨粉机底座及水泵逐渐替代进口，工坊扩成工厂。"
+    trans: {name_original: "Stein repair-to-manufacture development", name_zh: "斯泰因的维修转制造路径", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "金属灌溉桶、铁压榨机、磨粉机底座及水泵逐渐替代进口，工坊扩成工厂。"}
+    tags: [ch32, term]
+    rel:
+      - ["institutions/l-stein-company.md", "exemplified_by", "起初，斯泰因（Stein）的作坊制造金属工具、维修器材，并为手推车和货车制造轴承和轮缘。雅法门的两名铁匠设计制造了金属木桶，用来替代之前用于灌溉系统的木桶，斯泰因也效仿了这一做法。制造金属木桶需要在作坊增设锻造车间，木质螺旋压榨机被机械化铁制压榨机取代用来压榨橄榄油，同样创造了新的商机。斯泰因逐渐将自己的作坊从维修进口器材转变成生产各式金属部件，例如磨粉机和粮筒仓的底座等。最后，他的公司可以制造除了发动机以外的完整的磨粉机。小作坊变成大工厂之后，也开始生产各种各样的金属设备，例如工厂大门和机器，斯泰因也生产之前需要进口的水泵。这种发展模式反映了在类似中国等其他国家，大工厂的机械化生产是从建立最初的专门维修器材的小作坊发展而来的。", "第32章 L403"]
+    note: ""
+
+  - slug: "tel-aviv-industrial-centre"
+    type: "term"
+    title: "特拉维夫与海法的工业中心转移"
+    en: "Tel Aviv and Haifa industrial centres"
+    sub_type: "design_concept"
+    sec: "ch32.S11"
+    topic: "ch32-s11-industry"
+    role: "key_term"
+    loc: "第32章 L407"
+    desc: "城市移民的行业知识促进工业，原稿以海法新港与1933年前后的中心变化为背景。"
+    trans: {name_original: "Tel Aviv and Haifa industrial centres", name_zh: "特拉维夫与海法的工业中心转移", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "城市移民的行业知识促进工业，原稿以海法新港与1933年前后的中心变化为背景。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "lodzia"
+    type: "institution"
+    title: "Lodzia纺织企业"
+    en: "Lodzia"
+    sub_type: "organization"
+    sec: "ch32.S11"
+    topic: "ch32-s11-industry"
+    role: "key_institution"
+    loc: "第32章 L409"
+    desc: "约1924年前后来自波兰Łódź的移民携技能和机器建立的纺织生产企业，保留地域行业传承。"
+    trans: {name_original: "Lodzia", name_zh: "Lodzia纺织企业", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "约1924年前后来自波兰Łódź的移民携技能和机器建立的纺织生产企业，保留地域行业传承。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "pal-bell"
+    type: "institution"
+    title: "帕尔-贝尔公司"
+    en: "Pal-Bell Co. Ltd"
+    sub_type: "organization"
+    sec: "ch32.S11"
+    topic: "ch32-s11-industry"
+    role: "key_institution"
+    loc: "第32章 L411"
+    desc: "莫里斯·阿斯卡隆创办并任主设计师，生产装饰青铜黄铜器及宗教用品，化学铜绿成为特色。"
+    trans: {name_original: "Pal-Bell Co. Ltd", name_zh: "帕尔-贝尔公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "莫里斯·阿斯卡隆创办并任主设计师，生产装饰青铜黄铜器及宗教用品，化学铜绿成为特色。"}
+    tags: [ch32, institution]
+    rel:
+      - ["persons/maurice-ascalon.md", "created_by", "从20世纪20年代开始，生产机器零部件、金属餐具和包括金属箱、床架在内的其他物品的工厂开始陆续开办。虽然大部分企业都注重实用，不过也有例外，帕尔-贝尔公司（Pal-Bell Co. Ltd，也称Palbell）专门生产供艺术家欣赏的青铜和黄铜物件——装饰性的碗、大口水壶、容器、花瓶、水罐、三脚架和烟灰缸等，这里所列只是其中几个例子。帕尔-贝尔由雕刻家莫里斯·阿斯卡隆（Maurice Ascalon, 1913—2003）创立，并担任该公司的首席设计师。他引入犹太人的铜绿（green patina或铜锈）金属工艺，将粗铜进行化学反应创造出铜绿。这样能够使物品看起来年代更为久远，随即成为了整个金属工艺品行业的标准。帕尔-贝尔公司还制作宗教物品，其中包括阿斯卡隆（Ascalon）设计的传统橄榄枝烛台。它还与艺术家罗宾（Ze'ev Raban）合作，共同生产其他的犹太教有关物品，罗宾在以撒列（Bezalel）开设了一家压花作坊。", "第32章 L411"]
+      - ["persons/zeev-raban.md", "associated_person", "从20世纪20年代开始，生产机器零部件、金属餐具和包括金属箱、床架在内的其他物品的工厂开始陆续开办。虽然大部分企业都注重实用，不过也有例外，帕尔-贝尔公司（Pal-Bell Co. Ltd，也称Palbell）专门生产供艺术家欣赏的青铜和黄铜物件——装饰性的碗、大口水壶、容器、花瓶、水罐、三脚架和烟灰缸等，这里所列只是其中几个例子。帕尔-贝尔由雕刻家莫里斯·阿斯卡隆（Maurice Ascalon, 1913—2003）创立，并担任该公司的首席设计师。他引入犹太人的铜绿（green patina或铜锈）金属工艺，将粗铜进行化学反应创造出铜绿。这样能够使物品看起来年代更为久远，随即成为了整个金属工艺品行业的标准。帕尔-贝尔公司还制作宗教物品，其中包括阿斯卡隆（Ascalon）设计的传统橄榄枝烛台。它还与艺术家罗宾（Ze'ev Raban）合作，共同生产其他的犹太教有关物品，罗宾在以撒列（Bezalel）开设了一家压花作坊。", "第32章 L411"]
+    note: "Palbell为同一企业异写。"
+
+  - slug: "maurice-ascalon"
+    type: "person"
+    title: "莫里斯·阿斯卡隆"
+    en: "Maurice Ascalon"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-industry"
+    role: "key_person"
+    loc: "第32章 L411"
+    desc: "1913—2003，雕塑家、帕尔-贝尔创办人与设计者，应用化学铜绿并设计仪式金工。"
+    trans: {name_original: "Maurice Ascalon", name_zh: "莫里斯·阿斯卡隆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1913—2003，雕塑家、帕尔-贝尔创办人与设计者，应用化学铜绿并设计仪式金工。"}
+    tags: [ch32, person]
+    rel:
+      - ["institutions/pal-bell.md", "creator_of", "从20世纪20年代开始，生产机器零部件、金属餐具和包括金属箱、床架在内的其他物品的工厂开始陆续开办。虽然大部分企业都注重实用，不过也有例外，帕尔-贝尔公司（Pal-Bell Co. Ltd，也称Palbell）专门生产供艺术家欣赏的青铜和黄铜物件——装饰性的碗、大口水壶、容器、花瓶、水罐、三脚架和烟灰缸等，这里所列只是其中几个例子。帕尔-贝尔由雕刻家莫里斯·阿斯卡隆（Maurice Ascalon, 1913—2003）创立，并担任该公司的首席设计师。他引入犹太人的铜绿（green patina或铜锈）金属工艺，将粗铜进行化学反应创造出铜绿。这样能够使物品看起来年代更为久远，随即成为了整个金属工艺品行业的标准。帕尔-贝尔公司还制作宗教物品，其中包括阿斯卡隆（Ascalon）设计的传统橄榄枝烛台。它还与艺术家罗宾（Ze'ev Raban）合作，共同生产其他的犹太教有关物品，罗宾在以撒列（Bezalel）开设了一家压花作坊。", "第32章 L411"]
+    note: ""
+
+  - slug: "pal-bell-green-patina"
+    type: "procedure"
+    title: "帕尔-贝尔化学铜绿工艺"
+    en: "green patina"
+    sub_type: "design_procedure"
+    sec: "ch32.S11"
+    topic: "ch32-s11-industry"
+    role: "key_procedure"
+    loc: "第32章 L411"
+    desc: "通过铜表面化学反应营造年代感，原稿称随后成为行业标准。"
+    trans: {name_original: "green patina", name_zh: "帕尔-贝尔化学铜绿工艺", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "通过铜表面化学反应营造年代感，原稿称随后成为行业标准。"}
+    tags: [ch32, procedure]
+    rel:
+      - ["institutions/pal-bell.md", "procedure_used_by", "从20世纪20年代开始，生产机器零部件、金属餐具和包括金属箱、床架在内的其他物品的工厂开始陆续开办。虽然大部分企业都注重实用，不过也有例外，帕尔-贝尔公司（Pal-Bell Co. Ltd，也称Palbell）专门生产供艺术家欣赏的青铜和黄铜物件——装饰性的碗、大口水壶、容器、花瓶、水罐、三脚架和烟灰缸等，这里所列只是其中几个例子。帕尔-贝尔由雕刻家莫里斯·阿斯卡隆（Maurice Ascalon, 1913—2003）创立，并担任该公司的首席设计师。他引入犹太人的铜绿（green patina或铜锈）金属工艺，将粗铜进行化学反应创造出铜绿。这样能够使物品看起来年代更为久远，随即成为了整个金属工艺品行业的标准。帕尔-贝尔公司还制作宗教物品，其中包括阿斯卡隆（Ascalon）设计的传统橄榄枝烛台。它还与艺术家罗宾（Ze'ev Raban）合作，共同生产其他的犹太教有关物品，罗宾在以撒列（Bezalel）开设了一家压花作坊。", "第32章 L411"]
+      - ["persons/maurice-ascalon.md", "introduced_by", "从20世纪20年代开始，生产机器零部件、金属餐具和包括金属箱、床架在内的其他物品的工厂开始陆续开办。虽然大部分企业都注重实用，不过也有例外，帕尔-贝尔公司（Pal-Bell Co. Ltd，也称Palbell）专门生产供艺术家欣赏的青铜和黄铜物件——装饰性的碗、大口水壶、容器、花瓶、水罐、三脚架和烟灰缸等，这里所列只是其中几个例子。帕尔-贝尔由雕刻家莫里斯·阿斯卡隆（Maurice Ascalon, 1913—2003）创立，并担任该公司的首席设计师。他引入犹太人的铜绿（green patina或铜锈）金属工艺，将粗铜进行化学反应创造出铜绿。这样能够使物品看起来年代更为久远，随即成为了整个金属工艺品行业的标准。帕尔-贝尔公司还制作宗教物品，其中包括阿斯卡隆（Ascalon）设计的传统橄榄枝烛台。它还与艺术家罗宾（Ze'ev Raban）合作，共同生产其他的犹太教有关物品，罗宾在以撒列（Bezalel）开设了一家压花作坊。", "第32章 L411"]
+    note: ""
+
+  - slug: "histadrut"
+    type: "institution"
+    title: "犹太总工会"
+    en: "the Histadrut"
+    sub_type: "organization"
+    sec: "ch32.S11"
+    topic: "ch32-s11-industry"
+    role: "key_institution"
+    loc: "第32章 L413"
+    desc: "20年代成立的犹太劳动组织，与基础设施、工业及展览宣传网络相连。"
+    trans: {name_original: "the Histadrut", name_zh: "犹太总工会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "20年代成立的犹太劳动组织，与基础设施、工业及展览宣传网络相连。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "kibbutz-industrial-workshops"
+    type: "term"
+    title: "基布兹作坊与工业"
+    en: "kibbutzim"
+    sub_type: "design_concept"
+    sec: "ch32.S11"
+    topic: "ch32-s11-industry"
+    role: "key_term"
+    loc: "第32章 L413"
+    desc: "集体农庄小厂由满足农机、家具和罐装需求起步，部分包装生产发展为大型胶合板企业。"
+    trans: {name_original: "kibbutzim", name_zh: "基布兹作坊与工业", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "集体农庄小厂由满足农机、家具和罐装需求起步，部分包装生产发展为大型胶合板企业。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "new-bezalel-school"
+    type: "institution"
+    title: "新贝扎雷工艺美术学校"
+    en: "the New Bezalel Academy of Arts and Crafts"
+    sub_type: "organization"
+    sec: "ch32.S11"
+    topic: "ch32-s11-new-bezalel"
+    role: "key_institution"
+    loc: "第32章 L417"
+    desc: "1935年由德国移民在耶路撒冷开办的学校阶段，重欧洲现代主义和实用技能，图形系专业化较强。"
+    trans: {name_original: "the New Bezalel Academy of Arts and Crafts", name_zh: "新贝扎雷工艺美术学校", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1935年由德国移民在耶路撒冷开办的学校阶段，重欧洲现代主义和实用技能，图形系专业化较强。"}
+    tags: [ch32, institution]
+    rel:
+      - ["institutions/bezalel-school.md", "successor_of", "1935年，新贝扎雷工艺美术学校（the New Bezalel Academy of Arts and Crafts）在耶路撒冷创立。尽管它们的名字相同，两者却存在着天壤之别。新贝扎雷的创办者来自德国，为躲避纳粹而来到这里。目睹了20世纪20年代德国的现代主义文明进程，并致力于创办一所基于欧洲现代主义思想的学校。他们对于斯科特斯（Schatz）圣经式的浪漫主义没有多少兴趣，反而追求对新一代的巴勒斯坦年轻学生进行技能培训，并不强调美学知识的传授。", "第32章 L417"]
+    note: "以1935年重新开办阶段建卡，非否认机构沿革；现代工艺教学不等于全面服务工业的设计学校。"
+
+  - slug: "erich-mendelsohn"
+    type: "person"
+    title: "埃里希·门德尔松"
+    en: "Erich Mendelsohn"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-new-bezalel"
+    role: "key_person"
+    loc: "第32章 L419"
+    desc: "1887—1953，德国现代建筑师，在巴勒斯坦期间参与新贝扎雷执行委员会，与传统城市保护观不同。"
+    trans: {name_original: "Erich Mendelsohn", name_zh: "埃里希·门德尔松", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1887—1953，德国现代建筑师，在巴勒斯坦期间参与新贝扎雷执行委员会，与传统城市保护观不同。"}
+    tags: [ch32, person]
+    rel:
+      - ["institutions/new-bezalel-school.md", "associated_institution", "新贝扎雷的执行委员会成员包括建筑师艾里特·门德尔松（Erich Mendelsohn, 1887—1953），他在德国时曾经名声大噪，代表作是为工业建筑所画的表现主义草图，以及已完成的波茨坦的爱因斯坦塔、柏林的 Schocken 百货大楼和 Universum 电影院。门德尔松曾随其他德国的理想主义者一起前往苏联，并于 1926 年设计了圣彼得堡的红旗纺织厂（the Red Flag Textile Factory）。在巴勒斯坦期间（1935—1941），门德尔松作为一名现代风格的建筑师将现代风格引入这里，与之前的地方长官罗纳德·斯托尔斯爵士（Sir Roland Storrs）的浪漫的传统主义背道而驰。", "第32章 L419"]
+    note: ""
+
+  - slug: "joseph-budko"
+    type: "person"
+    title: "约瑟夫·布德科"
+    en: "Joseph Budko"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-new-bezalel"
+    role: "key_person"
+    loc: "第32章 L421"
+    desc: "1880—1940，德国艺术家、新贝扎雷首任主管，将犹太传统与木刻等现代技巧结合。"
+    trans: {name_original: "Joseph Budko", name_zh: "约瑟夫·布德科", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1880—1940，德国艺术家、新贝扎雷首任主管，将犹太传统与木刻等现代技巧结合。"}
+    tags: [ch32, person]
+    rel:
+      - ["institutions/new-bezalel-school.md", "associated_institution", "新贝扎雷学校的第一任主管是约瑟夫·布德科（Joseph Budko, 1880—1940），一名德国艺术家，曾参加过木板印刷的复兴。布德科（Budko）将犹太人的传统融入到现代艺术技巧中，促进犹太书本插图向现代媒介转化。除了布德科（Budko），新贝扎雷学校的授课老师还有鲁迪·多依奇（Rudy Deutsch, 1908—2004）——图形图像系系主任，学生在此学习商业艺术和广告。学校还设有书法系，由舍希特尔（Yerachmiel Schechter, 1900—1989）担任系主任，他被认为是巴勒斯坦的第一位希伯来书法老师。自学成才的舍希特尔出生于波兰，1934年移居巴勒斯坦。在1921年至1927年间，他曾负责犹太主义复国大会（the Zionist Congresses）的所有官方书写。", "第32章 L421"]
+    note: ""
+
+  - slug: "rudy-deutsch"
+    type: "person"
+    title: "鲁迪·多伊奇"
+    en: "Rudy Deutsch"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-new-bezalel"
+    role: "key_person"
+    loc: "第32章 L421"
+    desc: "1908—2004，又名Rudy Dayan，雕刻训练后从事标志、包装、杂志与商业图形，任新贝扎雷图形系主任。"
+    trans: {name_original: "Rudy Deutsch", name_zh: "鲁迪·多伊奇", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1908—2004，又名Rudy Dayan，雕刻训练后从事标志、包装、杂志与商业图形，任新贝扎雷图形系主任。"}
+    tags: [ch32, person]
+    rel:
+      - ["institutions/new-bezalel-school.md", "associated_institution", "新贝扎雷学校的第一任主管是约瑟夫·布德科（Joseph Budko, 1880—1940），一名德国艺术家，曾参加过木板印刷的复兴。布德科（Budko）将犹太人的传统融入到现代艺术技巧中，促进犹太书本插图向现代媒介转化。除了布德科（Budko），新贝扎雷学校的授课老师还有鲁迪·多依奇（Rudy Deutsch, 1908—2004）——图形图像系系主任，学生在此学习商业艺术和广告。学校还设有书法系，由舍希特尔（Yerachmiel Schechter, 1900—1989）担任系主任，他被认为是巴勒斯坦的第一位希伯来书法老师。自学成才的舍希特尔出生于波兰，1934年移居巴勒斯坦。在1921年至1927年间，他曾负责犹太主义复国大会（the Zionist Congresses）的所有官方书写。", "第32章 L421"]
+    note: "多依奇、多伊奇、Deutsch与Dayan同指。"
+
+  - slug: "yerachmiel-schechter"
+    type: "person"
+    title: "耶拉赫米尔·舍希特尔"
+    en: "Yerachmiel Schechter"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-new-bezalel"
+    role: "key_person"
+    loc: "第32章 L421"
+    desc: "1900—1989，波兰自学书法家，1934年移居，任书法系主任，发展Yerushalmi。"
+    trans: {name_original: "Yerachmiel Schechter", name_zh: "耶拉赫米尔·舍希特尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1900—1989，波兰自学书法家，1934年移居，任书法系主任，发展Yerushalmi。"}
+    tags: [ch32, person]
+    rel:
+      - ["institutions/new-bezalel-school.md", "associated_institution", "新贝扎雷学校的第一任主管是约瑟夫·布德科（Joseph Budko, 1880—1940），一名德国艺术家，曾参加过木板印刷的复兴。布德科（Budko）将犹太人的传统融入到现代艺术技巧中，促进犹太书本插图向现代媒介转化。除了布德科（Budko），新贝扎雷学校的授课老师还有鲁迪·多依奇（Rudy Deutsch, 1908—2004）——图形图像系系主任，学生在此学习商业艺术和广告。学校还设有书法系，由舍希特尔（Yerachmiel Schechter, 1900—1989）担任系主任，他被认为是巴勒斯坦的第一位希伯来书法老师。自学成才的舍希特尔出生于波兰，1934年移居巴勒斯坦。在1921年至1927年间，他曾负责犹太主义复国大会（the Zionist Congresses）的所有官方书写。", "第32章 L421"]
+      - ["works/yerushalmi-script.md", "creator_of", "舍希特尔发展了一种新的希伯来书写字体——“Yerushalmi”。这一字体来源于第二神殿（the Second Temple）中的碑文和中世纪最早的手稿。", "第32章 L427"]
+    note: ""
+
+  - slug: "yerushalmi-script"
+    type: "work"
+    title: "Yerushalmi书写字体"
+    en: "Yerushalmi"
+    sub_type: "design_work"
+    sec: "ch32.S11"
+    topic: "ch32-s11-new-bezalel"
+    role: "key_work"
+    loc: "第32章 L427"
+    desc: "舍希特尔从第二圣殿碑文与中世纪早期手稿发展出的希伯来书法样式。"
+    trans: {name_original: "Yerushalmi", name_zh: "Yerushalmi书写字体", name_original_language: "Hebrew", translation_status: "confirmed"}
+    fields: {"本章范围": "舍希特尔从第二圣殿碑文与中世纪早期手稿发展出的希伯来书法样式。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/yerachmiel-schechter.md", "created_by", "舍希特尔发展了一种新的希伯来书写字体——“Yerushalmi”。这一字体来源于第二神殿（the Second Temple）中的碑文和中世纪最早的手稿。", "第32章 L427"]
+    note: ""
+
+  - slug: "yehuda-wolpert"
+    type: "person"
+    title: "耶胡达·沃尔珀特"
+    en: "Yehuda Wolpert"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-new-bezalel"
+    role: "key_person"
+    loc: "第32章 L429"
+    desc: "1900—1981，法兰克福雕刻金工训练，任新贝扎雷金属工坊主管，以现代形式制作犹太仪式用品。"
+    trans: {name_original: "Yehuda Wolpert", name_zh: "耶胡达·沃尔珀特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1900—1981，法兰克福雕刻金工训练，任新贝扎雷金属工坊主管，以现代形式制作犹太仪式用品。"}
+    tags: [ch32, person]
+    rel:
+      - ["institutions/new-bezalel-school.md", "associated_institution", "主管金属车间的是耶胡达·沃尔珀特（Yehuda Wolpert, 1900—1981），他曾在法兰克福的应用艺术学校（Kunstgewerbeschule）学习雕刻与金属加工。虽然沃尔珀特致力于现代风格，但他最擅长的还是犹太教的宗教祭祀类物品（图32.23）。1940年，画家莫迪凯·阿登（Mordechai Ardon, 1896—1992）在布德科（Joseph Budko）去世后，接任学校主任的职位。阿登在1935年学校创办时开始在此授课。1920年至1925年间在包豪斯（Bauhaus）跟随伊登（Itten）、克利（Klee）、康定斯基（Kandinsky）和费宁格（Feininger）学习，他还曾在柏林的伊登（Itten）学校教授绘画课程。", "第32章 L429"]
+      - ["works/wolpert-passover-plate.md", "creator_of", "图 32.23：1930 年，耶胡达·沃尔珀特，逾越节家宴用盘子。  ", "第32章 L424"]
+    note: ""
+
+  - slug: "wolpert-passover-plate"
+    type: "work"
+    title: "沃尔珀特逾越节家宴盘"
+    en: "Wolpert Passover plate"
+    sub_type: "design_work"
+    sec: "ch32.S11"
+    topic: "ch32-s11-new-bezalel"
+    role: "key_work"
+    loc: "第32章 L424"
+    desc: "1930年图版中的犹太仪式金工器物。"
+    trans: {name_original: "Wolpert Passover plate", name_zh: "沃尔珀特逾越节家宴盘", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "1930年图版中的犹太仪式金工器物。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/yehuda-wolpert.md", "created_by", "图 32.23：1930 年，耶胡达·沃尔珀特，逾越节家宴用盘子。  ", "第32章 L424"]
+    note: ""
+
+  - slug: "mordechai-ardon"
+    type: "person"
+    title: "莫迪凯·阿登"
+    en: "Mordechai Ardon"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-new-bezalel"
+    role: "key_person"
+    loc: "第32章 L429"
+    desc: "1896—1992，包豪斯及伊登学校学习任教，1935年入新贝扎雷任教，1940年继任主管。"
+    trans: {name_original: "Mordechai Ardon", name_zh: "莫迪凯·阿登", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1896—1992，包豪斯及伊登学校学习任教，1935年入新贝扎雷任教，1940年继任主管。"}
+    tags: [ch32, person]
+    rel:
+      - ["institutions/new-bezalel-school.md", "associated_institution", "主管金属车间的是耶胡达·沃尔珀特（Yehuda Wolpert, 1900—1981），他曾在法兰克福的应用艺术学校（Kunstgewerbeschule）学习雕刻与金属加工。虽然沃尔珀特致力于现代风格，但他最擅长的还是犹太教的宗教祭祀类物品（图32.23）。1940年，画家莫迪凯·阿登（Mordechai Ardon, 1896—1992）在布德科（Joseph Budko）去世后，接任学校主任的职位。阿登在1935年学校创办时开始在此授课。1920年至1925年间在包豪斯（Bauhaus）跟随伊登（Itten）、克利（Klee）、康定斯基（Kandinsky）和费宁格（Feininger）学习，他还曾在柏林的伊登（Itten）学校教授绘画课程。", "第32章 L429"]
+    note: ""
+
+  - slug: "alexander-ezer"
+    type: "person"
+    title: "亚历山大·泽尔"
+    en: "Alexander Ezer"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-levant"
+    role: "key_person"
+    loc: "第32章 L439"
+    desc: "出生乌克兰、1921年从上海来巴勒斯坦，借贸易工业企业推广展览至国际范围。"
+    trans: {name_original: "Alexander Ezer", name_zh: "亚历山大·泽尔", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "出生乌克兰、1921年从上海来巴勒斯坦，借贸易工业企业推广展览至国际范围。"}
+    tags: [ch32, person]
+    note: "生卒跨L433与439图版断句，不拼接为关系证据。"
+
+  - slug: "levant-fair"
+    type: "event"
+    title: "黎凡特展览会"
+    en: "Levant Fair"
+    sub_type: "historical_event"
+    sec: "ch32.S11"
+    topic: "ch32-s11-levant"
+    role: "key_event"
+    loc: "第32章 L439"
+    desc: "1932年首届，1934年大规模现代露天展区展示犹太工业，1936年遭罢工与抗议冲击；设计和排除阿拉伯参与需并记。"
+    trans: {name_original: "Levant Fair", name_zh: "黎凡特展览会", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "1932年首届，1934年大规模现代露天展区展示犹太工业，1936年遭罢工与抗议冲击；设计和排除阿拉伯参与需并记。"}
+    tags: [ch32, event]
+    note: ""
+
+  - slug: "arieh-el-hanani"
+    type: "person"
+    title: "阿里耶·埃尔-哈纳尼"
+    en: "Arieh El-Hanani"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-levant"
+    role: "key_person"
+    loc: "第32章 L445"
+    desc: "1898—1985，艺术家、建筑师，任黎凡特设计科技办公室主管，创飞骆驼标志，后设计纽约展馆。"
+    trans: {name_original: "Arieh El-Hanani", name_zh: "阿里耶·埃尔-哈纳尼", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1898—1985，艺术家、建筑师，任黎凡特设计科技办公室主管，创飞骆驼标志，后设计纽约展馆。"}
+    tags: [ch32, person]
+    rel:
+      - ["events/levant-fair.md", "associated_event", "由艺术家、建筑师阿里耶·埃尔-哈纳尼（Arieh El-Hanani, 1898—1985）和工程师威利·威尔斯克（Willie Weltsch, 1887—1978）担任主管的一个科技办公室，指导了这场展会各方面的设计工作。许多建筑师共同设计了展馆，并由一些外国和巴勒斯坦的犹太组织完成展馆的修建工作。参与该项目策划的建筑师包括：理查德·考夫曼（Richard Kaufmann, 1887—1958），他从德国移民巴勒斯坦，并在此工作了10年；亚利耶·沙隆（Arieh Sharon, 1900—1984），出生于加利西亚，之前是包豪斯的学生，曾为特拉维夫市设计了多座现代风格建筑；吉尼亚·埃弗巴克（Genia Averbuch, 1909—1977），一位年轻的设计师，是这次展会圆形Café Galina的设计者之一。", "第32章 L445"]
+      - ["works/flying-camel-logo.md", "creator_of", "本次展会的标志是“飞行中的骆驼”（The Flying Camel），由阿里耶·埃尔-哈纳尼（Arieh El-Hanani）为1932年的黎凡特（Levant）展会（彩图64）而设计。该标志的含义是传统的沙漠文明翅膀飞向未来，着重强调这种精神动力。“飞行中的骆驼”在1936年的黎凡特（Levant）展会上再次被使用，展会因阿拉伯人起义引起的罢工和政治抗议而前功尽弃。这次起义始于1936年，至1939年升级为暴力冲突。这次起义的原因有许多，包括1933年至1936年间犹太族移民潮的大量涌入、英国军队谋杀阿拉伯宗教领导人事件以及普遍存在的贫困和失业现象。", "第32章 L449"]
+    note: ""
+
+  - slug: "willie-weltsch"
+    type: "person"
+    title: "威利·威尔斯克"
+    en: "Willie Weltsch"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-levant"
+    role: "key_person"
+    loc: "第32章 L445"
+    desc: "1887—1978，工程师，与埃尔-哈纳尼主管黎凡特展会科技办公室。"
+    trans: {name_original: "Willie Weltsch", name_zh: "威利·威尔斯克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1887—1978，工程师，与埃尔-哈纳尼主管黎凡特展会科技办公室。"}
+    tags: [ch32, person]
+    rel:
+      - ["events/levant-fair.md", "associated_event", "由艺术家、建筑师阿里耶·埃尔-哈纳尼（Arieh El-Hanani, 1898—1985）和工程师威利·威尔斯克（Willie Weltsch, 1887—1978）担任主管的一个科技办公室，指导了这场展会各方面的设计工作。许多建筑师共同设计了展馆，并由一些外国和巴勒斯坦的犹太组织完成展馆的修建工作。参与该项目策划的建筑师包括：理查德·考夫曼（Richard Kaufmann, 1887—1958），他从德国移民巴勒斯坦，并在此工作了10年；亚利耶·沙隆（Arieh Sharon, 1900—1984），出生于加利西亚，之前是包豪斯的学生，曾为特拉维夫市设计了多座现代风格建筑；吉尼亚·埃弗巴克（Genia Averbuch, 1909—1977），一位年轻的设计师，是这次展会圆形Café Galina的设计者之一。", "第32章 L445"]
+    note: ""
+
+  - slug: "richard-kaufmann"
+    type: "person"
+    title: "理查德·考夫曼"
+    en: "Richard Kaufmann"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-levant"
+    role: "key_person"
+    loc: "第32章 L445"
+    desc: "1887—1958，德国移民建筑师，参与黎凡特展馆策划。"
+    trans: {name_original: "Richard Kaufmann", name_zh: "理查德·考夫曼", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1887—1958，德国移民建筑师，参与黎凡特展馆策划。"}
+    tags: [ch32, person]
+    rel:
+      - ["events/levant-fair.md", "associated_event", "由艺术家、建筑师阿里耶·埃尔-哈纳尼（Arieh El-Hanani, 1898—1985）和工程师威利·威尔斯克（Willie Weltsch, 1887—1978）担任主管的一个科技办公室，指导了这场展会各方面的设计工作。许多建筑师共同设计了展馆，并由一些外国和巴勒斯坦的犹太组织完成展馆的修建工作。参与该项目策划的建筑师包括：理查德·考夫曼（Richard Kaufmann, 1887—1958），他从德国移民巴勒斯坦，并在此工作了10年；亚利耶·沙隆（Arieh Sharon, 1900—1984），出生于加利西亚，之前是包豪斯的学生，曾为特拉维夫市设计了多座现代风格建筑；吉尼亚·埃弗巴克（Genia Averbuch, 1909—1977），一位年轻的设计师，是这次展会圆形Café Galina的设计者之一。", "第32章 L445"]
+    note: ""
+
+  - slug: "arieh-sharon"
+    type: "person"
+    title: "亚利耶·沙隆"
+    en: "Arieh Sharon"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-levant"
+    role: "key_person"
+    loc: "第32章 L445"
+    desc: "1900—1984，包豪斯背景建筑师，参与展会并设计特拉维夫现代建筑。"
+    trans: {name_original: "Arieh Sharon", name_zh: "亚利耶·沙隆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1900—1984，包豪斯背景建筑师，参与展会并设计特拉维夫现代建筑。"}
+    tags: [ch32, person]
+    rel:
+      - ["events/levant-fair.md", "associated_event", "由艺术家、建筑师阿里耶·埃尔-哈纳尼（Arieh El-Hanani, 1898—1985）和工程师威利·威尔斯克（Willie Weltsch, 1887—1978）担任主管的一个科技办公室，指导了这场展会各方面的设计工作。许多建筑师共同设计了展馆，并由一些外国和巴勒斯坦的犹太组织完成展馆的修建工作。参与该项目策划的建筑师包括：理查德·考夫曼（Richard Kaufmann, 1887—1958），他从德国移民巴勒斯坦，并在此工作了10年；亚利耶·沙隆（Arieh Sharon, 1900—1984），出生于加利西亚，之前是包豪斯的学生，曾为特拉维夫市设计了多座现代风格建筑；吉尼亚·埃弗巴克（Genia Averbuch, 1909—1977），一位年轻的设计师，是这次展会圆形Café Galina的设计者之一。", "第32章 L445"]
+    note: ""
+
+  - slug: "genia-averbuch"
+    type: "person"
+    title: "吉尼亚·埃弗巴克"
+    en: "Genia Averbuch"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-levant"
+    role: "key_person"
+    loc: "第32章 L445"
+    desc: "1909—1977，展会圆形Café Galina设计者之一。"
+    trans: {name_original: "Genia Averbuch", name_zh: "吉尼亚·埃弗巴克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1909—1977，展会圆形Café Galina设计者之一。"}
+    tags: [ch32, person]
+    rel:
+      - ["events/levant-fair.md", "associated_event", "由艺术家、建筑师阿里耶·埃尔-哈纳尼（Arieh El-Hanani, 1898—1985）和工程师威利·威尔斯克（Willie Weltsch, 1887—1978）担任主管的一个科技办公室，指导了这场展会各方面的设计工作。许多建筑师共同设计了展馆，并由一些外国和巴勒斯坦的犹太组织完成展馆的修建工作。参与该项目策划的建筑师包括：理查德·考夫曼（Richard Kaufmann, 1887—1958），他从德国移民巴勒斯坦，并在此工作了10年；亚利耶·沙隆（Arieh Sharon, 1900—1984），出生于加利西亚，之前是包豪斯的学生，曾为特拉维夫市设计了多座现代风格建筑；吉尼亚·埃弗巴克（Genia Averbuch, 1909—1977），一位年轻的设计师，是这次展会圆形Café Galina的设计者之一。", "第32章 L445"]
+    note: ""
+
+  - slug: "yaakov-nitzan"
+    type: "person"
+    title: "雅各·尼特辛"
+    en: "Yaakov Nitzan"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-levant"
+    role: "key_person"
+    loc: "第32章 L447"
+    desc: "1900—2000，景观设计先驱，为露天展会设计园林。"
+    trans: {name_original: "Yaakov Nitzan", name_zh: "雅各·尼特辛", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1900—2000，景观设计先驱，为露天展会设计园林。"}
+    tags: [ch32, person]
+    rel:
+      - ["events/levant-fair.md", "associated_event", "雅各·尼特辛（Yaakov Nitzan, 1900—2000）是景观设计的先驱，积极参与当地的园林景观文化发展，为露天展会进行了景观设计。展馆的内部陈列也明显透露着现代的设计，特别是巴勒斯坦工业展馆，容纳了来自犹太人的200家工业企业的展示、国家学院展馆（the National Institutes Pavilion）以及以色列总工会（Histadrut）展馆。摄影师摩西（Moshe Vorobeichic, 1904—1995），之后改名为摩西·拉维夫（Moshe Raviv），受雇从巴黎来到这里设计总工会（Histadrut）展览。摩西·拉维夫（Moshe Raviv）在来巴黎学习摄影之前，与克利（Klee）、康定斯基（Kandinsky）和阿尔博斯（Albers）一起在德绍的包豪斯（Dessau Bauhaus）学习。在巴黎时他被称为Moi-Ver，因20世纪30年代早期的几本摄影集非常出色而崭露头角，影集采用一张单独的照片横跨两页的排版方式精致地呈现出蒙太奇效果。他为总工会（Histadrut）展馆创造了一系列多层次的蒙太奇照片来宣传犹太复国主义运动。摩西·拉维夫的蒙太奇照片也为这次展会的目录册和广告增光添彩。", "第32章 L447"]
+    note: ""
+
+  - slug: "moshe-raviv"
+    type: "person"
+    title: "摩西·拉维夫（Moi-Ver）"
+    en: "Moshe Raviv"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-levant"
+    role: "key_person"
+    loc: "第32章 L447"
+    desc: "1904—1995，原名Moshe Vorobeichic，包豪斯和巴黎摄影背景，为总工会展馆创造多层蒙太奇。"
+    trans: {name_original: "Moshe Raviv", name_zh: "摩西·拉维夫（Moi-Ver）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1904—1995，原名Moshe Vorobeichic，包豪斯和巴黎摄影背景，为总工会展馆创造多层蒙太奇。"}
+    tags: [ch32, person]
+    rel:
+      - ["works/histadrut-levant-montage.md", "creator_of", "雅各·尼特辛（Yaakov Nitzan, 1900—2000）是景观设计的先驱，积极参与当地的园林景观文化发展，为露天展会进行了景观设计。展馆的内部陈列也明显透露着现代的设计，特别是巴勒斯坦工业展馆，容纳了来自犹太人的200家工业企业的展示、国家学院展馆（the National Institutes Pavilion）以及以色列总工会（Histadrut）展馆。摄影师摩西（Moshe Vorobeichic, 1904—1995），之后改名为摩西·拉维夫（Moshe Raviv），受雇从巴黎来到这里设计总工会（Histadrut）展览。摩西·拉维夫（Moshe Raviv）在来巴黎学习摄影之前，与克利（Klee）、康定斯基（Kandinsky）和阿尔博斯（Albers）一起在德绍的包豪斯（Dessau Bauhaus）学习。在巴黎时他被称为Moi-Ver，因20世纪30年代早期的几本摄影集非常出色而崭露头角，影集采用一张单独的照片横跨两页的排版方式精致地呈现出蒙太奇效果。他为总工会（Histadrut）展馆创造了一系列多层次的蒙太奇照片来宣传犹太复国主义运动。摩西·拉维夫的蒙太奇照片也为这次展会的目录册和广告增光添彩。", "第32章 L447"]
+    note: "Moi-Ver是巴黎时期别名，与后名归同一实体。"
+
+  - slug: "histadrut-levant-montage"
+    type: "work"
+    title: "总工会黎凡特馆蒙太奇"
+    en: "Histadrut Levant Fair photomontages"
+    sub_type: "design_work"
+    sec: "ch32.S11"
+    topic: "ch32-s11-levant"
+    role: "key_work"
+    loc: "第32章 L447"
+    desc: "摩西·拉维夫用多层照片宣传复国主义，图像也用于目录与广告。"
+    trans: {name_original: "Histadrut Levant Fair photomontages", name_zh: "总工会黎凡特馆蒙太奇", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "摩西·拉维夫用多层照片宣传复国主义，图像也用于目录与广告。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/moshe-raviv.md", "created_by", "雅各·尼特辛（Yaakov Nitzan, 1900—2000）是景观设计的先驱，积极参与当地的园林景观文化发展，为露天展会进行了景观设计。展馆的内部陈列也明显透露着现代的设计，特别是巴勒斯坦工业展馆，容纳了来自犹太人的200家工业企业的展示、国家学院展馆（the National Institutes Pavilion）以及以色列总工会（Histadrut）展馆。摄影师摩西（Moshe Vorobeichic, 1904—1995），之后改名为摩西·拉维夫（Moshe Raviv），受雇从巴黎来到这里设计总工会（Histadrut）展览。摩西·拉维夫（Moshe Raviv）在来巴黎学习摄影之前，与克利（Klee）、康定斯基（Kandinsky）和阿尔博斯（Albers）一起在德绍的包豪斯（Dessau Bauhaus）学习。在巴黎时他被称为Moi-Ver，因20世纪30年代早期的几本摄影集非常出色而崭露头角，影集采用一张单独的照片横跨两页的排版方式精致地呈现出蒙太奇效果。他为总工会（Histadrut）展馆创造了一系列多层次的蒙太奇照片来宣传犹太复国主义运动。摩西·拉维夫的蒙太奇照片也为这次展会的目录册和广告增光添彩。", "第32章 L447"]
+      - ["institutions/histadrut.md", "commissioned_by", "雅各·尼特辛（Yaakov Nitzan, 1900—2000）是景观设计的先驱，积极参与当地的园林景观文化发展，为露天展会进行了景观设计。展馆的内部陈列也明显透露着现代的设计，特别是巴勒斯坦工业展馆，容纳了来自犹太人的200家工业企业的展示、国家学院展馆（the National Institutes Pavilion）以及以色列总工会（Histadrut）展馆。摄影师摩西（Moshe Vorobeichic, 1904—1995），之后改名为摩西·拉维夫（Moshe Raviv），受雇从巴黎来到这里设计总工会（Histadrut）展览。摩西·拉维夫（Moshe Raviv）在来巴黎学习摄影之前，与克利（Klee）、康定斯基（Kandinsky）和阿尔博斯（Albers）一起在德绍的包豪斯（Dessau Bauhaus）学习。在巴黎时他被称为Moi-Ver，因20世纪30年代早期的几本摄影集非常出色而崭露头角，影集采用一张单独的照片横跨两页的排版方式精致地呈现出蒙太奇效果。他为总工会（Histadrut）展馆创造了一系列多层次的蒙太奇照片来宣传犹太复国主义运动。摩西·拉维夫的蒙太奇照片也为这次展会的目录册和广告增光添彩。", "第32章 L447"]
+    note: ""
+
+  - slug: "flying-camel-logo"
+    type: "work"
+    title: "飞行中的骆驼标志"
+    en: "The Flying Camel"
+    sub_type: "design_work"
+    sec: "ch32.S11"
+    topic: "ch32-s11-levant"
+    role: "key_work"
+    loc: "第32章 L449"
+    desc: "埃尔-哈纳尼1932年为黎凡特展会设计，给传统沙漠动物加翼指向未来，1936年再用。"
+    trans: {name_original: "The Flying Camel", name_zh: "飞行中的骆驼标志", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "埃尔-哈纳尼1932年为黎凡特展会设计，给传统沙漠动物加翼指向未来，1936年再用。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/arieh-el-hanani.md", "created_by", "本次展会的标志是“飞行中的骆驼”（The Flying Camel），由阿里耶·埃尔-哈纳尼（Arieh El-Hanani）为1932年的黎凡特（Levant）展会（彩图64）而设计。该标志的含义是传统的沙漠文明翅膀飞向未来，着重强调这种精神动力。“飞行中的骆驼”在1936年的黎凡特（Levant）展会上再次被使用，展会因阿拉伯人起义引起的罢工和政治抗议而前功尽弃。这次起义始于1936年，至1939年升级为暴力冲突。这次起义的原因有许多，包括1933年至1936年间犹太族移民潮的大量涌入、英国军队谋杀阿拉伯宗教领导人事件以及普遍存在的贫困和失业现象。", "第32章 L449"]
+      - ["events/levant-fair.md", "associated_event", "本次展会的标志是“飞行中的骆驼”（The Flying Camel），由阿里耶·埃尔-哈纳尼（Arieh El-Hanani）为1932年的黎凡特（Levant）展会（彩图64）而设计。该标志的含义是传统的沙漠文明翅膀飞向未来，着重强调这种精神动力。“飞行中的骆驼”在1936年的黎凡特（Levant）展会上再次被使用，展会因阿拉伯人起义引起的罢工和政治抗议而前功尽弃。这次起义始于1936年，至1939年升级为暴力冲突。这次起义的原因有许多，包括1933年至1936年间犹太族移民潮的大量涌入、英国军队谋杀阿拉伯宗教领导人事件以及普遍存在的贫困和失业现象。", "第32章 L449"]
+    note: ""
+
+  - slug: "town-industry-ezer"
+    type: "institution"
+    title: "城市与工业组织"
+    en: "Town & Industry"
+    sub_type: "organization"
+    sec: "ch32.S11"
+    topic: "ch32-s11-new-york"
+    role: "key_institution"
+    loc: "第32章 L451"
+    desc: "泽尔的贸易工业组织，推广巴黎、纽约等海外巴勒斯坦展馆。"
+    trans: {name_original: "Town & Industry", name_zh: "城市与工业组织", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "泽尔的贸易工业组织，推广巴黎、纽约等海外巴勒斯坦展馆。"}
+    tags: [ch32, institution]
+    rel:
+      - ["persons/alexander-ezer.md", "operated_by", "黎凡特（Levant）展会参加了巴黎的两个巴勒斯坦展——1931年的殖民地展览会和1937年的世界展览会，由亚历山大·泽尔（Alexander Ezer）的“城市与工业”（Town & Industry）组织。“城市与工业”（原文为Town & Country，此处原文可能有误）还积极参与了1939年在纽约举办的世界博览会巴勒斯坦展馆的设计工作。世界展览会是由美国犹太复国主义者发起，美国的剧院经理人、犹太复国主义活跃分子迈耶·威斯格尔（Meyer Weisgal）组织的一项活动。威斯格尔（Weisgal）的一位同事建议由诺曼·贝尔·盖茨（Norman Bel Geddes）设计巴勒斯坦展馆，被威斯格尔拒绝，而最终选择担任黎凡特（Levant）展会技术部门主管的设计师阿里耶·埃尔-哈纳尼（Arieh El-Hanani）设计。", "第32章 L451"]
+    note: "原稿注Town & Country可能有误；两种异写保留于一实体，不擅定正式名称。"
+
+  - slug: "meyer-weisgal"
+    type: "person"
+    title: "迈耶·威斯格尔"
+    en: "Meyer Weisgal"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-new-york"
+    role: "key_person"
+    loc: "第32章 L451"
+    desc: "美国剧院经理及复国主义活动者，组织1939年纽约巴勒斯坦馆，选择埃尔-哈纳尼设计。"
+    trans: {name_original: "Meyer Weisgal", name_zh: "迈耶·威斯格尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "美国剧院经理及复国主义活动者，组织1939年纽约巴勒斯坦馆，选择埃尔-哈纳尼设计。"}
+    tags: [ch32, person]
+    rel:
+      - ["works/jewish-palestine-pavilion-1939.md", "commissioner_of", "黎凡特（Levant）展会参加了巴黎的两个巴勒斯坦展——1931年的殖民地展览会和1937年的世界展览会，由亚历山大·泽尔（Alexander Ezer）的“城市与工业”（Town & Industry）组织。“城市与工业”（原文为Town & Country，此处原文可能有误）还积极参与了1939年在纽约举办的世界博览会巴勒斯坦展馆的设计工作。世界展览会是由美国犹太复国主义者发起，美国的剧院经理人、犹太复国主义活跃分子迈耶·威斯格尔（Meyer Weisgal）组织的一项活动。威斯格尔（Weisgal）的一位同事建议由诺曼·贝尔·盖茨（Norman Bel Geddes）设计巴勒斯坦展馆，被威斯格尔拒绝，而最终选择担任黎凡特（Levant）展会技术部门主管的设计师阿里耶·埃尔-哈纳尼（Arieh El-Hanani）设计。", "第32章 L451"]
+    note: ""
+
+  - slug: "jewish-palestine-pavilion-1939"
+    type: "work"
+    title: "1939年纽约犹太巴勒斯坦馆"
+    en: "Jewish Palestine Pavilion 1939"
+    sub_type: "design_work"
+    sec: "ch32.S11"
+    topic: "ch32-s11-new-york"
+    role: "key_work"
+    loc: "第32章 L451"
+    desc: "埃尔-哈纳尼建筑与西门森舞台展陈共同叙述犹太定居、劳动和工业，阿拉伯居民被排除于叙事。"
+    trans: {name_original: "Jewish Palestine Pavilion 1939", name_zh: "1939年纽约犹太巴勒斯坦馆", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "埃尔-哈纳尼建筑与西门森舞台展陈共同叙述犹太定居、劳动和工业，阿拉伯居民被排除于叙事。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/arieh-el-hanani.md", "created_by", "黎凡特（Levant）展会参加了巴黎的两个巴勒斯坦展——1931年的殖民地展览会和1937年的世界展览会，由亚历山大·泽尔（Alexander Ezer）的“城市与工业”（Town & Industry）组织。“城市与工业”（原文为Town & Country，此处原文可能有误）还积极参与了1939年在纽约举办的世界博览会巴勒斯坦展馆的设计工作。世界展览会是由美国犹太复国主义者发起，美国的剧院经理人、犹太复国主义活跃分子迈耶·威斯格尔（Meyer Weisgal）组织的一项活动。威斯格尔（Weisgal）的一位同事建议由诺曼·贝尔·盖茨（Norman Bel Geddes）设计巴勒斯坦展馆，被威斯格尔拒绝，而最终选择担任黎凡特（Levant）展会技术部门主管的设计师阿里耶·埃尔-哈纳尼（Arieh El-Hanani）设计。", "第32章 L451"]
+      - ["persons/lee-simonson.md", "contributed_by", "纽约展览会的主要设计者是李·西门森（Lee Simonson），一位美国著名的舞台设计师，因绚丽夺目的灯光和富有表现力的舞台设计而闻名，由他设计的戏剧有埃尔默·赖斯（Elmer Rice）的《加算器》（The Adding Machine）等。展馆充满了各种各样具有象征意义的物品，包括从一所古代的犹太教会堂挖掘出来的大理石地基，以及从罗马提图斯凯旋门的一座雕像得来的一个巨型犹太教灯台。三座巨型铜制压花浮雕雕像装饰在展馆入口，分别代表学者、劳动者和耕作者（图32.25）。", "第32章 L455"]
+    note: ""
+
+  - slug: "lee-simonson"
+    type: "person"
+    title: "李·西门森"
+    en: "Lee Simonson"
+    sub_type: "historical_person"
+    sec: "ch32.S11"
+    topic: "ch32-s11-new-york"
+    role: "key_person"
+    loc: "第32章 L455"
+    desc: "美国舞台设计师，以灯光和表现性布景设计纽约展馆内部，组织历史、劳动及工业的参观序列。"
+    trans: {name_original: "Lee Simonson", name_zh: "李·西门森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "美国舞台设计师，以灯光和表现性布景设计纽约展馆内部，组织历史、劳动及工业的参观序列。"}
+    tags: [ch32, person]
+    rel:
+      - ["works/jewish-palestine-pavilion-1939.md", "contributor_to", "纽约展览会的主要设计者是李·西门森（Lee Simonson），一位美国著名的舞台设计师，因绚丽夺目的灯光和富有表现力的舞台设计而闻名，由他设计的戏剧有埃尔默·赖斯（Elmer Rice）的《加算器》（The Adding Machine）等。展馆充满了各种各样具有象征意义的物品，包括从一所古代的犹太教会堂挖掘出来的大理石地基，以及从罗马提图斯凯旋门的一座雕像得来的一个巨型犹太教灯台。三座巨型铜制压花浮雕雕像装饰在展馆入口，分别代表学者、劳动者和耕作者（图32.25）。", "第32章 L455"]
+    note: ""
+
+  - slug: "ascalon-pavilion-reliefs-1939"
+    type: "work"
+    title: "学者、劳动者和耕作者浮雕"
+    en: "Scholar Labourer and Farmer reliefs"
+    sub_type: "design_work"
+    sec: "ch32.S11"
+    topic: "ch32-s11-new-york"
+    role: "key_work"
+    loc: "第32章 L458"
+    desc: "阿斯卡隆为纽约犹太巴勒斯坦馆创作的三座入口雕像。"
+    trans: {name_original: "Scholar Labourer and Farmer reliefs", name_zh: "学者、劳动者和耕作者浮雕", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "阿斯卡隆为纽约犹太巴勒斯坦馆创作的三座入口雕像。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/maurice-ascalon.md", "created_by", "图 32.25: Maurice Ascalon 为纽约的世界展览会所做的雕刻作品，犹太巴勒斯坦展馆雕像：学者、劳动者和耕作者。1939 年。", "第32章 L458"]
+      - ["works/jewish-palestine-pavilion-1939.md", "part_of", "图 32.25: Maurice Ascalon 为纽约的世界展览会所做的雕刻作品，犹太巴勒斯坦展馆雕像：学者、劳动者和耕作者。1939 年。", "第32章 L458"]
+    note: ""
+
+  - slug: "war-supplies-board-palestine"
+    type: "institution"
+    title: "巴勒斯坦战时供应董事会"
+    en: "War Supplies Board"
+    sub_type: "organization"
+    sec: "ch32.S11"
+    topic: "ch32-s11-war"
+    role: "key_institution"
+    loc: "第32章 L467"
+    desc: "英国政府1941年设立，支持军事物资生产。"
+    trans: {name_original: "War Supplies Board", name_zh: "巴勒斯坦战时供应董事会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "英国政府1941年设立，支持军事物资生产。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "directorate-war-production-palestine"
+    type: "institution"
+    title: "巴勒斯坦战时生产指挥部"
+    en: "Directorate of War Production"
+    sub_type: "organization"
+    sec: "ch32.S11"
+    topic: "ch32-s11-war"
+    role: "key_institution"
+    loc: "第32章 L467"
+    desc: "1942年成立，监管地雷、钢制容器及其他军用设备生产，部分工厂后转民用。"
+    trans: {name_original: "Directorate of War Production", name_zh: "巴勒斯坦战时生产指挥部", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1942年成立，监管地雷、钢制容器及其他军用设备生产，部分工厂后转民用。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "palestine-wartime-research-production"
+    type: "term"
+    title: "战时科研与生产联系"
+    en: "Palestinian wartime research-production links"
+    sub_type: "design_concept"
+    sec: "ch32.S11"
+    topic: "ch32-s11-war"
+    role: "key_term"
+    loc: "第32章 L469"
+    desc: "希伯来大学帮助工厂和英军改进产品与材料利用，形成研究发展文化。"
+    trans: {name_original: "Palestinian wartime research-production links", name_zh: "战时科研与生产联系", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "希伯来大学帮助工厂和英军改进产品与材料利用，形成研究发展文化。"}
+    tags: [ch32, term]
+    rel:
+      - ["institutions/hebrew-university-jerusalem.md", "associated_institution", "民用部门使用的新产品大部分是在犹太人工厂生产的，包括工业机械和工具、汽车备用配件、电气设备、厨房餐具，甚至假牙。最重要的是，这些工厂和英国军队得到了希伯来大学犹太人科学系的有价值的支持，改进产品以及提高原材料的使用效率。希伯来大学与生产部门在第二次世界大战期间建立了紧密联系，营造了研究与发展的文化，这对1948年以色列建国以后的经济发展至关重要。", "第32章 L469"]
+    note: ""

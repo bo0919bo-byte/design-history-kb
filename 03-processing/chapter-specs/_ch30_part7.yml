@@ -1,0 +1,778 @@
+  - slug: "thousand-days-war"
+    type: "event"
+    title: "千日战争"
+    en: "Thousand Days War"
+    sub_type: "historical_event"
+    sec: "ch30.S03"
+    topic: "ch30-s03-early-industry"
+    role: "key_event"
+    loc: "第30章 L283"
+    desc: "1899—1902年哥伦比亚保守党与自由党的战争，构成新世纪工业化、国家展示及公共文化的政治背景。"
+    trans: {name_original: "Thousand Days War", name_zh: "千日战争", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"时期": "1899–1902"}
+    tags: [ch30, event]
+    note: ""
+
+  - slug: "rafael-reyes-prieto"
+    type: "person"
+    title: "拉斐尔·雷耶斯·佩雷托"
+    en: "Rafael Reyes Prieto"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-early-industry"
+    role: "key_person"
+    loc: "第30章 L287"
+    desc: "1904—1909年总统，将工业能力视为现代国家标志，以关税和支持工厂推动工业发展。"
+    trans: {name_original: "Rafael Reyes Prieto", name_zh: "拉斐尔·雷耶斯·佩雷托", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"任期": "1904–1909"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/coltejer.md", "associated_institution", "柯特耶尔（Coltejer）作为一家1907年成立于麦德林的纺织厂，是1902年至1909年期间，受雷耶斯总统支持发展起来的部分企业之一。雷耶斯建立了高关税制度，以保护本土工业免受外国进口冲击。其他受支持的行业包括贝洛纺织厂（Bello）和生产火柴的奥拉诺（Olano）工厂。不过，支持这些工厂顺利运营的关键是电力的引入，它是工厂机器运行的必备条件。在所有进口机器之外，也不时涌现出一些来自本地的发明，例如一种用于分离本土植物剑麻纤维的机器，就是由安蒂奥基亚省一名工程师发明的。", "第30章 L301"]
+    note: "原文六年支持与1904—1909任期计时并存，不重新推算其上任年。"
+
+  - slug: "colombia-panama-hat-production"
+    type: "procedure"
+    title: "哥伦比亚巴拿马帽手工生产"
+    en: "Colombian Panama-hat production"
+    sub_type: "design_procedure"
+    sec: "ch30.S03"
+    topic: "ch30-s03-early-industry"
+    role: "key_procedure"
+    loc: "第30章 L289"
+    desc: "以本地纤维由主要为女性的手工艺人编帽并出口，学校多保留传统方法，表现工坊经济与工业化政策的距离。"
+    trans: {name_original: "Colombian Panama-hat production", name_zh: "哥伦比亚巴拿马帽手工生产", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"1892出口": "原文约32万顶", "组织": "农村小作坊"}
+    tags: [ch30, procedure]
+    note: ""
+
+  - slug: "colombia-family-workshop"
+    type: "term"
+    title: "哥伦比亚家庭定制作坊"
+    en: "Colombian family workshop"
+    sub_type: "design_concept"
+    sec: "ch30.S03"
+    topic: "ch30-s03-early-industry"
+    role: "key_term"
+    loc: "第30章 L297"
+    desc: "以家庭成员和四五名以内员工组成，提供家具、衣物、锁具和铁工等精致或廉价定制产品。"
+    trans: {name_original: "Colombian family workshop", name_zh: "哥伦比亚家庭定制作坊", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"规模": "常不超过4–5人"}
+    tags: [ch30, term]
+    note: ""
+
+  - slug: "coltejer"
+    type: "institution"
+    title: "柯特耶尔纺织厂"
+    en: "Coltejer"
+    sub_type: "organization"
+    sec: "ch30.S03"
+    topic: "ch30-s03-early-industry"
+    role: "key_institution"
+    loc: "第30章 L301"
+    desc: "1907年成立于麦德林，受关税保护与电力支持，后成为设艺术和广告业务的哥伦比亚纺织企业。"
+    trans: {name_original: "Coltejer", name_zh: "柯特耶尔纺织厂", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1907"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/rafael-reyes-prieto.md", "associated_person", "柯特耶尔（Coltejer）作为一家1907年成立于麦德林的纺织厂，是1902年至1909年期间，受雷耶斯总统支持发展起来的部分企业之一。雷耶斯建立了高关税制度，以保护本土工业免受外国进口冲击。其他受支持的行业包括贝洛纺织厂（Bello）和生产火柴的奥拉诺（Olano）工厂。不过，支持这些工厂顺利运营的关键是电力的引入，它是工厂机器运行的必备条件。在所有进口机器之外，也不时涌现出一些来自本地的发明，例如一种用于分离本土植物剑麻纤维的机器，就是由安蒂奥基亚省一名工程师发明的。", "第30章 L301"]
+    note: ""
+
+  - slug: "bello-textiles"
+    type: "institution"
+    title: "贝洛纺织厂"
+    en: "Bello"
+    sub_type: "organization"
+    sec: "ch30.S03"
+    topic: "ch30-s03-early-industry"
+    role: "key_institution"
+    loc: "第30章 L301"
+    desc: "雷耶斯支持的哥伦比亚早期工厂，依靠关税保护和引入电力维持机械生产。"
+    trans: {name_original: "Bello", name_zh: "贝洛纺织厂", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/rafael-reyes-prieto.md", "associated_person", "柯特耶尔（Coltejer）作为一家1907年成立于麦德林的纺织厂，是1902年至1909年期间，受雷耶斯总统支持发展起来的部分企业之一。雷耶斯建立了高关税制度，以保护本土工业免受外国进口冲击。其他受支持的行业包括贝洛纺织厂（Bello）和生产火柴的奥拉诺（Olano）工厂。不过，支持这些工厂顺利运营的关键是电力的引入，它是工厂机器运行的必备条件。在所有进口机器之外，也不时涌现出一些来自本地的发明，例如一种用于分离本土植物剑麻纤维的机器，就是由安蒂奥基亚省一名工程师发明的。", "第30章 L301"]
+    note: ""
+
+  - slug: "olano-matches"
+    type: "institution"
+    title: "奥拉诺火柴厂"
+    en: "Olano"
+    sub_type: "organization"
+    sec: "ch30.S03"
+    topic: "ch30-s03-early-industry"
+    role: "key_institution"
+    loc: "第30章 L301"
+    desc: "雷耶斯支持的哥伦比亚早期工厂，依靠关税保护和引入电力维持机械生产。"
+    trans: {name_original: "Olano", name_zh: "奥拉诺火柴厂", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/rafael-reyes-prieto.md", "associated_person", "柯特耶尔（Coltejer）作为一家1907年成立于麦德林的纺织厂，是1902年至1909年期间，受雷耶斯总统支持发展起来的部分企业之一。雷耶斯建立了高关税制度，以保护本土工业免受外国进口冲击。其他受支持的行业包括贝洛纺织厂（Bello）和生产火柴的奥拉诺（Olano）工厂。不过，支持这些工厂顺利运营的关键是电力的引入，它是工厂机器运行的必备条件。在所有进口机器之外，也不时涌现出一些来自本地的发明，例如一种用于分离本土植物剑麻纤维的机器，就是由安蒂奥基亚省一名工程师发明的。", "第30章 L301"]
+    note: ""
+
+  - slug: "colombia-centennial-exhibition-1910"
+    type: "event"
+    title: "哥伦比亚独立百年工业农业展"
+    en: "Colombian centennial industrial and agricultural exhibition"
+    sub_type: "historical_event"
+    sec: "ch30.S03"
+    topic: "ch30-s03-centennial"
+    role: "key_event"
+    loc: "第30章 L305"
+    desc: "雷耶斯1907年筹备、瓦伦西亚继任后推进的1910年展览，以工业农业产品和文明进步形象缓解战后分裂。"
+    trans: {name_original: "Colombian centennial industrial and agricultural exhibition", name_zh: "哥伦比亚独立百年工业农业展", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"举办": "1910"}
+    tags: [ch30, event]
+    rel:
+      - ["persons/rafael-reyes-prieto.md", "associated_person", "为纪念哥伦比亚脱离西班牙获得独立，并推动哥伦比亚作为现代工业化国家的形象，雷耶斯总统在1907年成立了一个组织百年纪念活动的委员会。这次纪念活动还包含一个专门针对工业和农业的展览。此类展览兴起于19世纪，如1871年在海港城市巴兰基亚开幕的“农业工业展览会”（Exposición Agroindustrial）。在拉丁美洲其他地方举办此类展览也有先例，如1900年在墨西哥和1908年在巴西举办的博览会。", "第30章 L305"]
+      - ["persons/ramon-gonzalez-valencia.md", "associated_person", "1909年，雷耶斯被免职，继任总统拉蒙·冈萨雷斯·瓦伦西亚（Ramón González Valencia）继续致力于百年展览的组织。这时的委员会不仅大力展示农业和工业的最新成就。为了实现后一目标，委员会成员不仅确定了一批专用于展现该国不同地区工业和农业发展状况的展馆，还建设了一些促进哥伦比亚作为新兴文明国家的进步的展馆。冈萨雷斯总统希望，百年展能为经历千日战争之后的国家带来一股和平的氛围。", "第30章 L307"]
+    note: ""
+
+  - slug: "ramon-gonzalez-valencia"
+    type: "person"
+    title: "拉蒙·冈萨雷斯·瓦伦西亚"
+    en: "Ramón González Valencia"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-centennial"
+    role: "key_person"
+    loc: "第30章 L307"
+    desc: "雷耶斯1909年下台后的继任总统，继续筹办百年展，希望通过进步与展示带来和平氛围。"
+    trans: {name_original: "Ramón González Valencia", name_zh: "拉蒙·冈萨雷斯·瓦伦西亚", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, person]
+    rel:
+      - ["events/colombia-centennial-exhibition-1910.md", "associated_event", "1909年，雷耶斯被免职，继任总统拉蒙·冈萨雷斯·瓦伦西亚（Ramón González Valencia）继续致力于百年展览的组织。这时的委员会不仅大力展示农业和工业的最新成就。为了实现后一目标，委员会成员不仅确定了一批专用于展现该国不同地区工业和农业发展状况的展馆，还建设了一些促进哥伦比亚作为新兴文明国家的进步的展馆。冈萨雷斯总统希望，百年展能为经历千日战争之后的国家带来一股和平的氛围。", "第30章 L307"]
+    note: ""
+
+  - slug: "mariano-sanz-santamaria"
+    type: "person"
+    title: "马里亚诺·桑斯"
+    en: "Mariano Sanz de Sanatmaría"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-centennial"
+    role: "key_person"
+    loc: "第30章 L309"
+    desc: "哥伦比亚百年展工业馆首席建筑师，也设计折衷欧洲式市政剧院。"
+    trans: {name_original: "Mariano Sanz de Sanatmaría", name_zh: "马里亚诺·桑斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1857–1915"}
+    tags: [ch30, person]
+    rel:
+      - ["works/colombia-centennial-industrial-pavilion.md", "creator_of", "为了工业和农业博览会，委员会建造了两个展馆，一个专门用于展出工业产品，另一个则用于机械设备。后者无疑仿照了1889年巴黎世博会中杜特尔特(Duter)与康泰明(Contamin)的“机器展廊”（Galerie des Machines）。工业馆的首席建筑师是马里亚诺·桑斯（Mariano Sanz de Sanatmaría, 1857—1915），他还设计过市政剧院（Municipal Theater），一个折中了欧洲各种风格元素的风格拼凑的作品，此类建筑在当时的哥伦比亚建筑中颇为典型。它回溯借鉴的主要是新艺术风格，而不是向前展望现代。", "第30章 L309"]
+    note: ""
+
+  - slug: "colombia-centennial-industrial-pavilion"
+    type: "work"
+    title: "哥伦比亚百年展工业馆"
+    en: "Centennial industrial pavilion, Colombia"
+    sub_type: "design_work"
+    sec: "ch30.S03"
+    topic: "ch30-s03-centennial"
+    role: "key_work"
+    loc: "第30章 L309"
+    desc: "桑斯担任首席建筑师的工业产品展馆，与机械馆共同展示新兴国家产品，形式仍多回溯历史欧洲风格。"
+    trans: {name_original: "Centennial industrial pavilion, Colombia", name_zh: "哥伦比亚百年展工业馆", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"年份": "1910"}
+    tags: [ch30, work]
+    rel:
+      - ["persons/mariano-sanz-santamaria.md", "created_by", "为了工业和农业博览会，委员会建造了两个展馆，一个专门用于展出工业产品，另一个则用于机械设备。后者无疑仿照了1889年巴黎世博会中杜特尔特(Duter)与康泰明(Contamin)的“机器展廊”（Galerie des Machines）。工业馆的首席建筑师是马里亚诺·桑斯（Mariano Sanz de Sanatmaría, 1857—1915），他还设计过市政剧院（Municipal Theater），一个折中了欧洲各种风格元素的风格拼凑的作品，此类建筑在当时的哥伦比亚建筑中颇为典型。它回溯借鉴的主要是新艺术风格，而不是向前展望现代。", "第30章 L309"]
+    note: ""
+
+  - slug: "coltabaco"
+    type: "institution"
+    title: "哥伦比亚烟草公司"
+    en: "Compañía Colombiana de Tabaco"
+    sub_type: "organization"
+    sec: "ch30.S03"
+    topic: "ch30-s03-industrial-management"
+    role: "key_institution"
+    loc: "第30章 L315"
+    desc: "麦德林高度机械化烟草企业，亦称Coltabaco，1924年设广告部，长期聘用波萨达·埃切维里并委托伦多包装。"
+    trans: {name_original: "Compañía Colombiana de Tabaco", name_zh: "哥伦比亚烟草公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"别称": "Coltabaco"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/jose-posada-echeverri.md", "associated_person", "20世纪20年代，广告变得更加艺术化，哥伦比亚企业的标志和包装也是如此。这一时期，哥伦比亚出现了第一家广告公司。广告艺术家中的领军人物包括里卡多·伦多和佩佩·墨西亚，这时两人已经从麦德林搬到了波哥大。1924年，之前那家被称为哥伦比亚烟草公司的麦德林烟草公司柯塔巴科（Coltabaco），创建了一个广告部，画家、插画师兼漫画家何塞·波萨达·埃切维里被委任为艺术总监。波萨达·埃切维里在职的40多年期间，也为许多出版物如《图形》《明晰》《科洛莫斯》《静物》（El Bodegón）和《潘》（Pan）制作插画。波萨达·埃切维里的风格类似于吉尔特、乔治·莱皮佩（Georges Lepape）和其他为法国时尚杂志绘画的艺术家，尽管他有时会在自己的绘画中添加一些神秘元素，让人联想起象征主义和新艺术风格。", "第30章 L333"]
+      - ["persons/ricardo-rendon.md", "associated_person", "1925年，柯塔巴科聘请里卡多·伦多为一个全新的卷烟品牌“北美印第安人”（Pielroja）设计包装。伦多绘制了一名戴着羽毛头饰的美国印第安人的形象，这个形象也被广泛应用于其他产品品牌，特别是在美国。然而，比作为广告艺术家更为重要是，伦多也是20世纪20年代哥伦比亚最具争议的政治漫画家。他的作品翔实记录了那个时代该国的政治和社会生活。", "第30章 L335"]
+    note: ""
+
+  - slug: "colombia-scientific-management"
+    type: "term"
+    title: "哥伦比亚工业的科学管理取向"
+    en: "Scientific management in Colombian industry"
+    sub_type: "design_concept"
+    sec: "ch30.S03"
+    topic: "ch30-s03-industrial-management"
+    role: "key_term"
+    loc: "第30章 L315"
+    desc: "纺织和烟草等机械化企业重视泰勒及法约尔效率论，工程师组织生产线的知识助力进口替代。"
+    trans: {name_original: "Scientific management in Colombian industry", name_zh: "哥伦比亚工业的科学管理取向", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"读物": "科学管理原理、工业管理论"}
+    tags: [ch30, term]
+    rel:
+      - ["publications/principles-of-scientific-management.md", "associated_work", "1910年展览后的几年中，工厂数量持续增长。虽然麦德林的哥伦比亚烟草公司（Compañía Colombiana de Tabaco）是机械化程度最高的公司之一，但机械化程度高的大部分还是纺织工厂。不过，工业化很零散，并主要集中在大型城市，特别是波哥大和麦德林。随着工厂数量的增加，手工艺人阶级衰退，并被工厂工人取代。实业家对美国和法国提高效率的论著尤其感兴趣，如弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的《科学管理原理》（Principles of Scientific Management）和亨利·法约尔（Henri Fayol）关于工业管理的论述。", "第30章 L315"]
+    note: "本关系只描述相关效率论著的内容作用，不声称所有企业统一按同一制度执行。"
+
+  - slug: "colombia-craft-technical-education"
+    type: "term"
+    title: "哥伦比亚工艺与技术教育摇摆"
+    en: "Colombian craft and technical education"
+    sub_type: "design_concept"
+    sec: "ch30.S03"
+    topic: "ch30-s03-craft-training"
+    role: "key_term"
+    loc: "第30章 L323"
+    desc: "19世纪以来工艺贸易学校在传统铁木裁剪、艺术手工与现代力学建筑课程之间摇摆，反映工业需求尚未稳定。"
+    trans: {name_original: "Colombian craft and technical education", name_zh: "哥伦比亚工艺与技术教育摇摆", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"课程": "铁木工、裁剪、力学、陶器、珠宝、皮革"}
+    tags: [ch30, term]
+    note: ""
+
+  - slug: "escuela-decorativas-industriales-bogota"
+    type: "institution"
+    title: "波哥大装饰工业艺术专业学校"
+    en: "Escuela Profesional de Artes Decorativas e Industriales"
+    sub_type: "organization"
+    sec: "ch30.S03"
+    topic: "ch30-s03-craft-training"
+    role: "key_institution"
+    loc: "第30章 L325"
+    desc: "1904年创办，按欧洲装饰艺术路线教授银器、陶瓷、金工和雕刻，由圣塔·马利亚主持至1911年。"
+    trans: {name_original: "Escuela Profesional de Artes Decorativas e Industriales", name_zh: "波哥大装饰工业艺术专业学校", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1904"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/andres-santa-maria.md", "created_by", "随后，1904年，雷耶斯总统在波哥大成立了装饰工业艺术专业学校（Escuela Profesional de Artes Decorativas e Industriales）。他们的课程是遵循欧洲装饰艺术学校的传统路线设置的，包括银器、陶瓷、金属制品、木雕和石雕。学校的创始人和第一任校长是画家安德烈斯·德·圣塔·马利亚（Andrés de Santa Maria, 1860—1945），他在法国学习艺术多年，深受印象派的影响。圣塔·马利亚一直担任该校的校长，直到1911年返回欧洲为止。此外，为准备在家工作的妇女而建立的专业院校也出现了。", "第30章 L325"]
+    note: ""
+
+  - slug: "andres-santa-maria"
+    type: "person"
+    title: "安德烈斯·德·圣塔·马利亚"
+    en: "Andrés de Santa Maria"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-craft-training"
+    role: "key_person"
+    loc: "第30章 L325"
+    desc: "长期在法国学艺术、受印象派影响的画家，创办并主持波哥大装饰工业艺术学校。"
+    trans: {name_original: "Andrés de Santa Maria", name_zh: "安德烈斯·德·圣塔·马利亚", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1860–1945"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/escuela-decorativas-industriales-bogota.md", "creator_of", "随后，1904年，雷耶斯总统在波哥大成立了装饰工业艺术专业学校（Escuela Profesional de Artes Decorativas e Industriales）。他们的课程是遵循欧洲装饰艺术学校的传统路线设置的，包括银器、陶瓷、金属制品、木雕和石雕。学校的创始人和第一任校长是画家安德烈斯·德·圣塔·马利亚（Andrés de Santa Maria, 1860—1945），他在法国学习艺术多年，深受印象派的影响。圣塔·马利亚一直担任该校的校长，直到1911年返回欧洲为止。此外，为准备在家工作的妇女而建立的专业院校也出现了。", "第30章 L325"]
+    note: ""
+
+  - slug: "medellin-fine-arts-school"
+    type: "institution"
+    title: "麦德林美术学院"
+    en: "Medellín School of Fine Arts"
+    sub_type: "organization"
+    sec: "ch30.S03"
+    topic: "ch30-s03-graphic-artists"
+    role: "key_institution"
+    loc: "第30章 L329"
+    desc: "1910年成立，培养伦多、墨西亚、波萨达·埃切维里和维莱兹等商业艺术先驱。"
+    trans: {name_original: "Medellín School of Fine Arts", name_zh: "麦德林美术学院", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"成立": "1910"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/ricardo-rendon.md", "associated_person", "大部分哥伦比亚早期平面设计师、广告艺术家、漫画家和插画家都是按照画家的模式接受训练。其中一部分人曾在创办于1910年的麦德林美术学院学习，包括里卡多·伦多（Ricardo Rendón, 1894—1931）、佩佩·墨西亚（Pepe Mexía, 1895—1978）、何塞·波萨达·埃切维里（José Posada Echeverri, 1906—1952）和埃拉迪奥·维莱兹（Eladio Vélez, 1897—1967）等。伦多和墨西亚都是“洛斯·潘尼达斯”（Los Panidas）的创始人。“洛斯·潘尼达斯”是一个以牧神潘（god Pan）之名来命名的组织，它拥护各种艺术、文学和哲学的最新观点，1915年《潘尼达斯评论》（Revista las Panidas）出版时，该组织达到了顶峰。虽然存在时间短，但它对哥伦比亚艺术和文学新趋势的发展产生了强烈影响。其他的商业艺术家则在于1886年成立的波哥大美术学院学习。", "第30章 L329"]
+      - ["persons/pepe-mexia.md", "associated_person", "大部分哥伦比亚早期平面设计师、广告艺术家、漫画家和插画家都是按照画家的模式接受训练。其中一部分人曾在创办于1910年的麦德林美术学院学习，包括里卡多·伦多（Ricardo Rendón, 1894—1931）、佩佩·墨西亚（Pepe Mexía, 1895—1978）、何塞·波萨达·埃切维里（José Posada Echeverri, 1906—1952）和埃拉迪奥·维莱兹（Eladio Vélez, 1897—1967）等。伦多和墨西亚都是“洛斯·潘尼达斯”（Los Panidas）的创始人。“洛斯·潘尼达斯”是一个以牧神潘（god Pan）之名来命名的组织，它拥护各种艺术、文学和哲学的最新观点，1915年《潘尼达斯评论》（Revista las Panidas）出版时，该组织达到了顶峰。虽然存在时间短，但它对哥伦比亚艺术和文学新趋势的发展产生了强烈影响。其他的商业艺术家则在于1886年成立的波哥大美术学院学习。", "第30章 L329"]
+      - ["persons/jose-posada-echeverri.md", "associated_person", "大部分哥伦比亚早期平面设计师、广告艺术家、漫画家和插画家都是按照画家的模式接受训练。其中一部分人曾在创办于1910年的麦德林美术学院学习，包括里卡多·伦多（Ricardo Rendón, 1894—1931）、佩佩·墨西亚（Pepe Mexía, 1895—1978）、何塞·波萨达·埃切维里（José Posada Echeverri, 1906—1952）和埃拉迪奥·维莱兹（Eladio Vélez, 1897—1967）等。伦多和墨西亚都是“洛斯·潘尼达斯”（Los Panidas）的创始人。“洛斯·潘尼达斯”是一个以牧神潘（god Pan）之名来命名的组织，它拥护各种艺术、文学和哲学的最新观点，1915年《潘尼达斯评论》（Revista las Panidas）出版时，该组织达到了顶峰。虽然存在时间短，但它对哥伦比亚艺术和文学新趋势的发展产生了强烈影响。其他的商业艺术家则在于1886年成立的波哥大美术学院学习。", "第30章 L329"]
+    note: ""
+
+  - slug: "ricardo-rendon"
+    type: "person"
+    title: "里卡多·伦多"
+    en: "Ricardo Rendón"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-graphic-artists"
+    role: "key_person"
+    loc: "第30章 L329"
+    desc: "画家训练出身的商业艺术家与政治漫画家，洛斯·潘尼达斯创始人，1925年设计Pielroja烟包装。"
+    trans: {name_original: "Ricardo Rendón", name_zh: "里卡多·伦多", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1894–1931"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/los-panidas.md", "creator_of", "大部分哥伦比亚早期平面设计师、广告艺术家、漫画家和插画家都是按照画家的模式接受训练。其中一部分人曾在创办于1910年的麦德林美术学院学习，包括里卡多·伦多（Ricardo Rendón, 1894—1931）、佩佩·墨西亚（Pepe Mexía, 1895—1978）、何塞·波萨达·埃切维里（José Posada Echeverri, 1906—1952）和埃拉迪奥·维莱兹（Eladio Vélez, 1897—1967）等。伦多和墨西亚都是“洛斯·潘尼达斯”（Los Panidas）的创始人。“洛斯·潘尼达斯”是一个以牧神潘（god Pan）之名来命名的组织，它拥护各种艺术、文学和哲学的最新观点，1915年《潘尼达斯评论》（Revista las Panidas）出版时，该组织达到了顶峰。虽然存在时间短，但它对哥伦比亚艺术和文学新趋势的发展产生了强烈影响。其他的商业艺术家则在于1886年成立的波哥大美术学院学习。", "第30章 L329"]
+      - ["works/pielroja-packaging.md", "creator_of", "1925年，柯塔巴科聘请里卡多·伦多为一个全新的卷烟品牌“北美印第安人”（Pielroja）设计包装。伦多绘制了一名戴着羽毛头饰的美国印第安人的形象，这个形象也被广泛应用于其他产品品牌，特别是在美国。然而，比作为广告艺术家更为重要是，伦多也是20世纪20年代哥伦比亚最具争议的政治漫画家。他的作品翔实记录了那个时代该国的政治和社会生活。", "第30章 L335"]
+    note: ""
+
+  - slug: "pepe-mexia"
+    type: "person"
+    title: "佩佩·墨西亚"
+    en: "Pepe Mexía"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-graphic-artists"
+    role: "key_person"
+    loc: "第30章 L329"
+    desc: "洛斯·潘尼达斯创始艺术家，1925年以怪诞线描和漫画对话为弗里斯克拉设计广告，呈现新的现代风格。"
+    trans: {name_original: "Pepe Mexía", name_zh: "佩佩·墨西亚", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1895–1978"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/los-panidas.md", "creator_of", "大部分哥伦比亚早期平面设计师、广告艺术家、漫画家和插画家都是按照画家的模式接受训练。其中一部分人曾在创办于1910年的麦德林美术学院学习，包括里卡多·伦多（Ricardo Rendón, 1894—1931）、佩佩·墨西亚（Pepe Mexía, 1895—1978）、何塞·波萨达·埃切维里（José Posada Echeverri, 1906—1952）和埃拉迪奥·维莱兹（Eladio Vélez, 1897—1967）等。伦多和墨西亚都是“洛斯·潘尼达斯”（Los Panidas）的创始人。“洛斯·潘尼达斯”是一个以牧神潘（god Pan）之名来命名的组织，它拥护各种艺术、文学和哲学的最新观点，1915年《潘尼达斯评论》（Revista las Panidas）出版时，该组织达到了顶峰。虽然存在时间短，但它对哥伦比亚艺术和文学新趋势的发展产生了强烈影响。其他的商业艺术家则在于1886年成立的波哥大美术学院学习。", "第30章 L329"]
+      - ["works/freskola-ad.md", "creator_of", "同样在 1925 年，另一家制造软饮料的麦德林公司珀斯托博恩（Postobón），雇佣了佩佩·墨西亚为其新产品弗里斯克拉(Freskola)制作广告。墨西亚创造了一个怪诞的广告，以线条勾勒出的两名男子各自坐在一张咖啡桌旁，其中一人桌上放着四瓶这种新饮料。该广告中还加入了一条漫画风格的台词，来鼓吹弗里斯克拉是一种在过量饮酒后能起醒酒作用的饮料。", "第30章 L337"]
+    note: ""
+
+  - slug: "jose-posada-echeverri"
+    type: "person"
+    title: "何塞·波萨达·埃切维里"
+    en: "José Posada Echeverri"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-graphic-artists"
+    role: "key_person"
+    loc: "第30章 L333"
+    desc: "1924年起长期担任柯塔巴科艺术总监的画家插画家，兼做多刊插图，将法国时尚线条与象征性元素结合。"
+    trans: {name_original: "José Posada Echeverri", name_zh: "何塞·波萨达·埃切维里", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"生卒": "1906–1952", "源年疑点": "在职40余年与卒年不协调"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/coltabaco.md", "associated_institution", "20世纪20年代，广告变得更加艺术化，哥伦比亚企业的标志和包装也是如此。这一时期，哥伦比亚出现了第一家广告公司。广告艺术家中的领军人物包括里卡多·伦多和佩佩·墨西亚，这时两人已经从麦德林搬到了波哥大。1924年，之前那家被称为哥伦比亚烟草公司的麦德林烟草公司柯塔巴科（Coltabaco），创建了一个广告部，画家、插画师兼漫画家何塞·波萨达·埃切维里被委任为艺术总监。波萨达·埃切维里在职的40多年期间，也为许多出版物如《图形》《明晰》《科洛莫斯》《静物》（El Bodegón）和《潘》（Pan）制作插画。波萨达·埃切维里的风格类似于吉尔特、乔治·莱皮佩（Georges Lepape）和其他为法国时尚杂志绘画的艺术家，尽管他有时会在自己的绘画中添加一些神秘元素，让人联想起象征主义和新艺术风格。", "第30章 L333"]
+      - ["publications/el-grafico-colombia.md", "illustrator_of", "20世纪20年代，广告变得更加艺术化，哥伦比亚企业的标志和包装也是如此。这一时期，哥伦比亚出现了第一家广告公司。广告艺术家中的领军人物包括里卡多·伦多和佩佩·墨西亚，这时两人已经从麦德林搬到了波哥大。1924年，之前那家被称为哥伦比亚烟草公司的麦德林烟草公司柯塔巴科（Coltabaco），创建了一个广告部，画家、插画师兼漫画家何塞·波萨达·埃切维里被委任为艺术总监。波萨达·埃切维里在职的40多年期间，也为许多出版物如《图形》《明晰》《科洛莫斯》《静物》（El Bodegón）和《潘》（Pan）制作插画。波萨达·埃切维里的风格类似于吉尔特、乔治·莱皮佩（Georges Lepape）和其他为法国时尚杂志绘画的艺术家，尽管他有时会在自己的绘画中添加一些神秘元素，让人联想起象征主义和新艺术风格。", "第30章 L333"]
+      - ["publications/cromos.md", "illustrator_of", "20世纪20年代，广告变得更加艺术化，哥伦比亚企业的标志和包装也是如此。这一时期，哥伦比亚出现了第一家广告公司。广告艺术家中的领军人物包括里卡多·伦多和佩佩·墨西亚，这时两人已经从麦德林搬到了波哥大。1924年，之前那家被称为哥伦比亚烟草公司的麦德林烟草公司柯塔巴科（Coltabaco），创建了一个广告部，画家、插画师兼漫画家何塞·波萨达·埃切维里被委任为艺术总监。波萨达·埃切维里在职的40多年期间，也为许多出版物如《图形》《明晰》《科洛莫斯》《静物》（El Bodegón）和《潘》（Pan）制作插画。波萨达·埃切维里的风格类似于吉尔特、乔治·莱皮佩（Georges Lepape）和其他为法国时尚杂志绘画的艺术家，尽管他有时会在自己的绘画中添加一些神秘元素，让人联想起象征主义和新艺术风格。", "第30章 L333"]
+    note: "原文40余年任职与所列生卒存在矛盾，保留疑点，不据此补出离职年。"
+
+  - slug: "eladio-velez"
+    type: "person"
+    title: "埃拉迪奥·维莱兹"
+    en: "Eladio Vélez"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-graphic-artists"
+    role: "key_person"
+    loc: "第30章 L329"
+    desc: "在麦德林美术学院学习、参与哥伦比亚早期商业图形的画家。"
+    trans: {name_original: "Eladio Vélez", name_zh: "埃拉迪奥·维莱兹", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1897–1967"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/medellin-fine-arts-school.md", "associated_institution", "大部分哥伦比亚早期平面设计师、广告艺术家、漫画家和插画家都是按照画家的模式接受训练。其中一部分人曾在创办于1910年的麦德林美术学院学习，包括里卡多·伦多（Ricardo Rendón, 1894—1931）、佩佩·墨西亚（Pepe Mexía, 1895—1978）、何塞·波萨达·埃切维里（José Posada Echeverri, 1906—1952）和埃拉迪奥·维莱兹（Eladio Vélez, 1897—1967）等。伦多和墨西亚都是“洛斯·潘尼达斯”（Los Panidas）的创始人。“洛斯·潘尼达斯”是一个以牧神潘（god Pan）之名来命名的组织，它拥护各种艺术、文学和哲学的最新观点，1915年《潘尼达斯评论》（Revista las Panidas）出版时，该组织达到了顶峰。虽然存在时间短，但它对哥伦比亚艺术和文学新趋势的发展产生了强烈影响。其他的商业艺术家则在于1886年成立的波哥大美术学院学习。", "第30章 L329"]
+    note: ""
+
+  - slug: "los-panidas"
+    type: "institution"
+    title: "洛斯·潘尼达斯"
+    en: "Los Panidas"
+    sub_type: "organization"
+    sec: "ch30.S03"
+    topic: "ch30-s03-graphic-artists"
+    role: "key_institution"
+    loc: "第30章 L329"
+    desc: "以牧神潘命名、支持艺术文学哲学新观念的团体，1915年通过潘尼达斯评论达到活跃高峰。"
+    trans: {name_original: "Los Panidas", name_zh: "洛斯·潘尼达斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/ricardo-rendon.md", "created_by", "大部分哥伦比亚早期平面设计师、广告艺术家、漫画家和插画家都是按照画家的模式接受训练。其中一部分人曾在创办于1910年的麦德林美术学院学习，包括里卡多·伦多（Ricardo Rendón, 1894—1931）、佩佩·墨西亚（Pepe Mexía, 1895—1978）、何塞·波萨达·埃切维里（José Posada Echeverri, 1906—1952）和埃拉迪奥·维莱兹（Eladio Vélez, 1897—1967）等。伦多和墨西亚都是“洛斯·潘尼达斯”（Los Panidas）的创始人。“洛斯·潘尼达斯”是一个以牧神潘（god Pan）之名来命名的组织，它拥护各种艺术、文学和哲学的最新观点，1915年《潘尼达斯评论》（Revista las Panidas）出版时，该组织达到了顶峰。虽然存在时间短，但它对哥伦比亚艺术和文学新趋势的发展产生了强烈影响。其他的商业艺术家则在于1886年成立的波哥大美术学院学习。", "第30章 L329"]
+      - ["persons/pepe-mexia.md", "created_by", "大部分哥伦比亚早期平面设计师、广告艺术家、漫画家和插画家都是按照画家的模式接受训练。其中一部分人曾在创办于1910年的麦德林美术学院学习，包括里卡多·伦多（Ricardo Rendón, 1894—1931）、佩佩·墨西亚（Pepe Mexía, 1895—1978）、何塞·波萨达·埃切维里（José Posada Echeverri, 1906—1952）和埃拉迪奥·维莱兹（Eladio Vélez, 1897—1967）等。伦多和墨西亚都是“洛斯·潘尼达斯”（Los Panidas）的创始人。“洛斯·潘尼达斯”是一个以牧神潘（god Pan）之名来命名的组织，它拥护各种艺术、文学和哲学的最新观点，1915年《潘尼达斯评论》（Revista las Panidas）出版时，该组织达到了顶峰。虽然存在时间短，但它对哥伦比亚艺术和文学新趋势的发展产生了强烈影响。其他的商业艺术家则在于1886年成立的波哥大美术学院学习。", "第30章 L329"]
+      - ["publications/revista-panidas.md", "associated_work", "大部分哥伦比亚早期平面设计师、广告艺术家、漫画家和插画家都是按照画家的模式接受训练。其中一部分人曾在创办于1910年的麦德林美术学院学习，包括里卡多·伦多（Ricardo Rendón, 1894—1931）、佩佩·墨西亚（Pepe Mexía, 1895—1978）、何塞·波萨达·埃切维里（José Posada Echeverri, 1906—1952）和埃拉迪奥·维莱兹（Eladio Vélez, 1897—1967）等。伦多和墨西亚都是“洛斯·潘尼达斯”（Los Panidas）的创始人。“洛斯·潘尼达斯”是一个以牧神潘（god Pan）之名来命名的组织，它拥护各种艺术、文学和哲学的最新观点，1915年《潘尼达斯评论》（Revista las Panidas）出版时，该组织达到了顶峰。虽然存在时间短，但它对哥伦比亚艺术和文学新趋势的发展产生了强烈影响。其他的商业艺术家则在于1886年成立的波哥大美术学院学习。", "第30章 L329"]
+    note: ""
+
+  - slug: "revista-panidas"
+    type: "publication"
+    title: "《潘尼达斯评论》"
+    en: "Revista las Panidas"
+    sub_type: "publication"
+    sec: "ch30.S03"
+    topic: "ch30-s03-graphic-artists"
+    role: "key_publication"
+    loc: "第30章 L329"
+    desc: "1915年出版的短命评论刊物，对哥伦比亚艺术和文学新趋势产生影响。"
+    trans: {name_original: "Revista las Panidas", name_zh: "潘尼达斯评论", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"年份": "1915"}
+    tags: [ch30, publication]
+    rel:
+      - ["institutions/los-panidas.md", "associated_institution", "大部分哥伦比亚早期平面设计师、广告艺术家、漫画家和插画家都是按照画家的模式接受训练。其中一部分人曾在创办于1910年的麦德林美术学院学习，包括里卡多·伦多（Ricardo Rendón, 1894—1931）、佩佩·墨西亚（Pepe Mexía, 1895—1978）、何塞·波萨达·埃切维里（José Posada Echeverri, 1906—1952）和埃拉迪奥·维莱兹（Eladio Vélez, 1897—1967）等。伦多和墨西亚都是“洛斯·潘尼达斯”（Los Panidas）的创始人。“洛斯·潘尼达斯”是一个以牧神潘（god Pan）之名来命名的组织，它拥护各种艺术、文学和哲学的最新观点，1915年《潘尼达斯评论》（Revista las Panidas）出版时，该组织达到了顶峰。虽然存在时间短，但它对哥伦比亚艺术和文学新趋势的发展产生了强烈影响。其他的商业艺术家则在于1886年成立的波哥大美术学院学习。", "第30章 L329"]
+    note: ""
+
+  - slug: "el-grafico-colombia"
+    type: "publication"
+    title: "《图形》（哥伦比亚）"
+    en: "El Gráfico"
+    sub_type: "publication"
+    sec: "ch30.S03"
+    topic: "ch30-s03-graphic-artists"
+    role: "key_publication"
+    loc: "第30章 L331"
+    desc: "1910年波哥大创办的周刊，以促进广告应用为目的之一，连接画家插画家和商业传播。"
+    trans: {name_original: "El Gráfico", name_zh: "图形》（哥伦比亚）", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"创刊": "1910"}
+    tags: [ch30, publication]
+    note: ""
+
+  - slug: "el-tiempo-colombia"
+    type: "publication"
+    title: "《天气》"
+    en: "El Tiempo"
+    sub_type: "publication"
+    sec: "ch30.S03"
+    topic: "ch30-s03-graphic-artists"
+    role: "key_publication"
+    loc: "第30章 L331"
+    desc: "1911年波哥大首次出版的报纸，为广告与周日插画提供主要平台。"
+    trans: {name_original: "El Tiempo", name_zh: "天气", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1911"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/sergio-trujillo-magnenat.md", "illustrated_by", "特鲁希略·马格纳特是波哥大平面设计师先驱，不仅是因为他使用的各类插画和字体风格，也是因其从事的项目范围。从1931年开始，特鲁希略担任《天气》的周日副刊的插画家，并兼任文化杂志《印度杂志》（Revista de las Indias）的艺术总监，这本杂志是教育部在1936年到1938年之间出版的。特鲁希略·马格纳特为这本杂志设计了清晰的印刷封面及内页，尤其是那些精选诗歌。特鲁希略对于现代字体特别感兴趣，这一点在其排版设计中表现得尤为明显。他也是由教育部出版的儿童杂志《铃铃》（Rin Rin）的艺术总监、插画家和设计师。这份杂志像《印度杂志》一样，于1936年至1938年发行，存在时间很短，却是阿尔瓦罗·梅迪纳眼中当时最好的儿童杂志。", "第30章 L347"]
+    note: ""
+
+  - slug: "cromos"
+    type: "publication"
+    title: "《科洛莫斯》"
+    en: "Cromos"
+    sub_type: "publication"
+    sec: "ch30.S03"
+    topic: "ch30-s03-graphic-artists"
+    role: "key_publication"
+    loc: "第30章 L331"
+    desc: "1916年创刊的插画杂志，封面复制本国及欧洲艺术，也刊载斯堪多洛格里克等人的现代插画。"
+    trans: {name_original: "Cromos", name_zh: "科洛莫斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1916"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/coriolano-leudo.md", "associated_person", "1910年，周刊《图形》（El Grafico）在波哥大发行，其目的之一是促进广告的应用。早期广告刊登在大都市报纸上，特别是1911年首次在波哥大出版的报纸《天气》（El Tiempo）。广告也出现在一本成立于1916年的早期插画杂志《科洛莫斯》（Cromos）上。《科洛莫斯》的编辑通常会复制哥伦比亚和欧洲艺术家的作品作为杂志封面，第一个被使用的作品来自科里奥拉诺·雷多（Coriolano Leudo, 1866—1957）。他是一名杰出的波哥大画家，也是波哥大美术学院第一批教授之一。雷多还是一位插画家，其作品包括被广泛使用的批评酒类消费的政府教科书插图等。1926年，从意大利抵达波哥大的意大利艺术家里纳尔多·斯堪多洛格里克（Rinaldo Scandroglio，生卒不详）也为《科洛莫斯》创作了大量插图，其中不少绘画借鉴了立体派和未来主义的先例。", "第30章 L331"]
+      - ["persons/rinaldo-scandroglio.md", "illustrated_by", "1910年，周刊《图形》（El Grafico）在波哥大发行，其目的之一是促进广告的应用。早期广告刊登在大都市报纸上，特别是1911年首次在波哥大出版的报纸《天气》（El Tiempo）。广告也出现在一本成立于1916年的早期插画杂志《科洛莫斯》（Cromos）上。《科洛莫斯》的编辑通常会复制哥伦比亚和欧洲艺术家的作品作为杂志封面，第一个被使用的作品来自科里奥拉诺·雷多（Coriolano Leudo, 1866—1957）。他是一名杰出的波哥大画家，也是波哥大美术学院第一批教授之一。雷多还是一位插画家，其作品包括被广泛使用的批评酒类消费的政府教科书插图等。1926年，从意大利抵达波哥大的意大利艺术家里纳尔多·斯堪多洛格里克（Rinaldo Scandroglio，生卒不详）也为《科洛莫斯》创作了大量插图，其中不少绘画借鉴了立体派和未来主义的先例。", "第30章 L331"]
+    note: ""
+
+  - slug: "coriolano-leudo"
+    type: "person"
+    title: "科里奥拉诺·雷多"
+    en: "Coriolano Leudo"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-graphic-artists"
+    role: "key_person"
+    loc: "第30章 L331"
+    desc: "波哥大画家与学院教授，作品被用于科洛莫斯首个封面，也绘制反酒类消费政府教科书插图。"
+    trans: {name_original: "Coriolano Leudo", name_zh: "科里奥拉诺·雷多", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1866–1957"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/cromos.md", "associated_work", "1910年，周刊《图形》（El Grafico）在波哥大发行，其目的之一是促进广告的应用。早期广告刊登在大都市报纸上，特别是1911年首次在波哥大出版的报纸《天气》（El Tiempo）。广告也出现在一本成立于1916年的早期插画杂志《科洛莫斯》（Cromos）上。《科洛莫斯》的编辑通常会复制哥伦比亚和欧洲艺术家的作品作为杂志封面，第一个被使用的作品来自科里奥拉诺·雷多（Coriolano Leudo, 1866—1957）。他是一名杰出的波哥大画家，也是波哥大美术学院第一批教授之一。雷多还是一位插画家，其作品包括被广泛使用的批评酒类消费的政府教科书插图等。1926年，从意大利抵达波哥大的意大利艺术家里纳尔多·斯堪多洛格里克（Rinaldo Scandroglio，生卒不详）也为《科洛莫斯》创作了大量插图，其中不少绘画借鉴了立体派和未来主义的先例。", "第30章 L331"]
+    note: ""
+
+  - slug: "rinaldo-scandroglio"
+    type: "person"
+    title: "里纳尔多·斯堪多洛格里克"
+    en: "Rinaldo Scandroglio"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-graphic-artists"
+    role: "key_person"
+    loc: "第30章 L331"
+    desc: "1926年到波哥大的意大利艺术家，为科洛莫斯创作借鉴立体主义和未来主义的插图。"
+    trans: {name_original: "Rinaldo Scandroglio", name_zh: "里纳尔多·斯堪多洛格里克", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/cromos.md", "illustrator_of", "1910年，周刊《图形》（El Grafico）在波哥大发行，其目的之一是促进广告的应用。早期广告刊登在大都市报纸上，特别是1911年首次在波哥大出版的报纸《天气》（El Tiempo）。广告也出现在一本成立于1916年的早期插画杂志《科洛莫斯》（Cromos）上。《科洛莫斯》的编辑通常会复制哥伦比亚和欧洲艺术家的作品作为杂志封面，第一个被使用的作品来自科里奥拉诺·雷多（Coriolano Leudo, 1866—1957）。他是一名杰出的波哥大画家，也是波哥大美术学院第一批教授之一。雷多还是一位插画家，其作品包括被广泛使用的批评酒类消费的政府教科书插图等。1926年，从意大利抵达波哥大的意大利艺术家里纳尔多·斯堪多洛格里克（Rinaldo Scandroglio，生卒不详）也为《科洛莫斯》创作了大量插图，其中不少绘画借鉴了立体派和未来主义的先例。", "第30章 L331"]
+    note: ""
+
+  - slug: "pielroja-packaging"
+    type: "work"
+    title: "北美印第安人香烟包装"
+    en: "Pielroja"
+    sub_type: "design_work"
+    sec: "ch30.S03"
+    topic: "ch30-s03-graphic-artists"
+    role: "key_work"
+    loc: "第30章 L335"
+    desc: "伦多1925年为柯塔巴科设计的羽毛头饰北美印第安人形象包装。"
+    trans: {name_original: "Pielroja", name_zh: "北美印第安人香烟包装", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"设计": "1925"}
+    tags: [ch30, work]
+    rel:
+      - ["persons/ricardo-rendon.md", "created_by", "1925年，柯塔巴科聘请里卡多·伦多为一个全新的卷烟品牌“北美印第安人”（Pielroja）设计包装。伦多绘制了一名戴着羽毛头饰的美国印第安人的形象，这个形象也被广泛应用于其他产品品牌，特别是在美国。然而，比作为广告艺术家更为重要是，伦多也是20世纪20年代哥伦比亚最具争议的政治漫画家。他的作品翔实记录了那个时代该国的政治和社会生活。", "第30章 L335"]
+      - ["institutions/coltabaco.md", "commissioned_by", "1925年，柯塔巴科聘请里卡多·伦多为一个全新的卷烟品牌“北美印第安人”（Pielroja）设计包装。伦多绘制了一名戴着羽毛头饰的美国印第安人的形象，这个形象也被广泛应用于其他产品品牌，特别是在美国。然而，比作为广告艺术家更为重要是，伦多也是20世纪20年代哥伦比亚最具争议的政治漫画家。他的作品翔实记录了那个时代该国的政治和社会生活。", "第30章 L335"]
+    note: ""
+
+  - slug: "postobon"
+    type: "institution"
+    title: "珀斯托博恩饮料公司"
+    en: "Postobón"
+    sub_type: "organization"
+    sec: "ch30.S03"
+    topic: "ch30-s03-advertising"
+    role: "key_institution"
+    loc: "第30章 L337"
+    desc: "麦德林软饮料企业，1925年聘墨西亚为新饮料弗里斯克拉制作广告。"
+    trans: {name_original: "Postobón", name_zh: "珀斯托博恩饮料公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/pepe-mexia.md", "commissioner_of", "同样在 1925 年，另一家制造软饮料的麦德林公司珀斯托博恩（Postobón），雇佣了佩佩·墨西亚为其新产品弗里斯克拉(Freskola)制作广告。墨西亚创造了一个怪诞的广告，以线条勾勒出的两名男子各自坐在一张咖啡桌旁，其中一人桌上放着四瓶这种新饮料。该广告中还加入了一条漫画风格的台词，来鼓吹弗里斯克拉是一种在过量饮酒后能起醒酒作用的饮料。", "第30章 L337"]
+    note: ""
+
+  - slug: "freskola-ad"
+    type: "work"
+    title: "弗里斯克拉线描对话广告"
+    en: "Freskola advertisement"
+    sub_type: "design_work"
+    sec: "ch30.S03"
+    topic: "ch30-s03-advertising"
+    role: "key_work"
+    loc: "第30章 L337"
+    desc: "墨西亚以两个咖啡桌旁男子、四瓶饮料和漫画对话宣传新饮料的醒酒功能，成为早期现代广告例证。"
+    trans: {name_original: "Freskola advertisement", name_zh: "弗里斯克拉线描对话广告", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"年份": "1925"}
+    tags: [ch30, work]
+    rel:
+      - ["persons/pepe-mexia.md", "created_by", "同样在 1925 年，另一家制造软饮料的麦德林公司珀斯托博恩（Postobón），雇佣了佩佩·墨西亚为其新产品弗里斯克拉(Freskola)制作广告。墨西亚创造了一个怪诞的广告，以线条勾勒出的两名男子各自坐在一张咖啡桌旁，其中一人桌上放着四瓶这种新饮料。该广告中还加入了一条漫画风格的台词，来鼓吹弗里斯克拉是一种在过量饮酒后能起醒酒作用的饮料。", "第30章 L337"]
+      - ["institutions/postobon.md", "commissioned_by", "同样在 1925 年，另一家制造软饮料的麦德林公司珀斯托博恩（Postobón），雇佣了佩佩·墨西亚为其新产品弗里斯克拉(Freskola)制作广告。墨西亚创造了一个怪诞的广告，以线条勾勒出的两名男子各自坐在一张咖啡桌旁，其中一人桌上放着四瓶这种新饮料。该广告中还加入了一条漫画风格的台词，来鼓吹弗里斯克拉是一种在过量饮酒后能起醒酒作用的饮料。", "第30章 L337"]
+    note: "醒酒是广告主张，未当作实际功效证实。"
+
+  - slug: "pan-colombia"
+    type: "publication"
+    title: "《潘》（哥伦比亚）"
+    en: "Pan"
+    sub_type: "publication"
+    sec: "ch30.S03"
+    topic: "ch30-s03-advertising"
+    role: "key_publication"
+    loc: "第30章 L339"
+    desc: "1935年开始发行的文化杂志，刊登采用装饰艺术字和抽象装饰的广告。"
+    trans: {name_original: "Pan", name_zh: "潘》（哥伦比亚）", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"创刊": "1935"}
+    tags: [ch30, publication]
+    note: ""
+
+  - slug: "luis-eduardo-vieco"
+    type: "person"
+    title: "路易斯·爱德华多·维科"
+    en: "Luis Eduardo Vieco"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-advertising"
+    role: "key_person"
+    loc: "第30章 L341"
+    desc: "受哥伦比亚企业委托参与标识、企业广告等视觉设计的麦德林艺术家。"
+    trans: {name_original: "Luis Eduardo Vieco", name_zh: "路易斯·爱德华多·维科", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1882–1955"}
+    tags: [ch30, person]
+    note: ""
+
+  - slug: "humberto-chavez"
+    type: "person"
+    title: "亨伯托·查韦斯"
+    en: "Humberto Chávez"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-advertising"
+    role: "key_person"
+    loc: "第30章 L341"
+    desc: "受哥伦比亚企业委托参与标识、企业广告等视觉设计的麦德林艺术家。"
+    trans: {name_original: "Humberto Chávez", name_zh: "亨伯托·查韦斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1891–1971"}
+    tags: [ch30, person]
+    note: ""
+
+  - slug: "bolivarian-games-1938"
+    type: "event"
+    title: "首届玻利瓦尔运动会"
+    en: "Juegos Deportivos Bolivarianos"
+    sub_type: "historical_event"
+    sec: "ch30.S03"
+    topic: "ch30-s03-posters-government"
+    role: "key_event"
+    loc: "第30章 L343"
+    desc: "1938年举办的南美北部地区体育赛事，与波哥大建城400周年重合，为现代体育海报提供项目。"
+    trans: {name_original: "Juegos Deportivos Bolivarianos", name_zh: "首届玻利瓦尔运动会", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"年份": "1938"}
+    tags: [ch30, event]
+    note: ""
+
+  - slug: "sergio-trujillo-magnenat"
+    type: "person"
+    title: "塞尔吉奥·特鲁希略·马格纳特"
+    en: "Sergio Trujillo Magnenat"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-posters-government"
+    role: "key_person"
+    loc: "第30章 L345"
+    desc: "波哥大美术学院出身的画家与装饰艺术教员，以体育海报、现代字形、教育部及儿童刊物构成广泛平面设计实践。"
+    trans: {name_original: "Sergio Trujillo Magnenat", name_zh: "塞尔吉奥·特鲁希略·马格纳特", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1911–1999"}
+    tags: [ch30, person]
+    rel:
+      - ["works/bolivarian-games-posters.md", "creator_of", "被选为创作同时纪念比赛和波哥大成立的一系列海报的艺术家是塞尔吉奥·特鲁希略·马格纳特（Sergio Trujillo Magnenat, 1911—1999）。他曾是波哥大美术学院学绘画的学生，后来任学校装饰艺术课程主任。特鲁希略·马格纳特的系列海报描绘了富有肌肉的男女运动员积极从事各种体育赛事。海报风格的参考范围涵盖路德维希·霍尔文（Ludwig Hohlwein）到法国的时尚插图。虽然两者特色鲜明，但从绘画风格的力量感，以及他们都试图将运动员的图像和标志着这项赛事和波哥大纪念日的刚劲字体两者整体化来看，两者是相似的。", "第30章 L345"]
+      - ["publications/revista-indias.md", "associated_work", "特鲁希略·马格纳特是波哥大平面设计师先驱，不仅是因为他使用的各类插画和字体风格，也是因其从事的项目范围。从1931年开始，特鲁希略担任《天气》的周日副刊的插画家，并兼任文化杂志《印度杂志》（Revista de las Indias）的艺术总监，这本杂志是教育部在1936年到1938年之间出版的。特鲁希略·马格纳特为这本杂志设计了清晰的印刷封面及内页，尤其是那些精选诗歌。特鲁希略对于现代字体特别感兴趣，这一点在其排版设计中表现得尤为明显。他也是由教育部出版的儿童杂志《铃铃》（Rin Rin）的艺术总监、插画家和设计师。这份杂志像《印度杂志》一样，于1936年至1938年发行，存在时间很短，却是阿尔瓦罗·梅迪纳眼中当时最好的儿童杂志。", "第30章 L347"]
+      - ["publications/rin-rin.md", "associated_work", "特鲁希略·马格纳特是波哥大平面设计师先驱，不仅是因为他使用的各类插画和字体风格，也是因其从事的项目范围。从1931年开始，特鲁希略担任《天气》的周日副刊的插画家，并兼任文化杂志《印度杂志》（Revista de las Indias）的艺术总监，这本杂志是教育部在1936年到1938年之间出版的。特鲁希略·马格纳特为这本杂志设计了清晰的印刷封面及内页，尤其是那些精选诗歌。特鲁希略对于现代字体特别感兴趣，这一点在其排版设计中表现得尤为明显。他也是由教育部出版的儿童杂志《铃铃》（Rin Rin）的艺术总监、插画家和设计师。这份杂志像《印度杂志》一样，于1936年至1938年发行，存在时间很短，却是阿尔瓦罗·梅迪纳眼中当时最好的儿童杂志。", "第30章 L347"]
+    note: ""
+
+  - slug: "bolivarian-games-posters"
+    type: "work"
+    title: "玻利瓦尔运动会与波哥大纪念海报系列"
+    en: "Bolivarian Games and Bogotá anniversary posters"
+    sub_type: "design_work"
+    sec: "ch30.S03"
+    topic: "ch30-s03-posters-government"
+    role: "key_work"
+    loc: "第30章 L345"
+    desc: "特鲁希略以运动中有力量的男女形象与刚劲纪念文字整合，结合多种欧洲绘画参考。"
+    trans: {name_original: "Bolivarian Games and Bogotá anniversary posters", name_zh: "玻利瓦尔运动会与波哥大纪念海报系列", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"年份": "1938"}
+    tags: [ch30, work]
+    rel:
+      - ["persons/sergio-trujillo-magnenat.md", "created_by", "被选为创作同时纪念比赛和波哥大成立的一系列海报的艺术家是塞尔吉奥·特鲁希略·马格纳特（Sergio Trujillo Magnenat, 1911—1999）。他曾是波哥大美术学院学绘画的学生，后来任学校装饰艺术课程主任。特鲁希略·马格纳特的系列海报描绘了富有肌肉的男女运动员积极从事各种体育赛事。海报风格的参考范围涵盖路德维希·霍尔文（Ludwig Hohlwein）到法国的时尚插图。虽然两者特色鲜明，但从绘画风格的力量感，以及他们都试图将运动员的图像和标志着这项赛事和波哥大纪念日的刚劲字体两者整体化来看，两者是相似的。", "第30章 L345"]
+      - ["events/bolivarian-games-1938.md", "associated_event", "被选为创作同时纪念比赛和波哥大成立的一系列海报的艺术家是塞尔吉奥·特鲁希略·马格纳特（Sergio Trujillo Magnenat, 1911—1999）。他曾是波哥大美术学院学绘画的学生，后来任学校装饰艺术课程主任。特鲁希略·马格纳特的系列海报描绘了富有肌肉的男女运动员积极从事各种体育赛事。海报风格的参考范围涵盖路德维希·霍尔文（Ludwig Hohlwein）到法国的时尚插图。虽然两者特色鲜明，但从绘画风格的力量感，以及他们都试图将运动员的图像和标志着这项赛事和波哥大纪念日的刚劲字体两者整体化来看，两者是相似的。", "第30章 L345"]
+    note: ""
+
+  - slug: "revista-indias"
+    type: "publication"
+    title: "《印度杂志》"
+    en: "Revista de las Indias"
+    sub_type: "publication"
+    sec: "ch30.S03"
+    topic: "ch30-s03-posters-government"
+    role: "key_publication"
+    loc: "第30章 L347"
+    desc: "教育部文化刊物，特鲁希略以清晰封面内页与现代字体设计精选诗歌。"
+    trans: {name_original: "Revista de las Indias", name_zh: "印度杂志", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"发行": "1936–1938"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/sergio-trujillo-magnenat.md", "created_by", "特鲁希略·马格纳特是波哥大平面设计师先驱，不仅是因为他使用的各类插画和字体风格，也是因其从事的项目范围。从1931年开始，特鲁希略担任《天气》的周日副刊的插画家，并兼任文化杂志《印度杂志》（Revista de las Indias）的艺术总监，这本杂志是教育部在1936年到1938年之间出版的。特鲁希略·马格纳特为这本杂志设计了清晰的印刷封面及内页，尤其是那些精选诗歌。特鲁希略对于现代字体特别感兴趣，这一点在其排版设计中表现得尤为明显。他也是由教育部出版的儿童杂志《铃铃》（Rin Rin）的艺术总监、插画家和设计师。这份杂志像《印度杂志》一样，于1936年至1938年发行，存在时间很短，却是阿尔瓦罗·梅迪纳眼中当时最好的儿童杂志。", "第30章 L347"]
+    note: ""
+
+  - slug: "rin-rin"
+    type: "publication"
+    title: "《铃铃》"
+    en: "Rin Rin"
+    sub_type: "publication"
+    sec: "ch30.S03"
+    topic: "ch30-s03-posters-government"
+    role: "key_publication"
+    loc: "第30章 L347"
+    desc: "教育部儿童杂志，由特鲁希略兼任艺术总监、插画家与设计师。"
+    trans: {name_original: "Rin Rin", name_zh: "铃铃", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"发行": "1936–1938"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/sergio-trujillo-magnenat.md", "created_by", "特鲁希略·马格纳特是波哥大平面设计师先驱，不仅是因为他使用的各类插画和字体风格，也是因其从事的项目范围。从1931年开始，特鲁希略担任《天气》的周日副刊的插画家，并兼任文化杂志《印度杂志》（Revista de las Indias）的艺术总监，这本杂志是教育部在1936年到1938年之间出版的。特鲁希略·马格纳特为这本杂志设计了清晰的印刷封面及内页，尤其是那些精选诗歌。特鲁希略对于现代字体特别感兴趣，这一点在其排版设计中表现得尤为明显。他也是由教育部出版的儿童杂志《铃铃》（Rin Rin）的艺术总监、插画家和设计师。这份杂志像《印度杂志》一样，于1936年至1938年发行，存在时间很短，却是阿尔瓦罗·梅迪纳眼中当时最好的儿童杂志。", "第30章 L347"]
+    note: ""
+
+  - slug: "santiago-martinez-delgado"
+    type: "person"
+    title: "圣地亚哥·马丁内斯·德尔加多"
+    en: "Santiago Martínez Delgado"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-illustration-photography"
+    role: "key_person"
+    loc: "第30章 L349"
+    desc: "美国训练的哥伦比亚艺术家与艺术总监，在赖特处学习并为时尚先生及联邦艺术项目工作，后从事壁画、书刊、摄影与排版。"
+    trans: {name_original: "Santiago Martínez Delgado", name_zh: "圣地亚哥·马丁内斯·德尔加多", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1906–1954"}
+    tags: [ch30, person]
+    rel:
+      - ["persons/frank-lloyd-wright.md", "associated_person", "另一位著名的艺术总监和插画师是圣地亚哥·马丁内斯·德尔加多（Santiago Martínez Delgado, 1906—1954），他以水彩、绘画和木雕而闻名。马丁内斯·德尔加多是少有的在美国而不是欧洲学习的拉美艺术家。他进入芝加哥美术学院，并且在塔里辛成为弗兰克·劳埃德·赖特的学生。在芝加哥，他曾为《时尚先生》（Esquire）创作插图，并参与联邦艺术项目。后者的经历使他在20世纪40年代返回哥伦比亚之后，成为了非常优秀的壁画家。", "第30章 L349"]
+      - ["publications/esquire.md", "illustrator_of", "另一位著名的艺术总监和插画师是圣地亚哥·马丁内斯·德尔加多（Santiago Martínez Delgado, 1906—1954），他以水彩、绘画和木雕而闻名。马丁内斯·德尔加多是少有的在美国而不是欧洲学习的拉美艺术家。他进入芝加哥美术学院，并且在塔里辛成为弗兰克·劳埃德·赖特的学生。在芝加哥，他曾为《时尚先生》（Esquire）创作插图，并参与联邦艺术项目。后者的经历使他在20世纪40年代返回哥伦比亚之后，成为了非常优秀的壁画家。", "第30章 L349"]
+      - ["institutions/federal-art-project.md", "associated_institution", "另一位著名的艺术总监和插画师是圣地亚哥·马丁内斯·德尔加多（Santiago Martínez Delgado, 1906—1954），他以水彩、绘画和木雕而闻名。马丁内斯·德尔加多是少有的在美国而不是欧洲学习的拉美艺术家。他进入芝加哥美术学院，并且在塔里辛成为弗兰克·劳埃德·赖特的学生。在芝加哥，他曾为《时尚先生》（Esquire）创作插图，并参与联邦艺术项目。后者的经历使他在20世纪40年代返回哥伦比亚之后，成为了非常优秀的壁画家。", "第30章 L349"]
+      - ["publications/vida-colombia.md", "associated_work", "马丁内斯·德尔加多在离开芝加哥之前为《图形》创作了插图。回国后，他成为了哥伦比亚保险公司（Compañía Colombiana de Seguros）文化出版物《文化》（Vida）的艺术总监。就如阿尔瓦罗·梅迪纳所指出的那样，马丁内斯·德尔加多的绘画风格是折中的。他是擅长运用精美线条的大师，但他为《文化》创作的插画风格却很多样化，既有高度装饰性的图像，也不乏更加现代的、汲取装饰艺术风格灵感的绘画。", "第30章 L351"]
+      - ["publications/estampa-colombia.md", "contributor_to", "当哥伦比亚很多杂志都保持以插画为主时，《印刷》（Estampa）杂志则致力于摄影。在为周刊《印刷》提供报导图片的诸多摄影师中包括冈萨洛·阿里扎（Gonzalo Ariza, 1912—1995），尽管作为画家更出名，但冈萨洛精心构图的照片体现着德国新摄影的原则。圣地亚哥·马丁内斯·德尔加多的照片就如他的绘画、插画和平面设计一样被大众认可，他则为这本杂志进行了版式设计。", "第30章 L353"]
+    note: ""
+
+  - slug: "vida-colombia"
+    type: "publication"
+    title: "《文化》（哥伦比亚Vida）"
+    en: "Vida"
+    sub_type: "publication"
+    sec: "ch30.S03"
+    topic: "ch30-s03-illustration-photography"
+    role: "key_publication"
+    loc: "第30章 L351"
+    desc: "哥伦比亚保险公司文化出版物，德尔加多任艺术总监，以精细线条、装饰性与现代插画形成折衷视觉。"
+    trans: {name_original: "Vida", name_zh: "文化》（哥伦比亚Vida）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"源译": "文化", "出版机构": "Compañía Colombiana de Seguros"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/santiago-martinez-delgado.md", "associated_person", "马丁内斯·德尔加多在离开芝加哥之前为《图形》创作了插图。回国后，他成为了哥伦比亚保险公司（Compañía Colombiana de Seguros）文化出版物《文化》（Vida）的艺术总监。就如阿尔瓦罗·梅迪纳所指出的那样，马丁内斯·德尔加多的绘画风格是折中的。他是擅长运用精美线条的大师，但他为《文化》创作的插画风格却很多样化，既有高度装饰性的图像，也不乏更加现代的、汲取装饰艺术风格灵感的绘画。", "第30章 L351"]
+    note: ""
+
+  - slug: "estampa-colombia"
+    type: "publication"
+    title: "《印刷》（哥伦比亚）"
+    en: "Estampa"
+    sub_type: "publication"
+    sec: "ch30.S03"
+    topic: "ch30-s03-illustration-photography"
+    role: "key_publication"
+    loc: "第30章 L353"
+    desc: "以摄影为重的周刊，阿里扎提供报道照片，德尔加多设计版面。"
+    trans: {name_original: "Estampa", name_zh: "印刷》（哥伦比亚）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"异译": "打印", "区别": "非西班牙同名刊物"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/gonzalo-ariza.md", "contributed_by", "当哥伦比亚很多杂志都保持以插画为主时，《印刷》（Estampa）杂志则致力于摄影。在为周刊《印刷》提供报导图片的诸多摄影师中包括冈萨洛·阿里扎（Gonzalo Ariza, 1912—1995），尽管作为画家更出名，但冈萨洛精心构图的照片体现着德国新摄影的原则。圣地亚哥·马丁内斯·德尔加多的照片就如他的绘画、插画和平面设计一样被大众认可，他则为这本杂志进行了版式设计。", "第30章 L353"]
+      - ["persons/santiago-martinez-delgado.md", "contributed_by", "当哥伦比亚很多杂志都保持以插画为主时，《印刷》（Estampa）杂志则致力于摄影。在为周刊《印刷》提供报导图片的诸多摄影师中包括冈萨洛·阿里扎（Gonzalo Ariza, 1912—1995），尽管作为画家更出名，但冈萨洛精心构图的照片体现着德国新摄影的原则。圣地亚哥·马丁内斯·德尔加多的照片就如他的绘画、插画和平面设计一样被大众认可，他则为这本杂志进行了版式设计。", "第30章 L353"]
+    note: ""
+
+  - slug: "gonzalo-ariza"
+    type: "person"
+    title: "冈萨洛·阿里扎"
+    en: "Gonzalo Ariza"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-illustration-photography"
+    role: "key_person"
+    loc: "第30章 L353"
+    desc: "以画家知名、亦为印刷杂志供报道照片的艺术家，精心构图体现新摄影原则。"
+    trans: {name_original: "Gonzalo Ariza", name_zh: "冈萨洛·阿里扎", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1912–1995"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/estampa-colombia.md", "contributor_to", "当哥伦比亚很多杂志都保持以插画为主时，《印刷》（Estampa）杂志则致力于摄影。在为周刊《印刷》提供报导图片的诸多摄影师中包括冈萨洛·阿里扎（Gonzalo Ariza, 1912—1995），尽管作为画家更出名，但冈萨洛精心构图的照片体现着德国新摄影的原则。圣地亚哥·马丁内斯·德尔加多的照片就如他的绘画、插画和平面设计一样被大众认可，他则为这本杂志进行了版式设计。", "第30章 L353"]
+    note: ""
+
+  - slug: "adolfo-samper"
+    type: "person"
+    title: "阿道夫·桑佩尔"
+    en: "Adolfo Samper"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-illustration-photography"
+    role: "key_person"
+    loc: "第30章 L355"
+    desc: "活跃于哥伦比亚漫画、插画及书籍封面领域的设计艺术家，参与自由政治回归时期的出版文化。"
+    trans: {name_original: "Adolfo Samper", name_zh: "阿道夫·桑佩尔", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1905–1991"}
+    tags: [ch30, person]
+    note: ""
+
+  - slug: "alberto-arango-uribe"
+    type: "person"
+    title: "阿尔贝托·阿兰戈·乌里韦"
+    en: "Alberto Arango Uribe"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-illustration-photography"
+    role: "key_person"
+    loc: "第30章 L355"
+    desc: "活跃于哥伦比亚漫画、插画及书籍封面领域的设计艺术家，参与自由政治回归时期的出版文化。"
+    trans: {name_original: "Alberto Arango Uribe", name_zh: "阿尔贝托·阿兰戈·乌里韦", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1897–1941"}
+    tags: [ch30, person]
+    note: ""
+
+  - slug: "pepe-gomez"
+    type: "person"
+    title: "佩皮·戈麦斯"
+    en: "Pepe Gómez"
+    sub_type: "historical_person"
+    sec: "ch30.S03"
+    topic: "ch30-s03-illustration-photography"
+    role: "key_person"
+    loc: "第30章 L355"
+    desc: "活跃于哥伦比亚漫画、插画及书籍封面领域的设计艺术家，参与自由政治回归时期的出版文化。"
+    trans: {name_original: "Pepe Gómez", name_zh: "佩皮·戈麦斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1892–1936"}
+    tags: [ch30, person]
+    note: ""

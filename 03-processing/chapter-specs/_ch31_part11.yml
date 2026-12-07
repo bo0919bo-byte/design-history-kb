@@ -1,0 +1,832 @@
+  - slug: "harold-clapp"
+    type: "person"
+    title: "哈罗德·克拉普"
+    en: "Harold Clapp"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-tourism-posters"
+    role: "key_person"
+    loc: "第31章 L437"
+    desc: "1920年任维多利亚铁路主席，重视广告旅游，后主持ANTA，将铁路与国家旅游图像项目相连。"
+    trans: {name_original: "Harold Clapp", name_zh: "哈罗德·克拉普", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"任铁路主席": "1920"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/victorian-state-railways.md", "associated_institution", "1920年，哈罗德·克拉普（Harold Clapp）被任命为维多利亚铁路委员会的主席，并参与了铁路运营的各个方面，包括其广告。可能是受到弗兰克·皮克（Frank Pick）推介宣传伦敦地铁的广告项目启发，克拉普发起了一场将维多利亚打造成旅游胜地的运动。海报制作委托了一些著名的商业艺术家：詹姆斯·诺斯菲尔德（James Northfield）、格特·赛尔海姆（Gert Sellheim, 1901—1970）和珀西·特洛姆普（Percy Trompf, 1902—1964）。如前所述，诺斯菲尔德擅长设计广告海报和广告牌。珀西·特洛姆普于1923年在墨尔本曾加入吉尔斯和理查兹（Giles and Richards）商业艺术公司，后来他开设了自己的工作室，开始专注于广告和海报设计。赛尔海姆是一位在爱沙尼亚出生的德国人，1926年移居澳大利亚。1930年他在墨尔本创办了一家建筑与设计实践中心，并于次年开始设计海报。在第二次世界大战期间，他被暂时拘禁，后来在悉尼定居。", "第31章 L437"]
+      - ["institutions/anta.md", "associated_institution", "1929年，澳大利亚国家旅游协会（ANTA）成立，刚开始由哈罗德·克拉普（Harold Clapp）担任主席，随后澳大利亚政府发起了一项重要倡议——促进为国家经济做出重要贡献的旅游业。这项倡议的资金包括设计和制作海报的费用、海外期刊的广告费、向旅游代理商提供的手册费用以及制作各种出版物和电影的费用等，这些资金都来自政府和其他能够从增加的旅客数量中获益的组织机构，如联邦铁路、酒店和航运公司等。ANTA大量的海报项目仿照了维多利亚铁路的海报设计，这无疑是因为哈罗德·克拉普的影响力。艺术家们被雇佣来描绘一些著名的国家景点，例如昆士兰州的大堡珊瑚礁、新南威尔士的蓝山脉和堪培拉新国会大厦等。", "第31章 L441"]
+    note: "皮克影响在源文为可能，未升级为确定influenced_by。"
+
+  - slug: "anta"
+    type: "institution"
+    title: "澳大利亚国家旅游协会"
+    en: "Australian National Travel Association"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-tourism-posters"
+    role: "key_institution"
+    loc: "第31章 L441"
+    desc: "1929年成立，国家、铁路、旅馆和航运共同资助海报、海外广告、手册、出版物与电影，组织现代国家旅游传播。"
+    trans: {name_original: "Australian National Travel Association", name_zh: "澳大利亚国家旅游协会", name_original_language: "English", translation_status: "inferred"}
+    fields: {"成立": "1929", "缩写": "ANTA"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/harold-clapp.md", "associated_person", "1929年，澳大利亚国家旅游协会（ANTA）成立，刚开始由哈罗德·克拉普（Harold Clapp）担任主席，随后澳大利亚政府发起了一项重要倡议——促进为国家经济做出重要贡献的旅游业。这项倡议的资金包括设计和制作海报的费用、海外期刊的广告费、向旅游代理商提供的手册费用以及制作各种出版物和电影的费用等，这些资金都来自政府和其他能够从增加的旅客数量中获益的组织机构，如联邦铁路、酒店和航运公司等。ANTA大量的海报项目仿照了维多利亚铁路的海报设计，这无疑是因为哈罗德·克拉普的影响力。艺术家们被雇佣来描绘一些著名的国家景点，例如昆士兰州的大堡珊瑚礁、新南威尔士的蓝山脉和堪培拉新国会大厦等。", "第31章 L441"]
+      - ["publications/walkabout.md", "publisher_of", "ANTA 还出版了一本画报杂志——《徒步旅行》（Walkabout），于 1934 年发行创刊号。这本旅游杂志希望通过文化、地理和科学等方面的文章促进澳大利亚的旅游业，它的文章用了许多照片作为插图，这也使之成为了澳大利亚摄影新闻工作发展的重要媒介。（图 31.10）在发行头几年，曾在该杂志上发表作品的摄影师有哈罗德·卡斯奈（Harold Cazneaux, 1878—1953）和马克斯·杜培（Max Dupain, 1911—1992），他们也是悉尼·乌尔·史密斯出版的杂志的投稿人。", "第31章 L451"]
+    note: ""
+
+  - slug: "percy-trompf"
+    type: "person"
+    title: "珀西·特洛姆普"
+    en: "Percy Trompf"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-tourism-posters"
+    role: "key_person"
+    loc: "第31章 L437"
+    desc: "1923年进入商业艺术公司后自设工作室，以细致彩色绘画表现维多利亚及ANTA自然景观与富裕游客。"
+    trans: {name_original: "Percy Trompf", name_zh: "珀西·特洛姆普", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1902–1964"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/victorian-state-railways.md", "associated_institution", "1920年，哈罗德·克拉普（Harold Clapp）被任命为维多利亚铁路委员会的主席，并参与了铁路运营的各个方面，包括其广告。可能是受到弗兰克·皮克（Frank Pick）推介宣传伦敦地铁的广告项目启发，克拉普发起了一场将维多利亚打造成旅游胜地的运动。海报制作委托了一些著名的商业艺术家：詹姆斯·诺斯菲尔德（James Northfield）、格特·赛尔海姆（Gert Sellheim, 1901—1970）和珀西·特洛姆普（Percy Trompf, 1902—1964）。如前所述，诺斯菲尔德擅长设计广告海报和广告牌。珀西·特洛姆普于1923年在墨尔本曾加入吉尔斯和理查兹（Giles and Richards）商业艺术公司，后来他开设了自己的工作室，开始专注于广告和海报设计。赛尔海姆是一位在爱沙尼亚出生的德国人，1926年移居澳大利亚。1930年他在墨尔本创办了一家建筑与设计实践中心，并于次年开始设计海报。在第二次世界大战期间，他被暂时拘禁，后来在悉尼定居。", "第31章 L437"]
+      - ["institutions/anta.md", "associated_institution", "为 ANTA 制作海报的艺术家包括曾为维多利亚铁路设计海报的三位艺术家——詹姆斯·诺斯菲尔德、珀西·特洛姆普和格特·赛尔海姆。诺斯菲尔德和特洛姆普为 ANTA 制作的海报无论从风格还是技术上，都与他们为维多利亚铁路制作的海报十分相似。虽然特洛姆普喜爱自然环境，但他同样善于描绘那些富裕的游客，他笔下的游客并不局限于游览壮美的自然景观，也有的在内陆地区游玩，游客们不仅会在内陆碰到粗犷的牧羊人，也有可能遭遇被描绘成外来原始人的土著。不过，在其诸多经典海报中，有一幅与众不同。在这幅海报中，特洛姆普用生动的色彩和细致的绘画风格描绘了大堡礁丰富的海洋生活。", "第31章 L443"]
+    note: ""
+
+  - slug: "gert-sellheim"
+    type: "person"
+    title: "格特·赛尔海姆"
+    en: "Gert Sellheim"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-tourism-posters"
+    role: "key_person"
+    loc: "第31章 L437"
+    desc: "爱沙尼亚出生的德国设计师，1926年移澳，以平面构成、整体字体和摄影突破叙事插画，服务铁路及ANTA。"
+    trans: {name_original: "Gert Sellheim", name_zh: "格特·赛尔海姆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1901–1970", "海报起点": "1931", "异译": "赛尔德姆"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/victorian-state-railways.md", "associated_institution", "1920年，哈罗德·克拉普（Harold Clapp）被任命为维多利亚铁路委员会的主席，并参与了铁路运营的各个方面，包括其广告。可能是受到弗兰克·皮克（Frank Pick）推介宣传伦敦地铁的广告项目启发，克拉普发起了一场将维多利亚打造成旅游胜地的运动。海报制作委托了一些著名的商业艺术家：詹姆斯·诺斯菲尔德（James Northfield）、格特·赛尔海姆（Gert Sellheim, 1901—1970）和珀西·特洛姆普（Percy Trompf, 1902—1964）。如前所述，诺斯菲尔德擅长设计广告海报和广告牌。珀西·特洛姆普于1923年在墨尔本曾加入吉尔斯和理查兹（Giles and Richards）商业艺术公司，后来他开设了自己的工作室，开始专注于广告和海报设计。赛尔海姆是一位在爱沙尼亚出生的德国人，1926年移居澳大利亚。1930年他在墨尔本创办了一家建筑与设计实践中心，并于次年开始设计海报。在第二次世界大战期间，他被暂时拘禁，后来在悉尼定居。", "第31章 L437"]
+      - ["institutions/anta.md", "associated_institution", "为 ANTA 制作海报的艺术家包括曾为维多利亚铁路设计海报的三位艺术家——詹姆斯·诺斯菲尔德、珀西·特洛姆普和格特·赛尔海姆。诺斯菲尔德和特洛姆普为 ANTA 制作的海报无论从风格还是技术上，都与他们为维多利亚铁路制作的海报十分相似。虽然特洛姆普喜爱自然环境，但他同样善于描绘那些富裕的游客，他笔下的游客并不局限于游览壮美的自然景观，也有的在内陆地区游玩，游客们不仅会在内陆碰到粗犷的牧羊人，也有可能遭遇被描绘成外来原始人的土著。不过，在其诸多经典海报中，有一幅与众不同。在这幅海报中，特洛姆普用生动的色彩和细致的绘画风格描绘了大堡礁丰富的海洋生活。", "第31章 L443"]
+      - ["procedures/sellheim-conceptual-poster-method.md", "uses_procedure", "赛尔海姆是一位设计师而不是插画家，他的海报通常是概念化的，而非叙事性的。事实上，他是第一批突破曾主导澳大利亚广告业插画风格的商业艺术家之一。他为维多利亚铁路创作的设计和为 ANTA 制作的海报总是井然有序，在设计中他通常会使用平面图形，而不是塑造立体的图像。赛尔海姆的作品色彩鲜明，有助于整体的形式构成。在他为冲浪俱乐部制作的海报中，重复运用了许多风格一致的冲浪者形象，使之成为了图案的一部分。使用这样的人物图形作为图案，也体现他为 ANTA 工作时，为某场原住民歌舞晚会或仪式性聚会所设计的海报中。这张海报和其他海报一样，还展示出赛尔海姆出色的字体设计才能，这也成为了整体构图的一部分。", "第31章 L445"]
+    note: ""
+
+  - slug: "sellheim-conceptual-poster-method"
+    type: "procedure"
+    title: "赛尔海姆概念海报方法"
+    en: "Sellheim conceptual poster method"
+    sub_type: "design_procedure"
+    sec: "ch31.S03"
+    topic: "ch31-s03-tourism-posters"
+    role: "key_procedure"
+    loc: "第31章 L445"
+    desc: "把平面人物图形重复为图案，以鲜明色彩、秩序和定制字体统一构图，后引入摄影图像。"
+    trans: {name_original: "Sellheim conceptual poster method", name_zh: "赛尔海姆概念海报方法", name_original_language: "English", translation_status: "inferred"}
+    fields: {"方式": "平面构成、重复、整体字形"}
+    tags: [ch31, procedure]
+    rel:
+      - ["persons/gert-sellheim.md", "procedure_used_by", "赛尔海姆是一位设计师而不是插画家，他的海报通常是概念化的，而非叙事性的。事实上，他是第一批突破曾主导澳大利亚广告业插画风格的商业艺术家之一。他为维多利亚铁路创作的设计和为 ANTA 制作的海报总是井然有序，在设计中他通常会使用平面图形，而不是塑造立体的图像。赛尔海姆的作品色彩鲜明，有助于整体的形式构成。在他为冲浪俱乐部制作的海报中，重复运用了许多风格一致的冲浪者形象，使之成为了图案的一部分。使用这样的人物图形作为图案，也体现他为 ANTA 工作时，为某场原住民歌舞晚会或仪式性聚会所设计的海报中。这张海报和其他海报一样，还展示出赛尔海姆出色的字体设计才能，这也成为了整体构图的一部分。", "第31章 L445"]
+    note: ""
+
+  - slug: "richard-beck"
+    type: "person"
+    title: "理查德·贝克"
+    en: "Richard Beck"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-tourism-posters"
+    role: "key_person"
+    loc: "第31章 L447"
+    desc: "参与澳大利亚现代海报及航运宣传网络的设计师。"
+    trans: {name_original: "Richard Beck", name_zh: "理查德·贝克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    note: "东方航线合作者句在L447–L449断开，不拼接关系引证。"
+
+  - slug: "robert-curtis"
+    type: "person"
+    title: "罗伯特·柯蒂斯"
+    en: "Robert Curtis"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-tourism-posters"
+    role: "key_person"
+    loc: "第31章 L449"
+    desc: "为澳大利亚国家旅游协会制作海报的艺术家，参与跨国旅行图像与现代广告网络。"
+    trans: {name_original: "Robert Curtis", name_zh: "罗伯特·柯蒂斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1898–1966"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/anta.md", "associated_institution", "Jardine）以及其他艺术家一起，安南也为东方航线邮轮（Orient Line Cruises）设计了风格新颖的海报。其他为ANTA设计海报的艺术家还包括罗伯特·柯蒂斯（Robert Curtis, 1898—1966）、约翰·古德希尔（John Goodchild, 1898—1980）、弗雷德·格雷（Fred Grey, 1899—1957）、约翰·特雷弗·格雷（John Telfer Gray, 1911—1972）、哈利·凯利（Harry Kelly, 1896—1967）、查尔斯·梅雷（Charles Meere, 1890—1961）、拉斐尔·鲁塞尔（Raphael Roussel, 1883—1967）、罗纳德·斯卡特（Ronald Skate, 1913—?）以及英国海报设计师汤姆·普维斯。", "第31章 L449"]
+    note: ""
+
+  - slug: "john-goodchild"
+    type: "person"
+    title: "约翰·古德希尔"
+    en: "John Goodchild"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-tourism-posters"
+    role: "key_person"
+    loc: "第31章 L449"
+    desc: "为澳大利亚国家旅游协会制作海报的艺术家，参与跨国旅行图像与现代广告网络。"
+    trans: {name_original: "John Goodchild", name_zh: "约翰·古德希尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1898–1980"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/anta.md", "associated_institution", "Jardine）以及其他艺术家一起，安南也为东方航线邮轮（Orient Line Cruises）设计了风格新颖的海报。其他为ANTA设计海报的艺术家还包括罗伯特·柯蒂斯（Robert Curtis, 1898—1966）、约翰·古德希尔（John Goodchild, 1898—1980）、弗雷德·格雷（Fred Grey, 1899—1957）、约翰·特雷弗·格雷（John Telfer Gray, 1911—1972）、哈利·凯利（Harry Kelly, 1896—1967）、查尔斯·梅雷（Charles Meere, 1890—1961）、拉斐尔·鲁塞尔（Raphael Roussel, 1883—1967）、罗纳德·斯卡特（Ronald Skate, 1913—?）以及英国海报设计师汤姆·普维斯。", "第31章 L449"]
+    note: ""
+
+  - slug: "fred-grey"
+    type: "person"
+    title: "弗雷德·格雷"
+    en: "Fred Grey"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-tourism-posters"
+    role: "key_person"
+    loc: "第31章 L449"
+    desc: "为澳大利亚国家旅游协会制作海报的艺术家，参与跨国旅行图像与现代广告网络。"
+    trans: {name_original: "Fred Grey", name_zh: "弗雷德·格雷", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1899–1957"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/anta.md", "associated_institution", "Jardine）以及其他艺术家一起，安南也为东方航线邮轮（Orient Line Cruises）设计了风格新颖的海报。其他为ANTA设计海报的艺术家还包括罗伯特·柯蒂斯（Robert Curtis, 1898—1966）、约翰·古德希尔（John Goodchild, 1898—1980）、弗雷德·格雷（Fred Grey, 1899—1957）、约翰·特雷弗·格雷（John Telfer Gray, 1911—1972）、哈利·凯利（Harry Kelly, 1896—1967）、查尔斯·梅雷（Charles Meere, 1890—1961）、拉斐尔·鲁塞尔（Raphael Roussel, 1883—1967）、罗纳德·斯卡特（Ronald Skate, 1913—?）以及英国海报设计师汤姆·普维斯。", "第31章 L449"]
+    note: ""
+
+  - slug: "john-telfer-gray"
+    type: "person"
+    title: "约翰·特雷弗·格雷"
+    en: "John Telfer Gray"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-tourism-posters"
+    role: "key_person"
+    loc: "第31章 L449"
+    desc: "为澳大利亚国家旅游协会制作海报的艺术家，参与跨国旅行图像与现代广告网络。"
+    trans: {name_original: "John Telfer Gray", name_zh: "约翰·特雷弗·格雷", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1911–1972"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/anta.md", "associated_institution", "Jardine）以及其他艺术家一起，安南也为东方航线邮轮（Orient Line Cruises）设计了风格新颖的海报。其他为ANTA设计海报的艺术家还包括罗伯特·柯蒂斯（Robert Curtis, 1898—1966）、约翰·古德希尔（John Goodchild, 1898—1980）、弗雷德·格雷（Fred Grey, 1899—1957）、约翰·特雷弗·格雷（John Telfer Gray, 1911—1972）、哈利·凯利（Harry Kelly, 1896—1967）、查尔斯·梅雷（Charles Meere, 1890—1961）、拉斐尔·鲁塞尔（Raphael Roussel, 1883—1967）、罗纳德·斯卡特（Ronald Skate, 1913—?）以及英国海报设计师汤姆·普维斯。", "第31章 L449"]
+    note: ""
+
+  - slug: "harry-kelly"
+    type: "person"
+    title: "哈利·凯利"
+    en: "Harry Kelly"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-tourism-posters"
+    role: "key_person"
+    loc: "第31章 L449"
+    desc: "为澳大利亚国家旅游协会制作海报的艺术家，参与跨国旅行图像与现代广告网络。"
+    trans: {name_original: "Harry Kelly", name_zh: "哈利·凯利", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1896–1967"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/anta.md", "associated_institution", "Jardine）以及其他艺术家一起，安南也为东方航线邮轮（Orient Line Cruises）设计了风格新颖的海报。其他为ANTA设计海报的艺术家还包括罗伯特·柯蒂斯（Robert Curtis, 1898—1966）、约翰·古德希尔（John Goodchild, 1898—1980）、弗雷德·格雷（Fred Grey, 1899—1957）、约翰·特雷弗·格雷（John Telfer Gray, 1911—1972）、哈利·凯利（Harry Kelly, 1896—1967）、查尔斯·梅雷（Charles Meere, 1890—1961）、拉斐尔·鲁塞尔（Raphael Roussel, 1883—1967）、罗纳德·斯卡特（Ronald Skate, 1913—?）以及英国海报设计师汤姆·普维斯。", "第31章 L449"]
+    note: ""
+
+  - slug: "charles-meere"
+    type: "person"
+    title: "查尔斯·梅雷"
+    en: "Charles Meere"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-tourism-posters"
+    role: "key_person"
+    loc: "第31章 L449"
+    desc: "为澳大利亚国家旅游协会制作海报的艺术家，参与跨国旅行图像与现代广告网络。"
+    trans: {name_original: "Charles Meere", name_zh: "查尔斯·梅雷", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1890–1961"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/anta.md", "associated_institution", "Jardine）以及其他艺术家一起，安南也为东方航线邮轮（Orient Line Cruises）设计了风格新颖的海报。其他为ANTA设计海报的艺术家还包括罗伯特·柯蒂斯（Robert Curtis, 1898—1966）、约翰·古德希尔（John Goodchild, 1898—1980）、弗雷德·格雷（Fred Grey, 1899—1957）、约翰·特雷弗·格雷（John Telfer Gray, 1911—1972）、哈利·凯利（Harry Kelly, 1896—1967）、查尔斯·梅雷（Charles Meere, 1890—1961）、拉斐尔·鲁塞尔（Raphael Roussel, 1883—1967）、罗纳德·斯卡特（Ronald Skate, 1913—?）以及英国海报设计师汤姆·普维斯。", "第31章 L449"]
+    note: ""
+
+  - slug: "raphael-roussel"
+    type: "person"
+    title: "拉斐尔·鲁塞尔"
+    en: "Raphael Roussel"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-tourism-posters"
+    role: "key_person"
+    loc: "第31章 L449"
+    desc: "为澳大利亚国家旅游协会制作海报的艺术家，参与跨国旅行图像与现代广告网络。"
+    trans: {name_original: "Raphael Roussel", name_zh: "拉斐尔·鲁塞尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1883–1967"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/anta.md", "associated_institution", "Jardine）以及其他艺术家一起，安南也为东方航线邮轮（Orient Line Cruises）设计了风格新颖的海报。其他为ANTA设计海报的艺术家还包括罗伯特·柯蒂斯（Robert Curtis, 1898—1966）、约翰·古德希尔（John Goodchild, 1898—1980）、弗雷德·格雷（Fred Grey, 1899—1957）、约翰·特雷弗·格雷（John Telfer Gray, 1911—1972）、哈利·凯利（Harry Kelly, 1896—1967）、查尔斯·梅雷（Charles Meere, 1890—1961）、拉斐尔·鲁塞尔（Raphael Roussel, 1883—1967）、罗纳德·斯卡特（Ronald Skate, 1913—?）以及英国海报设计师汤姆·普维斯。", "第31章 L449"]
+    note: ""
+
+  - slug: "ronald-skate"
+    type: "person"
+    title: "罗纳德·斯卡特"
+    en: "Ronald Skate"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-tourism-posters"
+    role: "key_person"
+    loc: "第31章 L449"
+    desc: "为澳大利亚国家旅游协会制作海报的艺术家，参与跨国旅行图像与现代广告网络。"
+    trans: {name_original: "Ronald Skate", name_zh: "罗纳德·斯卡特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1913–？"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/anta.md", "associated_institution", "Jardine）以及其他艺术家一起，安南也为东方航线邮轮（Orient Line Cruises）设计了风格新颖的海报。其他为ANTA设计海报的艺术家还包括罗伯特·柯蒂斯（Robert Curtis, 1898—1966）、约翰·古德希尔（John Goodchild, 1898—1980）、弗雷德·格雷（Fred Grey, 1899—1957）、约翰·特雷弗·格雷（John Telfer Gray, 1911—1972）、哈利·凯利（Harry Kelly, 1896—1967）、查尔斯·梅雷（Charles Meere, 1890—1961）、拉斐尔·鲁塞尔（Raphael Roussel, 1883—1967）、罗纳德·斯卡特（Ronald Skate, 1913—?）以及英国海报设计师汤姆·普维斯。", "第31章 L449"]
+    note: ""
+
+  - slug: "walkabout"
+    type: "publication"
+    title: "《徒步旅行》"
+    en: "Walkabout"
+    sub_type: "publication"
+    sec: "ch31.S03"
+    topic: "ch31-s03-walkabout"
+    role: "key_publication"
+    loc: "第31章 L451"
+    desc: "ANTA1934年创办的旅游画报，用文化地理科学文章与摄影推广澳大利亚，成为新闻摄影平台，也承载殖民者对原住民的凝视。"
+    trans: {name_original: "Walkabout", name_zh: "徒步旅行", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"创刊": "1934"}
+    tags: [ch31, publication]
+    rel:
+      - ["institutions/anta.md", "published_by", "ANTA 还出版了一本画报杂志——《徒步旅行》（Walkabout），于 1934 年发行创刊号。这本旅游杂志希望通过文化、地理和科学等方面的文章促进澳大利亚的旅游业，它的文章用了许多照片作为插图，这也使之成为了澳大利亚摄影新闻工作发展的重要媒介。（图 31.10）在发行头几年，曾在该杂志上发表作品的摄影师有哈罗德·卡斯奈（Harold Cazneaux, 1878—1953）和马克斯·杜培（Max Dupain, 1911—1992），他们也是悉尼·乌尔·史密斯出版的杂志的投稿人。", "第31章 L451"]
+      - ["persons/harold-cazneaux.md", "contributed_by", "ANTA 还出版了一本画报杂志——《徒步旅行》（Walkabout），于 1934 年发行创刊号。这本旅游杂志希望通过文化、地理和科学等方面的文章促进澳大利亚的旅游业，它的文章用了许多照片作为插图，这也使之成为了澳大利亚摄影新闻工作发展的重要媒介。（图 31.10）在发行头几年，曾在该杂志上发表作品的摄影师有哈罗德·卡斯奈（Harold Cazneaux, 1878—1953）和马克斯·杜培（Max Dupain, 1911—1992），他们也是悉尼·乌尔·史密斯出版的杂志的投稿人。", "第31章 L451"]
+      - ["persons/max-dupain.md", "contributed_by", "ANTA 还出版了一本画报杂志——《徒步旅行》（Walkabout），于 1934 年发行创刊号。这本旅游杂志希望通过文化、地理和科学等方面的文章促进澳大利亚的旅游业，它的文章用了许多照片作为插图，这也使之成为了澳大利亚摄影新闻工作发展的重要媒介。（图 31.10）在发行头几年，曾在该杂志上发表作品的摄影师有哈罗德·卡斯奈（Harold Cazneaux, 1878—1953）和马克斯·杜培（Max Dupain, 1911—1992），他们也是悉尼·乌尔·史密斯出版的杂志的投稿人。", "第31章 L451"]
+      - ["persons/charles-holmes-anta.md", "associated_person", "查尔斯·福尔摩斯（Charles Holmes）对该杂志的内容有着重要的影响，他是30年来ANTA的核心人物。他曾与摄影师一起深入澳洲大陆，为杂志收集有趣的图片和故事。作为“白澳政策”（White Australia）的支持者，福尔摩斯对原住民有偏见，在《徒步旅行》中将之视为异族原始人。这一观点的表现之一是罗伊·邓斯坦（Roy Dunstan）拍摄的照片——“吉米”（Jimmy，土著语Gwoja Tjungurrayi），这是一位只在腰间裹了一块缠腰布，几近赤裸的年长土", "第31章 L453"]
+    note: ""
+
+  - slug: "harold-cazneaux"
+    type: "person"
+    title: "哈罗德·卡斯奈"
+    en: "Harold Cazneaux"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-walkabout"
+    role: "key_person"
+    loc: "第31章 L451"
+    desc: "澳大利亚画报摄影师，为徒步旅行与史密斯杂志供稿，也与艺术家合作实验时尚肖像。"
+    trans: {name_original: "Harold Cazneaux", name_zh: "哈罗德·卡斯奈", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1878–1953"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/walkabout.md", "contributor_to", "ANTA 还出版了一本画报杂志——《徒步旅行》（Walkabout），于 1934 年发行创刊号。这本旅游杂志希望通过文化、地理和科学等方面的文章促进澳大利亚的旅游业，它的文章用了许多照片作为插图，这也使之成为了澳大利亚摄影新闻工作发展的重要媒介。（图 31.10）在发行头几年，曾在该杂志上发表作品的摄影师有哈罗德·卡斯奈（Harold Cazneaux, 1878—1953）和马克斯·杜培（Max Dupain, 1911—1992），他们也是悉尼·乌尔·史密斯出版的杂志的投稿人。", "第31章 L451"]
+      - ["publications/the-home-australia.md", "contributor_to", "20世纪30年代期间，越来越多的照片开始出现在《家》的封面及内页上。通常，一名艺术家可能会和澳大利亚著名的画报摄影师哈罗德·卡斯奈（Harold Cazneaux）合作，来创作实验性的女性时尚肖像照。创作中他们会用一些稀奇古怪的小道具、特殊的拍摄角度和特别的照明效果。马克斯·杜培（Max Dupain）的超现实主义摄影照片，有时也成为了《家》的卖点。", "第31章 L497"]
+    note: ""
+
+  - slug: "max-dupain"
+    type: "person"
+    title: "马克斯·杜培"
+    en: "Max Dupain"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-walkabout"
+    role: "key_person"
+    loc: "第31章 L451"
+    desc: "澳大利亚现代摄影师，参与画报、超现实主义时尚影像及国家展馆摄影壁画。"
+    trans: {name_original: "Max Dupain", name_zh: "马克斯·杜培", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1911–1992"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/walkabout.md", "contributor_to", "ANTA 还出版了一本画报杂志——《徒步旅行》（Walkabout），于 1934 年发行创刊号。这本旅游杂志希望通过文化、地理和科学等方面的文章促进澳大利亚的旅游业，它的文章用了许多照片作为插图，这也使之成为了澳大利亚摄影新闻工作发展的重要媒介。（图 31.10）在发行头几年，曾在该杂志上发表作品的摄影师有哈罗德·卡斯奈（Harold Cazneaux, 1878—1953）和马克斯·杜培（Max Dupain, 1911—1992），他们也是悉尼·乌尔·史密斯出版的杂志的投稿人。", "第31章 L451"]
+      - ["publications/the-home-australia.md", "contributor_to", "20世纪30年代期间，越来越多的照片开始出现在《家》的封面及内页上。通常，一名艺术家可能会和澳大利亚著名的画报摄影师哈罗德·卡斯奈（Harold Cazneaux）合作，来创作实验性的女性时尚肖像照。创作中他们会用一些稀奇古怪的小道具、特殊的拍摄角度和特别的照明效果。马克斯·杜培（Max Dupain）的超现实主义摄影照片，有时也成为了《家》的卖点。", "第31章 L497"]
+    note: ""
+
+  - slug: "charles-holmes-anta"
+    type: "person"
+    title: "查尔斯·福尔摩斯（ANTA）"
+    en: "Charles Holmes"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-walkabout"
+    role: "key_person"
+    loc: "第31章 L453"
+    desc: "长期影响ANTA与徒步旅行的旅游传播组织者，支持白澳政策，选取原住民作为原始他者的图像。"
+    trans: {name_original: "Charles Holmes", name_zh: "查尔斯·福尔摩斯（ANTA）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章角色": "旅游编辑与国家形象选择"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/walkabout.md", "associated_work", "查尔斯·福尔摩斯（Charles Holmes）对该杂志的内容有着重要的影响，他是30年来ANTA的核心人物。他曾与摄影师一起深入澳洲大陆，为杂志收集有趣的图片和故事。作为“白澳政策”（White Australia）的支持者，福尔摩斯对原住民有偏见，在《徒步旅行》中将之视为异族原始人。这一观点的表现之一是罗伊·邓斯坦（Roy Dunstan）拍摄的照片——“吉米”（Jimmy，土著语Gwoja Tjungurrayi），这是一位只在腰间裹了一块缠腰布，几近赤裸的年长土", "第31章 L453"]
+    note: ""
+
+  - slug: "roy-dunstan"
+    type: "person"
+    title: "罗伊·邓斯坦"
+    en: "Roy Dunstan"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-walkabout"
+    role: "key_person"
+    loc: "第31章 L453"
+    desc: "拍摄吉米影像的摄影师，该作品在旅游文化中被当成澳大利亚原住民的类型化样本。"
+    trans: {name_original: "Roy Dunstan", name_zh: "罗伊·邓斯坦", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, person]
+    rel:
+      - ["works/dunstan-jimmy-photograph.md", "creator_of", "查尔斯·福尔摩斯（Charles Holmes）对该杂志的内容有着重要的影响，他是30年来ANTA的核心人物。他曾与摄影师一起深入澳洲大陆，为杂志收集有趣的图片和故事。作为“白澳政策”（White Australia）的支持者，福尔摩斯对原住民有偏见，在《徒步旅行》中将之视为异族原始人。这一观点的表现之一是罗伊·邓斯坦（Roy Dunstan）拍摄的照片——“吉米”（Jimmy，土著语Gwoja Tjungurrayi），这是一位只在腰间裹了一块缠腰布，几近赤裸的年长土", "第31章 L453"]
+    note: ""
+
+  - slug: "gwoja-tjungurrayi"
+    type: "person"
+    title: "吉米（Gwoja Tjungurrayi）"
+    en: "Gwoja Tjungurrayi"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-walkabout"
+    role: "key_person"
+    loc: "第31章 L453"
+    desc: "被邓斯坦拍摄的澳大利亚原住民人物，旅游传播将个人影像当作整个群体的原始类型，原文对此作批评。"
+    trans: {name_original: "Gwoja Tjungurrayi", name_zh: "吉米（Gwoja Tjungurrayi）", name_original_language: "Australian Aboriginal language (unspecified)", translation_status: "confirmed"}
+    fields: {"英语称呼": "Jimmy"}
+    tags: [ch31, person]
+    note: ""
+
+  - slug: "dunstan-jimmy-photograph"
+    type: "work"
+    title: "邓斯坦“吉米”照片"
+    en: "Dunstan photograph of Jimmy"
+    sub_type: "design_work"
+    sec: "ch31.S03"
+    topic: "ch31-s03-walkabout"
+    role: "key_work"
+    loc: "第31章 L453"
+    desc: "被置于徒步旅行原住民叙事中的人物影像，以类型化方式代表整个族群而受到原文批评。"
+    trans: {name_original: "Dunstan photograph of Jimmy", name_zh: "邓斯坦“吉米”照片", name_original_language: "English", translation_status: "inferred"}
+    fields: {"拍摄年": "原文未载"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/roy-dunstan.md", "created_by", "查尔斯·福尔摩斯（Charles Holmes）对该杂志的内容有着重要的影响，他是30年来ANTA的核心人物。他曾与摄影师一起深入澳洲大陆，为杂志收集有趣的图片和故事。作为“白澳政策”（White Australia）的支持者，福尔摩斯对原住民有偏见，在《徒步旅行》中将之视为异族原始人。这一观点的表现之一是罗伊·邓斯坦（Roy Dunstan）拍摄的照片——“吉米”（Jimmy，土著语Gwoja Tjungurrayi），这是一位只在腰间裹了一块缠腰布，几近赤裸的年长土", "第31章 L453"]
+      - ["persons/gwoja-tjungurrayi.md", "has_subject", "查尔斯·福尔摩斯（Charles Holmes）对该杂志的内容有着重要的影响，他是30年来ANTA的核心人物。他曾与摄影师一起深入澳洲大陆，为杂志收集有趣的图片和故事。作为“白澳政策”（White Australia）的支持者，福尔摩斯对原住民有偏见，在《徒步旅行》中将之视为异族原始人。这一观点的表现之一是罗伊·邓斯坦（Roy Dunstan）拍摄的照片——“吉米”（Jimmy，土著语Gwoja Tjungurrayi），这是一位只在腰间裹了一块缠腰布，几近赤裸的年长土", "第31章 L453"]
+    note: ""
+
+  - slug: "walkabout-colonial-gaze"
+    type: "term"
+    title: "徒步旅行的三种殖民视角"
+    en: "Walkabout colonial gaze"
+    sub_type: "design_concept"
+    sec: "ch31.S03"
+    topic: "ch31-s03-walkabout"
+    role: "key_term"
+    loc: "第31章 L464"
+    desc: "巴恩斯概括帝国征服、文明先驱与人类学并置三种视角，说明它们怎样影响作者、照片、版式与图注选择。"
+    trans: {name_original: "Walkabout colonial gaze", name_zh: "徒步旅行的三种殖民视角", name_original_language: "English", translation_status: "inferred"}
+    fields: {"视角": "帝国、先驱、人类学"}
+    tags: [ch31, term]
+    rel:
+      - ["publications/walkabout.md", "has_subject", "吉利安·巴恩斯（Jillian Barnes）曾定义了在福尔摩斯的指导下《徒步旅行》为游客展示澳大利亚风景的三种方式。第一种是通过“帝国”的视角，赞颂英国对澳洲大陆的发现，及其对恶劣地形的征服；第二种是从“先驱”旅行者的角度，将拥有现代文明的澳大利亚中心和无法适应现代文明的土著人民结合起来；第三是从“人类学”的角度，涉及将前现代人民与西方进步形象并置。巴恩斯指出，这三种角度决定了福尔摩斯如何选择作者、照片、杂志的布局排版和插图说明。", "第31章 L464"]
+    note: "L455的2017银行协议属混入污染，完全排除；L457为图版标题，不扩节。"
+
+  - slug: "the-lone-hand"
+    type: "publication"
+    title: "《孤独之手》"
+    en: "The Lone Hand"
+    sub_type: "publication"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_publication"
+    loc: "第31章 L468"
+    desc: "1907—1921年公报公司的文化月刊，丰富插图、全彩封面和活泼版式配合诗文，侧重文化而非政治评论。"
+    trans: {name_original: "The Lone Hand", name_zh: "孤独之手", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"发行": "1907–1921"}
+    tags: [ch31, publication]
+    rel:
+      - ["institutions/bulletin-company.md", "published_by", "流行于19世纪后期，尤其是在每周《公报》（The Bulletin）中出现的“黑白”绘画风格，在20世纪初仍然活跃，不仅体现在《公报》中，而且在新的杂志如《孤独之手》（The Lone Hand）和《史密斯周报》（Smith's Weekly）中也能看到。1907年至1921年出版的《孤独之手》的主要创始人之一是新闻记者J.F.阿奇博尔德（J.F.Archibald），他之前曾与别人合伙创立了流行杂志《公报》。事实上，《孤独之手》是由公报公司（Bulletin Company）以月刊的形式出版的，作为每周《公报》的补充。和《公报》一样，《孤独之手》有着由声名卓著的艺术家和插画师们创作的丰富的插图以及全彩色封面。尽管其中的一些文章涉及了政治话题，但《孤独之手》主要还是一本文化杂志，而非定期出版的政治评论刊物，因此它并没有政治漫画家。", "第31章 L468"]
+      - ["persons/j-f-archibald.md", "created_by", "流行于19世纪后期，尤其是在每周《公报》（The Bulletin）中出现的“黑白”绘画风格，在20世纪初仍然活跃，不仅体现在《公报》中，而且在新的杂志如《孤独之手》（The Lone Hand）和《史密斯周报》（Smith's Weekly）中也能看到。1907年至1921年出版的《孤独之手》的主要创始人之一是新闻记者J.F.阿奇博尔德（J.F.Archibald），他之前曾与别人合伙创立了流行杂志《公报》。事实上，《孤独之手》是由公报公司（Bulletin Company）以月刊的形式出版的，作为每周《公报》的补充。和《公报》一样，《孤独之手》有着由声名卓著的艺术家和插画师们创作的丰富的插图以及全彩色封面。尽管其中的一些文章涉及了政治话题，但《孤独之手》主要还是一本文化杂志，而非定期出版的政治评论刊物，因此它并没有政治漫画家。", "第31章 L468"]
+      - ["persons/norman-lindsay.md", "illustrated_by", "艺术家诺曼·林赛（Norman Lindsay）的作品大量发表在《孤独之手》上，他是《公报》的漫画家和插画师，同时也是一位画家、蚀刻师和书籍插图师，还是澳大利亚最杰出的艺术家之一（见第14章）。林赛出生于一个艺术家庭，其兄长是莱昂内尔（Lionel, 1874—1961），其妹是笔名为鲁比·林德（Ruby Lind）的鲁比·妮·林赛（Ruby née Lindsay, 1885—1919）。诺曼和莱昂内尔都曾是布莱迈尔·扬于1899年创办于墨尔本的海报公司的短暂合作者，而莱昂内尔和鲁比则都曾为《公报》绘画。同时，鲁比的海报也很出名，她运用的各种单一色彩和缥缈的女性形象都让人回忆起了19世纪末期欧洲和美国的艺术海报设计师路易斯·拉德（Louis Rhead）和威尔·布拉德利（Will Bradley）等人的作品。", "第31章 L470"]
+      - ["persons/ruby-lind.md", "illustrated_by", "艺术家诺曼·林赛（Norman Lindsay）的作品大量发表在《孤独之手》上，他是《公报》的漫画家和插画师，同时也是一位画家、蚀刻师和书籍插图师，还是澳大利亚最杰出的艺术家之一（见第14章）。林赛出生于一个艺术家庭，其兄长是莱昂内尔（Lionel, 1874—1961），其妹是笔名为鲁比·林德（Ruby Lind）的鲁比·妮·林赛（Ruby née Lindsay, 1885—1919）。诺曼和莱昂内尔都曾是布莱迈尔·扬于1899年创办于墨尔本的海报公司的短暂合作者，而莱昂内尔和鲁比则都曾为《公报》绘画。同时，鲁比的海报也很出名，她运用的各种单一色彩和缥缈的女性形象都让人回忆起了19世纪末期欧洲和美国的艺术海报设计师路易斯·拉德（Louis Rhead）和威尔·布拉德利（Will Bradley）等人的作品。", "第31章 L470"]
+    note: ""
+
+  - slug: "bulletin-company"
+    type: "institution"
+    title: "公报出版公司"
+    en: "Bulletin Company"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_institution"
+    loc: "第31章 L468"
+    desc: "每周公报与每月孤独之手的出版企业，形成互补的时政与文化阅读产品。"
+    trans: {name_original: "Bulletin Company", name_zh: "公报出版公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["publications/the-lone-hand.md", "publisher_of", "流行于19世纪后期，尤其是在每周《公报》（The Bulletin）中出现的“黑白”绘画风格，在20世纪初仍然活跃，不仅体现在《公报》中，而且在新的杂志如《孤独之手》（The Lone Hand）和《史密斯周报》（Smith's Weekly）中也能看到。1907年至1921年出版的《孤独之手》的主要创始人之一是新闻记者J.F.阿奇博尔德（J.F.Archibald），他之前曾与别人合伙创立了流行杂志《公报》。事实上，《孤独之手》是由公报公司（Bulletin Company）以月刊的形式出版的，作为每周《公报》的补充。和《公报》一样，《孤独之手》有着由声名卓著的艺术家和插画师们创作的丰富的插图以及全彩色封面。尽管其中的一些文章涉及了政治话题，但《孤独之手》主要还是一本文化杂志，而非定期出版的政治评论刊物，因此它并没有政治漫画家。", "第31章 L468"]
+    note: ""
+
+  - slug: "lionel-lindsay"
+    type: "person"
+    title: "莱昂内尔·林赛"
+    en: "Lionel Lindsay"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L470"
+    desc: "林赛艺术家庭成员，为公报作画，曾与布莱迈尔扬海报工作室合作。"
+    trans: {name_original: "Lionel Lindsay", name_zh: "莱昂内尔·林赛", name_original_language: "English", translation_status: "inferred"}
+    fields: {"生卒": "1874–1961"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/the-bulletin.md", "illustrator_of", "艺术家诺曼·林赛（Norman Lindsay）的作品大量发表在《孤独之手》上，他是《公报》的漫画家和插画师，同时也是一位画家、蚀刻师和书籍插图师，还是澳大利亚最杰出的艺术家之一（见第14章）。林赛出生于一个艺术家庭，其兄长是莱昂内尔（Lionel, 1874—1961），其妹是笔名为鲁比·林德（Ruby Lind）的鲁比·妮·林赛（Ruby née Lindsay, 1885—1919）。诺曼和莱昂内尔都曾是布莱迈尔·扬于1899年创办于墨尔本的海报公司的短暂合作者，而莱昂内尔和鲁比则都曾为《公报》绘画。同时，鲁比的海报也很出名，她运用的各种单一色彩和缥缈的女性形象都让人回忆起了19世纪末期欧洲和美国的艺术海报设计师路易斯·拉德（Louis Rhead）和威尔·布拉德利（Will Bradley）等人的作品。", "第31章 L470"]
+      - ["institutions/young-poster-studio.md", "associated_institution", "艺术家诺曼·林赛（Norman Lindsay）的作品大量发表在《孤独之手》上，他是《公报》的漫画家和插画师，同时也是一位画家、蚀刻师和书籍插图师，还是澳大利亚最杰出的艺术家之一（见第14章）。林赛出生于一个艺术家庭，其兄长是莱昂内尔（Lionel, 1874—1961），其妹是笔名为鲁比·林德（Ruby Lind）的鲁比·妮·林赛（Ruby née Lindsay, 1885—1919）。诺曼和莱昂内尔都曾是布莱迈尔·扬于1899年创办于墨尔本的海报公司的短暂合作者，而莱昂内尔和鲁比则都曾为《公报》绘画。同时，鲁比的海报也很出名，她运用的各种单一色彩和缥缈的女性形象都让人回忆起了19世纪末期欧洲和美国的艺术海报设计师路易斯·拉德（Louis Rhead）和威尔·布拉德利（Will Bradley）等人的作品。", "第31章 L470"]
+    note: ""
+
+  - slug: "fred-leist"
+    type: "person"
+    title: "弗雷德·雷斯"
+    en: "Fred Leist"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L472"
+    desc: "为公报与孤独之手绘插图的澳大利亚艺术家。"
+    trans: {name_original: "Fred Leist", name_zh: "弗雷德·雷斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1878–1945"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/the-lone-hand.md", "illustrator_of", "从视觉上看，《孤独之手》比20世纪20年代前其他任何在澳大利亚出版的杂志都要精细。不少艺术家为之绘制了封面，内部的排版试图通过使用小图片、生动的字体、新颖的文字排版和照片来提高文章、故事和诗歌的吸引力。为杂志绘制插图的插画师除了诺曼、莱昂内尔·林赛和鲁比·林德，还有乔治·兰伯特（George Lambert, 1873—1930）、大卫·索特（David Souter, 1862—1935）、弗兰克·马洪（Frank Mahony, 1862—1916）和弗雷德·雷斯（Fred Leist, 1878—1945），他们都曾是或者一直在为《公报》工作。《孤独之手》有一个与众不同的特点，那就是诺曼·林赛绘制的许多考拉熊“比利·蓝戈姆”（Billy Bluegum），其中一些是以连环漫画的形式出现的。", "第31章 L472"]
+      - ["publications/the-bulletin.md", "associated_work", "从视觉上看，《孤独之手》比20世纪20年代前其他任何在澳大利亚出版的杂志都要精细。不少艺术家为之绘制了封面，内部的排版试图通过使用小图片、生动的字体、新颖的文字排版和照片来提高文章、故事和诗歌的吸引力。为杂志绘制插图的插画师除了诺曼、莱昂内尔·林赛和鲁比·林德，还有乔治·兰伯特（George Lambert, 1873—1930）、大卫·索特（David Souter, 1862—1935）、弗兰克·马洪（Frank Mahony, 1862—1916）和弗雷德·雷斯（Fred Leist, 1878—1945），他们都曾是或者一直在为《公报》工作。《孤独之手》有一个与众不同的特点，那就是诺曼·林赛绘制的许多考拉熊“比利·蓝戈姆”（Billy Bluegum），其中一些是以连环漫画的形式出现的。", "第31章 L472"]
+    note: ""
+
+  - slug: "billy-bluegum"
+    type: "work"
+    title: "比利·蓝戈姆考拉角色"
+    en: "Billy Bluegum"
+    sub_type: "design_work"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_work"
+    loc: "第31章 L472"
+    desc: "诺曼·林赛为孤独之手绘制的考拉形象，其中部分以连环漫画出现。"
+    trans: {name_original: "Billy Bluegum", name_zh: "比利·蓝戈姆考拉角色", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["persons/norman-lindsay.md", "created_by", "从视觉上看，《孤独之手》比20世纪20年代前其他任何在澳大利亚出版的杂志都要精细。不少艺术家为之绘制了封面，内部的排版试图通过使用小图片、生动的字体、新颖的文字排版和照片来提高文章、故事和诗歌的吸引力。为杂志绘制插图的插画师除了诺曼、莱昂内尔·林赛和鲁比·林德，还有乔治·兰伯特（George Lambert, 1873—1930）、大卫·索特（David Souter, 1862—1935）、弗兰克·马洪（Frank Mahony, 1862—1916）和弗雷德·雷斯（Fred Leist, 1878—1945），他们都曾是或者一直在为《公报》工作。《孤独之手》有一个与众不同的特点，那就是诺曼·林赛绘制的许多考拉熊“比利·蓝戈姆”（Billy Bluegum），其中一些是以连环漫画的形式出现的。", "第31章 L472"]
+      - ["publications/the-lone-hand.md", "part_of", "从视觉上看，《孤独之手》比20世纪20年代前其他任何在澳大利亚出版的杂志都要精细。不少艺术家为之绘制了封面，内部的排版试图通过使用小图片、生动的字体、新颖的文字排版和照片来提高文章、故事和诗歌的吸引力。为杂志绘制插图的插画师除了诺曼、莱昂内尔·林赛和鲁比·林德，还有乔治·兰伯特（George Lambert, 1873—1930）、大卫·索特（David Souter, 1862—1935）、弗兰克·马洪（Frank Mahony, 1862—1916）和弗雷德·雷斯（Fred Leist, 1878—1945），他们都曾是或者一直在为《公报》工作。《孤独之手》有一个与众不同的特点，那就是诺曼·林赛绘制的许多考拉熊“比利·蓝戈姆”（Billy Bluegum），其中一些是以连环漫画的形式出现的。", "第31章 L472"]
+    note: ""
+
+  - slug: "ruby-winkler"
+    type: "person"
+    title: "鲁比·温克勒"
+    en: "Ruby Winkler"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L474"
+    desc: "原文列作孤独之手首位女性封面设计者的漫画与插画艺术家。"
+    trans: {name_original: "Ruby Winkler", name_zh: "鲁比·温克勒", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/the-lone-hand.md", "contributor_to", "1907年，诺曼·林赛为杂志绘制了第一个封面，而许多其他的艺术家在该杂志相对短暂发行期内都曾为杂志封面撰稿，提供了素描或水彩画、油画等作品（图31.11）。其中漫画艺术家和插画师鲁比·温克勒（Ruby Winkler，生卒不详）是首位为《孤独之手》设计封面的女性。另一位女性封面艺术家是梅·吉布斯（May Gibbs, 1877—1969），她是一名插画师、漫画家、儿童书作者和连环画艺术家，她塑造了著名的桉树坚果宝宝，也叫作“丛林宝宝”（bush babies）或“丛林仙子”（bush babies），还有连环漫画《围兜和泡泡》（Bib and Bub）。桉树坚果宝宝是一个穿着花朵服装，戴着坚果帽子，披着树叶的小胖娃娃，是吉布斯的几本儿童书以及其他杂志封面的主角。", "第31章 L474"]
+    note: ""
+
+  - slug: "may-gibbs"
+    type: "person"
+    title: "梅·吉布斯"
+    en: "May Gibbs"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L474"
+    desc: "插画、漫画与儿童书作者，创桉树坚果宝宝及围兜和泡泡，以本土植物转为儿童图像，也作现代画报封面。"
+    trans: {name_original: "May Gibbs", name_zh: "梅·吉布斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1877–1969"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/the-lone-hand.md", "contributor_to", "1907年，诺曼·林赛为杂志绘制了第一个封面，而许多其他的艺术家在该杂志相对短暂发行期内都曾为杂志封面撰稿，提供了素描或水彩画、油画等作品（图31.11）。其中漫画艺术家和插画师鲁比·温克勒（Ruby Winkler，生卒不详）是首位为《孤独之手》设计封面的女性。另一位女性封面艺术家是梅·吉布斯（May Gibbs, 1877—1969），她是一名插画师、漫画家、儿童书作者和连环画艺术家，她塑造了著名的桉树坚果宝宝，也叫作“丛林宝宝”（bush babies）或“丛林仙子”（bush babies），还有连环漫画《围兜和泡泡》（Bib and Bub）。桉树坚果宝宝是一个穿着花朵服装，戴着坚果帽子，披着树叶的小胖娃娃，是吉布斯的几本儿童书以及其他杂志封面的主角。", "第31章 L474"]
+      - ["works/gumnut-babies.md", "creator_of", "1907年，诺曼·林赛为杂志绘制了第一个封面，而许多其他的艺术家在该杂志相对短暂发行期内都曾为杂志封面撰稿，提供了素描或水彩画、油画等作品（图31.11）。其中漫画艺术家和插画师鲁比·温克勒（Ruby Winkler，生卒不详）是首位为《孤独之手》设计封面的女性。另一位女性封面艺术家是梅·吉布斯（May Gibbs, 1877—1969），她是一名插画师、漫画家、儿童书作者和连环画艺术家，她塑造了著名的桉树坚果宝宝，也叫作“丛林宝宝”（bush babies）或“丛林仙子”（bush babies），还有连环漫画《围兜和泡泡》（Bib and Bub）。桉树坚果宝宝是一个穿着花朵服装，戴着坚果帽子，披着树叶的小胖娃娃，是吉布斯的几本儿童书以及其他杂志封面的主角。", "第31章 L474"]
+      - ["works/bib-bub.md", "creator_of", "1907年，诺曼·林赛为杂志绘制了第一个封面，而许多其他的艺术家在该杂志相对短暂发行期内都曾为杂志封面撰稿，提供了素描或水彩画、油画等作品（图31.11）。其中漫画艺术家和插画师鲁比·温克勒（Ruby Winkler，生卒不详）是首位为《孤独之手》设计封面的女性。另一位女性封面艺术家是梅·吉布斯（May Gibbs, 1877—1969），她是一名插画师、漫画家、儿童书作者和连环画艺术家，她塑造了著名的桉树坚果宝宝，也叫作“丛林宝宝”（bush babies）或“丛林仙子”（bush babies），还有连环漫画《围兜和泡泡》（Bib and Bub）。桉树坚果宝宝是一个穿着花朵服装，戴着坚果帽子，披着树叶的小胖娃娃，是吉布斯的几本儿童书以及其他杂志封面的主角。", "第31章 L474"]
+    note: ""
+
+  - slug: "gumnut-babies"
+    type: "work"
+    title: "桉树坚果宝宝"
+    en: "Gumnut babies"
+    sub_type: "design_work"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_work"
+    loc: "第31章 L474"
+    desc: "吉布斯创造的儿童形象，以花衣、坚果帽和树叶披饰为特色，成为多本儿童书与封面主角。"
+    trans: {name_original: "Gumnut babies", name_zh: "桉树坚果宝宝", name_original_language: "English", translation_status: "inferred"}
+    fields: {"别称": "丛林宝宝、丛林仙子"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/may-gibbs.md", "created_by", "1907年，诺曼·林赛为杂志绘制了第一个封面，而许多其他的艺术家在该杂志相对短暂发行期内都曾为杂志封面撰稿，提供了素描或水彩画、油画等作品（图31.11）。其中漫画艺术家和插画师鲁比·温克勒（Ruby Winkler，生卒不详）是首位为《孤独之手》设计封面的女性。另一位女性封面艺术家是梅·吉布斯（May Gibbs, 1877—1969），她是一名插画师、漫画家、儿童书作者和连环画艺术家，她塑造了著名的桉树坚果宝宝，也叫作“丛林宝宝”（bush babies）或“丛林仙子”（bush babies），还有连环漫画《围兜和泡泡》（Bib and Bub）。桉树坚果宝宝是一个穿着花朵服装，戴着坚果帽子，披着树叶的小胖娃娃，是吉布斯的几本儿童书以及其他杂志封面的主角。", "第31章 L474"]
+    note: ""
+
+  - slug: "bib-bub"
+    type: "work"
+    title: "《围兜和泡泡》连环画"
+    en: "Bib and Bub"
+    sub_type: "design_work"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_work"
+    loc: "第31章 L474"
+    desc: "吉布斯的儿童连环画作品，与本土植物幻想形象共同构成其大众视觉文化。"
+    trans: {name_original: "Bib and Bub", name_zh: "围兜和泡泡》连环画", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["persons/may-gibbs.md", "created_by", "1907年，诺曼·林赛为杂志绘制了第一个封面，而许多其他的艺术家在该杂志相对短暂发行期内都曾为杂志封面撰稿，提供了素描或水彩画、油画等作品（图31.11）。其中漫画艺术家和插画师鲁比·温克勒（Ruby Winkler，生卒不详）是首位为《孤独之手》设计封面的女性。另一位女性封面艺术家是梅·吉布斯（May Gibbs, 1877—1969），她是一名插画师、漫画家、儿童书作者和连环画艺术家，她塑造了著名的桉树坚果宝宝，也叫作“丛林宝宝”（bush babies）或“丛林仙子”（bush babies），还有连环漫画《围兜和泡泡》（Bib and Bub）。桉树坚果宝宝是一个穿着花朵服装，戴着坚果帽子，披着树叶的小胖娃娃，是吉布斯的几本儿童书以及其他杂志封面的主角。", "第31章 L474"]
+    note: ""
+
+  - slug: "sydney-mail"
+    type: "publication"
+    title: "《悉尼邮报》"
+    en: "Sydney Mail"
+    sub_type: "publication"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_publication"
+    loc: "第31章 L476"
+    desc: "1860年创刊、1912年改版，以每周彩色封面扩展乡村运动之外的女性、儿童及战争图像。"
+    trans: {name_original: "Sydney Mail", name_zh: "悉尼邮报", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"创刊": "1860", "改版": "1912"}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/may-gibbs.md", "contributed_by", "《悉尼邮报》（Sydney Mail）创办于1860年，之前的报纸版式一直很枯燥，直到1912年进行了一次彻底的平面设计改革，并对内容进行了全面修订。最重要的改变是确定了每周出版一次新的彩色封面。以往的杂志封面总在人们的意料之中，通常是对乡村生活、运动和一些男性化活动的描绘，如今被梅·吉布斯独特的桉树坚果宝宝封面设计打破了；还有同时也为《公报》绘制漫画的多萝西·弗莱伊（Dorothy Fry, 1891—约1953）笔下的儿童；以及悉尼·乌尔·史密斯创作的各种优雅柔美的女性画像封面，尤其表现在1914年的“理想家园号”（Ideal Homes Number）这一期中。在第一次世界大战期间，艺术家G.H.布朗（G.H.Brown，生卒不详）还创作了大量宣传性的封面，展示了以各种戏剧化姿势出现的澳大利亚士兵。战争结束后，珀西·莱森，史密斯和朱利叶斯艺术工作室的广告艺术家之一，偶尔也会为该杂志绘制一些不同风格的怀旧封面。", "第31章 L476"]
+      - ["persons/dorothy-fry.md", "contributed_by", "《悉尼邮报》（Sydney Mail）创办于1860年，之前的报纸版式一直很枯燥，直到1912年进行了一次彻底的平面设计改革，并对内容进行了全面修订。最重要的改变是确定了每周出版一次新的彩色封面。以往的杂志封面总在人们的意料之中，通常是对乡村生活、运动和一些男性化活动的描绘，如今被梅·吉布斯独特的桉树坚果宝宝封面设计打破了；还有同时也为《公报》绘制漫画的多萝西·弗莱伊（Dorothy Fry, 1891—约1953）笔下的儿童；以及悉尼·乌尔·史密斯创作的各种优雅柔美的女性画像封面，尤其表现在1914年的“理想家园号”（Ideal Homes Number）这一期中。在第一次世界大战期间，艺术家G.H.布朗（G.H.Brown，生卒不详）还创作了大量宣传性的封面，展示了以各种戏剧化姿势出现的澳大利亚士兵。战争结束后，珀西·莱森，史密斯和朱利叶斯艺术工作室的广告艺术家之一，偶尔也会为该杂志绘制一些不同风格的怀旧封面。", "第31章 L476"]
+      - ["persons/sydney-ure-smith.md", "contributed_by", "《悉尼邮报》（Sydney Mail）创办于1860年，之前的报纸版式一直很枯燥，直到1912年进行了一次彻底的平面设计改革，并对内容进行了全面修订。最重要的改变是确定了每周出版一次新的彩色封面。以往的杂志封面总在人们的意料之中，通常是对乡村生活、运动和一些男性化活动的描绘，如今被梅·吉布斯独特的桉树坚果宝宝封面设计打破了；还有同时也为《公报》绘制漫画的多萝西·弗莱伊（Dorothy Fry, 1891—约1953）笔下的儿童；以及悉尼·乌尔·史密斯创作的各种优雅柔美的女性画像封面，尤其表现在1914年的“理想家园号”（Ideal Homes Number）这一期中。在第一次世界大战期间，艺术家G.H.布朗（G.H.Brown，生卒不详）还创作了大量宣传性的封面，展示了以各种戏剧化姿势出现的澳大利亚士兵。战争结束后，珀西·莱森，史密斯和朱利叶斯艺术工作室的广告艺术家之一，偶尔也会为该杂志绘制一些不同风格的怀旧封面。", "第31章 L476"]
+    note: ""
+
+  - slug: "dorothy-fry"
+    type: "person"
+    title: "多萝西·弗莱伊"
+    en: "Dorothy Fry"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L476"
+    desc: "为公报画漫画并以儿童图像参与悉尼邮报新式封面的女性艺术家。"
+    trans: {name_original: "Dorothy Fry", name_zh: "多萝西·弗莱伊", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1891–约1953"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/sydney-mail.md", "contributor_to", "《悉尼邮报》（Sydney Mail）创办于1860年，之前的报纸版式一直很枯燥，直到1912年进行了一次彻底的平面设计改革，并对内容进行了全面修订。最重要的改变是确定了每周出版一次新的彩色封面。以往的杂志封面总在人们的意料之中，通常是对乡村生活、运动和一些男性化活动的描绘，如今被梅·吉布斯独特的桉树坚果宝宝封面设计打破了；还有同时也为《公报》绘制漫画的多萝西·弗莱伊（Dorothy Fry, 1891—约1953）笔下的儿童；以及悉尼·乌尔·史密斯创作的各种优雅柔美的女性画像封面，尤其表现在1914年的“理想家园号”（Ideal Homes Number）这一期中。在第一次世界大战期间，艺术家G.H.布朗（G.H.Brown，生卒不详）还创作了大量宣传性的封面，展示了以各种戏剧化姿势出现的澳大利亚士兵。战争结束后，珀西·莱森，史密斯和朱利叶斯艺术工作室的广告艺术家之一，偶尔也会为该杂志绘制一些不同风格的怀旧封面。", "第31章 L476"]
+    note: ""
+
+  - slug: "smiths-weekly"
+    type: "publication"
+    title: "《史密斯周报》"
+    en: "Smith's Weekly"
+    sub_type: "publication"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_publication"
+    loc: "第31章 L481"
+    desc: "1919年创刊的大众幽默刊物，以黑白漫画、日常讽刺和代表普通人的digger形象区别于文学画报。"
+    trans: {name_original: "Smith's Weekly", name_zh: "史密斯周报", name_original_language: "English", translation_status: "inferred"}
+    fields: {"创刊": "1919"}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/cecil-hartt.md", "illustrated_by", "当《史密斯周报》于1919年出版时，与之最接近的竞争对手是《公报》，而不是《悉尼邮报》或者《孤独之手》。与后者不同，它不希望成为一本文学杂志，而是做一本符合大众兴趣的出版物，主要倚重那些能够绘制黑白漫画的艺术家们，通过漫画来讽刺不同类型的澳大利亚人。它塑造了采矿工——一个尖刻的人物，作为国民形象，来代表澳大利亚的普通人。《史密斯周报》的幽默之处在于以一种喧闹的方式来讽刺日常生活，对社会规范的描写也毫无保留。艺术家塞西尔·“塞西”·哈特（Cecil “Cec” Hartt, 1884—1930）是首位加入《史密斯周报》的员工，专门负责采矿工的卡通形象的绘制。在为杂志工作期间，他创作了上百个采矿工的形象。阿列克·萨斯（Alek Sass）是一位画家、版画家、海报艺术家、插画师和漫画家，他曾经是史密斯与朱利叶斯艺术工作室的一员，后于1920年成为了该杂志的美术编辑。另一位为《史密斯周报》工作的杰出的艺术家是斯坦·克罗斯（Stan Cross, 1888—1977），他出生于美国，在孩提时代就来到了澳大利亚。澳大利亚的漫画艺术家文恩·林赛（Vane Lindesay）认为克罗斯是该杂志社最棒的绘图师。克罗斯的漫画曾对各类人物进行夸张、讽刺，如农民、牧师和原住民等。虽然更早些时候已经出现了系列漫画这种形式，但是克罗斯还是引入了澳大利亚第一套定期出版的连环画《你和我》（You and Me），后来还有一些其他的连环画作品，包括很受欢迎的《威利和上校》（Wally and the Major）。", "第31章 L481"]
+      - ["persons/alek-sass.md", "associated_person", "当《史密斯周报》于1919年出版时，与之最接近的竞争对手是《公报》，而不是《悉尼邮报》或者《孤独之手》。与后者不同，它不希望成为一本文学杂志，而是做一本符合大众兴趣的出版物，主要倚重那些能够绘制黑白漫画的艺术家们，通过漫画来讽刺不同类型的澳大利亚人。它塑造了采矿工——一个尖刻的人物，作为国民形象，来代表澳大利亚的普通人。《史密斯周报》的幽默之处在于以一种喧闹的方式来讽刺日常生活，对社会规范的描写也毫无保留。艺术家塞西尔·“塞西”·哈特（Cecil “Cec” Hartt, 1884—1930）是首位加入《史密斯周报》的员工，专门负责采矿工的卡通形象的绘制。在为杂志工作期间，他创作了上百个采矿工的形象。阿列克·萨斯（Alek Sass）是一位画家、版画家、海报艺术家、插画师和漫画家，他曾经是史密斯与朱利叶斯艺术工作室的一员，后于1920年成为了该杂志的美术编辑。另一位为《史密斯周报》工作的杰出的艺术家是斯坦·克罗斯（Stan Cross, 1888—1977），他出生于美国，在孩提时代就来到了澳大利亚。澳大利亚的漫画艺术家文恩·林赛（Vane Lindesay）认为克罗斯是该杂志社最棒的绘图师。克罗斯的漫画曾对各类人物进行夸张、讽刺，如农民、牧师和原住民等。虽然更早些时候已经出现了系列漫画这种形式，但是克罗斯还是引入了澳大利亚第一套定期出版的连环画《你和我》（You and Me），后来还有一些其他的连环画作品，包括很受欢迎的《威利和上校》（Wally and the Major）。", "第31章 L481"]
+      - ["persons/stan-cross.md", "illustrated_by", "当《史密斯周报》于1919年出版时，与之最接近的竞争对手是《公报》，而不是《悉尼邮报》或者《孤独之手》。与后者不同，它不希望成为一本文学杂志，而是做一本符合大众兴趣的出版物，主要倚重那些能够绘制黑白漫画的艺术家们，通过漫画来讽刺不同类型的澳大利亚人。它塑造了采矿工——一个尖刻的人物，作为国民形象，来代表澳大利亚的普通人。《史密斯周报》的幽默之处在于以一种喧闹的方式来讽刺日常生活，对社会规范的描写也毫无保留。艺术家塞西尔·“塞西”·哈特（Cecil “Cec” Hartt, 1884—1930）是首位加入《史密斯周报》的员工，专门负责采矿工的卡通形象的绘制。在为杂志工作期间，他创作了上百个采矿工的形象。阿列克·萨斯（Alek Sass）是一位画家、版画家、海报艺术家、插画师和漫画家，他曾经是史密斯与朱利叶斯艺术工作室的一员，后于1920年成为了该杂志的美术编辑。另一位为《史密斯周报》工作的杰出的艺术家是斯坦·克罗斯（Stan Cross, 1888—1977），他出生于美国，在孩提时代就来到了澳大利亚。澳大利亚的漫画艺术家文恩·林赛（Vane Lindesay）认为克罗斯是该杂志社最棒的绘图师。克罗斯的漫画曾对各类人物进行夸张、讽刺，如农民、牧师和原住民等。虽然更早些时候已经出现了系列漫画这种形式，但是克罗斯还是引入了澳大利亚第一套定期出版的连环画《你和我》（You and Me），后来还有一些其他的连环画作品，包括很受欢迎的《威利和上校》（Wally and the Major）。", "第31章 L481"]
+    note: ""
+
+  - slug: "cecil-hartt"
+    type: "person"
+    title: "塞西尔·哈特"
+    en: "Cecil Hartt"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L481"
+    desc: "史密斯周报早期首位员工，以数百个digger形象代表普通澳大利亚人。"
+    trans: {name_original: "Cecil Hartt", name_zh: "塞西尔·哈特", name_original_language: "English", translation_status: "inferred"}
+    fields: {"生卒": "1884–1930", "昵称": "Cec"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/smiths-weekly.md", "illustrator_of", "当《史密斯周报》于1919年出版时，与之最接近的竞争对手是《公报》，而不是《悉尼邮报》或者《孤独之手》。与后者不同，它不希望成为一本文学杂志，而是做一本符合大众兴趣的出版物，主要倚重那些能够绘制黑白漫画的艺术家们，通过漫画来讽刺不同类型的澳大利亚人。它塑造了采矿工——一个尖刻的人物，作为国民形象，来代表澳大利亚的普通人。《史密斯周报》的幽默之处在于以一种喧闹的方式来讽刺日常生活，对社会规范的描写也毫无保留。艺术家塞西尔·“塞西”·哈特（Cecil “Cec” Hartt, 1884—1930）是首位加入《史密斯周报》的员工，专门负责采矿工的卡通形象的绘制。在为杂志工作期间，他创作了上百个采矿工的形象。阿列克·萨斯（Alek Sass）是一位画家、版画家、海报艺术家、插画师和漫画家，他曾经是史密斯与朱利叶斯艺术工作室的一员，后于1920年成为了该杂志的美术编辑。另一位为《史密斯周报》工作的杰出的艺术家是斯坦·克罗斯（Stan Cross, 1888—1977），他出生于美国，在孩提时代就来到了澳大利亚。澳大利亚的漫画艺术家文恩·林赛（Vane Lindesay）认为克罗斯是该杂志社最棒的绘图师。克罗斯的漫画曾对各类人物进行夸张、讽刺，如农民、牧师和原住民等。虽然更早些时候已经出现了系列漫画这种形式，但是克罗斯还是引入了澳大利亚第一套定期出版的连环画《你和我》（You and Me），后来还有一些其他的连环画作品，包括很受欢迎的《威利和上校》（Wally and the Major）。", "第31章 L481"]
+    note: ""
+
+  - slug: "stan-cross"
+    type: "person"
+    title: "斯坦·克罗斯"
+    en: "Stan Cross"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L481"
+    desc: "美国出生、孩提时代来澳的漫画家，以多类社会人物讽刺及定期连环画推动大众漫画。"
+    trans: {name_original: "Stan Cross", name_zh: "斯坦·克罗斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1888–1977"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/smiths-weekly.md", "illustrator_of", "当《史密斯周报》于1919年出版时，与之最接近的竞争对手是《公报》，而不是《悉尼邮报》或者《孤独之手》。与后者不同，它不希望成为一本文学杂志，而是做一本符合大众兴趣的出版物，主要倚重那些能够绘制黑白漫画的艺术家们，通过漫画来讽刺不同类型的澳大利亚人。它塑造了采矿工——一个尖刻的人物，作为国民形象，来代表澳大利亚的普通人。《史密斯周报》的幽默之处在于以一种喧闹的方式来讽刺日常生活，对社会规范的描写也毫无保留。艺术家塞西尔·“塞西”·哈特（Cecil “Cec” Hartt, 1884—1930）是首位加入《史密斯周报》的员工，专门负责采矿工的卡通形象的绘制。在为杂志工作期间，他创作了上百个采矿工的形象。阿列克·萨斯（Alek Sass）是一位画家、版画家、海报艺术家、插画师和漫画家，他曾经是史密斯与朱利叶斯艺术工作室的一员，后于1920年成为了该杂志的美术编辑。另一位为《史密斯周报》工作的杰出的艺术家是斯坦·克罗斯（Stan Cross, 1888—1977），他出生于美国，在孩提时代就来到了澳大利亚。澳大利亚的漫画艺术家文恩·林赛（Vane Lindesay）认为克罗斯是该杂志社最棒的绘图师。克罗斯的漫画曾对各类人物进行夸张、讽刺，如农民、牧师和原住民等。虽然更早些时候已经出现了系列漫画这种形式，但是克罗斯还是引入了澳大利亚第一套定期出版的连环画《你和我》（You and Me），后来还有一些其他的连环画作品，包括很受欢迎的《威利和上校》（Wally and the Major）。", "第31章 L481"]
+      - ["works/you-and-me-comic.md", "creator_of", "当《史密斯周报》于1919年出版时，与之最接近的竞争对手是《公报》，而不是《悉尼邮报》或者《孤独之手》。与后者不同，它不希望成为一本文学杂志，而是做一本符合大众兴趣的出版物，主要倚重那些能够绘制黑白漫画的艺术家们，通过漫画来讽刺不同类型的澳大利亚人。它塑造了采矿工——一个尖刻的人物，作为国民形象，来代表澳大利亚的普通人。《史密斯周报》的幽默之处在于以一种喧闹的方式来讽刺日常生活，对社会规范的描写也毫无保留。艺术家塞西尔·“塞西”·哈特（Cecil “Cec” Hartt, 1884—1930）是首位加入《史密斯周报》的员工，专门负责采矿工的卡通形象的绘制。在为杂志工作期间，他创作了上百个采矿工的形象。阿列克·萨斯（Alek Sass）是一位画家、版画家、海报艺术家、插画师和漫画家，他曾经是史密斯与朱利叶斯艺术工作室的一员，后于1920年成为了该杂志的美术编辑。另一位为《史密斯周报》工作的杰出的艺术家是斯坦·克罗斯（Stan Cross, 1888—1977），他出生于美国，在孩提时代就来到了澳大利亚。澳大利亚的漫画艺术家文恩·林赛（Vane Lindesay）认为克罗斯是该杂志社最棒的绘图师。克罗斯的漫画曾对各类人物进行夸张、讽刺，如农民、牧师和原住民等。虽然更早些时候已经出现了系列漫画这种形式，但是克罗斯还是引入了澳大利亚第一套定期出版的连环画《你和我》（You and Me），后来还有一些其他的连环画作品，包括很受欢迎的《威利和上校》（Wally and the Major）。", "第31章 L481"]
+      - ["works/wally-major.md", "creator_of", "当《史密斯周报》于1919年出版时，与之最接近的竞争对手是《公报》，而不是《悉尼邮报》或者《孤独之手》。与后者不同，它不希望成为一本文学杂志，而是做一本符合大众兴趣的出版物，主要倚重那些能够绘制黑白漫画的艺术家们，通过漫画来讽刺不同类型的澳大利亚人。它塑造了采矿工——一个尖刻的人物，作为国民形象，来代表澳大利亚的普通人。《史密斯周报》的幽默之处在于以一种喧闹的方式来讽刺日常生活，对社会规范的描写也毫无保留。艺术家塞西尔·“塞西”·哈特（Cecil “Cec” Hartt, 1884—1930）是首位加入《史密斯周报》的员工，专门负责采矿工的卡通形象的绘制。在为杂志工作期间，他创作了上百个采矿工的形象。阿列克·萨斯（Alek Sass）是一位画家、版画家、海报艺术家、插画师和漫画家，他曾经是史密斯与朱利叶斯艺术工作室的一员，后于1920年成为了该杂志的美术编辑。另一位为《史密斯周报》工作的杰出的艺术家是斯坦·克罗斯（Stan Cross, 1888—1977），他出生于美国，在孩提时代就来到了澳大利亚。澳大利亚的漫画艺术家文恩·林赛（Vane Lindesay）认为克罗斯是该杂志社最棒的绘图师。克罗斯的漫画曾对各类人物进行夸张、讽刺，如农民、牧师和原住民等。虽然更早些时候已经出现了系列漫画这种形式，但是克罗斯还是引入了澳大利亚第一套定期出版的连环画《你和我》（You and Me），后来还有一些其他的连环画作品，包括很受欢迎的《威利和上校》（Wally and the Major）。", "第31章 L481"]
+    note: ""
+
+  - slug: "you-and-me-comic"
+    type: "work"
+    title: "《你和我》连环画"
+    en: "You and Me"
+    sub_type: "design_work"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_work"
+    loc: "第31章 L481"
+    desc: "克罗斯为澳大利亚大众杂志发展的连续漫画作品。"
+    trans: {name_original: "You and Me", name_zh: "你和我》连环画", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["persons/stan-cross.md", "created_by", "当《史密斯周报》于1919年出版时，与之最接近的竞争对手是《公报》，而不是《悉尼邮报》或者《孤独之手》。与后者不同，它不希望成为一本文学杂志，而是做一本符合大众兴趣的出版物，主要倚重那些能够绘制黑白漫画的艺术家们，通过漫画来讽刺不同类型的澳大利亚人。它塑造了采矿工——一个尖刻的人物，作为国民形象，来代表澳大利亚的普通人。《史密斯周报》的幽默之处在于以一种喧闹的方式来讽刺日常生活，对社会规范的描写也毫无保留。艺术家塞西尔·“塞西”·哈特（Cecil “Cec” Hartt, 1884—1930）是首位加入《史密斯周报》的员工，专门负责采矿工的卡通形象的绘制。在为杂志工作期间，他创作了上百个采矿工的形象。阿列克·萨斯（Alek Sass）是一位画家、版画家、海报艺术家、插画师和漫画家，他曾经是史密斯与朱利叶斯艺术工作室的一员，后于1920年成为了该杂志的美术编辑。另一位为《史密斯周报》工作的杰出的艺术家是斯坦·克罗斯（Stan Cross, 1888—1977），他出生于美国，在孩提时代就来到了澳大利亚。澳大利亚的漫画艺术家文恩·林赛（Vane Lindesay）认为克罗斯是该杂志社最棒的绘图师。克罗斯的漫画曾对各类人物进行夸张、讽刺，如农民、牧师和原住民等。虽然更早些时候已经出现了系列漫画这种形式，但是克罗斯还是引入了澳大利亚第一套定期出版的连环画《你和我》（You and Me），后来还有一些其他的连环画作品，包括很受欢迎的《威利和上校》（Wally and the Major）。", "第31章 L481"]
+    note: ""
+
+  - slug: "wally-major"
+    type: "work"
+    title: "《威利和上校》"
+    en: "Wally and the Major"
+    sub_type: "design_work"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_work"
+    loc: "第31章 L481"
+    desc: "克罗斯为澳大利亚大众杂志发展的连续漫画作品。"
+    trans: {name_original: "Wally and the Major", name_zh: "威利和上校", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["persons/stan-cross.md", "created_by", "当《史密斯周报》于1919年出版时，与之最接近的竞争对手是《公报》，而不是《悉尼邮报》或者《孤独之手》。与后者不同，它不希望成为一本文学杂志，而是做一本符合大众兴趣的出版物，主要倚重那些能够绘制黑白漫画的艺术家们，通过漫画来讽刺不同类型的澳大利亚人。它塑造了采矿工——一个尖刻的人物，作为国民形象，来代表澳大利亚的普通人。《史密斯周报》的幽默之处在于以一种喧闹的方式来讽刺日常生活，对社会规范的描写也毫无保留。艺术家塞西尔·“塞西”·哈特（Cecil “Cec” Hartt, 1884—1930）是首位加入《史密斯周报》的员工，专门负责采矿工的卡通形象的绘制。在为杂志工作期间，他创作了上百个采矿工的形象。阿列克·萨斯（Alek Sass）是一位画家、版画家、海报艺术家、插画师和漫画家，他曾经是史密斯与朱利叶斯艺术工作室的一员，后于1920年成为了该杂志的美术编辑。另一位为《史密斯周报》工作的杰出的艺术家是斯坦·克罗斯（Stan Cross, 1888—1977），他出生于美国，在孩提时代就来到了澳大利亚。澳大利亚的漫画艺术家文恩·林赛（Vane Lindesay）认为克罗斯是该杂志社最棒的绘图师。克罗斯的漫画曾对各类人物进行夸张、讽刺，如农民、牧师和原住民等。虽然更早些时候已经出现了系列漫画这种形式，但是克罗斯还是引入了澳大利亚第一套定期出版的连环画《你和我》（You and Me），后来还有一些其他的连环画作品，包括很受欢迎的《威利和上校》（Wally and the Major）。", "第31章 L481"]
+    note: ""
+
+  - slug: "frank-dunne"
+    type: "person"
+    title: "弗兰克·唐恩"
+    en: "Frank Dunne"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L483"
+    desc: "史密斯周报艺术家，专绘士兵形象。"
+    trans: {name_original: "Frank Dunne", name_zh: "弗兰克·唐恩", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1898–1937"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/smiths-weekly.md", "illustrator_of", "其他为《史密斯周报》进行绘画创作的艺术家包括：专门绘制士兵形象的弗兰克·唐恩（Frank Dunne, 1898—1937）；擅长描绘马匹和热闹的赛马场，瑞典侨民乔·强森（Joe Jonsson, 1890—1963）；绘制运动主题漫画的悉德·米勒（Syd Miller, 1901—1983）；杰出的讽刺画家乔治·菲内（George Finey, 1895—1987）；擅长插科打诨的查尔斯·哈利特（Charles Hallett, 约1919—1950）；以及维吉尔·蕾莉（Virgil Reilly, 1892—1974），其塑造的角色维吉尔女孩（Virgil Girl）深受欢迎。和《公报》一样，《史密斯周报》也有几位重要的女性艺术家，尤其是莫莉·霍斯曼（Mollie Horseman, 1911—1974）和琼·莫里森（Joan Morrison, 1911—1969）。20世纪20年代末，她俩都有在悉尼技术学院（Sydney Technical College）学习的经历。霍斯曼擅长用线描绘制一些搞笑漫画，莫里森则运用一种淡彩画技法创作了许多性感的女性，堪比其他男性杂志里招贴画上的辣妹。", "第31章 L483"]
+    note: ""
+
+  - slug: "joe-jonsson"
+    type: "person"
+    title: "乔·强森"
+    en: "Joe Jonsson"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L483"
+    desc: "史密斯周报艺术家，瑞典移民，擅画马匹和赛马场。"
+    trans: {name_original: "Joe Jonsson", name_zh: "乔·强森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1890–1963"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/smiths-weekly.md", "illustrator_of", "其他为《史密斯周报》进行绘画创作的艺术家包括：专门绘制士兵形象的弗兰克·唐恩（Frank Dunne, 1898—1937）；擅长描绘马匹和热闹的赛马场，瑞典侨民乔·强森（Joe Jonsson, 1890—1963）；绘制运动主题漫画的悉德·米勒（Syd Miller, 1901—1983）；杰出的讽刺画家乔治·菲内（George Finey, 1895—1987）；擅长插科打诨的查尔斯·哈利特（Charles Hallett, 约1919—1950）；以及维吉尔·蕾莉（Virgil Reilly, 1892—1974），其塑造的角色维吉尔女孩（Virgil Girl）深受欢迎。和《公报》一样，《史密斯周报》也有几位重要的女性艺术家，尤其是莫莉·霍斯曼（Mollie Horseman, 1911—1974）和琼·莫里森（Joan Morrison, 1911—1969）。20世纪20年代末，她俩都有在悉尼技术学院（Sydney Technical College）学习的经历。霍斯曼擅长用线描绘制一些搞笑漫画，莫里森则运用一种淡彩画技法创作了许多性感的女性，堪比其他男性杂志里招贴画上的辣妹。", "第31章 L483"]
+    note: ""
+
+  - slug: "syd-miller"
+    type: "person"
+    title: "悉德·米勒"
+    en: "Syd Miller"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L483"
+    desc: "史密斯周报艺术家，绘制运动主题漫画。"
+    trans: {name_original: "Syd Miller", name_zh: "悉德·米勒", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1901–1983"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/smiths-weekly.md", "illustrator_of", "其他为《史密斯周报》进行绘画创作的艺术家包括：专门绘制士兵形象的弗兰克·唐恩（Frank Dunne, 1898—1937）；擅长描绘马匹和热闹的赛马场，瑞典侨民乔·强森（Joe Jonsson, 1890—1963）；绘制运动主题漫画的悉德·米勒（Syd Miller, 1901—1983）；杰出的讽刺画家乔治·菲内（George Finey, 1895—1987）；擅长插科打诨的查尔斯·哈利特（Charles Hallett, 约1919—1950）；以及维吉尔·蕾莉（Virgil Reilly, 1892—1974），其塑造的角色维吉尔女孩（Virgil Girl）深受欢迎。和《公报》一样，《史密斯周报》也有几位重要的女性艺术家，尤其是莫莉·霍斯曼（Mollie Horseman, 1911—1974）和琼·莫里森（Joan Morrison, 1911—1969）。20世纪20年代末，她俩都有在悉尼技术学院（Sydney Technical College）学习的经历。霍斯曼擅长用线描绘制一些搞笑漫画，莫里森则运用一种淡彩画技法创作了许多性感的女性，堪比其他男性杂志里招贴画上的辣妹。", "第31章 L483"]
+    note: ""
+
+  - slug: "george-finey"
+    type: "person"
+    title: "乔治·菲内"
+    en: "George Finey"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L483"
+    desc: "史密斯周报艺术家，从事尖锐讽刺画。"
+    trans: {name_original: "George Finey", name_zh: "乔治·菲内", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1895–1987"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/smiths-weekly.md", "illustrator_of", "其他为《史密斯周报》进行绘画创作的艺术家包括：专门绘制士兵形象的弗兰克·唐恩（Frank Dunne, 1898—1937）；擅长描绘马匹和热闹的赛马场，瑞典侨民乔·强森（Joe Jonsson, 1890—1963）；绘制运动主题漫画的悉德·米勒（Syd Miller, 1901—1983）；杰出的讽刺画家乔治·菲内（George Finey, 1895—1987）；擅长插科打诨的查尔斯·哈利特（Charles Hallett, 约1919—1950）；以及维吉尔·蕾莉（Virgil Reilly, 1892—1974），其塑造的角色维吉尔女孩（Virgil Girl）深受欢迎。和《公报》一样，《史密斯周报》也有几位重要的女性艺术家，尤其是莫莉·霍斯曼（Mollie Horseman, 1911—1974）和琼·莫里森（Joan Morrison, 1911—1969）。20世纪20年代末，她俩都有在悉尼技术学院（Sydney Technical College）学习的经历。霍斯曼擅长用线描绘制一些搞笑漫画，莫里森则运用一种淡彩画技法创作了许多性感的女性，堪比其他男性杂志里招贴画上的辣妹。", "第31章 L483"]
+    note: ""
+
+  - slug: "charles-hallett"
+    type: "person"
+    title: "查尔斯·哈利特"
+    en: "Charles Hallett"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L483"
+    desc: "史密斯周报艺术家，擅长幽默画。"
+    trans: {name_original: "Charles Hallett", name_zh: "查尔斯·哈利特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "约1919–1950"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/smiths-weekly.md", "illustrator_of", "其他为《史密斯周报》进行绘画创作的艺术家包括：专门绘制士兵形象的弗兰克·唐恩（Frank Dunne, 1898—1937）；擅长描绘马匹和热闹的赛马场，瑞典侨民乔·强森（Joe Jonsson, 1890—1963）；绘制运动主题漫画的悉德·米勒（Syd Miller, 1901—1983）；杰出的讽刺画家乔治·菲内（George Finey, 1895—1987）；擅长插科打诨的查尔斯·哈利特（Charles Hallett, 约1919—1950）；以及维吉尔·蕾莉（Virgil Reilly, 1892—1974），其塑造的角色维吉尔女孩（Virgil Girl）深受欢迎。和《公报》一样，《史密斯周报》也有几位重要的女性艺术家，尤其是莫莉·霍斯曼（Mollie Horseman, 1911—1974）和琼·莫里森（Joan Morrison, 1911—1969）。20世纪20年代末，她俩都有在悉尼技术学院（Sydney Technical College）学习的经历。霍斯曼擅长用线描绘制一些搞笑漫画，莫里森则运用一种淡彩画技法创作了许多性感的女性，堪比其他男性杂志里招贴画上的辣妹。", "第31章 L483"]
+    note: ""
+
+  - slug: "virgil-reilly"
+    type: "person"
+    title: "维吉尔·蕾莉"
+    en: "Virgil Reilly"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L483"
+    desc: "史密斯周报艺术家，以维吉尔女孩等人物受欢迎。"
+    trans: {name_original: "Virgil Reilly", name_zh: "维吉尔·蕾莉", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1892–1974"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/smiths-weekly.md", "illustrator_of", "其他为《史密斯周报》进行绘画创作的艺术家包括：专门绘制士兵形象的弗兰克·唐恩（Frank Dunne, 1898—1937）；擅长描绘马匹和热闹的赛马场，瑞典侨民乔·强森（Joe Jonsson, 1890—1963）；绘制运动主题漫画的悉德·米勒（Syd Miller, 1901—1983）；杰出的讽刺画家乔治·菲内（George Finey, 1895—1987）；擅长插科打诨的查尔斯·哈利特（Charles Hallett, 约1919—1950）；以及维吉尔·蕾莉（Virgil Reilly, 1892—1974），其塑造的角色维吉尔女孩（Virgil Girl）深受欢迎。和《公报》一样，《史密斯周报》也有几位重要的女性艺术家，尤其是莫莉·霍斯曼（Mollie Horseman, 1911—1974）和琼·莫里森（Joan Morrison, 1911—1969）。20世纪20年代末，她俩都有在悉尼技术学院（Sydney Technical College）学习的经历。霍斯曼擅长用线描绘制一些搞笑漫画，莫里森则运用一种淡彩画技法创作了许多性感的女性，堪比其他男性杂志里招贴画上的辣妹。", "第31章 L483"]
+    note: ""
+
+  - slug: "mollie-horseman"
+    type: "person"
+    title: "莫莉·霍斯曼"
+    en: "Mollie Horseman"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L483"
+    desc: "史密斯周报艺术家，女性漫画家，以线描幽默知名。"
+    trans: {name_original: "Mollie Horseman", name_zh: "莫莉·霍斯曼", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1911–1974"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/smiths-weekly.md", "illustrator_of", "其他为《史密斯周报》进行绘画创作的艺术家包括：专门绘制士兵形象的弗兰克·唐恩（Frank Dunne, 1898—1937）；擅长描绘马匹和热闹的赛马场，瑞典侨民乔·强森（Joe Jonsson, 1890—1963）；绘制运动主题漫画的悉德·米勒（Syd Miller, 1901—1983）；杰出的讽刺画家乔治·菲内（George Finey, 1895—1987）；擅长插科打诨的查尔斯·哈利特（Charles Hallett, 约1919—1950）；以及维吉尔·蕾莉（Virgil Reilly, 1892—1974），其塑造的角色维吉尔女孩（Virgil Girl）深受欢迎。和《公报》一样，《史密斯周报》也有几位重要的女性艺术家，尤其是莫莉·霍斯曼（Mollie Horseman, 1911—1974）和琼·莫里森（Joan Morrison, 1911—1969）。20世纪20年代末，她俩都有在悉尼技术学院（Sydney Technical College）学习的经历。霍斯曼擅长用线描绘制一些搞笑漫画，莫里森则运用一种淡彩画技法创作了许多性感的女性，堪比其他男性杂志里招贴画上的辣妹。", "第31章 L483"]
+    note: ""
+
+  - slug: "joan-morrison"
+    type: "person"
+    title: "琼·莫里森"
+    en: "Joan Morrison"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_person"
+    loc: "第31章 L483"
+    desc: "史密斯周报艺术家，女性插画家，使用淡彩描绘现代女性。"
+    trans: {name_original: "Joan Morrison", name_zh: "琼·莫里森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1911–1969"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/smiths-weekly.md", "illustrator_of", "其他为《史密斯周报》进行绘画创作的艺术家包括：专门绘制士兵形象的弗兰克·唐恩（Frank Dunne, 1898—1937）；擅长描绘马匹和热闹的赛马场，瑞典侨民乔·强森（Joe Jonsson, 1890—1963）；绘制运动主题漫画的悉德·米勒（Syd Miller, 1901—1983）；杰出的讽刺画家乔治·菲内（George Finey, 1895—1987）；擅长插科打诨的查尔斯·哈利特（Charles Hallett, 约1919—1950）；以及维吉尔·蕾莉（Virgil Reilly, 1892—1974），其塑造的角色维吉尔女孩（Virgil Girl）深受欢迎。和《公报》一样，《史密斯周报》也有几位重要的女性艺术家，尤其是莫莉·霍斯曼（Mollie Horseman, 1911—1974）和琼·莫里森（Joan Morrison, 1911—1969）。20世纪20年代末，她俩都有在悉尼技术学院（Sydney Technical College）学习的经历。霍斯曼擅长用线描绘制一些搞笑漫画，莫里森则运用一种淡彩画技法创作了许多性感的女性，堪比其他男性杂志里招贴画上的辣妹。", "第31章 L483"]
+    note: ""
+
+  - slug: "comic-australian"
+    type: "publication"
+    title: "《喜剧澳大利亚人》"
+    en: "Comic Australian"
+    sub_type: "publication"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_publication"
+    loc: "第31章 L485"
+    desc: "1911—1913年短暂发行的周刊幽默杂志，属于大众黑白漫画市场。"
+    trans: {name_original: "Comic Australian", name_zh: "喜剧澳大利亚人", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"发行": "1911–1913"}
+    tags: [ch31, publication]
+    note: ""
+
+  - slug: "aussie-cheerful-monthly"
+    type: "publication"
+    title: "《澳洲人／每月笑料》"
+    en: "Aussie / Cheerful Monthly"
+    sub_type: "publication"
+    sec: "ch31.S03"
+    topic: "ch31-s03-black-white-magazines"
+    role: "key_publication"
+    loc: "第31章 L485"
+    desc: "1918—1919年原为士兵漫画杂志，1920年转为每月笑料，服务更复杂男女读者至1932年。"
+    trans: {name_original: "Aussie / Cheerful Monthly", name_zh: "澳洲人／每月笑料", name_original_language: "English", translation_status: "inferred"}
+    fields: {"前身": "Aussie", "改名": "1920", "后期发行": "1920–1932"}
+    tags: [ch31, publication]
+    note: ""

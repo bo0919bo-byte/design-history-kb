@@ -1,0 +1,587 @@
+  - slug: "richard-john-seddon"
+    type: "person"
+    title: "理查德·约翰·塞登"
+    en: "Richard John Seddon"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-state-economy"
+    role: "key_person"
+    loc: "第31章 L540"
+    desc: "1893—1906年新西兰首相，以公共工程、铁路及技术培训参与福利国家发展，也从国际博览会获取国家展示经验。"
+    trans: {name_original: "Richard John Seddon", name_zh: "理查德·约翰·塞登", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"任期": "1893–1906"}
+    tags: [ch31, person]
+    note: ""
+
+  - slug: "wa-massey"
+    type: "person"
+    title: "W.A.马西"
+    en: "W. A. Massey"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-state-economy"
+    role: "key_person"
+    loc: "第31章 L544"
+    desc: "1912—1925年改革党首相，代表农民利益、重视传统生活方式，原文认为其政治氛围不利于创新。"
+    trans: {name_original: "W. A. Massey", name_zh: "W.A.马西", name_original_language: "English", translation_status: "inferred"}
+    fields: {"任期": "1912–1925"}
+    tags: [ch31, person]
+    note: ""
+
+  - slug: "nz-homeownership-market"
+    type: "term"
+    title: "新西兰住房所有权与家居市场"
+    en: "New Zealand homeownership and domestic market"
+    sub_type: "design_concept"
+    sec: "ch31.S04"
+    topic: "ch31-s04-state-economy"
+    role: "key_term"
+    loc: "第31章 L546"
+    desc: "政府支持房屋所有权增长，带来建筑就业与家具用品需求，1926年原文房主比例升至50%。"
+    trans: {name_original: "New Zealand homeownership and domestic market", name_zh: "新西兰住房所有权与家居市场", name_original_language: "English", translation_status: "inferred"}
+    fields: {"原文比例": "1916年36%；1926年50%"}
+    tags: [ch31, term]
+    note: ""
+
+  - slug: "young-maori-party"
+    type: "institution"
+    title: "青年毛利党"
+    en: "Young Maori Party"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-state-economy"
+    role: "key_institution"
+    loc: "第31章 L548"
+    desc: "一批与特奥特学院有关的毛利改革者组成，支持传统习俗革新并影响毛利文化。"
+    trans: {name_original: "Young Maori Party", name_zh: "青年毛利党", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["institutions/te-aute-college.md", "associated_institution", "那段时期，毛利人在政治上也变得更加活跃。在1900年至1909年间，自由党政府推行了一系列毛利土地法（Maori Land Acts），最终使毛利人的土地买卖和租赁更加公正。一些毛利的改革者成立了青年毛利党（the Young Maori Party），他们肯定并鼓励传统习俗的革新，对毛利文化产生了重大影响。这些改革者大部分都与特奥特学院（Te Aute College）有关，这是一所成立于1854年的英国圣公会毛利学校。虽然在二战之后移居城市的毛利人数量迅速增多，但在这之前，许多毛利人仍然是居住在农村地区的。", "第31章 L548"]
+    note: ""
+
+  - slug: "te-aute-college"
+    type: "institution"
+    title: "特奥特学院"
+    en: "Te Aute College"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-state-economy"
+    role: "key_institution"
+    loc: "第31章 L548"
+    desc: "1854年成立的圣公会毛利学校，与青年毛利党改革者网络密切相关。"
+    trans: {name_original: "Te Aute College", name_zh: "特奥特学院", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1854"}
+    tags: [ch31, institution]
+    rel:
+      - ["institutions/young-maori-party.md", "associated_institution", "那段时期，毛利人在政治上也变得更加活跃。在1900年至1909年间，自由党政府推行了一系列毛利土地法（Maori Land Acts），最终使毛利人的土地买卖和租赁更加公正。一些毛利的改革者成立了青年毛利党（the Young Maori Party），他们肯定并鼓励传统习俗的革新，对毛利文化产生了重大影响。这些改革者大部分都与特奥特学院（Te Aute College）有关，这是一所成立于1854年的英国圣公会毛利学校。虽然在二战之后移居城市的毛利人数量迅速增多，但在这之前，许多毛利人仍然是居住在农村地区的。", "第31章 L548"]
+    note: ""
+
+  - slug: "nz-craft-gender-market-barriers"
+    type: "term"
+    title: "新西兰女性工艺的市场与性别障碍"
+    en: "New Zealand women's craft barriers"
+    sub_type: "design_concept"
+    sec: "ch31.S04"
+    topic: "ch31-s04-craft-gender"
+    role: "key_term"
+    loc: "第31章 L554"
+    desc: "艺术学校多为中产妇女，缺制造业使用其技能，只能靠展览、单件委托与小店销售，且遭遇女性不应参与工业的偏见。"
+    trans: {name_original: "New Zealand women's craft barriers", name_zh: "新西兰女性工艺的市场与性别障碍", name_original_language: "English", translation_status: "inferred"}
+    fields: {"结构": "有限制造业、零散市场、性别排斥"}
+    tags: [ch31, term]
+    note: ""
+
+  - slug: "edith-fenton"
+    type: "person"
+    title: "伊迪丝·芬顿"
+    en: "Edith Fenton"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-maori-carving"
+    role: "key_person"
+    loc: "第31章 L556"
+    desc: "在新西兰白人家庭家具上挪用毛利收藏雕刻母题的欧洲裔女性工艺者，本章将之作为文化错置的案例。"
+    trans: {name_original: "Edith Fenton", name_zh: "伊迪丝·芬顿", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["works/fenton-buchanan-maori-chair.md", "creator_of", "手工艺者被鼓励运用两种当地的装饰元素，即新西兰本土植物和动物，以及毛利人的雕刻品和装饰纹样。必然地，毛利人的设计会像澳大利亚的原住民装饰母题那样被排除在外。道格拉斯·劳埃德·詹金斯（Douglas Lloyd Jenkins）曾对一把椅子进行过描述。这把椅子是由两位欧裔新西兰人或者说是英国女性伊迪丝·芬顿（Edith Fenton，生卒不详）和玛莎·布坎南（Martha Buchanan，生卒不详）雕刻的，椅子上面饰满了受毛利人家中收藏的雕刻品母题影响而创作的图案。就像19世纪初期，在欧洲和美国的设计中，历史性的图案会运用在当代的家具里一样，芬顿和布坎南设计的椅子，便是一件拼凑之作，设计师将靠背两面风格化的毛利雕刻人物与座椅下方雕刻的毛利武士结合在一起。中产阶级的新西兰白人女性运用一种毛利人的雕刻风格，无疑是具有讽刺意味的，特别是这种风格被应用于某些并不属于毛利传统且与毛利文化相异的环境与物品里的时候。", "第31章 L556"]
+    note: ""
+
+  - slug: "martha-buchanan"
+    type: "person"
+    title: "玛莎·布坎南"
+    en: "Martha Buchanan"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-maori-carving"
+    role: "key_person"
+    loc: "第31章 L556"
+    desc: "在新西兰白人家庭家具上挪用毛利收藏雕刻母题的欧洲裔女性工艺者，本章将之作为文化错置的案例。"
+    trans: {name_original: "Martha Buchanan", name_zh: "玛莎·布坎南", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["works/fenton-buchanan-maori-chair.md", "creator_of", "手工艺者被鼓励运用两种当地的装饰元素，即新西兰本土植物和动物，以及毛利人的雕刻品和装饰纹样。必然地，毛利人的设计会像澳大利亚的原住民装饰母题那样被排除在外。道格拉斯·劳埃德·詹金斯（Douglas Lloyd Jenkins）曾对一把椅子进行过描述。这把椅子是由两位欧裔新西兰人或者说是英国女性伊迪丝·芬顿（Edith Fenton，生卒不详）和玛莎·布坎南（Martha Buchanan，生卒不详）雕刻的，椅子上面饰满了受毛利人家中收藏的雕刻品母题影响而创作的图案。就像19世纪初期，在欧洲和美国的设计中，历史性的图案会运用在当代的家具里一样，芬顿和布坎南设计的椅子，便是一件拼凑之作，设计师将靠背两面风格化的毛利雕刻人物与座椅下方雕刻的毛利武士结合在一起。中产阶级的新西兰白人女性运用一种毛利人的雕刻风格，无疑是具有讽刺意味的，特别是这种风格被应用于某些并不属于毛利传统且与毛利文化相异的环境与物品里的时候。", "第31章 L556"]
+    note: ""
+
+  - slug: "fenton-buchanan-maori-chair"
+    type: "work"
+    title: "芬顿与布坎南毛利纹样椅"
+    en: "Fenton and Buchanan Māori-motif chair"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-maori-carving"
+    role: "key_work"
+    loc: "第31章 L556"
+    desc: "将毛利人物雕刻铺陈于现代家庭椅背和椅座下方，原文批评其拼凑及脱离毛利物品文化语境。"
+    trans: {name_original: "Fenton and Buchanan Māori-motif chair", name_zh: "芬顿与布坎南毛利纹样椅", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["persons/edith-fenton.md", "created_by", "手工艺者被鼓励运用两种当地的装饰元素，即新西兰本土植物和动物，以及毛利人的雕刻品和装饰纹样。必然地，毛利人的设计会像澳大利亚的原住民装饰母题那样被排除在外。道格拉斯·劳埃德·詹金斯（Douglas Lloyd Jenkins）曾对一把椅子进行过描述。这把椅子是由两位欧裔新西兰人或者说是英国女性伊迪丝·芬顿（Edith Fenton，生卒不详）和玛莎·布坎南（Martha Buchanan，生卒不详）雕刻的，椅子上面饰满了受毛利人家中收藏的雕刻品母题影响而创作的图案。就像19世纪初期，在欧洲和美国的设计中，历史性的图案会运用在当代的家具里一样，芬顿和布坎南设计的椅子，便是一件拼凑之作，设计师将靠背两面风格化的毛利雕刻人物与座椅下方雕刻的毛利武士结合在一起。中产阶级的新西兰白人女性运用一种毛利人的雕刻风格，无疑是具有讽刺意味的，特别是这种风格被应用于某些并不属于毛利传统且与毛利文化相异的环境与物品里的时候。", "第31章 L556"]
+      - ["persons/martha-buchanan.md", "created_by", "手工艺者被鼓励运用两种当地的装饰元素，即新西兰本土植物和动物，以及毛利人的雕刻品和装饰纹样。必然地，毛利人的设计会像澳大利亚的原住民装饰母题那样被排除在外。道格拉斯·劳埃德·詹金斯（Douglas Lloyd Jenkins）曾对一把椅子进行过描述。这把椅子是由两位欧裔新西兰人或者说是英国女性伊迪丝·芬顿（Edith Fenton，生卒不详）和玛莎·布坎南（Martha Buchanan，生卒不详）雕刻的，椅子上面饰满了受毛利人家中收藏的雕刻品母题影响而创作的图案。就像19世纪初期，在欧洲和美国的设计中，历史性的图案会运用在当代的家具里一样，芬顿和布坎南设计的椅子，便是一件拼凑之作，设计师将靠背两面风格化的毛利雕刻人物与座椅下方雕刻的毛利武士结合在一起。中产阶级的新西兰白人女性运用一种毛利人的雕刻风格，无疑是具有讽刺意味的，特别是这种风格被应用于某些并不属于毛利传统且与毛利文化相异的环境与物品里的时候。", "第31章 L556"]
+    note: ""
+
+  - slug: "thyra-beetham"
+    type: "person"
+    title: "赛拉·比瑟姆"
+    en: "Thyra Beetham"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-maori-carving"
+    role: "key_person"
+    loc: "第31章 L558"
+    desc: "将毛利图案用于自家壁炉、楼梯栏杆并参加展览的白人家居工艺者。"
+    trans: {name_original: "Thyra Beetham", name_zh: "赛拉·比瑟姆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["works/maori-carved-mantlepiece.md", "creator_of", "毛利雕刻运用于中产阶级家庭的另一案例是赛拉·比瑟姆（Thyra Beetham，生卒不详）设计的“毛利雕刻壁炉架”（Maori Carved Mantlepiece）。比瑟姆曾在美术学院的展览上展示过这件作品，随后将之安装在了自己在惠灵顿的家中，那里还有同样饰以毛利图案的楼梯栏杆。毛利图样在其他富有的家庭中的运用也很普遍，它们被雕刻在像伊迪斯·芬顿和玛莎·布坎南这样的女性设计的壁炉、床尾或是椅子上，间或也由毛利雕刻家制作，如来自特·阿提·阿瓦（Te Ati Awa）部落的雅各布·赫伯利（Jacob Heberly, 1849—1906），他同样是在家里制作传统的毛利雕刻品，或者为富裕的新西兰白种人客户装饰室内。", "第31章 L558"]
+    note: ""
+
+  - slug: "maori-carved-mantlepiece"
+    type: "work"
+    title: "毛利雕刻壁炉架"
+    en: "Maori Carved Mantlepiece"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-maori-carving"
+    role: "key_work"
+    loc: "第31章 L558"
+    desc: "比瑟姆先参展后安装在惠灵顿自宅的毛利母题壁炉，反映图案从原始环境向富裕家庭装饰转用。"
+    trans: {name_original: "Maori Carved Mantlepiece", name_zh: "毛利雕刻壁炉架", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["persons/thyra-beetham.md", "created_by", "毛利雕刻运用于中产阶级家庭的另一案例是赛拉·比瑟姆（Thyra Beetham，生卒不详）设计的“毛利雕刻壁炉架”（Maori Carved Mantlepiece）。比瑟姆曾在美术学院的展览上展示过这件作品，随后将之安装在了自己在惠灵顿的家中，那里还有同样饰以毛利图案的楼梯栏杆。毛利图样在其他富有的家庭中的运用也很普遍，它们被雕刻在像伊迪斯·芬顿和玛莎·布坎南这样的女性设计的壁炉、床尾或是椅子上，间或也由毛利雕刻家制作，如来自特·阿提·阿瓦（Te Ati Awa）部落的雅各布·赫伯利（Jacob Heberly, 1849—1906），他同样是在家里制作传统的毛利雕刻品，或者为富裕的新西兰白种人客户装饰室内。", "第31章 L558"]
+    note: ""
+
+  - slug: "jacob-heberly"
+    type: "person"
+    title: "雅各布·赫伯利"
+    en: "Jacob Heberly"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-maori-carving"
+    role: "key_person"
+    loc: "第31章 L558"
+    desc: "来自特阿提阿瓦部落的毛利雕刻家，在家制作传统雕刻并为富裕白人客户作室内装饰。"
+    trans: {name_original: "Jacob Heberly", name_zh: "雅各布·赫伯利", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1849–1906", "部落": "Te Ati Awa"}
+    tags: [ch31, person]
+    note: ""
+
+  - slug: "doulton"
+    type: "institution"
+    title: "道尔顿陶瓷制造商"
+    en: "Doulton"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-maori-carving"
+    role: "key_institution"
+    loc: "第31章 L560"
+    desc: "英国陶瓷企业，在1906—1907年新西兰国际展览展示毛利艺术器皿，借当地纹样促进出口营销。"
+    trans: {name_original: "Doulton", name_zh: "道尔顿陶瓷制造商", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章产品": "毛利器皿、毛利艺术系列"}
+    tags: [ch31, institution]
+    rel:
+      - ["works/doulton-maori-ware.md", "creator_of", "偶尔向新西兰出口物品的英国制造商也会使用毛利图案作为营销手段。这样的物品在1906年至1907年新西兰国际展览期间在克赖斯特彻奇市进行了展示，举办展览的原因部分来源于1904年塞登首相访问圣路易斯世界博览会（World's Fair in St. Louis）所获的的启发。英国陶瓷制造商道尔顿展示了一些餐具，并将毛利人绘制的橡子图案（rafter patterns）再现在一系列物品上，包括杯子、碟子、盘子和茶壶。据历史学家克里斯托弗·汤普森（Christopher Thompson）的研究，这些被命名为“毛利器皿”和“毛利艺术”的道尔顿瓷器，很可能代表着毛利图案在工业制品中的首次运用。虽然道尔顿对毛利形象的运用相对较为准确，但在其他厂商那里，此类应用就显得有些拙劣了。比如，20世纪30年代，作为国家电力工程公司（National Electric and Engineering Company，简称NEECO）的客户礼物，由特穆卡（Temuka）", "第31章 L560"]
+    note: ""
+
+  - slug: "doulton-maori-ware"
+    type: "work"
+    title: "道尔顿毛利器皿系列"
+    en: "Doulton Māori Ware"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-maori-carving"
+    role: "key_work"
+    loc: "第31章 L560"
+    desc: "杯碟盘壶再现毛利椽纹，用本土图案营销英国进口陶器，原文认为图案较准确但仍是工业转用。"
+    trans: {name_original: "Doulton Māori Ware", name_zh: "道尔顿毛利器皿系列", name_original_language: "English", translation_status: "inferred"}
+    fields: {"展出": "1906–1907", "原文图案": "rafter patterns，中文误作橡子"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/doulton.md", "created_by", "偶尔向新西兰出口物品的英国制造商也会使用毛利图案作为营销手段。这样的物品在1906年至1907年新西兰国际展览期间在克赖斯特彻奇市进行了展示，举办展览的原因部分来源于1904年塞登首相访问圣路易斯世界博览会（World's Fair in St. Louis）所获的的启发。英国陶瓷制造商道尔顿展示了一些餐具，并将毛利人绘制的橡子图案（rafter patterns）再现在一系列物品上，包括杯子、碟子、盘子和茶壶。据历史学家克里斯托弗·汤普森（Christopher Thompson）的研究，这些被命名为“毛利器皿”和“毛利艺术”的道尔顿瓷器，很可能代表着毛利图案在工业制品中的首次运用。虽然道尔顿对毛利形象的运用相对较为准确，但在其他厂商那里，此类应用就显得有些拙劣了。比如，20世纪30年代，作为国家电力工程公司（National Electric and Engineering Company，简称NEECO）的客户礼物，由特穆卡（Temuka）", "第31章 L560"]
+    note: "可能最早工业应用是原文推测，未作为无条件首创。"
+
+  - slug: "neeco"
+    type: "institution"
+    title: "国家电力工程公司"
+    en: "National Electric and Engineering Company"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-maori-carving"
+    role: "key_institution"
+    loc: "第31章 L560"
+    desc: "1930年代以带毛利人物陶罐作客户礼物的新西兰电力工程企业。"
+    trans: {name_original: "National Electric and Engineering Company", name_zh: "国家电力工程公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"缩写": "NEECO"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "temuka-tobacco-jar"
+    type: "work"
+    title: "特穆卡烟草罐"
+    en: "Temuka tobacco jar"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-maori-carving"
+    role: "key_work"
+    loc: "第31章 L567"
+    desc: "以毛利老人半身作盖、毛利人物陶塑装饰罐身的客户礼物，原文批评其本土图案运用较拙。"
+    trans: {name_original: "Temuka tobacco jar", name_zh: "特穆卡烟草罐", name_original_language: "English", translation_status: "inferred"}
+    fields: {"时期": "正文1930年代；图注未注明日期"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/neeco.md", "associated_institution", "偶尔向新西兰出口物品的英国制造商也会使用毛利图案作为营销手段。这样的物品在1906年至1907年新西兰国际展览期间在克赖斯特彻奇市进行了展示，举办展览的原因部分来源于1904年塞登首相访问圣路易斯世界博览会（World's Fair in St. Louis）所获的的启发。英国陶瓷制造商道尔顿展示了一些餐具，并将毛利人绘制的橡子图案（rafter patterns）再现在一系列物品上，包括杯子、碟子、盘子和茶壶。据历史学家克里斯托弗·汤普森（Christopher Thompson）的研究，这些被命名为“毛利器皿”和“毛利艺术”的道尔顿瓷器，很可能代表着毛利图案在工业制品中的首次运用。虽然道尔顿对毛利形象的运用相对较为准确，但在其他厂商那里，此类应用就显得有些拙劣了。比如，20世纪30年代，作为国家电力工程公司（National Electric and Engineering Company，简称NEECO）的客户礼物，由特穆卡（Temuka）", "第31章 L560"]
+    note: "制造句在L560–L562断开；Temuka是地名或品牌，未另造一个已核定法人陶器厂。"
+
+  - slug: "turnbull-jones"
+    type: "institution"
+    title: "特恩布尔与琼斯照明公司"
+    en: "Turnbull and Jones"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-domestic-industry"
+    role: "key_institution"
+    loc: "第31章 L564"
+    desc: "批量制造工艺美术式灯具，以机器加工带锤痕钢片，并以艺术灯饰名义宣传，与手工金属器形成价格竞争。"
+    trans: {name_original: "Turnbull and Jones", name_zh: "特恩布尔与琼斯照明公司", name_original_language: "English", translation_status: "inferred"}
+    fields: {"广告名": "Art Light Fittings"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "james-walter-chapman-taylor"
+    type: "person"
+    title: "詹姆斯·沃尔特·查普曼-泰勒"
+    en: "James Walter Chapman-Taylor"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-domestic-industry"
+    role: "key_person"
+    loc: "第31章 L569"
+    desc: "新西兰工艺美术建筑及家具设计者，以小工坊服务有限客户，把橱柜、书柜、衣柜等融入房屋，同时作独立家具。"
+    trans: {name_original: "James Walter Chapman-Taylor", name_zh: "詹姆斯·沃尔特·查普曼-泰勒", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1878–1958"}
+    tags: [ch31, person]
+    note: "与赖特是原文的综合住宅类比，不建立未经证明的影响关系。"
+
+  - slug: "reuben-watts"
+    type: "person"
+    title: "吕本·瓦茨"
+    en: "Reuben Watts"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-domestic-industry"
+    role: "key_person"
+    loc: "第31章 L569"
+    desc: "以锤打铜和黄铜作钟表、托盘、匾牌及灯具的新西兰金工者，手工生产面临工业灯具价格竞争。"
+    trans: {name_original: "Reuben Watts", name_zh: "吕本·瓦茨", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"源列生卒": "1896–1940"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/turnbull-jones.md", "associated_institution", "建筑师和手工艺者偶尔会脱离大规模生产的惯例和技术，开设小型的工作坊来为有限的客户提供服务。新西兰著名的工艺美术设计师詹姆斯·沃尔特·查普曼-泰勒（James Walter Chapman-Taylor, 1878—1958）就开设了一个这样的工作坊，用英国乡村风格来概括其作品的特点是再合适不过了。像弗兰克·劳埃德·莱特（Frank Lloyd Wright）一样，查普曼·泰勒将他设计的家具如橱柜、书柜、衣柜和梳妆台大部分都融入到了房屋的设计中。但他也设计了一些独立的家具，如餐桌、莫里斯椅、角柜和火炉栏。后者在设计上的差异并不明显，但它们所展现的英国工艺美术美学引人注意。金属工艺师吕本·瓦茨（Reuben Watts, 1896—1940）也受到了这种美学观念的影响，他用锤击过的铜和黄铜制作了各种物品，如钟表、托盘和墙上的匾牌等。瓦茨也开始制作室内和室外的灯具，但由他亲手制作的手工制品，却面临着来自特恩布尔和琼斯公司制造的，更加便宜的工业产品的激烈竞争。", "第31章 L569"]
+    note: "关联表示竞争环境，不暗示雇佣或合作。"
+
+  - slug: "napier"
+    type: "place"
+    title: "纳皮尔（原文龙比亚）"
+    en: "Napier"
+    sub_type: "place"
+    sec: "ch31.S04"
+    topic: "ch31-s04-domestic-industry"
+    role: "key_place"
+    loc: "第31章 L571"
+    desc: "1931年地震后以装饰艺术风格重建的新西兰城镇，后来成为现代旅游海报主题。"
+    trans: {name_original: "Napier", name_zh: "纳皮尔（原文龙比亚）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"重建触发": "1931年地震"}
+    tags: [ch31, place]
+    rel:
+      - ["events/napier-earthquake-1931.md", "scene_of", "到20世纪30年代，新西兰的一些建筑师开始设计现代风格的房子，采用了欧洲现代主义建筑里常见的白色盒状空间。唯一的例外是龙比亚镇（the town of Napier），它是在1931年地震后，以装饰艺术风格重建的。为了适应现代化的建筑，全国各地的百货商店都上架了所谓的现代主义风格的家具。无论是一般的小公司，还是像汤森·加利克、斯库拉（Scoullar）和奇瑟姆（Chisholm）这样的大公司，都开始生产这种现代风格的家具。", "第31章 L571"]
+    note: ""
+
+  - slug: "napier-earthquake-1931"
+    type: "event"
+    title: "纳皮尔1931年地震"
+    en: "Napier earthquake 1931"
+    sub_type: "historical_event"
+    sec: "ch31.S04"
+    topic: "ch31-s04-domestic-industry"
+    role: "key_event"
+    loc: "第31章 L571"
+    desc: "促成城镇装饰艺术风格重建的灾害事件。"
+    trans: {name_original: "Napier earthquake 1931", name_zh: "纳皮尔1931年地震", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年份": "1931"}
+    tags: [ch31, event]
+    rel:
+      - ["places/napier.md", "occurred_at", "到20世纪30年代，新西兰的一些建筑师开始设计现代风格的房子，采用了欧洲现代主义建筑里常见的白色盒状空间。唯一的例外是龙比亚镇（the town of Napier），它是在1931年地震后，以装饰艺术风格重建的。为了适应现代化的建筑，全国各地的百货商店都上架了所谓的现代主义风格的家具。无论是一般的小公司，还是像汤森·加利克、斯库拉（Scoullar）和奇瑟姆（Chisholm）这样的大公司，都开始生产这种现代风格的家具。", "第31章 L571"]
+    note: ""
+
+  - slug: "nz-modern-furniture-production"
+    type: "term"
+    title: "新西兰现代家具的复制与本地制造"
+    en: "New Zealand modern furniture production"
+    sub_type: "design_concept"
+    sec: "ch31.S04"
+    topic: "ch31-s04-domestic-industry"
+    role: "key_term"
+    loc: "第31章 L573"
+    desc: "百货与厂商提供现代样式但多复制外国设计，1930年代末钢管家具既有模仿也有原创，地域距离限制国际设计交流。"
+    trans: {name_original: "New Zealand modern furniture production", name_zh: "新西兰现代家具的复制与本地制造", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本土厂商": "George Walker、Eden Electroplaters"}
+    tags: [ch31, term]
+    note: ""
+
+  - slug: "eden-electroplaters"
+    type: "institution"
+    title: "伊甸园电镀公司"
+    en: "Eden Electroplaters"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-domestic-industry"
+    role: "key_institution"
+    loc: "第31章 L573"
+    desc: "1930年代末开始制造钢管家具的新西兰厂商，参与外国样板与本地原创并存的现代生产。"
+    trans: {name_original: "Eden Electroplaters", name_zh: "伊甸园电镀公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"产品": "钢管家具"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "mcskimming-son"
+    type: "institution"
+    title: "麦克斯金父子公司"
+    en: "McSkimming and Son"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-domestic-industry"
+    role: "key_institution"
+    loc: "第31章 L575"
+    desc: "新西兰1930年代陶瓷制造商，位于本哈的传统陶瓷制造商。"
+    trans: {name_original: "McSkimming and Son", name_zh: "麦克斯金父子公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"语境": "传统式样持续，现代风格吸收有限"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "new-zealand-potteries"
+    type: "institution"
+    title: "新西兰陶器公司"
+    en: "New Zealand Potteries"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-domestic-industry"
+    role: "key_institution"
+    loc: "第31章 L575"
+    desc: "新西兰1930年代陶瓷制造商，位于惠灵顿的陶瓷企业。"
+    trans: {name_original: "New Zealand Potteries", name_zh: "新西兰陶器公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"语境": "传统式样持续，现代风格吸收有限"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "new-zealand-insulators"
+    type: "institution"
+    title: "新西兰绝缘子公司"
+    en: "New Zealand Insulators"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-domestic-industry"
+    role: "key_institution"
+    loc: "第31章 L575"
+    desc: "新西兰1930年代陶瓷制造商，位于特穆卡的陶瓷制造企业。"
+    trans: {name_original: "New Zealand Insulators", name_zh: "新西兰绝缘子公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"语境": "传统式样持续，现代风格吸收有限"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "ambrico"
+    type: "institution"
+    title: "阿波利克公司"
+    en: "Ambrico"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-domestic-industry"
+    role: "key_institution"
+    loc: "第31章 L575"
+    desc: "新西兰1930年代陶瓷制造商，奥克兰陶瓷企业，战时在政府支持下扩展餐具制造。"
+    trans: {name_original: "Ambrico", name_zh: "阿波利克公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"语境": "传统式样持续，现代风格吸收有限"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "pearse-early-aircraft"
+    type: "work"
+    title: "皮尔斯早期单翼飞行器"
+    en: "Pearse early aircraft"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-inventors"
+    role: "key_work"
+    loc: "第31章 L577"
+    desc: "1902年以双缸发动机、三轮起落架和亚麻翼构成，短距跳跃后继续改进，但未达到持续飞行。"
+    trans: {name_original: "Pearse early aircraft", name_zh: "皮尔斯早期单翼飞行器", name_original_language: "English", translation_status: "inferred"}
+    fields: {"特征": "机翼控制、三轮起落架"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/richard-pearse.md", "created_by", "除了家具和家居用品以外，有些独立的个人还发明了其他一些物品。在大多数情况下，由于缺乏制造业的基础设施，这些产品在新西兰都无法进一步地发展或生产。理查德·皮尔斯（Richard Pearse, 1877—1953）是一位航空先驱，据说他在莱特兄弟首次飞行的9个月前，就曾试飞过一架自己发明的“重于空气的”飞行器（heaver-than-air machine）。1902年，皮尔斯在一辆三轮车的起落架上安装了一个双缸发动机，并在其上安装了用亚麻布覆盖的带有附属控制装置的机翼结构。在经过几次飞行尝试后，该飞行器能够进行短距离的跳跃，但不能保持飞行。他在第二年改进了这一性能，但这还不足以将他的实验推进到功能型飞行器的设计上。他的这架原创机器有许多创新，包括机翼襟翼和能够取代着陆带或停机坪的三轮式起落架，有了它，飞机能够在任何适宜的路面着陆。在持续了几年的研究工作后，皮尔斯停止了实验，他在飞机方面没有取得任何重要的进展。在20世纪三四十年代，皮尔斯开始着手设计供个人使用的倾转旋翼飞行器。他的设计和直升机类似，不同的是，他的设计有一个倾斜的转动叶片和单翼机翼。和机尾一起，机翼也可以折叠，使它能够停放在普通的车库中。", "第31章 L577"]
+    note: "先于莱特九个月为原文据说，未据跳跃试验认定实现受控飞行。"
+
+  - slug: "pearse-folding-personal-aircraft"
+    type: "work"
+    title: "皮尔斯折叠个人倾转飞行器方案"
+    en: "Pearse folding personal aircraft"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-inventors"
+    role: "key_work"
+    loc: "第31章 L577"
+    desc: "1930—1940年代个人飞行器设计，倾转叶片配单翼，机翼及尾部可折叠以停进普通车库。"
+    trans: {name_original: "Pearse folding personal aircraft", name_zh: "皮尔斯折叠个人倾转飞行器方案", name_original_language: "English", translation_status: "inferred"}
+    fields: {"状态": "设计探索"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/richard-pearse.md", "created_by", "除了家具和家居用品以外，有些独立的个人还发明了其他一些物品。在大多数情况下，由于缺乏制造业的基础设施，这些产品在新西兰都无法进一步地发展或生产。理查德·皮尔斯（Richard Pearse, 1877—1953）是一位航空先驱，据说他在莱特兄弟首次飞行的9个月前，就曾试飞过一架自己发明的“重于空气的”飞行器（heaver-than-air machine）。1902年，皮尔斯在一辆三轮车的起落架上安装了一个双缸发动机，并在其上安装了用亚麻布覆盖的带有附属控制装置的机翼结构。在经过几次飞行尝试后，该飞行器能够进行短距离的跳跃，但不能保持飞行。他在第二年改进了这一性能，但这还不足以将他的实验推进到功能型飞行器的设计上。他的这架原创机器有许多创新，包括机翼襟翼和能够取代着陆带或停机坪的三轮式起落架，有了它，飞机能够在任何适宜的路面着陆。在持续了几年的研究工作后，皮尔斯停止了实验，他在飞机方面没有取得任何重要的进展。在20世纪三四十年代，皮尔斯开始着手设计供个人使用的倾转旋翼飞行器。他的设计和直升机类似，不同的是，他的设计有一个倾斜的转动叶片和单翼机翼。和机尾一起，机翼也可以折叠，使它能够停放在普通的车库中。", "第31章 L577"]
+    note: ""
+
+  - slug: "robert-j-dickie"
+    type: "person"
+    title: "罗伯特·J.迪奇"
+    en: "Robert J. Dickie"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-inventors"
+    role: "key_person"
+    loc: "第31章 L579"
+    desc: "1905年发明邮票贩卖机，在惠灵顿试装、英国测试后形成生产系列与跨国授权。"
+    trans: {name_original: "Robert J. Dickie", name_zh: "罗伯特·J.迪奇", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1876–1958"}
+    tags: [ch31, person]
+    rel:
+      - ["works/dickie-stamp-vending-machine.md", "creator_of", "皮尔斯之外，其他发明家还包括罗伯特·J.迪奇（Robert J. Dickie, 1876—1958）和欧内斯特·戈德沃德（Ernest Godward, 1869—1936）。1905年，迪奇发明了第一台邮票贩卖机，并于同年将一台贩卖机安装在了惠灵顿的邮政总局。迪奇的专利样机在英国完成实验以后，1907年推出了生产系列的机器。随后，迪奇授权在全国各地销售这款机器，与包括英国电机有限公司在内的同样进军海外市场的其他公司进行竞争。", "第31章 L579"]
+    note: ""
+
+  - slug: "dickie-stamp-vending-machine"
+    type: "work"
+    title: "迪奇邮票贩卖机"
+    en: "Dickie stamp vending machine"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-inventors"
+    role: "key_work"
+    loc: "第31章 L579"
+    desc: "1905年邮政总局装样机，英国实验后1907年生产，通过授权扩展市场。"
+    trans: {name_original: "Dickie stamp vending machine", name_zh: "迪奇邮票贩卖机", name_original_language: "English", translation_status: "inferred"}
+    fields: {"样机": "1905", "系列": "1907"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/robert-j-dickie.md", "created_by", "皮尔斯之外，其他发明家还包括罗伯特·J.迪奇（Robert J. Dickie, 1876—1958）和欧内斯特·戈德沃德（Ernest Godward, 1869—1936）。1905年，迪奇发明了第一台邮票贩卖机，并于同年将一台贩卖机安装在了惠灵顿的邮政总局。迪奇的专利样机在英国完成实验以后，1907年推出了生产系列的机器。随后，迪奇授权在全国各地销售这款机器，与包括英国电机有限公司在内的同样进军海外市场的其他公司进行竞争。", "第31章 L579"]
+    note: "首台说法限定原文，不据此排除全球此前的自动售票装置。"
+
+  - slug: "ernest-godward"
+    type: "person"
+    title: "欧内斯特·戈德沃德"
+    en: "Ernest Godward"
+    sub_type: "historical_person"
+    sec: "ch31.S04"
+    topic: "ch31-s04-inventors"
+    role: "key_person"
+    loc: "第31章 L581"
+    desc: "伦敦出生、1886年移居新西兰的工程发明者，从自行车企业转独立发明，以螺旋发夹及汽化装置建立国际专利和企业网络。"
+    trans: {name_original: "Ernest Godward", name_zh: "欧内斯特·戈德沃德", name_original_language: "English", translation_status: "inferred"}
+    fields: {"生卒": "1869–1936"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/southland-cycle-works.md", "associated_institution", "欧内斯特·戈德沃德出生于伦敦，1886年移居新西兰，那时他还不过是个孩子。在但尼丁（Dunedin），他成为了南国自行车工厂（Southland Cycle Works）的合伙人，这家公司生产雀鹰牌自行车（Sparrowhawk cycles），同时也进口英国样式的自行车。戈德沃德曾经受过一些工程方面的基础培训，后来他离开了自行车合作伙伴，成为了一名独立的发明家。他的发明中有一款螺旋形发夹，在世界范围内获得了专利，为其带来了一笔可观的财富。他的其他发明专利有橡胶卷发器、机械树篱剪、防滑打蛋器、滤槽和罐盖子等。", "第31章 L581"]
+      - ["works/godward-spiral-hairpin.md", "creator_of", "欧内斯特·戈德沃德出生于伦敦，1886年移居新西兰，那时他还不过是个孩子。在但尼丁（Dunedin），他成为了南国自行车工厂（Southland Cycle Works）的合伙人，这家公司生产雀鹰牌自行车（Sparrowhawk cycles），同时也进口英国样式的自行车。戈德沃德曾经受过一些工程方面的基础培训，后来他离开了自行车合作伙伴，成为了一名独立的发明家。他的发明中有一款螺旋形发夹，在世界范围内获得了专利，为其带来了一笔可观的财富。他的其他发明专利有橡胶卷发器、机械树篱剪、防滑打蛋器、滤槽和罐盖子等。", "第31章 L581"]
+      - ["works/godward-vaporizer.md", "creator_of", "也许戈德沃德最成功的发明是创造了汽化器（carbureator）的前身，这种装置能够在点燃发生之前将汽油转化成气体。鉴于新西兰汽车的缺乏，戈德沃德做出了一个并不让人意外的决定，他离开新西兰去了伦敦，并成立了戈德沃德汽化器公司（Godward Carburettor Company），同时还在伦敦附近的金斯顿开设了一家工厂。到1916年，他在纽约拥有了一间办公室，并最终在那里定居下来。10年后，美国陆军将戈德沃德的汽化器用在了卡车上，3年之后，将近600辆费城公交车都安装了这种装置，号称能提高约 $15\\%$ 的马力。在戈德沃德后来的美国职业生涯中，他已经被公认为内燃机领域的世界级权威专家。", "第31章 L583"]
+    note: ""
+
+  - slug: "southland-cycle-works"
+    type: "institution"
+    title: "南国自行车工厂"
+    en: "Southland Cycle Works"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-inventors"
+    role: "key_institution"
+    loc: "第31章 L581"
+    desc: "戈德沃德曾参与经营的新西兰自行车厂，制造雀鹰牌并进口英国款。"
+    trans: {name_original: "Southland Cycle Works", name_zh: "南国自行车工厂", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"源文地点": "但尼丁"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/ernest-godward.md", "associated_person", "欧内斯特·戈德沃德出生于伦敦，1886年移居新西兰，那时他还不过是个孩子。在但尼丁（Dunedin），他成为了南国自行车工厂（Southland Cycle Works）的合伙人，这家公司生产雀鹰牌自行车（Sparrowhawk cycles），同时也进口英国样式的自行车。戈德沃德曾经受过一些工程方面的基础培训，后来他离开了自行车合作伙伴，成为了一名独立的发明家。他的发明中有一款螺旋形发夹，在世界范围内获得了专利，为其带来了一笔可观的财富。他的其他发明专利有橡胶卷发器、机械树篱剪、防滑打蛋器、滤槽和罐盖子等。", "第31章 L581"]
+    note: ""
+
+  - slug: "godward-spiral-hairpin"
+    type: "work"
+    title: "戈德沃德螺旋发夹"
+    en: "Godward spiral hairpin"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-inventors"
+    role: "key_work"
+    loc: "第31章 L581"
+    desc: "取得多国专利并为独立发明者带来财富的日用小物设计。"
+    trans: {name_original: "Godward spiral hairpin", name_zh: "戈德沃德螺旋发夹", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["persons/ernest-godward.md", "created_by", "欧内斯特·戈德沃德出生于伦敦，1886年移居新西兰，那时他还不过是个孩子。在但尼丁（Dunedin），他成为了南国自行车工厂（Southland Cycle Works）的合伙人，这家公司生产雀鹰牌自行车（Sparrowhawk cycles），同时也进口英国样式的自行车。戈德沃德曾经受过一些工程方面的基础培训，后来他离开了自行车合作伙伴，成为了一名独立的发明家。他的发明中有一款螺旋形发夹，在世界范围内获得了专利，为其带来了一笔可观的财富。他的其他发明专利有橡胶卷发器、机械树篱剪、防滑打蛋器、滤槽和罐盖子等。", "第31章 L581"]
+    note: ""
+
+  - slug: "godward-vaporizer"
+    type: "work"
+    title: "戈德沃德汽化装置"
+    en: "Godward vaporizer"
+    sub_type: "design_work"
+    sec: "ch31.S04"
+    topic: "ch31-s04-inventors"
+    role: "key_work"
+    loc: "第31章 L583"
+    desc: "在点火前使汽油气化的装置，随发明者移往英美发展企业，并用于军车和公交车。"
+    trans: {name_original: "Godward vaporizer", name_zh: "戈德沃德汽化装置", name_original_language: "English", translation_status: "inferred"}
+    fields: {"性能主张": "原文号称马力提高约15%"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/ernest-godward.md", "created_by", "也许戈德沃德最成功的发明是创造了汽化器（carbureator）的前身，这种装置能够在点燃发生之前将汽油转化成气体。鉴于新西兰汽车的缺乏，戈德沃德做出了一个并不让人意外的决定，他离开新西兰去了伦敦，并成立了戈德沃德汽化器公司（Godward Carburettor Company），同时还在伦敦附近的金斯顿开设了一家工厂。到1916年，他在纽约拥有了一间办公室，并最终在那里定居下来。10年后，美国陆军将戈德沃德的汽化器用在了卡车上，3年之后，将近600辆费城公交车都安装了这种装置，号称能提高约 $15\\%$ 的马力。在戈德沃德后来的美国职业生涯中，他已经被公认为内燃机领域的世界级权威专家。", "第31章 L583"]
+      - ["institutions/godward-carburettor-company.md", "created_by", "也许戈德沃德最成功的发明是创造了汽化器（carbureator）的前身，这种装置能够在点燃发生之前将汽油转化成气体。鉴于新西兰汽车的缺乏，戈德沃德做出了一个并不让人意外的决定，他离开新西兰去了伦敦，并成立了戈德沃德汽化器公司（Godward Carburettor Company），同时还在伦敦附近的金斯顿开设了一家工厂。到1916年，他在纽约拥有了一间办公室，并最终在那里定居下来。10年后，美国陆军将戈德沃德的汽化器用在了卡车上，3年之后，将近600辆费城公交车都安装了这种装置，号称能提高约 $15\\%$ 的马力。在戈德沃德后来的美国职业生涯中，他已经被公认为内燃机领域的世界级权威专家。", "第31章 L583"]
+    note: "性能为原文号称，不当作独立测试结果。"
+
+  - slug: "godward-carburettor-company"
+    type: "institution"
+    title: "戈德沃德汽化器公司"
+    en: "Godward Carburettor Company"
+    sub_type: "organization"
+    sec: "ch31.S04"
+    topic: "ch31-s04-inventors"
+    role: "key_institution"
+    loc: "第31章 L583"
+    desc: "发明者离开新西兰后在伦敦创办、附近金斯顿设厂的企业，后扩展纽约业务。"
+    trans: {name_original: "Godward Carburettor Company", name_zh: "戈德沃德汽化器公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/ernest-godward.md", "created_by", "也许戈德沃德最成功的发明是创造了汽化器（carbureator）的前身，这种装置能够在点燃发生之前将汽油转化成气体。鉴于新西兰汽车的缺乏，戈德沃德做出了一个并不让人意外的决定，他离开新西兰去了伦敦，并成立了戈德沃德汽化器公司（Godward Carburettor Company），同时还在伦敦附近的金斯顿开设了一家工厂。到1916年，他在纽约拥有了一间办公室，并最终在那里定居下来。10年后，美国陆军将戈德沃德的汽化器用在了卡车上，3年之后，将近600辆费城公交车都安装了这种装置，号称能提高约 $15\\%$ 的马力。在戈德沃德后来的美国职业生涯中，他已经被公认为内燃机领域的世界级权威专家。", "第31章 L583"]
+    note: ""

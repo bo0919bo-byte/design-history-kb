@@ -1,0 +1,799 @@
+  - slug: "la-sudamerica-advertising"
+    type: "institution"
+    title: "南美洲广告公司"
+    en: "La Sudamérica"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-ad-agencies"
+    role: "key_institution"
+    loc: "第30章 L132"
+    desc: "1906年开业，提供报刊投放、大字标志绘制与公共场所小告示分发等智利早期综合广告服务。"
+    trans: {name_original: "La Sudamérica", name_zh: "南美洲广告公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1906"}
+    tags: [ch30, institution]
+    note: ""
+
+  - slug: "carlos-bofill"
+    type: "person"
+    title: "卡洛斯·博菲尔"
+    en: "Carlos Bofill"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-ad-agencies"
+    role: "key_person"
+    loc: "第30章 L132"
+    desc: "1928年开广告工作室，主要做日历户外广告，面临原创绘画、专业排版与字体短缺，1935年与爱德华兹合并。"
+    trans: {name_original: "Carlos Bofill", name_zh: "卡洛斯·博菲尔", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1887–？"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/bofill-edwards.md", "creator_of", "到1900年，由于国内消费市场的蓬勃发展，智利已经形成了发达的广告文化。1906年，第一家广告公司南美洲（La Sudamérica）开业。它提供多种服务类型，其中包括在报纸和杂志上投放广告、绘制大型字母标志以及在公共场所分发小告示。1928年，卡洛斯·博菲尔（Carlos Bofill，1887—？）开设了一家类似现代宣传机构的广告工作室。起初，尽管也尝试为客户提供综合服务，但他主要还是专注于日历和户外广告制作。当时他面临的困难之一，是期待找到一些能够创作原创绘画，而不是一味复制外国杂志广告的商业艺术家。此外，同样困难的还包括要找到专业的排版艺术家，以及寻求能满足选择需求的大量字体。1935年，博菲尔将自己的工作室与阿图罗·爱德华兹（Arturo Edwards）的工作室合并，成立了博菲尔-爱德华兹公司（Bofill, Edwards y Cía）。合并之前，爱德华兹曾与阿根廷商业艺术家广泛合作，掀起了将绘画作为提升产品关注度的核心的系列活动。博菲尔-爱德华兹公司的竞争对手包括由德国移民奥斯卡·芬克（Oscar Fonck）创办于1931年的芬克宣传公司（Propaganda Fonck），以及另两家成立于", "第30章 L132"]
+    note: ""
+
+  - slug: "arturo-edwards"
+    type: "person"
+    title: "阿图罗·爱德华兹"
+    en: "Arturo Edwards"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-ad-agencies"
+    role: "key_person"
+    loc: "第30章 L132"
+    desc: "与阿根廷商业艺术家合作，将绘画用于商品注意力策略，1935年与博菲尔工作室合并。"
+    trans: {name_original: "Arturo Edwards", name_zh: "阿图罗·爱德华兹", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/bofill-edwards.md", "creator_of", "到1900年，由于国内消费市场的蓬勃发展，智利已经形成了发达的广告文化。1906年，第一家广告公司南美洲（La Sudamérica）开业。它提供多种服务类型，其中包括在报纸和杂志上投放广告、绘制大型字母标志以及在公共场所分发小告示。1928年，卡洛斯·博菲尔（Carlos Bofill，1887—？）开设了一家类似现代宣传机构的广告工作室。起初，尽管也尝试为客户提供综合服务，但他主要还是专注于日历和户外广告制作。当时他面临的困难之一，是期待找到一些能够创作原创绘画，而不是一味复制外国杂志广告的商业艺术家。此外，同样困难的还包括要找到专业的排版艺术家，以及寻求能满足选择需求的大量字体。1935年，博菲尔将自己的工作室与阿图罗·爱德华兹（Arturo Edwards）的工作室合并，成立了博菲尔-爱德华兹公司（Bofill, Edwards y Cía）。合并之前，爱德华兹曾与阿根廷商业艺术家广泛合作，掀起了将绘画作为提升产品关注度的核心的系列活动。博菲尔-爱德华兹公司的竞争对手包括由德国移民奥斯卡·芬克（Oscar Fonck）创办于1931年的芬克宣传公司（Propaganda Fonck），以及另两家成立于", "第30章 L132"]
+    note: ""
+
+  - slug: "bofill-edwards"
+    type: "institution"
+    title: "博菲尔-爱德华兹公司"
+    en: "Bofill, Edwards y Cía"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-ad-agencies"
+    role: "key_institution"
+    loc: "第30章 L132"
+    desc: "1935年由两间工作室合并的智利广告公司，尝试以原创艺术、排版和综合服务提升本地广告。"
+    trans: {name_original: "Bofill, Edwards y Cía", name_zh: "博菲尔-爱德华兹公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1935"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/carlos-bofill.md", "created_by", "到1900年，由于国内消费市场的蓬勃发展，智利已经形成了发达的广告文化。1906年，第一家广告公司南美洲（La Sudamérica）开业。它提供多种服务类型，其中包括在报纸和杂志上投放广告、绘制大型字母标志以及在公共场所分发小告示。1928年，卡洛斯·博菲尔（Carlos Bofill，1887—？）开设了一家类似现代宣传机构的广告工作室。起初，尽管也尝试为客户提供综合服务，但他主要还是专注于日历和户外广告制作。当时他面临的困难之一，是期待找到一些能够创作原创绘画，而不是一味复制外国杂志广告的商业艺术家。此外，同样困难的还包括要找到专业的排版艺术家，以及寻求能满足选择需求的大量字体。1935年，博菲尔将自己的工作室与阿图罗·爱德华兹（Arturo Edwards）的工作室合并，成立了博菲尔-爱德华兹公司（Bofill, Edwards y Cía）。合并之前，爱德华兹曾与阿根廷商业艺术家广泛合作，掀起了将绘画作为提升产品关注度的核心的系列活动。博菲尔-爱德华兹公司的竞争对手包括由德国移民奥斯卡·芬克（Oscar Fonck）创办于1931年的芬克宣传公司（Propaganda Fonck），以及另两家成立于", "第30章 L132"]
+      - ["persons/arturo-edwards.md", "created_by", "到1900年，由于国内消费市场的蓬勃发展，智利已经形成了发达的广告文化。1906年，第一家广告公司南美洲（La Sudamérica）开业。它提供多种服务类型，其中包括在报纸和杂志上投放广告、绘制大型字母标志以及在公共场所分发小告示。1928年，卡洛斯·博菲尔（Carlos Bofill，1887—？）开设了一家类似现代宣传机构的广告工作室。起初，尽管也尝试为客户提供综合服务，但他主要还是专注于日历和户外广告制作。当时他面临的困难之一，是期待找到一些能够创作原创绘画，而不是一味复制外国杂志广告的商业艺术家。此外，同样困难的还包括要找到专业的排版艺术家，以及寻求能满足选择需求的大量字体。1935年，博菲尔将自己的工作室与阿图罗·爱德华兹（Arturo Edwards）的工作室合并，成立了博菲尔-爱德华兹公司（Bofill, Edwards y Cía）。合并之前，爱德华兹曾与阿根廷商业艺术家广泛合作，掀起了将绘画作为提升产品关注度的核心的系列活动。博菲尔-爱德华兹公司的竞争对手包括由德国移民奥斯卡·芬克（Oscar Fonck）创办于1931年的芬克宣传公司（Propaganda Fonck），以及另两家成立于", "第30章 L132"]
+    note: ""
+
+  - slug: "propaganda-fonck"
+    type: "institution"
+    title: "芬克宣传公司"
+    en: "Propaganda Fonck"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-ad-agencies"
+    role: "key_institution"
+    loc: "第30章 L132"
+    desc: "德国移民奥斯卡·芬克1931年创办的智利广告公司。"
+    trans: {name_original: "Propaganda Fonck", name_zh: "芬克宣传公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1931"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/oscar-fonck.md", "created_by", "到1900年，由于国内消费市场的蓬勃发展，智利已经形成了发达的广告文化。1906年，第一家广告公司南美洲（La Sudamérica）开业。它提供多种服务类型，其中包括在报纸和杂志上投放广告、绘制大型字母标志以及在公共场所分发小告示。1928年，卡洛斯·博菲尔（Carlos Bofill，1887—？）开设了一家类似现代宣传机构的广告工作室。起初，尽管也尝试为客户提供综合服务，但他主要还是专注于日历和户外广告制作。当时他面临的困难之一，是期待找到一些能够创作原创绘画，而不是一味复制外国杂志广告的商业艺术家。此外，同样困难的还包括要找到专业的排版艺术家，以及寻求能满足选择需求的大量字体。1935年，博菲尔将自己的工作室与阿图罗·爱德华兹（Arturo Edwards）的工作室合并，成立了博菲尔-爱德华兹公司（Bofill, Edwards y Cía）。合并之前，爱德华兹曾与阿根廷商业艺术家广泛合作，掀起了将绘画作为提升产品关注度的核心的系列活动。博菲尔-爱德华兹公司的竞争对手包括由德国移民奥斯卡·芬克（Oscar Fonck）创办于1931年的芬克宣传公司（Propaganda Fonck），以及另两家成立于", "第30章 L132"]
+    note: ""
+
+  - slug: "oscar-fonck"
+    type: "person"
+    title: "奥斯卡·芬克"
+    en: "Oscar Fonck"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-ad-agencies"
+    role: "key_person"
+    loc: "第30章 L132"
+    desc: "德国移民，1931年创办芬克宣传公司。"
+    trans: {name_original: "Oscar Fonck", name_zh: "奥斯卡·芬克", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/propaganda-fonck.md", "creator_of", "到1900年，由于国内消费市场的蓬勃发展，智利已经形成了发达的广告文化。1906年，第一家广告公司南美洲（La Sudamérica）开业。它提供多种服务类型，其中包括在报纸和杂志上投放广告、绘制大型字母标志以及在公共场所分发小告示。1928年，卡洛斯·博菲尔（Carlos Bofill，1887—？）开设了一家类似现代宣传机构的广告工作室。起初，尽管也尝试为客户提供综合服务，但他主要还是专注于日历和户外广告制作。当时他面临的困难之一，是期待找到一些能够创作原创绘画，而不是一味复制外国杂志广告的商业艺术家。此外，同样困难的还包括要找到专业的排版艺术家，以及寻求能满足选择需求的大量字体。1935年，博菲尔将自己的工作室与阿图罗·爱德华兹（Arturo Edwards）的工作室合并，成立了博菲尔-爱德华兹公司（Bofill, Edwards y Cía）。合并之前，爱德华兹曾与阿根廷商业艺术家广泛合作，掀起了将绘画作为提升产品关注度的核心的系列活动。博菲尔-爱德华兹公司的竞争对手包括由德国移民奥斯卡·芬克（Oscar Fonck）创办于1931年的芬克宣传公司（Propaganda Fonck），以及另两家成立于", "第30章 L132"]
+    note: ""
+
+  - slug: "pablo-petrowitsch-advertising"
+    type: "institution"
+    title: "帕布罗·彼得罗维奇广告公司"
+    en: "Pablo Petrowitsch advertising"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-ad-agencies"
+    role: "key_institution"
+    loc: "第30章 L134"
+    desc: "1936年出现的智利广告机构，参与本地广告专业化。"
+    trans: {name_original: "Pablo Petrowitsch advertising", name_zh: "帕布罗·彼得罗维奇广告公司", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"成立": "1936"}
+    tags: [ch30, institution]
+    note: "年份在L134续段，只使用本段可见信息。"
+
+  - slug: "lucho-aron-publicidad"
+    type: "institution"
+    title: "鲁克·阿隆广告公司"
+    en: "Lucho Arón Publicidad"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-ad-agencies"
+    role: "key_institution"
+    loc: "第30章 L134"
+    desc: "1936年出现的智利广告机构，参与本地广告专业化。"
+    trans: {name_original: "Lucho Arón Publicidad", name_zh: "鲁克·阿隆广告公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1936"}
+    tags: [ch30, institution]
+    note: "年份在L134续段，只使用本段可见信息。"
+
+  - slug: "santa-carolina-trademark"
+    type: "work"
+    title: "圣卡洛琳娜葡萄园侍者商标"
+    en: "Viña Santa Carolina trademark"
+    sub_type: "design_work"
+    sec: "ch30.S01"
+    topic: "ch30-s01-ad-agencies"
+    role: "key_work"
+    loc: "第30章 L138"
+    desc: "塞尔设计的行进侍者双手端酒瓶与三只玻璃杯，成为长期沿用的智利商品标志。"
+    trans: {name_original: "Viña Santa Carolina trademark", name_zh: "圣卡洛琳娜葡萄园侍者商标", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {}
+    tags: [ch30, work]
+    rel:
+      - ["persons/edmundo-searle.md", "created_by", "商标在20世纪20年代和30年代也开始流行，当时所创造的许多商标，还曾沿用多年。类似于法国设计师查尔斯·洛波特（Charles Loupot）为圣拉斐尔·奎因（St. Raphael Quinine）创作的带有两名侍者的商标。圣·卡洛琳娜葡萄园（Viña Santa Carolina）的商标归功于漫画家埃德蒙·塞尔（Edmundo Searle），商标内容为——一名服务员大步向前，一手托着盛着一瓶葡萄酒的托盘，而另一只手则托着盛有三只玻璃杯的托盘。其他沿用多年的标志还包括让人联想起美国荷兰女佣（American Dutch Maid）商标的克洛赞洗涤剂（Klenzodetergent）的那个拟人化的荷兰女孩（Dutch girl）商标，洛斯·安第斯（Los Andes）火柴，以及为一家拥有大量广告预算的高级百货公司迦特与查韦斯（Gathy Chaves）所进行的字体设计。", "第30章 L138"]
+    note: "与洛波特圣拉斐尔双侍者商标的比较未扩大为确定抄袭或影响。"
+
+  - slug: "chile-advertising-reference-network"
+    type: "term"
+    title: "智利广告的国际参考与原创难题"
+    en: "International references in Chilean advertising"
+    sub_type: "design_concept"
+    sec: "ch30.S01"
+    topic: "ch30-s01-ad-agencies"
+    role: "key_term"
+    loc: "第30章 L136"
+    desc: "摄影、手写字、装饰边框与插画并存，美国彩色广告广泛复制，而法国、意大利海报仍是重要视觉参考。"
+    trans: {name_original: "International references in Chilean advertising", name_zh: "智利广告的国际参考与原创难题", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"矛盾": "输入样式与原创制作能力"}
+    tags: [ch30, term]
+    note: ""
+
+  - slug: "rojas-ratampuro-poster"
+    type: "work"
+    title: "罗哈斯拉坦普洛茶海报"
+    en: "Té Ratampuro poster"
+    sub_type: "design_work"
+    sec: "ch30.S01"
+    topic: "ch30-s01-early-posters"
+    role: "key_work"
+    loc: "第30章 L142"
+    desc: "小丑持茶壶茶盒、两侧舞女及三维字形构成晚19世纪式茶广告，原文批评图像与商品关系弱。"
+    trans: {name_original: "Té Ratampuro poster", name_zh: "罗哈斯拉坦普洛茶海报", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"竞争背景": "Ratampuro与Demonio茶业"}
+    tags: [ch30, work]
+    rel:
+      - ["persons/luis-fernando-rojas.md", "created_by", "报纸和杂志的广告广泛，但由于每日、每周、每月出版物数量众多，海报仍然是一种颇受欢迎的宣传媒介。1906年前后，海报成为了两家茶公司，拉坦普洛茶业（Té Ratampuro）和德摩尼奥茶业（Té Demonio）之间激烈竞争的核心。路易斯·费尔南多·罗哈斯为两家公司设计了平版印刷海报。他为拉坦普洛茶业设计的海报是典型的19世纪晚期欧洲和美国的广告风格。其特点是图像与产品无关，图像上是一个小丑拿着一个茶壶和一盒茶，被两个跳舞的女孩左右围绕。字体主要由三维形式组成，这个直白乏味的口号写着“拉坦普洛，更好的茶”（彩图56）。", "第30章 L142"]
+    note: ""
+
+  - slug: "zigzag-national-poster-launch"
+    type: "event"
+    title: "蜿蜒全国海报推广"
+    en: "Zig-Zag national poster launch"
+    sub_type: "historical_event"
+    sec: "ch30.S01"
+    topic: "ch30-s01-early-posters"
+    role: "key_event"
+    loc: "第30章 L144"
+    desc: "1905年用杜弗雷斯创刊封面放大为海报，纽约印10万份后在智利全国发行，后续所有者仍继续沿用。"
+    trans: {name_original: "Zig-Zag national poster launch", name_zh: "蜿蜒全国海报推广", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"年份": "1905", "数量": "原文10万份"}
+    tags: [ch30, event]
+    rel:
+      - ["persons/paul-dufresne.md", "created_by", "20世纪初，巴塞罗那印刷公司举办了一系列海报竞赛，引起公众对欧洲高度发达的各种图形风格，特别是新艺术风格的关注，给当时的智利艺术家留下了深刻印象。1905年，杂志《蜿蜒》发行时，传播其出版消息的主要媒介就是海报。被选中用作推广刊物的海报是上文所提及的由保罗·杜弗雷斯设计的封面的放大版。蜿蜒出版社在纽约印刷了10万份海报，并在智利全国发行。", "第30章 L144"]
+      - ["institutions/editorial-zig-zag.md", "associated_institution", "20世纪初，巴塞罗那印刷公司举办了一系列海报竞赛，引起公众对欧洲高度发达的各种图形风格，特别是新艺术风格的关注，给当时的智利艺术家留下了深刻印象。1905年，杂志《蜿蜒》发行时，传播其出版消息的主要媒介就是海报。被选中用作推广刊物的海报是上文所提及的由保罗·杜弗雷斯设计的封面的放大版。蜿蜒出版社在纽约印刷了10万份海报，并在智利全国发行。", "第30章 L144"]
+    note: ""
+
+  - slug: "otto-georgi"
+    type: "person"
+    title: "奥托·乔治"
+    en: "Otto Georgi"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-education"
+    role: "key_person"
+    loc: "第30章 L148"
+    desc: "1916年学生日海报竞赛获奖的美术学院画家，用平面化人物和狂欢场景推进现代智利海报。"
+    trans: {name_original: "Otto Georgi", name_zh: "奥托·乔治", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1890–1969"}
+    tags: [ch30, person]
+    rel:
+      - ["works/georgi-student-day-poster.md", "creator_of", "海报在智利发展的一个重要时间段是1916年，往届圣地亚哥美术学院的绘画学生，艺术家奥托·乔治（Otto Georgi, 1890—1969），在大学团体学生会赞助的海报比赛中赢得了一等奖。这张海报是为了纪念一年一度的春节或学生日。乔治在海报中绘制了三个人物，一个小丑和两个戴面具的女人，并以狂欢为背景。构图上的平面化和风格化的人物形象，与弗雷和罗哈斯的带有19世纪现实主义传统的早期海报明显区别开来。", "第30章 L148"]
+    note: ""
+
+  - slug: "georgi-student-day-poster"
+    type: "work"
+    title: "乔治1916年学生日海报"
+    en: "Student Day poster 1916"
+    sub_type: "design_work"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-education"
+    role: "key_work"
+    loc: "第30章 L148"
+    desc: "小丑与两名面具女性在狂欢场景中以平面化和风格化形象构成，与早期写实海报形成差异。"
+    trans: {name_original: "Student Day poster 1916", name_zh: "乔治1916年学生日海报", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"年份": "1916"}
+    tags: [ch30, work]
+    rel:
+      - ["persons/otto-georgi.md", "created_by", "海报在智利发展的一个重要时间段是1916年，往届圣地亚哥美术学院的绘画学生，艺术家奥托·乔治（Otto Georgi, 1890—1969），在大学团体学生会赞助的海报比赛中赢得了一等奖。这张海报是为了纪念一年一度的春节或学生日。乔治在海报中绘制了三个人物，一个小丑和两个戴面具的女人，并以狂欢为背景。构图上的平面化和风格化的人物形象，与弗雷和罗哈斯的带有19世纪现实主义传统的早期海报明显区别开来。", "第30章 L148"]
+    note: ""
+
+  - slug: "isaias-cabezon"
+    type: "person"
+    title: "以赛亚·卡韦松"
+    en: "Isaías Cabezón"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-education"
+    role: "key_person"
+    loc: "第30章 L150"
+    desc: "连续三年学生海报比赛冠军，赴巴黎学习现代艺术，1928年主持短命的构成与海报工作室，后监督欧洲进修学生。"
+    trans: {name_original: "Isaías Cabezón", name_zh: "以赛亚·卡韦松", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1891–1963"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/cabezon-poster-workshop.md", "operates", "凭借在海报比赛中获得的奖金，旅游欧洲的卡韦松在巴黎学习绘画并参加了几个沙龙，熟悉了包括野兽派和表现主义在内的欧洲艺术的现代趋势。当他回到圣地亚哥，他加入了蒙帕纳斯集团，作为一个职业设计师和插画家继续绘画。1928年年初，美术学院院长卡洛斯·伊斯米特邀请卡韦松领导一个装饰构成和海报设计工作室，这也是智利第一个此类的工作室。在工作室中，卡韦松开发了一系列的设计训练方法，使他的学生学习来自欧洲现代艺术的色彩、构成和字体设计。然而，由于教育部关闭了美术学院，使得该工作室也只是昙花一现。", "第30章 L152"]
+      - ["terms/generation-28-chile.md", "associated_work", "随后，卡韦松接受资助，用以监督一群学生的学习，被称为“28人”（Generation of 28）的这批学生被送往欧洲，用5年时间进一步研究应用艺术，这样他们学成回国后可以创造和改进当时的艺术课程。当时被任命为国家美术馆（National Museum of Fine Arts）馆长，身为蒙帕纳斯集团创始成员的画家卡米洛·莫里（Camilo Mori, 1896—1973），赋予了卡韦松监督的职责。", "第30章 L154"]
+    note: ""
+
+  - slug: "cabezon-poster-workshop"
+    type: "institution"
+    title: "卡韦松装饰构成与海报工作室"
+    en: "Decorative composition and poster workshop"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-education"
+    role: "key_institution"
+    loc: "第30章 L152"
+    desc: "伊斯米特1928年邀请卡韦松主持的教学工作室，以现代色彩、构成和文字训练学生，随美术学院关闭而中止。"
+    trans: {name_original: "Decorative composition and poster workshop", name_zh: "卡韦松装饰构成与海报工作室", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"成立": "1928", "终止": "美术学院关闭"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/isaias-cabezon.md", "operated_by", "凭借在海报比赛中获得的奖金，旅游欧洲的卡韦松在巴黎学习绘画并参加了几个沙龙，熟悉了包括野兽派和表现主义在内的欧洲艺术的现代趋势。当他回到圣地亚哥，他加入了蒙帕纳斯集团，作为一个职业设计师和插画家继续绘画。1928年年初，美术学院院长卡洛斯·伊斯米特邀请卡韦松领导一个装饰构成和海报设计工作室，这也是智利第一个此类的工作室。在工作室中，卡韦松开发了一系列的设计训练方法，使他的学生学习来自欧洲现代艺术的色彩、构成和字体设计。然而，由于教育部关闭了美术学院，使得该工作室也只是昙花一现。", "第30章 L152"]
+      - ["persons/carlos-isamitt.md", "associated_person", "凭借在海报比赛中获得的奖金，旅游欧洲的卡韦松在巴黎学习绘画并参加了几个沙龙，熟悉了包括野兽派和表现主义在内的欧洲艺术的现代趋势。当他回到圣地亚哥，他加入了蒙帕纳斯集团，作为一个职业设计师和插画家继续绘画。1928年年初，美术学院院长卡洛斯·伊斯米特邀请卡韦松领导一个装饰构成和海报设计工作室，这也是智利第一个此类的工作室。在工作室中，卡韦松开发了一系列的设计训练方法，使他的学生学习来自欧洲现代艺术的色彩、构成和字体设计。然而，由于教育部关闭了美术学院，使得该工作室也只是昙花一现。", "第30章 L152"]
+    note: ""
+
+  - slug: "generation-28-chile"
+    type: "term"
+    title: "智利“28人”欧洲进修群体"
+    en: "Generation of 28"
+    sub_type: "design_concept"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-education"
+    role: "key_term"
+    loc: "第30章 L154"
+    desc: "受政府资助赴欧洲五年研究应用艺术、准备回国改革课程的师生群体，由卡韦松监督，莫里授予其职责。"
+    trans: {name_original: "Generation of 28", name_zh: "智利“28人”欧洲进修群体", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"期限": "5年"}
+    tags: [ch30, term]
+    rel:
+      - ["persons/isaias-cabezon.md", "associated_person", "随后，卡韦松接受资助，用以监督一群学生的学习，被称为“28人”（Generation of 28）的这批学生被送往欧洲，用5年时间进一步研究应用艺术，这样他们学成回国后可以创造和改进当时的艺术课程。当时被任命为国家美术馆（National Museum of Fine Arts）馆长，身为蒙帕纳斯集团创始成员的画家卡米洛·莫里（Camilo Mori, 1896—1973），赋予了卡韦松监督的职责。", "第30章 L154"]
+      - ["persons/camilo-mori.md", "associated_person", "随后，卡韦松接受资助，用以监督一群学生的学习，被称为“28人”（Generation of 28）的这批学生被送往欧洲，用5年时间进一步研究应用艺术，这样他们学成回国后可以创造和改进当时的艺术课程。当时被任命为国家美术馆（National Museum of Fine Arts）馆长，身为蒙帕纳斯集团创始成员的画家卡米洛·莫里（Camilo Mori, 1896—1973），赋予了卡韦松监督的职责。", "第30章 L154"]
+    note: "名称保留为世代称呼，不推定数字一定是准确人数。"
+
+  - slug: "ana-cortes"
+    type: "person"
+    title: "阿纳·科尔特斯"
+    en: "Ana Cortés"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-education"
+    role: "key_person"
+    loc: "第30章 L156"
+    desc: "画家、智利艺术院校首位女教师，1930年代初讲授海报设计，强调基本构成与海报作为完整设计的方法。"
+    trans: {name_original: "Ana Cortés", name_zh: "阿纳·科尔特斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1895–1998", "巴黎学习": "1925", "返智利": "1928"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/applied-arts-school-chile.md", "associated_institution", "20世纪30年代初，智利大学的应用艺术学院推出了一门海报设计的新课程，由画家阿纳·科尔特斯（Ana Cortés, 1895—1998）讲授，她是第一位在智利艺术或应用艺术学校任教的女性。1925年，科尔特斯曾去往巴黎，与立体主义艺术家安德烈·洛奇（André Lhote）一起学习研究。1928年，她回到智利并成为现代艺术的坚定拥护者。在其课程中，科尔特斯引入了一种新的设计方法论，她不仅强调构图的基本要素，而且明确指出海报首先是一种设计，而不是插图。当时，卡米洛·莫里作为大学建筑学院里的绘画教授，也对海报设计感兴趣的学生产生了很深的影响。", "第30章 L156"]
+    note: ""
+
+  - slug: "cortes-poster-design-method"
+    type: "procedure"
+    title: "科尔特斯海报设计教学"
+    en: "Cortés poster design method"
+    sub_type: "design_procedure"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-education"
+    role: "key_procedure"
+    loc: "第30章 L156"
+    desc: "将海报作为整体设计来组织，训练构图基本要素，并由现代艺术经验支持视觉方法。"
+    trans: {name_original: "Cortés poster design method", name_zh: "科尔特斯海报设计教学", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"教学位置": "智利大学应用艺术学院"}
+    tags: [ch30, procedure]
+    rel:
+      - ["persons/ana-cortes.md", "introduced_by", "20世纪30年代初，智利大学的应用艺术学院推出了一门海报设计的新课程，由画家阿纳·科尔特斯（Ana Cortés, 1895—1998）讲授，她是第一位在智利艺术或应用艺术学校任教的女性。1925年，科尔特斯曾去往巴黎，与立体主义艺术家安德烈·洛奇（André Lhote）一起学习研究。1928年，她回到智利并成为现代艺术的坚定拥护者。在其课程中，科尔特斯引入了一种新的设计方法论，她不仅强调构图的基本要素，而且明确指出海报首先是一种设计，而不是插图。当时，卡米洛·莫里作为大学建筑学院里的绘画教授，也对海报设计感兴趣的学生产生了很深的影响。", "第30章 L156"]
+      - ["institutions/applied-arts-school-chile.md", "procedure_used_by", "20世纪30年代初，智利大学的应用艺术学院推出了一门海报设计的新课程，由画家阿纳·科尔特斯（Ana Cortés, 1895—1998）讲授，她是第一位在智利艺术或应用艺术学校任教的女性。1925年，科尔特斯曾去往巴黎，与立体主义艺术家安德烈·洛奇（André Lhote）一起学习研究。1928年，她回到智利并成为现代艺术的坚定拥护者。在其课程中，科尔特斯引入了一种新的设计方法论，她不仅强调构图的基本要素，而且明确指出海报首先是一种设计，而不是插图。当时，卡米洛·莫里作为大学建筑学院里的绘画教授，也对海报设计感兴趣的学生产生了很深的影响。", "第30章 L156"]
+    note: ""
+
+  - slug: "arturo-adriazola"
+    type: "person"
+    title: "阿图罗·阿德里亚佐拉"
+    en: "Arturo Adriazola"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-profession"
+    role: "key_person"
+    loc: "第30章 L158"
+    desc: "智利应用艺术学院毕业的海报设计师，参与1930年代起的专业海报发展。"
+    trans: {name_original: "Arturo Adriazola", name_zh: "阿图罗·阿德里亚佐拉", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"毕业学校": "应用艺术学院"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/applied-arts-school-chile.md", "associated_institution", "20 世纪 30 年代是海报在智利蓬勃发展的时期，这时大量毕业于应用艺术学院的学生成为海报设计师中的领军人物。这些毕业生包括阿图罗·阿德里亚佐拉（Arturo Adriazola，生卒不详）、路易斯·特龙科斯（Luis Troncoso，生卒不详）、费尔南多·伊巴拉（Fernando Ibarra，生卒不详）、尼古拉斯·马丁内斯（Nicolas Martínez，生卒不详）、圣地亚哥·纳蒂诺（Santiago Nattino, 1921—1985）、卢佩西奥·阿兰西维亚（Lupercio Arancibia，生卒不详）、亨特·卡塞雷斯（Héctor Cáceres，生卒不详）和路易斯·奥维多（Luis", "第30章 L158"]
+    note: ""
+
+  - slug: "luis-troncoso"
+    type: "person"
+    title: "路易斯·特龙科斯"
+    en: "Luis Troncoso"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-profession"
+    role: "key_person"
+    loc: "第30章 L158"
+    desc: "智利应用艺术学院毕业的海报设计师，参与1930年代起的专业海报发展。"
+    trans: {name_original: "Luis Troncoso", name_zh: "路易斯·特龙科斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"毕业学校": "应用艺术学院"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/applied-arts-school-chile.md", "associated_institution", "20 世纪 30 年代是海报在智利蓬勃发展的时期，这时大量毕业于应用艺术学院的学生成为海报设计师中的领军人物。这些毕业生包括阿图罗·阿德里亚佐拉（Arturo Adriazola，生卒不详）、路易斯·特龙科斯（Luis Troncoso，生卒不详）、费尔南多·伊巴拉（Fernando Ibarra，生卒不详）、尼古拉斯·马丁内斯（Nicolas Martínez，生卒不详）、圣地亚哥·纳蒂诺（Santiago Nattino, 1921—1985）、卢佩西奥·阿兰西维亚（Lupercio Arancibia，生卒不详）、亨特·卡塞雷斯（Héctor Cáceres，生卒不详）和路易斯·奥维多（Luis", "第30章 L158"]
+    note: ""
+
+  - slug: "fernando-ibarra"
+    type: "person"
+    title: "费尔南多·伊巴拉"
+    en: "Fernando Ibarra"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-profession"
+    role: "key_person"
+    loc: "第30章 L158"
+    desc: "智利应用艺术学院毕业的海报设计师，参与1930年代起的专业海报发展。"
+    trans: {name_original: "Fernando Ibarra", name_zh: "费尔南多·伊巴拉", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"毕业学校": "应用艺术学院"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/applied-arts-school-chile.md", "associated_institution", "20 世纪 30 年代是海报在智利蓬勃发展的时期，这时大量毕业于应用艺术学院的学生成为海报设计师中的领军人物。这些毕业生包括阿图罗·阿德里亚佐拉（Arturo Adriazola，生卒不详）、路易斯·特龙科斯（Luis Troncoso，生卒不详）、费尔南多·伊巴拉（Fernando Ibarra，生卒不详）、尼古拉斯·马丁内斯（Nicolas Martínez，生卒不详）、圣地亚哥·纳蒂诺（Santiago Nattino, 1921—1985）、卢佩西奥·阿兰西维亚（Lupercio Arancibia，生卒不详）、亨特·卡塞雷斯（Héctor Cáceres，生卒不详）和路易斯·奥维多（Luis", "第30章 L158"]
+    note: ""
+
+  - slug: "nicolas-martinez-chile"
+    type: "person"
+    title: "尼古拉斯·马丁内斯"
+    en: "Nicolas Martínez"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-profession"
+    role: "key_person"
+    loc: "第30章 L158"
+    desc: "智利应用艺术学院毕业的海报设计师，参与1930年代起的专业海报发展。"
+    trans: {name_original: "Nicolas Martínez", name_zh: "尼古拉斯·马丁内斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"毕业学校": "应用艺术学院"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/applied-arts-school-chile.md", "associated_institution", "20 世纪 30 年代是海报在智利蓬勃发展的时期，这时大量毕业于应用艺术学院的学生成为海报设计师中的领军人物。这些毕业生包括阿图罗·阿德里亚佐拉（Arturo Adriazola，生卒不详）、路易斯·特龙科斯（Luis Troncoso，生卒不详）、费尔南多·伊巴拉（Fernando Ibarra，生卒不详）、尼古拉斯·马丁内斯（Nicolas Martínez，生卒不详）、圣地亚哥·纳蒂诺（Santiago Nattino, 1921—1985）、卢佩西奥·阿兰西维亚（Lupercio Arancibia，生卒不详）、亨特·卡塞雷斯（Héctor Cáceres，生卒不详）和路易斯·奥维多（Luis", "第30章 L158"]
+    note: ""
+
+  - slug: "santiago-nattino"
+    type: "person"
+    title: "圣地亚哥·纳蒂诺"
+    en: "Santiago Nattino"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-profession"
+    role: "key_person"
+    loc: "第30章 L158"
+    desc: "智利应用艺术学院毕业的海报设计师，参与1930年代起的专业海报发展。"
+    trans: {name_original: "Santiago Nattino", name_zh: "圣地亚哥·纳蒂诺", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"毕业学校": "应用艺术学院"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/applied-arts-school-chile.md", "associated_institution", "20 世纪 30 年代是海报在智利蓬勃发展的时期，这时大量毕业于应用艺术学院的学生成为海报设计师中的领军人物。这些毕业生包括阿图罗·阿德里亚佐拉（Arturo Adriazola，生卒不详）、路易斯·特龙科斯（Luis Troncoso，生卒不详）、费尔南多·伊巴拉（Fernando Ibarra，生卒不详）、尼古拉斯·马丁内斯（Nicolas Martínez，生卒不详）、圣地亚哥·纳蒂诺（Santiago Nattino, 1921—1985）、卢佩西奥·阿兰西维亚（Lupercio Arancibia，生卒不详）、亨特·卡塞雷斯（Héctor Cáceres，生卒不详）和路易斯·奥维多（Luis", "第30章 L158"]
+    note: "原文所给纳蒂诺生年1921与1930年代毕业语境较紧，未推定其具体毕业年。"
+
+  - slug: "lupercio-arancibia"
+    type: "person"
+    title: "卢佩西奥·阿兰西维亚"
+    en: "Lupercio Arancibia"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-profession"
+    role: "key_person"
+    loc: "第30章 L158"
+    desc: "智利应用艺术学院毕业的海报设计师，参与1930年代起的专业海报发展。"
+    trans: {name_original: "Lupercio Arancibia", name_zh: "卢佩西奥·阿兰西维亚", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"毕业学校": "应用艺术学院"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/applied-arts-school-chile.md", "associated_institution", "20 世纪 30 年代是海报在智利蓬勃发展的时期，这时大量毕业于应用艺术学院的学生成为海报设计师中的领军人物。这些毕业生包括阿图罗·阿德里亚佐拉（Arturo Adriazola，生卒不详）、路易斯·特龙科斯（Luis Troncoso，生卒不详）、费尔南多·伊巴拉（Fernando Ibarra，生卒不详）、尼古拉斯·马丁内斯（Nicolas Martínez，生卒不详）、圣地亚哥·纳蒂诺（Santiago Nattino, 1921—1985）、卢佩西奥·阿兰西维亚（Lupercio Arancibia，生卒不详）、亨特·卡塞雷斯（Héctor Cáceres，生卒不详）和路易斯·奥维多（Luis", "第30章 L158"]
+    note: ""
+
+  - slug: "hector-caceres"
+    type: "person"
+    title: "亨特·卡塞雷斯"
+    en: "Héctor Cáceres"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-profession"
+    role: "key_person"
+    loc: "第30章 L158"
+    desc: "智利应用艺术学院毕业的海报设计师，参与1930年代起的专业海报发展。"
+    trans: {name_original: "Héctor Cáceres", name_zh: "亨特·卡塞雷斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"毕业学校": "应用艺术学院"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/applied-arts-school-chile.md", "associated_institution", "20 世纪 30 年代是海报在智利蓬勃发展的时期，这时大量毕业于应用艺术学院的学生成为海报设计师中的领军人物。这些毕业生包括阿图罗·阿德里亚佐拉（Arturo Adriazola，生卒不详）、路易斯·特龙科斯（Luis Troncoso，生卒不详）、费尔南多·伊巴拉（Fernando Ibarra，生卒不详）、尼古拉斯·马丁内斯（Nicolas Martínez，生卒不详）、圣地亚哥·纳蒂诺（Santiago Nattino, 1921—1985）、卢佩西奥·阿兰西维亚（Lupercio Arancibia，生卒不详）、亨特·卡塞雷斯（Héctor Cáceres，生卒不详）和路易斯·奥维多（Luis", "第30章 L158"]
+    note: ""
+
+  - slug: "mori-chile-art-exhibition-poster"
+    type: "work"
+    title: "莫里智利当代艺术展海报"
+    en: "Chilean contemporary art exhibition poster"
+    sub_type: "design_work"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-profession"
+    role: "key_work"
+    loc: "第30章 L160"
+    desc: "以按国旗样式排列颜色的调色板指代智利，用强烈概念图像传达国家艺术信息。"
+    trans: {name_original: "Chilean contemporary art exhibition poster", name_zh: "莫里智利当代艺术展海报", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {}
+    tags: [ch30, work]
+    rel:
+      - ["persons/camilo-mori.md", "created_by", "Oviedo，生卒不详）。除了他们，莫里在20世纪30年代和20世纪40年代早期也非常活跃，也许是最活跃的海报设计师。在大多数情况下，莫里的海报是概念性的而不是描述性的，但并不是所有的客户都乐意忽略描述性的插图。在为杂志《蜿蜒》创作的一系列用以宣传部分特刊的海报中，莫里试图在概念性与描述性之间寻找到一种平衡。他为文化或政治事件而设计的其他海报，通常用强有力的平面形象来传达信息。虽然智利海报设计师普遍存在一种刻意与法国的卡桑德尔、洛波特和卡罗拉开差距，不受其影响的趋势，但莫里的海报中有一种可与卡桑德尔的海报相媲美的直截了当。这一特点在他为智利当代艺术展览设计的海报中很明显地表现了出来，海报展示了一个放有颜料的调色板，并按照智利国旗的样式排列，以指代智利。莫里是一位备受追捧的海报设计师，其客户范围甚广，从政府机构和商业企业到剧院和博物馆、出版商和政党，无所不包。", "第30章 L160"]
+    note: ""
+
+  - slug: "kitty-goldmann"
+    type: "person"
+    title: "凯蒂·戈德曼"
+    en: "Kitty Goldmann"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-profession"
+    role: "key_person"
+    loc: "第30章 L162"
+    desc: "约1939年从维也纳来智利的设计师，为政府、政治事件和商业客户创作现代广告海报。"
+    trans: {name_original: "Kitty Goldmann", name_zh: "凯蒂·戈德曼", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"迁移": "约1939", "生卒": "不详"}
+    tags: [ch30, person]
+    note: ""
+
+  - slug: "francisco-otta"
+    type: "person"
+    title: "弗朗西斯科·奥塔"
+    en: "Francisco Otta"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-profession"
+    role: "key_person"
+    loc: "第30章 L162"
+    desc: "1940年来智利的捷克斯洛伐克移民，具语言、法律、艺术史和绘画背景，以多样客户海报推进现代风格。"
+    trans: {name_original: "Francisco Otta", name_zh: "弗朗西斯科·奥塔", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"生卒": "1908–1999"}
+    tags: [ch30, person]
+    rel:
+      - ["works/otta-shell-posters.md", "creator_of", "20世纪30年代末，一些来自欧洲的移民设计师的到来，使智利的海报文化得到了提升，尤其是来自奥地利的凯蒂·戈德曼（KittyGoldmann，生卒不详），以及来自捷克斯洛伐克的弗朗西斯科·奥塔（FranciscoOtta,1908—1999）。两者的设计促成了一种现代风格的诞生。戈德曼来自维也纳的一个舒适家庭，而且是维也纳知识分子和艺术圈子的成员。1939年左右，她来到智利并为各种客户工作，比如为政府和政治事件以及商业活动创作广告。弗朗西斯科·奥塔则在1940年到达智利，他涉猎甚广，有语言学、法律、艺术史和绘画等方面的背景。像戈德曼一样，奥塔曾为许多组织，出于多种原因设计海报。奥塔的重要商业客户之一是壳牌石油(Shell Oil)，他曾为之设计了一系列海报，以程式化的汽车为特点，并辅以结合了简单重复线条的其他图像。", "第30章 L162"]
+    note: ""
+
+  - slug: "otta-shell-posters"
+    type: "work"
+    title: "奥塔壳牌汽车海报系列"
+    en: "Otta Shell posters"
+    sub_type: "design_work"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-profession"
+    role: "key_work"
+    loc: "第30章 L162"
+    desc: "以程式化汽车、简单重复线条与其他图像结合的商业海报系列。"
+    trans: {name_original: "Otta Shell posters", name_zh: "奥塔壳牌汽车海报系列", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"客户": "Shell Oil"}
+    tags: [ch30, work]
+    rel:
+      - ["persons/francisco-otta.md", "created_by", "20世纪30年代末，一些来自欧洲的移民设计师的到来，使智利的海报文化得到了提升，尤其是来自奥地利的凯蒂·戈德曼（KittyGoldmann，生卒不详），以及来自捷克斯洛伐克的弗朗西斯科·奥塔（FranciscoOtta,1908—1999）。两者的设计促成了一种现代风格的诞生。戈德曼来自维也纳的一个舒适家庭，而且是维也纳知识分子和艺术圈子的成员。1939年左右，她来到智利并为各种客户工作，比如为政府和政治事件以及商业活动创作广告。弗朗西斯科·奥塔则在1940年到达智利，他涉猎甚广，有语言学、法律、艺术史和绘画等方面的背景。像戈德曼一样，奥塔曾为许多组织，出于多种原因设计海报。奥塔的重要商业客户之一是壳牌石油(Shell Oil)，他曾为之设计了一系列海报，以程式化的汽车为特点，并辅以结合了简单重复线条的其他图像。", "第30章 L162"]
+    note: ""
+
+  - slug: "chile-poster-commission-network"
+    type: "term"
+    title: "智利海报委托网络"
+    en: "Chilean poster commission network"
+    sub_type: "design_concept"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-profession"
+    role: "key_term"
+    loc: "第30章 L164"
+    desc: "人口普查、扫盲、铁路旅游、博物馆、团结政治与企业商品宣传共同提供海报工作，使专业与社会经济项目深度结合。"
+    trans: {name_original: "Chilean poster commission network", name_zh: "智利海报委托网络", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"委托者": "国家与地方政府、民间组织、商业企业"}
+    tags: [ch30, term]
+    note: ""
+
+  - slug: "union-cartelistas-chile"
+    type: "institution"
+    title: "智利海报设计师联盟"
+    en: "Unión Cartelistas de Chile"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-poster-profession"
+    role: "key_institution"
+    loc: "第30章 L166"
+    desc: "1942年由海报设计师组织，莫里任主席，年度沙龙等计划未落实，但1944年成功举办当代海报展。"
+    trans: {name_original: "Unión Cartelistas de Chile", name_zh: "智利海报设计师联盟", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1942", "展览": "1944"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/camilo-mori.md", "associated_person", "或许是得到印刷行业里强大的劳工组织的推动，1942年，一群海报设计师决定成立智利海报设计师联盟（Unión Cartelistas de Chile）。联盟主席是左翼政治活动家卡米洛·莫里，而联盟成员包括绝大部分智利著名海报设计师和几位移民艺术家。联盟计划举办年度沙龙、发表技术简报，并举办一个大型的智利海报回顾展。虽然上述事宜都没有得以实现，但该联盟还是在1944年成功组织了一个当代海报的展览。", "第30章 L166"]
+    note: ""
+
+  - slug: "sociedad-tipografos-chile"
+    type: "institution"
+    title: "智利排字工联合会"
+    en: "Sociedad Unión de los Tipógrafos"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_institution"
+    loc: "第30章 L170"
+    desc: "拥有工人简报的排字工团体，战后阿姆斯特为其简报设计黑线怪兽与红色粗字封面。"
+    trans: {name_original: "Sociedad Unión de los Tipógrafos", name_zh: "智利排字工联合会", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/mauricio-amster.md", "associated_person", "从世纪之交到20世纪30年代末，智利政治左翼图形依然遵循着19世纪的传统形式，尤其体现在为社会事业提供信息、说服和宣传之用的出版物中。新闻简报、公告和期刊等许多出版物是专门为印刷行业的工人设计的，例如排字工联合会（Sociedad Unión de los Tipografos）的成员就有自己的简报与插图封面。第二次世界大战后，移民书籍设计师毛里西奥·阿姆斯特为简报创作了一个很具视觉冲击力的封面，用黑线勾边的格里芬（griffin）怪兽轮廓，并配以下方的大胆红色字体。许多左翼政治团体，特别是智利社会党、智利社会主义工人党、智利社会主义青年联合会（the Federation of Socialist Youth）和智利共产党都有自己的出版物，包括《社会主义者》（El Socialista）、《命令》（Consigna）、《方向》（Rumbos）、《阻塞》（Barricada）、《人民的觉醒》（El Despertar del Pueblo）、《世纪》（El Siglo）和《红旗》（Bandera Roja）。", "第30章 L170"]
+    note: ""
+
+  - slug: "federation-socialist-youth-chile"
+    type: "institution"
+    title: "智利社会主义青年联合会"
+    en: "Federation of Socialist Youth"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_institution"
+    loc: "第30章 L170"
+    desc: "拥有刊物和政治海报的青年组织，马科斯与科瓦兰参与其方向杂志。"
+    trans: {name_original: "Federation of Socialist Youth", name_zh: "智利社会主义青年联合会", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, institution]
+    rel:
+      - ["publications/rumbos-chile.md", "publisher_of", "毕业于学院的费尔南多·马科斯（Fernando Marcos，生卒不详），是一位为社会主义青年联合会服务的活跃设计师。他为青年联合会的杂志《方向》工作，并在此与艺术家马里奥·科瓦兰（Mario Corvalán，生卒不详）合作，后者常以KOR作为自己作品的签名。马科斯从俄罗斯革命（Russian Revolution）的海报以及墨西哥革命后衍变的图形中吸取视觉参考元素，为青年联合会设计了不少海报。西班牙内战（Spanish Civil War）的海报对马科斯也有影响，正如这些海报对其他左翼设计师产生的那样。在马科斯为社会主义青年联合会的某个会议设计的海报中，他塑造了三个战斗任务形象，分别是两男一女，向着苏联进军。背景中的工厂代表工业生产，带有红星标志的青年联合会旗帜则成为了行军青年们的背景（图30.04）。此外，马科斯还曾为社会党设计过一张促进土地改革的海报，上面绘制了一位威武雄壮的农民举着一块土地，其上还有一所小房子和一片沟耕田。", "第30章 L174"]
+    note: ""
+
+  - slug: "el-socialista-chile"
+    type: "publication"
+    title: "《社会主义者》（智利）"
+    en: "El Socialista"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_publication"
+    loc: "第30章 L170"
+    desc: "智利左翼政治团体的宣传刊物之一，承接19世纪工人简报传统。"
+    trans: {name_original: "El Socialista", name_zh: "社会主义者》（智利）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, publication]
+    note: "L170为组织与刊物并列名单，不擅自逐项对应出版者。"
+
+  - slug: "consigna-chile"
+    type: "publication"
+    title: "《命令》（智利）"
+    en: "Consigna"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_publication"
+    loc: "第30章 L170"
+    desc: "智利左翼政治团体的宣传刊物之一，承接19世纪工人简报传统。"
+    trans: {name_original: "Consigna", name_zh: "命令》（智利）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, publication]
+    note: "L170为组织与刊物并列名单，不擅自逐项对应出版者。"
+
+  - slug: "rumbos-chile"
+    type: "publication"
+    title: "《方向》（智利）"
+    en: "Rumbos"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_publication"
+    loc: "第30章 L170"
+    desc: "智利左翼政治团体的宣传刊物之一，承接19世纪工人简报传统。"
+    trans: {name_original: "Rumbos", name_zh: "方向》（智利）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, publication]
+    note: "L170为组织与刊物并列名单，不擅自逐项对应出版者。"
+
+  - slug: "barricada-chile"
+    type: "publication"
+    title: "《阻塞》（智利）"
+    en: "Barricada"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_publication"
+    loc: "第30章 L170"
+    desc: "智利左翼政治团体的宣传刊物之一，承接19世纪工人简报传统。"
+    trans: {name_original: "Barricada", name_zh: "阻塞》（智利）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, publication]
+    note: "L170为组织与刊物并列名单，不擅自逐项对应出版者。"
+
+  - slug: "despertar-pueblo"
+    type: "publication"
+    title: "《人民的觉醒》"
+    en: "El Despertar del Pueblo"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_publication"
+    loc: "第30章 L170"
+    desc: "智利左翼政治团体的宣传刊物之一，承接19世纪工人简报传统。"
+    trans: {name_original: "El Despertar del Pueblo", name_zh: "人民的觉醒", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, publication]
+    note: "L170为组织与刊物并列名单，不擅自逐项对应出版者。"
+
+  - slug: "el-siglo-chile"
+    type: "publication"
+    title: "《世纪》（智利）"
+    en: "El Siglo"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_publication"
+    loc: "第30章 L170"
+    desc: "智利左翼政治团体的宣传刊物之一，承接19世纪工人简报传统。"
+    trans: {name_original: "El Siglo", name_zh: "世纪》（智利）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, publication]
+    note: "L170为组织与刊物并列名单，不擅自逐项对应出版者。"
+
+  - slug: "bandera-roja-chile"
+    type: "publication"
+    title: "《红旗》（智利）"
+    en: "Bandera Roja"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_publication"
+    loc: "第30章 L170"
+    desc: "智利左翼政治团体的宣传刊物之一，承接19世纪工人简报传统。"
+    trans: {name_original: "Bandera Roja", name_zh: "红旗》（智利）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, publication]
+    note: "L170为组织与刊物并列名单，不擅自逐项对应出版者。"
+
+  - slug: "fernando-marcos"
+    type: "person"
+    title: "费尔南多·马科斯"
+    en: "Fernando Marcos"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_person"
+    loc: "第30章 L174"
+    desc: "应用艺术学院毕业的政治海报设计师，为社会主义青年联合会及社会党工作，吸收俄国革命、墨西哥图形及西班牙内战参考。"
+    trans: {name_original: "Fernando Marcos", name_zh: "费尔南多·马科斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/federation-socialist-youth-chile.md", "associated_institution", "毕业于学院的费尔南多·马科斯（Fernando Marcos，生卒不详），是一位为社会主义青年联合会服务的活跃设计师。他为青年联合会的杂志《方向》工作，并在此与艺术家马里奥·科瓦兰（Mario Corvalán，生卒不详）合作，后者常以KOR作为自己作品的签名。马科斯从俄罗斯革命（Russian Revolution）的海报以及墨西哥革命后衍变的图形中吸取视觉参考元素，为青年联合会设计了不少海报。西班牙内战（Spanish Civil War）的海报对马科斯也有影响，正如这些海报对其他左翼设计师产生的那样。在马科斯为社会主义青年联合会的某个会议设计的海报中，他塑造了三个战斗任务形象，分别是两男一女，向着苏联进军。背景中的工厂代表工业生产，带有红星标志的青年联合会旗帜则成为了行军青年们的背景（图30.04）。此外，马科斯还曾为社会党设计过一张促进土地改革的海报，上面绘制了一位威武雄壮的农民举着一块土地，其上还有一所小房子和一片沟耕田。", "第30章 L174"]
+      - ["publications/rumbos-chile.md", "associated_work", "毕业于学院的费尔南多·马科斯（Fernando Marcos，生卒不详），是一位为社会主义青年联合会服务的活跃设计师。他为青年联合会的杂志《方向》工作，并在此与艺术家马里奥·科瓦兰（Mario Corvalán，生卒不详）合作，后者常以KOR作为自己作品的签名。马科斯从俄罗斯革命（Russian Revolution）的海报以及墨西哥革命后衍变的图形中吸取视觉参考元素，为青年联合会设计了不少海报。西班牙内战（Spanish Civil War）的海报对马科斯也有影响，正如这些海报对其他左翼设计师产生的那样。在马科斯为社会主义青年联合会的某个会议设计的海报中，他塑造了三个战斗任务形象，分别是两男一女，向着苏联进军。背景中的工厂代表工业生产，带有红星标志的青年联合会旗帜则成为了行军青年们的背景（图30.04）。此外，马科斯还曾为社会党设计过一张促进土地改革的海报，上面绘制了一位威武雄壮的农民举着一块土地，其上还有一所小房子和一片沟耕田。", "第30章 L174"]
+      - ["works/marcos-socialist-youth-poster.md", "creator_of", "毕业于学院的费尔南多·马科斯（Fernando Marcos，生卒不详），是一位为社会主义青年联合会服务的活跃设计师。他为青年联合会的杂志《方向》工作，并在此与艺术家马里奥·科瓦兰（Mario Corvalán，生卒不详）合作，后者常以KOR作为自己作品的签名。马科斯从俄罗斯革命（Russian Revolution）的海报以及墨西哥革命后衍变的图形中吸取视觉参考元素，为青年联合会设计了不少海报。西班牙内战（Spanish Civil War）的海报对马科斯也有影响，正如这些海报对其他左翼设计师产生的那样。在马科斯为社会主义青年联合会的某个会议设计的海报中，他塑造了三个战斗任务形象，分别是两男一女，向着苏联进军。背景中的工厂代表工业生产，带有红星标志的青年联合会旗帜则成为了行军青年们的背景（图30.04）。此外，马科斯还曾为社会党设计过一张促进土地改革的海报，上面绘制了一位威武雄壮的农民举着一块土地，其上还有一所小房子和一片沟耕田。", "第30章 L174"]
+    note: ""
+
+  - slug: "mario-corvalan"
+    type: "person"
+    title: "马里奥·科瓦兰"
+    en: "Mario Corvalán"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_person"
+    loc: "第30章 L174"
+    desc: "署名KOR，与马科斯为青年联合会方向杂志合作的艺术家。"
+    trans: {name_original: "Mario Corvalán", name_zh: "马里奥·科瓦兰", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"署名": "KOR", "生卒": "不详"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/rumbos-chile.md", "associated_work", "毕业于学院的费尔南多·马科斯（Fernando Marcos，生卒不详），是一位为社会主义青年联合会服务的活跃设计师。他为青年联合会的杂志《方向》工作，并在此与艺术家马里奥·科瓦兰（Mario Corvalán，生卒不详）合作，后者常以KOR作为自己作品的签名。马科斯从俄罗斯革命（Russian Revolution）的海报以及墨西哥革命后衍变的图形中吸取视觉参考元素，为青年联合会设计了不少海报。西班牙内战（Spanish Civil War）的海报对马科斯也有影响，正如这些海报对其他左翼设计师产生的那样。在马科斯为社会主义青年联合会的某个会议设计的海报中，他塑造了三个战斗任务形象，分别是两男一女，向着苏联进军。背景中的工厂代表工业生产，带有红星标志的青年联合会旗帜则成为了行军青年们的背景（图30.04）。此外，马科斯还曾为社会党设计过一张促进土地改革的海报，上面绘制了一位威武雄壮的农民举着一块土地，其上还有一所小房子和一片沟耕田。", "第30章 L174"]
+    note: ""
+
+  - slug: "marcos-socialist-youth-poster"
+    type: "work"
+    title: "马科斯社会主义青年会议海报"
+    en: "Socialist youth meeting poster"
+    sub_type: "design_work"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_work"
+    loc: "第30章 L174"
+    desc: "两男一女战斗者、工厂和红星旗帜将青年行动与工业生产、苏联象征结合。"
+    trans: {name_original: "Socialist youth meeting poster", name_zh: "马科斯社会主义青年会议海报", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {}
+    tags: [ch30, work]
+    rel:
+      - ["persons/fernando-marcos.md", "created_by", "毕业于学院的费尔南多·马科斯（Fernando Marcos，生卒不详），是一位为社会主义青年联合会服务的活跃设计师。他为青年联合会的杂志《方向》工作，并在此与艺术家马里奥·科瓦兰（Mario Corvalán，生卒不详）合作，后者常以KOR作为自己作品的签名。马科斯从俄罗斯革命（Russian Revolution）的海报以及墨西哥革命后衍变的图形中吸取视觉参考元素，为青年联合会设计了不少海报。西班牙内战（Spanish Civil War）的海报对马科斯也有影响，正如这些海报对其他左翼设计师产生的那样。在马科斯为社会主义青年联合会的某个会议设计的海报中，他塑造了三个战斗任务形象，分别是两男一女，向着苏联进军。背景中的工厂代表工业生产，带有红星标志的青年联合会旗帜则成为了行军青年们的背景（图30.04）。此外，马科斯还曾为社会党设计过一张促进土地改革的海报，上面绘制了一位威武雄壮的农民举着一块土地，其上还有一所小房子和一片沟耕田。", "第30章 L174"]
+    note: ""
+
+  - slug: "carlos-sagredo"
+    type: "person"
+    title: "卡洛斯·萨格雷多"
+    en: "Carlos Sagredo"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_person"
+    loc: "第30章 L176"
+    desc: "智利共产党员海报设计师，与莫里、纳蒂诺和奥维多共同参与政治视觉传播。"
+    trans: {name_original: "Carlos Sagredo", name_zh: "卡洛斯·萨格雷多", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/communist-party-chile.md", "member_of", "身为共产党成员的海报设计师包括卡米洛·莫里、卡洛斯·萨格雷多（Carlos Sagredo，生卒不详）、圣地亚哥·纳蒂诺和路易斯·奥维多等人。相比于马科斯采用的那些使人联想到俄国革命或西班牙内战的激进形象，莫里的设计保留了一种欧式的现代主义风格，这种风格是概念性的，而非左翼倾向。1940年，共产党报纸《世纪》复刊，在宣布复刊的海报中，莫里选择一个头部的剪影轮廓和一只张开的手来表现一种呼喊的状态，并将这些图形元素放在一个带报头的页面上。通过将智利国旗的一部分分布在海报的标志性元素中，莫里的设计将新出版物与国家利益联系在一起。另一个党员路易斯·奥维多创办了北方工作室（Estudios Norte），主要使用廉价的丝网印刷技术制作海报。", "第30章 L176"]
+    note: ""
+
+  - slug: "luis-oviedo"
+    type: "person"
+    title: "路易斯·奥维多"
+    en: "Luis Oviedo"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_person"
+    loc: "第30章 L176"
+    desc: "智利共产党员，创办北方工作室以廉价丝网印刷生产海报。"
+    trans: {name_original: "Luis Oviedo", name_zh: "路易斯·奥维多", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/communist-party-chile.md", "member_of", "身为共产党成员的海报设计师包括卡米洛·莫里、卡洛斯·萨格雷多（Carlos Sagredo，生卒不详）、圣地亚哥·纳蒂诺和路易斯·奥维多等人。相比于马科斯采用的那些使人联想到俄国革命或西班牙内战的激进形象，莫里的设计保留了一种欧式的现代主义风格，这种风格是概念性的，而非左翼倾向。1940年，共产党报纸《世纪》复刊，在宣布复刊的海报中，莫里选择一个头部的剪影轮廓和一只张开的手来表现一种呼喊的状态，并将这些图形元素放在一个带报头的页面上。通过将智利国旗的一部分分布在海报的标志性元素中，莫里的设计将新出版物与国家利益联系在一起。另一个党员路易斯·奥维多创办了北方工作室（Estudios Norte），主要使用廉价的丝网印刷技术制作海报。", "第30章 L176"]
+      - ["institutions/estudios-norte.md", "creator_of", "身为共产党成员的海报设计师包括卡米洛·莫里、卡洛斯·萨格雷多（Carlos Sagredo，生卒不详）、圣地亚哥·纳蒂诺和路易斯·奥维多等人。相比于马科斯采用的那些使人联想到俄国革命或西班牙内战的激进形象，莫里的设计保留了一种欧式的现代主义风格，这种风格是概念性的，而非左翼倾向。1940年，共产党报纸《世纪》复刊，在宣布复刊的海报中，莫里选择一个头部的剪影轮廓和一只张开的手来表现一种呼喊的状态，并将这些图形元素放在一个带报头的页面上。通过将智利国旗的一部分分布在海报的标志性元素中，莫里的设计将新出版物与国家利益联系在一起。另一个党员路易斯·奥维多创办了北方工作室（Estudios Norte），主要使用廉价的丝网印刷技术制作海报。", "第30章 L176"]
+    note: ""
+
+  - slug: "estudios-norte"
+    type: "institution"
+    title: "北方工作室"
+    en: "Estudios Norte"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_institution"
+    loc: "第30章 L176"
+    desc: "奥维多创办的海报工作室，主要使用廉价丝网印刷扩大传播。"
+    trans: {name_original: "Estudios Norte", name_zh: "北方工作室", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"技术": "丝网印刷"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/luis-oviedo.md", "created_by", "身为共产党成员的海报设计师包括卡米洛·莫里、卡洛斯·萨格雷多（Carlos Sagredo，生卒不详）、圣地亚哥·纳蒂诺和路易斯·奥维多等人。相比于马科斯采用的那些使人联想到俄国革命或西班牙内战的激进形象，莫里的设计保留了一种欧式的现代主义风格，这种风格是概念性的，而非左翼倾向。1940年，共产党报纸《世纪》复刊，在宣布复刊的海报中，莫里选择一个头部的剪影轮廓和一只张开的手来表现一种呼喊的状态，并将这些图形元素放在一个带报头的页面上。通过将智利国旗的一部分分布在海报的标志性元素中，莫里的设计将新出版物与国家利益联系在一起。另一个党员路易斯·奥维多创办了北方工作室（Estudios Norte），主要使用廉价的丝网印刷技术制作海报。", "第30章 L176"]
+    note: ""
+
+  - slug: "mori-el-siglo-relaunch-poster"
+    type: "work"
+    title: "莫里《世纪》复刊海报"
+    en: "El Siglo relaunch poster"
+    sub_type: "design_work"
+    sec: "ch30.S01"
+    topic: "ch30-s01-left-graphics"
+    role: "key_work"
+    loc: "第30章 L176"
+    desc: "1940年用呼喊的头部剪影、张手、报头页面与智利国旗元素，将共产党报纸与国家利益联系。"
+    trans: {name_original: "El Siglo relaunch poster", name_zh: "莫里《世纪》复刊海报", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"年份": "1940"}
+    tags: [ch30, work]
+    rel:
+      - ["persons/camilo-mori.md", "created_by", "身为共产党成员的海报设计师包括卡米洛·莫里、卡洛斯·萨格雷多（Carlos Sagredo，生卒不详）、圣地亚哥·纳蒂诺和路易斯·奥维多等人。相比于马科斯采用的那些使人联想到俄国革命或西班牙内战的激进形象，莫里的设计保留了一种欧式的现代主义风格，这种风格是概念性的，而非左翼倾向。1940年，共产党报纸《世纪》复刊，在宣布复刊的海报中，莫里选择一个头部的剪影轮廓和一只张开的手来表现一种呼喊的状态，并将这些图形元素放在一个带报头的页面上。通过将智利国旗的一部分分布在海报的标志性元素中，莫里的设计将新出版物与国家利益联系在一起。另一个党员路易斯·奥维多创办了北方工作室（Estudios Norte），主要使用廉价的丝网印刷技术制作海报。", "第30章 L176"]
+      - ["publications/el-siglo-chile.md", "associated_work", "身为共产党成员的海报设计师包括卡米洛·莫里、卡洛斯·萨格雷多（Carlos Sagredo，生卒不详）、圣地亚哥·纳蒂诺和路易斯·奥维多等人。相比于马科斯采用的那些使人联想到俄国革命或西班牙内战的激进形象，莫里的设计保留了一种欧式的现代主义风格，这种风格是概念性的，而非左翼倾向。1940年，共产党报纸《世纪》复刊，在宣布复刊的海报中，莫里选择一个头部的剪影轮廓和一只张开的手来表现一种呼喊的状态，并将这些图形元素放在一个带报头的页面上。通过将智利国旗的一部分分布在海报的标志性元素中，莫里的设计将新出版物与国家利益联系在一起。另一个党员路易斯·奥维多创办了北方工作室（Estudios Norte），主要使用廉价的丝网印刷技术制作海报。", "第30章 L176"]
+    note: ""

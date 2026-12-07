@@ -1,0 +1,577 @@
+  - slug: "escuela-artes-oficios-santiago"
+    type: "institution"
+    title: "圣地亚哥艺术和贸易学院"
+    en: "Escuela de Artes y Oficios"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-trade-education"
+    role: "key_institution"
+    loc: "第30章 L61"
+    desc: "1849年政府创办，以长期课程培养铸造、金工、锅炉、木工和电工人才，1927年增工业工程师层级。"
+    trans: {name_original: "Escuela de Artes y Oficios", name_zh: "圣地亚哥艺术和贸易学院", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1849", "改革": "1927"}
+    tags: [ch30, institution]
+    note: ""
+
+  - slug: "el-arte-industrial"
+    type: "publication"
+    title: "《工业艺术》"
+    en: "El Arte Industrial"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-trade-education"
+    role: "key_publication"
+    loc: "第30章 L61"
+    desc: "1905年教授、建筑师、工程师和商人创办的月刊，刊载标签、字体等可用于广告的图形范例。"
+    trans: {name_original: "El Arte Industrial", name_zh: "工业艺术", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1905"}
+    tags: [ch30, publication]
+    rel:
+      - ["institutions/escuela-artes-oficios-santiago.md", "associated_institution", "和19世纪拉美其他国家一样，智利认识到了工业教育的需求，1849年，政府在圣地亚哥创办了艺术和贸易学院（Escuela de Artes y Oficios）。该规划旨在在全国各地创办类似院校，而在乌拉圭和拉美其他地方此类教育机构的设置业已完成。学校的教学大纲包括一系列持续几年的课程，来培养熟练铸造、金属建材、锅炉制造、木工和电工的工业工人和工匠，然后为掌握电力、机械和化学等领域先进知识的技师颁发资格认证书。1905年，学校的部分教授以及另外一群建筑师、工程师和商人，共同创办了一本名为《工业艺术》（El Arte Industrial）的月刊，他们在杂志上刊载了不少适用于广告设计的标签、字体和其他广告图形的案例。", "第30章 L61"]
+    note: ""
+
+  - slug: "chile-academy-fine-arts"
+    type: "institution"
+    title: "智利美术学院"
+    en: "Academy of Fine Arts, Chile"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-decorative-school"
+    role: "key_institution"
+    loc: "第30章 L65"
+    desc: "1849年成立、1879年并入智利大学的艺术院校，围绕艺术如何转为生产展开改革，1928年末暂时关闭。"
+    trans: {name_original: "Academy of Fine Arts, Chile", name_zh: "智利美术学院", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"成立": "1849", "并校": "1879"}
+    tags: [ch30, institution]
+    rel:
+      - ["institutions/universidad-chile.md", "part_of", "直到1928年，智利才有了第一所应用艺术学院。该国的第一所艺术学校美术学院（the Academy of Fine Arts）成立于1849年，也正是艺术与贸易学校创办的那年。1879年，美术学院并入智利大学，成为该校的美术院系（School of Fine Arts）。1904年，学院陷入如何将艺术转化为生产的争论之中。同年，政府提议创办一所装饰艺术学院，其毕业生未来能助力工业发展。新学院旨在提升智利总体文化水平，同时改善智利工业制造的品质。", "第30章 L65"]
+    note: ""
+
+  - slug: "universidad-chile"
+    type: "institution"
+    title: "智利大学"
+    en: "Universidad de Chile"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-decorative-school"
+    role: "key_institution"
+    loc: "第30章 L65"
+    desc: "容纳美术与应用艺术教育的智利大学，其教育改革使绘画、职业技能和海报设计在大学层面相遇。"
+    trans: {name_original: "Universidad de Chile", name_zh: "智利大学", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"本章领域": "美术、应用艺术、建筑"}
+    tags: [ch30, institution]
+    rel:
+      - ["institutions/chile-academy-fine-arts.md", "contains", "直到1928年，智利才有了第一所应用艺术学院。该国的第一所艺术学校美术学院（the Academy of Fine Arts）成立于1849年，也正是艺术与贸易学校创办的那年。1879年，美术学院并入智利大学，成为该校的美术院系（School of Fine Arts）。1904年，学院陷入如何将艺术转化为生产的争论之中。同年，政府提议创办一所装饰艺术学院，其毕业生未来能助力工业发展。新学院旨在提升智利总体文化水平，同时改善智利工业制造的品质。", "第30章 L65"]
+    note: ""
+
+  - slug: "virginio-arias"
+    type: "person"
+    title: "弗吉尼亚·阿里亚斯"
+    en: "Virginio Arias"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-decorative-school"
+    role: "key_person"
+    loc: "第30章 L67"
+    desc: "曾在巴黎学习装饰艺术的雕塑家与美术学院院长，支持1907年装饰艺术学校。"
+    trans: {name_original: "Virginio Arias", name_zh: "弗吉尼亚·阿里亚斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1855–1941"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/decorative-arts-school-chile.md", "associated_institution", "1907年，在美术学院院长，曾于巴黎装饰艺术学院（École des Arts Decoratifs）学习过的雕塑家弗吉尼亚·阿里亚斯（Virginio Arias, 1855—1941）的支持下，一所新的装饰艺术学校（School of Decorative Arts）在圣地亚哥诞生。正如爱德华多·卡斯蒂略·埃斯皮诺萨（Eduardo Castillo Espinoza）所指出的那样，该校的课程是效仿法国学校的课程设置的，包括用于建筑的观赏和装饰雕塑、石头或大理石造型、木工、金属工艺以及装饰画和装饰绘画史。课程旨在培训如何制造装饰品的制造和室内装潢，而不是为工业", "第30章 L67"]
+    note: ""
+
+  - slug: "decorative-arts-school-chile"
+    type: "institution"
+    title: "智利装饰艺术学校"
+    en: "School of Decorative Arts, Chile"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-decorative-school"
+    role: "key_institution"
+    loc: "第30章 L67"
+    desc: "1907年成立于圣地亚哥，仿法国课程训练建筑装饰、模型、木工、金工与装饰画，1928年被应用艺术学校替换。"
+    trans: {name_original: "School of Decorative Arts, Chile", name_zh: "智利装饰艺术学校", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"成立": "1907", "替换": "1928"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/virginio-arias.md", "associated_person", "1907年，在美术学院院长，曾于巴黎装饰艺术学院（École des Arts Decoratifs）学习过的雕塑家弗吉尼亚·阿里亚斯（Virginio Arias, 1855—1941）的支持下，一所新的装饰艺术学校（School of Decorative Arts）在圣地亚哥诞生。正如爱德华多·卡斯蒂略·埃斯皮诺萨（Eduardo Castillo Espinoza）所指出的那样，该校的课程是效仿法国学校的课程设置的，包括用于建筑的观赏和装饰雕塑、石头或大理石造型、木工、金属工艺以及装饰画和装饰绘画史。课程旨在培训如何制造装饰品的制造和室内装潢，而不是为工业", "第30章 L67"]
+      - ["institutions/applied-arts-school-chile.md", "predecessor_of", "1928年，画家和作曲家、美术学院院长卡洛斯·伊斯米特（Carlos Isamitt, 1887—1974）决定关闭装饰艺术学院，将其替换为一所新的、课程设置与智利经济需要联系更加紧密的应用艺术学校。伊斯米特将侧重点放在当下潜力尚未被挖掘出来的各行业中，并据此设置了与之前的学校截然不同的一套课程体系。在对巴黎的国际装饰艺术博览会（Exposition Internationale des Arts Décoratifs）以及德国和奥地利的部分应用艺术学校进行了参观调研后，伊斯米特决定借用更为传统的法国装饰艺术学院的教学方式。不过，作为一名智利人，他尤其关心国家认同问题。他对马普切印第安人的土著文化和智利的民俗抱有极大兴趣，并将这些话题引入对应用艺术的当代教育的探讨中，呼吁一种能体现国家种族、土地和日常生活的本质特点的新文化。伊斯米特创办新的应用艺术学院的那年，教育部关闭了美术学院，用几年时间以重新思考其办学目标。伊瓦涅斯政府将一批教授和学生派遣到欧洲各国，增进他们对高等应用艺术的了解，以期日后他们能返回智利，作为大学教师引入新的项目和课程。", "第30章 L71"]
+    note: ""
+
+  - slug: "carlos-isamitt"
+    type: "person"
+    title: "卡洛斯·伊斯米特"
+    en: "Carlos Isamitt"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-applied-school"
+    role: "key_person"
+    loc: "第30章 L71"
+    desc: "画家、作曲家与院长，1928年以应用艺术学校替换装饰学校，强调经济需求、马普切文化、民俗与国家认同。"
+    trans: {name_original: "Carlos Isamitt", name_zh: "卡洛斯·伊斯米特", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1887–1974"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/applied-arts-school-chile.md", "creator_of", "1928年，画家和作曲家、美术学院院长卡洛斯·伊斯米特（Carlos Isamitt, 1887—1974）决定关闭装饰艺术学院，将其替换为一所新的、课程设置与智利经济需要联系更加紧密的应用艺术学校。伊斯米特将侧重点放在当下潜力尚未被挖掘出来的各行业中，并据此设置了与之前的学校截然不同的一套课程体系。在对巴黎的国际装饰艺术博览会（Exposition Internationale des Arts Décoratifs）以及德国和奥地利的部分应用艺术学校进行了参观调研后，伊斯米特决定借用更为传统的法国装饰艺术学院的教学方式。不过，作为一名智利人，他尤其关心国家认同问题。他对马普切印第安人的土著文化和智利的民俗抱有极大兴趣，并将这些话题引入对应用艺术的当代教育的探讨中，呼吁一种能体现国家种族、土地和日常生活的本质特点的新文化。伊斯米特创办新的应用艺术学院的那年，教育部关闭了美术学院，用几年时间以重新思考其办学目标。伊瓦涅斯政府将一批教授和学生派遣到欧洲各国，增进他们对高等应用艺术的了解，以期日后他们能返回智利，作为大学教师引入新的项目和课程。", "第30章 L71"]
+    note: ""
+
+  - slug: "applied-arts-school-chile"
+    type: "institution"
+    title: "智利大学应用艺术学院"
+    en: "School of Applied Arts, University of Chile"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-applied-school"
+    role: "key_institution"
+    loc: "第30章 L73"
+    desc: "1928年成立，课程涵盖材料工艺、图形与透视，强调专业去向及本土身份；对工业功能的实际影响有争论，海报教育成就突出。"
+    trans: {name_original: "School of Applied Arts, University of Chile", name_zh: "智利大学应用艺术学院", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"成立": "1928", "课程": "陶瓷、玻璃、编织、金工、木工、雕塑、图形"}
+    tags: [ch30, institution]
+    rel:
+      - ["institutions/decorative-arts-school-chile.md", "replaces", "1928年，画家和作曲家、美术学院院长卡洛斯·伊斯米特（Carlos Isamitt, 1887—1974）决定关闭装饰艺术学院，将其替换为一所新的、课程设置与智利经济需要联系更加紧密的应用艺术学校。伊斯米特将侧重点放在当下潜力尚未被挖掘出来的各行业中，并据此设置了与之前的学校截然不同的一套课程体系。在对巴黎的国际装饰艺术博览会（Exposition Internationale des Arts Décoratifs）以及德国和奥地利的部分应用艺术学校进行了参观调研后，伊斯米特决定借用更为传统的法国装饰艺术学院的教学方式。不过，作为一名智利人，他尤其关心国家认同问题。他对马普切印第安人的土著文化和智利的民俗抱有极大兴趣，并将这些话题引入对应用艺术的当代教育的探讨中，呼吁一种能体现国家种族、土地和日常生活的本质特点的新文化。伊斯米特创办新的应用艺术学院的那年，教育部关闭了美术学院，用几年时间以重新思考其办学目标。伊瓦涅斯政府将一批教授和学生派遣到欧洲各国，增进他们对高等应用艺术的了解，以期日后他们能返回智利，作为大学教师引入新的项目和课程。", "第30章 L71"]
+      - ["institutions/universidad-chile.md", "part_of", "1931年，应用艺术学院所在的智利大学建筑师兼教授亚伯·古铁雷斯（Abel Gutiérrez，生卒不详）出版了一本名为《智利土著绘画》（Dibujos Indigenas de Chile）的著作，其中包含一系列从土著陶器中提取的，可用作工业产品或建筑装饰的图案。除了图案绘画本身，这本书还包括古铁雷斯教授的学生们受图案启发所设计的地毯、彩色玻璃和建筑细节等项目的案例。书的封底上则印着一个受同样灵感启发的字母表（图30.01）。", "第30章 L75"]
+      - ["persons/jose-perotti.md", "operated_by", "1929年，身为画家、雕塑家和擅长搪瓷及陶瓷的手工艺者何塞·佩罗蒂（José Perotti, 1893—1956）成为应用艺术学院的院长，并任职长达", "第30章 L77"]
+    note: ""
+
+  - slug: "abel-gutierrez"
+    type: "person"
+    title: "亚伯·古铁雷斯"
+    en: "Abel Gutiérrez"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-applied-school"
+    role: "key_person"
+    loc: "第30章 L75"
+    desc: "智利大学建筑师与教授，将土著陶器图案整理为工业和建筑装饰资源，并展示学生的地毯、彩窗、细部和字母表。"
+    trans: {name_original: "Abel Gutiérrez", name_zh: "亚伯·古铁雷斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/dibujos-indigenas-chile.md", "author_of", "1931年，应用艺术学院所在的智利大学建筑师兼教授亚伯·古铁雷斯（Abel Gutiérrez，生卒不详）出版了一本名为《智利土著绘画》（Dibujos Indigenas de Chile）的著作，其中包含一系列从土著陶器中提取的，可用作工业产品或建筑装饰的图案。除了图案绘画本身，这本书还包括古铁雷斯教授的学生们受图案启发所设计的地毯、彩色玻璃和建筑细节等项目的案例。书的封底上则印着一个受同样灵感启发的字母表（图30.01）。", "第30章 L75"]
+    note: ""
+
+  - slug: "dibujos-indigenas-chile"
+    type: "publication"
+    title: "《智利土著绘画》"
+    en: "Dibujos Indígenas de Chile"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-applied-school"
+    role: "key_publication"
+    loc: "第30章 L75"
+    desc: "1931年图案著作，从本土陶器提取可用于工业与建筑的装饰，结合学生设计案例和受其启发的字母表。"
+    trans: {name_original: "Dibujos Indígenas de Chile", name_zh: "智利土著绘画", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"年份": "1931"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/abel-gutierrez.md", "authored_by", "1931年，应用艺术学院所在的智利大学建筑师兼教授亚伯·古铁雷斯（Abel Gutiérrez，生卒不详）出版了一本名为《智利土著绘画》（Dibujos Indigenas de Chile）的著作，其中包含一系列从土著陶器中提取的，可用作工业产品或建筑装饰的图案。除了图案绘画本身，这本书还包括古铁雷斯教授的学生们受图案启发所设计的地毯、彩色玻璃和建筑细节等项目的案例。书的封底上则印着一个受同样灵感启发的字母表（图30.01）。", "第30章 L75"]
+    note: ""
+
+  - slug: "jose-perotti"
+    type: "person"
+    title: "何塞·佩罗蒂"
+    en: "José Perotti"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-applied-school"
+    role: "key_person"
+    loc: "第30章 L77"
+    desc: "画家、雕塑家及搪瓷陶瓷工艺者，1929年起长期领导应用艺术学院，主张提升工匠地位、艺术面向大众及纯艺应用艺术统一。"
+    trans: {name_original: "José Perotti", name_zh: "何塞·佩罗蒂", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1893–1956", "任职": "1929起20余年"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/applied-arts-school-chile.md", "operates", "1929年，身为画家、雕塑家和擅长搪瓷及陶瓷的手工艺者何塞·佩罗蒂（José Perotti, 1893—1956）成为应用艺术学院的院长，并任职长达", "第30章 L77"]
+      - ["institutions/grupo-montparnasse.md", "member_of", "20 多年（图 30.02）。20 世纪 20 年代初，佩罗蒂成为蒙帕纳斯集团（Grupo Montparnasse）的一员，集团成员中的画家和雕塑家对智利艺术的传统价值观提出了挑战，并大力推广塞尚以及其他法国现代主义艺术家，如毕加索（Picasso）、格里斯（Gris）和莱热（Léger）等。", "第30章 L82"]
+    note: ""
+
+  - slug: "grupo-montparnasse"
+    type: "institution"
+    title: "智利蒙帕纳斯集团"
+    en: "Grupo Montparnasse"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-applied-school"
+    role: "key_institution"
+    loc: "第30章 L82"
+    desc: "1920年代初挑战智利传统艺术价值的画家雕塑家团体，推广塞尚及法国现代主义。"
+    trans: {name_original: "Grupo Montparnasse", name_zh: "智利蒙帕纳斯集团", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/jose-perotti.md", "associated_person", "20 多年（图 30.02）。20 世纪 20 年代初，佩罗蒂成为蒙帕纳斯集团（Grupo Montparnasse）的一员，集团成员中的画家和雕塑家对智利艺术的传统价值观提出了挑战，并大力推广塞尚以及其他法国现代主义艺术家，如毕加索（Picasso）、格里斯（Gris）和莱热（Léger）等。", "第30章 L82"]
+      - ["persons/camilo-mori.md", "associated_person", "随后，卡韦松接受资助，用以监督一群学生的学习，被称为“28人”（Generation of 28）的这批学生被送往欧洲，用5年时间进一步研究应用艺术，这样他们学成回国后可以创造和改进当时的艺术课程。当时被任命为国家美术馆（National Museum of Fine Arts）馆长，身为蒙帕纳斯集团创始成员的画家卡米洛·莫里（Camilo Mori, 1896—1973），赋予了卡韦松监督的职责。", "第30章 L154"]
+    note: ""
+
+  - slug: "perotti-art-industry-debate"
+    type: "term"
+    title: "佩罗蒂学校的形式与功能争论"
+    en: "Perotti school form-function debate"
+    sub_type: "design_concept"
+    sec: "ch30.S01"
+    topic: "ch30-s01-applied-school"
+    role: "key_term"
+    loc: "第30章 L84"
+    desc: "评论者质疑应用艺术教育是否足够强调产品技术功能；工艺美术尊严、审美统一与工业贡献之间存在张力，海报是显著成果。"
+    trans: {name_original: "Perotti school form-function debate", name_zh: "佩罗蒂学校的形式与功能争论", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"争点": "审美形式、工匠地位、工业应用"}
+    tags: [ch30, term]
+    rel:
+      - ["persons/jose-perotti.md", "has_subject", "历史学家佩德罗·阿尔瓦雷斯·卡塞利(Pedro Alvarez Caselli)曾提出一个疑问，即佩罗蒂领导下的学校究竟是直接强调产品层面中的技术和功能，还是将重点主要保留在审美形式上。阿尔瓦雷斯·卡塞利同样也论及部分教员中所存在的一种工艺美术运动的思想，这些教师认为自己教学生们制作的那些物品，正在逐步恢复日常用品曾被机械化剥夺的尊严。佩罗蒂本人也提出了提升工匠地位的观点。和威廉·莫里斯一样，他也相信艺术是大众的。在他看来，纯艺术和应用艺术之间没有区别，因为在对美的追求中两者得到了统一，而这种美艺术家或手艺人都同样能提供。结果是，按照部分评论家的说法，应用艺术学院的毕业生对智利的工业发展并没有产生特别大的影响，除了海报艺术家之外。由他们所创办的智利海报设计学院，也许是两次世界大战期间拉丁美洲最强的一所院校。", "第30章 L84"]
+      - ["institutions/applied-arts-school-chile.md", "has_subject", "历史学家佩德罗·阿尔瓦雷斯·卡塞利(Pedro Alvarez Caselli)曾提出一个疑问，即佩罗蒂领导下的学校究竟是直接强调产品层面中的技术和功能，还是将重点主要保留在审美形式上。阿尔瓦雷斯·卡塞利同样也论及部分教员中所存在的一种工艺美术运动的思想，这些教师认为自己教学生们制作的那些物品，正在逐步恢复日常用品曾被机械化剥夺的尊严。佩罗蒂本人也提出了提升工匠地位的观点。和威廉·莫里斯一样，他也相信艺术是大众的。在他看来，纯艺术和应用艺术之间没有区别，因为在对美的追求中两者得到了统一，而这种美艺术家或手艺人都同样能提供。结果是，按照部分评论家的说法，应用艺术学院的毕业生对智利的工业发展并没有产生特别大的影响，除了海报艺术家之外。由他们所创办的智利海报设计学院，也许是两次世界大战期间拉丁美洲最强的一所院校。", "第30章 L84"]
+    note: ""
+
+  - slug: "imprenta-cervantes-chile"
+    type: "institution"
+    title: "智利塞万提斯印刷"
+    en: "Imprenta Cervantes"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-printing"
+    role: "key_institution"
+    loc: "第30章 L93"
+    desc: "19世纪末智利三大印刷工厂之一，处于进口英法字体、逐渐采用照相制版的生产环境中。"
+    trans: {name_original: "Imprenta Cervantes", name_zh: "智利塞万提斯印刷", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"所在地": "圣地亚哥"}
+    tags: [ch30, institution]
+    note: ""
+
+  - slug: "imprenta-barcelona-chile"
+    type: "institution"
+    title: "智利巴塞罗那平版印刷"
+    en: "Imprenta y Litografía Barcelona"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-printing"
+    role: "key_institution"
+    loc: "第30章 L93"
+    desc: "19世纪末智利三大印刷工厂之一，处于进口英法字体、逐渐采用照相制版的生产环境中。"
+    trans: {name_original: "Imprenta y Litografía Barcelona", name_zh: "智利巴塞罗那平版印刷", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"所在地": "圣地亚哥"}
+    tags: [ch30, institution]
+    note: ""
+
+  - slug: "imprenta-universo"
+    type: "institution"
+    title: "社会宇宙平版印刷公司"
+    en: "Sociedad Imprenta y Litografía Universo"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-printing"
+    role: "key_institution"
+    loc: "第30章 L93"
+    desc: "19世纪末智利三大印刷工厂之一，处于进口英法字体、逐渐采用照相制版的生产环境中。"
+    trans: {name_original: "Sociedad Imprenta y Litografía Universo", name_zh: "社会宇宙平版印刷公司", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"所在地": "瓦尔帕莱索"}
+    tags: [ch30, institution]
+    note: ""
+
+  - slug: "manuel-ramos-ochotorena"
+    type: "person"
+    title: "曼努埃尔·拉莫斯·乔托尔纳"
+    en: "Manuel Ramos Ochotorena"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-printing"
+    role: "key_person"
+    loc: "第30章 L93"
+    desc: "西班牙移民与图形艺术期刊编辑，撰写印刷史及新技术文章，记录约1892年引入的照片凸版。"
+    trans: {name_original: "Manuel Ramos Ochotorena", name_zh: "曼努埃尔·拉莫斯·乔托尔纳", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/revista-tipografica-chile.md", "associated_work", "19世纪末，随着扫盲率的相对提升，当时智利国内拥有约200家印刷厂，尽管大多数规模较小且类型有限。最大的三家印刷工厂是塞万提斯印刷（Imprenta Cervantes）、圣地亚哥的巴塞罗那平版印刷（Imprenta y Litografia Barcelona）和瓦尔帕莱索的社会宇宙平版印刷（Sociedad Imprenta y Litografia Universo）。印刷用的各种字体和小插图主要来自英国和法国。20世纪30年代，一些现代装饰字体十分流行，如来自美国字体公司（American Typefounders），由莫里斯·富勒·本顿（Morris Fuller Benton）设计的百老汇（Broadway）字体，就是受法国字体影响的一种艺术装饰风格的字体。1892年创刊的两本杂志，《杂志印刷》（Revista Tipográfica）和《图文新闻》（Noticias Gráficas）都致力于图形艺术的研究。两本期刊的编辑均为西班牙移民曼努埃尔·拉莫斯·乔托尔纳（Manuel Ramos Ochotorena，生卒不详），他曾发表过一些与印刷史及新技术相关的文章，如介绍1892年左右引入智利的照相凸版印刷术等。照相制版逐渐开始取代平版印刷，这也促成了流行杂志上出现了越来越多的照片。", "第30章 L93"]
+      - ["publications/noticias-graficas-chile.md", "associated_work", "19世纪末，随着扫盲率的相对提升，当时智利国内拥有约200家印刷厂，尽管大多数规模较小且类型有限。最大的三家印刷工厂是塞万提斯印刷（Imprenta Cervantes）、圣地亚哥的巴塞罗那平版印刷（Imprenta y Litografia Barcelona）和瓦尔帕莱索的社会宇宙平版印刷（Sociedad Imprenta y Litografia Universo）。印刷用的各种字体和小插图主要来自英国和法国。20世纪30年代，一些现代装饰字体十分流行，如来自美国字体公司（American Typefounders），由莫里斯·富勒·本顿（Morris Fuller Benton）设计的百老汇（Broadway）字体，就是受法国字体影响的一种艺术装饰风格的字体。1892年创刊的两本杂志，《杂志印刷》（Revista Tipográfica）和《图文新闻》（Noticias Gráficas）都致力于图形艺术的研究。两本期刊的编辑均为西班牙移民曼努埃尔·拉莫斯·乔托尔纳（Manuel Ramos Ochotorena，生卒不详），他曾发表过一些与印刷史及新技术相关的文章，如介绍1892年左右引入智利的照相凸版印刷术等。照相制版逐渐开始取代平版印刷，这也促成了流行杂志上出现了越来越多的照片。", "第30章 L93"]
+    note: ""
+
+  - slug: "revista-tipografica-chile"
+    type: "publication"
+    title: "《杂志印刷》"
+    en: "Revista Tipográfica"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-printing"
+    role: "key_publication"
+    loc: "第30章 L93"
+    desc: "1892年创刊的智利图形艺术研究期刊，讨论印刷史、技术和照片制版。"
+    trans: {name_original: "Revista Tipográfica", name_zh: "杂志印刷", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1892"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/manuel-ramos-ochotorena.md", "associated_person", "19世纪末，随着扫盲率的相对提升，当时智利国内拥有约200家印刷厂，尽管大多数规模较小且类型有限。最大的三家印刷工厂是塞万提斯印刷（Imprenta Cervantes）、圣地亚哥的巴塞罗那平版印刷（Imprenta y Litografia Barcelona）和瓦尔帕莱索的社会宇宙平版印刷（Sociedad Imprenta y Litografia Universo）。印刷用的各种字体和小插图主要来自英国和法国。20世纪30年代，一些现代装饰字体十分流行，如来自美国字体公司（American Typefounders），由莫里斯·富勒·本顿（Morris Fuller Benton）设计的百老汇（Broadway）字体，就是受法国字体影响的一种艺术装饰风格的字体。1892年创刊的两本杂志，《杂志印刷》（Revista Tipográfica）和《图文新闻》（Noticias Gráficas）都致力于图形艺术的研究。两本期刊的编辑均为西班牙移民曼努埃尔·拉莫斯·乔托尔纳（Manuel Ramos Ochotorena，生卒不详），他曾发表过一些与印刷史及新技术相关的文章，如介绍1892年左右引入智利的照相凸版印刷术等。照相制版逐渐开始取代平版印刷，这也促成了流行杂志上出现了越来越多的照片。", "第30章 L93"]
+    note: ""
+
+  - slug: "noticias-graficas-chile"
+    type: "publication"
+    title: "《图文新闻》"
+    en: "Noticias Gráficas"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-printing"
+    role: "key_publication"
+    loc: "第30章 L93"
+    desc: "1892年创刊的智利图形艺术研究期刊，讨论印刷史、技术和照片制版。"
+    trans: {name_original: "Noticias Gráficas", name_zh: "图文新闻", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1892"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/manuel-ramos-ochotorena.md", "associated_person", "19世纪末，随着扫盲率的相对提升，当时智利国内拥有约200家印刷厂，尽管大多数规模较小且类型有限。最大的三家印刷工厂是塞万提斯印刷（Imprenta Cervantes）、圣地亚哥的巴塞罗那平版印刷（Imprenta y Litografia Barcelona）和瓦尔帕莱索的社会宇宙平版印刷（Sociedad Imprenta y Litografia Universo）。印刷用的各种字体和小插图主要来自英国和法国。20世纪30年代，一些现代装饰字体十分流行，如来自美国字体公司（American Typefounders），由莫里斯·富勒·本顿（Morris Fuller Benton）设计的百老汇（Broadway）字体，就是受法国字体影响的一种艺术装饰风格的字体。1892年创刊的两本杂志，《杂志印刷》（Revista Tipográfica）和《图文新闻》（Noticias Gráficas）都致力于图形艺术的研究。两本期刊的编辑均为西班牙移民曼努埃尔·拉莫斯·乔托尔纳（Manuel Ramos Ochotorena，生卒不详），他曾发表过一些与印刷史及新技术相关的文章，如介绍1892年左右引入智利的照相凸版印刷术等。照相制版逐渐开始取代平版印刷，这也促成了流行杂志上出现了越来越多的照片。", "第30章 L93"]
+    note: ""
+
+  - slug: "chile-photo-relief-transition"
+    type: "procedure"
+    title: "智利照相凸版的画报转型"
+    en: "Photomechanical relief transition in Chile"
+    sub_type: "design_procedure"
+    sec: "ch30.S01"
+    topic: "ch30-s01-printing"
+    role: "key_procedure"
+    loc: "第30章 L93"
+    desc: "照相制版逐渐替代平版，促成画报摄影增长，而装饰字仍依赖进口字体，包括1930年代流行的百老汇。"
+    trans: {name_original: "Photomechanical relief transition in Chile", name_zh: "智利照相凸版的画报转型", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"引入": "约1892"}
+    tags: [ch30, procedure]
+    rel:
+      - ["works/broadway-typeface.md", "associated_work", "19世纪末，随着扫盲率的相对提升，当时智利国内拥有约200家印刷厂，尽管大多数规模较小且类型有限。最大的三家印刷工厂是塞万提斯印刷（Imprenta Cervantes）、圣地亚哥的巴塞罗那平版印刷（Imprenta y Litografia Barcelona）和瓦尔帕莱索的社会宇宙平版印刷（Sociedad Imprenta y Litografia Universo）。印刷用的各种字体和小插图主要来自英国和法国。20世纪30年代，一些现代装饰字体十分流行，如来自美国字体公司（American Typefounders），由莫里斯·富勒·本顿（Morris Fuller Benton）设计的百老汇（Broadway）字体，就是受法国字体影响的一种艺术装饰风格的字体。1892年创刊的两本杂志，《杂志印刷》（Revista Tipográfica）和《图文新闻》（Noticias Gráficas）都致力于图形艺术的研究。两本期刊的编辑均为西班牙移民曼努埃尔·拉莫斯·乔托尔纳（Manuel Ramos Ochotorena，生卒不详），他曾发表过一些与印刷史及新技术相关的文章，如介绍1892年左右引入智利的照相凸版印刷术等。照相制版逐渐开始取代平版印刷，这也促成了流行杂志上出现了越来越多的照片。", "第30章 L93"]
+    note: ""
+
+  - slug: "el-tipografo-chile"
+    type: "publication"
+    title: "《排版人》"
+    en: "El Tipógrafo"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-printing"
+    role: "key_publication"
+    loc: "第30章 L95"
+    desc: "1878年创办、原文认为可能首个推动印刷工人运动的智利出版物。"
+    trans: {name_original: "El Tipógrafo", name_zh: "排版人", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1878"}
+    tags: [ch30, publication]
+    note: ""
+
+  - slug: "liga-imprenta-chile"
+    type: "institution"
+    title: "智利印刷艺术总会"
+    en: "Liga General del Arte de la Imprenta en Chile"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-printing"
+    role: "key_institution"
+    loc: "第30章 L95"
+    desc: "捍卫智利印刷工人权利的行业组织；全国化的联合会在多城设分支，承接罢工与工人结社经验。"
+    trans: {name_original: "Liga General del Arte de la Imprenta en Chile", name_zh: "智利印刷艺术总会", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1892"}
+    tags: [ch30, institution]
+    note: ""
+
+  - slug: "foich"
+    type: "institution"
+    title: "智利印刷工人联合会"
+    en: "Federación Obrera de la Imprenta de Chile"
+    sub_type: "organization"
+    sec: "ch30.S01"
+    topic: "ch30-s01-printing"
+    role: "key_institution"
+    loc: "第30章 L95"
+    desc: "捍卫智利印刷工人权利的行业组织；全国化的联合会在多城设分支，承接罢工与工人结社经验。"
+    trans: {name_original: "Federación Obrera de la Imprenta de Chile", name_zh: "智利印刷工人联合会", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1921"}
+    tags: [ch30, institution]
+    note: ""
+
+  - slug: "el-payaso-chile"
+    type: "publication"
+    title: "《小丑》"
+    en: "El Payaso"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-early-magazines"
+    role: "key_publication"
+    loc: "第30章 L99"
+    desc: "1897年创刊、次年停刊，原文称智利首份使用照相制版的插图杂志，以彩印强化图形效果。"
+    trans: {name_original: "El Payaso", name_zh: "小丑", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"发行": "1897–1898"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/josue-smith-solar.md", "associated_person", "佩德罗·阿尔瓦雷斯·卡塞利曾指出，1910年之前，智利便有400多种杂志和报纸，到了1923年这一数量更是跃升到700多种。第一份使用照相制版技术印刷的插图杂志是《小丑》（El Payaso），1897年创刊，但第二年就停刊了。其艺术总监是曾在美国学习并周游欧洲的著名建筑师约书亚·史密斯·梭罗（Josué Smith Solar, 1867—1938）。和智利第一本插图杂志《漫画评论》（La Revista Cómica）一样，《小丑》通过使用彩印增强了它的图形效果。19世纪90年代末的其他插图杂志，不少都曾受《伦敦新闻画报》（Illustrated London News）的启发，其中便包括如《评论画报》（La Revista Ilustrada）和《圣地亚哥评论》（La Revista de Santiago）这样的刊物。", "第30章 L99"]
+    note: ""
+
+  - slug: "josue-smith-solar"
+    type: "person"
+    title: "约书亚·史密斯·梭罗"
+    en: "Josué Smith Solar"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-early-magazines"
+    role: "key_person"
+    loc: "第30章 L99"
+    desc: "曾赴美国学习并周游欧洲的建筑师，担任小丑杂志艺术总监。"
+    trans: {name_original: "Josué Smith Solar", name_zh: "约书亚·史密斯·梭罗", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1867–1938"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/el-payaso-chile.md", "associated_work", "佩德罗·阿尔瓦雷斯·卡塞利曾指出，1910年之前，智利便有400多种杂志和报纸，到了1923年这一数量更是跃升到700多种。第一份使用照相制版技术印刷的插图杂志是《小丑》（El Payaso），1897年创刊，但第二年就停刊了。其艺术总监是曾在美国学习并周游欧洲的著名建筑师约书亚·史密斯·梭罗（Josué Smith Solar, 1867—1938）。和智利第一本插图杂志《漫画评论》（La Revista Cómica）一样，《小丑》通过使用彩印增强了它的图形效果。19世纪90年代末的其他插图杂志，不少都曾受《伦敦新闻画报》（Illustrated London News）的启发，其中便包括如《评论画报》（La Revista Ilustrada）和《圣地亚哥评论》（La Revista de Santiago）这样的刊物。", "第30章 L99"]
+    note: ""
+
+  - slug: "revista-comica-chile"
+    type: "publication"
+    title: "《漫画评论》"
+    en: "La Revista Cómica"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-early-magazines"
+    role: "key_publication"
+    loc: "第30章 L99"
+    desc: "19世纪末智利插图杂志，结合当地画报发展和英国新闻画报等海外参考。"
+    trans: {name_original: "La Revista Cómica", name_zh: "漫画评论", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, publication]
+    note: ""
+
+  - slug: "revista-ilustrada-chile"
+    type: "publication"
+    title: "《评论画报》（智利）"
+    en: "La Revista Ilustrada"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-early-magazines"
+    role: "key_publication"
+    loc: "第30章 L99"
+    desc: "19世纪末智利插图杂志，结合当地画报发展和英国新闻画报等海外参考。"
+    trans: {name_original: "La Revista Ilustrada", name_zh: "评论画报》（智利）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, publication]
+    note: ""
+
+  - slug: "revista-santiago"
+    type: "publication"
+    title: "《圣地亚哥评论》"
+    en: "La Revista de Santiago"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-early-magazines"
+    role: "key_publication"
+    loc: "第30章 L99"
+    desc: "19世纪末智利插图杂志，结合当地画报发展和英国新闻画报等海外参考。"
+    trans: {name_original: "La Revista de Santiago", name_zh: "圣地亚哥评论", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, publication]
+    note: ""
+
+  - slug: "alejandro-faure"
+    type: "person"
+    title: "亚历山大·弗雷"
+    en: "Alejandro Fauré"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-early-magazines"
+    role: "key_person"
+    loc: "第30章 L101"
+    desc: "智利早期商业艺术家，兼做杂志封面、插图与广告海报，借象征主义、新艺术及欧洲海报语汇建立绘画与字形。"
+    trans: {name_original: "Alejandro Fauré", name_zh: "亚历山大·弗雷", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1865–1912"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/la-lira-chilena.md", "associated_work", "Fernando Rojas, 1857—1942）。这两位可以算得上是智利首批商业艺术家，因为他们的作品范围涵盖杂志插图、封面及广告海报等各领域。弗雷是一名熟练的绘图师，19世纪90年代他才作为一名商业艺术家开始活跃起来。十年间，弗雷一直为所有主流插图杂志绘制封面，并担任其中两本杂志，即《智利歌剧》（La Lira Chilena）和《图文新闻》（Noticias Graficas）的艺术总监。作为一名绘图师，弗雷天赋极高，但他的大部分绘画和字体设计的灵感却源自欧洲，特别是象征主义风格的绘画和新艺术运动的装饰，以及儒勒·科雷特（Jules Chéret）的海报和维多利亚时期英国的仪式肖像（图30.03）。", "第30章 L103"]
+      - ["publications/noticias-graficas-chile.md", "associated_work", "Fernando Rojas, 1857—1942）。这两位可以算得上是智利首批商业艺术家，因为他们的作品范围涵盖杂志插图、封面及广告海报等各领域。弗雷是一名熟练的绘图师，19世纪90年代他才作为一名商业艺术家开始活跃起来。十年间，弗雷一直为所有主流插图杂志绘制封面，并担任其中两本杂志，即《智利歌剧》（La Lira Chilena）和《图文新闻》（Noticias Graficas）的艺术总监。作为一名绘图师，弗雷天赋极高，但他的大部分绘画和字体设计的灵感却源自欧洲，特别是象征主义风格的绘画和新艺术运动的装饰，以及儒勒·科雷特（Jules Chéret）的海报和维多利亚时期英国的仪式肖像（图30.03）。", "第30章 L103"]
+      - ["persons/jules-cheret.md", "influenced_by", "Fernando Rojas, 1857—1942）。这两位可以算得上是智利首批商业艺术家，因为他们的作品范围涵盖杂志插图、封面及广告海报等各领域。弗雷是一名熟练的绘图师，19世纪90年代他才作为一名商业艺术家开始活跃起来。十年间，弗雷一直为所有主流插图杂志绘制封面，并担任其中两本杂志，即《智利歌剧》（La Lira Chilena）和《图文新闻》（Noticias Graficas）的艺术总监。作为一名绘图师，弗雷天赋极高，但他的大部分绘画和字体设计的灵感却源自欧洲，特别是象征主义风格的绘画和新艺术运动的装饰，以及儒勒·科雷特（Jules Chéret）的海报和维多利亚时期英国的仪式肖像（图30.03）。", "第30章 L103"]
+    note: ""
+
+  - slug: "luis-fernando-rojas"
+    type: "person"
+    title: "路易斯·费尔南多·罗哈斯"
+    en: "Luis Fernando Rojas"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-early-magazines"
+    role: "key_person"
+    loc: "第30章 L103"
+    desc: "以军事人物、战斗场面和名人肖像著称的现实主义插画家，擅长平版印刷，也做画报和茶业海报。"
+    trans: {name_original: "Luis Fernando Rojas", name_zh: "路易斯·费尔南多·罗哈斯", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"生卒": "1857–1942"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/revista-comica-chile.md", "associated_work", "大约从1875年开始，作为一名插画师，罗哈斯在大众出版业中崭露头角。他绘制了大量插画以及许多智利名人的肖像，并成为军事人物画像和战斗场面描写的专家。他还与人合作创作了几本大型图册，比如《智利荣耀专辑》（Álbum de las Glorias de Chile）和《智利通史》（Historia General de Chile）。1895年，他成为了前文提及的《漫画评论》的合伙人，同时还为各种其他出版物绘制插图。虽然偶尔也会使用新艺术运动的视觉图像，但罗哈斯首先还是一位19世纪现实主义画家，并尤为擅长平版印刷艺术。同时期的其他杂志的艺术总监还包括埃米利奥·杜普雷（Emilio Dupré、生卒不详）、意大利移民何塞·弗拉多利（José Foradori，生卒不详）和西班牙人胡安·马丁（Juan Martín，生卒不详）。", "第30章 L105"]
+    note: ""
+
+  - slug: "la-lira-chilena"
+    type: "publication"
+    title: "《智利歌剧》"
+    en: "La Lira Chilena"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-early-magazines"
+    role: "key_publication"
+    loc: "第30章 L103"
+    desc: "弗雷担任艺术总监的智利杂志，图30.03展示其1905年封面。"
+    trans: {name_original: "La Lira Chilena", name_zh: "智利歌剧", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/alejandro-faure.md", "associated_person", "Fernando Rojas, 1857—1942）。这两位可以算得上是智利首批商业艺术家，因为他们的作品范围涵盖杂志插图、封面及广告海报等各领域。弗雷是一名熟练的绘图师，19世纪90年代他才作为一名商业艺术家开始活跃起来。十年间，弗雷一直为所有主流插图杂志绘制封面，并担任其中两本杂志，即《智利歌剧》（La Lira Chilena）和《图文新闻》（Noticias Graficas）的艺术总监。作为一名绘图师，弗雷天赋极高，但他的大部分绘画和字体设计的灵感却源自欧洲，特别是象征主义风格的绘画和新艺术运动的装饰，以及儒勒·科雷特（Jules Chéret）的海报和维多利亚时期英国的仪式肖像（图30.03）。", "第30章 L103"]
+    note: ""
+
+  - slug: "album-glorias-chile"
+    type: "publication"
+    title: "《智利荣耀专辑》"
+    en: "Álbum de las Glorias de Chile"
+    sub_type: "publication"
+    sec: "ch30.S01"
+    topic: "ch30-s01-early-magazines"
+    role: "key_publication"
+    loc: "第30章 L105"
+    desc: "罗哈斯参与创作的大型图册，延续军事历史与国家人物的图像叙事。"
+    trans: {name_original: "Álbum de las Glorias de Chile", name_zh: "智利荣耀专辑", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/luis-fernando-rojas.md", "illustrated_by", "大约从1875年开始，作为一名插画师，罗哈斯在大众出版业中崭露头角。他绘制了大量插画以及许多智利名人的肖像，并成为军事人物画像和战斗场面描写的专家。他还与人合作创作了几本大型图册，比如《智利荣耀专辑》（Álbum de las Glorias de Chile）和《智利通史》（Historia General de Chile）。1895年，他成为了前文提及的《漫画评论》的合伙人，同时还为各种其他出版物绘制插图。虽然偶尔也会使用新艺术运动的视觉图像，但罗哈斯首先还是一位19世纪现实主义画家，并尤为擅长平版印刷艺术。同时期的其他杂志的艺术总监还包括埃米利奥·杜普雷（Emilio Dupré、生卒不详）、意大利移民何塞·弗拉多利（José Foradori，生卒不详）和西班牙人胡安·马丁（Juan Martín，生卒不详）。", "第30章 L105"]
+    note: ""
+
+  - slug: "emilio-dupre"
+    type: "person"
+    title: "埃米利奥·杜普雷"
+    en: "Emilio Dupré"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-early-magazines"
+    role: "key_person"
+    loc: "第30章 L105"
+    desc: "活跃于智利杂志的艺术总监，参与世纪之交的插画与商业艺术生产。"
+    trans: {name_original: "Emilio Dupré", name_zh: "埃米利奥·杜普雷", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    note: ""
+
+  - slug: "jose-foradori"
+    type: "person"
+    title: "何塞·弗拉多利"
+    en: "José Foradori"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-early-magazines"
+    role: "key_person"
+    loc: "第30章 L105"
+    desc: "活跃于智利杂志的艺术总监，参与世纪之交的插画与商业艺术生产。"
+    trans: {name_original: "José Foradori", name_zh: "何塞·弗拉多利", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    note: ""
+
+  - slug: "juan-martin-chile"
+    type: "person"
+    title: "胡安·马丁（智利商业艺术家）"
+    en: "Juan Martín"
+    sub_type: "historical_person"
+    sec: "ch30.S01"
+    topic: "ch30-s01-early-magazines"
+    role: "key_person"
+    loc: "第30章 L105"
+    desc: "活跃于智利杂志的艺术总监，参与世纪之交的插画与商业艺术生产。"
+    trans: {name_original: "Juan Martín", name_zh: "胡安·马丁（智利商业艺术家）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    note: ""

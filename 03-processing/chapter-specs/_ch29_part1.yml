@@ -1,0 +1,676 @@
+  - slug: "latin-american-export-economy"
+    type: "term"
+    title: "拉美资源出口与熟练劳工移民"
+    en: "Latin American export economy"
+    sub_type: "design_concept"
+    sec: "ch29.S01"
+    topic: "ch29-s01-export-economy"
+    role: "key_term"
+    loc: "第29章 L8"
+    desc: "土地资源精英倾向原料和农产出口，移民填补技术劳工与企业家空缺，成为印刷至耐用品企业的行动者。"
+    trans: {name_original: "Latin American export economy", name_zh: "拉美资源出口与熟练劳工移民", name_original_language: "English", translation_status: "inferred"}
+    fields: {"出口": "咖啡、香蕉、牛肉、谷物、糖、矿物、石油", "组织": "本地廉价劳工与移民熟练劳动分层"}
+    tags: [ch29, term]
+    note: ""
+
+  - slug: "latin-american-workshop-factory"
+    type: "term"
+    title: "拉美作坊与工厂的并行工业化"
+    en: "Workshops and factories in Latin American industrialization"
+    sub_type: "design_concept"
+    sec: "ch29.S01"
+    topic: "ch29-s01-uneven-industrialization"
+    role: "key_term"
+    loc: "第29章 L14"
+    desc: "进口先进设备的大厂与家族小作坊同步发展，维修进口机器又催生本土机械制造，融资和设备限制使工业化不遵循欧洲单线模式。"
+    trans: {name_original: "Workshops and factories in Latin American industrialization", name_zh: "拉美作坊与工厂的并行工业化", name_original_language: "English", translation_status: "inferred"}
+    fields: {"机制": "战时进口替代、维修到制造", "制约": "设备进口、融资、培训", "结构": "劳动密集作坊与机械工厂并行"}
+    tags: [ch29, term]
+    rel:
+      - ["persons/colin-lewis.md", "commentary_by", "和欧洲或美国不同，这些发达国家的新机器和设备的发明帮助将小型的手工艺作坊转化成大型的机械化工厂，在拉美，工业化的进程以一种更为零散的方式发生。一些企业如大型的啤酒厂、面粉厂以及香烟厂进口先进的机器设备，但许多产品如食品、皮具、金属器皿、家具以及服装依然大量地由作坊中数量有限的工人生产。这些常常是家族企业。正如经济史学家科林·刘易斯（Colin Lewis）所指出的那样，小作坊一直与更为先进的工厂同步发展，这也使整个社会的工业化变得不太可能。由于不容易进口机器设备，大量的修理店由此而建立起来，以维修外国进口的机器，甚至包括铁路机车。这使这些商店能够制造自己机器，随后也能在国内市场上售卖。", "第29章 L14"]
+    note: ""
+
+  - slug: "colin-lewis"
+    type: "person"
+    title: "科林·刘易斯"
+    en: "Colin Lewis"
+    sub_type: "historical_person"
+    sec: "ch29.S01"
+    topic: "ch29-s01-uneven-industrialization"
+    role: "key_person"
+    loc: "第29章 L14"
+    desc: "经济史学者，本章引其小作坊与先进工厂同时发展的判断，以说明拉美工业化的混合结构。"
+    trans: {name_original: "Colin Lewis", name_zh: "科林·刘易斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章判断": "小作坊与工厂同步发展"}
+    tags: [ch29, person]
+    rel:
+      - ["terms/latin-american-workshop-factory.md", "commentator_on", "和欧洲或美国不同，这些发达国家的新机器和设备的发明帮助将小型的手工艺作坊转化成大型的机械化工厂，在拉美，工业化的进程以一种更为零散的方式发生。一些企业如大型的啤酒厂、面粉厂以及香烟厂进口先进的机器设备，但许多产品如食品、皮具、金属器皿、家具以及服装依然大量地由作坊中数量有限的工人生产。这些常常是家族企业。正如经济史学家科林·刘易斯（Colin Lewis）所指出的那样，小作坊一直与更为先进的工厂同步发展，这也使整个社会的工业化变得不太可能。由于不容易进口机器设备，大量的修理店由此而建立起来，以维修外国进口的机器，甚至包括铁路机车。这使这些商店能够制造自己机器，随后也能在国内市场上售卖。", "第29章 L14"]
+    note: ""
+
+  - slug: "pan-american-union"
+    type: "institution"
+    title: "泛美联盟"
+    en: "Pan American Union"
+    sub_type: "organization"
+    sec: "ch29.S01"
+    topic: "ch29-s01-us-commercial-network"
+    role: "key_institution"
+    loc: "第29章 L20"
+    desc: "由定期美洲国家会议及组织委员会深化贸易议程而形成，总部在华盛顿。"
+    trans: {name_original: "Pan American Union", name_zh: "泛美联盟", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"前史": "1889 年首届美洲国家国际会议", "总部": "华盛顿", "议程": "促进美拉双边贸易"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "good-neighbor-policy"
+    type: "term"
+    title: "睦邻政策"
+    en: "Good Neighbor Policy"
+    sub_type: "design_concept"
+    sec: "ch29.S01"
+    topic: "ch29-s01-us-commercial-network"
+    role: "key_term"
+    loc: "第29章 L20"
+    desc: "1933年罗斯福倡议以合作互信发展美拉关系，同时保护扩大美国在拉美的经济利益，后延伸为文化展览与动画合作。"
+    trans: {name_original: "Good Neighbor Policy", name_zh: "睦邻政策", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"倡议": "1933 年", "张力": "互信合作与经济利益", "文化后续": "巴西建筑展、迪士尼拉美合作"}
+    tags: [ch29, term]
+    rel:
+      - ["persons/franklin-d-roosevelt.md", "introduced_by", "1889年，在华盛顿特区举行的第一届美洲国家国际会议上，旨在促进美国与拉丁美洲双边贸易的议案首次启动。在随后定期举行的各次会议上，通过各类美洲组织和委员会的努力，这一议案得以深化，并促成了总部设立在美国华盛顿的泛美联盟（Pan American Union）的成立。1933年，富兰克林·罗斯福当选总统，不久后，他发起了所谓的“睦邻政策”（Good Neighbor Policy）并期待通过该政策，基于相互合作和互信，发展美国与拉丁美洲国家之间的关系。此政策的出发点部分是为了保护和加强美国在拉丁美洲的经济利益，并且是大规模的。", "第29章 L20"]
+    note: ""
+
+  - slug: "us-local-assembly-latin-america"
+    type: "term"
+    title: "美国企业在拉美的在地制造与营销"
+    en: "US local production and marketing in Latin America"
+    sub_type: "design_concept"
+    sec: "ch29.S01"
+    topic: "ch29-s01-us-commercial-network"
+    role: "key_term"
+    loc: "第29章 L22"
+    desc: "从完整在地生产到进口产品包装构成多种组织形式，装配仍依美国标准和核心部件；营销分销优势限制本地耐用品企业竞争。"
+    trans: {name_original: "US local production and marketing in Latin America", name_zh: "美国企业在拉美的在地制造与营销", name_original_language: "English", translation_status: "inferred"}
+    fields: {"费尔普斯": "1936 年列六种制造营销类型", "例子": "奥的斯核心进口、其他部件本地", "影响": "非耐用品本土制造强于耐用品"}
+    tags: [ch29, term]
+    rel:
+      - ["persons/dudley-phelps.md", "commentary_by", "1936年，商业历史学家达德利·费尔普斯（Dudley Phelps）曾提及美国公司在拉丁美洲所运用的美国产品制造和营销的六种类型，涉及从本土工厂的全部生产流程到为进口产品所进行的包装设计等各个方面。其中，费尔普斯把本土组装，但零件依据美国标准设计的产品也算作一类。", "第29章 L22"]
+      - ["institutions/otis-elevator.md", "exemplified_by", "他引用了奥的斯（Otis）电梯的例子，它主要在阿根廷制造和组装，但核心设备是进口的，只有其他零部件在本地制造。", "第29章 L24"]
+      - ["institutions/international-harvester.md", "associated_institution", "20世纪20年代中期，当福特和通用汽车在开始在拉丁美洲销售汽车时，它们设立的装配厂只需要少量本地生产的零件。诸如国家收银机（National Cash Register）、胜家缝纫机（Singer Sewing Machines）、国际收割机（International Harvester）和联合鞋业制造公司（United Shoe Manufacturing Corporation）这样的企业，当时聘用了大量本地人员，尽管也涉及一些装配工作，但雇员的主要目的还是营销活动。由于分销渠道和广告网络覆盖面广，制造方式先进，美国公司遍布拉美，本地企业也难与之抗衡。结果是本土制造的耐用品要远少于包括化妆品、肥皂、酒、烟草和食品等在内的本土制造的非耐用品。此外，本地企业也生产服装和鞋，并从织物制造中获利，相比于拉美的机器、电器或交通工具制造，这类产品的加工要先进得多。", "第29章 L26"]
+    note: ""
+
+  - slug: "dudley-phelps"
+    type: "person"
+    title: "达德利·费尔普斯"
+    en: "Dudley Phelps"
+    sub_type: "historical_person"
+    sec: "ch29.S01"
+    topic: "ch29-s01-us-commercial-network"
+    role: "key_person"
+    loc: "第29章 L22"
+    desc: "商业史学者，1936年把美国公司在拉美制造营销归为六种类型，包含依据美国标准在地组装。"
+    trans: {name_original: "Dudley Phelps", name_zh: "达德利·费尔普斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"分类": "六种在地生产与营销方式"}
+    tags: [ch29, person]
+    rel:
+      - ["terms/us-local-assembly-latin-america.md", "commentator_on", "1936年，商业历史学家达德利·费尔普斯（Dudley Phelps）曾提及美国公司在拉丁美洲所运用的美国产品制造和营销的六种类型，涉及从本土工厂的全部生产流程到为进口产品所进行的包装设计等各个方面。其中，费尔普斯把本土组装，但零件依据美国标准设计的产品也算作一类。", "第29章 L22"]
+    note: ""
+
+  - slug: "otis-elevator"
+    type: "institution"
+    title: "奥的斯电梯"
+    en: "Otis"
+    sub_type: "organization"
+    sec: "ch29.S01"
+    topic: "ch29-s01-us-commercial-network"
+    role: "key_institution"
+    loc: "第29章 L24"
+    desc: "在阿根廷主要在地制造与装配，但核心设备依进口，作为美国企业分层生产模式的实例。"
+    trans: {name_original: "Otis", name_zh: "奥的斯电梯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章地点": "阿根廷", "结构": "核心进口、其他部件本地"}
+    tags: [ch29, institution]
+    rel:
+      - ["terms/us-local-assembly-latin-america.md", "instantiates", "他引用了奥的斯（Otis）电梯的例子，它主要在阿根廷制造和组装，但核心设备是进口的，只有其他零部件在本地制造。", "第29章 L24"]
+    note: ""
+
+  - slug: "latin-american-design-profession-gap"
+    type: "term"
+    title: "进口耐用品与工业设计职业缺口"
+    en: "Imported durables and the design profession gap"
+    sub_type: "design_concept"
+    sec: "ch29.S01"
+    topic: "ch29-s01-industrial-design-limits"
+    role: "key_term"
+    loc: "第29章 L28"
+    desc: "大批耐用品由国外设计甚至在地组装，难产生欧美式新产品设计雇佣需求；装饰艺术家具、日用工艺与商业图形遂成为主要设计实践。"
+    trans: {name_original: "Imported durables and the design profession gap", name_zh: "进口耐用品与工业设计职业缺口", name_original_language: "English", translation_status: "inferred"}
+    fields: {"产业条件": "国外设计、国外品牌、本地组装", "本土实践": "家具家用品、广告、标志包装、出版"}
+    tags: [ch29, term]
+    note: ""
+
+  - slug: "moma-latin-american-competition-1940"
+    type: "event"
+    title: "MoMA拉美工业设计竞赛（1940）"
+    en: "MoMA Latin American industrial design competition"
+    sub_type: "historical_event"
+    sec: "ch29.S01"
+    topic: "ch29-s01-moma-competition"
+    role: "key_event"
+    loc: "第29章 L30"
+    desc: "配合有机家居设计展的竞赛收到17国作品，获奖者多含欧洲移民，波塞特与格雷罗的乡村家具将传统纤维用于现代轻便结构。"
+    trans: {name_original: "MoMA Latin American industrial design competition", name_zh: "MoMA拉美工业设计竞赛（1940）", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年份": "1940 年", "参赛": "17 国", "材料": "龙舌兰纤维ixtle"}
+    tags: [ch29, event]
+    rel:
+      - ["institutions/museum-modern-art.md", "hosted_by", "1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛，大赛收到来自17个国家的参赛作品。不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero, 1896—1974）提交了一套非常出色的获奖家具，这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子。", "第29章 L30"]
+      - ["persons/bernard-rudofsky.md", "associated_person", "1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛，大赛收到来自17个国家的参赛作品。不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero, 1896—1974）提交了一套非常出色的获奖家具，这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子。", "第29章 L30"]
+      - ["persons/michael-van-beuren.md", "associated_person", "1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛，大赛收到来自17个国家的参赛作品。不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero, 1896—1974）提交了一套非常出色的获奖家具，这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子。", "第29章 L30"]
+      - ["persons/klaus-grabe.md", "associated_person", "1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛，大赛收到来自17个国家的参赛作品。不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero, 1896—1974）提交了一套非常出色的获奖家具，这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子。", "第29章 L30"]
+      - ["works/porset-guerrero-rural-furniture.md", "contains", "1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛，大赛收到来自17个国家的参赛作品。不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero, 1896—1974）提交了一套非常出色的获奖家具，这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子。", "第29章 L30"]
+    note: "与ch28的1941展览区分竞赛发生时间，不合并竞赛年份。"
+
+  - slug: "bernard-rudofsky"
+    type: "person"
+    title: "伯纳德·鲁道夫斯基"
+    en: "Bernard Rudofsky"
+    sub_type: "historical_person"
+    sec: "ch29.S01"
+    topic: "ch29-s01-moma-competition"
+    role: "key_person"
+    loc: "第29章 L30"
+    desc: "居巴西的移民设计师，获MoMA拉美竞赛奖。"
+    trans: {name_original: "Bernard Rudofsky", name_zh: "伯纳德·鲁道夫斯基", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"竞赛": "1940 年MoMA拉美工业设计"}
+    tags: [ch29, person]
+    rel:
+      - ["events/moma-latin-american-competition-1940.md", "associated_event", "1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛，大赛收到来自17个国家的参赛作品。不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero, 1896—1974）提交了一套非常出色的获奖家具，这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子。", "第29章 L30"]
+    note: ""
+
+  - slug: "michael-van-beuren"
+    type: "person"
+    title: "迈克尔·凡·博伊伦"
+    en: "Michael van Beuren"
+    sub_type: "historical_person"
+    sec: "ch29.S01"
+    topic: "ch29-s01-moma-competition"
+    role: "key_person"
+    loc: "第29章 L30"
+    desc: "居墨西哥的前包豪斯学生，获MoMA拉美竞赛奖。"
+    trans: {name_original: "Michael van Beuren", name_zh: "迈克尔·凡·博伊伦", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"竞赛": "1940 年MoMA拉美工业设计"}
+    tags: [ch29, person]
+    rel:
+      - ["events/moma-latin-american-competition-1940.md", "associated_event", "1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛，大赛收到来自17个国家的参赛作品。不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero, 1896—1974）提交了一套非常出色的获奖家具，这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子。", "第29章 L30"]
+    note: ""
+
+  - slug: "klaus-grabe"
+    type: "person"
+    title: "克劳斯·格拉贝"
+    en: "Klaus Grabe"
+    sub_type: "historical_person"
+    sec: "ch29.S01"
+    topic: "ch29-s01-moma-competition"
+    role: "key_person"
+    loc: "第29章 L30"
+    desc: "居墨西哥的前包豪斯学生，参与拉美现代家具竞赛。"
+    trans: {name_original: "Klaus Grabe", name_zh: "克劳斯·格拉贝", name_original_language: "German", translation_status: "confirmed"}
+    fields: {"竞赛": "1940 年MoMA拉美工业设计"}
+    tags: [ch29, person]
+    rel:
+      - ["events/moma-latin-american-competition-1940.md", "associated_event", "1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛，大赛收到来自17个国家的参赛作品。不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero, 1896—1974）提交了一套非常出色的获奖家具，这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子。", "第29章 L30"]
+    note: ""
+
+  - slug: "clara-porset"
+    type: "person"
+    title: "克拉拉·波塞特"
+    en: "Clara Porset"
+    sub_type: "historical_person"
+    sec: "ch29.S01"
+    topic: "ch29-s01-moma-competition"
+    role: "key_person"
+    loc: "第29章 L30"
+    desc: "古巴现代室内与家具设计师，经纽约、巴黎及黑山训练，1936年移居墨西哥；强调空间组织而非装饰，与格雷罗设计本地纤维乡村家具。"
+    trans: {name_original: "Clara Porset", name_zh: "克拉拉·波塞特", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "L78为1895—1981；L30为1932—1981，冲突", "1931": "哈瓦那现代室内演讲", "1933": "黑山短期学习", "1936": "移居墨西哥"}
+    tags: [ch29, person]
+    rel:
+      - ["persons/xavier-guerrero.md", "associated_person", "1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛，大赛收到来自17个国家的参赛作品。不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero, 1896—1974）提交了一套非常出色的获奖家具，这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子。", "第29章 L30"]
+      - ["works/porset-guerrero-rural-furniture.md", "creator_of", "1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛，大赛收到来自17个国家的参赛作品。不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero, 1896—1974）提交了一套非常出色的获奖家具，这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子。", "第29章 L30"]
+      - ["persons/josef-albers.md", "associated_person", "虽然在古巴获得了商业成功，但波塞特依旧保留了对包豪斯起源的功能主义的兴趣，并于1933年，前往美国追随约瑟夫·阿尔伯斯（Joseph Albers），一位流亡到北卡罗来纳州黑山学院（Black Mountain College）的前包豪斯教师学习。在黑山待了一个夏季，波塞特返回了古巴，不仅依旧继续着自己的设计实践，而且开始关注年轻女性的设计教育，并成为妇女技术学校（Escuela Tecnicapara Mujeres）的艺术总监。由于积极参与公共抗议活动，反对巴蒂斯塔政权，波塞特丢掉了教职和一些职业机遇。1936年，在纽约短暂停留后，她移民墨西哥，在那里她作为一名职业设计师、教师和文化活动家展开了一段辉煌的职业生涯。", "第29章 L80"]
+      - ["institutions/cuba-women-technical-school.md", "associated_institution", "虽然在古巴获得了商业成功，但波塞特依旧保留了对包豪斯起源的功能主义的兴趣，并于1933年，前往美国追随约瑟夫·阿尔伯斯（Joseph Albers），一位流亡到北卡罗来纳州黑山学院（Black Mountain College）的前包豪斯教师学习。在黑山待了一个夏季，波塞特返回了古巴，不仅依旧继续着自己的设计实践，而且开始关注年轻女性的设计教育，并成为妇女技术学校（Escuela Tecnicapara Mujeres）的艺术总监。由于积极参与公共抗议活动，反对巴蒂斯塔政权，波塞特丢掉了教职和一些职业机遇。1936年，在纽约短暂停留后，她移民墨西哥，在那里她作为一名职业设计师、教师和文化活动家展开了一段辉煌的职业生涯。", "第29章 L80"]
+    note: "不采纳L30明显与1931工作矛盾的1932生年作为已确认事实。"
+
+  - slug: "xavier-guerrero"
+    type: "person"
+    title: "泽维尔·格雷罗"
+    en: "Xavier Guerrero"
+    sub_type: "historical_person"
+    sec: "ch29.S01"
+    topic: "ch29-s01-moma-competition"
+    role: "key_person"
+    loc: "第29章 L30"
+    desc: "与波塞特合作乡村家具的设计师，也是墨西哥壁画与政治木刻行动者，参与SOTPE和开山刀传播。"
+    trans: {name_original: "Xavier Guerrero", name_zh: "泽维尔·格雷罗", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1896—1974", "领域": "家具、壁画、政治木刻"}
+    tags: [ch29, person]
+    rel:
+      - ["persons/clara-porset.md", "associated_person", "1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛，大赛收到来自17个国家的参赛作品。不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero, 1896—1974）提交了一套非常出色的获奖家具，这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子。", "第29章 L30"]
+      - ["works/porset-guerrero-rural-furniture.md", "creator_of", "1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛，大赛收到来自17个国家的参赛作品。不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero, 1896—1974）提交了一套非常出色的获奖家具，这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子。", "第29章 L30"]
+    note: ""
+
+  - slug: "porset-guerrero-rural-furniture"
+    type: "work"
+    title: "波塞特—格雷罗乡村家具"
+    en: "Porset-Guerrero rural furniture"
+    sub_type: "design_work"
+    sec: "ch29.S01"
+    topic: "ch29-s01-moma-competition"
+    role: "key_work"
+    loc: "第29章 L30"
+    desc: "为农村设计的获奖组合，含橱柜、桌子及使用ixtle传统织带的轻便床椅。"
+    trans: {name_original: "Porset-Guerrero rural furniture", name_zh: "波塞特—格雷罗乡村家具", name_original_language: "English", translation_status: "inferred"}
+    fields: {"竞赛": "1940 年MoMA拉美竞赛", "构成": "橱柜、桌、床、椅", "材料": "龙舌兰纤维ixtle"}
+    tags: [ch29, work]
+    rel:
+      - ["persons/clara-porset.md", "created_by", "1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛，大赛收到来自17个国家的参赛作品。不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero, 1896—1974）提交了一套非常出色的获奖家具，这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子。", "第29章 L30"]
+      - ["persons/xavier-guerrero.md", "created_by", "1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛，大赛收到来自17个国家的参赛作品。不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的：如巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）。同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero, 1896—1974）提交了一套非常出色的获奖家具，这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子。", "第29章 L30"]
+    note: ""
+
+  - slug: "latin-american-national-modernism"
+    type: "term"
+    title: "拉美民族现代主义的文化转化"
+    en: "National modernism in Latin America"
+    sub_type: "design_concept"
+    sec: "ch29.S01"
+    topic: "ch29-s01-identity-modernism"
+    role: "key_term"
+    loc: "第29章 L36"
+    desc: "本土艺术家通过出版、旅行和国际来访理解先锋潮流，却把它们与本土主题结合以追求文化独立；现代化欲望不等于照抄欧洲。"
+    trans: {name_original: "National modernism in Latin America", name_zh: "拉美民族现代主义的文化转化", name_original_language: "English", translation_status: "inferred"}
+    fields: {"媒介": "艺术、建筑、文学杂志、电影", "机制": "外来视觉语言与民族身份融合"}
+    tags: [ch29, term]
+    note: ""
+
+  - slug: "platt-amendment"
+    type: "publication"
+    title: "普拉特修正案"
+    en: "The Platt Amendment"
+    sub_type: "publication"
+    sec: "ch29.S02"
+    topic: "ch29-s02-sovereignty"
+    role: "key_publication"
+    loc: "第29章 L44"
+    desc: "1902年附加古巴宪法、至1934年仍有效的条文，允许美国以保护其公民财产和权利为由军事干预。"
+    trans: {name_original: "The Platt Amendment", name_zh: "普拉特修正案", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"附加": "1902 年（原文）", "有效至": "1934 年", "内容": "美国军事干预权"}
+    tags: [ch29, publication]
+    note: ""
+
+  - slug: "cuban-independence-1902"
+    type: "event"
+    title: "古巴独立与美国占领结束（1902）"
+    en: "Cuban independence and US withdrawal 1902"
+    sub_type: "historical_event"
+    sec: "ch29.S02"
+    topic: "ch29-s02-sovereignty"
+    role: "key_event"
+    loc: "第29章 L44"
+    desc: "1898巴黎条约后古巴仍受美国占领，直到1902年接受普拉特修正案后美军离开，政治独立伴随经济与干预约束。"
+    trans: {name_original: "Cuban independence and US withdrawal 1902", name_zh: "古巴独立与美国占领结束（1902）", name_original_language: "English", translation_status: "inferred"}
+    fields: {"节点": "1898条约、1902撤离", "结构": "自主地位与美国干预并存"}
+    tags: [ch29, event]
+    rel:
+      - ["publications/platt-amendment.md", "associated_work", "古巴是拉丁美洲最后一个脱离西班牙获得独立的殖民地。西班牙和美国于1898年12月签署的《巴黎条约》（The Treaty of Paris），承认了古巴的自主地位，但随后古巴被美国占领，直到1902年，古巴人同意将普拉特修正案（The Platt Amendment）附加到其宪法，美国才离开。1934年之前，该修正案一直享有法律效应。只要觉得美国公民的财产和权利受到了威胁，该修正案便允许美国随时军事干预古巴。", "第29章 L44"]
+    note: ""
+
+  - slug: "el-encanto"
+    type: "institution"
+    title: "埃尔恩坎托百货公司"
+    en: "El Encanto"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-retail-imports"
+    role: "key_institution"
+    loc: "第29章 L50"
+    desc: "1888年两名古巴合伙人创立，销售进口美国产品，并以其他城市特许市场和分店扩张。"
+    trans: {name_original: "El Encanto", name_zh: "埃尔恩坎托百货公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1888 年", "市场": "哈瓦那及其他城市", "产品": "进口商品"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "enrique-garcia-cabrera"
+    type: "person"
+    title: "恩里克·加西亚·卡布雷拉"
+    en: "Enrique Garcia Cabrera"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-retail-imports"
+    role: "key_person"
+    loc: "第29章 L50"
+    desc: "古巴商业与装饰艺术家，任百货美术总监和学校教授，以广告、漫画和建筑金属面板跨领域工作。"
+    trans: {name_original: "Enrique Garcia Cabrera", name_zh: "恩里克·加西亚·卡布雷拉", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1893—1949", "教学": "1921 装饰画教授", "代表": "洛佩兹塞拉诺门厅金属面板、蒂沃利啤酒海报"}
+    tags: [ch29, person]
+    rel:
+      - ["works/lopez-serrano-metal-panel.md", "creator_of", "木工、石膏工和铁工要么在合作车间里独立工作，要么成为了大公司的雇员。比较重要的公司包括从事木艺的皮和布里奥索公司（Piy Brioso S.A.）；从事石膏生意的杜克公司（Duque y Compañía）；以及岛屿公司（La Insular），这是一家专门从事青铜和铸铁灯具制造的国立工厂。巴索拉艺术金属制品（Cerrajería Artística Basora）公司专门制造以现代风格设计的铸铁围栏。恩里克·加西亚·卡布雷拉则以他擅长的镍银及其他金属制作的具象形态面板图案设计而闻名。他为洛佩兹塞拉诺大厦门厅设计的金属装饰板便是受装饰艺术风格启发创作的，其上绘制了一个运动中的裸体人物，作为外框的几何线性元素中还包括着三架飞机的装饰图案。", "第29章 L74"]
+    note: "与墨西哥Ernesto García Cabral为不同人物。"
+
+  - slug: "cuba-tourist-paradise-image"
+    type: "term"
+    title: "古巴旅游天堂的消费形象"
+    en: "Cuba as a tourist paradise"
+    sub_type: "design_concept"
+    sec: "ch29.S02"
+    topic: "ch29-s02-tourism-politics"
+    role: "key_term"
+    loc: "第29章 L56"
+    desc: "1920年代旅游促销按北美品味强调放松、夜生活和热带天堂，与岛内城乡不平等和政治腐败形成反差。"
+    trans: {name_original: "Cuba as a tourist paradise", name_zh: "古巴旅游天堂的消费形象", name_original_language: "English", translation_status: "inferred"}
+    fields: {"增长": "约1915起步，1920年代中期扩张", "宣传": "加勒比巴黎、热带天堂", "隐去": "农村贫困与社会不平等"}
+    tags: [ch29, term]
+    note: ""
+
+  - slug: "gerardo-machado"
+    type: "person"
+    title: "格拉多·马查多"
+    en: "Gerardo Machado"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-tourism-politics"
+    role: "key_person"
+    loc: "第29章 L60"
+    desc: "1925年当选后延任不退，受到作家艺术家少数派集团等反对，1933年被军队迫离。"
+    trans: {name_original: "Gerardo Machado", name_zh: "格拉多·马查多", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"就任": "1925 年", "下台": "1933 年", "反对者": "Grupo Minorista等"}
+    tags: [ch29, person]
+    rel:
+      - ["institutions/grupo-minorista.md", "associated_institution", "1925年，格拉多·马查多（Gerardo Machado）当选总统。第一任期结束后，他拒绝下台，并非法继续第二任期。反对马查多的众多力量之一是“少数民族集团”（Grupo Minorista），这是一个由作家和艺术家组成的松散组织。大家聚集起来为的是推动新文学和艺术文化，同时是呼应自1923年开始的抵抗运动，继续抵制政治腐败。马查多一直大权在握，直到1933年军队逼宫为止。随后，一位军队中士，富尔亨西奥·巴蒂斯塔(Fulgencio Batista)接掌政权。在美国的支持下，作为操控着历任傀儡总统的非选举出身的幕后政治强人，巴蒂斯塔实际控制了古巴直到1944年。1952年赢得选举后，巴蒂斯塔重掌政府，直到1959年被菲德尔·卡斯特罗（Fidel Castro）领导的军队赶下台。巴蒂斯塔与美国黑帮头子梅耶·兰斯基（Meyer Lansky）的交情人尽皆知，他也让后者巩固了黑手党对遍布古巴的赌博业经营的控制。", "第29章 L60"]
+    note: ""
+
+  - slug: "fulgencio-batista"
+    type: "person"
+    title: "富尔亨西奥·巴蒂斯塔"
+    en: "Fulgencio Batista"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-tourism-politics"
+    role: "key_person"
+    loc: "第29章 L60"
+    desc: "1933年后成为幕后强人，在美国支持与赌博业网络中控制古巴政权，艺术家和知识分子因反对而遭压制。"
+    trans: {name_original: "Fulgencio Batista", name_zh: "富尔亨西奥·巴蒂斯塔", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"原文控制期": "至1944；1952重掌政权至1959", "文化影响": "反对者职业与刊物受限"}
+    tags: [ch29, person]
+    note: ""
+
+  - slug: "grupo-minorista"
+    type: "institution"
+    title: "古巴少数派集团"
+    en: "Grupo Minorista"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-tourism-politics"
+    role: "key_institution"
+    loc: "第29章 L60"
+    desc: "自1923抵抗政治腐败的作家艺术家松散网络，推动现代文学艺术，成员创前进杂志并主张改革。"
+    trans: {name_original: "Grupo Minorista", name_zh: "古巴少数派集团", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"原文异译": "少数民族集团／零售集团", "立场": "反马查多、艺术科学教育改革", "成员": "马萨格尔、瓦尔斯、阿贝拉、阿科斯塔等"}
+    tags: [ch29, institution]
+    note: "同一西语名的误译统一为少数派集团，不创建两组织。"
+
+  - slug: "havana-arts-trades-school"
+    type: "institution"
+    title: "哈瓦那高等艺术和贸易学校"
+    en: "Escuela Superior de Artes y Oficios de La Habana"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-trade-schools"
+    role: "key_institution"
+    loc: "第29章 L64"
+    desc: "1882年以预科学校创办，为约12岁贫困青年免费教授机械、木工和工业化学，后改名并于1938年冠创办人名。"
+    trans: {name_original: "Escuela Superior de Artes y Oficios de La Habana", name_zh: "哈瓦那高等艺术和贸易学校", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创办": "1882 年", "课程": "昼夜免费职业训练", "定位": "满足工厂技能需求，而非工程师科学家培养"}
+    tags: [ch29, institution]
+    rel:
+      - ["persons/fernando-aguado-rico.md", "created_by", "1882年，费尔南多·阿瓜多（Fernando Aguado y Rico, 1859—1941）成立了艺术及贸易预科学校（Escuela Preparatoria de Artes y Oficios），其目的是为年轻人提供木工、机械工作、工业化学方面的培训。在他的设想中，该校应当是一所机械培训学校，而非应用艺术学校，而学校课程的设置也是源自他在欧洲和美国的所见所闻。面向12岁左右的学生，学校提供了白天和晚上的免费课程。该项目的目的是培养出满足现有工业企业需求的毕业生，他们所掌握的知识不一定要达到专业工程师和科学家的水平，但足以供其在诸如机械化加工的制糖厂和建筑公司之类的企业中工作。该校是古巴第一家面向不同行业培养学生的学校，也是拉丁美洲第一所职业学校。几年后，它更名为哈瓦那高等艺术和贸易学校（Escuela Superior de Artes y Oficios de La Habana），随后其创始人费尔南多·阿瓜多的名字也于1938年被加到校名中。", "第29章 L64"]
+      - ["persons/enrique-garcia-cabrera.md", "associated_person", "到1921年，商业和装饰艺术家恩里克·加西亚·卡布雷拉被聘为装饰画方向的教授，表明学校已经开始逐渐重视装饰艺术。哈瓦那高等艺术和贸易学校是为穷困学生开设的，其中还包括不少早先非洲奴隶的后裔，而成立于1918年的圣亚历杭德罗国家美术学院（Academia Nacional de Bella Artes San Alejandro）的情况则完全不同。这所学校一开始只提供纯艺术课程，后来才增加装饰艺术课程。加西亚·卡布雷拉离开哈瓦那高等艺术和贸易学校后，也曾在哈瓦那高等艺术和贸易学校执教。", "第29章 L66"]
+    note: ""
+
+  - slug: "fernando-aguado-rico"
+    type: "person"
+    title: "费尔南多·阿瓜多"
+    en: "Fernando Aguado y Rico"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-trade-schools"
+    role: "key_person"
+    loc: "第29章 L64"
+    desc: "1882年创办职业学校，依据欧美考察设置机械工艺课程，面向贫困青年培养现有工业所需中等技术技能。"
+    trans: {name_original: "Fernando Aguado y Rico", name_zh: "费尔南多·阿瓜多", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1859—1941", "办学": "机械训练而非纯应用艺术"}
+    tags: [ch29, person]
+    rel:
+      - ["institutions/havana-arts-trades-school.md", "creator_of", "1882年，费尔南多·阿瓜多（Fernando Aguado y Rico, 1859—1941）成立了艺术及贸易预科学校（Escuela Preparatoria de Artes y Oficios），其目的是为年轻人提供木工、机械工作、工业化学方面的培训。在他的设想中，该校应当是一所机械培训学校，而非应用艺术学校，而学校课程的设置也是源自他在欧洲和美国的所见所闻。面向12岁左右的学生，学校提供了白天和晚上的免费课程。该项目的目的是培养出满足现有工业企业需求的毕业生，他们所掌握的知识不一定要达到专业工程师和科学家的水平，但足以供其在诸如机械化加工的制糖厂和建筑公司之类的企业中工作。该校是古巴第一家面向不同行业培养学生的学校，也是拉丁美洲第一所职业学校。几年后，它更名为哈瓦那高等艺术和贸易学校（Escuela Superior de Artes y Oficios de La Habana），随后其创始人费尔南多·阿瓜多的名字也于1938年被加到校名中。", "第29章 L64"]
+    note: ""
+
+  - slug: "san-alejandro-academy"
+    type: "institution"
+    title: "圣亚历杭德罗国家美术学院"
+    en: "Academia Nacional de Bella Artes San Alejandro"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-trade-schools"
+    role: "key_institution"
+    loc: "第29章 L66"
+    desc: "与贫困青年职业学校形成对照，起初以纯艺术为主，后来增加装饰艺术教育。"
+    trans: {name_original: "Academia Nacional de Bella Artes San Alejandro", name_zh: "圣亚历杭德罗国家美术学院", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"原文成立": "1918 年，未外核", "课程": "纯艺术→加入装饰艺术"}
+    tags: [ch29, institution]
+    note: "L66末把卡布雷拉离校后任教地点重复成同校，不据此补任职机构。"
+
+  - slug: "teodoro-bailey"
+    type: "person"
+    title: "特奥多罗·贝利"
+    en: "Teodoro Bailey"
+    sub_type: "historical_person"
+    sec: "ch29.S02"
+    topic: "ch29-s02-decorative-modernity"
+    role: "key_person"
+    loc: "第29章 L68"
+    desc: "经营艺术家具与室内工作室，在社交的建筑艺术栏目支持西班牙文艺复兴等历史风格，与波塞特功能主义形成对照。"
+    trans: {name_original: "Teodoro Bailey", name_zh: "特奥多罗·贝利", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详", "风格": "重木镶板、历史样式"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/social-cuba.md", "contributor_to", "西班牙历史主义家具在哈瓦那很受欢迎，古巴工匠们能够灵活运用当地木材来复制过去的家具，进行再生产。有一段时间，贝利在颇受欢迎的《社交》（Social）杂志上，负责一个名叫“建筑艺术”的常设专栏，他便在其中表达了对各种历史风格的支持。不过，在1925年巴黎国际艺术装饰博览会（Exposition Internationale des Arts Décoratifs）召开不久后，《社交》转而开始推广法国的“现代风格”，即后来为人们所熟知的“装饰艺术风格”（Art Deco）。该风格也在其他杂志上得到推广，其中便包括《建筑师》（El Arquitecto）和1931年首次发行的插图月刊《艺术与装饰》（Arte y Decoración）。", "第29章 L70"]
+    note: ""
+
+  - slug: "hf-huber-havana"
+    type: "institution"
+    title: "H.F.胡伯哈瓦那设计办事处"
+    en: "H. F. Huber Havana office"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-decorative-modernity"
+    role: "key_institution"
+    loc: "第29章 L68"
+    desc: "纽约室内设计公司在哈瓦那设点，为富有古巴家庭提供装修，显示美国室内行业的服务输出。"
+    trans: {name_original: "H. F. Huber Havana office", name_zh: "H.F.胡伯哈瓦那设计办事处", name_original_language: "English", translation_status: "inferred"}
+    fields: {"源地": "纽约", "客户": "富裕古巴家庭"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "tiffany-and-company"
+    type: "institution"
+    title: "蒂芙尼公司"
+    en: "Tiffany and Company"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-decorative-modernity"
+    role: "key_institution"
+    loc: "第29章 L68"
+    desc: "在哈瓦那开设分店，为商店橱窗和私人住宅设计灯具。"
+    trans: {name_original: "Tiffany and Company", name_zh: "蒂芙尼公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章业务": "哈瓦那灯具和橱窗"}
+    tags: [ch29, institution]
+    note: "企业卡区别于persons/louis-comfort-tiffany艺术家；未凭本段认定其与玻璃企业的完整组织关系。"
+
+  - slug: "cuban-deco-craft-system"
+    type: "term"
+    title: "古巴装饰艺术的定制工艺体系"
+    en: "Cuban Art Deco craft production"
+    sub_type: "design_concept"
+    sec: "ch29.S02"
+    topic: "ch29-s02-decorative-modernity"
+    role: "key_term"
+    loc: "第29章 L72"
+    desc: "现代建筑的石雕、铁艺、金属板和家具由独立车间、大企业工种及本地木材支持，主流接受法式装饰艺术，金属家具亦多保留装饰结构。"
+    trans: {name_original: "Cuban Art Deco craft production", name_zh: "古巴装饰艺术的定制工艺体系", name_original_language: "English", translation_status: "inferred"}
+    fields: {"生产": "定制、小批量作坊", "材料": "本地木材、柳条、铁钢、大理石", "品味": "法式现代与历史样式，功能主义接受有限"}
+    tags: [ch29, term]
+    rel:
+      - ["works/bacardi-building.md", "exemplified_by", "20世纪30年代，古巴建筑师以艺术装饰风格设计了许多重要公共建筑和私人住宅。其中最出色的是由百加得（Bacardi）朗姆酒厂出资建造的企业办公大楼百加得大厦（Edificio Bacardi），以及容纳了大量豪华公寓的洛佩兹塞拉诺大厦（Edificio López Serrano）。两座建筑均集各类装饰性部件于一身，如装饰石雕、铁艺、门廊雕刻、瓷砖地板和具象形式的金属板。装饰艺术风格的其他建筑物，如电影院、医院和各种私人郊区别墅也包含了上述元素。", "第29章 L72"]
+      - ["works/lopez-serrano-building.md", "exemplified_by", "20世纪30年代，古巴建筑师以艺术装饰风格设计了许多重要公共建筑和私人住宅。其中最出色的是由百加得（Bacardi）朗姆酒厂出资建造的企业办公大楼百加得大厦（Edificio Bacardi），以及容纳了大量豪华公寓的洛佩兹塞拉诺大厦（Edificio López Serrano）。两座建筑均集各类装饰性部件于一身，如装饰石雕、铁艺、门廊雕刻、瓷砖地板和具象形式的金属板。装饰艺术风格的其他建筑物，如电影院、医院和各种私人郊区别墅也包含了上述元素。", "第29章 L72"]
+    note: ""
+
+  - slug: "bacardi-building"
+    type: "work"
+    title: "百加得大厦"
+    en: "Edificio Bacardi"
+    sub_type: "design_work"
+    sec: "ch29.S02"
+    topic: "ch29-s02-decorative-modernity"
+    role: "key_work"
+    loc: "第29章 L72"
+    desc: "朗姆酒厂出资的企业办公楼，以石雕、铁艺、瓷砖和金属板综合表现古巴装饰艺术风格。"
+    trans: {name_original: "Edificio Bacardi", name_zh: "百加得大厦", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"出资": "百加得朗姆酒厂", "构件": "装饰石雕、铁艺、瓷砖、金属板"}
+    tags: [ch29, work]
+    note: ""
+
+  - slug: "lopez-serrano-building"
+    type: "work"
+    title: "洛佩兹塞拉诺大厦"
+    en: "Edificio López Serrano"
+    sub_type: "design_work"
+    sec: "ch29.S02"
+    topic: "ch29-s02-decorative-modernity"
+    role: "key_work"
+    loc: "第29章 L72"
+    desc: "豪华公寓建筑，以多工种装饰构件和卡布雷拉的门厅金属板表现现代装饰艺术。"
+    trans: {name_original: "Edificio López Serrano", name_zh: "洛佩兹塞拉诺大厦", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"用途": "豪华公寓", "门厅": "卡布雷拉金属装饰板"}
+    tags: [ch29, work]
+    rel:
+      - ["works/lopez-serrano-metal-panel.md", "contains", "木工、石膏工和铁工要么在合作车间里独立工作，要么成为了大公司的雇员。比较重要的公司包括从事木艺的皮和布里奥索公司（Piy Brioso S.A.）；从事石膏生意的杜克公司（Duque y Compañía）；以及岛屿公司（La Insular），这是一家专门从事青铜和铸铁灯具制造的国立工厂。巴索拉艺术金属制品（Cerrajería Artística Basora）公司专门制造以现代风格设计的铸铁围栏。恩里克·加西亚·卡布雷拉则以他擅长的镍银及其他金属制作的具象形态面板图案设计而闻名。他为洛佩兹塞拉诺大厦门厅设计的金属装饰板便是受装饰艺术风格启发创作的，其上绘制了一个运动中的裸体人物，作为外框的几何线性元素中还包括着三架飞机的装饰图案。", "第29章 L74"]
+    note: ""
+
+  - slug: "lopez-serrano-metal-panel"
+    type: "work"
+    title: "洛佩兹塞拉诺门厅金属板"
+    en: "López Serrano lobby metal panel"
+    sub_type: "design_work"
+    sec: "ch29.S02"
+    topic: "ch29-s02-decorative-modernity"
+    role: "key_work"
+    loc: "第29章 L74"
+    desc: "卡布雷拉用镍银等金属表现运动裸体人物，几何线框内包含三架飞机，结合现代身体与交通意象。"
+    trans: {name_original: "López Serrano lobby metal panel", name_zh: "洛佩兹塞拉诺门厅金属板", name_original_language: "English", translation_status: "inferred"}
+    fields: {"材质": "镍银及其他金属", "图案": "运动人物、几何线、三飞机"}
+    tags: [ch29, work]
+    rel:
+      - ["persons/enrique-garcia-cabrera.md", "created_by", "木工、石膏工和铁工要么在合作车间里独立工作，要么成为了大公司的雇员。比较重要的公司包括从事木艺的皮和布里奥索公司（Piy Brioso S.A.）；从事石膏生意的杜克公司（Duque y Compañía）；以及岛屿公司（La Insular），这是一家专门从事青铜和铸铁灯具制造的国立工厂。巴索拉艺术金属制品（Cerrajería Artística Basora）公司专门制造以现代风格设计的铸铁围栏。恩里克·加西亚·卡布雷拉则以他擅长的镍银及其他金属制作的具象形态面板图案设计而闻名。他为洛佩兹塞拉诺大厦门厅设计的金属装饰板便是受装饰艺术风格启发创作的，其上绘制了一个运动中的裸体人物，作为外框的几何线性元素中还包括着三架飞机的装饰图案。", "第29章 L74"]
+      - ["works/lopez-serrano-building.md", "part_of", "木工、石膏工和铁工要么在合作车间里独立工作，要么成为了大公司的雇员。比较重要的公司包括从事木艺的皮和布里奥索公司（Piy Brioso S.A.）；从事石膏生意的杜克公司（Duque y Compañía）；以及岛屿公司（La Insular），这是一家专门从事青铜和铸铁灯具制造的国立工厂。巴索拉艺术金属制品（Cerrajería Artística Basora）公司专门制造以现代风格设计的铸铁围栏。恩里克·加西亚·卡布雷拉则以他擅长的镍银及其他金属制作的具象形态面板图案设计而闻名。他为洛佩兹塞拉诺大厦门厅设计的金属装饰板便是受装饰艺术风格启发创作的，其上绘制了一个运动中的裸体人物，作为外框的几何线性元素中还包括着三架飞机的装饰图案。", "第29章 L74"]
+    note: ""
+
+  - slug: "pi-y-brioso"
+    type: "institution"
+    title: "皮和布里奥索公司"
+    en: "Pi y Brioso S.A."
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-decorative-modernity"
+    role: "key_institution"
+    loc: "第29章 L74"
+    desc: "古巴建筑装饰工艺供应商，为定制室内及建筑提供专业构件。"
+    trans: {name_original: "Pi y Brioso S.A.", name_zh: "皮和布里奥索公司", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"专长": "木艺"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "duque-compania"
+    type: "institution"
+    title: "杜克公司"
+    en: "Duque y Compañía"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-decorative-modernity"
+    role: "key_institution"
+    loc: "第29章 L74"
+    desc: "古巴建筑装饰工艺供应商，为定制室内及建筑提供专业构件。"
+    trans: {name_original: "Duque y Compañía", name_zh: "杜克公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"专长": "石膏"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "la-insular"
+    type: "institution"
+    title: "岛屿工厂"
+    en: "La Insular"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-decorative-modernity"
+    role: "key_institution"
+    loc: "第29章 L74"
+    desc: "古巴建筑装饰工艺供应商，为定制室内及建筑提供专业构件。"
+    trans: {name_original: "La Insular", name_zh: "岛屿工厂", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"专长": "青铜与铸铁灯具"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "basora-art-metal"
+    type: "institution"
+    title: "巴索拉艺术金属制品公司"
+    en: "Cerrajería Artística Basora"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-decorative-modernity"
+    role: "key_institution"
+    loc: "第29章 L74"
+    desc: "古巴建筑装饰工艺供应商，为定制室内及建筑提供专业构件。"
+    trans: {name_original: "Cerrajería Artística Basora", name_zh: "巴索拉艺术金属制品公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"专长": "现代风格铸铁围栏"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "porset-interior-design-lecture-1931"
+    type: "event"
+    title: "波塞特哈瓦那现代室内演讲（1931）"
+    en: "Porset Havana interior design lecture 1931"
+    sub_type: "historical_event"
+    sec: "ch29.S02"
+    topic: "ch29-s02-clara-porset"
+    role: "key_event"
+    loc: "第29章 L78"
+    desc: "面向公众区分装饰活动与德国功能主义的封闭空间组织，以室内设计替换室内装饰用语，推进古巴现代家具观。"
+    trans: {name_original: "Porset Havana interior design lecture 1931", name_zh: "波塞特哈瓦那现代室内演讲（1931）", name_original_language: "English", translation_status: "inferred"}
+    fields: {"年份": "1931 年", "区分": "装饰风格／空间组织"}
+    tags: [ch29, event]
+    rel:
+      - ["persons/clara-porset.md", "associated_person", "当时，有一位在家具和室内设计中大力推崇现代主义的设计师，名叫克拉拉·波塞特（Clara Porset, 1895—1981），作为一名古巴女性，她的教育经历是非典型的。波塞特曾在一所纽约的私立中学里学习，随后进入哥伦比亚大学深造。之后她前往巴黎，在那里与家具设计师和装饰家亨利·拉宾（Henri Rapin, 1873—1939）合作了不少项目，同时她还在波尔多国立美术学校（École de Beaux Arts and the Sorbonne）和索邦大学（Sorbonne）攻读艺术史论课程。返回古巴后，波塞特开始为俱乐部、学校和私人住宅设计定制家具。她反对特奥多罗·贝利大力推广的各种历史风格，并面向公众开设与室内相关的讲座，用“室内设计”（interior design）这一术语替换了当时被广泛使用的“室内装饰”（interiordecoration）。1931年，她在哈瓦那发表了一次颇具开创意义的演讲，主题是关于当代室内设计及其在古巴的发展情况。在演讲中，克拉拉特意强调了室内装饰作为一种装饰活动，和由德国功能主义所提出的室内设计新概念作为一种封闭空间的组织之间的区别。", "第29章 L78"]
+    note: ""
+
+  - slug: "cuba-women-technical-school"
+    type: "institution"
+    title: "古巴妇女技术学校"
+    en: "Escuela Tecnicapara Mujeres"
+    sub_type: "organization"
+    sec: "ch29.S02"
+    topic: "ch29-s02-clara-porset"
+    role: "key_institution"
+    loc: "第29章 L80"
+    desc: "波塞特由黑山回国后任艺术总监，关注年轻女性设计教育，因反巴蒂斯塔抗议而失去教职。"
+    trans: {name_original: "Escuela Tecnicapara Mujeres", name_zh: "古巴妇女技术学校", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"艺术总监": "克拉拉·波塞特", "政治后果": "反抗议而失去教职"}
+    tags: [ch29, institution]
+    rel:
+      - ["persons/clara-porset.md", "associated_person", "虽然在古巴获得了商业成功，但波塞特依旧保留了对包豪斯起源的功能主义的兴趣，并于1933年，前往美国追随约瑟夫·阿尔伯斯（Joseph Albers），一位流亡到北卡罗来纳州黑山学院（Black Mountain College）的前包豪斯教师学习。在黑山待了一个夏季，波塞特返回了古巴，不仅依旧继续着自己的设计实践，而且开始关注年轻女性的设计教育，并成为妇女技术学校（Escuela Tecnicapara Mujeres）的艺术总监。由于积极参与公共抗议活动，反对巴蒂斯塔政权，波塞特丢掉了教职和一些职业机遇。1936年，在纽约短暂停留后，她移民墨西哥，在那里她作为一名职业设计师、教师和文化活动家展开了一段辉煌的职业生涯。", "第29章 L80"]
+    note: ""

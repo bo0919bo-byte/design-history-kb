@@ -1,0 +1,707 @@
+  - slug: "syria-lebanon-multilingual-culture"
+    type: "term"
+    title: "叙利亚黎巴嫩的多语商业文化"
+    en: "Syrian-Lebanese multilingual commercial culture"
+    sub_type: "design_concept"
+    sec: "ch32.S15"
+    topic: "ch32-s15-mandate"
+    role: "key_term"
+    loc: "第32章 L682"
+    desc: "宗教多样性、地中海贸易和传教学校出版社共同形成城市文化，联系埃及与欧洲。"
+    trans: {name_original: "Syrian-Lebanese multilingual commercial culture", name_zh: "叙利亚黎巴嫩的多语商业文化", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "宗教多样性、地中海贸易和传教学校出版社共同形成城市文化，联系埃及与欧洲。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "syria-lebanon-french-mandate"
+    type: "term"
+    title: "法属托管与工业发展张力"
+    en: "French Mandate industrial tension"
+    sub_type: "design_concept"
+    sec: "ch32.S15"
+    topic: "ch32-s15-mandate"
+    role: "key_term"
+    loc: "第32章 L686"
+    desc: "原稿将托管目标与迟缓自治对照，殖民管理、地方反抗及商业发展构成生产背景。"
+    trans: {name_original: "French Mandate industrial tension", name_zh: "法属托管与工业发展张力", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "原稿将托管目标与迟缓自治对照，殖民管理、地方反抗及商业发展构成生产背景。"}
+    tags: [ch32, term]
+    note: "L684英国法国分配叙黎的句法混乱，具体分配以本章相邻叙述理解；不据此制作法律主权链。"
+
+  - slug: "syria-lebanon-imported-infrastructure"
+    type: "term"
+    title: "叙黎进口交通与基础设施"
+    en: "Syrian-Lebanese imported infrastructure"
+    sub_type: "design_concept"
+    sec: "ch32.S15"
+    topic: "ch32-s15-infrastructure"
+    role: "key_term"
+    loc: "第32章 L692"
+    desc: "铁路、电报邮政和道路推动贸易与农业出口，机动车全部依赖进口，电话主要服务富人和行政。"
+    trans: {name_original: "Syrian-Lebanese imported infrastructure", name_zh: "叙黎进口交通与基础设施", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "铁路、电报邮政和道路推动贸易与农业出口，机动车全部依赖进口，电话主要服务富人和行政。"}
+    tags: [ch32, term]
+    rel:
+      - ["works/hejaz-railway.md", "associated_work", "然而，强大的商业文化需要一个完善的银行系统，奥斯曼政府的汉志铁路项目（the Hejaz Railway）联通了从大马士革到麦地那之间的各区域，帮助叙利亚增加了农业生产和海外贸易。法国占领叙利亚和黎巴嫩带来的结果之一是，促进基础设施建设，包括电报邮政系统和道路系统，这引起了机动车的大量增加，但是这些机动车全部来自国外进口。", "第32章 L692"]
+    note: ""
+
+  - slug: "syrian-lebanese-craft-industrial-transition"
+    type: "term"
+    title: "叙黎工艺与工厂的有限转型"
+    en: "Syrian-Lebanese craft-industrial transition"
+    sub_type: "design_concept"
+    sec: "ch32.S15"
+    topic: "ch32-s15-industry"
+    role: "key_term"
+    loc: "第32章 L706"
+    desc: "进口替代制造逐步成长，但法国垄断基础设施、贷款稀缺、传统工艺市场竞争限制本地工业。"
+    trans: {name_original: "Syrian-Lebanese craft-industrial transition", name_zh: "叙黎工艺与工厂的有限转型", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "进口替代制造逐步成长，但法国垄断基础设施、贷款稀缺、传统工艺市场竞争限制本地工业。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "ecole-libanaise-arts-metiers"
+    type: "institution"
+    title: "黎巴嫩艺术贸易学校"
+    en: "École Libanaise des Arts et Métiers"
+    sub_type: "organization"
+    sec: "ch32.S15"
+    topic: "ch32-s15-industry"
+    role: "key_institution"
+    loc: "第32章 L702"
+    desc: "1925年贝鲁特建立，训练电机械、铸造、配件和纺织生产人员，重工厂就业而非传统手艺传承。"
+    trans: {name_original: "École Libanaise des Arts et Métiers", name_zh: "黎巴嫩艺术贸易学校", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"本章范围": "1925年贝鲁特建立，训练电机械、铸造、配件和纺织生产人员，重工厂就业而非传统手艺传承。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "ecole-metiers-damascus"
+    type: "institution"
+    title: "大马士革商贸学校"
+    en: "École des Métiers"
+    sub_type: "organization"
+    sec: "ch32.S15"
+    topic: "ch32-s15-industry"
+    role: "key_institution"
+    loc: "第32章 L702"
+    desc: "原稿列为现代职业培训机构，与阿勒颇学校及女子贸易学校构成技术训练尝试。"
+    trans: {name_original: "École des Métiers", name_zh: "大马士革商贸学校", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"本章范围": "原稿列为现代职业培训机构，与阿勒颇学校及女子贸易学校构成技术训练尝试。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "abdallah-zakher"
+    type: "person"
+    title: "阿卜杜拉·扎克哈"
+    en: "Abdallah Zakher"
+    sub_type: "historical_person"
+    sec: "ch32.S15"
+    topic: "ch32-s15-press"
+    role: "key_person"
+    loc: "第32章 L712"
+    desc: "1684—1748，修道院出版社创办人及阿拉伯活字设计者，1735年出版首部阿拉伯语书。"
+    trans: {name_original: "Abdallah Zakher", name_zh: "阿卜杜拉·扎克哈", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1684—1748，修道院出版社创办人及阿拉伯活字设计者，1735年出版首部阿拉伯语书。"}
+    tags: [ch32, person]
+    rel:
+      - ["institutions/st-john-baptist-arabic-press.md", "creator_of", "黎巴嫩悠久的印刷传统开始于几个宗教出版社。18世纪初，阿勒颇的族长在阿勒颇成立了一个出版社，1706年至1711年间，该出版社为东正教教堂（the Eastern Orthodox Church）出版发行了许多的宗教刊物。大约20年之后，黎巴嫩山（Mount Lebanon）的浸信会圣约翰（St. John the Baptist）的天主教修道院揭幕了一个阿拉伯出版社，同样专门印制宗教出版物。该出版社于1735年出版了自己的第一本阿拉伯语书籍，采用由该出版社创办人、天主教修道院的阿卜杜拉·扎克哈（Abdallah Zakher, 1684—1748）设计的活字印刷术。", "第32章 L712"]
+    note: ""
+
+  - slug: "st-john-baptist-arabic-press"
+    type: "institution"
+    title: "圣约翰修道院阿拉伯印刷所"
+    en: "St John the Baptist Arabic Press"
+    sub_type: "organization"
+    sec: "ch32.S15"
+    topic: "ch32-s15-press"
+    role: "key_institution"
+    loc: "第32章 L712"
+    desc: "黎巴嫩山天主教修道院宗教印刷机构，采用扎克哈设计活字。"
+    trans: {name_original: "St John the Baptist Arabic Press", name_zh: "圣约翰修道院阿拉伯印刷所", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "黎巴嫩山天主教修道院宗教印刷机构，采用扎克哈设计活字。"}
+    tags: [ch32, institution]
+    rel:
+      - ["persons/abdallah-zakher.md", "created_by", "黎巴嫩悠久的印刷传统开始于几个宗教出版社。18世纪初，阿勒颇的族长在阿勒颇成立了一个出版社，1706年至1711年间，该出版社为东正教教堂（the Eastern Orthodox Church）出版发行了许多的宗教刊物。大约20年之后，黎巴嫩山（Mount Lebanon）的浸信会圣约翰（St. John the Baptist）的天主教修道院揭幕了一个阿拉伯出版社，同样专门印制宗教出版物。该出版社于1735年出版了自己的第一本阿拉伯语书籍，采用由该出版社创办人、天主教修道院的阿卜杜拉·扎克哈（Abdallah Zakher, 1684—1748）设计的活字印刷术。", "第32章 L712"]
+    note: "St.John the Baptist是圣人称号，不把浸信会误定为此天主教修道院的宗派。"
+
+  - slug: "american-mission-press-beirut"
+    type: "institution"
+    title: "贝鲁特美国传教出版社"
+    en: "the American Mission Press of the Presbyterian Board of Foreign Missions"
+    sub_type: "organization"
+    sec: "ch32.S15"
+    topic: "ch32-s15-press"
+    role: "key_institution"
+    loc: "第32章 L714"
+    desc: "19世纪中期重要宗教出版社，采用进口印刷机，兼出世俗书籍并建立铸字业。"
+    trans: {name_original: "the American Mission Press of the Presbyterian Board of Foreign Missions", name_zh: "贝鲁特美国传教出版社", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "19世纪中期重要宗教出版社，采用进口印刷机，兼出世俗书籍并建立铸字业。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "imprimerie-catholique-beirut"
+    type: "institution"
+    title: "贝鲁特天主教出版社"
+    en: "L'Imprimerie Catholique des Pères Jésuites"
+    sub_type: "organization"
+    sec: "ch32.S15"
+    topic: "ch32-s15-press"
+    role: "key_institution"
+    loc: "第32章 L714"
+    desc: "耶稣会出版社，出版阿拉伯、法、英文本，1874年自建铸字厂。"
+    trans: {name_original: "L'Imprimerie Catholique des Pères Jésuites", name_zh: "贝鲁特天主教出版社", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"本章范围": "耶稣会出版社，出版阿拉伯、法、英文本，1874年自建铸字厂。"}
+    tags: [ch32, institution]
+    note: "L714称首个阿拉伯圣经版本，仅记本版获1878巴黎奖，不扩成阿拉伯圣经绝对首版史。"
+
+  - slug: "americani-typeface"
+    type: "work"
+    title: "Americani阿拉伯字体"
+    en: "Americani"
+    sub_type: "design_work"
+    sec: "ch32.S15"
+    topic: "ch32-s15-press"
+    role: "key_work"
+    loc: "第32章 L716"
+    desc: "美国出版社建立铸字厂，以奥斯曼书法为模型在莱比锡刻模，贝鲁特生产并销往区域多国。"
+    trans: {name_original: "Americani", name_zh: "Americani阿拉伯字体", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "美国出版社建立铸字厂，以奥斯曼书法为模型在莱比锡刻模，贝鲁特生产并销往区域多国。"}
+    tags: [ch32, work]
+    rel:
+      - ["institutions/american-mission-press-beirut.md", "published_by", "美国出版社于1836年成立了第一家黎巴嫩铸字工厂。它的阿拉伯字体模型是基于奥斯曼著名书法家的图形作品，在莱比锡进行雕刻的。被称为Americani的字体生产于贝鲁特，并出售至黎巴嫩其他印刷厂，如天主教出版社（L'Imprimerie Catholique）（图32.41）。这些字体还被出口到叙利亚、巴勒斯坦、伊拉克、波斯和非洲北部的马格里布，以及世界其他地方的国家。", "第32章 L716"]
+    note: ""
+
+  - slug: "stambouli-typeface"
+    type: "work"
+    title: "stambouli字母字体"
+    en: "stambouli"
+    sub_type: "design_work"
+    sec: "ch32.S15"
+    topic: "ch32-s15-press"
+    role: "key_work"
+    loc: "第32章 L718"
+    desc: "天主教出版社铸字厂开发的排版字母系统，后来扩展亚美尼亚、叙利亚等字体。"
+    trans: {name_original: "stambouli", name_zh: "stambouli字母字体", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "天主教出版社铸字厂开发的排版字母系统，后来扩展亚美尼亚、叙利亚等字体。"}
+    tags: [ch32, work]
+    rel:
+      - ["institutions/imprimerie-catholique-beirut.md", "created_by", "天主教出版社（L'Imprimerie Catholique）在1874年成立了自己的铸字厂，创造了一套排版字母表，被人们称为stambouli，它的字母拥有对应的发音。这家铸字厂用两种字体刻字，一种是用于整行排版印刷的几何形古阿拉伯字母表。1902年，铸字厂铸造了亚美尼亚语、叙利亚语和古埃及语等字体。", "第32章 L718"]
+    note: ""
+
+  - slug: "butrus-al-bustani"
+    type: "person"
+    title: "布特鲁斯·布斯塔尼"
+    en: "Butrus al-Bustani"
+    sub_type: "historical_person"
+    sec: "ch32.S15"
+    topic: "ch32-s15-news"
+    role: "key_person"
+    loc: "第32章 L720"
+    desc: "马龙派基督徒，帮助形成现代新闻业的阿拉伯散文，体现宗教与世俗出版交织。"
+    trans: {name_original: "Butrus al-Bustani", name_zh: "布特鲁斯·布斯塔尼", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "马龙派基督徒，帮助形成现代新闻业的阿拉伯散文，体现宗教与世俗出版交织。"}
+    tags: [ch32, person]
+    note: ""
+
+  - slug: "al-watan-beirut"
+    type: "publication"
+    title: "《国家》（贝鲁特）"
+    en: "al-Watan"
+    sub_type: "publication"
+    sec: "ch32.S15"
+    topic: "ch32-s15-news"
+    role: "key_publication"
+    loc: "第32章 L739"
+    desc: "日报报头以笔箭、天使、天平、帆船旗帜和列车等符号表达革命与前进。"
+    trans: {name_original: "al-Watan", name_zh: "国家》（贝鲁特）", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "日报报头以笔箭、天使、天平、帆船旗帜和列车等符号表达革命与前进。"}
+    tags: [ch32, publication]
+    note: "与其他地区同名报刊不合并。"
+
+  - slug: "al-inquilab-lebanon"
+    type: "publication"
+    title: "《革命》（黎巴嫩）"
+    en: "al-Inquilab"
+    sub_type: "publication"
+    sec: "ch32.S15"
+    topic: "ch32-s15-news"
+    role: "key_publication"
+    loc: "第32章 L739"
+    desc: "1908年革命后的大胆政治命名报刊之一；断开的革命句结合上下文理解，不拼接OCR样张。"
+    trans: {name_original: "al-Inquilab", name_zh: "革命》（黎巴嫩）", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "1908年革命后的大胆政治命名报刊之一；断开的革命句结合上下文理解，不拼接OCR样张。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "al-hurriya-lebanon"
+    type: "publication"
+    title: "《自由》（黎巴嫩）"
+    en: "al-Hurriya"
+    sub_type: "publication"
+    sec: "ch32.S15"
+    topic: "ch32-s15-news"
+    role: "key_publication"
+    loc: "第32章 L739"
+    desc: "1908年革命后的大胆政治命名报刊之一；断开的革命句结合上下文理解，不拼接OCR样张。"
+    trans: {name_original: "al-Hurriya", name_zh: "自由》（黎巴嫩）", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "1908年革命后的大胆政治命名报刊之一；断开的革命句结合上下文理解，不拼接OCR样张。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "al-wataniyya-lebanon"
+    type: "publication"
+    title: "《爱国主义》（黎巴嫩）"
+    en: "al-Wataniyya"
+    sub_type: "publication"
+    sec: "ch32.S15"
+    topic: "ch32-s15-news"
+    role: "key_publication"
+    loc: "第32章 L739"
+    desc: "1908年革命后的大胆政治命名报刊之一；断开的革命句结合上下文理解，不拼接OCR样张。"
+    trans: {name_original: "al-Wataniyya", name_zh: "爱国主义》（黎巴嫩）", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "1908年革命后的大胆政治命名报刊之一；断开的革命句结合上下文理解，不拼接OCR样张。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "yafta-protest-banner"
+    type: "work"
+    title: "yafta手写抗议横幅"
+    en: "yafta"
+    sub_type: "design_work"
+    sec: "ch32.S15"
+    topic: "ch32-s15-news"
+    role: "key_work"
+    loc: "第32章 L754"
+    desc: "布上书写声明口号，悬街或系枝游行，按诉求变化书写风格，属于公共政治视觉。"
+    trans: {name_original: "yafta", name_zh: "yafta手写抗议横幅", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "布上书写声明口号，悬街或系枝游行，按诉求变化书写风格，属于公共政治视觉。"}
+    tags: [ch32, work]
+    note: ""
+
+  - slug: "imprimerie-haut-commissariat"
+    type: "institution"
+    title: "最高指挥部出版社"
+    en: "Imprimerie du Haut-Commissariat"
+    sub_type: "organization"
+    sec: "ch32.S15"
+    topic: "ch32-s15-magazines"
+    role: "key_institution"
+    loc: "第32章 L758"
+    desc: "法国托管行政在贝鲁特建立，出版官方文件和叙黎地图。"
+    trans: {name_original: "Imprimerie du Haut-Commissariat", name_zh: "最高指挥部出版社", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"本章范围": "法国托管行政在贝鲁特建立，出版官方文件和叙黎地图。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "yusuf-mukarzal"
+    type: "person"
+    title: "优素福·穆卡扎尔"
+    en: "Yusuf Mukarzal"
+    sub_type: "historical_person"
+    sec: "ch32.S15"
+    topic: "ch32-s15-magazines"
+    role: "key_person"
+    loc: "第32章 L762"
+    desc: "诗人，1923年创办讽刺周刊《黄蜂》。"
+    trans: {name_original: "Yusuf Mukarzal", name_zh: "优素福·穆卡扎尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "诗人，1923年创办讽刺周刊《黄蜂》。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/al-dabbur.md", "creator_of", "和埃及一样，黎巴嫩有自己的讽刺类周刊，包括《黄蜂》（al-Dabbur，诗人Yusuf Mukarzal创建于1923年）、《猎人》（al-Sayyad，创建于1943年，同年黎巴嫩独立）。《黄蜂》（al-Dabbur）雇佣了自由艺术家绘制封面，制作漫画（图32.42），主要是针对男性读者，有时候会开一些损害女性利益的玩笑，大体上维持着一种重男轻女的态度。大马士革的大批量发行的流行杂志是《批判》（al-Naqid）。该杂志封面是图形报头，用粗体字书写杂志名称，并画了一个长着翅膀的女性，她的双手放在下巴下面，好像是一名神秘的女祭司。封底可能会是一幅画像或卡通画，以及缩小版的报头。《批判》（al-Naqid）与贝鲁特的同类杂志《黄蜂》（al-Dabbur）一样，也发布了一些取笑女性的漫画，根据不同的人物原型来表现女性，如盛气凌人的妻子形象。", "第32章 L762"]
+    note: ""
+
+  - slug: "al-dabbur"
+    type: "publication"
+    title: "《黄蜂》"
+    en: "al-Dabbur"
+    sub_type: "publication"
+    sec: "ch32.S15"
+    topic: "ch32-s15-magazines"
+    role: "key_publication"
+    loc: "第32章 L762"
+    desc: "贝鲁特男性导向的讽刺周刊，雇自由艺术家画封面漫画，常表现性别偏见。"
+    trans: {name_original: "al-Dabbur", name_zh: "黄蜂", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "贝鲁特男性导向的讽刺周刊，雇自由艺术家画封面漫画，常表现性别偏见。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/yusuf-mukarzal.md", "created_by", "和埃及一样，黎巴嫩有自己的讽刺类周刊，包括《黄蜂》（al-Dabbur，诗人Yusuf Mukarzal创建于1923年）、《猎人》（al-Sayyad，创建于1943年，同年黎巴嫩独立）。《黄蜂》（al-Dabbur）雇佣了自由艺术家绘制封面，制作漫画（图32.42），主要是针对男性读者，有时候会开一些损害女性利益的玩笑，大体上维持着一种重男轻女的态度。大马士革的大批量发行的流行杂志是《批判》（al-Naqid）。该杂志封面是图形报头，用粗体字书写杂志名称，并画了一个长着翅膀的女性，她的双手放在下巴下面，好像是一名神秘的女祭司。封底可能会是一幅画像或卡通画，以及缩小版的报头。《批判》（al-Naqid）与贝鲁特的同类杂志《黄蜂》（al-Dabbur）一样，也发布了一些取笑女性的漫画，根据不同的人物原型来表现女性，如盛气凌人的妻子形象。", "第32章 L762"]
+    note: ""
+
+  - slug: "al-sayyad"
+    type: "publication"
+    title: "《猎人》（黎巴嫩）"
+    en: "al-Sayyad"
+    sub_type: "publication"
+    sec: "ch32.S15"
+    topic: "ch32-s15-magazines"
+    role: "key_publication"
+    loc: "第32章 L762"
+    desc: "1943年创办的讽刺类刊物，作为战后延伸而非全章期内事例。"
+    trans: {name_original: "al-Sayyad", name_zh: "猎人》（黎巴嫩）", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "1943年创办的讽刺类刊物，作为战后延伸而非全章期内事例。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "al-naqid-damascus"
+    type: "publication"
+    title: "《批判》（大马士革）"
+    en: "al-Naqid"
+    sub_type: "publication"
+    sec: "ch32.S15"
+    topic: "ch32-s15-magazines"
+    role: "key_publication"
+    loc: "第32章 L762"
+    desc: "流行杂志以粗体书法报头、有翼女性形象和漫画组成版面，也沿用取笑女性的类型。"
+    trans: {name_original: "al-Naqid", name_zh: "批判》（大马士革）", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "流行杂志以粗体书法报头、有翼女性形象和漫画组成版面，也沿用取笑女性的类型。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "julia-dimashqiya"
+    type: "person"
+    title: "朱莉娅·迪马什基亚"
+    en: "Julia Dimashqiya"
+    sub_type: "historical_person"
+    sec: "ch32.S15"
+    topic: "ch32-s15-magazines"
+    role: "key_person"
+    loc: "第32章 L764"
+    desc: "妇女杂志创办者，在少量面向女性的刊物中参与社会政治批评。"
+    trans: {name_original: "Julia Dimashqiya", name_zh: "朱莉娅·迪马什基亚", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "妇女杂志创办者，在少量面向女性的刊物中参与社会政治批评。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/al-mara-al-jadida.md", "creator_of", "与讽刺类周报针对大部分男性读者的定位不同，少数在20世纪20年代创办的杂志将目标群体定在女性，虽然它们对黎巴嫩的社会和政治进行了广泛的批判。第一个创办的该类杂志是《新女性》（Julia Dimashqiya's al-Mar'a al'jadida，创办于1921年），之后依次创办了《黎明》（Najla Abu al-Lam's al-Fajr）、《大马士革之光》（Nazik 'Abid's Nur al-Fayha'）和《闺房》（al-Khidr，创办人Afifa Fandi）。这些杂志没有与众不同的图形。《新女性》以新闻的格式发行，其封面包含两个文本框和一个报头，以及手写标题和一个女性怀抱熟睡的婴儿的形象。", "第32章 L764"]
+    note: ""
+
+  - slug: "al-mara-al-jadida"
+    type: "publication"
+    title: "《新女性》"
+    en: "al-Mar'a al'jadida"
+    sub_type: "publication"
+    sec: "ch32.S15"
+    topic: "ch32-s15-magazines"
+    role: "key_publication"
+    loc: "第32章 L764"
+    desc: "面向女性并讨论社会政治的早期区域杂志，图形并不特别独立于新闻格式。"
+    trans: {name_original: "al-Mar'a al'jadida", name_zh: "新女性", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "面向女性并讨论社会政治的早期区域杂志，图形并不特别独立于新闻格式。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/julia-dimashqiya.md", "created_by", "与讽刺类周报针对大部分男性读者的定位不同，少数在20世纪20年代创办的杂志将目标群体定在女性，虽然它们对黎巴嫩的社会和政治进行了广泛的批判。第一个创办的该类杂志是《新女性》（Julia Dimashqiya's al-Mar'a al'jadida，创办于1921年），之后依次创办了《黎明》（Najla Abu al-Lam's al-Fajr）、《大马士革之光》（Nazik 'Abid's Nur al-Fayha'）和《闺房》（al-Khidr，创办人Afifa Fandi）。这些杂志没有与众不同的图形。《新女性》以新闻的格式发行，其封面包含两个文本框和一个报头，以及手写标题和一个女性怀抱熟睡的婴儿的形象。", "第32章 L764"]
+    note: ""
+
+  - slug: "najla-abu-al-lam"
+    type: "person"
+    title: "娜吉拉·阿布·拉姆"
+    en: "Najla Abu al-Lam"
+    sub_type: "historical_person"
+    sec: "ch32.S15"
+    topic: "ch32-s15-magazines"
+    role: "key_person"
+    loc: "第32章 L764"
+    desc: "妇女杂志创办者，在少量面向女性的刊物中参与社会政治批评。"
+    trans: {name_original: "Najla Abu al-Lam", name_zh: "娜吉拉·阿布·拉姆", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "妇女杂志创办者，在少量面向女性的刊物中参与社会政治批评。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/al-fajr-womens-magazine.md", "creator_of", "与讽刺类周报针对大部分男性读者的定位不同，少数在20世纪20年代创办的杂志将目标群体定在女性，虽然它们对黎巴嫩的社会和政治进行了广泛的批判。第一个创办的该类杂志是《新女性》（Julia Dimashqiya's al-Mar'a al'jadida，创办于1921年），之后依次创办了《黎明》（Najla Abu al-Lam's al-Fajr）、《大马士革之光》（Nazik 'Abid's Nur al-Fayha'）和《闺房》（al-Khidr，创办人Afifa Fandi）。这些杂志没有与众不同的图形。《新女性》以新闻的格式发行，其封面包含两个文本框和一个报头，以及手写标题和一个女性怀抱熟睡的婴儿的形象。", "第32章 L764"]
+    note: ""
+
+  - slug: "al-fajr-womens-magazine"
+    type: "publication"
+    title: "《黎明》（妇女杂志）"
+    en: "al-Fajr"
+    sub_type: "publication"
+    sec: "ch32.S15"
+    topic: "ch32-s15-magazines"
+    role: "key_publication"
+    loc: "第32章 L764"
+    desc: "面向女性并讨论社会政治的早期区域杂志，图形并不特别独立于新闻格式。"
+    trans: {name_original: "al-Fajr", name_zh: "黎明》（妇女杂志）", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "面向女性并讨论社会政治的早期区域杂志，图形并不特别独立于新闻格式。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/najla-abu-al-lam.md", "created_by", "与讽刺类周报针对大部分男性读者的定位不同，少数在20世纪20年代创办的杂志将目标群体定在女性，虽然它们对黎巴嫩的社会和政治进行了广泛的批判。第一个创办的该类杂志是《新女性》（Julia Dimashqiya's al-Mar'a al'jadida，创办于1921年），之后依次创办了《黎明》（Najla Abu al-Lam's al-Fajr）、《大马士革之光》（Nazik 'Abid's Nur al-Fayha'）和《闺房》（al-Khidr，创办人Afifa Fandi）。这些杂志没有与众不同的图形。《新女性》以新闻的格式发行，其封面包含两个文本框和一个报头，以及手写标题和一个女性怀抱熟睡的婴儿的形象。", "第32章 L764"]
+    note: ""
+
+  - slug: "nazik-abid"
+    type: "person"
+    title: "娜齐克·阿比德"
+    en: "Nazik 'Abid"
+    sub_type: "historical_person"
+    sec: "ch32.S15"
+    topic: "ch32-s15-magazines"
+    role: "key_person"
+    loc: "第32章 L764"
+    desc: "妇女杂志创办者，在少量面向女性的刊物中参与社会政治批评。"
+    trans: {name_original: "Nazik 'Abid", name_zh: "娜齐克·阿比德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "妇女杂志创办者，在少量面向女性的刊物中参与社会政治批评。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/nur-al-fayha.md", "creator_of", "与讽刺类周报针对大部分男性读者的定位不同，少数在20世纪20年代创办的杂志将目标群体定在女性，虽然它们对黎巴嫩的社会和政治进行了广泛的批判。第一个创办的该类杂志是《新女性》（Julia Dimashqiya's al-Mar'a al'jadida，创办于1921年），之后依次创办了《黎明》（Najla Abu al-Lam's al-Fajr）、《大马士革之光》（Nazik 'Abid's Nur al-Fayha'）和《闺房》（al-Khidr，创办人Afifa Fandi）。这些杂志没有与众不同的图形。《新女性》以新闻的格式发行，其封面包含两个文本框和一个报头，以及手写标题和一个女性怀抱熟睡的婴儿的形象。", "第32章 L764"]
+    note: ""
+
+  - slug: "nur-al-fayha"
+    type: "publication"
+    title: "《大马士革之光》"
+    en: "Nur al-Fayha'"
+    sub_type: "publication"
+    sec: "ch32.S15"
+    topic: "ch32-s15-magazines"
+    role: "key_publication"
+    loc: "第32章 L764"
+    desc: "面向女性并讨论社会政治的早期区域杂志，图形并不特别独立于新闻格式。"
+    trans: {name_original: "Nur al-Fayha'", name_zh: "大马士革之光", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "面向女性并讨论社会政治的早期区域杂志，图形并不特别独立于新闻格式。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/nazik-abid.md", "created_by", "与讽刺类周报针对大部分男性读者的定位不同，少数在20世纪20年代创办的杂志将目标群体定在女性，虽然它们对黎巴嫩的社会和政治进行了广泛的批判。第一个创办的该类杂志是《新女性》（Julia Dimashqiya's al-Mar'a al'jadida，创办于1921年），之后依次创办了《黎明》（Najla Abu al-Lam's al-Fajr）、《大马士革之光》（Nazik 'Abid's Nur al-Fayha'）和《闺房》（al-Khidr，创办人Afifa Fandi）。这些杂志没有与众不同的图形。《新女性》以新闻的格式发行，其封面包含两个文本框和一个报头，以及手写标题和一个女性怀抱熟睡的婴儿的形象。", "第32章 L764"]
+    note: ""
+
+  - slug: "afifa-fandi"
+    type: "person"
+    title: "阿菲法·范迪"
+    en: "Afifa Fandi"
+    sub_type: "historical_person"
+    sec: "ch32.S15"
+    topic: "ch32-s15-magazines"
+    role: "key_person"
+    loc: "第32章 L764"
+    desc: "妇女杂志创办者，在少量面向女性的刊物中参与社会政治批评。"
+    trans: {name_original: "Afifa Fandi", name_zh: "阿菲法·范迪", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "妇女杂志创办者，在少量面向女性的刊物中参与社会政治批评。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/al-khidr.md", "creator_of", "与讽刺类周报针对大部分男性读者的定位不同，少数在20世纪20年代创办的杂志将目标群体定在女性，虽然它们对黎巴嫩的社会和政治进行了广泛的批判。第一个创办的该类杂志是《新女性》（Julia Dimashqiya's al-Mar'a al'jadida，创办于1921年），之后依次创办了《黎明》（Najla Abu al-Lam's al-Fajr）、《大马士革之光》（Nazik 'Abid's Nur al-Fayha'）和《闺房》（al-Khidr，创办人Afifa Fandi）。这些杂志没有与众不同的图形。《新女性》以新闻的格式发行，其封面包含两个文本框和一个报头，以及手写标题和一个女性怀抱熟睡的婴儿的形象。", "第32章 L764"]
+    note: ""
+
+  - slug: "al-khidr"
+    type: "publication"
+    title: "《闺房》"
+    en: "al-Khidr"
+    sub_type: "publication"
+    sec: "ch32.S15"
+    topic: "ch32-s15-magazines"
+    role: "key_publication"
+    loc: "第32章 L764"
+    desc: "面向女性并讨论社会政治的早期区域杂志，图形并不特别独立于新闻格式。"
+    trans: {name_original: "al-Khidr", name_zh: "闺房", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "面向女性并讨论社会政治的早期区域杂志，图形并不特别独立于新闻格式。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/afifa-fandi.md", "created_by", "与讽刺类周报针对大部分男性读者的定位不同，少数在20世纪20年代创办的杂志将目标群体定在女性，虽然它们对黎巴嫩的社会和政治进行了广泛的批判。第一个创办的该类杂志是《新女性》（Julia Dimashqiya's al-Mar'a al'jadida，创办于1921年），之后依次创办了《黎明》（Najla Abu al-Lam's al-Fajr）、《大马士革之光》（Nazik 'Abid's Nur al-Fayha'）和《闺房》（al-Khidr，创办人Afifa Fandi）。这些杂志没有与众不同的图形。《新女性》以新闻的格式发行，其封面包含两个文本框和一个报头，以及手写标题和一个女性怀抱熟睡的婴儿的形象。", "第32章 L764"]
+    note: ""
+
+  - slug: "plm-railway"
+    type: "institution"
+    title: "巴黎—里昂—地中海铁路"
+    en: "PLM"
+    sub_type: "organization"
+    sec: "ch32.S15"
+    topic: "ch32-s15-tourism"
+    role: "key_institution"
+    loc: "第32章 L768"
+    desc: "法国铁路组织，委托法国艺术家设计印制叙黎旅游海报，再运往当地发行。"
+    trans: {name_original: "PLM", name_zh: "巴黎—里昂—地中海铁路", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "法国铁路组织，委托法国艺术家设计印制叙黎旅游海报，再运往当地发行。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "dabo-geoffroy-daboville"
+    type: "person"
+    title: "达沃（杰弗鲁瓦·达博维尔）"
+    en: "Dabo, Geoffroy d'Aboville"
+    sub_type: "historical_person"
+    sec: "ch32.S15"
+    topic: "ch32-s15-tourism"
+    role: "key_person"
+    loc: "第32章 L770"
+    desc: "以戏剧性橘色天空和丰富色调描绘帕尔米拉遗迹的PLM海报设计师。"
+    trans: {name_original: "Dabo, Geoffroy d'Aboville", name_zh: "达沃（杰弗鲁瓦·达博维尔）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "以戏剧性橘色天空和丰富色调描绘帕尔米拉遗迹的PLM海报设计师。"}
+    tags: [ch32, person]
+    rel:
+      - ["works/dabo-palmyra-poster.md", "creator_of", "海报设计师达沃(Dabo, Geoffroy d'Aboville, 生卒不详)描绘了一系列风景画，设计师用自己丰富的调色板加深了风景画的色调。在对叙利亚的帕尔米拉进行描绘时，他通过描绘戏剧性的橘色天空背景下的巴尔夏明神庙（Ba'alsamin），突出考古的地点（彩图66）。PLM还委任法国图32.42：《黄蜂》，封面，1928年。  ", "第32章 L770"]
+    note: ""
+
+  - slug: "dabo-palmyra-poster"
+    type: "work"
+    title: "达沃帕尔米拉旅游海报"
+    en: "Dabo Palmyra poster"
+    sub_type: "design_work"
+    sec: "ch32.S15"
+    topic: "ch32-s15-tourism"
+    role: "key_work"
+    loc: "第32章 L770"
+    desc: "以橘色天空背景突出巴尔夏明神庙本体。"
+    trans: {name_original: "Dabo Palmyra poster", name_zh: "达沃帕尔米拉旅游海报", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "以橘色天空背景突出巴尔夏明神庙本体。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/dabo-geoffroy-daboville.md", "created_by", "海报设计师达沃(Dabo, Geoffroy d'Aboville, 生卒不详)描绘了一系列风景画，设计师用自己丰富的调色板加深了风景画的色调。在对叙利亚的帕尔米拉进行描绘时，他通过描绘戏剧性的橘色天空背景下的巴尔夏明神庙（Ba'alsamin），突出考古的地点（彩图66）。PLM还委任法国图32.42：《黄蜂》，封面，1928年。  ", "第32章 L770"]
+    note: ""
+
+  - slug: "andre-fremond"
+    type: "person"
+    title: "安德烈·弗雷蒙德"
+    en: "André Frémond"
+    sub_type: "historical_person"
+    sec: "ch32.S15"
+    topic: "ch32-s15-tourism"
+    role: "key_person"
+    loc: "第32章 L775"
+    desc: "1884—1965，以巴勒贝克遗迹和骆驼骑者等地方人物形成东方主义旅游画面。"
+    trans: {name_original: "André Frémond", name_zh: "安德烈·弗雷蒙德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1884—1965，以巴勒贝克遗迹和骆驼骑者等地方人物形成东方主义旅游画面。"}
+    tags: [ch32, person]
+    rel:
+      - ["works/fremond-baalbek-poster.md", "creator_of", "的其他艺术家进行海报设计，包括安德烈·弗雷蒙德（André Frémond, 1884—1965）——其为黎巴嫩巴勒贝克的考古地设计的海报与达沃（Dabo）设计的海报的不同之处在于，达沃表现的是突出背景之下巴尔夏明神庙的自身形象，而弗雷蒙德的海报描绘的是巴勒贝克包含穿着本土服装的富有特色的小人物形象，如骑着骆驼的男子，因而通过将该地视为一种原始文明，在画面中加入东方主义者的形象。", "第32章 L775"]
+    note: "PLM委托句被图版分割，描述合读，未跨段拼引证。"
+
+  - slug: "fremond-baalbek-poster"
+    type: "work"
+    title: "弗雷蒙德巴勒贝克海报"
+    en: "Frémond Baalbek poster"
+    sub_type: "design_work"
+    sec: "ch32.S15"
+    topic: "ch32-s15-tourism"
+    role: "key_work"
+    loc: "第32章 L775"
+    desc: "将遗迹与本土衣着人物同置画面，构建原始文明的旅游想象。"
+    trans: {name_original: "Frémond Baalbek poster", name_zh: "弗雷蒙德巴勒贝克海报", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "将遗迹与本土衣着人物同置画面，构建原始文明的旅游想象。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/andre-fremond.md", "created_by", "的其他艺术家进行海报设计，包括安德烈·弗雷蒙德（André Frémond, 1884—1965）——其为黎巴嫩巴勒贝克的考古地设计的海报与达沃（Dabo）设计的海报的不同之处在于，达沃表现的是突出背景之下巴尔夏明神庙的自身形象，而弗雷蒙德的海报描绘的是巴勒贝克包含穿着本土服装的富有特色的小人物形象，如骑着骆驼的男子，因而通过将该地视为一种原始文明，在画面中加入东方主义者的形象。", "第32章 L775"]
+    note: ""
+
+  - slug: "arabian-kingdoms-craft-context"
+    type: "term"
+    title: "阿拉伯半岛国家形成与生产背景"
+    en: "Arabian kingdoms and production context"
+    sub_type: "design_concept"
+    sec: "ch32.S16"
+    topic: "ch32-s16-states"
+    role: "key_term"
+    loc: "第32章 L779"
+    desc: "1932年沙特建国、也门1918年后王国及地方家族统治为手工艺、贸易和石油转型背景。"
+    trans: {name_original: "Arabian kingdoms and production context", name_zh: "阿拉伯半岛国家形成与生产背景", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "1932年沙特建国、也门1918年后王国及地方家族统治为手工艺、贸易和石油转型背景。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "arabian-dhow-types"
+    type: "term"
+    title: "阿拉伯三角帆船类型"
+    en: "Arabian dhow types"
+    sub_type: "design_concept"
+    sec: "ch32.S16"
+    topic: "ch32-s16-boats"
+    role: "key_term"
+    loc: "第32章 L781"
+    desc: "boum、sanbuq、zaruq、baghlah按首尾船体区分，兼有小型转运与远洋用途。"
+    trans: {name_original: "Arabian dhow types", name_zh: "阿拉伯三角帆船类型", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "boum、sanbuq、zaruq、baghlah按首尾船体区分，兼有小型转运与远洋用途。"}
+    tags: [ch32, term]
+    note: "单桅三角帆船是原稿笼统译法，原文同时说明一个或多个桅杆；不把名称意译当成舰种分类。"
+
+  - slug: "sanbuq"
+    type: "work"
+    title: "桑布克帆船"
+    en: "sanbuq"
+    sub_type: "design_work"
+    sec: "ch32.S16"
+    topic: "ch32-s16-boats"
+    role: "key_work"
+    loc: "第32章 L781"
+    desc: "原稿译百合，图版示也门船。"
+    trans: {name_original: "sanbuq", name_zh: "桑布克帆船", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "原稿译百合，图版示也门船。"}
+    tags: [ch32, work]
+    rel:
+      - ["terms/arabian-dhow-types.md", "instantiates", "也门主要以工业为主，但是它有着悠久的造船历史。造船者专门制作单桅三角帆船——带有一个或几个桅杆的小型帆船。不同的单桅三角帆船因船体构造的不同分为很多种类。对船的命名——如繁荣（boum）、百合（sanbuq）、扎鲁克（zaruq）、战舰（baghlah）等，也与拥有独特船首和船尾的单桅三角帆船有关（图32.43）。这些船都有类似的三角帆，尽管帆的数量各不相同。1916年的一份英国报告指出有两种单桅三角帆船：一种是将货物运往更大船只的小型船只，另一种是体型较大的航海船只。", "第32章 L781"]
+    note: ""
+
+  - slug: "boum-dhow"
+    type: "work"
+    title: "Boum帆船"
+    en: "boum"
+    sub_type: "design_work"
+    sec: "ch32.S16"
+    topic: "ch32-s16-boats"
+    role: "key_work"
+    loc: "第32章 L781"
+    desc: "原稿译繁荣的地方帆船类型。"
+    trans: {name_original: "boum", name_zh: "Boum帆船", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "原稿译繁荣的地方帆船类型。"}
+    tags: [ch32, work]
+    rel:
+      - ["terms/arabian-dhow-types.md", "instantiates", "也门主要以工业为主，但是它有着悠久的造船历史。造船者专门制作单桅三角帆船——带有一个或几个桅杆的小型帆船。不同的单桅三角帆船因船体构造的不同分为很多种类。对船的命名——如繁荣（boum）、百合（sanbuq）、扎鲁克（zaruq）、战舰（baghlah）等，也与拥有独特船首和船尾的单桅三角帆船有关（图32.43）。这些船都有类似的三角帆，尽管帆的数量各不相同。1916年的一份英国报告指出有两种单桅三角帆船：一种是将货物运往更大船只的小型船只，另一种是体型较大的航海船只。", "第32章 L781"]
+    note: ""
+
+  - slug: "zaruq-dhow"
+    type: "work"
+    title: "扎鲁克帆船"
+    en: "zaruq"
+    sub_type: "design_work"
+    sec: "ch32.S16"
+    topic: "ch32-s16-boats"
+    role: "key_work"
+    loc: "第32章 L781"
+    desc: "以独特船首尾区分的地方类型。"
+    trans: {name_original: "zaruq", name_zh: "扎鲁克帆船", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "以独特船首尾区分的地方类型。"}
+    tags: [ch32, work]
+    rel:
+      - ["terms/arabian-dhow-types.md", "instantiates", "也门主要以工业为主，但是它有着悠久的造船历史。造船者专门制作单桅三角帆船——带有一个或几个桅杆的小型帆船。不同的单桅三角帆船因船体构造的不同分为很多种类。对船的命名——如繁荣（boum）、百合（sanbuq）、扎鲁克（zaruq）、战舰（baghlah）等，也与拥有独特船首和船尾的单桅三角帆船有关（图32.43）。这些船都有类似的三角帆，尽管帆的数量各不相同。1916年的一份英国报告指出有两种单桅三角帆船：一种是将货物运往更大船只的小型船只，另一种是体型较大的航海船只。", "第32章 L781"]
+    note: ""
+
+  - slug: "baghlah-dhow"
+    type: "work"
+    title: "巴格拉帆船"
+    en: "baghlah"
+    sub_type: "design_work"
+    sec: "ch32.S16"
+    topic: "ch32-s16-boats"
+    role: "key_work"
+    loc: "第32章 L781"
+    desc: "原稿译战舰，但本段讨论商贸航行，不据此定为军舰。"
+    trans: {name_original: "baghlah", name_zh: "巴格拉帆船", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "原稿译战舰，但本段讨论商贸航行，不据此定为军舰。"}
+    tags: [ch32, work]
+    rel:
+      - ["terms/arabian-dhow-types.md", "instantiates", "也门主要以工业为主，但是它有着悠久的造船历史。造船者专门制作单桅三角帆船——带有一个或几个桅杆的小型帆船。不同的单桅三角帆船因船体构造的不同分为很多种类。对船的命名——如繁荣（boum）、百合（sanbuq）、扎鲁克（zaruq）、战舰（baghlah）等，也与拥有独特船首和船尾的单桅三角帆船有关（图32.43）。这些船都有类似的三角帆，尽管帆的数量各不相同。1916年的一份英国报告指出有两种单桅三角帆船：一种是将货物运往更大船只的小型船只，另一种是体型较大的航海船只。", "第32章 L781"]
+    note: ""
+
+  - slug: "yemeni-jewish-metalcraft"
+    type: "term"
+    title: "也门犹太金银工艺"
+    en: "Yemeni Jewish metalcraft"
+    sub_type: "design_concept"
+    sec: "ch32.S16"
+    topic: "ch32-s16-craft"
+    role: "key_term"
+    loc: "第32章 L783"
+    desc: "家族传承的金银首饰与铁工受尊重，技工也在耶路撒冷贝扎雷工作。"
+    trans: {name_original: "Yemeni Jewish metalcraft", name_zh: "也门犹太金银工艺", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "家族传承的金银首饰与铁工受尊重，技工也在耶路撒冷贝扎雷工作。"}
+    tags: [ch32, term]
+    rel:
+      - ["institutions/bezalel-school.md", "associated_institution", "也门的工匠主要是犹太人，他们将自己的手工艺一代代往下传。在该区域，铁匠这个职位最受人尊敬，也门的银器匠和金器匠因为能够制造复杂的首饰和其他手工艺品而被人熟知。在耶路撒冷贝扎雷工艺美术学校工作的金银器匠中，大部分人实际上是来自也门的犹太人。", "第32章 L783"]
+    note: ""
+
+  - slug: "arabian-crafts-oil-transition"
+    type: "term"
+    title: "阿拉伯半岛生活工艺与石油经济"
+    en: "Arabian crafts and oil transition"
+    sub_type: "design_concept"
+    sec: "ch32.S16"
+    topic: "ch32-s16-craft"
+    role: "key_term"
+    loc: "第32章 L790"
+    desc: "造船帆、芦苇垫和游牧用品构成地方工艺，原稿认为油气国家制造业弱于石油产业。"
+    trans: {name_original: "Arabian crafts and oil transition", name_zh: "阿拉伯半岛生活工艺与石油经济", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "造船帆、芦苇垫和游牧用品构成地方工艺，原稿认为油气国家制造业弱于石油产业。"}
+    tags: [ch32, term]
+    note: "L781也门主要以工业为主与相邻农业低工业叙述不合，不采用该概括。"

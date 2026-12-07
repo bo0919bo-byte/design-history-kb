@@ -5,6 +5,7 @@ name_original: "New Zealand and South Seas Exhibition"
 name_zh: "新西兰和南部海域博览会"
 name_original_language: "English"
 translation_status: "confirmed"
+disambiguation: "1889—1890年达尼丁博览会；与1925—1926年同名博览会new-zealand-and-south-seas-exhibition-1925区分。"
 type: event
 primary_domain: world-design-history
 secondary_domains: []

@@ -1,0 +1,642 @@
+  - slug: "commonwealth-design-networks"
+    type: "term"
+    title: "英联邦三国的设计联系"
+    en: "Commonwealth design networks"
+    sub_type: "design_concept"
+    sec: "ch31.S01"
+    topic: "ch31-s01-commonwealth"
+    role: "key_term"
+    loc: "第31章 L5"
+    desc: "加拿大、澳大利亚与新西兰共享英国政治文化与美国商品市场联系，法语加拿大另与法国联系紧密，地理距离造成交流强度差异。"
+    trans: {name_original: "Commonwealth design networks", name_zh: "英联邦三国的设计联系", name_original_language: "English", translation_status: "inferred"}
+    fields: {"国家": "加拿大、澳大利亚、新西兰"}
+    tags: [ch31, term]
+    note: ""
+
+  - slug: "statute-westminster-1931"
+    type: "publication"
+    title: "1931年威斯敏斯特法令"
+    en: "Statute of Westminster"
+    sub_type: "publication"
+    sec: "ch31.S01"
+    topic: "ch31-s01-commonwealth"
+    role: "key_publication"
+    loc: "第31章 L5"
+    desc: "本章作为自治领政治地位变化框架的法规，保留对英王效忠与三国实施时间不同的叙述。"
+    trans: {name_original: "Statute of Westminster", name_zh: "1931年威斯敏斯特法令", name_original_language: "English", translation_status: "inferred"}
+    fields: {"颁布": "1931", "本章记澳大利亚采用": "1942"}
+    tags: [ch31, publication]
+    note: "原文加拿大与新西兰很快通过的概括未当作精确法律史核验。"
+
+  - slug: "henri-bourassa"
+    type: "person"
+    title: "亨利·布拉萨"
+    en: "Henri Bourassa"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-nation-policy"
+    role: "key_person"
+    loc: "第31章 L13"
+    desc: "反对加拿大无条件军事支援英国的法裔民族主义者，1903年成立民族联盟，在法语群体中推动泛加拿大精神。"
+    trans: {name_original: "Henri Bourassa", name_zh: "亨利·布拉萨", name_original_language: "French", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/ligue-nationaliste-canada.md", "creator_of", "由亨利·布拉萨（Henri Bourassa）领导的法国民族主义运动强烈反对与英国合作，想为加拿大争取自主权。1903年，布拉萨成立了民族联盟（Ligue Nationaliste），在讲法语的人群中推动一种“泛加拿大精神”（broad Canadian spirit）。1910年，该运动的成员还创办了一份名为《责任》（Le Devoir）的报纸来拥护其观点。", "第31章 L13"]
+    note: ""
+
+  - slug: "ligue-nationaliste-canada"
+    type: "institution"
+    title: "加拿大民族联盟"
+    en: "Ligue Nationaliste"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-nation-policy"
+    role: "key_institution"
+    loc: "第31章 L13"
+    desc: "1903年布拉萨创办的法裔政治运动，1910年成员创责任报支持自主权观念。"
+    trans: {name_original: "Ligue Nationaliste", name_zh: "加拿大民族联盟", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1903"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/henri-bourassa.md", "created_by", "由亨利·布拉萨（Henri Bourassa）领导的法国民族主义运动强烈反对与英国合作，想为加拿大争取自主权。1903年，布拉萨成立了民族联盟（Ligue Nationaliste），在讲法语的人群中推动一种“泛加拿大精神”（broad Canadian spirit）。1910年，该运动的成员还创办了一份名为《责任》（Le Devoir）的报纸来拥护其观点。", "第31章 L13"]
+      - ["publications/le-devoir.md", "creator_of", "由亨利·布拉萨（Henri Bourassa）领导的法国民族主义运动强烈反对与英国合作，想为加拿大争取自主权。1903年，布拉萨成立了民族联盟（Ligue Nationaliste），在讲法语的人群中推动一种“泛加拿大精神”（broad Canadian spirit）。1910年，该运动的成员还创办了一份名为《责任》（Le Devoir）的报纸来拥护其观点。", "第31章 L13"]
+    note: ""
+
+  - slug: "le-devoir"
+    type: "publication"
+    title: "《责任》"
+    en: "Le Devoir"
+    sub_type: "publication"
+    sec: "ch31.S02"
+    topic: "ch31-s02-nation-policy"
+    role: "key_publication"
+    loc: "第31章 L13"
+    desc: "1910年民族联盟成员创办的法语报纸，宣传加拿大自主及法语民族主义观点。"
+    trans: {name_original: "Le Devoir", name_zh: "责任", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"创刊": "1910"}
+    tags: [ch31, publication]
+    rel:
+      - ["institutions/ligue-nationaliste-canada.md", "created_by", "由亨利·布拉萨（Henri Bourassa）领导的法国民族主义运动强烈反对与英国合作，想为加拿大争取自主权。1903年，布拉萨成立了民族联盟（Ligue Nationaliste），在讲法语的人群中推动一种“泛加拿大精神”（broad Canadian spirit）。1910年，该运动的成员还创办了一份名为《责任》（Le Devoir）的报纸来拥护其观点。", "第31章 L13"]
+    note: ""
+
+  - slug: "canadian-license-manufacturing"
+    type: "term"
+    title: "加拿大专利授权制造文化"
+    en: "Canadian licensed manufacturing"
+    sub_type: "design_concept"
+    sec: "ch31.S02"
+    topic: "ch31-s02-nation-policy"
+    role: "key_term"
+    loc: "第31章 L17"
+    desc: "战时批产能力增长，但多数企业偏好美国专利授权，缺少持续创新与纵向整合；家具与部分消费品多追随国外样式。"
+    trans: {name_original: "Canadian licensed manufacturing", name_zh: "加拿大专利授权制造文化", name_original_language: "English", translation_status: "inferred"}
+    fields: {"集中产业": "纺织、运输、农业设备"}
+    tags: [ch31, term]
+    note: ""
+
+  - slug: "quebec-small-production-policy"
+    type: "term"
+    title: "魁北克手工业与小规模政策"
+    en: "Quebec small-scale production policy"
+    sub_type: "design_concept"
+    sec: "ch31.S02"
+    topic: "ch31-s02-nation-policy"
+    role: "key_term"
+    loc: "第31章 L19"
+    desc: "两战之间强调手工和小生产，使魁北克企业较少与美资子公司或专利体系结合，与英语加拿大形成不同工业路线。"
+    trans: {name_original: "Quebec small-scale production policy", name_zh: "魁北克手工业与小规模政策", name_original_language: "English", translation_status: "inferred"}
+    fields: {"经济取向": "手工业、小规模生产"}
+    tags: [ch31, term]
+    note: ""
+
+  - slug: "andrew-malcolm-furniture"
+    type: "institution"
+    title: "安德鲁·马尔科姆家具公司"
+    en: "Andrew Malcolm Furniture Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-historic-furniture"
+    role: "key_institution"
+    loc: "第31章 L23"
+    desc: "加拿大历史风格家具制造企业，参与以西安大略为主、兼有魁北克厂商的家具产业。"
+    trans: {name_original: "Andrew Malcolm Furniture Company", name_zh: "安德鲁·马尔科姆家具公司", name_original_language: "English", translation_status: "inferred"}
+    fields: {"市场": "传统家具"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "adams-furniture-canada"
+    type: "institution"
+    title: "亚当斯家具公司"
+    en: "Adams Furniture Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-historic-furniture"
+    role: "key_institution"
+    loc: "第31章 L23"
+    desc: "加拿大历史风格家具制造企业，参与以西安大略为主、兼有魁北克厂商的家具产业。"
+    trans: {name_original: "Adams Furniture Company", name_zh: "亚当斯家具公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"市场": "传统家具"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "knechtel-furniture"
+    type: "institution"
+    title: "克内希特尔家具公司"
+    en: "Knechtel Furniture Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-historic-furniture"
+    role: "key_institution"
+    loc: "第31章 L23"
+    desc: "加拿大历史风格家具制造企业，参与以西安大略为主、兼有魁北克厂商的家具产业。"
+    trans: {name_original: "Knechtel Furniture Company", name_zh: "克内希特尔家具公司", name_original_language: "English", translation_status: "inferred"}
+    fields: {"市场": "传统家具"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "jw-kilgour"
+    type: "institution"
+    title: "基尔古尔家具公司"
+    en: "J. W. Kilgour"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-historic-furniture"
+    role: "key_institution"
+    loc: "第31章 L23"
+    desc: "加拿大历史风格家具制造企业，参与以西安大略为主、兼有魁北克厂商的家具产业。"
+    trans: {name_original: "J. W. Kilgour", name_zh: "基尔古尔家具公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"市场": "传统家具"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "globe-furniture-canada"
+    type: "institution"
+    title: "环球家居公司"
+    en: "Globe Furniture Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-institutional-furniture"
+    role: "key_institution"
+    loc: "第31章 L25"
+    desc: "专门为学校和教堂生产家具。"
+    trans: {name_original: "Globe Furniture Company", name_zh: "环球家居公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "imperial-rattan"
+    type: "institution"
+    title: "帝国藤公司"
+    en: "Imperial Rattan Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-institutional-furniture"
+    role: "key_institution"
+    loc: "第31章 L25"
+    desc: "生产以传统样式为主的藤制家具。"
+    trans: {name_original: "Imperial Rattan Company", name_zh: "帝国藤公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "toronto-rattan"
+    type: "institution"
+    title: "多伦多藤制公司"
+    en: "Toronto Rattan Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-institutional-furniture"
+    role: "key_institution"
+    loc: "第31章 L25"
+    desc: "生产藤制家具，也以艺术里德系列探索几何框架和抽象织物的现代气息。"
+    trans: {name_original: "Toronto Rattan Company", name_zh: "多伦多藤制公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "metal-craft-toronto"
+    type: "institution"
+    title: "多伦多金属工艺公司"
+    en: "Metal Craft Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-institutional-furniture"
+    role: "key_institution"
+    loc: "第31章 L25"
+    desc: "为诊所、医院与医生办公室生产钢板钢管桌椅柜，体现机构需求推动早期现代家具。"
+    trans: {name_original: "Metal Craft Company", name_zh: "多伦多金属工艺公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "art-reed-furniture"
+    type: "work"
+    title: "艺术里德藤家具系列"
+    en: "Art-Reed Furniture"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-institutional-furniture"
+    role: "key_work"
+    loc: "第31章 L25"
+    desc: "多伦多藤制公司将藤框、几何形式及彩色抽象图案坐垫结合的现代家具。"
+    trans: {name_original: "Art-Reed Furniture", name_zh: "艺术里德藤家具系列", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"材料": "藤、抽象图案织物"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/toronto-rattan.md", "created_by", "环球家居公司（Globe Furniture Company）专门为学校和教堂的设计家具，帝国藤公司（the Imperial Rattan Company）和多伦多藤制公司（Toronto Rattan Company）从事藤制家具。后者大部分都遵循传统风格的设计，但多伦多藤制公司的艺术里德家具（Art-Reed Furniture）的设计师们却在追求一种现代气息：将藤制框架与几何设计相结合，垫子则覆盖着彩色抽象图案织物。正如历史学家弗吉尼亚·怀特（Virginia Wright）所指出的，加拿大早期的现代家具由金属和模压胶合板制成，是为诸如学校、医院、礼堂和食堂之类的机构而设计制作的。多伦多的金属工艺公司（The Metal Craft Company）是一家为诊所、医院和医生办公室制造金属家具的公司，生产一系列由钢板或钢管制成的桌子、椅子和橱柜。如今我们还可以在午餐柜台和咖啡馆里找到这样的镀铬钢凳，位于多伦多辛普森百货公司（Simpson's Department Store）地下室的那张金属凳子便是一例。", "第31章 L25"]
+    note: ""
+
+  - slug: "standard-tube-canada"
+    type: "institution"
+    title: "加拿大标准管公司"
+    en: "Standard Tube Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-institutional-furniture"
+    role: "key_institution"
+    loc: "第31章 L27"
+    desc: "医院设备制造商，生产以密斯MR20为原型的低价悬臂椅，改用图案织物座背。"
+    trans: {name_original: "Standard Tube Company", name_zh: "加拿大标准管公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"原型": "MR20，1927"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/mies-van-der-rohe.md", "influenced_by", "怀特还指出，加拿大家具倾向于以国外流行或是国外设计师所设计的产品为基础来制造家具。第一把加拿大悬臂椅是由标准管公司（The Standard Tube Company）——一家医院设备制造商生产的。这把椅子是以密斯·凡·德·罗（Mies van der Rohe）1927年设计的MR20管状钢扶手椅为原型的便宜版本。二者的区别在于加拿大的悬臂椅使用带图案的织物取代了原本由帆布或皮革制成的椅垫和靠背。安德鲁·马尔科姆家具公司（Andrew Malcolm Furniture Company）和麦克拉贡家具公司（McLagan Furniture）都推出了木制家具系列，这些家具均来自密歇根州的赫尔曼米勒公司（Herman Miller Company）的设计总监——吉尔伯特·罗德(Gilbert Rohde)的作品。斯奈德（Snyder），安大略省滑铁卢市的一家家具制造商，则委托美国设计师罗素·赖特（Russel Wright）设计了一系列客厅、餐厅和餐桌家具，名为“现代枫木”（Modern Maple）。该系列家具都具有柔和的圆角，并包括带有曲线扶手的一张起居室躺椅和若干扶手椅。这些作品的现代之处在于它们的简朴及其对历史风格的摒弃，却十分舒适，不像密斯或勒·柯布西耶工作室设计的家具那样苛求极简的造型和现代材料的使用。甚至以制作历史风格家具著称的克内希特尔家具公司（Knechtel Furniture Company）也生产了一系列名为“现代主义”的餐厅家具，尽管这些设计是对不同来源的各种元素的模仿拼凑。", "第31章 L27"]
+      - ["works/standard-tube-cantilever-chair.md", "creator_of", "怀特还指出，加拿大家具倾向于以国外流行或是国外设计师所设计的产品为基础来制造家具。第一把加拿大悬臂椅是由标准管公司（The Standard Tube Company）——一家医院设备制造商生产的。这把椅子是以密斯·凡·德·罗（Mies van der Rohe）1927年设计的MR20管状钢扶手椅为原型的便宜版本。二者的区别在于加拿大的悬臂椅使用带图案的织物取代了原本由帆布或皮革制成的椅垫和靠背。安德鲁·马尔科姆家具公司（Andrew Malcolm Furniture Company）和麦克拉贡家具公司（McLagan Furniture）都推出了木制家具系列，这些家具均来自密歇根州的赫尔曼米勒公司（Herman Miller Company）的设计总监——吉尔伯特·罗德(Gilbert Rohde)的作品。斯奈德（Snyder），安大略省滑铁卢市的一家家具制造商，则委托美国设计师罗素·赖特（Russel Wright）设计了一系列客厅、餐厅和餐桌家具，名为“现代枫木”（Modern Maple）。该系列家具都具有柔和的圆角，并包括带有曲线扶手的一张起居室躺椅和若干扶手椅。这些作品的现代之处在于它们的简朴及其对历史风格的摒弃，却十分舒适，不像密斯或勒·柯布西耶工作室设计的家具那样苛求极简的造型和现代材料的使用。甚至以制作历史风格家具著称的克内希特尔家具公司（Knechtel Furniture Company）也生产了一系列名为“现代主义”的餐厅家具，尽管这些设计是对不同来源的各种元素的模仿拼凑。", "第31章 L27"]
+    note: ""
+
+  - slug: "standard-tube-cantilever-chair"
+    type: "work"
+    title: "标准管悬臂椅"
+    en: "Standard Tube cantilever chair"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-institutional-furniture"
+    role: "key_work"
+    loc: "第31章 L27"
+    desc: "以密斯钢管扶手椅为原型，用图案织物替代帆布或皮革，以低价将现代结构引入加拿大市场。"
+    trans: {name_original: "Standard Tube cantilever chair", name_zh: "标准管悬臂椅", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/standard-tube-canada.md", "created_by", "怀特还指出，加拿大家具倾向于以国外流行或是国外设计师所设计的产品为基础来制造家具。第一把加拿大悬臂椅是由标准管公司（The Standard Tube Company）——一家医院设备制造商生产的。这把椅子是以密斯·凡·德·罗（Mies van der Rohe）1927年设计的MR20管状钢扶手椅为原型的便宜版本。二者的区别在于加拿大的悬臂椅使用带图案的织物取代了原本由帆布或皮革制成的椅垫和靠背。安德鲁·马尔科姆家具公司（Andrew Malcolm Furniture Company）和麦克拉贡家具公司（McLagan Furniture）都推出了木制家具系列，这些家具均来自密歇根州的赫尔曼米勒公司（Herman Miller Company）的设计总监——吉尔伯特·罗德(Gilbert Rohde)的作品。斯奈德（Snyder），安大略省滑铁卢市的一家家具制造商，则委托美国设计师罗素·赖特（Russel Wright）设计了一系列客厅、餐厅和餐桌家具，名为“现代枫木”（Modern Maple）。该系列家具都具有柔和的圆角，并包括带有曲线扶手的一张起居室躺椅和若干扶手椅。这些作品的现代之处在于它们的简朴及其对历史风格的摒弃，却十分舒适，不像密斯或勒·柯布西耶工作室设计的家具那样苛求极简的造型和现代材料的使用。甚至以制作历史风格家具著称的克内希特尔家具公司（Knechtel Furniture Company）也生产了一系列名为“现代主义”的餐厅家具，尽管这些设计是对不同来源的各种元素的模仿拼凑。", "第31章 L27"]
+      - ["persons/mies-van-der-rohe.md", "influenced_by", "怀特还指出，加拿大家具倾向于以国外流行或是国外设计师所设计的产品为基础来制造家具。第一把加拿大悬臂椅是由标准管公司（The Standard Tube Company）——一家医院设备制造商生产的。这把椅子是以密斯·凡·德·罗（Mies van der Rohe）1927年设计的MR20管状钢扶手椅为原型的便宜版本。二者的区别在于加拿大的悬臂椅使用带图案的织物取代了原本由帆布或皮革制成的椅垫和靠背。安德鲁·马尔科姆家具公司（Andrew Malcolm Furniture Company）和麦克拉贡家具公司（McLagan Furniture）都推出了木制家具系列，这些家具均来自密歇根州的赫尔曼米勒公司（Herman Miller Company）的设计总监——吉尔伯特·罗德(Gilbert Rohde)的作品。斯奈德（Snyder），安大略省滑铁卢市的一家家具制造商，则委托美国设计师罗素·赖特（Russel Wright）设计了一系列客厅、餐厅和餐桌家具，名为“现代枫木”（Modern Maple）。该系列家具都具有柔和的圆角，并包括带有曲线扶手的一张起居室躺椅和若干扶手椅。这些作品的现代之处在于它们的简朴及其对历史风格的摒弃，却十分舒适，不像密斯或勒·柯布西耶工作室设计的家具那样苛求极简的造型和现代材料的使用。甚至以制作历史风格家具著称的克内希特尔家具公司（Knechtel Furniture Company）也生产了一系列名为“现代主义”的餐厅家具，尽管这些设计是对不同来源的各种元素的模仿拼凑。", "第31章 L27"]
+    note: ""
+
+  - slug: "mclagan-furniture"
+    type: "institution"
+    title: "麦克拉贡家具公司"
+    en: "McLagan Furniture"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-institutional-furniture"
+    role: "key_institution"
+    loc: "第31章 L27"
+    desc: "推出基于罗德设计的木制家具系列，显示加拿大厂商通过国外设计资源吸收现代样式。"
+    trans: {name_original: "McLagan Furniture", name_zh: "麦克拉贡家具公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/gilbert-rohde.md", "associated_person", "怀特还指出，加拿大家具倾向于以国外流行或是国外设计师所设计的产品为基础来制造家具。第一把加拿大悬臂椅是由标准管公司（The Standard Tube Company）——一家医院设备制造商生产的。这把椅子是以密斯·凡·德·罗（Mies van der Rohe）1927年设计的MR20管状钢扶手椅为原型的便宜版本。二者的区别在于加拿大的悬臂椅使用带图案的织物取代了原本由帆布或皮革制成的椅垫和靠背。安德鲁·马尔科姆家具公司（Andrew Malcolm Furniture Company）和麦克拉贡家具公司（McLagan Furniture）都推出了木制家具系列，这些家具均来自密歇根州的赫尔曼米勒公司（Herman Miller Company）的设计总监——吉尔伯特·罗德(Gilbert Rohde)的作品。斯奈德（Snyder），安大略省滑铁卢市的一家家具制造商，则委托美国设计师罗素·赖特（Russel Wright）设计了一系列客厅、餐厅和餐桌家具，名为“现代枫木”（Modern Maple）。该系列家具都具有柔和的圆角，并包括带有曲线扶手的一张起居室躺椅和若干扶手椅。这些作品的现代之处在于它们的简朴及其对历史风格的摒弃，却十分舒适，不像密斯或勒·柯布西耶工作室设计的家具那样苛求极简的造型和现代材料的使用。甚至以制作历史风格家具著称的克内希特尔家具公司（Knechtel Furniture Company）也生产了一系列名为“现代主义”的餐厅家具，尽管这些设计是对不同来源的各种元素的模仿拼凑。", "第31章 L27"]
+    note: ""
+
+  - slug: "snyder-furniture"
+    type: "institution"
+    title: "斯奈德家具公司"
+    en: "Snyder"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-institutional-furniture"
+    role: "key_institution"
+    loc: "第31章 L27"
+    desc: "安大略滑铁卢家具制造商，委托罗素·赖特设计现代枫木系列。"
+    trans: {name_original: "Snyder", name_zh: "斯奈德家具公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"地点": "Waterloo, Ontario"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/russel-wright.md", "commissioner_of", "怀特还指出，加拿大家具倾向于以国外流行或是国外设计师所设计的产品为基础来制造家具。第一把加拿大悬臂椅是由标准管公司（The Standard Tube Company）——一家医院设备制造商生产的。这把椅子是以密斯·凡·德·罗（Mies van der Rohe）1927年设计的MR20管状钢扶手椅为原型的便宜版本。二者的区别在于加拿大的悬臂椅使用带图案的织物取代了原本由帆布或皮革制成的椅垫和靠背。安德鲁·马尔科姆家具公司（Andrew Malcolm Furniture Company）和麦克拉贡家具公司（McLagan Furniture）都推出了木制家具系列，这些家具均来自密歇根州的赫尔曼米勒公司（Herman Miller Company）的设计总监——吉尔伯特·罗德(Gilbert Rohde)的作品。斯奈德（Snyder），安大略省滑铁卢市的一家家具制造商，则委托美国设计师罗素·赖特（Russel Wright）设计了一系列客厅、餐厅和餐桌家具，名为“现代枫木”（Modern Maple）。该系列家具都具有柔和的圆角，并包括带有曲线扶手的一张起居室躺椅和若干扶手椅。这些作品的现代之处在于它们的简朴及其对历史风格的摒弃，却十分舒适，不像密斯或勒·柯布西耶工作室设计的家具那样苛求极简的造型和现代材料的使用。甚至以制作历史风格家具著称的克内希特尔家具公司（Knechtel Furniture Company）也生产了一系列名为“现代主义”的餐厅家具，尽管这些设计是对不同来源的各种元素的模仿拼凑。", "第31章 L27"]
+    note: ""
+
+  - slug: "modern-maple"
+    type: "work"
+    title: "现代枫木家具系列"
+    en: "Modern Maple"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-institutional-furniture"
+    role: "key_work"
+    loc: "第31章 L27"
+    desc: "赖特为斯奈德设计，柔和圆角、曲线扶手与简朴木制形态结合舒适性，覆盖客厅与餐厅。"
+    trans: {name_original: "Modern Maple", name_zh: "现代枫木家具系列", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, work]
+    rel:
+      - ["persons/russel-wright.md", "created_by", "怀特还指出，加拿大家具倾向于以国外流行或是国外设计师所设计的产品为基础来制造家具。第一把加拿大悬臂椅是由标准管公司（The Standard Tube Company）——一家医院设备制造商生产的。这把椅子是以密斯·凡·德·罗（Mies van der Rohe）1927年设计的MR20管状钢扶手椅为原型的便宜版本。二者的区别在于加拿大的悬臂椅使用带图案的织物取代了原本由帆布或皮革制成的椅垫和靠背。安德鲁·马尔科姆家具公司（Andrew Malcolm Furniture Company）和麦克拉贡家具公司（McLagan Furniture）都推出了木制家具系列，这些家具均来自密歇根州的赫尔曼米勒公司（Herman Miller Company）的设计总监——吉尔伯特·罗德(Gilbert Rohde)的作品。斯奈德（Snyder），安大略省滑铁卢市的一家家具制造商，则委托美国设计师罗素·赖特（Russel Wright）设计了一系列客厅、餐厅和餐桌家具，名为“现代枫木”（Modern Maple）。该系列家具都具有柔和的圆角，并包括带有曲线扶手的一张起居室躺椅和若干扶手椅。这些作品的现代之处在于它们的简朴及其对历史风格的摒弃，却十分舒适，不像密斯或勒·柯布西耶工作室设计的家具那样苛求极简的造型和现代材料的使用。甚至以制作历史风格家具著称的克内希特尔家具公司（Knechtel Furniture Company）也生产了一系列名为“现代主义”的餐厅家具，尽管这些设计是对不同来源的各种元素的模仿拼凑。", "第31章 L27"]
+      - ["institutions/snyder-furniture.md", "commissioned_by", "怀特还指出，加拿大家具倾向于以国外流行或是国外设计师所设计的产品为基础来制造家具。第一把加拿大悬臂椅是由标准管公司（The Standard Tube Company）——一家医院设备制造商生产的。这把椅子是以密斯·凡·德·罗（Mies van der Rohe）1927年设计的MR20管状钢扶手椅为原型的便宜版本。二者的区别在于加拿大的悬臂椅使用带图案的织物取代了原本由帆布或皮革制成的椅垫和靠背。安德鲁·马尔科姆家具公司（Andrew Malcolm Furniture Company）和麦克拉贡家具公司（McLagan Furniture）都推出了木制家具系列，这些家具均来自密歇根州的赫尔曼米勒公司（Herman Miller Company）的设计总监——吉尔伯特·罗德(Gilbert Rohde)的作品。斯奈德（Snyder），安大略省滑铁卢市的一家家具制造商，则委托美国设计师罗素·赖特（Russel Wright）设计了一系列客厅、餐厅和餐桌家具，名为“现代枫木”（Modern Maple）。该系列家具都具有柔和的圆角，并包括带有曲线扶手的一张起居室躺椅和若干扶手椅。这些作品的现代之处在于它们的简朴及其对历史风格的摒弃，却十分舒适，不像密斯或勒·柯布西耶工作室设计的家具那样苛求极简的造型和现代材料的使用。甚至以制作历史风格家具著称的克内希特尔家具公司（Knechtel Furniture Company）也生产了一系列名为“现代主义”的餐厅家具，尽管这些设计是对不同来源的各种元素的模仿拼凑。", "第31章 L27"]
+    note: ""
+
+  - slug: "metalsmiths-canada"
+    type: "institution"
+    title: "金工有限公司"
+    en: "Metalsmiths Co. Ltd"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-noxon"
+    role: "key_institution"
+    loc: "第31章 L29"
+    desc: "1920年代中期起在多伦多定制家庭金工，产品从家具、栏杆、壁炉配件到植物架，董事诺克森兼作设计。"
+    trans: {name_original: "Metalsmiths Co. Ltd", name_zh: "金工有限公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"范围": "家具与建筑金工"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/kenneth-noxon.md", "operated_by", "从20世纪20年代中期开始，多伦多的一家小公司——金工有限公司（Metalsmiths Co. Ltd）也开始生产现代家具。该公司的董事长肯尼思·诺克森（Kenneth Noxon, 1900—1979）是一名建筑师。金工有限公司是一家专业从事家庭定制金属制品的企业，它不仅生产家具，还制造门廊和室内楼梯栏杆、火炉栏、壁炉柴架、植物架和许多其他物件。诺克森（Noxon）的家具风格多变。例如，涂漆的铸铁框架上也许会有现代或历史的图案，又或许是完全通过幻想而来的图案。椅子可以完全采用铁制成，也可以采用可承托坐垫的铁框架。除了铸铁，诺克森还运用藤和玻璃来创作。他曾一度经营自己的零售店，在那里可以购买或订购家具。", "第31章 L29"]
+    note: ""
+
+  - slug: "kenneth-noxon"
+    type: "person"
+    title: "肯尼思·诺克森"
+    en: "Kenneth Noxon"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-noxon"
+    role: "key_person"
+    loc: "第31章 L29"
+    desc: "建筑师与金工公司负责人，灵活使用铸铁、藤和玻璃，混合现代、历史和幻想纹样，并经营零售订购渠道。"
+    trans: {name_original: "Kenneth Noxon", name_zh: "肯尼思·诺克森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1900–1979"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/metalsmiths-canada.md", "operates", "从20世纪20年代中期开始，多伦多的一家小公司——金工有限公司（Metalsmiths Co. Ltd）也开始生产现代家具。该公司的董事长肯尼思·诺克森（Kenneth Noxon, 1900—1979）是一名建筑师。金工有限公司是一家专业从事家庭定制金属制品的企业，它不仅生产家具，还制造门廊和室内楼梯栏杆、火炉栏、壁炉柴架、植物架和许多其他物件。诺克森（Noxon）的家具风格多变。例如，涂漆的铸铁框架上也许会有现代或历史的图案，又或许是完全通过幻想而来的图案。椅子可以完全采用铁制成，也可以采用可承托坐垫的铁框架。除了铸铁，诺克森还运用藤和玻璃来创作。他曾一度经营自己的零售店，在那里可以购买或订购家具。", "第31章 L29"]
+    note: ""
+
+  - slug: "eaton-canada"
+    type: "institution"
+    title: "伊顿百货公司"
+    en: "T. Eaton Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-retail-modern"
+    role: "key_institution"
+    loc: "第31章 L31"
+    desc: "多伦多与蒙特利尔百货企业，通过橱窗、巴黎采购、原创室内设计和现代风格部门塑造家具消费品位。"
+    trans: {name_original: "T. Eaton Company", name_zh: "伊顿百货公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"实践": "采购、仿制、进口、室内委托"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/rene-cera.md", "associated_person", "大型百货商店，尤其是位于多伦多的伊顿公司（Eaton's）和辛普森公司，对塑造大众对家具的品位方面有着很大的影响。与巴黎的同行一样，它们通过橱窗展示来推广新风格，偶尔也会委托外界设计师设计原创作品。1925年，在巴黎艺术装饰博览会（Exposition des Arts Décoratifs）期间或是博览会后不久，T. 伊顿公司（T. Eaton Company）、伊顿公司的业主们和其他零售商纷纷在巴黎购买了法国现代艺术（art moderne）风格的家具与家装配件。这些公司要么直接售卖这些产品，要么仿制，同时还从密歇根州大急流城的工厂进口所谓的“法国”现代（moderne）风格家具。伊顿公司聘请了一位法国建筑师——勒内·塞拉（René Cera, 1895—1992）来为他们的门店进行家具设计与室内设计，同时也为他们的客户提供家居室内装潢。门店位于蒙特利尔，这是一座设计风格与法国相近，而风格趋势又超越了加拿大的城市。1928年，T. 伊顿公司也聘请了一位法国装饰师，毕业于巴黎艺术学院（École des Beaux Arts）的珍妮特·梅尼耶（Jeannette Meunier，生卒不详）。她广泛关注现代家具装饰风格，而不局限于法国风格的家具。随后，她创立了一个新的现代风格部门（l'Intérieur Moderne），展示当地和进口的家具、面料、壁纸和配件。1937年，位于蒙特利尔的伊顿公司引进了瑞典现代（Swedish Modern）风格和美国风格的小部分家具。", "第31章 L31"]
+      - ["persons/jeannette-meunier.md", "associated_person", "大型百货商店，尤其是位于多伦多的伊顿公司（Eaton's）和辛普森公司，对塑造大众对家具的品位方面有着很大的影响。与巴黎的同行一样，它们通过橱窗展示来推广新风格，偶尔也会委托外界设计师设计原创作品。1925年，在巴黎艺术装饰博览会（Exposition des Arts Décoratifs）期间或是博览会后不久，T. 伊顿公司（T. Eaton Company）、伊顿公司的业主们和其他零售商纷纷在巴黎购买了法国现代艺术（art moderne）风格的家具与家装配件。这些公司要么直接售卖这些产品，要么仿制，同时还从密歇根州大急流城的工厂进口所谓的“法国”现代（moderne）风格家具。伊顿公司聘请了一位法国建筑师——勒内·塞拉（René Cera, 1895—1992）来为他们的门店进行家具设计与室内设计，同时也为他们的客户提供家居室内装潢。门店位于蒙特利尔，这是一座设计风格与法国相近，而风格趋势又超越了加拿大的城市。1928年，T. 伊顿公司也聘请了一位法国装饰师，毕业于巴黎艺术学院（École des Beaux Arts）的珍妮特·梅尼耶（Jeannette Meunier，生卒不详）。她广泛关注现代家具装饰风格，而不局限于法国风格的家具。随后，她创立了一个新的现代风格部门（l'Intérieur Moderne），展示当地和进口的家具、面料、壁纸和配件。1937年，位于蒙特利尔的伊顿公司引进了瑞典现代（Swedish Modern）风格和美国风格的小部分家具。", "第31章 L31"]
+    note: ""
+
+  - slug: "simpsons-canada"
+    type: "institution"
+    title: "加拿大辛普森百货"
+    en: "Simpson's Department Store"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-retail-modern"
+    role: "key_institution"
+    loc: "第31章 L31"
+    desc: "与伊顿共同通过橱窗及家具销售影响加拿大现代生活品位的百货企业。"
+    trans: {name_original: "Simpson's Department Store", name_zh: "加拿大辛普森百货", name_original_language: "English", translation_status: "inferred"}
+    fields: {"区别": "非伦敦Simpson百货"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "rene-cera"
+    type: "person"
+    title: "勒内·塞拉"
+    en: "René Cera"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-retail-modern"
+    role: "key_person"
+    loc: "第31章 L31"
+    desc: "法国建筑师，受伊顿聘用为门店及客户设计家具和现代室内，连接法式装饰与蒙特利尔市场。"
+    trans: {name_original: "René Cera", name_zh: "勒内·塞拉", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1895–1992"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/eaton-canada.md", "associated_institution", "大型百货商店，尤其是位于多伦多的伊顿公司（Eaton's）和辛普森公司，对塑造大众对家具的品位方面有着很大的影响。与巴黎的同行一样，它们通过橱窗展示来推广新风格，偶尔也会委托外界设计师设计原创作品。1925年，在巴黎艺术装饰博览会（Exposition des Arts Décoratifs）期间或是博览会后不久，T. 伊顿公司（T. Eaton Company）、伊顿公司的业主们和其他零售商纷纷在巴黎购买了法国现代艺术（art moderne）风格的家具与家装配件。这些公司要么直接售卖这些产品，要么仿制，同时还从密歇根州大急流城的工厂进口所谓的“法国”现代（moderne）风格家具。伊顿公司聘请了一位法国建筑师——勒内·塞拉（René Cera, 1895—1992）来为他们的门店进行家具设计与室内设计，同时也为他们的客户提供家居室内装潢。门店位于蒙特利尔，这是一座设计风格与法国相近，而风格趋势又超越了加拿大的城市。1928年，T. 伊顿公司也聘请了一位法国装饰师，毕业于巴黎艺术学院（École des Beaux Arts）的珍妮特·梅尼耶（Jeannette Meunier，生卒不详）。她广泛关注现代家具装饰风格，而不局限于法国风格的家具。随后，她创立了一个新的现代风格部门（l'Intérieur Moderne），展示当地和进口的家具、面料、壁纸和配件。1937年，位于蒙特利尔的伊顿公司引进了瑞典现代（Swedish Modern）风格和美国风格的小部分家具。", "第31章 L31"]
+    note: ""
+
+  - slug: "jeannette-meunier"
+    type: "person"
+    title: "珍妮特·梅尼耶"
+    en: "Jeannette Meunier"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-retail-modern"
+    role: "key_person"
+    loc: "第31章 L31"
+    desc: "1928年受聘伊顿的巴黎美院毕业装饰师，建立现代室内部门，展示本地与进口的多种现代家具配件。"
+    trans: {name_original: "Jeannette Meunier", name_zh: "珍妮特·梅尼耶", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/eaton-canada.md", "associated_institution", "大型百货商店，尤其是位于多伦多的伊顿公司（Eaton's）和辛普森公司，对塑造大众对家具的品位方面有着很大的影响。与巴黎的同行一样，它们通过橱窗展示来推广新风格，偶尔也会委托外界设计师设计原创作品。1925年，在巴黎艺术装饰博览会（Exposition des Arts Décoratifs）期间或是博览会后不久，T. 伊顿公司（T. Eaton Company）、伊顿公司的业主们和其他零售商纷纷在巴黎购买了法国现代艺术（art moderne）风格的家具与家装配件。这些公司要么直接售卖这些产品，要么仿制，同时还从密歇根州大急流城的工厂进口所谓的“法国”现代（moderne）风格家具。伊顿公司聘请了一位法国建筑师——勒内·塞拉（René Cera, 1895—1992）来为他们的门店进行家具设计与室内设计，同时也为他们的客户提供家居室内装潢。门店位于蒙特利尔，这是一座设计风格与法国相近，而风格趋势又超越了加拿大的城市。1928年，T. 伊顿公司也聘请了一位法国装饰师，毕业于巴黎艺术学院（École des Beaux Arts）的珍妮特·梅尼耶（Jeannette Meunier，生卒不详）。她广泛关注现代家具装饰风格，而不局限于法国风格的家具。随后，她创立了一个新的现代风格部门（l'Intérieur Moderne），展示当地和进口的家具、面料、壁纸和配件。1937年，位于蒙特利尔的伊顿公司引进了瑞典现代（Swedish Modern）风格和美国风格的小部分家具。", "第31章 L31"]
+      - ["institutions/interieur-moderne-eaton.md", "creator_of", "大型百货商店，尤其是位于多伦多的伊顿公司（Eaton's）和辛普森公司，对塑造大众对家具的品位方面有着很大的影响。与巴黎的同行一样，它们通过橱窗展示来推广新风格，偶尔也会委托外界设计师设计原创作品。1925年，在巴黎艺术装饰博览会（Exposition des Arts Décoratifs）期间或是博览会后不久，T. 伊顿公司（T. Eaton Company）、伊顿公司的业主们和其他零售商纷纷在巴黎购买了法国现代艺术（art moderne）风格的家具与家装配件。这些公司要么直接售卖这些产品，要么仿制，同时还从密歇根州大急流城的工厂进口所谓的“法国”现代（moderne）风格家具。伊顿公司聘请了一位法国建筑师——勒内·塞拉（René Cera, 1895—1992）来为他们的门店进行家具设计与室内设计，同时也为他们的客户提供家居室内装潢。门店位于蒙特利尔，这是一座设计风格与法国相近，而风格趋势又超越了加拿大的城市。1928年，T. 伊顿公司也聘请了一位法国装饰师，毕业于巴黎艺术学院（École des Beaux Arts）的珍妮特·梅尼耶（Jeannette Meunier，生卒不详）。她广泛关注现代家具装饰风格，而不局限于法国风格的家具。随后，她创立了一个新的现代风格部门（l'Intérieur Moderne），展示当地和进口的家具、面料、壁纸和配件。1937年，位于蒙特利尔的伊顿公司引进了瑞典现代（Swedish Modern）风格和美国风格的小部分家具。", "第31章 L31"]
+    note: ""
+
+  - slug: "interieur-moderne-eaton"
+    type: "institution"
+    title: "伊顿现代室内部门"
+    en: "l'Intérieur Moderne"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-retail-modern"
+    role: "key_institution"
+    loc: "第31章 L31"
+    desc: "梅尼耶创办的现代风格零售部门，整合本地与进口家具、面料、墙纸和配件。"
+    trans: {name_original: "l'Intérieur Moderne", name_zh: "伊顿现代室内部门", name_original_language: "French", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["institutions/eaton-canada.md", "part_of", "大型百货商店，尤其是位于多伦多的伊顿公司（Eaton's）和辛普森公司，对塑造大众对家具的品位方面有着很大的影响。与巴黎的同行一样，它们通过橱窗展示来推广新风格，偶尔也会委托外界设计师设计原创作品。1925年，在巴黎艺术装饰博览会（Exposition des Arts Décoratifs）期间或是博览会后不久，T. 伊顿公司（T. Eaton Company）、伊顿公司的业主们和其他零售商纷纷在巴黎购买了法国现代艺术（art moderne）风格的家具与家装配件。这些公司要么直接售卖这些产品，要么仿制，同时还从密歇根州大急流城的工厂进口所谓的“法国”现代（moderne）风格家具。伊顿公司聘请了一位法国建筑师——勒内·塞拉（René Cera, 1895—1992）来为他们的门店进行家具设计与室内设计，同时也为他们的客户提供家居室内装潢。门店位于蒙特利尔，这是一座设计风格与法国相近，而风格趋势又超越了加拿大的城市。1928年，T. 伊顿公司也聘请了一位法国装饰师，毕业于巴黎艺术学院（École des Beaux Arts）的珍妮特·梅尼耶（Jeannette Meunier，生卒不详）。她广泛关注现代家具装饰风格，而不局限于法国风格的家具。随后，她创立了一个新的现代风格部门（l'Intérieur Moderne），展示当地和进口的家具、面料、壁纸和配件。1937年，位于蒙特利尔的伊顿公司引进了瑞典现代（Swedish Modern）风格和美国风格的小部分家具。", "第31章 L31"]
+      - ["persons/jeannette-meunier.md", "created_by", "大型百货商店，尤其是位于多伦多的伊顿公司（Eaton's）和辛普森公司，对塑造大众对家具的品位方面有着很大的影响。与巴黎的同行一样，它们通过橱窗展示来推广新风格，偶尔也会委托外界设计师设计原创作品。1925年，在巴黎艺术装饰博览会（Exposition des Arts Décoratifs）期间或是博览会后不久，T. 伊顿公司（T. Eaton Company）、伊顿公司的业主们和其他零售商纷纷在巴黎购买了法国现代艺术（art moderne）风格的家具与家装配件。这些公司要么直接售卖这些产品，要么仿制，同时还从密歇根州大急流城的工厂进口所谓的“法国”现代（moderne）风格家具。伊顿公司聘请了一位法国建筑师——勒内·塞拉（René Cera, 1895—1992）来为他们的门店进行家具设计与室内设计，同时也为他们的客户提供家居室内装潢。门店位于蒙特利尔，这是一座设计风格与法国相近，而风格趋势又超越了加拿大的城市。1928年，T. 伊顿公司也聘请了一位法国装饰师，毕业于巴黎艺术学院（École des Beaux Arts）的珍妮特·梅尼耶（Jeannette Meunier，生卒不详）。她广泛关注现代家具装饰风格，而不局限于法国风格的家具。随后，她创立了一个新的现代风格部门（l'Intérieur Moderne），展示当地和进口的家具、面料、壁纸和配件。1937年，位于蒙特利尔的伊顿公司引进了瑞典现代（Swedish Modern）风格和美国风格的小部分家具。", "第31章 L31"]
+    note: ""
+
+  - slug: "ted-rogers"
+    type: "person"
+    title: "泰德·罗杰斯"
+    en: "Ted Rogers"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-radio-industry"
+    role: "key_person"
+    loc: "第31章 L33"
+    desc: "加拿大无线电发明与经营者，以家用交流电运行收音机，1927年获交流管专利，形成无电池接收装置市场。"
+    trans: {name_original: "Ted Rogers", name_zh: "泰德·罗杰斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1900–1939"}
+    tags: [ch31, person]
+    rel:
+      - ["works/rogers-batteryless-radio.md", "creator_of", "加拿大也有蓬勃发展的收音机产业，在20世纪20年代，许多制造商都参与其中。早期的收音机依靠电池，但泰德·罗杰斯（Ted Rogers, 1900—1939）发明了可以在家用电流下运行的收音机，取得了重大突破。随后，罗杰斯无电池收音机接收装置（Rogers Batteryless Radio Receiving Sets）拥有了加拿大收音机市场上的极大份额。早期用电池的收音机基本上都是一个前方带有表盘的抛光木箱，但在1927年罗杰斯获得了交流管（AC tube）专利后，他开始销售一种落地收音机，它由胡桃木制成，接收机则收纳在一个由四条弯腿支撑的盒子里。", "第31章 L33"]
+    note: ""
+
+  - slug: "rogers-batteryless-radio"
+    type: "work"
+    title: "罗杰斯无电池收音机"
+    en: "Rogers Batteryless Radio Receiving Sets"
+    sub_type: "design_work"
+    sec: "ch31.S02"
+    topic: "ch31-s02-radio-industry"
+    role: "key_work"
+    loc: "第31章 L33"
+    desc: "可用家庭电流的接收装置，1927年后落地胡桃木款把机芯置于四弯腿箱体，技术突破仍配传统家具样式。"
+    trans: {name_original: "Rogers Batteryless Radio Receiving Sets", name_zh: "罗杰斯无电池收音机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"突破": "家用电流、交流管"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/ted-rogers.md", "created_by", "加拿大也有蓬勃发展的收音机产业，在20世纪20年代，许多制造商都参与其中。早期的收音机依靠电池，但泰德·罗杰斯（Ted Rogers, 1900—1939）发明了可以在家用电流下运行的收音机，取得了重大突破。随后，罗杰斯无电池收音机接收装置（Rogers Batteryless Radio Receiving Sets）拥有了加拿大收音机市场上的极大份额。早期用电池的收音机基本上都是一个前方带有表盘的抛光木箱，但在1927年罗杰斯获得了交流管（AC tube）专利后，他开始销售一种落地收音机，它由胡桃木制成，接收机则收纳在一个由四条弯腿支撑的盒子里。", "第31章 L33"]
+    note: ""
+
+  - slug: "canadian-product-selection-sales-led"
+    type: "procedure"
+    title: "加拿大销售部门主导产品选择"
+    en: "Sales-led Canadian product selection"
+    sub_type: "design_procedure"
+    sec: "ch31.S02"
+    topic: "ch31-s02-profession-exhibition"
+    role: "key_procedure"
+    loc: "第31章 L35"
+    desc: "厂商由销售经理咨询商店买家、观察竞品并确定产品线，专业工业设计师尚未普遍进入消费品生产。"
+    trans: {name_original: "Sales-led Canadian product selection", name_zh: "加拿大销售部门主导产品选择", name_original_language: "English", translation_status: "inferred"}
+    fields: {"机制": "销售经理—买家—竞争品观察"}
+    tags: [ch31, procedure]
+    note: ""
+
+  - slug: "royal-canadian-academy-arts"
+    type: "institution"
+    title: "加拿大皇家艺术学院"
+    en: "Royal Canadian Academy of Arts"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-profession-exhibition"
+    role: "key_institution"
+    loc: "第31章 L37"
+    desc: "1938年主办加拿大工业艺术展，希望吸引艺术家参与制造并提高公众质量需求。"
+    trans: {name_original: "Royal Canadian Academy of Arts", name_zh: "加拿大皇家艺术学院", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["events/canadian-industrial-arts-1938.md", "host_of", "1938年，加拿大皇家艺术学院（The Royal Canadian Academy of Arts）在安大略省的美术馆举办了加拿大工业艺术展（Canadian Industrial Arts），他们想通过此次展览来推广工业设计。举办展览的目的之一是吸引加拿大艺术家根据其自身对美的敏感度来进行设计制造，而另一个目的则是唤起公众对加拿大产品更高设计质量的需求。然而，由于展览是由家具、餐具、包装和一些没有提供任何原创设计依据的家电组成，所以此次展览并非激动人心。1942年，新加拿大艺术家联合会(Federation of Canadian Artists)成立，并将工业工艺品纳入其中，使得工业设计又向前迈进了一步。", "第31章 L37"]
+    note: ""
+
+  - slug: "canadian-industrial-arts-1938"
+    type: "event"
+    title: "加拿大工业艺术展"
+    en: "Canadian Industrial Arts"
+    sub_type: "historical_event"
+    sec: "ch31.S02"
+    topic: "ch31-s02-profession-exhibition"
+    role: "key_event"
+    loc: "第31章 L37"
+    desc: "1938年安大略美术馆展览，推广工业设计但展品仍主要为家具餐具包装及缺少原创依据的家电。"
+    trans: {name_original: "Canadian Industrial Arts", name_zh: "加拿大工业艺术展", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1938"}
+    tags: [ch31, event]
+    rel:
+      - ["institutions/royal-canadian-academy-arts.md", "hosted_by", "1938年，加拿大皇家艺术学院（The Royal Canadian Academy of Arts）在安大略省的美术馆举办了加拿大工业艺术展（Canadian Industrial Arts），他们想通过此次展览来推广工业设计。举办展览的目的之一是吸引加拿大艺术家根据其自身对美的敏感度来进行设计制造，而另一个目的则是唤起公众对加拿大产品更高设计质量的需求。然而，由于展览是由家具、餐具、包装和一些没有提供任何原创设计依据的家电组成，所以此次展览并非激动人心。1942年，新加拿大艺术家联合会(Federation of Canadian Artists)成立，并将工业工艺品纳入其中，使得工业设计又向前迈进了一步。", "第31章 L37"]
+    note: ""
+
+  - slug: "federation-canadian-artists"
+    type: "institution"
+    title: "加拿大艺术家联合会"
+    en: "Federation of Canadian Artists"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-profession-exhibition"
+    role: "key_institution"
+    loc: "第31章 L37"
+    desc: "1942年成立并将工业工艺品纳入范围的艺术组织，推动工业设计受到关注。"
+    trans: {name_original: "Federation of Canadian Artists", name_zh: "加拿大艺术家联合会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1942"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "jean-marie-gauvreau"
+    type: "person"
+    title: "让·马利·高夫雷"
+    en: "Jean-Marie Gauvreau"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-gauvreau"
+    role: "key_person"
+    loc: "第31章 L43"
+    desc: "魁北克家具室内设计师与教育组织者，1929年未来室内批评当地装饰艺术，后以法国训练、本地木材及小型工艺企业推动经济文化复兴。"
+    trans: {name_original: "Jean-Marie Gauvreau", name_zh: "让·马利·高夫雷", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1903–1970"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/nos-interieurs-demain.md", "author_of", "在 1929 那年出版的一本开创性的著作《未来室内》（Nos Intérieurs de Demain）中，魁北克的家居室内设计师让·马利·高夫雷（Jean-Marie Gauvreau, 1903—1970）表达了他对魁北克装饰艺术的不满。1922 年，高夫雷毕业于蒙特利尔技术学校（Montreal's École Technique），该校建立于 1910 年至 1911 年间。这所学校最初专门培训木工、电工、铁工和冶炼，后来又加入了细木家具制造。", "第31章 L43"]
+      - ["institutions/montreal-ecole-technique.md", "associated_institution", "在 1929 那年出版的一本开创性的著作《未来室内》（Nos Intérieurs de Demain）中，魁北克的家居室内设计师让·马利·高夫雷（Jean-Marie Gauvreau, 1903—1970）表达了他对魁北克装饰艺术的不满。1922 年，高夫雷毕业于蒙特利尔技术学校（Montreal's École Technique），该校建立于 1910 年至 1911 年间。这所学校最初专门培训木工、电工、铁工和冶炼，后来又加入了细木家具制造。", "第31章 L43"]
+      - ["institutions/ecole-meuble.md", "creator_of", "从法国回来后，高夫雷出版了《未来室内》一书，并将此书作为随后几年在魁北克推广装饰艺术和手工艺品各类活动的宣言。1929年，高夫雷回到蒙特利尔，并于1930年成为技术学校（École Technique）细木家具专业的教授。同年，他和省书记（Provincial Secretary）路易斯·基歇尔·大卫（Louis Athanase-Davi, 1882—1953）一同创办了家具学院（École du Meuble），刚开始时作为技术学校的一个系，仅有三名学生。高夫雷和基歇尔·大卫在一个开发魁北克工业的更大项目中通盘考虑了这所学校的前景。由于该校的宗旨是满足一系列的与发展工业相关的目标——为国内产品创造市场，纠正之前被省级忽视的商业，为工匠提供新的工作，并复兴魁北克濒临消失的传统手工艺，因而获得了政府的支持。家具学院的一个重要前身是加拿大艺术和制造理事会学院（École du Conseil des Arts et Manufactures），它创立于19世纪80年代，是艺术与制造理事会（Council of Arts and Manufactures）提交了一份对魁北克应用艺术教育状况的评估报告后的产物。这所学院在不同城市为工匠和学徒设置了分校，并为之提供绘画、建筑装饰、油画、印刷术、制鞋和裁缝课程。", "第31章 L49"]
+    note: ""
+
+  - slug: "nos-interieurs-demain"
+    type: "publication"
+    title: "《未来室内》"
+    en: "Nos Intérieurs de Demain"
+    sub_type: "publication"
+    sec: "ch31.S02"
+    topic: "ch31-s02-gauvreau"
+    role: "key_publication"
+    loc: "第31章 L43"
+    desc: "高夫雷1929年著作，批评魁北克装饰艺术现状，作为此后推广法国现代装饰与本地手工文化的宣言。"
+    trans: {name_original: "Nos Intérieurs de Demain", name_zh: "未来室内", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"年份": "1929"}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/jean-marie-gauvreau.md", "authored_by", "在 1929 那年出版的一本开创性的著作《未来室内》（Nos Intérieurs de Demain）中，魁北克的家居室内设计师让·马利·高夫雷（Jean-Marie Gauvreau, 1903—1970）表达了他对魁北克装饰艺术的不满。1922 年，高夫雷毕业于蒙特利尔技术学校（Montreal's École Technique），该校建立于 1910 年至 1911 年间。这所学校最初专门培训木工、电工、铁工和冶炼，后来又加入了细木家具制造。", "第31章 L43"]
+    note: ""
+
+  - slug: "montreal-ecole-technique"
+    type: "institution"
+    title: "蒙特利尔技术学校"
+    en: "École Technique, Montréal"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-gauvreau"
+    role: "key_institution"
+    loc: "第31章 L43"
+    desc: "1910—1911年间建立，教授木工、电工、铁工、冶炼，后增细木家具，高夫雷1922年毕业。"
+    trans: {name_original: "École Technique, Montréal", name_zh: "蒙特利尔技术学校", name_original_language: "French", translation_status: "inferred"}
+    fields: {"成立": "1910–1911"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/jean-marie-gauvreau.md", "associated_person", "在 1929 那年出版的一本开创性的著作《未来室内》（Nos Intérieurs de Demain）中，魁北克的家居室内设计师让·马利·高夫雷（Jean-Marie Gauvreau, 1903—1970）表达了他对魁北克装饰艺术的不满。1922 年，高夫雷毕业于蒙特利尔技术学校（Montreal's École Technique），该校建立于 1910 年至 1911 年间。这所学校最初专门培训木工、电工、铁工和冶炼，后来又加入了细木家具制造。", "第31章 L43"]
+    note: ""
+
+  - slug: "ecole-meuble"
+    type: "institution"
+    title: "魁北克家具学院"
+    en: "École du Meuble"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-gauvreau"
+    role: "key_institution"
+    loc: "第31章 L49"
+    desc: "1930年由高夫雷与大卫创建，先为技术学校小系，1935年渐独立、1937年依法确认，兼顾市场、就业和传统工艺复兴。"
+    trans: {name_original: "École du Meuble", name_zh: "魁北克家具学院", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1930", "独立确认": "1937"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/jean-marie-gauvreau.md", "created_by", "从法国回来后，高夫雷出版了《未来室内》一书，并将此书作为随后几年在魁北克推广装饰艺术和手工艺品各类活动的宣言。1929年，高夫雷回到蒙特利尔，并于1930年成为技术学校（École Technique）细木家具专业的教授。同年，他和省书记（Provincial Secretary）路易斯·基歇尔·大卫（Louis Athanase-Davi, 1882—1953）一同创办了家具学院（École du Meuble），刚开始时作为技术学校的一个系，仅有三名学生。高夫雷和基歇尔·大卫在一个开发魁北克工业的更大项目中通盘考虑了这所学校的前景。由于该校的宗旨是满足一系列的与发展工业相关的目标——为国内产品创造市场，纠正之前被省级忽视的商业，为工匠提供新的工作，并复兴魁北克濒临消失的传统手工艺，因而获得了政府的支持。家具学院的一个重要前身是加拿大艺术和制造理事会学院（École du Conseil des Arts et Manufactures），它创立于19世纪80年代，是艺术与制造理事会（Council of Arts and Manufactures）提交了一份对魁北克应用艺术教育状况的评估报告后的产物。这所学院在不同城市为工匠和学徒设置了分校，并为之提供绘画、建筑装饰、油画、印刷术、制鞋和裁缝课程。", "第31章 L49"]
+      - ["persons/louis-athanase-davi.md", "created_by", "从法国回来后，高夫雷出版了《未来室内》一书，并将此书作为随后几年在魁北克推广装饰艺术和手工艺品各类活动的宣言。1929年，高夫雷回到蒙特利尔，并于1930年成为技术学校（École Technique）细木家具专业的教授。同年，他和省书记（Provincial Secretary）路易斯·基歇尔·大卫（Louis Athanase-Davi, 1882—1953）一同创办了家具学院（École du Meuble），刚开始时作为技术学校的一个系，仅有三名学生。高夫雷和基歇尔·大卫在一个开发魁北克工业的更大项目中通盘考虑了这所学校的前景。由于该校的宗旨是满足一系列的与发展工业相关的目标——为国内产品创造市场，纠正之前被省级忽视的商业，为工匠提供新的工作，并复兴魁北克濒临消失的传统手工艺，因而获得了政府的支持。家具学院的一个重要前身是加拿大艺术和制造理事会学院（École du Conseil des Arts et Manufactures），它创立于19世纪80年代，是艺术与制造理事会（Council of Arts and Manufactures）提交了一份对魁北克应用艺术教育状况的评估报告后的产物。这所学院在不同城市为工匠和学徒设置了分校，并为之提供绘画、建筑装饰、油画、印刷术、制鞋和裁缝课程。", "第31章 L49"]
+    note: ""
+
+  - slug: "louis-athanase-davi"
+    type: "person"
+    title: "路易斯·基歇尔·大卫"
+    en: "Louis Athanase-Davi"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-gauvreau"
+    role: "key_person"
+    loc: "第31章 L49"
+    desc: "与高夫雷1930年共同创办家具学院的魁北克省书记，将学校纳入更广泛产业与就业发展计划。"
+    trans: {name_original: "Louis Athanase-Davi", name_zh: "路易斯·基歇尔·大卫", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1882–1953", "源拼写": "Louis Athanase-Davi"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/ecole-meuble.md", "creator_of", "从法国回来后，高夫雷出版了《未来室内》一书，并将此书作为随后几年在魁北克推广装饰艺术和手工艺品各类活动的宣言。1929年，高夫雷回到蒙特利尔，并于1930年成为技术学校（École Technique）细木家具专业的教授。同年，他和省书记（Provincial Secretary）路易斯·基歇尔·大卫（Louis Athanase-Davi, 1882—1953）一同创办了家具学院（École du Meuble），刚开始时作为技术学校的一个系，仅有三名学生。高夫雷和基歇尔·大卫在一个开发魁北克工业的更大项目中通盘考虑了这所学校的前景。由于该校的宗旨是满足一系列的与发展工业相关的目标——为国内产品创造市场，纠正之前被省级忽视的商业，为工匠提供新的工作，并复兴魁北克濒临消失的传统手工艺，因而获得了政府的支持。家具学院的一个重要前身是加拿大艺术和制造理事会学院（École du Conseil des Arts et Manufactures），它创立于19世纪80年代，是艺术与制造理事会（Council of Arts and Manufactures）提交了一份对魁北克应用艺术教育状况的评估报告后的产物。这所学院在不同城市为工匠和学徒设置了分校，并为之提供绘画、建筑装饰、油画、印刷术、制鞋和裁缝课程。", "第31章 L49"]
+    note: "中西文姓名不完全对应，保留原稿异写，未补造正式全名。"

@@ -1,0 +1,718 @@
+  - slug: "arabic-language-academy-cairo"
+    type: "institution"
+    title: "开罗阿拉伯语言研究院"
+    en: "Arabic Language Academy"
+    sub_type: "organization"
+    sec: "ch32.S06"
+    topic: "ch32-s06-script"
+    role: "key_institution"
+    loc: "第32章 L185"
+    desc: "1932年在皇室赞助及教育部管理下成立，以现代用法、识字与文字简化为目标，1938年推动改革讨论。"
+    trans: {name_original: "Arabic Language Academy", name_zh: "开罗阿拉伯语言研究院", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "1932年在皇室赞助及教育部管理下成立，以现代用法、识字与文字简化为目标，1938年推动改革讨论。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "abdul-aziz-fahmi"
+    type: "person"
+    title: "阿卜杜勒·阿齐兹·法赫米"
+    en: "Abdul Aziz Fahmi"
+    sub_type: "historical_person"
+    sec: "ch32.S06"
+    topic: "ch32-s06-script"
+    role: "key_person"
+    loc: "第32章 L185"
+    desc: "建议效法土耳其，用拉丁字母替代阿拉伯字母的改革倡导者。"
+    trans: {name_original: "Abdul Aziz Fahmi", name_zh: "阿卜杜勒·阿齐兹·法赫米", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "建议效法土耳其，用拉丁字母替代阿拉伯字母的改革倡导者。"}
+    tags: [ch32, person]
+    note: ""
+
+  - slug: "wilhelm-spitta"
+    type: "person"
+    title: "威尔海姆·斯比塔"
+    en: "Wilhelm Spitta"
+    sub_type: "historical_person"
+    sec: "ch32.S06"
+    topic: "ch32-s06-script"
+    role: "key_person"
+    loc: "第32章 L185"
+    desc: "埃及国家图书馆德国主管，1880年提出类似拉丁化意见，原稿讨论其殖民意味。"
+    trans: {name_original: "Wilhelm Spitta", name_zh: "威尔海姆·斯比塔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "埃及国家图书馆德国主管，1880年提出类似拉丁化意见，原稿讨论其殖民意味。"}
+    tags: [ch32, person]
+    note: ""
+
+  - slug: "elias-akkawi"
+    type: "person"
+    title: "伊莱亚斯·阿卡维"
+    en: "Elias Akkawi"
+    sub_type: "historical_person"
+    sec: "ch32.S06"
+    topic: "ch32-s06-script"
+    role: "key_person"
+    loc: "第32章 L185"
+    desc: "倡议加入元音、减少字模数量，1943—1944年出版推荐字母方案。"
+    trans: {name_original: "Elias Akkawi", name_zh: "伊莱亚斯·阿卡维", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "倡议加入元音、减少字模数量，1943—1944年出版推荐字母方案。"}
+    tags: [ch32, person]
+    rel:
+      - ["works/akkawi-arabic-alphabet.md", "creator_of", "奥斯曼帝国瓦解之后，埃及最早由原帝国的行省转变为一个独立国家。随着土耳其采用拉丁字母，阿拉伯字母的中心来到了埃及，这里自19世纪以来就是阿拉伯语印刷和出版业的中心，它从发音、书写以及印刷形式方面将阿拉伯语发展为现代语言。1932年，阿拉伯语言研究院由皇室赞助成立，教育部负责管理。研究院成立的目的之一是改造古典阿拉伯语，使之适应现代用法，其次是减少阿拉伯语地区的文盲。基于后一个目标，研究院在1938年发起了一场运动，其目的在于使得阿拉伯语更易读写。最为激进的建议来自阿卜杜勒·阿齐兹·法赫米（Abdul Aziz Fahmi，生卒不详），他建议采取10年前土耳其的做法，用拉丁字母替代阿拉伯字母。威尔海姆·斯比塔（Wilhelm Spitta），埃及国家图书馆的德国主管，曾在1880年时提出过类似的观点，虽然他来自欧洲，但这一观点很容易被视为具有强烈殖民性质。伊莱亚斯·阿卡维（Elias Akkawi，生卒不详）和其他人则强调将元音符号加入字母，最大程度上减少字体的数量。1943年至1944年间，阿卡维（Akkawi）曾出版发行过几版推荐使用的字母表（图32.11）。然后，尽管提议很多，字母表却没有多少变化。", "第32章 L185"]
+    note: ""
+
+  - slug: "akkawi-arabic-alphabet"
+    type: "work"
+    title: "阿卡维新阿拉伯字母方案"
+    en: "Akkawi Arabic alphabet proposals"
+    sub_type: "design_work"
+    sec: "ch32.S06"
+    topic: "ch32-s06-script"
+    role: "key_work"
+    loc: "第32章 L185"
+    desc: "通过元音与字形数量改革提高读写效率，属于未普遍改变字母系统的实验。"
+    trans: {name_original: "Akkawi Arabic alphabet proposals", name_zh: "阿卡维新阿拉伯字母方案", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "通过元音与字形数量改革提高读写效率，属于未普遍改变字母系统的实验。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/elias-akkawi.md", "created_by", "奥斯曼帝国瓦解之后，埃及最早由原帝国的行省转变为一个独立国家。随着土耳其采用拉丁字母，阿拉伯字母的中心来到了埃及，这里自19世纪以来就是阿拉伯语印刷和出版业的中心，它从发音、书写以及印刷形式方面将阿拉伯语发展为现代语言。1932年，阿拉伯语言研究院由皇室赞助成立，教育部负责管理。研究院成立的目的之一是改造古典阿拉伯语，使之适应现代用法，其次是减少阿拉伯语地区的文盲。基于后一个目标，研究院在1938年发起了一场运动，其目的在于使得阿拉伯语更易读写。最为激进的建议来自阿卜杜勒·阿齐兹·法赫米（Abdul Aziz Fahmi，生卒不详），他建议采取10年前土耳其的做法，用拉丁字母替代阿拉伯字母。威尔海姆·斯比塔（Wilhelm Spitta），埃及国家图书馆的德国主管，曾在1880年时提出过类似的观点，虽然他来自欧洲，但这一观点很容易被视为具有强烈殖民性质。伊莱亚斯·阿卡维（Elias Akkawi，生卒不详）和其他人则强调将元音符号加入字母，最大程度上减少字体的数量。1943年至1944年间，阿卡维（Akkawi）曾出版发行过几版推荐使用的字母表（图32.11）。然后，尽管提议很多，字母表却没有多少变化。", "第32章 L185"]
+    note: ""
+
+  - slug: "nabih-jaroudi"
+    type: "person"
+    title: "纳比·迦罗迪"
+    en: "Nabih Jaroudi"
+    sub_type: "historical_person"
+    sec: "ch32.S06"
+    topic: "ch32-s06-script"
+    role: "key_person"
+    loc: "第32章 L192"
+    desc: "书法家，为早期阿拉伯语整行铸排设备设计字型，减少键数的效率与美感存在权衡。"
+    trans: {name_original: "Nabih Jaroudi", name_zh: "纳比·迦罗迪", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "书法家，为早期阿拉伯语整行铸排设备设计字型，减少键数的效率与美感存在权衡。"}
+    tags: [ch32, person]
+    rel:
+      - ["works/jaroudi-arabic-linotype.md", "creator_of", "尽管在英国的统治下，因为英国政府很少控制这些报纸、杂志、期刊以及书籍的出版发行，埃及的阿拉伯出版业繁荣发展。主要的出版商都是叙利亚人，他们大多信仰基督教，而且在埃及的数量十分巨大。通过高水平的语言造诣、世俗观念、精湛的商业技巧，这些叙利亚出版商使得埃及成为一个繁荣的出版中心。正如亚密·阿亚隆（Ami Ayalon）所说，日报在19世纪80年代末期已经超过周报和月刊的地位，在1900年时，成为了新闻传播的主要工具。具有领先地位的刊物都由叙利亚人在1900年以前创立，如《金字塔报》（al-Ahram）和《穆盖塔姆山》（al-Muqattam）；而《支持者》（Al-Mu'ayyad, The Supporter）由埃及人阿里·约瑟夫（Ali Yusuf，生卒不详）在1889年创刊，阿里·约瑟夫（Ali Yusuf）因其穆斯林及反英观点，聚集了大量的忠实追随者。约瑟夫（Ali Yusuf）曾在阿资哈尔（al-Azhar university）大学执教，与他类似的是另外一名埃及人穆斯塔法·卡米尔（Mustafa Kamil, 1874—1908），于1900年创刊发行《旗帜》（al-Liwa, The Banner），该刊物强烈支持民族主义的观点。1900年至1914年时，期间大约有250种新报纸在埃及创刊，主要集中在开罗。虽然新闻出版业获得了巨大发展，但必须指出的是，埃及依然是一个农业大国，国民的识字率极低，仅有一小群人能够阅读这大量的报纸、杂志和书籍。无论如何，全盛时期的阿拉伯出版业已经渗透到整个阿拉伯语世界，埃及人的出版物在这里广泛发行，因此促进了出版业的繁荣。大部分阿拉伯打字机字体（铅字样）是在手写体“誊抄体”（Naqsh）的基础上发展而来，这种手写体被用作打印字体设计的标准。1911年，首个阿拉伯语印刷体出现并应用于整行式排字机，但数量巨大的字符延长了生产时间。书法史家希拉·布莱尔（Sheila Blair）指出，最初的阿拉伯印刷铸条设备有180个键，后来减少至90个，但这损失了字体的美感。这些字型是由著名书法家纳比·迦罗迪（Nabih Jaroudi，生卒不详）设计的。", "第32章 L192"]
+    note: ""
+
+  - slug: "jaroudi-arabic-linotype"
+    type: "work"
+    title: "迦罗迪阿拉伯整行铸排字型"
+    en: "Jaroudi Arabic Linotype types"
+    sub_type: "design_work"
+    sec: "ch32.S06"
+    topic: "ch32-s06-script"
+    role: "key_work"
+    loc: "第32章 L192"
+    desc: "源称1911年阿拉伯印刷体用于整行排字，180键减至90键损失美感；字型归于迦罗迪。"
+    trans: {name_original: "Jaroudi Arabic Linotype types", name_zh: "迦罗迪阿拉伯整行铸排字型", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "源称1911年阿拉伯印刷体用于整行排字，180键减至90键损失美感；字型归于迦罗迪。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/nabih-jaroudi.md", "created_by", "尽管在英国的统治下，因为英国政府很少控制这些报纸、杂志、期刊以及书籍的出版发行，埃及的阿拉伯出版业繁荣发展。主要的出版商都是叙利亚人，他们大多信仰基督教，而且在埃及的数量十分巨大。通过高水平的语言造诣、世俗观念、精湛的商业技巧，这些叙利亚出版商使得埃及成为一个繁荣的出版中心。正如亚密·阿亚隆（Ami Ayalon）所说，日报在19世纪80年代末期已经超过周报和月刊的地位，在1900年时，成为了新闻传播的主要工具。具有领先地位的刊物都由叙利亚人在1900年以前创立，如《金字塔报》（al-Ahram）和《穆盖塔姆山》（al-Muqattam）；而《支持者》（Al-Mu'ayyad, The Supporter）由埃及人阿里·约瑟夫（Ali Yusuf，生卒不详）在1889年创刊，阿里·约瑟夫（Ali Yusuf）因其穆斯林及反英观点，聚集了大量的忠实追随者。约瑟夫（Ali Yusuf）曾在阿资哈尔（al-Azhar university）大学执教，与他类似的是另外一名埃及人穆斯塔法·卡米尔（Mustafa Kamil, 1874—1908），于1900年创刊发行《旗帜》（al-Liwa, The Banner），该刊物强烈支持民族主义的观点。1900年至1914年时，期间大约有250种新报纸在埃及创刊，主要集中在开罗。虽然新闻出版业获得了巨大发展，但必须指出的是，埃及依然是一个农业大国，国民的识字率极低，仅有一小群人能够阅读这大量的报纸、杂志和书籍。无论如何，全盛时期的阿拉伯出版业已经渗透到整个阿拉伯语世界，埃及人的出版物在这里广泛发行，因此促进了出版业的繁荣。大部分阿拉伯打字机字体（铅字样）是在手写体“誊抄体”（Naqsh）的基础上发展而来，这种手写体被用作打印字体设计的标准。1911年，首个阿拉伯语印刷体出现并应用于整行式排字机，但数量巨大的字符延长了生产时间。书法史家希拉·布莱尔（Sheila Blair）指出，最初的阿拉伯印刷铸条设备有180个键，后来减少至90个，但这损失了字体的美感。这些字型是由著名书法家纳比·迦罗迪（Nabih Jaroudi，生卒不详）设计的。", "第32章 L192"]
+    note: ""
+
+  - slug: "ali-yusuf"
+    type: "person"
+    title: "阿里·约瑟夫"
+    en: "Ali Yusuf"
+    sub_type: "historical_person"
+    sec: "ch32.S06"
+    topic: "ch32-s06-script"
+    role: "key_person"
+    loc: "第32章 L192"
+    desc: "1889年创办《支持者》，以穆斯林和反英立场吸引读者；1906年改用电力轮转印刷。"
+    trans: {name_original: "Ali Yusuf", name_zh: "阿里·约瑟夫", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1889年创办《支持者》，以穆斯林和反英立场吸引读者；1906年改用电力轮转印刷。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/al-muayyad.md", "creator_of", "尽管在英国的统治下，因为英国政府很少控制这些报纸、杂志、期刊以及书籍的出版发行，埃及的阿拉伯出版业繁荣发展。主要的出版商都是叙利亚人，他们大多信仰基督教，而且在埃及的数量十分巨大。通过高水平的语言造诣、世俗观念、精湛的商业技巧，这些叙利亚出版商使得埃及成为一个繁荣的出版中心。正如亚密·阿亚隆（Ami Ayalon）所说，日报在19世纪80年代末期已经超过周报和月刊的地位，在1900年时，成为了新闻传播的主要工具。具有领先地位的刊物都由叙利亚人在1900年以前创立，如《金字塔报》（al-Ahram）和《穆盖塔姆山》（al-Muqattam）；而《支持者》（Al-Mu'ayyad, The Supporter）由埃及人阿里·约瑟夫（Ali Yusuf，生卒不详）在1889年创刊，阿里·约瑟夫（Ali Yusuf）因其穆斯林及反英观点，聚集了大量的忠实追随者。约瑟夫（Ali Yusuf）曾在阿资哈尔（al-Azhar university）大学执教，与他类似的是另外一名埃及人穆斯塔法·卡米尔（Mustafa Kamil, 1874—1908），于1900年创刊发行《旗帜》（al-Liwa, The Banner），该刊物强烈支持民族主义的观点。1900年至1914年时，期间大约有250种新报纸在埃及创刊，主要集中在开罗。虽然新闻出版业获得了巨大发展，但必须指出的是，埃及依然是一个农业大国，国民的识字率极低，仅有一小群人能够阅读这大量的报纸、杂志和书籍。无论如何，全盛时期的阿拉伯出版业已经渗透到整个阿拉伯语世界，埃及人的出版物在这里广泛发行，因此促进了出版业的繁荣。大部分阿拉伯打字机字体（铅字样）是在手写体“誊抄体”（Naqsh）的基础上发展而来，这种手写体被用作打印字体设计的标准。1911年，首个阿拉伯语印刷体出现并应用于整行式排字机，但数量巨大的字符延长了生产时间。书法史家希拉·布莱尔（Sheila Blair）指出，最初的阿拉伯印刷铸条设备有180个键，后来减少至90个，但这损失了字体的美感。这些字型是由著名书法家纳比·迦罗迪（Nabih Jaroudi，生卒不详）设计的。", "第32章 L192"]
+    note: ""
+
+  - slug: "al-muayyad"
+    type: "publication"
+    title: "《支持者》"
+    en: "Al-Mu'ayyad"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-script"
+    role: "key_publication"
+    loc: "第32章 L192"
+    desc: "阿里·约瑟夫创办的埃及报纸，体现报刊、政治观点和印刷专业化的联系。"
+    trans: {name_original: "Al-Mu'ayyad", name_zh: "支持者", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "阿里·约瑟夫创办的埃及报纸，体现报刊、政治观点和印刷专业化的联系。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/ali-yusuf.md", "created_by", "尽管在英国的统治下，因为英国政府很少控制这些报纸、杂志、期刊以及书籍的出版发行，埃及的阿拉伯出版业繁荣发展。主要的出版商都是叙利亚人，他们大多信仰基督教，而且在埃及的数量十分巨大。通过高水平的语言造诣、世俗观念、精湛的商业技巧，这些叙利亚出版商使得埃及成为一个繁荣的出版中心。正如亚密·阿亚隆（Ami Ayalon）所说，日报在19世纪80年代末期已经超过周报和月刊的地位，在1900年时，成为了新闻传播的主要工具。具有领先地位的刊物都由叙利亚人在1900年以前创立，如《金字塔报》（al-Ahram）和《穆盖塔姆山》（al-Muqattam）；而《支持者》（Al-Mu'ayyad, The Supporter）由埃及人阿里·约瑟夫（Ali Yusuf，生卒不详）在1889年创刊，阿里·约瑟夫（Ali Yusuf）因其穆斯林及反英观点，聚集了大量的忠实追随者。约瑟夫（Ali Yusuf）曾在阿资哈尔（al-Azhar university）大学执教，与他类似的是另外一名埃及人穆斯塔法·卡米尔（Mustafa Kamil, 1874—1908），于1900年创刊发行《旗帜》（al-Liwa, The Banner），该刊物强烈支持民族主义的观点。1900年至1914年时，期间大约有250种新报纸在埃及创刊，主要集中在开罗。虽然新闻出版业获得了巨大发展，但必须指出的是，埃及依然是一个农业大国，国民的识字率极低，仅有一小群人能够阅读这大量的报纸、杂志和书籍。无论如何，全盛时期的阿拉伯出版业已经渗透到整个阿拉伯语世界，埃及人的出版物在这里广泛发行，因此促进了出版业的繁荣。大部分阿拉伯打字机字体（铅字样）是在手写体“誊抄体”（Naqsh）的基础上发展而来，这种手写体被用作打印字体设计的标准。1911年，首个阿拉伯语印刷体出现并应用于整行式排字机，但数量巨大的字符延长了生产时间。书法史家希拉·布莱尔（Sheila Blair）指出，最初的阿拉伯印刷铸条设备有180个键，后来减少至90个，但这损失了字体的美感。这些字型是由著名书法家纳比·迦罗迪（Nabih Jaroudi，生卒不详）设计的。", "第32章 L192"]
+    note: ""
+
+  - slug: "mustafa-kamil"
+    type: "person"
+    title: "穆斯塔法·卡米尔"
+    en: "Mustafa Kamil"
+    sub_type: "historical_person"
+    sec: "ch32.S06"
+    topic: "ch32-s06-script"
+    role: "key_person"
+    loc: "第32章 L192"
+    desc: "1874—1908，1900年创办民族主义报纸《旗帜》。"
+    trans: {name_original: "Mustafa Kamil", name_zh: "穆斯塔法·卡米尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1874—1908，1900年创办民族主义报纸《旗帜》。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/al-liwa.md", "creator_of", "尽管在英国的统治下，因为英国政府很少控制这些报纸、杂志、期刊以及书籍的出版发行，埃及的阿拉伯出版业繁荣发展。主要的出版商都是叙利亚人，他们大多信仰基督教，而且在埃及的数量十分巨大。通过高水平的语言造诣、世俗观念、精湛的商业技巧，这些叙利亚出版商使得埃及成为一个繁荣的出版中心。正如亚密·阿亚隆（Ami Ayalon）所说，日报在19世纪80年代末期已经超过周报和月刊的地位，在1900年时，成为了新闻传播的主要工具。具有领先地位的刊物都由叙利亚人在1900年以前创立，如《金字塔报》（al-Ahram）和《穆盖塔姆山》（al-Muqattam）；而《支持者》（Al-Mu'ayyad, The Supporter）由埃及人阿里·约瑟夫（Ali Yusuf，生卒不详）在1889年创刊，阿里·约瑟夫（Ali Yusuf）因其穆斯林及反英观点，聚集了大量的忠实追随者。约瑟夫（Ali Yusuf）曾在阿资哈尔（al-Azhar university）大学执教，与他类似的是另外一名埃及人穆斯塔法·卡米尔（Mustafa Kamil, 1874—1908），于1900年创刊发行《旗帜》（al-Liwa, The Banner），该刊物强烈支持民族主义的观点。1900年至1914年时，期间大约有250种新报纸在埃及创刊，主要集中在开罗。虽然新闻出版业获得了巨大发展，但必须指出的是，埃及依然是一个农业大国，国民的识字率极低，仅有一小群人能够阅读这大量的报纸、杂志和书籍。无论如何，全盛时期的阿拉伯出版业已经渗透到整个阿拉伯语世界，埃及人的出版物在这里广泛发行，因此促进了出版业的繁荣。大部分阿拉伯打字机字体（铅字样）是在手写体“誊抄体”（Naqsh）的基础上发展而来，这种手写体被用作打印字体设计的标准。1911年，首个阿拉伯语印刷体出现并应用于整行式排字机，但数量巨大的字符延长了生产时间。书法史家希拉·布莱尔（Sheila Blair）指出，最初的阿拉伯印刷铸条设备有180个键，后来减少至90个，但这损失了字体的美感。这些字型是由著名书法家纳比·迦罗迪（Nabih Jaroudi，生卒不详）设计的。", "第32章 L192"]
+    note: ""
+
+  - slug: "al-liwa"
+    type: "publication"
+    title: "《旗帜》"
+    en: "al-Liwa"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-script"
+    role: "key_publication"
+    loc: "第32章 L192"
+    desc: "1900年卡米尔创办，以强烈民族主义观点为特征。"
+    trans: {name_original: "al-Liwa", name_zh: "旗帜", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "1900年卡米尔创办，以强烈民族主义观点为特征。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/mustafa-kamil.md", "created_by", "尽管在英国的统治下，因为英国政府很少控制这些报纸、杂志、期刊以及书籍的出版发行，埃及的阿拉伯出版业繁荣发展。主要的出版商都是叙利亚人，他们大多信仰基督教，而且在埃及的数量十分巨大。通过高水平的语言造诣、世俗观念、精湛的商业技巧，这些叙利亚出版商使得埃及成为一个繁荣的出版中心。正如亚密·阿亚隆（Ami Ayalon）所说，日报在19世纪80年代末期已经超过周报和月刊的地位，在1900年时，成为了新闻传播的主要工具。具有领先地位的刊物都由叙利亚人在1900年以前创立，如《金字塔报》（al-Ahram）和《穆盖塔姆山》（al-Muqattam）；而《支持者》（Al-Mu'ayyad, The Supporter）由埃及人阿里·约瑟夫（Ali Yusuf，生卒不详）在1889年创刊，阿里·约瑟夫（Ali Yusuf）因其穆斯林及反英观点，聚集了大量的忠实追随者。约瑟夫（Ali Yusuf）曾在阿资哈尔（al-Azhar university）大学执教，与他类似的是另外一名埃及人穆斯塔法·卡米尔（Mustafa Kamil, 1874—1908），于1900年创刊发行《旗帜》（al-Liwa, The Banner），该刊物强烈支持民族主义的观点。1900年至1914年时，期间大约有250种新报纸在埃及创刊，主要集中在开罗。虽然新闻出版业获得了巨大发展，但必须指出的是，埃及依然是一个农业大国，国民的识字率极低，仅有一小群人能够阅读这大量的报纸、杂志和书籍。无论如何，全盛时期的阿拉伯出版业已经渗透到整个阿拉伯语世界，埃及人的出版物在这里广泛发行，因此促进了出版业的繁荣。大部分阿拉伯打字机字体（铅字样）是在手写体“誊抄体”（Naqsh）的基础上发展而来，这种手写体被用作打印字体设计的标准。1911年，首个阿拉伯语印刷体出现并应用于整行式排字机，但数量巨大的字符延长了生产时间。书法史家希拉·布莱尔（Sheila Blair）指出，最初的阿拉伯印刷铸条设备有180个键，后来减少至90个，但这损失了字体的美感。这些字型是由著名书法家纳比·迦罗迪（Nabih Jaroudi，生卒不详）设计的。", "第32章 L192"]
+    note: ""
+
+  - slug: "al-ahram"
+    type: "publication"
+    title: "《金字塔报》"
+    en: "al-Ahram"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-script"
+    role: "key_publication"
+    loc: "第32章 L192"
+    desc: "1900年前创办的领先日报之一，后设自有广告业务。"
+    trans: {name_original: "al-Ahram", name_zh: "金字塔报", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "1900年前创办的领先日报之一，后设自有广告业务。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "al-muqattam"
+    type: "publication"
+    title: "《穆盖塔姆山》"
+    en: "al-Muqattam"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-script"
+    role: "key_publication"
+    loc: "第32章 L192"
+    desc: "叙利亚移民出版网络中的埃及领先报纸之一。"
+    trans: {name_original: "al-Muqattam", name_zh: "穆盖塔姆山", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "叙利亚移民出版网络中的埃及领先报纸之一。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "al-muqtataf"
+    type: "publication"
+    title: "《公报》"
+    en: "al-Muqtataf"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-magazines"
+    role: "key_publication"
+    loc: "第32章 L196"
+    desc: "叙利亚基督徒1876年在贝鲁特创办，后迁开罗的综合杂志。"
+    trans: {name_original: "al-Muqtataf", name_zh: "公报", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "叙利亚基督徒1876年在贝鲁特创办，后迁开罗的综合杂志。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "jurji-zaidan"
+    type: "person"
+    title: "朱瑞·扎依丹"
+    en: "Jurji Zaidan"
+    sub_type: "historical_person"
+    sec: "ch32.S06"
+    topic: "ch32-s06-magazines"
+    role: "key_person"
+    loc: "第32章 L196"
+    desc: "1861—1914，《新月》创办人，与儿子经营出版网络，并倡导杂志广告。"
+    trans: {name_original: "Jurji Zaidan", name_zh: "朱瑞·扎依丹", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1861—1914，《新月》创办人，与儿子经营出版网络，并倡导杂志广告。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/al-hilal.md", "creator_of", "和报纸的普及相伴而生的还有周刊、月刊以及杂志，涵盖了从政治到科学和艺术的日常生活的方方面面。早期的杂志包括《公报》（al-Muqtataf, The Bulletin）和《新月》（al-Hilal, The Crescent）。《公报》由来自叙利亚的基督徒于1876年在贝鲁特创刊，8年后迁址至开罗。《新月》由朱瑞·扎依丹（Jurji Zaidan, 1861—1914）于1892年创办，也由贝鲁特迁至开罗。瑞里·斯科特（Relli Schechter）指出，后来成为新月出版公司（Dar al-Hilal）一部分的《新月》杂志，可能是第一个埃及的大众画报杂志，新月出版公司（Dar al-Hilal）由扎依丹（Zaidan）和他的两个儿子负责运营。和其他出版物一样，《新月》所讨论的政治和社会问题都以一种并不十分严肃的方式进行。", "第32章 L196"]
+      - ["institutions/dar-al-hilal.md", "operates", "和报纸的普及相伴而生的还有周刊、月刊以及杂志，涵盖了从政治到科学和艺术的日常生活的方方面面。早期的杂志包括《公报》（al-Muqtataf, The Bulletin）和《新月》（al-Hilal, The Crescent）。《公报》由来自叙利亚的基督徒于1876年在贝鲁特创刊，8年后迁址至开罗。《新月》由朱瑞·扎依丹（Jurji Zaidan, 1861—1914）于1892年创办，也由贝鲁特迁至开罗。瑞里·斯科特（Relli Schechter）指出，后来成为新月出版公司（Dar al-Hilal）一部分的《新月》杂志，可能是第一个埃及的大众画报杂志，新月出版公司（Dar al-Hilal）由扎依丹（Zaidan）和他的两个儿子负责运营。和其他出版物一样，《新月》所讨论的政治和社会问题都以一种并不十分严肃的方式进行。", "第32章 L196"]
+    note: ""
+
+  - slug: "al-hilal"
+    type: "publication"
+    title: "《新月》"
+    en: "al-Hilal"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-magazines"
+    role: "key_publication"
+    loc: "第32章 L196"
+    desc: "1892年创办，结合政治社会、时尚运动旅游电影内容及高质量图像，成为大众画报与广告平台。"
+    trans: {name_original: "al-Hilal", name_zh: "新月", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "1892年创办，结合政治社会、时尚运动旅游电影内容及高质量图像，成为大众画报与广告平台。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/jurji-zaidan.md", "created_by", "和报纸的普及相伴而生的还有周刊、月刊以及杂志，涵盖了从政治到科学和艺术的日常生活的方方面面。早期的杂志包括《公报》（al-Muqtataf, The Bulletin）和《新月》（al-Hilal, The Crescent）。《公报》由来自叙利亚的基督徒于1876年在贝鲁特创刊，8年后迁址至开罗。《新月》由朱瑞·扎依丹（Jurji Zaidan, 1861—1914）于1892年创办，也由贝鲁特迁至开罗。瑞里·斯科特（Relli Schechter）指出，后来成为新月出版公司（Dar al-Hilal）一部分的《新月》杂志，可能是第一个埃及的大众画报杂志，新月出版公司（Dar al-Hilal）由扎依丹（Zaidan）和他的两个儿子负责运营。和其他出版物一样，《新月》所讨论的政治和社会问题都以一种并不十分严肃的方式进行。", "第32章 L196"]
+      - ["institutions/dar-al-hilal.md", "published_by", "和报纸的普及相伴而生的还有周刊、月刊以及杂志，涵盖了从政治到科学和艺术的日常生活的方方面面。早期的杂志包括《公报》（al-Muqtataf, The Bulletin）和《新月》（al-Hilal, The Crescent）。《公报》由来自叙利亚的基督徒于1876年在贝鲁特创刊，8年后迁址至开罗。《新月》由朱瑞·扎依丹（Jurji Zaidan, 1861—1914）于1892年创办，也由贝鲁特迁至开罗。瑞里·斯科特（Relli Schechter）指出，后来成为新月出版公司（Dar al-Hilal）一部分的《新月》杂志，可能是第一个埃及的大众画报杂志，新月出版公司（Dar al-Hilal）由扎依丹（Zaidan）和他的两个儿子负责运营。和其他出版物一样，《新月》所讨论的政治和社会问题都以一种并不十分严肃的方式进行。", "第32章 L196"]
+    note: ""
+
+  - slug: "dar-al-hilal"
+    type: "institution"
+    title: "新月出版公司"
+    en: "Dar al-Hilal"
+    sub_type: "organization"
+    sec: "ch32.S06"
+    topic: "ch32-s06-magazines"
+    role: "key_institution"
+    loc: "第32章 L196"
+    desc: "扎依丹及其儿子经营，旗下有《新月》《插画》《星期一》等刊物。"
+    trans: {name_original: "Dar al-Hilal", name_zh: "新月出版公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "扎依丹及其儿子经营，旗下有《新月》《插画》《星期一》等刊物。"}
+    tags: [ch32, institution]
+    rel:
+      - ["persons/jurji-zaidan.md", "operated_by", "和报纸的普及相伴而生的还有周刊、月刊以及杂志，涵盖了从政治到科学和艺术的日常生活的方方面面。早期的杂志包括《公报》（al-Muqtataf, The Bulletin）和《新月》（al-Hilal, The Crescent）。《公报》由来自叙利亚的基督徒于1876年在贝鲁特创刊，8年后迁址至开罗。《新月》由朱瑞·扎依丹（Jurji Zaidan, 1861—1914）于1892年创办，也由贝鲁特迁至开罗。瑞里·斯科特（Relli Schechter）指出，后来成为新月出版公司（Dar al-Hilal）一部分的《新月》杂志，可能是第一个埃及的大众画报杂志，新月出版公司（Dar al-Hilal）由扎依丹（Zaidan）和他的两个儿子负责运营。和其他出版物一样，《新月》所讨论的政治和社会问题都以一种并不十分严肃的方式进行。", "第32章 L196"]
+    note: ""
+
+  - slug: "al-musawar"
+    type: "publication"
+    title: "《插画》"
+    en: "al-Musawar"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-magazines"
+    role: "key_publication"
+    loc: "第32章 L200"
+    desc: "1924年创刊的非政治性周刊，以书法报头、漫画或时事巨照作封面。"
+    trans: {name_original: "al-Musawar", name_zh: "插画", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "1924年创刊的非政治性周刊，以书法报头、漫画或时事巨照作封面。"}
+    tags: [ch32, publication]
+    rel:
+      - ["institutions/dar-al-hilal.md", "published_by", "《插画》（al-Musawar, The Illustrated）是新月出版公司（Dar al-Hilal）的另一本流行杂志，这本非政治性的周刊创刊于1924年。它的封面是由粗体的书法体标题与漫画或者与当下时事相关的巨幅照片组成，如埃及国王福阿德一世与国外领导人的合影等。其他封面主题有著名政治家的肖像，如领导民族主义政党华夫脱党（Wafd Party）的领导人巴沙扎克卢勒（Sa'ad Basha Zaghloul）（图32.12）。1934年，新月出版公司（Dar al-Hilal）发行了另外一本周刊画报《星期一》（al-Ithnayn, The Two），在对现代生活的报道中大量增加了幽默和大众流行文化因素。内容方面，加入了当地方言书写的幽默短篇，以及对埃及上流社会的拙劣的模仿；排版方面采用和以往不同的图片并列方式，主要是一些西方和埃及电影演员以及表演艺术家。《星期一》（al-Ithnayn）的首席艺术家是胡安·森特斯（Juan Sintes，生卒不详），一位久居埃及的西班牙人。胡安·森特斯（Juan Sintes）精通卡通及漫画创作，不仅绘制杂志封面，也为文章提供插图与小插画。《星期一》（al-Ithnayn）曾经一度开始以整幅照片作为封面，如封面上频繁出现的埃及国王法鲁克一世，封底是当红的埃及或者美国女演员的特写，如巴菲德雅·海菲兹（Bahidja Hafez）和罗莎琳德·罗素（Rosalind Russell）（图32.13）。", "第32章 L200"]
+    note: ""
+
+  - slug: "al-ithnayn"
+    type: "publication"
+    title: "《星期一》"
+    en: "al-Ithnayn"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-magazines"
+    role: "key_publication"
+    loc: "第32章 L200"
+    desc: "1934年新月出版的周刊，以方言幽默、流行文化和演员图像扩展现代生活报道。"
+    trans: {name_original: "al-Ithnayn", name_zh: "星期一", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "1934年新月出版的周刊，以方言幽默、流行文化和演员图像扩展现代生活报道。"}
+    tags: [ch32, publication]
+    rel:
+      - ["institutions/dar-al-hilal.md", "published_by", "《插画》（al-Musawar, The Illustrated）是新月出版公司（Dar al-Hilal）的另一本流行杂志，这本非政治性的周刊创刊于1924年。它的封面是由粗体的书法体标题与漫画或者与当下时事相关的巨幅照片组成，如埃及国王福阿德一世与国外领导人的合影等。其他封面主题有著名政治家的肖像，如领导民族主义政党华夫脱党（Wafd Party）的领导人巴沙扎克卢勒（Sa'ad Basha Zaghloul）（图32.12）。1934年，新月出版公司（Dar al-Hilal）发行了另外一本周刊画报《星期一》（al-Ithnayn, The Two），在对现代生活的报道中大量增加了幽默和大众流行文化因素。内容方面，加入了当地方言书写的幽默短篇，以及对埃及上流社会的拙劣的模仿；排版方面采用和以往不同的图片并列方式，主要是一些西方和埃及电影演员以及表演艺术家。《星期一》（al-Ithnayn）的首席艺术家是胡安·森特斯（Juan Sintes，生卒不详），一位久居埃及的西班牙人。胡安·森特斯（Juan Sintes）精通卡通及漫画创作，不仅绘制杂志封面，也为文章提供插图与小插画。《星期一》（al-Ithnayn）曾经一度开始以整幅照片作为封面，如封面上频繁出现的埃及国王法鲁克一世，封底是当红的埃及或者美国女演员的特写，如巴菲德雅·海菲兹（Bahidja Hafez）和罗莎琳德·罗素（Rosalind Russell）（图32.13）。", "第32章 L200"]
+      - ["persons/juan-sintes.md", "illustrated_by", "《插画》（al-Musawar, The Illustrated）是新月出版公司（Dar al-Hilal）的另一本流行杂志，这本非政治性的周刊创刊于1924年。它的封面是由粗体的书法体标题与漫画或者与当下时事相关的巨幅照片组成，如埃及国王福阿德一世与国外领导人的合影等。其他封面主题有著名政治家的肖像，如领导民族主义政党华夫脱党（Wafd Party）的领导人巴沙扎克卢勒（Sa'ad Basha Zaghloul）（图32.12）。1934年，新月出版公司（Dar al-Hilal）发行了另外一本周刊画报《星期一》（al-Ithnayn, The Two），在对现代生活的报道中大量增加了幽默和大众流行文化因素。内容方面，加入了当地方言书写的幽默短篇，以及对埃及上流社会的拙劣的模仿；排版方面采用和以往不同的图片并列方式，主要是一些西方和埃及电影演员以及表演艺术家。《星期一》（al-Ithnayn）的首席艺术家是胡安·森特斯（Juan Sintes，生卒不详），一位久居埃及的西班牙人。胡安·森特斯（Juan Sintes）精通卡通及漫画创作，不仅绘制杂志封面，也为文章提供插图与小插画。《星期一》（al-Ithnayn）曾经一度开始以整幅照片作为封面，如封面上频繁出现的埃及国王法鲁克一世，封底是当红的埃及或者美国女演员的特写，如巴菲德雅·海菲兹（Bahidja Hafez）和罗莎琳德·罗素（Rosalind Russell）（图32.13）。", "第32章 L200"]
+    note: ""
+
+  - slug: "juan-sintes"
+    type: "person"
+    title: "胡安·森特斯"
+    en: "Juan Sintes"
+    sub_type: "historical_person"
+    sec: "ch32.S06"
+    topic: "ch32-s06-magazines"
+    role: "key_person"
+    loc: "第32章 L200"
+    desc: "久居埃及的西班牙漫画家，《星期一》首席艺术家，设计封面及文章插图，也曾服务《剪贴报》。"
+    trans: {name_original: "Juan Sintes", name_zh: "胡安·森特斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "久居埃及的西班牙漫画家，《星期一》首席艺术家，设计封面及文章插图，也曾服务《剪贴报》。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/al-ithnayn.md", "illustrator_of", "《插画》（al-Musawar, The Illustrated）是新月出版公司（Dar al-Hilal）的另一本流行杂志，这本非政治性的周刊创刊于1924年。它的封面是由粗体的书法体标题与漫画或者与当下时事相关的巨幅照片组成，如埃及国王福阿德一世与国外领导人的合影等。其他封面主题有著名政治家的肖像，如领导民族主义政党华夫脱党（Wafd Party）的领导人巴沙扎克卢勒（Sa'ad Basha Zaghloul）（图32.12）。1934年，新月出版公司（Dar al-Hilal）发行了另外一本周刊画报《星期一》（al-Ithnayn, The Two），在对现代生活的报道中大量增加了幽默和大众流行文化因素。内容方面，加入了当地方言书写的幽默短篇，以及对埃及上流社会的拙劣的模仿；排版方面采用和以往不同的图片并列方式，主要是一些西方和埃及电影演员以及表演艺术家。《星期一》（al-Ithnayn）的首席艺术家是胡安·森特斯（Juan Sintes，生卒不详），一位久居埃及的西班牙人。胡安·森特斯（Juan Sintes）精通卡通及漫画创作，不仅绘制杂志封面，也为文章提供插图与小插画。《星期一》（al-Ithnayn）曾经一度开始以整幅照片作为封面，如封面上频繁出现的埃及国王法鲁克一世，封底是当红的埃及或者美国女演员的特写，如巴菲德雅·海菲兹（Bahidja Hafez）和罗莎琳德·罗素（Rosalind Russell）（图32.13）。", "第32章 L200"]
+      - ["publications/al-kashkul.md", "contributor_to", "632 森特斯（Juan Sintes）早些时候曾与另外一本幽默杂志《剪贴报》（al-Kashkul, Scrapbook）合作，该杂志由所罗门·法齐（Sulayman Fawzi）创刊于1921年。与《星期一》不同的是，《剪贴报》（al-Kashkul, Scrapbook）的评论对象大多是政府而非文化人物或者名人。两次世界大战期间，《剪贴报》（al-Kashkul, Scrapbook）谴责埃及国民党（leading nationalist party）的腐败，同时批评埃及政府在英国事务上的做法。该刊物每周发行，每期配有4张占满全页的彩色漫画，经常抨击著名的政治人物。", "第32章 L206"]
+    note: ""
+
+  - slug: "al-kashkul"
+    type: "publication"
+    title: "《剪贴报》"
+    en: "al-Kashkul"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-satire"
+    role: "key_publication"
+    loc: "第32章 L206"
+    desc: "1921年所罗门·法齐创办的政治讽刺周刊，以全页彩色漫画批判腐败及对英政策。"
+    trans: {name_original: "al-Kashkul", name_zh: "剪贴报", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "1921年所罗门·法齐创办的政治讽刺周刊，以全页彩色漫画批判腐败及对英政策。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/sulayman-fawzi.md", "created_by", "632 森特斯（Juan Sintes）早些时候曾与另外一本幽默杂志《剪贴报》（al-Kashkul, Scrapbook）合作，该杂志由所罗门·法齐（Sulayman Fawzi）创刊于1921年。与《星期一》不同的是，《剪贴报》（al-Kashkul, Scrapbook）的评论对象大多是政府而非文化人物或者名人。两次世界大战期间，《剪贴报》（al-Kashkul, Scrapbook）谴责埃及国民党（leading nationalist party）的腐败，同时批评埃及政府在英国事务上的做法。该刊物每周发行，每期配有4张占满全页的彩色漫画，经常抨击著名的政治人物。", "第32章 L206"]
+      - ["persons/juan-sintes.md", "contributed_by", "632 森特斯（Juan Sintes）早些时候曾与另外一本幽默杂志《剪贴报》（al-Kashkul, Scrapbook）合作，该杂志由所罗门·法齐（Sulayman Fawzi）创刊于1921年。与《星期一》不同的是，《剪贴报》（al-Kashkul, Scrapbook）的评论对象大多是政府而非文化人物或者名人。两次世界大战期间，《剪贴报》（al-Kashkul, Scrapbook）谴责埃及国民党（leading nationalist party）的腐败，同时批评埃及政府在英国事务上的做法。该刊物每周发行，每期配有4张占满全页的彩色漫画，经常抨击著名的政治人物。", "第32章 L206"]
+    note: ""
+
+  - slug: "sulayman-fawzi"
+    type: "person"
+    title: "所罗门·法齐"
+    en: "Sulayman Fawzi"
+    sub_type: "historical_person"
+    sec: "ch32.S06"
+    topic: "ch32-s06-satire"
+    role: "key_person"
+    loc: "第32章 L206"
+    desc: "《剪贴报》创办者。"
+    trans: {name_original: "Sulayman Fawzi", name_zh: "所罗门·法齐", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "《剪贴报》创办者。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/al-kashkul.md", "creator_of", "632 森特斯（Juan Sintes）早些时候曾与另外一本幽默杂志《剪贴报》（al-Kashkul, Scrapbook）合作，该杂志由所罗门·法齐（Sulayman Fawzi）创刊于1921年。与《星期一》不同的是，《剪贴报》（al-Kashkul, Scrapbook）的评论对象大多是政府而非文化人物或者名人。两次世界大战期间，《剪贴报》（al-Kashkul, Scrapbook）谴责埃及国民党（leading nationalist party）的腐败，同时批评埃及政府在英国事务上的做法。该刊物每周发行，每期配有4张占满全页的彩色漫画，经常抨击著名的政治人物。", "第32章 L206"]
+    note: ""
+
+  - slug: "fatima-al-yusuf"
+    type: "person"
+    title: "法蒂玛·阿尔-约瑟夫"
+    en: "Fatima al-Yusuf"
+    sub_type: "historical_person"
+    sec: "ch32.S06"
+    topic: "ch32-s06-satire"
+    role: "key_person"
+    loc: "第32章 L208"
+    desc: "女演员，原稿称1928年创办《罗斯·阿尔-约瑟夫》。"
+    trans: {name_original: "Fatima al-Yusuf", name_zh: "法蒂玛·阿尔-约瑟夫", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "女演员，原稿称1928年创办《罗斯·阿尔-约瑟夫》。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/ruz-al-yusuf.md", "creator_of", "《剪贴报》（al-Kashkul, Scrapbook）的主要竞争对手是艺术文化类刊物《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf, Rose al-Yusuf），由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊（图32.14）。在阿尔-泰比依（al-Tabi'i）担任主编期间，《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf）起初支持华夫脱党（Wafd），之后又分道扬镳。阿尔-泰比依（al-Tabi'i）聘请了一位美国卡通画家及漫画家亚历山大·萨罗汉恩（Alexander Saroukhan, 1898—1977）为杂志绘制封面。萨罗汉恩（Alexander Saroukhan）为躲避土耳其人的迫害于1924年来到埃及，并与《罗斯·阿尔-约瑟夫》合作至1934年。之后与阿尔-泰比依（al-Tabi'i）一起离开，为阿尔-泰比依（al-Tabi'i）创办的新的幽默杂志《终结时刻》（Akhir Sa'a, The Final Hour）服务。随后，其他人接手了《罗斯·阿尔-约瑟夫》的漫画创作。", "第32章 L208"]
+    note: "创刊年沿源记录，不以未经核验的常识改写。"
+
+  - slug: "ruz-al-yusuf"
+    type: "publication"
+    title: "《罗斯·阿尔-约瑟夫》"
+    en: "Ruz al-Yusuf"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-satire"
+    role: "key_publication"
+    loc: "第32章 L208"
+    desc: "艺术文化及政治讽刺刊物，经历对华夫脱党支持的变化，以萨罗汉恩等人的漫画封面著称。"
+    trans: {name_original: "Ruz al-Yusuf", name_zh: "罗斯·阿尔-约瑟夫", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "艺术文化及政治讽刺刊物，经历对华夫脱党支持的变化，以萨罗汉恩等人的漫画封面著称。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/fatima-al-yusuf.md", "created_by", "《剪贴报》（al-Kashkul, Scrapbook）的主要竞争对手是艺术文化类刊物《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf, Rose al-Yusuf），由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊（图32.14）。在阿尔-泰比依（al-Tabi'i）担任主编期间，《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf）起初支持华夫脱党（Wafd），之后又分道扬镳。阿尔-泰比依（al-Tabi'i）聘请了一位美国卡通画家及漫画家亚历山大·萨罗汉恩（Alexander Saroukhan, 1898—1977）为杂志绘制封面。萨罗汉恩（Alexander Saroukhan）为躲避土耳其人的迫害于1924年来到埃及，并与《罗斯·阿尔-约瑟夫》合作至1934年。之后与阿尔-泰比依（al-Tabi'i）一起离开，为阿尔-泰比依（al-Tabi'i）创办的新的幽默杂志《终结时刻》（Akhir Sa'a, The Final Hour）服务。随后，其他人接手了《罗斯·阿尔-约瑟夫》的漫画创作。", "第32章 L208"]
+      - ["persons/al-tabii.md", "compiled_by", "《剪贴报》（al-Kashkul, Scrapbook）的主要竞争对手是艺术文化类刊物《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf, Rose al-Yusuf），由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊（图32.14）。在阿尔-泰比依（al-Tabi'i）担任主编期间，《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf）起初支持华夫脱党（Wafd），之后又分道扬镳。阿尔-泰比依（al-Tabi'i）聘请了一位美国卡通画家及漫画家亚历山大·萨罗汉恩（Alexander Saroukhan, 1898—1977）为杂志绘制封面。萨罗汉恩（Alexander Saroukhan）为躲避土耳其人的迫害于1924年来到埃及，并与《罗斯·阿尔-约瑟夫》合作至1934年。之后与阿尔-泰比依（al-Tabi'i）一起离开，为阿尔-泰比依（al-Tabi'i）创办的新的幽默杂志《终结时刻》（Akhir Sa'a, The Final Hour）服务。随后，其他人接手了《罗斯·阿尔-约瑟夫》的漫画创作。", "第32章 L208"]
+      - ["persons/alexander-saroukhan.md", "illustrated_by", "《剪贴报》（al-Kashkul, Scrapbook）的主要竞争对手是艺术文化类刊物《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf, Rose al-Yusuf），由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊（图32.14）。在阿尔-泰比依（al-Tabi'i）担任主编期间，《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf）起初支持华夫脱党（Wafd），之后又分道扬镳。阿尔-泰比依（al-Tabi'i）聘请了一位美国卡通画家及漫画家亚历山大·萨罗汉恩（Alexander Saroukhan, 1898—1977）为杂志绘制封面。萨罗汉恩（Alexander Saroukhan）为躲避土耳其人的迫害于1924年来到埃及，并与《罗斯·阿尔-约瑟夫》合作至1934年。之后与阿尔-泰比依（al-Tabi'i）一起离开，为阿尔-泰比依（al-Tabi'i）创办的新的幽默杂志《终结时刻》（Akhir Sa'a, The Final Hour）服务。随后，其他人接手了《罗斯·阿尔-约瑟夫》的漫画创作。", "第32章 L208"]
+    note: ""
+
+  - slug: "al-tabii"
+    type: "person"
+    title: "阿尔-泰比依"
+    en: "al-Tabi'i"
+    sub_type: "historical_person"
+    sec: "ch32.S06"
+    topic: "ch32-s06-satire"
+    role: "key_person"
+    loc: "第32章 L208"
+    desc: "曾任《罗斯·阿尔-约瑟夫》主编，后来创办《终结时刻》，与萨罗汉恩共同转入新刊。"
+    trans: {name_original: "al-Tabi'i", name_zh: "阿尔-泰比依", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "曾任《罗斯·阿尔-约瑟夫》主编，后来创办《终结时刻》，与萨罗汉恩共同转入新刊。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/akhir-saa.md", "creator_of", "《剪贴报》（al-Kashkul, Scrapbook）的主要竞争对手是艺术文化类刊物《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf, Rose al-Yusuf），由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊（图32.14）。在阿尔-泰比依（al-Tabi'i）担任主编期间，《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf）起初支持华夫脱党（Wafd），之后又分道扬镳。阿尔-泰比依（al-Tabi'i）聘请了一位美国卡通画家及漫画家亚历山大·萨罗汉恩（Alexander Saroukhan, 1898—1977）为杂志绘制封面。萨罗汉恩（Alexander Saroukhan）为躲避土耳其人的迫害于1924年来到埃及，并与《罗斯·阿尔-约瑟夫》合作至1934年。之后与阿尔-泰比依（al-Tabi'i）一起离开，为阿尔-泰比依（al-Tabi'i）创办的新的幽默杂志《终结时刻》（Akhir Sa'a, The Final Hour）服务。随后，其他人接手了《罗斯·阿尔-约瑟夫》的漫画创作。", "第32章 L208"]
+    note: ""
+
+  - slug: "alexander-saroukhan"
+    type: "person"
+    title: "亚历山大·萨罗汉恩"
+    en: "Alexander Saroukhan"
+    sub_type: "historical_person"
+    sec: "ch32.S06"
+    topic: "ch32-s06-satire"
+    role: "key_person"
+    loc: "第32章 L208"
+    desc: "1898—1977，1924年来埃及，为政治杂志画漫画封面；1929年创作平均埃及人形象。"
+    trans: {name_original: "Alexander Saroukhan", name_zh: "亚历山大·萨罗汉恩", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1898—1977，1924年来埃及，为政治杂志画漫画封面；1929年创作平均埃及人形象。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/ruz-al-yusuf.md", "illustrator_of", "《剪贴报》（al-Kashkul, Scrapbook）的主要竞争对手是艺术文化类刊物《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf, Rose al-Yusuf），由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊（图32.14）。在阿尔-泰比依（al-Tabi'i）担任主编期间，《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf）起初支持华夫脱党（Wafd），之后又分道扬镳。阿尔-泰比依（al-Tabi'i）聘请了一位美国卡通画家及漫画家亚历山大·萨罗汉恩（Alexander Saroukhan, 1898—1977）为杂志绘制封面。萨罗汉恩（Alexander Saroukhan）为躲避土耳其人的迫害于1924年来到埃及，并与《罗斯·阿尔-约瑟夫》合作至1934年。之后与阿尔-泰比依（al-Tabi'i）一起离开，为阿尔-泰比依（al-Tabi'i）创办的新的幽默杂志《终结时刻》（Akhir Sa'a, The Final Hour）服务。随后，其他人接手了《罗斯·阿尔-约瑟夫》的漫画创作。", "第32章 L208"]
+      - ["publications/akhir-saa.md", "illustrator_of", "《剪贴报》（al-Kashkul, Scrapbook）的主要竞争对手是艺术文化类刊物《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf, Rose al-Yusuf），由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊（图32.14）。在阿尔-泰比依（al-Tabi'i）担任主编期间，《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf）起初支持华夫脱党（Wafd），之后又分道扬镳。阿尔-泰比依（al-Tabi'i）聘请了一位美国卡通画家及漫画家亚历山大·萨罗汉恩（Alexander Saroukhan, 1898—1977）为杂志绘制封面。萨罗汉恩（Alexander Saroukhan）为躲避土耳其人的迫害于1924年来到埃及，并与《罗斯·阿尔-约瑟夫》合作至1934年。之后与阿尔-泰比依（al-Tabi'i）一起离开，为阿尔-泰比依（al-Tabi'i）创办的新的幽默杂志《终结时刻》（Akhir Sa'a, The Final Hour）服务。随后，其他人接手了《罗斯·阿尔-约瑟夫》的漫画创作。", "第32章 L208"]
+      - ["works/al-misri-effendi.md", "creator_of", "亚历山大·萨罗汉恩（Alexander Saroukhan）为《终结时刻》（Akhir Sa'a）所创作的首个封面，描绘了漫画家本人和阿尔-泰比依（al-Tabi'i）手持写有杂志标题的横幅，并与漫画家笔下为大家熟知并喜爱的卡通人物 al-Misri Effendi（Mr.Average Egyptian）手挽手行进，萨罗汉恩（Alexander Saroukhan）于1929年创作了这个代表保守的埃及中产阶级的漫画形象。其余的封面多表现具有讽刺意味的埃及日常生活的画面（图32.15）。", "第32章 L218"]
+    note: "源称美国画家又述土耳其迫害背景，身份不擅自定国籍。"
+
+  - slug: "akhir-saa"
+    type: "publication"
+    title: "《终结时刻》"
+    en: "Akhir Sa'a"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-satire"
+    role: "key_publication"
+    loc: "第32章 L208"
+    desc: "阿尔-泰比依创办的幽默杂志，萨罗汉恩以日常生活讽刺漫画设计封面。"
+    trans: {name_original: "Akhir Sa'a", name_zh: "终结时刻", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "阿尔-泰比依创办的幽默杂志，萨罗汉恩以日常生活讽刺漫画设计封面。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/al-tabii.md", "created_by", "《剪贴报》（al-Kashkul, Scrapbook）的主要竞争对手是艺术文化类刊物《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf, Rose al-Yusuf），由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊（图32.14）。在阿尔-泰比依（al-Tabi'i）担任主编期间，《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf）起初支持华夫脱党（Wafd），之后又分道扬镳。阿尔-泰比依（al-Tabi'i）聘请了一位美国卡通画家及漫画家亚历山大·萨罗汉恩（Alexander Saroukhan, 1898—1977）为杂志绘制封面。萨罗汉恩（Alexander Saroukhan）为躲避土耳其人的迫害于1924年来到埃及，并与《罗斯·阿尔-约瑟夫》合作至1934年。之后与阿尔-泰比依（al-Tabi'i）一起离开，为阿尔-泰比依（al-Tabi'i）创办的新的幽默杂志《终结时刻》（Akhir Sa'a, The Final Hour）服务。随后，其他人接手了《罗斯·阿尔-约瑟夫》的漫画创作。", "第32章 L208"]
+      - ["persons/alexander-saroukhan.md", "illustrated_by", "《剪贴报》（al-Kashkul, Scrapbook）的主要竞争对手是艺术文化类刊物《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf, Rose al-Yusuf），由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊（图32.14）。在阿尔-泰比依（al-Tabi'i）担任主编期间，《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf）起初支持华夫脱党（Wafd），之后又分道扬镳。阿尔-泰比依（al-Tabi'i）聘请了一位美国卡通画家及漫画家亚历山大·萨罗汉恩（Alexander Saroukhan, 1898—1977）为杂志绘制封面。萨罗汉恩（Alexander Saroukhan）为躲避土耳其人的迫害于1924年来到埃及，并与《罗斯·阿尔-约瑟夫》合作至1934年。之后与阿尔-泰比依（al-Tabi'i）一起离开，为阿尔-泰比依（al-Tabi'i）创办的新的幽默杂志《终结时刻》（Akhir Sa'a, The Final Hour）服务。随后，其他人接手了《罗斯·阿尔-约瑟夫》的漫画创作。", "第32章 L208"]
+    note: ""
+
+  - slug: "al-misri-effendi"
+    type: "work"
+    title: "平均埃及人漫画形象"
+    en: "al-Misri Effendi"
+    sub_type: "design_work"
+    sec: "ch32.S06"
+    topic: "ch32-s06-satire"
+    role: "key_work"
+    loc: "第32章 L218"
+    desc: "1929年萨罗汉恩创作的保守中产阶级人物，与作者和编辑共同出现在新刊首封。"
+    trans: {name_original: "al-Misri Effendi", name_zh: "平均埃及人漫画形象", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "1929年萨罗汉恩创作的保守中产阶级人物，与作者和编辑共同出现在新刊首封。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/alexander-saroukhan.md", "created_by", "亚历山大·萨罗汉恩（Alexander Saroukhan）为《终结时刻》（Akhir Sa'a）所创作的首个封面，描绘了漫画家本人和阿尔-泰比依（al-Tabi'i）手持写有杂志标题的横幅，并与漫画家笔下为大家熟知并喜爱的卡通人物 al-Misri Effendi（Mr.Average Egyptian）手挽手行进，萨罗汉恩（Alexander Saroukhan）于1929年创作了这个代表保守的埃及中产阶级的漫画形象。其余的封面多表现具有讽刺意味的埃及日常生活的画面（图32.15）。", "第32章 L218"]
+    note: ""
+
+  - slug: "dar-al-maarif"
+    type: "institution"
+    title: "马里夫出版公司"
+    en: "The Dar al-Maarif"
+    sub_type: "organization"
+    sec: "ch32.S06"
+    topic: "ch32-s06-books"
+    role: "key_institution"
+    loc: "第32章 L220"
+    desc: "1912年推出面向儿童的阿拉伯图画书，以封面及内页双色插图作为创新。"
+    trans: {name_original: "The Dar al-Maarif", name_zh: "马里夫出版公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1912年推出面向儿童的阿拉伯图画书，以封面及内页双色插图作为创新。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "zouzou-picturebook"
+    type: "publication"
+    title: "《苏苏》"
+    en: "Zouzou"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-books"
+    role: "key_publication"
+    loc: "第32章 L220"
+    desc: "马里夫出版的早期阿拉伯儿童图画书，以双色插图开拓儿童出版。"
+    trans: {name_original: "Zouzou", name_zh: "苏苏", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "马里夫出版的早期阿拉伯儿童图画书，以双色插图开拓儿童出版。"}
+    tags: [ch32, publication]
+    rel:
+      - ["institutions/dar-al-maarif.md", "published_by", "与报纸和杂志市场同时发展的，还有图书出版业。1922年的独立，以及中产阶级的形成共同孕育了振奋人心的学术氛围，其中为数众多的知识分子在政治、科学、艺术领域拥护自由世俗的观念。埃及小说家、短篇小说家以及诗人采用阿拉伯语创作的新写作市场也繁荣起来。通常，书籍的封面更多采用文字标题而不是插图，书籍正文文本的设计倾向于遵循标准的格式。1912年，马里夫出版公司（The Dar al-Maarif）首次出版了面向儿童的阿拉伯图画书，主要包括《苏苏》（Zouzou）和《弗弗》（Foufou）、《农民的乡村》（The Peasants' Country）和《红色女孩》（The Red Girl），封面和内页的双色插图在当时是具有创新性的。", "第32章 L220"]
+    note: ""
+
+  - slug: "foufou-picturebook"
+    type: "publication"
+    title: "《弗弗》"
+    en: "Foufou"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-books"
+    role: "key_publication"
+    loc: "第32章 L220"
+    desc: "马里夫出版的早期阿拉伯儿童图画书，以双色插图开拓儿童出版。"
+    trans: {name_original: "Foufou", name_zh: "弗弗", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "马里夫出版的早期阿拉伯儿童图画书，以双色插图开拓儿童出版。"}
+    tags: [ch32, publication]
+    rel:
+      - ["institutions/dar-al-maarif.md", "published_by", "与报纸和杂志市场同时发展的，还有图书出版业。1922年的独立，以及中产阶级的形成共同孕育了振奋人心的学术氛围，其中为数众多的知识分子在政治、科学、艺术领域拥护自由世俗的观念。埃及小说家、短篇小说家以及诗人采用阿拉伯语创作的新写作市场也繁荣起来。通常，书籍的封面更多采用文字标题而不是插图，书籍正文文本的设计倾向于遵循标准的格式。1912年，马里夫出版公司（The Dar al-Maarif）首次出版了面向儿童的阿拉伯图画书，主要包括《苏苏》（Zouzou）和《弗弗》（Foufou）、《农民的乡村》（The Peasants' Country）和《红色女孩》（The Red Girl），封面和内页的双色插图在当时是具有创新性的。", "第32章 L220"]
+    note: ""
+
+  - slug: "peasants-country-picturebook"
+    type: "publication"
+    title: "《农民的乡村》"
+    en: "The Peasants' Country"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-books"
+    role: "key_publication"
+    loc: "第32章 L220"
+    desc: "马里夫出版的早期阿拉伯儿童图画书，以双色插图开拓儿童出版。"
+    trans: {name_original: "The Peasants' Country", name_zh: "农民的乡村", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "马里夫出版的早期阿拉伯儿童图画书，以双色插图开拓儿童出版。"}
+    tags: [ch32, publication]
+    rel:
+      - ["institutions/dar-al-maarif.md", "published_by", "与报纸和杂志市场同时发展的，还有图书出版业。1922年的独立，以及中产阶级的形成共同孕育了振奋人心的学术氛围，其中为数众多的知识分子在政治、科学、艺术领域拥护自由世俗的观念。埃及小说家、短篇小说家以及诗人采用阿拉伯语创作的新写作市场也繁荣起来。通常，书籍的封面更多采用文字标题而不是插图，书籍正文文本的设计倾向于遵循标准的格式。1912年，马里夫出版公司（The Dar al-Maarif）首次出版了面向儿童的阿拉伯图画书，主要包括《苏苏》（Zouzou）和《弗弗》（Foufou）、《农民的乡村》（The Peasants' Country）和《红色女孩》（The Red Girl），封面和内页的双色插图在当时是具有创新性的。", "第32章 L220"]
+    note: ""
+
+  - slug: "red-girl-picturebook"
+    type: "publication"
+    title: "《红色女孩》"
+    en: "The Red Girl"
+    sub_type: "publication"
+    sec: "ch32.S06"
+    topic: "ch32-s06-books"
+    role: "key_publication"
+    loc: "第32章 L220"
+    desc: "马里夫出版的早期阿拉伯儿童图画书，以双色插图开拓儿童出版。"
+    trans: {name_original: "The Red Girl", name_zh: "红色女孩", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "马里夫出版的早期阿拉伯儿童图画书，以双色插图开拓儿童出版。"}
+    tags: [ch32, publication]
+    rel:
+      - ["institutions/dar-al-maarif.md", "published_by", "与报纸和杂志市场同时发展的，还有图书出版业。1922年的独立，以及中产阶级的形成共同孕育了振奋人心的学术氛围，其中为数众多的知识分子在政治、科学、艺术领域拥护自由世俗的观念。埃及小说家、短篇小说家以及诗人采用阿拉伯语创作的新写作市场也繁荣起来。通常，书籍的封面更多采用文字标题而不是插图，书籍正文文本的设计倾向于遵循标准的格式。1912年，马里夫出版公司（The Dar al-Maarif）首次出版了面向儿童的阿拉伯图画书，主要包括《苏苏》（Zouzou）和《弗弗》（Foufou）、《农民的乡村》（The Peasants' Country）和《红色女孩》（The Red Girl），封面和内页的双色插图在当时是具有创新性的。", "第32章 L220"]
+    note: ""
+
+  - slug: "societe-orientale-publicite-egypt"
+    type: "institution"
+    title: "东方广告社团／埃及广告协会"
+    en: "Société Orientale de Publicité"
+    sub_type: "organization"
+    sec: "ch32.S06"
+    topic: "ch32-s06-advertising"
+    role: "key_institution"
+    loc: "第32章 L230"
+    desc: "1906年开罗广告代理商，报纸合作后更名，1939年前业务扩至报纸、印刷和户外广告。"
+    trans: {name_original: "Société Orientale de Publicité", name_zh: "东方广告社团／埃及广告协会", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"本章范围": "1906年开罗广告代理商，报纸合作后更名，1939年前业务扩至报纸、印刷和户外广告。"}
+    tags: [ch32, institution]
+    note: "更名句跨L230、234图版断点，描述合读；不拼接两段引证，也不另建改名企业。"
+
+  - slug: "egypt-advertising-national-identity"
+    type: "term"
+    title: "埃及广告的现代身份与国货认同"
+    en: "Egyptian advertising and national identity"
+    sub_type: "design_concept"
+    sec: "ch32.S06"
+    topic: "ch32-s06-advertising"
+    role: "key_term"
+    loc: "第32章 L236"
+    desc: "进口商品、西式与本土服饰和法老意象共同出现；与土耳其的着装政策不宜等同。"
+    trans: {name_original: "Egyptian advertising and national identity", name_zh: "埃及广告的现代身份与国货认同", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "进口商品、西式与本土服饰和法老意象共同出现；与土耳其的着装政策不宜等同。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "egypt-patriotic-consumption"
+    type: "term"
+    title: "埃及国货的爱国消费修辞"
+    en: "Egyptian patriotic consumption"
+    sub_type: "design_concept"
+    sec: "ch32.S06"
+    topic: "ch32-s06-advertising"
+    role: "key_term"
+    loc: "第32章 L238"
+    desc: "本地产地和民族认同被广告相连，持烟如持枪的男性形象将消费塑造成爱国行动。"
+    trans: {name_original: "Egyptian patriotic consumption", name_zh: "埃及国货的爱国消费修辞", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "本地产地和民族认同被广告相连，持烟如持枪的男性形象将消费塑造成爱国行动。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "misr-theatre-cinema-company"
+    type: "institution"
+    title: "埃及剧场及影院公司"
+    en: "Misr Theatre and Cinema Company"
+    sub_type: "organization"
+    sec: "ch32.S06"
+    topic: "ch32-s06-cinema"
+    role: "key_institution"
+    loc: "第32章 L244"
+    desc: "1925年米斯尔银行建立，发展实验室、有声电影及电影类型，1935年建立埃及工作室。"
+    trans: {name_original: "Misr Theatre and Cinema Company", name_zh: "埃及剧场及影院公司", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "1925年米斯尔银行建立，发展实验室、有声电影及电影类型，1935年建立埃及工作室。"}
+    tags: [ch32, institution]
+    rel:
+      - ["institutions/misr-bank.md", "created_by", "除了作为阿拉伯世界的主要出版中心外，埃及也是该地区的主要电影产地，其电影作品广泛传播至整个阿拉伯世界。卢米埃兄弟（Lumière）于1896年在亚历山大港放映了他们自己的电影，吸引了外籍商客们开始进口更多的电影并开设电影院。意大利人制作了首部当地电影，随后的几部由埃及人陆续执导。1925年，埃及电影业迎来了其发展史上的重大突破，即埃及银行建立了埃及剧场及影院公司。4年后，埃及剧场购买了一个实验室，配备了显影、印刷及干膜。到20世纪30年代初期，埃及已经有可能制作出有声电影，电影业发展出了多个种类，包括喜剧、情景剧、音乐剧，以及得益于生动有趣的沙漠环境带来的贝都因人幻想剧。1935年，埃及剧场与影院公司成立了一家重要的电影生产设施——埃及工作室，因为成为了最大的电影制造商。", "第32章 L244"]
+      - ["institutions/studio-misr.md", "creator_of", "除了作为阿拉伯世界的主要出版中心外，埃及也是该地区的主要电影产地，其电影作品广泛传播至整个阿拉伯世界。卢米埃兄弟（Lumière）于1896年在亚历山大港放映了他们自己的电影，吸引了外籍商客们开始进口更多的电影并开设电影院。意大利人制作了首部当地电影，随后的几部由埃及人陆续执导。1925年，埃及电影业迎来了其发展史上的重大突破，即埃及银行建立了埃及剧场及影院公司。4年后，埃及剧场购买了一个实验室，配备了显影、印刷及干膜。到20世纪30年代初期，埃及已经有可能制作出有声电影，电影业发展出了多个种类，包括喜剧、情景剧、音乐剧，以及得益于生动有趣的沙漠环境带来的贝都因人幻想剧。1935年，埃及剧场与影院公司成立了一家重要的电影生产设施——埃及工作室，因为成为了最大的电影制造商。", "第32章 L244"]
+    note: ""
+
+  - slug: "studio-misr"
+    type: "institution"
+    title: "埃及工作室"
+    en: "Studio Misr"
+    sub_type: "organization"
+    sec: "ch32.S06"
+    topic: "ch32-s06-cinema"
+    role: "key_institution"
+    loc: "第32章 L244"
+    desc: "1935年电影生产设施，推动当地电影与明星宣传体系发展。"
+    trans: {name_original: "Studio Misr", name_zh: "埃及工作室", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "1935年电影生产设施，推动当地电影与明星宣传体系发展。"}
+    tags: [ch32, institution]
+    rel:
+      - ["institutions/misr-theatre-cinema-company.md", "created_by", "除了作为阿拉伯世界的主要出版中心外，埃及也是该地区的主要电影产地，其电影作品广泛传播至整个阿拉伯世界。卢米埃兄弟（Lumière）于1896年在亚历山大港放映了他们自己的电影，吸引了外籍商客们开始进口更多的电影并开设电影院。意大利人制作了首部当地电影，随后的几部由埃及人陆续执导。1925年，埃及电影业迎来了其发展史上的重大突破，即埃及银行建立了埃及剧场及影院公司。4年后，埃及剧场购买了一个实验室，配备了显影、印刷及干膜。到20世纪30年代初期，埃及已经有可能制作出有声电影，电影业发展出了多个种类，包括喜剧、情景剧、音乐剧，以及得益于生动有趣的沙漠环境带来的贝都因人幻想剧。1935年，埃及剧场与影院公司成立了一家重要的电影生产设施——埃及工作室，因为成为了最大的电影制造商。", "第32章 L244"]
+    note: ""
+
+  - slug: "egypt-star-film-poster"
+    type: "term"
+    title: "埃及电影的明星型彩色海报"
+    en: "Egyptian star-centred film posters"
+    sub_type: "design_concept"
+    sec: "ch32.S06"
+    topic: "ch32-s06-cinema"
+    role: "key_term"
+    loc: "第32章 L250"
+    desc: "40年代初彩色石印海报侧重主演面孔与明星身份，常用传统书法字，叙事情节居次。"
+    trans: {name_original: "Egyptian star-centred film posters", name_zh: "埃及电影的明星型彩色海报", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "40年代初彩色石印海报侧重主演面孔与明星身份，常用传统书法字，叙事情节居次。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "bullet-heart-poster"
+    type: "work"
+    title: "《心中的子弹》海报"
+    en: "Bullet in the Heart poster"
+    sub_type: "design_work"
+    sec: "ch32.S06"
+    topic: "ch32-s06-cinema"
+    role: "key_work"
+    loc: "第32章 L250"
+    desc: "原稿以穆罕默德·阿卜杜尔·瓦哈布的明星面孔示例电影宣传的肖像构图。"
+    trans: {name_original: "Bullet in the Heart poster", name_zh: "心中的子弹》海报", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "原稿以穆罕默德·阿卜杜尔·瓦哈布的明星面孔示例电影宣传的肖像构图。"}
+    tags: [ch32, work]
+    note: "不据本段将演员当成海报设计者。"
+
+  - slug: "egypt-railway-tourism-posters"
+    type: "work"
+    title: "埃及铁路旅游海报系列"
+    en: "Egyptian railway tourism posters"
+    sub_type: "design_work"
+    sec: "ch32.S06"
+    topic: "ch32-s06-tourism"
+    role: "key_work"
+    loc: "第32章 L254"
+    desc: "1911年宣传以尼罗河、金字塔、帆船和贝都因人构建安稳浪漫的东方景象，后转向更现代的视觉语言。"
+    trans: {name_original: "Egyptian railway tourism posters", name_zh: "埃及铁路旅游海报系列", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "1911年宣传以尼罗河、金字塔、帆船和贝都因人构建安稳浪漫的东方景象，后转向更现代的视觉语言。"}
+    tags: [ch32, work]
+    rel:
+      - ["institutions/egyptian-state-railways.md", "commissioned_by", "1911年，国家铁路局将诸多线路合并成立了埃及国家铁路，并开展了一项广告宣传活动来吸引游客乘坐火车。推出的一系列海报中描绘着一幅幅这样的画面：贝都因人（Bedouins）和他们的骆驼、原始帆船和一座座金字塔，标题是日落下的尼罗河或黄昏时分的埃及。通过这些图像把埃及描绘成一个现世安稳的世外桃源，从而勾起了外国读者对东方世界的遐想。而将这一切美景关联起来的似乎是伟大的尼罗河，每一幅海报都有它的身影。与一年前在米兰发布的一则海报相比，这种浪漫的、怀旧的东方景观显得没那么炫耀瞩目。那是一则由平板印刷公司Ricordi发布的海报，主要针对法国观众，特写镜头中表现了一位蒙着面纱的骑驴女子，由一位年轻的贝都因男子牵引图 32.17: F. H. Coventry, 阿特里耶·卡尔法, 开罗, 海报, 1935 年。", "第32章 L254"]
+    note: ""
+
+  - slug: "ateliers-kalfa"
+    type: "institution"
+    title: "阿特里耶·卡尔法"
+    en: "Ateliers Kalfa"
+    sub_type: "organization"
+    sec: "ch32.S06"
+    topic: "ch32-s06-tourism"
+    role: "key_institution"
+    loc: "第32章 L262"
+    desc: "开罗设计机构，为铁路局设计以清真寺替代朦胧浪漫图像的海报。"
+    trans: {name_original: "Ateliers Kalfa", name_zh: "阿特里耶·卡尔法", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "开罗设计机构，为铁路局设计以清真寺替代朦胧浪漫图像的海报。"}
+    tags: [ch32, institution]
+    rel:
+      - ["institutions/egyptian-state-railways.md", "associated_institution", "1922年图坦卡蒙王墓室的重大发现，大力提升了埃及历史对于游客的吸引力。到20世纪30年代，铁路局在图像识别方面变得更加富有经验并越来越现代化。他们委托土耳其平面设计师伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）设计了一些海报，设计师使用更为当代的语言描绘过去的事物，在其中一幅海报中甚至将埃及描绘为神秘浪漫之地。铁路局委托开罗的阿特里耶·卡尔法（Ateliers Kalfa）设计的一幅海报，设计师避免使用胡鲁斯·戈里（Ihap Hulusi Gorey）那种朦胧浪漫的图像，而是代之以一座清真寺，似乎是位于开罗市中心的扎耶德清真寺（Grand Mosque）（图32.17）。", "第32章 L262"]
+    note: ""
+
+  - slug: "kalfa-cairo-tourism-poster"
+    type: "work"
+    title: "卡尔法开罗旅游海报"
+    en: "Ateliers Kalfa Cairo poster"
+    sub_type: "design_work"
+    sec: "ch32.S06"
+    topic: "ch32-s06-tourism"
+    role: "key_work"
+    loc: "第32章 L262"
+    desc: "以开罗清真寺为中心的旅游宣传，体现与戈里浪漫图像的不同选择。"
+    trans: {name_original: "Ateliers Kalfa Cairo poster", name_zh: "卡尔法开罗旅游海报", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "以开罗清真寺为中心的旅游宣传，体现与戈里浪漫图像的不同选择。"}
+    tags: [ch32, work]
+    rel:
+      - ["institutions/ateliers-kalfa.md", "created_by", "1922年图坦卡蒙王墓室的重大发现，大力提升了埃及历史对于游客的吸引力。到20世纪30年代，铁路局在图像识别方面变得更加富有经验并越来越现代化。他们委托土耳其平面设计师伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）设计了一些海报，设计师使用更为当代的语言描绘过去的事物，在其中一幅海报中甚至将埃及描绘为神秘浪漫之地。铁路局委托开罗的阿特里耶·卡尔法（Ateliers Kalfa）设计的一幅海报，设计师避免使用胡鲁斯·戈里（Ihap Hulusi Gorey）那种朦胧浪漫的图像，而是代之以一座清真寺，似乎是位于开罗市中心的扎耶德清真寺（Grand Mosque）（图32.17）。", "第32章 L262"]
+      - ["institutions/egyptian-state-railways.md", "commissioned_by", "1922年图坦卡蒙王墓室的重大发现，大力提升了埃及历史对于游客的吸引力。到20世纪30年代，铁路局在图像识别方面变得更加富有经验并越来越现代化。他们委托土耳其平面设计师伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）设计了一些海报，设计师使用更为当代的语言描绘过去的事物，在其中一幅海报中甚至将埃及描绘为神秘浪漫之地。铁路局委托开罗的阿特里耶·卡尔法（Ateliers Kalfa）设计的一幅海报，设计师避免使用胡鲁斯·戈里（Ihap Hulusi Gorey）那种朦胧浪漫的图像，而是代之以一座清真寺，似乎是位于开罗市中心的扎耶德清真寺（Grand Mosque）（图32.17）。", "第32章 L262"]
+    note: "L254图注F.H.Coventry、1935与正文混排；未据此强连作者。"

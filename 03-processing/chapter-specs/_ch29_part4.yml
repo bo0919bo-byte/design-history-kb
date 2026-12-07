@@ -1,0 +1,887 @@
+  - slug: "el-mundo-ilustrado"
+    type: "publication"
+    title: "《世界画报》"
+    en: "El Mundo Ilustrado"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-mundo-ilustrado"
+    role: "key_publication"
+    loc: "第29章 L217"
+    desc: "1894年以世界画报周刊之名创刊，1900年改名，以经济、科学、文学和艺术表现迪亚斯时代的现代性。"
+    trans: {name_original: "El Mundo Ilustrado", name_zh: "世界画报", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1894", "原名": "El Mundo Semanario Ilustrado"}
+    tags: [ch29, publication]
+    rel:
+      - ["institutions/academia-san-carlos.md", "associated_institution", "括轮转印刷机和排字机。该杂志社有三个视觉创作部门：一个负责创作原创艺术作品，另一个负责版画制作，第三个负责摄影。这些部门有时也会从读者那里借用照片用作版画的原型。原创绘画和版画也委托一些已有建树的艺术家创作。他们中大多数都曾就读于墨西哥城的圣卡洛斯学院（Academia San Carlos），并以商业艺术谋生。其中包括胡利奥·鲁拉斯（Julio Ruelas, 1870—1907）、安东尼奥·海德维斯（Antonio Gedovius，生卒不详）和安东尼奥·布里比斯卡（Antonio Bribiesca，生卒不详）。他们创作封面、插图文学作品，有时也设计装饰性图案。", "第29章 L234"]
+      - ["persons/julio-ruelas.md", "illustrated_by", "括轮转印刷机和排字机。该杂志社有三个视觉创作部门：一个负责创作原创艺术作品，另一个负责版画制作，第三个负责摄影。这些部门有时也会从读者那里借用照片用作版画的原型。原创绘画和版画也委托一些已有建树的艺术家创作。他们中大多数都曾就读于墨西哥城的圣卡洛斯学院（Academia San Carlos），并以商业艺术谋生。其中包括胡利奥·鲁拉斯（Julio Ruelas, 1870—1907）、安东尼奥·海德维斯（Antonio Gedovius，生卒不详）和安东尼奥·布里比斯卡（Antonio Bribiesca，生卒不详）。他们创作封面、插图文学作品，有时也设计装饰性图案。", "第29章 L234"]
+      - ["persons/alfredo-flores.md", "illustrated_by", "《世界画报》的一个专题副刊是《女士之友》（De las Damas），刊物中大量运用了各类插图，特别是由阿尔弗雷多·弗洛雷斯（Alfredo Flores，生卒不详）创作的时尚装饰画、装饰图案和新艺术运动风格的标题设计。弗洛雷斯深受19世纪90年代的欧洲新艺术海报影响，发展出一种独特的插画风格，并将之适用于其他类型的平面创作中。除了插画和广告，他还专攻版式设计中的标题、装饰图案和字体装饰。虽然很多出版商对他的设计趋之若鹜，但弗洛雷斯主要还是与《世界画报》展开了广泛合作。", "第29章 L236"]
+    note: ""
+
+  - slug: "academia-san-carlos"
+    type: "institution"
+    title: "圣卡洛斯学院"
+    en: "Academia de San Carlos"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-mundo-ilustrado"
+    role: "key_institution"
+    loc: "第29章 L234"
+    desc: "墨西哥城的艺术学院，培养多位以画报封面、文学插图和装饰设计谋生的艺术家。"
+    trans: {name_original: "Academia de San Carlos", name_zh: "圣卡洛斯学院", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"地点": "墨西哥城"}
+    tags: [ch29, institution]
+    rel:
+      - ["persons/julio-ruelas.md", "associated_person", "括轮转印刷机和排字机。该杂志社有三个视觉创作部门：一个负责创作原创艺术作品，另一个负责版画制作，第三个负责摄影。这些部门有时也会从读者那里借用照片用作版画的原型。原创绘画和版画也委托一些已有建树的艺术家创作。他们中大多数都曾就读于墨西哥城的圣卡洛斯学院（Academia San Carlos），并以商业艺术谋生。其中包括胡利奥·鲁拉斯（Julio Ruelas, 1870—1907）、安东尼奥·海德维斯（Antonio Gedovius，生卒不详）和安东尼奥·布里比斯卡（Antonio Bribiesca，生卒不详）。他们创作封面、插图文学作品，有时也设计装饰性图案。", "第29章 L234"]
+    note: ""
+
+  - slug: "mundo-ilustrado-visual-departments"
+    type: "procedure"
+    title: "世界画报三部门视觉生产"
+    en: "El Mundo Ilustrado visual production"
+    sub_type: "design_procedure"
+    sec: "ch29.S03"
+    topic: "ch29-s03-mundo-ilustrado"
+    role: "key_procedure"
+    loc: "第29章 L234"
+    desc: "原创艺术、版画和摄影分部门制作，可借读者照片作版画原型，也委托学院出身的商业艺术家。"
+    trans: {name_original: "El Mundo Ilustrado visual production", name_zh: "世界画报三部门视觉生产", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"部门": "原创艺术、版画、摄影"}
+    tags: [ch29, procedure]
+    rel:
+      - ["publications/el-mundo-ilustrado.md", "procedure_used_by", "括轮转印刷机和排字机。该杂志社有三个视觉创作部门：一个负责创作原创艺术作品，另一个负责版画制作，第三个负责摄影。这些部门有时也会从读者那里借用照片用作版画的原型。原创绘画和版画也委托一些已有建树的艺术家创作。他们中大多数都曾就读于墨西哥城的圣卡洛斯学院（Academia San Carlos），并以商业艺术谋生。其中包括胡利奥·鲁拉斯（Julio Ruelas, 1870—1907）、安东尼奥·海德维斯（Antonio Gedovius，生卒不详）和安东尼奥·布里比斯卡（Antonio Bribiesca，生卒不详）。他们创作封面、插图文学作品，有时也设计装饰性图案。", "第29章 L234"]
+    note: ""
+
+  - slug: "antonio-gedovius"
+    type: "person"
+    title: "安东尼奥·海德维斯"
+    en: "Antonio Gedovius"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-mundo-ilustrado"
+    role: "key_person"
+    loc: "第29章 L234"
+    desc: "为世界画报创作封面、文学插图及装饰图案的商业艺术家。"
+    trans: {name_original: "Antonio Gedovius", name_zh: "安东尼奥·海德维斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/el-mundo-ilustrado.md", "illustrator_of", "括轮转印刷机和排字机。该杂志社有三个视觉创作部门：一个负责创作原创艺术作品，另一个负责版画制作，第三个负责摄影。这些部门有时也会从读者那里借用照片用作版画的原型。原创绘画和版画也委托一些已有建树的艺术家创作。他们中大多数都曾就读于墨西哥城的圣卡洛斯学院（Academia San Carlos），并以商业艺术谋生。其中包括胡利奥·鲁拉斯（Julio Ruelas, 1870—1907）、安东尼奥·海德维斯（Antonio Gedovius，生卒不详）和安东尼奥·布里比斯卡（Antonio Bribiesca，生卒不详）。他们创作封面、插图文学作品，有时也设计装饰性图案。", "第29章 L234"]
+    note: "安东尼奥·海德维斯与后文赫尔曼·海德维斯的名字不同，证据不足以并为同一人。"
+
+  - slug: "antonio-bribiesca"
+    type: "person"
+    title: "安东尼奥·布里比斯卡"
+    en: "Antonio Bribiesca"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-mundo-ilustrado"
+    role: "key_person"
+    loc: "第29章 L234"
+    desc: "为世界画报创作封面、文学插图及装饰图案的商业艺术家。"
+    trans: {name_original: "Antonio Bribiesca", name_zh: "安东尼奥·布里比斯卡", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/el-mundo-ilustrado.md", "illustrator_of", "括轮转印刷机和排字机。该杂志社有三个视觉创作部门：一个负责创作原创艺术作品，另一个负责版画制作，第三个负责摄影。这些部门有时也会从读者那里借用照片用作版画的原型。原创绘画和版画也委托一些已有建树的艺术家创作。他们中大多数都曾就读于墨西哥城的圣卡洛斯学院（Academia San Carlos），并以商业艺术谋生。其中包括胡利奥·鲁拉斯（Julio Ruelas, 1870—1907）、安东尼奥·海德维斯（Antonio Gedovius，生卒不详）和安东尼奥·布里比斯卡（Antonio Bribiesca，生卒不详）。他们创作封面、插图文学作品，有时也设计装饰性图案。", "第29章 L234"]
+    note: ""
+
+  - slug: "de-las-damas"
+    type: "publication"
+    title: "《女士之友》副刊"
+    en: "De las Damas"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-mundo-ilustrado"
+    role: "key_publication"
+    loc: "第29章 L236"
+    desc: "世界画报的专题副刊，采用阿尔弗雷多·弗洛雷斯的时尚装饰画、新艺术标题与装饰图案。"
+    trans: {name_original: "De las Damas", name_zh: "女士之友》副刊", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, publication]
+    rel:
+      - ["publications/el-mundo-ilustrado.md", "part_of", "《世界画报》的一个专题副刊是《女士之友》（De las Damas），刊物中大量运用了各类插图，特别是由阿尔弗雷多·弗洛雷斯（Alfredo Flores，生卒不详）创作的时尚装饰画、装饰图案和新艺术运动风格的标题设计。弗洛雷斯深受19世纪90年代的欧洲新艺术海报影响，发展出一种独特的插画风格，并将之适用于其他类型的平面创作中。除了插画和广告，他还专攻版式设计中的标题、装饰图案和字体装饰。虽然很多出版商对他的设计趋之若鹜，但弗洛雷斯主要还是与《世界画报》展开了广泛合作。", "第29章 L236"]
+      - ["persons/alfredo-flores.md", "illustrated_by", "《世界画报》的一个专题副刊是《女士之友》（De las Damas），刊物中大量运用了各类插图，特别是由阿尔弗雷多·弗洛雷斯（Alfredo Flores，生卒不详）创作的时尚装饰画、装饰图案和新艺术运动风格的标题设计。弗洛雷斯深受19世纪90年代的欧洲新艺术海报影响，发展出一种独特的插画风格，并将之适用于其他类型的平面创作中。除了插画和广告，他还专攻版式设计中的标题、装饰图案和字体装饰。虽然很多出版商对他的设计趋之若鹜，但弗洛雷斯主要还是与《世界画报》展开了广泛合作。", "第29章 L236"]
+    note: ""
+
+  - slug: "alfredo-flores"
+    type: "person"
+    title: "阿尔弗雷多·弗洛雷斯"
+    en: "Alfredo Flores"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-mundo-ilustrado"
+    role: "key_person"
+    loc: "第29章 L236"
+    desc: "受欧洲新艺术海报影响的墨西哥插画家，兼做广告、标题、图案与字体装饰，主要与世界画报合作。"
+    trans: {name_original: "Alfredo Flores", name_zh: "阿尔弗雷多·弗洛雷斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"领域": "插画、广告、版式、字体装饰"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/el-mundo-ilustrado.md", "illustrator_of", "《世界画报》的一个专题副刊是《女士之友》（De las Damas），刊物中大量运用了各类插图，特别是由阿尔弗雷多·弗洛雷斯（Alfredo Flores，生卒不详）创作的时尚装饰画、装饰图案和新艺术运动风格的标题设计。弗洛雷斯深受19世纪90年代的欧洲新艺术海报影响，发展出一种独特的插画风格，并将之适用于其他类型的平面创作中。除了插画和广告，他还专攻版式设计中的标题、装饰图案和字体装饰。虽然很多出版商对他的设计趋之若鹜，但弗洛雷斯主要还是与《世界画报》展开了广泛合作。", "第29章 L236"]
+      - ["publications/de-las-damas.md", "illustrator_of", "《世界画报》的一个专题副刊是《女士之友》（De las Damas），刊物中大量运用了各类插图，特别是由阿尔弗雷多·弗洛雷斯（Alfredo Flores，生卒不详）创作的时尚装饰画、装饰图案和新艺术运动风格的标题设计。弗洛雷斯深受19世纪90年代的欧洲新艺术海报影响，发展出一种独特的插画风格，并将之适用于其他类型的平面创作中。除了插画和广告，他还专攻版式设计中的标题、装饰图案和字体装饰。虽然很多出版商对他的设计趋之若鹜，但弗洛雷斯主要还是与《世界画报》展开了广泛合作。", "第29章 L236"]
+    note: ""
+
+  - slug: "seminario-ilustrado"
+    type: "publication"
+    title: "《画报周刊》"
+    en: "Seminario Ilustrado"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-porfirian-press"
+    role: "key_publication"
+    loc: "第29章 L238"
+    desc: "波费里奥时期发行的墨西哥画报杂志。"
+    trans: {name_original: "Seminario Ilustrado", name_zh: "画报周刊", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"发行": "1894–1900"}
+    tags: [ch29, publication]
+    note: ""
+
+  - slug: "el-tiempo-ilustrado"
+    type: "publication"
+    title: "《时代画报》"
+    en: "El Tiempo Ilustrado"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-porfirian-press"
+    role: "key_publication"
+    loc: "第29章 L238"
+    desc: "波费里奥时期发行的墨西哥画报杂志。"
+    trans: {name_original: "El Tiempo Ilustrado", name_zh: "时代画报", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"发行": "1887–1912"}
+    tags: [ch29, publication]
+    note: ""
+
+  - slug: "el-universal-1888"
+    type: "publication"
+    title: "《环球报》（1888年创刊）"
+    en: "El Universal"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-porfirian-press"
+    role: "key_publication"
+    loc: "第29章 L238"
+    disambiguation: "同名异指：1888年雷耶斯·斯夫多蓝创办的日报与1916年创刊的革命后日报分别建卡，不能因同名合并。"
+    desc: "雷耶斯·斯夫多蓝创办的日报，倾向支持迪亚斯政权；与1916年同名日报分别处理。"
+    trans: {name_original: "El Universal", name_zh: "环球报》（1888年创刊）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1888"}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/rafael-reyes-spindola.md", "created_by", "在波费里奥时期，其他画报杂志还有《画报周刊》（Seminario Ilustrado, 1894—1900）和《时代画报》（El Tiempo Ilustrado, 1887—1912）。日报的龙头老大是1888年创刊的《环球报》（El Universal）和1896年创刊的《公正报》（El Imparcial）。两份报纸均由拉斐尔·雷耶斯·斯夫多蓝（Rafael Reyes Spíndola）创办，他是迪亚斯政府的智囊团或所谓的“科学家”团队中的成员，因此，这两份报纸都倾向于支持迪亚斯政权。当时敢于批评政府的杂志很少，《阿胡维佐特之子》（El Hijo de El Ahuizote）是其中的代表。这本杂志创刊于1885年，并以讽刺漫画见长，它曾刊载过被视为墨西哥讽刺漫画和政治卡通之父的乔斯·瓜达卢佩·波萨达（José Guadalupe Posada）的许多作品。（见第15章）。", "第29章 L238"]
+    note: "同名异指：区别1916年创刊的环球报。"
+
+  - slug: "el-imparcial-mexico"
+    type: "publication"
+    title: "《公正报》"
+    en: "El Imparcial"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-porfirian-press"
+    role: "key_publication"
+    loc: "第29章 L238"
+    desc: "1896年雷耶斯·斯夫多蓝创刊的墨西哥日报，倾向支持迪亚斯政府。"
+    trans: {name_original: "El Imparcial", name_zh: "公正报", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1896"}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/rafael-reyes-spindola.md", "created_by", "在波费里奥时期，其他画报杂志还有《画报周刊》（Seminario Ilustrado, 1894—1900）和《时代画报》（El Tiempo Ilustrado, 1887—1912）。日报的龙头老大是1888年创刊的《环球报》（El Universal）和1896年创刊的《公正报》（El Imparcial）。两份报纸均由拉斐尔·雷耶斯·斯夫多蓝（Rafael Reyes Spíndola）创办，他是迪亚斯政府的智囊团或所谓的“科学家”团队中的成员，因此，这两份报纸都倾向于支持迪亚斯政权。当时敢于批评政府的杂志很少，《阿胡维佐特之子》（El Hijo de El Ahuizote）是其中的代表。这本杂志创刊于1885年，并以讽刺漫画见长，它曾刊载过被视为墨西哥讽刺漫画和政治卡通之父的乔斯·瓜达卢佩·波萨达（José Guadalupe Posada）的许多作品。（见第15章）。", "第29章 L238"]
+    note: ""
+
+  - slug: "rafael-reyes-spindola"
+    type: "person"
+    title: "拉斐尔·雷耶斯·斯夫多蓝"
+    en: "Rafael Reyes Spíndola"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-porfirian-press"
+    role: "key_person"
+    loc: "第29章 L238"
+    desc: "创办环球报与公正报的报业人物，也是迪亚斯科学家顾问团队成员。"
+    trans: {name_original: "Rafael Reyes Spíndola", name_zh: "拉斐尔·雷耶斯·斯夫多蓝", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, person]
+    rel:
+      - ["publications/el-universal-1888.md", "creator_of", "在波费里奥时期，其他画报杂志还有《画报周刊》（Seminario Ilustrado, 1894—1900）和《时代画报》（El Tiempo Ilustrado, 1887—1912）。日报的龙头老大是1888年创刊的《环球报》（El Universal）和1896年创刊的《公正报》（El Imparcial）。两份报纸均由拉斐尔·雷耶斯·斯夫多蓝（Rafael Reyes Spíndola）创办，他是迪亚斯政府的智囊团或所谓的“科学家”团队中的成员，因此，这两份报纸都倾向于支持迪亚斯政权。当时敢于批评政府的杂志很少，《阿胡维佐特之子》（El Hijo de El Ahuizote）是其中的代表。这本杂志创刊于1885年，并以讽刺漫画见长，它曾刊载过被视为墨西哥讽刺漫画和政治卡通之父的乔斯·瓜达卢佩·波萨达（José Guadalupe Posada）的许多作品。（见第15章）。", "第29章 L238"]
+      - ["publications/el-imparcial-mexico.md", "creator_of", "在波费里奥时期，其他画报杂志还有《画报周刊》（Seminario Ilustrado, 1894—1900）和《时代画报》（El Tiempo Ilustrado, 1887—1912）。日报的龙头老大是1888年创刊的《环球报》（El Universal）和1896年创刊的《公正报》（El Imparcial）。两份报纸均由拉斐尔·雷耶斯·斯夫多蓝（Rafael Reyes Spíndola）创办，他是迪亚斯政府的智囊团或所谓的“科学家”团队中的成员，因此，这两份报纸都倾向于支持迪亚斯政权。当时敢于批评政府的杂志很少，《阿胡维佐特之子》（El Hijo de El Ahuizote）是其中的代表。这本杂志创刊于1885年，并以讽刺漫画见长，它曾刊载过被视为墨西哥讽刺漫画和政治卡通之父的乔斯·瓜达卢佩·波萨达（José Guadalupe Posada）的许多作品。（见第15章）。", "第29章 L238"]
+      - ["institutions/cientificos-mexico.md", "member_of", "在波费里奥时期，其他画报杂志还有《画报周刊》（Seminario Ilustrado, 1894—1900）和《时代画报》（El Tiempo Ilustrado, 1887—1912）。日报的龙头老大是1888年创刊的《环球报》（El Universal）和1896年创刊的《公正报》（El Imparcial）。两份报纸均由拉斐尔·雷耶斯·斯夫多蓝（Rafael Reyes Spíndola）创办，他是迪亚斯政府的智囊团或所谓的“科学家”团队中的成员，因此，这两份报纸都倾向于支持迪亚斯政权。当时敢于批评政府的杂志很少，《阿胡维佐特之子》（El Hijo de El Ahuizote）是其中的代表。这本杂志创刊于1885年，并以讽刺漫画见长，它曾刊载过被视为墨西哥讽刺漫画和政治卡通之父的乔斯·瓜达卢佩·波萨达（José Guadalupe Posada）的许多作品。（见第15章）。", "第29章 L238"]
+    note: ""
+
+  - slug: "el-hijo-ahuizote"
+    type: "publication"
+    title: "《阿胡维佐特之子》"
+    en: "El Hijo de El Ahuizote"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-porfirian-press"
+    role: "key_publication"
+    loc: "第29章 L238"
+    desc: "1885年创刊、敢于批评政府的讽刺漫画杂志，刊载波萨达的许多作品。"
+    trans: {name_original: "El Hijo de El Ahuizote", name_zh: "阿胡维佐特之子", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1885"}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/jose-guadalupe-posada.md", "illustrated_by", "在波费里奥时期，其他画报杂志还有《画报周刊》（Seminario Ilustrado, 1894—1900）和《时代画报》（El Tiempo Ilustrado, 1887—1912）。日报的龙头老大是1888年创刊的《环球报》（El Universal）和1896年创刊的《公正报》（El Imparcial）。两份报纸均由拉斐尔·雷耶斯·斯夫多蓝（Rafael Reyes Spíndola）创办，他是迪亚斯政府的智囊团或所谓的“科学家”团队中的成员，因此，这两份报纸都倾向于支持迪亚斯政权。当时敢于批评政府的杂志很少，《阿胡维佐特之子》（El Hijo de El Ahuizote）是其中的代表。这本杂志创刊于1885年，并以讽刺漫画见长，它曾刊载过被视为墨西哥讽刺漫画和政治卡通之父的乔斯·瓜达卢佩·波萨达（José Guadalupe Posada）的许多作品。（见第15章）。", "第29章 L238"]
+    note: ""
+
+  - slug: "jesus-urueta"
+    type: "person"
+    title: "杰斯·鲁塔"
+    en: "Jesús Urueta"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-porfirian-press"
+    role: "key_person"
+    loc: "第29章 L240"
+    desc: "律师、记者与学者，担任现代评论的主编，与首席艺术家鲁拉斯共同塑造刊物面貌。"
+    trans: {name_original: "Jesús Urueta", name_zh: "杰斯·鲁塔", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, person]
+    rel:
+      - ["publications/revista-moderna.md", "associated_work", "波费里奥时期主导性的文化杂志是在1898年至1911年间发行的《现代评论》（Revista Moderna）。它的主编是律师、新闻记者兼学者杰斯·鲁塔（Jesús Urueta），而其首席艺术家是胡利奥·鲁拉斯，此人在刊物上留下了永久的视觉印记。鲁拉斯为《现代评论》撰稿前，他曾留学德国，并深受浪漫主义画派和丢勒的版画吸引。法国象征主义对他影响也很大，在他很多绘画作品中都出现了某个死亡的元素。", "第29章 L240"]
+    note: ""
+
+  - slug: "ruelas-revista-moderna-masthead"
+    type: "work"
+    title: "鲁拉斯的《现代评论》报头"
+    en: "Revista Moderna masthead by Ruelas"
+    sub_type: "design_work"
+    sec: "ch29.S03"
+    topic: "ch29-s03-porfirian-press"
+    role: "key_work"
+    loc: "第29章 L242"
+    desc: "以毒蛇缠绕的裸体女性与标题字母交织，结合新艺术曲线、死亡象征与世纪末气质的刊物报头。"
+    trans: {name_original: "Revista Moderna masthead by Ruelas", name_zh: "鲁拉斯的《现代评论》报头", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"图像": "女性、毒蛇、字母"}
+    tags: [ch29, work]
+    rel:
+      - ["persons/julio-ruelas.md", "created_by", "鲁拉斯为《现代评论》设计的一个报头，描绘了一位被毒蛇缠绕，仰卧的裸体女性，蛇身将她绑定在题头的字母上（图29.06）。鲁拉斯还在绘画中运用了一种新艺术风格的波浪形曲线。他不仅为《现代评论》创作报头，还为之创作了许多插图、装饰小图、图案以及广告。这一切都赋予了刊物“世纪之末”（fin-de-siècle）的形象。", "第29章 L242"]
+      - ["publications/revista-moderna.md", "part_of", "鲁拉斯为《现代评论》设计的一个报头，描绘了一位被毒蛇缠绕，仰卧的裸体女性，蛇身将她绑定在题头的字母上（图29.06）。鲁拉斯还在绘画中运用了一种新艺术风格的波浪形曲线。他不仅为《现代评论》创作报头，还为之创作了许多插图、装饰小图、图案以及广告。这一切都赋予了刊物“世纪之末”（fin-de-siècle）的形象。", "第29章 L242"]
+    note: "与英国黄皮书的比较是原文的批评性类比，不据此写成直接影响关系。"
+
+  - slug: "multicolor-mexico"
+    type: "publication"
+    title: "《缤纷》"
+    en: "Multicolor"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-postrevolutionary-magazines"
+    role: "key_publication"
+    loc: "第29章 L249"
+    desc: "革命过渡时期以批判马德罗的漫画知名的刊物，发表后来重要艺术家的早期作品，1914年停刊。"
+    trans: {name_original: "Multicolor", name_zh: "缤纷", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"停刊": "1914"}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/francisco-madero.md", "has_subject", "随着迪亚斯选举失利以及随之而来的政治混乱，反对评论记者的力量开始衰退，这激起各种刊物的新一波出版浪潮，相比于波费里奥时期，它们可以发表那些更为直言不讳的作者评论政治事件的文章。这些刊物，既有周刊画报也有日报，为新生代的讽刺漫画家、卡通画家和插画家提供了发展的机会。这些新的周刊包括《缤纷》（Multicolor）、《插画周刊》（La Ilustración Semanal）、《墨西哥画报》（La Ilustración Mexicana）以及《艺术评论》（Revista de Arte），这些杂志都是在1911年至1916年间创办的。《缤纷》是一份过渡性刊物，以刊载批判弗朗西斯科·马德罗的讽刺漫画而著称。到1914年停刊为止，在其短暂的出版时间内，《缤纷》刊发了许多在后来成就斐然的年轻艺术家的绘画作品，其中包括埃内斯托·“厄尔尚戈”·加西亚·卡布拉尔（Ernesto “El Chango” García Cabral, 1890—1968），他后来成为了墨西哥的代表性插画家之一，其作品涉及杂志封面到电影海报等领域；以及圣地亚哥·德·拉·维加（Santiago De la Vega, 1885—1950）；阿特纳多罗·佩雷斯·索托（Atenedoro Pérezy Soto,", "第29章 L249"]
+      - ["persons/ernesto-garcia-cabral.md", "illustrated_by", "随着迪亚斯选举失利以及随之而来的政治混乱，反对评论记者的力量开始衰退，这激起各种刊物的新一波出版浪潮，相比于波费里奥时期，它们可以发表那些更为直言不讳的作者评论政治事件的文章。这些刊物，既有周刊画报也有日报，为新生代的讽刺漫画家、卡通画家和插画家提供了发展的机会。这些新的周刊包括《缤纷》（Multicolor）、《插画周刊》（La Ilustración Semanal）、《墨西哥画报》（La Ilustración Mexicana）以及《艺术评论》（Revista de Arte），这些杂志都是在1911年至1916年间创办的。《缤纷》是一份过渡性刊物，以刊载批判弗朗西斯科·马德罗的讽刺漫画而著称。到1914年停刊为止，在其短暂的出版时间内，《缤纷》刊发了许多在后来成就斐然的年轻艺术家的绘画作品，其中包括埃内斯托·“厄尔尚戈”·加西亚·卡布拉尔（Ernesto “El Chango” García Cabral, 1890—1968），他后来成为了墨西哥的代表性插画家之一，其作品涉及杂志封面到电影海报等领域；以及圣地亚哥·德·拉·维加（Santiago De la Vega, 1885—1950）；阿特纳多罗·佩雷斯·索托（Atenedoro Pérezy Soto,", "第29章 L249"]
+    note: ""
+
+  - slug: "la-ilustracion-semanal"
+    type: "publication"
+    title: "《插画周刊》"
+    en: "La Ilustración Semanal"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-postrevolutionary-magazines"
+    role: "key_publication"
+    loc: "第29章 L249"
+    desc: "1911—1916年间创办的墨西哥画报周刊，处于革命后评论与讽刺漫画出版扩张之中。"
+    trans: {name_original: "La Ilustración Semanal", name_zh: "插画周刊", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创办范围": "1911–1916"}
+    tags: [ch29, publication]
+    note: ""
+
+  - slug: "la-ilustracion-mexicana"
+    type: "publication"
+    title: "《墨西哥画报》"
+    en: "La Ilustración Mexicana"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-postrevolutionary-magazines"
+    role: "key_publication"
+    loc: "第29章 L249"
+    desc: "1911—1916年间创办的墨西哥画报周刊，处于革命后评论与讽刺漫画出版扩张之中。"
+    trans: {name_original: "La Ilustración Mexicana", name_zh: "墨西哥画报", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创办范围": "1911–1916"}
+    tags: [ch29, publication]
+    note: ""
+
+  - slug: "revista-de-arte-mexico"
+    type: "publication"
+    title: "《艺术评论》"
+    en: "Revista de Arte"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-postrevolutionary-magazines"
+    role: "key_publication"
+    loc: "第29章 L249"
+    desc: "1911—1916年间创办的墨西哥画报周刊，处于革命后评论与讽刺漫画出版扩张之中。"
+    trans: {name_original: "Revista de Arte", name_zh: "艺术评论", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创办范围": "1911–1916"}
+    tags: [ch29, publication]
+    note: ""
+
+  - slug: "ernesto-garcia-cabral"
+    type: "person"
+    title: "埃内斯托·加西亚·卡布拉尔"
+    en: "Ernesto García Cabral"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-postrevolutionary-magazines"
+    role: "key_person"
+    loc: "第29章 L253"
+    desc: "绰号厄尔尚戈的墨西哥插画家，留学巴黎后以扭曲漫画人物与中上阶层生活场景设计杂志封面，也制作电影海报。"
+    trans: {name_original: "Ernesto García Cabral", name_zh: "埃内斯托·加西亚·卡布拉尔", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"生卒": "1890–1968", "绰号": "El Chango", "巴黎": "1912获奖学金", "回国": "1919"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/revista-de-revistas.md", "illustrator_of", "在这一过渡时期，另一份重要的周刊画报是创刊于1910年的《精品杂志》（Revista de Revistas）。该刊物历经了数次编辑变更，到了20世纪20年代，它已经成为了当代墨西哥人生活的一本历史大事记。相比于迪亚斯执政期间价格昂贵的各类画报，《精品杂志》相对便宜，并且更加面向大众。它有富于动感的平面排版，其编辑策略也以反映大众的普遍兴趣的文章为特征，而不再是政治评论。像《精品杂志》和《环球画报》（El Universal Ilustrado）之类的刊物都有自己的艺术部门专门负责插画绘制和照片凸版印刷，但它们也会雇佣外面的艺术家进行封面或其他任务的设计。许多《精品杂志》的封面都是由埃内斯托·加西亚·卡布拉尔完成的，他的设计通常以扭曲的卡通人物和反映中产阶级和上层阶级的日常生活场景为特点，而这两个阶级也是杂志的主要读者群（彩图51）。加西亚·卡布拉尔曾留学巴黎，他于1912年获得执政短暂的马德罗政府的奖学金前往巴黎，并在当地与一些法国幽默杂志展开了合作，如《笑声》（Le Rire）和《生活在巴黎》（La Vie Parisien）。1919年，卡布拉尔回国后，开始为《精品杂志》工作，同时也为其他墨西哥杂志进行插图设计，其中包括《无聊》（Frivolidades）、《蜿蜒》（Zig-Zag）以及《福夫鲁夫》（Fufurifu）。1929年，加西亚·卡布拉尔创办《木偶》", "第29章 L253"]
+      - ["publications/fantoche.md", "creator_of", "在这一过渡时期，另一份重要的周刊画报是创刊于1910年的《精品杂志》（Revista de Revistas）。该刊物历经了数次编辑变更，到了20世纪20年代，它已经成为了当代墨西哥人生活的一本历史大事记。相比于迪亚斯执政期间价格昂贵的各类画报，《精品杂志》相对便宜，并且更加面向大众。它有富于动感的平面排版，其编辑策略也以反映大众的普遍兴趣的文章为特征，而不再是政治评论。像《精品杂志》和《环球画报》（El Universal Ilustrado）之类的刊物都有自己的艺术部门专门负责插画绘制和照片凸版印刷，但它们也会雇佣外面的艺术家进行封面或其他任务的设计。许多《精品杂志》的封面都是由埃内斯托·加西亚·卡布拉尔完成的，他的设计通常以扭曲的卡通人物和反映中产阶级和上层阶级的日常生活场景为特点，而这两个阶级也是杂志的主要读者群（彩图51）。加西亚·卡布拉尔曾留学巴黎，他于1912年获得执政短暂的马德罗政府的奖学金前往巴黎，并在当地与一些法国幽默杂志展开了合作，如《笑声》（Le Rire）和《生活在巴黎》（La Vie Parisien）。1919年，卡布拉尔回国后，开始为《精品杂志》工作，同时也为其他墨西哥杂志进行插图设计，其中包括《无聊》（Frivolidades）、《蜿蜒》（Zig-Zag）以及《福夫鲁夫》（Fufurifu）。1929年，加西亚·卡布拉尔创办《木偶》", "第29章 L253"]
+    note: "与古巴恩里克·加西亚·卡布雷拉分别建卡。"
+
+  - slug: "santiago-de-la-vega"
+    type: "person"
+    title: "圣地亚哥·德·拉·维加"
+    en: "Santiago De la Vega"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-postrevolutionary-magazines"
+    role: "key_person"
+    loc: "第29章 L249"
+    desc: "在缤纷刊载作品的墨西哥年轻漫画与插画艺术家。"
+    trans: {name_original: "Santiago De la Vega", name_zh: "圣地亚哥·德·拉·维加", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, person]
+    rel:
+      - ["publications/multicolor-mexico.md", "illustrator_of", "随着迪亚斯选举失利以及随之而来的政治混乱，反对评论记者的力量开始衰退，这激起各种刊物的新一波出版浪潮，相比于波费里奥时期，它们可以发表那些更为直言不讳的作者评论政治事件的文章。这些刊物，既有周刊画报也有日报，为新生代的讽刺漫画家、卡通画家和插画家提供了发展的机会。这些新的周刊包括《缤纷》（Multicolor）、《插画周刊》（La Ilustración Semanal）、《墨西哥画报》（La Ilustración Mexicana）以及《艺术评论》（Revista de Arte），这些杂志都是在1911年至1916年间创办的。《缤纷》是一份过渡性刊物，以刊载批判弗朗西斯科·马德罗的讽刺漫画而著称。到1914年停刊为止，在其短暂的出版时间内，《缤纷》刊发了许多在后来成就斐然的年轻艺术家的绘画作品，其中包括埃内斯托·“厄尔尚戈”·加西亚·卡布拉尔（Ernesto “El Chango” García Cabral, 1890—1968），他后来成为了墨西哥的代表性插画家之一，其作品涉及杂志封面到电影海报等领域；以及圣地亚哥·德·拉·维加（Santiago De la Vega, 1885—1950）；阿特纳多罗·佩雷斯·索托（Atenedoro Pérezy Soto,", "第29章 L249"]
+    note: ""
+
+  - slug: "atenedoro-perez-soto"
+    type: "person"
+    title: "阿特纳多罗·佩雷斯·索托"
+    en: "Atenedoro Pérez y Soto"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-postrevolutionary-magazines"
+    role: "key_person"
+    loc: "第29章 L249"
+    desc: "在缤纷刊载作品的墨西哥年轻漫画与插画艺术家。"
+    trans: {name_original: "Atenedoro Pérez y Soto", name_zh: "阿特纳多罗·佩雷斯·索托", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {}
+    tags: [ch29, person]
+    rel:
+      - ["publications/multicolor-mexico.md", "illustrator_of", "随着迪亚斯选举失利以及随之而来的政治混乱，反对评论记者的力量开始衰退，这激起各种刊物的新一波出版浪潮，相比于波费里奥时期，它们可以发表那些更为直言不讳的作者评论政治事件的文章。这些刊物，既有周刊画报也有日报，为新生代的讽刺漫画家、卡通画家和插画家提供了发展的机会。这些新的周刊包括《缤纷》（Multicolor）、《插画周刊》（La Ilustración Semanal）、《墨西哥画报》（La Ilustración Mexicana）以及《艺术评论》（Revista de Arte），这些杂志都是在1911年至1916年间创办的。《缤纷》是一份过渡性刊物，以刊载批判弗朗西斯科·马德罗的讽刺漫画而著称。到1914年停刊为止，在其短暂的出版时间内，《缤纷》刊发了许多在后来成就斐然的年轻艺术家的绘画作品，其中包括埃内斯托·“厄尔尚戈”·加西亚·卡布拉尔（Ernesto “El Chango” García Cabral, 1890—1968），他后来成为了墨西哥的代表性插画家之一，其作品涉及杂志封面到电影海报等领域；以及圣地亚哥·德·拉·维加（Santiago De la Vega, 1885—1950）；阿特纳多罗·佩雷斯·索托（Atenedoro Pérezy Soto,", "第29章 L249"]
+    note: ""
+
+  - slug: "clemente-islas-allende"
+    type: "person"
+    title: "克莱门特·马尔阿连德"
+    en: "Clemente Islas Allende"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-postrevolutionary-magazines"
+    role: "key_person"
+    loc: "第29章 L251"
+    desc: "原文在跨图版续段中列举的墨西哥漫画与插画艺术家。"
+    trans: {name_original: "Clemente Islas Allende", name_zh: "克莱门特·马尔阿连德", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1892–1958"}
+    tags: [ch29, person]
+    note: "名单与刊物联系跨L249–L251断点，不拼接引证。"
+
+  - slug: "alfredo-zalce"
+    type: "person"
+    title: "阿尔弗雷多·萨斯"
+    en: "Alfredo Zalce"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-postrevolutionary-magazines"
+    role: "key_person"
+    loc: "第29章 L251"
+    desc: "墨西哥现代艺术家，紧密参与人民图形工作坊的革命性图形实践。"
+    trans: {name_original: "Alfredo Zalce", name_zh: "阿尔弗雷多·萨斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1908–2003"}
+    tags: [ch29, person]
+    rel:
+      - ["institutions/taller-grafica-popular.md", "associated_institution", "1883—1960）；克莱门特·马尔阿连德（Clemente Islas Allende, 1892—1958）；以及阿尔弗雷多·萨斯（Alfredo Zalce, 1908—2003），他后来成为墨西哥最重要的现代艺术家之一，并紧密参与到颇具革命意义的“人民图形工作坊”（Taller de Gráfica Popular）中。", "第29章 L251"]
+    note: ""
+
+  - slug: "revista-de-revistas"
+    type: "publication"
+    title: "《精品杂志》"
+    en: "Revista de Revistas"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-postrevolutionary-magazines"
+    role: "key_publication"
+    loc: "第29章 L253"
+    desc: "1910年创刊的低价大众画报，以动感版面和日常兴趣文章取代昂贵画报的政治评论重点，拥有插画与照片凸版艺术部门。"
+    trans: {name_original: "Revista de Revistas", name_zh: "精品杂志", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1910"}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/ernesto-garcia-cabral.md", "illustrated_by", "在这一过渡时期，另一份重要的周刊画报是创刊于1910年的《精品杂志》（Revista de Revistas）。该刊物历经了数次编辑变更，到了20世纪20年代，它已经成为了当代墨西哥人生活的一本历史大事记。相比于迪亚斯执政期间价格昂贵的各类画报，《精品杂志》相对便宜，并且更加面向大众。它有富于动感的平面排版，其编辑策略也以反映大众的普遍兴趣的文章为特征，而不再是政治评论。像《精品杂志》和《环球画报》（El Universal Ilustrado）之类的刊物都有自己的艺术部门专门负责插画绘制和照片凸版印刷，但它们也会雇佣外面的艺术家进行封面或其他任务的设计。许多《精品杂志》的封面都是由埃内斯托·加西亚·卡布拉尔完成的，他的设计通常以扭曲的卡通人物和反映中产阶级和上层阶级的日常生活场景为特点，而这两个阶级也是杂志的主要读者群（彩图51）。加西亚·卡布拉尔曾留学巴黎，他于1912年获得执政短暂的马德罗政府的奖学金前往巴黎，并在当地与一些法国幽默杂志展开了合作，如《笑声》（Le Rire）和《生活在巴黎》（La Vie Parisien）。1919年，卡布拉尔回国后，开始为《精品杂志》工作，同时也为其他墨西哥杂志进行插图设计，其中包括《无聊》（Frivolidades）、《蜿蜒》（Zig-Zag）以及《福夫鲁夫》（Fufurifu）。1929年，加西亚·卡布拉尔创办《木偶》", "第29章 L253"]
+    note: ""
+
+  - slug: "frivolidades"
+    type: "publication"
+    title: "《无聊》"
+    en: "Frivolidades"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-postrevolutionary-magazines"
+    role: "key_publication"
+    loc: "第29章 L253"
+    desc: "加西亚·卡布拉尔回国后参与插图设计的墨西哥杂志。"
+    trans: {name_original: "Frivolidades", name_zh: "无聊", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/ernesto-garcia-cabral.md", "illustrated_by", "在这一过渡时期，另一份重要的周刊画报是创刊于1910年的《精品杂志》（Revista de Revistas）。该刊物历经了数次编辑变更，到了20世纪20年代，它已经成为了当代墨西哥人生活的一本历史大事记。相比于迪亚斯执政期间价格昂贵的各类画报，《精品杂志》相对便宜，并且更加面向大众。它有富于动感的平面排版，其编辑策略也以反映大众的普遍兴趣的文章为特征，而不再是政治评论。像《精品杂志》和《环球画报》（El Universal Ilustrado）之类的刊物都有自己的艺术部门专门负责插画绘制和照片凸版印刷，但它们也会雇佣外面的艺术家进行封面或其他任务的设计。许多《精品杂志》的封面都是由埃内斯托·加西亚·卡布拉尔完成的，他的设计通常以扭曲的卡通人物和反映中产阶级和上层阶级的日常生活场景为特点，而这两个阶级也是杂志的主要读者群（彩图51）。加西亚·卡布拉尔曾留学巴黎，他于1912年获得执政短暂的马德罗政府的奖学金前往巴黎，并在当地与一些法国幽默杂志展开了合作，如《笑声》（Le Rire）和《生活在巴黎》（La Vie Parisien）。1919年，卡布拉尔回国后，开始为《精品杂志》工作，同时也为其他墨西哥杂志进行插图设计，其中包括《无聊》（Frivolidades）、《蜿蜒》（Zig-Zag）以及《福夫鲁夫》（Fufurifu）。1929年，加西亚·卡布拉尔创办《木偶》", "第29章 L253"]
+    note: ""
+
+  - slug: "zig-zag-mexico"
+    type: "publication"
+    title: "《蜿蜒》"
+    en: "Zig-Zag"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-postrevolutionary-magazines"
+    role: "key_publication"
+    loc: "第29章 L253"
+    desc: "加西亚·卡布拉尔回国后参与插图设计的墨西哥杂志。"
+    trans: {name_original: "Zig-Zag", name_zh: "蜿蜒", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/ernesto-garcia-cabral.md", "illustrated_by", "在这一过渡时期，另一份重要的周刊画报是创刊于1910年的《精品杂志》（Revista de Revistas）。该刊物历经了数次编辑变更，到了20世纪20年代，它已经成为了当代墨西哥人生活的一本历史大事记。相比于迪亚斯执政期间价格昂贵的各类画报，《精品杂志》相对便宜，并且更加面向大众。它有富于动感的平面排版，其编辑策略也以反映大众的普遍兴趣的文章为特征，而不再是政治评论。像《精品杂志》和《环球画报》（El Universal Ilustrado）之类的刊物都有自己的艺术部门专门负责插画绘制和照片凸版印刷，但它们也会雇佣外面的艺术家进行封面或其他任务的设计。许多《精品杂志》的封面都是由埃内斯托·加西亚·卡布拉尔完成的，他的设计通常以扭曲的卡通人物和反映中产阶级和上层阶级的日常生活场景为特点，而这两个阶级也是杂志的主要读者群（彩图51）。加西亚·卡布拉尔曾留学巴黎，他于1912年获得执政短暂的马德罗政府的奖学金前往巴黎，并在当地与一些法国幽默杂志展开了合作，如《笑声》（Le Rire）和《生活在巴黎》（La Vie Parisien）。1919年，卡布拉尔回国后，开始为《精品杂志》工作，同时也为其他墨西哥杂志进行插图设计，其中包括《无聊》（Frivolidades）、《蜿蜒》（Zig-Zag）以及《福夫鲁夫》（Fufurifu）。1929年，加西亚·卡布拉尔创办《木偶》", "第29章 L253"]
+    note: ""
+
+  - slug: "fufurifu"
+    type: "publication"
+    title: "《福夫鲁夫》"
+    en: "Fufurifu"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-postrevolutionary-magazines"
+    role: "key_publication"
+    loc: "第29章 L253"
+    desc: "加西亚·卡布拉尔回国后参与插图设计的墨西哥杂志。"
+    trans: {name_original: "Fufurifu", name_zh: "福夫鲁夫", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/ernesto-garcia-cabral.md", "illustrated_by", "在这一过渡时期，另一份重要的周刊画报是创刊于1910年的《精品杂志》（Revista de Revistas）。该刊物历经了数次编辑变更，到了20世纪20年代，它已经成为了当代墨西哥人生活的一本历史大事记。相比于迪亚斯执政期间价格昂贵的各类画报，《精品杂志》相对便宜，并且更加面向大众。它有富于动感的平面排版，其编辑策略也以反映大众的普遍兴趣的文章为特征，而不再是政治评论。像《精品杂志》和《环球画报》（El Universal Ilustrado）之类的刊物都有自己的艺术部门专门负责插画绘制和照片凸版印刷，但它们也会雇佣外面的艺术家进行封面或其他任务的设计。许多《精品杂志》的封面都是由埃内斯托·加西亚·卡布拉尔完成的，他的设计通常以扭曲的卡通人物和反映中产阶级和上层阶级的日常生活场景为特点，而这两个阶级也是杂志的主要读者群（彩图51）。加西亚·卡布拉尔曾留学巴黎，他于1912年获得执政短暂的马德罗政府的奖学金前往巴黎，并在当地与一些法国幽默杂志展开了合作，如《笑声》（Le Rire）和《生活在巴黎》（La Vie Parisien）。1919年，卡布拉尔回国后，开始为《精品杂志》工作，同时也为其他墨西哥杂志进行插图设计，其中包括《无聊》（Frivolidades）、《蜿蜒》（Zig-Zag）以及《福夫鲁夫》（Fufurifu）。1929年，加西亚·卡布拉尔创办《木偶》", "第29章 L253"]
+    note: ""
+
+  - slug: "fantoche"
+    type: "publication"
+    title: "《木偶》"
+    en: "Fantoche"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-postrevolutionary-magazines"
+    role: "key_publication"
+    loc: "第29章 L255"
+    desc: "明确面向幽默而非政治的墨西哥漫画周刊，前段记其由卡布拉尔1929年创办。"
+    trans: {name_original: "Fantoche", name_zh: "木偶", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1929"}
+    tags: [ch29, publication]
+    note: "名称在L253、L255之间被图版断开；不跨段拼接创办证据。"
+
+  - slug: "mexican-everyday-comics"
+    type: "term"
+    title: "墨西哥日常生活幽默漫画"
+    en: "Everyday-life comics in Mexico"
+    sub_type: "design_concept"
+    sec: "ch29.S03"
+    topic: "ch29-s03-comics"
+    role: "key_term"
+    loc: "第29章 L257"
+    desc: "1920—1930年代从政治讽刺转向日常故事的图形形式，卡布拉尔、奥迪弗雷德和亚瑟艾克推动传播。"
+    trans: {name_original: "Everyday-life comics in Mexico", name_zh: "墨西哥日常生活幽默漫画", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"媒介": "幽默杂志、连环画、电影海报"}
+    tags: [ch29, term]
+    rel:
+      - ["persons/ernesto-garcia-cabral.md", "popularized_by", "为了反对政治讽刺漫画而出现的描绘日常生活中的幽默故事的卡通画和连环画，成为了20世纪二三十年代的一大特点，当时各种幽默杂志普遍受到读者青睐。加西亚·卡布拉尔、安德烈斯·奥迪弗雷德（Andrés Audiffred, 1895—1958）以及胡安·亚瑟艾克（Juan Arthenack, 1891—1940）都属于推广了此类平面艺术形式的艺术家。后来，加西亚·卡布拉尔和奥维德弗德都曾带着他们的漫画天赋为电影发行部门工作，这也使他们成为了战后岁月中重要的电影海报艺术家。", "第29章 L257"]
+      - ["persons/andres-audiffred.md", "popularized_by", "为了反对政治讽刺漫画而出现的描绘日常生活中的幽默故事的卡通画和连环画，成为了20世纪二三十年代的一大特点，当时各种幽默杂志普遍受到读者青睐。加西亚·卡布拉尔、安德烈斯·奥迪弗雷德（Andrés Audiffred, 1895—1958）以及胡安·亚瑟艾克（Juan Arthenack, 1891—1940）都属于推广了此类平面艺术形式的艺术家。后来，加西亚·卡布拉尔和奥维德弗德都曾带着他们的漫画天赋为电影发行部门工作，这也使他们成为了战后岁月中重要的电影海报艺术家。", "第29章 L257"]
+      - ["persons/juan-arthenack.md", "popularized_by", "为了反对政治讽刺漫画而出现的描绘日常生活中的幽默故事的卡通画和连环画，成为了20世纪二三十年代的一大特点，当时各种幽默杂志普遍受到读者青睐。加西亚·卡布拉尔、安德烈斯·奥迪弗雷德（Andrés Audiffred, 1895—1958）以及胡安·亚瑟艾克（Juan Arthenack, 1891—1940）都属于推广了此类平面艺术形式的艺术家。后来，加西亚·卡布拉尔和奥维德弗德都曾带着他们的漫画天赋为电影发行部门工作，这也使他们成为了战后岁月中重要的电影海报艺术家。", "第29章 L257"]
+    note: ""
+
+  - slug: "andres-audiffred"
+    type: "person"
+    title: "安德烈斯·奥迪弗雷德"
+    en: "Andrés Audiffred"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-comics"
+    role: "key_person"
+    loc: "第29章 L257"
+    desc: "以日常生活人物形象见长的卡通与连环画家，后将漫画才能带入电影发行海报。"
+    trans: {name_original: "Andrés Audiffred", name_zh: "安德烈斯·奥迪弗雷德", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1895–1958", "异译": "奥维德弗德"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/el-universal-1916.md", "illustrator_of", "迪亚斯政权终结之后的一段时期，出现的具有代表性的日报有1916年创刊的《环球报》以及次年创刊的《怡东》（Excelsior）。这些报纸成为现代墨西哥出版界的楷模，它们开创了编辑、记者、专栏作家和美工之间的分工。《环球报》出版了讽刺漫画和幽默插画，受雇于它的年轻艺术家中有卡洛斯·迪奥尼西奥·尼夫（Carlos Dionisio Neve, 1890—1962）及安德烈斯·奥迪弗雷德（Andrés Audiffred）。他们都成为了墨西哥连环画的先驱。尼夫在与《环球报》展开广泛合作的同时，还偶尔与《精品杂志》《三色》（Tricolor）和《画报杂志》（Revista Ilustrada）等其他刊物合作。他不仅是一位认真的书籍、杂志插画家，也是一名广告艺术家。奥迪弗雷德为《环球报》《蜿蜒》《新时代》（Nueva Era）及一些其他出版物绘制了大量连环画。作为一名卡通画家和连环画艺术家，他因擅长描绘日常生活中刻板人物形象的能力而为人们所熟知。", "第29章 L263"]
+    note: ""
+
+  - slug: "juan-arthenack"
+    type: "person"
+    title: "胡安·亚瑟艾克"
+    en: "Juan Arthenack"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-comics"
+    role: "key_person"
+    loc: "第29章 L259"
+    desc: "圣卡洛斯学院出身的漫画家，1928年创作征服者阿德莱多，1932年扩展为儿童刊物与漫画书，也创办土耳其人杂志。"
+    trans: {name_original: "Juan Arthenack", name_zh: "胡安·亚瑟艾克", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"生卒": "1891–1940"}
+    tags: [ch29, person]
+    rel:
+      - ["institutions/academia-san-carlos.md", "associated_institution", "亚瑟艾克曾在圣卡洛斯学院（Academia de San Carlos）学习纯艺术，通过在日报上发表幽默画起步。1928年，他创作了连环画《征服者阿德莱多》（Adelaido el Conquistador），故事描述了一位为了追逐罗曼蒂克的各类爱情，而穿着时尚的年轻男子的故事。1932年，亚瑟艾克开始编辑一份儿童杂志，并将“征服者阿德莱多”用作该杂志的名称。同年，《征服者阿德莱多》以漫画书的形式出版，这也是墨西哥首部由一位作者独立完成的连环画。亚瑟艾克还创办过短命的政治幽默杂志《土耳其人》（El Turco），这个杂志刚出版没多久，就被普卢塔库·伊莱亚斯·卡莱斯（Plutarco Elias Calles）政权叫停了。", "第29章 L259"]
+      - ["works/adelaido-conquistador.md", "creator_of", "亚瑟艾克曾在圣卡洛斯学院（Academia de San Carlos）学习纯艺术，通过在日报上发表幽默画起步。1928年，他创作了连环画《征服者阿德莱多》（Adelaido el Conquistador），故事描述了一位为了追逐罗曼蒂克的各类爱情，而穿着时尚的年轻男子的故事。1932年，亚瑟艾克开始编辑一份儿童杂志，并将“征服者阿德莱多”用作该杂志的名称。同年，《征服者阿德莱多》以漫画书的形式出版，这也是墨西哥首部由一位作者独立完成的连环画。亚瑟艾克还创办过短命的政治幽默杂志《土耳其人》（El Turco），这个杂志刚出版没多久，就被普卢塔库·伊莱亚斯·卡莱斯（Plutarco Elias Calles）政权叫停了。", "第29章 L259"]
+      - ["publications/el-turco.md", "creator_of", "亚瑟艾克曾在圣卡洛斯学院（Academia de San Carlos）学习纯艺术，通过在日报上发表幽默画起步。1928年，他创作了连环画《征服者阿德莱多》（Adelaido el Conquistador），故事描述了一位为了追逐罗曼蒂克的各类爱情，而穿着时尚的年轻男子的故事。1932年，亚瑟艾克开始编辑一份儿童杂志，并将“征服者阿德莱多”用作该杂志的名称。同年，《征服者阿德莱多》以漫画书的形式出版，这也是墨西哥首部由一位作者独立完成的连环画。亚瑟艾克还创办过短命的政治幽默杂志《土耳其人》（El Turco），这个杂志刚出版没多久，就被普卢塔库·伊莱亚斯·卡莱斯（Plutarco Elias Calles）政权叫停了。", "第29章 L259"]
+    note: ""
+
+  - slug: "adelaido-conquistador"
+    type: "work"
+    title: "《征服者阿德莱多》"
+    en: "Adelaido el Conquistador"
+    sub_type: "design_work"
+    sec: "ch29.S03"
+    topic: "ch29-s03-comics"
+    role: "key_work"
+    loc: "第29章 L259"
+    desc: "1928年开始的连环画，以时尚青年追逐爱情为题，1932年改为儿童杂志及独立作者漫画书。"
+    trans: {name_original: "Adelaido el Conquistador", name_zh: "征服者阿德莱多", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"形态": "连环画、儿童杂志、漫画书"}
+    tags: [ch29, work]
+    rel:
+      - ["persons/juan-arthenack.md", "created_by", "亚瑟艾克曾在圣卡洛斯学院（Academia de San Carlos）学习纯艺术，通过在日报上发表幽默画起步。1928年，他创作了连环画《征服者阿德莱多》（Adelaido el Conquistador），故事描述了一位为了追逐罗曼蒂克的各类爱情，而穿着时尚的年轻男子的故事。1932年，亚瑟艾克开始编辑一份儿童杂志，并将“征服者阿德莱多”用作该杂志的名称。同年，《征服者阿德莱多》以漫画书的形式出版，这也是墨西哥首部由一位作者独立完成的连环画。亚瑟艾克还创办过短命的政治幽默杂志《土耳其人》（El Turco），这个杂志刚出版没多久，就被普卢塔库·伊莱亚斯·卡莱斯（Plutarco Elias Calles）政权叫停了。", "第29章 L259"]
+    note: ""
+
+  - slug: "el-turco"
+    type: "publication"
+    title: "《土耳其人》"
+    en: "El Turco"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-comics"
+    role: "key_publication"
+    loc: "第29章 L259"
+    desc: "亚瑟艾克创办的政治幽默杂志，出版不久便被卡莱斯政权叫停。"
+    trans: {name_original: "El Turco", name_zh: "土耳其人", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/juan-arthenack.md", "created_by", "亚瑟艾克曾在圣卡洛斯学院（Academia de San Carlos）学习纯艺术，通过在日报上发表幽默画起步。1928年，他创作了连环画《征服者阿德莱多》（Adelaido el Conquistador），故事描述了一位为了追逐罗曼蒂克的各类爱情，而穿着时尚的年轻男子的故事。1932年，亚瑟艾克开始编辑一份儿童杂志，并将“征服者阿德莱多”用作该杂志的名称。同年，《征服者阿德莱多》以漫画书的形式出版，这也是墨西哥首部由一位作者独立完成的连环画。亚瑟艾克还创办过短命的政治幽默杂志《土耳其人》（El Turco），这个杂志刚出版没多久，就被普卢塔库·伊莱亚斯·卡莱斯（Plutarco Elias Calles）政权叫停了。", "第29章 L259"]
+      - ["persons/plutarco-elias-calles.md", "associated_person", "亚瑟艾克曾在圣卡洛斯学院（Academia de San Carlos）学习纯艺术，通过在日报上发表幽默画起步。1928年，他创作了连环画《征服者阿德莱多》（Adelaido el Conquistador），故事描述了一位为了追逐罗曼蒂克的各类爱情，而穿着时尚的年轻男子的故事。1932年，亚瑟艾克开始编辑一份儿童杂志，并将“征服者阿德莱多”用作该杂志的名称。同年，《征服者阿德莱多》以漫画书的形式出版，这也是墨西哥首部由一位作者独立完成的连环画。亚瑟艾克还创办过短命的政治幽默杂志《土耳其人》（El Turco），这个杂志刚出版没多久，就被普卢塔库·伊莱亚斯·卡莱斯（Plutarco Elias Calles）政权叫停了。", "第29章 L259"]
+    note: ""
+
+  - slug: "miguel-covarrubias"
+    type: "person"
+    title: "米格尔·科瓦鲁比亚斯"
+    en: "Miguel Covarrubias"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-covarrubias"
+    role: "key_person"
+    loc: "第29章 L261"
+    desc: "1924年迁居纽约后以名利场与纽约客插画、讽刺漫画成名，亚洲旅行后自写自画巴厘岛，回墨西哥教授人类学并领导舞蹈系。"
+    trans: {name_original: "Miguel Covarrubias", name_zh: "米格尔·科瓦鲁比亚斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1904–1957"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/vanity-fair.md", "illustrator_of", "另一位杰出的讽刺漫画家和插画家是米格尔·科瓦鲁比亚斯（Miguel Covarrubias, 1904—1957），不同寻常的是，他并非在墨西哥，而是在纽约逐渐树立起自己的声誉。在1924年迁居纽约之前，他曾为墨西哥的各类小型杂志社撰稿，其中包括《长枪党》（La Falange）、《波利克罗米亚斯》（Policromias）和《蜿蜒》等，进行一些绘画和讽刺漫画的创作。在纽约，他成为了一位服务于《名利场》和《纽约客》，声名卓著的插画家和讽刺漫画家。1930年年初，他曾前往亚洲旅行，结果是完成了一本由他自己自作自画的著作《巴厘岛》（Island of Bali）。20世纪40年代初，回到墨西哥后，科瓦鲁比亚斯开始在国立艺术学院里教授人类学，并成为了舞蹈系的负责人。", "第29章 L261"]
+      - ["publications/island-of-bali.md", "author_of", "另一位杰出的讽刺漫画家和插画家是米格尔·科瓦鲁比亚斯（Miguel Covarrubias, 1904—1957），不同寻常的是，他并非在墨西哥，而是在纽约逐渐树立起自己的声誉。在1924年迁居纽约之前，他曾为墨西哥的各类小型杂志社撰稿，其中包括《长枪党》（La Falange）、《波利克罗米亚斯》（Policromias）和《蜿蜒》等，进行一些绘画和讽刺漫画的创作。在纽约，他成为了一位服务于《名利场》和《纽约客》，声名卓著的插画家和讽刺漫画家。1930年年初，他曾前往亚洲旅行，结果是完成了一本由他自己自作自画的著作《巴厘岛》（Island of Bali）。20世纪40年代初，回到墨西哥后，科瓦鲁比亚斯开始在国立艺术学院里教授人类学，并成为了舞蹈系的负责人。", "第29章 L261"]
+      - ["publications/island-of-bali.md", "illustrator_of", "另一位杰出的讽刺漫画家和插画家是米格尔·科瓦鲁比亚斯（Miguel Covarrubias, 1904—1957），不同寻常的是，他并非在墨西哥，而是在纽约逐渐树立起自己的声誉。在1924年迁居纽约之前，他曾为墨西哥的各类小型杂志社撰稿，其中包括《长枪党》（La Falange）、《波利克罗米亚斯》（Policromias）和《蜿蜒》等，进行一些绘画和讽刺漫画的创作。在纽约，他成为了一位服务于《名利场》和《纽约客》，声名卓著的插画家和讽刺漫画家。1930年年初，他曾前往亚洲旅行，结果是完成了一本由他自己自作自画的著作《巴厘岛》（Island of Bali）。20世纪40年代初，回到墨西哥后，科瓦鲁比亚斯开始在国立艺术学院里教授人类学，并成为了舞蹈系的负责人。", "第29章 L261"]
+    note: ""
+
+  - slug: "island-of-bali"
+    type: "publication"
+    title: "《巴厘岛》"
+    en: "Island of Bali"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-covarrubias"
+    role: "key_publication"
+    loc: "第29章 L261"
+    desc: "科瓦鲁比亚斯1930年代初亚洲旅行后完成的自写自画著作，体现插画、人类学与旅行观察的结合。"
+    trans: {name_original: "Island of Bali", name_zh: "巴厘岛", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/miguel-covarrubias.md", "authored_by", "另一位杰出的讽刺漫画家和插画家是米格尔·科瓦鲁比亚斯（Miguel Covarrubias, 1904—1957），不同寻常的是，他并非在墨西哥，而是在纽约逐渐树立起自己的声誉。在1924年迁居纽约之前，他曾为墨西哥的各类小型杂志社撰稿，其中包括《长枪党》（La Falange）、《波利克罗米亚斯》（Policromias）和《蜿蜒》等，进行一些绘画和讽刺漫画的创作。在纽约，他成为了一位服务于《名利场》和《纽约客》，声名卓著的插画家和讽刺漫画家。1930年年初，他曾前往亚洲旅行，结果是完成了一本由他自己自作自画的著作《巴厘岛》（Island of Bali）。20世纪40年代初，回到墨西哥后，科瓦鲁比亚斯开始在国立艺术学院里教授人类学，并成为了舞蹈系的负责人。", "第29章 L261"]
+      - ["persons/miguel-covarrubias.md", "illustrated_by", "另一位杰出的讽刺漫画家和插画家是米格尔·科瓦鲁比亚斯（Miguel Covarrubias, 1904—1957），不同寻常的是，他并非在墨西哥，而是在纽约逐渐树立起自己的声誉。在1924年迁居纽约之前，他曾为墨西哥的各类小型杂志社撰稿，其中包括《长枪党》（La Falange）、《波利克罗米亚斯》（Policromias）和《蜿蜒》等，进行一些绘画和讽刺漫画的创作。在纽约，他成为了一位服务于《名利场》和《纽约客》，声名卓著的插画家和讽刺漫画家。1930年年初，他曾前往亚洲旅行，结果是完成了一本由他自己自作自画的著作《巴厘岛》（Island of Bali）。20世纪40年代初，回到墨西哥后，科瓦鲁比亚斯开始在国立艺术学院里教授人类学，并成为了舞蹈系的负责人。", "第29章 L261"]
+    note: ""
+
+  - slug: "la-falange-mexico"
+    type: "publication"
+    title: "《长枪党》"
+    en: "La Falange"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-covarrubias"
+    role: "key_publication"
+    loc: "第29章 L261"
+    desc: "科瓦鲁比亚斯迁居纽约前进行绘画及讽刺漫画创作的墨西哥小型刊物。"
+    trans: {name_original: "La Falange", name_zh: "长枪党", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/miguel-covarrubias.md", "illustrated_by", "另一位杰出的讽刺漫画家和插画家是米格尔·科瓦鲁比亚斯（Miguel Covarrubias, 1904—1957），不同寻常的是，他并非在墨西哥，而是在纽约逐渐树立起自己的声誉。在1924年迁居纽约之前，他曾为墨西哥的各类小型杂志社撰稿，其中包括《长枪党》（La Falange）、《波利克罗米亚斯》（Policromias）和《蜿蜒》等，进行一些绘画和讽刺漫画的创作。在纽约，他成为了一位服务于《名利场》和《纽约客》，声名卓著的插画家和讽刺漫画家。1930年年初，他曾前往亚洲旅行，结果是完成了一本由他自己自作自画的著作《巴厘岛》（Island of Bali）。20世纪40年代初，回到墨西哥后，科瓦鲁比亚斯开始在国立艺术学院里教授人类学，并成为了舞蹈系的负责人。", "第29章 L261"]
+    note: ""
+
+  - slug: "policromias"
+    type: "publication"
+    title: "《波利克罗米亚斯》"
+    en: "Policromias"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-covarrubias"
+    role: "key_publication"
+    loc: "第29章 L261"
+    desc: "科瓦鲁比亚斯迁居纽约前进行绘画及讽刺漫画创作的墨西哥小型刊物。"
+    trans: {name_original: "Policromias", name_zh: "波利克罗米亚斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/miguel-covarrubias.md", "illustrated_by", "另一位杰出的讽刺漫画家和插画家是米格尔·科瓦鲁比亚斯（Miguel Covarrubias, 1904—1957），不同寻常的是，他并非在墨西哥，而是在纽约逐渐树立起自己的声誉。在1924年迁居纽约之前，他曾为墨西哥的各类小型杂志社撰稿，其中包括《长枪党》（La Falange）、《波利克罗米亚斯》（Policromias）和《蜿蜒》等，进行一些绘画和讽刺漫画的创作。在纽约，他成为了一位服务于《名利场》和《纽约客》，声名卓著的插画家和讽刺漫画家。1930年年初，他曾前往亚洲旅行，结果是完成了一本由他自己自作自画的著作《巴厘岛》（Island of Bali）。20世纪40年代初，回到墨西哥后，科瓦鲁比亚斯开始在国立艺术学院里教授人类学，并成为了舞蹈系的负责人。", "第29章 L261"]
+    note: ""
+
+  - slug: "el-universal-1916"
+    type: "publication"
+    title: "《环球报》（1916年创刊）"
+    en: "El Universal"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-universal-photography"
+    role: "key_publication"
+    loc: "第29章 L263"
+    disambiguation: "同名异指：1888年雷耶斯·斯夫多蓝创办的日报与1916年创刊的革命后日报分别建卡，不能因同名合并。"
+    desc: "革命后现代墨西哥报业楷模，建立编辑、记者、专栏与美工分工，刊登卡通和幽默插画，1917年推出环球画报。"
+    trans: {name_original: "El Universal", name_zh: "环球报》（1916年创刊）", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"创刊": "1916"}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/carlos-dionisio-neve.md", "illustrated_by", "迪亚斯政权终结之后的一段时期，出现的具有代表性的日报有1916年创刊的《环球报》以及次年创刊的《怡东》（Excelsior）。这些报纸成为现代墨西哥出版界的楷模，它们开创了编辑、记者、专栏作家和美工之间的分工。《环球报》出版了讽刺漫画和幽默插画，受雇于它的年轻艺术家中有卡洛斯·迪奥尼西奥·尼夫（Carlos Dionisio Neve, 1890—1962）及安德烈斯·奥迪弗雷德（Andrés Audiffred）。他们都成为了墨西哥连环画的先驱。尼夫在与《环球报》展开广泛合作的同时，还偶尔与《精品杂志》《三色》（Tricolor）和《画报杂志》（Revista Ilustrada）等其他刊物合作。他不仅是一位认真的书籍、杂志插画家，也是一名广告艺术家。奥迪弗雷德为《环球报》《蜿蜒》《新时代》（Nueva Era）及一些其他出版物绘制了大量连环画。作为一名卡通画家和连环画艺术家，他因擅长描绘日常生活中刻板人物形象的能力而为人们所熟知。", "第29章 L263"]
+      - ["persons/andres-audiffred.md", "illustrated_by", "迪亚斯政权终结之后的一段时期，出现的具有代表性的日报有1916年创刊的《环球报》以及次年创刊的《怡东》（Excelsior）。这些报纸成为现代墨西哥出版界的楷模，它们开创了编辑、记者、专栏作家和美工之间的分工。《环球报》出版了讽刺漫画和幽默插画，受雇于它的年轻艺术家中有卡洛斯·迪奥尼西奥·尼夫（Carlos Dionisio Neve, 1890—1962）及安德烈斯·奥迪弗雷德（Andrés Audiffred）。他们都成为了墨西哥连环画的先驱。尼夫在与《环球报》展开广泛合作的同时，还偶尔与《精品杂志》《三色》（Tricolor）和《画报杂志》（Revista Ilustrada）等其他刊物合作。他不仅是一位认真的书籍、杂志插画家，也是一名广告艺术家。奥迪弗雷德为《环球报》《蜿蜒》《新时代》（Nueva Era）及一些其他出版物绘制了大量连环画。作为一名卡通画家和连环画艺术家，他因擅长描绘日常生活中刻板人物形象的能力而为人们所熟知。", "第29章 L263"]
+    note: "与雷耶斯·斯夫多蓝1888年同名日报区别处理。"
+
+  - slug: "excelsior-newspaper-mexico"
+    type: "publication"
+    title: "《怡东》日报"
+    en: "Excelsior"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-universal-photography"
+    role: "key_publication"
+    loc: "第29章 L263"
+    desc: "1917年创刊的日报，与环球报共同成为革命后现代报业的分工典范。"
+    trans: {name_original: "Excelsior", name_zh: "怡东》日报", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1917"}
+    tags: [ch29, publication]
+    note: ""
+
+  - slug: "carlos-dionisio-neve"
+    type: "person"
+    title: "卡洛斯·迪奥尼西奥·尼夫"
+    en: "Carlos Dionisio Neve"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-universal-photography"
+    role: "key_person"
+    loc: "第29章 L263"
+    desc: "环球报插画家与墨西哥连环画先驱，兼作书刊及广告；本章缩写卡洛斯·内夫归为同一人。"
+    trans: {name_original: "Carlos Dionisio Neve", name_zh: "卡洛斯·迪奥尼西奥·尼夫", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1890–1962", "异写": "Carlos Neve"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/el-universal-1916.md", "illustrator_of", "迪亚斯政权终结之后的一段时期，出现的具有代表性的日报有1916年创刊的《环球报》以及次年创刊的《怡东》（Excelsior）。这些报纸成为现代墨西哥出版界的楷模，它们开创了编辑、记者、专栏作家和美工之间的分工。《环球报》出版了讽刺漫画和幽默插画，受雇于它的年轻艺术家中有卡洛斯·迪奥尼西奥·尼夫（Carlos Dionisio Neve, 1890—1962）及安德烈斯·奥迪弗雷德（Andrés Audiffred）。他们都成为了墨西哥连环画的先驱。尼夫在与《环球报》展开广泛合作的同时，还偶尔与《精品杂志》《三色》（Tricolor）和《画报杂志》（Revista Ilustrada）等其他刊物合作。他不仅是一位认真的书籍、杂志插画家，也是一名广告艺术家。奥迪弗雷德为《环球报》《蜿蜒》《新时代》（Nueva Era）及一些其他出版物绘制了大量连环画。作为一名卡通画家和连环画艺术家，他因擅长描绘日常生活中刻板人物形象的能力而为人们所熟知。", "第29章 L263"]
+      - ["publications/revista-de-revistas.md", "illustrator_of", "迪亚斯政权终结之后的一段时期，出现的具有代表性的日报有1916年创刊的《环球报》以及次年创刊的《怡东》（Excelsior）。这些报纸成为现代墨西哥出版界的楷模，它们开创了编辑、记者、专栏作家和美工之间的分工。《环球报》出版了讽刺漫画和幽默插画，受雇于它的年轻艺术家中有卡洛斯·迪奥尼西奥·尼夫（Carlos Dionisio Neve, 1890—1962）及安德烈斯·奥迪弗雷德（Andrés Audiffred）。他们都成为了墨西哥连环画的先驱。尼夫在与《环球报》展开广泛合作的同时，还偶尔与《精品杂志》《三色》（Tricolor）和《画报杂志》（Revista Ilustrada）等其他刊物合作。他不仅是一位认真的书籍、杂志插画家，也是一名广告艺术家。奥迪弗雷德为《环球报》《蜿蜒》《新时代》（Nueva Era）及一些其他出版物绘制了大量连环画。作为一名卡通画家和连环画艺术家，他因擅长描绘日常生活中刻板人物形象的能力而为人们所熟知。", "第29章 L263"]
+    note: "L283同姓缩名、相同商业插画语境，暂并入本卡并保留译名差异。"
+
+  - slug: "el-universal-ilustrado"
+    type: "publication"
+    title: "《环球画报》"
+    en: "El Universal Ilustrado"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-universal-photography"
+    role: "key_publication"
+    loc: "第29章 L265"
+    desc: "1917—1940年发行，1928年更名画报；通过照片蒙太奇、框饰和手写标题表现革命后的文化自信与公共参与。"
+    trans: {name_original: "El Universal Ilustrado", name_zh: "环球画报", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"发行": "1917–1940", "更名": "El Ilustrado，1928"}
+    tags: [ch29, publication]
+    rel:
+      - ["publications/el-universal-1916.md", "published_by", "1917年，《环球报》创办了一份画报周刊《环球画报》（EL Universal Ilustrado）。该刊物一直发行到1940年，其版式类似于之前波费里奥时代的出版物《世界画报》，但对文学和政治领域的声音更具有开放性。20世纪30年代，它是很多新兴摄影师工作的大本营。《环球画报》于1928年更名为《画报》（El Ilustrado），传达了20世纪20年代至30年代间的一种全新的现代性的感受，这种感受集中体现为随着墨西哥革命后国家发展而日益增长的一种文化自信和对墨西哥国家面临问题和议题的一种参与感。为这本刊物工作的插画家包括加布里埃尔·费尔南德斯·莱德斯马（Gabriel Fernández Ledesma, 1900—1983），他是20世纪30年代墨西哥少数几位现代平面设计师之一；乔奇·达哈特（Jorge Duhart，生卒不详）；安德烈斯·奥迪弗雷德；以及费尔南多·博拉尼奥斯·卡科（Fernando Bolaños Cacho，生卒不详）。摄影在《世界画报》中也是个重要的部门，照片会依据多样化的排版策略出现在文章中。照片或以蒙太奇的形式，或依照编辑排版的顺序出现，或者用装饰边框环绕照片。有时照片也会伴着手写体的文章标题出现。这些版式的创作由艺术总监们负责，他们发展了一系列创造性地使用照片的方式，与同一时期狗周画报中的类似排版策略不谋而合。", "第29章 L265"]
+      - ["persons/gabriel-fernandez-ledesma.md", "illustrated_by", "1917年，《环球报》创办了一份画报周刊《环球画报》（EL Universal Ilustrado）。该刊物一直发行到1940年，其版式类似于之前波费里奥时代的出版物《世界画报》，但对文学和政治领域的声音更具有开放性。20世纪30年代，它是很多新兴摄影师工作的大本营。《环球画报》于1928年更名为《画报》（El Ilustrado），传达了20世纪20年代至30年代间的一种全新的现代性的感受，这种感受集中体现为随着墨西哥革命后国家发展而日益增长的一种文化自信和对墨西哥国家面临问题和议题的一种参与感。为这本刊物工作的插画家包括加布里埃尔·费尔南德斯·莱德斯马（Gabriel Fernández Ledesma, 1900—1983），他是20世纪30年代墨西哥少数几位现代平面设计师之一；乔奇·达哈特（Jorge Duhart，生卒不详）；安德烈斯·奥迪弗雷德；以及费尔南多·博拉尼奥斯·卡科（Fernando Bolaños Cacho，生卒不详）。摄影在《世界画报》中也是个重要的部门，照片会依据多样化的排版策略出现在文章中。照片或以蒙太奇的形式，或依照编辑排版的顺序出现，或者用装饰边框环绕照片。有时照片也会伴着手写体的文章标题出现。这些版式的创作由艺术总监们负责，他们发展了一系列创造性地使用照片的方式，与同一时期狗周画报中的类似排版策略不谋而合。", "第29章 L265"]
+      - ["persons/andres-audiffred.md", "illustrated_by", "1917年，《环球报》创办了一份画报周刊《环球画报》（EL Universal Ilustrado）。该刊物一直发行到1940年，其版式类似于之前波费里奥时代的出版物《世界画报》，但对文学和政治领域的声音更具有开放性。20世纪30年代，它是很多新兴摄影师工作的大本营。《环球画报》于1928年更名为《画报》（El Ilustrado），传达了20世纪20年代至30年代间的一种全新的现代性的感受，这种感受集中体现为随着墨西哥革命后国家发展而日益增长的一种文化自信和对墨西哥国家面临问题和议题的一种参与感。为这本刊物工作的插画家包括加布里埃尔·费尔南德斯·莱德斯马（Gabriel Fernández Ledesma, 1900—1983），他是20世纪30年代墨西哥少数几位现代平面设计师之一；乔奇·达哈特（Jorge Duhart，生卒不详）；安德烈斯·奥迪弗雷德；以及费尔南多·博拉尼奥斯·卡科（Fernando Bolaños Cacho，生卒不详）。摄影在《世界画报》中也是个重要的部门，照片会依据多样化的排版策略出现在文章中。照片或以蒙太奇的形式，或依照编辑排版的顺序出现，或者用装饰边框环绕照片。有时照片也会伴着手写体的文章标题出现。这些版式的创作由艺术总监们负责，他们发展了一系列创造性地使用照片的方式，与同一时期狗周画报中的类似排版策略不谋而合。", "第29章 L265"]
+    note: "同段后半误称世界画报，按主语连续性描述此刊并标记源名混用。"
+
+  - slug: "gabriel-fernandez-ledesma"
+    type: "person"
+    title: "加布里埃尔·费尔南德斯·莱德斯马"
+    en: "Gabriel Fernández Ledesma"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-universal-photography"
+    role: "key_person"
+    loc: "第29章 L265"
+    desc: "墨西哥现代平面设计师与插画家，参与环球画报、经典出版、造型杂志及30-30团体的视觉实践。"
+    trans: {name_original: "Gabriel Fernández Ledesma", name_zh: "加布里埃尔·费尔南德斯·莱德斯马", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1900–1983"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/el-universal-ilustrado.md", "illustrator_of", "1917年，《环球报》创办了一份画报周刊《环球画报》（EL Universal Ilustrado）。该刊物一直发行到1940年，其版式类似于之前波费里奥时代的出版物《世界画报》，但对文学和政治领域的声音更具有开放性。20世纪30年代，它是很多新兴摄影师工作的大本营。《环球画报》于1928年更名为《画报》（El Ilustrado），传达了20世纪20年代至30年代间的一种全新的现代性的感受，这种感受集中体现为随着墨西哥革命后国家发展而日益增长的一种文化自信和对墨西哥国家面临问题和议题的一种参与感。为这本刊物工作的插画家包括加布里埃尔·费尔南德斯·莱德斯马（Gabriel Fernández Ledesma, 1900—1983），他是20世纪30年代墨西哥少数几位现代平面设计师之一；乔奇·达哈特（Jorge Duhart，生卒不详）；安德烈斯·奥迪弗雷德；以及费尔南多·博拉尼奥斯·卡科（Fernando Bolaños Cacho，生卒不详）。摄影在《世界画报》中也是个重要的部门，照片会依据多样化的排版策略出现在文章中。照片或以蒙太奇的形式，或依照编辑排版的顺序出现，或者用装饰边框环绕照片。有时照片也会伴着手写体的文章标题出现。这些版式的创作由艺术总监们负责，他们发展了一系列创造性地使用照片的方式，与同一时期狗周画报中的类似排版策略不谋而合。", "第29章 L265"]
+    note: ""
+
+  - slug: "jorge-duhart"
+    type: "person"
+    title: "乔奇·达哈特"
+    en: "Jorge Duhart"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-universal-photography"
+    role: "key_person"
+    loc: "第29章 L265"
+    desc: "为环球画报工作的墨西哥插画家。"
+    trans: {name_original: "Jorge Duhart", name_zh: "乔奇·达哈特", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/el-universal-ilustrado.md", "illustrator_of", "1917年，《环球报》创办了一份画报周刊《环球画报》（EL Universal Ilustrado）。该刊物一直发行到1940年，其版式类似于之前波费里奥时代的出版物《世界画报》，但对文学和政治领域的声音更具有开放性。20世纪30年代，它是很多新兴摄影师工作的大本营。《环球画报》于1928年更名为《画报》（El Ilustrado），传达了20世纪20年代至30年代间的一种全新的现代性的感受，这种感受集中体现为随着墨西哥革命后国家发展而日益增长的一种文化自信和对墨西哥国家面临问题和议题的一种参与感。为这本刊物工作的插画家包括加布里埃尔·费尔南德斯·莱德斯马（Gabriel Fernández Ledesma, 1900—1983），他是20世纪30年代墨西哥少数几位现代平面设计师之一；乔奇·达哈特（Jorge Duhart，生卒不详）；安德烈斯·奥迪弗雷德；以及费尔南多·博拉尼奥斯·卡科（Fernando Bolaños Cacho，生卒不详）。摄影在《世界画报》中也是个重要的部门，照片会依据多样化的排版策略出现在文章中。照片或以蒙太奇的形式，或依照编辑排版的顺序出现，或者用装饰边框环绕照片。有时照片也会伴着手写体的文章标题出现。这些版式的创作由艺术总监们负责，他们发展了一系列创造性地使用照片的方式，与同一时期狗周画报中的类似排版策略不谋而合。", "第29章 L265"]
+    note: ""
+
+  - slug: "fernando-bolanos-cacho"
+    type: "person"
+    title: "费尔南多·博拉尼奥斯·卡科"
+    en: "Fernando Bolaños Cacho"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-universal-photography"
+    role: "key_person"
+    loc: "第29章 L265"
+    desc: "为环球画报工作的墨西哥插画家。"
+    trans: {name_original: "Fernando Bolaños Cacho", name_zh: "费尔南多·博拉尼奥斯·卡科", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/el-universal-ilustrado.md", "illustrator_of", "1917年，《环球报》创办了一份画报周刊《环球画报》（EL Universal Ilustrado）。该刊物一直发行到1940年，其版式类似于之前波费里奥时代的出版物《世界画报》，但对文学和政治领域的声音更具有开放性。20世纪30年代，它是很多新兴摄影师工作的大本营。《环球画报》于1928年更名为《画报》（El Ilustrado），传达了20世纪20年代至30年代间的一种全新的现代性的感受，这种感受集中体现为随着墨西哥革命后国家发展而日益增长的一种文化自信和对墨西哥国家面临问题和议题的一种参与感。为这本刊物工作的插画家包括加布里埃尔·费尔南德斯·莱德斯马（Gabriel Fernández Ledesma, 1900—1983），他是20世纪30年代墨西哥少数几位现代平面设计师之一；乔奇·达哈特（Jorge Duhart，生卒不详）；安德烈斯·奥迪弗雷德；以及费尔南多·博拉尼奥斯·卡科（Fernando Bolaños Cacho，生卒不详）。摄影在《世界画报》中也是个重要的部门，照片会依据多样化的排版策略出现在文章中。照片或以蒙太奇的形式，或依照编辑排版的顺序出现，或者用装饰边框环绕照片。有时照片也会伴着手写体的文章标题出现。这些版式的创作由艺术总监们负责，他们发展了一系列创造性地使用照片的方式，与同一时期狗周画报中的类似排版策略不谋而合。", "第29章 L265"]
+    note: ""
+
+  - slug: "mexican-photo-layout"
+    type: "procedure"
+    title: "墨西哥画报摄影排版"
+    en: "Photographic layout in Mexican magazines"
+    sub_type: "design_procedure"
+    sec: "ch29.S03"
+    topic: "ch29-s03-universal-photography"
+    role: "key_procedure"
+    loc: "第29章 L265"
+    desc: "艺术总监将摄影组织为蒙太奇、顺序图像、装饰边框及配合手写标题的版面，使摄影成为编辑设计的结构。"
+    trans: {name_original: "Photographic layout in Mexican magazines", name_zh: "墨西哥画报摄影排版", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"技术": "蒙太奇、顺序、框饰、手写标题"}
+    tags: [ch29, procedure]
+    rel:
+      - ["publications/el-universal-ilustrado.md", "procedure_used_by", "1917年，《环球报》创办了一份画报周刊《环球画报》（EL Universal Ilustrado）。该刊物一直发行到1940年，其版式类似于之前波费里奥时代的出版物《世界画报》，但对文学和政治领域的声音更具有开放性。20世纪30年代，它是很多新兴摄影师工作的大本营。《环球画报》于1928年更名为《画报》（El Ilustrado），传达了20世纪20年代至30年代间的一种全新的现代性的感受，这种感受集中体现为随着墨西哥革命后国家发展而日益增长的一种文化自信和对墨西哥国家面临问题和议题的一种参与感。为这本刊物工作的插画家包括加布里埃尔·费尔南德斯·莱德斯马（Gabriel Fernández Ledesma, 1900—1983），他是20世纪30年代墨西哥少数几位现代平面设计师之一；乔奇·达哈特（Jorge Duhart，生卒不详）；安德烈斯·奥迪弗雷德；以及费尔南多·博拉尼奥斯·卡科（Fernando Bolaños Cacho，生卒不详）。摄影在《世界画报》中也是个重要的部门，照片会依据多样化的排版策略出现在文章中。照片或以蒙太奇的形式，或依照编辑排版的顺序出现，或者用装饰边框环绕照片。有时照片也会伴着手写体的文章标题出现。这些版式的创作由艺术总监们负责，他们发展了一系列创造性地使用照片的方式，与同一时期狗周画报中的类似排版策略不谋而合。", "第29章 L265"]
+    note: ""
+
+  - slug: "el-mapa"
+    type: "publication"
+    title: "《地图：旅游评论》"
+    en: "El Mapa: Revista de Turismo"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-rotofoto"
+    role: "key_publication"
+    loc: "第29章 L267"
+    desc: "采用摄影排版实验的墨西哥杂志。"
+    trans: {name_original: "El Mapa: Revista de Turismo", name_zh: "地图：旅游评论", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {}
+    tags: [ch29, publication]
+    note: ""
+
+  - slug: "rotografico"
+    type: "publication"
+    title: "《罗托图形》"
+    en: "Rotográfico"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-rotofoto"
+    role: "key_publication"
+    loc: "第29章 L267"
+    desc: "采用摄影排版实验的墨西哥杂志。"
+    trans: {name_original: "Rotográfico", name_zh: "罗托图形", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, publication]
+    note: ""
+
+  - slug: "rotofoto"
+    type: "publication"
+    title: "《罗托图像》"
+    en: "Rotofoto"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-rotofoto"
+    role: "key_publication"
+    loc: "第29章 L267"
+    desc: "1937年创刊，以摄影为编辑核心、强对比黑白图像与挑衅性政治报道推进新闻摄影；仅发行11期。"
+    trans: {name_original: "Rotofoto", name_zh: "罗托图像", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1937", "期数": "11"}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/jose-pages-llergo.md", "created_by", "摄影排版——其中一些颇具实验性——在其他杂志中得到广泛应用，其中包括《地图：旅游评论》（El Mapa:Revista de Turismo）、《罗托图形》（Rotográfico）和《罗托图像》（Rotofoto），一本把摄影放在其编辑策略中心的杂志。《罗托图像》由记者何塞·佩吉·李厄勾（José Pagés Llergo）于1937年创办，他也是画报杂志《今日》（Hoy）的创始人和联合编辑。最有可能是《罗托图像》蓝本的杂志是《生活》杂志，它比《罗托图像》早一年创刊于纽约，但由于李厄勾赋予了《罗托图像》强烈的革命意义，他也有可能是从苏联构成主义的照片杂志《USSR》中获取了灵感。", "第29章 L267"]
+    note: "原文推测以生活或苏联照片杂志为蓝本，未将其写成确定影响关系。"
+
+  - slug: "jose-pages-llergo"
+    type: "person"
+    title: "何塞·佩吉·李厄勾"
+    en: "José Pagés Llergo"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-rotofoto"
+    role: "key_person"
+    loc: "第29章 L267"
+    desc: "记者、罗托图像创始人，也是今日画报的创始人与联合编辑。"
+    trans: {name_original: "José Pagés Llergo", name_zh: "何塞·佩吉·李厄勾", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, person]
+    rel:
+      - ["publications/rotofoto.md", "creator_of", "摄影排版——其中一些颇具实验性——在其他杂志中得到广泛应用，其中包括《地图：旅游评论》（El Mapa:Revista de Turismo）、《罗托图形》（Rotográfico）和《罗托图像》（Rotofoto），一本把摄影放在其编辑策略中心的杂志。《罗托图像》由记者何塞·佩吉·李厄勾（José Pagés Llergo）于1937年创办，他也是画报杂志《今日》（Hoy）的创始人和联合编辑。最有可能是《罗托图像》蓝本的杂志是《生活》杂志，它比《罗托图像》早一年创刊于纽约，但由于李厄勾赋予了《罗托图像》强烈的革命意义，他也有可能是从苏联构成主义的照片杂志《USSR》中获取了灵感。", "第29章 L267"]
+      - ["publications/hoy-mexico.md", "creator_of", "摄影排版——其中一些颇具实验性——在其他杂志中得到广泛应用，其中包括《地图：旅游评论》（El Mapa:Revista de Turismo）、《罗托图形》（Rotográfico）和《罗托图像》（Rotofoto），一本把摄影放在其编辑策略中心的杂志。《罗托图像》由记者何塞·佩吉·李厄勾（José Pagés Llergo）于1937年创办，他也是画报杂志《今日》（Hoy）的创始人和联合编辑。最有可能是《罗托图像》蓝本的杂志是《生活》杂志，它比《罗托图像》早一年创刊于纽约，但由于李厄勾赋予了《罗托图像》强烈的革命意义，他也有可能是从苏联构成主义的照片杂志《USSR》中获取了灵感。", "第29章 L267"]
+    note: ""
+
+  - slug: "hoy-mexico"
+    type: "publication"
+    title: "《今日》"
+    en: "Hoy"
+    sub_type: "publication"
+    sec: "ch29.S03"
+    topic: "ch29-s03-rotofoto"
+    role: "key_publication"
+    loc: "第29章 L267"
+    desc: "佩吉·李厄勾创办并联合编辑的墨西哥画报杂志。"
+    trans: {name_original: "Hoy", name_zh: "今日", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, publication]
+    rel:
+      - ["persons/jose-pages-llergo.md", "created_by", "摄影排版——其中一些颇具实验性——在其他杂志中得到广泛应用，其中包括《地图：旅游评论》（El Mapa:Revista de Turismo）、《罗托图形》（Rotográfico）和《罗托图像》（Rotofoto），一本把摄影放在其编辑策略中心的杂志。《罗托图像》由记者何塞·佩吉·李厄勾（José Pagés Llergo）于1937年创办，他也是画报杂志《今日》（Hoy）的创始人和联合编辑。最有可能是《罗托图像》蓝本的杂志是《生活》杂志，它比《罗托图像》早一年创刊于纽约，但由于李厄勾赋予了《罗托图像》强烈的革命意义，他也有可能是从苏联构成主义的照片杂志《USSR》中获取了灵感。", "第29章 L267"]
+    note: ""
+
+  - slug: "rotofoto-political-photojournalism"
+    type: "term"
+    title: "罗托图像的政治新闻摄影"
+    en: "Rotofoto political photojournalism"
+    sub_type: "design_concept"
+    sec: "ch29.S03"
+    topic: "ch29-s03-rotofoto"
+    role: "key_term"
+    loc: "第29章 L269"
+    desc: "通过强对比照片、官员失态瞬间与摄影广告强化革命性报道，政治冲突最终引发罢工与机器袭击并导致停刊。"
+    trans: {name_original: "Rotofoto political photojournalism", name_zh: "罗托图像的政治新闻摄影", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"自称": "revista supergráfica", "传播限制": "政治冲突与生产设施暴力"}
+    tags: [ch29, term]
+    rel:
+      - ["publications/rotofoto.md", "exemplified_by", "《罗托图像》刊登了不计其数的墨西哥摄影师的作品，他们都是墨西哥极具代表性的杰出艺术家，大大促进了墨西哥新闻摄影文化的发展。广告自身作为一种“超级图像杂志”（revistasupergráfica），它会刊载那些对比强烈的黑白图像，摄影师们也不反对捕捉重要官员猝不及防的时刻，就像德国的里克·萨洛蒙（Eric Salomon）用自己的阿曼诺克斯（Ermanox）小型相机所做的那样（见第21章）。除了版式上的创新，杂志的广告也用的是摄影，并呈现出该时期最先进的墨西哥广告概念。由于其充满挑衅意味的政治报道，这个杂志只发行了11期，其停刊是由覆盖胡阿斯缇卡（Huasteca）地区的叛乱引起的。该叛乱导致墨西哥最有势力的工会的领袖煽动杂志员工的罢工，并支持了对于杂志机器的一场袭击事件。", "第29章 L269"]
+    note: ""

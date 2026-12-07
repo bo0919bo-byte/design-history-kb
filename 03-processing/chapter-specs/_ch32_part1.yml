@@ -1,0 +1,428 @@
+  - slug: "young-turk-revolution"
+    type: "event"
+    title: "青年土耳其革命"
+    en: "The Young Turk Revolution"
+    sub_type: "historical_event"
+    sec: "ch32.S01"
+    topic: "ch32-s01-polity"
+    role: "key_event"
+    loc: "第32章 L7"
+    desc: "1908年革命恢复一度暂停的宪法和议会；本章用它解释政治改革、工业立法与出版机会的变化。"
+    trans: {name_original: "The Young Turk Revolution", name_zh: "青年土耳其革命", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1908年革命恢复一度暂停的宪法和议会；本章用它解释政治改革、工业立法与出版机会的变化。"}
+    tags: [ch32, event]
+    note: ""
+
+  - slug: "ottoman-postwar-dissolution"
+    type: "term"
+    title: "奥斯曼瓦解后的区域重组"
+    en: "Postwar dissolution of the Ottoman Empire"
+    sub_type: "design_concept"
+    sec: "ch32.S01"
+    topic: "ch32-s01-polity"
+    role: "key_term"
+    loc: "第32章 L9"
+    desc: "一战后独立战争、托管和区域国家形成改变设计活动的政治条件；具体主权用语依原稿限定。"
+    trans: {name_original: "Postwar dissolution of the Ottoman Empire", name_zh: "奥斯曼瓦解后的区域重组", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "一战后独立战争、托管和区域国家形成改变设计活动的政治条件；具体主权用语依原稿限定。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "ottoman-imported-mobility"
+    type: "term"
+    title: "奥斯曼的进口交通技术"
+    en: "Imported mobility in the Ottoman Empire"
+    sub_type: "design_concept"
+    sec: "ch32.S01"
+    topic: "ch32-s01-imports"
+    role: "key_term"
+    loc: "第32章 L11"
+    desc: "电话、汽车及马拉转电动街车通过海外企业进入，但道路与普及程度仍受限制。"
+    trans: {name_original: "Imported mobility in the Ottoman Empire", name_zh: "奥斯曼的进口交通技术", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "电话、汽车及马拉转电动街车通过海外企业进入，但道路与普及程度仍受限制。"}
+    tags: [ch32, term]
+    note: "原稿将电动街车写成电动汽车，按轨道交通上下文理解。"
+
+  - slug: "ottoman-shoemaking-workshops"
+    type: "term"
+    title: "奥斯曼制鞋作坊的国内市场"
+    en: "Ottoman shoemaking workshops"
+    sub_type: "design_concept"
+    sec: "ch32.S01"
+    topic: "ch32-s01-imports"
+    role: "key_term"
+    loc: "第32章 L13"
+    desc: "分散的数百家制鞋作坊承担国内大部分需求，是较少依赖进口的零售生产部门。"
+    trans: {name_original: "Ottoman shoemaking workshops", name_zh: "奥斯曼制鞋作坊的国内市场", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "分散的数百家制鞋作坊承担国内大部分需求，是较少依赖进口的零售生产部门。"}
+    tags: [ch32, term]
+    rel:
+      - ["terms/ottoman-handicraft-survival.md", "variant_of", "19世纪末至20世纪初，奥斯曼帝国以农业经济为主（见第15章），但是也有生产军用设备的工厂和造船厂。尽管他们的飞机均是国外制造，但奥斯曼帝国是第一次世界大战期间为数不多的拥有自己的空军的国家。制鞋业是帝国手工业的支柱产业，当时的制鞋业并不是独立的大工厂经营，而是分散在数百个小作坊里进行生产加工，这些小工厂几乎承担了国内大部分的用鞋需求，满足了国内市场的需求，成为当时为数极少的不依赖进口的本土零售行业。", "第32章 L13"]
+    note: ""
+
+  - slug: "oriental-carpet-manufacturers-izmir"
+    type: "institution"
+    title: "东方地毯制造有限公司（伊兹密尔）"
+    en: "Oriental Carpet Manufacturers"
+    sub_type: "organization"
+    sec: "ch32.S01"
+    topic: "ch32-s01-carpets"
+    role: "key_institution"
+    loc: "第32章 L15"
+    desc: "原稿称英国商人于1908年在伊兹密尔创立、地方家族经营，以集中工序、外来设计部门与出口营销扩张的半工业地毯企业。"
+    trans: {name_original: "Oriental Carpet Manufacturers", name_zh: "东方地毯制造有限公司（伊兹密尔）", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "原稿称英国商人于1908年在伊兹密尔创立、地方家族经营，以集中工序、外来设计部门与出口营销扩张的半工业地毯企业。"}
+    tags: [ch32, institution]
+    note: "与既有1897年Oriental Carpet Company不直接合并；本段的公司英文为语境推译，时间沿源。"
+
+  - slug: "carpetmakers-deskilling"
+    type: "term"
+    title: "地毯女工的去技能化"
+    en: "deskilling of carpetmakers"
+    sub_type: "design_concept"
+    sec: "ch32.S01"
+    topic: "ch32-s01-carpets"
+    role: "key_term"
+    loc: "第32章 L15"
+    desc: "妇女和女孩在低薪与分工下织造；设计构思则集中于英国、法国设计人员，迎合欧洲东方主义市场。"
+    trans: {name_original: "deskilling of carpetmakers", name_zh: "地毯女工的去技能化", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "妇女和女孩在低薪与分工下织造；设计构思则集中于英国、法国设计人员，迎合欧洲东方主义市场。"}
+    tags: [ch32, term]
+    rel:
+      - ["institutions/oriental-carpet-manufacturers-izmir.md", "associated_institution", "除小型手工作坊制作的地毯外，少数工厂也从事地毯生产及其他物品用于出口。其中，东方地毯制造有限公司由英国商人于1908年在伊兹密尔创立，由当地一个家族经营管理。公司在德国和奥地利的技术人员的帮助下，集中了纺纱、染色和打结花边等工艺流程，并整合了一些手工作坊的编制工艺，本地妇女与女孩们在公司的织机上完成地毯生产。与欧洲工厂的情形一样，女工们薪资低廉，在劳动分工的主要影响下，安纳托利亚地区的劳工们逐渐非技能化（deskilling of carpetmakers）。与此相反，该公司设立有设计部门，拥有来自英国和法国的设计师，他们通过构思，改造地毯的样式，试图迎合欧洲社会的东方主义者的品位。这种地毯是半工业产品，以其低廉的价格取代了波斯及帝国土耳其地区的妇女制作的精良手工产品。通过将西方的技术引进到生产、营销及经营过程，甚至是手工编织环节中，东方地毯制造公司击败竞争对手，至1913年已经控制了该地区75%的地毯生产，掌控了份额巨大的出口市场。", "第32章 L15"]
+    note: ""
+
+  - slug: "hejaz-railway"
+    type: "work"
+    title: "汉志铁路"
+    en: "Hejaz Railway"
+    sub_type: "design_work"
+    sec: "ch32.S01"
+    topic: "ch32-s01-railways"
+    role: "key_work"
+    loc: "第32章 L17"
+    desc: "1900—1908年由奥斯曼方面在德国工程师协助下修建，将大马士革朝圣者送往麦地那，并具有战略意义。"
+    trans: {name_original: "Hejaz Railway", name_zh: "汉志铁路", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "1900—1908年由奥斯曼方面在德国工程师协助下修建，将大马士革朝圣者送往麦地那，并具有战略意义。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/abdulhamid-ii.md", "commissioned_by", "在国外批量化生产的廉价商品冲击下，再加上奥斯曼帝国中产阶级缺乏创业意识，使得本土工业发展举步维艰。奥斯曼苏丹发起的主要工业生产项目是铁路建设。于1900年奠基，1908年竣工的汉志铁路（Hijaz，沙特阿拉伯某省名），在德国工程师的协助下由奥斯曼人修建完成。苏丹阿卜杜勒·哈密德二世（Sultan Abdul Hamid II）打算用这条铁路将大马士革（Damascus）的朝圣者送往麦地那（Medina），尽管如此，这条铁路仍有其战略意义。巴格达铁路（The Baghdad）于1903年开始施工，但直到1940年都没有完成。德国的银行和公司最先出资，并由德国工程师进行早期施工。一战结束后，融资与施工均由其他投资者接管。其他的铁路项目先后由德国和法国公司实施建设，提供资金及技术。", "第32章 L17"]
+    note: "源内Hijaz/后文Hejaz统一；本卡为具体线路，与旧奥斯曼铁路概念卡区分。"
+
+  - slug: "baghdad-railway"
+    type: "work"
+    title: "巴格达铁路"
+    en: "The Baghdad"
+    sub_type: "design_work"
+    sec: "ch32.S01"
+    topic: "ch32-s01-railways"
+    role: "key_work"
+    loc: "第32章 L17"
+    desc: "1903年开工，最初由德国银行、企业与工程师参与；一战后更换融资与施工方，原稿称到1940年未完工。"
+    trans: {name_original: "The Baghdad", name_zh: "巴格达铁路", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1903年开工，最初由德国银行、企业与工程师参与；一战后更换融资与施工方，原稿称到1940年未完工。"}
+    tags: [ch32, work]
+    note: "完工时间仅记原稿，不外推。"
+
+  - slug: "ottoman-industrial-incentives"
+    type: "term"
+    title: "奥斯曼1909、1913工业激励"
+    en: "Ottoman industrial incentives"
+    sub_type: "design_concept"
+    sec: "ch32.S01"
+    topic: "ch32-s01-industry-print"
+    role: "key_term"
+    loc: "第32章 L19"
+    desc: "立法便利机械进口和新厂投资，范围仍集中造纸、罐头和玻璃。"
+    trans: {name_original: "Ottoman industrial incentives", name_zh: "奥斯曼1909、1913工业激励", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "立法便利机械进口和新厂投资，范围仍集中造纸、罐头和玻璃。"}
+    tags: [ch32, term]
+    rel:
+      - ["events/young-turk-revolution.md", "associated_event", "继1908年土耳其革命之后，奥斯曼帝国在1909年和1913年通过立法的方式，采取更为积极的举措鼓励工业化大生产。正如经济学家查尔斯·伊萨维（Charles Issawi）指出，进口机械变得更加容易，这促进了对新工厂的大量投资，尽管如此，生产范围仍然有限，主导产业有造纸、罐头和玻璃制造。1918年，现代化革新派通过一本名为《工业》（Sanayi, Industry）的杂志为工业化助阵，该刊物在土耳其共和国建立以后以新的名称继续发行。", "第32章 L19"]
+    note: ""
+
+  - slug: "sanayi-magazine"
+    type: "publication"
+    title: "《工业》（奥斯曼）"
+    en: "Sanayi"
+    sub_type: "publication"
+    sec: "ch32.S01"
+    topic: "ch32-s01-industry-print"
+    role: "key_publication"
+    loc: "第32章 L19"
+    desc: "1918年现代化改革派借此杂志倡导工业化；共和国成立后改名继续发行。"
+    trans: {name_original: "Sanayi", name_zh: "工业》（奥斯曼）", name_original_language: "Turkish", translation_status: "confirmed"}
+    fields: {"本章范围": "1918年现代化改革派借此杂志倡导工业化；共和国成立后改名继续发行。"}
+    tags: [ch32, publication]
+    note: "源未提供后续名称，不虚构改名关系。"
+
+  - slug: "mustafa-kemal-ataturk"
+    type: "person"
+    title: "穆斯塔法·凯末尔·阿塔图尔克"
+    en: "Kemal Ataturk"
+    sub_type: "historical_person"
+    sec: "ch32.S02"
+    topic: "ch32-s02-state"
+    role: "key_person"
+    loc: "第32章 L29"
+    desc: "1923年出任共和国总统，以欧洲制度和生活方式为参照，推动世俗化、经济与文化改革。"
+    trans: {name_original: "Kemal Ataturk", name_zh: "穆斯塔法·凯末尔·阿塔图尔克", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "1923年出任共和国总统，以欧洲制度和生活方式为参照，推动世俗化、经济与文化改革。"}
+    tags: [ch32, person]
+    note: "姓名来自L9 Mustafa Kemal Pasha及本节异写；不将两者拆卡。"
+
+  - slug: "republican-peoples-party-turkey"
+    type: "institution"
+    title: "土耳其共和人民党"
+    en: "Republican People's Party"
+    sub_type: "organization"
+    sec: "ch32.S02"
+    topic: "ch32-s02-state"
+    role: "key_institution"
+    loc: "第32章 L31"
+    desc: "阿塔图尔克及亲西方知识分子创立的政党，自上而下推行改革，1931年六支箭构成其政策及视觉符号。"
+    trans: {name_original: "Republican People's Party", name_zh: "土耳其共和人民党", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "阿塔图尔克及亲西方知识分子创立的政党，自上而下推行改革，1931年六支箭构成其政策及视觉符号。"}
+    tags: [ch32, institution]
+    rel:
+      - ["persons/mustafa-kemal-ataturk.md", "created_by", "阿塔图尔克与一群拥护西方文化的知识分子创建了自己的政党，即革命人民党（Revolutionary People's Party，RPP），自上而下实行了阿塔图尔克的改革举措，促使革命人民党在文化、法律、经济领域畅通无阻地实行变革。阿塔图尔克坚信政府需要促进工业发展，并在20世纪20年代推行了一系列大胆的经济举措。1924年，阿塔图尔克创立了Iş Bankası（一家私营商业银行与金融机构）。该银行为工厂和企业的自主发展提供资金，为一些小型企业提供资金，但主要任务是资助黑海的煤矿业。次年，国民议会成立国有土耳其工业和矿业银行，培育国有工业发展。这是政府参与经济的开端，旨在通过私有企业促进阿塔图尔克发展经济的主要目标。政府还重新恢复建立于阿卜杜勒·哈密德二世（Abdul Hamid II）统治时期的贸易行会。行会被赋予了一系列权力，如促进手工艺品和交易、教授学徒和提升工匠的技能，以及从总体上提高手工艺人的就业条件等。", "第32章 L31"]
+    note: "源Revolutionary People's Party/RPP与后文Republican People's Party统一为同一政党，保留原稿译名差异。"
+
+  - slug: "is-bankasi"
+    type: "institution"
+    title: "土耳其实业银行"
+    en: "Is Bankasi"
+    sub_type: "organization"
+    sec: "ch32.S02"
+    topic: "ch32-s02-banks"
+    role: "key_institution"
+    loc: "第32章 L31"
+    desc: "1924年由阿塔图尔克创办的私营商业金融机构，为企业、煤矿和部分小厂提供资金，后来也是戈里海报客户。"
+    trans: {name_original: "Is Bankasi", name_zh: "土耳其实业银行", name_original_language: "Turkish", translation_status: "inferred"}
+    fields: {"本章范围": "1924年由阿塔图尔克创办的私营商业金融机构，为企业、煤矿和部分小厂提供资金，后来也是戈里海报客户。"}
+    tags: [ch32, institution]
+    rel:
+      - ["persons/mustafa-kemal-ataturk.md", "created_by", "阿塔图尔克与一群拥护西方文化的知识分子创建了自己的政党，即革命人民党（Revolutionary People's Party，RPP），自上而下实行了阿塔图尔克的改革举措，促使革命人民党在文化、法律、经济领域畅通无阻地实行变革。阿塔图尔克坚信政府需要促进工业发展，并在20世纪20年代推行了一系列大胆的经济举措。1924年，阿塔图尔克创立了Iş Bankası（一家私营商业银行与金融机构）。该银行为工厂和企业的自主发展提供资金，为一些小型企业提供资金，但主要任务是资助黑海的煤矿业。次年，国民议会成立国有土耳其工业和矿业银行，培育国有工业发展。这是政府参与经济的开端，旨在通过私有企业促进阿塔图尔克发展经济的主要目标。政府还重新恢复建立于阿卜杜勒·哈密德二世（Abdul Hamid II）统治时期的贸易行会。行会被赋予了一系列权力，如促进手工艺品和交易、教授学徒和提升工匠的技能，以及从总体上提高手工艺人的就业条件等。", "第32章 L31"]
+    note: "Iş Bankası、Is Bankasi为源内同名异写。"
+
+  - slug: "turkish-industry-mining-bank"
+    type: "institution"
+    title: "土耳其工业和矿业银行"
+    en: "Turkish Industry and Mining Bank"
+    sub_type: "organization"
+    sec: "ch32.S02"
+    topic: "ch32-s02-banks"
+    role: "key_institution"
+    loc: "第32章 L31"
+    desc: "1925年由国民议会成立的国营银行，扶植国有工业，成为国家参与产业的重要机制。"
+    trans: {name_original: "Turkish Industry and Mining Bank", name_zh: "土耳其工业和矿业银行", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "1925年由国民议会成立的国营银行，扶植国有工业，成为国家参与产业的重要机制。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "tomtas"
+    type: "institution"
+    title: "TOMTAS飞机合资公司"
+    en: "TOMTAS"
+    sub_type: "organization"
+    sec: "ch32.S02"
+    topic: "ch32-s02-aviation"
+    role: "key_institution"
+    loc: "第32章 L33"
+    desc: "1925年土耳其飞机协会与德国Junkers合资，在开塞利造飞机、埃斯基谢希尔维修；合作分歧导致1928年关闭。"
+    trans: {name_original: "TOMTAS", name_zh: "TOMTAS飞机合资公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1925年土耳其飞机协会与德国Junkers合资，在开塞利造飞机、埃斯基谢希尔维修；合作分歧导致1928年关闭。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "turkish-aircraft-association"
+    type: "institution"
+    title: "土耳其飞机协会"
+    en: "Turkish Aircraft Association"
+    sub_type: "organization"
+    sec: "ch32.S02"
+    topic: "ch32-s02-aviation"
+    role: "key_institution"
+    loc: "第32章 L33"
+    desc: "参与TOMTAS制造飞机与发动机项目的土耳其组织。"
+    trans: {name_original: "Turkish Aircraft Association", name_zh: "土耳其飞机协会", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "参与TOMTAS制造飞机与发动机项目的土耳其组织。"}
+    tags: [ch32, institution]
+    rel:
+      - ["institutions/tomtas.md", "creator_of", "同样在1925年，制造飞机和发动机的土耳其飞机协会与德国飞机制造商Junkers组建了TOMTAS公司，为土耳其空军生产飞机，这支空军得以保留下来得益于奥斯曼政府早期对空军的建设。他们于开塞利（Kayseri）建成飞机制造厂，并于Eskişehir建立了一个维修厂。该合资公司曾设想组建一个新的土耳其国家航空公司，但合资方之间产生了分歧，导致TOMTAS在运营3年后于1928年被关停。土耳其政府在1933年创建了自己的航空公司——Devlet Hava Yollari（国家航空公司），其飞机全部来自海外采购，在第二次世界大战结束前，仅限于国内航线。", "第32章 L33"]
+    note: ""
+
+  - slug: "devlet-hava-yollari"
+    type: "institution"
+    title: "土耳其国家航空公司"
+    en: "Devlet Hava Yollari"
+    sub_type: "organization"
+    sec: "ch32.S02"
+    topic: "ch32-s02-aviation"
+    role: "key_institution"
+    loc: "第32章 L33"
+    desc: "1933年政府创立，采购海外飞机，二战结束前以国内航线为主。"
+    trans: {name_original: "Devlet Hava Yollari", name_zh: "土耳其国家航空公司", name_original_language: "Turkish", translation_status: "confirmed"}
+    fields: {"本章范围": "1933年政府创立，采购海外飞机，二战结束前以国内航线为主。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "tcdd"
+    type: "institution"
+    title: "土耳其共和国国家铁路"
+    en: "TCDD"
+    sub_type: "organization"
+    sec: "ch32.S02"
+    topic: "ch32-s02-railways"
+    role: "key_institution"
+    loc: "第32章 L35"
+    desc: "1927年创建，接管和扩张奥斯曼铁路系统；本地修配经验渐向零部件制造发展。"
+    trans: {name_original: "TCDD", name_zh: "土耳其共和国国家铁路", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1927年创建，接管和扩张奥斯曼铁路系统；本地修配经验渐向零部件制造发展。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "eskisehir-railway-workshops"
+    type: "institution"
+    title: "埃斯基谢希尔铁路修造厂"
+    en: "Eskişehir Railway Workshops"
+    sub_type: "organization"
+    sec: "ch32.S02"
+    topic: "ch32-s02-railways"
+    role: "key_institution"
+    loc: "第32章 L35"
+    desc: "1894年小型修配店在共和国时期扩建，制造锅炉、齿轮和桥轨零件，并积累机车维修制造经验。"
+    trans: {name_original: "Eskişehir Railway Workshops", name_zh: "埃斯基谢希尔铁路修造厂", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "1894年小型修配店在共和国时期扩建，制造锅炉、齿轮和桥轨零件，并积累机车维修制造经验。"}
+    tags: [ch32, institution]
+    rel:
+      - ["works/karkurt-locomotive.md", "creator_of", "TOMTAS 天折的同一年，土耳其政府与福特公司签署合同建立了一个汽车装配车间，也在几年后关停。比较成功的是，政府接管了奥斯曼时期的铁路系统，并兑现诺言，在20世纪三四十年代大幅扩张铁路线。1927年，土耳其共和国国家铁路（TCDD）创建。成立于1894年的位于Eskişehir的小型铁路修配商店在1923年得以扩建，生产蒸汽机车的锅炉与齿轮，以及用于铁路桥梁、转换器和轨道的零部件。这里保留了一定数量的机车、客运及货运车，在这些生产和维修零部件的经验基础上，1961年建立了土耳其第一辆蒸汽机车——卡库特（Karkurt）。", "第32章 L35"]
+    note: "Karkurt原稿拼写保留，不据本段认定精确的全国首次时间。"
+
+  - slug: "karkurt-locomotive"
+    type: "work"
+    title: "卡库特蒸汽机车"
+    en: "Karkurt"
+    sub_type: "design_work"
+    sec: "ch32.S02"
+    topic: "ch32-s02-railways"
+    role: "key_work"
+    loc: "第32章 L35"
+    desc: "原稿将1961年本地蒸汽机车与埃斯基谢希尔修配经验相连；属于越出章期的后续结果。"
+    trans: {name_original: "Karkurt", name_zh: "卡库特蒸汽机车", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "原稿将1961年本地蒸汽机车与埃斯基谢希尔修配经验相连；属于越出章期的后续结果。"}
+    tags: [ch32, work]
+    rel:
+      - ["institutions/eskisehir-railway-workshops.md", "created_by", "TOMTAS 天折的同一年，土耳其政府与福特公司签署合同建立了一个汽车装配车间，也在几年后关停。比较成功的是，政府接管了奥斯曼时期的铁路系统，并兑现诺言，在20世纪三四十年代大幅扩张铁路线。1927年，土耳其共和国国家铁路（TCDD）创建。成立于1894年的位于Eskişehir的小型铁路修配商店在1923年得以扩建，生产蒸汽机车的锅炉与齿轮，以及用于铁路桥梁、转换器和轨道的零部件。这里保留了一定数量的机车、客运及货运车，在这些生产和维修零部件的经验基础上，1961年建立了土耳其第一辆蒸汽机车——卡库特（Karkurt）。", "第32章 L35"]
+    note: ""
+
+  - slug: "turkish-industry-law-1927"
+    type: "publication"
+    title: "1927年土耳其工业鼓励法"
+    en: "Turkish Industrial Encouragement Law"
+    sub_type: "publication"
+    sec: "ch32.S02"
+    topic: "ch32-s02-railways"
+    role: "key_publication"
+    loc: "第32章 L37"
+    desc: "用免费土地、退税、运费优惠、产量补贴与国产采购激励企业，作坊基础与机械化不足限制执行效果。"
+    trans: {name_original: "Turkish Industrial Encouragement Law", name_zh: "1927年土耳其工业鼓励法", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "用免费土地、退税、运费优惠、产量补贴与国产采购激励企业，作坊基础与机械化不足限制执行效果。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "turkish-agricultural-mechanization-gap"
+    type: "term"
+    title: "土耳其农业机械化缺口"
+    en: "Turkish agricultural mechanization gap"
+    sub_type: "design_concept"
+    sec: "ch32.S02"
+    topic: "ch32-s02-agriculture"
+    role: "key_term"
+    loc: "第32章 L39"
+    desc: "工业竞争被优先考虑，小农耕作需求不足；原稿以1927年木犁与铁犁悬殊数量说明这一差距。"
+    trans: {name_original: "Turkish agricultural mechanization gap", name_zh: "土耳其农业机械化缺口", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "工业竞争被优先考虑，小农耕作需求不足；原稿以1927年木犁与铁犁悬殊数量说明这一差距。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "ziraat-bankasi"
+    type: "institution"
+    title: "土耳其农业银行"
+    en: "Ziraat Bankasi"
+    sub_type: "organization"
+    sec: "ch32.S02"
+    topic: "ch32-s02-agriculture"
+    role: "key_institution"
+    loc: "第32章 L39"
+    desc: "30年代推动现代农业设备进入耕作领域，亦为银行储蓄宣传的客户。"
+    trans: {name_original: "Ziraat Bankasi", name_zh: "土耳其农业银行", name_original_language: "Turkish", translation_status: "inferred"}
+    fields: {"本章范围": "30年代推动现代农业设备进入耕作领域，亦为银行储蓄宣传的客户。"}
+    tags: [ch32, institution]
+    note: ""
+
+  - slug: "turkish-latin-alphabet-reform"
+    type: "event"
+    title: "1928年土耳其拉丁字母改革"
+    en: "Turkish Latin Alphabet Reform"
+    sub_type: "historical_event"
+    sec: "ch32.S02"
+    topic: "ch32-s02-script"
+    role: "key_event"
+    loc: "第32章 L49"
+    desc: "阿塔图尔克宣布以拉丁字母书写，连接共和国现代化与识字目标，也割裂与既有奥斯曼文献的联系。"
+    trans: {name_original: "Turkish Latin Alphabet Reform", name_zh: "1928年土耳其拉丁字母改革", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "阿塔图尔克宣布以拉丁字母书写，连接共和国现代化与识字目标，也割裂与既有奥斯曼文献的联系。"}
+    tags: [ch32, event]
+    rel:
+      - ["persons/mustafa-kemal-ataturk.md", "introduced_by", "也许是受到苏联政府俄文字母代替阿拉伯字母的激励，较为鼓舞人心的是在曾隶属于苏联的土耳其共和国领土内，将俄语的斯拉夫字母废除，替换为阿拉伯字母。1928年，阿塔图尔克宣布土耳其从此使用拉丁字母书写。对阿塔图尔克而言，这是最高效的现代化变革，同步实行了一套被新共和国所认同的土耳其语书写系统，同时逐步减少并最终割裂了与原奥斯曼帝国时期使用阿拉伯字母书写和印刷的文学的联系。而且，阿塔图尔克宣称，相比阿拉伯字母，拉丁字母在发音及书写方面都更为简单，会使不识字的人们更容易阅读和书写（图32.01）。不过，占土耳其人口总数仅一小部分的文化人，早已通过学习法语、意大利语、英语及德语等西方语言熟悉了拉丁字母，因此对受过教育的土耳其人而言，过渡至拉丁文字书写并非难事。", "第32章 L49"]
+    note: "L49苏联、斯拉夫与阿拉伯字母替换方向混乱，不采用其历史链条。"
+
+  - slug: "enver-pasha"
+    type: "person"
+    title: "恩韦·帕夏"
+    en: "Enver Pasha"
+    sub_type: "historical_person"
+    sec: "ch32.S02"
+    topic: "ch32-s02-script"
+    role: "key_person"
+    loc: "第32章 L47"
+    desc: "奥斯曼军事统帅，在一战时期用简化阿拉伯字母试图提高士兵阅读能力，战后未持续。"
+    trans: {name_original: "Enver Pasha", name_zh: "恩韦·帕夏", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "奥斯曼军事统帅，在一战时期用简化阿拉伯字母试图提高士兵阅读能力，战后未持续。"}
+    tags: [ch32, person]
+    note: ""
+
+  - slug: "enver-simplified-arabic-alphabet"
+    type: "work"
+    title: "恩韦简化阿拉伯字母方案"
+    en: "Enver Pasha simplified Arabic alphabet"
+    sub_type: "design_work"
+    sec: "ch32.S02"
+    topic: "ch32-s02-script"
+    role: "key_work"
+    loc: "第32章 L47"
+    desc: "为军事文书与识字需要减少书写复杂度的方案，不等同于1928年拉丁化。"
+    trans: {name_original: "Enver Pasha simplified Arabic alphabet", name_zh: "恩韦简化阿拉伯字母方案", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "为军事文书与识字需要减少书写复杂度的方案，不等同于1928年拉丁化。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/enver-pasha.md", "introduced_by", "阿塔图尔克改革中最为显著的变化是土耳其语言，以罗马字母（拉丁字母）取代了阿拉伯字母，而阿拉伯语和阿拉伯正字法在前奥斯曼帝国一直被广泛使用。在阿塔图尔克之前，虽然没有人能够用罗马文字取代阿拉伯文字，但有人试图使阿拉伯正字法变得更为高效，尤其在土耳其语的书写方面。此类改革早在1851年就被提出过。土耳其革命（the Young Turk Revolution）后，现代派知识分子呼吁将阿拉伯字母的书写和印刷分离，这样学生和印刷员就不需要根据一个字母在词语中的位置来处理它的三个或更多的形式。在第一次世界大战期间，恩韦·帕夏（Enver Pasha, 1881—1922，奥斯曼帝国陆军总司令）曾推行过一个简化的阿拉伯字母表来提高士兵的阅读能力，这种字母表被用于官方的军事文书，只是战后没有持续。", "第32章 L47"]
+    note: ""
+
+  - slug: "turkish-secular-dress-policy"
+    type: "term"
+    title: "土耳其服饰与家庭改革"
+    en: "Turkish secular dress policy"
+    sub_type: "design_concept"
+    sec: "ch32.S02"
+    topic: "ch32-s02-script"
+    role: "key_term"
+    loc: "第32章 L45"
+    desc: "原稿把限制毡帽、面纱、西式服装宣传与婚姻权利改革共同作为国家世俗化机制。"
+    trans: {name_original: "Turkish secular dress policy", name_zh: "土耳其服饰与家庭改革", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "原稿把限制毡帽、面纱、西式服装宣传与婚姻权利改革共同作为国家世俗化机制。"}
+    tags: [ch32, term]
+    rel:
+      - ["persons/mustafa-kemal-ataturk.md", "introduced_by", "阿塔图尔克对土耳其进行现代化改革的计划中，包括了一系列广泛的文化改革。他以立宪的形式将土耳其作为一个世俗国家进行改造。同时还推行了较为激进的着装改革，取缔了男性传统的毡帽以及女性的面纱。无论是男性还是女性都被要求着西式服装，并通过广告和政府宣传加强人们的着装意识。一夫多妻制被取缔，女性在婚姻中的权利得到加强。", "第32章 L45"]
+    note: "政策范围与法制细节仅据原稿概述。"

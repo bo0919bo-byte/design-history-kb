@@ -1,0 +1,91 @@
+---
+title: "兰登书屋"
+name_en: "Random House"
+name_original: "Random House"
+name_zh: "兰登书屋"
+name_original_language: "English"
+translation_status: "confirmed"
+type: institution
+primary_domain: world-design-history
+secondary_domains: []
+primary_chapter: ch28
+secondary_chapters: []
+primary_section: ch28.S17
+secondary_sections: []
+role_in_section: key_institution
+topic_memberships:
+  - topic: topics/ch28-s17-new-publishers.md
+    role: key_institution
+    primary: true
+    scope_note: "先以经典限量本及肯特插图、罗杰斯排版建立品质，1930年代转向普通书，并因美国版尤利西斯获名。"
+hierarchy_scope_note: "ch28.S17 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
+sub_type: organization
+tags: [ch28, institution]
+sources:
+  - doc_id: world-design-history-ch28
+    source_file: 02-sources/world-design-history-ch28/full.md
+    location: "第28章 L845"
+    evidence_ref:
+      doc_id: world-design-history-ch28
+      source_file: 02-sources/world-design-history-ch28/full.md
+      location: "第28章 L845"
+created: 2026-12-07
+updated: 2026-12-07
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-07
+review_due: 2027-12-07
+version: 1
+evidence_status: source_backed
+verification_level: L0
+relations:
+  - target: persons/rockwell-kent.md
+    relation_type: associated_person
+    evidence: "埃尔默·艾德勒（Elmer Adler, 1884—1961）1922年创建的平森印刷公司（Pynson Printers）承担了亚飞诺普的大部分印务工作。除了与诺普出版社合作，艾德勒也为兰登书屋出版社工作，在那里设计了伏尔泰的《老实人》的限量版，书中插图由两次世界大战之间最著名的书籍插画家罗克韦尔·肯特（Rockwell Kent, 1882—1971）绘制。此外，肯特为兰登书屋出版社的《白鲸记》绘制了插图，帮助公众重新发掘梅尔维尔的小说。兰登书屋出版社在20世纪20年代出版了更多的限量版书籍，排版由美国最著名的版面设计师之一布鲁斯·罗杰斯（Bruce Rogers）设计，他也是一位高品质印刷的追随者。20世纪30年代，高质量、限量版书籍的市场消失，兰登书屋出版社开始注重不太昂贵的普通图书，随后凭借出版了詹姆斯·乔伊斯（James Joyce）的第一部《尤利西斯》的美国版而赢得名声和认可。"
+    evidence_ref:
+      doc_id: world-design-history-ch28
+      source_file: 02-sources/world-design-history-ch28/full.md
+      location: "第28章 L856"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+  - target: persons/bruce-rogers.md
+    relation_type: associated_person
+    evidence: "埃尔默·艾德勒（Elmer Adler, 1884—1961）1922年创建的平森印刷公司（Pynson Printers）承担了亚飞诺普的大部分印务工作。除了与诺普出版社合作，艾德勒也为兰登书屋出版社工作，在那里设计了伏尔泰的《老实人》的限量版，书中插图由两次世界大战之间最著名的书籍插画家罗克韦尔·肯特（Rockwell Kent, 1882—1971）绘制。此外，肯特为兰登书屋出版社的《白鲸记》绘制了插图，帮助公众重新发掘梅尔维尔的小说。兰登书屋出版社在20世纪20年代出版了更多的限量版书籍，排版由美国最著名的版面设计师之一布鲁斯·罗杰斯（Bruce Rogers）设计，他也是一位高品质印刷的追随者。20世纪30年代，高质量、限量版书籍的市场消失，兰登书屋出版社开始注重不太昂贵的普通图书，随后凭借出版了詹姆斯·乔伊斯（James Joyce）的第一部《尤利西斯》的美国版而赢得名声和认可。"
+    evidence_ref:
+      doc_id: world-design-history-ch28
+      source_file: 02-sources/world-design-history-ch28/full.md
+      location: "第28章 L856"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+---
+
+## 描述
+
+先以经典限量本及肯特插图、罗杰斯排版建立品质，1930年代转向普通书，并因美国版尤利西斯获名。
+
+## 核心内容
+
+- **策略转折**: 限量版市场缩小→普通图书
+- **设计**: 肯特插图、罗杰斯排版
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_chapter: ch28
+- primary_section: ch28.S17
+- topic_memberships: ch28-s17-new-publishers（key_institution）
+- role_in_section: key_institution
+
+## 相关知识元
+
+- [罗克韦尔·肯特](../persons/rockwell-kent.md) — associated_person
+- [布鲁斯·罗杰斯](../persons/bruce-rogers.md) — associated_person
+
+## 验证状态
+
+- **证据状态**: source_backed
+- **验证层级**: L0（仅本章主文本）
+- **待补**: 本章未载的生成年代、尺寸、收藏等，均未外补。

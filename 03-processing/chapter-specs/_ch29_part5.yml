@@ -1,0 +1,860 @@
+  - slug: "mexican-imported-advertising"
+    type: "procedure"
+    title: "墨西哥进口广告西语化"
+    en: "Spanish adaptation of imported advertising"
+    sub_type: "design_procedure"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_procedure"
+    loc: "第29章 L273"
+    desc: "在消费品依赖进口的市场，将法国和美国制作的广告改成西班牙语刊于日报与周刊；本地烟草、啤酒和百货公司另有广告生产。"
+    trans: {name_original: "Spanish adaptation of imported advertising", name_zh: "墨西哥进口广告西语化", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"主要媒介": "报刊而非都市街头海报"}
+    tags: [ch29, procedure]
+    note: ""
+
+  - slug: "el-buen-tono"
+    type: "institution"
+    title: "伊恩·布恩·托诺烟草公司"
+    en: "El Buen Tono"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_institution"
+    loc: "第29章 L273"
+    desc: "自行设计制作广告的墨西哥本土制造企业。"
+    trans: {name_original: "El Buen Tono", name_zh: "伊恩·布恩·托诺烟草公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"领域": "烟草"}
+    tags: [ch29, institution]
+    rel:
+      - ["procedures/mexican-imported-advertising.md", "associated_work", "在迪亚斯执政期间，广告的受众绝大多数是城里的中产阶级，相比于人口众多的农村居民，规模相对较小。然而，不同于巴黎和其他大都市，宣传新产品的海报通常会展示在售货亭和广告牌上，墨西哥的广告主要出现在周刊杂志和日报上。在波费里奥时代，大多数的商品依赖于进口，因而许多广告也是在国外设计制作，主要是法国和美国，然后会将之变成西班牙语版本在墨西哥出版。自己设计制作广告的本土公司包括墨西哥最大的烟草公司伊恩·布恩·托诺（El Buen Tono）以及各类啤酒厂，如托卢卡啤酒公司（Compañía Cervecera Toluca）和夸乌特莫克·蒙特祖玛酿酒厂（Cervecería Cuauhtémoc Moctezuma）。大型的百货公司也设有自己的宣传部门用于制作自己的广告和产品目录。", "第29章 L273"]
+    note: ""
+
+  - slug: "cervecera-toluca"
+    type: "institution"
+    title: "托卢卡啤酒公司"
+    en: "Compañía Cervecera Toluca"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_institution"
+    loc: "第29章 L273"
+    desc: "自行设计制作广告的墨西哥本土制造企业。"
+    trans: {name_original: "Compañía Cervecera Toluca", name_zh: "托卢卡啤酒公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"领域": "啤酒"}
+    tags: [ch29, institution]
+    rel:
+      - ["procedures/mexican-imported-advertising.md", "associated_work", "在迪亚斯执政期间，广告的受众绝大多数是城里的中产阶级，相比于人口众多的农村居民，规模相对较小。然而，不同于巴黎和其他大都市，宣传新产品的海报通常会展示在售货亭和广告牌上，墨西哥的广告主要出现在周刊杂志和日报上。在波费里奥时代，大多数的商品依赖于进口，因而许多广告也是在国外设计制作，主要是法国和美国，然后会将之变成西班牙语版本在墨西哥出版。自己设计制作广告的本土公司包括墨西哥最大的烟草公司伊恩·布恩·托诺（El Buen Tono）以及各类啤酒厂，如托卢卡啤酒公司（Compañía Cervecera Toluca）和夸乌特莫克·蒙特祖玛酿酒厂（Cervecería Cuauhtémoc Moctezuma）。大型的百货公司也设有自己的宣传部门用于制作自己的广告和产品目录。", "第29章 L273"]
+    note: ""
+
+  - slug: "cuauhtemoc-moctezuma"
+    type: "institution"
+    title: "夸乌特莫克·蒙特祖玛酿酒厂"
+    en: "Cervecería Cuauhtémoc Moctezuma"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_institution"
+    loc: "第29章 L273"
+    desc: "自行设计制作广告的墨西哥本土制造企业。"
+    trans: {name_original: "Cervecería Cuauhtémoc Moctezuma", name_zh: "夸乌特莫克·蒙特祖玛酿酒厂", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"领域": "啤酒"}
+    tags: [ch29, institution]
+    rel:
+      - ["procedures/mexican-imported-advertising.md", "associated_work", "在迪亚斯执政期间，广告的受众绝大多数是城里的中产阶级，相比于人口众多的农村居民，规模相对较小。然而，不同于巴黎和其他大都市，宣传新产品的海报通常会展示在售货亭和广告牌上，墨西哥的广告主要出现在周刊杂志和日报上。在波费里奥时代，大多数的商品依赖于进口，因而许多广告也是在国外设计制作，主要是法国和美国，然后会将之变成西班牙语版本在墨西哥出版。自己设计制作广告的本土公司包括墨西哥最大的烟草公司伊恩·布恩·托诺（El Buen Tono）以及各类啤酒厂，如托卢卡啤酒公司（Compañía Cervecera Toluca）和夸乌特莫克·蒙特祖玛酿酒厂（Cervecería Cuauhtémoc Moctezuma）。大型的百货公司也设有自己的宣传部门用于制作自己的广告和产品目录。", "第29章 L273"]
+    note: ""
+
+  - slug: "tip-artistica-mexico"
+    type: "institution"
+    title: "墨西哥顶尖艺术公司"
+    en: "Tip Artística de México"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_institution"
+    loc: "第29章 L275"
+    desc: "向出版商或出版集团推销服务的早期独立广告公司，处于印刷工坊承担商业艺术生产的体系内。"
+    trans: {name_original: "Tip Artística de México", name_zh: "墨西哥顶尖艺术公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"服务": "广告制作"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "anunciadora-mexicana"
+    type: "institution"
+    title: "墨西哥阿努费朵拉公司"
+    en: "Compañía Anunciadora Mexicana"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_institution"
+    loc: "第29章 L275"
+    desc: "向出版商或出版集团推销服务的早期独立广告公司，处于印刷工坊承担商业艺术生产的体系内。"
+    trans: {name_original: "Compañía Anunciadora Mexicana", name_zh: "墨西哥阿努费朵拉公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"服务": "广告制作"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "mexican-general-advertising"
+    type: "institution"
+    title: "墨西哥广告总公司"
+    en: "Mexican General Advertising Company"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_institution"
+    loc: "第29章 L275"
+    desc: "向出版商或出版集团推销服务的早期独立广告公司，处于印刷工坊承担商业艺术生产的体系内。"
+    trans: {name_original: "Mexican General Advertising Company", name_zh: "墨西哥广告总公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"服务": "广告制作"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "bg-goetschel"
+    type: "institution"
+    title: "B&G戈舍尔公司"
+    en: "B. & G. Goetschel"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_institution"
+    loc: "第29章 L275"
+    desc: "向出版商或出版集团推销服务的早期独立广告公司，处于印刷工坊承担商业艺术生产的体系内。"
+    trans: {name_original: "B. & G. Goetschel", name_zh: "B&G戈舍尔公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"服务": "广告制作"}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "armando-salcedo"
+    type: "person"
+    title: "阿曼多·萨斯多"
+    en: "Armando Salcedo"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_person"
+    loc: "第29章 L275"
+    desc: "雇佣新艺术设计专家阿尔弗雷多·弗洛雷斯的印刷商，显示印刷生产与广告创作的组织联系。"
+    trans: {name_original: "Armando Salcedo", name_zh: "阿曼多·萨斯多", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, person]
+    rel:
+      - ["persons/alfredo-flores.md", "associated_person", "刚开始，独立广告公司会向个体出版商或出版集团推销服务并获得业务。这些广告公司包括墨西哥顶尖艺术公司（Tip Artística de México）、墨西哥阿努费朵拉公司（Compañía Anunciadora Mexicana）、墨西哥广告总公司（Mexican General Advertising Company）以及B&G戈舍尔公司（B. & G. Goetschel）。由于缺乏商业艺术工作室，广告通常在平版印刷和照片凸版印刷工坊以及其他机构中生产制作，这些地方再雇佣艺术家来进行设计。例如，一位新艺术风格设计的专家，艺术家阿尔弗雷多·弗洛雷斯（Alfredo Flores），就受雇于印刷商阿曼多·萨斯多（Armando Salcedo）。世纪之交出现了种类繁多的周刊杂志，其中比较有名的是《现代评论》，它刊发了许多深受法国象征主义和新艺术风格影响的广告。这些周刊的主要广告设计师与为之创作插图及装饰图案的艺术家是同一批人，如胡利奥·鲁拉斯、罗伯托·蒙特内格罗（Roberto Montenegro, 1885—1968）、赫尔曼·海德维斯（German Gedovius, 1867—1937）、阿尔贝托·加尔达诺（Alberto Garduño, 1885—1948）、拉斐尔·德·扎雅思（Rafael de Zayas, 1880—1961），以及阿尔贝托·弗洛雷斯（Alberto Flores）。", "第29章 L275"]
+    note: ""
+
+  - slug: "roberto-montenegro"
+    type: "person"
+    title: "罗伯托·蒙特内格罗"
+    en: "Roberto Montenegro"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_person"
+    loc: "第29章 L275"
+    desc: "为世纪之交墨西哥周刊创作广告、插画与装饰图案的艺术家，处于象征主义和新艺术的视觉环境中。"
+    trans: {name_original: "Roberto Montenegro", name_zh: "罗伯托·蒙特内格罗", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1885–1968"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/revista-moderna.md", "associated_work", "刚开始，独立广告公司会向个体出版商或出版集团推销服务并获得业务。这些广告公司包括墨西哥顶尖艺术公司（Tip Artística de México）、墨西哥阿努费朵拉公司（Compañía Anunciadora Mexicana）、墨西哥广告总公司（Mexican General Advertising Company）以及B&G戈舍尔公司（B. & G. Goetschel）。由于缺乏商业艺术工作室，广告通常在平版印刷和照片凸版印刷工坊以及其他机构中生产制作，这些地方再雇佣艺术家来进行设计。例如，一位新艺术风格设计的专家，艺术家阿尔弗雷多·弗洛雷斯（Alfredo Flores），就受雇于印刷商阿曼多·萨斯多（Armando Salcedo）。世纪之交出现了种类繁多的周刊杂志，其中比较有名的是《现代评论》，它刊发了许多深受法国象征主义和新艺术风格影响的广告。这些周刊的主要广告设计师与为之创作插图及装饰图案的艺术家是同一批人，如胡利奥·鲁拉斯、罗伯托·蒙特内格罗（Roberto Montenegro, 1885—1968）、赫尔曼·海德维斯（German Gedovius, 1867—1937）、阿尔贝托·加尔达诺（Alberto Garduño, 1885—1948）、拉斐尔·德·扎雅思（Rafael de Zayas, 1880—1961），以及阿尔贝托·弗洛雷斯（Alberto Flores）。", "第29章 L275"]
+    note: ""
+
+  - slug: "german-gedovius"
+    type: "person"
+    title: "赫尔曼·海德维斯"
+    en: "German Gedovius"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_person"
+    loc: "第29章 L275"
+    desc: "为世纪之交墨西哥周刊创作广告、插画与装饰图案的艺术家，处于象征主义和新艺术的视觉环境中。"
+    trans: {name_original: "German Gedovius", name_zh: "赫尔曼·海德维斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1867–1937"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/revista-moderna.md", "associated_work", "刚开始，独立广告公司会向个体出版商或出版集团推销服务并获得业务。这些广告公司包括墨西哥顶尖艺术公司（Tip Artística de México）、墨西哥阿努费朵拉公司（Compañía Anunciadora Mexicana）、墨西哥广告总公司（Mexican General Advertising Company）以及B&G戈舍尔公司（B. & G. Goetschel）。由于缺乏商业艺术工作室，广告通常在平版印刷和照片凸版印刷工坊以及其他机构中生产制作，这些地方再雇佣艺术家来进行设计。例如，一位新艺术风格设计的专家，艺术家阿尔弗雷多·弗洛雷斯（Alfredo Flores），就受雇于印刷商阿曼多·萨斯多（Armando Salcedo）。世纪之交出现了种类繁多的周刊杂志，其中比较有名的是《现代评论》，它刊发了许多深受法国象征主义和新艺术风格影响的广告。这些周刊的主要广告设计师与为之创作插图及装饰图案的艺术家是同一批人，如胡利奥·鲁拉斯、罗伯托·蒙特内格罗（Roberto Montenegro, 1885—1968）、赫尔曼·海德维斯（German Gedovius, 1867—1937）、阿尔贝托·加尔达诺（Alberto Garduño, 1885—1948）、拉斐尔·德·扎雅思（Rafael de Zayas, 1880—1961），以及阿尔贝托·弗洛雷斯（Alberto Flores）。", "第29章 L275"]
+    note: ""
+
+  - slug: "alberto-garduno"
+    type: "person"
+    title: "阿尔贝托·加尔达诺"
+    en: "Alberto Garduño"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_person"
+    loc: "第29章 L275"
+    desc: "为世纪之交墨西哥周刊创作广告、插画与装饰图案的艺术家，处于象征主义和新艺术的视觉环境中。"
+    trans: {name_original: "Alberto Garduño", name_zh: "阿尔贝托·加尔达诺", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1885–1948"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/revista-moderna.md", "associated_work", "刚开始，独立广告公司会向个体出版商或出版集团推销服务并获得业务。这些广告公司包括墨西哥顶尖艺术公司（Tip Artística de México）、墨西哥阿努费朵拉公司（Compañía Anunciadora Mexicana）、墨西哥广告总公司（Mexican General Advertising Company）以及B&G戈舍尔公司（B. & G. Goetschel）。由于缺乏商业艺术工作室，广告通常在平版印刷和照片凸版印刷工坊以及其他机构中生产制作，这些地方再雇佣艺术家来进行设计。例如，一位新艺术风格设计的专家，艺术家阿尔弗雷多·弗洛雷斯（Alfredo Flores），就受雇于印刷商阿曼多·萨斯多（Armando Salcedo）。世纪之交出现了种类繁多的周刊杂志，其中比较有名的是《现代评论》，它刊发了许多深受法国象征主义和新艺术风格影响的广告。这些周刊的主要广告设计师与为之创作插图及装饰图案的艺术家是同一批人，如胡利奥·鲁拉斯、罗伯托·蒙特内格罗（Roberto Montenegro, 1885—1968）、赫尔曼·海德维斯（German Gedovius, 1867—1937）、阿尔贝托·加尔达诺（Alberto Garduño, 1885—1948）、拉斐尔·德·扎雅思（Rafael de Zayas, 1880—1961），以及阿尔贝托·弗洛雷斯（Alberto Flores）。", "第29章 L275"]
+    note: ""
+
+  - slug: "rafael-de-zayas"
+    type: "person"
+    title: "拉斐尔·德·扎雅思"
+    en: "Rafael de Zayas"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_person"
+    loc: "第29章 L275"
+    desc: "为世纪之交墨西哥周刊创作广告、插画与装饰图案的艺术家，处于象征主义和新艺术的视觉环境中。"
+    trans: {name_original: "Rafael de Zayas", name_zh: "拉斐尔·德·扎雅思", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1880–1961"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/revista-moderna.md", "associated_work", "刚开始，独立广告公司会向个体出版商或出版集团推销服务并获得业务。这些广告公司包括墨西哥顶尖艺术公司（Tip Artística de México）、墨西哥阿努费朵拉公司（Compañía Anunciadora Mexicana）、墨西哥广告总公司（Mexican General Advertising Company）以及B&G戈舍尔公司（B. & G. Goetschel）。由于缺乏商业艺术工作室，广告通常在平版印刷和照片凸版印刷工坊以及其他机构中生产制作，这些地方再雇佣艺术家来进行设计。例如，一位新艺术风格设计的专家，艺术家阿尔弗雷多·弗洛雷斯（Alfredo Flores），就受雇于印刷商阿曼多·萨斯多（Armando Salcedo）。世纪之交出现了种类繁多的周刊杂志，其中比较有名的是《现代评论》，它刊发了许多深受法国象征主义和新艺术风格影响的广告。这些周刊的主要广告设计师与为之创作插图及装饰图案的艺术家是同一批人，如胡利奥·鲁拉斯、罗伯托·蒙特内格罗（Roberto Montenegro, 1885—1968）、赫尔曼·海德维斯（German Gedovius, 1867—1937）、阿尔贝托·加尔达诺（Alberto Garduño, 1885—1948）、拉斐尔·德·扎雅思（Rafael de Zayas, 1880—1961），以及阿尔贝托·弗洛雷斯（Alberto Flores）。", "第29章 L275"]
+    note: ""
+
+  - slug: "alberto-flores"
+    type: "person"
+    title: "阿尔贝托·弗洛雷斯"
+    en: "Alberto Flores"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_person"
+    loc: "第29章 L275"
+    desc: "为世纪之交墨西哥周刊创作广告、插画与装饰图案的艺术家，处于象征主义和新艺术的视觉环境中。"
+    trans: {name_original: "Alberto Flores", name_zh: "阿尔贝托·弗洛雷斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch29, person]
+    rel:
+      - ["publications/revista-moderna.md", "associated_work", "刚开始，独立广告公司会向个体出版商或出版集团推销服务并获得业务。这些广告公司包括墨西哥顶尖艺术公司（Tip Artística de México）、墨西哥阿努费朵拉公司（Compañía Anunciadora Mexicana）、墨西哥广告总公司（Mexican General Advertising Company）以及B&G戈舍尔公司（B. & G. Goetschel）。由于缺乏商业艺术工作室，广告通常在平版印刷和照片凸版印刷工坊以及其他机构中生产制作，这些地方再雇佣艺术家来进行设计。例如，一位新艺术风格设计的专家，艺术家阿尔弗雷多·弗洛雷斯（Alfredo Flores），就受雇于印刷商阿曼多·萨斯多（Armando Salcedo）。世纪之交出现了种类繁多的周刊杂志，其中比较有名的是《现代评论》，它刊发了许多深受法国象征主义和新艺术风格影响的广告。这些周刊的主要广告设计师与为之创作插图及装饰图案的艺术家是同一批人，如胡利奥·鲁拉斯、罗伯托·蒙特内格罗（Roberto Montenegro, 1885—1968）、赫尔曼·海德维斯（German Gedovius, 1867—1937）、阿尔贝托·加尔达诺（Alberto Garduño, 1885—1948）、拉斐尔·德·扎雅思（Rafael de Zayas, 1880—1961），以及阿尔贝托·弗洛雷斯（Alberto Flores）。", "第29章 L275"]
+    note: "阿尔贝托与阿尔弗雷多·弗洛雷斯原文分列，未据相似姓名合并。"
+
+  - slug: "ruelas-banco-minero-ad"
+    type: "work"
+    title: "鲁拉斯奇瓦瓦矿工银行广告"
+    en: "Banco Minero de Chihuahua advertisement"
+    sub_type: "design_work"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_work"
+    loc: "第29章 L277"
+    desc: "以赤裸上身、手持锤凿的男性象征银行矿业投资成功，体现象征性绘画与产品之间的间接联系。"
+    trans: {name_original: "Banco Minero de Chihuahua advertisement", name_zh: "鲁拉斯奇瓦瓦矿工银行广告", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {}
+    tags: [ch29, work]
+    rel:
+      - ["persons/julio-ruelas.md", "created_by", "正如胡列塔·奥尔蒂斯·盖坦（Julieta Ortiz Gaitán）所展示的那样，艺术家创制的是包含图片和字体在内的完整构图设计，尽管字体设计因人而异，水平相差很大。肖像图通常取自传统绘画，但往往与所宣传的广告产品关系甚微。例如胡利奥·鲁拉斯曾为奇瓦瓦矿工银行（Banco Minero de Chihuahua）创作的几幅广告中，描绘了一位手拿着锤子和凿子，赤裸上身的男人，他代表着该银行在采矿业务上的投资成功。在鲁拉斯另一幅为某家肥皂公司而设计的广告中，他绘制了这样一幅场景：一位戴着翅膀的仙女为一位身着飘垂的古典服装，酥胸半露的坐姿女性，提供了一排香皂。更为成功的设计是由罗伯托·蒙特内格罗受象征主义启发而为普罗菲索药店（La Drogueria de la Profesa）创制的广告，画面展现了一位双眼微闭，手持鲜花的女士，随着鲜花中升起的一缕缥缈虚无的烟雾，一瓶香水呈现在观众面前。", "第29章 L277"]
+    note: ""
+
+  - slug: "montenegro-profesa-ad"
+    type: "work"
+    title: "蒙特内格罗普罗菲索药店广告"
+    en: "La Drogueria de la Profesa advertisement"
+    sub_type: "design_work"
+    sec: "ch29.S03"
+    topic: "ch29-s03-early-advertising"
+    role: "key_work"
+    loc: "第29章 L277"
+    desc: "用女子、鲜花与烟雾引出香水瓶，原文将其视为较能协调象征图像与商品的设计。"
+    trans: {name_original: "La Drogueria de la Profesa advertisement", name_zh: "蒙特内格罗普罗菲索药店广告", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {}
+    tags: [ch29, work]
+    rel:
+      - ["persons/roberto-montenegro.md", "created_by", "正如胡列塔·奥尔蒂斯·盖坦（Julieta Ortiz Gaitán）所展示的那样，艺术家创制的是包含图片和字体在内的完整构图设计，尽管字体设计因人而异，水平相差很大。肖像图通常取自传统绘画，但往往与所宣传的广告产品关系甚微。例如胡利奥·鲁拉斯曾为奇瓦瓦矿工银行（Banco Minero de Chihuahua）创作的几幅广告中，描绘了一位手拿着锤子和凿子，赤裸上身的男人，他代表着该银行在采矿业务上的投资成功。在鲁拉斯另一幅为某家肥皂公司而设计的广告中，他绘制了这样一幅场景：一位戴着翅膀的仙女为一位身着飘垂的古典服装，酥胸半露的坐姿女性，提供了一排香皂。更为成功的设计是由罗伯托·蒙特内格罗受象征主义启发而为普罗菲索药店（La Drogueria de la Profesa）创制的广告，画面展现了一位双眼微闭，手持鲜花的女士，随着鲜花中升起的一缕缥缈虚无的烟雾，一瓶香水呈现在观众面前。", "第29章 L277"]
+    note: ""
+
+  - slug: "mexican-modern-advertising"
+    type: "term"
+    title: "墨西哥现代广告视觉转型"
+    en: "Modern Mexican advertising"
+    sub_type: "design_concept"
+    sec: "ch29.S03"
+    topic: "ch29-s03-modern-advertising"
+    role: "key_term"
+    loc: "第29章 L279"
+    desc: "1920—1930年代将美国写实主义、法国装饰艺术与摄影引入产品和消费者关系的表现。"
+    trans: {name_original: "Modern Mexican advertising", name_zh: "墨西哥现代广告视觉转型", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"来源": "美国现实主义、法国装饰艺术", "媒介": "绘画与摄影"}
+    tags: [ch29, term]
+    note: ""
+
+  - slug: "maxims-advertising"
+    type: "institution"
+    title: "马克西姆斯广告公司"
+    en: "Maxim's"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-modern-advertising"
+    role: "key_institution"
+    loc: "第29章 L281"
+    desc: "1909年由马克斯·拉莫斯创办，属于早期自行创制作品的墨西哥广告公司，凯武·洛佩斯建立其几何化人物风格。"
+    trans: {name_original: "Maxim's", name_zh: "马克西姆斯广告公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1909"}
+    tags: [ch29, institution]
+    rel:
+      - ["persons/maximo-ramos.md", "created_by", "马克西姆斯（Maxim's）是当时颇具代表性的广告公司之一，它由西班牙艺术家马克斯·拉莫斯（Máximo Ramos，生卒不详）于1909年创办。其他的广告公司还包括怡东公司（Excelsior Publicidad）、LBA出版社（LBA Publicistas）和麦克工作室（Mike Studio）。马克西姆斯是墨西哥广告公司中第一批创制自己作品的公司。该公司工作室中最杰出的艺术家是曼努埃尔·阿古斯丁·洛佩斯（Manuel Agustín López，生卒不详），人们通常称他为“凯武”（Cav）。他开创了马克西姆斯的几何风格，这在其为男士服装公司布赫尔兄弟（Bücher Brothers）的广告中表现得特别明显。这些广告里通常都会有一位穿着优雅的绅士，他们常常以纯色为背景，站在一个几何形状（有时是圆形，有时是方形或是钻石形）旁边，让人不由得想起德国海报艺术家路德维希·霍尔韦因（Ludwig Hohlwein）作品中的男性形象。", "第29章 L281"]
+      - ["persons/manuel-agustin-lopez.md", "associated_person", "马克西姆斯（Maxim's）是当时颇具代表性的广告公司之一，它由西班牙艺术家马克斯·拉莫斯（Máximo Ramos，生卒不详）于1909年创办。其他的广告公司还包括怡东公司（Excelsior Publicidad）、LBA出版社（LBA Publicistas）和麦克工作室（Mike Studio）。马克西姆斯是墨西哥广告公司中第一批创制自己作品的公司。该公司工作室中最杰出的艺术家是曼努埃尔·阿古斯丁·洛佩斯（Manuel Agustín López，生卒不详），人们通常称他为“凯武”（Cav）。他开创了马克西姆斯的几何风格，这在其为男士服装公司布赫尔兄弟（Bücher Brothers）的广告中表现得特别明显。这些广告里通常都会有一位穿着优雅的绅士，他们常常以纯色为背景，站在一个几何形状（有时是圆形，有时是方形或是钻石形）旁边，让人不由得想起德国海报艺术家路德维希·霍尔韦因（Ludwig Hohlwein）作品中的男性形象。", "第29章 L281"]
+    note: ""
+
+  - slug: "maximo-ramos"
+    type: "person"
+    title: "马克斯·拉莫斯"
+    en: "Máximo Ramos"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-modern-advertising"
+    role: "key_person"
+    loc: "第29章 L281"
+    desc: "西班牙艺术家，1909年创办马克西姆斯广告公司。"
+    trans: {name_original: "Máximo Ramos", name_zh: "马克斯·拉莫斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch29, person]
+    rel:
+      - ["institutions/maxims-advertising.md", "creator_of", "马克西姆斯（Maxim's）是当时颇具代表性的广告公司之一，它由西班牙艺术家马克斯·拉莫斯（Máximo Ramos，生卒不详）于1909年创办。其他的广告公司还包括怡东公司（Excelsior Publicidad）、LBA出版社（LBA Publicistas）和麦克工作室（Mike Studio）。马克西姆斯是墨西哥广告公司中第一批创制自己作品的公司。该公司工作室中最杰出的艺术家是曼努埃尔·阿古斯丁·洛佩斯（Manuel Agustín López，生卒不详），人们通常称他为“凯武”（Cav）。他开创了马克西姆斯的几何风格，这在其为男士服装公司布赫尔兄弟（Bücher Brothers）的广告中表现得特别明显。这些广告里通常都会有一位穿着优雅的绅士，他们常常以纯色为背景，站在一个几何形状（有时是圆形，有时是方形或是钻石形）旁边，让人不由得想起德国海报艺术家路德维希·霍尔韦因（Ludwig Hohlwein）作品中的男性形象。", "第29章 L281"]
+    note: ""
+
+  - slug: "manuel-agustin-lopez"
+    type: "person"
+    title: "曼努埃尔·阿古斯丁·洛佩斯"
+    en: "Manuel Agustín López"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-modern-advertising"
+    role: "key_person"
+    loc: "第29章 L281"
+    desc: "被称为凯武的马克西姆斯广告艺术家，以纯色与几何形状组织时尚男性商品形象。"
+    trans: {name_original: "Manuel Agustín López", name_zh: "曼努埃尔·阿古斯丁·洛佩斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"别名": "Cav"}
+    tags: [ch29, person]
+    rel:
+      - ["institutions/maxims-advertising.md", "associated_institution", "马克西姆斯（Maxim's）是当时颇具代表性的广告公司之一，它由西班牙艺术家马克斯·拉莫斯（Máximo Ramos，生卒不详）于1909年创办。其他的广告公司还包括怡东公司（Excelsior Publicidad）、LBA出版社（LBA Publicistas）和麦克工作室（Mike Studio）。马克西姆斯是墨西哥广告公司中第一批创制自己作品的公司。该公司工作室中最杰出的艺术家是曼努埃尔·阿古斯丁·洛佩斯（Manuel Agustín López，生卒不详），人们通常称他为“凯武”（Cav）。他开创了马克西姆斯的几何风格，这在其为男士服装公司布赫尔兄弟（Bücher Brothers）的广告中表现得特别明显。这些广告里通常都会有一位穿着优雅的绅士，他们常常以纯色为背景，站在一个几何形状（有时是圆形，有时是方形或是钻石形）旁边，让人不由得想起德国海报艺术家路德维希·霍尔韦因（Ludwig Hohlwein）作品中的男性形象。", "第29章 L281"]
+      - ["works/bucher-brothers-ad.md", "creator_of", "马克西姆斯（Maxim's）是当时颇具代表性的广告公司之一，它由西班牙艺术家马克斯·拉莫斯（Máximo Ramos，生卒不详）于1909年创办。其他的广告公司还包括怡东公司（Excelsior Publicidad）、LBA出版社（LBA Publicistas）和麦克工作室（Mike Studio）。马克西姆斯是墨西哥广告公司中第一批创制自己作品的公司。该公司工作室中最杰出的艺术家是曼努埃尔·阿古斯丁·洛佩斯（Manuel Agustín López，生卒不详），人们通常称他为“凯武”（Cav）。他开创了马克西姆斯的几何风格，这在其为男士服装公司布赫尔兄弟（Bücher Brothers）的广告中表现得特别明显。这些广告里通常都会有一位穿着优雅的绅士，他们常常以纯色为背景，站在一个几何形状（有时是圆形，有时是方形或是钻石形）旁边，让人不由得想起德国海报艺术家路德维希·霍尔韦因（Ludwig Hohlwein）作品中的男性形象。", "第29章 L281"]
+    note: ""
+
+  - slug: "bucher-brothers-ad"
+    type: "work"
+    title: "布赫尔兄弟男装广告"
+    en: "Bücher Brothers advertising"
+    sub_type: "design_work"
+    sec: "ch29.S03"
+    topic: "ch29-s03-modern-advertising"
+    role: "key_work"
+    loc: "第29章 L281"
+    desc: "凯武·洛佩斯以纯色背景、几何形状和优雅绅士建立的服装宣传，原文将男性形象与霍尔韦因类比。"
+    trans: {name_original: "Bücher Brothers advertising", name_zh: "布赫尔兄弟男装广告", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {}
+    tags: [ch29, work]
+    rel:
+      - ["persons/manuel-agustin-lopez.md", "created_by", "马克西姆斯（Maxim's）是当时颇具代表性的广告公司之一，它由西班牙艺术家马克斯·拉莫斯（Máximo Ramos，生卒不详）于1909年创办。其他的广告公司还包括怡东公司（Excelsior Publicidad）、LBA出版社（LBA Publicistas）和麦克工作室（Mike Studio）。马克西姆斯是墨西哥广告公司中第一批创制自己作品的公司。该公司工作室中最杰出的艺术家是曼努埃尔·阿古斯丁·洛佩斯（Manuel Agustín López，生卒不详），人们通常称他为“凯武”（Cav）。他开创了马克西姆斯的几何风格，这在其为男士服装公司布赫尔兄弟（Bücher Brothers）的广告中表现得特别明显。这些广告里通常都会有一位穿着优雅的绅士，他们常常以纯色为背景，站在一个几何形状（有时是圆形，有时是方形或是钻石形）旁边，让人不由得想起德国海报艺术家路德维希·霍尔韦因（Ludwig Hohlwein）作品中的男性形象。", "第29章 L281"]
+    note: "形象相似未写为确定师承。"
+
+  - slug: "excelsior-publicidad"
+    type: "institution"
+    title: "怡东广告公司"
+    en: "Excelsior Publicidad"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-modern-advertising"
+    role: "key_institution"
+    loc: "第29章 L281"
+    desc: "1920—1930年代墨西哥广告公司之一。"
+    trans: {name_original: "Excelsior Publicidad", name_zh: "怡东广告公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "lba-publicistas"
+    type: "institution"
+    title: "LBA广告公司"
+    en: "LBA Publicistas"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-modern-advertising"
+    role: "key_institution"
+    loc: "第29章 L281"
+    desc: "1920—1930年代墨西哥广告公司之一。"
+    trans: {name_original: "LBA Publicistas", name_zh: "LBA广告公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "mike-studio"
+    type: "institution"
+    title: "麦克工作室"
+    en: "Mike Studio"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-modern-advertising"
+    role: "key_institution"
+    loc: "第29章 L281"
+    desc: "1920—1930年代墨西哥广告公司之一。"
+    trans: {name_original: "Mike Studio", name_zh: "麦克工作室", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "casa-tardan-ad"
+    type: "work"
+    title: "卡塔尔·塔丹帽店广告"
+    en: "Casa Tardan advertisement"
+    sub_type: "design_work"
+    sec: "ch29.S03"
+    topic: "ch29-s03-modern-advertising"
+    role: "key_work"
+    loc: "第29章 L283"
+    desc: "卡洛斯·内夫设计的男帽广告，以黑色男性剪影作为商标，体现马克西姆斯工作室的几何化风格。"
+    trans: {name_original: "Casa Tardan advertisement", name_zh: "卡塔尔·塔丹帽店广告", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {}
+    tags: [ch29, work]
+    rel:
+      - ["persons/carlos-dionisio-neve.md", "created_by", "这种风格在该公司中的其他艺术家的作品中也很明显，如卡洛斯·内夫（Carlos Neve，生卒不详），他为男士帽子零售商卡塔尔·塔丹（Casa Tardan）设计的广告就是用一个黑色的男性剪影作为商标。虽然马克西姆斯所制作的广告采用了时髦的当代意象，但与采用艺术装饰字体，图像也运用与字体风格相匹配风格的其他广告相比，其版式就显得效果不强了。法国时尚插画和海报艺术——特别是由吉尔特（Erté）创作的绘画和查尔斯·格斯马尔（Charles Gesmar）设计的海报——仍然对妇女的描绘方式有很大的影响。路德维希·霍尔韦因在刻画男人方面的影响力，可以与之媲美，其影响不仅出现在凯武·洛佩斯的广告设计中，而且还出现在了由戈麦斯·利纳雷斯（Gómes Linares，生卒不详）为斯特森帽业（Stetson Hat）绘制的广告中。詹姆斯·德克（James Leyendecker）的箭领人（Arrow Collar man）在美国广告的西班牙语版中也很受欢迎。", "第29章 L283"]
+    note: ""
+
+  - slug: "gomes-linares"
+    type: "person"
+    title: "戈麦斯·利纳雷斯"
+    en: "Gómes Linares"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-modern-advertising"
+    role: "key_person"
+    loc: "第29章 L283"
+    desc: "为斯特森帽业绘制广告的艺术家，原文明确指出霍尔韦因男性形象的影响。"
+    trans: {name_original: "Gómes Linares", name_zh: "戈麦斯·利纳雷斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch29, person]
+    rel:
+      - ["persons/ludwig-hohlwein.md", "influenced_by", "这种风格在该公司中的其他艺术家的作品中也很明显，如卡洛斯·内夫（Carlos Neve，生卒不详），他为男士帽子零售商卡塔尔·塔丹（Casa Tardan）设计的广告就是用一个黑色的男性剪影作为商标。虽然马克西姆斯所制作的广告采用了时髦的当代意象，但与采用艺术装饰字体，图像也运用与字体风格相匹配风格的其他广告相比，其版式就显得效果不强了。法国时尚插画和海报艺术——特别是由吉尔特（Erté）创作的绘画和查尔斯·格斯马尔（Charles Gesmar）设计的海报——仍然对妇女的描绘方式有很大的影响。路德维希·霍尔韦因在刻画男人方面的影响力，可以与之媲美，其影响不仅出现在凯武·洛佩斯的广告设计中，而且还出现在了由戈麦斯·利纳雷斯（Gómes Linares，生卒不详）为斯特森帽业（Stetson Hat）绘制的广告中。詹姆斯·德克（James Leyendecker）的箭领人（Arrow Collar man）在美国广告的西班牙语版中也很受欢迎。", "第29章 L283"]
+    note: ""
+
+  - slug: "mexican-national-advertising-image"
+    type: "term"
+    title: "墨西哥民族消费形象"
+    en: "National identity in Mexican advertising"
+    sub_type: "design_concept"
+    sec: "ch29.S03"
+    topic: "ch29-s03-modern-advertising"
+    role: "key_term"
+    loc: "第29章 L285"
+    desc: "本土商品广告采用墨西哥骑手和传统服装妇女，与美国产品广告中无特殊民族特征的现代人物并存。"
+    trans: {name_original: "National identity in Mexican advertising", name_zh: "墨西哥民族消费形象", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"图像": "charros、chinas poblanas", "机制": "民族认同与进口消费的双轨"}
+    tags: [ch29, term]
+    note: ""
+
+  - slug: "chromo-mexico"
+    type: "term"
+    title: "克罗姆彩色日历画"
+    en: "chromo"
+    sub_type: "design_concept"
+    sec: "ch29.S03"
+    topic: "ch29-s03-calendar-industry"
+    role: "key_term"
+    loc: "第29章 L289"
+    desc: "由年历发展而来的彩色插图日历，1930年代随墨西哥精神兴起而流行，并推动对美国循环图像日历的抵制。"
+    trans: {name_original: "chromo", name_zh: "克罗姆彩色日历画", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"兴盛": "1930年代", "文化语境": "Mexicanidad"}
+    tags: [ch29, term]
+    note: ""
+
+  - slug: "mexican-calendar-production"
+    type: "procedure"
+    title: "墨西哥日历订制生产"
+    en: "Mexican calendar customization"
+    sub_type: "design_procedure"
+    sec: "ch29.S03"
+    topic: "ch29-s03-calendar-industry"
+    role: "key_procedure"
+    loc: "第29章 L291"
+    desc: "同时提供商家专门委托插图和通用图像加印公司名的两类广告日历，连接印刷企业与商业客户。"
+    trans: {name_original: "Mexican calendar customization", name_zh: "墨西哥日历订制生产", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"类型": "专用插图、通用加印"}
+    tags: [ch29, procedure]
+    rel:
+      - ["terms/chromo-mexico.md", "operationalizes", "日历主要分成两类。一类以定制插图为特征，是由特定商家委托设计的。另一类是普通日历，主要是由那些希望将公司名字印在日历上的客户定制。在墨西哥城，第一家印制日历的公司是“教学目标”（Enseñanza Objectiva），一家创办于1912年，并于1935年开始制作日历的印刷公司。另一家具有代表性的日历印刷商是“拉丁平版印刷”（Litografia Latina），这家小公司早期以印制瓶身标签和包装而闻名；以及“墨西哥庆典”（Galas de México），它成立于1913年，随后很快将业务拓展到拉美的其他国家。", "第29章 L291"]
+    note: ""
+
+  - slug: "ensenanza-objectiva"
+    type: "institution"
+    title: "教学目标印刷公司"
+    en: "Enseñanza Objectiva"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-calendar-industry"
+    role: "key_institution"
+    loc: "第29章 L291"
+    desc: "1912年成立、1935年开始制作日历的墨西哥城印刷公司。"
+    trans: {name_original: "Enseñanza Objectiva", name_zh: "教学目标印刷公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, institution]
+    rel:
+      - ["procedures/mexican-calendar-production.md", "uses_procedure", "日历主要分成两类。一类以定制插图为特征，是由特定商家委托设计的。另一类是普通日历，主要是由那些希望将公司名字印在日历上的客户定制。在墨西哥城，第一家印制日历的公司是“教学目标”（Enseñanza Objectiva），一家创办于1912年，并于1935年开始制作日历的印刷公司。另一家具有代表性的日历印刷商是“拉丁平版印刷”（Litografia Latina），这家小公司早期以印制瓶身标签和包装而闻名；以及“墨西哥庆典”（Galas de México），它成立于1913年，随后很快将业务拓展到拉美的其他国家。", "第29章 L291"]
+    note: ""
+
+  - slug: "litografia-latina"
+    type: "institution"
+    title: "拉丁平版印刷公司"
+    en: "Litografia Latina"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-calendar-industry"
+    role: "key_institution"
+    loc: "第29章 L291"
+    desc: "早以瓶身标签和包装印刷闻名，后进入日历制作的小型企业。"
+    trans: {name_original: "Litografia Latina", name_zh: "拉丁平版印刷公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, institution]
+    rel:
+      - ["procedures/mexican-calendar-production.md", "uses_procedure", "日历主要分成两类。一类以定制插图为特征，是由特定商家委托设计的。另一类是普通日历，主要是由那些希望将公司名字印在日历上的客户定制。在墨西哥城，第一家印制日历的公司是“教学目标”（Enseñanza Objectiva），一家创办于1912年，并于1935年开始制作日历的印刷公司。另一家具有代表性的日历印刷商是“拉丁平版印刷”（Litografia Latina），这家小公司早期以印制瓶身标签和包装而闻名；以及“墨西哥庆典”（Galas de México），它成立于1913年，随后很快将业务拓展到拉美的其他国家。", "第29章 L291"]
+    note: ""
+
+  - slug: "galas-mexico"
+    type: "institution"
+    title: "墨西哥庆典印刷公司"
+    en: "Galas de México"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-calendar-industry"
+    role: "key_institution"
+    loc: "第29章 L291"
+    desc: "1913年成立并将日历印刷业务拓展到其他拉美国家的企业。"
+    trans: {name_original: "Galas de México", name_zh: "墨西哥庆典印刷公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, institution]
+    rel:
+      - ["procedures/mexican-calendar-production.md", "uses_procedure", "日历主要分成两类。一类以定制插图为特征，是由特定商家委托设计的。另一类是普通日历，主要是由那些希望将公司名字印在日历上的客户定制。在墨西哥城，第一家印制日历的公司是“教学目标”（Enseñanza Objectiva），一家创办于1912年，并于1935年开始制作日历的印刷公司。另一家具有代表性的日历印刷商是“拉丁平版印刷”（Litografia Latina），这家小公司早期以印制瓶身标签和包装而闻名；以及“墨西哥庆典”（Galas de México），它成立于1913年，随后很快将业务拓展到拉美的其他国家。", "第29章 L291"]
+    note: ""
+
+  - slug: "jesus-helguera"
+    type: "person"
+    title: "杰斯·埃尔格拉"
+    en: "Jesús de la Helguera"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-calendar-artists"
+    role: "key_person"
+    loc: "第29章 L293"
+    desc: "墨西哥日历画家，以阿兹特克神话与感性身体形象塑造民族消费图像；西班牙内战后返墨发展。"
+    trans: {name_original: "Jesús de la Helguera", name_zh: "杰斯·埃尔格拉", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1910–1971", "返墨": "1936"}
+    tags: [ch29, person]
+    rel:
+      - ["works/leyenda-volcanes.md", "creator_of", "主要广告商家是香烟和啤酒公司，它们将自己的产品融入了民族主义意象之中。“克罗姆”的肖像画形象展现了各类神话故事，从前西班牙时代的传说故事到描绘微笑着的乡村劳工和“墨西哥骑手”的画面。虽然没有受到政府的委托，但这些图像的流行却加强了官方推动民族认同的努力。其中一个最受欢迎的图像是1941年为鹰牌(El Aguila)香烟设计的。这幅作品被命名为《火山传说》（La leyenda de los volcanes），展示的是一个源自伊斯塔西瓦特尔火山（Iztacíhuatl）传说的场景，描述了阿兹特克公主嫁给另一个部落的王子的故事。公主死后，王子将其尸体带到火山之巅，把她放在一张花床上，然后躺在她旁边静静地死去。这幅由杰斯·埃尔格拉（Jesús de la Helguera, 1910—1971）创作的绘画，通过艺术家对于公主撩人姿势和王子矫健身姿的刻画，展示了故事中的情欲元素。", "第29章 L293"]
+    note: ""
+
+  - slug: "leyenda-volcanes"
+    type: "work"
+    title: "《火山传说》日历画"
+    en: "La leyenda de los volcanes"
+    sub_type: "design_work"
+    sec: "ch29.S03"
+    topic: "ch29-s03-calendar-artists"
+    role: "key_work"
+    loc: "第29章 L293"
+    desc: "1941年为鹰牌香烟制作的图像，以公主与王子的火山传说结合民族神话、身体美与商品宣传。"
+    trans: {name_original: "La leyenda de los volcanes", name_zh: "火山传说》日历画", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"年份": "1941", "客户": "El Aguila香烟"}
+    tags: [ch29, work]
+    rel:
+      - ["persons/jesus-helguera.md", "created_by", "主要广告商家是香烟和啤酒公司，它们将自己的产品融入了民族主义意象之中。“克罗姆”的肖像画形象展现了各类神话故事，从前西班牙时代的传说故事到描绘微笑着的乡村劳工和“墨西哥骑手”的画面。虽然没有受到政府的委托，但这些图像的流行却加强了官方推动民族认同的努力。其中一个最受欢迎的图像是1941年为鹰牌(El Aguila)香烟设计的。这幅作品被命名为《火山传说》（La leyenda de los volcanes），展示的是一个源自伊斯塔西瓦特尔火山（Iztacíhuatl）传说的场景，描述了阿兹特克公主嫁给另一个部落的王子的故事。公主死后，王子将其尸体带到火山之巅，把她放在一张花床上，然后躺在她旁边静静地死去。这幅由杰斯·埃尔格拉（Jesús de la Helguera, 1910—1971）创作的绘画，通过艺术家对于公主撩人姿势和王子矫健身姿的刻画，展示了故事中的情欲元素。", "第29章 L293"]
+    note: "超出章题时期的延续案例；原文强调商业图像并非政府委托。"
+
+  - slug: "antonio-gomez-r"
+    type: "person"
+    title: "安东尼奥·戈麦斯R."
+    en: "Antonio Gomez R."
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-calendar-artists"
+    role: "key_person"
+    loc: "第29章 L295"
+    desc: "墨西哥日历艺术早期代表性艺术家，将插画、肖像或装饰艺术经验带入商业日历。"
+    trans: {name_original: "Antonio Gomez R.", name_zh: "安东尼奥·戈麦斯R.", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch29, person]
+    rel:
+      - ["terms/chromo-mexico.md", "associated_work", "埃尔格拉，这位最受欢迎的日历画家，出生于墨西哥，在西班牙长大。1936年西班牙内战爆发时，他回到家乡，并展开了自己作为一名杰出日历艺术家的职业生涯，直到20世纪60年代日历销量下滑为止。在日历艺术发展伊始的其他代表性艺术家还有安东尼奥·戈麦斯R.（Antonio Gomez R., 生卒不详），他曾为各种文化杂志绘制过插画；爱德华多·卡塔诺（Eduardo Catano, 1910年至今，未经确认），他毕业于圣卡洛斯学院；杰米·萨达尼（Jaime Sadurni, 1915—1988）；以及阿曼多·德雷克斯勒（Armando Drechsler, 生卒不详），一位20世纪20年代移居到墨西哥的德国人。德雷克斯勒时从肖像绘画转向日历艺术的，他也在为商业客户绘制的壁画", "第29章 L295"]
+    note: ""
+
+  - slug: "eduardo-catano"
+    type: "person"
+    title: "爱德华多·卡塔诺"
+    en: "Eduardo Catano"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-calendar-artists"
+    role: "key_person"
+    loc: "第29章 L295"
+    desc: "墨西哥日历艺术早期代表性艺术家，将插画、肖像或装饰艺术经验带入商业日历。"
+    trans: {name_original: "Eduardo Catano", name_zh: "爱德华多·卡塔诺", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1910–？"}
+    tags: [ch29, person]
+    rel:
+      - ["terms/chromo-mexico.md", "associated_work", "埃尔格拉，这位最受欢迎的日历画家，出生于墨西哥，在西班牙长大。1936年西班牙内战爆发时，他回到家乡，并展开了自己作为一名杰出日历艺术家的职业生涯，直到20世纪60年代日历销量下滑为止。在日历艺术发展伊始的其他代表性艺术家还有安东尼奥·戈麦斯R.（Antonio Gomez R., 生卒不详），他曾为各种文化杂志绘制过插画；爱德华多·卡塔诺（Eduardo Catano, 1910年至今，未经确认），他毕业于圣卡洛斯学院；杰米·萨达尼（Jaime Sadurni, 1915—1988）；以及阿曼多·德雷克斯勒（Armando Drechsler, 生卒不详），一位20世纪20年代移居到墨西哥的德国人。德雷克斯勒时从肖像绘画转向日历艺术的，他也在为商业客户绘制的壁画", "第29章 L295"]
+    note: "卡塔诺原文标注生卒未经确认，不把至今视为当前仍在世。"
+
+  - slug: "jaime-sadurni"
+    type: "person"
+    title: "杰米·萨达尼"
+    en: "Jaime Sadurni"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-calendar-artists"
+    role: "key_person"
+    loc: "第29章 L295"
+    desc: "墨西哥日历艺术早期代表性艺术家，将插画、肖像或装饰艺术经验带入商业日历。"
+    trans: {name_original: "Jaime Sadurni", name_zh: "杰米·萨达尼", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1915–1988"}
+    tags: [ch29, person]
+    rel:
+      - ["terms/chromo-mexico.md", "associated_work", "埃尔格拉，这位最受欢迎的日历画家，出生于墨西哥，在西班牙长大。1936年西班牙内战爆发时，他回到家乡，并展开了自己作为一名杰出日历艺术家的职业生涯，直到20世纪60年代日历销量下滑为止。在日历艺术发展伊始的其他代表性艺术家还有安东尼奥·戈麦斯R.（Antonio Gomez R., 生卒不详），他曾为各种文化杂志绘制过插画；爱德华多·卡塔诺（Eduardo Catano, 1910年至今，未经确认），他毕业于圣卡洛斯学院；杰米·萨达尼（Jaime Sadurni, 1915—1988）；以及阿曼多·德雷克斯勒（Armando Drechsler, 生卒不详），一位20世纪20年代移居到墨西哥的德国人。德雷克斯勒时从肖像绘画转向日历艺术的，他也在为商业客户绘制的壁画", "第29章 L295"]
+    note: ""
+
+  - slug: "armando-drechsler"
+    type: "person"
+    title: "阿曼多·德雷克斯勒"
+    en: "Armando Drechsler"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-calendar-artists"
+    role: "key_person"
+    loc: "第29章 L295"
+    desc: "墨西哥日历艺术早期代表性艺术家，将插画、肖像或装饰艺术经验带入商业日历。"
+    trans: {name_original: "Armando Drechsler", name_zh: "阿曼多·德雷克斯勒", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch29, person]
+    rel:
+      - ["terms/chromo-mexico.md", "associated_work", "埃尔格拉，这位最受欢迎的日历画家，出生于墨西哥，在西班牙长大。1936年西班牙内战爆发时，他回到家乡，并展开了自己作为一名杰出日历艺术家的职业生涯，直到20世纪60年代日历销量下滑为止。在日历艺术发展伊始的其他代表性艺术家还有安东尼奥·戈麦斯R.（Antonio Gomez R., 生卒不详），他曾为各种文化杂志绘制过插画；爱德华多·卡塔诺（Eduardo Catano, 1910年至今，未经确认），他毕业于圣卡洛斯学院；杰米·萨达尼（Jaime Sadurni, 1915—1988）；以及阿曼多·德雷克斯勒（Armando Drechsler, 生卒不详），一位20世纪20年代移居到墨西哥的德国人。德雷克斯勒时从肖像绘画转向日历艺术的，他也在为商业客户绘制的壁画", "第29章 L295"]
+    note: ""
+
+  - slug: "mexican-sound-cinema-publicity"
+    type: "term"
+    title: "墨西哥有声电影与海报市场"
+    en: "Mexican sound cinema and publicity"
+    sub_type: "design_concept"
+    sec: "ch29.S03"
+    topic: "ch29-s03-cinema-publicity"
+    role: "key_term"
+    loc: "第29章 L301"
+    desc: "1931年有声电影引入后，西班牙语表演优势推动本土电影复兴，并扩张面向拉美市场的明星与海报文化。"
+    trans: {name_original: "Mexican sound cinema and publicity", name_zh: "墨西哥有声电影与海报市场", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"转折": "语言口音与区域市场"}
+    tags: [ch29, term]
+    note: ""
+
+  - slug: "vargas-publicidad"
+    type: "institution"
+    title: "瓦加斯广告公司"
+    en: "Vargas Publicidad"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-cinema-publicity"
+    role: "key_institution"
+    loc: "第29章 L303"
+    desc: "1930年代墨西哥主要电影宣传机构，1931年起由瓦加斯·奥坎波领导进入电影领域，培养年轻海报艺术家。"
+    trans: {name_original: "Vargas Publicidad", name_zh: "瓦加斯广告公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"进入电影": "1931"}
+    tags: [ch29, institution]
+    rel:
+      - ["persons/juan-antonio-vargas-ocampo.md", "operated_by", "无声电影通过缺乏想象力的报纸广告、传单和节目预告册进行宣传，而强有力的视觉电影海报则出现在早期的有声电影中，并在此后繁荣发展。电影制造商常常与广告公司或个人艺术家签约为自己制作海报。20世纪30年代最大的宣传机构是瓦加斯广告（Vargas Publicidad），该公司由胡安·安东尼奥·瓦加斯·奥坎波（Juan Antonio Vargas Ocampo, 1901—1955）领导，此前他还曾创办过流行杂志《蜿蜒》和《精品杂志》，他自1931年起涉足电影宣传领域。公司创办的头几年里，瓦加斯麾下聚集了一大批年轻艺术家，其中包括莱奥波多·门多萨（Leopoldo Mendoza, 1921—1994），他是在瓦加斯工作室从学徒起步的；赫里伯托·安德拉德（Heriberto Andrade, 1931—至今，未经确认）；创始人奥坎波的儿子，胡安·安东尼奥·瓦加斯·布里奥内斯（Juan Antonio Vargas Briones, 1919—1970）。", "第29章 L303"]
+      - ["persons/leopoldo-mendoza.md", "associated_person", "无声电影通过缺乏想象力的报纸广告、传单和节目预告册进行宣传，而强有力的视觉电影海报则出现在早期的有声电影中，并在此后繁荣发展。电影制造商常常与广告公司或个人艺术家签约为自己制作海报。20世纪30年代最大的宣传机构是瓦加斯广告（Vargas Publicidad），该公司由胡安·安东尼奥·瓦加斯·奥坎波（Juan Antonio Vargas Ocampo, 1901—1955）领导，此前他还曾创办过流行杂志《蜿蜒》和《精品杂志》，他自1931年起涉足电影宣传领域。公司创办的头几年里，瓦加斯麾下聚集了一大批年轻艺术家，其中包括莱奥波多·门多萨（Leopoldo Mendoza, 1921—1994），他是在瓦加斯工作室从学徒起步的；赫里伯托·安德拉德（Heriberto Andrade, 1931—至今，未经确认）；创始人奥坎波的儿子，胡安·安东尼奥·瓦加斯·布里奥内斯（Juan Antonio Vargas Briones, 1919—1970）。", "第29章 L303"]
+    note: ""
+
+  - slug: "juan-antonio-vargas-ocampo"
+    type: "person"
+    title: "胡安·安东尼奥·瓦加斯·奥坎波"
+    en: "Juan Antonio Vargas Ocampo"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-cinema-publicity"
+    role: "key_person"
+    loc: "第29章 L303"
+    desc: "杂志与电影宣传经营者，领导瓦加斯广告公司，并参与建立电影制作者联盟宣传分会。"
+    trans: {name_original: "Juan Antonio Vargas Ocampo", name_zh: "胡安·安东尼奥·瓦加斯·奥坎波", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1901–1955"}
+    tags: [ch29, person]
+    rel:
+      - ["institutions/vargas-publicidad.md", "operates", "无声电影通过缺乏想象力的报纸广告、传单和节目预告册进行宣传，而强有力的视觉电影海报则出现在早期的有声电影中，并在此后繁荣发展。电影制造商常常与广告公司或个人艺术家签约为自己制作海报。20世纪30年代最大的宣传机构是瓦加斯广告（Vargas Publicidad），该公司由胡安·安东尼奥·瓦加斯·奥坎波（Juan Antonio Vargas Ocampo, 1901—1955）领导，此前他还曾创办过流行杂志《蜿蜒》和《精品杂志》，他自1931年起涉足电影宣传领域。公司创办的头几年里，瓦加斯麾下聚集了一大批年轻艺术家，其中包括莱奥波多·门多萨（Leopoldo Mendoza, 1921—1994），他是在瓦加斯工作室从学徒起步的；赫里伯托·安德拉德（Heriberto Andrade, 1931—至今，未经确认）；创始人奥坎波的儿子，胡安·安东尼奥·瓦加斯·布里奥内斯（Juan Antonio Vargas Briones, 1919—1970）。", "第29章 L303"]
+      - ["institutions/mexican-film-publicity-union.md", "creator_of", "拉扎罗·卡德纳斯执政期间，工会运动得以加强。作为工会的一部分，瓦加斯·奥坎波和两位合伙人于1940年成立了电影制作者联盟的宣传分会。它包括为记者、宣传代理人和艺术家设置的各个独立分部。到1944年，联盟获得了足够能力来要求设计电影海报的所有艺术家，除了极个别例外，都要成为会员。此后，绝大多数海报都是由一家公司——阿斯·乌纳（Ars-Una）设计的。", "第29章 L308"]
+    note: ""
+
+  - slug: "leopoldo-mendoza"
+    type: "person"
+    title: "莱奥波多·门多萨"
+    en: "Leopoldo Mendoza"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-cinema-publicity"
+    role: "key_person"
+    loc: "第29章 L303"
+    desc: "原文列于瓦加斯广告公司年轻电影宣传艺术家团队中的成员。"
+    trans: {name_original: "Leopoldo Mendoza", name_zh: "莱奥波多·门多萨", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1921–1994"}
+    tags: [ch29, person]
+    rel:
+      - ["institutions/vargas-publicidad.md", "associated_institution", "无声电影通过缺乏想象力的报纸广告、传单和节目预告册进行宣传，而强有力的视觉电影海报则出现在早期的有声电影中，并在此后繁荣发展。电影制造商常常与广告公司或个人艺术家签约为自己制作海报。20世纪30年代最大的宣传机构是瓦加斯广告（Vargas Publicidad），该公司由胡安·安东尼奥·瓦加斯·奥坎波（Juan Antonio Vargas Ocampo, 1901—1955）领导，此前他还曾创办过流行杂志《蜿蜒》和《精品杂志》，他自1931年起涉足电影宣传领域。公司创办的头几年里，瓦加斯麾下聚集了一大批年轻艺术家，其中包括莱奥波多·门多萨（Leopoldo Mendoza, 1921—1994），他是在瓦加斯工作室从学徒起步的；赫里伯托·安德拉德（Heriberto Andrade, 1931—至今，未经确认）；创始人奥坎波的儿子，胡安·安东尼奥·瓦加斯·布里奥内斯（Juan Antonio Vargas Briones, 1919—1970）。", "第29章 L303"]
+    note: ""
+
+  - slug: "heriberto-andrade"
+    type: "person"
+    title: "赫里伯托·安德拉德"
+    en: "Heriberto Andrade"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-cinema-publicity"
+    role: "key_person"
+    loc: "第29章 L303"
+    desc: "原文列于瓦加斯广告公司年轻电影宣传艺术家团队中的成员。"
+    trans: {name_original: "Heriberto Andrade", name_zh: "赫里伯托·安德拉德", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "原文1931–至今，未经确认"}
+    tags: [ch29, person]
+    rel:
+      - ["institutions/vargas-publicidad.md", "associated_institution", "无声电影通过缺乏想象力的报纸广告、传单和节目预告册进行宣传，而强有力的视觉电影海报则出现在早期的有声电影中，并在此后繁荣发展。电影制造商常常与广告公司或个人艺术家签约为自己制作海报。20世纪30年代最大的宣传机构是瓦加斯广告（Vargas Publicidad），该公司由胡安·安东尼奥·瓦加斯·奥坎波（Juan Antonio Vargas Ocampo, 1901—1955）领导，此前他还曾创办过流行杂志《蜿蜒》和《精品杂志》，他自1931年起涉足电影宣传领域。公司创办的头几年里，瓦加斯麾下聚集了一大批年轻艺术家，其中包括莱奥波多·门多萨（Leopoldo Mendoza, 1921—1994），他是在瓦加斯工作室从学徒起步的；赫里伯托·安德拉德（Heriberto Andrade, 1931—至今，未经确认）；创始人奥坎波的儿子，胡安·安东尼奥·瓦加斯·布里奥内斯（Juan Antonio Vargas Briones, 1919—1970）。", "第29章 L303"]
+    note: "安德拉德出生年与公司早期语境存在年代疑点，保留源标注，不推定其1930年代已任职。"
+
+  - slug: "juan-antonio-vargas-briones"
+    type: "person"
+    title: "胡安·安东尼奥·瓦加斯·布里奥内斯"
+    en: "Juan Antonio Vargas Briones"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-cinema-publicity"
+    role: "key_person"
+    loc: "第29章 L303"
+    desc: "原文列于瓦加斯广告公司年轻电影宣传艺术家团队中的成员。"
+    trans: {name_original: "Juan Antonio Vargas Briones", name_zh: "胡安·安东尼奥·瓦加斯·布里奥内斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1919–1970"}
+    tags: [ch29, person]
+    rel:
+      - ["institutions/vargas-publicidad.md", "associated_institution", "无声电影通过缺乏想象力的报纸广告、传单和节目预告册进行宣传，而强有力的视觉电影海报则出现在早期的有声电影中，并在此后繁荣发展。电影制造商常常与广告公司或个人艺术家签约为自己制作海报。20世纪30年代最大的宣传机构是瓦加斯广告（Vargas Publicidad），该公司由胡安·安东尼奥·瓦加斯·奥坎波（Juan Antonio Vargas Ocampo, 1901—1955）领导，此前他还曾创办过流行杂志《蜿蜒》和《精品杂志》，他自1931年起涉足电影宣传领域。公司创办的头几年里，瓦加斯麾下聚集了一大批年轻艺术家，其中包括莱奥波多·门多萨（Leopoldo Mendoza, 1921—1994），他是在瓦加斯工作室从学徒起步的；赫里伯托·安德拉德（Heriberto Andrade, 1931—至今，未经确认）；创始人奥坎波的儿子，胡安·安东尼奥·瓦加斯·布里奥内斯（Juan Antonio Vargas Briones, 1919—1970）。", "第29章 L303"]
+    note: ""
+
+  - slug: "ahi-esta-detalle-poster"
+    type: "work"
+    title: "《这是细节》电影海报"
+    en: "Ahi Esta el Detalle"
+    sub_type: "design_work"
+    sec: "ch29.S03"
+    topic: "ch29-s03-cinema-publicity"
+    role: "key_work"
+    loc: "第29章 L306"
+    desc: "本章图版展示的1940年墨西哥电影海报，作为有声电影宣传发展的例证。"
+    trans: {name_original: "Ahi Esta el Detalle", name_zh: "这是细节》电影海报", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"年份": "1940"}
+    tags: [ch29, work]
+    note: "图注未给设计者，不据相邻段落推定作者。"
+
+  - slug: "mexican-film-publicity-union"
+    type: "institution"
+    title: "电影制作者联盟宣传分会"
+    en: "Film producers union publicity branch"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-cinema-publicity"
+    role: "key_institution"
+    loc: "第29章 L308"
+    desc: "1940年由瓦加斯·奥坎波与两位合伙人组织，分设记者、代理人和艺术家部门，1944年基本要求电影海报艺术家入会。"
+    trans: {name_original: "Film producers union publicity branch", name_zh: "电影制作者联盟宣传分会", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"成立": "1940", "制度效果": "会员制与设计业务集中"}
+    tags: [ch29, institution]
+    rel:
+      - ["persons/juan-antonio-vargas-ocampo.md", "created_by", "拉扎罗·卡德纳斯执政期间，工会运动得以加强。作为工会的一部分，瓦加斯·奥坎波和两位合伙人于1940年成立了电影制作者联盟的宣传分会。它包括为记者、宣传代理人和艺术家设置的各个独立分部。到1944年，联盟获得了足够能力来要求设计电影海报的所有艺术家，除了极个别例外，都要成为会员。此后，绝大多数海报都是由一家公司——阿斯·乌纳（Ars-Una）设计的。", "第29章 L308"]
+    note: ""
+
+  - slug: "ars-una-mexico"
+    type: "institution"
+    title: "阿斯·乌纳设计公司"
+    en: "Ars-Una"
+    sub_type: "organization"
+    sec: "ch29.S03"
+    topic: "ch29-s03-cinema-publicity"
+    role: "key_institution"
+    loc: "第29章 L308"
+    desc: "宣传工会制度形成之后承担绝大多数墨西哥电影海报设计的公司。"
+    trans: {name_original: "Ars-Una", name_zh: "阿斯·乌纳设计公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch29, institution]
+    note: ""
+
+  - slug: "antonio-arias-bernal"
+    type: "person"
+    title: "安东尼奥·阿里亚斯·伯纳尔"
+    en: "Antonio Arias Berna"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-cinema-publicity"
+    role: "key_person"
+    loc: "第29章 L310"
+    desc: "由报刊插画和讽刺漫画转入喜剧电影海报的艺术家。"
+    trans: {name_original: "Antonio Arias Berna", name_zh: "安东尼奥·阿里亚斯·伯纳尔", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1913–1961"}
+    tags: [ch29, person]
+    note: ""
+
+  - slug: "spanish-refugees-mexican-posters"
+    type: "term"
+    title: "西班牙难民与墨西哥电影海报"
+    en: "Spanish refugees and Mexican film posters"
+    sub_type: "design_concept"
+    sec: "ch29.S03"
+    topic: "ch29-s03-cinema-publicity"
+    role: "key_term"
+    loc: "第29章 L310"
+    desc: "1939年前后抵墨的西班牙艺术家将照片蒙太奇、先锋构图和海报整体设计观带入戏剧与历史电影宣传。"
+    trans: {name_original: "Spanish refugees and Mexican film posters", name_zh: "西班牙难民与墨西哥电影海报", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"关键人物": "雷诺及其他西班牙难民艺术家"}
+    tags: [ch29, term]
+    rel:
+      - ["persons/josep-renau.md", "associated_person", "虽然电影海报在第二次世界大战后变得十分普遍，除了那些为瓦加斯广告打工的艺术家外，不少艺术家都在此之前在业界获得了良好的声誉。诸如安东尼奥·阿里亚斯·伯纳尔（Antonio Arias Berna, 1913—1961）和安德烈斯·奥迪弗雷德这样的卡通画家兼讽刺漫画家，他们过去是以为报纸和画报杂志上绘制插图而闻名，如今也开始为喜剧设计海报，与此同时，在戏剧和历史电影中，一种独特的风格也在逐渐形成。该风格主要由因西班牙内战而作为难民移民至墨西哥的约瑟夫·雷诺（Josep Renau, 1907—1982）塑造，同时也吸收了来自其他西班牙艺术家的影响。1939年至20世纪40年代初，这些艺术家来到墨西哥，除了雷诺，还包括他的弟弟乔安尼奥（Juanino, 1900—1989），一位曾为西班牙共和党事业积极进行海报设计的设计师，以及弗朗西斯科·里弗罗·吉尔（Francisco Rivero Gil, 1899—1972），埃内斯托·瓜斯普（Ernesto Guasp, 1910—1983），以及何（何塞普）斯布特［José（Josep）Spert, 1906—1950］等。雷诺曾受约翰·哈特菲尔德（John Heartfield）的照片蒙太奇技术、各类先锋艺术家充满棱角的绘画风格以及俄罗斯先锋派平面设计的影响。虽然这些影响在他的电影海报中并没有大张旗鼓地显现出来，但它们确实潜移默化地影响了他的海报设计方式：将海报视为一个整体，而不仅是饰以字体的插画。", "第29章 L310"]
+      - ["persons/josep-espert.md", "associated_person", "虽然电影海报在第二次世界大战后变得十分普遍，除了那些为瓦加斯广告打工的艺术家外，不少艺术家都在此之前在业界获得了良好的声誉。诸如安东尼奥·阿里亚斯·伯纳尔（Antonio Arias Berna, 1913—1961）和安德烈斯·奥迪弗雷德这样的卡通画家兼讽刺漫画家，他们过去是以为报纸和画报杂志上绘制插图而闻名，如今也开始为喜剧设计海报，与此同时，在戏剧和历史电影中，一种独特的风格也在逐渐形成。该风格主要由因西班牙内战而作为难民移民至墨西哥的约瑟夫·雷诺（Josep Renau, 1907—1982）塑造，同时也吸收了来自其他西班牙艺术家的影响。1939年至20世纪40年代初，这些艺术家来到墨西哥，除了雷诺，还包括他的弟弟乔安尼奥（Juanino, 1900—1989），一位曾为西班牙共和党事业积极进行海报设计的设计师，以及弗朗西斯科·里弗罗·吉尔（Francisco Rivero Gil, 1899—1972），埃内斯托·瓜斯普（Ernesto Guasp, 1910—1983），以及何（何塞普）斯布特［José（Josep）Spert, 1906—1950］等。雷诺曾受约翰·哈特菲尔德（John Heartfield）的照片蒙太奇技术、各类先锋艺术家充满棱角的绘画风格以及俄罗斯先锋派平面设计的影响。虽然这些影响在他的电影海报中并没有大张旗鼓地显现出来，但它们确实潜移默化地影响了他的海报设计方式：将海报视为一个整体，而不仅是饰以字体的插画。", "第29章 L310"]
+      - ["persons/francisco-rivero-gil.md", "associated_person", "虽然电影海报在第二次世界大战后变得十分普遍，除了那些为瓦加斯广告打工的艺术家外，不少艺术家都在此之前在业界获得了良好的声誉。诸如安东尼奥·阿里亚斯·伯纳尔（Antonio Arias Berna, 1913—1961）和安德烈斯·奥迪弗雷德这样的卡通画家兼讽刺漫画家，他们过去是以为报纸和画报杂志上绘制插图而闻名，如今也开始为喜剧设计海报，与此同时，在戏剧和历史电影中，一种独特的风格也在逐渐形成。该风格主要由因西班牙内战而作为难民移民至墨西哥的约瑟夫·雷诺（Josep Renau, 1907—1982）塑造，同时也吸收了来自其他西班牙艺术家的影响。1939年至20世纪40年代初，这些艺术家来到墨西哥，除了雷诺，还包括他的弟弟乔安尼奥（Juanino, 1900—1989），一位曾为西班牙共和党事业积极进行海报设计的设计师，以及弗朗西斯科·里弗罗·吉尔（Francisco Rivero Gil, 1899—1972），埃内斯托·瓜斯普（Ernesto Guasp, 1910—1983），以及何（何塞普）斯布特［José（Josep）Spert, 1906—1950］等。雷诺曾受约翰·哈特菲尔德（John Heartfield）的照片蒙太奇技术、各类先锋艺术家充满棱角的绘画风格以及俄罗斯先锋派平面设计的影响。虽然这些影响在他的电影海报中并没有大张旗鼓地显现出来，但它们确实潜移默化地影响了他的海报设计方式：将海报视为一个整体，而不仅是饰以字体的插画。", "第29章 L310"]
+      - ["persons/ernesto-guasp.md", "associated_person", "虽然电影海报在第二次世界大战后变得十分普遍，除了那些为瓦加斯广告打工的艺术家外，不少艺术家都在此之前在业界获得了良好的声誉。诸如安东尼奥·阿里亚斯·伯纳尔（Antonio Arias Berna, 1913—1961）和安德烈斯·奥迪弗雷德这样的卡通画家兼讽刺漫画家，他们过去是以为报纸和画报杂志上绘制插图而闻名，如今也开始为喜剧设计海报，与此同时，在戏剧和历史电影中，一种独特的风格也在逐渐形成。该风格主要由因西班牙内战而作为难民移民至墨西哥的约瑟夫·雷诺（Josep Renau, 1907—1982）塑造，同时也吸收了来自其他西班牙艺术家的影响。1939年至20世纪40年代初，这些艺术家来到墨西哥，除了雷诺，还包括他的弟弟乔安尼奥（Juanino, 1900—1989），一位曾为西班牙共和党事业积极进行海报设计的设计师，以及弗朗西斯科·里弗罗·吉尔（Francisco Rivero Gil, 1899—1972），埃内斯托·瓜斯普（Ernesto Guasp, 1910—1983），以及何（何塞普）斯布特［José（Josep）Spert, 1906—1950］等。雷诺曾受约翰·哈特菲尔德（John Heartfield）的照片蒙太奇技术、各类先锋艺术家充满棱角的绘画风格以及俄罗斯先锋派平面设计的影响。虽然这些影响在他的电影海报中并没有大张旗鼓地显现出来，但它们确实潜移默化地影响了他的海报设计方式：将海报视为一个整体，而不仅是饰以字体的插画。", "第29章 L310"]
+    note: ""
+
+  - slug: "juanino-renau"
+    type: "person"
+    title: "乔安尼奥"
+    en: "Juanino"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-cinema-publicity"
+    role: "key_person"
+    loc: "第29章 L310"
+    desc: "西班牙内战后移民墨西哥并进入当地海报视觉文化的艺术家。"
+    trans: {name_original: "Juanino", name_zh: "乔安尼奥", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1900–1989"}
+    tags: [ch29, person]
+    rel:
+      - ["terms/spanish-refugees-mexican-posters.md", "associated_work", "虽然电影海报在第二次世界大战后变得十分普遍，除了那些为瓦加斯广告打工的艺术家外，不少艺术家都在此之前在业界获得了良好的声誉。诸如安东尼奥·阿里亚斯·伯纳尔（Antonio Arias Berna, 1913—1961）和安德烈斯·奥迪弗雷德这样的卡通画家兼讽刺漫画家，他们过去是以为报纸和画报杂志上绘制插图而闻名，如今也开始为喜剧设计海报，与此同时，在戏剧和历史电影中，一种独特的风格也在逐渐形成。该风格主要由因西班牙内战而作为难民移民至墨西哥的约瑟夫·雷诺（Josep Renau, 1907—1982）塑造，同时也吸收了来自其他西班牙艺术家的影响。1939年至20世纪40年代初，这些艺术家来到墨西哥，除了雷诺，还包括他的弟弟乔安尼奥（Juanino, 1900—1989），一位曾为西班牙共和党事业积极进行海报设计的设计师，以及弗朗西斯科·里弗罗·吉尔（Francisco Rivero Gil, 1899—1972），埃内斯托·瓜斯普（Ernesto Guasp, 1910—1983），以及何（何塞普）斯布特［José（Josep）Spert, 1906—1950］等。雷诺曾受约翰·哈特菲尔德（John Heartfield）的照片蒙太奇技术、各类先锋艺术家充满棱角的绘画风格以及俄罗斯先锋派平面设计的影响。虽然这些影响在他的电影海报中并没有大张旗鼓地显现出来，但它们确实潜移默化地影响了他的海报设计方式：将海报视为一个整体，而不仅是饰以字体的插画。", "第29章 L310"]
+    note: ""
+
+  - slug: "francisco-rivero-gil"
+    type: "person"
+    title: "弗朗西斯科·里弗罗·吉尔"
+    en: "Francisco Rivero Gil"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-cinema-publicity"
+    role: "key_person"
+    loc: "第29章 L310"
+    desc: "西班牙内战后移民墨西哥并进入当地海报视觉文化的艺术家。"
+    trans: {name_original: "Francisco Rivero Gil", name_zh: "弗朗西斯科·里弗罗·吉尔", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1899–1972"}
+    tags: [ch29, person]
+    rel:
+      - ["terms/spanish-refugees-mexican-posters.md", "associated_work", "虽然电影海报在第二次世界大战后变得十分普遍，除了那些为瓦加斯广告打工的艺术家外，不少艺术家都在此之前在业界获得了良好的声誉。诸如安东尼奥·阿里亚斯·伯纳尔（Antonio Arias Berna, 1913—1961）和安德烈斯·奥迪弗雷德这样的卡通画家兼讽刺漫画家，他们过去是以为报纸和画报杂志上绘制插图而闻名，如今也开始为喜剧设计海报，与此同时，在戏剧和历史电影中，一种独特的风格也在逐渐形成。该风格主要由因西班牙内战而作为难民移民至墨西哥的约瑟夫·雷诺（Josep Renau, 1907—1982）塑造，同时也吸收了来自其他西班牙艺术家的影响。1939年至20世纪40年代初，这些艺术家来到墨西哥，除了雷诺，还包括他的弟弟乔安尼奥（Juanino, 1900—1989），一位曾为西班牙共和党事业积极进行海报设计的设计师，以及弗朗西斯科·里弗罗·吉尔（Francisco Rivero Gil, 1899—1972），埃内斯托·瓜斯普（Ernesto Guasp, 1910—1983），以及何（何塞普）斯布特［José（Josep）Spert, 1906—1950］等。雷诺曾受约翰·哈特菲尔德（John Heartfield）的照片蒙太奇技术、各类先锋艺术家充满棱角的绘画风格以及俄罗斯先锋派平面设计的影响。虽然这些影响在他的电影海报中并没有大张旗鼓地显现出来，但它们确实潜移默化地影响了他的海报设计方式：将海报视为一个整体，而不仅是饰以字体的插画。", "第29章 L310"]
+    note: ""
+
+  - slug: "ernesto-guasp"
+    type: "person"
+    title: "埃内斯托·瓜斯普"
+    en: "Ernesto Guasp"
+    sub_type: "historical_person"
+    sec: "ch29.S03"
+    topic: "ch29-s03-cinema-publicity"
+    role: "key_person"
+    loc: "第29章 L310"
+    desc: "西班牙内战后移民墨西哥并进入当地海报视觉文化的艺术家。"
+    trans: {name_original: "Ernesto Guasp", name_zh: "埃内斯托·瓜斯普", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1910–1983"}
+    tags: [ch29, person]
+    rel:
+      - ["terms/spanish-refugees-mexican-posters.md", "associated_work", "虽然电影海报在第二次世界大战后变得十分普遍，除了那些为瓦加斯广告打工的艺术家外，不少艺术家都在此之前在业界获得了良好的声誉。诸如安东尼奥·阿里亚斯·伯纳尔（Antonio Arias Berna, 1913—1961）和安德烈斯·奥迪弗雷德这样的卡通画家兼讽刺漫画家，他们过去是以为报纸和画报杂志上绘制插图而闻名，如今也开始为喜剧设计海报，与此同时，在戏剧和历史电影中，一种独特的风格也在逐渐形成。该风格主要由因西班牙内战而作为难民移民至墨西哥的约瑟夫·雷诺（Josep Renau, 1907—1982）塑造，同时也吸收了来自其他西班牙艺术家的影响。1939年至20世纪40年代初，这些艺术家来到墨西哥，除了雷诺，还包括他的弟弟乔安尼奥（Juanino, 1900—1989），一位曾为西班牙共和党事业积极进行海报设计的设计师，以及弗朗西斯科·里弗罗·吉尔（Francisco Rivero Gil, 1899—1972），埃内斯托·瓜斯普（Ernesto Guasp, 1910—1983），以及何（何塞普）斯布特［José（Josep）Spert, 1906—1950］等。雷诺曾受约翰·哈特菲尔德（John Heartfield）的照片蒙太奇技术、各类先锋艺术家充满棱角的绘画风格以及俄罗斯先锋派平面设计的影响。虽然这些影响在他的电影海报中并没有大张旗鼓地显现出来，但它们确实潜移默化地影响了他的海报设计方式：将海报视为一个整体，而不仅是饰以字体的插画。", "第29章 L310"]
+    note: ""

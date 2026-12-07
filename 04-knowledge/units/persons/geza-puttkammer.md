@@ -1,0 +1,79 @@
+---
+title: "格扎·冯·帕特卡默男爵"
+name_en: "Baron Geza von Puttkammer"
+name_original: "Baron Geza von Puttkammer"
+name_zh: "格扎·冯·帕特卡默男爵"
+name_original_language: "Portuguese"
+translation_status: "confirmed"
+type: person
+primary_domain: world-design-history
+secondary_domains: []
+primary_chapter: ch29
+secondary_chapters: []
+primary_section: ch29.S04
+secondary_sections: []
+role_in_section: key_person
+topic_memberships:
+  - topic: topics/ch29-s04-agency-networks.md
+    role: key_person
+    primary: true
+    scope_note: "德国海报与封面设计师，1933年在巴西创办宣传季公司。"
+hierarchy_scope_note: "ch29.S04 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
+sub_type: historical_person
+tags: [ch29, person]
+sources:
+  - doc_id: world-design-history-ch29
+    source_file: 02-sources/world-design-history-ch29/full.md
+    location: "第29章 L571"
+    evidence_ref:
+      doc_id: world-design-history-ch29
+      source_file: 02-sources/world-design-history-ch29/full.md
+      location: "第29章 L571"
+created: 2026-12-07
+updated: 2026-12-07
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-07
+review_due: 2027-12-07
+version: 1
+evidence_status: source_backed
+verification_level: L0
+relations:
+  - target: institutions/empresa-propaganda-epoca.md
+    relation_type: creator_of
+    evidence: "第一批巴西的广告公司包括成立于1919年的伊克莱切卡（Eclética）公司和现代（Moderna）公司，1920年成立的佩提纳提广告代理公司（Agência de Publicidade Pettinatti）。1929年，经验丰富的广告执行经理，曾任职于通用电气广告部的阿曼多·德阿尔梅达（Armando D'Almeida），决定创办自己的公司。同年，沃尔特·汤普森（J. Walter Thompson）在巴西开设了一间工作室，并且将美式高效的设计方式带到了巴西广告界。他们早期的客户是通用汽车公司，并且为该公司做全国范围内的宣传，来推销通用的雪佛兰汽车，这是巴西有史以来第一次进行这样形式的宣传。1931年，来自费城的N.W.艾尔（N.W.Ayer）在巴西开设了工作室。在拉丁美洲其他国家也有工作室的麦肯-埃里克森（McCann-Erikson）也于1935年来到了巴西。其他的竞争者还包括成立于1933年的标准宣传公司（Standard Propaganda）和同年由德国的海报和封面设计师格扎·冯·帕特卡默男爵（Baron Geza von Puttkammer，生卒不详）创办的宣传季公司（Empresa de Propaganda Epoca）。"
+    evidence_ref:
+      doc_id: world-design-history-ch29
+      source_file: 02-sources/world-design-history-ch29/full.md
+      location: "第29章 L571"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+---
+
+## 描述
+
+德国海报与封面设计师，1933年在巴西创办宣传季公司。
+
+## 核心内容
+
+- **生卒**: 不详
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_chapter: ch29
+- primary_section: ch29.S04
+- topic_memberships: ch29-s04-agency-networks（key_person）
+- role_in_section: key_person
+
+## 相关知识元
+
+- [宣传季公司](../institutions/empresa-propaganda-epoca.md) — creator_of
+
+## 验证状态
+
+- **证据状态**: source_backed
+- **验证层级**: L0（仅本章主文本）
+- **待补**: 本章未载的生成年代、尺寸、收藏等，均未外补。

@@ -1,0 +1,661 @@
+  - slug: "grip-ltd"
+    type: "institution"
+    title: "格瑞普商业艺术公司"
+    en: "Grip Ltd"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_institution"
+    loc: "第31章 L188"
+    desc: "多伦多商业艺术工作室，聘用画家从事插画、字体和雕刻，多位成员后以七人画派及设计教育知名。"
+    trans: {name_original: "Grip Ltd", name_zh: "格瑞普商业艺术公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"业务": "商业艺术、绘画、字形、雕刻"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/ah-robson.md", "associated_person", "在19世纪的加拿大，美术和商业艺术之间的区别非常模糊，并在之后的岁月中逐渐加深。在多伦多，加拿大的一些著名画家都是七人画派（Group of Seven）的成员。该画派在1920年至1933年间十分活跃，其成员试图以更具表现力的现代风格取代该国传统的学院派风景画风格。一开始，这些艺术家都是为格瑞普有限公司（Grip Ltd）工作的商业艺术家，这是一家位于多伦多的公司，也是一个商业艺术工作室（见第14章）。公司里的工作人员许多都是画家，这是由于艺术总监A.H.罗伯森（A.H.Robson，生卒不详）认为艺术家能胜任商业工作。这种想法无疑是明智的，因为当时大部分的工作都涉及绘画，无论是插画、字体设计还是雕刻工艺。", "第31章 L188"]
+    note: "机构与既有Grip讽刺杂志按类型区分。"
+
+  - slug: "group-seven"
+    type: "institution"
+    title: "七人画派"
+    en: "Group of Seven"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_institution"
+    loc: "第31章 L188"
+    desc: "1920—1933年活跃的加拿大画家团体，以表现性现代风景取代学院传统，多位成员有商业工作室经验。"
+    trans: {name_original: "Group of Seven", name_zh: "七人画派", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"活跃": "1920–1933"}
+    tags: [ch31, institution]
+    rel:
+      - ["institutions/grip-ltd.md", "associated_institution", "在19世纪的加拿大，美术和商业艺术之间的区别非常模糊，并在之后的岁月中逐渐加深。在多伦多，加拿大的一些著名画家都是七人画派（Group of Seven）的成员。该画派在1920年至1933年间十分活跃，其成员试图以更具表现力的现代风格取代该国传统的学院派风景画风格。一开始，这些艺术家都是为格瑞普有限公司（Grip Ltd）工作的商业艺术家，这是一家位于多伦多的公司，也是一个商业艺术工作室（见第14章）。公司里的工作人员许多都是画家，这是由于艺术总监A.H.罗伯森（A.H.Robson，生卒不详）认为艺术家能胜任商业工作。这种想法无疑是明智的，因为当时大部分的工作都涉及绘画，无论是插画、字体设计还是雕刻工艺。", "第31章 L188"]
+    note: ""
+
+  - slug: "ah-robson"
+    type: "person"
+    title: "A.H.罗伯森"
+    en: "A. H. Robson"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_person"
+    loc: "第31章 L188"
+    desc: "格瑞普艺术总监，认为画家能胜任商业工作，1912年转入重视质量的罗斯曼恩印刷公司。"
+    trans: {name_original: "A. H. Robson", name_zh: "A.H.罗伯森", name_original_language: "English", translation_status: "inferred"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/grip-ltd.md", "associated_institution", "在19世纪的加拿大，美术和商业艺术之间的区别非常模糊，并在之后的岁月中逐渐加深。在多伦多，加拿大的一些著名画家都是七人画派（Group of Seven）的成员。该画派在1920年至1933年间十分活跃，其成员试图以更具表现力的现代风格取代该国传统的学院派风景画风格。一开始，这些艺术家都是为格瑞普有限公司（Grip Ltd）工作的商业艺术家，这是一家位于多伦多的公司，也是一个商业艺术工作室（见第14章）。公司里的工作人员许多都是画家，这是由于艺术总监A.H.罗伯森（A.H.Robson，生卒不详）认为艺术家能胜任商业工作。这种想法无疑是明智的，因为当时大部分的工作都涉及绘画，无论是插画、字体设计还是雕刻工艺。", "第31章 L188"]
+      - ["institutions/rous-mann.md", "associated_institution", "1912年，格瑞普有限公司的艺术总监A.H.罗伯森（A.H.Robson）跳槽到竞争对手的公司——罗斯曼恩公司（Rous and Mann）。这是一家成立于三年前，重视高质量产品的印刷公司。", "第31章 L194"]
+    note: ""
+
+  - slug: "jeh-macdonald"
+    type: "person"
+    title: "J.E.H.麦克唐纳"
+    en: "J. E. H. MacDonald"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_person"
+    loc: "第31章 L190"
+    desc: "加拿大画家、字形与平面设计者，1895年入格瑞普，曾在伦敦卡尔顿工作，后自由创作并领导艺术教育。"
+    trans: {name_original: "J. E. H. MacDonald", name_zh: "J.E.H.麦克唐纳", name_original_language: "English", translation_status: "inferred"}
+    fields: {"生卒": "1873–1932", "离开格瑞普": "1911"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/grip-ltd.md", "associated_institution", "加入格瑞普有限公司的第一批艺术家之一是J.E.H.麦克唐纳（J.E.H.MacDonald,1873—1932），他于1895年加入，随后成为七人画派的成员，他曾在多伦多石印公司（Toronto Lithographing Company）工作。麦克唐纳早年在中央安大略省艺术学院（Central Ontario School of Art）学习，于1903年从格瑞普有限公司离职，去了伦敦。在那里，他曾在卡尔顿工作室（Carlton Studio）工作，这是由几位加拿大艺术家创建于1902年的一家商业艺术与广告公司。四年后，他又回到多伦多重新加入了格瑞普有限公司，担任设计部门的主管。直到1911年，他离开公司成为一名自由设计师并专注于自己的绘画事业。", "第31章 L190"]
+      - ["institutions/carlton-studio.md", "associated_institution", "加入格瑞普有限公司的第一批艺术家之一是J.E.H.麦克唐纳（J.E.H.MacDonald,1873—1932），他于1895年加入，随后成为七人画派的成员，他曾在多伦多石印公司（Toronto Lithographing Company）工作。麦克唐纳早年在中央安大略省艺术学院（Central Ontario School of Art）学习，于1903年从格瑞普有限公司离职，去了伦敦。在那里，他曾在卡尔顿工作室（Carlton Studio）工作，这是由几位加拿大艺术家创建于1902年的一家商业艺术与广告公司。四年后，他又回到多伦多重新加入了格瑞普有限公司，担任设计部门的主管。直到1911年，他离开公司成为一名自由设计师并专注于自己的绘画事业。", "第31章 L190"]
+      - ["institutions/group-seven.md", "member_of", "加入格瑞普有限公司的第一批艺术家之一是J.E.H.麦克唐纳（J.E.H.MacDonald,1873—1932），他于1895年加入，随后成为七人画派的成员，他曾在多伦多石印公司（Toronto Lithographing Company）工作。麦克唐纳早年在中央安大略省艺术学院（Central Ontario School of Art）学习，于1903年从格瑞普有限公司离职，去了伦敦。在那里，他曾在卡尔顿工作室（Carlton Studio）工作，这是由几位加拿大艺术家创建于1902年的一家商业艺术与广告公司。四年后，他又回到多伦多重新加入了格瑞普有限公司，担任设计部门的主管。直到1911年，他离开公司成为一名自由设计师并专注于自己的绘画事业。", "第31章 L190"]
+    note: ""
+
+  - slug: "carlton-studio"
+    type: "institution"
+    title: "卡尔顿工作室"
+    en: "Carlton Studio"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_institution"
+    loc: "第31章 L190"
+    desc: "1902年几名加拿大艺术家在伦敦创办的商业艺术广告公司，麦克唐纳曾于1903年起在此工作。"
+    trans: {name_original: "Carlton Studio", name_zh: "卡尔顿工作室", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1902"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/jeh-macdonald.md", "associated_person", "加入格瑞普有限公司的第一批艺术家之一是J.E.H.麦克唐纳（J.E.H.MacDonald,1873—1932），他于1895年加入，随后成为七人画派的成员，他曾在多伦多石印公司（Toronto Lithographing Company）工作。麦克唐纳早年在中央安大略省艺术学院（Central Ontario School of Art）学习，于1903年从格瑞普有限公司离职，去了伦敦。在那里，他曾在卡尔顿工作室（Carlton Studio）工作，这是由几位加拿大艺术家创建于1902年的一家商业艺术与广告公司。四年后，他又回到多伦多重新加入了格瑞普有限公司，担任设计部门的主管。直到1911年，他离开公司成为一名自由设计师并专注于自己的绘画事业。", "第31章 L190"]
+    note: ""
+
+  - slug: "franz-johnston"
+    type: "person"
+    title: "弗朗茨·约翰斯顿"
+    en: "Franz Johnston"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_person"
+    loc: "第31章 L192"
+    desc: "曾在格瑞普工作、后成为七人画派成员的加拿大艺术家，将商业图形、绘画和部分教育事业相联。"
+    trans: {name_original: "Franz Johnston", name_zh: "弗朗茨·约翰斯顿", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1888–1949"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/grip-ltd.md", "associated_institution", "在格瑞普有限公司工作的其他几名七人画派成员分别是弗朗茨·约翰斯顿（Franz Johnston, 1888—1949）、富兰克林·卡迈克尔（Franklin Carmichael, 1890—1945）、弗雷德里克·瓦利（Frederick Varley, 1881—1969）和亚瑟·李斯默（Arthur Lismer, 1885—1969）。李斯默在移民到加拿大之前，在英国谢菲尔德有着自己的宣传工作室。画家汤姆·汤普森（Tom Tompson, 1877—1917）和汤姆·麦克莱恩（Tom McLean, 1881—1951）去了温尼伯（Winnipeg）布里格登有限公司（Brigdens Ltd）的艺术部。威廉·布罗德（William Broadhead, 1888—1960）和尼尔·麦克科尼（Neil McKechnie，生卒不详）同样在不同时期为格瑞普有限公司效劳过。", "第31章 L192"]
+      - ["institutions/group-seven.md", "member_of", "在格瑞普有限公司工作的其他几名七人画派成员分别是弗朗茨·约翰斯顿（Franz Johnston, 1888—1949）、富兰克林·卡迈克尔（Franklin Carmichael, 1890—1945）、弗雷德里克·瓦利（Frederick Varley, 1881—1969）和亚瑟·李斯默（Arthur Lismer, 1885—1969）。李斯默在移民到加拿大之前，在英国谢菲尔德有着自己的宣传工作室。画家汤姆·汤普森（Tom Tompson, 1877—1917）和汤姆·麦克莱恩（Tom McLean, 1881—1951）去了温尼伯（Winnipeg）布里格登有限公司（Brigdens Ltd）的艺术部。威廉·布罗德（William Broadhead, 1888—1960）和尼尔·麦克科尼（Neil McKechnie，生卒不详）同样在不同时期为格瑞普有限公司效劳过。", "第31章 L192"]
+    note: ""
+
+  - slug: "franklin-carmichael"
+    type: "person"
+    title: "富兰克林·卡迈克尔"
+    en: "Franklin Carmichael"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_person"
+    loc: "第31章 L192"
+    desc: "曾在格瑞普工作、后成为七人画派成员的加拿大艺术家，将商业图形、绘画和部分教育事业相联。"
+    trans: {name_original: "Franklin Carmichael", name_zh: "富兰克林·卡迈克尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1890–1945"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/grip-ltd.md", "associated_institution", "在格瑞普有限公司工作的其他几名七人画派成员分别是弗朗茨·约翰斯顿（Franz Johnston, 1888—1949）、富兰克林·卡迈克尔（Franklin Carmichael, 1890—1945）、弗雷德里克·瓦利（Frederick Varley, 1881—1969）和亚瑟·李斯默（Arthur Lismer, 1885—1969）。李斯默在移民到加拿大之前，在英国谢菲尔德有着自己的宣传工作室。画家汤姆·汤普森（Tom Tompson, 1877—1917）和汤姆·麦克莱恩（Tom McLean, 1881—1951）去了温尼伯（Winnipeg）布里格登有限公司（Brigdens Ltd）的艺术部。威廉·布罗德（William Broadhead, 1888—1960）和尼尔·麦克科尼（Neil McKechnie，生卒不详）同样在不同时期为格瑞普有限公司效劳过。", "第31章 L192"]
+      - ["institutions/group-seven.md", "member_of", "在格瑞普有限公司工作的其他几名七人画派成员分别是弗朗茨·约翰斯顿（Franz Johnston, 1888—1949）、富兰克林·卡迈克尔（Franklin Carmichael, 1890—1945）、弗雷德里克·瓦利（Frederick Varley, 1881—1969）和亚瑟·李斯默（Arthur Lismer, 1885—1969）。李斯默在移民到加拿大之前，在英国谢菲尔德有着自己的宣传工作室。画家汤姆·汤普森（Tom Tompson, 1877—1917）和汤姆·麦克莱恩（Tom McLean, 1881—1951）去了温尼伯（Winnipeg）布里格登有限公司（Brigdens Ltd）的艺术部。威廉·布罗德（William Broadhead, 1888—1960）和尼尔·麦克科尼（Neil McKechnie，生卒不详）同样在不同时期为格瑞普有限公司效劳过。", "第31章 L192"]
+    note: ""
+
+  - slug: "frederick-varley"
+    type: "person"
+    title: "弗雷德里克·瓦利"
+    en: "Frederick Varley"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_person"
+    loc: "第31章 L192"
+    desc: "曾在格瑞普工作、后成为七人画派成员的加拿大艺术家，将商业图形、绘画和部分教育事业相联。"
+    trans: {name_original: "Frederick Varley", name_zh: "弗雷德里克·瓦利", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1881–1969"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/grip-ltd.md", "associated_institution", "在格瑞普有限公司工作的其他几名七人画派成员分别是弗朗茨·约翰斯顿（Franz Johnston, 1888—1949）、富兰克林·卡迈克尔（Franklin Carmichael, 1890—1945）、弗雷德里克·瓦利（Frederick Varley, 1881—1969）和亚瑟·李斯默（Arthur Lismer, 1885—1969）。李斯默在移民到加拿大之前，在英国谢菲尔德有着自己的宣传工作室。画家汤姆·汤普森（Tom Tompson, 1877—1917）和汤姆·麦克莱恩（Tom McLean, 1881—1951）去了温尼伯（Winnipeg）布里格登有限公司（Brigdens Ltd）的艺术部。威廉·布罗德（William Broadhead, 1888—1960）和尼尔·麦克科尼（Neil McKechnie，生卒不详）同样在不同时期为格瑞普有限公司效劳过。", "第31章 L192"]
+      - ["institutions/group-seven.md", "member_of", "在格瑞普有限公司工作的其他几名七人画派成员分别是弗朗茨·约翰斯顿（Franz Johnston, 1888—1949）、富兰克林·卡迈克尔（Franklin Carmichael, 1890—1945）、弗雷德里克·瓦利（Frederick Varley, 1881—1969）和亚瑟·李斯默（Arthur Lismer, 1885—1969）。李斯默在移民到加拿大之前，在英国谢菲尔德有着自己的宣传工作室。画家汤姆·汤普森（Tom Tompson, 1877—1917）和汤姆·麦克莱恩（Tom McLean, 1881—1951）去了温尼伯（Winnipeg）布里格登有限公司（Brigdens Ltd）的艺术部。威廉·布罗德（William Broadhead, 1888—1960）和尼尔·麦克科尼（Neil McKechnie，生卒不详）同样在不同时期为格瑞普有限公司效劳过。", "第31章 L192"]
+    note: ""
+
+  - slug: "arthur-lismer"
+    type: "person"
+    title: "亚瑟·李斯默"
+    en: "Arthur Lismer"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_person"
+    loc: "第31章 L192"
+    desc: "曾在格瑞普工作、后成为七人画派成员的加拿大艺术家，将商业图形、绘画和部分教育事业相联。"
+    trans: {name_original: "Arthur Lismer", name_zh: "亚瑟·李斯默", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1885–1969"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/grip-ltd.md", "associated_institution", "在格瑞普有限公司工作的其他几名七人画派成员分别是弗朗茨·约翰斯顿（Franz Johnston, 1888—1949）、富兰克林·卡迈克尔（Franklin Carmichael, 1890—1945）、弗雷德里克·瓦利（Frederick Varley, 1881—1969）和亚瑟·李斯默（Arthur Lismer, 1885—1969）。李斯默在移民到加拿大之前，在英国谢菲尔德有着自己的宣传工作室。画家汤姆·汤普森（Tom Tompson, 1877—1917）和汤姆·麦克莱恩（Tom McLean, 1881—1951）去了温尼伯（Winnipeg）布里格登有限公司（Brigdens Ltd）的艺术部。威廉·布罗德（William Broadhead, 1888—1960）和尼尔·麦克科尼（Neil McKechnie，生卒不详）同样在不同时期为格瑞普有限公司效劳过。", "第31章 L192"]
+      - ["institutions/group-seven.md", "member_of", "在格瑞普有限公司工作的其他几名七人画派成员分别是弗朗茨·约翰斯顿（Franz Johnston, 1888—1949）、富兰克林·卡迈克尔（Franklin Carmichael, 1890—1945）、弗雷德里克·瓦利（Frederick Varley, 1881—1969）和亚瑟·李斯默（Arthur Lismer, 1885—1969）。李斯默在移民到加拿大之前，在英国谢菲尔德有着自己的宣传工作室。画家汤姆·汤普森（Tom Tompson, 1877—1917）和汤姆·麦克莱恩（Tom McLean, 1881—1951）去了温尼伯（Winnipeg）布里格登有限公司（Brigdens Ltd）的艺术部。威廉·布罗德（William Broadhead, 1888—1960）和尼尔·麦克科尼（Neil McKechnie，生卒不详）同样在不同时期为格瑞普有限公司效劳过。", "第31章 L192"]
+    note: ""
+
+  - slug: "tom-tompson"
+    type: "person"
+    title: "汤姆·汤普森"
+    en: "Tom Tompson"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_person"
+    loc: "第31章 L192"
+    desc: "本章列入加拿大商业艺术网络的画家，曾涉及格瑞普及温尼伯布里格登工作，原稿任职与入画派叙述存在年代冲突。"
+    trans: {name_original: "Tom Tompson", name_zh: "汤姆·汤普森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1877–1917", "源拼写": "Tom Tompson"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/brigdens-winnipeg.md", "associated_institution", "在格瑞普有限公司工作的其他几名七人画派成员分别是弗朗茨·约翰斯顿（Franz Johnston, 1888—1949）、富兰克林·卡迈克尔（Franklin Carmichael, 1890—1945）、弗雷德里克·瓦利（Frederick Varley, 1881—1969）和亚瑟·李斯默（Arthur Lismer, 1885—1969）。李斯默在移民到加拿大之前，在英国谢菲尔德有着自己的宣传工作室。画家汤姆·汤普森（Tom Tompson, 1877—1917）和汤姆·麦克莱恩（Tom McLean, 1881—1951）去了温尼伯（Winnipeg）布里格登有限公司（Brigdens Ltd）的艺术部。威廉·布罗德（William Broadhead, 1888—1960）和尼尔·麦克科尼（Neil McKechnie，生卒不详）同样在不同时期为格瑞普有限公司效劳过。", "第31章 L192"]
+    note: "L196将其与1920年代入七人画派叙述关联，但其1917年已卒；未建立该成员关系。"
+
+  - slug: "tom-mclean"
+    type: "person"
+    title: "汤姆·麦克莱恩"
+    en: "Tom McLean"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-brigden"
+    role: "key_person"
+    loc: "第31章 L198"
+    desc: "主持温尼伯布里格登艺术部门的商业艺术家，管理跨国背景设计与雕刻人才。"
+    trans: {name_original: "Tom McLean", name_zh: "汤姆·麦克莱恩", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1881–1951"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/brigdens-winnipeg.md", "associated_institution", "汤姆·麦克莱恩（Tom McLean, 1881—1951）继续领导着温尼伯布里格登有限公司的艺术部。布里格登有限公司成立于1913年，是一家与之同名的多伦多雕刻公司的子公司，它与格瑞普有限公司有着许多相似之处。布里格登也聘请了一些艺术家，如查理斯·康福特（Charles Comfort, 1900—1994）、菲利普·萨里（Philip Surrey, 1910—1990）、威廉·温特（William Winter, 1909—1995）、弗里茨·布兰特纳（Fritz Brandtner, 1896—1969）和埃里克·伯格曼（Eric Bergman, 1893—1958）等。康福特和奥吉尔维（Will Ogilvie，生卒不详）于20世纪30年代在多伦多合伙创办了一家成功的商业艺术工作室。温特后来成为多伦多一家小型宣传机构的合伙人，并成为了一名知名的插画家。布兰特纳是一名德国移民，他在布里格登担任设计师和刻字艺术师。伯格曼也是一名从德国移民来的木雕师。在布里格登，伯格曼曾为伊顿百货公司的商品目录制作过木刻。在布里格登工作的艺术家和为格瑞普有限公司工作艺术家的区别在于：相比多伦多七人画派的艺术家，布里格登的艺术家对更为国际化的现代主义兴趣更大，而七人画派强调的是民族主义风景的绘制。", "第31章 L198"]
+    note: ""
+
+  - slug: "william-broadhead"
+    type: "person"
+    title: "威廉·布罗德"
+    en: "William Broadhead"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_person"
+    loc: "第31章 L192"
+    desc: "在不同时期为格瑞普商业艺术公司服务的艺术家。"
+    trans: {name_original: "William Broadhead", name_zh: "威廉·布罗德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1888–1960"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/grip-ltd.md", "associated_institution", "在格瑞普有限公司工作的其他几名七人画派成员分别是弗朗茨·约翰斯顿（Franz Johnston, 1888—1949）、富兰克林·卡迈克尔（Franklin Carmichael, 1890—1945）、弗雷德里克·瓦利（Frederick Varley, 1881—1969）和亚瑟·李斯默（Arthur Lismer, 1885—1969）。李斯默在移民到加拿大之前，在英国谢菲尔德有着自己的宣传工作室。画家汤姆·汤普森（Tom Tompson, 1877—1917）和汤姆·麦克莱恩（Tom McLean, 1881—1951）去了温尼伯（Winnipeg）布里格登有限公司（Brigdens Ltd）的艺术部。威廉·布罗德（William Broadhead, 1888—1960）和尼尔·麦克科尼（Neil McKechnie，生卒不详）同样在不同时期为格瑞普有限公司效劳过。", "第31章 L192"]
+    note: ""
+
+  - slug: "neil-mckechnie"
+    type: "person"
+    title: "尼尔·麦克科尼"
+    en: "Neil McKechnie"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_person"
+    loc: "第31章 L192"
+    desc: "在不同时期为格瑞普商业艺术公司服务的艺术家。"
+    trans: {name_original: "Neil McKechnie", name_zh: "尼尔·麦克科尼", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/grip-ltd.md", "associated_institution", "在格瑞普有限公司工作的其他几名七人画派成员分别是弗朗茨·约翰斯顿（Franz Johnston, 1888—1949）、富兰克林·卡迈克尔（Franklin Carmichael, 1890—1945）、弗雷德里克·瓦利（Frederick Varley, 1881—1969）和亚瑟·李斯默（Arthur Lismer, 1885—1969）。李斯默在移民到加拿大之前，在英国谢菲尔德有着自己的宣传工作室。画家汤姆·汤普森（Tom Tompson, 1877—1917）和汤姆·麦克莱恩（Tom McLean, 1881—1951）去了温尼伯（Winnipeg）布里格登有限公司（Brigdens Ltd）的艺术部。威廉·布罗德（William Broadhead, 1888—1960）和尼尔·麦克科尼（Neil McKechnie，生卒不详）同样在不同时期为格瑞普有限公司效劳过。", "第31章 L192"]
+    note: ""
+
+  - slug: "rous-mann"
+    type: "institution"
+    title: "罗斯曼恩印刷公司"
+    en: "Rous and Mann"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_institution"
+    loc: "第31章 L194"
+    desc: "约1909年成立、强调高质量印刷的公司，1912年接纳格瑞普艺术总监罗伯森，后有卡森等艺术家工作。"
+    trans: {name_original: "Rous and Mann", name_zh: "罗斯曼恩印刷公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "约1909"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/ah-robson.md", "associated_person", "1912年，格瑞普有限公司的艺术总监A.H.罗伯森（A.H.Robson）跳槽到竞争对手的公司——罗斯曼恩公司（Rous and Mann）。这是一家成立于三年前，重视高质量产品的印刷公司。", "第31章 L194"]
+    note: ""
+
+  - slug: "alfred-casson"
+    type: "person"
+    title: "阿尔弗雷德·卡森"
+    en: "Alfred Casson"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_person"
+    loc: "第31章 L196"
+    desc: "加拿大画家和艺术总监，曾在罗斯曼恩工作，1927年转入桑普森马修斯主持艺术工作。"
+    trans: {name_original: "Alfred Casson", name_zh: "阿尔弗雷德·卡森", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1898–1992"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/rous-mann.md", "associated_institution", "继罗伯森跳槽到罗斯曼恩公司之后，格瑞普有限公司只有富兰克林·卡迈克尔、汤姆·汤普森、亚瑟·李斯默和弗雷德·瓦利四位艺术家，他们受阿尔弗雷德·卡森（Alfred Casson, 1898—1992）邀请加入七人画派。卡森是在1921年弗朗茨·约翰斯顿离开之后加入的。1927年，卡森离开罗斯曼恩公司成为桑普森·马修斯公司（Sampson Matthews）的艺术总监，该公司是一家将丝网漏印法（serigraphy）或称丝网印刷技术（screen-printing）引进加拿大的印刷公司。", "第31章 L196"]
+      - ["institutions/sampson-matthews.md", "associated_institution", "继罗伯森跳槽到罗斯曼恩公司之后，格瑞普有限公司只有富兰克林·卡迈克尔、汤姆·汤普森、亚瑟·李斯默和弗雷德·瓦利四位艺术家，他们受阿尔弗雷德·卡森（Alfred Casson, 1898—1992）邀请加入七人画派。卡森是在1921年弗朗茨·约翰斯顿离开之后加入的。1927年，卡森离开罗斯曼恩公司成为桑普森·马修斯公司（Sampson Matthews）的艺术总监，该公司是一家将丝网漏印法（serigraphy）或称丝网印刷技术（screen-printing）引进加拿大的印刷公司。", "第31章 L196"]
+    note: "原段有关邀人加入七人画派和任职先后的句子混乱，未将所有名单成员关系照单扩张。"
+
+  - slug: "sampson-matthews"
+    type: "institution"
+    title: "桑普森·马修斯印刷公司"
+    en: "Sampson Matthews"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-grip"
+    role: "key_institution"
+    loc: "第31章 L196"
+    desc: "引入丝网漏印／丝网印刷技术的加拿大企业，1927年卡森任艺术总监。"
+    trans: {name_original: "Sampson Matthews", name_zh: "桑普森·马修斯印刷公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"技术": "serigraphy、screen-printing"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/alfred-casson.md", "associated_person", "继罗伯森跳槽到罗斯曼恩公司之后，格瑞普有限公司只有富兰克林·卡迈克尔、汤姆·汤普森、亚瑟·李斯默和弗雷德·瓦利四位艺术家，他们受阿尔弗雷德·卡森（Alfred Casson, 1898—1992）邀请加入七人画派。卡森是在1921年弗朗茨·约翰斯顿离开之后加入的。1927年，卡森离开罗斯曼恩公司成为桑普森·马修斯公司（Sampson Matthews）的艺术总监，该公司是一家将丝网漏印法（serigraphy）或称丝网印刷技术（screen-printing）引进加拿大的印刷公司。", "第31章 L196"]
+    note: ""
+
+  - slug: "brigdens-winnipeg"
+    type: "institution"
+    title: "布里格登温尼伯公司"
+    en: "Brigdens Ltd, Winnipeg"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-brigden"
+    role: "key_institution"
+    loc: "第31章 L198"
+    desc: "1913年成立的多伦多同名雕刻企业子公司，麦克莱恩领导艺术部，聘用更关注国际现代主义的多国艺术家。"
+    trans: {name_original: "Brigdens Ltd, Winnipeg", name_zh: "布里格登温尼伯公司", name_original_language: "English", translation_status: "inferred"}
+    fields: {"成立": "1913"}
+    tags: [ch31, institution]
+    rel:
+      - ["institutions/brigdens-toronto.md", "part_of", "汤姆·麦克莱恩（Tom McLean, 1881—1951）继续领导着温尼伯布里格登有限公司的艺术部。布里格登有限公司成立于1913年，是一家与之同名的多伦多雕刻公司的子公司，它与格瑞普有限公司有着许多相似之处。布里格登也聘请了一些艺术家，如查理斯·康福特（Charles Comfort, 1900—1994）、菲利普·萨里（Philip Surrey, 1910—1990）、威廉·温特（William Winter, 1909—1995）、弗里茨·布兰特纳（Fritz Brandtner, 1896—1969）和埃里克·伯格曼（Eric Bergman, 1893—1958）等。康福特和奥吉尔维（Will Ogilvie，生卒不详）于20世纪30年代在多伦多合伙创办了一家成功的商业艺术工作室。温特后来成为多伦多一家小型宣传机构的合伙人，并成为了一名知名的插画家。布兰特纳是一名德国移民，他在布里格登担任设计师和刻字艺术师。伯格曼也是一名从德国移民来的木雕师。在布里格登，伯格曼曾为伊顿百货公司的商品目录制作过木刻。在布里格登工作的艺术家和为格瑞普有限公司工作艺术家的区别在于：相比多伦多七人画派的艺术家，布里格登的艺术家对更为国际化的现代主义兴趣更大，而七人画派强调的是民族主义风景的绘制。", "第31章 L198"]
+      - ["persons/tom-mclean.md", "associated_person", "汤姆·麦克莱恩（Tom McLean, 1881—1951）继续领导着温尼伯布里格登有限公司的艺术部。布里格登有限公司成立于1913年，是一家与之同名的多伦多雕刻公司的子公司，它与格瑞普有限公司有着许多相似之处。布里格登也聘请了一些艺术家，如查理斯·康福特（Charles Comfort, 1900—1994）、菲利普·萨里（Philip Surrey, 1910—1990）、威廉·温特（William Winter, 1909—1995）、弗里茨·布兰特纳（Fritz Brandtner, 1896—1969）和埃里克·伯格曼（Eric Bergman, 1893—1958）等。康福特和奥吉尔维（Will Ogilvie，生卒不详）于20世纪30年代在多伦多合伙创办了一家成功的商业艺术工作室。温特后来成为多伦多一家小型宣传机构的合伙人，并成为了一名知名的插画家。布兰特纳是一名德国移民，他在布里格登担任设计师和刻字艺术师。伯格曼也是一名从德国移民来的木雕师。在布里格登，伯格曼曾为伊顿百货公司的商品目录制作过木刻。在布里格登工作的艺术家和为格瑞普有限公司工作艺术家的区别在于：相比多伦多七人画派的艺术家，布里格登的艺术家对更为国际化的现代主义兴趣更大，而七人画派强调的是民族主义风景的绘制。", "第31章 L198"]
+    note: ""
+
+  - slug: "brigdens-toronto"
+    type: "institution"
+    title: "布里格登多伦多雕刻公司"
+    en: "Brigdens, Toronto"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-brigden"
+    role: "key_institution"
+    loc: "第31章 L198"
+    desc: "温尼伯布里格登的同名多伦多母公司，从事雕刻与商业图形生产。"
+    trans: {name_original: "Brigdens, Toronto", name_zh: "布里格登多伦多雕刻公司", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["institutions/brigdens-winnipeg.md", "contains", "汤姆·麦克莱恩（Tom McLean, 1881—1951）继续领导着温尼伯布里格登有限公司的艺术部。布里格登有限公司成立于1913年，是一家与之同名的多伦多雕刻公司的子公司，它与格瑞普有限公司有着许多相似之处。布里格登也聘请了一些艺术家，如查理斯·康福特（Charles Comfort, 1900—1994）、菲利普·萨里（Philip Surrey, 1910—1990）、威廉·温特（William Winter, 1909—1995）、弗里茨·布兰特纳（Fritz Brandtner, 1896—1969）和埃里克·伯格曼（Eric Bergman, 1893—1958）等。康福特和奥吉尔维（Will Ogilvie，生卒不详）于20世纪30年代在多伦多合伙创办了一家成功的商业艺术工作室。温特后来成为多伦多一家小型宣传机构的合伙人，并成为了一名知名的插画家。布兰特纳是一名德国移民，他在布里格登担任设计师和刻字艺术师。伯格曼也是一名从德国移民来的木雕师。在布里格登，伯格曼曾为伊顿百货公司的商品目录制作过木刻。在布里格登工作的艺术家和为格瑞普有限公司工作艺术家的区别在于：相比多伦多七人画派的艺术家，布里格登的艺术家对更为国际化的现代主义兴趣更大，而七人画派强调的是民族主义风景的绘制。", "第31章 L198"]
+    note: ""
+
+  - slug: "charles-comfort"
+    type: "person"
+    title: "查理斯·康福特"
+    en: "Charles Comfort"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-brigden"
+    role: "key_person"
+    loc: "第31章 L198"
+    desc: "布里格登艺术家，后与奥吉尔维在多伦多合办商业工作室。"
+    trans: {name_original: "Charles Comfort", name_zh: "查理斯·康福特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1900–1994"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/brigdens-winnipeg.md", "associated_institution", "汤姆·麦克莱恩（Tom McLean, 1881—1951）继续领导着温尼伯布里格登有限公司的艺术部。布里格登有限公司成立于1913年，是一家与之同名的多伦多雕刻公司的子公司，它与格瑞普有限公司有着许多相似之处。布里格登也聘请了一些艺术家，如查理斯·康福特（Charles Comfort, 1900—1994）、菲利普·萨里（Philip Surrey, 1910—1990）、威廉·温特（William Winter, 1909—1995）、弗里茨·布兰特纳（Fritz Brandtner, 1896—1969）和埃里克·伯格曼（Eric Bergman, 1893—1958）等。康福特和奥吉尔维（Will Ogilvie，生卒不详）于20世纪30年代在多伦多合伙创办了一家成功的商业艺术工作室。温特后来成为多伦多一家小型宣传机构的合伙人，并成为了一名知名的插画家。布兰特纳是一名德国移民，他在布里格登担任设计师和刻字艺术师。伯格曼也是一名从德国移民来的木雕师。在布里格登，伯格曼曾为伊顿百货公司的商品目录制作过木刻。在布里格登工作的艺术家和为格瑞普有限公司工作艺术家的区别在于：相比多伦多七人画派的艺术家，布里格登的艺术家对更为国际化的现代主义兴趣更大，而七人画派强调的是民族主义风景的绘制。", "第31章 L198"]
+    note: ""
+
+  - slug: "philip-surrey"
+    type: "person"
+    title: "菲利普·萨里"
+    en: "Philip Surrey"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-brigden"
+    role: "key_person"
+    loc: "第31章 L198"
+    desc: "在布里格登工作的加拿大商业艺术家。"
+    trans: {name_original: "Philip Surrey", name_zh: "菲利普·萨里", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1910–1990"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/brigdens-winnipeg.md", "associated_institution", "汤姆·麦克莱恩（Tom McLean, 1881—1951）继续领导着温尼伯布里格登有限公司的艺术部。布里格登有限公司成立于1913年，是一家与之同名的多伦多雕刻公司的子公司，它与格瑞普有限公司有着许多相似之处。布里格登也聘请了一些艺术家，如查理斯·康福特（Charles Comfort, 1900—1994）、菲利普·萨里（Philip Surrey, 1910—1990）、威廉·温特（William Winter, 1909—1995）、弗里茨·布兰特纳（Fritz Brandtner, 1896—1969）和埃里克·伯格曼（Eric Bergman, 1893—1958）等。康福特和奥吉尔维（Will Ogilvie，生卒不详）于20世纪30年代在多伦多合伙创办了一家成功的商业艺术工作室。温特后来成为多伦多一家小型宣传机构的合伙人，并成为了一名知名的插画家。布兰特纳是一名德国移民，他在布里格登担任设计师和刻字艺术师。伯格曼也是一名从德国移民来的木雕师。在布里格登，伯格曼曾为伊顿百货公司的商品目录制作过木刻。在布里格登工作的艺术家和为格瑞普有限公司工作艺术家的区别在于：相比多伦多七人画派的艺术家，布里格登的艺术家对更为国际化的现代主义兴趣更大，而七人画派强调的是民族主义风景的绘制。", "第31章 L198"]
+    note: ""
+
+  - slug: "william-winter"
+    type: "person"
+    title: "威廉·温特"
+    en: "William Winter"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-brigden"
+    role: "key_person"
+    loc: "第31章 L198"
+    desc: "布里格登艺术家，后成为多伦多小型宣传机构合伙人和知名插画家。"
+    trans: {name_original: "William Winter", name_zh: "威廉·温特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1909–1995"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/brigdens-winnipeg.md", "associated_institution", "汤姆·麦克莱恩（Tom McLean, 1881—1951）继续领导着温尼伯布里格登有限公司的艺术部。布里格登有限公司成立于1913年，是一家与之同名的多伦多雕刻公司的子公司，它与格瑞普有限公司有着许多相似之处。布里格登也聘请了一些艺术家，如查理斯·康福特（Charles Comfort, 1900—1994）、菲利普·萨里（Philip Surrey, 1910—1990）、威廉·温特（William Winter, 1909—1995）、弗里茨·布兰特纳（Fritz Brandtner, 1896—1969）和埃里克·伯格曼（Eric Bergman, 1893—1958）等。康福特和奥吉尔维（Will Ogilvie，生卒不详）于20世纪30年代在多伦多合伙创办了一家成功的商业艺术工作室。温特后来成为多伦多一家小型宣传机构的合伙人，并成为了一名知名的插画家。布兰特纳是一名德国移民，他在布里格登担任设计师和刻字艺术师。伯格曼也是一名从德国移民来的木雕师。在布里格登，伯格曼曾为伊顿百货公司的商品目录制作过木刻。在布里格登工作的艺术家和为格瑞普有限公司工作艺术家的区别在于：相比多伦多七人画派的艺术家，布里格登的艺术家对更为国际化的现代主义兴趣更大，而七人画派强调的是民族主义风景的绘制。", "第31章 L198"]
+    note: ""
+
+  - slug: "fritz-brandtner"
+    type: "person"
+    title: "弗里茨·布兰特纳"
+    en: "Fritz Brandtner"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-brigden"
+    role: "key_person"
+    loc: "第31章 L198"
+    desc: "德国移民，担任布里格登设计师与刻字艺术师。"
+    trans: {name_original: "Fritz Brandtner", name_zh: "弗里茨·布兰特纳", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1896–1969"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/brigdens-winnipeg.md", "associated_institution", "汤姆·麦克莱恩（Tom McLean, 1881—1951）继续领导着温尼伯布里格登有限公司的艺术部。布里格登有限公司成立于1913年，是一家与之同名的多伦多雕刻公司的子公司，它与格瑞普有限公司有着许多相似之处。布里格登也聘请了一些艺术家，如查理斯·康福特（Charles Comfort, 1900—1994）、菲利普·萨里（Philip Surrey, 1910—1990）、威廉·温特（William Winter, 1909—1995）、弗里茨·布兰特纳（Fritz Brandtner, 1896—1969）和埃里克·伯格曼（Eric Bergman, 1893—1958）等。康福特和奥吉尔维（Will Ogilvie，生卒不详）于20世纪30年代在多伦多合伙创办了一家成功的商业艺术工作室。温特后来成为多伦多一家小型宣传机构的合伙人，并成为了一名知名的插画家。布兰特纳是一名德国移民，他在布里格登担任设计师和刻字艺术师。伯格曼也是一名从德国移民来的木雕师。在布里格登，伯格曼曾为伊顿百货公司的商品目录制作过木刻。在布里格登工作的艺术家和为格瑞普有限公司工作艺术家的区别在于：相比多伦多七人画派的艺术家，布里格登的艺术家对更为国际化的现代主义兴趣更大，而七人画派强调的是民族主义风景的绘制。", "第31章 L198"]
+    note: ""
+
+  - slug: "eric-bergman"
+    type: "person"
+    title: "埃里克·伯格曼"
+    en: "Eric Bergman"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-brigden"
+    role: "key_person"
+    loc: "第31章 L198"
+    desc: "德国移民木刻家，为伊顿商品目录制作木刻。"
+    trans: {name_original: "Eric Bergman", name_zh: "埃里克·伯格曼", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1893–1958"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/brigdens-winnipeg.md", "associated_institution", "汤姆·麦克莱恩（Tom McLean, 1881—1951）继续领导着温尼伯布里格登有限公司的艺术部。布里格登有限公司成立于1913年，是一家与之同名的多伦多雕刻公司的子公司，它与格瑞普有限公司有着许多相似之处。布里格登也聘请了一些艺术家，如查理斯·康福特（Charles Comfort, 1900—1994）、菲利普·萨里（Philip Surrey, 1910—1990）、威廉·温特（William Winter, 1909—1995）、弗里茨·布兰特纳（Fritz Brandtner, 1896—1969）和埃里克·伯格曼（Eric Bergman, 1893—1958）等。康福特和奥吉尔维（Will Ogilvie，生卒不详）于20世纪30年代在多伦多合伙创办了一家成功的商业艺术工作室。温特后来成为多伦多一家小型宣传机构的合伙人，并成为了一名知名的插画家。布兰特纳是一名德国移民，他在布里格登担任设计师和刻字艺术师。伯格曼也是一名从德国移民来的木雕师。在布里格登，伯格曼曾为伊顿百货公司的商品目录制作过木刻。在布里格登工作的艺术家和为格瑞普有限公司工作艺术家的区别在于：相比多伦多七人画派的艺术家，布里格登的艺术家对更为国际化的现代主义兴趣更大，而七人画派强调的是民族主义风景的绘制。", "第31章 L198"]
+    note: ""
+
+  - slug: "will-ogilvie"
+    type: "person"
+    title: "奥吉尔维"
+    en: "Will Ogilvie"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-brigden"
+    role: "key_person"
+    loc: "第31章 L198"
+    desc: "1930年代与康福特在多伦多合作经营商业艺术工作室的设计艺术家。"
+    trans: {name_original: "Will Ogilvie", name_zh: "奥吉尔维", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["persons/charles-comfort.md", "associated_person", "汤姆·麦克莱恩（Tom McLean, 1881—1951）继续领导着温尼伯布里格登有限公司的艺术部。布里格登有限公司成立于1913年，是一家与之同名的多伦多雕刻公司的子公司，它与格瑞普有限公司有着许多相似之处。布里格登也聘请了一些艺术家，如查理斯·康福特（Charles Comfort, 1900—1994）、菲利普·萨里（Philip Surrey, 1910—1990）、威廉·温特（William Winter, 1909—1995）、弗里茨·布兰特纳（Fritz Brandtner, 1896—1969）和埃里克·伯格曼（Eric Bergman, 1893—1958）等。康福特和奥吉尔维（Will Ogilvie，生卒不详）于20世纪30年代在多伦多合伙创办了一家成功的商业艺术工作室。温特后来成为多伦多一家小型宣传机构的合伙人，并成为了一名知名的插画家。布兰特纳是一名德国移民，他在布里格登担任设计师和刻字艺术师。伯格曼也是一名从德国移民来的木雕师。在布里格登，伯格曼曾为伊顿百货公司的商品目录制作过木刻。在布里格登工作的艺术家和为格瑞普有限公司工作艺术家的区别在于：相比多伦多七人画派的艺术家，布里格登的艺术家对更为国际化的现代主义兴趣更大，而七人画派强调的是民族主义风景的绘制。", "第31章 L198"]
+    note: ""
+
+  - slug: "victoria-art-design-halifax"
+    type: "institution"
+    title: "哈利法克斯维多利亚艺术设计学院"
+    en: "Victoria School of Art and Design, Halifax"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-brigden"
+    role: "key_institution"
+    loc: "第31章 L200"
+    desc: "李斯默1916—1919年主持的加拿大艺术教育机构，区别蒙特利尔妇女艺术学校。"
+    trans: {name_original: "Victoria School of Art and Design, Halifax", name_zh: "哈利法克斯维多利亚艺术设计学院", name_original_language: "English", translation_status: "inferred"}
+    fields: {"李斯默任期": "1916–1919"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/arthur-lismer.md", "operated_by", "部分格瑞普有限公司的艺术家发展成为加拿大的主流画家，不仅如此，还有一部分也成为了著名艺术教育家。在七人画派成立之前，亚瑟·李斯默（Arthur Lismer）曾于1916—1919年间担任位于哈利法克斯（Halifax）的维多利亚艺术设计学院（Victoria School of Art and Design）的校长。1920年至1924年间，弗朗茨·约翰斯顿是温尼伯艺术与美术学院和艺术画廊（Winnipeg School of Art and Art Gallery）的负责人，该学校七年前才刚刚创立。1926年，弗雷德·瓦利去了温哥华装饰与应用艺术学院（Vancouver School of Decorative and Applied Arts），在那里待了十年，主要担任素描、油画和构成课程的导师。", "第31章 L200"]
+    note: ""
+
+  - slug: "winnipeg-school-art-gallery"
+    type: "institution"
+    title: "温尼伯艺术学院与画廊"
+    en: "Winnipeg School of Art and Art Gallery"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-brigden"
+    role: "key_institution"
+    loc: "第31章 L200"
+    desc: "约1913年建立，约翰斯顿1920—1924年负责的艺术学校及画廊。"
+    trans: {name_original: "Winnipeg School of Art and Art Gallery", name_zh: "温尼伯艺术学院与画廊", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"建立": "约1913"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/franz-johnston.md", "operated_by", "部分格瑞普有限公司的艺术家发展成为加拿大的主流画家，不仅如此，还有一部分也成为了著名艺术教育家。在七人画派成立之前，亚瑟·李斯默（Arthur Lismer）曾于1916—1919年间担任位于哈利法克斯（Halifax）的维多利亚艺术设计学院（Victoria School of Art and Design）的校长。1920年至1924年间，弗朗茨·约翰斯顿是温尼伯艺术与美术学院和艺术画廊（Winnipeg School of Art and Art Gallery）的负责人，该学校七年前才刚刚创立。1926年，弗雷德·瓦利去了温哥华装饰与应用艺术学院（Vancouver School of Decorative and Applied Arts），在那里待了十年，主要担任素描、油画和构成课程的导师。", "第31章 L200"]
+    note: ""
+
+  - slug: "vancouver-decorative-applied-arts"
+    type: "institution"
+    title: "温哥华装饰与应用艺术学院"
+    en: "Vancouver School of Decorative and Applied Arts"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-brigden"
+    role: "key_institution"
+    loc: "第31章 L200"
+    desc: "瓦利1926年起任教十年的学校，教授素描、油画与构成，连接画派人才和设计教育。"
+    trans: {name_original: "Vancouver School of Decorative and Applied Arts", name_zh: "温哥华装饰与应用艺术学院", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"瓦利任教": "1926起约十年"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/frederick-varley.md", "associated_person", "部分格瑞普有限公司的艺术家发展成为加拿大的主流画家，不仅如此，还有一部分也成为了著名艺术教育家。在七人画派成立之前，亚瑟·李斯默（Arthur Lismer）曾于1916—1919年间担任位于哈利法克斯（Halifax）的维多利亚艺术设计学院（Victoria School of Art and Design）的校长。1920年至1924年间，弗朗茨·约翰斯顿是温尼伯艺术与美术学院和艺术画廊（Winnipeg School of Art and Art Gallery）的负责人，该学校七年前才刚刚创立。1926年，弗雷德·瓦利去了温哥华装饰与应用艺术学院（Vancouver School of Decorative and Applied Arts），在那里待了十年，主要担任素描、油画和构成课程的导师。", "第31章 L200"]
+    note: ""
+
+  - slug: "shaw-correspondence-school"
+    type: "institution"
+    title: "肖函授学校"
+    en: "Shaw Correspondence School"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-macdonald"
+    role: "key_institution"
+    loc: "第31章 L202"
+    desc: "多伦多商业设计函授教育机构，麦克唐纳1909年设计招生手册，次年任商业设计系主任。"
+    trans: {name_original: "Shaw Correspondence School", name_zh: "肖函授学校", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"领域": "函授商业设计"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/jeh-macdonald.md", "associated_person", "麦克唐纳是七人画派资深成员，于1921年加入安大略艺术学院设计与应用艺术系，随后成为系主任。1929年，他担任校长一职，直至1932年去世。1909年，他为多伦多肖函授学校（Shaw Correspondence School）的商业设计课程的学生设计了第一套此类招生的系列手册，并因此参与到商业艺术教育中。次年，麦克唐纳成为该校商业设计系的系主任，并在此后的几年里继续担任该职务。", "第31章 L202"]
+    note: ""
+
+  - slug: "macdonald-commercial-lettering"
+    type: "procedure"
+    title: "麦克唐纳商业刻字与书籍设计"
+    en: "MacDonald commercial lettering and book design"
+    sub_type: "design_procedure"
+    sec: "ch31.S02"
+    topic: "ch31-s02-macdonald"
+    role: "key_procedure"
+    loc: "第31章 L206"
+    desc: "以传统衬线和手写字、装饰边框和线描组织书籍扉页及杂志小图，延续工艺美术风格的综合文字图像实践。"
+    trans: {name_original: "MacDonald commercial lettering and book design", name_zh: "麦克唐纳商业刻字与书籍设计", name_original_language: "English", translation_status: "inferred"}
+    fields: {"应用": "扉页、封面、刊头、边框"}
+    tags: [ch31, procedure]
+    rel:
+      - ["persons/jeh-macdonald.md", "procedure_used_by", "麦克唐纳擅长于形象化的插画风格，他的字体设计则主要基于传统的衬线字体和手写字体。他为多伦多出版商麦克莱伦斯图尔（McClelland and Stewart）和瑞尔森出版社（Ryerson Press）设计扉页，主要以工艺美术运动的风格，辅以装饰边框、手工刻字和线条画。麦克唐纳曾经服务过的国家级杂志有《加拿大杂志》（the Canadian Magazine）、《加拿大论坛》（Canadian Forum）和《加拿大速递》（the Canadian Courier）。特别是为最后的这本杂志，麦克唐纳设计了很多装饰小插图、部分刊头和装饰性的边框。", "第31章 L206"]
+    note: ""
+
+  - slug: "mcclelland-stewart"
+    type: "institution"
+    title: "麦克莱伦斯图尔出版社"
+    en: "McClelland and Stewart"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-macdonald"
+    role: "key_institution"
+    loc: "第31章 L206"
+    desc: "委托麦克唐纳父子进行扉页、封面与插图设计的多伦多出版社。"
+    trans: {name_original: "McClelland and Stewart", name_zh: "麦克莱伦斯图尔出版社", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/jeh-macdonald.md", "associated_person", "麦克唐纳擅长于形象化的插画风格，他的字体设计则主要基于传统的衬线字体和手写字体。他为多伦多出版商麦克莱伦斯图尔（McClelland and Stewart）和瑞尔森出版社（Ryerson Press）设计扉页，主要以工艺美术运动的风格，辅以装饰边框、手工刻字和线条画。麦克唐纳曾经服务过的国家级杂志有《加拿大杂志》（the Canadian Magazine）、《加拿大论坛》（Canadian Forum）和《加拿大速递》（the Canadian Courier）。特别是为最后的这本杂志，麦克唐纳设计了很多装饰小插图、部分刊头和装饰性的边框。", "第31章 L206"]
+      - ["persons/thoreau-macdonald.md", "associated_person", "梭罗大概是20世纪20年代到40年代加拿大的首席书籍设计师和插画师。像他的父亲一样，他设计封面和扉页，同样也为多伦多出版商麦克莱伦斯图尔和瑞尔森出版社以及其他公司，如詹姆斯·麦克米伦公司（J.M.Dent and Macmillan）设计插图。瑞尔森出版社的主编洛恩皮尔斯（Lorne Pearce,1890—1961），这位加拿大的最好的作家，对图书设计有着有极高的标准要求，他极为推崇梭罗·麦克唐纳设计的具有优雅刻字和说明性黑白插图的扉页。梭罗之所以能名声鹊起，是由于他曾为路易·赫蒙（Louis Hémon）的那本关于法裔加拿大人农村生活的通俗小说《玛丽亚·查德尔莱恩》（Maria Chapdelaine）进行过插图设计。", "第31章 L210"]
+    note: ""
+
+  - slug: "ryerson-press"
+    type: "institution"
+    title: "瑞尔森出版社"
+    en: "Ryerson Press"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-macdonald"
+    role: "key_institution"
+    loc: "第31章 L206"
+    desc: "委托麦克唐纳父子进行扉页、封面与插图设计的多伦多出版社。"
+    trans: {name_original: "Ryerson Press", name_zh: "瑞尔森出版社", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/jeh-macdonald.md", "associated_person", "麦克唐纳擅长于形象化的插画风格，他的字体设计则主要基于传统的衬线字体和手写字体。他为多伦多出版商麦克莱伦斯图尔（McClelland and Stewart）和瑞尔森出版社（Ryerson Press）设计扉页，主要以工艺美术运动的风格，辅以装饰边框、手工刻字和线条画。麦克唐纳曾经服务过的国家级杂志有《加拿大杂志》（the Canadian Magazine）、《加拿大论坛》（Canadian Forum）和《加拿大速递》（the Canadian Courier）。特别是为最后的这本杂志，麦克唐纳设计了很多装饰小插图、部分刊头和装饰性的边框。", "第31章 L206"]
+      - ["persons/thoreau-macdonald.md", "associated_person", "梭罗大概是20世纪20年代到40年代加拿大的首席书籍设计师和插画师。像他的父亲一样，他设计封面和扉页，同样也为多伦多出版商麦克莱伦斯图尔和瑞尔森出版社以及其他公司，如詹姆斯·麦克米伦公司（J.M.Dent and Macmillan）设计插图。瑞尔森出版社的主编洛恩皮尔斯（Lorne Pearce,1890—1961），这位加拿大的最好的作家，对图书设计有着有极高的标准要求，他极为推崇梭罗·麦克唐纳设计的具有优雅刻字和说明性黑白插图的扉页。梭罗之所以能名声鹊起，是由于他曾为路易·赫蒙（Louis Hémon）的那本关于法裔加拿大人农村生活的通俗小说《玛丽亚·查德尔莱恩》（Maria Chapdelaine）进行过插图设计。", "第31章 L210"]
+    note: ""
+
+  - slug: "canadian-magazine"
+    type: "publication"
+    title: "《加拿大杂志》"
+    en: "Canadian Magazine"
+    sub_type: "publication"
+    sec: "ch31.S02"
+    topic: "ch31-s02-macdonald"
+    role: "key_publication"
+    loc: "第31章 L206"
+    desc: "麦克唐纳服务的国家级杂志，采用插画、字形或装饰性编辑图形。"
+    trans: {name_original: "Canadian Magazine", name_zh: "加拿大杂志", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/jeh-macdonald.md", "associated_person", "麦克唐纳擅长于形象化的插画风格，他的字体设计则主要基于传统的衬线字体和手写字体。他为多伦多出版商麦克莱伦斯图尔（McClelland and Stewart）和瑞尔森出版社（Ryerson Press）设计扉页，主要以工艺美术运动的风格，辅以装饰边框、手工刻字和线条画。麦克唐纳曾经服务过的国家级杂志有《加拿大杂志》（the Canadian Magazine）、《加拿大论坛》（Canadian Forum）和《加拿大速递》（the Canadian Courier）。特别是为最后的这本杂志，麦克唐纳设计了很多装饰小插图、部分刊头和装饰性的边框。", "第31章 L206"]
+    note: ""
+
+  - slug: "canadian-forum"
+    type: "publication"
+    title: "《加拿大论坛》"
+    en: "Canadian Forum"
+    sub_type: "publication"
+    sec: "ch31.S02"
+    topic: "ch31-s02-macdonald"
+    role: "key_publication"
+    loc: "第31章 L206"
+    desc: "麦克唐纳服务的国家级杂志，采用插画、字形或装饰性编辑图形。"
+    trans: {name_original: "Canadian Forum", name_zh: "加拿大论坛", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/jeh-macdonald.md", "associated_person", "麦克唐纳擅长于形象化的插画风格，他的字体设计则主要基于传统的衬线字体和手写字体。他为多伦多出版商麦克莱伦斯图尔（McClelland and Stewart）和瑞尔森出版社（Ryerson Press）设计扉页，主要以工艺美术运动的风格，辅以装饰边框、手工刻字和线条画。麦克唐纳曾经服务过的国家级杂志有《加拿大杂志》（the Canadian Magazine）、《加拿大论坛》（Canadian Forum）和《加拿大速递》（the Canadian Courier）。特别是为最后的这本杂志，麦克唐纳设计了很多装饰小插图、部分刊头和装饰性的边框。", "第31章 L206"]
+    note: ""
+
+  - slug: "canadian-courier"
+    type: "publication"
+    title: "《加拿大速递》"
+    en: "Canadian Courier"
+    sub_type: "publication"
+    sec: "ch31.S02"
+    topic: "ch31-s02-macdonald"
+    role: "key_publication"
+    loc: "第31章 L206"
+    desc: "麦克唐纳服务的国家级杂志，采用插画、字形或装饰性编辑图形。"
+    trans: {name_original: "Canadian Courier", name_zh: "加拿大速递", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/jeh-macdonald.md", "associated_person", "麦克唐纳擅长于形象化的插画风格，他的字体设计则主要基于传统的衬线字体和手写字体。他为多伦多出版商麦克莱伦斯图尔（McClelland and Stewart）和瑞尔森出版社（Ryerson Press）设计扉页，主要以工艺美术运动的风格，辅以装饰边框、手工刻字和线条画。麦克唐纳曾经服务过的国家级杂志有《加拿大杂志》（the Canadian Magazine）、《加拿大论坛》（Canadian Forum）和《加拿大速递》（the Canadian Courier）。特别是为最后的这本杂志，麦克唐纳设计了很多装饰小插图、部分刊头和装饰性的边框。", "第31章 L206"]
+    note: ""
+
+  - slug: "thoreau-macdonald"
+    type: "person"
+    title: "梭罗·麦克唐纳"
+    en: "Thoreau MacDonald"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-thoreau"
+    role: "key_person"
+    loc: "第31章 L208"
+    desc: "加拿大书籍设计与插画家，以黑白钢笔墨水和娴熟刻字知名，崇拜英美当代字形设计，创伍德摩克并任加拿大论坛艺术总监。"
+    trans: {name_original: "Thoreau MacDonald", name_zh: "梭罗·麦克唐纳", name_original_language: "English", translation_status: "inferred"}
+    fields: {"生卒": "1905–1989", "源异写": "Toreau／Thoreau"}
+    tags: [ch31, person]
+    rel:
+      - ["persons/edward-johnston.md", "influenced_by", "麦克唐纳之子梭罗（Toreau, 1905—1989）也是一名商业艺术家，他专攻书籍设计和插画。由于是名色盲患者，梭罗凭借着自己的黑白钢笔和墨水画而出名。和父亲一样，梭罗有着娴熟的刻字和绘画的技巧。他崇拜英国和美国当代刻字艺术家和印刷字体设计师，如爱德华·约翰斯顿（Edward Johnston）、埃里克·吉尔（Eric Gill）、威廉·阿迪森·道维金斯（William Addison Dwiggins）和弗雷德·古迪（Fred Goudy）。", "第31章 L208"]
+      - ["persons/eric-gill.md", "influenced_by", "麦克唐纳之子梭罗（Toreau, 1905—1989）也是一名商业艺术家，他专攻书籍设计和插画。由于是名色盲患者，梭罗凭借着自己的黑白钢笔和墨水画而出名。和父亲一样，梭罗有着娴熟的刻字和绘画的技巧。他崇拜英国和美国当代刻字艺术家和印刷字体设计师，如爱德华·约翰斯顿（Edward Johnston）、埃里克·吉尔（Eric Gill）、威廉·阿迪森·道维金斯（William Addison Dwiggins）和弗雷德·古迪（Fred Goudy）。", "第31章 L208"]
+      - ["persons/william-addison-dwiggins.md", "influenced_by", "麦克唐纳之子梭罗（Toreau, 1905—1989）也是一名商业艺术家，他专攻书籍设计和插画。由于是名色盲患者，梭罗凭借着自己的黑白钢笔和墨水画而出名。和父亲一样，梭罗有着娴熟的刻字和绘画的技巧。他崇拜英国和美国当代刻字艺术家和印刷字体设计师，如爱德华·约翰斯顿（Edward Johnston）、埃里克·吉尔（Eric Gill）、威廉·阿迪森·道维金斯（William Addison Dwiggins）和弗雷德·古迪（Fred Goudy）。", "第31章 L208"]
+      - ["persons/frederic-goudy.md", "influenced_by", "麦克唐纳之子梭罗（Toreau, 1905—1989）也是一名商业艺术家，他专攻书籍设计和插画。由于是名色盲患者，梭罗凭借着自己的黑白钢笔和墨水画而出名。和父亲一样，梭罗有着娴熟的刻字和绘画的技巧。他崇拜英国和美国当代刻字艺术家和印刷字体设计师，如爱德华·约翰斯顿（Edward Johnston）、埃里克·吉尔（Eric Gill）、威廉·阿迪森·道维金斯（William Addison Dwiggins）和弗雷德·古迪（Fred Goudy）。", "第31章 L208"]
+      - ["institutions/woodchuck-press.md", "creator_of", "1933年，梭罗创办了私人出版社——伍德摩克出版社（the Woodchuck Press），他的书成为加拿大私立出版社运动（the Canadian private press movement）的重要范例。梭罗除了在出版书籍方面的工作外，他还设计了许多展览目录册，并与《加拿大论坛》（Canadian Forum）——一份创刊于1920年的进步政治文化杂志关系密切。20世纪20年代至30年代初，梭罗曾担任该杂志的艺术总监，在这段时间里，他不仅为多期封面绘制了插图，还不断地为之提供其他艺术作品。", "第31章 L212"]
+    note: ""
+
+  - slug: "lorne-pearce"
+    type: "person"
+    title: "洛恩·皮尔斯"
+    en: "Lorne Pearce"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-thoreau"
+    role: "key_person"
+    loc: "第31章 L210"
+    desc: "瑞尔森出版社主编，对图书质量要求高，欣赏梭罗优雅刻字与黑白说明性扉页设计。"
+    trans: {name_original: "Lorne Pearce", name_zh: "洛恩·皮尔斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1890–1961", "源拼写": "Lorne Pearce"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/ryerson-press.md", "associated_institution", "梭罗大概是20世纪20年代到40年代加拿大的首席书籍设计师和插画师。像他的父亲一样，他设计封面和扉页，同样也为多伦多出版商麦克莱伦斯图尔和瑞尔森出版社以及其他公司，如詹姆斯·麦克米伦公司（J.M.Dent and Macmillan）设计插图。瑞尔森出版社的主编洛恩皮尔斯（Lorne Pearce,1890—1961），这位加拿大的最好的作家，对图书设计有着有极高的标准要求，他极为推崇梭罗·麦克唐纳设计的具有优雅刻字和说明性黑白插图的扉页。梭罗之所以能名声鹊起，是由于他曾为路易·赫蒙（Louis Hémon）的那本关于法裔加拿大人农村生活的通俗小说《玛丽亚·查德尔莱恩》（Maria Chapdelaine）进行过插图设计。", "第31章 L210"]
+      - ["persons/thoreau-macdonald.md", "associated_person", "梭罗大概是20世纪20年代到40年代加拿大的首席书籍设计师和插画师。像他的父亲一样，他设计封面和扉页，同样也为多伦多出版商麦克莱伦斯图尔和瑞尔森出版社以及其他公司，如詹姆斯·麦克米伦公司（J.M.Dent and Macmillan）设计插图。瑞尔森出版社的主编洛恩皮尔斯（Lorne Pearce,1890—1961），这位加拿大的最好的作家，对图书设计有着有极高的标准要求，他极为推崇梭罗·麦克唐纳设计的具有优雅刻字和说明性黑白插图的扉页。梭罗之所以能名声鹊起，是由于他曾为路易·赫蒙（Louis Hémon）的那本关于法裔加拿大人农村生活的通俗小说《玛丽亚·查德尔莱恩》（Maria Chapdelaine）进行过插图设计。", "第31章 L210"]
+    note: ""
+
+  - slug: "maria-chapdelaine"
+    type: "publication"
+    title: "《玛丽亚·查德尔莱恩》"
+    en: "Maria Chapdelaine"
+    sub_type: "publication"
+    sec: "ch31.S02"
+    topic: "ch31-s02-thoreau"
+    role: "key_publication"
+    loc: "第31章 L210"
+    desc: "路易·赫蒙关于法裔加拿大农村生活的通俗小说，梭罗的插图设计帮助其建立书籍艺术声誉。"
+    trans: {name_original: "Maria Chapdelaine", name_zh: "玛丽亚·查德尔莱恩", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"作者": "Louis Hémon"}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/thoreau-macdonald.md", "illustrated_by", "梭罗大概是20世纪20年代到40年代加拿大的首席书籍设计师和插画师。像他的父亲一样，他设计封面和扉页，同样也为多伦多出版商麦克莱伦斯图尔和瑞尔森出版社以及其他公司，如詹姆斯·麦克米伦公司（J.M.Dent and Macmillan）设计插图。瑞尔森出版社的主编洛恩皮尔斯（Lorne Pearce,1890—1961），这位加拿大的最好的作家，对图书设计有着有极高的标准要求，他极为推崇梭罗·麦克唐纳设计的具有优雅刻字和说明性黑白插图的扉页。梭罗之所以能名声鹊起，是由于他曾为路易·赫蒙（Louis Hémon）的那本关于法裔加拿大人农村生活的通俗小说《玛丽亚·查德尔莱恩》（Maria Chapdelaine）进行过插图设计。", "第31章 L210"]
+    note: ""
+
+  - slug: "woodchuck-press"
+    type: "institution"
+    title: "伍德摩克出版社"
+    en: "Woodchuck Press"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-thoreau"
+    role: "key_institution"
+    loc: "第31章 L212"
+    desc: "梭罗1933年创办的私人出版社，其书籍成为加拿大私人印刷运动重要例证。"
+    trans: {name_original: "Woodchuck Press", name_zh: "伍德摩克出版社", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1933"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/thoreau-macdonald.md", "created_by", "1933年，梭罗创办了私人出版社——伍德摩克出版社（the Woodchuck Press），他的书成为加拿大私立出版社运动（the Canadian private press movement）的重要范例。梭罗除了在出版书籍方面的工作外，他还设计了许多展览目录册，并与《加拿大论坛》（Canadian Forum）——一份创刊于1920年的进步政治文化杂志关系密切。20世纪20年代至30年代初，梭罗曾担任该杂志的艺术总监，在这段时间里，他不仅为多期封面绘制了插图，还不断地为之提供其他艺术作品。", "第31章 L212"]
+    note: ""

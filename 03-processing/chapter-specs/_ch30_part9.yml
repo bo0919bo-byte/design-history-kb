@@ -1,0 +1,751 @@
+  - slug: "uruguay-small-market-industrialization"
+    type: "term"
+    title: "乌拉圭小市场工业化"
+    en: "Uruguayan small-market industrialization"
+    sub_type: "design_concept"
+    sec: "ch30.S05"
+    topic: "ch30-s05-economy-state"
+    role: "key_term"
+    loc: "第30章 L411"
+    desc: "牛肉皮革羊毛出口、欧洲移民与首都小企业支撑经济，但人口和国内需求限制耐用品制造，战时进口减少推动自给。"
+    trans: {name_original: "Uruguayan small-market industrialization", name_zh: "乌拉圭小市场工业化", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"人口": "原文1900不足百万、二战结束约二百万"}
+    tags: [ch30, term]
+    note: ""
+
+  - slug: "jose-batlle-ordonez"
+    type: "person"
+    title: "何塞·巴特列·奥多涅斯"
+    en: "José Batlle y Ordóñez"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-economy-state"
+    role: "key_person"
+    loc: "第30章 L413"
+    desc: "两届乌拉圭总统，以政治分权、社会经济改革和工业艺术教育支持国家发展，政治影响延续至1929年去世。"
+    trans: {name_original: "José Batlle y Ordóñez", name_zh: "何塞·巴特列·奥多涅斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"任期": "1903–1907、1911–1915"}
+    tags: [ch30, person]
+    note: "L447把其姓名误译为奥特洛斯战役，按同一政治人物处理，不另建战役。"
+
+  - slug: "circulo-bellas-artes-montevideo"
+    type: "institution"
+    title: "蒙得维的亚美术圈"
+    en: "Círculo de Bellas Artes, Montevideo"
+    sub_type: "organization"
+    sec: "ch30.S05"
+    topic: "ch30-s05-circulo"
+    role: "key_institution"
+    loc: "第30章 L419"
+    desc: "1905年商人、知识分子和艺术家建立的学校团体，兼授纯艺术、建筑工艺与广告图形，1923年后专注纯艺术。"
+    trans: {name_original: "Círculo de Bellas Artes, Montevideo", name_zh: "蒙得维的亚美术圈", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"成立": "1905", "区别": "非加拉加斯美术圈"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/carlos-maria-herrera.md", "operated_by", "1905年，巴特列·奥多涅斯任职两年后，一群商人、知识分子和艺术家在蒙得维的亚举行会议，成立了“美术圈”（Circulo de Bellas Artes）。该团体对画家和雕塑家的教育兴致勃勃，但也提供工业艺术和平面艺术的培训。他们认为，工业艺术是国家经济发展的重点，为此新学校中建立了石膏作业、铁工、木工、建筑装饰物的工作室。学生还可以学习平面艺术，为从事广告工作做准备。画家卡洛斯·玛丽亚·埃雷拉（Carlos María Herrera, 1875—1914）作为第一任校长，将自己生命的最后9年奉献给了这所学校。", "第30章 L419"]
+    note: ""
+
+  - slug: "carlos-maria-herrera"
+    type: "person"
+    title: "卡洛斯·玛丽亚·埃雷拉"
+    en: "Carlos María Herrera"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-circulo"
+    role: "key_person"
+    loc: "第30章 L419"
+    desc: "画家，1905年起任美术圈首任校长，投入生命最后九年于教育。"
+    trans: {name_original: "Carlos María Herrera", name_zh: "卡洛斯·玛丽亚·埃雷拉", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1875–1914"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/circulo-bellas-artes-montevideo.md", "operates", "1905年，巴特列·奥多涅斯任职两年后，一群商人、知识分子和艺术家在蒙得维的亚举行会议，成立了“美术圈”（Circulo de Bellas Artes）。该团体对画家和雕塑家的教育兴致勃勃，但也提供工业艺术和平面艺术的培训。他们认为，工业艺术是国家经济发展的重点，为此新学校中建立了石膏作业、铁工、木工、建筑装饰物的工作室。学生还可以学习平面艺术，为从事广告工作做准备。画家卡洛斯·玛丽亚·埃雷拉（Carlos María Herrera, 1875—1914）作为第一任校长，将自己生命的最后9年奉献给了这所学校。", "第30章 L419"]
+    note: ""
+
+  - slug: "planismo"
+    type: "term"
+    title: "普兰西莫现代艺术运动"
+    en: "Planismo"
+    sub_type: "design_concept"
+    sec: "ch30.S05"
+    topic: "ch30-s05-circulo"
+    role: "key_term"
+    loc: "第30章 L421"
+    desc: "由美术圈毕业生形成核心的乌拉圭现代艺术运动，显示学院留欧教育与本土现代形式之间的联系。"
+    trans: {name_original: "Planismo", name_zh: "普兰西莫现代艺术运动", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"来源表述": "原文将名称与塞尚技术相联"}
+    tags: [ch30, term]
+    note: "源称飞机图像疑为翻译异常，未据此建立航空或工业飞机关联。"
+
+  - slug: "carmelo-arzadun"
+    type: "person"
+    title: "卡梅尔·阿尔扎敦"
+    en: "Carmelo de Arzadun"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-circulo"
+    role: "key_person"
+    loc: "第30章 L423"
+    desc: "在乌拉圭美术圈学习或教学并参与装饰艺术、绘画及设计教育的艺术家。"
+    trans: {name_original: "Carmelo de Arzadun", name_zh: "卡梅尔·阿尔扎敦", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1888–1968"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/circulo-bellas-artes-montevideo.md", "associated_institution", "直到1923年，“美术圈”为了专注于纯艺术，不再开设由没有工业经验的艺术家所教授的装饰艺术课程。艺术家们授课以绘画技能为主，正如英国设计学院的教员早期所做的那样，学生们从中学会了描绘自然形态，如叶子和花朵以及鸟类、哺乳动物和昆虫。在“美术圈”学习或教学，并参与装饰艺术或绘画艺术的艺术家中，作为设计师的教师有卡梅尔·阿尔扎敦（Carmelo de Arzadun, 1888—1968）、吉列尔莫·拉博德（Guillermo Laborde, 1886—1940）、多明戈·巴祖罗（Domingo Bazurro, 生卒不详）、温贝托·卡萨（Humberto Causa, 1890—1925）、吉列尔莫·罗德里格斯（Guillermo Rodríguez, 1889—？）和维森特·普格（Vicente Puig, 生卒不详）。", "第30章 L423"]
+    note: ""
+
+  - slug: "guillermo-laborde"
+    type: "person"
+    title: "吉列尔莫·拉博德"
+    en: "Guillermo Laborde"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-circulo"
+    role: "key_person"
+    loc: "第30章 L423"
+    desc: "在乌拉圭美术圈学习或教学并参与装饰艺术、绘画及设计教育的艺术家。"
+    trans: {name_original: "Guillermo Laborde", name_zh: "吉列尔莫·拉博德", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1886–1940"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/circulo-bellas-artes-montevideo.md", "associated_institution", "直到1923年，“美术圈”为了专注于纯艺术，不再开设由没有工业经验的艺术家所教授的装饰艺术课程。艺术家们授课以绘画技能为主，正如英国设计学院的教员早期所做的那样，学生们从中学会了描绘自然形态，如叶子和花朵以及鸟类、哺乳动物和昆虫。在“美术圈”学习或教学，并参与装饰艺术或绘画艺术的艺术家中，作为设计师的教师有卡梅尔·阿尔扎敦（Carmelo de Arzadun, 1888—1968）、吉列尔莫·拉博德（Guillermo Laborde, 1886—1940）、多明戈·巴祖罗（Domingo Bazurro, 生卒不详）、温贝托·卡萨（Humberto Causa, 1890—1925）、吉列尔莫·罗德里格斯（Guillermo Rodríguez, 1889—？）和维森特·普格（Vicente Puig, 生卒不详）。", "第30章 L423"]
+    note: ""
+
+  - slug: "domingo-bazurro"
+    type: "person"
+    title: "多明戈·巴祖罗"
+    en: "Domingo Bazurro"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-circulo"
+    role: "key_person"
+    loc: "第30章 L423"
+    desc: "在乌拉圭美术圈学习或教学并参与装饰艺术、绘画及设计教育的艺术家。"
+    trans: {name_original: "Domingo Bazurro", name_zh: "多明戈·巴祖罗", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/circulo-bellas-artes-montevideo.md", "associated_institution", "直到1923年，“美术圈”为了专注于纯艺术，不再开设由没有工业经验的艺术家所教授的装饰艺术课程。艺术家们授课以绘画技能为主，正如英国设计学院的教员早期所做的那样，学生们从中学会了描绘自然形态，如叶子和花朵以及鸟类、哺乳动物和昆虫。在“美术圈”学习或教学，并参与装饰艺术或绘画艺术的艺术家中，作为设计师的教师有卡梅尔·阿尔扎敦（Carmelo de Arzadun, 1888—1968）、吉列尔莫·拉博德（Guillermo Laborde, 1886—1940）、多明戈·巴祖罗（Domingo Bazurro, 生卒不详）、温贝托·卡萨（Humberto Causa, 1890—1925）、吉列尔莫·罗德里格斯（Guillermo Rodríguez, 1889—？）和维森特·普格（Vicente Puig, 生卒不详）。", "第30章 L423"]
+    note: ""
+
+  - slug: "humberto-causa"
+    type: "person"
+    title: "温贝托·卡萨"
+    en: "Humberto Causa"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-circulo"
+    role: "key_person"
+    loc: "第30章 L423"
+    desc: "在乌拉圭美术圈学习或教学并参与装饰艺术、绘画及设计教育的艺术家。"
+    trans: {name_original: "Humberto Causa", name_zh: "温贝托·卡萨", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1890–1925"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/circulo-bellas-artes-montevideo.md", "associated_institution", "直到1923年，“美术圈”为了专注于纯艺术，不再开设由没有工业经验的艺术家所教授的装饰艺术课程。艺术家们授课以绘画技能为主，正如英国设计学院的教员早期所做的那样，学生们从中学会了描绘自然形态，如叶子和花朵以及鸟类、哺乳动物和昆虫。在“美术圈”学习或教学，并参与装饰艺术或绘画艺术的艺术家中，作为设计师的教师有卡梅尔·阿尔扎敦（Carmelo de Arzadun, 1888—1968）、吉列尔莫·拉博德（Guillermo Laborde, 1886—1940）、多明戈·巴祖罗（Domingo Bazurro, 生卒不详）、温贝托·卡萨（Humberto Causa, 1890—1925）、吉列尔莫·罗德里格斯（Guillermo Rodríguez, 1889—？）和维森特·普格（Vicente Puig, 生卒不详）。", "第30章 L423"]
+    note: ""
+
+  - slug: "guillermo-rodriguez-uruguay"
+    type: "person"
+    title: "吉列尔莫·罗德里格斯"
+    en: "Guillermo Rodríguez"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-circulo"
+    role: "key_person"
+    loc: "第30章 L423"
+    desc: "在乌拉圭美术圈学习或教学并参与装饰艺术、绘画及设计教育的艺术家。"
+    trans: {name_original: "Guillermo Rodríguez", name_zh: "吉列尔莫·罗德里格斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1889–？"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/circulo-bellas-artes-montevideo.md", "associated_institution", "直到1923年，“美术圈”为了专注于纯艺术，不再开设由没有工业经验的艺术家所教授的装饰艺术课程。艺术家们授课以绘画技能为主，正如英国设计学院的教员早期所做的那样，学生们从中学会了描绘自然形态，如叶子和花朵以及鸟类、哺乳动物和昆虫。在“美术圈”学习或教学，并参与装饰艺术或绘画艺术的艺术家中，作为设计师的教师有卡梅尔·阿尔扎敦（Carmelo de Arzadun, 1888—1968）、吉列尔莫·拉博德（Guillermo Laborde, 1886—1940）、多明戈·巴祖罗（Domingo Bazurro, 生卒不详）、温贝托·卡萨（Humberto Causa, 1890—1925）、吉列尔莫·罗德里格斯（Guillermo Rodríguez, 1889—？）和维森特·普格（Vicente Puig, 生卒不详）。", "第30章 L423"]
+    note: ""
+
+  - slug: "vicente-puig"
+    type: "person"
+    title: "维森特·普格"
+    en: "Vicente Puig"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-circulo"
+    role: "key_person"
+    loc: "第30章 L423"
+    desc: "在乌拉圭美术圈学习或教学并参与装饰艺术、绘画及设计教育的艺术家。"
+    trans: {name_original: "Vicente Puig", name_zh: "维森特·普格", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/circulo-bellas-artes-montevideo.md", "associated_institution", "直到1923年，“美术圈”为了专注于纯艺术，不再开设由没有工业经验的艺术家所教授的装饰艺术课程。艺术家们授课以绘画技能为主，正如英国设计学院的教员早期所做的那样，学生们从中学会了描绘自然形态，如叶子和花朵以及鸟类、哺乳动物和昆虫。在“美术圈”学习或教学，并参与装饰艺术或绘画艺术的艺术家中，作为设计师的教师有卡梅尔·阿尔扎敦（Carmelo de Arzadun, 1888—1968）、吉列尔莫·拉博德（Guillermo Laborde, 1886—1940）、多明戈·巴祖罗（Domingo Bazurro, 生卒不详）、温贝托·卡萨（Humberto Causa, 1890—1925）、吉列尔莫·罗德里格斯（Guillermo Rodríguez, 1889—？）和维森特·普格（Vicente Puig, 生卒不详）。", "第30章 L423"]
+    note: ""
+
+  - slug: "escuela-artes-oficios-uruguay"
+    type: "institution"
+    title: "乌拉圭国立工艺美术学院"
+    en: "Escuela Nacional de Artes y Oficios"
+    sub_type: "organization"
+    sec: "ch30.S05"
+    topic: "ch30-s05-regionalism"
+    role: "key_institution"
+    loc: "第30章 L427"
+    desc: "菲加里1915—1917年主持的工业艺术学校，通过本土纹样与自然文化综合研究探索国家认同。"
+    trans: {name_original: "Escuela Nacional de Artes y Oficios", name_zh: "乌拉圭国立工艺美术学院", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"校长任期": "1915–1917"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/pedro-figari.md", "operated_by", "除了“美术圈”的装饰艺术课程，其他学校也开始提供这些科目的教学。1915年成立的建筑学院引进了与建筑和建造相关的装饰艺术课程，并将它作为学生“艺术准备”（artistic preparation）的一部分。然而，在国立工艺美术学院（Escuela Nacional de Artes y Oficios），这些课程得到了更充分的发展。律师和艺术家佩德罗·菲加里（Pedro Figari, 1861—1938）在1915年至1917年间担任该校的校长。菲加里是一个有争议的人物，因为他在课程中引进了土著设计研究，他认为将源自乌拉圭印第安文化的视觉图案和形式结合起来，以此创造国家认同是十分重要的。菲加里支持源于自然和文化的综合图画，这体现在国立工艺美术学院于1916年举办的区域艺术展（Exhibition of Regional Art）所展出的家具、柳条物品、陶瓷、彩色玻璃和织物上。", "第30章 L427"]
+    note: ""
+
+  - slug: "pedro-figari"
+    type: "person"
+    title: "佩德罗·菲加里"
+    en: "Pedro Figari"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-regionalism"
+    role: "key_person"
+    loc: "第30章 L427"
+    desc: "律师、艺术家和教育者，将土著设计研究纳入工业艺术，因地域主义与科学进步争论1917年离任，后以本土题材绘画知名。"
+    trans: {name_original: "Pedro Figari", name_zh: "佩德罗·菲加里", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1861–1938"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/escuela-artes-oficios-uruguay.md", "operates", "除了“美术圈”的装饰艺术课程，其他学校也开始提供这些科目的教学。1915年成立的建筑学院引进了与建筑和建造相关的装饰艺术课程，并将它作为学生“艺术准备”（artistic preparation）的一部分。然而，在国立工艺美术学院（Escuela Nacional de Artes y Oficios），这些课程得到了更充分的发展。律师和艺术家佩德罗·菲加里（Pedro Figari, 1861—1938）在1915年至1917年间担任该校的校长。菲加里是一个有争议的人物，因为他在课程中引进了土著设计研究，他认为将源自乌拉圭印第安文化的视觉图案和形式结合起来，以此创造国家认同是十分重要的。菲加里支持源于自然和文化的综合图画，这体现在国立工艺美术学院于1916年举办的区域艺术展（Exhibition of Regional Art）所展出的家具、柳条物品、陶瓷、彩色玻璃和织物上。", "第30章 L427"]
+      - ["events/uruguay-regional-art-exhibition-1916.md", "associated_event", "除了“美术圈”的装饰艺术课程，其他学校也开始提供这些科目的教学。1915年成立的建筑学院引进了与建筑和建造相关的装饰艺术课程，并将它作为学生“艺术准备”（artistic preparation）的一部分。然而，在国立工艺美术学院（Escuela Nacional de Artes y Oficios），这些课程得到了更充分的发展。律师和艺术家佩德罗·菲加里（Pedro Figari, 1861—1938）在1915年至1917年间担任该校的校长。菲加里是一个有争议的人物，因为他在课程中引进了土著设计研究，他认为将源自乌拉圭印第安文化的视觉图案和形式结合起来，以此创造国家认同是十分重要的。菲加里支持源于自然和文化的综合图画，这体现在国立工艺美术学院于1916年举办的区域艺术展（Exhibition of Regional Art）所展出的家具、柳条物品、陶瓷、彩色玻璃和织物上。", "第30章 L427"]
+    note: ""
+
+  - slug: "uruguay-regional-art-exhibition-1916"
+    type: "event"
+    title: "乌拉圭区域艺术展"
+    en: "Exhibition of Regional Art"
+    sub_type: "historical_event"
+    sec: "ch30.S05"
+    topic: "ch30-s05-regionalism"
+    role: "key_event"
+    loc: "第30章 L427"
+    desc: "国立工艺美术学院1916年展览，以家具、柳条、陶瓷、彩窗和织物呈现自然与文化相结合的设计。"
+    trans: {name_original: "Exhibition of Regional Art", name_zh: "乌拉圭区域艺术展", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"年份": "1916"}
+    tags: [ch30, event]
+    rel:
+      - ["institutions/escuela-artes-oficios-uruguay.md", "hosted_by", "除了“美术圈”的装饰艺术课程，其他学校也开始提供这些科目的教学。1915年成立的建筑学院引进了与建筑和建造相关的装饰艺术课程，并将它作为学生“艺术准备”（artistic preparation）的一部分。然而，在国立工艺美术学院（Escuela Nacional de Artes y Oficios），这些课程得到了更充分的发展。律师和艺术家佩德罗·菲加里（Pedro Figari, 1861—1938）在1915年至1917年间担任该校的校长。菲加里是一个有争议的人物，因为他在课程中引进了土著设计研究，他认为将源自乌拉圭印第安文化的视觉图案和形式结合起来，以此创造国家认同是十分重要的。菲加里支持源于自然和文化的综合图画，这体现在国立工艺美术学院于1916年举办的区域艺术展（Exhibition of Regional Art）所展出的家具、柳条物品、陶瓷、彩色玻璃和织物上。", "第30章 L427"]
+    note: ""
+
+  - slug: "roman-berro"
+    type: "person"
+    title: "罗曼·贝罗"
+    en: "Roman Berro"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-regionalism"
+    role: "key_person"
+    loc: "第30章 L431"
+    desc: "建筑师，1920年泛美建筑师大会倡通过地域装饰表达各地区种族灵魂，寻找美洲建筑语言。"
+    trans: {name_original: "Roman Berro", name_zh: "罗曼·贝罗", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1889–？"}
+    tags: [ch30, person]
+    rel:
+      - ["events/panamerican-architects-congress-1920.md", "associated_event", "菲加里在拥护地域主义上并不是孤立无援的。建筑师罗曼·贝罗（Roman Berro, 1889—？）也在这个方向进行了探索。他在1920年蒙得维的亚举行的第1届泛美建筑师大会（Pan American Congress of Architects）上提议，建筑师应该在表达各地区种族灵魂的地域性装饰上，寻求创造美洲建筑的机会。战争年代，地域主义和民族主义的融合，特别是种族认同感的主张，在乌拉圭和诸如巴西、墨西哥和智利等其他国家的装饰艺术和建筑中得以展现。", "第30章 L431"]
+    note: ""
+
+  - slug: "panamerican-architects-congress-1920"
+    type: "event"
+    title: "首届泛美建筑师大会"
+    en: "Pan American Congress of Architects"
+    sub_type: "historical_event"
+    sec: "ch30.S05"
+    topic: "ch30-s05-regionalism"
+    role: "key_event"
+    loc: "第30章 L431"
+    desc: "1920年蒙得维的亚大会，贝罗在会上提出地域性装饰与美洲建筑的关联。"
+    trans: {name_original: "Pan American Congress of Architects", name_zh: "首届泛美建筑师大会", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"年份": "1920"}
+    tags: [ch30, event]
+    rel:
+      - ["persons/roman-berro.md", "associated_person", "菲加里在拥护地域主义上并不是孤立无援的。建筑师罗曼·贝罗（Roman Berro, 1889—？）也在这个方向进行了探索。他在1920年蒙得维的亚举行的第1届泛美建筑师大会（Pan American Congress of Architects）上提议，建筑师应该在表达各地区种族灵魂的地域性装饰上，寻求创造美洲建筑的机会。战争年代，地域主义和民族主义的融合，特别是种族认同感的主张，在乌拉圭和诸如巴西、墨西哥和智利等其他国家的装饰艺术和建筑中得以展现。", "第30章 L431"]
+    note: ""
+
+  - slug: "milo-beretta"
+    type: "person"
+    title: "米洛·贝雷塔"
+    en: "Milo Beretta"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-regionalism"
+    role: "key_person"
+    loc: "第30章 L433"
+    desc: "菲加里的合作者，约1920年为瓦斯·费雷拉住宅整合土著纹样天花、橡木家具与现代照明，也设计商业海报。"
+    trans: {name_original: "Milo Beretta", name_zh: "米洛·贝雷塔", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"原文异名": "Mira Beretta／Milo Beretta", "出生冲突": "L433为1875，L459为1881", "死亡": "1935"}
+    tags: [ch30, person]
+    rel:
+      - ["works/casa-vaz-ferreira-interiors.md", "creator_of", "画家米洛·贝雷塔（Mira Beretta, 1875—1935）的室内设计是罗曼·贝罗所呼吁的土著主题如何适应建筑的一个范例。米洛·贝雷塔是菲加里的合作者，他在1920年左右设计了哲学家卡洛斯·瓦斯·费雷拉（Carlos Vaz Ferreira）的住宅。贝雷塔的综合设计回顾了赫克多·吉马德、维克托·霍塔和约瑟夫·霍夫曼的新艺术风格别墅。19世纪90年代，贝雷塔曾在巴黎学习绘画，当然很熟稔此类案例。他为瓦兹·费雷拉的书房设计了一个天花板，将色彩丰富的土著图案融入到设计中。他在橡木家具装饰上重复运用了这些装饰母题。他还为房子设计了一些现代风格的灯具。卡萨·瓦斯·费雷拉的住宅设计很好地证明了之前各类装饰艺术的支持者一直呼吁的与建筑师的合作是正确的，并且表明土著图案可以成功应用于现代住宅的装饰。", "第30章 L433"]
+    note: "同一地域、职业和合作者语境归一人，保留异名与生年冲突。"
+
+  - slug: "casa-vaz-ferreira-interiors"
+    type: "work"
+    title: "卡萨·瓦斯·费雷拉住宅室内"
+    en: "Casa Vaz Ferreira interiors"
+    sub_type: "design_work"
+    sec: "ch30.S05"
+    topic: "ch30-s05-regionalism"
+    role: "key_work"
+    loc: "第30章 L433"
+    desc: "贝雷塔约1920年以多彩土著纹样天花、重复母题的橡木家具和现代灯具完成综合设计，证明本土图案可用于现代住宅。"
+    trans: {name_original: "Casa Vaz Ferreira interiors", name_zh: "卡萨·瓦斯·费雷拉住宅室内", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"时间": "约1920"}
+    tags: [ch30, work]
+    rel:
+      - ["persons/milo-beretta.md", "created_by", "画家米洛·贝雷塔（Mira Beretta, 1875—1935）的室内设计是罗曼·贝罗所呼吁的土著主题如何适应建筑的一个范例。米洛·贝雷塔是菲加里的合作者，他在1920年左右设计了哲学家卡洛斯·瓦斯·费雷拉（Carlos Vaz Ferreira）的住宅。贝雷塔的综合设计回顾了赫克多·吉马德、维克托·霍塔和约瑟夫·霍夫曼的新艺术风格别墅。19世纪90年代，贝雷塔曾在巴黎学习绘画，当然很熟稔此类案例。他为瓦兹·费雷拉的书房设计了一个天花板，将色彩丰富的土著图案融入到设计中。他在橡木家具装饰上重复运用了这些装饰母题。他还为房子设计了一些现代风格的灯具。卡萨·瓦斯·费雷拉的住宅设计很好地证明了之前各类装饰艺术的支持者一直呼吁的与建筑师的合作是正确的，并且表明土著图案可以成功应用于现代住宅的装饰。", "第30章 L433"]
+    note: ""
+
+  - slug: "higher-industrial-education-uruguay"
+    type: "institution"
+    title: "乌拉圭高等工业教育委员会"
+    en: "Council of Higher Industrial Education, Uruguay"
+    sub_type: "organization"
+    sec: "ch30.S05"
+    topic: "ch30-s05-industrial-schools"
+    role: "key_institution"
+    loc: "第30章 L437"
+    desc: "1916年依法设立，先由菲加里、后由维亚勒领导，推进建筑、装饰艺术、女性工业与工人夜课。"
+    trans: {name_original: "Council of Higher Industrial Education, Uruguay", name_zh: "乌拉圭高等工业教育委员会", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"设立": "1916"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/pedro-figari.md", "operated_by", "1916年，政府大力开展工业艺术培训。同年还通过一项法律，要求成立一个高等工业教育委员会。该委员会最初由菲加里领导，后来由艺术家佩德罗·布兰斯·维亚勒（Pedro Blanes Viale, 1879—1926）继续领导。维亚勒督导了首都蒙得维的亚三所工业学校的创建：一所针对建筑行业，一所针对装饰艺术，还有一所针对“女性工业”（feminine industries）的学校——妇女工业学校（Escuela Industria Feminina）。此外，为工人设置的晚间课程也在全国其他城镇的工业课程中得以引入。", "第30章 L437"]
+      - ["persons/pedro-blanes-viale.md", "operated_by", "1916年，政府大力开展工业艺术培训。同年还通过一项法律，要求成立一个高等工业教育委员会。该委员会最初由菲加里领导，后来由艺术家佩德罗·布兰斯·维亚勒（Pedro Blanes Viale, 1879—1926）继续领导。维亚勒督导了首都蒙得维的亚三所工业学校的创建：一所针对建筑行业，一所针对装饰艺术，还有一所针对“女性工业”（feminine industries）的学校——妇女工业学校（Escuela Industria Feminina）。此外，为工人设置的晚间课程也在全国其他城镇的工业课程中得以引入。", "第30章 L437"]
+      - ["publications/trabajo-uruguay.md", "publisher_of", "官方文献显示，学校目的是培养学生塑造工业产品形态和装饰的能力。事实上，学校的毕业生的确成为了建筑师、家具公司、装饰艺术工作室、纺织工厂和平面艺术产业所渴求的人才。高等工业教育委员会出版了一本杂志《工作》（Trabajo），其中记载了各类学生的设计。这本刊物发行渠道甚广，对助力学生成就颇具成效。", "第30章 L439"]
+    note: ""
+
+  - slug: "pedro-blanes-viale"
+    type: "person"
+    title: "佩德罗·布兰斯·维亚勒"
+    en: "Pedro Blanes Viale"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-industrial-schools"
+    role: "key_person"
+    loc: "第30章 L437"
+    desc: "接续菲加里主持工业教育委员会的艺术家，督导蒙得维的亚三所不同专业工业学校的创建。"
+    trans: {name_original: "Pedro Blanes Viale", name_zh: "佩德罗·布兰斯·维亚勒", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1879–1926（源记）"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/higher-industrial-education-uruguay.md", "operates", "1916年，政府大力开展工业艺术培训。同年还通过一项法律，要求成立一个高等工业教育委员会。该委员会最初由菲加里领导，后来由艺术家佩德罗·布兰斯·维亚勒（Pedro Blanes Viale, 1879—1926）继续领导。维亚勒督导了首都蒙得维的亚三所工业学校的创建：一所针对建筑行业，一所针对装饰艺术，还有一所针对“女性工业”（feminine industries）的学校——妇女工业学校（Escuela Industria Feminina）。此外，为工人设置的晚间课程也在全国其他城镇的工业课程中得以引入。", "第30章 L437"]
+    note: ""
+
+  - slug: "escuela-industria-feminina"
+    type: "institution"
+    title: "妇女工业学校"
+    en: "Escuela Industria Feminina"
+    sub_type: "organization"
+    sec: "ch30.S05"
+    topic: "ch30-s05-industrial-schools"
+    role: "key_institution"
+    loc: "第30章 L437"
+    desc: "工业教育委员会推动创建的女性工业专业学校，与建筑、装饰学校及各地工人夜课构成工业培训计划。"
+    trans: {name_original: "Escuela Industria Feminina", name_zh: "妇女工业学校", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"专业": "女性工业"}
+    tags: [ch30, institution]
+    rel:
+      - ["institutions/higher-industrial-education-uruguay.md", "associated_institution", "1916年，政府大力开展工业艺术培训。同年还通过一项法律，要求成立一个高等工业教育委员会。该委员会最初由菲加里领导，后来由艺术家佩德罗·布兰斯·维亚勒（Pedro Blanes Viale, 1879—1926）继续领导。维亚勒督导了首都蒙得维的亚三所工业学校的创建：一所针对建筑行业，一所针对装饰艺术，还有一所针对“女性工业”（feminine industries）的学校——妇女工业学校（Escuela Industria Feminina）。此外，为工人设置的晚间课程也在全国其他城镇的工业课程中得以引入。", "第30章 L437"]
+    note: ""
+
+  - slug: "trabajo-uruguay"
+    type: "publication"
+    title: "《工作》（乌拉圭工业教育刊物）"
+    en: "Trabajo"
+    sub_type: "publication"
+    sec: "ch30.S05"
+    topic: "ch30-s05-industrial-schools"
+    role: "key_publication"
+    loc: "第30章 L439"
+    desc: "工业教育委员会发行，记录学生设计并广泛传播其成就，服务工业艺术教育与职业声望。"
+    trans: {name_original: "Trabajo", name_zh: "工作》（乌拉圭工业教育刊物）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"区别": "非智利MNS同名日报"}
+    tags: [ch30, publication]
+    rel:
+      - ["institutions/higher-industrial-education-uruguay.md", "published_by", "官方文献显示，学校目的是培养学生塑造工业产品形态和装饰的能力。事实上，学校的毕业生的确成为了建筑师、家具公司、装饰艺术工作室、纺织工厂和平面艺术产业所渴求的人才。高等工业教育委员会出版了一本杂志《工作》（Trabajo），其中记载了各类学生的设计。这本刊物发行渠道甚广，对助力学生成就颇具成效。", "第30章 L439"]
+    note: ""
+
+  - slug: "laborde-decorative-teaching"
+    type: "procedure"
+    title: "拉博德装饰画工作室教学"
+    en: "Laborde decorative studio teaching"
+    sub_type: "design_procedure"
+    sec: "ch30.S05"
+    topic: "ch30-s05-industrial-schools"
+    role: "key_procedure"
+    loc: "第30章 L443"
+    desc: "通过风格化花叶、鸟类和自然母题训练挂毯、窗帘、靠垫和建筑腰线设计，将成套图案用于多种装饰品。"
+    trans: {name_original: "Laborde decorative studio teaching", name_zh: "拉博德装饰画工作室教学", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"参照": "法国装饰艺术教学"}
+    tags: [ch30, procedure]
+    rel:
+      - ["persons/guillermo-laborde.md", "procedure_used_by", "在拉博德的工业学校装饰画工作室中，他让学生设计了挂毯、窗帘、靠垫、建筑装饰腰线和其他装饰物品，这些设计中都运用了一套固定的装饰母题，有点像顶尖法国装饰艺术风格的设计师运用的装饰图案。例如，在保罗·波雷特（Paul Poiret）的马丁学校（École Martine）的设计中，拉博德的学生们采用了风格化的花朵、叶子、鸟类和其他自然形式的一系列图案。", "第30章 L443"]
+    note: ""
+
+  - slug: "universidad-trabajo-uruguay"
+    type: "institution"
+    title: "乌拉圭工作大学"
+    en: "Universidad del Trabajo"
+    sub_type: "organization"
+    sec: "ch30.S05"
+    topic: "ch30-s05-industrial-schools"
+    role: "key_institution"
+    loc: "第30章 L445"
+    desc: "1942年成立，将机械、建筑、海军工程与装饰、图形、夜课及技术博物馆纳入扩展的工业教育体系。"
+    trans: {name_original: "Universidad del Trabajo", name_zh: "乌拉圭工作大学", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"成立": "1942"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/jose-f-arias.md", "introduced_by", "1928年的国家工业展览会（Exposición de las Industrias Nacionales）和1931年的乌拉圭周（Semana Uruguaya）使国家工业得到了推广。随着工业艺术课程在全国的成功普及，政府在1942年成立了新的机构——工作大学（Universidad del Trabajo）。何塞·F.阿里亚斯博士（José F. Arias，生卒不详）是该大学成立的主要推手，早在1925年他就提出过要建立这样一所大学。阿里亚斯是一位政府官员，一直试图提高技术教育的声望，反对轻视工业学校的倾向。该大学巩固和扩大了早期的工业教育计划，并制定了从机械、建筑到海军工程，以及装饰艺术、平面设计、工人晚间课程等方面的课程。技术博物馆的建设也包含在内。", "第30章 L445"]
+    note: ""
+
+  - slug: "jose-f-arias"
+    type: "person"
+    title: "何塞·F.阿里亚斯"
+    en: "José F. Arias"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-industrial-schools"
+    role: "key_person"
+    loc: "第30章 L445"
+    desc: "早在1925年提出工作大学的政府官员，致力提升技术教育声望，是1942年建校的主要推手。"
+    trans: {name_original: "José F. Arias", name_zh: "何塞·F.阿里亚斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"提议": "1925"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/universidad-trabajo-uruguay.md", "introducer_of", "1928年的国家工业展览会（Exposición de las Industrias Nacionales）和1931年的乌拉圭周（Semana Uruguaya）使国家工业得到了推广。随着工业艺术课程在全国的成功普及，政府在1942年成立了新的机构——工作大学（Universidad del Trabajo）。何塞·F.阿里亚斯博士（José F. Arias，生卒不详）是该大学成立的主要推手，早在1925年他就提出过要建立这样一所大学。阿里亚斯是一位政府官员，一直试图提高技术教育的声望，反对轻视工业学校的倾向。该大学巩固和扩大了早期的工业教育计划，并制定了从机械、建筑到海军工程，以及装饰艺术、平面设计、工人晚间课程等方面的课程。技术博物馆的建设也包含在内。", "第30章 L445"]
+    note: ""
+
+  - slug: "uruguay-industrial-art-career-market"
+    type: "term"
+    title: "乌拉圭工业艺术教育的职业市场"
+    en: "Uruguayan industrial-art career market"
+    sub_type: "design_concept"
+    sec: "ch30.S05"
+    topic: "ch30-s05-industry-market"
+    role: "key_term"
+    loc: "第30章 L449"
+    desc: "国内耐用品和运输工业较弱，使1920—1930年代毕业生更多在家具、铁艺、彩窗及建筑装饰中谋职。"
+    trans: {name_original: "Uruguayan industrial-art career market", name_zh: "乌拉圭工业艺术教育的职业市场", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"主要需求": "舒适住宅与建筑配套"}
+    tags: [ch30, term]
+    note: ""
+
+  - slug: "muebleria-caviglia"
+    type: "institution"
+    title: "卡维利亚家具公司"
+    en: "Mueblería Caviglia"
+    sub_type: "organization"
+    sec: "ch30.S05"
+    topic: "ch30-s05-industry-market"
+    role: "key_institution"
+    loc: "第30章 L451"
+    desc: "意大利移民创办，从木工定制扩展到总体环境，提供雕塑、挂毯、地毯、照明及商业空间设计。"
+    trans: {name_original: "Mueblería Caviglia", name_zh: "卡维利亚家具公司", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"客户": "私人住宅、俱乐部、商店、酒店"}
+    tags: [ch30, institution]
+    note: "名称在L449–L451图版断点分开，未拼接关系证据。"
+
+  - slug: "giorello-cordano"
+    type: "institution"
+    title: "吉奥瑞里奥与珂丹诺家具公司"
+    en: "Giorello y Cordano"
+    sub_type: "organization"
+    sec: "ch30.S05"
+    topic: "ch30-s05-industry-market"
+    role: "key_institution"
+    loc: "第30章 L451"
+    desc: "意大利移民创立的乌拉圭领军家具企业，保持欧洲木工传统的高工艺标准。"
+    trans: {name_original: "Giorello y Cordano", name_zh: "吉奥瑞里奥与珂丹诺家具公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, institution]
+    note: ""
+
+  - slug: "jose-borro"
+    type: "person"
+    title: "何塞·博罗"
+    en: "José Borro"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-advertising"
+    role: "key_person"
+    loc: "第30章 L459"
+    desc: "为自有烟草企业设计标志、广告和海报的乌拉圭经营者。"
+    trans: {name_original: "José Borro", name_zh: "何塞·博罗", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    note: ""
+
+  - slug: "vicente-acarino"
+    type: "person"
+    title: "维森特·阿卡里诺"
+    en: "Vicente Acarino"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-advertising"
+    role: "key_person"
+    loc: "第30章 L459"
+    desc: "1920年代末广告公司创始人，劝潜在客户接纳广告以摆脱保守商业态度。"
+    trans: {name_original: "Vicente Acarino", name_zh: "维森特·阿卡里诺", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    note: ""
+
+  - slug: "beretta-baco-poster"
+    type: "work"
+    title: "贝雷塔巴可葡萄酒海报"
+    en: "Baco wine poster"
+    sub_type: "design_work"
+    sec: "ch30.S05"
+    topic: "ch30-s05-advertising"
+    role: "key_work"
+    loc: "第30章 L459"
+    desc: "贝雷塔在乌拉圭商业宣传中为葡萄酒设计的海报。"
+    trans: {name_original: "Baco wine poster", name_zh: "贝雷塔巴可葡萄酒海报", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"商品": "Baco"}
+    tags: [ch30, work]
+    rel:
+      - ["persons/milo-beretta.md", "created_by", "国外市场营销理论知名度高，乌拉圭企业家纷纷加以采用。广告会定期在城市的报纸和杂志上发布，海报也被广泛用于宣传。当时的一位海报艺术家，画家米洛·贝雷塔（Milo Beretta, 1881—1935）便曾用广告宣传过巴可葡萄酒（Baco）。烟草商何塞·博罗（José Borro，生卒不详）则为自己的企业设计了标志、广告和海报。维森特·阿卡里诺（Vicente Acarino，生卒不详）是20世纪20年代末广告公司的创始人，他告诉潜在客户，如果要显得不那么拒绝封建古板的话，就要敞开心怀去接纳广告。", "第30章 L459"]
+    note: ""
+
+  - slug: "anales-mundanos"
+    type: "publication"
+    title: "《世界年鉴》"
+    en: "Anales Mundanos"
+    sub_type: "publication"
+    sec: "ch30.S05"
+    topic: "ch30-s05-magazines"
+    role: "key_publication"
+    loc: "第30章 L463"
+    desc: "1916年面向乌拉圭富裕阶层创刊，简称年鉴，涵盖社会、艺术、文学与体育，图形品质突出。"
+    trans: {name_original: "Anales Mundanos", name_zh: "世界年鉴", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1916", "简称": "Anales"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/carlos-alberto-castellanos.md", "associated_person", "拉丁美洲最古老的插画周刊之一《面孔和面具》，于1890年在蒙得维的亚发刊，1898年移到了布宜诺斯艾利斯。1916年，一本瞄准乌拉圭富裕阶层的杂志《世界年鉴》（Anales Mundanos）创刊。它也被简称为《年鉴》（Anales），涉及内容涵盖社会生活、艺术、文学和体育运动等各方面。杂志的图形质量非常出色，其编辑工作也吸引了诸如卡洛斯·阿尔贝托·卡斯特拉诺斯（Carlos Alberto Castellanos, 1881—1945）这类艺术家加盟。卡斯特拉诺斯是一位现代主义画家，他坚持用法国风格的装饰和字体为杂志设计标志。", "第30章 L463"]
+    note: ""
+
+  - slug: "carlos-alberto-castellanos"
+    type: "person"
+    title: "卡洛斯·阿尔贝托·卡斯特拉诺斯"
+    en: "Carlos Alberto Castellanos"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-magazines"
+    role: "key_person"
+    loc: "第30章 L463"
+    desc: "参与世界年鉴编辑工作的现代主义画家，以法国式装饰和文字设计杂志标志。"
+    trans: {name_original: "Carlos Alberto Castellanos", name_zh: "卡洛斯·阿尔贝托·卡斯特拉诺斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1881–1945"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/anales-mundanos.md", "contributor_to", "拉丁美洲最古老的插画周刊之一《面孔和面具》，于1890年在蒙得维的亚发刊，1898年移到了布宜诺斯艾利斯。1916年，一本瞄准乌拉圭富裕阶层的杂志《世界年鉴》（Anales Mundanos）创刊。它也被简称为《年鉴》（Anales），涉及内容涵盖社会生活、艺术、文学和体育运动等各方面。杂志的图形质量非常出色，其编辑工作也吸引了诸如卡洛斯·阿尔贝托·卡斯特拉诺斯（Carlos Alberto Castellanos, 1881—1945）这类艺术家加盟。卡斯特拉诺斯是一位现代主义画家，他坚持用法国风格的装饰和字体为杂志设计标志。", "第30章 L463"]
+    note: ""
+
+  - slug: "mundo-uruguay"
+    type: "publication"
+    title: "《乌拉圭世界》"
+    en: "Mundo Uruguay"
+    sub_type: "publication"
+    sec: "ch30.S05"
+    topic: "ch30-s05-magazines"
+    role: "key_publication"
+    loc: "第30章 L465"
+    desc: "1919年出现、由卡普若广告公司出版的摄影画报，模仿阿根廷世界，并以照片、现代女性与汽车等构建现代生活图像。"
+    trans: {name_original: "Mundo Uruguay", name_zh: "乌拉圭世界", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创刊": "1919"}
+    tags: [ch30, publication]
+    rel:
+      - ["institutions/capurro-advertising.md", "published_by", "1919年，《乌拉圭世界》（Mundo Uruguay）紧随着《年鉴》发布。密切模仿布宜诺斯艾利斯的《阿根廷的世界》（Mundo Argentino），《乌拉圭世界》在20世纪20年代成为乌拉圭领军插画杂志，以摄影而不是插图为特色。由卡普若（Capurro）广告公司出版的《乌拉圭世界》聘请了一些蒙得维的亚的顶尖摄影师，如安瑟莫·卡伯恩（Anselmo Carbone，生卒不详）、奥拉西奥（Horacio，生卒不详）和阿尔弗雷多·坎托（Alfredo Canto，生卒不详）等。通常，杂志会用特写照片做封面，但艺术家们进行的此类设计实在太多了。有时，视觉效果太像《星期六晚邮报》（Saturday Evening Post），特别是诺曼·洛克威尔（Norman Rockwell）或詹姆斯·莱恩德克（James Leyendecker）设计的封面，但其他封面则以法国时尚画报为蓝本，以不那么直接的方式进行借鉴模仿。与海外同行一样，《乌拉圭世界》展现了现代生活的图像，包括汽车、短发女性、最新巴黎时装以及被过度漫画化的黑人舞者。", "第30章 L465"]
+    note: ""
+
+  - slug: "capurro-advertising"
+    type: "institution"
+    title: "卡普若广告公司"
+    en: "Capurro"
+    sub_type: "organization"
+    sec: "ch30.S05"
+    topic: "ch30-s05-magazines"
+    role: "key_institution"
+    loc: "第30章 L465"
+    desc: "出版乌拉圭世界并聘顶尖摄影师的广告企业，连接商业传播与画报市场。"
+    trans: {name_original: "Capurro", name_zh: "卡普若广告公司", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, institution]
+    rel:
+      - ["publications/mundo-uruguay.md", "publisher_of", "1919年，《乌拉圭世界》（Mundo Uruguay）紧随着《年鉴》发布。密切模仿布宜诺斯艾利斯的《阿根廷的世界》（Mundo Argentino），《乌拉圭世界》在20世纪20年代成为乌拉圭领军插画杂志，以摄影而不是插图为特色。由卡普若（Capurro）广告公司出版的《乌拉圭世界》聘请了一些蒙得维的亚的顶尖摄影师，如安瑟莫·卡伯恩（Anselmo Carbone，生卒不详）、奥拉西奥（Horacio，生卒不详）和阿尔弗雷多·坎托（Alfredo Canto，生卒不详）等。通常，杂志会用特写照片做封面，但艺术家们进行的此类设计实在太多了。有时，视觉效果太像《星期六晚邮报》（Saturday Evening Post），特别是诺曼·洛克威尔（Norman Rockwell）或詹姆斯·莱恩德克（James Leyendecker）设计的封面，但其他封面则以法国时尚画报为蓝本，以不那么直接的方式进行借鉴模仿。与海外同行一样，《乌拉圭世界》展现了现代生活的图像，包括汽车、短发女性、最新巴黎时装以及被过度漫画化的黑人舞者。", "第30章 L465"]
+    note: ""
+
+  - slug: "anselmo-carbone"
+    type: "person"
+    title: "安瑟莫·卡伯恩"
+    en: "Anselmo Carbone"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-magazines"
+    role: "key_person"
+    loc: "第30章 L465"
+    desc: "乌拉圭世界聘用的蒙得维的亚摄影师，参与以照片为核心的现代画报制作。"
+    trans: {name_original: "Anselmo Carbone", name_zh: "安瑟莫·卡伯恩", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/mundo-uruguay.md", "contributor_to", "1919年，《乌拉圭世界》（Mundo Uruguay）紧随着《年鉴》发布。密切模仿布宜诺斯艾利斯的《阿根廷的世界》（Mundo Argentino），《乌拉圭世界》在20世纪20年代成为乌拉圭领军插画杂志，以摄影而不是插图为特色。由卡普若（Capurro）广告公司出版的《乌拉圭世界》聘请了一些蒙得维的亚的顶尖摄影师，如安瑟莫·卡伯恩（Anselmo Carbone，生卒不详）、奥拉西奥（Horacio，生卒不详）和阿尔弗雷多·坎托（Alfredo Canto，生卒不详）等。通常，杂志会用特写照片做封面，但艺术家们进行的此类设计实在太多了。有时，视觉效果太像《星期六晚邮报》（Saturday Evening Post），特别是诺曼·洛克威尔（Norman Rockwell）或詹姆斯·莱恩德克（James Leyendecker）设计的封面，但其他封面则以法国时尚画报为蓝本，以不那么直接的方式进行借鉴模仿。与海外同行一样，《乌拉圭世界》展现了现代生活的图像，包括汽车、短发女性、最新巴黎时装以及被过度漫画化的黑人舞者。", "第30章 L465"]
+    note: ""
+
+  - slug: "horacio-uruguay"
+    type: "person"
+    title: "奥拉西奥（乌拉圭摄影师）"
+    en: "Horacio"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-magazines"
+    role: "key_person"
+    loc: "第30章 L465"
+    desc: "乌拉圭世界聘用的蒙得维的亚摄影师，参与以照片为核心的现代画报制作。"
+    trans: {name_original: "Horacio", name_zh: "奥拉西奥（乌拉圭摄影师）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/mundo-uruguay.md", "contributor_to", "1919年，《乌拉圭世界》（Mundo Uruguay）紧随着《年鉴》发布。密切模仿布宜诺斯艾利斯的《阿根廷的世界》（Mundo Argentino），《乌拉圭世界》在20世纪20年代成为乌拉圭领军插画杂志，以摄影而不是插图为特色。由卡普若（Capurro）广告公司出版的《乌拉圭世界》聘请了一些蒙得维的亚的顶尖摄影师，如安瑟莫·卡伯恩（Anselmo Carbone，生卒不详）、奥拉西奥（Horacio，生卒不详）和阿尔弗雷多·坎托（Alfredo Canto，生卒不详）等。通常，杂志会用特写照片做封面，但艺术家们进行的此类设计实在太多了。有时，视觉效果太像《星期六晚邮报》（Saturday Evening Post），特别是诺曼·洛克威尔（Norman Rockwell）或詹姆斯·莱恩德克（James Leyendecker）设计的封面，但其他封面则以法国时尚画报为蓝本，以不那么直接的方式进行借鉴模仿。与海外同行一样，《乌拉圭世界》展现了现代生活的图像，包括汽车、短发女性、最新巴黎时装以及被过度漫画化的黑人舞者。", "第30章 L465"]
+    note: ""
+
+  - slug: "alfredo-canto"
+    type: "person"
+    title: "阿尔弗雷多·坎托"
+    en: "Alfredo Canto"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-magazines"
+    role: "key_person"
+    loc: "第30章 L465"
+    desc: "乌拉圭世界聘用的蒙得维的亚摄影师，参与以照片为核心的现代画报制作。"
+    trans: {name_original: "Alfredo Canto", name_zh: "阿尔弗雷多·坎托", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/mundo-uruguay.md", "contributor_to", "1919年，《乌拉圭世界》（Mundo Uruguay）紧随着《年鉴》发布。密切模仿布宜诺斯艾利斯的《阿根廷的世界》（Mundo Argentino），《乌拉圭世界》在20世纪20年代成为乌拉圭领军插画杂志，以摄影而不是插图为特色。由卡普若（Capurro）广告公司出版的《乌拉圭世界》聘请了一些蒙得维的亚的顶尖摄影师，如安瑟莫·卡伯恩（Anselmo Carbone，生卒不详）、奥拉西奥（Horacio，生卒不详）和阿尔弗雷多·坎托（Alfredo Canto，生卒不详）等。通常，杂志会用特写照片做封面，但艺术家们进行的此类设计实在太多了。有时，视觉效果太像《星期六晚邮报》（Saturday Evening Post），特别是诺曼·洛克威尔（Norman Rockwell）或詹姆斯·莱恩德克（James Leyendecker）设计的封面，但其他封面则以法国时尚画报为蓝本，以不那么直接的方式进行借鉴模仿。与海外同行一样，《乌拉圭世界》展现了现代生活的图像，包括汽车、短发女性、最新巴黎时装以及被过度漫画化的黑人舞者。", "第30章 L465"]
+    note: ""
+
+  - slug: "alfredo-mario-ferreiro"
+    type: "person"
+    title: "阿尔弗雷多·马里奥·费雷罗"
+    en: "Alfredo Mario Ferreiro"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-literature"
+    role: "key_person"
+    loc: "第30章 L469"
+    desc: "受西班牙ultraísmo影响的乌拉圭诗人，1927年以巴士和燃料气味等现代技术意象写诗。"
+    trans: {name_original: "Alfredo Mario Ferreiro", name_zh: "阿尔弗雷多·马里奥·费雷罗", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch30, person]
+    rel:
+      - ["publications/hombre-comio-autobus.md", "author_of", "乌拉圭文学在文学刊物中占有一定的比重，但其作家在国外前卫运动中的参与度却远低于阿根廷、巴西或智利。被称为“极端主义”（ultraísmo）的西班牙文学运动是影响乌拉圭诗歌的一种力量，它鼓励用诗意的语言进行试验，特别是通过参考现代世界和技术。受运动影响的乌拉圭诗人之一是阿尔弗雷多·马里奥·费雷罗（Alfredo Mario Ferreiro），他于1927年出版了自己的诗集《吃巴士的人：有石脑油气味的诗》（El hombre que secomióunautobús: Poemas con olor a nafta）。由艺术家梅尔基奥·梅登德·马格里诺斯（Melchior Méndez Magariños, 1885—1945）设计的封面——有可能是用麻胶版画制作（linoleum cut）——大概表明了乌拉圭与主流前卫运动的差距（彩图58）。艺术家试图在视觉上突破标题的原初形式，就像诗人对自己的文章一样，但是这种手法比较笨拙，字体缺乏可读性，而封面背景上的漩涡和尖峰也和文本没有呼应，不能构成连贯的装饰设计。乌拉圭主要文学杂志，于1927年至1931年间出版的《羽毛》（La Pluma），在其封面设计中曾尝试将各种复杂的国际出版物平面设计运用于乌拉圭背景中，但也收效甚微。", "第30章 L469"]
+    note: ""
+
+  - slug: "hombre-comio-autobus"
+    type: "publication"
+    title: "《吃巴士的人：有石脑油气味的诗》"
+    en: "El hombre que se comió un autobús: Poemas con olor a nafta"
+    sub_type: "publication"
+    sec: "ch30.S05"
+    topic: "ch30-s05-literature"
+    role: "key_publication"
+    loc: "第30章 L469"
+    desc: "费雷罗1927年诗集，马格里诺斯封面试验文字与装饰，原文批评可读性和图文连贯性不足。"
+    trans: {name_original: "El hombre que se comió un autobús: Poemas con olor a nafta", name_zh: "吃巴士的人：有石脑油气味的诗", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"年份": "1927", "技法": "可能为麻胶版"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/alfredo-mario-ferreiro.md", "authored_by", "乌拉圭文学在文学刊物中占有一定的比重，但其作家在国外前卫运动中的参与度却远低于阿根廷、巴西或智利。被称为“极端主义”（ultraísmo）的西班牙文学运动是影响乌拉圭诗歌的一种力量，它鼓励用诗意的语言进行试验，特别是通过参考现代世界和技术。受运动影响的乌拉圭诗人之一是阿尔弗雷多·马里奥·费雷罗（Alfredo Mario Ferreiro），他于1927年出版了自己的诗集《吃巴士的人：有石脑油气味的诗》（El hombre que secomióunautobús: Poemas con olor a nafta）。由艺术家梅尔基奥·梅登德·马格里诺斯（Melchior Méndez Magariños, 1885—1945）设计的封面——有可能是用麻胶版画制作（linoleum cut）——大概表明了乌拉圭与主流前卫运动的差距（彩图58）。艺术家试图在视觉上突破标题的原初形式，就像诗人对自己的文章一样，但是这种手法比较笨拙，字体缺乏可读性，而封面背景上的漩涡和尖峰也和文本没有呼应，不能构成连贯的装饰设计。乌拉圭主要文学杂志，于1927年至1931年间出版的《羽毛》（La Pluma），在其封面设计中曾尝试将各种复杂的国际出版物平面设计运用于乌拉圭背景中，但也收效甚微。", "第30章 L469"]
+      - ["persons/melchior-mendez-magarinos.md", "created_by", "乌拉圭文学在文学刊物中占有一定的比重，但其作家在国外前卫运动中的参与度却远低于阿根廷、巴西或智利。被称为“极端主义”（ultraísmo）的西班牙文学运动是影响乌拉圭诗歌的一种力量，它鼓励用诗意的语言进行试验，特别是通过参考现代世界和技术。受运动影响的乌拉圭诗人之一是阿尔弗雷多·马里奥·费雷罗（Alfredo Mario Ferreiro），他于1927年出版了自己的诗集《吃巴士的人：有石脑油气味的诗》（El hombre que secomióunautobús: Poemas con olor a nafta）。由艺术家梅尔基奥·梅登德·马格里诺斯（Melchior Méndez Magariños, 1885—1945）设计的封面——有可能是用麻胶版画制作（linoleum cut）——大概表明了乌拉圭与主流前卫运动的差距（彩图58）。艺术家试图在视觉上突破标题的原初形式，就像诗人对自己的文章一样，但是这种手法比较笨拙，字体缺乏可读性，而封面背景上的漩涡和尖峰也和文本没有呼应，不能构成连贯的装饰设计。乌拉圭主要文学杂志，于1927年至1931年间出版的《羽毛》（La Pluma），在其封面设计中曾尝试将各种复杂的国际出版物平面设计运用于乌拉圭背景中，但也收效甚微。", "第30章 L469"]
+    note: ""
+
+  - slug: "melchior-mendez-magarinos"
+    type: "person"
+    title: "梅尔基奥·梅登德·马格里诺斯"
+    en: "Melchior Méndez Magariños"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-literature"
+    role: "key_person"
+    loc: "第30章 L469"
+    desc: "为费雷罗诗集设计实验性封面的艺术家，试以旋涡、尖峰和变形文字对应诗歌创新。"
+    trans: {name_original: "Melchior Méndez Magariños", name_zh: "梅尔基奥·梅登德·马格里诺斯", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"生卒": "1885–1945"}
+    tags: [ch30, person]
+    rel:
+      - ["publications/hombre-comio-autobus.md", "creator_of", "乌拉圭文学在文学刊物中占有一定的比重，但其作家在国外前卫运动中的参与度却远低于阿根廷、巴西或智利。被称为“极端主义”（ultraísmo）的西班牙文学运动是影响乌拉圭诗歌的一种力量，它鼓励用诗意的语言进行试验，特别是通过参考现代世界和技术。受运动影响的乌拉圭诗人之一是阿尔弗雷多·马里奥·费雷罗（Alfredo Mario Ferreiro），他于1927年出版了自己的诗集《吃巴士的人：有石脑油气味的诗》（El hombre que secomióunautobús: Poemas con olor a nafta）。由艺术家梅尔基奥·梅登德·马格里诺斯（Melchior Méndez Magariños, 1885—1945）设计的封面——有可能是用麻胶版画制作（linoleum cut）——大概表明了乌拉圭与主流前卫运动的差距（彩图58）。艺术家试图在视觉上突破标题的原初形式，就像诗人对自己的文章一样，但是这种手法比较笨拙，字体缺乏可读性，而封面背景上的漩涡和尖峰也和文本没有呼应，不能构成连贯的装饰设计。乌拉圭主要文学杂志，于1927年至1931年间出版的《羽毛》（La Pluma），在其封面设计中曾尝试将各种复杂的国际出版物平面设计运用于乌拉圭背景中，但也收效甚微。", "第30章 L469"]
+    note: ""
+
+  - slug: "la-pluma-uruguay"
+    type: "publication"
+    title: "《羽毛》（乌拉圭）"
+    en: "La Pluma"
+    sub_type: "publication"
+    sec: "ch30.S05"
+    topic: "ch30-s05-literature"
+    role: "key_publication"
+    loc: "第30章 L469"
+    desc: "1927—1931年主要文学刊物，尝试将复杂国际图形设计转用于本土背景，原文认为收效有限。"
+    trans: {name_original: "La Pluma", name_zh: "羽毛》（乌拉圭）", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"发行": "1927–1931"}
+    tags: [ch30, publication]
+    note: ""
+
+  - slug: "joaquin-torres-garcia"
+    type: "person"
+    title: "华金·托雷斯-加西亚"
+    en: "Joaquín Torres-García"
+    sub_type: "historical_person"
+    sec: "ch30.S05"
+    topic: "ch30-s05-literature"
+    role: "key_person"
+    loc: "第30章 L471"
+    desc: "有欧洲工作经验的乌拉圭艺术家，1934年返蒙得维的亚，建立构成艺术团体并亲自设计理论书籍、文字与杂志。"
+    trans: {name_original: "Joaquín Torres-García", name_zh: "华金·托雷斯-加西亚", name_original_language: "Spanish", translation_status: "inferred"}
+    fields: {"生卒": "1874–1949", "返乡": "1934"}
+    tags: [ch30, person]
+    rel:
+      - ["institutions/asociacion-arte-constructivo.md", "creator_of", "Carré）的创始人之一，并于1934年回到蒙得维的亚，随后创立了建筑艺术协会（Asociación de Arte Constructivo），该协会出版了许多基于加西亚关于构成主义理论的讲座而整理的书籍。托雷斯-加西亚亲自为这些书进行了设计，其中一些封面采用特色的手写字体和图画，另一些则使用了刚劲的无衬线文字。在为自己的书中文字进行设计时，他没有应用既有的字体，而是动手设计了自己的字体。1944年，托雷斯-加西亚成立了一个工作室，向学生介绍自己的想法，并创办了一本新的构成主义杂志《瑞莫乌多》（Removedor）。", "第30章 L473"]
+      - ["publications/removedor.md", "creator_of", "Carré）的创始人之一，并于1934年回到蒙得维的亚，随后创立了建筑艺术协会（Asociación de Arte Constructivo），该协会出版了许多基于加西亚关于构成主义理论的讲座而整理的书籍。托雷斯-加西亚亲自为这些书进行了设计，其中一些封面采用特色的手写字体和图画，另一些则使用了刚劲的无衬线文字。在为自己的书中文字进行设计时，他没有应用既有的字体，而是动手设计了自己的字体。1944年，托雷斯-加西亚成立了一个工作室，向学生介绍自己的想法，并创办了一本新的构成主义杂志《瑞莫乌多》（Removedor）。", "第30章 L473"]
+    note: ""
+
+  - slug: "asociacion-arte-constructivo"
+    type: "institution"
+    title: "建筑艺术协会"
+    en: "Asociación de Arte Constructivo"
+    sub_type: "organization"
+    sec: "ch30.S05"
+    topic: "ch30-s05-literature"
+    role: "key_institution"
+    loc: "第30章 L473"
+    desc: "托雷斯-加西亚返乡后创立的构成艺术组织，出版基于其讲座的理论著作，由艺术家设计封面和自绘字体。"
+    trans: {name_original: "Asociación de Arte Constructivo", name_zh: "建筑艺术协会", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"语义": "构成艺术，源译建筑艺术"}
+    tags: [ch30, institution]
+    rel:
+      - ["persons/joaquin-torres-garcia.md", "created_by", "Carré）的创始人之一，并于1934年回到蒙得维的亚，随后创立了建筑艺术协会（Asociación de Arte Constructivo），该协会出版了许多基于加西亚关于构成主义理论的讲座而整理的书籍。托雷斯-加西亚亲自为这些书进行了设计，其中一些封面采用特色的手写字体和图画，另一些则使用了刚劲的无衬线文字。在为自己的书中文字进行设计时，他没有应用既有的字体，而是动手设计了自己的字体。1944年，托雷斯-加西亚成立了一个工作室，向学生介绍自己的想法，并创办了一本新的构成主义杂志《瑞莫乌多》（Removedor）。", "第30章 L473"]
+    note: ""
+
+  - slug: "removedor"
+    type: "publication"
+    title: "《瑞莫乌多》"
+    en: "Removedor"
+    sub_type: "publication"
+    sec: "ch30.S05"
+    topic: "ch30-s05-literature"
+    role: "key_publication"
+    loc: "第30章 L473"
+    desc: "托雷斯-加西亚在1944年建立教学工作室时创办的构成主义杂志，延续自绘字体与整体出版设计。"
+    trans: {name_original: "Removedor", name_zh: "瑞莫乌多", name_original_language: "Spanish", translation_status: "confirmed"}
+    fields: {"创办": "1944（源记）"}
+    tags: [ch30, publication]
+    rel:
+      - ["persons/joaquin-torres-garcia.md", "created_by", "Carré）的创始人之一，并于1934年回到蒙得维的亚，随后创立了建筑艺术协会（Asociación de Arte Constructivo），该协会出版了许多基于加西亚关于构成主义理论的讲座而整理的书籍。托雷斯-加西亚亲自为这些书进行了设计，其中一些封面采用特色的手写字体和图画，另一些则使用了刚劲的无衬线文字。在为自己的书中文字进行设计时，他没有应用既有的字体，而是动手设计了自己的字体。1944年，托雷斯-加西亚成立了一个工作室，向学生介绍自己的想法，并创办了一本新的构成主义杂志《瑞莫乌多》（Removedor）。", "第30章 L473"]
+    note: ""

@@ -1,0 +1,660 @@
+  - slug: "edmund-barton"
+    type: "person"
+    title: "埃德蒙·巴顿"
+    en: "Edmund Barton"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-state"
+    role: "key_person"
+    loc: "第31章 L250"
+    desc: "1901年联邦首任总理，推动高院、轨距与社会服务，也推进限制亚洲劳工的白澳政策。"
+    trans: {name_original: "Edmund Barton", name_zh: "埃德蒙·巴顿", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, person]
+    note: ""
+
+  - slug: "alfred-deakin"
+    type: "person"
+    title: "阿尔弗雷德·迪金"
+    en: "Alfred Deakin"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-state"
+    role: "key_person"
+    loc: "第31章 L250"
+    desc: "第二任澳大利亚总理，以货币、独立海军与统计机构等政治立法计划参与现代国家建设。"
+    trans: {name_original: "Alfred Deakin", name_zh: "阿尔弗雷德·迪金", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, person]
+    note: ""
+
+  - slug: "white-australia-policy"
+    type: "term"
+    title: "白澳政策"
+    en: "White Australia policy"
+    sub_type: "design_concept"
+    sec: "ch31.S03"
+    topic: "ch31-s03-state"
+    role: "key_term"
+    loc: "第31章 L250"
+    desc: "以保护本国劳动力为由限制亚洲移民的排他政策，为联邦国家形象和后续旅游文化中的种族化叙事提供背景。"
+    trans: {name_original: "White Australia policy", name_zh: "白澳政策", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"相关法规": "1901移民控制法"}
+    tags: [ch31, term]
+    rel:
+      - ["persons/edmund-barton.md", "introduced_by", "澳大利亚联邦（The Commonwealth of Australia）创立于1901年。当时，澳大利亚第一任总理埃德蒙·巴顿（Edmund Barton）打算成立高等法院，在东部的主要城市之间统一铁路轨距，并提供各类社会服务。同时，他还推进了白澳政策（White Australia policy），限制亚洲工人的流入以保护国家劳动力。因此，1901年的《移民控制法》（Immigration Restriction Act）成为了新联邦议会通过的第一批法案。第二任总理阿尔弗雷德·迪金（Alfred Deakin）开展了一项有助于将澳大利亚塑造成一个现代国家的雄心勃勃的政治和立法计划。迪金的成就包括建立货币，在大英帝国创建第一支独立海军，并成立了政法统计局。", "第31章 L250"]
+    note: ""
+
+  - slug: "immigration-restriction-act-1901"
+    type: "publication"
+    title: "1901年移民控制法"
+    en: "Immigration Restriction Act"
+    sub_type: "publication"
+    sec: "ch31.S03"
+    topic: "ch31-s03-state"
+    role: "key_publication"
+    loc: "第31章 L250"
+    desc: "新联邦议会早期通过的移民限制法规，与白澳政策及劳动力保护叙述相联。"
+    trans: {name_original: "Immigration Restriction Act", name_zh: "1901年移民控制法", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1901"}
+    tags: [ch31, publication]
+    rel:
+      - ["terms/white-australia-policy.md", "operationalizes", "澳大利亚联邦（The Commonwealth of Australia）创立于1901年。当时，澳大利亚第一任总理埃德蒙·巴顿（Edmund Barton）打算成立高等法院，在东部的主要城市之间统一铁路轨距，并提供各类社会服务。同时，他还推进了白澳政策（White Australia policy），限制亚洲工人的流入以保护国家劳动力。因此，1901年的《移民控制法》（Immigration Restriction Act）成为了新联邦议会通过的第一批法案。第二任总理阿尔弗雷德·迪金（Alfred Deakin）开展了一项有助于将澳大利亚塑造成一个现代国家的雄心勃勃的政治和立法计划。迪金的成就包括建立货币，在大英帝国创建第一支独立海军，并成立了政法统计局。", "第31章 L250"]
+    note: ""
+
+  - slug: "anzac-national-identity"
+    type: "term"
+    title: "安扎克国家精神"
+    en: "ANZAC identity"
+    sub_type: "design_concept"
+    sec: "ch31.S03"
+    topic: "ch31-s03-state"
+    role: "key_term"
+    loc: "第31章 L252"
+    desc: "澳新军团士兵被赋予智慧与开拓精神的民族形象，随后digger称呼也用于具有相同品质的平民。"
+    trans: {name_original: "ANZAC identity", name_zh: "安扎克国家精神", name_original_language: "English", translation_status: "inferred"}
+    fields: {"全称": "Australia and New Zealand Army Corps"}
+    tags: [ch31, term]
+    note: "原文将Army Corps误写为安扎克级护卫舰，按英文全称与士兵语境记录军团及其文化身份，不建舰船。"
+
+  - slug: "australian-aborigines-league"
+    type: "institution"
+    title: "澳大利亚原住民联盟"
+    en: "Australian Aborigines' League"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-state"
+    role: "key_institution"
+    loc: "第31章 L256"
+    desc: "两战间尝试纠正原住民歧视、剥夺教育就业与住所权利的人权组织。"
+    trans: {name_original: "Australian Aborigines' League", name_zh: "澳大利亚原住民联盟", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1932（源记）"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "aborigines-progressive-association"
+    type: "institution"
+    title: "原住民进步协会"
+    en: "Aborigines Progressive Association"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-state"
+    role: "key_institution"
+    loc: "第31章 L256"
+    desc: "两战间尝试纠正原住民歧视、剥夺教育就业与住所权利的人权组织。"
+    trans: {name_original: "Aborigines Progressive Association", name_zh: "原住民进步协会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1937"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "associated-chambers-manufacturers-australia"
+    type: "institution"
+    title: "澳大利亚制造商联合商会"
+    en: "Associated Chambers of Manufacturers of Australia"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-industrial-promotion"
+    role: "key_institution"
+    loc: "第31章 L260"
+    desc: "汇集殖民时期独立制造商，借联合市场和制造商杂志推进联邦工业文化。"
+    trans: {name_original: "Associated Chambers of Manufacturers of Australia", name_zh: "澳大利亚制造商联合商会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"会刊发行": "1910–1925"}
+    tags: [ch31, institution]
+    rel:
+      - ["publications/manufacturers-journal-australia.md", "publisher_of", "在联邦时期，澳大利亚主要出口羊毛和金属，进口日常用品。澳大利亚制造商联合商会（Associated Chambers of Manufacturers of Australia）汇集了殖民时期创建的独立制造商，并于1910年至1925年间出版《制造商杂志》（Manufacturer's Journal），来推进工业文化。澳大利亚六个殖民地联盟创建了一个新的国家市场，给工业化带来了强烈的推动。到1918年，澳大利亚人口从1901年的380万迅速增长超过500万。", "第31章 L260"]
+    note: ""
+
+  - slug: "manufacturers-journal-australia"
+    type: "publication"
+    title: "《制造商杂志》（澳大利亚）"
+    en: "Manufacturer's Journal"
+    sub_type: "publication"
+    sec: "ch31.S03"
+    topic: "ch31-s03-industrial-promotion"
+    role: "key_publication"
+    loc: "第31章 L260"
+    desc: "1910—1925年制造商联合商会刊物，推广本地工业文化。"
+    trans: {name_original: "Manufacturer's Journal", name_zh: "制造商杂志》（澳大利亚）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"发行": "1910–1925"}
+    tags: [ch31, publication]
+    rel:
+      - ["institutions/associated-chambers-manufacturers-australia.md", "published_by", "在联邦时期，澳大利亚主要出口羊毛和金属，进口日常用品。澳大利亚制造商联合商会（Associated Chambers of Manufacturers of Australia）汇集了殖民时期创建的独立制造商，并于1910年至1925年间出版《制造商杂志》（Manufacturer's Journal），来推进工业文化。澳大利亚六个殖民地联盟创建了一个新的国家市场，给工业化带来了强烈的推动。到1918年，澳大利亚人口从1901年的380万迅速增长超过500万。", "第31章 L260"]
+    note: ""
+
+  - slug: "bureau-commerce-industry-australia"
+    type: "institution"
+    title: "澳大利亚工商局"
+    en: "Bureau of Commerce and Industry"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-industrial-promotion"
+    role: "key_institution"
+    loc: "第31章 L262"
+    desc: "休斯1918年建立，意图让澳大利亚工业服务本地及邻近市场，1923年被裁撤。"
+    trans: {name_original: "Bureau of Commerce and Industry", name_zh: "澳大利亚工商局", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1918", "裁撤": "1923"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/william-hughes.md", "created_by", "1918 年，总理威廉·休斯（William Hughes）建立了工商局（Bureau of Commerce and Industry），期待将英国当作中央工厂，而澳大利亚作为一个分支机构。其实他的想法是使澳大利亚工业既可以为当地市场，也可以为邻国和殖民地市场供应货物。伴随着这种推动力而来的是1924年澳大利亚制造优先联盟（Australian Made Preference League，简称AMPL）的成立，其目的便在于促进本土的产品制造及发展进口替代品。20世纪20年代中期，联盟创造了白色大火车（Great White Train），这是一个在火车里举办的展览，借以促进此类产品的消费。在1925年和1926年，火车在新南威尔士进行了两次长途跋涉，并停靠了不少小城镇，为当地居民提供了参观展品并聆听演讲的机会。高关税的倡导者大都是AMPL的成员，借助其会刊《澳大利亚制造商》（Australasian Manufacturer）表明了自己强烈支持小型企业的态度。他们支持工业化发展，以替代进口产品，同时通过高关税政策削弱国外企业的竞争力，以保证本土公司的发展。", "第31章 L262"]
+    note: "L264把1923年继任政府写为迪金，政权顺序有疑点，未建立裁撤者的确定个人关系。"
+
+  - slug: "william-hughes"
+    type: "person"
+    title: "威廉·休斯"
+    en: "William Hughes"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-industrial-promotion"
+    role: "key_person"
+    loc: "第31章 L262"
+    desc: "1918年建立工商局、推动本土工业面向国内及邻近市场的澳大利亚总理。"
+    trans: {name_original: "William Hughes", name_zh: "威廉·休斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/bureau-commerce-industry-australia.md", "creator_of", "1918 年，总理威廉·休斯（William Hughes）建立了工商局（Bureau of Commerce and Industry），期待将英国当作中央工厂，而澳大利亚作为一个分支机构。其实他的想法是使澳大利亚工业既可以为当地市场，也可以为邻国和殖民地市场供应货物。伴随着这种推动力而来的是1924年澳大利亚制造优先联盟（Australian Made Preference League，简称AMPL）的成立，其目的便在于促进本土的产品制造及发展进口替代品。20世纪20年代中期，联盟创造了白色大火车（Great White Train），这是一个在火车里举办的展览，借以促进此类产品的消费。在1925年和1926年，火车在新南威尔士进行了两次长途跋涉，并停靠了不少小城镇，为当地居民提供了参观展品并聆听演讲的机会。高关税的倡导者大都是AMPL的成员，借助其会刊《澳大利亚制造商》（Australasian Manufacturer）表明了自己强烈支持小型企业的态度。他们支持工业化发展，以替代进口产品，同时通过高关税政策削弱国外企业的竞争力，以保证本土公司的发展。", "第31章 L262"]
+    note: ""
+
+  - slug: "australian-made-preference-league"
+    type: "institution"
+    title: "澳大利亚制造优先联盟"
+    en: "Australian Made Preference League"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-industrial-promotion"
+    role: "key_institution"
+    loc: "第31章 L262"
+    desc: "1924年成立，以高关税、国产优先和小企业立场推广进口替代，组织白色大火车巡展。"
+    trans: {name_original: "Australian Made Preference League", name_zh: "澳大利亚制造优先联盟", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1924", "缩写": "AMPL"}
+    tags: [ch31, institution]
+    rel:
+      - ["events/great-white-train.md", "introducer_of", "1918 年，总理威廉·休斯（William Hughes）建立了工商局（Bureau of Commerce and Industry），期待将英国当作中央工厂，而澳大利亚作为一个分支机构。其实他的想法是使澳大利亚工业既可以为当地市场，也可以为邻国和殖民地市场供应货物。伴随着这种推动力而来的是1924年澳大利亚制造优先联盟（Australian Made Preference League，简称AMPL）的成立，其目的便在于促进本土的产品制造及发展进口替代品。20世纪20年代中期，联盟创造了白色大火车（Great White Train），这是一个在火车里举办的展览，借以促进此类产品的消费。在1925年和1926年，火车在新南威尔士进行了两次长途跋涉，并停靠了不少小城镇，为当地居民提供了参观展品并聆听演讲的机会。高关税的倡导者大都是AMPL的成员，借助其会刊《澳大利亚制造商》（Australasian Manufacturer）表明了自己强烈支持小型企业的态度。他们支持工业化发展，以替代进口产品，同时通过高关税政策削弱国外企业的竞争力，以保证本土公司的发展。", "第31章 L262"]
+    note: ""
+
+  - slug: "great-white-train"
+    type: "event"
+    title: "白色大火车巡回展"
+    en: "Great White Train"
+    sub_type: "historical_event"
+    sec: "ch31.S03"
+    topic: "ch31-s03-industrial-promotion"
+    role: "key_event"
+    loc: "第31章 L262"
+    desc: "1925、1926年两次巡行新南威尔士小镇的车厢展览，展示国产品并安排演讲，促进本土消费。"
+    trans: {name_original: "Great White Train", name_zh: "白色大火车巡回展", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"巡展": "1925、1926"}
+    tags: [ch31, event]
+    rel:
+      - ["institutions/australian-made-preference-league.md", "introduced_by", "1918 年，总理威廉·休斯（William Hughes）建立了工商局（Bureau of Commerce and Industry），期待将英国当作中央工厂，而澳大利亚作为一个分支机构。其实他的想法是使澳大利亚工业既可以为当地市场，也可以为邻国和殖民地市场供应货物。伴随着这种推动力而来的是1924年澳大利亚制造优先联盟（Australian Made Preference League，简称AMPL）的成立，其目的便在于促进本土的产品制造及发展进口替代品。20世纪20年代中期，联盟创造了白色大火车（Great White Train），这是一个在火车里举办的展览，借以促进此类产品的消费。在1925年和1926年，火车在新南威尔士进行了两次长途跋涉，并停靠了不少小城镇，为当地居民提供了参观展品并聆听演讲的机会。高关税的倡导者大都是AMPL的成员，借助其会刊《澳大利亚制造商》（Australasian Manufacturer）表明了自己强烈支持小型企业的态度。他们支持工业化发展，以替代进口产品，同时通过高关税政策削弱国外企业的竞争力，以保证本土公司的发展。", "第31章 L262"]
+    note: ""
+
+  - slug: "csir-australia"
+    type: "institution"
+    title: "澳大利亚科学与工业研究理事会"
+    en: "Council of Scientific and Industrial Research"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-industrial-promotion"
+    role: "key_institution"
+    loc: "第31章 L264"
+    desc: "1926年布鲁斯与佩奇政府成立，最初面向农村农业生产，为国家科研工业联系提供机构框架。"
+    trans: {name_original: "Council of Scientific and Industrial Research", name_zh: "澳大利亚科学与工业研究理事会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1926"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "electricity-meter-manufacturing"
+    type: "institution"
+    title: "电力仪表制造公司"
+    en: "Electricity Meter Manufacturing Company"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-electrification"
+    role: "key_institution"
+    loc: "第31章 L266"
+    desc: "1928年后实现较大冰箱产量的澳大利亚企业，区别多数只为进口机芯制作外壳的厂商。"
+    trans: {name_original: "Electricity Meter Manufacturing Company", name_zh: "电力仪表制造公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"产品": "冰箱"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "william-queale"
+    type: "person"
+    title: "威廉·奎勒"
+    en: "William Queale"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-electrification"
+    role: "key_person"
+    loc: "第31章 L266"
+    desc: "1934年获得开尔文冰箱生产销售权并投产的澳大利亚经营者，参与本地冰箱制造。"
+    trans: {name_original: "William Queale", name_zh: "威廉·奎勒", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"授权": "1934"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/kelvinator-australia.md", "associated_institution", "在第一次世界大战之后的几年里，家用电器还未普及。虽然澳大利亚的电气化开始得很早，但电力供应不稳定且价格昂贵，电器成本也高。这种情况直到1925年才发生了转变，电器的使用率逐渐提高。然而，正如科林·福斯特（Colin Forster）所指出的，诸如地板抛光机、电吹风、风扇、洗碗机、洗衣机等电器的生产数量并没有明显的增长。在20世纪20年代末，为与1912年开始从美国进口的冰箱竞争，澳大利亚的冰箱制造商才开始小批量地进行冰箱生产。澳大利亚唯一一家能生产大量冰箱的公司是电力仪表制造公司（Electricity Meter Manufacturing Company），1928年该公司取得了可观的产量，并在接下来的一年内增长了3倍。然而，大多数企业仅限于为进口的电气设备机芯制造外壳。不过，1934年，威廉·奎勒（William Queale）获得了开尔文电冰箱（Kelvinator electric refrigerator）的生产和销售权，并于同年投产。与此同时，奎勒将自己的原公司改名，并向开尔文澳大利亚有限公司（Kelvinator Australia Ltd.）出售了不少工程物资。", "第31章 L266"]
+    note: ""
+
+  - slug: "kelvinator-australia"
+    type: "institution"
+    title: "开尔文澳大利亚公司"
+    en: "Kelvinator Australia Ltd"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-electrification"
+    role: "key_institution"
+    loc: "第31章 L266"
+    desc: "1934年授权生产背景下的澳大利亚冰箱企业，承接本地工程物资和制造业务。"
+    trans: {name_original: "Kelvinator Australia Ltd", name_zh: "开尔文澳大利亚公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"产品": "电冰箱"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/william-queale.md", "associated_person", "在第一次世界大战之后的几年里，家用电器还未普及。虽然澳大利亚的电气化开始得很早，但电力供应不稳定且价格昂贵，电器成本也高。这种情况直到1925年才发生了转变，电器的使用率逐渐提高。然而，正如科林·福斯特（Colin Forster）所指出的，诸如地板抛光机、电吹风、风扇、洗碗机、洗衣机等电器的生产数量并没有明显的增长。在20世纪20年代末，为与1912年开始从美国进口的冰箱竞争，澳大利亚的冰箱制造商才开始小批量地进行冰箱生产。澳大利亚唯一一家能生产大量冰箱的公司是电力仪表制造公司（Electricity Meter Manufacturing Company），1928年该公司取得了可观的产量，并在接下来的一年内增长了3倍。然而，大多数企业仅限于为进口的电气设备机芯制造外壳。不过，1934年，威廉·奎勒（William Queale）获得了开尔文电冰箱（Kelvinator electric refrigerator）的生产和销售权，并于同年投产。与此同时，奎勒将自己的原公司改名，并向开尔文澳大利亚有限公司（Kelvinator Australia Ltd.）出售了不少工程物资。", "第31章 L266"]
+    note: ""
+
+  - slug: "hecla-electric"
+    type: "institution"
+    title: "赫克拉电气公司"
+    en: "Hecla Electric Pty Ltd"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-electrification"
+    role: "key_institution"
+    loc: "第31章 L268"
+    desc: "墨尔本电热与烹饪设备厂，制造壶、散热器、脚炉、煎锅、咖啡设备及商业加热设备，1930年通用控股后仍保留本地管理与品牌。"
+    trans: {name_original: "Hecla Electric Pty Ltd", name_zh: "赫克拉电气公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"控股变化": "1930", "战时": "海军烤箱、金属盒、飞机零件"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/cw-marriott.md", "created_by", "该公司的创始人名叫马里奥特（C.W.", "第31章 L270"]
+      - ["institutions/general-electric.md", "associated_institution", "Marriott，生卒不详），他是一位金属加工工人，曾于1899年设计制造了澳大利亚第一个碳丝散热器。经过广泛的实验，马里奥特于1916年开始使用新的镍铬加热元件来制造一系列的加热器。3年后，他将加热器的品牌命名为赫克拉（Hecla），源自1919年爆发的冰岛赫克拉火山。对于马里奥特而言，赫克拉将电和热联系在一起，这也成为了其产品的两大亮点。到1924年年底，他在澳大利亚各地共销售了8万多台电加热器，并最终将其市场扩大到新西兰、南非和南太平洋。1930年，美国通用电气公司（General Electric）获得了对该公司的控股权益，不过，赫克拉还是保留了对其本地公司的管理权和标识。在第二次世界大战期间，赫克拉是军需用品如钢铝盒、海军船用烤箱和飞机零件的主要生产商。", "第31章 L272"]
+    note: ""
+
+  - slug: "cw-marriott"
+    type: "person"
+    title: "C.W.马里奥特"
+    en: "C. W. Marriott"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-electrification"
+    role: "key_person"
+    loc: "第31章 L272"
+    desc: "金属工人出身的赫克拉创办者，从1899年碳丝散热器实验转向1916年镍铬元件，并以火山名称连接电与热。"
+    trans: {name_original: "C. W. Marriott", name_zh: "C.W.马里奥特", name_original_language: "English", translation_status: "inferred"}
+    fields: {"生卒": "不详", "品牌Hecla": "1919"}
+    tags: [ch31, person]
+    rel:
+      - ["works/hecla-nichrome-heater.md", "creator_of", "Marriott，生卒不详），他是一位金属加工工人，曾于1899年设计制造了澳大利亚第一个碳丝散热器。经过广泛的实验，马里奥特于1916年开始使用新的镍铬加热元件来制造一系列的加热器。3年后，他将加热器的品牌命名为赫克拉（Hecla），源自1919年爆发的冰岛赫克拉火山。对于马里奥特而言，赫克拉将电和热联系在一起，这也成为了其产品的两大亮点。到1924年年底，他在澳大利亚各地共销售了8万多台电加热器，并最终将其市场扩大到新西兰、南非和南太平洋。1930年，美国通用电气公司（General Electric）获得了对该公司的控股权益，不过，赫克拉还是保留了对其本地公司的管理权和标识。在第二次世界大战期间，赫克拉是军需用品如钢铝盒、海军船用烤箱和飞机零件的主要生产商。", "第31章 L272"]
+    note: "姓名首字母在L270、姓氏在L272断开；未拼接关系引文。"
+
+  - slug: "hecla-nichrome-heater"
+    type: "work"
+    title: "赫克拉镍铬电热器系列"
+    en: "Hecla nichrome heaters"
+    sub_type: "design_work"
+    sec: "ch31.S03"
+    topic: "ch31-s03-electrification"
+    role: "key_work"
+    loc: "第31章 L272"
+    desc: "1916年开始采用镍铬发热元件，1919年以Hecla命名，1924年底原文称售逾8万台并扩展海外市场。"
+    trans: {name_original: "Hecla nichrome heaters", name_zh: "赫克拉镍铬电热器系列", name_original_language: "English", translation_status: "inferred"}
+    fields: {"材料": "镍铬发热元件"}
+    tags: [ch31, work]
+    rel:
+      - ["persons/cw-marriott.md", "created_by", "Marriott，生卒不详），他是一位金属加工工人，曾于1899年设计制造了澳大利亚第一个碳丝散热器。经过广泛的实验，马里奥特于1916年开始使用新的镍铬加热元件来制造一系列的加热器。3年后，他将加热器的品牌命名为赫克拉（Hecla），源自1919年爆发的冰岛赫克拉火山。对于马里奥特而言，赫克拉将电和热联系在一起，这也成为了其产品的两大亮点。到1924年年底，他在澳大利亚各地共销售了8万多台电加热器，并最终将其市场扩大到新西兰、南非和南太平洋。1930年，美国通用电气公司（General Electric）获得了对该公司的控股权益，不过，赫克拉还是保留了对其本地公司的管理权和标识。在第二次世界大战期间，赫克拉是军需用品如钢铝盒、海军船用烤箱和飞机零件的主要生产商。", "第31章 L272"]
+    note: ""
+
+  - slug: "alex-n-cooke"
+    type: "institution"
+    title: "亚历克斯库克公司"
+    en: "Alex N. Cooke and Co. Pty Ltd"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-electrification"
+    role: "key_institution"
+    loc: "第31章 L274"
+    desc: "1918年成立的电熨斗制造商，后受国外竞争压低产量。"
+    trans: {name_original: "Alex N. Cooke and Co. Pty Ltd", name_zh: "亚历克斯库克公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "australian-general-electric"
+    type: "institution"
+    title: "澳洲通用电气公司"
+    en: "Australian General Electric Co."
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-electrification"
+    role: "key_institution"
+    loc: "第31章 L274"
+    desc: "制造美国Hotpoint电熨斗等电器，也参与本地灯泡生产合作。"
+    trans: {name_original: "Australian General Electric Co.", name_zh: "澳洲通用电气公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "rotarex-australia"
+    type: "institution"
+    title: "罗达莱克斯公司"
+    en: "Rotarex"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-electrification"
+    role: "key_institution"
+    loc: "第31章 L274"
+    desc: "1920年代初在澳大利亚制造真空吸尘器的企业。"
+    trans: {name_original: "Rotarex", name_zh: "罗达莱克斯公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "rh-mytton"
+    type: "institution"
+    title: "米顿公司"
+    en: "R. H. Mytton & Co."
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-electrification"
+    role: "key_institution"
+    loc: "第31章 L274"
+    desc: "1934年起销售可自由组合的标准化厨房单元，以多布局展厅推广模块化空间适配。"
+    trans: {name_original: "R. H. Mytton & Co.", name_zh: "米顿公司", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "sunshine-kitchen-units"
+    type: "work"
+    title: "阳光标准厨房单元"
+    en: "Sunshine Units"
+    sub_type: "design_work"
+    sec: "ch31.S03"
+    topic: "ch31-s03-electrification"
+    role: "key_work"
+    loc: "第31章 L274"
+    desc: "1934年米顿推出的模块化厨房设备，以标准部件适配不同房间格局，客户可选组合，展厅提供多种配置。"
+    trans: {name_original: "Sunshine Units", name_zh: "阳光标准厨房单元", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"年份": "1934", "机制": "标准模块、灵活组合"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/rh-mytton.md", "created_by", "亚历克斯库克控股有限公司（Alex N. Cooke and Co. Pty Ltd）是著名的电熨斗生产商。该公司成立于1918年，尽管国外企业带来的竞争在几年后大幅减少了其产量。亚历克斯库克的主要竞争对手是澳洲通用电气公司（Australian General Electric Co.），该公司生产了从美国引进的“热点”电熨斗（Hotpoint iron）。像罗达莱克斯（Rotarex）这样的公司在20世纪20年代初就开始制造真空吸尘器，到1927年，吸尘器的价格大幅下滑。到1934年，米顿公司（R.H. Mytton & Co.）开始营销一系列名为“阳光单位”（Sunshine Units）的标准化厨房设备，将其设计为模块化元素以适应任何格局的房间。米顿在广告中说道，为了解决那些设计不良的设备所引发的无法适应厨房空间等问题，这些设备可以根据客户的选择灵活安排布局。在该公司于墨尔本的展厅中，这些厨房单元以各种组合方式得到了呈现，充分显示了公司老练的市场营销手法。", "第31章 L274"]
+    note: ""
+
+  - slug: "lpr-bean"
+    type: "institution"
+    title: "宾公司"
+    en: "L. P. R. Bean"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-electrification"
+    role: "key_institution"
+    loc: "第31章 L276"
+    desc: "悉尼电信设备制造商，1926年已生产电话接口及电缆箱，处在大多数电话设备依赖进口的产业中。"
+    trans: {name_original: "L. P. R. Bean", name_zh: "宾公司", name_original_language: "English", translation_status: "inferred"}
+    fields: {"产品": "电信接口、线缆箱"}
+    tags: [ch31, institution]
+    note: "L276称19世纪30年代电器普及有世纪误写，未据此产生1830年代电器史。"
+
+  - slug: "awa"
+    type: "institution"
+    title: "澳大拉西亚无线电联合公司"
+    en: "Amalgamated Wireless Australasia"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-awa"
+    role: "key_institution"
+    loc: "第31章 L280"
+    desc: "1910年英德共同建立，从海军无线电扩展广播台与家用Radiola，较早建立小型内部产品设计部门。"
+    trans: {name_original: "Amalgamated Wireless Australasia", name_zh: "澳大拉西亚无线电联合公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1910", "缩写": "AWA"}
+    tags: [ch31, institution]
+    rel:
+      - ["works/radiola-r52.md", "creator_of", "到20世纪20年代末，澳大利亚收音机制造公司的数量大幅增加。主要的制造商为澳大拉西亚无线电联合公司（Amalgamated Wireless Australasia，简称AWA），由英德两国共同成立于1910年。在第一次世界大战期间，该公司生产了用于海军舰艇的无线电报设备，其生产能力业已大大上升。战后，AWA通过在几个大城市设计、制造和建立广播电台来扩大其发展规模。该公司主打的家用无线电接收器产品是“瑞第欧拉”（Radiola），其销量始终稳步增长。“瑞第欧拉”R52型（Radiola R52）被称为“帝国大厦”型，因为它的装饰艺术外壳形态与同名的纽约摩天大楼十分相像（图31.03）。历史学家迈克尔·波格尔（Michael Boggle）曾记载道，AWA是澳大利亚最早雇佣产品设计师的公司之一。该公司设立了一个专门从事收音机外壳和内部设备设计的小型设计部门。该部门由莱昂内尔·尼特（Lionel Neate, 1909—1977）领导，刚开始其关注点聚焦于满足“瑞第欧拉”的硬件需求。于1939年从英国远道而来的哈顿·詹姆斯（R. Haughton James, 1906—1985）也是AWA聘请的设计师之一。", "第31章 L280"]
+      - ["persons/lionel-neate.md", "associated_person", "到20世纪20年代末，澳大利亚收音机制造公司的数量大幅增加。主要的制造商为澳大拉西亚无线电联合公司（Amalgamated Wireless Australasia，简称AWA），由英德两国共同成立于1910年。在第一次世界大战期间，该公司生产了用于海军舰艇的无线电报设备，其生产能力业已大大上升。战后，AWA通过在几个大城市设计、制造和建立广播电台来扩大其发展规模。该公司主打的家用无线电接收器产品是“瑞第欧拉”（Radiola），其销量始终稳步增长。“瑞第欧拉”R52型（Radiola R52）被称为“帝国大厦”型，因为它的装饰艺术外壳形态与同名的纽约摩天大楼十分相像（图31.03）。历史学家迈克尔·波格尔（Michael Boggle）曾记载道，AWA是澳大利亚最早雇佣产品设计师的公司之一。该公司设立了一个专门从事收音机外壳和内部设备设计的小型设计部门。该部门由莱昂内尔·尼特（Lionel Neate, 1909—1977）领导，刚开始其关注点聚焦于满足“瑞第欧拉”的硬件需求。于1939年从英国远道而来的哈顿·詹姆斯（R. Haughton James, 1906—1985）也是AWA聘请的设计师之一。", "第31章 L280"]
+      - ["persons/richard-haughton-james.md", "associated_person", "到20世纪20年代末，澳大利亚收音机制造公司的数量大幅增加。主要的制造商为澳大拉西亚无线电联合公司（Amalgamated Wireless Australasia，简称AWA），由英德两国共同成立于1910年。在第一次世界大战期间，该公司生产了用于海军舰艇的无线电报设备，其生产能力业已大大上升。战后，AWA通过在几个大城市设计、制造和建立广播电台来扩大其发展规模。该公司主打的家用无线电接收器产品是“瑞第欧拉”（Radiola），其销量始终稳步增长。“瑞第欧拉”R52型（Radiola R52）被称为“帝国大厦”型，因为它的装饰艺术外壳形态与同名的纽约摩天大楼十分相像（图31.03）。历史学家迈克尔·波格尔（Michael Boggle）曾记载道，AWA是澳大利亚最早雇佣产品设计师的公司之一。该公司设立了一个专门从事收音机外壳和内部设备设计的小型设计部门。该部门由莱昂内尔·尼特（Lionel Neate, 1909—1977）领导，刚开始其关注点聚焦于满足“瑞第欧拉”的硬件需求。于1939年从英国远道而来的哈顿·詹姆斯（R. Haughton James, 1906—1985）也是AWA聘请的设计师之一。", "第31章 L280"]
+    note: ""
+
+  - slug: "radiola-r52"
+    type: "work"
+    title: "瑞第欧拉R52帝国大厦收音机"
+    en: "Radiola R52"
+    sub_type: "design_work"
+    sec: "ch31.S03"
+    topic: "ch31-s03-awa"
+    role: "key_work"
+    loc: "第31章 L280"
+    desc: "AWA家用接收机，以装饰艺术高层外壳获得帝国大厦称呼，图注记1936年。"
+    trans: {name_original: "Radiola R52", name_zh: "瑞第欧拉R52帝国大厦收音机", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"图注年": "1936", "昵称": "Empire State"}
+    tags: [ch31, work]
+    rel:
+      - ["institutions/awa.md", "created_by", "到20世纪20年代末，澳大利亚收音机制造公司的数量大幅增加。主要的制造商为澳大拉西亚无线电联合公司（Amalgamated Wireless Australasia，简称AWA），由英德两国共同成立于1910年。在第一次世界大战期间，该公司生产了用于海军舰艇的无线电报设备，其生产能力业已大大上升。战后，AWA通过在几个大城市设计、制造和建立广播电台来扩大其发展规模。该公司主打的家用无线电接收器产品是“瑞第欧拉”（Radiola），其销量始终稳步增长。“瑞第欧拉”R52型（Radiola R52）被称为“帝国大厦”型，因为它的装饰艺术外壳形态与同名的纽约摩天大楼十分相像（图31.03）。历史学家迈克尔·波格尔（Michael Boggle）曾记载道，AWA是澳大利亚最早雇佣产品设计师的公司之一。该公司设立了一个专门从事收音机外壳和内部设备设计的小型设计部门。该部门由莱昂内尔·尼特（Lionel Neate, 1909—1977）领导，刚开始其关注点聚焦于满足“瑞第欧拉”的硬件需求。于1939年从英国远道而来的哈顿·詹姆斯（R. Haughton James, 1906—1985）也是AWA聘请的设计师之一。", "第31章 L280"]
+    note: ""
+
+  - slug: "lionel-neate"
+    type: "person"
+    title: "莱昂内尔·尼特"
+    en: "Lionel Neate"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-awa"
+    role: "key_person"
+    loc: "第31章 L280"
+    desc: "领导AWA小型设计部门的设计师，初期重点满足Radiola收音机外壳与内部硬件需求。"
+    trans: {name_original: "Lionel Neate", name_zh: "莱昂内尔·尼特", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1909–1977"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/awa.md", "associated_institution", "到20世纪20年代末，澳大利亚收音机制造公司的数量大幅增加。主要的制造商为澳大拉西亚无线电联合公司（Amalgamated Wireless Australasia，简称AWA），由英德两国共同成立于1910年。在第一次世界大战期间，该公司生产了用于海军舰艇的无线电报设备，其生产能力业已大大上升。战后，AWA通过在几个大城市设计、制造和建立广播电台来扩大其发展规模。该公司主打的家用无线电接收器产品是“瑞第欧拉”（Radiola），其销量始终稳步增长。“瑞第欧拉”R52型（Radiola R52）被称为“帝国大厦”型，因为它的装饰艺术外壳形态与同名的纽约摩天大楼十分相像（图31.03）。历史学家迈克尔·波格尔（Michael Boggle）曾记载道，AWA是澳大利亚最早雇佣产品设计师的公司之一。该公司设立了一个专门从事收音机外壳和内部设备设计的小型设计部门。该部门由莱昂内尔·尼特（Lionel Neate, 1909—1977）领导，刚开始其关注点聚焦于满足“瑞第欧拉”的硬件需求。于1939年从英国远道而来的哈顿·詹姆斯（R. Haughton James, 1906—1985）也是AWA聘请的设计师之一。", "第31章 L280"]
+    note: ""
+
+  - slug: "richard-haughton-james"
+    type: "person"
+    title: "理查德·哈顿·詹姆斯"
+    en: "Richard Haughton James"
+    sub_type: "historical_person"
+    sec: "ch31.S03"
+    topic: "ch31-s03-awa"
+    role: "key_person"
+    loc: "第31章 L280"
+    desc: "1939年来澳的英国设计师，服务AWA、参与专业设计协会并与柯林斯夫妇创建设计中心。"
+    trans: {name_original: "Richard Haughton James", name_zh: "理查德·哈顿·詹姆斯", name_original_language: "English", translation_status: "inferred"}
+    fields: {"生卒": "1906–1985", "异写": "R. Haughton James"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/awa.md", "associated_institution", "到20世纪20年代末，澳大利亚收音机制造公司的数量大幅增加。主要的制造商为澳大拉西亚无线电联合公司（Amalgamated Wireless Australasia，简称AWA），由英德两国共同成立于1910年。在第一次世界大战期间，该公司生产了用于海军舰艇的无线电报设备，其生产能力业已大大上升。战后，AWA通过在几个大城市设计、制造和建立广播电台来扩大其发展规模。该公司主打的家用无线电接收器产品是“瑞第欧拉”（Radiola），其销量始终稳步增长。“瑞第欧拉”R52型（Radiola R52）被称为“帝国大厦”型，因为它的装饰艺术外壳形态与同名的纽约摩天大楼十分相像（图31.03）。历史学家迈克尔·波格尔（Michael Boggle）曾记载道，AWA是澳大利亚最早雇佣产品设计师的公司之一。该公司设立了一个专门从事收音机外壳和内部设备设计的小型设计部门。该部门由莱昂内尔·尼特（Lionel Neate, 1909—1977）领导，刚开始其关注点聚焦于满足“瑞第欧拉”的硬件需求。于1939年从英国远道而来的哈顿·詹姆斯（R. Haughton James, 1906—1985）也是AWA聘请的设计师之一。", "第31章 L280"]
+      - ["institutions/design-centre-australia.md", "creator_of", "不是由职业工业设计师完成的。工程师、独立发明家或具有机械技能的人完成了商家大多数的产品设计需求。20世纪30年代，受到诸如赫伯特·里德（Herbert Read）的《艺术与工业》（Art and Industry）等书籍及几位海归设计师的启发，工业设计意识开始蔓延。澳大利亚较早的工业设计专业组织是成立于1935年的妇女工业艺术协会（Women's Industrial Art Society）。4年后，设计工业协会（Design and Industries Association）也参与其中，该协会的一名创始人哈顿·詹姆斯（R. Haughton James）在协会成立当年还发表了一篇文章，呼吁专业设计协会引导公众了解设计。工业设计的另一个支持者是出版商悉尼·乌尔·史密斯（Sydney Ure Smith, 1887—1949）。他在创办于1939年的杂志《澳大利亚：国家期刊》在两次世界大战期间，澳大利亚的工业设计(Australia: National Journal) 中，宣传了澳大利亚的工业化和设计师的贡献。也是在 1939 年，哈顿·詹姆斯、杰夫（Geoff, 1905—？）和曾在伦敦拉斯洛·莫霍利-纳吉设计工作室（László Moholy-Nagy）工作过几年的达尔·柯林斯（Dahl Collings, 1909—1988），成立了澳大利亚最早的设计公司——设计中心（Design Centre）。", "第31章 L299"]
+    note: ""
+
+  - slug: "airzone"
+    type: "institution"
+    title: "艾尔宗公司"
+    en: "Airzone"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-awa"
+    role: "key_institution"
+    loc: "第31章 L282"
+    desc: "生产桌上式与控制台式收音机。"
+    trans: {name_original: "Airzone", name_zh: "艾尔宗公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"语境": "高关税减少国外竞争"}
+    tags: [ch31, institution]
+    note: "澳大利亚制造语境，与其他国家同名品牌的法人关系未核定，不擅自合并。"
+
+  - slug: "ag-healing"
+    type: "institution"
+    title: "A.G.席林公司"
+    en: "A. G. Healing"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-awa"
+    role: "key_institution"
+    loc: "第31章 L282"
+    desc: "从自行车制造进入收音机生产。"
+    trans: {name_original: "A. G. Healing", name_zh: "A.G.席林公司", name_original_language: "English", translation_status: "inferred"}
+    fields: {"语境": "高关税减少国外竞争"}
+    tags: [ch31, institution]
+    note: "澳大利亚制造语境，与其他国家同名品牌的法人关系未核定，不擅自合并。"
+
+  - slug: "astor-radio-australia"
+    type: "institution"
+    title: "阿斯托无线电公司"
+    en: "Astor"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-awa"
+    role: "key_institution"
+    loc: "第31章 L282"
+    desc: "制造色彩多样的收音机。"
+    trans: {name_original: "Astor", name_zh: "阿斯托无线电公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"语境": "高关税减少国外竞争"}
+    tags: [ch31, institution]
+    note: "澳大利亚制造语境，与其他国家同名品牌的法人关系未核定，不擅自合并。"
+
+  - slug: "essanay-radio"
+    type: "institution"
+    title: "艾萨内收音机公司"
+    en: "Essanay"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-awa"
+    role: "key_institution"
+    loc: "第31章 L282"
+    desc: "1930年代受关税保护成长的无线电制造商。"
+    trans: {name_original: "Essanay", name_zh: "艾萨内收音机公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"语境": "高关税减少国外竞争"}
+    tags: [ch31, institution]
+    note: "澳大利亚制造语境，与其他国家同名品牌的法人关系未核定，不擅自合并。"
+
+  - slug: "kriesler"
+    type: "institution"
+    title: "克瑞艾斯勒公司"
+    en: "Kriesler"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-awa"
+    role: "key_institution"
+    loc: "第31章 L282"
+    desc: "1930年代成长的澳大利亚无线电制造商。"
+    trans: {name_original: "Kriesler", name_zh: "克瑞艾斯勒公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"语境": "高关税减少国外竞争"}
+    tags: [ch31, institution]
+    note: "澳大利亚制造语境，与其他国家同名品牌的法人关系未核定，不擅自合并。"
+
+  - slug: "zenith-radio-australia"
+    type: "institution"
+    title: "澳大利亚臻尼斯公司"
+    en: "Zenith"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-awa"
+    role: "key_institution"
+    loc: "第31章 L282"
+    desc: "用电池收音机服务无法取得城市电网的农民。"
+    trans: {name_original: "Zenith", name_zh: "澳大利亚臻尼斯公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"语境": "高关税减少国外竞争"}
+    tags: [ch31, institution]
+    note: "澳大利亚制造语境，与其他国家同名品牌的法人关系未核定，不擅自合并。"
+
+  - slug: "women-industrial-art-society-australia"
+    type: "institution"
+    title: "澳大利亚妇女工业艺术协会"
+    en: "Women's Industrial Art Society"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-industrial-profession"
+    role: "key_institution"
+    loc: "第31章 L299"
+    desc: "1935年成立的早期专业工业艺术组织，参与提升公共设计意识。"
+    trans: {name_original: "Women's Industrial Art Society", name_zh: "澳大利亚妇女工业艺术协会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1935"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "design-industries-association-australia"
+    type: "institution"
+    title: "澳大利亚设计工业协会"
+    en: "Design and Industries Association"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-industrial-profession"
+    role: "key_institution"
+    loc: "第31章 L299"
+    desc: "1939年参与专业设计传播的组织，詹姆斯为创始成员之一，倡专业协会引导公众了解设计。"
+    trans: {name_original: "Design and Industries Association", name_zh: "澳大利亚设计工业协会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1939", "区别": "非英国同名协会"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/richard-haughton-james.md", "created_by", "不是由职业工业设计师完成的。工程师、独立发明家或具有机械技能的人完成了商家大多数的产品设计需求。20世纪30年代，受到诸如赫伯特·里德（Herbert Read）的《艺术与工业》（Art and Industry）等书籍及几位海归设计师的启发，工业设计意识开始蔓延。澳大利亚较早的工业设计专业组织是成立于1935年的妇女工业艺术协会（Women's Industrial Art Society）。4年后，设计工业协会（Design and Industries Association）也参与其中，该协会的一名创始人哈顿·詹姆斯（R. Haughton James）在协会成立当年还发表了一篇文章，呼吁专业设计协会引导公众了解设计。工业设计的另一个支持者是出版商悉尼·乌尔·史密斯（Sydney Ure Smith, 1887—1949）。他在创办于1939年的杂志《澳大利亚：国家期刊》在两次世界大战期间，澳大利亚的工业设计(Australia: National Journal) 中，宣传了澳大利亚的工业化和设计师的贡献。也是在 1939 年，哈顿·詹姆斯、杰夫（Geoff, 1905—？）和曾在伦敦拉斯洛·莫霍利-纳吉设计工作室（László Moholy-Nagy）工作过几年的达尔·柯林斯（Dahl Collings, 1909—1988），成立了澳大利亚最早的设计公司——设计中心（Design Centre）。", "第31章 L299"]
+    note: ""
+
+  - slug: "design-centre-australia"
+    type: "institution"
+    title: "澳大利亚设计中心"
+    en: "Design Centre"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-industrial-profession"
+    role: "key_institution"
+    loc: "第31章 L299"
+    desc: "1939年由詹姆斯与柯林斯夫妇共同创办，以产品、图形、展览及影像的广泛设计概念组织实践。"
+    trans: {name_original: "Design Centre", name_zh: "澳大利亚设计中心", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1939"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/richard-haughton-james.md", "created_by", "不是由职业工业设计师完成的。工程师、独立发明家或具有机械技能的人完成了商家大多数的产品设计需求。20世纪30年代，受到诸如赫伯特·里德（Herbert Read）的《艺术与工业》（Art and Industry）等书籍及几位海归设计师的启发，工业设计意识开始蔓延。澳大利亚较早的工业设计专业组织是成立于1935年的妇女工业艺术协会（Women's Industrial Art Society）。4年后，设计工业协会（Design and Industries Association）也参与其中，该协会的一名创始人哈顿·詹姆斯（R. Haughton James）在协会成立当年还发表了一篇文章，呼吁专业设计协会引导公众了解设计。工业设计的另一个支持者是出版商悉尼·乌尔·史密斯（Sydney Ure Smith, 1887—1949）。他在创办于1939年的杂志《澳大利亚：国家期刊》在两次世界大战期间，澳大利亚的工业设计(Australia: National Journal) 中，宣传了澳大利亚的工业化和设计师的贡献。也是在 1939 年，哈顿·詹姆斯、杰夫（Geoff, 1905—？）和曾在伦敦拉斯洛·莫霍利-纳吉设计工作室（László Moholy-Nagy）工作过几年的达尔·柯林斯（Dahl Collings, 1909—1988），成立了澳大利亚最早的设计公司——设计中心（Design Centre）。", "第31章 L299"]
+      - ["persons/geoff-collings.md", "created_by", "不是由职业工业设计师完成的。工程师、独立发明家或具有机械技能的人完成了商家大多数的产品设计需求。20世纪30年代，受到诸如赫伯特·里德（Herbert Read）的《艺术与工业》（Art and Industry）等书籍及几位海归设计师的启发，工业设计意识开始蔓延。澳大利亚较早的工业设计专业组织是成立于1935年的妇女工业艺术协会（Women's Industrial Art Society）。4年后，设计工业协会（Design and Industries Association）也参与其中，该协会的一名创始人哈顿·詹姆斯（R. Haughton James）在协会成立当年还发表了一篇文章，呼吁专业设计协会引导公众了解设计。工业设计的另一个支持者是出版商悉尼·乌尔·史密斯（Sydney Ure Smith, 1887—1949）。他在创办于1939年的杂志《澳大利亚：国家期刊》在两次世界大战期间，澳大利亚的工业设计(Australia: National Journal) 中，宣传了澳大利亚的工业化和设计师的贡献。也是在 1939 年，哈顿·詹姆斯、杰夫（Geoff, 1905—？）和曾在伦敦拉斯洛·莫霍利-纳吉设计工作室（László Moholy-Nagy）工作过几年的达尔·柯林斯（Dahl Collings, 1909—1988），成立了澳大利亚最早的设计公司——设计中心（Design Centre）。", "第31章 L299"]
+      - ["persons/dahl-collings.md", "created_by", "不是由职业工业设计师完成的。工程师、独立发明家或具有机械技能的人完成了商家大多数的产品设计需求。20世纪30年代，受到诸如赫伯特·里德（Herbert Read）的《艺术与工业》（Art and Industry）等书籍及几位海归设计师的启发，工业设计意识开始蔓延。澳大利亚较早的工业设计专业组织是成立于1935年的妇女工业艺术协会（Women's Industrial Art Society）。4年后，设计工业协会（Design and Industries Association）也参与其中，该协会的一名创始人哈顿·詹姆斯（R. Haughton James）在协会成立当年还发表了一篇文章，呼吁专业设计协会引导公众了解设计。工业设计的另一个支持者是出版商悉尼·乌尔·史密斯（Sydney Ure Smith, 1887—1949）。他在创办于1939年的杂志《澳大利亚：国家期刊》在两次世界大战期间，澳大利亚的工业设计(Australia: National Journal) 中，宣传了澳大利亚的工业化和设计师的贡献。也是在 1939 年，哈顿·詹姆斯、杰夫（Geoff, 1905—？）和曾在伦敦拉斯洛·莫霍利-纳吉设计工作室（László Moholy-Nagy）工作过几年的达尔·柯林斯（Dahl Collings, 1909—1988），成立了澳大利亚最早的设计公司——设计中心（Design Centre）。", "第31章 L299"]
+    note: ""
+
+  - slug: "australian-commercial-industrial-artists"
+    type: "institution"
+    title: "澳大利亚商业和工业艺术家协会"
+    en: "Australian Commercial and Industrial Artists' Association"
+    sub_type: "organization"
+    sec: "ch31.S03"
+    topic: "ch31-s03-industrial-profession"
+    role: "key_institution"
+    loc: "第31章 L304"
+    desc: "1940年成立的专业组织，与新闻和国家广播一起推动公众认识设计质量。"
+    trans: {name_original: "Australian Commercial and Industrial Artists' Association", name_zh: "澳大利亚商业和工业艺术家协会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1940"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "design-everyday-things-1941"
+    type: "work"
+    title: "日常用品设计广播系列"
+    en: "Design in Everyday Things"
+    sub_type: "design_work"
+    sec: "ch31.S03"
+    topic: "ch31-s03-industrial-profession"
+    role: "key_work"
+    loc: "第31章 L304"
+    desc: "1941年澳大利亚广播委员会播出的访谈系列，比较建筑、服装、室内、运输及规划设计并界定本土优质产品。"
+    trans: {name_original: "Design in Everyday Things", name_zh: "日常用品设计广播系列", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"播出": "1941", "机构": "Australian Broadcasting Commission"}
+    tags: [ch31, work]
+    note: ""

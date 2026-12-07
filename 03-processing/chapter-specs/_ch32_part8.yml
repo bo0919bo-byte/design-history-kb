@@ -1,0 +1,482 @@
+  - slug: "palestine-language-design-plurality"
+    type: "term"
+    title: "巴勒斯坦图形的语言多样性"
+    en: "Palestinian graphic language plurality"
+    sub_type: "design_concept"
+    sec: "ch32.S12"
+    topic: "ch32-s12-languages"
+    role: "key_term"
+    loc: "第32章 L473"
+    desc: "奥斯曼语、阿拉伯语、意第绪语和复兴的希伯来语各有读者与机构，不能用单一语言概括设计史。"
+    trans: {name_original: "Palestinian graphic language plurality", name_zh: "巴勒斯坦图形的语言多样性", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "奥斯曼语、阿拉伯语、意第绪语和复兴的希伯来语各有读者与机构，不能用单一语言概括设计史。"}
+    tags: [ch32, term]
+    note: "L473的1990年印刷文明显为世纪错置，不作为时间锚。"
+
+  - slug: "modern-hebrew-public-language"
+    type: "term"
+    title: "希伯来语的世俗公共语言转变"
+    en: "Hebrew as a secular public language"
+    sub_type: "design_concept"
+    sec: "ch32.S12"
+    topic: "ch32-s12-languages"
+    role: "key_term"
+    loc: "第32章 L475"
+    desc: "移民学习与日常使用推动书写和印刷字形设计，特拉维夫广告与标语成为传播载体。"
+    trans: {name_original: "Hebrew as a secular public language", name_zh: "希伯来语的世俗公共语言转变", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "移民学习与日常使用推动书写和印刷字形设计，特拉维夫广告与标语成为传播载体。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "jurji-habib-hananya"
+    type: "person"
+    title: "哈比卜·哈纳尼亚"
+    en: "Jurji Habib Hananya"
+    sub_type: "historical_person"
+    sec: "ch32.S12"
+    topic: "ch32-s12-arab-news"
+    role: "key_person"
+    loc: "第32章 L481"
+    desc: "1857—1920，耶路撒冷希腊东正教出版者，1908年后发行阿拉伯语半周刊《耶路撒冷报》。"
+    trans: {name_original: "Jurji Habib Hananya", name_zh: "哈比卜·哈纳尼亚", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1857—1920，耶路撒冷希腊东正教出版者，1908年后发行阿拉伯语半周刊《耶路撒冷报》。"}
+    tags: [ch32, person]
+    rel:
+      - ["publications/al-quds.md", "creator_of", "1908年的土耳其革命大大增加了出版发行的自由，使巴勒斯坦和奥斯曼其他地区的报纸发行量快速增长。阿亚隆（Ayalon）描写了一位耶路撒冷的希腊东正教徒哈比卜·哈纳尼亚（Jurji Habib Hananya, 1857—1920）在土耳其革命以后，开始发行一种半周刊的阿拉伯报纸——《耶路撒冷报》（al-Quds）。1908年年底之前创办的使用阿拉伯语言的15种报纸杂志中就有《耶路撒冷报》。其他出版社也相继在那个时间先后出现，几年间陆续在耶路撒冷发行了《公平》（al-Insaf）、《成功》（al-Najah）和《号角》（al-Nafir），在雅法（Jaffa）发行了《新闻》（al-Akhbar）和《巴勒斯坦》（Filastin），在海法发行了《卡梅尔》（al-Karmil）。总的来说，报纸的视觉质量不高，与开罗或贝鲁特发行的带有图画的精致标准报纸相比尤为突出。《巴勒斯坦》（Filastin）是最流行的地方报纸，在20世纪30年代它作为日报发行时，配有照片和引人注目的图像排版。", "第32章 L481"]
+    note: ""
+
+  - slug: "al-quds"
+    type: "publication"
+    title: "《耶路撒冷报》"
+    en: "al-Quds"
+    sub_type: "publication"
+    sec: "ch32.S12"
+    topic: "ch32-s12-arab-news"
+    role: "key_publication"
+    loc: "第32章 L481"
+    desc: "1908年后汉纳尼亚发行的半周刊。"
+    trans: {name_original: "al-Quds", name_zh: "耶路撒冷报", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "1908年后汉纳尼亚发行的半周刊。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "al-insaf-palestine"
+    type: "publication"
+    title: "《公平》（巴勒斯坦）"
+    en: "al-Insaf"
+    sub_type: "publication"
+    sec: "ch32.S12"
+    topic: "ch32-s12-arab-news"
+    role: "key_publication"
+    loc: "第32章 L481"
+    desc: "在耶路撒冷发行的早期阿拉伯报刊。"
+    trans: {name_original: "al-Insaf", name_zh: "公平》（巴勒斯坦）", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "在耶路撒冷发行的早期阿拉伯报刊。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "al-najah-palestine"
+    type: "publication"
+    title: "《成功》（巴勒斯坦）"
+    en: "al-Najah"
+    sub_type: "publication"
+    sec: "ch32.S12"
+    topic: "ch32-s12-arab-news"
+    role: "key_publication"
+    loc: "第32章 L481"
+    desc: "在耶路撒冷发行的阿拉伯报刊。"
+    trans: {name_original: "al-Najah", name_zh: "成功》（巴勒斯坦）", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "在耶路撒冷发行的阿拉伯报刊。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "al-nafir"
+    type: "publication"
+    title: "《号角》"
+    en: "al-Nafir"
+    sub_type: "publication"
+    sec: "ch32.S12"
+    topic: "ch32-s12-arab-news"
+    role: "key_publication"
+    loc: "第32章 L481"
+    desc: "耶路撒冷早期阿拉伯报刊之一。"
+    trans: {name_original: "al-Nafir", name_zh: "号角", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "耶路撒冷早期阿拉伯报刊之一。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "al-akhbar-jaffa"
+    type: "publication"
+    title: "《新闻》（雅法）"
+    en: "al-Akhbar"
+    sub_type: "publication"
+    sec: "ch32.S12"
+    topic: "ch32-s12-arab-news"
+    role: "key_publication"
+    loc: "第32章 L481"
+    desc: "在雅法发行的阿拉伯报纸。"
+    trans: {name_original: "al-Akhbar", name_zh: "新闻》（雅法）", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "在雅法发行的阿拉伯报纸。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "filastin"
+    type: "publication"
+    title: "《巴勒斯坦》"
+    en: "Filastin"
+    sub_type: "publication"
+    sec: "ch32.S12"
+    topic: "ch32-s12-arab-news"
+    role: "key_publication"
+    loc: "第32章 L481"
+    desc: "雅法地方报纸，30年代日报配有照片和较强图像版式。"
+    trans: {name_original: "Filastin", name_zh: "巴勒斯坦", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "雅法地方报纸，30年代日报配有照片和较强图像版式。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "al-karmil"
+    type: "publication"
+    title: "《卡梅尔》"
+    en: "al-Karmil"
+    sub_type: "publication"
+    sec: "ch32.S12"
+    topic: "ch32-s12-arab-news"
+    role: "key_publication"
+    loc: "第32章 L481"
+    desc: "海法阿拉伯语报纸。"
+    trans: {name_original: "al-Karmil", name_zh: "卡梅尔", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "海法阿拉伯语报纸。"}
+    tags: [ch32, publication]
+    note: ""
+
+  - slug: "islamic-orphanage-press-jerusalem"
+    type: "institution"
+    title: "耶路撒冷伊斯兰孤儿院印刷所"
+    en: "Islamic Orphanage Press Jerusalem"
+    sub_type: "organization"
+    sec: "ch32.S12"
+    topic: "ch32-s12-arab-news"
+    role: "key_institution"
+    loc: "第32章 L483"
+    desc: "承担委员会出版、阿拉伯报纸和托管区业务，是地方较繁荣的印刷组织。"
+    trans: {name_original: "Islamic Orphanage Press Jerusalem", name_zh: "耶路撒冷伊斯兰孤儿院印刷所", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "承担委员会出版、阿拉伯报纸和托管区业务，是地方较繁荣的印刷组织。"}
+    tags: [ch32, institution]
+    rel:
+      - ["institutions/supreme-muslim-council-palestine.md", "part_of", "巴勒斯坦的阿拉伯报纸出版社大部分属于小本经营，还兼顾诸如印刷带有信头的信纸和信封、个人卡片和婚礼邀请函等，来扩充出版业务，他们的老板通常兼任报纸的编辑。这些出版物更有可能是由印刷者兼任设计工作的。穆斯林最高委员会的伊斯兰教孤儿院下属的一家出版社，是巴勒斯坦出版业中生意最为兴隆的。这家出版社负责制作该委员会名下的所有出版物以及al-Jami'ah al-'Arabiyyah报纸，这份报纸于1927年创刊，获得了大范围的发行。另外，这家出版社还承担着整个托管区的印刷业务。", "第32章 L483"]
+    note: ""
+
+  - slug: "al-jamiah-al-arabiyyah"
+    type: "publication"
+    title: "《阿拉伯联合》"
+    en: "al-Jami'ah al-'Arabiyyah"
+    sub_type: "publication"
+    sec: "ch32.S12"
+    topic: "ch32-s12-arab-news"
+    role: "key_publication"
+    loc: "第32章 L483"
+    desc: "1927年创刊，孤儿院印刷所制作、较广发行的报纸。"
+    trans: {name_original: "al-Jami'ah al-'Arabiyyah", name_zh: "阿拉伯联合", name_original_language: "Arabic", translation_status: "confirmed"}
+    fields: {"本章范围": "1927年创刊，孤儿院印刷所制作、较广发行的报纸。"}
+    tags: [ch32, publication]
+    rel:
+      - ["institutions/islamic-orphanage-press-jerusalem.md", "published_by", "巴勒斯坦的阿拉伯报纸出版社大部分属于小本经营，还兼顾诸如印刷带有信头的信纸和信封、个人卡片和婚礼邀请函等，来扩充出版业务，他们的老板通常兼任报纸的编辑。这些出版物更有可能是由印刷者兼任设计工作的。穆斯林最高委员会的伊斯兰教孤儿院下属的一家出版社，是巴勒斯坦出版业中生意最为兴隆的。这家出版社负责制作该委员会名下的所有出版物以及al-Jami'ah al-'Arabiyyah报纸，这份报纸于1927年创刊，获得了大范围的发行。另外，这家出版社还承担着整个托管区的印刷业务。", "第32章 L483"]
+    note: ""
+
+  - slug: "palestine-public-reading"
+    type: "procedure"
+    title: "巴勒斯坦公共朗读"
+    en: "Palestinian public reading"
+    sub_type: "design_procedure"
+    sec: "ch32.S12"
+    topic: "ch32-s12-arab-news"
+    role: "key_procedure"
+    loc: "第32章 L485"
+    desc: "咖啡馆和广场由识字者为听众朗读，使报刊、公告在读写能力不足的地方继续传播。"
+    trans: {name_original: "Palestinian public reading", name_zh: "巴勒斯坦公共朗读", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "咖啡馆和广场由识字者为听众朗读，使报刊、公告在读写能力不足的地方继续传播。"}
+    tags: [ch32, procedure]
+    note: ""
+
+  - slug: "public-space-textualizing-palestine"
+    type: "term"
+    title: "公共领域的文本化"
+    en: "textualizing"
+    sub_type: "design_concept"
+    sec: "ch32.S12"
+    topic: "ch32-s12-public-text"
+    role: "key_term"
+    loc: "第32章 L487"
+    desc: "街道命名、公共建筑、道路及聚落标识逐渐三语化，商店招牌和示威横幅使书写进入城市日常。"
+    trans: {name_original: "textualizing", name_zh: "公共领域的文本化", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "街道命名、公共建筑、道路及聚落标识逐渐三语化，商店招牌和示威横幅使书写进入城市日常。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "jerusalem-martial-law-poster-1917"
+    type: "work"
+    title: "1917年耶路撒冷七语戒严海报"
+    en: "Jerusalem seven-language martial law poster"
+    sub_type: "design_work"
+    sec: "ch32.S12"
+    topic: "ch32-s12-public-text"
+    role: "key_work"
+    loc: "第32章 L489"
+    desc: "英国进入耶路撒冷时用七种语言印制的政治公告，是殖民行政与公共印刷的例子。"
+    trans: {name_original: "Jerusalem seven-language martial law poster", name_zh: "1917年耶路撒冷七语戒严海报", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "英国进入耶路撒冷时用七种语言印制的政治公告，是殖民行政与公共印刷的例子。"}
+    tags: [ch32, work]
+    note: ""
+
+  - slug: "black-hand-placard-palestine-1929"
+    type: "work"
+    title: "1929年黑手印政治告示"
+    en: "Black Hand placard 1929"
+    sub_type: "design_work"
+    sec: "ch32.S12"
+    topic: "ch32-s12-public-text"
+    role: "key_work"
+    loc: "第32章 L491"
+    desc: "秘密阿拉伯组织用五指张开的黑手印号召抵制复国主义，有别于多数纯文字政治告示。"
+    trans: {name_original: "Black Hand placard 1929", name_zh: "1929年黑手印政治告示", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "秘密阿拉伯组织用五指张开的黑手印号召抵制复国主义，有别于多数纯文字政治告示。"}
+    tags: [ch32, work]
+    note: "黑手党为本地组织源译，不与其他国家黑手党合并。"
+
+  - slug: "arab-palestine-labels-1938"
+    type: "work"
+    title: "《阿拉伯人的巴勒斯坦》标签"
+    en: "Arab Palestine labels"
+    sub_type: "design_work"
+    sec: "ch32.S12"
+    topic: "ch32-s12-public-text"
+    role: "key_work"
+    loc: "第32章 L491"
+    desc: "地图结合圆顶清真寺、圣墓教堂和英阿双语文字，属于类邮票政治宣传。"
+    trans: {name_original: "Arab Palestine labels", name_zh: "阿拉伯人的巴勒斯坦》标签", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "地图结合圆顶清真寺、圣墓教堂和英阿双语文字，属于类邮票政治宣传。"}
+    tags: [ch32, work]
+    note: ""
+
+  - slug: "arthur-wauchope"
+    type: "person"
+    title: "亚瑟·沃科普"
+    en: "Sir Arthur Wauchope"
+    sub_type: "historical_person"
+    sec: "ch32.S12"
+    topic: "ch32-s12-gill"
+    role: "key_person"
+    loc: "第32章 L499"
+    desc: "1931年起英国高级官员，委托埃里克·吉尔为政府印刷局设计阿拉伯机器排版字体。"
+    trans: {name_original: "Sir Arthur Wauchope", name_zh: "亚瑟·沃科普", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1931年起英国高级官员，委托埃里克·吉尔为政府印刷局设计阿拉伯机器排版字体。"}
+    tags: [ch32, person]
+    rel:
+      - ["works/gill-arabic-type-proposal.md", "commissioner_of", "阿拉伯印刷字体中的一个特例，是亚瑟·沃科普（Sir Arthur Wauchope）爵士委托埃里克·希尔（Eric Gill）设计出来的，亚瑟·沃科普爵士在1931年成为英国在巴勒斯坦的高级官员。这座城市里的政府印刷局将使用这些新的字体。为蒙纳公司设计过许多成功字体的希尔（Eric Gill）在1934年第一次来到耶路撒冷，为洛克菲勒博物馆雕刻雕像。1937年他重回耶路撒冷，与亚瑟·沃科普爵士会谈之后，开始为GPO（政府印刷局）的整行铸造排印机以及自动打印机设计阿拉伯字体。", "第32章 L499"]
+    note: ""
+
+  - slug: "gill-arabic-type-proposal"
+    type: "work"
+    title: "吉尔阿拉伯排版字体草案"
+    en: "Gill Arabic type proposal"
+    sub_type: "design_work"
+    sec: "ch32.S12"
+    topic: "ch32-s12-gill"
+    role: "key_work"
+    loc: "第32章 L499"
+    desc: "1937年为政府印刷局机器排版绘制，借鉴圆顶清真寺碑文；因人事和战争未雕成，地方书法家多不赞同。"
+    trans: {name_original: "Gill Arabic type proposal", name_zh: "吉尔阿拉伯排版字体草案", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "1937年为政府印刷局机器排版绘制，借鉴圆顶清真寺碑文；因人事和战争未雕成，地方书法家多不赞同。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/eric-gill.md", "created_by", "阿拉伯印刷字体中的一个特例，是亚瑟·沃科普（Sir Arthur Wauchope）爵士委托埃里克·希尔（Eric Gill）设计出来的，亚瑟·沃科普爵士在1931年成为英国在巴勒斯坦的高级官员。这座城市里的政府印刷局将使用这些新的字体。为蒙纳公司设计过许多成功字体的希尔（Eric Gill）在1934年第一次来到耶路撒冷，为洛克菲勒博物馆雕刻雕像。1937年他重回耶路撒冷，与亚瑟·沃科普爵士会谈之后，开始为GPO（政府印刷局）的整行铸造排印机以及自动打印机设计阿拉伯字体。", "第32章 L499"]
+      - ["persons/arthur-wauchope.md", "commissioned_by", "阿拉伯印刷字体中的一个特例，是亚瑟·沃科普（Sir Arthur Wauchope）爵士委托埃里克·希尔（Eric Gill）设计出来的，亚瑟·沃科普爵士在1931年成为英国在巴勒斯坦的高级官员。这座城市里的政府印刷局将使用这些新的字体。为蒙纳公司设计过许多成功字体的希尔（Eric Gill）在1934年第一次来到耶路撒冷，为洛克菲勒博物馆雕刻雕像。1937年他重回耶路撒冷，与亚瑟·沃科普爵士会谈之后，开始为GPO（政府印刷局）的整行铸造排印机以及自动打印机设计阿拉伯字体。", "第32章 L499"]
+    note: "是未制作的草图，不能写为已发行字体；原稿同时评价解决排版与审美争议。"
+
+  - slug: "biblical-zionist-graphic-style"
+    type: "term"
+    title: "圣经式犹太复国主义图形"
+    en: "Biblical Zionist graphic style"
+    sub_type: "design_concept"
+    sec: "ch32.S12"
+    topic: "ch32-s12-biblical"
+    role: "key_term"
+    loc: "第32章 L507"
+    desc: "广义指传达犹太家园愿景的图像文字，初期圣经人物、景色和复杂阿拉伯纹样构成一种历史化语言。"
+    trans: {name_original: "Biblical Zionist graphic style", name_zh: "圣经式犹太复国主义图形", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "广义指传达犹太家园愿景的图像文字，初期圣经人物、景色和复杂阿拉伯纹样构成一种历史化语言。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "lilien-zionist-congress-poster-1901"
+    type: "work"
+    title: "1901年第五届犹太复国主义大会公告"
+    en: "Fifth Zionist Congress announcement"
+    sub_type: "design_work"
+    sec: "ch32.S12"
+    topic: "ch32-s12-biblical"
+    role: "key_work"
+    loc: "第32章 L512"
+    desc: "利林以老人、天使、日出和犁田人表现新开端，精细线条与历史主题相结合。"
+    trans: {name_original: "Fifth Zionist Congress announcement", name_zh: "1901年第五届犹太复国主义大会公告", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "利林以老人、天使、日出和犁田人表现新开端，精细线条与历史主题相结合。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/ephraim-moshe-lilien.md", "created_by", "第一位采用圣经风格的犹太复国主义图形艺术家是以法谨·摩西·利林（Ephraim Moshe Lilien, 1874—1925），他来自加利西亚（Galicia，那时是奥匈帝国的一部分）。利林曾经是慕尼黑《青年风格》（Jugendstil）杂志的插画师，为许多犹太主题的书籍制作插画，为犹太复国主义出版物和宣传资料提供插画和排版。他为年度犹太复国主义大会创作了几幅作品，其中1901年的第5届犹太复国主义大会的公告，描绘了一位弯腰驼背的老人背后站着一位天使，天使手指指向一片新的土地，还有缓缓升起的太阳和一个正在犁地的男人（图32.27）。标志着犹太人民的新开端的正在升起的太阳，成了诸多公告和书籍插图的主题。利林此时的绘画风格呼应了奥博列·比亚兹莱（Aubrey Beardsley）的细线条手法，将不同历史阶段的各种细节融入到对历史主题和事件的刻画中。", "第32章 L512"]
+      - ["persons/aubrey-beardsley.md", "associated_person", "第一位采用圣经风格的犹太复国主义图形艺术家是以法谨·摩西·利林（Ephraim Moshe Lilien, 1874—1925），他来自加利西亚（Galicia，那时是奥匈帝国的一部分）。利林曾经是慕尼黑《青年风格》（Jugendstil）杂志的插画师，为许多犹太主题的书籍制作插画，为犹太复国主义出版物和宣传资料提供插画和排版。他为年度犹太复国主义大会创作了几幅作品，其中1901年的第5届犹太复国主义大会的公告，描绘了一位弯腰驼背的老人背后站着一位天使，天使手指指向一片新的土地，还有缓缓升起的太阳和一个正在犁地的男人（图32.27）。标志着犹太人民的新开端的正在升起的太阳，成了诸多公告和书籍插图的主题。利林此时的绘画风格呼应了奥博列·比亚兹莱（Aubrey Beardsley）的细线条手法，将不同历史阶段的各种细节融入到对历史主题和事件的刻画中。", "第32章 L512"]
+    note: ""
+
+  - slug: "lilien-bezalel-emblem"
+    type: "work"
+    title: "利林贝扎雷校徽"
+    en: "Bezalel emblem by Lilien"
+    sub_type: "design_work"
+    sec: "ch32.S12"
+    topic: "ch32-s12-biblical"
+    role: "key_work"
+    loc: "第32章 L514"
+    desc: "两名有翼裸体人物跪于桌旁，原稿推测关联十诫，图形成为学校视觉风格的重要组成。"
+    trans: {name_original: "Bezalel emblem by Lilien", name_zh: "利林贝扎雷校徽", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "两名有翼裸体人物跪于桌旁，原稿推测关联十诫，图形成为学校视觉风格的重要组成。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/ephraim-moshe-lilien.md", "created_by", "利林来到巴勒斯坦并在贝扎雷学校教授艺术，但他很快便回到了德国。他为学校设计了图形校徽，刻画了两个带着翅膀的赤裸人物，跪在桌子上，据推测应该是十诫（Ten Commandments）（图32.28）。尽管在贝扎雷的时间不长，利林的作图风格对学校的影响却极大，以此创作了非常多的视觉作品——公告、证书、广告、海报、出版物等等。", "第32章 L514"]
+      - ["institutions/bezalel-school.md", "associated_institution", "利林来到巴勒斯坦并在贝扎雷学校教授艺术，但他很快便回到了德国。他为学校设计了图形校徽，刻画了两个带着翅膀的赤裸人物，跪在桌子上，据推测应该是十诫（Ten Commandments）（图32.28）。尽管在贝扎雷的时间不长，利林的作图风格对学校的影响却极大，以此创作了非常多的视觉作品——公告、证书、广告、海报、出版物等等。", "第32章 L514"]
+    note: "约1905图注与1906建校存在日期范围差异，不扩展未证实时间。"
+
+  - slug: "bezalel-exhibition-poster-1913"
+    type: "work"
+    title: "1913年贝扎雷展览海报"
+    en: "Bezalel Exhibition poster 1913"
+    sub_type: "design_work"
+    sec: "ch32.S12"
+    topic: "ch32-s12-raban"
+    role: "key_work"
+    loc: "第32章 L522"
+    desc: "拉班与斯塔科合作，以强壮工匠、灯台和锯齿边框结合历史与装饰图形。"
+    trans: {name_original: "Bezalel Exhibition poster 1913", name_zh: "1913年贝扎雷展览海报", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "拉班与斯塔科合作，以强壮工匠、灯台和锯齿边框结合历史与装饰图形。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/zeev-raban.md", "created_by", "和利林（Lilien）一样，罗宾（Raban）也在自己的海报和各种图形中采用了圣经中的形象，并配有圣经中的文字。1913年，他和斯塔科（Ya'akov Stark）在为贝扎雷的一次展会设计的平面海报中，描绘了一位肌肉发达的工匠——有可能是贝扎雷本人——手里拿着一个装饰用的犹太教灯台，据猜测，这个灯台是罗宾（Raban）精心设计的。海报上有许多装饰性的设计，顶部带有锯齿形边缘，有可能是仿照耶路撒冷贝扎雷学校建筑的锯齿形开口设计，也有可能仿照耶路撒冷旧城中的城堡（Citadel）设计。海报中现代化元素是希腊字母，具有强烈的新艺术风", "第32章 L522"]
+      - ["persons/yaakov-stark.md", "created_by", "和利林（Lilien）一样，罗宾（Raban）也在自己的海报和各种图形中采用了圣经中的形象，并配有圣经中的文字。1913年，他和斯塔科（Ya'akov Stark）在为贝扎雷的一次展会设计的平面海报中，描绘了一位肌肉发达的工匠——有可能是贝扎雷本人——手里拿着一个装饰用的犹太教灯台，据猜测，这个灯台是罗宾（Raban）精心设计的。海报上有许多装饰性的设计，顶部带有锯齿形边缘，有可能是仿照耶路撒冷贝扎雷学校建筑的锯齿形开口设计，也有可能仿照耶路撒冷旧城中的城堡（Citadel）设计。海报中现代化元素是希腊字母，具有强烈的新艺术风", "第32章 L522"]
+    note: "工匠身份、灯台作者和边框来源均为原稿推测；段尾新艺术风格断字不补造引证。"
+
+  - slug: "raban-song-of-songs"
+    type: "publication"
+    title: "《歌中歌》（拉班插图本）"
+    en: "The Song of Songs"
+    sub_type: "publication"
+    sec: "ch32.S12"
+    topic: "ch32-s12-raban"
+    role: "key_publication"
+    loc: "第32章 L524"
+    desc: "1913年彩色插图和手写图注版本，以圣经主题结合新艺术书籍形式。"
+    trans: {name_original: "The Song of Songs", name_zh: "歌中歌》（拉班插图本）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "1913年彩色插图和手写图注版本，以圣经主题结合新艺术书籍形式。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/zeev-raban.md", "illustrated_by", "同年，罗宾为两本书籍制作插图——《歌中歌》（The Song of Songs）和Aleph Beth。《歌中歌》配有精致的彩色插图和手写图注；在Aleph Beth中，每一个希伯来字母表（Hebrew alphabet）中的字母占用一整页。尽管是以圣经为主题，但是丰富的插图和文字让人们想起在世纪之交时期的一些精美的新艺术风格（Art Nouveau）或者青年风格派（Jugendstil）的书籍。罗宾还为贝扎雷出版的另一本书——斯科特斯（Schatz）", "第32章 L524"]
+    note: ""
+
+  - slug: "raban-aleph-beth"
+    type: "publication"
+    title: "《Aleph Beth》（拉班插图本）"
+    en: "Aleph Beth"
+    sub_type: "publication"
+    sec: "ch32.S12"
+    topic: "ch32-s12-raban"
+    role: "key_publication"
+    loc: "第32章 L524"
+    desc: "每一希伯来字母占一页，插图与文字体现世纪之交精美书籍审美。"
+    trans: {name_original: "Aleph Beth", name_zh: "Aleph Beth》（拉班插图本）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "每一希伯来字母占一页，插图与文字体现世纪之交精美书籍审美。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/zeev-raban.md", "illustrated_by", "同年，罗宾为两本书籍制作插图——《歌中歌》（The Song of Songs）和Aleph Beth。《歌中歌》配有精致的彩色插图和手写图注；在Aleph Beth中，每一个希伯来字母表（Hebrew alphabet）中的字母占用一整页。尽管是以圣经为主题，但是丰富的插图和文字让人们想起在世纪之交时期的一些精美的新艺术风格（Art Nouveau）或者青年风格派（Jugendstil）的书籍。罗宾还为贝扎雷出版的另一本书——斯科特斯（Schatz）", "第32章 L524"]
+    note: ""
+
+  - slug: "jerusalem-rebuilt-schatz"
+    type: "publication"
+    title: "《重建耶路撒冷》"
+    en: "Jerusalem Rebuilt"
+    sub_type: "publication"
+    sec: "ch32.S12"
+    topic: "ch32-s12-raban"
+    role: "key_publication"
+    loc: "第32章 L534"
+    desc: "斯科特兹的工艺社会乌托邦小说，拉班制作书名页与插图，以历史服饰、作者和灯台传达理想。"
+    trans: {name_original: "Jerusalem Rebuilt", name_zh: "重建耶路撒冷", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"本章范围": "斯科特兹的工艺社会乌托邦小说，拉班制作书名页与插图，以历史服饰、作者和灯台传达理想。"}
+    tags: [ch32, publication]
+    rel:
+      - ["persons/boris-schatz.md", "authored_by", "的乌托邦小说《重建耶路撒冷》（Jerusalem Rebuilt）——设计了书名页并制作插图。书名页描绘了一个身穿圣经服装的强壮人物正在召唤身穿现代服饰的斯科特斯（Schatz），坐在那里的斯科特斯（Schatz）面对着一个巨型的犹太族灯台。两个人位于一个有锯齿形墙壁的建筑物上方，很像耶路撒冷贝扎雷学校的一座楼房（图32.30）。罗宾还曾为其他书籍制作插图，包括《逾越节的哈加达》（a Passover Haggadah）和希伯来诗人哈伊姆·纳曼·比亚利克（Haim Nahman Bialik）的《民间故事》（a folk tale），比亚利克是用希伯来语书写的第一位犹太诗人。罗宾设计的商业图形包括产品包装、纸币设计、推广旅游业和雅法橘等犹太族产品的海报。1925年罗宾为Ruth香烟设计的一张海报中，描绘着圣经里的Ruth拿着一捆小麦。Ruth的左右两侧各有一只山羊，在她的下方是为香烟做宣传的广告画。与罗宾为书籍所作的插图相比，这个海报最引人注目的地方是构图简单、现代的无衬线字体的希伯来字母。罗宾的合作者迈耶·古尔-阿里（MeierGur-Arie）也制作广告牌，但他并不完全坚持使用罗宾许多作品里常见的圣经背景。例如，古尔-阿里为1925年的第三届国际近东展会设计的海报，描绘了一幅以现代社会为背景的场景，一个卖水果的年轻人正呼吁人们来参加展会，尽管他身着传统服饰。", "第32章 L534"]
+      - ["persons/zeev-raban.md", "illustrated_by", "的乌托邦小说《重建耶路撒冷》（Jerusalem Rebuilt）——设计了书名页并制作插图。书名页描绘了一个身穿圣经服装的强壮人物正在召唤身穿现代服饰的斯科特斯（Schatz），坐在那里的斯科特斯（Schatz）面对着一个巨型的犹太族灯台。两个人位于一个有锯齿形墙壁的建筑物上方，很像耶路撒冷贝扎雷学校的一座楼房（图32.30）。罗宾还曾为其他书籍制作插图，包括《逾越节的哈加达》（a Passover Haggadah）和希伯来诗人哈伊姆·纳曼·比亚利克（Haim Nahman Bialik）的《民间故事》（a folk tale），比亚利克是用希伯来语书写的第一位犹太诗人。罗宾设计的商业图形包括产品包装、纸币设计、推广旅游业和雅法橘等犹太族产品的海报。1925年罗宾为Ruth香烟设计的一张海报中，描绘着圣经里的Ruth拿着一捆小麦。Ruth的左右两侧各有一只山羊，在她的下方是为香烟做宣传的广告画。与罗宾为书籍所作的插图相比，这个海报最引人注目的地方是构图简单、现代的无衬线字体的希伯来字母。罗宾的合作者迈耶·古尔-阿里（MeierGur-Arie）也制作广告牌，但他并不完全坚持使用罗宾许多作品里常见的圣经背景。例如，古尔-阿里为1925年的第三届国际近东展会设计的海报，描绘了一幅以现代社会为背景的场景，一个卖水果的年轻人正呼吁人们来参加展会，尽管他身着传统服饰。", "第32章 L534"]
+    note: "L415称1924小说，L531标题页1923；保留日期疑点，不制造两本同书。"
+
+  - slug: "ruth-cigarette-poster-raban"
+    type: "work"
+    title: "Ruth香烟海报"
+    en: "Ruth cigarette poster"
+    sub_type: "design_work"
+    sec: "ch32.S12"
+    topic: "ch32-s12-raban"
+    role: "key_work"
+    loc: "第32章 L534"
+    desc: "1925年以圣经Ruth、小麦与山羊结合香烟广告，构图较简、使用现代无衬线希伯来字。"
+    trans: {name_original: "Ruth cigarette poster", name_zh: "Ruth香烟海报", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "1925年以圣经Ruth、小麦与山羊结合香烟广告，构图较简、使用现代无衬线希伯来字。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/zeev-raban.md", "created_by", "的乌托邦小说《重建耶路撒冷》（Jerusalem Rebuilt）——设计了书名页并制作插图。书名页描绘了一个身穿圣经服装的强壮人物正在召唤身穿现代服饰的斯科特斯（Schatz），坐在那里的斯科特斯（Schatz）面对着一个巨型的犹太族灯台。两个人位于一个有锯齿形墙壁的建筑物上方，很像耶路撒冷贝扎雷学校的一座楼房（图32.30）。罗宾还曾为其他书籍制作插图，包括《逾越节的哈加达》（a Passover Haggadah）和希伯来诗人哈伊姆·纳曼·比亚利克（Haim Nahman Bialik）的《民间故事》（a folk tale），比亚利克是用希伯来语书写的第一位犹太诗人。罗宾设计的商业图形包括产品包装、纸币设计、推广旅游业和雅法橘等犹太族产品的海报。1925年罗宾为Ruth香烟设计的一张海报中，描绘着圣经里的Ruth拿着一捆小麦。Ruth的左右两侧各有一只山羊，在她的下方是为香烟做宣传的广告画。与罗宾为书籍所作的插图相比，这个海报最引人注目的地方是构图简单、现代的无衬线字体的希伯来字母。罗宾的合作者迈耶·古尔-阿里（MeierGur-Arie）也制作广告牌，但他并不完全坚持使用罗宾许多作品里常见的圣经背景。例如，古尔-阿里为1925年的第三届国际近东展会设计的海报，描绘了一幅以现代社会为背景的场景，一个卖水果的年轻人正呼吁人们来参加展会，尽管他身着传统服饰。", "第32章 L534"]
+    note: ""
+
+  - slug: "industrial-art-studio-raban"
+    type: "institution"
+    title: "拉班工业艺术工作室"
+    en: "Industrial Art Studio"
+    sub_type: "organization"
+    sec: "ch32.S12"
+    topic: "ch32-s12-raban"
+    role: "key_institution"
+    loc: "第32章 L536"
+    desc: "拉班作为合伙人制作珠宝、仪式物、纪念品与建筑装饰，名称不意味着已经进入大工业生产。"
+    trans: {name_original: "Industrial Art Studio", name_zh: "拉班工业艺术工作室", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "拉班作为合伙人制作珠宝、仪式物、纪念品与建筑装饰，名称不意味着已经进入大工业生产。"}
+    tags: [ch32, institution]
+    rel:
+      - ["persons/zeev-raban.md", "associated_person", "20世纪二三十年代，罗宾（Raban）是巴勒斯坦的居于首位的设计师。作为工业设计工作室的合伙人之一，罗宾设计了珠宝、大量犹太族的仪式用品和耶路撒冷纪念品。他还为大卫国王酒店（King David Hotel）和耶路撒冷基督教青年会（Jerusalem YMCA）等耶路撒冷建筑设计了建筑类装饰物件，为堪萨斯城（Kansas City）和特拉维夫市的犹太教堂设计了彩色玻璃窗。为犹太复国主义所创作的插图和图形设计，体现了罗宾在不同的工艺介质上创作的能力与威廉·莫里斯（William Morris）的多样性相呼应。两者较为有趣的相同之处在于他们均从历史中获取灵感，莫里斯来源于理想化的中世纪基督教历史，罗宾则是对理想化的犹太族圣经历史的再创造。", "第32章 L536"]
+    note: ""
+
+  - slug: "tel-aviv-graphic-modernism"
+    type: "term"
+    title: "特拉维夫图形现代主义"
+    en: "Tel Aviv graphic modernism"
+    sub_type: "design_concept"
+    sec: "ch32.S12"
+    topic: "ch32-s12-modern"
+    role: "key_term"
+    loc: "第32章 L538"
+    desc: "20年代欧洲移民艺术家更关注立体主义及法国现代艺术，逐渐离开耶路撒冷圣经与象征主义路径。"
+    trans: {name_original: "Tel Aviv graphic modernism", name_zh: "特拉维夫图形现代主义", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "20年代欧洲移民艺术家更关注立体主义及法国现代艺术，逐渐离开耶路撒冷圣经与象征主义路径。"}
+    tags: [ch32, term]
+    note: ""
+
+  - slug: "el-hanani-tobacco-poster-1925"
+    type: "work"
+    title: "埃尔-哈纳尼巴勒斯坦烟草海报"
+    en: "Palestinian tobacco poster 1925"
+    sub_type: "design_work"
+    sec: "ch32.S12"
+    topic: "ch32-s12-modern"
+    role: "key_work"
+    loc: "第32章 L544"
+    desc: "以现代农民英雄、田地与劳动者强调新社会，而非永恒的圣经背景。"
+    trans: {name_original: "Palestinian tobacco poster 1925", name_zh: "埃尔-哈纳尼巴勒斯坦烟草海报", name_original_language: "English", translation_status: "inferred"}
+    fields: {"本章范围": "以现代农民英雄、田地与劳动者强调新社会，而非永恒的圣经背景。"}
+    tags: [ch32, work]
+    rel:
+      - ["persons/arieh-el-hanani.md", "created_by", "如同其他地方的艺术家一样，一些画家开始投身商业艺术来创造财富。脱离圣经风格的趋势在20世纪20年代中后期的艺术家、建筑师阿里耶·埃尔-哈纳尼（Arieh El-Hanani）制作的一系列海报中表现得尤为明显。他的重要客户是巴勒斯坦犹太复国主义者执行委员会贸易工业部门，该部门致力于推动犹太人的工业生产和推广犹太人产品。阿里耶·埃尔-哈纳尼也和其他艺术家一样，被沙漠风光深深吸引，并将其表现在海报中。不过，他没有过多地表现永恒的历史，而把重点放在了犹太移民们建立的新社会上。由此，他在巴勒斯坦建设中的工业所创作的一幅海报中，把混合了现代和传统建筑的新城镇形象与海报中心的大型电力发电站融合在一起。另一幅海报是推广犹太族农民种植的烟草，他在海报中重点突出了农民的英雄形象，农民背后是一片随风起伏的田地，其间有几位工人在土地上耕作、种植庄稼（图32.31）。", "第32章 L544"]
+    note: ""

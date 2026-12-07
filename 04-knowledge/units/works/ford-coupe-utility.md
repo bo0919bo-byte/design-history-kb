@@ -1,0 +1,79 @@
+---
+title: "福特库普轻型皮卡"
+name_en: "Ford Coupe Utility"
+name_original: "Ford Coupe Utility"
+name_zh: "福特库普轻型皮卡"
+name_original_language: "English"
+translation_status: "confirmed"
+type: work
+primary_domain: world-design-history
+secondary_domains: []
+primary_chapter: ch31
+secondary_chapters: []
+primary_section: ch31.S03
+secondary_sections: []
+role_in_section: key_work
+topic_memberships:
+  - topic: topics/ch31-s03-automotive.md
+    role: key_work
+    primary: true
+    scope_note: "把轿车舒适与皮卡载货相结合的澳大利亚车型，原文将构思归邦特，后来出现面向美国的版本。"
+hierarchy_scope_note: "ch31.S03 提供主导航；本章只记其与本节相关的部分，未追踪其跨章演变。"
+sub_type: design_work
+tags: [ch31, work]
+sources:
+  - doc_id: world-design-history-ch31
+    source_file: 02-sources/world-design-history-ch31/full.md
+    location: "第31章 L316"
+    evidence_ref:
+      doc_id: world-design-history-ch31
+      source_file: 02-sources/world-design-history-ch31/full.md
+      location: "第31章 L316"
+created: 2026-12-07
+updated: 2026-12-07
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: 2026-12-07
+review_due: 2027-12-07
+version: 1
+evidence_status: source_backed
+verification_level: L0
+relations:
+  - target: persons/lewis-bandt.md
+    relation_type: created_by
+    evidence: "霍尔顿率先采用美国大规模生产方式，将需要娴熟技艺的车身制造厂工作转变为无需技能的流水线作业。1924年，霍尔顿与美国通用汽车公司（General Motors，简称GM）签订协议，为澳洲通用汽车公司制造的雪佛兰和别克提供车身，但同时也继续为其他公司设计车身，其中包括道奇（Dodge）、克莱斯勒（Chrysler）、霍普莫比尔（Hupmobile）、埃塞克斯（Essex）和杜兰特（Durant）。在与GM签订合约的7年后，由于大萧条时期造成的财政困境，霍尔顿公司被其收购。1925年后，福特和GM一同建立了基于美国标准化生产体系的高效装配厂，并开始主导澳大利亚汽车市场。澳大利亚设计师的贡献在于设计了福特库普轻型皮卡（Ford Coupe Utility），将轿车的舒适度与皮卡车的承载能力相结合（图31.05）。据说该车是由澳大利亚首席设计师，从车身定制设计入行的路易斯·邦特（Lewis Bandt, 1910—1987）构想的。随后，福特和通用汽车公司又生产了该车面向美国销售的版本。除了福特，霍尔顿也推出了一款为通用汽车公司打造的本土轿车——斯洛珀轿跑车（the Sloper Coupe），它的特点是前窗位置较低，并向后倾斜，使整车造型更加圆润，打破了传统四四方方的外观。"
+    evidence_ref:
+      doc_id: world-design-history-ch31
+      source_file: 02-sources/world-design-history-ch31/full.md
+      location: "第31章 L316"
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
+---
+
+## 描述
+
+把轿车舒适与皮卡载货相结合的澳大利亚车型，原文将构思归邦特，后来出现面向美国的版本。
+
+## 核心内容
+
+- **图注年**: 1934
+
+## 在层级体系中的位置
+
+- primary_domain: world-design-history
+- primary_chapter: ch31
+- primary_section: ch31.S03
+- topic_memberships: ch31-s03-automotive（key_work）
+- role_in_section: key_work
+
+## 相关知识元
+
+- [路易斯·邦特](../persons/lewis-bandt.md) — created_by
+
+## 验证状态
+
+- **证据状态**: source_backed
+- **验证层级**: L0（仅本章主文本）
+- **待补**: 本章未载的生成年代、尺寸、收藏等，均未外补。

@@ -1,0 +1,785 @@
+  - slug: "ecole-boulle"
+    type: "institution"
+    title: "布勒学校"
+    en: "École Boulle"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-furniture-school"
+    role: "key_institution"
+    loc: "第31章 L51"
+    desc: "巴黎家具与室内设计学校，其课程和工坊规程成为魁北克家具学院的参照，高夫雷曾在此求学。"
+    trans: {name_original: "École Boulle", name_zh: "布勒学校", name_original_language: "French", translation_status: "inferred"}
+    fields: {"领域": "家具、室内与工坊教学"}
+    tags: [ch31, institution]
+    rel:
+      - ["institutions/ecole-meuble.md", "influenced", "到1935年，家具学院已经逐渐独立，而1937年的省级法律则正式确认了这一点。20世纪30年代该校得以迅速扩张。为了增补细木家具课程体系，高夫雷开创了室内装潢和应用艺术课，而这也是当时加拿大唯一的此类课程。以布勒学校的一个类似项目为模板，该课程于1935年正式启动。1936年至1945年间，由蒙特利尔建筑师马塞尔·帕利苏（Marcel Parizeau）主持该课程，和高夫雷一样，他也有在巴黎学习的经历。作为建筑师兼室内设计师，帕利苏用现代艺术风格为自己所设计的家居打造了个性化的家具和内部装潢。与那些巴黎的装饰设计师一样，帕利苏也为蒙特利尔的奢侈品市场工作。不过，帕利苏那些在其学生的帮助下完成的作品，尽管比典型的家具学校作品更为大胆、更具表现力，但总体更倾向于更为简化的勒·柯布西耶和马特·史蒂文生（Mallet Stevens）作品。", "第31章 L51"]
+    note: ""
+
+  - slug: "marcel-parizeau"
+    type: "person"
+    title: "马塞尔·帕利苏"
+    en: "Marcel Parizeau"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-furniture-school"
+    role: "key_person"
+    loc: "第31章 L51"
+    desc: "巴黎学习归来的蒙特利尔建筑师，1936—1945年主持家具学院室内装潢应用艺术课程，以现代个性化家具服务奢侈市场。"
+    trans: {name_original: "Marcel Parizeau", name_zh: "马塞尔·帕利苏", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"课程任期": "1936–1945"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/ecole-meuble.md", "associated_institution", "到1935年，家具学院已经逐渐独立，而1937年的省级法律则正式确认了这一点。20世纪30年代该校得以迅速扩张。为了增补细木家具课程体系，高夫雷开创了室内装潢和应用艺术课，而这也是当时加拿大唯一的此类课程。以布勒学校的一个类似项目为模板，该课程于1935年正式启动。1936年至1945年间，由蒙特利尔建筑师马塞尔·帕利苏（Marcel Parizeau）主持该课程，和高夫雷一样，他也有在巴黎学习的经历。作为建筑师兼室内设计师，帕利苏用现代艺术风格为自己所设计的家居打造了个性化的家具和内部装潢。与那些巴黎的装饰设计师一样，帕利苏也为蒙特利尔的奢侈品市场工作。不过，帕利苏那些在其学生的帮助下完成的作品，尽管比典型的家具学校作品更为大胆、更具表现力，但总体更倾向于更为简化的勒·柯布西耶和马特·史蒂文生（Mallet Stevens）作品。", "第31章 L51"]
+    note: ""
+
+  - slug: "alphonse-saint-jacques"
+    type: "person"
+    title: "阿方斯·圣雅克"
+    en: "Alphonse Saint-Jacques"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-furniture-school"
+    role: "key_person"
+    loc: "第31章 L53"
+    desc: "家具学院设计教学骨干，与细木工匠采用布勒式工作室规程。"
+    trans: {name_original: "Alphonse Saint-Jacques", name_zh: "阿方斯·圣雅克", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/ecole-meuble.md", "associated_institution", "二战期间，除了帕利苏和高夫雷自己之外，学校另一位教师是阿方斯·圣雅克（Alphonse Saint-Jacques，生卒不详）。他也是该课程项目的中流砥柱，在两位经验丰富的细木工匠的协作下，使用与布勒学校相同的工作室规程来进行家具设计课程教学。另一位备受市民、教会和私人客户尊重的雕塑家，埃尔扎·苏西（Elzéar Soucy, 1876—1970）则在学校从事木雕教学工作，因为这些课程涉及细木家具的制作和室内设计。作为一名专门从事礼拜仪式雕塑——过去遍布魁北克省的一种传统雕塑的专家，苏西让这种与该省的其他手工技艺一样，频临灭绝的技艺得以存活。保罗-埃米尔·博尔多斯（Paul-Émile Borduas, 1905—1960）于1935年至1937年间从事绘画教学，他强调家具视觉呈现和装饰品设计所需的技能。保罗是一名画家，在第二次世界大战之后，成为了魁北克抽象艺术学院的有力领导人。", "第31章 L53"]
+    note: ""
+
+  - slug: "elzear-soucy"
+    type: "person"
+    title: "埃尔扎·苏西"
+    en: "Elzéar Soucy"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-furniture-school"
+    role: "key_person"
+    loc: "第31章 L53"
+    desc: "教授木雕的礼仪雕塑专家，使魁北克濒危的传统木雕技艺得以延续。"
+    trans: {name_original: "Elzéar Soucy", name_zh: "埃尔扎·苏西", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1876–1970"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/ecole-meuble.md", "associated_institution", "二战期间，除了帕利苏和高夫雷自己之外，学校另一位教师是阿方斯·圣雅克（Alphonse Saint-Jacques，生卒不详）。他也是该课程项目的中流砥柱，在两位经验丰富的细木工匠的协作下，使用与布勒学校相同的工作室规程来进行家具设计课程教学。另一位备受市民、教会和私人客户尊重的雕塑家，埃尔扎·苏西（Elzéar Soucy, 1876—1970）则在学校从事木雕教学工作，因为这些课程涉及细木家具的制作和室内设计。作为一名专门从事礼拜仪式雕塑——过去遍布魁北克省的一种传统雕塑的专家，苏西让这种与该省的其他手工技艺一样，频临灭绝的技艺得以存活。保罗-埃米尔·博尔多斯（Paul-Émile Borduas, 1905—1960）于1935年至1937年间从事绘画教学，他强调家具视觉呈现和装饰品设计所需的技能。保罗是一名画家，在第二次世界大战之后，成为了魁北克抽象艺术学院的有力领导人。", "第31章 L53"]
+    note: ""
+
+  - slug: "paul-emile-borduas"
+    type: "person"
+    title: "保罗-埃米尔·博尔多斯"
+    en: "Paul-Émile Borduas"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-furniture-school"
+    role: "key_person"
+    loc: "第31章 L53"
+    desc: "1935—1937年教绘画，为家具视觉呈现和装饰设计提供技能，战后成为抽象艺术领导人物。"
+    trans: {name_original: "Paul-Émile Borduas", name_zh: "保罗-埃米尔·博尔多斯", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1905–1960"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/ecole-meuble.md", "associated_institution", "二战期间，除了帕利苏和高夫雷自己之外，学校另一位教师是阿方斯·圣雅克（Alphonse Saint-Jacques，生卒不详）。他也是该课程项目的中流砥柱，在两位经验丰富的细木工匠的协作下，使用与布勒学校相同的工作室规程来进行家具设计课程教学。另一位备受市民、教会和私人客户尊重的雕塑家，埃尔扎·苏西（Elzéar Soucy, 1876—1970）则在学校从事木雕教学工作，因为这些课程涉及细木家具的制作和室内设计。作为一名专门从事礼拜仪式雕塑——过去遍布魁北克省的一种传统雕塑的专家，苏西让这种与该省的其他手工技艺一样，频临灭绝的技艺得以存活。保罗-埃米尔·博尔多斯（Paul-Émile Borduas, 1905—1960）于1935年至1937年间从事绘画教学，他强调家具视觉呈现和装饰品设计所需的技能。保罗是一名画家，在第二次世界大战之后，成为了魁北克抽象艺术学院的有力领导人。", "第31章 L53"]
+    note: ""
+
+  - slug: "gauvreau-solid-wood-pedagogy"
+    type: "procedure"
+    title: "高夫雷实木工艺教学观"
+    en: "Gauvreau solid-wood pedagogy"
+    sub_type: "design_procedure"
+    sec: "ch31.S02"
+    topic: "ch31-s02-furniture-school"
+    role: "key_procedure"
+    loc: "第31章 L55"
+    desc: "以传统实木结构和法国装饰参照组织课程，反对标准化、工业材料、包豪斯教学与美式流线审美，结合镶嵌和局部金属工艺。"
+    trans: {name_original: "Gauvreau solid-wood pedagogy", name_zh: "高夫雷实木工艺教学观", name_original_language: "English", translation_status: "inferred"}
+    fields: {"价值": "手工结构、地方木材、精细装饰"}
+    tags: [ch31, procedure]
+    rel:
+      - ["persons/jean-marie-gauvreau.md", "introduced_by", "高夫雷高度重视实木结构的传统技艺。许多设计追随了法国现代装饰师的设计。高夫雷不喜欢标准化制造与工业材料的使用，因此他拒绝采用包豪斯设计师在20世纪20年代所使用的教学法，同时也不接受美国的流线型审美。基于法国样板，该校所生产的家具都不那么刻板。许多作品都有着精心设计的镶嵌图案，其中一部分还包含了铸铁或锤制金属的部件。", "第31章 L55"]
+      - ["institutions/ecole-meuble.md", "procedure_used_by", "高夫雷高度重视实木结构的传统技艺。许多设计追随了法国现代装饰师的设计。高夫雷不喜欢标准化制造与工业材料的使用，因此他拒绝采用包豪斯设计师在20世纪20年代所使用的教学法，同时也不接受美国的流线型审美。基于法国样板，该校所生产的家具都不那么刻板。许多作品都有着精心设计的镶嵌图案，其中一部分还包含了铸铁或锤制金属的部件。", "第31章 L55"]
+    note: ""
+
+  - slug: "paul-beau"
+    type: "person"
+    title: "保罗·博"
+    en: "Paul Beau"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-paul-beau"
+    role: "key_person"
+    loc: "第31章 L57"
+    desc: "魁北克铁匠，反对机器依赖，以黄铜红铜对比及丰富历史自然装饰制作器物、建筑五金和壁炉配件。"
+    trans: {name_original: "Paul Beau", name_zh: "保罗·博", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1871–1949"}
+    tags: [ch31, person]
+    note: ""
+
+  - slug: "quebec-craft-revival-1930"
+    type: "event"
+    title: "魁北克工艺品复兴计划"
+    en: "Quebec handicraft revival"
+    sub_type: "historical_event"
+    sec: "ch31.S02"
+    topic: "ch31-s02-quebec-craft-revival"
+    role: "key_event"
+    loc: "第31章 L61"
+    desc: "1930年省政府基于传统流失与品位下降调查，训练妇女及地区教师，把工艺转为商业小产业基础。"
+    trans: {name_original: "Quebec handicraft revival", name_zh: "魁北克工艺品复兴计划", name_original_language: "English", translation_status: "inferred"}
+    fields: {"启动": "1930"}
+    tags: [ch31, event]
+    rel:
+      - ["institutions/ecole-arts-domestiques-quebec.md", "associated_institution", "1930年家具学校的成立与一个更大的计划相关，即省政府于同年启动的魁北克工艺品复兴计划。1929年，省级官员发起了一项关于魁北克国内工业发展状况的研究，研究发现传统技术已经失传，消费者的审美也已下降。1930年，基于这项研究，魁北克农业局在魁北克市创立了魁北克省家居艺术学院（the École Provinciale des Arts Domestiques），培训修女和其他妇女生产工艺品，传授那些可以转变为商业化产业基础的手工艺制作。许多学员都是来自不同地区家庭科学学校（Écoles Ménagères Régionales）的老师，大部分教职工都是从欧洲和美国雇佣来的工艺品专家。虽然增加了皮革制造的课程，但课程的重点还是在纺织这一块。艾伦·麦克劳德（Ellen McLeod）指出，尽管所有的艺术家都被要求使用魁北克的模式和设计，但学校寻求的是用标准化的方式代替个人技术。到1933年，超过2000名女性在该校或是在受过培训的教师所开设的课堂里注册了课程。伴随着这一运动，记者弗朗索瓦·德特-迪斯（Françoise Gaudet-Smet, 1902—1986）在她1938年所创办的杂志《风景》（Paysana）中便倡导了农村妇女作为手工艺人的角色。", "第31章 L61"]
+    note: ""
+
+  - slug: "ecole-arts-domestiques-quebec"
+    type: "institution"
+    title: "魁北克省家居艺术学院"
+    en: "École Provinciale des Arts Domestiques"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-quebec-craft-revival"
+    role: "key_institution"
+    loc: "第31章 L61"
+    desc: "1930年农业局创办，以纺织为主并增皮革，培训修女、妇女和地区教师；在本土图案要求下采用标准化教学。"
+    trans: {name_original: "École Provinciale des Arts Domestiques", name_zh: "魁北克省家居艺术学院", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"成立": "1930", "1933参与": "原文超过2000名妇女"}
+    tags: [ch31, institution]
+    rel:
+      - ["events/quebec-craft-revival-1930.md", "part_of", "1930年家具学校的成立与一个更大的计划相关，即省政府于同年启动的魁北克工艺品复兴计划。1929年，省级官员发起了一项关于魁北克国内工业发展状况的研究，研究发现传统技术已经失传，消费者的审美也已下降。1930年，基于这项研究，魁北克农业局在魁北克市创立了魁北克省家居艺术学院（the École Provinciale des Arts Domestiques），培训修女和其他妇女生产工艺品，传授那些可以转变为商业化产业基础的手工艺制作。许多学员都是来自不同地区家庭科学学校（Écoles Ménagères Régionales）的老师，大部分教职工都是从欧洲和美国雇佣来的工艺品专家。虽然增加了皮革制造的课程，但课程的重点还是在纺织这一块。艾伦·麦克劳德（Ellen McLeod）指出，尽管所有的艺术家都被要求使用魁北克的模式和设计，但学校寻求的是用标准化的方式代替个人技术。到1933年，超过2000名女性在该校或是在受过培训的教师所开设的课堂里注册了课程。伴随着这一运动，记者弗朗索瓦·德特-迪斯（Françoise Gaudet-Smet, 1902—1986）在她1938年所创办的杂志《风景》（Paysana）中便倡导了农村妇女作为手工艺人的角色。", "第31章 L61"]
+    note: ""
+
+  - slug: "francoise-gaudet-smet"
+    type: "person"
+    title: "弗朗索瓦·德特-迪斯"
+    en: "Françoise Gaudet-Smet"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-quebec-craft-revival"
+    role: "key_person"
+    loc: "第31章 L61"
+    desc: "1938年创风景杂志的记者，倡导农村妇女的手工艺人角色。"
+    trans: {name_original: "Françoise Gaudet-Smet", name_zh: "弗朗索瓦·德特-迪斯", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1902–1986"}
+    tags: [ch31, person]
+    rel:
+      - ["publications/paysana.md", "creator_of", "1930年家具学校的成立与一个更大的计划相关，即省政府于同年启动的魁北克工艺品复兴计划。1929年，省级官员发起了一项关于魁北克国内工业发展状况的研究，研究发现传统技术已经失传，消费者的审美也已下降。1930年，基于这项研究，魁北克农业局在魁北克市创立了魁北克省家居艺术学院（the École Provinciale des Arts Domestiques），培训修女和其他妇女生产工艺品，传授那些可以转变为商业化产业基础的手工艺制作。许多学员都是来自不同地区家庭科学学校（Écoles Ménagères Régionales）的老师，大部分教职工都是从欧洲和美国雇佣来的工艺品专家。虽然增加了皮革制造的课程，但课程的重点还是在纺织这一块。艾伦·麦克劳德（Ellen McLeod）指出，尽管所有的艺术家都被要求使用魁北克的模式和设计，但学校寻求的是用标准化的方式代替个人技术。到1933年，超过2000名女性在该校或是在受过培训的教师所开设的课堂里注册了课程。伴随着这一运动，记者弗朗索瓦·德特-迪斯（Françoise Gaudet-Smet, 1902—1986）在她1938年所创办的杂志《风景》（Paysana）中便倡导了农村妇女作为手工艺人的角色。", "第31章 L61"]
+    note: ""
+
+  - slug: "paysana"
+    type: "publication"
+    title: "《风景》"
+    en: "Paysana"
+    sub_type: "publication"
+    sec: "ch31.S02"
+    topic: "ch31-s02-quebec-craft-revival"
+    role: "key_publication"
+    loc: "第31章 L61"
+    desc: "1938年创办，支持魁北克农村妇女作为工艺生产者的杂志。"
+    trans: {name_original: "Paysana", name_zh: "风景", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"创刊": "1938"}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/francoise-gaudet-smet.md", "created_by", "1930年家具学校的成立与一个更大的计划相关，即省政府于同年启动的魁北克工艺品复兴计划。1929年，省级官员发起了一项关于魁北克国内工业发展状况的研究，研究发现传统技术已经失传，消费者的审美也已下降。1930年，基于这项研究，魁北克农业局在魁北克市创立了魁北克省家居艺术学院（the École Provinciale des Arts Domestiques），培训修女和其他妇女生产工艺品，传授那些可以转变为商业化产业基础的手工艺制作。许多学员都是来自不同地区家庭科学学校（Écoles Ménagères Régionales）的老师，大部分教职工都是从欧洲和美国雇佣来的工艺品专家。虽然增加了皮革制造的课程，但课程的重点还是在纺织这一块。艾伦·麦克劳德（Ellen McLeod）指出，尽管所有的艺术家都被要求使用魁北克的模式和设计，但学校寻求的是用标准化的方式代替个人技术。到1933年，超过2000名女性在该校或是在受过培训的教师所开设的课堂里注册了课程。伴随着这一运动，记者弗朗索瓦·德特-迪斯（Françoise Gaudet-Smet, 1902—1986）在她1938年所创办的杂志《风景》（Paysana）中便倡导了农村妇女作为手工艺人的角色。", "第31章 L61"]
+    note: ""
+
+  - slug: "georges-edouard-tremblay"
+    type: "person"
+    title: "乔治·爱德华·特伦布莱"
+    en: "Georges Edouard Tremblay"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-quebec-craft-revival"
+    role: "key_person"
+    loc: "第31章 L65"
+    desc: "受高夫雷鼓励创工作室，以自身绘画为蓝本制作钩针织毯的画家。"
+    trans: {name_original: "Georges Edouard Tremblay", name_zh: "乔治·爱德华·特伦布莱", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"生卒": "1902–1987"}
+    tags: [ch31, person]
+    rel:
+      - ["persons/jean-marie-gauvreau.md", "associated_person", "尽管工艺品复兴借鉴的是魁北克的本土工艺传统，但家具学校仍在巴黎高度发达的美学氛围中寻觅它的设计源泉。在整个20世纪30年代，高夫雷始终呼吁将发展手工艺作为魁北克经济发展的一种手段。在其1929年出版的著作《未来室内》（Nos Intérieurs de Demain）中，他曾呼吁艺术家、实业家和教育工作者共同合作，这正如德意志制造联盟的创始人在1907年所做的那样。1939年，高夫雷向省政府提议创办一家生产地毯和钩针织毯中心。随后，他又鼓励画家乔治·爱德华·特伦布莱（Georges Edouard Tremblay, 1902—1987）设立工作室，这样这位画家便可以以自己的画作为蓝本来制作钩针织毯。", "第31章 L65"]
+    note: ""
+
+  - slug: "artisans-quebec"
+    type: "publication"
+    title: "《魁北克工匠》"
+    en: "Artisans du Québec"
+    sub_type: "publication"
+    sec: "ch31.S02"
+    topic: "ch31-s02-quebec-craft-revival"
+    role: "key_publication"
+    loc: "第31章 L67"
+    desc: "高夫雷1940年出版的工艺调研，从农村挂毯到独木舟，主张区域专业化和小型工艺企业作为经济战略。"
+    trans: {name_original: "Artisans du Québec", name_zh: "魁北克工匠", name_original_language: "French", translation_status: "inferred"}
+    fields: {"年份": "1940"}
+    tags: [ch31, publication]
+    rel:
+      - ["persons/jean-marie-gauvreau.md", "authored_by", "第二年，高夫雷出版了另一本书——《魁北克工匠》（Artisans du Quebec），书中展示了一项关于魁北克手工艺的调研，涉及从农村妇女创作的钩针挂毯到独木舟的设计。他倡导以小型工艺企业为魁北克省的发展基础，这一理念将所有这些项目联合在了一起。他预想将区域专业化作为加拿大国民经济的一个可行性战略，并简要介绍了魁北克工艺的新兴产业，如旅游业。高夫雷倡导创立陶瓷产业，并质疑为什么魁北克手工艺人没有他们自己的陶器，去与来自意大利、墨西哥或是日本的进口陶器做竞争。1943年，在他负责的由省贸易部（Ministry of Trade and Commerce）组织的省工商行政管理局（Office Provincial de l'Artisanat et de la Petite Industries）中，他看见他的一部分愿景得到了实现。", "第31章 L67"]
+    note: ""
+
+  - slug: "office-artisanat-petite-industries"
+    type: "institution"
+    title: "魁北克省工艺与小工业局"
+    en: "Office Provincial de l'Artisanat et de la Petite Industries"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-quebec-craft-revival"
+    role: "key_institution"
+    loc: "第31章 L67"
+    desc: "1943年省贸易部门组织、高夫雷负责的机构，落实工艺与小工业发展愿景。"
+    trans: {name_original: "Office Provincial de l'Artisanat et de la Petite Industries", name_zh: "魁北克省工艺与小工业局", name_original_language: "French", translation_status: "confirmed"}
+    fields: {"设立": "1943"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/jean-marie-gauvreau.md", "operated_by", "第二年，高夫雷出版了另一本书——《魁北克工匠》（Artisans du Quebec），书中展示了一项关于魁北克手工艺的调研，涉及从农村妇女创作的钩针挂毯到独木舟的设计。他倡导以小型工艺企业为魁北克省的发展基础，这一理念将所有这些项目联合在了一起。他预想将区域专业化作为加拿大国民经济的一个可行性战略，并简要介绍了魁北克工艺的新兴产业，如旅游业。高夫雷倡导创立陶瓷产业，并质疑为什么魁北克手工艺人没有他们自己的陶器，去与来自意大利、墨西哥或是日本的进口陶器做竞争。1943年，在他负责的由省贸易部（Ministry of Trade and Commerce）组织的省工商行政管理局（Office Provincial de l'Artisanat et de la Petite Industries）中，他看见他的一部分愿景得到了实现。", "第31章 L67"]
+    note: ""
+
+  - slug: "quebec-craft-industry-tension"
+    type: "term"
+    title: "魁北克工艺政策与工业分布"
+    en: "Quebec craft policy and industrial distribution"
+    sub_type: "design_concept"
+    sec: "ch31.S02"
+    topic: "ch31-s02-quebec-craft-revival"
+    role: "key_term"
+    loc: "第31章 L71"
+    desc: "魁北克具有纸浆、化工等资源工业，庞巴迪雪地车是成品制造例外；小企业工艺优先与其他地区重工业扩张形成差异。"
+    trans: {name_original: "Quebec craft policy and industrial distribution", name_zh: "魁北克工艺政策与工业分布", name_original_language: "English", translation_status: "inferred"}
+    fields: {"限定": "不把工艺政策等同没有工业"}
+    tags: [ch31, term]
+    note: ""
+
+  - slug: "eden-smith"
+    type: "person"
+    title: "埃顿·史密斯"
+    en: "Eden Smith"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-national-craft"
+    role: "key_person"
+    loc: "第31章 L75"
+    desc: "英国移民建筑师，在多伦多设计住宅和工艺风格教堂，参与加拿大工艺美术思想环境。"
+    trans: {name_original: "Eden Smith", name_zh: "埃顿·史密斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1858–1949"}
+    tags: [ch31, person]
+    note: ""
+
+  - slug: "george-a-reid"
+    type: "person"
+    title: "乔治·里德"
+    en: "George A. Reid"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-national-craft"
+    role: "key_person"
+    loc: "第31章 L75"
+    desc: "画家壁画家，1912年任安大略艺术学院首任校长，推崇莫里斯艺术结合手工艺，参与建立全国工艺协会。"
+    trans: {name_original: "George A. Reid", name_zh: "乔治·里德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1860–1947"}
+    tags: [ch31, person]
+    rel:
+      - ["persons/william-morris.md", "influenced_by", "威廉·莫里斯的著作和作品被多伦多和蒙特利尔的学者、艺术家和艺术资助人所熟知。建筑师埃顿·史密斯（Eden Smith, 1858—1949）曾在19世纪80年代从英国移民至加拿大，他在多伦多设计了许多建筑，主要为私人住宅，但也不乏工艺品风格的教堂。乔治·里德（George A. Reid, 1860—1947）是一位学院派叙事画家和壁画师，他于1912年成为安大略省艺术学院（Ontario College of Art）的第一任校长，里德推崇莫里斯的设计思想，特别是其所提倡的艺术应与手工艺相结合的观点。1903年，里德等人创办了加拿大工艺美术协会（Arts and Crafts Society of Canada）。该协会于1904年举办了第一个应用艺术展。第二年改名为加拿大应用艺术协会（Canadian Society of Applied Art），并再次举办了几次展览，直到1912年左右结束。此后，活动的主要成员去了其他展览活动。协会确定了以手工艺为中心的应用艺术，范围涉及从金属制品、陶器、家具和木雕到皮革、书籍装帧、纺织和编篮工艺。", "第31章 L75"]
+      - ["institutions/ontario-college-art.md", "associated_institution", "威廉·莫里斯的著作和作品被多伦多和蒙特利尔的学者、艺术家和艺术资助人所熟知。建筑师埃顿·史密斯（Eden Smith, 1858—1949）曾在19世纪80年代从英国移民至加拿大，他在多伦多设计了许多建筑，主要为私人住宅，但也不乏工艺品风格的教堂。乔治·里德（George A. Reid, 1860—1947）是一位学院派叙事画家和壁画师，他于1912年成为安大略省艺术学院（Ontario College of Art）的第一任校长，里德推崇莫里斯的设计思想，特别是其所提倡的艺术应与手工艺相结合的观点。1903年，里德等人创办了加拿大工艺美术协会（Arts and Crafts Society of Canada）。该协会于1904年举办了第一个应用艺术展。第二年改名为加拿大应用艺术协会（Canadian Society of Applied Art），并再次举办了几次展览，直到1912年左右结束。此后，活动的主要成员去了其他展览活动。协会确定了以手工艺为中心的应用艺术，范围涉及从金属制品、陶器、家具和木雕到皮革、书籍装帧、纺织和编篮工艺。", "第31章 L75"]
+      - ["institutions/canadian-society-applied-art.md", "creator_of", "威廉·莫里斯的著作和作品被多伦多和蒙特利尔的学者、艺术家和艺术资助人所熟知。建筑师埃顿·史密斯（Eden Smith, 1858—1949）曾在19世纪80年代从英国移民至加拿大，他在多伦多设计了许多建筑，主要为私人住宅，但也不乏工艺品风格的教堂。乔治·里德（George A. Reid, 1860—1947）是一位学院派叙事画家和壁画师，他于1912年成为安大略省艺术学院（Ontario College of Art）的第一任校长，里德推崇莫里斯的设计思想，特别是其所提倡的艺术应与手工艺相结合的观点。1903年，里德等人创办了加拿大工艺美术协会（Arts and Crafts Society of Canada）。该协会于1904年举办了第一个应用艺术展。第二年改名为加拿大应用艺术协会（Canadian Society of Applied Art），并再次举办了几次展览，直到1912年左右结束。此后，活动的主要成员去了其他展览活动。协会确定了以手工艺为中心的应用艺术，范围涉及从金属制品、陶器、家具和木雕到皮革、书籍装帧、纺织和编篮工艺。", "第31章 L75"]
+    note: ""
+
+  - slug: "ontario-college-art"
+    type: "institution"
+    title: "安大略艺术学院"
+    en: "Ontario College of Art"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-national-craft"
+    role: "key_institution"
+    loc: "第31章 L75"
+    desc: "1912年由里德任首任校长的加拿大艺术教育机构，后来麦克唐纳在设计应用艺术系任教并任校长。"
+    trans: {name_original: "Ontario College of Art", name_zh: "安大略艺术学院", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"里德任校长": "1912"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/george-a-reid.md", "associated_person", "威廉·莫里斯的著作和作品被多伦多和蒙特利尔的学者、艺术家和艺术资助人所熟知。建筑师埃顿·史密斯（Eden Smith, 1858—1949）曾在19世纪80年代从英国移民至加拿大，他在多伦多设计了许多建筑，主要为私人住宅，但也不乏工艺品风格的教堂。乔治·里德（George A. Reid, 1860—1947）是一位学院派叙事画家和壁画师，他于1912年成为安大略省艺术学院（Ontario College of Art）的第一任校长，里德推崇莫里斯的设计思想，特别是其所提倡的艺术应与手工艺相结合的观点。1903年，里德等人创办了加拿大工艺美术协会（Arts and Crafts Society of Canada）。该协会于1904年举办了第一个应用艺术展。第二年改名为加拿大应用艺术协会（Canadian Society of Applied Art），并再次举办了几次展览，直到1912年左右结束。此后，活动的主要成员去了其他展览活动。协会确定了以手工艺为中心的应用艺术，范围涉及从金属制品、陶器、家具和木雕到皮革、书籍装帧、纺织和编篮工艺。", "第31章 L75"]
+    note: ""
+
+  - slug: "canadian-society-applied-art"
+    type: "institution"
+    title: "加拿大应用艺术协会"
+    en: "Canadian Society of Applied Art"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-national-craft"
+    role: "key_institution"
+    loc: "第31章 L75"
+    desc: "1903年原名加拿大工艺美术协会，1905年更名，举办展览至约1912年，以金工、陶器、家具、皮革、装订纺织等为应用艺术中心。"
+    trans: {name_original: "Canadian Society of Applied Art", name_zh: "加拿大应用艺术协会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"创立": "1903", "更名": "1905", "原名": "Arts and Crafts Society of Canada"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/george-a-reid.md", "created_by", "威廉·莫里斯的著作和作品被多伦多和蒙特利尔的学者、艺术家和艺术资助人所熟知。建筑师埃顿·史密斯（Eden Smith, 1858—1949）曾在19世纪80年代从英国移民至加拿大，他在多伦多设计了许多建筑，主要为私人住宅，但也不乏工艺品风格的教堂。乔治·里德（George A. Reid, 1860—1947）是一位学院派叙事画家和壁画师，他于1912年成为安大略省艺术学院（Ontario College of Art）的第一任校长，里德推崇莫里斯的设计思想，特别是其所提倡的艺术应与手工艺相结合的观点。1903年，里德等人创办了加拿大工艺美术协会（Arts and Crafts Society of Canada）。该协会于1904年举办了第一个应用艺术展。第二年改名为加拿大应用艺术协会（Canadian Society of Applied Art），并再次举办了几次展览，直到1912年左右结束。此后，活动的主要成员去了其他展览活动。协会确定了以手工艺为中心的应用艺术，范围涉及从金属制品、陶器、家具和木雕到皮革、书籍装帧、纺织和编篮工艺。", "第31章 L75"]
+    note: ""
+
+  - slug: "guild-all-arts"
+    type: "institution"
+    title: "全艺术行会"
+    en: "Guild of All Arts"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-guild-all-arts"
+    role: "key_institution"
+    loc: "第31章 L77"
+    desc: "克拉克夫妇在1930年代初组织的共同生活工作工艺团体，以欧洲技能、工坊和商店生产销售多种工艺，约1947年停运。"
+    trans: {name_original: "Guild of All Arts", name_zh: "全艺术行会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"商店": "1934、1937", "思想": "共同工作、工人所有与管理"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/herbert-spencer-clark.md", "created_by", "19世纪30年代初，一位名为赫伯特·斯宾塞·克拉克（Herbert Spencer Clark, 1903—1986）的电气工程师兼社会民主主义者与其妻罗斯·克拉克（Rose Clark，生卒不详）创办了全艺术行会（the Guild of All Arts），虽然没有直接受到工艺美术运动的启发，但他们仍致力于成为一个与查尔斯·罗伯特·阿什比（Charles Robert Ashbee）的手工艺行会（Guild of Handicraft）齐名的工艺团体。在阿什比的行会中，工匠们不仅一同工作，还一起生活。一个可直接借鉴的范本是罗伊克罗夫特（Roycroft），它是由埃尔伯特·哈伯德（Elbert Hubbard）于1895年在纽约东奥罗拉（East Aurora）创办的一家工艺与美术协会（见第13章）。克拉克夫妇也受到美国人亚瑟·纳什（Arthur Nash）和他的学生威廉·哈普古德（William Hapgood）观点的影响，他们都是工人所有制和共同管理制度的倡导者。克拉克夫妇在罗斯·克拉克家族拥有的物业中开办了工作坊，来制作手工织机纺织、印花布、铸铁、锡器、细木家私、家具以及其他木制品。他们所引进的熟练工匠大部分都来自欧洲。1934年，全艺术行会在此处开设了一家工艺品店，三年后，在多伦多市中心又开了另一家。在1947年前后该行会停止运转时，克拉克夫妇的手工织机的制造和销售业务已经颇具规模，并在英国获得了专利。战后，尽管克拉克夫妇将重心转移到与他们20世纪30年代所从事的上述行业毫无关联的其他项目中，但其木工企业还是得以", "第31章 L77"]
+      - ["persons/rose-clark.md", "created_by", "19世纪30年代初，一位名为赫伯特·斯宾塞·克拉克（Herbert Spencer Clark, 1903—1986）的电气工程师兼社会民主主义者与其妻罗斯·克拉克（Rose Clark，生卒不详）创办了全艺术行会（the Guild of All Arts），虽然没有直接受到工艺美术运动的启发，但他们仍致力于成为一个与查尔斯·罗伯特·阿什比（Charles Robert Ashbee）的手工艺行会（Guild of Handicraft）齐名的工艺团体。在阿什比的行会中，工匠们不仅一同工作，还一起生活。一个可直接借鉴的范本是罗伊克罗夫特（Roycroft），它是由埃尔伯特·哈伯德（Elbert Hubbard）于1895年在纽约东奥罗拉（East Aurora）创办的一家工艺与美术协会（见第13章）。克拉克夫妇也受到美国人亚瑟·纳什（Arthur Nash）和他的学生威廉·哈普古德（William Hapgood）观点的影响，他们都是工人所有制和共同管理制度的倡导者。克拉克夫妇在罗斯·克拉克家族拥有的物业中开办了工作坊，来制作手工织机纺织、印花布、铸铁、锡器、细木家私、家具以及其他木制品。他们所引进的熟练工匠大部分都来自欧洲。1934年，全艺术行会在此处开设了一家工艺品店，三年后，在多伦多市中心又开了另一家。在1947年前后该行会停止运转时，克拉克夫妇的手工织机的制造和销售业务已经颇具规模，并在英国获得了专利。战后，尽管克拉克夫妇将重心转移到与他们20世纪30年代所从事的上述行业毫无关联的其他项目中，但其木工企业还是得以", "第31章 L77"]
+      - ["institutions/roycroft.md", "influenced_by", "19世纪30年代初，一位名为赫伯特·斯宾塞·克拉克（Herbert Spencer Clark, 1903—1986）的电气工程师兼社会民主主义者与其妻罗斯·克拉克（Rose Clark，生卒不详）创办了全艺术行会（the Guild of All Arts），虽然没有直接受到工艺美术运动的启发，但他们仍致力于成为一个与查尔斯·罗伯特·阿什比（Charles Robert Ashbee）的手工艺行会（Guild of Handicraft）齐名的工艺团体。在阿什比的行会中，工匠们不仅一同工作，还一起生活。一个可直接借鉴的范本是罗伊克罗夫特（Roycroft），它是由埃尔伯特·哈伯德（Elbert Hubbard）于1895年在纽约东奥罗拉（East Aurora）创办的一家工艺与美术协会（见第13章）。克拉克夫妇也受到美国人亚瑟·纳什（Arthur Nash）和他的学生威廉·哈普古德（William Hapgood）观点的影响，他们都是工人所有制和共同管理制度的倡导者。克拉克夫妇在罗斯·克拉克家族拥有的物业中开办了工作坊，来制作手工织机纺织、印花布、铸铁、锡器、细木家私、家具以及其他木制品。他们所引进的熟练工匠大部分都来自欧洲。1934年，全艺术行会在此处开设了一家工艺品店，三年后，在多伦多市中心又开了另一家。在1947年前后该行会停止运转时，克拉克夫妇的手工织机的制造和销售业务已经颇具规模，并在英国获得了专利。战后，尽管克拉克夫妇将重心转移到与他们20世纪30年代所从事的上述行业毫无关联的其他项目中，但其木工企业还是得以", "第31章 L77"]
+    note: "原文19世纪30年代与人物生年、1934商店冲突，按语境注明20世纪30年代；未声称直接受工艺美术运动启发。"
+
+  - slug: "herbert-spencer-clark"
+    type: "person"
+    title: "赫伯特·斯宾塞·克拉克"
+    en: "Herbert Spencer Clark"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-guild-all-arts"
+    role: "key_person"
+    loc: "第31章 L77"
+    desc: "电气工程师与社会民主主义者，与妻子创全艺术行会，结合工艺劳动与共同管理。"
+    trans: {name_original: "Herbert Spencer Clark", name_zh: "赫伯特·斯宾塞·克拉克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/guild-all-arts.md", "creator_of", "19世纪30年代初，一位名为赫伯特·斯宾塞·克拉克（Herbert Spencer Clark, 1903—1986）的电气工程师兼社会民主主义者与其妻罗斯·克拉克（Rose Clark，生卒不详）创办了全艺术行会（the Guild of All Arts），虽然没有直接受到工艺美术运动的启发，但他们仍致力于成为一个与查尔斯·罗伯特·阿什比（Charles Robert Ashbee）的手工艺行会（Guild of Handicraft）齐名的工艺团体。在阿什比的行会中，工匠们不仅一同工作，还一起生活。一个可直接借鉴的范本是罗伊克罗夫特（Roycroft），它是由埃尔伯特·哈伯德（Elbert Hubbard）于1895年在纽约东奥罗拉（East Aurora）创办的一家工艺与美术协会（见第13章）。克拉克夫妇也受到美国人亚瑟·纳什（Arthur Nash）和他的学生威廉·哈普古德（William Hapgood）观点的影响，他们都是工人所有制和共同管理制度的倡导者。克拉克夫妇在罗斯·克拉克家族拥有的物业中开办了工作坊，来制作手工织机纺织、印花布、铸铁、锡器、细木家私、家具以及其他木制品。他们所引进的熟练工匠大部分都来自欧洲。1934年，全艺术行会在此处开设了一家工艺品店，三年后，在多伦多市中心又开了另一家。在1947年前后该行会停止运转时，克拉克夫妇的手工织机的制造和销售业务已经颇具规模，并在英国获得了专利。战后，尽管克拉克夫妇将重心转移到与他们20世纪30年代所从事的上述行业毫无关联的其他项目中，但其木工企业还是得以", "第31章 L77"]
+    note: ""
+
+  - slug: "rose-clark"
+    type: "person"
+    title: "罗斯·克拉克"
+    en: "Rose Clark"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-guild-all-arts"
+    role: "key_person"
+    loc: "第31章 L77"
+    desc: "与丈夫共同组织全艺术行会，在家族物业设工坊并发展商店、织机制造与销售。"
+    trans: {name_original: "Rose Clark", name_zh: "罗斯·克拉克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/guild-all-arts.md", "creator_of", "19世纪30年代初，一位名为赫伯特·斯宾塞·克拉克（Herbert Spencer Clark, 1903—1986）的电气工程师兼社会民主主义者与其妻罗斯·克拉克（Rose Clark，生卒不详）创办了全艺术行会（the Guild of All Arts），虽然没有直接受到工艺美术运动的启发，但他们仍致力于成为一个与查尔斯·罗伯特·阿什比（Charles Robert Ashbee）的手工艺行会（Guild of Handicraft）齐名的工艺团体。在阿什比的行会中，工匠们不仅一同工作，还一起生活。一个可直接借鉴的范本是罗伊克罗夫特（Roycroft），它是由埃尔伯特·哈伯德（Elbert Hubbard）于1895年在纽约东奥罗拉（East Aurora）创办的一家工艺与美术协会（见第13章）。克拉克夫妇也受到美国人亚瑟·纳什（Arthur Nash）和他的学生威廉·哈普古德（William Hapgood）观点的影响，他们都是工人所有制和共同管理制度的倡导者。克拉克夫妇在罗斯·克拉克家族拥有的物业中开办了工作坊，来制作手工织机纺织、印花布、铸铁、锡器、细木家私、家具以及其他木制品。他们所引进的熟练工匠大部分都来自欧洲。1934年，全艺术行会在此处开设了一家工艺品店，三年后，在多伦多市中心又开了另一家。在1947年前后该行会停止运转时，克拉克夫妇的手工织机的制造和销售业务已经颇具规模，并在英国获得了专利。战后，尽管克拉克夫妇将重心转移到与他们20世纪30年代所从事的上述行业毫无关联的其他项目中，但其木工企业还是得以", "第31章 L77"]
+    note: ""
+
+  - slug: "canadian-handicrafts-guild"
+    type: "institution"
+    title: "加拿大手工艺品行会"
+    en: "Canadian Handicrafts Guild"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-women-handicraft"
+    role: "key_institution"
+    loc: "第31章 L81"
+    desc: "佩克与菲利普斯1905年建立，结合妇女教育、工艺展销、商店和多元群体支持，成为全国工艺培育营销核心。"
+    trans: {name_original: "Canadian Handicrafts Guild", name_zh: "加拿大手工艺品行会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1905"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/alice-peck.md", "created_by", "加拿大手工艺品行会（the Canadian Handicrafts Guild）是由两名蒙特利尔女性爱丽丝·佩克（Alice Peck，生卒不详）和玛丽菲·利普斯（Mary Phillips,1856—1937）于1905年建立的。多年来，该行会是最积极推动加拿大手工艺品的组织。菲利普斯在早期倡导关于妇女的工艺美术教育，并于1892年成为蒙特利尔维多利亚艺术学院（the Victoria School of Art）的联合校长，该校教授妇女和儿童设计、瓷器彩绘和陶艺。三年后，她成为了属于她自己的应用艺术与设计学院（School of Applied Art and Design）的院长，院内课程旨在培养学生成为建筑师和厂商的设计师。不过，该协会不到十年就败落了。", "第31章 L81"]
+      - ["persons/mary-phillips.md", "created_by", "加拿大手工艺品行会（the Canadian Handicrafts Guild）是由两名蒙特利尔女性爱丽丝·佩克（Alice Peck，生卒不详）和玛丽菲·利普斯（Mary Phillips,1856—1937）于1905年建立的。多年来，该行会是最积极推动加拿大手工艺品的组织。菲利普斯在早期倡导关于妇女的工艺美术教育，并于1892年成为蒙特利尔维多利亚艺术学院（the Victoria School of Art）的联合校长，该校教授妇女和儿童设计、瓷器彩绘和陶艺。三年后，她成为了属于她自己的应用艺术与设计学院（School of Applied Art and Design）的院长，院内课程旨在培养学生成为建筑师和厂商的设计师。不过，该协会不到十年就败落了。", "第31章 L81"]
+      - ["institutions/our-handicraft-shop.md", "operates", "门店成立后，加拿大手工艺品行会开始以妇女组织的身份接管了这家商铺，并经营了许多年。该协会还定期在蒙特利尔举办年度展览会。通过佩克和菲利普斯的不懈努力，加拿大手工艺品行会在加拿大手工艺的培育、展览和营销方面发挥了核心的作用。协会的妇女从全国各地的手工艺人那里搜罗作品，并通过展览和销售活动的形式来推广它们。", "第31章 L85"]
+    note: ""
+
+  - slug: "alice-peck"
+    type: "person"
+    title: "爱丽丝·佩克"
+    en: "Alice Peck"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-women-handicraft"
+    role: "key_person"
+    loc: "第31章 L81"
+    desc: "与菲利普斯创加拿大手工艺行会的蒙特利尔女性，借搜集、展览和销售培育全国工艺。"
+    trans: {name_original: "Alice Peck", name_zh: "爱丽丝·佩克", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/canadian-handicrafts-guild.md", "creator_of", "加拿大手工艺品行会（the Canadian Handicrafts Guild）是由两名蒙特利尔女性爱丽丝·佩克（Alice Peck，生卒不详）和玛丽菲·利普斯（Mary Phillips,1856—1937）于1905年建立的。多年来，该行会是最积极推动加拿大手工艺品的组织。菲利普斯在早期倡导关于妇女的工艺美术教育，并于1892年成为蒙特利尔维多利亚艺术学院（the Victoria School of Art）的联合校长，该校教授妇女和儿童设计、瓷器彩绘和陶艺。三年后，她成为了属于她自己的应用艺术与设计学院（School of Applied Art and Design）的院长，院内课程旨在培养学生成为建筑师和厂商的设计师。不过，该协会不到十年就败落了。", "第31章 L81"]
+    note: ""
+
+  - slug: "mary-phillips"
+    type: "person"
+    title: "玛丽·菲利普斯"
+    en: "Mary Phillips"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-women-handicraft"
+    role: "key_person"
+    loc: "第31章 L81"
+    desc: "妇女应用艺术教育倡导者，主持蒙特利尔艺术学校并与佩克创全国工艺行会，联结教育、职业与市场。"
+    trans: {name_original: "Mary Phillips", name_zh: "玛丽·菲利普斯", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1856–1937"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/canadian-handicrafts-guild.md", "creator_of", "加拿大手工艺品行会（the Canadian Handicrafts Guild）是由两名蒙特利尔女性爱丽丝·佩克（Alice Peck，生卒不详）和玛丽菲·利普斯（Mary Phillips,1856—1937）于1905年建立的。多年来，该行会是最积极推动加拿大手工艺品的组织。菲利普斯在早期倡导关于妇女的工艺美术教育，并于1892年成为蒙特利尔维多利亚艺术学院（the Victoria School of Art）的联合校长，该校教授妇女和儿童设计、瓷器彩绘和陶艺。三年后，她成为了属于她自己的应用艺术与设计学院（School of Applied Art and Design）的院长，院内课程旨在培养学生成为建筑师和厂商的设计师。不过，该协会不到十年就败落了。", "第31章 L81"]
+      - ["institutions/victoria-art-school-montreal.md", "associated_institution", "加拿大手工艺品行会（the Canadian Handicrafts Guild）是由两名蒙特利尔女性爱丽丝·佩克（Alice Peck，生卒不详）和玛丽菲·利普斯（Mary Phillips,1856—1937）于1905年建立的。多年来，该行会是最积极推动加拿大手工艺品的组织。菲利普斯在早期倡导关于妇女的工艺美术教育，并于1892年成为蒙特利尔维多利亚艺术学院（the Victoria School of Art）的联合校长，该校教授妇女和儿童设计、瓷器彩绘和陶艺。三年后，她成为了属于她自己的应用艺术与设计学院（School of Applied Art and Design）的院长，院内课程旨在培养学生成为建筑师和厂商的设计师。不过，该协会不到十年就败落了。", "第31章 L81"]
+      - ["institutions/applied-art-design-montreal.md", "operates", "加拿大手工艺品行会（the Canadian Handicrafts Guild）是由两名蒙特利尔女性爱丽丝·佩克（Alice Peck，生卒不详）和玛丽菲·利普斯（Mary Phillips,1856—1937）于1905年建立的。多年来，该行会是最积极推动加拿大手工艺品的组织。菲利普斯在早期倡导关于妇女的工艺美术教育，并于1892年成为蒙特利尔维多利亚艺术学院（the Victoria School of Art）的联合校长，该校教授妇女和儿童设计、瓷器彩绘和陶艺。三年后，她成为了属于她自己的应用艺术与设计学院（School of Applied Art and Design）的院长，院内课程旨在培养学生成为建筑师和厂商的设计师。不过，该协会不到十年就败落了。", "第31章 L81"]
+    note: ""
+
+  - slug: "victoria-art-school-montreal"
+    type: "institution"
+    title: "蒙特利尔维多利亚艺术学院"
+    en: "Victoria School of Art, Montreal"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-women-handicraft"
+    role: "key_institution"
+    loc: "第31章 L81"
+    desc: "教授妇女儿童设计、瓷绘与陶艺的学校，菲利普斯1892年任联合校长。"
+    trans: {name_original: "Victoria School of Art, Montreal", name_zh: "蒙特利尔维多利亚艺术学院", name_original_language: "English", translation_status: "inferred"}
+    fields: {"区别": "非哈利法克斯维多利亚艺术设计学院"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/mary-phillips.md", "associated_person", "加拿大手工艺品行会（the Canadian Handicrafts Guild）是由两名蒙特利尔女性爱丽丝·佩克（Alice Peck，生卒不详）和玛丽菲·利普斯（Mary Phillips,1856—1937）于1905年建立的。多年来，该行会是最积极推动加拿大手工艺品的组织。菲利普斯在早期倡导关于妇女的工艺美术教育，并于1892年成为蒙特利尔维多利亚艺术学院（the Victoria School of Art）的联合校长，该校教授妇女和儿童设计、瓷器彩绘和陶艺。三年后，她成为了属于她自己的应用艺术与设计学院（School of Applied Art and Design）的院长，院内课程旨在培养学生成为建筑师和厂商的设计师。不过，该协会不到十年就败落了。", "第31章 L81"]
+    note: ""
+
+  - slug: "applied-art-design-montreal"
+    type: "institution"
+    title: "蒙特利尔应用艺术与设计学院"
+    en: "School of Applied Art and Design, Montreal"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-women-handicraft"
+    role: "key_institution"
+    loc: "第31章 L81"
+    desc: "菲利普斯1895年主持的学校，培养可服务建筑师和厂商的设计者，不足十年后衰落。"
+    trans: {name_original: "School of Applied Art and Design, Montreal", name_zh: "蒙特利尔应用艺术与设计学院", name_original_language: "English", translation_status: "inferred"}
+    fields: {"任职起点": "1895"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/mary-phillips.md", "operated_by", "加拿大手工艺品行会（the Canadian Handicrafts Guild）是由两名蒙特利尔女性爱丽丝·佩克（Alice Peck，生卒不详）和玛丽菲·利普斯（Mary Phillips,1856—1937）于1905年建立的。多年来，该行会是最积极推动加拿大手工艺品的组织。菲利普斯在早期倡导关于妇女的工艺美术教育，并于1892年成为蒙特利尔维多利亚艺术学院（the Victoria School of Art）的联合校长，该校教授妇女和儿童设计、瓷器彩绘和陶艺。三年后，她成为了属于她自己的应用艺术与设计学院（School of Applied Art and Design）的院长，院内课程旨在培养学生成为建筑师和厂商的设计师。不过，该协会不到十年就败落了。", "第31章 L81"]
+    note: ""
+
+  - slug: "waac-montreal"
+    type: "institution"
+    title: "加拿大妇女艺术协会蒙特利尔分部"
+    en: "Women's Art Association of Canada, Montreal"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-women-handicraft"
+    role: "key_institution"
+    loc: "第31章 L83"
+    desc: "1894年佩克与菲利普斯参与创立的地方分部，以工作坊、讲座、展览和销售支持手工艺和应用设计。"
+    trans: {name_original: "Women's Art Association of Canada, Montreal", name_zh: "加拿大妇女艺术协会蒙特利尔分部", name_original_language: "English", translation_status: "inferred"}
+    fields: {"分部成立": "1894"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/alice-peck.md", "created_by", "菲利普斯和爱丽丝·佩克是1894年加拿大妇女艺术协会（the Women's Art Association of Canada，简称WAAC））蒙特利尔分部的创始成员。从创立以来，协会通过开设工作坊和举办讲座的方式将工作重心全部投入到手工艺和应用设计中，讲座内容涉及英国美学运动和工艺美术运动的艺术家们——但丁·加布里埃尔·罗塞蒂（Dante Gabriel Rosetti）、爱德华·伯恩-琼斯（Edward Burne-Jones）、威廉·莫里斯和瓦尔特·克兰（Walter Crane）。同时它还举办了一系列的展览，并开设了销售场所，简称为“我们的工艺品店”（Our Handicraft Shop）。", "第31章 L83"]
+      - ["persons/mary-phillips.md", "created_by", "菲利普斯和爱丽丝·佩克是1894年加拿大妇女艺术协会（the Women's Art Association of Canada，简称WAAC））蒙特利尔分部的创始成员。从创立以来，协会通过开设工作坊和举办讲座的方式将工作重心全部投入到手工艺和应用设计中，讲座内容涉及英国美学运动和工艺美术运动的艺术家们——但丁·加布里埃尔·罗塞蒂（Dante Gabriel Rosetti）、爱德华·伯恩-琼斯（Edward Burne-Jones）、威廉·莫里斯和瓦尔特·克兰（Walter Crane）。同时它还举办了一系列的展览，并开设了销售场所，简称为“我们的工艺品店”（Our Handicraft Shop）。", "第31章 L83"]
+      - ["institutions/our-handicraft-shop.md", "creator_of", "菲利普斯和爱丽丝·佩克是1894年加拿大妇女艺术协会（the Women's Art Association of Canada，简称WAAC））蒙特利尔分部的创始成员。从创立以来，协会通过开设工作坊和举办讲座的方式将工作重心全部投入到手工艺和应用设计中，讲座内容涉及英国美学运动和工艺美术运动的艺术家们——但丁·加布里埃尔·罗塞蒂（Dante Gabriel Rosetti）、爱德华·伯恩-琼斯（Edward Burne-Jones）、威廉·莫里斯和瓦尔特·克兰（Walter Crane）。同时它还举办了一系列的展览，并开设了销售场所，简称为“我们的工艺品店”（Our Handicraft Shop）。", "第31章 L83"]
+    note: ""
+
+  - slug: "our-handicraft-shop"
+    type: "institution"
+    title: "我们的工艺品店"
+    en: "Our Handicraft Shop"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-women-handicraft"
+    role: "key_institution"
+    loc: "第31章 L83"
+    desc: "妇女艺术协会设立、后由手工艺行会接管经营的展销商店，为全国工匠提供销售联系。"
+    trans: {name_original: "Our Handicraft Shop", name_zh: "我们的工艺品店", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, institution]
+    rel:
+      - ["institutions/waac-montreal.md", "created_by", "菲利普斯和爱丽丝·佩克是1894年加拿大妇女艺术协会（the Women's Art Association of Canada，简称WAAC））蒙特利尔分部的创始成员。从创立以来，协会通过开设工作坊和举办讲座的方式将工作重心全部投入到手工艺和应用设计中，讲座内容涉及英国美学运动和工艺美术运动的艺术家们——但丁·加布里埃尔·罗塞蒂（Dante Gabriel Rosetti）、爱德华·伯恩-琼斯（Edward Burne-Jones）、威廉·莫里斯和瓦尔特·克兰（Walter Crane）。同时它还举办了一系列的展览，并开设了销售场所，简称为“我们的工艺品店”（Our Handicraft Shop）。", "第31章 L83"]
+      - ["institutions/canadian-handicrafts-guild.md", "operated_by", "门店成立后，加拿大手工艺品行会开始以妇女组织的身份接管了这家商铺，并经营了许多年。该协会还定期在蒙特利尔举办年度展览会。通过佩克和菲利普斯的不懈努力，加拿大手工艺品行会在加拿大手工艺的培育、展览和营销方面发挥了核心的作用。协会的妇女从全国各地的手工艺人那里搜罗作品，并通过展览和销售活动的形式来推广它们。", "第31章 L85"]
+    note: ""
+
+  - slug: "canadian-guild-inclusive-craft"
+    type: "term"
+    title: "加拿大行会的多元工艺支持"
+    en: "Inclusive craft support in the Canadian guild"
+    sub_type: "design_concept"
+    sec: "ch31.S02"
+    topic: "ch31-s02-women-handicraft"
+    role: "key_term"
+    loc: "第31章 L87"
+    desc: "将工艺推广与社会议程结合，支持偏远、残疾、移民和原住民群体以及独立工匠，兼具教育、展览与市场功能。"
+    trans: {name_original: "Inclusive craft support in the Canadian guild", name_zh: "加拿大行会的多元工艺支持", name_original_language: "English", translation_status: "inferred"}
+    fields: {}
+    tags: [ch31, term]
+    rel:
+      - ["institutions/canadian-handicrafts-guild.md", "operationalized_by", "该行会强大的社会议程影响了其对工艺生产的态度：强调多元文化方面，并支持那些被孤立的、残疾的和移民群体的工作。行会尤其支持加拿大印度人的工艺品。同时，它还支持独立工匠的工作，如雪鞋制造商、锻造工和藤条椅编织工。除了年度展览，行会成员还开展了许多其他教育性质方面的展览，而这所有的活动都是为了推进工艺品和手工艺人的发展。", "第31章 L87"]
+    note: ""
+
+  - slug: "guild-made-canada-1915"
+    type: "event"
+    title: "行会加拿大制造运动"
+    en: "Guild Made-in-Canada campaign"
+    sub_type: "historical_event"
+    sec: "ch31.S02"
+    topic: "ch31-s02-women-handicraft"
+    role: "key_event"
+    loc: "第31章 L89"
+    desc: "1915年行会通过饰品竞赛弥补战时德国进口短缺，并在海外展览推广加拿大手工艺。"
+    trans: {name_original: "Guild Made-in-Canada campaign", name_zh: "行会加拿大制造运动", name_original_language: "English", translation_status: "inferred"}
+    fields: {"启动": "1915"}
+    tags: [ch31, event]
+    rel:
+      - ["institutions/canadian-handicrafts-guild.md", "introduced_by", "1915年，行会发起了“加拿大制造”运动，并在第一次世界大战中发挥了重要作用。它为加拿大饰品举办了几场比赛，以弥补因战争而导致的德国饰品短缺的问题。同时，它还在国外推动加拿大手工艺品，并在1924年在温布利（Wembley）举办的大英帝国展会上获得荣誉证书。然而，令人惊讶的是，魁北克政府并没有将该行会列入20世纪20年代末的工艺品复兴计划中，这或许是因为男性沙文主义，又或许是他们希望保持该项目作为法语地区项目的主动性。", "第31章 L89"]
+    note: ""
+
+  - slug: "grenfell-mission"
+    type: "institution"
+    title: "格伦费尔使命组织"
+    en: "Grenfell Mission"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-regional-craft"
+    role: "key_institution"
+    loc: "第31章 L91"
+    desc: "1907年成立，设工业部门及1930年代培训中心，发展毛皮服饰和地毯，补充纽芬兰拉布拉多季节性生计。"
+    trans: {name_original: "Grenfell Mission", name_zh: "格伦费尔使命组织", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1907"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/william-grenfell.md", "created_by", "除了加拿大手工艺品行会积极的活动推广外，许多加拿大的省份也已经意识到手工业是创造就业和财富的一种手段。这一现象主要发生在工业发展不发达或发展缓慢的省份，尤其是沿海省份——新不伦瑞克省（New Brunswick）、新斯科舍省（Nova Scotia）、爱德华王子岛（Prince Edward Island）、纽芬兰（Newfoundland）和拉布拉多（Labrador）。格伦费尔使命组织（Grenfell Mission）由威廉·格伦费尔医生（Dr. William Grenfell）于1907年创立，此人是一名致力于改善纽芬兰和拉布拉多人民生活的内科医生。他建立了工业部门来发展家庭手工业，包括生产毛皮大衣、靴子和地毯。20世纪30年代初，该组织建造了一个大型的工业中心，来培训当地人专业的工艺技术。这项活动有助于补偿当地人季节性的工作，如捕鱼、狩猎和伐木。另一个促进该地区工艺生产的组织是由纽芬兰州州长夫人所支持的纽芬兰出境护理和工业协会（the Newfoundland Outport Nursing and Industrial Association，简称NONIA）。在其项目中有一个计划，是使渔业社区的妇女能够在家中针织和编织，随后在圣约翰（St. John）的零售店销售她们的劳作成果。久而久之，妇女们制作了各式各样的手工缝制的服饰，其中有许多都是在渔民自制的织机上编织而成的。", "第31章 L91"]
+    note: ""
+
+  - slug: "william-grenfell"
+    type: "person"
+    title: "威廉·格伦费尔医生"
+    en: "William Grenfell"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-regional-craft"
+    role: "key_person"
+    loc: "第31章 L91"
+    desc: "致力改善纽芬兰与拉布拉多生活的内科医生，通过使命组织工业部门与工艺训练拓展居民就业。"
+    trans: {name_original: "William Grenfell", name_zh: "威廉·格伦费尔医生", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/grenfell-mission.md", "creator_of", "除了加拿大手工艺品行会积极的活动推广外，许多加拿大的省份也已经意识到手工业是创造就业和财富的一种手段。这一现象主要发生在工业发展不发达或发展缓慢的省份，尤其是沿海省份——新不伦瑞克省（New Brunswick）、新斯科舍省（Nova Scotia）、爱德华王子岛（Prince Edward Island）、纽芬兰（Newfoundland）和拉布拉多（Labrador）。格伦费尔使命组织（Grenfell Mission）由威廉·格伦费尔医生（Dr. William Grenfell）于1907年创立，此人是一名致力于改善纽芬兰和拉布拉多人民生活的内科医生。他建立了工业部门来发展家庭手工业，包括生产毛皮大衣、靴子和地毯。20世纪30年代初，该组织建造了一个大型的工业中心，来培训当地人专业的工艺技术。这项活动有助于补偿当地人季节性的工作，如捕鱼、狩猎和伐木。另一个促进该地区工艺生产的组织是由纽芬兰州州长夫人所支持的纽芬兰出境护理和工业协会（the Newfoundland Outport Nursing and Industrial Association，简称NONIA）。在其项目中有一个计划，是使渔业社区的妇女能够在家中针织和编织，随后在圣约翰（St. John）的零售店销售她们的劳作成果。久而久之，妇女们制作了各式各样的手工缝制的服饰，其中有许多都是在渔民自制的织机上编织而成的。", "第31章 L91"]
+    note: ""
+
+  - slug: "nonia"
+    type: "institution"
+    title: "纽芬兰外港护理和工业协会"
+    en: "Newfoundland Outport Nursing and Industrial Association"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-regional-craft"
+    role: "key_institution"
+    loc: "第31章 L91"
+    desc: "支持渔业社区妇女家庭针织和编织，并在圣约翰零售销售，以家庭工艺补充季节性收入。"
+    trans: {name_original: "Newfoundland Outport Nursing and Industrial Association", name_zh: "纽芬兰外港护理和工业协会", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"缩写": "NONIA", "支持": "州长夫人"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "nova-scotia-craft-program-1943"
+    type: "event"
+    title: "新斯科舍1943年手工艺项目"
+    en: "Nova Scotia handicraft programme"
+    sub_type: "historical_event"
+    sec: "ch31.S02"
+    topic: "ch31-s02-regional-craft"
+    role: "key_event"
+    loc: "第31章 L93"
+    desc: "政府教员教授纺织、皮工、木雕和首饰，手工艺中心连结工匠与潜在客户，并发行推广小报。"
+    trans: {name_original: "Nova Scotia handicraft programme", name_zh: "新斯科舍1943年手工艺项目", name_original_language: "English", translation_status: "inferred"}
+    fields: {"启动": "1943"}
+    tags: [ch31, event]
+    rel:
+      - ["publications/handicrafts-nova-scotia.md", "associated_work", "1943年，新斯科舍省贸易和工业部（the Nova Scotia Department of Trade and Industry）开展了一个手工艺项目，提供政府教员教授织造、纺纱、皮革工具制造、木雕和首饰制作。政府还创办了一个手工艺品中心，尽管政府并非最终产品的买主，但他们期待通过该中心尝试通过将工匠与潜在的客户联系起来。手工艺推广的形式之一，是《手工艺品》（Handicrafts）的出版，在这份小报中从地方到国际各个层面的手工艺品都得到了介绍。", "第31章 L93"]
+    note: ""
+
+  - slug: "handicrafts-nova-scotia"
+    type: "publication"
+    title: "《手工艺品》（新斯科舍）"
+    en: "Handicrafts"
+    sub_type: "publication"
+    sec: "ch31.S02"
+    topic: "ch31-s02-regional-craft"
+    role: "key_publication"
+    loc: "第31章 L93"
+    desc: "介绍地方至国际工艺的小报，配合省级技能培训和工匠客户联系。"
+    trans: {name_original: "Handicrafts", name_zh: "手工艺品》（新斯科舍）", name_original_language: "English", translation_status: "confirmed"}
+    fields: {}
+    tags: [ch31, publication]
+    note: ""
+
+  - slug: "humphrey-glass"
+    type: "institution"
+    title: "汉弗莱玻璃公司"
+    en: "Humphrey Glass Company"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-regional-craft"
+    role: "key_institution"
+    loc: "第31章 L95"
+    desc: "新斯科舍玻璃工业企业，生产瓶罐灯具并扩展压制艺术玻璃，天然气价格上涨使其1920年停运。"
+    trans: {name_original: "Humphrey Glass Company", name_zh: "汉弗莱玻璃公司", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"停运": "1920", "原文1908产量": "每日25000片"}
+    tags: [ch31, institution]
+    note: ""
+
+  - slug: "hakon-rudolph-renzius"
+    type: "person"
+    title: "哈康·鲁道夫·瑞恩祖斯"
+    en: "Håkon Rudolph Renzius"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-studio-metal"
+    role: "key_person"
+    loc: "第31章 L101"
+    desc: "1930年到多伦多的瑞典金属匠，主要以白镴制作家庭器物，兼具传统曲线装饰与现代影响，并训练青年金工。"
+    trans: {name_original: "Håkon Rudolph Renzius", name_zh: "哈康·鲁道夫·瑞恩祖斯", name_original_language: "Swedish", translation_status: "inferred"}
+    fields: {"生卒": "1899–1968", "别称": "Rudy"}
+    tags: [ch31, person]
+    rel:
+      - ["persons/andrew-fussell.md", "influenced", "在两次世界大战期间，大部分的加拿大匠人都不为人所熟知，但其中也有几位因建立了企业，而受到了重视。许多加拿大手艺人都是来自斯堪的纳维亚半岛的移民，那里有着悠久的工艺生产传统。哈康·鲁道夫“鲁迪”瑞恩祖斯（Håkon Rudolph “Rudy” Renzius, 1899—1968））是一名瑞典金属匠，他曾在马尔默（Malmö）向其父学习技艺，并于1930年来到多伦多。瑞恩祖斯创办了一家工作室和产品陈列室，主要用白镴而非白银进行加工。他设计了各种各样的家居用品——镜子、烛台、咖啡杯、茶具、鸡尾酒调酒器、酒杯、托盘、花瓶和珠宝。尽管瑞恩祖斯培训的几位金属匠都受到现代设计形式的影响，但他自己的设计仍保留着一些传统元素，如华丽的手柄和曲线造型。1936年，瑞恩祖斯开始在纽马基特镇（the town of Newmarket）附近的皮克林学院（Pickering College）教授手工艺。在众多的青年金属匠中，于1926年从英国到多伦多的安德鲁·福塞尔（Andrew Fussell，生卒不详），以及道格拉斯·博伊德（Douglas Boyd, 1901—1972）和哈罗德·斯泰西（Harold Stacey, 1911—1979）等人均受到了瑞恩祖斯的影响。", "第31章 L101"]
+      - ["persons/douglas-boyd.md", "influenced", "在两次世界大战期间，大部分的加拿大匠人都不为人所熟知，但其中也有几位因建立了企业，而受到了重视。许多加拿大手艺人都是来自斯堪的纳维亚半岛的移民，那里有着悠久的工艺生产传统。哈康·鲁道夫“鲁迪”瑞恩祖斯（Håkon Rudolph “Rudy” Renzius, 1899—1968））是一名瑞典金属匠，他曾在马尔默（Malmö）向其父学习技艺，并于1930年来到多伦多。瑞恩祖斯创办了一家工作室和产品陈列室，主要用白镴而非白银进行加工。他设计了各种各样的家居用品——镜子、烛台、咖啡杯、茶具、鸡尾酒调酒器、酒杯、托盘、花瓶和珠宝。尽管瑞恩祖斯培训的几位金属匠都受到现代设计形式的影响，但他自己的设计仍保留着一些传统元素，如华丽的手柄和曲线造型。1936年，瑞恩祖斯开始在纽马基特镇（the town of Newmarket）附近的皮克林学院（Pickering College）教授手工艺。在众多的青年金属匠中，于1926年从英国到多伦多的安德鲁·福塞尔（Andrew Fussell，生卒不详），以及道格拉斯·博伊德（Douglas Boyd, 1901—1972）和哈罗德·斯泰西（Harold Stacey, 1911—1979）等人均受到了瑞恩祖斯的影响。", "第31章 L101"]
+      - ["persons/harold-stacey.md", "influenced", "在两次世界大战期间，大部分的加拿大匠人都不为人所熟知，但其中也有几位因建立了企业，而受到了重视。许多加拿大手艺人都是来自斯堪的纳维亚半岛的移民，那里有着悠久的工艺生产传统。哈康·鲁道夫“鲁迪”瑞恩祖斯（Håkon Rudolph “Rudy” Renzius, 1899—1968））是一名瑞典金属匠，他曾在马尔默（Malmö）向其父学习技艺，并于1930年来到多伦多。瑞恩祖斯创办了一家工作室和产品陈列室，主要用白镴而非白银进行加工。他设计了各种各样的家居用品——镜子、烛台、咖啡杯、茶具、鸡尾酒调酒器、酒杯、托盘、花瓶和珠宝。尽管瑞恩祖斯培训的几位金属匠都受到现代设计形式的影响，但他自己的设计仍保留着一些传统元素，如华丽的手柄和曲线造型。1936年，瑞恩祖斯开始在纽马基特镇（the town of Newmarket）附近的皮克林学院（Pickering College）教授手工艺。在众多的青年金属匠中，于1926年从英国到多伦多的安德鲁·福塞尔（Andrew Fussell，生卒不详），以及道格拉斯·博伊德（Douglas Boyd, 1901—1972）和哈罗德·斯泰西（Harold Stacey, 1911—1979）等人均受到了瑞恩祖斯的影响。", "第31章 L101"]
+    note: ""
+
+  - slug: "andrew-fussell"
+    type: "person"
+    title: "安德鲁·福塞尔"
+    en: "Andrew Fussell"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-studio-metal"
+    role: "key_person"
+    loc: "第31章 L101"
+    desc: "受瑞恩祖斯影响的加拿大青年金属匠，参与工作室工艺与现代器物设计。"
+    trans: {name_original: "Andrew Fussell", name_zh: "安德鲁·福塞尔", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["persons/hakon-rudolph-renzius.md", "influenced_by", "在两次世界大战期间，大部分的加拿大匠人都不为人所熟知，但其中也有几位因建立了企业，而受到了重视。许多加拿大手艺人都是来自斯堪的纳维亚半岛的移民，那里有着悠久的工艺生产传统。哈康·鲁道夫“鲁迪”瑞恩祖斯（Håkon Rudolph “Rudy” Renzius, 1899—1968））是一名瑞典金属匠，他曾在马尔默（Malmö）向其父学习技艺，并于1930年来到多伦多。瑞恩祖斯创办了一家工作室和产品陈列室，主要用白镴而非白银进行加工。他设计了各种各样的家居用品——镜子、烛台、咖啡杯、茶具、鸡尾酒调酒器、酒杯、托盘、花瓶和珠宝。尽管瑞恩祖斯培训的几位金属匠都受到现代设计形式的影响，但他自己的设计仍保留着一些传统元素，如华丽的手柄和曲线造型。1936年，瑞恩祖斯开始在纽马基特镇（the town of Newmarket）附近的皮克林学院（Pickering College）教授手工艺。在众多的青年金属匠中，于1926年从英国到多伦多的安德鲁·福塞尔（Andrew Fussell，生卒不详），以及道格拉斯·博伊德（Douglas Boyd, 1901—1972）和哈罗德·斯泰西（Harold Stacey, 1911—1979）等人均受到了瑞恩祖斯的影响。", "第31章 L101"]
+    note: ""
+
+  - slug: "douglas-boyd"
+    type: "person"
+    title: "道格拉斯·博伊德"
+    en: "Douglas Boyd"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-studio-metal"
+    role: "key_person"
+    loc: "第31章 L101"
+    desc: "受瑞恩祖斯影响的加拿大青年金属匠，参与工作室工艺与现代器物设计。"
+    trans: {name_original: "Douglas Boyd", name_zh: "道格拉斯·博伊德", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1901–1972"}
+    tags: [ch31, person]
+    rel:
+      - ["persons/hakon-rudolph-renzius.md", "influenced_by", "在两次世界大战期间，大部分的加拿大匠人都不为人所熟知，但其中也有几位因建立了企业，而受到了重视。许多加拿大手艺人都是来自斯堪的纳维亚半岛的移民，那里有着悠久的工艺生产传统。哈康·鲁道夫“鲁迪”瑞恩祖斯（Håkon Rudolph “Rudy” Renzius, 1899—1968））是一名瑞典金属匠，他曾在马尔默（Malmö）向其父学习技艺，并于1930年来到多伦多。瑞恩祖斯创办了一家工作室和产品陈列室，主要用白镴而非白银进行加工。他设计了各种各样的家居用品——镜子、烛台、咖啡杯、茶具、鸡尾酒调酒器、酒杯、托盘、花瓶和珠宝。尽管瑞恩祖斯培训的几位金属匠都受到现代设计形式的影响，但他自己的设计仍保留着一些传统元素，如华丽的手柄和曲线造型。1936年，瑞恩祖斯开始在纽马基特镇（the town of Newmarket）附近的皮克林学院（Pickering College）教授手工艺。在众多的青年金属匠中，于1926年从英国到多伦多的安德鲁·福塞尔（Andrew Fussell，生卒不详），以及道格拉斯·博伊德（Douglas Boyd, 1901—1972）和哈罗德·斯泰西（Harold Stacey, 1911—1979）等人均受到了瑞恩祖斯的影响。", "第31章 L101"]
+    note: ""
+
+  - slug: "harold-stacey"
+    type: "person"
+    title: "哈罗德·斯泰西"
+    en: "Harold Stacey"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-studio-metal"
+    role: "key_person"
+    loc: "第31章 L101"
+    desc: "受瑞恩祖斯影响的加拿大青年金属匠，参与工作室工艺与现代器物设计。"
+    trans: {name_original: "Harold Stacey", name_zh: "哈罗德·斯泰西", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"生卒": "1911–1979"}
+    tags: [ch31, person]
+    rel:
+      - ["persons/hakon-rudolph-renzius.md", "influenced_by", "在两次世界大战期间，大部分的加拿大匠人都不为人所熟知，但其中也有几位因建立了企业，而受到了重视。许多加拿大手艺人都是来自斯堪的纳维亚半岛的移民，那里有着悠久的工艺生产传统。哈康·鲁道夫“鲁迪”瑞恩祖斯（Håkon Rudolph “Rudy” Renzius, 1899—1968））是一名瑞典金属匠，他曾在马尔默（Malmö）向其父学习技艺，并于1930年来到多伦多。瑞恩祖斯创办了一家工作室和产品陈列室，主要用白镴而非白银进行加工。他设计了各种各样的家居用品——镜子、烛台、咖啡杯、茶具、鸡尾酒调酒器、酒杯、托盘、花瓶和珠宝。尽管瑞恩祖斯培训的几位金属匠都受到现代设计形式的影响，但他自己的设计仍保留着一些传统元素，如华丽的手柄和曲线造型。1936年，瑞恩祖斯开始在纽马基特镇（the town of Newmarket）附近的皮克林学院（Pickering College）教授手工艺。在众多的青年金属匠中，于1926年从英国到多伦多的安德鲁·福塞尔（Andrew Fussell，生卒不详），以及道格拉斯·博伊德（Douglas Boyd, 1901—1972）和哈罗德·斯泰西（Harold Stacey, 1911—1979）等人均受到了瑞恩祖斯的影响。", "第31章 L101"]
+    note: ""
+
+  - slug: "dykelands-pottery"
+    type: "institution"
+    title: "戴克兰德陶器工作室"
+    en: "Dykelands Pottery"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-dykelands"
+    role: "key_institution"
+    loc: "第31章 L103"
+    desc: "德希曼夫妇1934年创办，以当地混黏土、简洁器形、微妙釉色和纹理制作实用与小型艺术陶，1940年后向省外扩销。"
+    trans: {name_original: "Dykelands Pottery", name_zh: "戴克兰德陶器工作室", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"成立": "1934"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/kjeld-deichmann.md", "created_by", "在新不伦瑞克省，一对丹麦移民夫妇——凯尔德(Kjeld, 1900—1963)和埃里卡·德希曼(Erica Deichmann，生卒不详）于1934年一同创办了戴克兰德陶器（Dykelands Pottery）。两人都在丹麦受过训练，他们的设计汲取了斯堪的纳维亚的人情味。他们使用来自新斯科舍省和新不伦瑞克省的混黏土来尝试制作新颖的形状、微妙的釉面、独特的纹理和悦人的表面涂装。产品形态简单，反映出简约装饰的现代趋势。尽管其产品主要是盘子、水壶、花瓶、碗和灯具等等实用的物件，也有一些陶瓷雕塑和小型装饰艺术品得到生产。德希曼夫妇是加拿大陶艺工作室陶工的先驱。尽管最开始时，他们只在新不伦瑞克售卖工作室的产品，直到1940年，其陶瓷销售业务才逐渐发展到省外。", "第31章 L103"]
+      - ["persons/erica-deichmann.md", "created_by", "在新不伦瑞克省，一对丹麦移民夫妇——凯尔德(Kjeld, 1900—1963)和埃里卡·德希曼(Erica Deichmann，生卒不详）于1934年一同创办了戴克兰德陶器（Dykelands Pottery）。两人都在丹麦受过训练，他们的设计汲取了斯堪的纳维亚的人情味。他们使用来自新斯科舍省和新不伦瑞克省的混黏土来尝试制作新颖的形状、微妙的釉面、独特的纹理和悦人的表面涂装。产品形态简单，反映出简约装饰的现代趋势。尽管其产品主要是盘子、水壶、花瓶、碗和灯具等等实用的物件，也有一些陶瓷雕塑和小型装饰艺术品得到生产。德希曼夫妇是加拿大陶艺工作室陶工的先驱。尽管最开始时，他们只在新不伦瑞克售卖工作室的产品，直到1940年，其陶瓷销售业务才逐渐发展到省外。", "第31章 L103"]
+    note: ""
+
+  - slug: "kjeld-deichmann"
+    type: "person"
+    title: "凯尔德·德希曼"
+    en: "Kjeld Deichmann"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-dykelands"
+    role: "key_person"
+    loc: "第31章 L103"
+    desc: "丹麦受训后移民加拿大的陶艺家，与配偶共同经营戴克兰德，结合斯堪的纳维亚工艺观与地方材料。"
+    trans: {name_original: "Kjeld Deichmann", name_zh: "凯尔德·德希曼", name_original_language: "Danish", translation_status: "inferred"}
+    fields: {"生卒": "1900–1963"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/dykelands-pottery.md", "creator_of", "在新不伦瑞克省，一对丹麦移民夫妇——凯尔德(Kjeld, 1900—1963)和埃里卡·德希曼(Erica Deichmann，生卒不详）于1934年一同创办了戴克兰德陶器（Dykelands Pottery）。两人都在丹麦受过训练，他们的设计汲取了斯堪的纳维亚的人情味。他们使用来自新斯科舍省和新不伦瑞克省的混黏土来尝试制作新颖的形状、微妙的釉面、独特的纹理和悦人的表面涂装。产品形态简单，反映出简约装饰的现代趋势。尽管其产品主要是盘子、水壶、花瓶、碗和灯具等等实用的物件，也有一些陶瓷雕塑和小型装饰艺术品得到生产。德希曼夫妇是加拿大陶艺工作室陶工的先驱。尽管最开始时，他们只在新不伦瑞克售卖工作室的产品，直到1940年，其陶瓷销售业务才逐渐发展到省外。", "第31章 L103"]
+    note: ""
+
+  - slug: "erica-deichmann"
+    type: "person"
+    title: "埃里卡·德希曼"
+    en: "Erica Deichmann"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-dykelands"
+    role: "key_person"
+    loc: "第31章 L103"
+    desc: "丹麦受训后移民加拿大的陶艺家，与配偶共同经营戴克兰德，结合斯堪的纳维亚工艺观与地方材料。"
+    trans: {name_original: "Erica Deichmann", name_zh: "埃里卡·德希曼", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "不详"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/dykelands-pottery.md", "creator_of", "在新不伦瑞克省，一对丹麦移民夫妇——凯尔德(Kjeld, 1900—1963)和埃里卡·德希曼(Erica Deichmann，生卒不详）于1934年一同创办了戴克兰德陶器（Dykelands Pottery）。两人都在丹麦受过训练，他们的设计汲取了斯堪的纳维亚的人情味。他们使用来自新斯科舍省和新不伦瑞克省的混黏土来尝试制作新颖的形状、微妙的釉面、独特的纹理和悦人的表面涂装。产品形态简单，反映出简约装饰的现代趋势。尽管其产品主要是盘子、水壶、花瓶、碗和灯具等等实用的物件，也有一些陶瓷雕塑和小型装饰艺术品得到生产。德希曼夫妇是加拿大陶艺工作室陶工的先驱。尽管最开始时，他们只在新不伦瑞克售卖工作室的产品，直到1940年，其陶瓷销售业务才逐渐发展到省外。", "第31章 L103"]
+    note: ""
+
+  - slug: "karen-bulow"
+    type: "person"
+    title: "卡伦·布洛"
+    en: "Karen Bulow"
+    sub_type: "historical_person"
+    sec: "ch31.S02"
+    topic: "ch31-s02-bulow"
+    role: "key_person"
+    loc: "第31章 L105"
+    desc: "1929年定居蒙特利尔的丹麦纺织设计师，以活跃色彩、专业工坊和学校扩展个人至公共空间项目，将工艺视为文化习得的专业实践。"
+    trans: {name_original: "Karen Bulow", name_zh: "卡伦·布洛", name_original_language: "Danish", translation_status: "confirmed"}
+    fields: {"生卒": "1899–1982"}
+    tags: [ch31, person]
+    rel:
+      - ["institutions/canada-homespuns.md", "creator_of", "另一位丹麦移民卡伦·布洛（Karen Bulow, 1899—1982）于1929年定居蒙特利尔，并很快开拓了大量客源，她以不同规模进行纺织品开发，品类从围巾、包包、男士领带（非常受欢迎）到地毯、个人住宅的挂毯以及公共空间的大项目，如蒙特利尔的新斯科舍省银行总部等。布洛以善于运用充满活力的色彩而闻名，而这也是其设计特点所在。她是加拿大家庭纺织工作室（Canada Homespuns）的创始人。许多人将该工作室视为加拿大最专业的纺织工坊，它雇佣的纺织工多达70名，其中还包括一些在家工作的工人。工作室生产的产品包括装饰织物（drapery fabric），这是一种盛行于蒙特利尔和多伦多的内饰面料以及制作领带、其他小物件、编织地毯和墙挂的材料。布洛不仅与一些前沿的室内装潢师，例如蒙特利尔的马塞尔·帕利苏（Marcel Parizeau）展开了合作，还管理了一家纺织学校，许多加拿大顶尖的纺织工都曾在那里接受过培训。虽然布洛在蒙特利尔工作，但她并不认可同省的魁北克政府或让·马利·高夫雷的手工艺品民族主义观点。在她看来，手工艺本身便根植于某一地域的文化传统。她参考的是斯堪的纳维亚的工艺哲学，而非法国装饰师或魁北克农民的作品。而且她对于手工艺的信仰也与加拿大手工艺行会大相径庭，她将手工艺看作一种逐渐习得的文化实践而非业余爱好者的活动。", "第31章 L105"]
+      - ["persons/marcel-parizeau.md", "associated_person", "另一位丹麦移民卡伦·布洛（Karen Bulow, 1899—1982）于1929年定居蒙特利尔，并很快开拓了大量客源，她以不同规模进行纺织品开发，品类从围巾、包包、男士领带（非常受欢迎）到地毯、个人住宅的挂毯以及公共空间的大项目，如蒙特利尔的新斯科舍省银行总部等。布洛以善于运用充满活力的色彩而闻名，而这也是其设计特点所在。她是加拿大家庭纺织工作室（Canada Homespuns）的创始人。许多人将该工作室视为加拿大最专业的纺织工坊，它雇佣的纺织工多达70名，其中还包括一些在家工作的工人。工作室生产的产品包括装饰织物（drapery fabric），这是一种盛行于蒙特利尔和多伦多的内饰面料以及制作领带、其他小物件、编织地毯和墙挂的材料。布洛不仅与一些前沿的室内装潢师，例如蒙特利尔的马塞尔·帕利苏（Marcel Parizeau）展开了合作，还管理了一家纺织学校，许多加拿大顶尖的纺织工都曾在那里接受过培训。虽然布洛在蒙特利尔工作，但她并不认可同省的魁北克政府或让·马利·高夫雷的手工艺品民族主义观点。在她看来，手工艺本身便根植于某一地域的文化传统。她参考的是斯堪的纳维亚的工艺哲学，而非法国装饰师或魁北克农民的作品。而且她对于手工艺的信仰也与加拿大手工艺行会大相径庭，她将手工艺看作一种逐渐习得的文化实践而非业余爱好者的活动。", "第31章 L105"]
+    note: "保留其与魁北克工艺民族主义及业余爱好模式的观念距离。"
+
+  - slug: "canada-homespuns"
+    type: "institution"
+    title: "加拿大家庭纺织工作室"
+    en: "Canada Homespuns"
+    sub_type: "organization"
+    sec: "ch31.S02"
+    topic: "ch31-s02-bulow"
+    role: "key_institution"
+    loc: "第31章 L105"
+    desc: "布洛创办的专业纺织工坊，最多约70名织工含家庭工人，生产室内装饰面料、领带、地毯与墙挂，并结合设计教育。"
+    trans: {name_original: "Canada Homespuns", name_zh: "加拿大家庭纺织工作室", name_original_language: "English", translation_status: "confirmed"}
+    fields: {"规模": "原文多达70织工"}
+    tags: [ch31, institution]
+    rel:
+      - ["persons/karen-bulow.md", "created_by", "另一位丹麦移民卡伦·布洛（Karen Bulow, 1899—1982）于1929年定居蒙特利尔，并很快开拓了大量客源，她以不同规模进行纺织品开发，品类从围巾、包包、男士领带（非常受欢迎）到地毯、个人住宅的挂毯以及公共空间的大项目，如蒙特利尔的新斯科舍省银行总部等。布洛以善于运用充满活力的色彩而闻名，而这也是其设计特点所在。她是加拿大家庭纺织工作室（Canada Homespuns）的创始人。许多人将该工作室视为加拿大最专业的纺织工坊，它雇佣的纺织工多达70名，其中还包括一些在家工作的工人。工作室生产的产品包括装饰织物（drapery fabric），这是一种盛行于蒙特利尔和多伦多的内饰面料以及制作领带、其他小物件、编织地毯和墙挂的材料。布洛不仅与一些前沿的室内装潢师，例如蒙特利尔的马塞尔·帕利苏（Marcel Parizeau）展开了合作，还管理了一家纺织学校，许多加拿大顶尖的纺织工都曾在那里接受过培训。虽然布洛在蒙特利尔工作，但她并不认可同省的魁北克政府或让·马利·高夫雷的手工艺品民族主义观点。在她看来，手工艺本身便根植于某一地域的文化传统。她参考的是斯堪的纳维亚的工艺哲学，而非法国装饰师或魁北克农民的作品。而且她对于手工艺的信仰也与加拿大手工艺行会大相径庭，她将手工艺看作一种逐渐习得的文化实践而非业余爱好者的活动。", "第31章 L105"]
+    note: ""
