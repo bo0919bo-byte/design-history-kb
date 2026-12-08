@@ -22,7 +22,7 @@
 |---|---|
 | **交互式知识图谱** | `05-outputs/knowledge-graph.html`（下载后双击，需与 `knowledge-graph-data.js`、`vendor/` 同目录） |
 | **图谱静态大图（ch06 阶段）** | `05-outputs/exports/knowledge-graph-snapshot.png`；全书图表见下方 |
-| **全书建设报告（32 章）** | `04-knowledge/structure/_knowledge-base-report.md`（规模、方法、质量门禁与外部核验口径） |
+| **全书建设报告（32 章）** | `04-knowledge/structure/张紫博 2260820117.md`（规模、方法、质量门禁与外部核验口径） |
 | **全书图表（3 张）** | `04-knowledge/structure/figures/fig{1,2,3}-*.png`（规模／莫里斯／包豪斯，由全书图谱数据生成） |
 | **局部子图（3 张，ch06 阶段）** | `05-outputs/exports/fig-0{1,2,3}-*.png`（印刷术链／美第奇委托／奥斯曼技艺线） |
 | **建设与封版报告（ch06 阶段）** | `05-outputs/drafts/方案A-B-封版报告.md` |

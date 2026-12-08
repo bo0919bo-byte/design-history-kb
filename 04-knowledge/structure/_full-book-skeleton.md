@@ -1882,4 +1882,4 @@ L3 章期 OCR 破损，按全章 1900—1939 标注、后续战争材料作延�
 
 ### 跨章共享与欠账
 
-旧实体复用且保留来源差异；数据流历史欠账不阻塞章节规格闭环。历史欠账保留：`taxonomy.md` 枚举缺「生产组织」；`ephemeris`／`vedomosti`、`la-nacion`／`the-nation` 两组同名重复；克洛福德生卒矛盾；ch24 12 组、ch25 5 组、ch26 2 组、ch27 12 组、ch28 6 组双译名待全局合并。**进度**：ch01—ch32 全部章节规格闭环，`04-knowledge/structure/_knowledge-base-report.md` 为全书建设报告。
+旧实体复用且保留来源差异；数据流历史欠账不阻塞章节规格闭环。历史欠账保留：`taxonomy.md` 枚举缺「生产组织」；`ephemeris`／`vedomosti`、`la-nacion`／`the-nation` 两组同名重复；克洛福德生卒矛盾；ch24 12 组、ch25 5 组、ch26 2 组、ch27 12 组、ch28 6 组双译名待全局合并。**进度**：ch01—ch32 全部章节规格闭环，`04-knowledge/structure/张紫博 2260820117.md` 为全书建设报告。
